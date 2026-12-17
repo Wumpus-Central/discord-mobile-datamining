@@ -1,6 +1,6 @@
 // discord_app/modules/application_account_linking/native/useDefaultAuthorizationNotifiers.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef3899 from "../AccountLinking.messages.js";
+import _modDef3902 from "../AccountLinking.messages.js";
 import ToastActionCreatorsDefault from "../../toast/native/ToastActionCreators.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AppStateStore from "../../../stores/native/AppStateStore.tsx";
@@ -40,9 +40,9 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
   const tmp2 = flag;
   const items1 = [startAuthorization];
   const isInAppBrowserOpen = require("BrowserManager").useIsInAppBrowserOpen();
-  const callback = noop.useCallback((arg0) => {
+  const callback = noop.useCallback((displayNoun) => {
     closure_3.current = true;
-    return startAuthorization(arg0);
+    return startAuthorization(displayNoun);
   }, items1);
   if (stateFromStores) {
     stateFromStores = !isInAppBrowserOpen;
@@ -59,7 +59,7 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
             if (flag) {
               const obj2 = { text: null };
               const intl = util.intl;
-              obj2.text = intl.string(_modDef3899.uG6teD);
+              obj2.text = intl.string(_modDef3902.uG6teD);
               ToastActionCreatorsDefault.open("account-linked-toast", obj2);
             }
           }

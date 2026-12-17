@@ -1,6 +1,6 @@
 // discord_app/modules/in_app_notifications/native/InAppNotificationContainer.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _mod1713 from "../../../../_runtime/metro/01713__.js";
+import _mod1714 from "../../../../_runtime/metro/01714__.js";
 import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import InAppNotificationUtils from "InAppNotificationUtils.tsx";
@@ -20,7 +20,7 @@ import NativeMenuStore from "../../native_menu/native/NativeMenuStore.tsx";
 
 const require = globalThis.__r;
 
-const _modDef1660 = tmp17(1660);
+const _modDef1661 = tmp17(1661);
 require = fn;
 function NotificationWrapper(notification) {
   notification = notification.notification;
@@ -65,7 +65,7 @@ function NotificationWrapper(notification) {
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(11022);
+const InAppNotificationConstants = fn(11032);
 ({
   DEFAULT_ANIMATION_TIMING: metroImportDefault,
   extrapolateConfig: closure_8,
@@ -78,9 +78,9 @@ const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
 const jsx = fn(21).jsx;
 let obj = { duration: 200, easing: null };
-const Easing = fn(1660).Easing;
-obj.easing = Easing.in(fn(1660).Easing.ease);
-const createStyles = fn(5310);
+const Easing = fn(1661).Easing;
+obj.easing = Easing.in(fn(1661).Easing.ease);
+const createStyles = fn(5315);
 let closure_16 = createStyles.createStyles({
   safeAreaContainer: {
     position: "absolute",
@@ -134,8 +134,8 @@ export default function InAppNotificationContainer(notification) {
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(11733).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(11733);
+    isIOSResult = tmp2(11743).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(11743);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);
@@ -148,15 +148,15 @@ export default function InAppNotificationContainer(notification) {
   noop = channelType;
   obj = require("utils/PlatformUtils");
   const obj3 = noop;
-  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
   StyleSheet = sharedValue;
-  const tmp2Result7 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const tmp2Result7 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
   c6 = sharedValue1;
-  const tmp2Result8 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
-  const tmp2Result9 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue3 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const tmp2Result8 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  const tmp2Result9 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue3 = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
   c7 = sharedValue3;
   const tmp10 = c3(noop.useState(false), 2);
   const first = tmp10[0];
@@ -165,7 +165,7 @@ export default function InAppNotificationContainer(notification) {
   const tmp12 = c3(noop.useState(false), 2);
   const first1 = tmp12[0];
   c10 = first1;
-  const tmp2Result10 = require("../../../../_runtime/metro/01660__.js");
+  const tmp2Result10 = require("../../../../_runtime/metro/01661__.js");
   let items1 = [c6];
   const items2 = [notification, guildId, channelId, messageId];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => velocityY.isOpen());
@@ -189,7 +189,7 @@ export default function InAppNotificationContainer(notification) {
   dependencyMap2 = callback;
   useMountEffectDefault(() => {
     obj = timing_timing;
-    items = [closure_18, _mod1713.scheduleOnRN, c9];
+    items = [closure_18, _mod1714.scheduleOnRN, c9];
     c0 = undefined;
     c1 = undefined;
     [tmp3, tmp4, tmp5] = items;
@@ -227,7 +227,7 @@ export default function InAppNotificationContainer(notification) {
       AnalyticsUtilsDefault.track(constants.IN_APP_NOTIFICATION_SHOWN, obj2);
     }
   }, items3);
-  const Gesture = tmp2(7094).Gesture;
+  const Gesture = tmp2(7109).Gesture;
   const tmp20 = dependencyMap2;
   const tmp2Result11 = require("initialize");
   const items4 = [
@@ -235,7 +235,7 @@ export default function InAppNotificationContainer(notification) {
     sharedValue2,
     sharedValue,
     sharedValue1,
-    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
     tmp12[1],
   ];
   _require = undefined;
@@ -286,7 +286,7 @@ export default function InAppNotificationContainer(notification) {
     32,
     c7,
     closure_21,
-    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
     callback,
     tmp12[1],
     require("spring/spring").withSpring,
@@ -362,7 +362,7 @@ export default function InAppNotificationContainer(notification) {
   InAppNotificationContainerTsx5.__workletHash = 2367609266943;
   InAppNotificationContainerTsx5.__initData = tmp31;
   const onUpdateResult = Gesture.Pan().onBegin(InAppNotificationContainerTsx2).onUpdate(InAppNotificationContainerTsx3);
-  const items10 = [closure_23, require("../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp12[1]];
+  const items10 = [closure_23, require("../../../../_runtime/metro/01714__.js").scheduleOnRN, tmp12[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp45, tmp46, tmp47] = items10;
@@ -390,7 +390,7 @@ export default function InAppNotificationContainer(notification) {
     sharedValue,
     sharedValue3,
     first,
-    require("../../../../_runtime/metro/01660__.js").interpolate,
+    require("../../../../_runtime/metro/01661__.js").interpolate,
     tmp20,
     c8,
     isIOSResult,
@@ -441,7 +441,7 @@ export default function InAppNotificationContainer(notification) {
   InAppNotificationContainerTsx7.__workletHash = 9732012167849;
   InAppNotificationContainerTsx7.__initData = tmp49;
   const items14 = [callback, first, sharedValue, sharedValue1, first1];
-  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     InAppNotificationContainerTsx7,
   );
   const memo1 = obj3.useMemo(
@@ -473,7 +473,7 @@ export default function InAppNotificationContainer(notification) {
   };
   const items15 = [tmp.animatedContainer, animatedStyle];
   obj6.style = items15;
-  obj5.children = jsx(_modDef1660.View, {
+  obj5.children = jsx(_modDef1661.View, {
     style: null,
     pointerEvents: "box-none",
     children: <NotificationWrapper notification={notification} />,

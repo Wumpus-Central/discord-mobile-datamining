@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/debug/native/ConjureDebugGitSection.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import AlertModal from "../../../../design/components/AlertModal/native/AlertModal.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import ConjureDebugPrimitives from "ConjureDebugPrimitives.tsx";
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { controls: { gap: nativeDefault.space.PX_8 }, restartAgentRow: null, clearAlarm: null, disabled: null };
 let obj3 = { gap: nativeDefault.space.PX_8 };
 obj2.restartAgentRow = {
@@ -30,27 +30,27 @@ obj2.clearAlarm = { flexShrink: 1 };
 obj2.disabled = { opacity: 0.5 };
 let closure_9 = createStyles.createStyles(obj2);
 let obj5 = {
-  checkout: fn(6869).FolderIcon,
-  edit: fn(10130).PencilIcon,
-  remote: fn(14714).CloudIcon,
-  commits: fn(19687).ListNumberedIcon,
-  calendar: fn(9357).CalendarIcon,
-  save: fn(19689).SaveIcon,
-  objects: fn(10878).ServerIcon,
-  download: fn(19691).CloudDownloadIcon,
-  size: fn(12453).SpeedometerIcon,
-  file: fn(11063).FileIcon,
+  checkout: fn(6884).FolderIcon,
+  edit: fn(10140).PencilIcon,
+  remote: fn(14753).CloudIcon,
+  commits: fn(19718).ListNumberedIcon,
+  calendar: fn(9367).CalendarIcon,
+  save: fn(19720).SaveIcon,
+  objects: fn(10889).ServerIcon,
+  download: fn(19722).CloudDownloadIcon,
+  size: fn(12464).SpeedometerIcon,
+  file: fn(11073).FileIcon,
 };
 let obj6 = { ok: null, warning: null, error: null, ahead: null, behind: null };
-let items = [fn(7753).CircleCheckIcon, nativeDefault.colors.ICON_FEEDBACK_POSITIVE];
+let items = [fn(7768).CircleCheckIcon, nativeDefault.colors.ICON_FEEDBACK_POSITIVE];
 obj6.ok = items;
-let items1 = [fn(8176).WarningIcon, nativeDefault.colors.ICON_FEEDBACK_WARNING];
+let items1 = [fn(8184).WarningIcon, nativeDefault.colors.ICON_FEEDBACK_WARNING];
 obj6.warning = items1;
-let items2 = [fn(7050).CircleXIcon, nativeDefault.colors.ICON_FEEDBACK_CRITICAL];
+let items2 = [fn(7065).CircleXIcon, nativeDefault.colors.ICON_FEEDBACK_CRITICAL];
 obj6.error = items2;
-let items3 = [fn(18070).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
+let items3 = [fn(18106).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
 obj6.ahead = items3;
-let items4 = [fn(18072).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
+let items4 = [fn(18108).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
 obj6.behind = items4;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/debug/native/ConjureDebugGitSection.tsx");
@@ -61,7 +61,7 @@ export function ConjureDebugGitSection(projectId) {
   const gitInfoStatusResult = ConjureDebugGit.gitInfoStatus(state);
   let obj3 = { title: null, children: null };
   const intl = util.intl;
-  obj3.title = intl.string(_modDef4451.yMn68a);
+  obj3.title = intl.string(_modDef4454.yMn68a);
   const obj4 = { style: tmp.controls, children: null };
   let tmp6Result = null;
   if ("" !== gitInfoStatusResult.line) {

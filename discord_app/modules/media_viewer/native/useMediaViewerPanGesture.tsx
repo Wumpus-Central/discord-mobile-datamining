@@ -1,7 +1,7 @@
 // discord_app/modules/media_viewer/native/useMediaViewerPanGesture.tsx
-import _mod1713 from "../../../../_runtime/metro/01713__.js";
+import _mod1714 from "../../../../_runtime/metro/01714__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
-import LegacyBaseButton from "../../../../_runtime/07094_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07109_LegacyBaseButton.js";
 import MediaViewerAnalyticsManager from "../MediaViewerAnalyticsManager.tsx";
 import useVideoControls from "useVideoControls.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -31,15 +31,15 @@ let result = size.fileFinishedImporting("modules/media_viewer/native/useMediaVie
 export function useMediaViewerPanGestureConfig(arg0, swipeVelocityThreshold, onClose) {
   _require = arg0;
   dependencyMap = onClose;
-  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
-  let obj = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
-  let obj2 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
-  let obj3 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue3 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
-  const obj4 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue4 = require("../../../../_runtime/metro/01660__.js").useSharedValue(true);
+  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(false);
+  let obj = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(false);
+  let obj2 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  let obj3 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue3 = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  const obj4 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue4 = require("../../../../_runtime/metro/01661__.js").useSharedValue(true);
   items = [onClose];
   const callback = sharedValue.useCallback(() => {
     useVideoControls.tryPauseCurrentVideo();
@@ -59,7 +59,7 @@ export function useMediaViewerPanGestureConfig(arg0, swipeVelocityThreshold, onC
     }
     const obj2 = spring_spring;
     const merged = Object.assign(closure_4);
-    items = [closure_5, _mod1713.scheduleOnRN, callback];
+    items = [closure_5, _mod1714.scheduleOnRN, callback];
     c0 = undefined;
     c1 = undefined;
     [tmp6, tmp7, tmp8] = items;
@@ -161,7 +161,7 @@ export function useMediaViewerPanGesture(panGestureConfig, derivedValue) {
       isInteracting,
       velocity,
       swipeVelocityThreshold,
-      _mod1713.scheduleOnRN,
+      _mod1714.scheduleOnRN,
       _undefined5,
       translatePos,
       spring_spring.withSpring,

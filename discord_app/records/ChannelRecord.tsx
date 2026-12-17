@@ -3,7 +3,7 @@ import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../_runtime/00012_apply.js";
 import GlobalUtils from "../utils/GlobalUtils.tsx";
 import FlagUtils from "../../discord_common/js/shared/utils/FlagUtils.tsx";
-import privDefault from "../../_runtime/01458_priv.js";
+import privDefault from "../../_runtime/01459_priv.js";
 import StageChannelPermissions from "../modules/stage_channels/StageChannelPermissions.tsx";
 import ThreadSortOrder from "../../discord_common/js/shared/shared-constants/ThreadSortOrder.tsx";
 import ForumLayout from "../../discord_common/js/shared/shared-constants/ForumLayout.tsx";
@@ -60,7 +60,7 @@ const Constants = fn(1071);
 ({ BITRATE_DEFAULT: hasOwnProperty, ChannelTypes } = Constants);
 const BasicPermissions = Constants.BasicPermissions;
 ({ ChannelTypesSets: closure_8, Permissions } = Constants);
-const ChannelFlags = fn(5168).ChannelFlags;
+const ChannelFlags = fn(5173).ChannelFlags;
 let items = [, , , , , , , , , ,];
 ({
   GUILD_TEXT: arr[0],
@@ -870,18 +870,18 @@ UnknownChannelRecord["fromServer"] = function fromServer(application_id, arg1) {
     rawRecipients: true,
     recipients: true,
     recipientFlags: true,
-    rtcRegion: "M6 9H5V10H6V9Z",
+    rtcRegion: "audio",
     safetyWarnings: null,
-    blockedUserWarningDismissed: 64,
-    template: 64,
+    blockedUserWarningDismissed: null,
+    template: null,
     themeColor: null,
-    threadMetadata: 2,
-    topic_: "transparent",
+    threadMetadata: null,
+    topic_: null,
     totalMessageSent: null,
     type: null,
-    userLimit_: "grid",
+    userLimit_: null,
     version: null,
-    videoQualityMode: "Show Action Sheet",
+    videoQualityMode: null,
     linkedLobby: null,
     hdStreamingUntil: null,
     hdStreamingBuyerId: null,
@@ -1042,7 +1042,7 @@ UnknownChannelRecord["fromServer"] = function fromServer(application_id, arg1) {
       hd_streaming_buyer_id: obj.hdStreamingBuyerId,
       voice_hangout: obj.voiceHangout,
     } = application_id);
-    return obj7(5173).dangerouslyCast(obj, UnknownChannelRecord);
+    return obj7(5178).dangerouslyCast(obj, UnknownChannelRecord);
   } else {
     const available_tags = application_id.available_tags;
     if (null == available_tags) {
@@ -1199,7 +1199,7 @@ GuildVocalChannelRecord["fromServer"] = function fromServer(application_id, arg1
   if (tmp7 == null) {
     tmp7 = UnknownChannelRecord;
   }
-  return obj6(5173).dangerouslyCast(obj, tmp7);
+  return obj6(5178).dangerouslyCast(obj, tmp7);
 };
 class GuildTextualChannelRecord extends ChannelRecordBase {
   constructor(arg0) {
@@ -1331,7 +1331,7 @@ GuildTextualChannelRecord["fromServer"] = function fromServer(application_id, ar
   if (tmp7 == null) {
     tmp7 = UnknownChannelRecord;
   }
-  return obj6(5173).dangerouslyCast(obj, tmp7);
+  return obj6(5178).dangerouslyCast(obj, tmp7);
 };
 class GuildAnnouncementChannelRecord extends GuildTextualChannelRecord {}
 class GuildCategoryChannelRecord extends GuildTextualChannelRecord {}
@@ -1506,7 +1506,7 @@ ForumChannelRecord["fromServer"] = function fromServer(available_tags, arg1) {
     }
     obj.type = GUILD_TEXT;
     obj.version = available_tags.version;
-    return obj8(5173).dangerouslyCast(obj, ForumChannelRecord);
+    return obj8(5178).dangerouslyCast(obj, ForumChannelRecord);
   }
 };
 class IdAsNumberCache {

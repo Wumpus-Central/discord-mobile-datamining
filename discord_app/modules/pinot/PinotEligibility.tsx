@@ -59,6 +59,7 @@ const items = [
   ChannelTypes.ChannelTypes.GUILD_TEXT,
   ChannelTypes.ChannelTypes.GUILD_ANNOUNCEMENT,
   ChannelTypes.ChannelTypes.GUILD_FORUM,
+  ChannelTypes.ChannelTypes.GUILD_MEDIA,
 ];
 const set = new Set(items);
 const result = size.fileFinishedImporting("modules/pinot/PinotEligibility.tsx");

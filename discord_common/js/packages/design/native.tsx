@@ -1,6 +1,7 @@
 // discord_common/js/packages/design/native.tsx
 import ManaContext from "components/ManaContext/ManaContext.native.tsx";
 import GraphicTypes from "components/Graphic/GraphicTypes.native.tsx";
+import _mod5474 from "components/Graphic/GraphicTypes.shared.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 import AccessibilityConstants from "components/AccessibilityPreferencesContext/AccessibilityConstants.tsx";
 
@@ -71,5 +72,9 @@ for (const key10075 in require("shared/Colors")) {
 export const ManaContext = ManaContext.ManaContext;
 export const ManaContextProvider = ManaContext.ManaContextProvider;
 export const useManaContext = ManaContext.useManaContext;
+export const getGraphicOwnAspectRatio = GraphicTypes.getGraphicOwnAspectRatio;
 export const isAnimatedAsset = GraphicTypes.isAnimatedAsset;
+export const isIllustration = GraphicTypes.isIllustration;
 export const isImage = GraphicTypes.isImage;
+export const DEFAULT_ILLOCON_GRAPHIC_SIZE = _mod5474.DEFAULT_ILLOCON_GRAPHIC_SIZE;
+export const isIlloconComponent = _mod5474.isIlloconComponent;

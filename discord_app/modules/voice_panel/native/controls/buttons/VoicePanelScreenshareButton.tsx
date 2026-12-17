@@ -66,13 +66,13 @@ function ScreenshareButtonInner(arg0) {
   );
 }
 const jsx = fn(21).jsx;
-const MetaQuestUtils = fn(1632);
+const MetaQuestUtils = fn(1633);
 if (MetaQuestUtils.isMetaQuest()) {
-  let MobilePhoneShareIcon = fn(13643).ScreenArrowIcon;
+  let MobilePhoneShareIcon = fn(13709).ScreenArrowIcon;
 } else {
-  MobilePhoneShareIcon = fn(18916).MobilePhoneShareIcon;
+  MobilePhoneShareIcon = fn(18957).MobilePhoneShareIcon;
 }
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_7 = createStyles.createStyles({
   iconContainer: {
     position: "absolute",

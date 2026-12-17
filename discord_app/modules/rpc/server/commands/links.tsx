@@ -53,7 +53,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -164,7 +164,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   return false;
                 },
                 onConfirm() {
-                  closure_1(6015)(href);
+                  closure_1(6030)(href);
                   const str = new URL(href);
                   if ("/link" === str.pathname) {
                     str.search = "";
@@ -231,7 +231,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
     }
   })();
 };
-let Constants = fn(5989);
+let Constants = fn(6004);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG, RPC_EMBEDDED_APP_SCOPE } = Constants);
 Constants = fn(1071);
 ({
@@ -240,13 +240,13 @@ Constants = fn(1071);
   UserSettingsSections: metroImportDefault,
   AnalyticEvents: closure_8,
 } = Constants);
-Constants = fn(2151);
+Constants = fn(2152);
 const items = [,];
 ({ AM_HARMONY_PRD_APPLICATION_ID: arr[0], AM_HARMONY_STG_APPLICATION_ID: arr[1] } = Constants);
 const set = new Set(items);
 let closure_10 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16502);
+let CONTEXT_MENU_ICON_NAMES = fn(16541);
 let obj3 = {
   scope: null,
   handler(socket) {
@@ -263,7 +263,7 @@ let obj3 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -277,8 +277,8 @@ let obj3 = {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const result = v3(14449).validatePostMessageTransport(socket.transport);
-              const obj6 = v3(14449);
+              const result = v3(14484).validatePostMessageTransport(socket.transport);
+              const obj6 = v3(14484);
               const obj4 = { opened: false };
               if (obj7.isSocketFrameVisible(socket)) {
                 c1 = 1;
@@ -305,7 +305,7 @@ let obj3 = {
               } else {
                 let tmp5 = obj4;
               }
-              obj7 = v3(16520);
+              obj7 = v3(16559);
             }
           } else if (arg0 === 1) {
             v3 = 3;
@@ -356,15 +356,15 @@ let obj4 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE];
 obj4.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.NAVIGATE_TO_CONNECTIONS] = obj4;
-CONTEXT_MENU_ICON_NAMES = fn(16502);
+CONTEXT_MENU_ICON_NAMES = fn(16541);
 let obj6 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
     ({ custom_id: importDefault, message: dependencyMap, link_id: asyncGeneratorStep } = socket.args);
-    let result = socket(14449).validatePostMessageTransport(socket.transport);
-    let obj = socket(14449);
-    const validateApplicationResult = socket(14449).validateApplication(socket.application);
+    let result = socket(14484).validatePostMessageTransport(socket.transport);
+    let obj = socket(14484);
+    const validateApplicationResult = socket(14484).validateApplication(socket.application);
     c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
       const obj3 = { errorCode: constants.INVALID_COMMAND };
@@ -372,7 +372,7 @@ let obj6 = {
       throw tmp23;
     } else {
       if (tmpResult.isEmbeddedApplication(socket.application)) {
-        const result1 = tmp(16520).validateSocketFrameVisible(socket);
+        const result1 = tmp(16559).validateSocketFrameVisible(socket);
         const promise = new Promise((arg0) => {
           closure_0 = arg0;
           const obj2 = { applicationId, customId, linkId, channelId: null, message: null, onShare: null };
@@ -396,9 +396,9 @@ let obj6 = {
         const tmp10 = new RPCErrorDefault(obj4, "This application cannot access this API");
         throw tmp10;
       }
-      tmpResult = tmp(2158);
+      tmpResult = tmp(2159);
     }
-    let obj2 = socket(14449);
+    let obj2 = socket(14484);
   },
 };
 const items3 = [RPC_AUTHENTICATED_SCOPE];

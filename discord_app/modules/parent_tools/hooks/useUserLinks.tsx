@@ -9,7 +9,7 @@ import FamilyCenterStore from "../FamilyCenterStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const FamilyCenterConstants = fn(8420);
+const FamilyCenterConstants = fn(8430);
 ({
   ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER: closure_6,
   FAMILY_CENTER_REQUEST_QR_CODE_URL: metroImportDefault,
@@ -337,10 +337,10 @@ export function useActivityWindowTimeStamp(activityWindowTimestampFormatter) {
     let num = 7;
     const time = date.getTime();
     if (tmp2) {
-      num = tmp3(8486).ACTIVITY_WINDOW_DAYS;
+      num = tmp3(8496).ACTIVITY_WINDOW_DAYS;
     }
-    result = tmp3(8486).formatUserActivityTimestamp(time, () => closure_0, num);
-    const tmp3Result = tmp3(8486);
+    result = tmp3(8496).formatUserActivityTimestamp(time, () => closure_0, num);
+    const tmp3Result = tmp3(8496);
   }
   return result;
 }
@@ -354,8 +354,8 @@ export function useLinkTimestampText(id, status) {
     return null;
   } else {
     const _Date = Date;
-    tmp(8486).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
-    const tmpResult = tmp(8486);
+    tmp(8496).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
+    const tmpResult = tmp(8496);
   }
   const obj = require("useStateFromStores");
   tmp = _require;

@@ -23,7 +23,7 @@ let closure_16 = async function _upload2(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_132_10 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {
@@ -76,13 +76,13 @@ let closure_16 = async function _upload2(arg0) {
             dependencyMap(true);
           });
           closure_132_5.on("progress", (currentSize) => {
-            const maxFileSizeResult = closure_0(6647).maxFileSize(id.id);
-            const obj = closure_0(6647);
-            const effectiveUploadLimit = closure_0(6676).getEffectiveUploadLimit(maxFileSizeResult);
+            const maxFileSizeResult = closure_0(6662).maxFileSize(id.id);
+            const obj = closure_0(6662);
+            const effectiveUploadLimit = closure_0(6691).getEffectiveUploadLimit(maxFileSizeResult);
             if (currentSize.currentSize > effectiveUploadLimit) {
               closure_1_5.cancel();
               dependencyMap(false);
-              closure_1(5740).hideActionSheet();
+              closure_1(5755).hideActionSheet();
               const obj4 = {
                 file: currentSize,
                 maxSize: effectiveUploadLimit,
@@ -90,20 +90,20 @@ let closure_16 = async function _upload2(arg0) {
                 guildId: id.id,
                 analyticsLocations,
               };
-              closure_1(10070)(obj4);
-              const obj3 = closure_1(5740);
+              closure_1(10080)(obj4);
+              const obj3 = closure_1(5755);
             }
-            const obj2 = closure_0(6676);
+            const obj2 = closure_0(6691);
           });
           closure_132_5.on("error", () => {
             dependencyMap(false);
-            closure_1(5740).hideActionSheet();
+            closure_1(5755).hideActionSheet();
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(10067).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(10067);
-            closure_1(5740).hideActionSheet();
+            closure_1(10077).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(10077);
+            closure_1(5755).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);
           closure_132_7 = messages.get(closure_133_1(closure_133_2[18]).castChannelIdAsMessageId(closure_132_0));
@@ -157,7 +157,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_1 = 0;
           items = [];
           closure_1 = HermesBuiltin.arraySpread(closure_132_8, 0);
-          const mapped = closure_132_9.map((item, index) => closure_1_0(6641).getAttachmentPayload(item, index));
+          const mapped = closure_132_9.map((item, index) => closure_1_0(6656).getAttachmentPayload(item, index));
           dependencyMap = mapped;
           if (mapped == null) {
             dependencyMap = [];
@@ -258,12 +258,12 @@ let closure_16 = async function _upload2(arg0) {
   }
 };
 const View = fn(17).View;
-const DraftType = fn(8354).DraftType;
+const DraftType = fn(8362).DraftType;
 const Constants = fn(1071);
 ({ AbortCodes: closure_11, Endpoints: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   container: { paddingHorizontal: 16, paddingTop: 24 },
   post: {

@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import ConjureProjectStore from "../../conjure/projects/ConjureProjectStore.tsx";
 
 require = fn;
-const FrameLayoutModes = fn(5501).FrameLayoutModes;
+const FrameLayoutModes = fn(5507).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
@@ -127,8 +127,12 @@ export default function FrameView(frame) {
     fn = () => FramePoolManagerDefault.setWebViewLoaded(frame.id, iframeId);
   }
   obj3.onLoadEnd = fn;
-  const tmp17 = iframeId(layoutMode[18]);
-  obj3.allowPopups = frame(layoutMode[21]).allowPopups(data);
+  let allowPopupsResult = frame.surface.type !== tmp(tmp2[21]).EmbeddedSurfaceType.DEMO;
+  if (allowPopupsResult) {
+    allowPopupsResult = tmp(tmp2[22]).allowPopups(data);
+    const tmpResult8 = tmp(tmp2[22]);
+  }
+  obj3.allowPopups = allowPopupsResult;
   obj3.isPipOrGridMode = layoutMode === FrameLayoutModes.PIP;
   if (isLandscape) {
     landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;

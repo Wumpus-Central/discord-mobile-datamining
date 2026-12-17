@@ -1,5 +1,5 @@
 // discord_app/modules/messages/native/emoji/showEmojiActionSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/messages/native/emoji/showEmo
 
 export default function showEmojiActionSheet(emojiNode) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(11240, dependencyMap.paths),
+    asyncRequireImpl(11250, dependencyMap.paths),
     "MessageEmojiActionSheet",
     { emojiNode },
     "stack",

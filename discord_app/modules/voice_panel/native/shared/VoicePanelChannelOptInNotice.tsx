@@ -20,10 +20,10 @@ export default noop.memo(function VoicePanelChannelOptInNotice(channel) {
   obj2.label = intl.string(channel(1114).t["9mysCh"]);
   const intl2 = channel(1114).intl;
   obj2.subLabel = intl2.string(channel(1114).t.PDUCIN);
-  const tmp2 = analyticsSection(6781);
-  obj2.icon = jsx(channel(6939).TableRowIcon, { IconComponent: channel(16087).ChannelListMagnifyingGlassIcon });
+  const tmp2 = analyticsSection(6796);
+  obj2.icon = jsx(channel(6954).TableRowIcon, { IconComponent: channel(16126).ChannelListMagnifyingGlassIcon });
   obj2.onPress = callback;
-  obj.children = jsx(channel(6927).TableRow, {
+  obj.children = jsx(channel(6942).TableRow, {
     label: null,
     subLabel: null,
     icon: null,

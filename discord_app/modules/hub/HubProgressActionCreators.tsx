@@ -5,7 +5,7 @@ import GuildStore from "../../stores/GuildStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const HUB_PROGRESS_STEP_ORDER = fn(10818).HUB_PROGRESS_STEP_ORDER;
+const HUB_PROGRESS_STEP_ORDER = fn(10828).HUB_PROGRESS_STEP_ORDER;
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hub/HubProgressActionCreators.tsx");
@@ -20,7 +20,7 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     }
     if (hasItem) {
       items = [JOIN_GUILD];
-      const result = items(5143).updateUserGuildSettings(
+      const result = items(5148).updateUserGuildSettings(
         guildId,
         (hubProgress) => {
           let flag = false;
@@ -35,9 +35,9 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
           }
           return flag;
         },
-        items(5143).UserSettingsDelay.INFREQUENT_USER_ACTION,
+        items(5148).UserSettingsDelay.INFREQUENT_USER_ACTION,
       );
-      const obj = items(5143);
+      const obj = items(5148);
     }
   }
 }

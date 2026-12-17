@@ -1,5 +1,5 @@
 // discord_app/modules/quests/native/QuestDock/useQuestDockAnimatedBorderRadius.tsx
-import _mod1660 from "../../../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -17,11 +17,11 @@ export default function useQuestDockAnimatedBorderRadius(arg0) {
   }
   items = [
     closure_3,
-    _mod1660.interpolate,
+    _mod1661.interpolate,
     noop.useContext(QuestDockExternalCoordinationContext.QuestDockExternalCoordinationContext).questDockOffset,
     num,
     arg0,
-    _mod1660.Extrapolation,
+    _mod1661.Extrapolation,
   ];
   c0 = undefined;
   c1 = undefined;
@@ -37,5 +37,5 @@ export default function useQuestDockAnimatedBorderRadius(arg0) {
   useQuestDockAnimatedBorderRadiusTsx1.__closure = items1;
   useQuestDockAnimatedBorderRadiusTsx1.__workletHash = 16041776927081;
   useQuestDockAnimatedBorderRadiusTsx1.__initData = tmp;
-  return _mod1660.useDerivedValue(useQuestDockAnimatedBorderRadiusTsx1);
+  return _mod1661.useDerivedValue(useQuestDockAnimatedBorderRadiusTsx1);
 }

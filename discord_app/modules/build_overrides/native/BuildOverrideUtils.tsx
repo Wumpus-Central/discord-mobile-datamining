@@ -43,7 +43,7 @@ let closure_9 = async function _setBuildOverride(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -118,7 +118,7 @@ let closure_11 = async function _clearBuildOverride() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -189,7 +189,7 @@ let closure_12 = async function _toggleOverride(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -231,7 +231,7 @@ let closure_12 = async function _toggleOverride(arg0) {
               if (null != id1) {
                 setBuildOverrideForBranch(id1);
                 c4 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
             obj10 = BuildOverrideUtils;
@@ -256,7 +256,7 @@ let closure_12 = async function _toggleOverride(arg0) {
         closure_129_0 = value;
         if (closure_130_6("Override Error", closure_129_0)) {
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (400 === closure_129_0.status) {
           const obj7 = { title: "Override Error", body: closure_129_0.body[closure_130_5], isDismissable: true };
           closure_130_1(closure_130_2[4]).show(obj7);
@@ -282,7 +282,7 @@ let closure_13 = async function _setBuildOverrideFromLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -341,7 +341,7 @@ let closure_13 = async function _setBuildOverrideFromLink(arg0) {
         closure_129_0 = value;
         if (closure_130_6("Override Error", closure_129_0)) {
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (400 === closure_129_0.status) {
           const obj8 = { title: "Override Error", body: closure_129_0.body[closure_130_5], isDismissable: true };
           closure_130_1(closure_130_2[4]).show(obj8);

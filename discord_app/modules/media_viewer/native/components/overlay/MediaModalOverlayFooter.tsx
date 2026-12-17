@@ -1,10 +1,10 @@
 // discord_app/modules/media_viewer/native/components/overlay/MediaModalOverlayFooter.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../../design/void/native.tsx";
-import _mod1660 from "../../../../../../_runtime/metro/01660__.js";
-import _mod1713 from "../../../../../../_runtime/metro/01713__.js";
+import _mod1661 from "../../../../../../_runtime/metro/01661__.js";
+import _mod1714 from "../../../../../../_runtime/metro/01714__.js";
 import timing_timing from "../../../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../../../_runtime/07094_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/07109_LegacyBaseButton.js";
 import useMessagePreviewHeight from "../../useMessagePreviewHeight.tsx";
 import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground.android.tsx";
 import MediaMessagePreviewDefault from "../message_preview/MediaMessagePreview.tsx";
@@ -12,17 +12,17 @@ import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
-  drawerContainer: { overflow: "hidden", backgroundColor: "Math" },
+  drawerContainer: { overflow: "hidden", backgroundColor: "unicodeVersion" },
   drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 },
-  drawerHeader: { backgroundColor: "fileBytes" },
+  drawerHeader: { backgroundColor: "isArray" },
   messagePreviewContainer: { marginLeft: 6 },
   thumbnailsContainer: { paddingTop: 8 },
 };
@@ -102,10 +102,10 @@ export function MediaModalOverlayFooter(channelId) {
   }
   dependencyMap = num2;
   let obj = require("useMediaViewerSyncer");
-  const sharedValue = require("../../../../../../_runtime/metro/01660__.js").useSharedValue(true);
+  const sharedValue = require("../../../../../../_runtime/metro/01661__.js").useSharedValue(true);
   c3 = sharedValue;
-  const tmp2Result = require("../../../../../../_runtime/metro/01660__.js");
-  const sharedValue1 = require("../../../../../../_runtime/metro/01660__.js").useSharedValue(c9);
+  const tmp2Result = require("../../../../../../_runtime/metro/01661__.js");
+  const sharedValue1 = require("../../../../../../_runtime/metro/01661__.js").useSharedValue(c9);
   noop = sharedValue1;
   const tmp8 = c3(noop.useState(false), 2);
   const first = tmp8[0];
@@ -119,7 +119,7 @@ export function MediaModalOverlayFooter(channelId) {
   const first2 = tmp13[0];
   c9 = first2;
   const easing2 = tmp15;
-  const tmp2Result8 = require("../../../../../../_runtime/metro/01660__.js");
+  const tmp2Result8 = require("../../../../../../_runtime/metro/01661__.js");
   const tmp7 = c3;
   [tmp17, tmp18] = c3(noop.useState(0), 2);
   let num3 = 0;
@@ -135,7 +135,7 @@ export function MediaModalOverlayFooter(channelId) {
     _undefined(c5);
   }, items1);
   let tmp16 = c3(noop.useState(0), 2);
-  const sharedValue2 = require("../../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const sharedValue2 = require("../../../../../../_runtime/metro/01661__.js").useSharedValue(0);
   let items2 = [sharedValue2, sharedValue1, sharedValue];
   const callback = obj4.useCallback(() => {
     let result = easing.set(1);
@@ -222,7 +222,7 @@ export function MediaModalOverlayFooter(channelId) {
   const callback4 = obj4.useCallback((arg0) => {
     _undefined8(arg0 + 17);
   }, items6);
-  const tmp2Result9 = require("../../../../../../_runtime/metro/01660__.js");
+  const tmp2Result9 = require("../../../../../../_runtime/metro/01661__.js");
   const items7 = [
     sharedValue2,
     num3,
@@ -230,7 +230,7 @@ export function MediaModalOverlayFooter(channelId) {
     2,
     sharedValue2,
     0,
-    require("../../../../../../_runtime/metro/01660__.js").interpolate,
+    require("../../../../../../_runtime/metro/01661__.js").interpolate,
     1,
     2,
     first2,
@@ -291,11 +291,11 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx4.__closure = items8;
   MediaModalOverlayFooterTsx4.__workletHash = 14957520672262;
   MediaModalOverlayFooterTsx4.__initData = tmp27;
-  const animatedStyle = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     MediaModalOverlayFooterTsx4,
   );
-  const tmp2Result10 = require("../../../../../../_runtime/metro/01660__.js");
-  const items9 = [callback, require("../../../../../../_runtime/metro/01660__.js").interpolate, sharedValue2, 0, 1, 60];
+  const tmp2Result10 = require("../../../../../../_runtime/metro/01661__.js");
+  const items9 = [callback, require("../../../../../../_runtime/metro/01661__.js").interpolate, sharedValue2, 0, 1, 60];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -323,7 +323,7 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx5.__workletHash = 7001897845270;
   MediaModalOverlayFooterTsx5.__initData = tmp39;
   const items11 = [tmp18, num, num2, sharedValue, sharedValue1];
-  const animatedStyle1 = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     MediaModalOverlayFooterTsx5,
   );
   const callback5 = obj4.useCallback((nativeEvent) => {
@@ -339,8 +339,8 @@ export function MediaModalOverlayFooter(channelId) {
       tmp18(height - c2);
     }
   }, items11);
-  const tmp2Result11 = require("../../../../../../_runtime/metro/01660__.js");
-  const items12 = [callback1, require("../../../../../../_runtime/metro/01660__.js").interpolate, sharedValue2, 0, 1];
+  const tmp2Result11 = require("../../../../../../_runtime/metro/01661__.js");
+  const items12 = [callback1, require("../../../../../../_runtime/metro/01661__.js").interpolate, sharedValue2, 0, 1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -360,18 +360,18 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx6.__closure = items13;
   MediaModalOverlayFooterTsx6.__workletHash = 1997603737745;
   MediaModalOverlayFooterTsx6.__initData = tmp47;
-  const animatedStyle2 = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  const animatedStyle2 = require("../../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     MediaModalOverlayFooterTsx6,
   );
   const tmp54 = useMediaModalFooterBackgroundDefault();
   ({ r, g, b, a } = tmp54.mediaModalFooterBackgroundColorRgba);
-  const tmp2Result12 = require("../../../../../../_runtime/metro/01660__.js");
+  const tmp2Result12 = require("../../../../../../_runtime/metro/01661__.js");
   const items14 = [
     callback2,
     r,
     g,
     b,
-    require("../../../../../../_runtime/metro/01660__.js").interpolate,
+    require("../../../../../../_runtime/metro/01661__.js").interpolate,
     sharedValue2,
     0,
     1,
@@ -426,7 +426,7 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx7.__closure = items15;
   MediaModalOverlayFooterTsx7.__workletHash = 8200199729064;
   MediaModalOverlayFooterTsx7.__initData = tmp55;
-  const animatedStyle3 = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  const animatedStyle3 = require("../../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     MediaModalOverlayFooterTsx7,
   );
   const ref = obj4.useRef(undefined);
@@ -437,7 +437,7 @@ export function MediaModalOverlayFooter(channelId) {
   const memo = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const FlingResult = Gesture.Fling();
-    items = [closure_17, _mod1713.scheduleOnRN, callback2];
+    items = [closure_17, _mod1714.scheduleOnRN, callback2];
     c0 = undefined;
     c1 = undefined;
     [tmp, tmp2, tmp3] = items;
@@ -478,7 +478,7 @@ export function MediaModalOverlayFooter(channelId) {
       native.STANDARD_EASING,
       closure_18,
       0,
-      _mod1713.scheduleOnRN,
+      _mod1714.scheduleOnRN,
       callback2,
     ];
     c0 = undefined;
@@ -554,7 +554,7 @@ export function MediaModalOverlayFooter(channelId) {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const maxPointersResult = Gesture.Pan().maxPointers(1);
-    items = [closure_20, c4, 2, clamp, c9, c2, c7, 0, 1, sharedValue2, 0.4, _mod1713.scheduleOnRN, c6, 3, 40, 2];
+    items = [closure_20, c4, 2, clamp, c9, c2, c7, 0, 1, sharedValue2, 0.4, _mod1714.scheduleOnRN, c6, 3, 40, 2];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -621,12 +621,12 @@ export function MediaModalOverlayFooter(channelId) {
       closure_23,
       sharedValue2,
       0.75,
-      _mod1713.scheduleOnRN,
+      _mod1714.scheduleOnRN,
       tmp5,
       c3,
       0,
       tmp3,
-      _mod1660.withDelay,
+      _mod1661.withDelay,
       timing_timing.withTiming,
       c9,
       native.STANDARD_EASING,
@@ -770,7 +770,7 @@ export function MediaModalOverlayFooter(channelId) {
       .onEnd(MediaModalOverlayFooterTsx14)
       .enabled(tmp37);
   }, items18);
-  const tmp2Result13 = require("../../../../../../_runtime/metro/01660__.js");
+  const tmp2Result13 = require("../../../../../../_runtime/metro/01661__.js");
   const items19 = [closure_24, overlayEnabled, sharedValue2];
   _require = undefined;
   importDefault = undefined;
@@ -810,7 +810,7 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx16.__closure = items22;
   MediaModalOverlayFooterTsx16.__workletHash = 2620357650006;
   MediaModalOverlayFooterTsx16.__initData = tmp76;
-  const animatedReaction = require("../../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     MediaModalOverlayFooterTsx15,
     MediaModalOverlayFooterTsx16,
   );
@@ -831,7 +831,7 @@ export function MediaModalOverlayFooter(channelId) {
   };
   const items25 = [animatedStyle2, tmp.drawerContainer];
   obj5.style = items25;
-  const items26 = [c6(_modDef1660.View, obj5), channelId.sliderElement];
+  const items26 = [c6(_modDef1661.View, obj5), channelId.sliderElement];
   const obj7 = { onLayout: callback5, style: animatedStyle, children: null };
   const obj8 = {
     style: tmp.messagePreviewContainer,
@@ -858,16 +858,16 @@ export function MediaModalOverlayFooter(channelId) {
     const items28 = [animatedStyle1, tmp.thumbnailsContainer];
     obj10.style = items28;
     const obj11 = { syncer };
-    obj10.children = tmp81(tmp53(14873), obj11);
-    tmp81Result = tmp81(tmp53(1660).View, obj10);
+    obj10.children = tmp81(tmp53(14912), obj11);
+    tmp81Result = tmp81(tmp53(1661).View, obj10);
   }
   const rect = { bottom: true, left: true, right: true, children: null };
   items27[1] = tmp81Result;
   obj7.children = items27;
-  items26[2] = c7(_modDef1660.View, obj7);
+  items26[2] = c7(_modDef1661.View, obj7);
   rect.children = items26;
   items24[1] = c7(require("common/SafeAreaView").SafeAreaPaddingView, rect);
   obj3.children = items24;
-  obj2.children = c7(_modDef1660.View, obj3);
+  obj2.children = c7(_modDef1661.View, obj3);
   return c6(require("LegacyBaseButton").GestureDetector, obj2);
 }

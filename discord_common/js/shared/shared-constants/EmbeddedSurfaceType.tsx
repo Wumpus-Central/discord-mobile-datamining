@@ -17,5 +17,7 @@ export const EmbeddedSurfaceType = {
   [4]: "OVERLAY",
   GUILD_SPACE: 5,
   [5]: "GUILD_SPACE",
+  DEMO: 6,
+  [6]: "DEMO",
 };
 export const EmbeddedSurfaceTypeSets = obj;

@@ -1,14 +1,14 @@
 // discord_app/modules/conjure/projects/native/ConjureProjectMoreSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import UserUtils from "../../../../utils/UserUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import ConjureProjectIconDefault from "ConjureProjectIcon.tsx";
 import openConjureShareSheetDefault from "../../share/native/openConjureShareSheet.tsx";
-import conjureHomeProjectState from "../../home/conjureHomeProjectState.tsx";
 import useConjureProjectPeople from "../useConjureProjectPeople.tsx";
+import conjureHomeProjectState from "../../home/conjureHomeProjectState.tsx";
 import showConjureMoveProjectSheetDefault from "../../server_share/native/showConjureMoveProjectSheet.tsx";
 import ConjureSettingsSheet from "../../settings/native/ConjureSettingsSheet.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -35,7 +35,7 @@ function MoreHeader(project) {
       const obj7 = { variant: "body-sm/normal", color: "text-subtle", children: null };
       const intl = util.intl;
       const obj8 = { time: result };
-      obj7.children = intl.formatToPlainString(_modDef4451.VeeFz6, obj8);
+      obj7.children = intl.formatToPlainString(_modDef4454.VeeFz6, obj8);
       tmp7Result = React6(Text_Text.Text, obj7);
     }
     const items2 = [tmp7Result, ,];
@@ -56,7 +56,7 @@ function MoreHeader(project) {
       };
       const intl2 = util.intl;
       const obj11 = { name: UserUtils.getName(creator) };
-      obj10.children = intl2.formatToPlainString(_modDef4451.ThorDA, obj11);
+      obj10.children = intl2.formatToPlainString(_modDef4454.ThorDA, obj11);
       tmp7Result4 = React6(Text_Text.Text, obj10);
       const tmp2Result = UserUtils;
     }
@@ -76,7 +76,7 @@ function MoreRow(row) {
     const obj2 = { label: null, subLabel: null, icon: null, value: null, disabled: null, onValueChange: null };
     ({ label: obj3.label, subLabel: obj3.subLabel } = row);
     const obj4 = { IconComponent: row.IconComponent };
-    obj2.icon = closure_9(row(6939).TableRowIcon, obj4);
+    obj2.icon = closure_9(row(6954).TableRowIcon, obj4);
     ({ value: obj3.value, disabled: obj3.disabled } = row);
     obj2.onValueChange = function onValueChange(arg0) {
       let tmp = arg0;
@@ -88,7 +88,7 @@ function MoreRow(row) {
       }
       row.onValueChange(arg0);
     };
-    return closure_9(row(7782).TableSwitchRow, obj2);
+    return closure_9(row(7797).TableSwitchRow, obj2);
   } else {
     let str = "default";
     if (true === row.destructive) {
@@ -96,27 +96,27 @@ function MoreRow(row) {
     }
     let obj = { label: row.label, variant: str, icon: null, onPress: null };
     const obj7 = { IconComponent: row.IconComponent, variant: str };
-    obj.icon = closure_9(row(6939).TableRowIcon, obj7);
+    obj.icon = closure_9(row(6954).TableRowIcon, obj7);
     obj.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureProjectMoreSheet);
       row.onPress();
     };
-    return closure_9(row(6927).TableRow, obj);
+    return closure_9(row(6942).TableRow, obj);
   }
 }
 const View = fn(17).View;
-const conjureDesignFeedbackStore = fn(19258);
+const conjureDesignFeedbackStore = fn(19293);
 ({
   enterConjureDesignFeedback: closure_4,
   exitConjureDesignFeedback: hasOwnProperty,
   useConjureDesignFeedback: closure_6,
 } = conjureDesignFeedbackStore);
-const ConjureProjectStore = fn(5489);
+const ConjureProjectStore = fn(5495);
 ({ canPublishProject: metroImportDefault, canRemixProject: closure_8 } = ConjureProjectStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const ConjureProjectMoreSheet = "ConjureProjectMoreSheet";
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { header: { gap: nativeDefault.space.PX_16 }, titles: null, details: null, author: null, dot: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.titles = { gap: nativeDefault.space.PX_4 };

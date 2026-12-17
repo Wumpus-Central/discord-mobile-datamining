@@ -1,5 +1,5 @@
 // discord_app/modules/waterwheels/interest/native/InterestGridReveal.tsx
-import _mod1660 from "../../../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -7,36 +7,39 @@ require = fn;
 function GridReveal(games) {
   games = games.games;
   _require = games;
+  const columns = games.columns;
   const tileWidth = games.tileWidth;
   const columnGap = games.columnGap;
   const radius = games.radius;
   ({ gridStyle, onRevealedChange } = games);
+  let ref;
   let sharedValue;
-  const tmp = sharedValue();
+  ({ sidePadding, children } = games);
+  const tmp = ref();
   const row = tmp;
   let num = 0;
-  const tmp2 = radius(onRevealedChange.useState(0 === games.length), 2);
+  const tmp2 = columnGap(radius.useState(0 === games.length), 2);
   const accessibilityElementsHidden = tmp2[0];
-  closure_7 = tmp2[1];
+  closure_8 = tmp2[1];
   items = [onRevealedChange, accessibilityElementsHidden];
-  const layoutEffect = onRevealedChange.useLayoutEffect(() => {
+  const layoutEffect = radius.useLayoutEffect(() => {
     if (onRevealedChange != null) {
       tmp(first);
     }
   }, items);
-  const tmp5 = radius(onRevealedChange.useState(!accessibilityElementsHidden), 2);
+  const tmp5 = columnGap(radius.useState(!accessibilityElementsHidden), 2);
   let first1 = tmp5[0];
-  closure_9 = tmp5[1];
+  redux = tmp5[1];
   let substr = games.slice(0, 9);
-  const ref = onRevealedChange.useRef(new Set(substr.map((id) => id.id)));
-  redux = onRevealedChange.useRef(null);
-  const effect = onRevealedChange.useEffect(() => {
+  ref = radius.useRef(new Set(substr.map((id) => id.id)));
+  radius.useRef(null);
+  const effect = radius.useEffect(() => {
     const abortController = new AbortController();
-    closure_11.current = abortController;
+    closure_12.current = abortController;
     return () => abortController.abort();
   }, []);
   let items1 = [accessibilityElementsHidden];
-  const callback = onRevealedChange.useCallback((arg0) => {
+  const callback = radius.useCallback((arg0) => {
     const current = ref2.current;
     let aborted;
     if (current != null) {
@@ -51,22 +54,22 @@ function GridReveal(games) {
       deleteResult = 0 === ref.current.size;
     }
     if (deleteResult) {
-      closure_7(true);
+      closure_8(true);
     }
   }, []);
-  const effect1 = onRevealedChange.useEffect(() => {
+  const effect1 = radius.useEffect(() => {
     if (!first) {
       const _setTimeout = setTimeout;
-      const timeout = setTimeout(() => closure_1_7(true), 2400);
+      const timeout = setTimeout(() => closure_1_8(true), 2400);
       return () => clearTimeout(closure_0);
     }
   }, items1);
-  let obj = onRevealedChange;
+  let obj = radius;
   set = new Set(substr.map((id) => id.id));
   if (accessibilityElementsHidden) {
     num = 1;
   }
-  sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(num);
+  sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(num);
   const items2 = [sharedValue, accessibilityElementsHidden, first1];
   const effect2 = obj.useEffect(() => {
     if (first) {
@@ -74,14 +77,14 @@ function GridReveal(games) {
         const _AbortController = AbortController;
         const abortController = new AbortController();
         _undefined = abortController;
-        const obj = _undefined(columnGap[7]);
-        const timingFast = _undefined(columnGap[8]).timingFast;
+        const obj = _undefined(tileWidth[7]);
+        const timingFast = _undefined(tileWidth[8]).timingFast;
         items = [
-          closure_1_13,
-          _undefined(columnGap[9]).scheduleOnRN,
+          closure_12,
+          _undefined(tileWidth[9]).scheduleOnRN,
           () => {
             if (!_undefined.signal.aborted) {
-              closure_9(false);
+              closure_10(false);
             }
           },
         ];
@@ -107,13 +110,13 @@ function GridReveal(games) {
         );
         return () => {
           _undefined.abort();
-          _mod1660.cancelAnimation(sharedValue);
+          _mod1661.cancelAnimation(sharedValue);
         };
       }
     }
   }, items2);
-  let obj2 = require("../../../../../_runtime/metro/01660__.js");
-  const items3 = [closure_14, sharedValue];
+  let obj2 = require("../../../../../_runtime/metro/01661__.js");
+  const items3 = [sharedValue, sharedValue];
   _require = undefined;
   [tmp15, tmp16] = items3;
   class InterestGridRevealTsx2 {
@@ -126,9 +129,9 @@ function GridReveal(games) {
   InterestGridRevealTsx2.__closure = items4;
   InterestGridRevealTsx2.__workletHash = 15865553337744;
   InterestGridRevealTsx2.__initData = tmp15;
-  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(InterestGridRevealTsx2);
-  const tmp11Result = require("../../../../../_runtime/metro/01660__.js");
-  const items5 = [closure_15, sharedValue];
+  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(InterestGridRevealTsx2);
+  const tmp11Result = require("../../../../../_runtime/metro/01661__.js");
+  const items5 = [closure_14, sharedValue];
   _require = undefined;
   [tmp18, tmp19] = items5;
   class InterestGridRevealTsx3 {
@@ -143,7 +146,7 @@ function GridReveal(games) {
   InterestGridRevealTsx3.__initData = tmp18;
   const obj3 = { value: callback, children: null };
   const obj4 = { style: tmp.container, children: null };
-  const animatedStyle1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(InterestGridRevealTsx3);
+  const animatedStyle1 = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(InterestGridRevealTsx3);
   const obj5 = {
     style: null,
     pointerEvents: null,
@@ -164,8 +167,8 @@ function GridReveal(games) {
     str2 = "auto";
   }
   obj5.importantForAccessibility = str2;
-  obj5.children = games.children;
-  const items8 = [closure_9(tileWidth(columnGap[6]).View, obj5)];
+  obj5.children = children;
+  const items8 = [closure_8(columns(tileWidth[6]).View, obj5)];
   if (first1) {
     const obj6 = {
       pointerEvents: "none",
@@ -192,58 +195,57 @@ function GridReveal(games) {
     const _Array = Array;
     const obj8 = { length: null };
     const _Math = Math;
-    obj8.length = Math.ceil(games.length / closure_7);
+    obj8.length = Math.ceil(games.length / columns);
     const items10 = [
       Array.from(obj8, (arg0, arg1) => {
         let obj = { style: null, children: null };
         items = [row.row, { columnGap }];
         obj.style = items;
-        const substr = _undefined.slice(arg1 * metroImportDefault, (arg1 + 1) * metroImportDefault);
+        const substr = _undefined.slice(arg1 * columns, (arg1 + 1) * columns);
         obj.children = substr.map((id) => {
           const obj = { style: null, children: null };
-          const size = { width, height: closure_5.roundToNearestPixel(width / first1) };
+          const size = { width, height: onRevealedChange.roundToNearestPixel(width / first) };
           obj.style = size;
           const obj2 = { style: null };
-          items = [row.fill, { borderRadius: radius }];
+          items = [fill.fill, { borderRadius: radius }];
           obj2.style = items;
-          const items1 = [closure_9(tileWidth(columnGap[11]), obj2), closure_9(tileWidth(columnGap[12]), { radius })];
+          const items1 = [closure_8(columns(tileWidth[11]), obj2), closure_8(columns(tileWidth[12]), { radius })];
           obj.children = items1;
-          return closure_10(first, obj, id.id);
+          return first1(closure_6, obj, id.id);
         });
-        return React6(timestampProducer, obj, arg1);
+        return React5(timestampProducer, obj, arg1);
       }),
     ];
-    const obj9 = { count: games.length, tileWidth, columnGap, radius };
+    const obj9 = { count: games.length, columns, sidePadding, tileWidth, columnGap, radius };
     items10[1] = tmp21(tmp24(tmp12[13]), obj9);
     obj6.children = items10;
     first1 = tmp22(tmp24(tmp12[6]).View, obj6);
   }
   items8[1] = first1;
   obj4.children = items8;
-  obj3.children = ref(accessibilityElementsHidden, obj4);
-  return closure_9(redux.Provider, obj3);
+  obj3.children = first1(row, obj4);
+  return closure_8(redux.Provider, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const InterestGamePickerConstants = fn(18705);
-({ GRID_COLUMNS: metroImportDefault, TILE_ASPECT_RATIO: closure_8 } = InterestGamePickerConstants);
+const TILE_ASPECT_RATIO = fn(18745).TILE_ASPECT_RATIO;
 const jsxProd = fn(21);
-({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
+({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const context = noop.createContext(() => {});
-const createStyles = fn(5310);
-let closure_12 = createStyles.createStyles({
+const createStyles = fn(5315);
+let closure_11 = createStyles.createStyles({
   container: { position: "relative" },
   ghosts: { position: "absolute", top: 0, left: 0, right: 0 },
   fill: { flex: 1 },
   row: { flexDirection: "row" },
 });
-let closure_13 = {
+let closure_12 = {
   code: "(function InterestGridRevealTsx1(finished){let[scheduleOnRN,removeGhosts]=this.__closure;if(finished){scheduleOnRN(removeGhosts);}})",
 };
-let closure_14 = {
+let closure_13 = {
   code: "(function InterestGridRevealTsx2(){let[progress]=this.__closure;return{opacity:progress.get()};})",
 };
-let closure_15 = {
+let closure_14 = {
   code: "(function InterestGridRevealTsx3(){let[progress]=this.__closure;return{opacity:1-progress.get()};})",
 };
 let size = fn(2);
@@ -254,6 +256,6 @@ export default function InterestGridReveal(games) {
   const substr = games.slice(0, 9);
   const json = JSON.stringify(substr.map((id) => id.id));
   const merged = Object.assign(games);
-  return React6(GridReveal, {}, json);
+  return React5(GridReveal, {}, json);
 }
 export const InterestGridReadyContext = context;

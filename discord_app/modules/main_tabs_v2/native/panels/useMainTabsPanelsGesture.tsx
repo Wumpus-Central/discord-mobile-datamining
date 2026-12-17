@@ -2,21 +2,21 @@
 import PlatformUtils2 from "../../../../utils/PlatformUtils.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod1713 from "../../../../../_runtime/metro/01713__.js";
+import _mod1714 from "../../../../../_runtime/metro/01714__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07109_LegacyBaseButton.js";
 import useLaunchPadTypeDefault from "../../../launchpad/native/useLaunchPadType.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
-const LaunchPadGestureRefContextDefault = tmp(18407);
+const LaunchPadGestureRefContextDefault = tmp(18446);
 require = fn;
-const LaunchPadTypes = fn(11958).LaunchPadTypes;
+const LaunchPadTypes = fn(11968).LaunchPadTypes;
 let PlatformUtils = fn(1382);
 PlatformUtils = PlatformUtils.isAndroid();
-const PanelsConfig = fn(18406);
+const PanelsConfig = fn(18445);
 let closure_6 = PlatformUtils
   ? PanelsConfig.ANDROID_PANELS_ANIMATION_CONFIG
   : PanelsConfig.DEFAULT_PANELS_ANIMATION_CONFIG;
@@ -92,20 +92,20 @@ export default function useMainTabsPanelsGesture(canDrag) {
   if (!canDrag.startShown) {
     num = openWidth;
   }
-  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(num);
+  const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(num);
   c8 = sharedValue;
-  const obj = require("../../../../../_runtime/metro/01660__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const obj = require("../../../../../_runtime/metro/01661__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
   c9 = sharedValue1;
   ref = noop.useRef(false);
   items = [ref];
   const callback = noop.useCallback((current) => {
     c10.current = current;
   }, items);
-  const tmp5Result = require("../../../../../_runtime/metro/01660__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
-  const tmp5Result6 = require("../../../../../_runtime/metro/01660__.js");
-  sharedValue3 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const tmp5Result = require("../../../../../_runtime/metro/01661__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
+  const tmp5Result6 = require("../../../../../_runtime/metro/01661__.js");
+  sharedValue3 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
   ref = noop.useRef(foldSeam);
   let items1 = [foldSeam, sharedValue1, sharedValue, openWidth];
   const effect = noop.useEffect(() => {
@@ -147,7 +147,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     useMainTabsPanelsGestureTsx1.__closure = items1;
     useMainTabsPanelsGestureTsx1.__workletHash = 6120850630646;
     useMainTabsPanelsGestureTsx1.__initData = tmp;
-    _mod1713.scheduleOnUI(useMainTabsPanelsGestureTsx1, c7);
+    _mod1714.scheduleOnUI(useMainTabsPanelsGestureTsx1, c7);
   }, items1);
   ({ nonSwipeSidePanelClose, nonSwipeSidePanelOpen, swipeSidePanelClose, swipeSidePanelOpen } = c6);
   let items2 = [
@@ -155,7 +155,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     sharedValue,
     openWidth,
     onVisibilityChange,
-    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01714__.js").scheduleOnRN,
     onPreMovement,
     swipeSidePanelOpen,
     nonSwipeSidePanelOpen,
@@ -246,9 +246,9 @@ export default function useMainTabsPanelsGesture(canDrag) {
     nonSwipeSidePanelClose,
   ];
   callback1 = noop.useCallback(useMainTabsPanelsGestureTsx3, items4);
-  const tmp5Result7 = require("../../../../../_runtime/metro/01660__.js");
-  sharedValue4 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
-  const tmp5Result8 = require("../../../../../_runtime/metro/01660__.js");
+  const tmp5Result7 = require("../../../../../_runtime/metro/01661__.js");
+  sharedValue4 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
+  const tmp5Result8 = require("../../../../../_runtime/metro/01661__.js");
   let items5 = [c10, sharedValue2];
   [tmp29, tmp30] = items5;
   function useMainTabsPanelsGestureTsx4() {
@@ -272,12 +272,12 @@ export default function useMainTabsPanelsGesture(canDrag) {
   useMainTabsPanelsGestureTsx5.__closure = items8;
   useMainTabsPanelsGestureTsx5.__workletHash = 10653285139228;
   useMainTabsPanelsGestureTsx5.__initData = tmp31;
-  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     useMainTabsPanelsGestureTsx4,
     useMainTabsPanelsGestureTsx5,
   );
-  const tmp5Result9 = require("../../../../../_runtime/metro/01660__.js");
-  sharedValue5 = require("../../../../../_runtime/metro/01660__.js").useSharedValue({ x: 0, y: 0 });
+  const tmp5Result9 = require("../../../../../_runtime/metro/01661__.js");
+  sharedValue5 = require("../../../../../_runtime/metro/01661__.js").useSharedValue({ x: 0, y: 0 });
   context = obj3.useContext(LaunchPadGestureRefContextDefault);
   let items9 = [
     tmp4,
@@ -394,7 +394,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
       .manualActivation(PlatformUtils2.isAndroid())
       .hitSlop(rect)
       .onTouchesDown(useMainTabsPanelsGestureTsx6);
-    const items4 = [closure_14, c9, _mod1713.scheduleOnRN, c11, c1];
+    const items4 = [closure_14, c9, _mod1714.scheduleOnRN, c11, c1];
     [tmp27, tmp28, tmp29, tmp30, tmp31] = items4;
     function useMainTabsPanelsGestureTsx8() {
       const result = _undefined.set(true);
@@ -450,7 +450,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
       timing_timing.withTiming,
       timingPresets.timingStandard,
       sharedValue4,
-      _mod1713.scheduleOnRN,
+      _mod1714.scheduleOnRN,
       tmp26,
       _undefined4.minFlingVelocityX,
       callback1,
@@ -523,7 +523,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
       .onFinalize(useMainTabsPanelsGestureTsx10);
   }, items9);
   const items10 = [memo, sharedValue2, sharedValue3, sharedValue];
-  const tmp5Result10 = require("../../../../../_runtime/metro/01660__.js");
+  const tmp5Result10 = require("../../../../../_runtime/metro/01661__.js");
   return {
     gesture: memo,
     panelGestureContext: noop.useMemo(

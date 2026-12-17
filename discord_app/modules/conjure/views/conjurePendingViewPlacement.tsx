@@ -3,7 +3,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/views/conjurePendingViewPlacement.tsx");
 
-export function conjurePendingViewPlacementDiffers(views, pending, arg2) {
+export function conjurePendingViewPlacementDiffers(views1, pending, arg2) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
@@ -12,13 +12,13 @@ export function conjurePendingViewPlacementDiffers(views, pending, arg2) {
   if (flag === undefined) {
     flag = false;
   }
-  let tmp = null != views && null != pending;
+  let tmp = null != views1 && null != pending;
   if (tmp) {
-    let tmp2 = pending.activity !== views.mounts.activity;
+    let tmp2 = pending.activity !== views1.mounts.activity;
     if (!tmp2) {
       let tmp3 = !flag;
       if (!flag) {
-        tmp3 = pending.voiceChannel !== views.mounts.voiceChannel;
+        tmp3 = pending.voiceChannel !== views1.mounts.voiceChannel;
       }
       tmp2 = tmp3;
     }

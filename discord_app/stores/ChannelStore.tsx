@@ -45,7 +45,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               );
             } else {
               [arr, tmp41] = result;
-              tmp4(5211)(arr);
+              tmp4(5216)(arr);
               if (Full !== tmp2.Basic) {
                 closure_34 = closure_34 + 1;
               }
@@ -491,12 +491,15 @@ function addThreadIfMissing(id) {
 function handlePseudoGuildsUpdate() {
   closure_28 = {};
   const pseudoGuilds = PseudoGuildLookup.getPseudoGuilds();
-  for (const item10011 of pseudoGuilds) {
-    let channels = item10011.channels;
-    let categoryRecords = channels.getCategoryRecords();
-    for (const item10019 of categoryRecords) {
-      closure_28[item10019.id] = item10019;
-      continue;
+  for (const item10012 of pseudoGuilds) {
+    let availability = item10012.availability;
+    if (availability.isAvailable()) {
+      let channels = item10012.channels;
+      let categoryRecords = channels.getCategoryRecords();
+      for (const item10025 of categoryRecords) {
+        closure_28[item10025.id] = item10025;
+        continue;
+      }
     }
     continue;
   }
@@ -509,7 +512,7 @@ function guildChannelCount(id) {
   }
   return length;
 }
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({
   createChannelRecordFromServer: closure_6,
   isPrivate: metroImportDefault,
@@ -519,7 +522,7 @@ const ChannelRecord = fn(5165);
   castChannelRecord: closure_11,
 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5168).ChannelFlags;
+const ChannelFlags = fn(5173).ChannelFlags;
 let closure_17 = new LoggerDefault("ChannelStore");
 let closure_18 = {};
 let dependencyMap2 = {};
@@ -569,7 +572,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
       dependencyMap = closure_31;
-      return tmp(5209).tryLoadOrResetCacheGatewayAsync(
+      return tmp(5214).tryLoadOrResetCacheGatewayAsync(
         "loadChannels",
         asyncGeneratorStep(async () => {
           if (c7 === 2) {
@@ -582,7 +585,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             while (true) {

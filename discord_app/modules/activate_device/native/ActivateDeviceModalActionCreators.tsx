@@ -1,5 +1,5 @@
 // discord_app/modules/activate_device/native/ActivateDeviceModalActionCreators.tsx
-import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -9,7 +9,7 @@ const result = size.fileFinishedImporting("modules/activate_device/native/Activa
 export default {
   showModal(userCode) {
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(15439, dependencyMap.paths),
+      asyncRequireImpl(15476, dependencyMap.paths),
       { userCode },
       ACTIVATE_DEVICE_MODAL_KEY,
     );

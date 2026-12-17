@@ -23,7 +23,7 @@ let closure_14 = async function _handleCreateJoinGuildPress() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -106,9 +106,9 @@ const Constants = fn(1071);
   TooltipNames: closure_9,
   UpsellTypes: closure_10,
 } = Constants);
-const PremiumUpsellTypes = fn(1392).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_13 = createStyles.createStyles({ stretch: { alignSelf: "stretch" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarCreateJoinButton.tsx");

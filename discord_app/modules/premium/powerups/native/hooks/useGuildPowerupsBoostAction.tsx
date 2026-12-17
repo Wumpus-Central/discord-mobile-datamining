@@ -6,7 +6,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 import GuildBoostSlotStore from "../../../../../stores/billing/GuildBoostSlotStore.tsx";
 
 const require = fn;
-const GuildPowerupsConstants = fn(8601);
+const GuildPowerupsConstants = fn(8611);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_8, AnalyticsObjectTypes: closure_9 } = Constants);
@@ -43,7 +43,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -64,9 +64,9 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
                 tmp15 = dependencyMap;
                 if (dependencyMap > 0) {
                   if (!handleMobileWebRedirectCheckout.hasFetched) {
-                    items = [tmp2(10339).init()];
-                    let obj2 = tmp2(10339);
-                    items[1] = tmp3(8593).fetchGuildBoostSlots();
+                    items = [tmp2(10349).init()];
+                    let obj2 = tmp2(10349);
+                    items[1] = tmp3(8603).fetchGuildBoostSlots();
                     dependencyMap = 1;
                     c3 = 1;
                     const obj8 = { value: Promise.all(items), done: false };
@@ -91,9 +91,9 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
             PERK = constants.PERK;
           }
           closure_128_0 = PERK;
-          availableGuildBoostSlots = tmp3(8590).getAvailableGuildBoostSlots(handleMobileWebRedirectCheckout.boostSlots);
+          availableGuildBoostSlots = tmp3(8600).getAvailableGuildBoostSlots(handleMobileWebRedirectCheckout.boostSlots);
           if (availableGuildBoostSlots.length >= closure_129_2) {
-            tmp15 = tmp3(6163);
+            tmp15 = tmp3(6178);
             const obj9 = {
               guildBoostSlots: availableGuildBoostSlots.slice(0, closure_129_2),
               guildId: closure_129_0,
@@ -120,10 +120,10 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               }
               const obj = guildId(dependencyMap[9]);
             };
-            const result = tmp3(13652).launchGuildBoostFlowOrAlert(obj10);
-            const obj6 = tmp3(13652);
+            const result = tmp3(13718).launchGuildBoostFlowOrAlert(obj10);
+            const obj6 = tmp3(13718);
           }
-          const obj5 = tmp3(8590);
+          const obj5 = tmp3(8600);
         } catch (tmp50) {
           c3 = tmp;
           throw tmp50;

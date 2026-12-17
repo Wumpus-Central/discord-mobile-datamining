@@ -34,7 +34,7 @@ NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1189).AvatarSizes.NORMAL] = {
   avatarMarginRight: nativeDefault.space.PX_8,
   placeholderBarHeight: 14,
 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_8 = createStyles.createStyles((arg0, arg1) => {
   obj = {
     container: {
@@ -119,7 +119,7 @@ export function NameplateDummyUserPreview(hideAvatar) {
   const obj4 = { style: tmp3.avatarContainer, children: null };
   const obj3 = { nameplate, fullOpacity: true, style: tmp3.nameplate, animate };
   obj4.children = hasOwnProperty(native.Avatar, {
-    source: importDefault(stateFromStores ? 8925 : 8926),
+    source: importDefault(stateFromStores ? 8935 : 8936),
     size: NORMAL,
     "aria-hidden": true,
     style: tmp3.avatar,

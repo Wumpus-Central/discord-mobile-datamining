@@ -2,8 +2,8 @@
 import conjureBotPermissions from "conjureBotPermissions.tsx";
 import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import ChannelPermissionsUtils from "../../channel_permissions/ChannelPermissionsUtils.tsx";
-import useConjureAppIdentityDraftDefault from "../identity/useConjureAppIdentityDraft.tsx";
 import conjurePublishReview from "conjurePublishReview.tsx";
+import useConjureAppIdentityDraftDefault from "../identity/useConjureAppIdentityDraft.tsx";
 import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions.tsx";
 import useConjurePublishRemixDefault from "useConjurePublishRemix.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -19,9 +19,9 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19352);
+const useConjureViewPlacementDefault = tmp(19386);
 require = fn;
-const isProjectOwner = fn(5489).isProjectOwner;
+const isProjectOwner = fn(5495).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);
@@ -150,7 +150,7 @@ export default function useConjurePublishReview(id, arg1) {
       skipInvalidName = false;
     }
     closure_129_1 = skipInvalidName;
-    return "format";
+    return "formatToPlainString";
   };
   const tmp3 = useConjureAppIdentityDraftDefault(id.id);
   dependencyMap = tmp3;
@@ -177,8 +177,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19284).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19284);
+    result = tmp4(19319).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19319);
   }
   c9 = result;
   closure_10 = tmp18;
@@ -263,8 +263,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19345).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19345);
+    length = tmp4(19379).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19379);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;

@@ -19,9 +19,9 @@ export function leaveFrame(id) {
   }
   const frame = FramesStore.getFrame(id);
   if (null != frame) {
-    ({ applicationId: obj5.applicationId, id: obj5.frameId } = frame);
-    DispatcherDefault.dispatch({ type: "FRAME_STOP", applicationId: null, frameId: null });
-    const obj7 = { type: "FRAME_STOP", applicationId: null, frameId: null };
+    ({ surface: obj5.surface, applicationId: obj5.applicationId, id: obj5.frameId } = frame);
+    DispatcherDefault.dispatch({ type: "FRAME_STOP", surface: null, applicationId: null, frameId: null });
+    const obj7 = { type: "FRAME_STOP", surface: null, applicationId: null, frameId: null };
   }
   obj = GlobalUtils;
 }

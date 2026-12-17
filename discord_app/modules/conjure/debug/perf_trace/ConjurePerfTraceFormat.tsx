@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/debug/perf_trace/ConjurePerfTraceFormat.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import ConjurePerfTraceLayout from "ConjurePerfTraceLayout.tsx";
 import ConjurePerfTraceRounding from "ConjurePerfTraceRounding.tsx";
 import ConjureTimeFormat from "../ConjureTimeFormat.tsx";
@@ -156,7 +156,7 @@ export function perfNodeTimeLabel(marker) {
 }
 export function perfSmallerLabel(row) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4451.nGUkob, { count: row.count });
+  return intl.formatToPlainString(_modDef4454.nGUkob, { count: row.count });
 }
 export function perfTickLabel(totalMs) {
   if (0 === totalMs) {

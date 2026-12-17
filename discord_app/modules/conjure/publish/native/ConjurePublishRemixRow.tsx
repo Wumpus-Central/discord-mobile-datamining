@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/native/ConjurePublishRemixRow.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableSwitchRow from "../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -17,9 +17,9 @@ export default function ConjurePublishRemixRow(remix) {
   if (null != value) {
     const obj = { label: null, subLabel: null, value: null, disabled: null, onValueChange: null };
     const intl = util.intl;
-    obj.label = intl.string(_modDef4451.ZwhEmP);
+    obj.label = intl.string(_modDef4454.ZwhEmP);
     const intl2 = util.intl;
-    obj.subLabel = intl2.string(_modDef4451.llZUpk);
+    obj.subLabel = intl2.string(_modDef4454.llZUpk);
     obj.value = "public" === value;
     let tmp7 = !canChange;
     if (canChange) {

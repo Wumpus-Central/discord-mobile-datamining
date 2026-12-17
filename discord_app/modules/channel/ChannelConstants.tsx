@@ -70,5 +70,6 @@ export function isGuildHomeChannel(channelId) {
 export const ChannelFlags = frozen;
 export const MAX_CHANNEL_TOPIC_LENGTH = 1024;
 export const MAX_FORUM_CHANNEL_TOPIC_LENGTH = 4096;
+export const MAX_GUILD_CHANNELS = 500;
 export const StaticChannelId = obj2;
 export const StaticChannelIds = new Set(Object.values(obj2));

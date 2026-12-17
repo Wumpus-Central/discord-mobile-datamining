@@ -601,7 +601,7 @@ function handleProfileFetchFailure(arg0) {
       premiumType: null,
       fetchStartedAt: 0,
       fetchEndedAt: 0,
-      fetchError: "code",
+      fetchError: "unicodeVersion",
     };
     value4 = obj;
   }
@@ -933,8 +933,8 @@ prototype["getMutualFriendsCount"] = function getMutualFriendsCount(userId) {
 prototype["getMutualGuilds"] = function getMutualGuilds(id) {
   return map5.get(id);
 };
-prototype["getWidgets"] = function getWidgets(arg0) {
-  value = map1.get(arg0);
+prototype["getWidgets"] = function getWidgets(id) {
+  value = map1.get(id);
   let widgets;
   if (value != null) {
     widgets = value.widgets;

@@ -1,6 +1,6 @@
 // discord_app/modules/saved_messages/SavedMessageUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef2176 from "../../../_runtime/metro/02176__.js";
+import _modDef2177 from "../../../_runtime/metro/02177__.js";
 import ChannelActionCreatorsDefault from "../../actions/ChannelActionCreators.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../_runtime/metro/00019__.js";
@@ -27,7 +27,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -51,11 +51,11 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
                 c5 = 1;
                 c6 = 2;
                 c7 = 1;
-                const obj7 = {
+                const obj8 = {
                   value: ChannelActionCreatorsDefault.fetchChannel(saveData.saveData.channelId),
                   done: false,
                 };
-                return obj7;
+                return obj8;
               }
             }
           }
@@ -68,27 +68,27 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
           } else if (arg0 === 2) {
             c5 = 0;
             c7 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
+            const obj10 = { value, done: true };
+            return obj10;
           } else {
             closure_130_2 = value;
             if (null == closure_130_2.recipients) {
               c5 = 0;
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else if (closure_130_2.recipients.length > 1) {
               c5 = 0;
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else {
               const recipients = closure_130_2.recipients;
               c6 = 3;
               c7 = 1;
-              const obj10 = {
+              const obj11 = {
                 value: closure_131_1(closure_131_2[9]).ensurePrivateChannel(recipients.map((id) => id.id)),
                 done: false,
               };
-              return obj10;
+              return obj11;
             }
           }
         } else if (arg0 === 1) {
@@ -104,25 +104,25 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
         }
         let guildId;
         if (closure_130_1 != null) {
-          guildId = obj5.getGuildId();
+          guildId = obj6.getGuildId();
         }
-        obj5 = closure_130_1;
-        const tmp20 = closure_131_1(closure_131_2[10]);
+        const obj5 = closure_131_0(closure_131_2[10]);
+        obj6 = closure_130_1;
         const CHANNELResult = closure_131_10.CHANNEL(
           guildId,
           closure_130_0.saveData.channelId,
           closure_130_0.saveData.messageId,
         );
-        const obj6 = closure_131_0(closure_131_2[11]);
-        const obj11 = { openChannel: true, navigationReplace: closure_131_0(closure_131_2[11]).isGuildsOnTopOfTabs() };
-        tmp20(CHANNELResult, obj11);
+        const obj7 = closure_131_0(closure_131_2[11]);
+        const obj12 = { openChannel: true, navigationReplace: closure_131_0(closure_131_2[11]).isGuildsOnTopOfTabs() };
+        const result = obj5.safeTransitionToForDirectNavigation(CHANNELResult, obj12);
         c7 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
-      } catch (tmp34) {
-        closure_4 = tmp34;
+        return { value: "JSON", done: null };
+      } catch (tmp33) {
+        closure_4 = tmp33;
         if (tmp4 === c5) {
           c7 = tmp2;
-          throw tmp34;
+          throw tmp33;
         } else {
           c6 = tmp;
         }
@@ -130,13 +130,13 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
     }
   })();
 };
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({ PrivateChannelRecord: hasOwnProperty, UnknownChannelRecord: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Routes: closure_10 } = Constants);
 const DueInStringTypes = { LONG: 0, [0]: "LONG", SHORT: 1, [1]: "SHORT" };
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageUtils.tsx");
+let result = size.fileFinishedImporting("modules/saved_messages/SavedMessageUtils.tsx");
 
 export { DueInStringTypes };
 export function useDueInString(arg0) {
@@ -164,7 +164,7 @@ export function useDueInString(arg0) {
     const obj2 = { duration: null };
     const time = dueAt.getTime();
     tmp9 = obj;
-    obj2.duration = _modDef2176.duration(time - now.getTime(), "millisecond").humanize();
+    obj2.duration = _modDef2177.duration(time - now.getTime(), "millisecond").humanize();
     obj.dueInText = intl.formatToPlainString(H4gnX9, obj2);
     obj.isOverdue = now > dueAt;
     return obj;

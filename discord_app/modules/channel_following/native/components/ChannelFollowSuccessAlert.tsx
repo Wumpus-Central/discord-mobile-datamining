@@ -4,12 +4,12 @@ import util from "../../../../intl/index.native.tsx";
 import common_AlertDefault from "../../../../components_native/common/Alert.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import _modDef11744 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_1_light-3x.png.js";
-import _modDef11746 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_2_light-3x.png.js";
-import _modDef11748 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_3_light-3x.png.js";
-import _modDef11750 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_1_dark-3x.png.js";
-import _modDef11752 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_2_dark-3x.png.js";
-import _modDef11754 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_3_dark-3x.png.js";
+import _modDef11754 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_1_light-3x.png.js";
+import _modDef11756 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_2_light-3x.png.js";
+import _modDef11758 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_3_light-3x.png.js";
+import _modDef11760 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_1_dark-3x.png.js";
+import _modDef11762 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_2_dark-3x.png.js";
+import _modDef11764 from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_3_dark-3x.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import metadata_mod from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_1_light-2x.png.js";
 import metadata_mod from "../../../../../discord_assets/assets/images/native/channel_following/channel_following_success_2_light-2x.png.js";
@@ -25,32 +25,32 @@ const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let metadata = metadata_mod;
 let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj[3] = { uri: _modDef11744 };
+obj[3] = { uri: _modDef11754 };
 let items = [obj, ,];
 let metadata = metadata_mod;
 let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj2 = { uri: _modDef11744 };
-obj3[3] = { uri: _modDef11746 };
+let obj2 = { uri: _modDef11754 };
+obj3[3] = { uri: _modDef11756 };
 items[1] = obj3;
 let metadata = metadata_mod;
 let obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj4 = { uri: _modDef11746 };
-obj5[3] = { uri: _modDef11748 };
+const obj4 = { uri: _modDef11756 };
+obj5[3] = { uri: _modDef11758 };
 items[2] = obj5;
 let metadata = metadata_mod;
 const obj7 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj6 = { uri: _modDef11748 };
-obj7[3] = { uri: _modDef11750 };
+const obj6 = { uri: _modDef11758 };
+obj7[3] = { uri: _modDef11760 };
 let items1 = [obj7, ,];
 let metadata = metadata_mod;
 const obj9 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj8 = { uri: _modDef11750 };
-obj9[3] = { uri: _modDef11752 };
+const obj8 = { uri: _modDef11760 };
+obj9[3] = { uri: _modDef11762 };
 items1[1] = obj9;
 let metadata = metadata_mod;
 const obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj10 = { uri: _modDef11752 };
-obj11[3] = { uri: _modDef11754 };
+const obj10 = { uri: _modDef11762 };
+obj11[3] = { uri: _modDef11764 };
 items1[2] = obj11;
 const items2 = [
   () => {
@@ -94,7 +94,7 @@ const items2 = [
     return intl.string(util.t.jgC65t);
   },
 ];
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_8 = createStyles.createStyles({
   text: { marginTop: 16, lineHeight: 20, textAlign: "center" },
   header: { textAlign: "center" },

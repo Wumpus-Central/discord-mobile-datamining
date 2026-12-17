@@ -1,7 +1,7 @@
 // discord_app/modules/guild_settings/native/ChannelReorderActions.tsx
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
-import _modDef5061 from "ChannelReorder.messages.js";
+import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
+import _modDef5064 from "ChannelReorder.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -20,7 +20,7 @@ export function getReorderOptions(reorderActions) {
   items[1] = obj2;
   const obj3 = { name: "movetocategory", label: null, action: null };
   const intl3 = util.intl;
-  obj3.label = intl3.string(_modDef5061.FINzph);
+  obj3.label = intl3.string(_modDef5064.FINzph);
   obj3.action = reorderActions.moveToCategory;
   items[2] = obj3;
   return items.filter((action) => null != action.action);
@@ -38,7 +38,7 @@ export function getReorderAccessibilityProps(reorderActions) {
   items[1] = obj2;
   const obj3 = { name: "movetocategory", label: null, action: null };
   const intl3 = util.intl;
-  obj3.label = intl3.string(_modDef5061.FINzph);
+  obj3.label = intl3.string(_modDef5064.FINzph);
   obj3.action = reorderActions.moveToCategory;
   items[2] = obj3;
   let found = items.filter((action) => null != action.action);
@@ -75,6 +75,6 @@ export function openChannelReorderActionSheet(arg0) {
   ({ name, title, returnRef, onClose } = arg0);
   if (0 !== options.length) {
     const obj2 = { sheetKey: key, name, title, options, returnRef, onClose };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18552, dependencyMap.paths), key, obj2);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18591, dependencyMap.paths), key, obj2);
   }
 }

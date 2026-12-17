@@ -24,12 +24,16 @@ let obj2 = {
         if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-              if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
+              if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO === type) {
+                const _Error2 = Error;
+                const error = new Error("Demo frames have no RPC context");
+                throw error;
+              } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
                 let obj2 = { type: surface.type };
               } else {
                 const _Error = Error;
-                const error = new Error("Unknown embedded surface type");
-                throw error;
+                const error1 = new Error("Unknown embedded surface type");
+                throw error1;
               }
             }
             const obj4 = { surface: obj2, launch: null, platform: null };

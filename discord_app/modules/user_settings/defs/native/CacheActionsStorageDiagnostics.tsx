@@ -29,7 +29,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -115,7 +115,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
   let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: null };
   let intl = onBusyChange(1114).intl;
   obj2.children = intl.string(onBusyChange(1114).t.Fzi4HX);
-  items = [closure_6(onBusyChange(5831).Text, obj2)];
+  items = [closure_6(onBusyChange(5846).Text, obj2)];
   let obj3 = { variant: "secondary", text: null, loading: null, disabled: null, onPress: null };
   let intl2 = onBusyChange(1114).intl;
   obj3.text = intl2.string(onBusyChange(1114).t.VSunuT);
@@ -131,7 +131,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
     }
     return applyArgumentsResult;
   };
-  items[1] = closure_6(onBusyChange(5845).Button, obj3);
+  items[1] = closure_6(onBusyChange(5860).Button, obj3);
   obj.children = items;
-  return closure_7(onBusyChange(5830).Stack, obj);
+  return closure_7(onBusyChange(5845).Stack, obj);
 }

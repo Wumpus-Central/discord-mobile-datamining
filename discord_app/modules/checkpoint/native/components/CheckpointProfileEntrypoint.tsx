@@ -1,13 +1,13 @@
 // discord_app/modules/checkpoint/native/components/CheckpointProfileEntrypoint.tsx
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import openCheckpoint from "../../openCheckpoint.native.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 function CheckpointProfileEntrypointRow(source) {
   source = source.source;
-  const checkpointQAMode = source(6615).useCheckpointQAMode("CheckpointProfileEntrypoint");
+  const checkpointQAMode = source(6630).useCheckpointQAMode("CheckpointProfileEntrypoint");
   const obj2 = {
     label: null,
     subLabel: null,
@@ -19,11 +19,11 @@ function CheckpointProfileEntrypointRow(source) {
     end: true,
   };
   const intl = source(1114).intl;
-  obj2.label = intl.string(checkpointQAMode(3669)["8hclXY"]);
+  obj2.label = intl.string(checkpointQAMode(3672)["8hclXY"]);
   const intl2 = source(1114).intl;
-  obj2.subLabel = intl2.string(checkpointQAMode(3669).BFc4lY);
-  const obj = source(6615);
-  obj2.icon = jsx(source(6927).TableRow.Icon, { IconComponent: source(14863).ExperimentalCheckpointIcon });
+  obj2.subLabel = intl2.string(checkpointQAMode(3672).BFc4lY);
+  const obj = source(6630);
+  obj2.icon = jsx(source(6942).TableRow.Icon, { IconComponent: source(14902).ExperimentalCheckpointIcon });
   obj2.onPress = function onPress() {
     return openCheckpoint.openCheckpoint(source);
   };
@@ -31,14 +31,14 @@ function CheckpointProfileEntrypointRow(source) {
   if ("off" !== checkpointQAMode) {
     fn = () => {
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(16048, dependencyMap.paths),
+        asyncRequireImpl(16088, dependencyMap.paths),
         "CheckpointTestingActionSheet",
         { mode: checkpointQAMode },
       );
     };
   }
   obj2.onLongPress = fn;
-  return jsx(source(6927).TableRow, {
+  return jsx(source(6942).TableRow, {
     label: null,
     subLabel: null,
     icon: null,

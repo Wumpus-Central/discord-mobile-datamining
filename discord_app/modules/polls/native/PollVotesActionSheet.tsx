@@ -13,8 +13,8 @@ import EmojiDefault from "../../emojis/native/Emoji.tsx";
 import PollsUtils from "../PollsUtils.tsx";
 import PollTextUtils from "../PollTextUtils.tsx";
 import chat_formatPollMessageChatData from "../chat/formatPollMessageChatData.tsx";
-import _modDef12255 from "../../../../_runtime/metro/12255__.js";
-import _modDef12256 from "../../../../_runtime/metro/12256__.js";
+import _modDef12266 from "../../../../_runtime/metro/12266__.js";
+import _modDef12267 from "../../../../_runtime/metro/12267__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -180,7 +180,7 @@ function PollVotesHeader(message) {
             const obj = { value, done: true };
             return obj;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -273,7 +273,7 @@ function PollVotesHeader(message) {
                 }
                 closure_129_6.current = true;
                 v3 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
             const current2 = closure_129_4.current;
@@ -442,7 +442,7 @@ function VotersList(channelId) {
   if (0 === reactors.length) {
     num = 0;
   }
-  sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(num);
+  sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(num);
   const items2 = [sharedValue, reactors.length];
   const effect = obj4.useEffect(() => {
     if (0 !== reactors.length) {
@@ -451,7 +451,7 @@ function VotersList(channelId) {
       const result1 = sharedValue.set(0);
     }
   }, items2);
-  const obj5 = require("../../../../_runtime/metro/01660__.js");
+  const obj5 = require("../../../../_runtime/metro/01661__.js");
   const items3 = [closure_19, sharedValue];
   _require = undefined;
   [tmp11, tmp12] = items3;
@@ -465,7 +465,7 @@ function VotersList(channelId) {
   PollVotesActionSheetTsx1.__closure = items4;
   PollVotesActionSheetTsx1.__workletHash = 11579760846087;
   PollVotesActionSheetTsx1.__initData = tmp11;
-  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(PollVotesActionSheetTsx1);
+  const animatedStyle = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(PollVotesActionSheetTsx1);
   const obj6 = {
     style: animatedStyle,
     children: closure_13(require("../../../../discord_common/js/packages/flash-list/index.js").BottomSheetFlashList, {
@@ -484,9 +484,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef12255;
+    let tmp2Result = _modDef12266;
   } else {
-    tmp2Result = _modDef12256;
+    tmp2Result = _modDef12267;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), ,];
@@ -510,7 +510,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   headerText: { textAlign: "center", paddingHorizontal: 16 },
   subheaderText: { textAlign: "center", marginTop: 2, paddingHorizontal: 16 },

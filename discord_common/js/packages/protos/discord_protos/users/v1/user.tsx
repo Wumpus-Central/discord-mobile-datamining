@@ -1881,7 +1881,7 @@ class TypingIndicatorEmoji$Type extends MessageType8 {
 }
 const prototype8 = TypingIndicatorEmoji$Type.prototype;
 prototype8["create"] = function create(partialSettings) {
-  obj = { emoji: { oneofKind: "fileBytes" }, animated: false };
+  obj = { emoji: { oneofKind: "isArray" }, animated: false };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -3154,7 +3154,7 @@ class Badge$Type extends MessageType16 {
 }
 const prototype16 = Badge$Type.prototype;
 prototype16["create"] = function create(partialSettings) {
-  obj = { badge: { oneofKind: "fileBytes" } };
+  obj = { badge: { oneofKind: "isArray" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -6081,7 +6081,7 @@ class PerkConfig$Type extends MessageType30 {
 }
 const prototype30 = PerkConfig$Type.prototype;
 prototype30["create"] = function create(partialSettings) {
-  obj = { source: [], kind: { oneofKind: "fileBytes" } };
+  obj = { source: [], kind: { oneofKind: "isArray" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -7239,7 +7239,7 @@ const items331 = new items33(
 const MessageType37 = fn(1199).MessageType;
 class UserCountryData$Type extends MessageType37 {
   constructor() {
-    items = [, , , ,];
+    items = [, , , , , , ,];
     items[0] = { no: 1, name: "calculated_country", kind: "scalar", T: 9 };
     items[1] = {
       no: 2,
@@ -7266,13 +7266,22 @@ class UserCountryData$Type extends MessageType37 {
       },
     };
     items[4] = { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
+    items[5] = { no: 6, name: "calculated_subdivision", kind: "scalar", T: 9 };
+    items[6] = { no: 7, name: "subdivision_override", kind: "scalar", T: 9 };
+    items[7] = { no: 8, name: "subdivision_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
     tmp1 = new tmp("discord_protos.users.v1.UserCountryData", items, T);
     return tmp1;
   }
 }
 const prototype37 = UserCountryData$Type.prototype;
 prototype37["create"] = function create(partialSettings) {
-  obj = { calculatedCountry: "", countryScores: {} };
+  obj = {
+    calculatedCountry: "",
+    countryScores: {},
+    calculatedSubdivision: "",
+    subdivisionOverride: "",
+    subdivisionScores: {},
+  };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -7305,6 +7314,12 @@ prototype37["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
         obj.overrideSetAt = Timestamp.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.overrideSetAt);
       } else if (5 === tmp5) {
         let binaryReadMap5Result = self.binaryReadMap5(obj.countryScores, pos, readUnknownField);
+      } else if (6 === tmp5) {
+        obj.calculatedSubdivision = pos.string();
+      } else if (7 === tmp5) {
+        obj.subdivisionOverride = pos.string();
+      } else if (8 === tmp5) {
+        let binaryReadMap8Result = self.binaryReadMap8(obj.subdivisionScores, pos, readUnknownField);
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -7366,6 +7381,42 @@ prototype37["binaryReadMap5"] = function binaryReadMap5(countryScores, pos) {
   }
   countryScores[str] = num;
 };
+prototype37["binaryReadMap8"] = function binaryReadMap8(subdivisionScores, pos) {
+  const sum = pos.pos + pos.uint32();
+  let num;
+  let str;
+  if (pos.pos < sum) {
+    while (true) {
+      let tmp5 = _slicedToArray(pos.tag(), 2);
+      [tmp6, r10019] = tmp5;
+      let stringResult = tmp3;
+      if (1 === tmp6) {
+        stringResult = pos.string();
+        let floatResult = tmp2;
+      } else if (2 !== tmp6) {
+        break;
+      } else {
+        floatResult = pos.float();
+      }
+      tmp2 = floatResult;
+      tmp3 = stringResult;
+      num = floatResult;
+      str = stringResult;
+    }
+    const _globalThis = globalThis;
+    const error = new Error(
+      "unknown map entry field for field discord_protos.users.v1.UserCountryData.subdivision_scores",
+    );
+    throw error;
+  }
+  if (str == null) {
+    str = "";
+  }
+  if (num == null) {
+    num = 0;
+  }
+  subdivisionScores[str] = num;
+};
 prototype37["internalBinaryWrite"] = function internalBinaryWrite(calculatedCountry, tag, writeUnknownFields) {
   if ("" !== calculatedCountry.calculatedCountry) {
     tag.tag(1, _mod1199.WireType.LengthDelimited).string(calculatedCountry.calculatedCountry);
@@ -7426,6 +7477,27 @@ prototype37["internalBinaryWrite"] = function internalBinaryWrite(calculatedCoun
     let joined3 = floatResult.join();
     continue;
   }
+  if ("" !== calculatedCountry.calculatedSubdivision) {
+    tag.tag(6, _mod1199.WireType.LengthDelimited).string(calculatedCountry.calculatedSubdivision);
+    const tagResult7 = tag.tag(6, _mod1199.WireType.LengthDelimited);
+  }
+  if ("" !== calculatedCountry.subdivisionOverride) {
+    tag.tag(7, _mod1199.WireType.LengthDelimited).string(calculatedCountry.subdivisionOverride);
+    const tagResult8 = tag.tag(7, _mod1199.WireType.LengthDelimited);
+  }
+  const keys1 = Object.keys(calculatedCountry.subdivisionScores);
+  const iter2 = keys1[Symbol.iterator]();
+  const nextResult1 = iter2.next();
+  while (iter2 !== undefined) {
+    let tagResult9 = tag.tag(8, _mod1199.WireType.LengthDelimited);
+    let forkResult1 = tagResult9.fork();
+    let tagResult10 = forkResult1.tag(1, _mod1199.WireType.LengthDelimited);
+    let stringResult4 = tagResult10.string(nextResult1);
+    let tagResult11 = stringResult4.tag(2, _mod1199.WireType.Bit32);
+    let floatResult1 = tagResult11.float(calculatedCountry.subdivisionScores[nextResult1]);
+    let joined4 = floatResult1.join();
+    continue;
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -7462,9 +7534,12 @@ const items35 = [
       return require("timestamp").Timestamp;
     },
   },
+  { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } },
+  { no: 6, name: "calculated_subdivision", kind: "scalar", T: 9 },
+  { no: 7, name: "subdivision_override", kind: "scalar", T: 9 },
 ];
-const obj41 = { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
-items35[4] = obj41;
+const obj41 = { no: 8, name: "subdivision_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
+items35[7] = obj41;
 const items332 = new items33(
   "discord_protos.users.v1.UserCountryData",
   items35,

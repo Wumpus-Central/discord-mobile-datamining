@@ -2,9 +2,11 @@
 import StorefrontTypes from "../../storefront/StorefrontTypes.tsx";
 import CollectiblesProductUtils from "CollectiblesProductUtils.tsx";
 import CollectiblesUtils from "../CollectiblesUtils.tsx";
+import StorefrontPromotionRecord from "../../storefront/records/StorefrontPromotionRecord.tsx";
 import StorefrontCollectiblesTypes from "../../storefront/collectibles/StorefrontCollectiblesTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
+let closure_2 = StorefrontPromotionRecord.doesStorefrontPromotionCoverSku;
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesTargetedOfferPromotionUtils.tsx");
 
 export function isCollectiblesTargetedOfferPromotion(collectiblesPromotionForProduct) {
@@ -20,7 +22,7 @@ export function isCollectiblesTargetedOfferPromotion(collectiblesPromotionForPro
   }
   return type === StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.TARGETED_OFFER;
 }
-export function getTargetedOfferPromotionForCollectiblesProduct(isFirstParty, rewardStatus) {
+export function getTargetedOfferPromotionForCollectiblesProduct(skuId, rewardStatus) {
   let tmp = collectiblesPricingPromotionForProduct;
   if (collectiblesPricingPromotionForProduct === undefined) {
     tmp = null;
@@ -58,29 +60,34 @@ export function getTargetedOfferPromotionForCollectiblesProduct(isFirstParty, re
           }
           let tmp7 = null;
           if (null != discount) {
-            tmp7 = null;
-            if (!tmp3Result.isPremiumCollectiblesProduct(isFirstParty)) {
-              let tmp9 = null;
-              if (isFirstParty.isFirstParty) {
-                if (!tmp3Result3.isBundleProduct(isFirstParty)) {
-                  let tmp11 = null;
-                  if (discount.fiatEnabled) {
-                    tmp11 = null;
-                    if (tmp3Result4.getHasNonOrbPrice(isFirstParty)) {
-                      tmp11 = rewardStatus;
+            let tmp10 = null;
+            if (closure_2(rewardStatus, skuId.skuId)) {
+              let tmp11 = null;
+              if (!tmp3Result.isPremiumCollectiblesProduct(skuId)) {
+                let tmp12 = null;
+                if (skuId.isFirstParty) {
+                  if (!tmp3Result3.isBundleProduct(skuId)) {
+                    let tmp14 = null;
+                    if (discount.fiatEnabled) {
+                      tmp14 = null;
+                      if (tmp3Result4.getHasNonOrbPrice(skuId)) {
+                        tmp14 = rewardStatus;
+                      }
+                      tmp3Result4 = CollectiblesProductUtils;
                     }
-                    tmp3Result4 = CollectiblesProductUtils;
+                    let tmp13 = tmp14;
+                  } else {
+                    tmp13 = null;
                   }
-                  let tmp10 = tmp11;
-                } else {
-                  tmp10 = null;
+                  tmp12 = tmp13;
+                  tmp3Result3 = CollectiblesUtils;
                 }
-                tmp9 = tmp10;
-                tmp3Result3 = CollectiblesUtils;
+                tmp11 = tmp12;
               }
-              tmp7 = tmp9;
+              tmp10 = tmp11;
+              tmp3Result = CollectiblesUtils;
             }
-            tmp3Result = CollectiblesUtils;
+            tmp7 = tmp10;
           }
           return tmp7;
         }

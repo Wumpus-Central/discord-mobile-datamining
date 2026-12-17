@@ -23,7 +23,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("actions/ConnectedAccountsActionCreators.tsx");
 
 export default {
-  fetch: fn(7677).fetchConnectedAccounts,
+  fetch: fn(7692).fetchConnectedAccounts,
   authorize(arg0) {
     closure_0 = arg0;
     let obj = arg1;
@@ -79,7 +79,7 @@ export default {
       return closure_129_0;
     })();
   },
-  callback: fn(7678).postConnectionCallback,
+  callback: fn(7693).postConnectionCallback,
   connect(arg0, arg1, name, location, friend_sync) {
     const request = {
       url: timestampProducer.CONNECTION(arg0, arg1),
@@ -199,7 +199,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -304,7 +304,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

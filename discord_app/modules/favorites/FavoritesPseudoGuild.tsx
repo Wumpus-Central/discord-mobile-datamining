@@ -4,11 +4,11 @@ import FavoritesGuildChannelList from "FavoritesGuildChannelList.tsx";
 import FavoriteStore from "FavoriteStore.tsx";
 
 require = fn;
-let closure_3 = fn(18761).createFavoritesGuildChannelRecord;
-const FavoritesConstants = fn(5518);
+let closure_3 = fn(18801).createFavoritesGuildChannelRecord;
+const FavoritesConstants = fn(5524);
 ({ FAVORITES_GUILD_RECORD: closure_4, FAVORITES_RAW_GUILD_ID } = FavoritesConstants);
 const SearchTypes = fn(1071).SearchTypes;
-let obj = { identity: null, channels: null };
+let obj = { identity: null, availability: null, navigation: null, channels: null, subscriptions: null };
 let obj2 = {
   id: fn(1072).FAVORITES,
   aliases: null,
@@ -23,6 +23,16 @@ let obj2 = {
 let items = [FAVORITES_RAW_GUILD_ID];
 obj2.aliases = items;
 obj.identity = obj2;
+obj.availability = {
+  isAvailable() {
+    return true;
+  },
+  stores: [],
+};
+obj.navigation = {
+  getEntryRoute() {},
+  remembersSelection: true,
+};
 const obj3 = {
   stores: null,
   containsChannel(channel) {
@@ -76,6 +86,7 @@ const obj3 = {
       return tmp2;
     }
   },
+  getChannelRouteGuildId() {},
 };
 const items1 = [FavoriteStore];
 obj3.stores = items1;

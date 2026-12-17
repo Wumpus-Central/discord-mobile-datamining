@@ -19,7 +19,7 @@ let closure_7 = async function _handleInteractionModalCreate(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -53,7 +53,7 @@ let closure_7 = async function _handleInteractionModalCreate(arg0) {
         const obj6 = { type: "interaction_modal", application_id: closure_129_0.application.id };
         closure_130_1(closure_130_2[5]).track(closure_130_5.OPEN_MODAL, obj6);
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp20) {
       c4 = tmp;
@@ -107,23 +107,25 @@ const prototype = function InteractionModalManager() {
         duration_open_ms: diff,
       };
     },
-    RPC_APP_DISCONNECTED(context) {
+    RPC_APP_DISCONNECTED(reason) {
       iFrameModal = iFrameModal.getIFrameModal();
-      if (null != iFrameModal) {
-        if (isPostMessageDisconnectDefault(context)) {
-          context = context.context;
-          let tmp3 =
-            context.surface.type === applyArgumentsResult(dependencyMap[8]).EmbeddedSurfaceType.INTERACTION_MODAL;
-          if (tmp3) {
-            const launch = context.launch;
-            let interactionId;
-            if (launch != null) {
-              interactionId = launch.interactionId;
+      if (null != reason.reason) {
+        if (null != iFrameModal) {
+          if (isPostMessageDisconnectDefault(reason)) {
+            const context = reason.context;
+            let tmp3 =
+              context.surface.type === applyArgumentsResult(dependencyMap[8]).EmbeddedSurfaceType.INTERACTION_MODAL;
+            if (tmp3) {
+              const launch = context.launch;
+              let interactionId;
+              if (launch != null) {
+                interactionId = launch.interactionId;
+              }
+              tmp3 = interactionId === iFrameModal.interactionId;
             }
-            tmp3 = interactionId === iFrameModal.interactionId;
-          }
-          if (tmp3) {
-            closeIFrameModalDefault(iFrameModal.applicationId, iFrameModal.modalKey);
+            if (tmp3) {
+              closeIFrameModalDefault(iFrameModal.applicationId, iFrameModal.modalKey);
+            }
           }
         }
       }

@@ -153,7 +153,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
       closure_130_1(closure_130_2[8]);
     }
   }
-  await "IconComponent";
+  await "JSON";
   closure_1 = tmp2;
   ({
     channelId: closure_129_0,
@@ -178,7 +178,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -215,7 +215,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
             return obj;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp13) {
           c0 = tmp;
           throw tmp13;
@@ -231,7 +231,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
     }
     return applyArgumentsResult;
   };
-  return "format";
+  return "formatToPlainString";
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/handlePressJoinActivity.tsx");

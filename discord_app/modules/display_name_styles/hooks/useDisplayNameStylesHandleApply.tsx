@@ -6,7 +6,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const HexagonCampaignConstants = fn(5335);
+const HexagonCampaignConstants = fn(5340);
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: closure_8, HexagonCampaignPerk: closure_9 } = HexagonCampaignConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesHandleApply.tsx");
@@ -58,7 +58,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -100,7 +100,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -119,8 +119,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             closure_128_0 = undefined;
                             closure_128_1 = undefined;
                             if (closure_2_1) {
-                              const result = displayNameStyles(16688).saveHexagonCampaignPreviousDisplayNameStyles();
-                              const obj6 = displayNameStyles(16688);
+                              const result = displayNameStyles(16724).saveHexagonCampaignPreviousDisplayNameStyles();
+                              const obj6 = displayNameStyles(16724);
                             }
                             if (closure_1_10) {
                               closure_1_12.current = true;
@@ -131,8 +131,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                                 if (currentUser != null) {
                                   displayNameStyles = currentUser.displayNameStyles;
                                 }
-                                tmp70 = !displayNameStyles(5338).hasHexagonCampaignDisplayNameFont(displayNameStyles);
-                                const obj13 = displayNameStyles(5338);
+                                tmp70 = !displayNameStyles(5343).hasHexagonCampaignDisplayNameFont(displayNameStyles);
+                                const obj13 = displayNameStyles(5343);
                               }
                               closure_128_0 = tmp70;
                               c3 = 2;
@@ -140,17 +140,17 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               colors = 3;
                               c5 = 1;
                               const obj5 = {
-                                value: displayNameStyles(7426).saveProfileAndAccountChanges(obj4),
+                                value: displayNameStyles(7441).saveProfileAndAccountChanges(obj4),
                                 done: false,
                               };
                               return obj5;
                             } else if (closure_1_7) {
-                              const result1 = tmp41(8799).setTryItOutDisplayNameStyles(displayNameStyles);
-                              const tmp41Result = tmp41(8799);
+                              const result1 = tmp41(8809).setTryItOutDisplayNameStyles(displayNameStyles);
+                              const tmp41Result = tmp41(8809);
                             } else {
                               const obj7 = { guildId, displayNameStyles };
-                              tmp41(8796).setPendingChanges(obj7);
-                              const tmp41Result2 = tmp41(8796);
+                              tmp41(8806).setPendingChanges(obj7);
+                              const tmp41Result2 = tmp41(8806);
                             }
                           }
                         } else if (1 === tmp9) {
@@ -196,34 +196,34 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               const obj15 = { perks: null, content: null, contentSurface: null };
                               items = [constants2.DISPLAY_NAME_STYLE];
                               obj15.perks = items;
-                              obj15.content = displayNameStyles(6179).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+                              obj15.content = displayNameStyles(6194).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
                               obj15.contentSurface =
-                                displayNameStyles(16689).HexagonCampaignContentSurface.USER_PROFILE;
-                              const result2 = displayNameStyles(16689).trackHexagonCampaignPerkAction(obj15);
-                              const obj = displayNameStyles(16689);
+                                displayNameStyles(16725).HexagonCampaignContentSurface.USER_PROFILE;
+                              const result2 = displayNameStyles(16725).trackHexagonCampaignPerkAction(obj15);
+                              const obj = displayNameStyles(16725);
                             }
                             c3 = 0;
                             closure_1_12.current = false;
                           }
                         }
                         const obj16 = {
-                          font_name: displayNameStyles(1400).DisplayNameFont[closure_2],
-                          effect_name: displayNameStyles(1401).DisplayNameEffect[c3],
+                          font_name: displayNameStyles(1401).DisplayNameFont[closure_2],
+                          effect_name: displayNameStyles(1402).DisplayNameEffect[c3],
                           colors,
                           entry_point,
                         };
                         closure_2_1(1259).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
                         if (closure_129_1) {
-                          const result3 = displayNameStyles(16688).markHexagonCampaignPerkApplied(
+                          const result3 = displayNameStyles(16724).markHexagonCampaignPerkApplied(
                             constants2.DISPLAY_NAME_STYLE,
                           );
-                          const obj12 = displayNameStyles(16688);
+                          const obj12 = displayNameStyles(16724);
                         }
                         if (closure_1_8 != null) {
                           closure_1_8();
                         }
                         c5 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       } catch (tmp79) {
                         closure_2 = tmp79;
                         if (tmp5 === c3) {

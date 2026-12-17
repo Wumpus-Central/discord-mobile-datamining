@@ -39,7 +39,7 @@ export function useRecentOrbShopProducts(enabled) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -61,7 +61,7 @@ export function useRecentOrbShopProducts(enabled) {
                   colors: [],
                   themes: [],
                   orbs_eligible: true,
-                  currency: _true(17269).CollectibleSearchCurrencyFilter.ORBS,
+                  currency: _true(17305).CollectibleSearchCurrencyFilter.ORBS,
                   offset: 0,
                   limit: 10,
                   sort_type: _true(1076).CollectibleSearchSortType.RECENCY,
@@ -70,7 +70,7 @@ export function useRecentOrbShopProducts(enabled) {
                 const obj6 = { timeout };
                 c5 = 3;
                 c6 = 1;
-                const obj7 = { value: _true(17268).search(obj4, obj6), done: false };
+                const obj7 = { value: _true(17304).search(obj4, obj6), done: false };
                 return obj7;
               }
             } else if (1 === tmp8) {
@@ -113,7 +113,7 @@ export function useRecentOrbShopProducts(enabled) {
                 v0(true);
               }
               c6 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp34) {
             closure_3 = tmp34;

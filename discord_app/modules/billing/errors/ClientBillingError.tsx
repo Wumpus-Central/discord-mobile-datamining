@@ -75,7 +75,7 @@ class ClientBillingError extends Error {
   constructor(arg0, arg1) {
     classifyResult = ClientBillingError.classify(fn);
     tmp1 = new tmp(
-      ClientBillingError.getMessage(classifyResult),
+      ClientBillingError.getSentryMessage(classifyResult),
       tmp4,
       tmp3,
       tmp2,
@@ -100,28 +100,25 @@ const prototype = ClientBillingError.prototype;
 ClientBillingError["report"] = function report(source, cause, arg2) {
   if (typeof ClientBillingError === "function") {
     const classifyResult = ClientBillingError.classify(cause);
-    const tmp9 = new tmp(
-      ClientBillingError.getMessage(classifyResult),
-      tmp6,
-      tmp5,
-      tmp4,
-      tmp3,
-      tmp2,
-      ClientBillingError,
-    );
-    tmp9.classification = classifyResult;
-    tmp9.source = source;
-    tmp9.key = ClientBillingError.getKeyFor(tmp9.classification);
-    tmp9.shouldReport = tmp9.getShouldReport();
+    const tmp6 = new tmp(ClientBillingError.getSentryMessage(classifyResult), tmp3, tmp2);
+    tmp6.classification = classifyResult;
+    tmp6.source = source;
+    tmp6.key = ClientBillingError.getKeyFor(tmp6.classification);
+    tmp6.shouldReport = tmp6.getShouldReport();
     const _Error = Error;
     let error;
     if (classifyResult.error instanceof Error) {
       error = classifyResult.error;
     }
-    tmp9.cause = error;
+    tmp6.cause = error;
     const _HermesInternal = HermesInternal;
-    tmp9.name = "" + dependencyMap[source.site] + "Error[" + tmp9.key + "]";
-    const sentryOptions = tmp9.getSentryOptions(arg2);
+    tmp6.name = "" + dependencyMap[source.site] + "Error[" + tmp6.key + "]";
+    const _Error2 = Error;
+    if (typeof Error.captureStackTrace === "function") {
+      const _Error3 = Error;
+      Error.captureStackTrace(tmp6, ClientBillingError.report);
+    }
+    const sentryOptions = tmp6.getSentryOptions(arg2);
     const obj2 = { fingerprint: null, tags: null };
     ({ fingerprint: obj3.fingerprint, tags: obj3.tags } = sentryOptions);
     if (closure_6) {
@@ -131,13 +128,13 @@ ClientBillingError["report"] = function report(source, cause, arg2) {
       obj5 = {};
     }
     const merged = Object.assign(obj5);
-    if (tmp9.shouldReport) {
-      logger.error("reporting error to Sentry:", tmp9.name, obj2);
-      const result = BillingUtils.captureBillingException(tmp9, sentryOptions);
+    if (tmp6.shouldReport) {
+      logger.error("reporting error to Sentry:", tmp6.name, obj2);
+      const result = BillingUtils.captureBillingException(tmp6, sentryOptions);
     } else {
-      logger.info("skipping Sentry report:", tmp9.name, obj2);
+      logger.info("skipping Sentry report:", tmp6.name, obj2);
     }
-    return tmp9;
+    return tmp6;
   } else {
     throw new TypeError("Trying to call a non-function");
   }
@@ -287,12 +284,12 @@ ClientBillingError["getBillingErrorFieldNames"] = function getBillingErrorFieldN
   const found = keys.filter((item) => "_misc" !== item);
   return found.sort();
 };
-ClientBillingError["getMessage"] = function getMessage(shape) {
-  shape = shape.shape;
+ClientBillingError["getSentryMessage"] = function getSentryMessage(classifyResult) {
+  const shape = classifyResult.shape;
   if ("string" === shape) {
-    return shape.error;
+    return classifyResult.error;
   } else if ("stripe_error" === shape) {
-    ({ type, code: code2 } = shape.error);
+    ({ type, code: code2, message: message2 } = classifyResult.error);
     if (null != code2) {
       const _HermesInternal6 = HermesInternal;
       let combined = "Stripe " + type + " (" + code2 + ")";
@@ -300,30 +297,38 @@ ClientBillingError["getMessage"] = function getMessage(shape) {
       const _HermesInternal5 = HermesInternal;
       combined = "Stripe " + type;
     }
-    return combined;
+    let combined1 = combined;
+    if (null != message2) {
+      combined1 = combined;
+      if ("" !== message2) {
+        const _HermesInternal7 = HermesInternal;
+        combined1 = "" + combined + ": " + message2;
+      }
+    }
+    return combined1;
   } else if ("billing_error" === shape) {
-    ({ code, status } = shape.error);
-    const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(shape.error);
+    ({ code, status } = classifyResult.error);
+    const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(classifyResult.error);
     if (billingErrorFieldNames.length > 0) {
       const _HermesInternal4 = HermesInternal;
-      let combined1 = "BillingError (field error: " + billingErrorFieldNames.join(", ") + ")";
+      let combined2 = "BillingError (field error: " + billingErrorFieldNames.join(", ") + ")";
     } else if (code > 0) {
       const _HermesInternal3 = HermesInternal;
-      combined1 = "BillingError (code: " + code + ")";
+      combined2 = "BillingError (code: " + code + ")";
     } else {
       let str4 = "";
       if (null != status) {
         const _HermesInternal2 = HermesInternal;
         str4 = " (HTTP " + status + ")";
       }
-      combined1 = `BillingError${str4}`;
+      combined2 = `BillingError${str4}`;
     }
-    return combined1;
+    return combined2;
   } else if ("stripe_wallet_exception" === shape) {
     const _HermesInternal = HermesInternal;
-    return "Stripe Wallet Exception (code: " + shape.error.code + ")";
+    return "Stripe Wallet Exception (code: " + classifyResult.error.code + ")";
   } else {
-    const error = shape.error;
+    const error = classifyResult.error;
     let keyFor = null;
     if (typeof error === "object") {
       keyFor = null;
@@ -337,7 +342,7 @@ ClientBillingError["getMessage"] = function getMessage(shape) {
       }
     }
     if (null == keyFor) {
-      keyFor = ClientBillingError.getKeyFor(shape);
+      keyFor = ClientBillingError.getKeyFor(classifyResult);
     }
     return keyFor;
   }
@@ -995,7 +1000,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
     return fromEntriesResult;
   }
 };
-prototype["getUserFacingApiError"] = function getUserFacingApiError() {
+prototype["getUserFacingBillingError"] = function getUserFacingBillingError(arg0) {
   obj = arg0;
   if (arg0 === undefined) {
     obj = {};
@@ -1004,36 +1009,38 @@ prototype["getUserFacingApiError"] = function getUserFacingApiError() {
   if (flag === undefined) {
     flag = false;
   }
-  const apiError = this.getApiError();
-  let status;
-  if (apiError != null) {
-    status = apiError.status;
-  }
-  if (null != status) {
-    if (apiError.status < 500) {
-      let tmp3 = apiError;
-      if (apiError.code <= 0) {
-        tmp3 = apiError;
-      }
+  const self = this;
+  const customerMessage = this.source.customerMessage;
+  if (null != customerMessage) {
+    const tmp15 = new BillingErrorDefault(customerMessage);
+    return tmp15;
+  } else if ("billing_error" === self.classification.shape) {
+    return self.classification.error;
+  } else {
+    const apiError = self.getApiError();
+    let status;
+    if (apiError != null) {
+      status = apiError.status;
     }
-    return tmp3;
+    if (null != status) {
+      if (apiError.status < 500) {
+        let tmp2 = apiError;
+        if (apiError.code <= 0) {
+          tmp2 = apiError;
+        }
+      }
+      return tmp2;
+    }
+    let tmp62 = null;
+    if (flag) {
+      const intl = util.intl;
+      tmp62 = new BillingErrorDefault(intl.string(util.t["5mlOCW"]));
+    }
+    tmp2 = tmp62;
   }
-  let tmp72 = null;
-  if (flag) {
-    const intl = util.intl;
-    tmp72 = new BillingErrorDefault(intl.string(util.t["5mlOCW"]));
-  }
-  tmp3 = tmp72;
 };
 prototype["getUserFacingMessage"] = function getUserFacingMessage() {
-  const userFacingApiError = this.getUserFacingApiError();
-  if (null != userFacingApiError) {
-    let message = userFacingApiError.message;
-  } else {
-    const intl = util.intl;
-    message = intl.string(util.t["5mlOCW"]);
-  }
-  return message;
+  return this.getUserFacingBillingError({ returnFallbackBillingError: true }).message;
 };
 prototype["getSentryOptions"] = function getSentryOptions(arg0) {
   const self = this;

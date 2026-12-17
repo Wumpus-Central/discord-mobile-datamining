@@ -25,7 +25,7 @@ export function useEligibleCollectiblesTargetedOfferPromotion() {
   }
   return tmp5;
 }
-export function useTargetedOfferPromotionForCollectiblesProduct(isFirstParty) {
+export function useTargetedOfferPromotionForCollectiblesProduct(skuId) {
   const tmp2 = usePromotionForApplicationDefault(closure_3);
   let rewardStatus;
   if (tmp2 != null) {
@@ -40,10 +40,10 @@ export function useTargetedOfferPromotionForCollectiblesProduct(isFirstParty) {
     tmp4Result = CollectiblesTargetedOfferPromotionUtils;
   }
   const collectiblesPricingPromotionForProduct =
-    CollectiblesPricingPromotionUtils.useCollectiblesPricingPromotionForProduct(isFirstParty);
+    CollectiblesPricingPromotionUtils.useCollectiblesPricingPromotionForProduct(skuId);
   const tmp4Result3 = CollectiblesPricingPromotionUtils;
   return CollectiblesTargetedOfferPromotionUtils.getTargetedOfferPromotionForCollectiblesProduct(
-    isFirstParty,
+    skuId,
     tmp5,
     collectiblesPricingPromotionForProduct,
   );

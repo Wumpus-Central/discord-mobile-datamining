@@ -6,7 +6,7 @@ import VoicePanelStore from "../../VoicePanelStore.tsx";
 
 const require = globalThis.__r;
 
-const MainTabsNavigatorPanelContextDefault = tmp6(11799);
+const MainTabsNavigatorPanelContextDefault = tmp6(11809);
 const require = fn;
 function useChatDockHeight() {
   let tmp = VoicePanelStore((voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0);
@@ -63,7 +63,7 @@ function useChatDockHeight() {
     return hasItem;
   });
 }
-const getVoicePanelDockHeight = fn(11793).getVoicePanelDockHeight;
+const getVoicePanelDockHeight = fn(11803).getVoicePanelDockHeight;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockLayout.tsx");
 

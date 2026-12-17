@@ -16,7 +16,7 @@ import RTCControlSocket from "RTCControlSocket.tsx";
 import DiscordNativeDefault from "DiscordNative.tsx";
 import CrossPlatformNativeUtilsDefault from "../utils/CrossPlatformNativeUtils.native.tsx";
 import TimeUtils from "../../discord_common/js/packages/time-utils/TimeUtils.tsx";
-import flatRestDefault from "../../_runtime/05588_flatRest.js";
+import flatRestDefault from "../../_runtime/05594_flatRest.js";
 import DaveKeyHolderRosterDefault from "../modules/rtc/DaveKeyHolderRoster.tsx";
 import DaveKeyHolderLingerTrackerDefault from "../modules/rtc/DaveKeyHolderLingerTracker.tsx";
 import DaveJoinTimerDefault from "../modules/rtc/DaveJoinTimer.tsx";
@@ -117,7 +117,7 @@ function getEventHistoryString() {
   }
   return JSON.stringify(items);
 }
-const getSystemAnalyticsInfo = fn(5535).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5541).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({
   AnalyticEvents: closure_18,
@@ -126,10 +126,10 @@ let Constants = fn(1071);
   RTCConnectionQuality: closure_21,
   BoostedGuildTiers: closure_22,
 } = Constants);
-const StreamSettingsConstants = fn(5615);
+const StreamSettingsConstants = fn(5621);
 ({ ApplicationStreamFPS: closure_23, ApplicationStreamResolutions: closure_24 } = StreamSettingsConstants);
-let closure_25 = fn(5616).BROWSER_SUPPORTS_UNIFIED_PLAN;
-Constants = fn(5520);
+let closure_25 = fn(5622).BROWSER_SUPPORTS_UNIFIED_PLAN;
+Constants = fn(5526);
 ({
   Features: closure_26,
   MediaEngineContextTypes: closure_27,
@@ -1530,10 +1530,8 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
       if (_sfuEndpointBeforeLoss == null) {
         _sfuEndpointBeforeLoss = self._sfuEndpointBeforeLoss;
       }
-      if (self.context === constants6.DEFAULT) {
-        const obj4 = { sfuMigration: false, sfuEndpoint: _sfuEndpointBeforeLoss };
-        const result1 = self._flushVideoStreamEndedEvents(reason, obj4);
-      }
+      const obj4 = { sfuMigration: false, sfuEndpoint: _sfuEndpointBeforeLoss };
+      const result1 = self._flushVideoStreamEndedEvents(reason, obj4);
       const result2 = self._flushVoiceStreamEndedEvents();
       _require = self.getMediaSessionId();
       const mediaEngine = MediaEngineStore.getMediaEngine();
@@ -1654,10 +1652,10 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    const tmp49 = new self(5621)();
-    self._daveRecipientTracker = tmp49;
-    const tmp53 = new self(5619)();
-    self._daveKeyHolderLingerTracker = tmp53;
+    const tmp48 = new self(5627)();
+    self._daveRecipientTracker = tmp48;
+    const tmp52 = new self(5625)();
+    self._daveKeyHolderLingerTracker = tmp52;
     self._davePassthroughInit = false;
     self._daveRecipientsActive = false;
     ({ _daveKeyHolderRoster, _updateDaveKeyHolders } = self);
@@ -1679,8 +1677,8 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self.setState(constants3.DISCONNECTED, obj6);
   } else {
     if (code !== require("RTCControlSocket").RTCSocketCloseCode.REPEATED_MLS_INVALID_MESSAGES) {
-      if (code !== tmp11(2137).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
-        if (code !== tmp11(2137).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
+      if (code !== tmp11(2138).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
+        if (code !== tmp11(2138).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
           let _scheduleReconnectResult = self._scheduleReconnect();
         }
         const logger2 = self.logger;
@@ -1699,17 +1697,16 @@ prototype["_flushVideoStreamEndedEvents"] = function _flushVideoStreamEndedEvent
   const _videoQuality = this._videoQuality;
   if (null != _videoQuality) {
     let _sfuVideoEventsAtLoss = self._sfuVideoEventsAtLoss;
-    if (null == _sfuVideoEventsAtLoss) {
-      _videoQuality.stop();
-      _sfuVideoEventsAtLoss = self._collectVideoStreamEndedEvents(_videoQuality);
+    if (_sfuVideoEventsAtLoss == null) {
+      _sfuVideoEventsAtLoss = self._captureVideoStreamEndedEvents(_videoQuality);
     }
     const obj = { sfuMigration: tmp, sfuEndpoint: tmp2 };
     const result = self._getSfuFragmentAnalyticsProperties(obj);
     const senders = _sfuVideoEventsAtLoss.senders;
-    for (const item10019 of senders) {
+    for (const item10020 of senders) {
       let obj2 = AnalyticsUtilsDefault;
       let obj3 = {};
-      let merged = Object.assign(item10019);
+      let merged = Object.assign(item10020);
       obj3.reason = arg0;
       let merged1 = Object.assign(result);
       let trackResult = obj2.track(constants.VIDEO_STREAM_ENDED, obj3);
@@ -1720,16 +1717,28 @@ prototype["_flushVideoStreamEndedEvents"] = function _flushVideoStreamEndedEvent
     }
     const receivers = _sfuVideoEventsAtLoss.receivers;
     const values = receivers.values();
-    for (const item10053 of values) {
+    for (const item10054 of values) {
       let obj5 = AnalyticsUtilsDefault;
       let obj6 = {};
-      let merged2 = Object.assign(item10053);
+      let merged2 = Object.assign(item10054);
       obj6.reason = arg0;
       let merged3 = Object.assign(result);
       let trackResult2 = obj5.track(constants.VIDEO_STREAM_ENDED, obj6);
       continue;
     }
+  } else {
+    const result1 = self._stopFragmentAnalytics(false);
   }
+};
+prototype["_captureVideoStreamEndedEvents"] = function _captureVideoStreamEndedEvents(_videoQuality) {
+  _videoQuality.stop();
+  const result = this._collectVideoStreamEndedEvents(_videoQuality);
+  let tmp3 = result.senders.length > 0;
+  if (!tmp3) {
+    tmp3 = result.receivers.size > 0;
+  }
+  const result1 = this._stopFragmentAnalytics(tmp3);
+  return result;
 };
 prototype["_flushFinalVideoStreamEndedEvents"] = function _flushFinalVideoStreamEndedEvents(reason) {
   const self = this;
@@ -1741,6 +1750,7 @@ prototype["_flushFinalVideoStreamEndedEvents"] = function _flushFinalVideoStream
     sfuMigration: false,
     sfuEndpoint: _sfuEndpointBeforeLoss,
   });
+  self._videoQuality = null;
 };
 prototype["_collectVideoStreamEndedEvents"] = function _collectVideoStreamEndedEvents(getOutboundStats) {
   const self = this;
@@ -1960,7 +1970,7 @@ prototype["_trackSpatialAudioSessionEnded"] = function _trackSpatialAudioSession
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -2386,8 +2396,8 @@ prototype["_startSfuMigrationFragment"] = function _startSfuMigrationFragment(no
   }
   self._sfuFragmentStartTime = nowResult;
   self._sfuFragmentPrecedingGapMs = _sfuFragmentPrecedingGapMs;
-  const result1 = self._restartFragmentAnalytics();
 };
+prototype["_stopFragmentAnalytics"] = function _stopFragmentAnalytics() {};
 prototype["_restartFragmentAnalytics"] = function _restartFragmentAnalytics() {};
 prototype["_resetPerConnectionAnalyticsState"] = function _resetPerConnectionAnalyticsState() {
   this._pings = [];
@@ -2443,6 +2453,7 @@ prototype["_getSfuFragmentDuration"] = function _getSfuFragmentDuration() {
 prototype["_freezeSfuFragmentAtEndpointLoss"] = function _freezeSfuFragmentAtEndpointLoss() {
   const self = this;
   this._sfuEndpointLossAt = TimeUtils.now();
+  const result = this._stopFragmentAnalytics(false);
   const _spatialAudioSessionStats = this._spatialAudioSessionStats;
   if (_spatialAudioSessionStats != null) {
     _spatialAudioSessionStats.freeze();
@@ -2466,8 +2477,7 @@ prototype["_freezeSfuFragmentAtEndpointLoss"] = function _freezeSfuFragmentAtEnd
   }
   const _videoQuality = self._videoQuality;
   if (null != _videoQuality) {
-    _videoQuality.stop();
-    self._sfuVideoEventsAtLoss = self._collectVideoStreamEndedEvents(_videoQuality);
+    self._sfuVideoEventsAtLoss = self._captureVideoStreamEndedEvents(_videoQuality);
   }
   self._sfuVoiceEventsAtLoss = self._collectVoiceStreamEndedEvents();
   const _voiceQuality2 = self._voiceQuality;
@@ -2540,7 +2550,7 @@ prototype["_setAvx512EntropyHistogramIfSupported"] = function _setAvx512EntropyH
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -2578,7 +2588,7 @@ prototype["_setAvx512EntropyHistogramIfSupported"] = function _setAvx512EntropyH
             const obj = tmp2(dependencyMap[61]);
           }
           dependencyMap = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         dependencyMap = tmp;
@@ -3321,6 +3331,7 @@ prototype["getOrCreateVideoQuality"] = function getOrCreateVideoQuality() {
       let result = _videoQuality2.updateCallUserIdsCount(self._userIds.size);
       const _videoQuality3 = self._videoQuality;
       _videoQuality3.start();
+      const result1 = self._restartFragmentAnalytics();
       const defaultConfig = VideoHealthManager.VideoHealthManager.defaultConfig;
       ({ windowLength, allowedPoorFpsRatio, fpsThreshold, backoffTimeSec } = defaultConfig);
       if (defaultConfig.featureEnabled) {

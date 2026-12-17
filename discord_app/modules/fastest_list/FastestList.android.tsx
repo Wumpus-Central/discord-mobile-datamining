@@ -1,18 +1,18 @@
 // discord_app/modules/fastest_list/FastestList.android.tsx
 import FastestListNativeComponentDefault from "../../../discord_common/js/packages/rtn-codegen/js/FastestListNativeComponent.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
-import module_1660_mod from "../../../_runtime/metro/01660__.js";
+import module_1661_mod from "../../../_runtime/metro/01661__.js";
 
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let module_1660 = module_1660_mod;
-module_1660.createAnimatedComponent(FastestListNativeComponentDefault);
-let module_1660 = module_1660_mod;
-const FastestListNativeComponent = module_1660.createAnimatedComponent(FastestListNativeComponentDefault);
-const BottomSheetModal = fn(7066);
+let module_1661 = module_1661_mod;
+module_1661.createAnimatedComponent(FastestListNativeComponentDefault);
+let module_1661 = module_1661_mod;
+const FastestListNativeComponent = module_1661.createAnimatedComponent(FastestListNativeComponentDefault);
+const BottomSheetModal = fn(7081);
 let closure_8 = BottomSheetModal.createBottomSheetScrollableComponent(
-  fn(7066).SCROLLABLE_TYPE.SCROLLVIEW,
+  fn(7081).SCROLLABLE_TYPE.SCROLLVIEW,
   FastestListNativeComponent,
 );
 let closure_9 = 0;

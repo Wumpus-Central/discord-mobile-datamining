@@ -9,7 +9,7 @@ const require = fn;
 function IgnoredUserRow(userRecord) {
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7737)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7752)().analyticsLocations;
   const intl = userRecord(1114).intl;
   let username = userRecord.globalName;
   if (username == null) {
@@ -44,7 +44,7 @@ function IgnoredUserRow(userRecord) {
   };
   items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];
   obj3.accessibilityActions = items;
-  obj.label = jsx(userRecord(16968).RestrictedUserRowLabel, {
+  obj.label = jsx(userRecord(17004).RestrictedUserRowLabel, {
     userRecord,
     accessibilityActions: null,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {
@@ -64,14 +64,14 @@ function IgnoredUserRow(userRecord) {
   obj4.onPress = function onPress() {
     RelationshipActionCreatorsDefault.unignoreUser(userRecord.id, "ignored-users-list-mobile");
   };
-  obj.trailing = jsx(userRecord(5845).Button, {
+  obj.trailing = jsx(userRecord(5860).Button, {
     size: "sm",
     variant: "secondary",
     text: null,
     accessibilityLabel: null,
     onPress: null,
   });
-  return jsx(userRecord(6927).TableRow, {
+  return jsx(userRecord(6942).TableRow, {
     accessible: false,
     icon: jsx(userRecord(1189).Avatar, {
       source: userRecord.getAvatarSource(undefined),
@@ -103,7 +103,7 @@ export default function ConnectedIgnoredUserRow(userId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -126,7 +126,7 @@ export default function ConnectedIgnoredUserRow(userId) {
           } else if (1 === tmp6) {
             c2 = 0;
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c0 = 3;
             throw value;
@@ -138,7 +138,7 @@ export default function ConnectedIgnoredUserRow(userId) {
           } else {
             c2 = 0;
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           if (tmp3 === c2) {

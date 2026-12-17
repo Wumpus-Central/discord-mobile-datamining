@@ -18,7 +18,7 @@ function hasAddableApplicationWidgetSurfaces(found) {
   }
   return tmp3;
 }
-const WIDGET_SORT_ORDER = fn(7926).WIDGET_SORT_ORDER;
+const WIDGET_SORT_ORDER = fn(7942).WIDGET_SORT_ORDER;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useAddableWidgets.tsx");
 
@@ -68,11 +68,11 @@ export default function useAddableWidgets() {
   }, items4);
   const items5 = [setting, stateFromStores1, stateFromStores2, stateFromStores3, tmp6Result, tmp13];
   return stateFromStores2.useMemo(() => {
-    let found = set1.filter((item) => item instanceof set(7927).ApplicationWidget);
+    let found = set1.filter((item) => item instanceof set(7943).ApplicationWidget);
     set = new Set(found.map((applicationId) => applicationId.applicationId));
     set1 = new Set(set1.map((type) => type.type));
     let found1 = WIDGET_SORT_ORDER.filter((item) => {
-      const ADDABLE_WIDGET_TYPES = set(15995).ADDABLE_WIDGET_TYPES;
+      const ADDABLE_WIDGET_TYPES = set(16034).ADDABLE_WIDGET_TYPES;
       return ADDABLE_WIDGET_TYPES.has(item);
     });
     return found1.flatMap((type) => {

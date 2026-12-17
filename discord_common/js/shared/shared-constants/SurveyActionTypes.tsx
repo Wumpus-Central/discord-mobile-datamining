@@ -16,6 +16,7 @@ export const SurveyActionTypes = {
   HANGOUT_WINDOW_SET: "hangout_window_set",
   POPULATED_CLIP_GALLERY_CLOSED: "populated_clip_gallery_closed",
   CLIPS_OPT_OUT: "clips_opt_out",
+  SPATIAL_AUDIO_OPT_OUT: "spatial_audio_opt_out",
   TOPICAL_NAVIGATION_MULTIPLE_IMPRESSIONS: "topical_navigation_multiple_impressions",
   GUILD_ROOM_JOINED: "guild_room_joined",
   YOUTUBE_3PP_MODAL_DISMISSED: "youtube_3pp_modal_dismissed",

@@ -25,8 +25,8 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-const data = apply.chunk(apply.range(fn(18208).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
-const createStyles = fn(5310);
+const data = apply.chunk(apply.range(fn(18249).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
+const createStyles = fn(5315);
 let closure_11 = createStyles.createStyles((paddingBottom) => {
   const obj = {
     container: { flex: 1 },
@@ -124,7 +124,9 @@ export default function _default() {
   const obj2 = require("usePageState");
   const pageState2 = require("usePageState").usePageState((isFetchingResults) => isFetchingResults.isFetchingResults);
   const obj3 = require("usePageState");
-  const pageState3 = require("usePageState").usePageState((searchError) => null != searchError.searchError);
+  const pageState3 = require("usePageState").usePageState(
+    (searchErrorReason) => null != searchErrorReason.searchErrorReason,
+  );
   const obj4 = require("usePageState");
   const collectiblesShopSearchProducts = require("useCollectiblesShopSearchProducts").useCollectiblesShopSearchProducts(
     pageState,

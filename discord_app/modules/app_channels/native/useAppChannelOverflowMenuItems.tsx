@@ -1,13 +1,13 @@
 // discord_app/modules/app_channels/native/useAppChannelOverflowMenuItems.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4451 from "../../conjure/intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../conjure/intl/ConjureUntranslated.messages.js";
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import CircleInformationIcon from "../../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
 import ShieldIcon from "../../../design/components/Icon/native/redesign/generated/ShieldIcon.tsx";
 import FlagIcon from "../../../design/components/Icon/native/redesign/generated/FlagIcon.tsx";
+import RefreshIcon from "../../../design/components/Icon/native/redesign/generated/RefreshIcon.tsx";
 import DoorExitIcon from "../../../design/components/Icon/native/redesign/generated/DoorExitIcon.tsx";
 import closeFrameDefault from "../../frames/closeFrame.tsx";
-import RefreshIcon from "../../../design/components/Icon/native/redesign/generated/RefreshIcon.tsx";
 import restartFrames from "../../frames/native/restartFrames.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -28,16 +28,16 @@ function useAppChannelAppActions(channel) {
     }),
     items,
   );
-  const tmp5 = application_id(14809)(application_id, memo);
+  const tmp5 = application_id(14848)(application_id, memo);
   dependencyMap = tmp5;
   const appChannelApplication = require("useAppChannelApplication").useAppChannelApplication(channel);
   bot = undefined;
   if (appChannelApplication != null) {
     bot = appChannelApplication.bot;
   }
-  const tmp8 = application_id(14814)(application_id);
+  const tmp8 = application_id(14853)(application_id);
   closure_4 = tmp8;
-  const tmp9 = application_id(14815)(application_id).length > 0;
+  const tmp9 = application_id(14854)(application_id).length > 0;
   closure_5 = tmp9;
   const items1 = [application_id, bot, channel, tmp8, tmp5, tmp9];
   return bot.useMemo(() => {
@@ -65,7 +65,7 @@ function useAppChannelAppActions(channel) {
       if (null != appName) {
         fn3 = null;
         if (closure_5) {
-          fn3 = () => application_id(14817)({ applicationId, appName });
+          fn3 = () => application_id(14856)({ applicationId, appName });
         }
       }
     }
@@ -74,19 +74,19 @@ function useAppChannelAppActions(channel) {
     if (null != application_id) {
       fn4 = null;
       if (null != bot) {
-        fn4 = () => application_id(5882)({ userId: localUser.id, channelId: user.id, localUser });
+        fn4 = () => application_id(5898)({ userId: localUser.id, channelId: user.id, localUser });
       }
     }
     obj.appInfo = fn4;
     let fn5 = null;
     if (null != application_id) {
-      fn5 = () => application_id(14820)(applicationId, closure_0, "app_channel_header_mobile");
+      fn5 = () => application_id(14859)(applicationId, closure_0, "app_channel_header_mobile");
     }
     obj.report = fn5;
     return obj;
   }, items1);
 }
-const isLaunched = fn(5501).isLaunched;
+const isLaunched = fn(5507).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_channels/native/useAppChannelOverflowMenuItems.tsx");
 
@@ -123,7 +123,7 @@ export default function useAppChannelOverflowMenuItems(channel) {
       if (null != devicePermissions) {
         const obj3 = { label: null, IconComponent: null, action: null };
         const intl2 = util.intl;
-        obj3.label = intl2.string(_modDef4451.wum6n2);
+        obj3.label = intl2.string(_modDef4454.wum6n2);
         obj3.IconComponent = ShieldIcon.ShieldIcon;
         obj3.action = tmp10;
         items1.push(obj3);

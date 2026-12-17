@@ -100,6 +100,17 @@ prototype["getConfig"] = function getConfig() {
   }
   return config;
 };
+prototype["getGameShopTemplate"] = function getGameShopTemplate() {
+  const config = this.getConfig();
+  let gameShopTemplate;
+  if (config != null) {
+    gameShopTemplate = config.gameShopTemplate;
+  }
+  if (gameShopTemplate == null) {
+    gameShopTemplate = null;
+  }
+  return gameShopTemplate;
+};
 prototype["getConfigForApplicationId"] = function getConfigForApplicationId(id) {
   return closure_20[id];
 };

@@ -2,24 +2,25 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import StreamKeyUtils from "../../../go_live/utils/StreamKeyUtils.tsx";
 import useFetchStreamPreviewDefault from "../../../go_live/useFetchStreamPreview.tsx";
+import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
-import module_1660_mod from "../../../../../_runtime/metro/01660__.js";
+import module_1661_mod from "../../../../../_runtime/metro/01661__.js";
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
-({ StyleSheet: c3, View: closure_4, Pressable } = get_ActivityIndicator);
+({ StyleSheet: hasOwnProperty, View: closure_6, Pressable } = get_ActivityIndicator);
 const jsxProd = fn(21);
-({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let module_1660 = module_1660_mod;
-let closure_9 = module_1660.createAnimatedComponent(Pressable);
-let module_1660 = module_1660_mod;
-let closure_10 = module_1660.createAnimatedComponent(fn(5845).Button);
-let closure_11 = { duration: 200 };
-const createStyles = fn(5310);
+({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
+let module_1661 = module_1661_mod;
+let closure_11 = module_1661.createAnimatedComponent(Pressable);
+let module_1661 = module_1661_mod;
+let closure_12 = module_1661.createAnimatedComponent(fn(5860).Button);
+let closure_13 = { duration: 200 };
+const createStyles = fn(5315);
 let obj = { roundedCard: null, streamPreviewImage: null, ownStreamTextContainer: null, ownStreamText: null };
 let size = {
   position: "absolute",
@@ -46,8 +47,8 @@ obj.ownStreamText = {
   paddingHorizontal: nativeDefault.space.PX_16,
   paddingVertical: nativeDefault.space.PX_16,
 };
-let closure_12 = createStyles.createStyles(obj);
-let closure_13 = {
+let closure_14 = createStyles.createStyles(obj);
+let closure_15 = {
   code: "(function VoicePanelStreamPreviewTsx1(){let[mode,withTiming,OPACITY_TIMING]=this.__closure;if(mode==null){return{opacity:1};}return{opacity:withTiming(mode.get()==='pip'?0:1,OPACITY_TIMING)};})",
 };
 size = fn(2);
@@ -56,8 +57,14 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/shared/Voi
 export function VoicePanelStreamPreview(stream) {
   stream = stream.stream;
   _require = stream;
-  ({ disabled, onPress, layout } = stream);
-  const tmp = closure_12();
+  ({ disabled, illustrated } = stream);
+  if (illustrated === undefined) {
+    illustrated = false;
+  }
+  ({ onPress, layout } = stream);
+  importDefault = undefined;
+  dependencyMap = undefined;
+  const tmp = closure_14();
   let guildId;
   if (stream != null) {
     guildId = stream.guildId;
@@ -70,11 +77,21 @@ export function VoicePanelStreamPreview(stream) {
   if (stream != null) {
     ownerId = stream.ownerId;
   }
-  const previewUrl = useFetchStreamPreviewDefault(guildId, channelId, ownerId).previewUrl;
-  items = [ApplicationStreamingStore, AuthenticationStore];
-  const items1 = [stream];
+  const tmp4Result = useFetchStreamPreviewDefault(guildId, channelId, ownerId);
+  const previewUrl = tmp4Result.previewUrl;
+  [, dependencyMap] = noop.useState(null);
+  items = [previewUrl];
+  const callback = noop.useCallback(() => {
+    let tmp2 = c1;
+    if (c1 == null) {
+      tmp2 = null;
+    }
+    return _undefined3(tmp2);
+  }, items);
+  const items1 = [ApplicationStreamingStore, AuthenticationStore];
+  const items2 = [stream];
   const stateFromStores = require("initialize").useStateFromStores(
-    items,
+    items1,
     () => {
       let tmp2 = null != _undefined;
       if (tmp2) {
@@ -89,14 +106,14 @@ export function VoicePanelStreamPreview(stream) {
       }
       return tmp2;
     },
-    items1,
+    items2,
   );
-  let obj = require("initialize");
-  const items2 = [closure_13, stream.mode, require("timing/timing").withTiming, closure_11];
+  let obj2 = require("initialize");
+  const items3 = [closure_15, stream.mode, require("timing/timing").withTiming, closure_13];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp10, tmp11, tmp12, tmp13] = items2;
+  [tmp14, tmp15, tmp16, tmp17] = items3;
   class VoicePanelStreamPreviewTsx1 {
     constructor() {
       obj = closure_0;
@@ -116,54 +133,82 @@ export function VoicePanelStreamPreview(stream) {
       return obj1;
     }
   }
-  const items3 = [tmp11, tmp12, tmp13];
-  VoicePanelStreamPreviewTsx1.__closure = items3;
+  const items4 = [tmp15, tmp16, tmp17];
+  VoicePanelStreamPreviewTsx1.__closure = items4;
   VoicePanelStreamPreviewTsx1.__workletHash = 4349610028794;
-  VoicePanelStreamPreviewTsx1.__initData = tmp10;
-  const obj3 = { layout, onPress, style: tmp.roundedCard, disabled: null, accessible: false, children: null };
-  let tmp17 = disabled;
-  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  VoicePanelStreamPreviewTsx1.__initData = tmp14;
+  const obj4 = { layout, onPress, style: tmp.roundedCard, disabled: null, accessible: false, children: null };
+  let tmp21 = disabled;
+  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     VoicePanelStreamPreviewTsx1,
   );
   if (!disabled) {
-    tmp17 = stateFromStores;
+    tmp21 = stateFromStores;
   }
-  obj3.disabled = tmp17;
-  let tmp18 = null;
+  obj4.disabled = tmp21;
+  let tmp22 = null;
+  if (illustrated) {
+    if (null == previewUrl) {
+      tmp22 = null;
+      if (!tmp4Result.isLoading) {
+        tmp22 = null;
+        if (!stateFromStores) {
+          const obj5 = {
+            style: closure_5.absoluteFill,
+            children: closure_9(tmp12(14695).ExperimentalJoinStreamAbstractUI, {
+              width: "100%",
+              height: "100%",
+              resizeMode: "cover",
+            }),
+          };
+          tmp22 = closure_9(closure_6, obj5);
+        }
+      }
+    } else {
+      tmp22 = null;
+    }
+  }
+  const items5 = [tmp22, ,];
+  let tmp26 = null;
   if (null != previewUrl) {
-    const obj4 = { layout, style: tmp.streamPreviewImage, children: null };
-    const obj5 = { source: null, style: null, resizeMode: "cover" };
-    const obj6 = { uri: previewUrl };
-    obj5.source = obj6;
-    obj5.style = absoluteFill.absoluteFill;
-    obj4.children = closure_7(tmp2(6027), obj5);
-    tmp18 = closure_7(tmp2(1660).View, obj4);
+    if (!illustrated) {
+      const obj6 = { layout, style: tmp.streamPreviewImage, children: null };
+      const obj7 = { source: null, style: null, resizeMode: "cover", onError: null };
+      const obj8 = { uri: previewUrl };
+      obj7.source = obj8;
+      obj7.style = closure_5.absoluteFill;
+      obj7.onError = callback;
+      obj6.children = closure_9(tmp2(6042), obj7);
+      tmp26 = closure_9(tmp2(1661).View, obj6);
+    } else {
+      tmp26 = null;
+    }
   }
-  const items4 = [tmp18];
-  const obj7 = { layout, children: null };
-  const obj8 = { style: animatedStyle, children: null };
+  items5[1] = tmp26;
+  const obj9 = { layout, children: null };
+  const obj10 = { style: animatedStyle, children: null };
   if (stateFromStores) {
-    const obj9 = { style: tmp.ownStreamTextContainer, children: null };
-    const obj10 = {
+    const obj11 = { style: tmp.ownStreamTextContainer, children: null };
+    const obj12 = {
       variant: "body-sm/semibold",
       color: "text-overlay-light",
       style: tmp.ownStreamText,
       children: null,
     };
-    const intl2 = tmp8(1114).intl;
-    obj10.children = intl2.string(tmp8(1114).t["ro/HN8"]);
-    obj9.children = closure_7(tmp8(5831).Text, obj10);
-    let tmp21Result = closure_7(closure_4, obj9);
+    const intl2 = tmp12(1114).intl;
+    obj12.children = intl2.string(tmp12(1114).t["ro/HN8"]);
+    obj11.children = closure_9(tmp12(5846).Text, obj12);
+    let tmp29Result = closure_9(closure_6, obj11);
   } else {
-    const obj11 = { layout, disabled, text: null, size: "sm", variant: "primary-overlay", onPress: null };
-    const intl = tmp8(1114).intl;
-    obj11.text = intl.string(tmp8(1114).t["7Xq/nV"]);
-    obj11.onPress = onPress;
-    tmp21Result = closure_7(closure_10, obj11);
+    const obj13 = { layout, disabled, text: null, size: "sm", variant: "primary-overlay", onPress: null };
+    const intl = tmp12(1114).intl;
+    obj13.text = intl.string(tmp12(1114).t["7Xq/nV"]);
+    obj13.onPress = onPress;
+    tmp29Result = closure_9(closure_12, obj13);
   }
-  obj8.children = tmp21Result;
-  obj7.children = closure_7(module_1660.View, obj8);
-  items4[1] = closure_7(module_1660.View, obj7);
-  obj3.children = items4;
-  return closure_8(closure_9, obj3);
+  obj10.children = tmp29Result;
+  obj9.children = closure_9(module_1661.View, obj10);
+  items5[2] = closure_9(module_1661.View, obj9);
+  obj4.children = items5;
+  return closure_10(closure_11, obj4);
 }

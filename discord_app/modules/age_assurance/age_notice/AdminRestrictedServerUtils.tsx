@@ -1,6 +1,6 @@
 // discord_app/modules/age_assurance/age_notice/AdminRestrictedServerUtils.tsx
 import Constants from "../../../Constants.tsx";
-import _modDef3705 from "intl/AgeNotice.messages.js";
+import _modDef3708 from "intl/AgeNotice.messages.js";
 import GuildRecord from "../../../records/GuildRecord.tsx";
 import AgeVerificationAnalyticsUtils from "../AgeVerificationAnalyticsUtils.tsx";
 import AgeGroup from "../AgeGroup.tsx";
@@ -13,7 +13,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 const require = globalThis.__r;
 
 const util = format(1114);
-const AgeNoticeExperiment = format(5977);
+const AgeNoticeExperiment = format(5993);
 function handleOpenRestrictedServerTicket() {
   AgeVerificationActionCreatorsDefault.openUrl(timestampProducer);
 }
@@ -42,7 +42,7 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
   [][0] = PermissionStore;
   if (flag) {
     const obj2 = { guild: stateFromStores, ageGroup, isAdmin: tmp5 };
-    const adminRestrictedServerGateAgeGroup = tmp(5999).getAdminRestrictedServerGateAgeGroup(obj2);
+    const adminRestrictedServerGateAgeGroup = tmp(6014).getAdminRestrictedServerGateAgeGroup(obj2);
     if (null == adminRestrictedServerGateAgeGroup) {
       return null;
     } else {
@@ -56,25 +56,25 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
         onDisagree: null,
       };
       const intl = tmp(1114).intl;
-      obj3.title = intl.string(_modDef3705["Zu/c2d"]);
+      obj3.title = intl.string(_modDef3708["Zu/c2d"]);
       let intl2 = tmp(1114).intl;
       let string = intl2.string;
-      if (adminRestrictedServerGateAgeGroup === tmp(6000).AgeGroup.TEEN) {
-        let F1bZkG = _modDef3705.JtvMPB;
+      if (adminRestrictedServerGateAgeGroup === tmp(6015).AgeGroup.TEEN) {
+        let F1bZkG = _modDef3708.JtvMPB;
       } else {
-        F1bZkG = _modDef3705.F1bZkG;
+        F1bZkG = _modDef3708.F1bZkG;
       }
       obj3.description = string(F1bZkG);
       const intl3 = tmp(1114).intl;
       obj3.agreement = intl3.string(tmp(1114).t.FDSSia);
       intl2 = tmp(1114).intl;
       string = intl2.string;
-      obj3.disagreement = string(_modDef3705.UThTzx);
-      obj3.modalType = tmp(5967).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED;
+      obj3.disagreement = string(_modDef3708.UThTzx);
+      obj3.modalType = tmp(5983).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED;
       obj3.onAgree = handleConfirmAgeForRestrictedServer;
       obj3.onDisagree = handleOpenRestrictedServerTicket;
     }
-    const tmpResult = tmp(5999);
+    const tmpResult = tmp(6014);
   } else {
     return null;
   }
@@ -92,14 +92,14 @@ export function useRestrictedServerSettingNotice(stateFromStores) {
         const intl2 = util.intl;
         format = intl2.format;
         obj = { handleOnSubmitTicketHook: handleOpenRestrictedServerTicket };
-        let formatResult1 = format(_modDef3705.OHS3mC, obj);
+        let formatResult1 = format(_modDef3708.OHS3mC, obj);
       } else {
         const intl = util.intl;
         const obj3 = {
           handleOnSubmitTicketHook: handleOpenRestrictedServerTicket,
           handleOnConfirmAgeHook: handleConfirmAgeForRestrictedServer,
         };
-        formatResult1 = intl.format(_modDef3705.dA3UoS, obj3);
+        formatResult1 = intl.format(_modDef3708.dA3UoS, obj3);
       }
     }
     formatResult = AgeNoticeExperiment;

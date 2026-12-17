@@ -16,15 +16,15 @@ const prototype = function UserOfferManager() {
     currentUser = currentUser.getCurrentUser();
     let isPremiumResult = null == currentUser || !currentUser.verified;
     if (!isPremiumResult) {
-      isPremiumResult = applyArgumentsResult(2115).isPremium(currentUser);
-      const obj = applyArgumentsResult(2115);
+      isPremiumResult = applyArgumentsResult(2116).isPremium(currentUser);
+      const obj = applyArgumentsResult(2116);
     }
     if (!isPremiumResult) {
       isPremiumResult = fetchingOffer.isFetchingOffer();
     }
     if (!isPremiumResult) {
-      const userOffer = applyArgumentsResult(8705).fetchUserOffer("MobilePremiumOfferManager");
-      const obj2 = applyArgumentsResult(8705);
+      const userOffer = applyArgumentsResult(8715).fetchUserOffer("MobilePremiumOfferManager");
+      const obj2 = applyArgumentsResult(8715);
     }
   };
   return applyArgumentsResult;

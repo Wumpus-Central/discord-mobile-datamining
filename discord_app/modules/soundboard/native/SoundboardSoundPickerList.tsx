@@ -13,10 +13,10 @@ import TrophyIcon from "../../../design/components/Icon/native/redesign/generate
 import PremiumFeatureUpsellUtils from "../../premium/roadblocks/native/utils/PremiumFeatureUpsellUtils.tsx";
 import PremiumUpsellSectionDivider from "../../premium/roadblocks/native/views/PremiumUpsellSectionDivider.tsx";
 import PremiumUpsellGradientBackground from "../../premium/roadblocks/native/views/PremiumUpsellGradientBackground.tsx";
-import chunkDefault from "../../../../_runtime/11255_chunk.js";
-import _modDef11309 from "../../../../_runtime/metro/11309__.js";
+import chunkDefault from "../../../../_runtime/11265_chunk.js";
+import _modDef11319 from "../../../../_runtime/metro/11319__.js";
 import SoundButton from "SoundButton.tsx";
-import _modDef18979 from "../../../../_runtime/metro/18979__.js";
+import _modDef19017 from "../../../../_runtime/metro/19017__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
@@ -61,20 +61,20 @@ function SoundPickerButtonRow(section) {
   let soundButtonNotFirst = tmp;
   items = [UserStore];
   const stateFromStores = section(504).useStateFromStores(items, () =>
-    channel(2181).canUseSoundboardEverywhere(currentUser.getCurrentUser()),
+    channel(2182).canUseSoundboardEverywhere(currentUser.getCurrentUser()),
   );
   if (null == section) {
     return null;
   } else {
     let result = !stateFromStores;
     if (!stateFromStores) {
-      result = tmp2(10174).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
-      const tmp2Result = tmp2(10174);
+      result = tmp2(10184).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
+      const tmp2Result = tmp2(10184);
     }
     c5 = result;
     const obj2 = { style: tmp.row, children: null };
     if (result) {
-      result = closure_8(tmp2(11213).PremiumUpsellGradientBackground, {});
+      result = closure_8(tmp2(11223).PremiumUpsellGradientBackground, {});
     }
     const items1 = [
       result,
@@ -110,7 +110,7 @@ function SoundPickerButtonRow(section) {
   let obj = section(504);
 }
 const View = fn(17).View;
-const SoundboardStyleConstants = fn(18963);
+const SoundboardStyleConstants = fn(19001);
 ({
   SOUND_ROW_HORIZONTAL_PADDING,
   SOUNDS_PER_ROW: metroImportDefault,
@@ -120,7 +120,7 @@ const SoundboardStyleConstants = fn(18963);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let sum = SOUND_BUTTON_HEIGHT + 8;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   row: { height: sum, display: "flex", flexDirection: "row", paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING },
   sectionHeader: {
@@ -480,7 +480,7 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
   SoundboardSoundPickerListTsx1.__closure = items8;
   SoundboardSoundPickerListTsx1.__workletHash = 14729688142634;
   SoundboardSoundPickerListTsx1.__initData = tmp23;
-  const items9 = [isNewSound, require("../../../../_runtime/metro/01713__.js").scheduleOnRN, callback1];
+  const items9 = [isNewSound, require("../../../../_runtime/metro/01714__.js").scheduleOnRN, callback1];
   _require = undefined;
   importDefault = undefined;
   [tmp26, tmp27, tmp28] = items9;
@@ -522,11 +522,11 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
     }
     return num;
   }
-  const animatedReaction = require("../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     SoundboardSoundPickerListTsx1,
     SoundboardSoundPickerListTsx2,
   );
-  const tmpResult5 = require("../../../../_runtime/metro/01660__.js");
+  const tmpResult5 = require("../../../../_runtime/metro/01661__.js");
   closure_29 = require("apply").debounce((arg0) => {
     const rounded = Math.round(arg0);
     let num = 0;
@@ -597,12 +597,12 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
   const tmpResult7 = require("apply");
   const items11 = [categories];
   closure_31 = require("initialize").useStateFromStores(items11, () =>
-    _undefined(2181).canUseSoundboardEverywhere(categories.getCurrentUser()),
+    _undefined(2182).canUseSoundboardEverywhere(categories.getCurrentUser()),
   );
   closure_34 = noop.useEffectEvent((offsetY) => {
     forEachSectionInView(offsetY, (arg0) => {
       const categoryInfo = memo1[arg0].category.categoryInfo;
-      let hasItem = categoryInfo.type === c0(6817).SoundboardSoundGridSectionType.GUILD;
+      let hasItem = categoryInfo.type === c0(6832).SoundboardSoundGridSectionType.GUILD;
       if (hasItem) {
         hasItem = set.has(categoryInfo.guild.id);
       }
@@ -657,7 +657,7 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
                 }),
               );
             });
-          }, channel(18971).NEW_SOUND_SHEEN_TOTAL_MS),
+          }, channel(19009).NEW_SOUND_SHEEN_TOTAL_MS),
         );
       }
     }
@@ -742,10 +742,10 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
         };
         let tmp12Result = React5(GuildIconDefault, obj3);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
-        const obj4 = { source: _modDef18979, style: sectionHeader.sectionIcon };
+        const obj4 = { source: _modDef19017, style: sectionHeader.sectionIcon };
         tmp12Result = React5(native.Icon, obj4);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
-        const obj5 = { source: _modDef11309, style: sectionHeader.sectionIcon };
+        const obj5 = { source: _modDef11319, style: sectionHeader.sectionIcon };
         tmp12Result = React5(native.Icon, obj5);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
         const obj6 = { style: sectionHeader.sectionIcon };

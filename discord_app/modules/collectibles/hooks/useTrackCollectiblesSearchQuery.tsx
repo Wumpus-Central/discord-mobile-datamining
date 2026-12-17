@@ -66,7 +66,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useTrackCollectiblesSearchQuery.tsx");
 
 export default function useTrackCollectiblesSearchQuery() {
-  const collectiblesAnalyticsContext = sessionId(8826).useCollectiblesAnalyticsContext();
+  const collectiblesAnalyticsContext = sessionId(8836).useCollectiblesAnalyticsContext();
   sessionId = undefined;
   if (collectiblesAnalyticsContext != null) {
     sessionId = collectiblesAnalyticsContext.sessionId;

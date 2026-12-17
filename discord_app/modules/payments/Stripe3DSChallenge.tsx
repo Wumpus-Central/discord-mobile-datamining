@@ -54,7 +54,7 @@ let closure_6 = async function _confirmCardPayment(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_6 = async function _confirmCardPayment(arg0) {
           throw error;
         } else {
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       }
     } catch (tmp14) {
@@ -156,11 +156,11 @@ let closure_7 = async function _authenticateStripePaymentIntent() {
       };
     }
   }
-  await "IconComponent";
+  await "JSON";
   closure_2 = tmp2;
   ({ client_secret: closure_130_0, payment_method_id: closure_130_1 } = closure_0);
   closure_130_2 = closure_1;
-  return "format";
+  return "formatToPlainString";
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/payments/Stripe3DSChallenge.tsx");

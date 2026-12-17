@@ -2,10 +2,10 @@
 import RouteConstants from "../routing/RouteConstants.tsx";
 import _mod1101 from "../../../_runtime/metro/01101__.js";
 import util from "../../intl/index.native.tsx";
-import _modDef2889 from "../parent_tools/FamilyCenter.messages.js";
-import _modDef2921 from "../premium/powerups/GuildPowerups.messages.js";
-import _modDef3509 from "../game_server/GameServer.messages.js";
-import _modDef4451 from "../conjure/intl/ConjureUntranslated.messages.js";
+import _modDef2892 from "../parent_tools/FamilyCenter.messages.js";
+import _modDef2924 from "../premium/powerups/GuildPowerups.messages.js";
+import _modDef3512 from "../game_server/GameServer.messages.js";
+import _modDef4454 from "../conjure/intl/ConjureUntranslated.messages.js";
 import matchPathCompat from "../routing/matchPathCompat.tsx";
 import RouteUtils from "../routing/RouteUtils.tsx";
 import Constants from "../../Constants.tsx";
@@ -135,11 +135,11 @@ let obj3 = {
   },
   family_center() {
     const intl = util.intl;
-    return intl.string(_modDef2889.RZqaJn);
+    return intl.string(_modDef2892.RZqaJn);
   },
   my_projects() {
     const intl = util.intl;
-    return intl.string(_modDef4451.uk6jhJ);
+    return intl.string(_modDef4454.uk6jhJ);
   },
   notifications() {
     const intl = util.intl;
@@ -148,11 +148,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4451.uk6jhJ);
+  return intl.string(_modDef4454.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4451.uk6jhJ);
+  return intl.string(_modDef4454.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = util.intl;
@@ -188,11 +188,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef2921.yv3DJJ);
+  return intl.string(_modDef2924.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef3509.vCzwM7);
+  return intl.string(_modDef3512.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = util.intl;

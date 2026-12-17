@@ -1,6 +1,6 @@
 // discord_app/modules/chat_input/native/action_buttons/ChatInputRightActions.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
+import _modDef1661 from "../../../../../_runtime/metro/01661__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread.tsx";
 import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem.tsx";
@@ -120,16 +120,16 @@ function LeftSlot(state) {
     canStartThreads: false,
     channel,
     onPress,
-    styleButton: "format",
-    shouldShowThread: "findValue",
+    styleButton: "formatToPlainString",
+    shouldShowThread: "gear",
   });
-  return metroImportDefault(_modDef1660.View, obj2);
+  return metroImportDefault(_modDef1661.View, obj2);
 }
 const View = fn(17).View;
-const enterDelayMs = fn(13119).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+const enterDelayMs = fn(13184).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 const React6 = createStyles.createStyles(() => {
   const obj = {
     container: {

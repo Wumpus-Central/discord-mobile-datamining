@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/archive/native/ConjureArchivePicker.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import FilePickerUtils from "../../../../utils/native/FilePickerUtils.tsx";
 import ConjureAttachmentTypes from "../../chat/ConjureAttachmentTypes.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -60,7 +60,7 @@ export function describeConjureArchiveRejection(bytes) {
     obj2.size = tmpResult.formatConjureAttachmentLimit(
       ConjureAttachmentTypes.conjureAttachmentLimit(bytes.contentType),
     );
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4451.ThxcOX, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4454.ThxcOX, obj2);
     const tmpResult2 = ConjureAttachmentTypes;
   }
   return formatToPlainStringResult;

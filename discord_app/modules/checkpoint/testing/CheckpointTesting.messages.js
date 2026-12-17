@@ -1,13 +1,13 @@
 // discord_app/modules/checkpoint/testing/CheckpointTesting.messages.js
 import AssetJsonUtils from "../../asset_json/native/AssetJsonUtils.tsx";
-import _mod3672 from "../../../../_runtime/metro/03672__.js";
+import _mod3675 from "../../../../_runtime/metro/03675__.js";
 import module_1154_mod from "../../../../_runtime/metro/01154__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let module_1154 = module_1154_mod;
 const loader = module_1154.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod3672);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod3675);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

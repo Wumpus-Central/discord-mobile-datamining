@@ -2,10 +2,10 @@
 import URLUtilsDefault from "../../utils/URLUtils.tsx";
 import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment.tsx";
 import AttachmentImageLadder from "AttachmentImageLadder.tsx";
-import privDefault from "../../../_runtime/01458_priv.js";
+import privDefault from "../../../_runtime/01459_priv.js";
 import networkAwareRetryDefault from "../network/networkAwareRetry.tsx";
 import NetworkUtilsDefault from "../../utils/NetworkUtils.tsx";
-import _modDef1494 from "../../../_runtime/metro/01494__.js";
+import _modDef1495 from "../../../_runtime/metro/01495__.js";
 import MediaAnimationUtils from "../media/MediaAnimationUtils.tsx";
 import ImageUtils from "../../utils/ImageUtils.tsx";
 import getDevicePixelRatioDefault from "../../utils/getDevicePixelRatio.native.tsx";
@@ -52,7 +52,7 @@ let closure_9 = async function _loadImageAsset(arg0) {
     c3 = 0;
     if (closure_129_2.aborted) {
       c4 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     } else {
       closure_129_1 = null;
       (function handleImageLoad(arg0, arg1) {
@@ -92,7 +92,7 @@ let closure_10 = async function _callbackWhenOnline(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -119,7 +119,7 @@ let closure_10 = async function _callbackWhenOnline(arg0) {
       } else if (1 === tmp6) {
         c5 = 0;
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;
@@ -134,7 +134,7 @@ let closure_10 = async function _callbackWhenOnline(arg0) {
           closure_131_0(false, closure_131_1);
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp18) {
       if (tmp3 === c5) {
@@ -168,10 +168,10 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       [tmp8, tmp9] = src.split("?");
       const tmp7 = _slicedToArray(src.split("?"), 2);
-      const parsed = _modDef1494.parse(tmp9);
+      const parsed = _modDef1495.parse(tmp9);
       delete tmp2[tmp];
       items = [tmp8, parsed];
-      const tmp4Result = _modDef1494;
+      const tmp4Result = _modDef1495;
       [tmp12, tmp13] = items;
       if (null != format) {
         tmp13.format = format;
@@ -236,7 +236,7 @@ function getSrcWithWidthAndHeight(quality) {
       const fitResult = ImageUtils.fit(size1);
       let text = tmp12;
       if (!tmp4Result3.isEmpty(tmp13)) {
-        _modDef1494;
+        _modDef1495;
         text = `${tmp12}?${obj11.stringify(tmp13)}`;
       }
       return text;

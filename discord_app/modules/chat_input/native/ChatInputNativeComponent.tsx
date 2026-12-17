@@ -81,7 +81,8 @@ class ChatInputNativeComponent {
     tmp4Result3 = tmp4(tmp5[11]);
     isMobileMarkdownFormatMenuEnabled = tmp4Result3.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
     tmp4Result4 = tmp4(tmp5[12]);
-    isMobileMarkdownPreviewEnabled = tmp4Result4.useIsMobileMarkdownPreviewEnabled("ChatInputNativeComponent");
+    mobileMarkdownPreviewConfig = tmp4Result4.useMobileMarkdownPreviewConfig("ChatInputNativeComponent");
+    ({ stylingEnabled, emojiPreviewEnabled } = mobileMarkdownPreviewConfig);
     tmp16 = jsx;
     obj1 = {
       accessible,
@@ -89,7 +90,8 @@ class ChatInputNativeComponent {
       children: tmp12,
       editable,
       showFormatMenu: isMobileMarkdownFormatMenuEnabled,
-      markdownPreviewEnabled: isMobileMarkdownPreviewEnabled,
+      markdownPreviewEnabled: stylingEnabled,
+      emojiPreviewEnabled,
       keyboardAppearance: num2,
       keyboardType: str,
       markAsSpoilerTitle,
@@ -139,7 +141,7 @@ class ChatInputNativeComponent {
   }
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { style: { flex: 1 }, textColor: { color: nativeDefault.colors.TEXT_DEFAULT }, placeholderColor: null };
 let obj3 = { color: nativeDefault.colors.TEXT_DEFAULT };
 obj2.placeholderColor = { color: nativeDefault.colors.TEXT_MUTED };

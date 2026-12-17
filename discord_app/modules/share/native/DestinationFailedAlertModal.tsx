@@ -58,9 +58,9 @@ function FailedUserRow(user) {
       status: true,
       isMobileOnline: null,
       isVROnline: null,
-      size: "family_wwgg",
-      avatarDecoration: "family_mmb",
-      autoStatusCutout: "family_mmg",
+      size: "nl-CW",
+      avatarDecoration: "nl",
+      autoStatusCutout: false,
     };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {
@@ -77,7 +77,7 @@ function FailedUserRow(user) {
       stateFromStores = UserUtilsDefault.getName(user);
     }
     obj5.children = stateFromStores;
-    items2[1] = closure_10(tmp2(5831).Text, obj5);
+    items2[1] = closure_10(tmp2(5846).Text, obj5);
     obj3.children = items2;
     tmp9Result = closure_11(View, obj3);
   }
@@ -98,13 +98,13 @@ function FailedChannelRow(channel) {
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
   const items1 = [
-    closure_10(channel(14024).GuildIconWithChannelType, {
+    closure_10(channel(14023).GuildIconWithChannelType, {
       "aria-label": "",
       guild: stateFromStores,
       channel,
-      size: channel(14024).GuildIconWithChannelTypeSizes.SMALL_32,
+      size: channel(14023).GuildIconWithChannelTypeSizes.SMALL_32,
     }),
-    closure_10(channel(5831).Text, {
+    closure_10(channel(5846).Text, {
       style: tmp.label,
       variant: "body-md/medium",
       lineClamp: 1,
@@ -155,7 +155,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1082).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   container: {
     borderWidth: 1,

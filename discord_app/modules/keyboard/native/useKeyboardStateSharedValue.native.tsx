@@ -2,15 +2,15 @@
 import updateSharedValueIfChangedDefault from "../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore.tsx";
 
-const module_1660 = fn(1660);
+const module_1661 = fn(1661);
 const obj2 = { customKeyboardHeight: null, keyboardHeight: null, keyboardType: null };
-const useCustomKeyboardHeight = fn(6774);
+const useCustomKeyboardHeight = fn(6789);
 obj2.customKeyboardHeight = useCustomKeyboardHeight.getCustomKeyboardHeight();
-const useSystemKeyboardHeight = fn(2028);
+const useSystemKeyboardHeight = fn(2029);
 obj2.keyboardHeight = useSystemKeyboardHeight.getSystemKeyboardHeight();
-const useKeyboardType = fn(5898);
+const useKeyboardType = fn(5914);
 obj2.keyboardType = useKeyboardType.getKeyboardType();
-const mutable = module_1660.makeMutable(obj2);
+const mutable = module_1661.makeMutable(obj2);
 subscribeToKeyboardUIStore((arg0) => {
   ({ customKeyboardHeight, keyboardHeight, keyboardType } = arg0);
   updateSharedValueIfChangedDefault(mutable, { customKeyboardHeight, keyboardHeight, keyboardType });

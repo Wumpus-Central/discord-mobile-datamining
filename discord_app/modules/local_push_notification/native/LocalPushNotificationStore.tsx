@@ -2,13 +2,13 @@
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2176 from "../../../../_runtime/metro/02176__.js";
+import _modDef2177 from "../../../../_runtime/metro/02177__.js";
 import PushNotificationDefault from "../../../lib/pushnotification/PushNotification.tsx";
 import GuildStore from "../../../stores/GuildStore.tsx";
 import GuildVerificationStore from "../../../stores/GuildVerificationStore.tsx";
 
 require = fn;
-const Constants = fn(7967);
+const Constants = fn(7983);
 ({ LocalNotificationTypes: hasOwnProperty, FIRE_DATE_FORMAT: closure_6 } = Constants);
 const VerificationLevels = fn(1071).VerificationLevels;
 const set = new Set();
@@ -38,11 +38,11 @@ const localPushNotificationStore = new LocalPushNotificationStore(DispatcherDefa
               set.add(userInfo);
             }
           }
-          const result = closure_1_1(13504).cancelLocalNotifications(userInfo);
-          const obj = closure_1_1(13504);
-          const result1 = closure_1_1(13504).cancelLocalNotifications(userInfo);
+          const result = closure_1_1(13570).cancelLocalNotifications(userInfo);
+          const obj = closure_1_1(13570);
+          const result1 = closure_1_1(13570).cancelLocalNotifications(userInfo);
           set.delete(userInfo);
-          const obj2 = closure_1_1(13504);
+          const obj2 = closure_1_1(13570);
         }
       });
     });
@@ -58,12 +58,12 @@ const localPushNotificationStore = new LocalPushNotificationStore(DispatcherDefa
         if (guild.verificationLevel === VerificationLevels.MEDIUM) {
           const verificationLevel = guild.verificationLevel;
           if (VerificationLevels.MEDIUM === verificationLevel) {
-            let obj = _modDef2176(check.accountDeadline);
+            let obj = _modDef2177(check.accountDeadline);
           } else if (VerificationLevels.HIGH === verificationLevel) {
-            obj = _modDef2176(check.memberDeadline);
+            obj = _modDef2177(check.memberDeadline);
           }
           if (null != obj) {
-            if (!obj.isSameOrBefore(_modDef2176(), "minute")) {
+            if (!obj.isSameOrBefore(_modDef2177(), "minute")) {
               const obj2 = { type: constants.GUILD_VERIFICATION, guildId: guild.id };
               set.add(obj2);
               const obj3 = {

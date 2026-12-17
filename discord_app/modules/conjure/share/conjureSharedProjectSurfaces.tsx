@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/share/conjureSharedProjectSurfaces.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -17,11 +17,11 @@ let closure_2 = {
 let closure_3 = ["app", "overlay", "profile_widget", "bot", "automod"];
 let closure_4 = ["app", "bot", "profile_widget", "overlay", "automod"];
 const obj = {
-  app: _modDef4451.BM4Ymz,
-  overlay: _modDef4451["0mGHfU"],
-  profile_widget: _modDef4451.Jipr29,
-  bot: _modDef4451.EbvC13,
-  automod: _modDef4451.tiMvei,
+  app: _modDef4454.BM4Ymz,
+  overlay: _modDef4454["0mGHfU"],
+  profile_widget: _modDef4454.Jipr29,
+  bot: _modDef4454.EbvC13,
+  automod: _modDef4454.tiMvei,
 };
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectSurfaces.tsx");
 

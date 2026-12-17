@@ -1,10 +1,11 @@
 // discord_app/modules/user_profile/native/useReorderableItem.tsx
-import _mod1660 from "../../../../_runtime/metro/01660__.js";
-import _mod1713 from "../../../../_runtime/metro/01713__.js";
+import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1714 from "../../../../_runtime/metro/01714__.js";
+import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/07094_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07109_LegacyBaseButton.js";
 import ReorderUtils from "ReorderUtils.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -35,7 +36,7 @@ let closure_10 = {
   code: "(function handleChange_useReorderableItemTsx7(source,event){let[activeGesture,axes,positionX,positionY,reslot,autoScrollSpeed,getAutoScrollSpeed,dragViewport]=this.__closure;if(activeGesture.get()!==source){return;}if(axes==='xy'){positionX.set(positionX.get()+event.changeX);}positionY.set(positionY.get()+event.changeY);reslot();autoScrollSpeed.set(getAutoScrollSpeed(event.absoluteY,dragViewport.get()));})",
 };
 let closure_11 = {
-  code: "(function handleFinalize_useReorderableItemTsx8(source,success){let[activeGesture,autoScrollSpeed,dragViewport,dragStartIndex,orderShared,id,moveItem,getOffsetForSlot,isDropping,axes,positionX,withTiming,timingStandard,positionY,liftScale,scale,isDragging,isAnyDragActive,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,onCommitOrder,onMove]=this.__closure;if(activeGesture.get()!==source){return;}activeGesture.set(null);autoScrollSpeed.set(0);dragViewport.set(null);const from=dragStartIndex.get();let order=orderShared.get();let slot=order.indexOf(id);if(!success&&slot>=0&&from>=0&&slot!==from){order=moveItem(order,slot,from);orderShared.set(order);slot=from;}if(slot>=0){const target=getOffsetForSlot(slot,order);isDropping.set(true);if(axes==='xy'){positionX.set(withTiming(target.x,timingStandard));}positionY.set(withTiming(target.y,timingStandard));}if(liftScale!=null){scale.set(withTiming(1,timingStandard));}isDragging.set(false);isAnyDragActive.set(false);scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_END);if(!success||slot<0||slot===from){return;}if(onCommitOrder!=null){scheduleOnRN(onCommitOrder,order);}else if(onMove!=null&&from>=0){scheduleOnRN(onMove,from,slot);}})",
+  code: "(function handleFinalize_useReorderableItemTsx8(source,success){let[activeGesture,autoScrollSpeed,dragViewport,dragStartIndex,orderShared,id,moveItem,getOffsetForSlot,isDropping,axes,positionX,withTiming,timingStandard,positionY,liftScale,scale,isDragging,isAnyDragActive,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,onCommitOrder,onMove]=this.__closure;if(activeGesture.get()!==source){return;}activeGesture.set(null);autoScrollSpeed.set(0);dragViewport.set(null);const from=dragStartIndex.get();let order=orderShared.get();let slot=order.indexOf(id);if(!success&&slot>=0&&from>=0&&slot!==from){order=moveItem(order,slot,from);orderShared.set(order);slot=from;}if(slot>=0){const target=getOffsetForSlot(slot,order);isDropping.set(true);if(axes==='xy'){positionX.set(withTiming(target.x,timingStandard));}positionY.set(withTiming(target.y,timingStandard));}if(liftScale!=null){scale.set(withTiming(1,timingStandard));}isDragging.set(false);isAnyDragActive.set(false);scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_END);if(!success||slot<0||slot===from){return;}if(onCommitOrder!=null){scheduleOnRN(onCommitOrder,order,{id:id,fromIndex:from,toIndex:slot});}else if(onMove!=null&&from>=0){scheduleOnRN(onMove,from,slot);}})",
 };
 let closure_12 = { code: "(function useReorderableItemTsx9(_event,manager){manager.activate();})" };
 let closure_13 = {
@@ -76,25 +77,25 @@ export default function useReorderableItem(id) {
   const getOffsetForSlot = id.getOffsetForSlot;
   ({ getSlotForPosition, getMovedAnnouncement: c8, onCommitOrder } = id);
   const onMove = id.onMove;
-  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
-  const obj = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
-  let obj2 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01660__.js").useSharedValue(null);
+  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(false);
+  const obj = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(false);
+  let obj2 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01661__.js").useSharedValue(null);
   closure_14 = noop.useRef(undefined);
-  const obj3 = require("../../../../_runtime/metro/01660__.js");
+  let obj3 = require("../../../../_runtime/metro/01661__.js");
   const obj4 = noop;
-  const sharedValue3 = require("../../../../_runtime/metro/01660__.js").useSharedValue(null);
-  const obj5 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue4 = require("../../../../_runtime/metro/01660__.js").useSharedValue(index);
-  const obj6 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue5 = require("../../../../_runtime/metro/01660__.js").useSharedValue(initialOffset.x);
-  const obj7 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue6 = require("../../../../_runtime/metro/01660__.js").useSharedValue(initialOffset.y);
-  const obj8 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue7 = require("../../../../_runtime/metro/01660__.js").useSharedValue(initialOffset);
-  const obj9 = require("../../../../_runtime/metro/01660__.js");
-  const sharedValue8 = require("../../../../_runtime/metro/01660__.js").useSharedValue(1);
+  const sharedValue3 = require("../../../../_runtime/metro/01661__.js").useSharedValue(null);
+  const obj5 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue4 = require("../../../../_runtime/metro/01661__.js").useSharedValue(index);
+  const obj6 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue5 = require("../../../../_runtime/metro/01661__.js").useSharedValue(initialOffset.x);
+  const obj7 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue6 = require("../../../../_runtime/metro/01661__.js").useSharedValue(initialOffset.y);
+  const obj8 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue7 = require("../../../../_runtime/metro/01661__.js").useSharedValue(initialOffset);
+  const obj9 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue8 = require("../../../../_runtime/metro/01661__.js").useSharedValue(1);
   items = [
     c4,
     orderShared,
@@ -103,7 +104,7 @@ export default function useReorderableItem(id) {
     getSlotForPosition,
     sharedValue5,
     sharedValue6,
-    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
     require("HapticUtils").triggerHapticFeedback,
     require("HapticUtils").HapticFeedbackTypes,
   ];
@@ -132,7 +133,7 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx1.__initData = tmp12;
   let items2 = [id, orderShared, getSlotForPosition, sharedValue5, sharedValue6];
   const callback = noop.useCallback(useReorderableItemTsx1, items2);
-  const obj10 = require("../../../../_runtime/metro/01660__.js");
+  const obj10 = require("../../../../_runtime/metro/01661__.js");
   let items3 = [c5, id.scrollOffset];
   [tmp23, tmp24] = items3;
   function useReorderableItemTsx2() {
@@ -159,11 +160,11 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx3.__closure = items6;
   useReorderableItemTsx3.__workletHash = 7441261886422;
   useReorderableItemTsx3.__initData = tmp25;
-  const animatedReaction = require("../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     useReorderableItemTsx2,
     useReorderableItemTsx3,
   );
-  const tmpResult = require("../../../../_runtime/metro/01660__.js");
+  const tmpResult = require("../../../../_runtime/metro/01661__.js");
   let items7 = [c7, sharedValue1, sharedValue, orderShared, id, getOffsetForSlot, axes, sharedValue5, sharedValue6];
   dependencyMap = undefined;
   noop = undefined;
@@ -211,7 +212,7 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx5.__closure = items10;
   useReorderableItemTsx5.__workletHash = 16996935127499;
   useReorderableItemTsx5.__initData = tmp39;
-  const animatedReaction1 = require("../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction1 = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     useReorderableItemTsx4,
     useReorderableItemTsx5,
   );
@@ -249,14 +250,14 @@ export default function useReorderableItem(id) {
       sharedValue7,
       sharedValue5,
       sharedValue6,
-      _mod1660.measure,
+      _mod1661.measure,
       c5,
       sharedValue3,
       c2,
       sharedValue8,
       timing_timing.withTiming,
       timingPresets.timingStandard,
-      _mod1713.scheduleOnRN,
+      _mod1714.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
     ];
@@ -384,7 +385,7 @@ export default function useReorderableItem(id) {
       sharedValue8,
       sharedValue,
       c4,
-      _mod1713.scheduleOnRN,
+      _mod1714.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       onCommitOrder,
@@ -446,7 +447,7 @@ export default function useReorderableItem(id) {
         const result2 = _undefined3.set(null);
         value = _undefined4.get();
         const value2 = _undefined5.get();
-        const index = value2.indexOf(c5);
+        const index = value2.indexOf(id);
         let tmp = !arg1;
         if (!arg1) {
           tmp = index >= 0;
@@ -488,13 +489,14 @@ export default function useReorderableItem(id) {
         }
         if (!tmp32) {
           if (null != c21) {
-            _undefined18(c21, tmp3);
+            const obj2 = { id, fromIndex: value, toIndex: tmp2 };
+            _undefined18(tmp33, tmp3, obj2);
           } else {
-            let tmp34 = null != c22;
-            if (tmp34) {
-              tmp34 = value >= 0;
+            let tmp35 = null != c22;
+            if (tmp35) {
+              tmp35 = value >= 0;
             }
-            if (tmp34) {
+            if (tmp35) {
               _undefined18(c22, value, tmp2);
             }
           }
@@ -527,7 +529,7 @@ export default function useReorderableItem(id) {
       tmp68,
     ];
     handleFinalize.__closure = items5;
-    handleFinalize.__workletHash = 368677070125;
+    handleFinalize.__workletHash = 12769904275426;
     handleFinalize.__initData = tmp45;
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
@@ -659,29 +661,24 @@ export default function useReorderableItem(id) {
       const actionName = nativeEvent.nativeEvent.actionName;
       if ("moveup" === actionName) {
         value = _undefined4.get();
-        let index = value.indexOf(c0);
-        let AccessibilityAnnouncer = require;
-        let announce = dependencyMap;
+        const index = value.indexOf(id);
         let num2 = 1;
         if (tmp) {
           num2 = -1;
         }
-        let clampResult = _mod1660.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1661.clamp(index + num2, 0, value.length - 1);
         if (index >= 0) {
           if (index !== clampResult) {
-            const result = AccessibilityAnnouncer(15119);
-            const moveItemResult = result.moveItem(value, index, clampResult);
-            const result1 = _undefined4.set(moveItemResult);
-            let tmp7 = onCommitOrder;
+            const tmp4Result = ReorderUtils;
+            const result = _undefined4.set(ReorderUtils.moveItem(value, index, clampResult));
             if (null != onCommitOrder) {
-              tmp7 = tmp7(moveItemResult);
+              const obj3 = { id, fromIndex: index, toIndex: clampResult };
             } else if (onMove != null) {
               onMove(index, clampResult);
             }
-            AccessibilityAnnouncer = AccessibilityAnnouncer(5319).AccessibilityAnnouncer;
-            announce = AccessibilityAnnouncer.announce;
-            index = index + 1;
-            clampResult = announce(_undefined9(index, clampResult + 1));
+            const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
+            AccessibilityAnnouncer.announce(_undefined9(index + 1, clampResult + 1));
+            const moveItemResult = ReorderUtils.moveItem(value, index, clampResult);
           }
         }
       }

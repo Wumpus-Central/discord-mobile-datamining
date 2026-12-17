@@ -48,9 +48,12 @@ function validateFrame(transport, arg1) {
                     tmp21 = tmp23;
                   } else {
                     tmp21 = null;
-                    if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-                      const surface = tmp19.surface;
+                    if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
                       tmp21 = null;
+                      if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
+                        const surface = tmp19.surface;
+                        tmp21 = null;
+                      }
                     }
                   }
                 }

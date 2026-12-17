@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2WishlistPage.tsx
 import initialize from "../../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import AnalyticsLocationDefault from "../../../../app_analytics/AnalyticsLocation.tsx";
 import CollectiblesActionCreators from "../../../../collectibles/CollectiblesActionCreators.tsx";
@@ -23,19 +23,19 @@ function WishlistContent(userId) {
   let tmp = closure_15();
   dependencyMap = tmp;
   let obj = dependencyMap;
-  const analyticsLocations = editingDisabled(7737)().analyticsLocations;
-  ({ width, ref, onLayout } = editingDisabled(8953)());
+  const analyticsLocations = editingDisabled(7752)().analyticsLocations;
+  ({ width, ref, onLayout } = editingDisabled(8963)());
   let tmp5;
   const tmp2 = editingDisabled;
-  let tmp3 = editingDisabled(8953)();
+  let tmp3 = editingDisabled(8963)();
   if (null != width) {
     let obj2 = { containerWidth: width, sidePadding: 0 };
     tmp5 = obj2;
   }
-  const tmp4 = editingDisabled(15880);
-  ({ cardWidth: c4, rowWidth } = editingDisabled(15880)(tmp5));
+  const tmp4 = editingDisabled(15918);
+  ({ cardWidth: c4, rowWidth } = editingDisabled(15918)(tmp5));
   let WishlistEmptyState = _require;
-  const tmp4Result = editingDisabled(15880)(tmp5);
+  const tmp4Result = editingDisabled(15918)(tmp5);
   items = [wishlist];
   let items1 = [userId];
   stateFromStores = require("initialize").useStateFromStores(
@@ -53,8 +53,8 @@ function WishlistContent(userId) {
       found = items.filter((sku) => {
         let result = null != sku.sku;
         if (result) {
-          result = userId(removeButton[18]).isEligibleWishlistItemOnMobile(sku, { isWishlistOwner: true });
-          const obj = userId(removeButton[18]);
+          result = userId(removeButton[17]).isEligibleWishlistItemOnMobile(sku, { isWishlistOwner: true });
+          const obj = userId(removeButton[17]);
         }
         return result;
       });
@@ -106,7 +106,7 @@ function WishlistContent(userId) {
       const result = UserProfileAnalyticsUtils.trackUserProfileWishlistAction(obj2);
       const obj4 = { wishlistId: stateFromStores, analyticsLocations, isUserProfileEditingRefresh: true };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(16062, dependencyMap.paths),
+        asyncRequireImpl(16101, dependencyMap.paths),
         "EditWishlistActionSheet",
         obj4,
       );
@@ -123,7 +123,7 @@ function WishlistContent(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ function WishlistContent(userId) {
               c3 = 1;
               c2 = 2;
               c4 = 1;
-              const obj6 = { value: editingDisabled(8880).removeSkuFromWishlist(tmp25, tmp24, c3), done: false };
+              const obj6 = { value: editingDisabled(8890).removeSkuFromWishlist(tmp25, tmp24, c3), done: false };
               return obj6;
             }
           }
@@ -152,13 +152,13 @@ function WishlistContent(userId) {
             const obj7 = { text: null };
             const intl2 = userId(1114).intl;
             obj7.text = intl2.string(userId(1114).t["rTU7/z"]);
-            editingDisabled(6022).open("WISHLIST_REMOVE_ITEM_ERROR", obj7);
-            const obj2 = editingDisabled(6022);
+            editingDisabled(6037).open("WISHLIST_REMOVE_ITEM_ERROR", obj7);
+            const obj2 = editingDisabled(6037);
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
           } else if (arg0 !== 2) {
-            const AccessibilityAnnouncer = userId(5317).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = userId(5322).AccessibilityAnnouncer;
             const intl = userId(1114).intl;
             AccessibilityAnnouncer.announce(intl.string(userId(1114).t.DSXOiP));
             c3 = 0;
@@ -211,7 +211,7 @@ function WishlistContent(userId) {
   const items7 = [closure_12(require("components/Button/Button").Button, obj9)];
   let tmp13Result = null;
   if (null != stateFromStores) {
-    const obj10 = {
+    let obj10 = {
       size: "sm",
       variant: "secondary",
       icon: null,
@@ -220,12 +220,12 @@ function WishlistContent(userId) {
       accessibilityLabel: null,
     };
     const obj11 = { size: "sm", color: tmp2(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-    obj10.icon = closure_12(WishlistEmptyState(13287).ArrowsUpDownIcon, obj11);
+    obj10.icon = closure_12(WishlistEmptyState(13353).ArrowsUpDownIcon, obj11);
     obj10.onPress = callback1;
     obj10.disabled = editingDisabled;
     const intl3 = WishlistEmptyState(1114).intl;
     obj10.accessibilityLabel = intl3.string(WishlistEmptyState(1114).t["OEgx/4"]);
-    tmp13Result = closure_12(WishlistEmptyState(8178).IconButton, obj10);
+    tmp13Result = closure_12(WishlistEmptyState(8186).IconButton, obj10);
   }
   items7[1] = tmp13Result;
   obj8.children = items7;
@@ -241,7 +241,7 @@ function WishlistContent(userId) {
     }
   }
   if (0 === memo.length) {
-    WishlistEmptyState = WishlistEmptyState(16053).WishlistEmptyState;
+    WishlistEmptyState = WishlistEmptyState(16093).WishlistEmptyState;
     obj = {};
     closure_12(WishlistEmptyState, obj);
   } else {
@@ -259,13 +259,14 @@ function WishlistContent(userId) {
       userId = sku;
       let tmp = null;
       if (null != sku.sku) {
-        const obj = { sku: null, isOwned: null, size: null, backgroundColor: null, accessibilityHidden: true };
-        ({ sku: obj.sku, isOwned: obj.isOwned } = sku);
-        obj.size = size;
-        obj.backgroundColor = editingDisabled(removeButton[11]).colors.BACKGROUND_SURFACE_HIGH;
-        items = [closure_1_12(editingDisabled(removeButton[34]), obj)];
-        const obj2 = { style: removeButton.removeButton, children: null };
-        const obj3 = {
+        const obj = { children: null };
+        const obj3 = { sku: null, isOwned: null, size: null, backgroundColor: null, accessibilityHidden: true };
+        ({ sku: obj2.sku, isOwned: obj2.isOwned } = sku);
+        obj3.size = size;
+        obj3.backgroundColor = editingDisabled(removeButton[11]).colors.BACKGROUND_SURFACE_HIGH;
+        items = [closure_1_12(editingDisabled(removeButton[34]), obj3)];
+        const obj4 = { style: removeButton.removeButton, children: null };
+        const obj5 = {
           size: "sm",
           variant: "secondary-overlay",
           icon: null,
@@ -273,28 +274,19 @@ function WishlistContent(userId) {
           disabled: null,
           accessibilityLabel: null,
         };
-        const obj4 = { size: "sm", color: editingDisabled(removeButton[11]).colors.ICON_FEEDBACK_CRITICAL };
-        obj3.icon = closure_1_12(userId(removeButton[35]).HeartIcon, obj4);
-        obj3.onPress = function onPress() {
+        const obj10 = { size: "sm", color: editingDisabled(removeButton[11]).colors.ICON_FEEDBACK_CRITICAL };
+        obj5.icon = closure_1_12(userId(removeButton[35]).HeartIcon, obj10);
+        obj5.onPress = function onPress() {
           return closure_7(sku.skuId);
         };
-        obj3.disabled = editingDisabled;
-        const intl = userId(removeButton[12]).intl;
-        const obj5 = { productName: sku.skuName };
-        const formatToPlainStringResult = intl.formatToPlainString(userId(removeButton[12]).t["IBBF8/"], obj5);
-        let combined = formatToPlainStringResult;
-        if (sku.isOwned) {
-          const intl2 = tmp10(removeButton[12]).intl;
-          const _HermesInternal = HermesInternal;
-          combined = "" + formatToPlainStringResult + ", " + intl2.string(tmp10(removeButton[12]).t["6cfuDj"]);
-        }
-        const obj6 = { children: null };
-        obj3.accessibilityLabel = combined;
-        obj2.children = closure_1_12(userId(removeButton[31]).IconButton, obj3);
-        items[1] = closure_1_12(stateFromStores, obj2);
-        obj6.children = items;
-        tmp = closure_1_13(stateFromStores, obj6, sku.skuId);
+        obj5.disabled = editingDisabled;
         const tmp7 = editingDisabled(removeButton[34]);
+        obj5.accessibilityLabel = userId(removeButton[17]).getRemoveFromWishlistAccessibilityLabel(sku);
+        obj4.children = closure_1_12(userId(removeButton[31]).IconButton, obj5);
+        items[1] = closure_1_12(stateFromStores, obj4);
+        obj.children = items;
+        tmp = closure_1_13(stateFromStores, obj, sku.skuId);
+        const obj6 = userId(removeButton[17]);
       }
       return tmp;
     });
@@ -305,13 +297,13 @@ function WishlistContent(userId) {
   let obj7 = { count: memo.length };
 }
 const View = fn(17).View;
-const getWishlistProductLines = fn(8874).getWishlistProductLines;
+const getWishlistProductLines = fn(8884).getWishlistProductLines;
 const SKUProductLines = fn(1071).SKUProductLines;
 let closure_10 = fn(1073).CollectiblesMobileShopScreen;
-let closure_11 = fn(8866).TrackUserProfileWishlistActions;
+let closure_11 = fn(8876).TrackUserProfileWishlistActions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
   headerButtons: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 },

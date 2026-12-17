@@ -1,5 +1,5 @@
 // discord_app/modules/media_viewer/native/useEntranceAnimation.tsx
-import _mod1713 from "../../../../_runtime/metro/01713__.js";
+import _mod1714 from "../../../../_runtime/metro/01714__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -26,7 +26,7 @@ export function useEntranceAnimation(entranceAnimationDriver) {
   const handleError = noop.useCallback(() => {
     if (1 !== entranceAnimationDriver.get()) {
       const obj2 = timing_timing;
-      items = [closure_5, _mod1713.scheduleOnRN, callback];
+      items = [closure_5, _mod1714.scheduleOnRN, callback];
       c0 = undefined;
       c1 = undefined;
       [tmp9, tmp10, tmp11] = items;

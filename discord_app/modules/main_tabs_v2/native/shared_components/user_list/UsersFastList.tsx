@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import native from "../../../../../design/void/native.tsx";
-import _mod1660 from "../../../../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../../../../_runtime/metro/01661__.js";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../../../design/components/TableRow/native/TableRow.native.tsx";
 import Pressables from "../../../../../design/void/Pressables/native/Pressables.tsx";
@@ -15,7 +15,7 @@ import ChannelRowDefault from "ChannelRow.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function Placeholder(arg0) {
@@ -40,11 +40,11 @@ function PlaceholderSection() {
   return metroImportDefault(View, {});
 }
 const View = fn(17).View;
-const UsersFastListConstants = fn(10698);
+const UsersFastListConstants = fn(10708);
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PADDING_BETWEEN_SECTIONS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   sectionHeader: { flex: 1, overflow: "hidden" },
   stickySectionContent: { top: -1 * UsersFastListConstants.USERS_LIST_SECTION_BOTTOM_PADDING },
@@ -147,7 +147,7 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
   UsersFastListTsx1.__closure = items3;
   UsersFastListTsx1.__workletHash = 5651317094590;
   UsersFastListTsx1.__initData = tmp7;
-  const derivedValue = _mod1660.useDerivedValue(UsersFastListTsx1);
+  const derivedValue = _mod1661.useDerivedValue(UsersFastListTsx1);
   const items4 = [closure_14, derivedValue, tmp.stickyHeader.backgroundColor];
   c0 = undefined;
   c1 = undefined;
@@ -165,13 +165,13 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
   UsersFastListTsx2.__closure = items5;
   UsersFastListTsx2.__workletHash = 14519522093954;
   UsersFastListTsx2.__initData = tmp11;
-  animatedStyle = _mod1660.useAnimatedStyle(UsersFastListTsx2);
+  animatedStyle = _mod1661.useAnimatedStyle(UsersFastListTsx2);
   const items6 = [tmp.sectionHeader, animatedStyle];
   const memo2 = noop.useMemo(() => {
     items = [closure_3.sectionHeader, animatedStyle];
     return items;
   }, items6);
-  const tmp3Result = _mod1660;
+  const tmp3Result = _mod1661;
   const items7 = [closure_15, derivedValue];
   c0 = undefined;
   [tmp16, tmp17] = items7;
@@ -188,7 +188,7 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
   UsersFastListTsx3.__closure = items8;
   UsersFastListTsx3.__workletHash = 4870088856322;
   UsersFastListTsx3.__initData = tmp16;
-  const animatedStyle1 = _mod1660.useAnimatedStyle(UsersFastListTsx3);
+  const animatedStyle1 = _mod1661.useAnimatedStyle(UsersFastListTsx3);
   if (null == title) {
     if (null == actionTitle) {
       const obj4 = { style: tmp.emptySection };
@@ -263,11 +263,11 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
         style: animatedStyle1,
         children: metroImportDefault(ThemedGradientDefault, { absolute: true, tall: true, wide: true, mix: true }),
       };
-      tmp35 = metroImportDefault(_modDef1660.View, obj15);
+      tmp35 = metroImportDefault(_modDef1661.View, obj15);
     }
     const items12 = [tmp35, tmp19Result5];
     obj14.children = items12;
-    tmp19Result6 = React5(_modDef1660.View, obj14);
+    tmp19Result6 = React5(_modDef1661.View, obj14);
   }
   return tmp19Result6;
 });

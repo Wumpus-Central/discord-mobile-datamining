@@ -50,16 +50,6 @@ class DisplayName {
     if (tmp2 == null) {
       tmp2 = closure_20;
     }
-    headingVariant = tmp2.headingVariant;
-    tmp4 = user;
-    tmp5 = name;
-    tmp6 = user(name[14]).TextStyleSheet[headingVariant];
-    tmp7 = closure_22;
-    obj = user(name[15]);
-    num = tmp6.fontSize;
-    if (num == null) {
-      num = 0;
-    }
     renderDisplayName = function renderDisplayName() {
       const obj = {
         userId: systemUser.id,
@@ -100,19 +90,23 @@ class DisplayName {
       }
       return tmp;
     };
-    closure_8 = tmp7(obj.getMaxDisplayNameLineHeight(num, tmp6.lineHeight));
+    headingVariant = tmp2.headingVariant;
+    tmp4 = user;
+    tmp5 = name;
+    obj = user(name[14]);
+    closure_8 = closure_22(obj.useMaxDisplayNameLineHeight(headingVariant));
     if (null == onPress) {
-      tmp10 = jsxs;
-      tmp11 = closure_6;
+      tmp8 = jsxs;
+      tmp9 = closure_6;
       obj1 = { children: null };
-      num2 = 0;
+      num = 0;
       items = [,];
       items[0] = renderDisplayName();
       items[1] = renderBotTag();
       obj1.children = items;
-      tmp12Result = jsxs(closure_6, obj1);
+      tmp10Result = jsxs(closure_6, obj1);
     } else {
-      tmp12 = jsxs;
+      tmp10 = jsxs;
       obj4 = {
         onPress: null,
         accessibilityRole: "button",
@@ -125,19 +119,19 @@ class DisplayName {
       obj4.accessibilityLabel = name;
       obj4.accessibilityHint = global.accessibilityHint;
       obj4.style = tmp.displayName;
-      num3 = 0;
+      num2 = 0;
       items1 = [, ,];
       items1[0] = renderDisplayName();
       items1[1] = renderBotTag();
       if (showChevron) {
-        tmp8 = jsx;
+        tmp6 = jsx;
         showChevron = jsx(tmp4(tmp5[19]).ChevronSmallDownIcon, { size: "sm", color: "icon-muted" });
       }
       items1[2] = showChevron;
       obj4.children = items1;
-      tmp12Result = tmp12(tmp4(tmp5[18]).PressableOpacity, obj4);
+      tmp10Result = tmp10(tmp4(tmp5[18]).PressableOpacity, obj4);
     }
-    return tmp12Result;
+    return tmp10Result;
   }
 }
 class UserTagAndPronouns {
@@ -165,7 +159,7 @@ class UserTagAndPronouns {
     textVariant = tmp3.textVariant;
     Text = userTag;
     tmp9Result = userTagAccessibilityHint;
-    text = closure_23(userTag(userTagAccessibilityHint[14]).TextStyleSheet[textVariant].lineHeight);
+    text = closure_23(userTag(userTagAccessibilityHint[20]).TextStyleSheet[textVariant].lineHeight);
     closure_4 = text;
     items = [, , , ,];
     items[0] = onPressUserTag;
@@ -225,7 +219,7 @@ class UserTagAndPronouns {
       tmp10 = DIVIDER_DOT;
       obj1.children = DIVIDER_DOT;
       items2 = [,];
-      items2[0] = jsx(Text(tmp9Result[14]).Text, obj1);
+      items2[0] = jsx(Text(tmp9Result[20]).Text, obj1);
       if (null != onPressUserTag) {
         obj8 = {
           onPress: null,
@@ -237,7 +231,7 @@ class UserTagAndPronouns {
         obj8.onPress = onPressPronouns;
         obj8.accessibilityLabel = pronouns;
         obj8.accessibilityHint = pronounsAccessibilityHint;
-        Text = Text(tmp9Result[14]).Text;
+        Text = Text(tmp9Result[20]).Text;
         obj9 = { variant: null, color: "mobile-text-heading-primary", lineClamp: 1, style: null, children: null };
         obj9.variant = textVariant;
         text = text.text;
@@ -252,7 +246,7 @@ class UserTagAndPronouns {
         obj11.variant = textVariant;
         obj11.style = text.text;
         obj11.children = pronouns;
-        obj10.children = tmp9(Text(tmp9Result[14]).Text, obj11);
+        obj10.children = tmp9(Text(tmp9Result[20]).Text, obj11);
         tmp9Result1 = tmp9(tmp7, obj10);
       }
       obj12 = { children: null };
@@ -278,9 +272,9 @@ function ProfileBadge(source) {
   }
   const ref = noop.useRef(null);
   let obj8 = label;
-  closure_3 = source(label[20]).useTieredTenureBadgeClickHandler(id, source.userId, themeType);
-  let obj3 = source(label[20]);
-  const rootNavigationRef = source(label[21]).getRootNavigationRef();
+  closure_3 = source(label[21]).useTieredTenureBadgeClickHandler(id, source.userId, themeType);
+  let obj3 = source(label[21]);
+  const rootNavigationRef = source(label[22]).getRootNavigationRef();
   let currentRoute;
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
@@ -297,10 +291,10 @@ function ProfileBadge(source) {
   if (flag == null) {
     flag = false;
   }
-  let obj4 = source(label[21]);
-  const orbsBadgeCoachmark = source(obj8[22]).useOrbsBadgeCoachmark({ disabled: !flag });
-  const intl = tmp3(obj8[23]).intl;
-  const formatToPlainStringResult = intl.formatToPlainString(source(obj8[23]).t.A0LN9t, { badgeLabel: label });
+  let obj4 = source(label[22]);
+  const orbsBadgeCoachmark = source(obj8[23]).useOrbsBadgeCoachmark({ disabled: !flag });
+  const intl = tmp3(obj8[24]).intl;
+  const formatToPlainStringResult = intl.formatToPlainString(source(obj8[24]).t.A0LN9t, { badgeLabel: label });
   let tmp8 = themeType === UserProfileThemeTypes.YOU_SCREEN;
   if (tmp8) {
     tmp8 = typeof id === "string";
@@ -308,13 +302,13 @@ function ProfileBadge(source) {
   let tmp9 = null;
   if (tmp8) {
     let obj2 = { targetRef: ref, badgeId: id };
-    tmp9 = closure_14(id(obj8[24]), obj2);
+    tmp9 = closure_14(id(obj8[25]), obj2);
   }
   let tmp12 = themeType !== UserProfileThemeTypes.YOU_SCREEN || typeof id !== "string";
   if (!tmp12) {
     let tmp13 = "orb_profile_badge" !== id;
     if (tmp13) {
-      tmp13 = id !== getBadgeName(tmp3(obj8[25]).BadgeId.ORB_PROFILE);
+      tmp13 = id !== getBadgeName(tmp3(obj8[26]).BadgeId.ORB_PROFILE);
     }
     tmp12 = tmp13;
   }
@@ -325,8 +319,8 @@ function ProfileBadge(source) {
   if (!tmp12) {
     let obj5 = { badgeRef: ref };
     const merged = Object.assign(orbsBadgeCoachmark.props);
-    tmp15 = closure_14(id(obj8[22]), obj5);
-    let tmp18 = id(obj8[22]);
+    tmp15 = closure_14(id(obj8[23]), obj5);
+    let tmp18 = id(obj8[23]);
   }
   const obj6 = { children: null };
   if (showToastOnPress) {
@@ -386,13 +380,13 @@ function ProfileBadge(source) {
       items[1] = tmp;
       obj8.style = items;
       obj8.source = source;
-      let tmp23Result = closure_14(id(obj8[26]), obj8);
-      const tmp32 = id(obj8[26]);
+      let tmp23Result = closure_14(id(obj8[27]), obj8);
+      const tmp32 = id(obj8[27]);
     } else {
       tmp23Result = null;
       if (null != catalogBadge) {
         const obj9 = { badge: catalogBadge, size: badgeSize };
-        tmp23Result = closure_14(id(obj8[27]), obj9);
+        tmp23Result = closure_14(id(obj8[28]), obj9);
       }
     }
     obj7.children = tmp23Result;
@@ -412,12 +406,12 @@ function ProfileBadge(source) {
       const items1 = [items.badge, tmp];
       obj11.style = items1;
       obj11.source = source;
-      let tmp23Result2 = closure_14(id(obj8[26]), obj11);
+      let tmp23Result2 = closure_14(id(obj8[27]), obj11);
     } else {
       tmp23Result2 = null;
       if (null != catalogBadge) {
         const obj12 = { badge: catalogBadge, size: badgeSize };
-        tmp23Result2 = closure_14(id(obj8[27]), obj12);
+        tmp23Result2 = closure_14(id(obj8[28]), obj12);
       }
     }
     obj10.children = tmp23Result2;
@@ -426,7 +420,7 @@ function ProfileBadge(source) {
     return tmp21(tmp22, obj6);
   }
   let obj = { disabled: !flag };
-  const tmp3Result = source(obj8[22]);
+  const tmp3Result = source(obj8[23]);
 }
 function UnreadDotCutoutLayer(showDot) {
   showDot = showDot.showDot;
@@ -452,7 +446,7 @@ function UnreadDotCutoutLayer(showDot) {
   const items1 = [tmp.cutoutLayerFill, showDot.style];
   obj2.style = items1;
   obj.children = closure_14(closure_6, obj2);
-  return closure_14(first(8918), obj);
+  return closure_14(first(8928), obj);
 }
 class ProfileBadgeRows {
   constructor(arg0) {
@@ -518,7 +512,7 @@ class ProfileBadgeRows {
     c7 = tmp8;
     tmp10 = userId;
     stringResult2 = onOpenBadgeDirectory;
-    obj = userId(onOpenBadgeDirectory[35]);
+    obj = userId(onOpenBadgeDirectory[36]);
     items = [];
     items[0] = c7;
     items1 = [,];
@@ -535,12 +529,12 @@ class ProfileBadgeRows {
       },
       items1,
     );
-    obj2 = userId(onOpenBadgeDirectory[36]);
+    obj2 = userId(onOpenBadgeDirectory[37]);
     if (intl) {
       intl = obj2.useIsBadgeUnreadStateEnabled({ location: "ProfileBadgeRows", hasUnread: intl });
     }
     closure_8 = intl;
-    tmp10Result = tmp10(stringResult2[37]);
+    tmp10Result = tmp10(stringResult2[38]);
     trackUserProfileAction = tmp10Result.useUserProfileAnalyticsContext().trackUserProfileAction;
     closure_10 = badgeSize.useRef(false);
     items2 = [,];
@@ -606,9 +600,9 @@ class ProfileBadgeRows {
       tmp14 = ProfileBadge;
       obj1 = { source: null, id: "premium", userId: null, label: null, badgeSize: null, showToastOnPress: null };
       tmp15 = badges;
-      obj1.source = badges(stringResult2[41]);
+      obj1.source = badges(stringResult2[42]);
       obj1.userId = userId;
-      intl2 = tmp10(stringResult2[23]).intl;
+      intl2 = tmp10(stringResult2[24]).intl;
       obj19 = { date: null };
       tmp16 = globalThis;
       _Date = Date;
@@ -617,7 +611,7 @@ class ProfileBadgeRows {
       date = new Date();
       tmp20 = date;
       obj19.date = date;
-      obj1.label = intl2.formatToPlainString(tmp10(stringResult2[23]).t["8zbGNR"], obj19);
+      obj1.label = intl2.formatToPlainString(tmp10(stringResult2[24]).t["8zbGNR"], obj19);
       obj1.badgeSize = badgeSize;
       obj1.showToastOnPress = tmp4;
       arr1 = mapped.push(jsx(ProfileBadge, obj1));
@@ -625,7 +619,7 @@ class ProfileBadgeRows {
     mapped1 = undefined;
     if (catalogBadges != null) {
       num = 0;
-      substr = catalogBadges.slice(0, tmp10(stringResult2[40]).MAX_DISPLAYED_PROFILE_BADGES);
+      substr = catalogBadges.slice(0, tmp10(stringResult2[41]).MAX_DISPLAYED_PROFILE_BADGES);
       mapped1 = substr.map((badge_id) => {
         value = closure_11.get(badge_id.badge_id);
         let obj = getBadgeName(badge_id.badge_id);
@@ -657,7 +651,7 @@ class ProfileBadgeRows {
     }
     if (mapped1 == null) {
       num2 = 0;
-      mapped1 = mapped.slice(0, tmp10(stringResult2[40]).MAX_DISPLAYED_PROFILE_BADGES);
+      mapped1 = mapped.slice(0, tmp10(stringResult2[41]).MAX_DISPLAYED_PROFILE_BADGES);
     }
     length = undefined;
     if (catalogBadges != null) {
@@ -676,17 +670,17 @@ class ProfileBadgeRows {
       combined = undefined;
       tmp27 = closure_6;
       if (!canOpenBadgeDirectory) {
-        intl3 = tmp10(stringResult2[23]).intl;
-        stringResult = intl3.string(tmp10(stringResult2[23]).t.l6w3Vj);
-        intl4 = tmp10(stringResult2[23]).intl;
+        intl3 = tmp10(stringResult2[24]).intl;
+        stringResult = intl3.string(tmp10(stringResult2[24]).t.l6w3Vj);
+        intl4 = tmp10(stringResult2[24]).intl;
         tmp30 = globalThis;
         _HermesInternal = HermesInternal;
         str = ", ";
         str2 = "";
-        combined = "" + stringResult + ", " + intl4.string(tmp10(stringResult2[23]).t.y2b7CA);
+        combined = "" + stringResult + ", " + intl4.string(tmp10(stringResult2[24]).t.y2b7CA);
       }
       obj20.accessibilityLabel = combined;
-      obj20.children = tmp26(tmp10(stringResult2[42]).IndicatorDot, { size: "sm" });
+      obj20.children = tmp26(tmp10(stringResult2[43]).IndicatorDot, { size: "sm" });
       tmp26Result = tmp26(tmp27, obj20);
     }
     if (0 === mapped1.length) {
@@ -704,15 +698,15 @@ class ProfileBadgeRows {
             children: null,
           };
           obj21.ref = badgeDirectoryEntryPointRef;
-          intl8 = tmp10(stringResult2[23]).intl;
-          stringResult1 = intl8.string(tmp10(stringResult2[23]).t.l6w3Vj);
+          intl8 = tmp10(stringResult2[24]).intl;
+          stringResult1 = intl8.string(tmp10(stringResult2[24]).t.l6w3Vj);
           if (intl) {
-            intl9 = tmp10(stringResult2[23]).intl;
+            intl9 = tmp10(stringResult2[24]).intl;
             tmp43 = globalThis;
             _HermesInternal4 = HermesInternal;
             str6 = ", ";
             str7 = "";
-            combined1 = "" + stringResult1 + ", " + intl9.string(tmp10(stringResult2[23]).t.y2b7CA);
+            combined1 = "" + stringResult1 + ", " + intl9.string(tmp10(stringResult2[24]).t.y2b7CA);
           } else {
             combined1 = stringResult1;
           }
@@ -735,11 +729,11 @@ class ProfileBadgeRows {
           obj24 = { size: "xs", color: null };
           tmp45 = badges;
           obj24.color = badges(stringResult2[11]).colors.TEXT_STRONG;
-          callback[1] = jsx(tmp10(stringResult2[43]).PlusMediumIcon, obj24);
-          style = tmp10(stringResult2[14]).Text;
+          callback[1] = jsx(tmp10(stringResult2[44]).PlusMediumIcon, obj24);
+          style = tmp10(stringResult2[20]).Text;
           obj25 = { variant: "body-xs/normal", color: "text-strong", children: null };
-          intl = tmp10(stringResult2[23]).intl;
-          stringResult2 = intl.string(tmp10(stringResult2[23]).t.l6w3Vj);
+          intl = tmp10(stringResult2[24]).intl;
+          stringResult2 = intl.string(tmp10(stringResult2[24]).t.l6w3Vj);
           obj25.children = stringResult2;
           tmp = jsx(style, obj25);
           callback[2] = tmp;
@@ -771,15 +765,15 @@ class ProfileBadgeRows {
       if (tmp49Result) {
         obj29 = { variant: null, color: "mobile-text-heading-primary", accessibilityLabel: null, children: null };
         obj29.variant = textVariant;
-        intl5 = tmp10(stringResult2[23]).intl;
+        intl5 = tmp10(stringResult2[24]).intl;
         obj30 = { overflow_count: null };
         obj30.overflow_count = diff;
-        obj29.accessibilityLabel = intl5.formatToPlainString(tmp10(stringResult2[23]).t.eIHfGZ, obj30);
+        obj29.accessibilityLabel = intl5.formatToPlainString(tmp10(stringResult2[24]).t.eIHfGZ, obj30);
         tmp31 = globalThis;
         _HermesInternal2 = HermesInternal;
         str3 = "+";
         obj29.children = "+" + diff;
-        tmp49Result = tmp49(tmp10(stringResult2[14]).Text, obj29);
+        tmp49Result = tmp49(tmp10(stringResult2[20]).Text, obj29);
       }
       items8[2] = tmp49Result;
       items8[3] = tmp26Result;
@@ -793,15 +787,15 @@ class ProfileBadgeRows {
         obj31.children = tmp47Result;
         return tmp49(tmp48, obj31);
       } else {
-        intl6 = tmp10(stringResult2[23]).intl;
-        stringResult3 = intl6.string(tmp10(stringResult2[23]).t.PEjP4L);
+        intl6 = tmp10(stringResult2[24]).intl;
+        stringResult3 = intl6.string(tmp10(stringResult2[24]).t.PEjP4L);
         if (intl) {
-          intl7 = tmp10(stringResult2[23]).intl;
+          intl7 = tmp10(stringResult2[24]).intl;
           tmp37 = globalThis;
           _HermesInternal3 = HermesInternal;
           str4 = ", ";
           str5 = "";
-          combined2 = "" + stringResult3 + ", " + intl7.string(tmp10(stringResult2[23]).t.y2b7CA);
+          combined2 = "" + stringResult3 + ", " + intl7.string(tmp10(stringResult2[24]).t.y2b7CA);
         } else {
           combined2 = stringResult3;
         }
@@ -869,17 +863,17 @@ function GuildTag(primaryGuildOverride) {
 }
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const getBadgeName = fn(8866).getBadgeName;
-const Constants = fn(7789);
+const getBadgeName = fn(8876).getBadgeName;
+const Constants = fn(7804);
 ({ DIVIDER_DOT: closure_10, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const GuildTagBadgeSize = fn(8519).GuildTagBadgeSize;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8984).DEFAULT_PREMIUM_BADGE_ID;
+const GuildTagBadgeSize = fn(8529).GuildTagBadgeSize;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8994).DEFAULT_PREMIUM_BADGE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 let closure_18 = PX_6 + 4;
-let createStyles = fn(5310);
+let createStyles = fn(5315);
 let obj2 = {
   container: { flexDirection: "column" },
   displayName: { flexDirection: "row", alignItems: "center", columnGap: 4 },
@@ -975,12 +969,12 @@ const nativeID2 = {
     guildTagHorizontalPadding: 6,
   },
 };
-createStyles = fn(5310);
-let closure_22 = createStyles.createStyles((minHeight) => {
+createStyles = fn(5315);
+const experimental_accessibilityOrder = createStyles.createStyles((minHeight) => {
   const obj = { container: { flexShrink: 1, minWidth: 0, minHeight } };
   return obj;
 });
-createStyles = fn(5310);
+createStyles = fn(5315);
 const dependencyMap = createStyles.createStyles((arg0) => {
   let sum = arg0;
   if (obj.isIOS()) {

@@ -30,15 +30,15 @@ function getAttachmentsRestriction(type) {
   }
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9105).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9106).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9115).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9116).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -149,7 +149,7 @@ export default function ShareScreen(appEntryKey) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -242,7 +242,7 @@ export default function ShareScreen(appEntryKey) {
                               const obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "IconComponent", done: "IconComponent" };
+                              return { value: "JSON", done: null };
                             }
                           } else {
                             try {
@@ -264,7 +264,7 @@ export default function ShareScreen(appEntryKey) {
                                   let channel2;
                                   c5 = 1;
                                   c6 = 1;
-                                  return { value: "format", done: 1 };
+                                  return { value: "formatToPlainString", done: true };
                                 }
                               } else if (1 === tmp7) {
                                 if (arg0 === 1) {
@@ -414,7 +414,7 @@ export default function ShareScreen(appEntryKey) {
               closure_129_9(false);
               closure_129_10.current = false;
               React = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             React = 3;

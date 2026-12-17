@@ -49,8 +49,8 @@ function getEventChannelsByType(id, channelTypeFromEntity) {
     return items1;
   }
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5241).GUILD_VOCAL_CHANNELS_KEY;
-const PermissionsConstants = fn(9231);
+const GUILD_VOCAL_CHANNELS_KEY = fn(5246).GUILD_VOCAL_CHANNELS_KEY;
+const PermissionsConstants = fn(9241);
 ({
   CREATE_GUILD_EVENT_VOICE_CHANNEL_PERMISSIONS: closure_6,
   CREATE_GUILD_EVENT_STAGE_CHANNEL_PERMISSIONS: metroImportDefault,

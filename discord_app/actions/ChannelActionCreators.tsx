@@ -5,12 +5,12 @@ import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import shared from "../design/shared.tsx";
 import RootNavigationRef from "../modules/main_tabs_v2/RootNavigationRef.native.tsx";
+import QualtricsActionCreatorsDefault from "../modules/qualtrics/QualtricsActionCreators.tsx";
+import SurveyActionTypes from "../../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx";
 import transitionToChannel from "../modules/routing/transitionToChannel.tsx";
 import preloadChannelDefault from "../modules/channel/preloadChannel.tsx";
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators.tsx";
 import isChangelogChannelDefault from "../modules/changelog/utils/isChangelogChannel.tsx";
-import QualtricsActionCreatorsDefault from "../modules/qualtrics/QualtricsActionCreators.tsx";
-import SurveyActionTypes from "../../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import ChangelogStore from "../modules/changelog/ChangelogStore.tsx";
@@ -20,7 +20,7 @@ import ReadStateStore from "../stores/ReadStateStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5165).createChannelRecordFromServer;
+let closure_6 = fn(5170).createChannelRecordFromServer;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_9,
@@ -62,7 +62,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -197,7 +197,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -333,8 +333,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(8098).fireSurveyAction(tmp2(8105).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(8098);
+        tmp5(5689).fireSurveyAction(tmp2(5698).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(5689);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -355,7 +355,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -468,7 +468,7 @@ export default {
     }
     DispatcherDefault.dispatch({
       type: "CHANNEL_DELETE",
-      channel: { id, guild_id: "t", parent_id: "AnalyticEvents" },
+      channel: { id, guild_id: "t", parent_id: "push" },
       silent: flag2,
     });
     if (flag) {
@@ -482,7 +482,7 @@ export default {
       oldFormErrors: true,
       rejectWithError: null,
     };
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "AnalyticEvents" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "push" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     request.rejectWithError = flag3(1288).rejectWithMigratedError();
     const obj8 = flag3(1288);
@@ -630,8 +630,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(8108).checkGuildTemplateDirty(closure_128_2);
-        name(8108);
+        const result = name(8116).checkGuildTemplateDirty(closure_128_2);
+        name(8116);
       }
       return closure_128_1;
     })();
@@ -651,7 +651,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -795,7 +795,7 @@ export default {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -988,7 +988,7 @@ export default {
     return (async () => {
       await self.fetchChannel(closure_0);
       c2 = 0;
-      await "IconComponent";
+      await "JSON";
       closure_128_0 = value;
       closure_128_1 = closure_1_6(closure_128_0);
       tmp3(c2[15]).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });

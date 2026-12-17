@@ -25,7 +25,7 @@ let closure_12 = async function _launchGuildBoostFlowOrAlert(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -62,7 +62,7 @@ let closure_12 = async function _launchGuildBoostFlowOrAlert(arg0) {
           closure_130_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp6) {
@@ -165,14 +165,14 @@ let closure_12 = async function _launchGuildBoostFlowOrAlert(arg0) {
               let num3 = 0;
               const sum = interval.numPremiumGuild + num2;
               if (null != closure_1_6) {
-                const numPremiumGuildSubscriptions = closure_0(2181).getNumPremiumGuildSubscriptions(
+                const numPremiumGuildSubscriptions = closure_0(2182).getNumPremiumGuildSubscriptions(
                   closure_1_6.additionalPlans,
                 );
-                const obj = closure_0(2181);
+                const obj = closure_0(2182);
                 num3 =
                   numPremiumGuildSubscriptions +
-                  c1(2181).getNumIncludedPremiumGuildSubscriptionSlots(closure_1_6.planId);
-                const obj2 = c1(2181);
+                  c1(2182).getNumIncludedPremiumGuildSubscriptionSlots(closure_1_6.planId);
+                const obj2 = c1(2182);
               }
               tmp = sum > num3;
             }
@@ -204,7 +204,7 @@ const Constants = fn(1071);
   AnalyticsSections: closure_6,
   SubscriptionStatusTypes: metroImportDefault,
 } = Constants);
-const PremiumConstants = fn(1392);
+const PremiumConstants = fn(1393);
 ({
   NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_8,
   PremiumTypes: closure_9,

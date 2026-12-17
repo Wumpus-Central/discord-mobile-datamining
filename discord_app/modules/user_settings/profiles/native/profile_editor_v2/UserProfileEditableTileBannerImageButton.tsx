@@ -13,8 +13,8 @@ const result = size.fileFinishedImporting(
 export default function UserProfileEditableTileBannerImageButton(disabled) {
   ({ user, guildId } = disabled);
   const id = user.id;
-  let obj = id(8885)(id, guildId);
-  const tmp3 = id(7737);
+  let obj = id(8895)(id, guildId);
+  const tmp3 = id(7752);
   items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [guildId, id];
   const stateFromStoresObject = guildId(504).useStateFromStoresObject(
@@ -53,29 +53,29 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     }
   }
   if (null === pendingBanner) {
-    const bannerAccessibleValue = guildId(16710).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
+    const bannerAccessibleValue = guildId(16746).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = {
       user,
       guildId,
-      analyticsLocations: tmp3(id(7764).EDIT_BANNER).analyticsLocations,
+      analyticsLocations: tmp3(id(7779).EDIT_BANNER).analyticsLocations,
       showRemoveBanner: null,
     };
-    const tmp4Result = guildId(16710);
-    const tmpResult = tmp(16662);
-    obj3.showRemoveBanner = guildId(8798).showRemoveBanner(pendingBanner, currentProfileBanner);
-    const tmp4Result2 = guildId(8798);
+    const tmp4Result = guildId(16746);
+    const tmpResult = tmp(16698);
+    obj3.showRemoveBanner = guildId(8808).showRemoveBanner(pendingBanner, currentProfileBanner);
+    const tmp4Result2 = guildId(8808);
     const obj4 = {
       displayProfile: obj,
       bannerChange: pendingBanner,
-      bannerColor: id(16719)(user, obj, guildId).bannerColor,
+      bannerColor: id(16755)(user, obj, guildId).bannerColor,
       accessibilityValue: bannerAccessibleValue,
       onPress: tmpResult(obj3),
       disabled: disabled.disabled,
     };
-    return jsx(tmp(16720), {
+    return jsx(tmp(16756), {
       displayProfile: obj,
       bannerChange: pendingBanner,
-      bannerColor: id(16719)(user, obj, guildId).bannerColor,
+      bannerColor: id(16755)(user, obj, guildId).bannerColor,
       accessibilityValue: bannerAccessibleValue,
       onPress: tmpResult(obj3),
       disabled: disabled.disabled,

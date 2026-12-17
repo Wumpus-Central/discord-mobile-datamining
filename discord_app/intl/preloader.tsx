@@ -1,5 +1,5 @@
 // discord_app/intl/preloader.tsx
-import asyncRequireImpl from "../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../_runtime/02127_asyncRequireImpl.js";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
@@ -14,7 +14,7 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -125,8 +125,8 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
           asyncRequireImpl(dependencyMap[96], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[97], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[98], dependencyMap.paths),
-          asyncRequireImpl(dependencyMap[60], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[99], dependencyMap.paths),
+          asyncRequireImpl(dependencyMap[61], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[100], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[101], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[102], dependencyMap.paths),
@@ -143,6 +143,8 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
           asyncRequireImpl(dependencyMap[113], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[114], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[115], dependencyMap.paths),
+          asyncRequireImpl(dependencyMap[116], dependencyMap.paths),
+          asyncRequireImpl(dependencyMap[117], dependencyMap.paths),
         ];
         c0 = 3;
         const obj = { value: Promise.all(items), done: true };

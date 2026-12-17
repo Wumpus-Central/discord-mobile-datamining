@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/share/native/ConjurePrivateLinkSection.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useAlertStore from "../../../../design/components/AlertModal/native/useAlertStore.native.tsx";
 import AlertModal from "../../../../design/components/AlertModal/native/AlertModal.native.tsx";
@@ -17,7 +17,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { failed: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -54,7 +54,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -82,7 +82,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
             return obj;
           } else {
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp6) {
           c0 = tmp;
@@ -105,7 +105,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -132,22 +132,22 @@ export default function ConjurePrivateLinkSection(isOwner) {
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            const open = v1(6022).open;
+            const open = v1(6037).open;
             if (value) {
               const obj6 = { text: null, icon: null };
               const intl2 = tmp4(1114).intl;
-              obj6.text = intl2.string(v1(4451).HzpEcv);
-              obj6.icon = tmp4(14015).RefreshIcon;
+              obj6.text = intl2.string(v1(4454).HzpEcv);
+              obj6.icon = tmp4(12591).RefreshIcon;
               open("CONJURE_PRIVATE_LINK_RESET", obj6);
             } else {
               const obj = { text: null, icon: null, iconColor: "icon-feedback-critical" };
               const intl = tmp4(1114).intl;
-              obj.text = intl.string(v1(4451).NAlaya);
-              obj.icon = tmp4(14015).RefreshIcon;
+              obj.text = intl.string(v1(4454).NAlaya);
+              obj.icon = tmp4(12591).RefreshIcon;
               open("CONJURE_PRIVATE_LINK_RESET", obj);
             }
             dependencyMap = 3;
-            const tmp28 = v1(6022);
+            const tmp28 = v1(6037);
           }
         } catch (tmp20) {
           dependencyMap = tmp;
@@ -163,29 +163,29 @@ export default function ConjurePrivateLinkSection(isOwner) {
     let obj = ActionSheetActionCreatorsDefault;
     const obj2 = { title: null, options: null, value: null, onChange: null };
     const intl = util.intl;
-    obj2.title = intl.string(_modDef4451.eMlOXz);
+    obj2.title = intl.string(_modDef4454.eMlOXz);
     const prop = conjureShareLinkMaxAges.CONJURE_SHARE_LINK_MAX_AGES;
     obj2.options = prop.map((value) => {
-      const obj = { value, label: readyLink(14010).conjureShareLinkMaxAgeLabel(value) };
+      const obj = { value, label: readyLink(12586).conjureShareLinkMaxAgeLabel(value) };
       return obj;
     });
     obj2.value = maxAge;
     obj2.onChange = function onChange(arg0) {
       return dependencyMap(arg0);
     };
-    obj.openLazy(asyncRequireImpl(14017, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
+    obj.openLazy(asyncRequireImpl(12593, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
   }, items2);
   const items4 = [readyLink];
   const callback3 = revokeLinks.useCallback(() => {
     const obj2 = { title: null, content: null, actions: null };
     const intl = util.intl;
-    obj2.title = intl.string(_modDef4451.rg38hP);
+    obj2.title = intl.string(_modDef4454.rg38hP);
     const intl2 = util.intl;
-    obj2.content = intl2.string(_modDef4451.LNDHxq);
+    obj2.content = intl2.string(_modDef4454.LNDHxq);
     const obj3 = { children: null };
     const obj4 = { variant: "destructive", text: null, onPress: null };
     const intl3 = util.intl;
-    obj4.text = intl3.string(_modDef4451.Zl16qn);
+    obj4.text = intl3.string(_modDef4454.Zl16qn);
     obj4.onPress = callback1;
     items = [timestampProducer(AlertModal.AlertActionButton, obj4)];
     const obj5 = { variant: "secondary", text: null };

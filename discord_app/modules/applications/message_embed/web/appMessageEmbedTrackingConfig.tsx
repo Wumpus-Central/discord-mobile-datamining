@@ -1,7 +1,7 @@
 // discord_app/modules/applications/message_embed/web/appMessageEmbedTrackingConfig.tsx
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 
-const LinkType = fn(11671).LinkType;
+const LinkType = fn(11681).LinkType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/applications/message_embed/web/appMessageEmbedTrackingConfig.tsx");
 

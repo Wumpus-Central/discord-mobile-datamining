@@ -1,5 +1,5 @@
 // discord_app/design/void/OverlayView/native/OverlayView.tsx
-import _modDef5808 from "../../../../../_runtime/metro/05808__.js";
+import _modDef5823 from "../../../../../_runtime/metro/05823__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 get_ActivityIndicator = fn(17);
@@ -9,11 +9,11 @@ const jsx = fn(21).jsx;
 let PlatformUtils = fn(1382);
 let FullWindowOverlay = View;
 if (PlatformUtils.isIOS()) {
-  FullWindowOverlay = fn(5759).FullWindowOverlay;
+  FullWindowOverlay = fn(5774).FullWindowOverlay;
 }
 PlatformUtils = fn(1382);
 if (PlatformUtils.isIOS()) {
-  View = _modDef5808;
+  View = _modDef5823;
 }
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/OverlayView/native/OverlayView.tsx");

@@ -37,19 +37,24 @@ function rebuildGuildChannels(guildId) {
   closure_21[guildId] = obj;
   dependencyMap[guildId] = [];
   const id = obj.id;
-  const pseudoGuild = obj(5182).getPseudoGuild(id);
-  if (null != pseudoGuild) {
-    let tmp8 = (function getChannelsForPseudoGuild(pseudoGuild) {
+  const reservedPseudoGuild = obj(5187).getReservedPseudoGuild(id);
+  if (null != reservedPseudoGuild) {
+    let tmp8 = (function getChannelsForPseudoGuild(reservedPseudoGuild) {
       obj = {};
-      const channels = pseudoGuild.channels;
-      const channelRecords = channels.getChannelRecords((arg0) => channel.getChannel(arg0));
-      for (const item10010 of channelRecords) {
-        let obj2 = { channel: item10010, comparator: item10010.position };
-        obj[item10010.id] = obj2;
-        continue;
+      const availability = reservedPseudoGuild.availability;
+      if (availability.isAvailable()) {
+        const channels = reservedPseudoGuild.channels;
+        const channelRecords = channels.getChannelRecords((arg0) => channel.getChannel(arg0));
+        for (const item10013 of channelRecords) {
+          let obj2 = { channel: item10013, comparator: item10013.position };
+          obj[item10013.id] = obj2;
+          continue;
+        }
+        return obj;
+      } else {
+        return obj;
       }
-      return obj;
-    })(pseudoGuild);
+    })(reservedPseudoGuild);
   } else {
     obj3 = {};
     const mutableGuildChannelsForGuild = ChannelStore.getMutableGuildChannelsForGuild(id);
@@ -67,7 +72,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  let obj2 = obj(5182);
+  let obj2 = obj(5187);
   const item = id(12).forEach(tmp8, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -191,7 +196,7 @@ function handlePseudoGuildsUpdate() {
   }
   tmp2 = pseudoGuilds[Symbol.iterator]();
 }
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({
   isGuildSelectableChannelType: hasOwnProperty,
   GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_6,

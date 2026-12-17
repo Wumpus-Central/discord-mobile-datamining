@@ -1,7 +1,7 @@
 // discord_app/modules/notifications/NotificationsManager.native.tsx
 import discord_common_AnalyticsUtils from "../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../_runtime/02126_asyncRequireImpl.js";
-import _modDef2176 from "../../../_runtime/metro/02176__.js";
+import asyncRequireImpl from "../../../_runtime/02127_asyncRequireImpl.js";
+import _modDef2177 from "../../../_runtime/metro/02177__.js";
 import ActionSheetActionCreatorsDefault from "../action_sheet/native/ActionSheetActionCreators.tsx";
 import NativePermissionManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
 import PushNotificationActionCreators from "../../actions/native/PushNotificationActionCreators.tsx";
@@ -20,8 +20,8 @@ function haveNotSeenPromptSince(arg0, arg1) {
   if (!tmp2) {
     let tmp4;
     if (items.includes(arg0)) {
-      tmp4 = _modDef2176().diff(tmp, "days") >= 1;
-      const obj = _modDef2176();
+      tmp4 = _modDef2177().diff(tmp, "days") >= 1;
+      const obj = _modDef2177();
     }
     tmp2 = tmp4;
   }
@@ -87,7 +87,7 @@ function showPrompt(arg0, arg1, arg2) {
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT;
     obj3.impressionProperties = { action_location: location };
     obj3.location = location;
-    obj2.openLazy(asyncRequireImpl(20643, dependencyMap.paths), gesture, obj3);
+    obj2.openLazy(asyncRequireImpl(20672, dependencyMap.paths), gesture, obj3);
   }, arg2);
 }
 function _logNotificationPermissionStatus() {
@@ -111,7 +111,7 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -162,7 +162,7 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
         obj8.notification_authorization_status = tmp7;
         obj7.track(closure_129_12.NOTIFICATION_PERMISSION_STATUS, obj8);
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp11) {
       c3 = tmp;
@@ -170,11 +170,11 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
     }
   }
 };
-const PermissionPromptType = fn(13503).PermissionPromptType;
+const PermissionPromptType = fn(13569).PermissionPromptType;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_10, GuildFeatures: closure_11, AnalyticEvents: closure_12 } = Constants);
-let closure_13 = fn(6652).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13508);
+let closure_13 = fn(6667).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13574);
 ({ NOTIFICATION_REACTIVATION_ACTIONSHEET_KEY: closure_14, EventActionLocation: closure_15 } =
   NotificationPermissionConstants);
 const items = [,];
@@ -218,7 +218,7 @@ class NotificationsManager extends tmp4 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -261,7 +261,7 @@ class NotificationsManager extends tmp4 {
             return obj;
           } else {
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c2 = tmp;
@@ -280,7 +280,7 @@ class NotificationsManager extends tmp4 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -308,7 +308,7 @@ class NotificationsManager extends tmp4 {
               } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp5) {
@@ -390,7 +390,7 @@ class NotificationsManager extends tmp4 {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -409,7 +409,7 @@ class NotificationsManager extends tmp4 {
                 invite2 = invite.invite;
                 c4 = 1;
                 c5 = 1;
-                return { value: "format", done: 1 };
+                return { value: "formatToPlainString", done: true };
               }
             } else {
               if (1 === tmp5) {
@@ -539,10 +539,10 @@ class NotificationsManager extends tmp4 {
         if (tmp6) {
           closure_1_23(constants.FRIEND_REQUEST_SENT, constants3.FRIEND_REQUEST_SENT, 100);
         }
-        await "IconComponent";
+        await "JSON";
         closure_1 = tmp2;
         relationship2 = relationship.relationship;
-        return "format";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;
@@ -570,7 +570,7 @@ class NotificationsManager extends tmp4 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -592,7 +592,7 @@ class NotificationsManager extends tmp4 {
               closure_129_2 = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp5) {
@@ -637,7 +637,7 @@ class NotificationsManager extends tmp4 {
                 return obj;
               }
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
             if (state === applyArgumentsResult(1091).AppStates.ACTIVE) {
               c3 = 3;
@@ -673,7 +673,7 @@ class NotificationsManager extends tmp4 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -690,7 +690,7 @@ class NotificationsManager extends tmp4 {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(6666).getNotificationAuthorizationStatus(), done: false };
+              const obj5 = { value: tmp5(6681).getNotificationAuthorizationStatus(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -702,9 +702,9 @@ class NotificationsManager extends tmp4 {
             return obj6;
           } else {
             closure_128_0 = value;
-            const result = tmp2(13510).updateNotificationAuthorizationStatus(closure_128_0);
+            const result = tmp2(13576).updateNotificationAuthorizationStatus(closure_128_0);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c3 = tmp;

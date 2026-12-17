@@ -1,14 +1,14 @@
 // discord_app/modules/game_organizations/getGameOrganizationNotLinkableReason.tsx
-import _modDef2695 from "GameOrganizations.messages.js";
+import _modDef2698 from "GameOrganizations.messages.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationNotLinkableReason.tsx");
 
 export default function getGameOrganizationNotLinkableReason(guildId) {
   if (null != guildId.guildId) {
-    return _modDef2695.fxZSL6;
+    return _modDef2698.fxZSL6;
   } else if (guildId.userIsBlockedFromLink) {
-    return _modDef2695["0kSKEH"];
+    return _modDef2698["0kSKEH"];
   } else {
     const _Set = Set;
     const roles = guildId.roles;
@@ -22,7 +22,7 @@ export default function getGameOrganizationNotLinkableReason(guildId) {
         return canLink;
       })
     ) {
-      kIqT8Y = _modDef2695.kIqT8Y;
+      kIqT8Y = _modDef2698.kIqT8Y;
     }
     return kIqT8Y;
   }

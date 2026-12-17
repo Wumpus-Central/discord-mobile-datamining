@@ -1,7 +1,7 @@
 // discord_app/modules/frames/panel/native/FramePanelFocusedView.tsx
 import FramesActionCreatorsDefault from "../../FramesActionCreators.native.tsx";
-import FrameStackLevel from "../../FrameStackLevel.tsx";
 import FrameRenderTargetDefault from "../../native/FrameRenderTarget.tsx";
+import FrameStackLevel from "../../FrameStackLevel.tsx";
 import ConjureFrameUpdateBarDefault from "../../../conjure/app_channel/native/ConjureFrameUpdateBar.tsx";
 import ActivityPanelFocusedView from "../../../activities/panel/native/ActivityPanelFocusedView.tsx";
 import FramePanelStateContextDefault from "FramePanelStateContext.tsx";
@@ -10,9 +10,9 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../FramesStore.tsx";
 
 require = fn;
-const FramesConstants = fn(5501);
+const FramesConstants = fn(5507);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
-const ActivityPanelModes = fn(5503).ActivityPanelModes;
+const ActivityPanelModes = fn(5509).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelFocusedView.tsx");

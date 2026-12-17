@@ -12,7 +12,7 @@ const require = globalThis.__r;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;
-fn(5255).NotificationSettingsUpdateType;
+fn(5260).NotificationSettingsUpdateType;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/NotificationSettingsModalActionCreators.tsx");
@@ -234,7 +234,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -250,7 +250,7 @@ export default {
             } else {
               closure_0 = tmp5;
               closure_128_0 = undefined;
-              const setFlagResult = closure_0(1408).setFlag(
+              const setFlagResult = closure_0(1409).setFlag(
                 UserGuildSettingsStore.accountNotificationSettings.flags,
                 closure_0,
                 tmp2,
@@ -260,7 +260,7 @@ export default {
               const request = { url: constants.ACCOUNT_NOTIFICATION_SETTINGS, body: null, rejectWithError: null };
               const obj5 = { flags: setFlagResult };
               request.body = obj5;
-              const obj10 = closure_0(1408);
+              const obj10 = closure_0(1409);
               request.rejectWithError = closure_0(1288).rejectWithMigratedError();
               dependencyMap = 1;
               c3 = 1;
@@ -293,7 +293,7 @@ export default {
             return obj;
           } else {
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c3 = tmp;

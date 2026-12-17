@@ -1,5 +1,5 @@
 // discord_app/modules/favorites/native/buildFavoritesSectionButtons.tsx
-import _modDef4031 from "../intl/FavoritesGuild.messages.js";
+import _modDef4034 from "../intl/FavoritesGuild.messages.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
 const require = fn;
@@ -14,7 +14,7 @@ let closure_4 = async function _removeChannelFromFavorites(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -45,7 +45,7 @@ let closure_4 = async function _removeChannelFromFavorites(arg0) {
       } else {
         const result = value.removeFavoriteChannel(closure_129_0);
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp12) {
       c3 = tmp;
@@ -63,8 +63,8 @@ export default function buildFavoritesSectionButtons(channelId) {
   } else if (tmp) {
     const obj2 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
     const intl2 = channelId(1114).intl;
-    obj2.label = intl2.string(_modDef4031.TN4nAX);
-    obj2.IconComponent = channelId(9970).StarIcon;
+    obj2.label = intl2.string(_modDef4034.TN4nAX);
+    obj2.IconComponent = channelId(9980).StarIcon;
     obj2.onPress = function onPress() {
       return (function removeChannelFromFavorites() {
         const self = this;
@@ -80,8 +80,8 @@ export default function buildFavoritesSectionButtons(channelId) {
   } else if (!tmp2) {
     const obj = { label: null, IconComponent: null, onPress: null };
     const intl = channelId(1114).intl;
-    obj.label = intl.string(_modDef4031.G9fGlP);
-    obj.IconComponent = channelId(9968).StarOutlineIcon;
+    obj.label = intl.string(_modDef4034.G9fGlP);
+    obj.IconComponent = channelId(9978).StarOutlineIcon;
     obj.onPress = channelId.addToFavorites;
   }
 }

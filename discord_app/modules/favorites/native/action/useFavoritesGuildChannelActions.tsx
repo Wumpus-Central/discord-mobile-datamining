@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/favorites/native/action/useFa
 
 export default function useFavoritesGuildChannelActions(channelId) {
   _require = channelId;
-  const context = noop.useContext(waitForClose(7726));
+  const context = noop.useContext(waitForClose(7741));
   waitForClose = undefined;
   if (context != null) {
     waitForClose = context.waitForClose;
@@ -47,7 +47,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

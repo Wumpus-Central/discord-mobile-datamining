@@ -1,7 +1,7 @@
 // discord_app/modules/parent_tools/RestrictedScheduleNotificationUtils.tsx
 import applyDefault from "../../../_runtime/00012_apply.js";
 import util from "../../intl/index.native.tsx";
-import _modDef2889 from "FamilyCenter.messages.js";
+import _modDef2892 from "FamilyCenter.messages.js";
 import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -38,12 +38,12 @@ let obj = {
 };
 let map = new Map();
 let obj2 = {
-  [Created]: _modDef2889["5V7eBH"],
-  [Enabled]: _modDef2889.iefrVg,
-  [Disabled]: _modDef2889["k+s9cM"],
-  [Updated]: _modDef2889.Nm6hZV,
-  [Multiple]: _modDef2889.Nm6hZV,
-  [Removed]: _modDef2889.jR6uOs,
+  [Created]: _modDef2892["5V7eBH"],
+  [Enabled]: _modDef2892.iefrVg,
+  [Disabled]: _modDef2892["k+s9cM"],
+  [Updated]: _modDef2892.Nm6hZV,
+  [Multiple]: _modDef2892.Nm6hZV,
+  [Removed]: _modDef2892.jR6uOs,
 };
 ({ Created, Enabled, Disabled, Updated, Multiple, Removed } = obj);
 let result = size.fileFinishedImporting("modules/parent_tools/RestrictedScheduleNotificationUtils.tsx");
@@ -223,7 +223,7 @@ export function getRestrictedScheduleNotificationSubtitle(rule) {
   }
   if (result == null) {
     const intl = util.intl;
-    result = intl.string(_modDef2889["8OlpoY"]);
+    result = intl.string(_modDef2892["8OlpoY"]);
   }
   return result;
 }

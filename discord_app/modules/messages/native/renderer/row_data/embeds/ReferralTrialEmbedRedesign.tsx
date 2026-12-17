@@ -7,9 +7,9 @@ import HelpdeskUtilsDefault from "../../../../../../utils/HelpdeskUtils.tsx";
 import createStyles from "../../../../../../design/components/Styles/native/createStyles.tsx";
 import UserUtilsDefault from "../../../../../../utils/UserUtils.tsx";
 import renderer_EmbedUtils from "../../EmbedUtils.tsx";
-import _modDef8693 from "../../../../../../../_runtime/metro/08693__.js";
+import _modDef8703 from "../../../../../../../_runtime/metro/08703__.js";
 import ProductIds from "../../../../../premium/native/ProductIds.android.tsx";
-import _modDef8697 from "../../../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
+import _modDef8707 from "../../../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
 import ReferralProgramUtils from "../../../../../premium/referral_program/ReferralProgramUtils.tsx";
 import ChannelStore from "../../../../../../stores/ChannelStore.tsx";
 import UserStore from "../../../../../../stores/UserStore.tsx";
@@ -21,7 +21,7 @@ const PremiumUtilsDefault = PremiumUtils;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-let closure_9 = fn(1392).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_9 = fn(1393).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/ReferralTrialEmbedRedesign.tsx",
@@ -81,7 +81,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
               learnMoreLink: null,
             };
             const tmp40Result9 = HelpdeskUtilsDefault;
-            obj6.headerImageUrl = _modDef8697;
+            obj6.headerImageUrl = _modDef8707;
             const intl12 = util.intl;
             obj6.headerText = intl12.string(util.t.HtTvXA);
             obj6.headerColor = headerTextColor;
@@ -195,7 +195,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
                     const intl7 = util.intl;
                     obj13.acceptLabelText = intl7.string(util.t.bXTClc);
                     obj13.acceptLabelColor = acceptLabelColor;
-                    obj13.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8693);
+                    obj13.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8703);
                     tmp30 = obj13;
                     const tmp38Result5 = renderer_EmbedUtils;
                   }
@@ -250,7 +250,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
         const obj19 = {
           titleText: "",
           titleColor,
-          headerImageUrl: _modDef8697,
+          headerImageUrl: _modDef8707,
           headerText: "",
           headerColor: headerTextColor,
           backgroundColor,

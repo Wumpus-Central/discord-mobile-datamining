@@ -1,6 +1,6 @@
 // discord_app/modules/guild_role_subscriptions/native/purchase_page/SubscribeButton.tsx
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -18,36 +18,36 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(17499);
+  let obj = changeToListingId(17535);
   const obj3 = { children: null };
-  const obj2 = activeListingId(2176)(activeSubscription.currentPeriodEnd);
+  const obj2 = activeListingId(2177)(activeSubscription.currentPeriodEnd);
   const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const intl = activeSubscription(1114).intl;
-  const formatResult = activeListingId(2176)(activeSubscription.currentPeriodEnd).format("MMMM Do");
+  const formatResult = activeListingId(2177)(activeSubscription.currentPeriodEnd).format("MMMM Do");
   obj4.children = intl.format(activeSubscription(1114).t.lA7ztO, {
     activeListingName: _slicedToArray(obj.useName(activeListingId), 1)[0],
-    billingEndDate: activeListingId(2176)(activeSubscription.currentPeriodEnd).format("MMMM Do"),
+    billingEndDate: activeListingId(2177)(activeSubscription.currentPeriodEnd).format("MMMM Do"),
     emphasisHook,
   });
-  items = [closure_12(activeSubscription(5831).Text, obj4), closure_12(activeSubscription(1189).Spacer, { size: 16 })];
+  items = [closure_12(activeSubscription(5846).Text, obj4), closure_12(activeSubscription(1189).Spacer, { size: 16 })];
   const obj6 = { text: null, onPress: null };
   const intl2 = activeSubscription(1114).intl;
   obj6.text = intl2.string(activeSubscription(1114).t.SACegK);
   obj6.onPress = function handleSwitchTiers() {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(19149, dependencyMap.paths), "ChangeSubscriptionCard:" + changeToListingId, {
+    obj.openLazy(asyncRequireImpl(19187, dependencyMap.paths), "ChangeSubscriptionCard:" + changeToListingId, {
       activeSubscription,
       activeListingId,
       changeToListingId,
     });
   };
-  items[2] = closure_12(activeSubscription(19142).ArrowButton, obj6);
+  items[2] = closure_12(activeSubscription(19180).ArrowButton, obj6);
   obj3.children = items;
   return closure_13(View, obj3);
 }
 const View = fn(17).View;
 const AnalyticsLocations = fn(1071).AnalyticsLocations;
-const StaticChannelRoute = fn(5168).StaticChannelRoute;
+const StaticChannelRoute = fn(5173).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const size = fn(2);
@@ -115,7 +115,7 @@ export default function SubscribeButton(listingId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -154,7 +154,7 @@ export default function SubscribeButton(listingId) {
             c3 = 0;
             closure_128_1(false);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           closure_2 = tmp22;

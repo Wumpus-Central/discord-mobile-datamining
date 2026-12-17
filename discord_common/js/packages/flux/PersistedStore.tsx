@@ -7,8 +7,10 @@ import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWi
 require = fn;
 let closure_3 = ["_state", "_version"];
 const Store = fn(506).Store;
-let closure_6 = { _state: "fileFinishedImporting", _version: "AnalyticEvents" };
+let closure_6 = { _state: "t", _version: "formatToPlainString" };
 let c7 = null;
+const logger = new fn(4).Logger("PersistedStore");
+let c9 = false;
 let PersistedStore;
 class PersistedStore extends r10016 {
   constructor(arg0, arg1, arg2) {
@@ -22,13 +24,43 @@ class PersistedStore extends r10016 {
     tmp31._version = num;
     tmp31.callback = function callback(fn) {
       const persistKey = closure_0.getClass().persistKey;
-      closure_0.persist();
-      PersistedStore._writePromises.delete(persistKey);
-      const _writeResolvers = PersistedStore._writeResolvers;
-      _writeResolvers.delete(persistKey);
-      fn();
+      try {
+        closure_0.persist();
+        PersistedStore._writePromises.delete(persistKey);
+        const _writeResolvers = PersistedStore._writeResolvers;
+        _writeResolvers.delete(persistKey);
+        fn();
+        const _writePromises = PersistedStore._writePromises;
+      } catch (tmp9) {
+        PersistedStore._writePromises.delete(tmp2);
+        const _writeResolvers2 = PersistedStore._writeResolvers;
+        _writeResolvers2.delete(tmp2);
+        tmp(false);
+        if (
+          (function isQuotaExceededError(name) {
+            let tmp = typeof name === "object";
+            if (typeof name === "object") {
+              tmp = null != name;
+            }
+            if (tmp) {
+              tmp = "QuotaExceededError" === name.name;
+            }
+            return tmp;
+          })(tmp9)
+        ) {
+          (function logQuotaExceededOnce() {
+            if (!c9) {
+              c9 = true;
+              logger.warn("Storage is full, so stores are not being saved.");
+            }
+          })();
+        } else {
+          throw tmp9;
+        }
+        const _writePromises2 = PersistedStore._writePromises;
+      }
     };
-    tmp4 = closure_1(closure_2[4]);
+    tmp4 = closure_1(closure_2[5]);
     tmp31.throttledCallback = tmp4((arg0) => closure_0.callback(arg0), tmp31.getClass().throttleDelay, {
       leading: false,
     });
@@ -99,16 +131,16 @@ PersistedStore["clearAll"] = function clearAll(arg0) {
           PersistedStore.clearPersistQueue(closure_0);
           const allPersistKeys = PersistedStore.allPersistKeys;
           const item = allPersistKeys.forEach((item) => {
-            if (closure_2_9.shouldClear(closure_1_0, item)) {
-              const Storage = closure_0(closure_2_2[2]).Storage;
+            if (closure_2_11.shouldClear(closure_1_0, item)) {
+              const Storage = closure_0(closure_2_2[3]).Storage;
               Storage.remove(item);
             }
           });
           const all = Store.getAll();
           const item1 = all.forEach((getClass) => {
-            let shouldClearResult = getClass instanceof closure_2_9;
+            let shouldClearResult = getClass instanceof closure_2_11;
             if (shouldClearResult) {
-              shouldClearResult = closure_2_9.shouldClear(closure_1_0, getClass.getClass().persistKey);
+              shouldClearResult = closure_2_11.shouldClear(closure_1_0, getClass.getClass().persistKey);
             }
             if (shouldClearResult) {
               getClass._isInitialized = false;
@@ -240,7 +272,7 @@ PersistedStore["migrateAndReadStoreState"] = function migrateAndReadStoreState(E
     if (PersistedStore.shouldClear(c7, EmojiStore)) {
       const Storage2 = Storage3.Storage;
       Storage2.remove(EmojiStore);
-      return { state: "format", requiresPersist: 1 };
+      return { state: "formatToPlainString", requiresPersist: true };
     }
   }
   value = null;

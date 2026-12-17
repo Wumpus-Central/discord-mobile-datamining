@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditableTileNameplateButton.tsx
 import utils from "../../../../collectibles/nameplates/utils.tsx";
-import asyncRequireImpl from "../../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import UserProfileSettingsStore from "../../../../user_profile/UserProfileSettingsStore.tsx";
@@ -76,7 +76,7 @@ export default function UserProfileEditableTileNameplateButton(disabled) {
   }
   const items3 = [user, tmp5, guildId];
   const callback = obj3.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16706, dependencyMap.paths), "Edit Nameplate", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16742, dependencyMap.paths), "Edit Nameplate", {
       user,
       currentNameplate: guildNameplate,
       guildId,

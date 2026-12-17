@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/CheckmarkSmallIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod7707 from "../../../../../../../_runtime/metro/07707__.js";
+import _mod7722 from "../../../../../../../_runtime/metro/07722__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -17,7 +17,7 @@ export function CheckmarkSmallIcon(ICON_OVERLAY_LIGHT) {
   const merged = Object.assign(ICON_OVERLAY_LIGHT, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
   return jsx(BaseIconImage.BaseIconImage, {
-    source: _mod7707,
+    source: _mod7722,
     color: INTERACTIVE_ICON_DEFAULT,
     style: ICON_OVERLAY_LIGHT.style,
   });

@@ -2,7 +2,7 @@
 import LoggerDefault from "../debug/Logger.tsx";
 import util from "../../intl/index.native.tsx";
 import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef2493 from "../checkout/messages/Checkout.messages.js";
+import _modDef2494 from "../checkout/messages/Checkout.messages.js";
 import OrderSigningErrors from "OrderSigningErrors.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import BillingError_mod from "../../errors/BillingError.tsx";
@@ -124,7 +124,7 @@ let closure_15 = async function _signOrder(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -157,7 +157,7 @@ let closure_15 = async function _signOrder(arg0) {
           closure_130_7 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -254,7 +254,7 @@ let closure_16 = async function _getOrder(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -341,7 +341,7 @@ let closure_18 = async function _fetchOrderEntitlements(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -410,7 +410,7 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -457,7 +457,7 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -507,7 +507,7 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
                   } else {
                     closure_129_1 = value;
                     c3 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp16) {
                   c3 = tmp;
@@ -621,14 +621,14 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(6102);
+const OrderConstants = fn(6117);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
 let obj = {
-  [SPENDING_LIMIT_REACHED]: fn(5986).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
-  [SPENDING_LIMIT_WILL_EXCEED]: fn(5986).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
+  [SPENDING_LIMIT_REACHED]: fn(6001).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
+  [SPENDING_LIMIT_WILL_EXCEED]: fn(6001).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
 };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
@@ -710,15 +710,15 @@ OrderSigningFailedWithConstraintsError.prototype["getUserFacingMessage"] = funct
     if (null != found) {
       blockingReasonCode = found;
     }
-    return blockingReasonCode(6104).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
+    return blockingReasonCode(6119).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
   } else {
     const prop1 = self.unsatisfiedConstraints;
     const found1 = prop1.find(
       (reason_code) => !blockingReasonCode(dependencyMap[7]).isOrderDriftReasonCode(reason_code.reason_code),
     );
     if (null != found1) {
-      let message = blockingReasonCode(6104).getOrderConstraintMessage(found1, fallbackMessage);
-      const obj2 = blockingReasonCode(6104);
+      let message = blockingReasonCode(6119).getOrderConstraintMessage(found1, fallbackMessage);
+      const obj2 = blockingReasonCode(6119);
     } else {
       message = fallbackMessage;
       if (null != self.order.error) {

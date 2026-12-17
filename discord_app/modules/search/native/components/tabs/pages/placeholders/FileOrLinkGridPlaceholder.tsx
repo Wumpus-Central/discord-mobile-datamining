@@ -1,5 +1,5 @@
 // discord_app/modules/search/native/components/tabs/pages/placeholders/FileOrLinkGridPlaceholder.tsx
-import _modDef1660 from "../../../../../../../../_runtime/metro/01660__.js";
+import _modDef1661 from "../../../../../../../../_runtime/metro/01661__.js";
 import useFontScale from "../../../../../../screen/native/useFontScale.tsx";
 import usePlaceholderStyles from "../../../../hooks/usePlaceholderStyles.tsx";
 import SearchListCard from "../../../list/SearchListCard.tsx";
@@ -30,7 +30,7 @@ export default function FileOrLinkGridPlaceholderItem(imageStyle) {
   };
   const items1 = [imageStyle.containerStyle, placeholderAnimatedStyle];
   obj3.style = items1;
-  return jsx(_modDef1660.View, {
+  return jsx(_modDef1661.View, {
     style: null,
     pointerEvents: "none",
     children: jsx(SearchListCard.SearchListCardContainer, { containerStyle: memo }),

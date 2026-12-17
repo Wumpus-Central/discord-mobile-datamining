@@ -86,5 +86,5 @@ export default function useFetchStreamPreview(guildId, channelId, ownerId) {
     }
     return obj5;
   }
-  obj5 = { previewUrl: "format", isLoading: 1 };
+  obj5 = { previewUrl: "formatToPlainString", isLoading: true };
 }

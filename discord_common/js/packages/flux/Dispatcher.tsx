@@ -267,7 +267,7 @@ class Dispatcher {
       _currentDispatchActionType: null,
       _actionHandlers: null,
       _sentryUtils: "t",
-      functionCache: "\u{1F468}\u{1F3FC}\u200D\u{1F430}\u200D\u{1F468}\u{1F3FB}",
+      functionCache: "\u{1F9D1}\u{1F3FC}\u200D\u{1F9BC}",
     });
     merged[0] = [];
     merged[1] = {};

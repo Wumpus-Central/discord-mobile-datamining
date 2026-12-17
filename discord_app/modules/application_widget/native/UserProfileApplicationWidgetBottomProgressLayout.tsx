@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   root: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 },
   image: null,
@@ -75,6 +75,7 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
     objective,
     "description",
     resolveFieldValue,
+    false,
   );
   const progress = bottomConfig.components.progress;
   let current;
@@ -161,7 +162,10 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
     };
     let tmp17Result3 = tmp17(Text_Text.Text, obj14);
   } else {
-    tmp17Result3 = tmp17(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "body-xs/medium" });
+    tmp17Result3 = null;
+    if ("skeleton" === singleStringOrSkeleton1.status) {
+      tmp17Result3 = tmp17(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "body-xs/medium" });
+    }
   }
   items6[1] = tmp17Result3;
   obj12.children = items6;

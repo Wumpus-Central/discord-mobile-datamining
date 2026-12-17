@@ -2,16 +2,16 @@
 import util from "../../../intl/index.native.tsx";
 import TimeUtils from "../../../../discord_common/js/packages/time-utils/TimeUtils.tsx";
 import getTimestampString from "../../notification_center/getTimestampString.tsx";
-import _modDef6255 from "../../../../discord_assets/assets/checkpoint/card-plant.png.js";
-import _modDef6256 from "../../../../discord_assets/assets/checkpoint/card-donut.png.js";
-import _modDef6257 from "../../../../discord_assets/assets/checkpoint/card-capybara.png.js";
-import _modDef6258 from "../../../../discord_assets/assets/checkpoint/card-disco.png.js";
-import _modDef6259 from "../../../../discord_assets/assets/checkpoint/card-origami.png.js";
-import _modDef6260 from "../../../../discord_assets/assets/checkpoint/card-snail.png.js";
-import _modDef6261 from "../../../../discord_assets/assets/checkpoint/card-duck.png.js";
-import _modDef6262 from "../../../../discord_assets/assets/checkpoint/card-banana.png.js";
-import _modDef6263 from "../../../../discord_assets/assets/checkpoint/card-cat.png.js";
-import _modDef6264 from "../../../../discord_assets/assets/checkpoint/card-cassette.png.js";
+import _modDef6270 from "../../../../discord_assets/assets/checkpoint/card-plant.png.js";
+import _modDef6271 from "../../../../discord_assets/assets/checkpoint/card-donut.png.js";
+import _modDef6272 from "../../../../discord_assets/assets/checkpoint/card-capybara.png.js";
+import _modDef6273 from "../../../../discord_assets/assets/checkpoint/card-disco.png.js";
+import _modDef6274 from "../../../../discord_assets/assets/checkpoint/card-origami.png.js";
+import _modDef6275 from "../../../../discord_assets/assets/checkpoint/card-snail.png.js";
+import _modDef6276 from "../../../../discord_assets/assets/checkpoint/card-duck.png.js";
+import _modDef6277 from "../../../../discord_assets/assets/checkpoint/card-banana.png.js";
+import _modDef6278 from "../../../../discord_assets/assets/checkpoint/card-cat.png.js";
+import _modDef6279 from "../../../../discord_assets/assets/checkpoint/card-cassette.png.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const items = [TimeUtils.TimeUnits.HOURS, TimeUtils.TimeUnits.MINUTES];
@@ -59,25 +59,25 @@ export function getAccessibleVoiceDurationString(rounded) {
 }
 export function getCardAssetUrl(cardId) {
   if (0 === cardId) {
-    return _modDef6255;
+    return _modDef6270;
   } else if (1 === cardId) {
-    return _modDef6256;
+    return _modDef6271;
   } else if (2 === cardId) {
-    return _modDef6257;
+    return _modDef6272;
   } else if (3 === cardId) {
-    return _modDef6258;
+    return _modDef6273;
   } else if (4 === cardId) {
-    return _modDef6259;
+    return _modDef6274;
   } else if (5 === cardId) {
-    return _modDef6260;
+    return _modDef6275;
   } else if (6 === cardId) {
-    return _modDef6261;
+    return _modDef6276;
   } else if (7 === cardId) {
-    return _modDef6262;
+    return _modDef6277;
   } else if (8 === cardId) {
-    return _modDef6263;
+    return _modDef6278;
   } else {
-    return _modDef6264;
+    return _modDef6279;
   }
 }
 export function getCheckpointPowerBarUnits(checkpointData) {

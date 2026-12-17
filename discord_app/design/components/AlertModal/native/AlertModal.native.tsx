@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import useWindowDimensionsDefault from "../../../../modules/screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../../modules/safe_area/useSafeAreaInsets.native.tsx";
-import _mod1660 from "../../../../../_runtime/metro/01660__.js";
-import _mod1713 from "../../../../../_runtime/metro/01713__.js";
+import _mod1661 from "../../../../../_runtime/metro/01661__.js";
+import _mod1714 from "../../../../../_runtime/metro/01714__.js";
 import KeyboardManagerUtils from "../../../../utils/native/KeyboardManagerUtils.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import useAlertStore2 from "useAlertStore.native.tsx";
@@ -38,8 +38,8 @@ function dismissTopAlert() {
     if (first != null) {
       key = first.key;
     }
-    tmp(5753).dismissAlert(key);
-    const tmpResult = tmp(5753);
+    tmp(5768).dismissAlert(key);
+    const tmpResult = tmp(5768);
     tmp(1266).batchUpdates(() => {
       const useAlertStore = alerts(c2[11]).useAlertStore;
       return useAlertStore.setState({ alerts });
@@ -65,7 +65,7 @@ function AlertModalBackdrop() {
     tmp4,
     tmp3,
     native.TransitionStates.YEETED,
-    _mod1713.scheduleOnRN,
+    _mod1714.scheduleOnRN,
     context,
   ];
   c0 = undefined;
@@ -98,7 +98,7 @@ function AlertModalBackdrop() {
   AlertModalNativeTsx1.__closure = items1;
   AlertModalNativeTsx1.__workletHash = 7225264419914;
   AlertModalNativeTsx1.__initData = tmp8;
-  const animatedStyle = _mod1660.useAnimatedStyle(AlertModalNativeTsx1);
+  const animatedStyle = _mod1661.useAnimatedStyle(AlertModalNativeTsx1);
   const obj3 = { blur: "strong", style: animatedStyle, onDismiss: null, accessibilityLabel: null };
   let tmp17 = null;
   if (alertStore) {
@@ -391,14 +391,14 @@ function useSharedAnimationState() {
   if (context === native.TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = _mod1660.useSharedValue(num);
-  const sharedValue1 = _mod1660.useSharedValue(context);
+  const sharedValue = _mod1661.useSharedValue(num);
+  const sharedValue1 = _mod1661.useSharedValue(context);
   c1 = sharedValue1;
   items = [sharedValue, context, sharedValue1];
   const layoutEffect = noop.useLayoutEffect(() => {
     const result = _undefined2.set(c0);
   }, items);
-  const tmp3Result = _mod1660;
+  const tmp3Result = _mod1661;
   const items1 = [closure_28, sharedValue1];
   c0 = undefined;
   [tmp8, tmp9] = items1;
@@ -411,7 +411,7 @@ function useSharedAnimationState() {
   AlertModalNativeTsx4.__closure = items2;
   AlertModalNativeTsx4.__workletHash = 2986600542944;
   AlertModalNativeTsx4.__initData = tmp8;
-  const items3 = [closure_29, native.TransitionStates.YEETED, sharedValue, _mod1713.scheduleOnRN, context1];
+  const items3 = [closure_29, native.TransitionStates.YEETED, sharedValue, _mod1714.scheduleOnRN, context1];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -442,7 +442,7 @@ function useSharedAnimationState() {
   AlertModalNativeTsx5.__closure = items4;
   AlertModalNativeTsx5.__workletHash = 13332401528598;
   AlertModalNativeTsx5.__initData = tmp10;
-  const animatedReaction = _mod1660.useAnimatedReaction(AlertModalNativeTsx4, AlertModalNativeTsx5);
+  const animatedReaction = _mod1661.useAnimatedReaction(AlertModalNativeTsx4, AlertModalNativeTsx5);
   const items5 = [sharedValue1, sharedValue];
   return items5;
 }
@@ -480,7 +480,7 @@ class AlertActionButton {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -556,7 +556,7 @@ get_ActivityIndicator = fn(17);
 const ImpressionTypes = fn(1345).ImpressionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   root: { flex: 1, position: "relative", justifyContent: "center", alignItems: "center", paddingHorizontal: 16 },
   content: null,
@@ -580,7 +580,7 @@ obj.overflow = { width: "100%", height: "100%", overflow: "hidden", padding: 24,
 obj.body = { alignItems: "center" };
 obj.contentText = { textAlign: "center" };
 const gesture = createStyles.createStyles(obj);
-let context = noop.createContext(fn(5370).TransitionStates.YEETED);
+let context = noop.createContext(fn(5375).TransitionStates.YEETED);
 let context2 = noop.createContext(fn(1082).NOOP);
 const context3 = noop.createContext(0);
 const context4 = noop.createContext("");
@@ -595,7 +595,7 @@ let items = [
   {
     code: "(function withAlertModalSpring_AlertModalNativeTsx3(value,callback){let[withSpring,MODAL_SPRING]=this.__closure;return withSpring(value,MODAL_SPRING,'animate-always',callback);})",
   },
-  fn(5842).withSpring,
+  fn(5857).withSpring,
   { overshootClamping: true, damping: 35, stiffness: 450, mass: 0.5 },
 ];
 let closure_129_0;

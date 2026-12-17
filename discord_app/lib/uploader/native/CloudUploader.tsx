@@ -8,7 +8,7 @@ import UploaderBase from "../UploaderBase.tsx";
 require = fn;
 const Constants = fn(1071);
 ({ AbortCodes: closure_4, NOOP: hasOwnProperty } = Constants);
-const FileUploadErrorTypes = fn(5315).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5320).FileUploadErrorTypes;
 let closure_7 = new LoggerDefault("CloudUploader(Native).tsx");
 class CloudUploader extends tmp4 {
   constructor() {
@@ -39,7 +39,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
             closure_130_5 = undefined;
             closure_130_6 = undefined;
             let uploadTarget;
-            closure_130_0 = files(11155).backgroundTaskIdentifierInvalid;
+            closure_130_0 = files(11165).backgroundTaskIdentifierInvalid;
             self.once(
               "start",
               tmp4(function* () {
@@ -76,7 +76,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -97,7 +97,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
                         const obj5 = { count: length.length };
                         obj4.content = intl2.formatToPlainString(closure_2_0(1114).t.D0noUt, obj5);
                         c2 = 1;
-                        const obj7 = { value: files(11155).startBackgroundTask(obj4), done: false };
+                        const obj7 = { value: files(11165).startBackgroundTask(obj4), done: false };
                         return obj7;
                       }
                     } else if (arg0 === 1) {
@@ -110,11 +110,11 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
                     } else {
                       closure_128_0 = value;
                       if (tmp2._aborted) {
-                        files(11155).endBackgroundTask(closure_128_0);
-                        const obj = files(11155);
+                        files(11165).endBackgroundTask(closure_128_0);
+                        const obj = files(11165);
                       }
                       c2 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp13) {
                     c2 = tmp;
@@ -147,17 +147,17 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
             c5 = 1;
             let arr = files;
             self.files = files;
-            const tmp111 = _superprop_getUpload();
-            const call = tmp111.call;
+            const tmp115 = _superprop_getUpload();
+            const call = tmp115.call;
             let obj8 = self;
             if (typeof call === "unknown") {
-              tmp111(arr);
+              tmp115(arr);
             } else {
               call(obj8, arr);
             }
             self._file.attachmentsCount = arr.length;
             self._handleStart(undefined);
-            obj8 = _self(11160);
+            obj8 = _self(11170);
             closure_130_3 = obj8.shouldCheckUploadSizeOnlyAfterCompression();
             closure_130_4 = 0;
             files = self.files;
@@ -195,8 +195,10 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
           closure_130_4 = closure_130_4 + closure_130_6;
           closure_131_0._file.totalPreCompressionSize = closure_130_4;
           closure_131_0._file.currentSize = closure_130_4;
+          items = [closure_130_6];
+          const result = _self(10085).trackEclairUploadExposure(items);
           if (!closure_130_3) {
-            uploadTarget = _self(6688).getUploadTarget(closure_130_5.item.target);
+            uploadTarget = _self(6703).getUploadTarget(closure_130_5.item.target);
             if (closure_130_6 > uploadTarget.getMaxFileSize(closure_130_5.channelId)) {
               const obj6 = { code: tmp63.ENTITY_TOO_LARGE, reason: null };
               let obj7 = { type: constants.PRECOMPRESSION_INDIVIDUAL_FILE_TOO_LARGE };
@@ -220,28 +222,29 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
               const obj14 = { value: closure_130_2, done: true };
               return obj14;
             }
-            let obj = _self(6688);
+            let obj = _self(6703);
           }
           c5 = 1;
           if (_self === undefined) {
             const _HermesInternal2 = HermesInternal;
             logger.log("" + closure_131_0.id + " queued");
-            files(11162).enqueue(() => {
+            files(11172).enqueue(() => {
               closure_1_0.startUpload();
               return closure_1_0;
             });
             c5 = 0;
             logger = 3;
-            const obj15 = { value: closure_130_2, done: true };
-            return obj15;
+            const obj16 = { value: closure_130_2, done: true };
+            return obj16;
           } else {
             c5 = 2;
             closure_130_5 = tmp49;
             constants = 3;
             logger = 1;
-            const obj16 = { value: _self(11161).getPreCompressionFileSize(closure_130_5.item), done: false };
-            return obj16;
+            const obj17 = { value: _self(11171).getPreCompressionFileSize(closure_130_5.item), done: false };
+            return obj17;
           }
+          const obj15 = _self(10085);
         }
       } catch (tmp63) {
         if (tmp5 === c5) {
@@ -269,7 +272,7 @@ prototype["startUpload"] = function startUpload() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -318,7 +321,7 @@ prototype["startUpload"] = function startUpload() {
               return obj5;
             } else if (0 !== closure_129_0.files.length) {
               const files = closure_129_0.files;
-              if (files.every((status) => status.status === closure_1_0(closure_1_2[12]).CloudUploadStatus.COMPLETED)) {
+              if (files.every((status) => status.status === closure_1_0(closure_1_2[13]).CloudUploadStatus.COMPLETED)) {
                 items = closure_129_0._file.items;
                 if (items != null) {
                   const item = items.forEach((item) => {
@@ -359,14 +362,14 @@ prototype["startUpload"] = function startUpload() {
               c4 = 3;
               c5 = 1;
               const obj = {
-                value: tmp4(tmp66[11])(closure_129_0.files, true, _recomputeProgress.bind(closure_129_0)),
+                value: tmp4(tmp66[12])(closure_129_0.files, true, _recomputeProgress.bind(closure_129_0)),
                 done: false,
               };
               return obj;
             } else {
               c3 = 0;
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
           const _HermesInternal2 = HermesInternal;
@@ -417,7 +420,7 @@ prototype["observeCompressionProgress"] = function observeCompressionProgress(fi
   let mediaEventSubscriptions = this.mediaEventSubscriptions;
   let result = mediaEventSubscriptions.set(
     this._file.id,
-    self(1446).onCompressionProgress((uri) => {
+    self(1447).onCompressionProgress((uri) => {
       uri = uri.uri;
       const uploadItems = self.uploadItems;
       if (uploadItems.has(uri)) {

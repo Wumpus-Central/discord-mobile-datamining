@@ -19,6 +19,7 @@ if (NativeModules.LibDiscoreModule) {
 }
 LibDiscoreModule.bridgeJSIFunctions();
 const LIBDISCORE_JSI = global_types.typedGlobal.LIBDISCORE_JSI;
+({ ExperimentCacher, ApexLaunchLatch } = LIBDISCORE_JSI);
 let result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/mobile/js/index.tsx");
 const prototype = function BlockedDomainsStore() {
   return Object.create(new.target.prototype);
@@ -30,7 +31,8 @@ prototype["startFetchingBlockedDomains"] = function startFetchingBlockedDomains(
   const result = LIBDISCORE_JSI.startFetchingBlockedDomains(arg0);
 };
 
-export const ExperimentCacher = LIBDISCORE_JSI.ExperimentCacher;
+export { ExperimentCacher };
+export { ApexLaunchLatch };
 export function rustMultiply(arg0, arg1) {
   return LIBDISCORE_JSI.rustMultiply(arg0, arg1);
 }

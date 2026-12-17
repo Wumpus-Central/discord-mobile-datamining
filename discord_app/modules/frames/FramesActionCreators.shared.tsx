@@ -20,10 +20,10 @@ let closure_13 = async function _launchFrame(arg0) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
+        let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -34,7 +34,7 @@ let closure_13 = async function _launchFrame(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj3 = { value, done: true };
+            let obj3 = { value, done: true };
             return obj3;
           } else {
             closure_3 = tmp3;
@@ -45,6 +45,7 @@ let closure_13 = async function _launchFrame(arg0) {
             closure_130_3 = undefined;
             closure_130_4 = undefined;
             closure_130_5 = undefined;
+            closure_130_6 = undefined;
             invite = undefined;
             ({
               applicationId: closure_130_0,
@@ -52,26 +53,27 @@ let closure_13 = async function _launchFrame(arg0) {
               launch: closure_130_2,
               analyticsContext: closure_130_3,
               hostWindowKey: closure_130_4,
+              shareTicket: closure_130_5,
               showErrorModal,
             } = invite);
             if (showErrorModal === undefined) {
               showErrorModal = true;
             }
-            closure_130_5 = showErrorModal;
+            closure_130_6 = showErrorModal;
             invite = invite.invite;
-            closure_130_7 = undefined;
+            closure_130_8 = undefined;
             let frame;
             let frameLaunchTiming;
-            closure_130_10 = undefined;
             closure_130_11 = undefined;
             closure_130_12 = undefined;
             closure_130_13 = undefined;
             closure_130_14 = undefined;
             closure_130_15 = undefined;
             closure_130_16 = undefined;
+            closure_130_17 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -79,73 +81,144 @@ let closure_13 = async function _launchFrame(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj5 = { value, done: true };
+            let obj5 = { value, done: true };
             return obj5;
           } else {
-            closure_130_7 = closure_131_10(closure_130_0, closure_130_1);
-            frame = closure_131_5.getFrame(closure_130_7);
+            closure_130_8 = closure_131_10(closure_130_0, closure_130_1);
+            frame = closure_131_5.getFrame(closure_130_8);
             if (null != frame) {
-              frameLaunchTiming = closure_131_0(closure_131_2[5]).getFrameLaunchTiming(closure_130_7);
+              frameLaunchTiming = closure_131_0(closure_131_2[5]).getFrameLaunchTiming(closure_130_8);
               if (null == frameLaunchTiming) {
                 const obj15 = closure_131_0(closure_131_2[5]);
                 frameLaunchTiming = obj15.startLaunchTiming(
                   closure_131_0(closure_131_2[6]).LaunchTrigger.LAUNCH_FRAME,
-                  closure_130_7,
+                  closure_130_8,
                   closure_130_0,
                   closure_130_1,
                 );
               }
-              const obj7 = { type: closure_131_0(closure_131_2[6]).FrameLaunchCloseType.REUSED };
+              let obj7 = { type: closure_131_0(closure_131_2[6]).FrameLaunchCloseType.REUSED };
               frameLaunchTiming.finish(obj7);
               if (frame.intent === closure_131_6.MAIN) {
-                closure_131_16(closure_130_7);
-                const obj11 = { frameId: closure_130_7, layoutMode: closure_131_7.FOCUSED };
+                closure_131_16(closure_130_8);
+                const obj11 = { frameId: closure_130_8, layoutMode: closure_131_7.FOCUSED };
                 closure_131_17(obj11);
               }
               c7 = 3;
-              const obj13 = { value: closure_130_7, done: true };
+              const obj13 = { value: closure_130_8, done: true };
               return obj13;
             } else {
               if (closure_131_8(closure_130_1) === closure_131_6.MAIN) {
                 const result = closure_131_0(closure_131_2[7]).leaveCurrentEmbeddedActivity();
                 closure_131_14();
-                const obj8 = closure_131_0(closure_131_2[7]);
+                let obj8 = closure_131_0(closure_131_2[7]);
               }
-              const obj9 = closure_131_0(closure_131_2[5]);
-              closure_130_10 = obj9.startLaunchTiming(
+              let obj9 = closure_131_0(closure_131_2[5]);
+              closure_130_11 = obj9.startLaunchTiming(
                 closure_131_0(closure_131_2[6]).LaunchTrigger.LAUNCH_FRAME,
-                closure_130_7,
+                closure_130_8,
                 closure_130_0,
                 closure_130_1,
               );
               const sum = closure_131_12 + 1;
               closure_131_12 = sum;
-              closure_130_11 = sum;
+              closure_130_12 = sum;
               const obj16 = {
                 type: "FRAME_LAUNCH_START",
                 applicationId: closure_130_0,
-                frameId: closure_130_7,
+                frameId: closure_130_8,
                 surface: closure_130_1,
                 hostWindowKey: closure_130_4,
                 launch: closure_130_2,
                 invite,
-                launchRequestId: closure_130_11,
+                launchRequestId: closure_130_12,
               };
               closure_131_1(closure_131_2[8]).dispatch(obj16);
               c5 = 1;
-              closure_130_12 = closure_130_10.span(
+              closure_130_13 = closure_130_11.span(
                 closure_131_0(closure_131_2[6]).LaunchStep.PROXY_TICKET,
                 (() => {
                   closure_0 = closure_1_4(function* (arg0) {
-                    closure_2 = tmp5;
-                    closure_129_0 = closure_0;
-                    const proxyTicketChannelId = closure_0(5508).getProxyTicketChannelId(tmp2);
-                    yield closure_0(7915).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
-                    closure_129_1 = value;
-                    if (closure_129_1.prefetched) {
-                      closure_129_0.setStatus(closure_0(7912).StepStatus.PREFETCHED);
+                    if (c4 === 2) {
+                      c4 = 3;
+                      throw new TypeError("Generator functions may not be called on executing generators");
+                    } else if (tmp4 === 3) {
+                      if (arg0 === 1) {
+                        throw value;
+                      } else if (arg0 === 2) {
+                        const obj2 = { value, done: true };
+                        return obj2;
+                      } else {
+                        return { value: "JSON", done: null };
+                      }
+                    } else {
+                      try {
+                        c4 = 2;
+                        if (0 === c3) {
+                          if (arg0 === 1) {
+                            c4 = 3;
+                            throw value;
+                          } else if (arg0 === 2) {
+                            c4 = 3;
+                            const obj3 = { value, done: true };
+                            return obj3;
+                          } else {
+                            closure_2 = tmp5;
+                            closure_129_0 = closure_0;
+                            closure_129_1 = undefined;
+                            const proxyTicketChannelId = closure_0(5514).getProxyTicketChannelId(tmp2);
+                            if (tmp2.type === closure_0(5508).EmbeddedSurfaceType.DEMO) {
+                              const obj6 = closure_0(7930);
+                              c3 = 2;
+                              c4 = 1;
+                              const obj5 = {
+                                value: obj6.takeProxyTicket(closure_0, undefined, tmp2.type, undefined, closure_1_5),
+                                done: false,
+                              };
+                              return obj5;
+                            } else {
+                              const obj4 = closure_0(7930);
+                              c3 = 1;
+                              c4 = 1;
+                              const obj7 = {
+                                value: obj4.takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_7),
+                                done: false,
+                              };
+                              return obj7;
+                            }
+                            const obj10 = closure_0(5514);
+                          }
+                        } else {
+                          if (1 === tmp5) {
+                            if (arg0 === 1) {
+                              c4 = 3;
+                              throw value;
+                            } else if (arg0 === 2) {
+                              c4 = 3;
+                              const obj8 = { value, done: true };
+                              return obj8;
+                            }
+                          } else if (arg0 === 1) {
+                            c4 = 3;
+                            throw value;
+                          } else if (arg0 === 2) {
+                            c4 = 3;
+                            const obj = { value, done: true };
+                            return obj;
+                          }
+                          closure_129_1 = value;
+                          if (closure_129_1.prefetched) {
+                            closure_129_0.setStatus(closure_0(7927).StepStatus.PREFETCHED);
+                          }
+                          c4 = 3;
+                          const obj9 = { value: closure_129_1.ticket, done: true };
+                          return obj9;
+                        }
+                      } catch (tmp27) {
+                        c4 = tmp;
+                        throw tmp27;
+                      }
                     }
-                    return closure_129_1.ticket;
                   });
                   return function () {
                     const self = this;
@@ -159,9 +232,9 @@ let closure_13 = async function _launchFrame(arg0) {
                   };
                 })(),
               );
-              const obj10 = closure_131_1(closure_131_2[8]);
-              closure_130_13 = closure_131_0(closure_131_2[11]).loadLaunchCSP(closure_130_10, closure_130_0);
-              items = [closure_130_12, closure_130_13];
+              let obj10 = closure_131_1(closure_131_2[8]);
+              closure_130_14 = closure_131_0(closure_131_2[12]).loadLaunchCSP(closure_130_11, closure_130_0);
+              items = [closure_130_13, closure_130_14];
               c6 = 3;
               c7 = 1;
               const obj17 = { value: Promise.all(items), done: false };
@@ -171,12 +244,12 @@ let closure_13 = async function _launchFrame(arg0) {
         } else {
           if (2 === tmp7) {
             c5 = 0;
-            closure_130_17 = closure_4;
-            if (closure_130_5) {
+            closure_130_18 = closure_4;
+            if (closure_130_6) {
               c6 = 4;
               c7 = 1;
               const obj18 = {
-                value: closure_131_0(closure_131_2[12]).getActivityLaunchErrorInfo(closure_130_17, closure_130_0),
+                value: closure_131_0(closure_131_2[13]).getActivityLaunchErrorInfo(closure_130_18, closure_130_0),
                 done: false,
               };
               return obj18;
@@ -191,14 +264,14 @@ let closure_13 = async function _launchFrame(arg0) {
               const obj19 = { value, done: true };
               return obj19;
             } else {
-              closure_130_14 = value;
-              closure_130_15 = closure_131_3(closure_130_14, 1)[0];
+              closure_130_15 = value;
+              closure_130_16 = closure_131_3(closure_130_15, 1)[0];
               const obj20 = {
                 type: "FRAME_LAUNCH",
                 applicationId: closure_130_0,
-                frameId: closure_130_7,
+                frameId: closure_130_8,
                 surface: closure_130_1,
-                proxyTicket: closure_130_15,
+                proxyTicket: closure_130_16,
                 analyticsContext: closure_130_3,
                 launch: null,
                 invite: null,
@@ -212,11 +285,11 @@ let closure_13 = async function _launchFrame(arg0) {
               obj20.launch = launch;
               obj20.invite = invite;
               obj20.hostWindowKey = closure_130_4;
-              obj20.launchRequestId = closure_130_11;
+              obj20.launchRequestId = closure_130_12;
               closure_131_1(closure_131_2[8]).dispatch(obj20);
               c5 = 0;
               c7 = 3;
-              const obj21 = { value: closure_130_7, done: true };
+              const obj21 = { value: closure_130_8, done: true };
               return obj21;
             }
           } else if (arg0 === 1) {
@@ -224,28 +297,29 @@ let closure_13 = async function _launchFrame(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj = { value, done: true };
+            let obj = { value, done: true };
             return obj;
           } else {
-            closure_130_16 = value;
-            closure_131_1(closure_131_2[13])(closure_130_16.message);
+            closure_130_17 = value;
+            closure_131_1(closure_131_2[14])(closure_130_17.message);
           }
           const obj23 = {
             type: "FRAME_LAUNCH_FAIL",
+            surface: closure_130_1,
             applicationId: closure_130_0,
-            frameId: closure_130_7,
-            launchRequestId: closure_130_11,
-            error: closure_130_17,
+            frameId: closure_130_8,
+            launchRequestId: closure_130_12,
+            error: closure_130_18,
             analyticsContext: closure_130_3,
           };
           closure_131_1(closure_131_2[8]).dispatch(obj23);
-          throw closure_130_17;
+          throw closure_130_18;
         }
-      } catch (tmp113) {
-        closure_4 = tmp113;
+      } catch (tmp114) {
+        closure_4 = tmp114;
         if (tmp4 === c5) {
           c7 = tmp2;
-          throw tmp113;
+          throw tmp114;
         } else {
           c6 = tmp;
         }
@@ -309,7 +383,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7921);
+    obj2 = obj2(7937);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -337,7 +411,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -372,7 +446,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
           closure_130_7 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -390,33 +464,38 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
           } else {
             applicationId = frame.applicationId;
             surface = frame.surface;
-            let tmp47 = frame;
-            if (closure_131_9(frame)) {
-              let invite = tmp47.data.invite;
+            if (surface.type === closure_131_0(closure_131_2[10]).EmbeddedSurfaceType.DEMO) {
+              c7 = 3;
+              return { value: false, done: true };
             } else {
-              invite = tmp47.invite;
+              let tmp47 = frame;
+              if (closure_131_9(frame)) {
+                let invite = tmp47.data.invite;
+              } else {
+                invite = tmp47.invite;
+              }
+              closure_130_5 = invite;
+              const obj8 = {
+                type: "FRAME_SET_PROXY_TICKET_REFRESHING",
+                applicationId,
+                frameId: closure_130_0,
+                refreshing: true,
+              };
+              closure_131_1(closure_131_2[8]).dispatch(obj8);
+              tmp47 = closure_2;
+              c5 = 2;
+              const obj13 = closure_131_0(closure_131_2[11]);
+              const obj11 = closure_131_1(closure_131_2[8]);
+              const proxyTicket = obj13.createProxyTicket(
+                applicationId,
+                closure_131_0(closure_131_2[9]).getProxyTicketChannelId(surface),
+                surface.type,
+                closure_130_5,
+              );
+              c6 = 5;
+              c7 = 1;
+              const obj14 = closure_131_0(closure_131_2[9]);
             }
-            closure_130_5 = invite;
-            const obj8 = {
-              type: "FRAME_SET_PROXY_TICKET_REFRESHING",
-              applicationId,
-              frameId: closure_130_0,
-              refreshing: true,
-            };
-            closure_131_1(closure_131_2[8]).dispatch(obj8);
-            tmp47 = closure_2;
-            c5 = 2;
-            const obj13 = closure_131_0(closure_131_2[10]);
-            const obj11 = closure_131_1(closure_131_2[8]);
-            const proxyTicket = obj13.createProxyTicket(
-              applicationId,
-              closure_131_0(closure_131_2[9]).getProxyTicketChannelId(surface),
-              surface.type,
-              closure_130_5,
-            );
-            c6 = 5;
-            c7 = 1;
-            const obj14 = closure_131_0(closure_131_2[9]);
           }
         }
       } else if (2 === tmp8) {
@@ -435,7 +514,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
         c6 = 4;
         c7 = 1;
         const obj12 = {
-          value: closure_131_0(closure_131_2[12]).getActivityLaunchErrorInfo(closure_130_8, applicationId),
+          value: closure_131_0(closure_131_2[13]).getActivityLaunchErrorInfo(closure_130_8, applicationId),
           done: false,
         };
         return obj12;
@@ -457,7 +536,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
           return obj16;
         } else {
           closure_130_7 = value;
-          closure_131_1(closure_131_2[13])(closure_130_7.message);
+          closure_131_1(closure_131_2[14])(closure_130_7.message);
           c5 = 0;
           const obj17 = {
             type: "FRAME_SET_PROXY_TICKET_REFRESHING",
@@ -519,7 +598,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
     }
   }
 };
-const FramesConstants = fn(5501);
+const FramesConstants = fn(5507);
 ({
   FrameIntent: closure_6,
   FrameLayoutModes: metroImportDefault,
@@ -527,7 +606,7 @@ const FramesConstants = fn(5501);
   isLaunched: closure_9,
   makeFrameId: closure_10,
 } = FramesConstants);
-const ActivityPanelModes = fn(5503).ActivityPanelModes;
+const ActivityPanelModes = fn(5509).ActivityPanelModes;
 let c12 = 0;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/FramesActionCreators.shared.tsx");

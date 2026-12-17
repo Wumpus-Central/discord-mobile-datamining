@@ -42,15 +42,20 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        const pseudoGuild = PseudoGuildLookup.getPseudoGuild(guildId);
-        if (null != pseudoGuild) {
-          const identity = pseudoGuild.identity;
-          let guildRecord = identity.getGuildRecord();
+        if (obj.isPseudoGuildViewId(guildId)) {
+          const pseudoGuild = PseudoGuildLookup.getPseudoGuild(guildId);
+          let guildRecord;
+          if (pseudoGuild != null) {
+            const identity = pseudoGuild.identity;
+            guildRecord = identity.getGuildRecord();
+          }
+          value = guildRecord;
+          const tmpResult = PseudoGuildLookup;
         } else {
           const database = applyArgumentsResult.database;
-          guildRecord = database.get(guildId);
+          value = database.get(guildId);
         }
-        return guildRecord;
+        return value;
       }
     };
     database = applyArgumentsResult.database;
@@ -66,6 +71,9 @@ class GuildStore extends LibdiscoreStore {
   }
 }
 const prototype = GuildStore.prototype;
+prototype["initialize"] = function initialize() {
+  this.syncWith(PseudoGuildLookup.getPseudoGuildAvailabilityStores(), () => true);
+};
 prototype["stateWrapper"] = function stateWrapper() {
   return this.database;
 };

@@ -1,8 +1,8 @@
 // discord_app/modules/guild_boosting/native/marketing_redesign/GuildBoostingMarketingProgressBar.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
+import _modDef1661 from "../../../../../_runtime/metro/01661__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05858_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05873_LinearGradient.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import GuildBoostingUtils from "../../../../utils/GuildBoostingUtils.tsx";
 import GuildBoostingMarketingProgressBarMarker from "GuildBoostingMarketingProgressBarMarker.tsx";
@@ -18,14 +18,14 @@ const View = fn(17).View;
 let BoostedGuildTiers = fn(1071).BoostedGuildTiers;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   progressBarContainer: {
     display: "flex",
     alignItems: "center",
     width: "100%",
     marginTop: 40,
-    paddingHorizontal: fn(15329).MARKER_DIMENSIONS / 2 + 34,
+    paddingHorizontal: fn(15366).MARKER_DIMENSIONS / 2 + 34,
   },
   progressBar: { height: 54, maxWidth: 660, width: "100%" },
   progressBarScrubber: null,
@@ -38,12 +38,12 @@ const obj3 = {
   alignItems: "center",
   width: "100%",
   marginTop: 40,
-  paddingHorizontal: fn(15329).MARKER_DIMENSIONS / 2 + 34,
+  paddingHorizontal: fn(15366).MARKER_DIMENSIONS / 2 + 34,
 };
 obj2.progressBarScrubber = {
   height: 8,
-  top: fn(15329).MARKER_DIMENSIONS / 2 - 4,
-  marginHorizontal: fn(15329).MARKER_DIMENSIONS / 2 + 2,
+  top: fn(15366).MARKER_DIMENSIONS / 2 - 4,
+  marginHorizontal: fn(15366).MARKER_DIMENSIONS / 2 + 2,
 };
 let size = {
   borderRadius: 8,
@@ -85,12 +85,12 @@ export default function ProgressBar(guild) {
   const stateFromStores = require("useStateFromStores").useStateFromStores(items, () => _undefined2.useReducedMotion);
   importDefault = stateFromStores;
   let obj = require("useStateFromStores");
-  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(0);
   dependencyMap = sharedValue;
   const tmp9 = _slicedToArray(fillFactor.useState(BoostedGuildTiers.NONE), 2);
   const first = tmp9[0];
   _slicedToArray = first;
-  const obj2 = require("../../../../../_runtime/metro/01660__.js");
+  const obj2 = require("../../../../../_runtime/metro/01661__.js");
   const tmp8 = BoostedGuildTiers;
   const items1 = [closure_13, sharedValue];
   _require = undefined;
@@ -105,11 +105,11 @@ export default function ProgressBar(guild) {
   GuildBoostingMarketingProgressBarTsx1.__closure = items2;
   GuildBoostingMarketingProgressBarTsx1.__workletHash = 12429210936939;
   GuildBoostingMarketingProgressBarTsx1.__initData = tmp11;
-  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     GuildBoostingMarketingProgressBarTsx1,
   );
   ({ NONE, TIER_1, TIER_2, TIER_3 } = tmp8);
-  const obj4 = require("../../../../../_runtime/metro/01660__.js");
+  const obj4 = require("../../../../../_runtime/metro/01661__.js");
   const items3 = [closure_14, sharedValue];
   _require = undefined;
   [tmp14, tmp15] = items3;
@@ -130,7 +130,7 @@ export default function ProgressBar(guild) {
     TIER_2,
     TIER_3,
     first,
-    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01714__.js").scheduleOnRN,
     tmp9[1],
   ];
   _require = undefined;
@@ -167,7 +167,7 @@ export default function ProgressBar(guild) {
   GuildBoostingMarketingProgressBarTsx3.__closure = items6;
   GuildBoostingMarketingProgressBarTsx3.__workletHash = 16908956849357;
   GuildBoostingMarketingProgressBarTsx3.__initData = tmp16;
-  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     GuildBoostingMarketingProgressBarTsx2,
     GuildBoostingMarketingProgressBarTsx3,
   );
@@ -196,7 +196,7 @@ export default function ProgressBar(guild) {
   const obj8 = { style: null, children: null };
   const items9 = [tmp.progressBarFill, animatedStyle];
   obj8.style = items9;
-  const tmp5Result = require("../../../../../_runtime/metro/01660__.js");
+  const tmp5Result = require("../../../../../_runtime/metro/01661__.js");
   const tmp2Result = LinearGradientDefault;
   let str = "#515359";
   if (!tmp5Result2.isThemeDark(tmp4)) {
@@ -212,7 +212,7 @@ export default function ProgressBar(guild) {
   const items10 = [str, "#AB77F2"];
   obj9.colors = items10;
   obj8.children = closure_8(tmp2Result, obj9);
-  const items11 = [closure_8(_modDef1660.View, obj8), closure_8(c5, { style: tmp.progressBarTrack })];
+  const items11 = [closure_8(_modDef1661.View, obj8), closure_8(c5, { style: tmp.progressBarTrack })];
   obj7.children = items11;
   const items12 = [
     closure_9(c5, obj7),

@@ -1,7 +1,7 @@
 // discord_app/modules/billing/records/SubscriptionActiveDiscountRecord.tsx
 import Record from "../../../lib/Record.tsx";
 
-const constants = fn(1392).DiscountUserUsageLimitIntervalTypes;
+const constants = fn(1393).DiscountUserUsageLimitIntervalTypes;
 let SubscriptionActiveDiscountRecord;
 class SubscriptionActiveDiscountRecord extends tmp2 {
   constructor(arg0) {

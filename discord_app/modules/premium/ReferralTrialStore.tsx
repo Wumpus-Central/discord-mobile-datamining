@@ -88,7 +88,7 @@ prototype["checkAndFetchReferralsRemaining"] = function checkAndFetchReferralsRe
     const referralsRemaining = ReferralTrialActionCreators.fetchReferralsRemaining();
   }
 };
-prototype["getReferralsRemaining"] = function getReferralsRemaining(arg0) {
+prototype["getReferralsRemaining"] = function getReferralsRemaining() {
   let obj = arg0;
   if (arg0 === undefined) {
     obj = {};

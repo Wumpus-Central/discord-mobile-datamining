@@ -506,13 +506,13 @@ export function previousTextChannelRouteForGuild(id) {
     id = defaultChannel.id;
   }
 }
-export function getChannelPermalink(guild_id, id, id2, id3) {
+export function getChannelPermalink(guild_id, channelId, id, id2) {
   let str = "";
-  if (null != id3) {
+  if (null != id2) {
     const _HermesInternal = HermesInternal;
-    str = "?summaryId=" + id3;
+    str = "?summaryId=" + id2;
   }
-  return "" + location.protocol + "//" + location.host + collapsedCategories.CHANNEL(guild_id, id, id2) + str;
+  return "" + location.protocol + "//" + location.host + collapsedCategories.CHANNEL(guild_id, channelId, id) + str;
 }
 export function getChannelThreadPermalink(guildId, id, id2, result) {
   if (null != guildId) {

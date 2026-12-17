@@ -2,7 +2,7 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
@@ -25,7 +25,7 @@ function UpsellButtons(arg0) {
   items = [hasOwnProperty(components_Button_Button.Button, obj2)];
   const obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl2 = util.intl;
-  obj3.text = intl2.string(_modDef4451.j6ztO0);
+  obj3.text = intl2.string(_modDef4454.j6ztO0);
   obj3.loading = adding;
   obj3.disabled = disabled;
   obj3.onPress = onAdd;
@@ -48,7 +48,7 @@ function CopyWidgetUpsellCard(cardStyle) {
     const obj3 = { spacing: nativeDefault.space.PX_4, children: null };
     const obj4 = { variant: "body-md/semibold", color: "text-strong", children: null };
     const intl = util.intl;
-    obj4.children = intl.string(_modDef4451["7VC+3O"]);
+    obj4.children = intl.string(_modDef4454["7VC+3O"]);
     items = [hasOwnProperty(Text_Text.Text, obj4)];
     const obj5 = {
       variant: "body-sm/normal",
@@ -90,7 +90,7 @@ function ServerWidgetUpsellCard(guildId) {
   guildId = guildId.guildId;
   let onDismiss;
   const tmp = closure_8();
-  const conjureServerWidgetUpsellDetails = widget(15990).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
+  const conjureServerWidgetUpsellDetails = widget(16029).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
   } else {
@@ -101,29 +101,29 @@ function ServerWidgetUpsellCard(guildId) {
     const obj2 = { style: tmp.cta, children: null };
     ({ application, rendererProps } = conjureServerWidgetUpsellDetails);
     const obj3 = { direction: "horizontal", spacing: onDismiss(575).space.PX_12, align: "flex-start", children: null };
-    const obj4 = { guild, size: widget(6778).GuildIconSizes.SMALL_36 };
-    items = [closure_5(onDismiss(6778), obj4)];
+    const obj4 = { guild, size: widget(6793).GuildIconSizes.SMALL_36 };
+    items = [closure_5(onDismiss(6793), obj4)];
     const obj5 = { spacing: onDismiss(575).space.PX_4, style: tmp.copy, children: null };
     const obj6 = { variant: "body-md/semibold", color: "text-strong", children: null };
     const intl = widget(1114).intl;
     const obj7 = { guildName: guild.name };
-    obj6.children = intl.formatToPlainString(onDismiss(4451)["uIb8U+"], obj7);
-    const items1 = [closure_5(widget(5831).Text, obj6), ,];
+    obj6.children = intl.formatToPlainString(onDismiss(4454)["uIb8U+"], obj7);
+    const items1 = [closure_5(widget(5846).Text, obj6), ,];
     const obj8 = { variant: "body-sm/normal", color: "text-default", children: null };
     const intl2 = widget(1114).intl;
     const obj9 = { applicationName: application.name };
-    obj8.children = intl2.formatToPlainString(onDismiss(4451).ZZywee, obj9);
-    items1[1] = closure_5(widget(5831).Text, obj8);
+    obj8.children = intl2.formatToPlainString(onDismiss(4454).ZZywee, obj9);
+    items1[1] = closure_5(widget(5846).Text, obj8);
     let tmp11Result = null;
     if (null != creator) {
       const obj10 = { creator, guildId };
-      tmp11Result = closure_5(tmp10(16000), obj10);
+      tmp11Result = closure_5(tmp10(16039), obj10);
     }
     items1[2] = tmp11Result;
     obj5.children = items1;
-    items[1] = closure_6(widget(5830).Stack, obj5);
+    items[1] = closure_6(widget(5845).Stack, obj5);
     obj3.children = items;
-    const items2 = [closure_6(widget(5830).Stack, obj3)];
+    const items2 = [closure_6(widget(5845).Stack, obj3)];
     const obj11 = {
       onDismiss,
       onAdd() {
@@ -133,12 +133,12 @@ function ServerWidgetUpsellCard(guildId) {
     items2[1] = closure_5(UpsellButtons, obj11);
     obj2.children = items2;
     const obj12 = { style: tmp.container, children: null };
-    const tmp12 = onDismiss(6778);
+    const tmp12 = onDismiss(6793);
     const obj13 = { userId, widget, cardStyle: guildId.cardStyle, rendererProps, footer: closure_6(View, obj2) };
-    obj12.children = closure_5(onDismiss(15142), obj13);
+    obj12.children = closure_5(onDismiss(15183), obj13);
     return closure_5(View, obj12);
   }
-  const obj = widget(15990);
+  const obj = widget(16029);
 }
 function ServerWidgetUpsellForUser(arg0) {
   ({ userId: require, cardStyle: importDefault } = arg0);
@@ -164,7 +164,7 @@ function ServerWidgetUpsellForUser(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { marginBottom: nativeDefault.space.PX_16 }, cta: null, copy: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_16 };
 obj2.cta = {

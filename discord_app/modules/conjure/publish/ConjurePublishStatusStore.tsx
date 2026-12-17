@@ -46,8 +46,8 @@ prototype["getPublishApprovalCopy"] = function getPublishApprovalCopy(arg0) {
   }
   return value;
 };
-prototype["getPublishProgress"] = function getPublishProgress(projectId) {
-  value = map3.get(projectId);
+prototype["getPublishProgress"] = function getPublishProgress(id) {
+  value = map3.get(id);
   if (value == null) {
     value = null;
   }

@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import useNavigation from "../../../../design/components/Navigator/native/useNavigation.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import AccessibilityPreferencesContext from "../../../../../discord_common/js/packages/design/components/AccessibilityPreferencesContext/AccessibilityPreferencesContext.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -20,12 +20,12 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(13880);
+const HubConstants = fn(13946);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = {
     container: { paddingHorizontal: 16 },
@@ -61,7 +61,7 @@ export default function HubEmailConnectionContent(arg0) {
   let obj4;
   function handleLearnMore() {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(13895, dependencyMap.paths),
+      asyncRequireImpl(13961, dependencyMap.paths),
       "HubEmailConnectionDescriptionActionsheet",
       {
         onClose() {
@@ -81,7 +81,7 @@ export default function HubEmailConnectionContent(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -318,10 +318,10 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore,
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(7423)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(7438)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(7423)().insets.bottom + invite(575).space.PX_16 };
+  let obj7 = { paddingBottom: invite(7438)().insets.bottom + invite(575).space.PX_16 };
   const tmp19 = ref;
   const items2 = [
     closure_12(c6, {

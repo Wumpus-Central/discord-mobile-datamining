@@ -1,5 +1,5 @@
 // discord_app/modules/activities/panel/native/pip/usePIPAvoidanceSpecs.tsx
-import _mod1660 from "../../../../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../../../../_runtime/metro/01661__.js";
 import cheapWorkletShallowEqual from "../../../../reanimated/native/cheapWorkletShallowEqual.tsx";
 import updateSharedValueIfChangedDefault from "../../../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import useAnimatedKeyboardHeightDefault from "../../../../keyboard/native/useAnimatedKeyboardHeight.tsx";
@@ -17,7 +17,7 @@ let closure_4 = {
 const result = size.fileFinishedImporting("modules/activities/panel/native/pip/usePIPAvoidanceSpecs.tsx");
 
 export default function usePIPAvoidanceSpecs(bottom) {
-  const sharedValue = _mod1660.useSharedValue({ top: 0, bottom: 0 });
+  const sharedValue = _mod1661.useSharedValue({ top: 0, bottom: 0 });
   const tmp5 = useAnimatedKeyboardHeightDefault();
   const tmp6 = useScreenNameSharedValueDefault();
   items = [_undefined3, tmp5, bottom.bottom, tmp6];
@@ -56,6 +56,6 @@ export default function usePIPAvoidanceSpecs(bottom) {
   usePIPAvoidanceSpecsTsx2.__closure = items3;
   usePIPAvoidanceSpecsTsx2.__workletHash = 12351742460170;
   usePIPAvoidanceSpecsTsx2.__initData = tmp11;
-  const animatedReaction = _mod1660.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
+  const animatedReaction = _mod1661.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
   return sharedValue;
 }

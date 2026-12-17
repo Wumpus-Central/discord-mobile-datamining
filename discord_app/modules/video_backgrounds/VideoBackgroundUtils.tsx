@@ -90,7 +90,7 @@ function getEffectDetailAnalyticsName(lastUsedVideoBackgroundOption) {
   }
   return str;
 }
-const VideoBackgroundConstants = fn(5685);
+const VideoBackgroundConstants = fn(5701);
 ({
   DefaultVideoBackground: hasOwnProperty,
   VideoFilterType: closure_6,
@@ -184,7 +184,7 @@ export function trackBackgroundOptionDeleted(type) {
 }
 export function getVideoBackgroundProtoFromOption(type) {
   if (null == type) {
-    let obj = { oneofKind: "fileBytes" };
+    let obj = { oneofKind: "isArray" };
   } else {
     let tmp = null != type && typeof type === "object";
     if (tmp) {

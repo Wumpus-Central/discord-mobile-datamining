@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/controls/utils/useAnimatedScrollLock.tsx
-import _mod1660 from "../../../../../../_runtime/metro/01660__.js";
-import _mod1713 from "../../../../../../_runtime/metro/01713__.js";
+import _mod1661 from "../../../../../../_runtime/metro/01661__.js";
+import _mod1714 from "../../../../../../_runtime/metro/01714__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -34,10 +34,10 @@ export function useAnimatedScrollLock(arg0) {
   ({ onScrollHandler, onScrollHandlerWorkletized } = obj);
   context = noop.useContext(context);
   const ref = noop.useRef(undefined);
-  const sharedValue = _mod1660.useSharedValue(false);
-  const sharedValue1 = _mod1660.useSharedValue(0);
+  const sharedValue = _mod1661.useSharedValue(false);
+  const sharedValue1 = _mod1661.useSharedValue(0);
   let gestureRef;
-  const sharedValue2 = _mod1660.useSharedValue(false);
+  const sharedValue2 = _mod1661.useSharedValue(false);
   if (context != null) {
     gestureRef = context.gestureRef;
   }
@@ -65,8 +65,8 @@ export function useAnimatedScrollLock(arg0) {
   if (isDragScrolling == null) {
     isDragScrolling = sharedValue2;
   }
-  const animatedRef = _mod1660.useAnimatedRef();
-  const tmp3Result = _mod1660;
+  const animatedRef = _mod1661.useAnimatedRef();
+  const tmp3Result = _mod1661;
   items = [_undefined5, isDragScrolling];
   [tmp13, tmp14] = items;
   const obj5 = { onBeginDrag: null, onEndDrag: null, onMomentumEnd: null, onScroll: null };
@@ -130,12 +130,12 @@ export function useAnimatedScrollLock(arg0) {
     closure_8,
     isDragScrolling,
     closure_3,
-    _mod1660.scrollTo,
+    _mod1661.scrollTo,
     animatedRef,
     scrollOffsetValue,
     scrollLocked,
     onScrollHandler,
-    _mod1713.scheduleOnRN,
+    _mod1714.scheduleOnRN,
     onScrollHandlerWorkletized,
   ];
   c1 = undefined;
@@ -188,8 +188,8 @@ export function useAnimatedScrollLock(arg0) {
   onScroll.__workletHash = 12056309843492;
   onScroll.__initData = tmp21;
   obj5.onScroll = onScroll;
-  const tmp3Result3 = _mod1660;
-  const animatedScrollHandler = _mod1660.useAnimatedScrollHandler(obj5);
+  const tmp3Result3 = _mod1661;
+  const animatedScrollHandler = _mod1661.useAnimatedScrollHandler(obj5);
   const items8 = [closure_9, scrollLocked];
   c0 = undefined;
   [tmp32, tmp33] = items8;
@@ -200,10 +200,10 @@ export function useAnimatedScrollLock(arg0) {
   useAnimatedScrollLockTsx5.__closure = items9;
   useAnimatedScrollLockTsx5.__workletHash = 5672658583564;
   useAnimatedScrollLockTsx5.__initData = tmp32;
-  const tmp3Result4 = _mod1660;
+  const tmp3Result4 = _mod1661;
   return {
     onScroll: animatedScrollHandler,
-    animatedProps: _mod1660.useAnimatedProps(useAnimatedScrollLockTsx5),
+    animatedProps: _mod1661.useAnimatedProps(useAnimatedScrollLockTsx5),
     scrollerRef: animatedRef,
     gestureRef,
   };

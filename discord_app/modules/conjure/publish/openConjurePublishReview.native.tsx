@@ -7,6 +7,6 @@ const result = size.fileFinishedImporting("modules/conjure/publish/openConjurePu
 export function openConjurePublishReview(arg0) {
   showConjurePublishSheetDefault(arg0);
 }
-export function openConjurePublishChanges() {
-  return Promise.resolve("not_listed");
+export function openConjurePublishChanges(arg0) {
+  return showConjurePublishSheetDefault(arg0, "changes");
 }

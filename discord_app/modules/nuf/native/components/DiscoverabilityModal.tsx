@@ -58,9 +58,9 @@ function DiscoverabilityNameScene() {
   }, items);
   let obj = { style: tmp.container, children: null };
   const callback = noop.useCallback((arg0) => {
-    const result = allowPhone(13825).startContactSyncForDiscoverability(arg0);
-    const obj = allowPhone(13825);
-    const result1 = allowPhone(13825).closeDiscoverabilityModal(false);
+    const result = allowPhone(13891).startContactSyncForDiscoverability(arg0);
+    const obj = allowPhone(13891);
+    const result1 = allowPhone(13891).closeDiscoverabilityModal(false);
   }, []);
   const obj2 = { onNext: callback, loading: false, initialName: null };
   const tmp2 = useContactSyncModalStore();
@@ -126,16 +126,16 @@ class DiscoverabilityModal {
   }
 }
 const View = fn(17).View;
-const useContactSyncModalStore = fn(13797).useContactSyncModalStore;
+const useContactSyncModalStore = fn(13863).useContactSyncModalStore;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   container: {
     flex: 1,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
     justifyContent: "center",
     paddingBottom: 44,
-    paddingTop: fn(7013).NAV_BAR_HEIGHT + 32,
+    paddingTop: fn(7028).NAV_BAR_HEIGHT + 32,
   },
 };
 let closure_8 = createStyles.createStyles(obj2);

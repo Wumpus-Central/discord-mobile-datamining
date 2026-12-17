@@ -1,6 +1,7 @@
 // discord_app/modules/conjure/share/native/conjureProjectLinkCard.tsx
 import useMessageAuthor from "../../../messages/useMessageAuthor.tsx";
 import ConjureMobileExperiment from "../../experiments/ConjureMobileExperiment.tsx";
+import conjureShareApplicationDefault from "../conjureShareApplication.tsx";
 import conjureSharedProjectSurfaces from "../conjureSharedProjectSurfaces.tsx";
 import _objectWithoutProperties from "../../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import ApplicationStore from "../../../applications/ApplicationStore.tsx";
@@ -33,7 +34,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
                 const result = ConjureMobileExperiment.isConjureMobileEnabled("ConjureProjectLinkCard");
                 const obj2 = {
                   type: "ready",
-                  application,
+                  application: conjureShareApplicationDefault(application, project),
                   ownerId: owner_user_id,
                   creatorName: null,
                   creatorAvatarUrl: null,
@@ -81,8 +82,8 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   }
   return null;
 }
-let closure_2 = ["application"];
-const canRemixProject = fn(5489).canRemixProject;
+let closure_3 = ["application"];
+const canRemixProject = fn(5495).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
 
@@ -97,7 +98,7 @@ export function conjureProjectLinkCardKey(applicationId, ticket, memo2) {
         const _JSON = JSON;
         const obj = {};
         ({ name, description, icon, coverImage } = tmp.application);
-        const merged = Object.assign(_objectWithoutProperties(tmp, closure_2));
+        const merged = Object.assign(_objectWithoutProperties(tmp, closure_3));
         items = [name, description, icon, coverImage];
         obj.application = items;
         return JSON.stringify(obj);

@@ -23,9 +23,9 @@ function createSoundItems(arg0, fn) {
   }
   return arr.map((sound, index) => ({ type: categories(length[10]).SoundboardSoundItemType.SOUND, sound, index }));
 }
-const SoundboardConstants = fn(6815);
+const SoundboardConstants = fn(6830);
 ({ DEFAULT_SOUND_GUILD_ID: closure_11, EMPTY_SOUND_LIST: closure_12 } = SoundboardConstants);
-const PremiumTypes = fn(1392).PremiumTypes;
+const PremiumTypes = fn(1393).PremiumTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/useSoundGrid.tsx");
 
@@ -248,11 +248,11 @@ export default function useSoundGrid(guild_id) {
           }
           if (0 !== items.length) {
             const obj2 = {
-              key: closure_0(6817).SoundboardSoundGridSectionType.TOP_SOUNDS,
+              key: closure_0(6832).SoundboardSoundGridSectionType.TOP_SOUNDS,
               categoryInfo: null,
               items: null,
             };
-            const obj3 = { type: closure_0(6817).SoundboardSoundGridSectionType.TOP_SOUNDS, guild: id };
+            const obj3 = { type: closure_0(6832).SoundboardSoundGridSectionType.TOP_SOUNDS, guild: id };
             obj2.categoryInfo = obj3;
             obj2.items = stateFromStores2(items);
             items.push(obj2);
@@ -421,7 +421,7 @@ export default function useSoundGrid(guild_id) {
             if (tmp9Result.length > 0) {
               let obj = { categoryInfo: null, key: null, items: null };
               let obj2 = {
-                type: closure_0(6817).SoundboardSoundGridSectionType.GUILD,
+                type: closure_0(6832).SoundboardSoundGridSectionType.GUILD,
                 guild: null,
                 isNitroLocked: null,
               };

@@ -24,7 +24,7 @@ function conjureChannelAppId(channel) {
   }
   return tmp2;
 }
-let GuildChannelStore = fn(5241);
+let GuildChannelStore = fn(5246);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
@@ -174,9 +174,6 @@ export function canStartConjureProject(guild, ConjureRemix) {
     result = ConjureGuildExperiment.isConjureGuildEnabled(obj3);
   }
   return result;
-}
-export function useCanAccessConjure(guildId, useGuildActionRows) {
-  return ConjureGuildExperiment.useIsConjureGuildEnabled({ guildId: guildId.id, location: useGuildActionRows });
 }
 export function isConjureChannelCandidate(channel, ActivitySounds) {
   let type;

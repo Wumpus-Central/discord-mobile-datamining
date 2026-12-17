@@ -3,7 +3,7 @@ import apply from "../../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import GlobalUtils from "../../../../../utils/GlobalUtils.tsx";
 import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
-import LegacyBaseButton from "../../../../../../_runtime/07094_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/07109_LegacyBaseButton.js";
 import updateSharedValueIfChanged from "../../../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import HappeningNowAnalytics from "HappeningNowAnalytics.tsx";
 import happeningNowRankingUtils from "happeningNowRankingUtils.tsx";
@@ -174,7 +174,7 @@ function getItemType(kind) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17576);
+const HappeningNowConstants = fn(17612);
 ({
   HAPPENING_NOW_CARD_WIDTH_NORMAL_WITH_MARGIN: metroImportDefault,
   HAPPENING_NOW_CARD_WIDTH_XSMALL_WITH_MARGIN: closure_8,
@@ -183,9 +183,9 @@ const HappeningNowConstants = fn(17576);
 } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const ReanimatedHelperTypes = fn(7514);
+const ReanimatedHelperTypes = fn(7529);
 const context = noop.createContext(ReanimatedHelperTypes.createFakeSharedValue([]));
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   containerInner: {
     paddingLeft: HAPPENING_NOW_PANELS_CONTAINER_PADDING,
@@ -194,7 +194,7 @@ let obj = {
   loading: { paddingHorizontal: nativeDefault.space.PX_8, flex: 1 },
 };
 let closure_13 = createStyles.createStyles(obj);
-const Gesture = fn(7094).Gesture;
+const Gesture = fn(7109).Gesture;
 let obj4 = { paddingHorizontal: nativeDefault.space.PX_8, flex: 1 };
 const gesture = Gesture.Native().disallowInterruption(true);
 const maintainVisibleContentPosition = { disabled: true };
@@ -213,9 +213,9 @@ export default noop.memo(function HappeningNow(listRef) {
   let tmp = closure_13();
   const isFocused1 = listRef(children[14]).useIsFocused();
   const obj2 = {
-    withoutUserCards: "IconComponent",
+    withoutUserCards: "JSON",
     guildId: "t",
-    showMultipleActivitiesPerChannel: "no_gradient",
+    showMultipleActivitiesPerChannel: "dt",
     isFocused: isFocused1,
   };
   const tmp7 = _slicedToArray(isFocused1(children[15])(listRef.cards, obj2), 2);

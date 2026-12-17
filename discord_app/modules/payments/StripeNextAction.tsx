@@ -65,11 +65,11 @@ let closure_7 = async function _handleStripeNextAction(arg0) {
       throw new closure_131_5(error.message);
     }
   }
-  await "IconComponent";
+  await "JSON";
   closure_2 = tmp2;
   ({ client_secret: closure_130_0, instructions_url: closure_130_1 } = closure_0);
   closure_130_2 = closure_1;
-  return "format";
+  return "formatToPlainString";
 };
 let closure_8 = async function _reopenStripeNextAction(arg0, arg1) {
   let client_secret = arg0;

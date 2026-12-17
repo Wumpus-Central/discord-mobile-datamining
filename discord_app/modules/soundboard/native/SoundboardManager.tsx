@@ -88,14 +88,14 @@ const prototype = function SoundboardManager() {
       const result = applyArgumentsResult(tmp3[6]).reportSoundFinishedPlaying(closure_129_2, closure_129_3);
       applyArgumentsResult(tmp3[6]);
     }
-    await "IconComponent";
+    await "JSON";
     ({
       sound: closure_129_0,
       soundKey: closure_129_1,
       soundId: closure_129_2,
       userId: closure_129_3,
     } = applyArgumentsResult);
-    return "format";
+    return "formatToPlainString";
   });
   applyArgumentsResult._playSoundWithListener = function () {
     const self = this;

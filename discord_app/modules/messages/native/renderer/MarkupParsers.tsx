@@ -10,7 +10,7 @@ import LinearSyntaxHighlightingExperiment2 from "../../../syntax_highlighting/Li
 import ChangeLogStandardTemplate from "../../../../components_native/ChangeLogStandardTemplate.tsx";
 import renderMessageMarkup from "../../renderMessageMarkup.tsx";
 import parseNativeMarkupDefault from "../../../markup_v2/native/parseNativeMarkup.tsx";
-import priv from "../../../../../_runtime/01458_priv.js";
+import priv from "../../../../../_runtime/01459_priv.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 function parseMessageContentToAST(message, arg1, result) {

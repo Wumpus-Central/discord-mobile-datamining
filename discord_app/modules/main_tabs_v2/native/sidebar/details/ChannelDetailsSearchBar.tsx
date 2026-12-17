@@ -4,22 +4,22 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 import SearchQueryStore from "../../../../search/native/stores/SearchQueryStore.tsx";
 
 const require = fn;
-let closure_5 = fn(9188).setIsChannelDetailsSearchActive;
+let closure_5 = fn(9198).setIsChannelDetailsSearchActive;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   back: {
     justifyContent: "center",
-    height: fn(13458).SEARCH_BAR_HEIGHT,
-    paddingStart: fn(10764).CHANNEL_DETAILS_MARGIN,
+    height: fn(13524).SEARCH_BAR_HEIGHT,
+    paddingStart: fn(10774).CHANNEL_DETAILS_MARGIN,
     paddingEnd: 8,
   },
 };
 let closure_7 = createStyles.createStyles(obj);
 let obj3 = {
   justifyContent: "center",
-  height: fn(13458).SEARCH_BAR_HEIGHT,
-  paddingStart: fn(10764).CHANNEL_DETAILS_MARGIN,
+  height: fn(13524).SEARCH_BAR_HEIGHT,
+  paddingStart: fn(10774).CHANNEL_DETAILS_MARGIN,
   paddingEnd: 8,
 };
 const size = fn(2);

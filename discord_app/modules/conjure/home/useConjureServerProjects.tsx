@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/home/useConjureServerProjects.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
 import conjureServerProject from "../server_workspace/conjureServerProject.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
@@ -37,17 +37,17 @@ export default function useConjureServerProjects(arg0) {
 export function conjureHomeYourProjectsTitle(guildId, stateFromStores) {
   if (null == guildId) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4451.w9wAEy);
+    let stringResult = intl3.string(_modDef4454.w9wAEy);
   } else {
     if (null != stateFromStores) {
       if ("" !== stateFromStores) {
         const intl2 = util.intl;
         const obj = { server: stateFromStores };
-        stringResult = intl2.formatToPlainString(_modDef4451["VwhCK/"], obj);
+        stringResult = intl2.formatToPlainString(_modDef4454["VwhCK/"], obj);
       }
     }
     const intl = util.intl;
-    stringResult = intl.string(_modDef4451.edgGBJ);
+    stringResult = intl.string(_modDef4454.edgGBJ);
   }
   return stringResult;
 }

@@ -1,5 +1,4 @@
 // discord_app/modules/payments/hooks/useOrderSigning.tsx
-import BillingErrorDefault from "../../../errors/BillingError.tsx";
 import ClientBillingError2 from "../../billing/errors/ClientBillingError.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -7,7 +6,7 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 require = fn;
 const noop = fn(19);
 ({ useCallback: hasOwnProperty, useState: closure_6 } = noop);
-const OrderStatus = fn(6057).OrderStatus;
+const OrderStatus = fn(6072).OrderStatus;
 const prototype = function OrderSigningFailedError(arg0) {
   const tmp2 = new tmp(concat(arg0), concat);
   tmp2.name = "OrderSigningFailed";
@@ -44,19 +43,12 @@ export function useOrderSigning(order) {
   }, items);
   closure_5 = tmp2;
   const items1 = [errorSource, tmp2];
-  let tmp3 = closure_5((arg0, extra, arg2) => {
-    let tmp3 = arg0;
-    if (!(arg0 instanceof BillingErrorDefault)) {
-      tmp3 = new BillingErrorDefault(arg0);
-    }
+  const tmp3 = closure_5((arg0, extra, customerMessage) => {
     const ClientBillingError = ClientBillingError2.ClientBillingError;
-    const obj = { site: "order_sign", tags: { flow: errorSource }, extra };
-    ClientBillingError.report(obj, arg0);
-    if (null != arg2) {
-      tmp3 = new BillingErrorDefault(arg2);
-    }
-    closure_5(tmp3);
-    return tmp3;
+    const obj = { site: "order_sign", tags: { flow: errorSource }, extra, customerMessage };
+    const userFacingBillingError = ClientBillingError.report(obj, arg0).getUserFacingBillingError({ returnFallbackBillingError: true });
+    closure_5(userFacingBillingError);
+    return userFacingBillingError;
   }, items1);
   closure_6 = tmp3;
   let obj = { error: tmp[0], signOrder: null, reportError: tmp3 };
@@ -72,7 +64,7 @@ export function useOrderSigning(order) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -104,7 +96,7 @@ export function useOrderSigning(order) {
             let orderSigningError;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {
@@ -115,7 +107,7 @@ export function useOrderSigning(order) {
             const obj5 = { value, done: true };
             return obj5;
           } else if (null == closure_130_0) {
-            const tmp95 = new errorSource(tmp4[4])("Order not created yet");
+            const tmp95 = new errorSource(tmp4[5])("Order not created yet");
             closure_130_5(tmp95);
             c6 = 3;
             const obj6 = { value: { type: "failed" }, done: true };

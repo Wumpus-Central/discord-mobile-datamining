@@ -1,16 +1,16 @@
 // discord_app/modules/app_launcher/native/screens/application_view/app/sort/CommandListSortButton.tsx
 import nativeDefault from "../../../../../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import noop from "../../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const CommandListSortOrder = fn(13268).CommandListSortOrder;
+const CommandListSortOrder = fn(13334).CommandListSortOrder;
 const ANDROID_FOREGROUND_RIPPLE = fn(1193).ANDROID_FOREGROUND_RIPPLE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { overflow: "hidden", borderRadius: nativeDefault.radii.xxl }, button: null };
 const obj3 = { overflow: "hidden", borderRadius: nativeDefault.radii.xxl };
 obj2.button = {
@@ -45,7 +45,7 @@ export default function CommandListSortButton(sortOrder) {
     style: tmp.container,
     onPress: function handlePress() {
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(13286, dependencyMap.paths),
+        asyncRequireImpl(13352, dependencyMap.paths),
         "CommandListSortActionSheet",
         {
           sortOrder,
@@ -60,10 +60,10 @@ export default function CommandListSortButton(sortOrder) {
   };
   const obj2 = { style: tmp.button, children: null };
   items = [
-    closure_6(sortOrder(5831).Text, { variant: "body-sm/medium", color: "text-default", children: stringResult }),
-    closure_6(sortOrder(13088).ChevronSmallDownIcon, { size: "xs", color: onSortOptionPress(575).colors.TEXT_DEFAULT }),
+    closure_6(sortOrder(5846).Text, { variant: "body-sm/medium", color: "text-default", children: stringResult }),
+    closure_6(sortOrder(13153).ChevronSmallDownIcon, { size: "xs", color: onSortOptionPress(575).colors.TEXT_DEFAULT }),
   ];
   obj2.children = items;
   obj.children = closure_7(View, obj2);
-  return closure_6(sortOrder(6936).PressableOpacity, obj);
+  return closure_6(sortOrder(6951).PressableOpacity, obj);
 }

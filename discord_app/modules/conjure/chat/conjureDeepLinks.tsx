@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/chat/conjureDeepLinks.tsx
-import _modDef2075 from "../../../../_runtime/metro/02075__.js";
+import _modDef2076 from "../../../../_runtime/metro/02076__.js";
 import ConjureLiveDestinationTypes from "../destinations/ConjureLiveDestinationTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -17,7 +17,7 @@ export function hasConjureDeepLinks(arr) {
 export function createConjureDeepLinkRule(arg0) {
   closure_0 = arg0;
   return {
-    order: _modDef2075.defaultRules.link.order - 0.5,
+    order: _modDef2076.defaultRules.link.order - 0.5,
     requiredFirstCharacters: ["["],
     match(arg0) {
       return regex.exec(arg0);

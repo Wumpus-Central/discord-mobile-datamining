@@ -1,5 +1,5 @@
 // discord_common/js/packages/kv-storage/js/index.tsx
-import "module_5191";
+import "module_5196";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;

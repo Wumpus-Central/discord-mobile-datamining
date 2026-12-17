@@ -17,27 +17,31 @@ export default function useInterestRowVisibility(onRowSeen, arg1) {
   if (sum1 === undefined) {
     num = 0;
   }
-  noop = undefined;
-  noop = noop.useRef(0);
-  closure_4 = noop.useRef(new Map());
-  noop.useRef({ offset: 0, height: 0 });
-  noop.useRef(null);
-  noop.useRef(true);
+  let num2 = bound;
+  if (bound === undefined) {
+    num2 = 0;
+  }
+  num2.useRef(0);
+  closure_5 = num2.useRef(new Map());
+  num2.useRef(num2);
+  num2.useRef({ offset: 0, height: 0 });
+  num2.useRef(null);
+  num2.useRef(true);
   items = [flag, num, onRowSeen];
-  const callback = noop.useCallback(() => {
+  const callback = num2.useCallback(() => {
     if (flag) {
-      if (ref4.current) {
+      if (ref5.current) {
         if (null != num) {
-          if (null != ref3.current) {
-            if (ref2.current.height > tmp2) {
-              const offset = ref2.current.offset;
-              const current = closure_4.current;
-              const diff = offset + ref2.current.height - tmp2;
+          if (null != ref4.current) {
+            if (ref3.current.height > tmp2) {
+              const offset = ref3.current.offset;
+              const current = closure_5.current;
+              const diff = offset + ref3.current.height - tmp2;
               const tmp30 = current[Symbol.iterator]();
               while (tmp30 !== undefined) {
                 let tmp8 = _slicedToArray(tmp5, 2);
                 [tmp9, tmp10] = tmp8;
-                let sum = ref3.current + tmp10.y;
+                let sum = ref4.current + tmp10.y;
                 let tmp14 = tmp10.height > 0;
                 if (tmp14) {
                   tmp14 = sum < diff;
@@ -62,11 +66,16 @@ export default function useInterestRowVisibility(onRowSeen, arg1) {
       }
     }
   }, items);
-  const items1 = [flag, callback];
-  const layoutEffect = noop.useLayoutEffect(() => {
-    if (!flag) {
-      const current = closure_4.current;
+  const items1 = [num2, flag, callback];
+  const layoutEffect = num2.useLayoutEffect(() => {
+    let tmp = flag;
+    if (flag) {
+      tmp = ref2.current === num2;
+    }
+    if (!tmp) {
+      const current = closure_5.current;
       current.clear();
+      ref2.current = num2;
     }
     callback();
   }, items1);
@@ -80,37 +89,37 @@ export default function useInterestRowVisibility(onRowSeen, arg1) {
     resetScrollOffset: null,
   };
   const items2 = [callback];
-  const callback1 = noop.useCallback(() => {
-    ref2.current.offset = 0;
+  const callback1 = num2.useCallback(() => {
+    ref3.current.offset = 0;
   }, []);
-  obj.onScroll = noop.useCallback((offset, height) => {
-    closure_5.current = { offset, height };
+  obj.onScroll = num2.useCallback((offset, height) => {
+    closure_7.current = { offset, height };
     callback();
   }, items2);
   const items3 = [callback];
-  obj.onViewportLayout = noop.useCallback((nativeEvent) => {
-    ref2.current.height = nativeEvent.nativeEvent.layout.height;
+  obj.onViewportLayout = num2.useCallback((nativeEvent) => {
+    ref3.current.height = nativeEvent.nativeEvent.layout.height;
     callback();
   }, items3);
   const items4 = [callback];
-  obj.onContentLayout = noop.useCallback((nativeEvent) => {
-    closure_6.current = nativeEvent.nativeEvent.layout.y;
+  obj.onContentLayout = num2.useCallback((nativeEvent) => {
+    closure_8.current = nativeEvent.nativeEvent.layout.y;
     callback();
   }, items4);
   const items5 = [flag, callback];
-  obj.onRowLayout = noop.useCallback((arg0, nativeEvent) => {
+  obj.onRowLayout = num2.useCallback((arg0, nativeEvent) => {
     if (flag) {
-      const current = closure_4.current;
+      const current = closure_5.current;
       const result = current.set(arg0, nativeEvent.nativeEvent.layout);
       callback();
     }
   }, items5);
   obj.setGridRevealed = require("useStableCallback")((current) => {
-    closure_7.current = current;
+    closure_9.current = current;
     if (current) {
       callback();
     } else {
-      current = closure_4.current;
+      current = closure_5.current;
       current.clear();
     }
   });

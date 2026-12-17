@@ -49,11 +49,11 @@ function SystemNotificationsSubLabel() {
   return React5(React6, { children });
 }
 const View = fn(17).View;
-let closure_5 = fn(17767).initializeAndroidNotificationSettingsStore;
-const MobileUserSettings = fn(8561).MobileUserSettings;
+let closure_5 = fn(17803).initializeAndroidNotificationSettingsStore;
+const MobileUserSettings = fn(8571).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   card: {
     marginBottom: 8,

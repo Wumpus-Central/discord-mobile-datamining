@@ -46,7 +46,7 @@ let closure_16 = async function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -126,8 +126,8 @@ const Constants = fn(1071);
 } = Constants);
 let obj2 = new LoggerDefault("VoiceEngineStreamingManager");
 obj2.enableNativeLogger(true);
-const timeout = new fn(5157).Timeout();
-const timeout1 = new fn(5157).Timeout();
+const timeout = new fn(5162).Timeout();
+const timeout1 = new fn(5162).Timeout();
 let closure_14 = [];
 const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
 class VoiceEngineStreamingManager extends tmp6 {
@@ -168,13 +168,13 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12156).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12167).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
-        const tmp2Result = closure_1(5874);
+        const tmp2Result = closure_1(5890);
         const participant = tmp2Result.selectParticipant(
           channel.id,
-          tmp9(5892).encodeStreamKey(currentUserActiveStream),
+          tmp9(5908).encodeStreamKey(currentUserActiveStream),
         );
         if ("android" === closure_17.platform) {
           closure_13.start(15000, () => {
@@ -192,9 +192,9 @@ prototype["_initialize"] = function _initialize() {
             );
           });
         }
-        const tmp9Result = tmp9(5892);
+        const tmp9Result = tmp9(5908);
       }
-      obj2 = currentUserActiveStream(12156);
+      obj2 = currentUserActiveStream(12167);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1114).intl;

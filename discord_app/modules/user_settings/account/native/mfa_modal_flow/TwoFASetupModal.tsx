@@ -10,10 +10,10 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const TwoFAModalSetupSections = fn(16915).TwoFAModalSetupSections;
+const TwoFAModalSetupSections = fn(16951).TwoFAModalSetupSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   floatingButton: { position: "absolute", bottom: 12, left: 12, right: 12 },
@@ -35,24 +35,24 @@ export default function TwoFASetupModal(initialRouteName) {
   let obj = {
     initialRouteName: LANDING,
     screens: useInitialValueDefault(() => {
-      totpSecret = totpSecret(7402).generateTotpSecret();
+      totpSecret = totpSecret(7417).generateTotpSecret();
       const obj2 = {};
       const obj3 = { headerLeft: null, headerTitle: null, render: null };
-      const obj = totpSecret(7402);
-      obj3.headerLeft = totpSecret(6955).getHeaderCloseButton(closure_1(16913).close);
+      const obj = totpSecret(7417);
+      obj3.headerLeft = totpSecret(6970).getHeaderCloseButton(closure_1(16949).close);
       obj3.headerTitle = function headerTitle() {
-        return closure_1_6(totpSecret(16916).PageMarker, {
+        return closure_1_6(totpSecret(16952).PageMarker, {
           currentPage: dependencyMap2[constants.LANDING],
           numMarkers: Object.keys(dependencyMap2).length - 1,
         });
       };
       obj3.render = function render() {
-        return closure_1_6(closure_1_1(16917), {});
+        return closure_1_6(closure_1_1(16953), {});
       };
       obj2[constants.LANDING] = obj3;
       obj2[constants.SCAN] = {
         headerTitle() {
-          return closure_1_6(totpSecret(16916).PageMarker, {
+          return closure_1_6(totpSecret(16952).PageMarker, {
             currentPage: dependencyMap2[constants.SCAN],
             numMarkers: Object.keys(dependencyMap2).length - 1,
           });
@@ -63,7 +63,7 @@ export default function TwoFASetupModal(initialRouteName) {
       };
       obj2[constants.ENTER_CODE] = {
         headerTitle() {
-          return closure_1_6(totpSecret(16916).PageMarker, {
+          return closure_1_6(totpSecret(16952).PageMarker, {
             currentPage: dependencyMap2[constants.ENTER_CODE],
             numMarkers: Object.keys(dependencyMap2).length - 1,
           });
@@ -73,13 +73,13 @@ export default function TwoFASetupModal(initialRouteName) {
         },
       };
       const obj5 = { headerLeft: null, headerTitle: null, render: null };
-      const obj4 = totpSecret(6955);
-      obj5.headerLeft = totpSecret(6955).getHeaderCloseButton(closure_1(16913).close);
+      const obj4 = totpSecret(6970);
+      obj5.headerLeft = totpSecret(6970).getHeaderCloseButton(closure_1(16949).close);
       obj5.headerTitle = function headerTitle() {
         return null;
       };
       obj5.render = function render() {
-        return closure_1_6(closure_1_1(16924), {});
+        return closure_1_6(closure_1_1(16960), {});
       };
       obj2[constants.SUCCESS] = obj5;
       return obj2;
@@ -95,9 +95,9 @@ export function TwoFASetupModalScreen(children) {
   let navigation;
   const tmp = closure_8();
   let i4jeWR = dependencyMap;
-  navigation = navigation(1507).useNavigation();
-  let obj = navigation(1507);
-  const name = navigation(1508).useRoute().name;
+  navigation = navigation(1508).useNavigation();
+  let obj = navigation(1508);
+  const name = navigation(1509).useRoute().name;
   items = [navigation, name];
   const obj3 = { style: tmp.container, children: null };
   const items1 = [children.children];
@@ -117,9 +117,9 @@ export function TwoFASetupModalScreen(children) {
       stringResult = intl.string(tmp2(1114).t.XiOHRX);
     }
     obj5.text = stringResult;
-    obj5 = closure_6(tmp2(5845).Button, obj5);
+    obj5 = closure_6(tmp2(5860).Button, obj5);
     obj4.children = obj5;
-    closure_6(tmp2(7695).SafeAreaPaddingView, obj4);
+    closure_6(tmp2(7710).SafeAreaPaddingView, obj4);
   }
-  const obj2 = navigation(1508);
+  const obj2 = navigation(1509);
 }

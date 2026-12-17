@@ -3,7 +3,7 @@ import initialize from "../../../../../discord_common/js/packages/flux/index.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import UserUtils from "../../../../utils/UserUtils.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -28,11 +28,11 @@ function OwnerRow(guildId) {
   } else {
     const intl = util.intl;
     const obj4 = { name };
-    const formatToPlainStringResult = intl.formatToPlainString(_modDef4451.yKH2Ha, obj4);
+    const formatToPlainStringResult = intl.formatToPlainString(_modDef4454.yKH2Ha, obj4);
     const obj5 = { style: tmp.row, accessible: true, accessibilityLabel: null, children: null };
     const items1 = [formatToPlainStringResult, ,];
     const intl2 = util.intl;
-    items1[1] = intl2.string(_modDef4451.pOV8et);
+    items1[1] = intl2.string(_modDef4454.pOV8et);
     items1[2] = userTag;
     obj5.accessibilityLabel = items1.join(", ");
     const obj6 = { size: native.AvatarSizes.REFRESH_MEDIUM_32, user: stateFromStores, guildId, animate: false };
@@ -78,7 +78,7 @@ function RoleIcon(color) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { body: { gap: nativeDefault.space.PX_16 }, row: null, rowText: null, ownerName: null, roleIcon: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.row = {

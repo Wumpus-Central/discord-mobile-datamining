@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/pip/usePIPAvoidanceSpecs.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1660 from "../../../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import cheapWorkletShallowEqual from "../../../reanimated/native/cheapWorkletShallowEqual.tsx";
 import VoicePanelControlsConstants from "../controls/VoicePanelControlsConstants.tsx";
@@ -27,7 +27,7 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/pip/usePIP
 
 export default function usePIPAvoidanceSpecs(arg0) {
   ({ mode, controlsSpecs, safeArea, dockHeight } = arg0);
-  const sharedValue = _mod1660.useSharedValue({ top: 0, bottom: 0 });
+  const sharedValue = _mod1661.useSharedValue({ top: 0, bottom: 0 });
   const tmp5 = useAnimatedKeyboardHeightDefault();
   let tmp6 = useScreenNameSharedValueDefault();
   const token = useToken.useToken(nativeDefault.modules.mobile.VOICE_PANEL_GUTTER);
@@ -129,6 +129,6 @@ export default function usePIPAvoidanceSpecs(arg0) {
   usePIPAvoidanceSpecsTsx2.__closure = items3;
   usePIPAvoidanceSpecsTsx2.__workletHash = 10558244438621;
   usePIPAvoidanceSpecsTsx2.__initData = tmp16;
-  const animatedReaction = _mod1660.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
+  const animatedReaction = _mod1661.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
   return sharedValue;
 }

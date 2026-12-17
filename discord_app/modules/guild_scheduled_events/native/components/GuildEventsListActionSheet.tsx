@@ -39,21 +39,21 @@ function GuildEventsListHeader(arg0) {
         const result1 = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(guild, obj3);
       }
     };
-    tmp3Result = jsx(guild(9265).ActionSheetHeaderPressableText, {
+    tmp3Result = jsx(guild(9275).ActionSheetHeaderPressableText, {
       accessibilityLabel: null,
       label: null,
       onPress: null,
     });
   }
   obj2.trailing = tmp3Result;
-  return jsx(guild(7722).BottomSheetTitleHeader, { title: formatToPlainStringResult, trailing: null });
+  return jsx(guild(7737).BottomSheetTitleHeader, { title: formatToPlainStringResult, trailing: null });
 }
 const View = fn(17).View;
-let closure_6 = fn(5167).ANALYTICS_GUILD_EVENTS_MODAL_NAME;
+let closure_6 = fn(5172).ANALYTICS_GUILD_EVENTS_MODAL_NAME;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ReadStateTypes = fn(6171).ReadStateTypes;
+const ReadStateTypes = fn(6186).ReadStateTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_10 = createStyles.createStyles({ container: { flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting(
@@ -63,16 +63,16 @@ let result = size.fileFinishedImporting(
 export default function GuildEventsListActionSheet(guild) {
   guild = guild.guild;
   let events;
-  events = events(9222)(guild.id);
+  events = events(9232)(guild.id);
   items = [events, guild.id];
   const tmp = closure_10();
   const effect = noop.useEffect(() => {
-    const item = arr.forEach((id) => arr(9353).getGuildEventUserCounts(id.id, id.id, []));
+    const item = arr.forEach((id) => arr(9363).getGuildEventUserCounts(id.id, id.id, []));
     const guildEventsForCurrentUser = GuildScheduledEventManagerDefault.getGuildEventsForCurrentUser(guild.id);
   }, items);
   const items1 = [guild];
   const callback = noop.useCallback(() => {
-    const result = guild(9232).closeGuildEventListActionSheet();
+    const result = guild(9242).closeGuildEventListActionSheet();
   }, []);
   const callback1 = noop.useCallback((eventId, recurrenceId) => {
     let result = guild_scheduled_events_GuildScheduledEventModalActionCreators.openGuildEventDetails({
@@ -80,11 +80,11 @@ export default function GuildEventsListActionSheet(guild) {
       event: eventId,
       recurrenceId,
       onClose() {
-        const result = guild(9232).openGuildEventListActionSheet(closure_1_0);
+        const result = guild(9242).openGuildEventListActionSheet(closure_1_0);
       },
     });
   }, items1);
-  events(5840)(() => {
+  events(5855)(() => {
     AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_MODAL, {
       type,
       guild_id: guild.id,
@@ -119,8 +119,8 @@ export default function GuildEventsListActionSheet(guild) {
   };
   const obj2 = { eventCount: events.length, guild };
   const ref = noop.useRef(ReadStateStore.ackMessageId(guild.id, ReadStateTypes.GUILD_EVENT));
-  obj4.lastAckedId = events(6780)(ref);
-  obj3.children = jsx(events(14771), {
+  obj4.lastAckedId = events(6795)(ref);
+  obj3.children = jsx(events(14810), {
     inActionSheet: true,
     events,
     onPressEvent: callback1,
@@ -129,7 +129,7 @@ export default function GuildEventsListActionSheet(guild) {
     lastAckedId: null,
   });
   obj.children = <View style={tmp.container}>{null}</View>;
-  return jsx(guild(7723).BottomSheet, {
+  return jsx(guild(7738).BottomSheet, {
     showGradient: true,
     scrollable: events.length > 0,
     startExpanded: true,

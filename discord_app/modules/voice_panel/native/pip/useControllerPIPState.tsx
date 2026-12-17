@@ -13,11 +13,11 @@ import PIPSpeakerStore from "PIPSpeakerStore.tsx";
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20265);
+const useExternalPipSelectedTileDefault = tmp6(20294);
 require = fn;
-const VoicePanelModes = fn(11769).VoicePanelModes;
-const ActivityPanelModes = fn(5503).ActivityPanelModes;
-const asLaunched = fn(5501).asLaunched;
+const VoicePanelModes = fn(11779).VoicePanelModes;
+const ActivityPanelModes = fn(5509).ActivityPanelModes;
+const asLaunched = fn(5507).asLaunched;
 let closure_12 = {
   code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})",
 };
@@ -37,15 +37,15 @@ export function useControllerPIPState(channelId) {
   const mode = channelId.mode;
   _slicedToArray = undefined;
   ({ windowDimensions, pipAvoidanceSpecs, safeArea } = channelId);
-  let obj = require("../../../../../_runtime/metro/01660__.js");
+  let obj = require("../../../../../_runtime/metro/01661__.js");
   const sharedValue = obj.useSharedValue(require("VoicePanelPIPScaleCache").getVoicePanelPIPScaleCached());
   const ref = noop.useRef({
-    id: "fileFinishedImporting",
+    id: "fill",
     mode: "AnalyticEvents",
     width: false,
     height: null,
-    containerHeight: "sku",
-    showSecondaryPIP: null,
+    containerHeight: "body-xs/medium",
+    showSecondaryPIP: "text-default",
     scale: sharedValue,
   });
   const obj2 = require("VoicePanelPIPScaleCache");
@@ -225,7 +225,7 @@ export function useControllerPIPState(channelId) {
   useControllerPIPStateTsx2.__closure = items6;
   useControllerPIPStateTsx2.__workletHash = 10990805193654;
   useControllerPIPStateTsx2.__initData = tmp24;
-  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     useControllerPIPStateTsx1,
     useControllerPIPStateTsx2,
   );

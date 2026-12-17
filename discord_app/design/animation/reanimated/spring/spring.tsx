@@ -1,5 +1,5 @@
 // discord_app/design/animation/reanimated/spring/spring.tsx
-import _mod1660 from "../../../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import ReanimatedConstants from "../ReanimatedConstants.tsx";
 import reanimated_AccessibilityPreferencesSharedValue from "../AccessibilityPreferencesSharedValue.native.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
@@ -10,8 +10,8 @@ const items = [
   },
   reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue,
   ReanimatedConstants.CONFIG_NEVER_ANIMATE,
-  _mod1660.ReduceMotion.Never,
-  _mod1660.withSpring,
+  _mod1661.ReduceMotion.Never,
+  _mod1661.withSpring,
 ];
 let c0;
 let c1;

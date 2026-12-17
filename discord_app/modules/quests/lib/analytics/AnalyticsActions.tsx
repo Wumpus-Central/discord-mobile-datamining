@@ -200,7 +200,7 @@ let closure_13 = async function _getCommonClickEventProperties(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -234,7 +234,7 @@ let closure_13 = async function _getCommonClickEventProperties(arg0) {
           closure_130_7 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -350,7 +350,7 @@ let closure_14 = async function _trackQuestContentClicked() {
   obj6.shouldExtendSession = closure_134_0(closure_134_2[7]).isBillableQuestContent(closure_135_1);
   obj6.sourceQuestContent = closure_135_8;
   set(obj6);
-  await "IconComponent";
+  await "JSON";
   closure_7 = tmp2;
   ({
     questId: closure_135_0,
@@ -363,7 +363,7 @@ let closure_14 = async function _trackQuestContentClicked() {
     trackGuildAndChannelMetadata: closure_135_7,
     sourceQuestContent: closure_135_8,
   } = closure_0);
-  return "format";
+  return "formatToPlainString";
 };
 let closure_15 = async function _trackAdContentClicked() {
   dependencyMap = closure_131_11;
@@ -385,7 +385,7 @@ let closure_15 = async function _trackAdContentClicked() {
   obj5.shouldExtendSession = closure_131_0(closure_131_2[7]).isBillableQuestContent(closure_132_3);
   obj5.sourceQuestContent = closure_132_9;
   dependencyMap(obj5);
-  await "IconComponent";
+  await "JSON";
   closure_4 = tmp2;
   ({
     adContentId: closure_132_0,
@@ -399,7 +399,7 @@ let closure_15 = async function _trackAdContentClicked() {
     trackGuildAndChannelMetadata: closure_132_8,
     sourceQuestContent: closure_132_9,
   } = closure_0);
-  return "format";
+  return "formatToPlainString";
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const items = [, ,];

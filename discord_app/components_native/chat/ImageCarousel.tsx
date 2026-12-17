@@ -4,7 +4,7 @@ import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx
 import util from "../../intl/index.native.tsx";
 import native from "../../design/void/native.tsx";
 import useWindowDimensions from "../../modules/screen/useWindowDimensions.native.tsx";
-import _mod1660 from "../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../_runtime/metro/01661__.js";
 import Text_Text from "../../design/components/Text/native/Text.tsx";
 import spring_spring from "../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../design/animation/reanimated/timing/timing.tsx";
@@ -12,7 +12,7 @@ import Upload from "../../lib/uploader/Upload.tsx";
 import UploadPlatform from "../../modules/media_uploads/UploadPlatform.tsx";
 import Pressables from "../../design/void/Pressables/native/Pressables.tsx";
 import EyeIcon from "../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
-import _modDef7391 from "../../../_runtime/metro/07391__.js";
+import _modDef7406 from "../../../_runtime/metro/07406__.js";
 import PlayIcon from "../../design/components/Icon/native/redesign/generated/PlayIcon.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../actions/UploadAttachmentActionCreators.tsx";
 import VisualEffectViewThemedDefault from "../../modules/visual_effect_view/native/VisualEffectViewThemed.tsx";
@@ -20,13 +20,13 @@ import AttachmentPreviewDefault from "../../modules/media/native/AttachmentPrevi
 import showUploadPreviewActionSheetDefault from "../../modules/media_uploads/native/showUploadPreviewActionSheet.tsx";
 import trackMediaDraftActionsOpened from "../../modules/media_uploads/trackMediaDraftActionsOpened.tsx";
 import MediaKeyboardUtils from "../../modules/media_keyboard/native/MediaKeyboardUtils.tsx";
-import _modDef11611 from "../../../_runtime/metro/11611__.js";
+import _modDef11621 from "../../../_runtime/metro/11621__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../stores/UploadAttachmentStore.tsx";
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
-  const sharedValue = _mod1660.useSharedValue(0);
+  const sharedValue = _mod1661.useSharedValue(0);
   items = [sharedValue, itemKey];
   const effect = noop.useEffect(() => {
     const result = _undefined.set(1);
@@ -53,7 +53,7 @@ function useTileEntranceAnimatedStyle(itemKey) {
   ImageCarouselTsx1.__closure = items2;
   ImageCarouselTsx1.__workletHash = 15302288183822;
   ImageCarouselTsx1.__initData = tmp3;
-  return _mod1660.useAnimatedStyle(ImageCarouselTsx1);
+  return _mod1661.useAnimatedStyle(ImageCarouselTsx1);
 }
 function Tile(onEdit) {
   onEdit = onEdit.onEdit;
@@ -437,14 +437,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8354).DraftType;
-const ImageCarouselConstants = fn(11566);
+const DraftType = fn(8362).DraftType;
+const ImageCarouselConstants = fn(11576);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   container: { width: "100%" },
   pressableContainer: { marginHorizontal: 4 },

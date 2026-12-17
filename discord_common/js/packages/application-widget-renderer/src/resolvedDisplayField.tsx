@@ -126,19 +126,27 @@ export function resolveStatComponentValues(fields, fn, format, formatDurationNar
     return obj3;
   }
 }
-export function resolveSingleStringOrSkeleton(componentConfig, description, resolveFieldValue) {
+export function resolveSingleStringOrSkeleton(componentConfig, description, resolveFieldValue, arg3) {
+  let flag = arg3;
+  if (arg3 === undefined) {
+    flag = true;
+  }
   let tmp;
   if (componentConfig != null) {
     tmp = componentConfig.fields[description];
   }
-  items = [resolvedValues.ResolvedValueType.STRING];
-  const iter = resolveFieldValue(tmp, items);
-  if (null == iter) {
-    let obj = { status: "skeleton" };
+  if (null == tmp) {
+    return flag ? { status: "skeleton" } : { status: "hidden" };
   } else {
-    obj = { status: "value", text: iter.value };
+    items = [resolvedValues.ResolvedValueType.STRING];
+    const iter = resolveFieldValue(tmp, items);
+    if (null == iter) {
+      let obj = { status: "skeleton" };
+    } else {
+      obj = { status: "value", text: iter.value };
+    }
+    return obj;
   }
-  return obj;
 }
 export function decimalToClampedPercentage(value) {
   let num = 0;

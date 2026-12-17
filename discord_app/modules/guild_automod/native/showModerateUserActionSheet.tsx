@@ -1,5 +1,5 @@
 // discord_app/modules/guild_automod/native/showModerateUserActionSheet.tsx
-import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/showMode
 
 export default function showModerateUserActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(12654, dependencyMap.paths),
+    asyncRequireImpl(12720, dependencyMap.paths),
     "ModerateUserActionSheet",
     arg0,
   );

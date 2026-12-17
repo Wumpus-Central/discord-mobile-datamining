@@ -13,13 +13,13 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const AppLauncherNativeConstants = fn(1506);
+const AppLauncherNativeConstants = fn(1507);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 let closure_6 = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { bottom: 4 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   container: {
     height: "100%",
@@ -59,8 +59,8 @@ let obj4 = {
 };
 obj2.list = { paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: nativeDefault.space.PX_4 };
 let size = {
-  width: fn(13263).BACK_BUTTON_SIZE,
-  height: fn(13263).BACK_BUTTON_SIZE,
+  width: fn(13329).BACK_BUTTON_SIZE,
+  height: fn(13329).BACK_BUTTON_SIZE,
   alignItems: "center",
   justifyContent: "center",
 };

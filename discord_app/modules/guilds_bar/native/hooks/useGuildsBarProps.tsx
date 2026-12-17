@@ -1,5 +1,4 @@
 // discord_app/modules/guilds_bar/native/hooks/useGuildsBarProps.tsx
-import useWindowDimensions from "../../../screen/useWindowDimensions.native.tsx";
 import GuildsBarFooterWrapperDefault from "../GuildsBarFooterWrapper.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GatewayConnectionStore from "../../../gateway/GatewayConnectionStore.tsx";
@@ -17,7 +16,7 @@ import GuildsBarDnDStore from "../GuildsBarDnDStore.tsx";
 
 const require = globalThis.__r;
 
-require = fn;
+const require = fn;
 function findGuildSectionIndex(arg0) {
   const fastListGuildFolders = SortedGuildStore.getFastListGuildFolders();
   let num = -1;
@@ -73,8 +72,8 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   }
   return tmp;
 }
-const GuildsNodeType = fn(6167).GuildsNodeType;
-const GuildsBarConstants = fn(18771);
+const GuildsNodeType = fn(6182).GuildsNodeType;
+const GuildsBarConstants = fn(18811);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
@@ -171,6 +170,7 @@ export default function useGuildsBarProps(arg0) {
   const stateFromStores3 = require("initialize").useStateFromStores(items7, () => num.totalUnavailableGuilds);
   const tmp2Result15 = require("initialize");
   const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
+  const height = tmp4(tmp3[45])({ ignoreKeyboard: true }).height;
   const items8 = [
     isScreenReaderEnabled,
     token,
@@ -179,6 +179,7 @@ export default function useGuildsBarProps(arg0) {
     top,
     mobileQuestDockHeight,
     youBarTotalHeight1,
+    height,
   ];
   const memo = obj5.useMemo(() => {
     const obj = {
@@ -198,7 +199,7 @@ export default function useGuildsBarProps(arg0) {
     obj.scrollIndicatorInsets = rect;
     obj.insetStart = top;
     obj.insetEnd = mobileQuestDockHeight + 2 * token + youBarTotalHeight1;
-    obj.chunkBase = useWindowDimensions.getWindowDimensions().height;
+    obj.chunkBase = height;
     return obj;
   }, items8);
   const items9 = [, ,];
@@ -229,7 +230,7 @@ export default function useGuildsBarProps(arg0) {
     const guildId = stateFromStores.getGuildId();
     let tmp2;
     if (null != guildId) {
-      tmp2 = memo(guildId);
+      tmp2 = height(guildId);
     }
     if (null != tmp2) {
       const obj = { initialScrollItem: null, initialScrollSection: null };
@@ -538,13 +539,13 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18836), {}, item);
+              return pendingFolderNode(closure_1_1(18876), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18837), {}, item);
+              return pendingFolderNode(closure_1_1(18877), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18838), {}, item);
+              return pendingFolderNode(closure_1_1(18878), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18839), {}, item);
+              return pendingFolderNode(closure_1_1(18879), {}, item);
             }
           }),
         };
@@ -570,8 +571,8 @@ export default function useGuildsBarProps(arg0) {
       obj.renderAccessory = function renderAccessory(memo1) {
         const obj = { children: null };
         items = [
-          pendingFolderNode(closure_1_1(18841), { scrollPosition: memo1.scrollPosValue }),
-          pendingFolderNode(closure_1_1(18842), { fastList: memo1 }),
+          pendingFolderNode(closure_1_1(18881), { scrollPosition: memo1.scrollPosValue }),
+          pendingFolderNode(closure_1_1(18882), { fastList: memo1 }),
         ];
         obj.children = items;
         return isScreenReaderEnabled(stateFromStores3, obj);
@@ -580,12 +581,12 @@ export default function useGuildsBarProps(arg0) {
         if (null == stateFromStoresArray2.getState().dropSpecs) {
           if (null == stateFromStoresArray2.getState().dragSpecs) {
             if (guildsNFolders.MESSAGES === section) {
-              let SEPARATOR = memo1.MESSAGES;
+              let SEPARATOR = memo.MESSAGES;
             } else if (guildsNFolders.FAVORITES === section) {
-              SEPARATOR = memo1.FAVORITES;
+              SEPARATOR = memo.FAVORITES;
             } else if (guildsNFolders.PENDING_JOIN_REQUESTS === section) {
               if (null == item) {
-                SEPARATOR = memo1.PENDING_JOIN_REQUESTS;
+                SEPARATOR = memo.PENDING_JOIN_REQUESTS;
               } else {
                 let id1;
                 if (pendingFolderNode != null) {
@@ -596,38 +597,38 @@ export default function useGuildsBarProps(arg0) {
                 let combined;
                 if (null != id1) {
                   const _HermesInternal5 = HermesInternal;
-                  combined = "" + memo1.PENDING_JOIN_REQUESTS + ":" + id1;
+                  combined = "" + memo.PENDING_JOIN_REQUESTS + ":" + id1;
                 }
                 SEPARATOR = combined;
               }
             } else if (guildsNFolders.LURKING_GUILDS === section) {
               if (null == item) {
-                let LURKING_GUILDS = memo1.LURKING_GUILDS;
+                let LURKING_GUILDS = memo.LURKING_GUILDS;
               } else {
                 const _HermesInternal4 = HermesInternal;
-                LURKING_GUILDS = "" + memo1.LURKING_GUILDS + ":" + tmp2[item];
+                LURKING_GUILDS = "" + memo.LURKING_GUILDS + ":" + tmp2[item];
               }
               SEPARATOR = LURKING_GUILDS;
             } else if (guildsNFolders.GUEST_GUILDS === section) {
               if (null == item) {
-                let GUEST_GUILDS = memo1.GUEST_GUILDS;
+                let GUEST_GUILDS = memo.GUEST_GUILDS;
               } else {
                 const _HermesInternal3 = HermesInternal;
-                GUEST_GUILDS = "" + memo1.GUEST_GUILDS + ":" + tmp3[item];
+                GUEST_GUILDS = "" + memo.GUEST_GUILDS + ":" + tmp3[item];
               }
               SEPARATOR = GUEST_GUILDS;
             } else if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === section) {
               if (null == item) {
-                let UNREAD_PRIVATE_CHANNELS = memo1.UNREAD_PRIVATE_CHANNELS;
+                let UNREAD_PRIVATE_CHANNELS = memo.UNREAD_PRIVATE_CHANNELS;
               } else {
                 const _HermesInternal2 = HermesInternal;
-                UNREAD_PRIVATE_CHANNELS = "" + memo1.UNREAD_PRIVATE_CHANNELS + ":" + tmp4[item];
+                UNREAD_PRIVATE_CHANNELS = "" + memo.UNREAD_PRIVATE_CHANNELS + ":" + tmp4[item];
               }
               SEPARATOR = UNREAD_PRIVATE_CHANNELS;
             } else if (guildsNFolders.CHECKPOINT_INTRO === section) {
-              SEPARATOR = memo1.CHECKPOINT_INTRO;
+              SEPARATOR = memo.CHECKPOINT_INTRO;
             } else if (guildsNFolders.SEPARATOR === section) {
-              SEPARATOR = memo1.SEPARATOR;
+              SEPARATOR = memo.SEPARATOR;
             } else {
               const GUILDS = guildsNFolders.GUILDS;
               const diff = section - guildsNFolders.GUILDS;
@@ -650,7 +651,7 @@ export default function useGuildsBarProps(arg0) {
               }
               if (null != id) {
                 const _HermesInternal = HermesInternal;
-                SEPARATOR = "" + memo1.GUILDS + ":" + id;
+                SEPARATOR = "" + memo.GUILDS + ":" + id;
               }
             }
             return SEPARATOR;

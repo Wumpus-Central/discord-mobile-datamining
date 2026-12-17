@@ -20,7 +20,7 @@ function GuildDirectoryEditDescription(entry) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -34,7 +34,7 @@ function GuildDirectoryEditDescription(entry) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const obj3 = tmp4(13435);
+            const obj3 = tmp4(13501);
             dependencyMap = 1;
             c4 = 1;
             const obj5 = {
@@ -51,9 +51,9 @@ function GuildDirectoryEditDescription(entry) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          closure_1(13433).close();
+          closure_1(13499).close();
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         c4 = tmp;
@@ -74,7 +74,7 @@ function GuildDirectoryEditDescription(entry) {
   };
   const intl = entry(1114).intl;
   obj4.children = intl.format(entry(1114).t.w9tsNk, { guildName: entry.name });
-  obj3.children = closure_7(entry(5831).Text, obj4);
+  obj3.children = closure_7(entry(5846).Text, obj4);
   items = [closure_7(closure_5, obj3)];
   let obj6 = {
     onSubmit(arg0, arg1) {
@@ -98,15 +98,15 @@ function GuildDirectoryEditDescription(entry) {
   items[1] = closure_7(GuildDirectoryEditDescriptionTemplateDefault, obj6);
   obj2.children = items;
   obj.children = closure_8(closure_6, obj2);
-  return closure_7(entry(7695).SafeAreaPaddingView, obj);
+  return closure_7(entry(7710).SafeAreaPaddingView, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
-  safeArea: { marginTop: fn(7013).NAV_BAR_HEIGHT, flex: 1 },
+  safeArea: { marginTop: fn(7028).NAV_BAR_HEIGHT, flex: 1 },
   container: { flex: 1 },
   title: { marginBottom: 8, textAlign: "center" },
   header: { alignItems: "center", justifyContent: "center", padding: 16 },

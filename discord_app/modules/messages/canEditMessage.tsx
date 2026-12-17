@@ -26,21 +26,28 @@ export default function canEditMessage(author, id) {
               const hasFlagResult1 = author.hasFlag(constants.DISCORD_MANAGED);
               let tmp16 = !hasFlagResult1;
               if (!hasFlagResult1) {
-                let tmp17 = null == author.referralTrialOfferId;
-                if (tmp17) {
-                  const isPollResult = author.isPoll();
-                  let tmp19 = !isPollResult;
-                  if (!isPollResult) {
-                    const tmp20 = isForwardMessageDefault(author);
-                    let tmp21 = !tmp20;
-                    if (!tmp20) {
-                      tmp21 = author.type !== constants3.MEDIA_MENTION_MESSAGE;
+                const tmp17 =
+                  author.hasFlag(constants.SENT_BY_SOCIAL_LAYER_INTEGRATION) &&
+                  author.hasFlag(constants.IS_COMPONENTS_V2);
+                let tmp18 = !tmp17;
+                if (!tmp17) {
+                  let tmp19 = null == author.referralTrialOfferId;
+                  if (tmp19) {
+                    const isPollResult = author.isPoll();
+                    let tmp21 = !isPollResult;
+                    if (!isPollResult) {
+                      const tmp22 = isForwardMessageDefault(author);
+                      let tmp23 = !tmp22;
+                      if (!tmp22) {
+                        tmp23 = author.type !== constants3.MEDIA_MENTION_MESSAGE;
+                      }
+                      tmp21 = tmp23;
                     }
                     tmp19 = tmp21;
                   }
-                  tmp17 = tmp19;
+                  tmp18 = tmp19;
                 }
-                tmp16 = tmp17;
+                tmp16 = tmp18;
               }
               tmp14 = tmp16;
             }
@@ -55,4 +62,7 @@ export default function canEditMessage(author, id) {
     tmp = tmp3;
   }
   return tmp;
+}
+export function isSocialSdkComponentsMessage(message) {
+  return message.hasFlag(constants.SENT_BY_SOCIAL_LAYER_INTEGRATION) && message.hasFlag(constants.IS_COMPONENTS_V2);
 }

@@ -9,11 +9,11 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8118);
+const SafetyHubConstants = fn(8126);
 ({ SafetyHubAnalyticsActions: hasOwnProperty, SafetyHubLinks: closure_6 } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_9 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch", paddingHorizontal: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionSpeedBump.tsx");
@@ -111,7 +111,7 @@ export default function AppealIngestionSpeedBump(arg0) {
     const obj10 = { variant: "body-xs/normal", children: null };
     const intl6 = tmp2(1114).intl;
     obj10.children = intl6.format(tmp2(1114).t.WMUgCX, {});
-    isDsaEligible = closure_7(tmp2(5831).Text, obj10);
+    isDsaEligible = closure_7(tmp2(5846).Text, obj10);
   }
   const obj11 = { children: null };
   items2[5] = isDsaEligible;

@@ -1,7 +1,7 @@
 // discord_app/modules/parent_tools/native/FamilyCenterModalDataTooltip.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2889 from "../FamilyCenter.messages.js";
+import _modDef2892 from "../FamilyCenter.messages.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import useSubscriptionParentalConsentEnabledDefault from "../hooks/useSubscriptionParentalConsentEnabled.tsx";
@@ -38,10 +38,10 @@ function FamilyCenterModalDataTooltipScreen() {
   const intl = require("util").intl;
   obj = require("useAgeSpecificText");
   const intl2 = require("util").intl;
-  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2889.n6LOrh), intl2.string(_modDef2889.JNLpDZ));
+  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2892.n6LOrh), intl2.string(_modDef2892.JNLpDZ));
   _require = useIsParentExperienceDefault();
   importDefault = useSubscriptionParentalConsentEnabledDefault();
-  const stringResult = intl.string(_modDef2889.n6LOrh);
+  const stringResult = intl.string(_modDef2892.n6LOrh);
   const sortedActivityTypeConfigs = require("FamilyCenterUtils").getSortedActivityTypeConfigs();
   const obj3 = { children: null };
   const obj4 = { children: null };
@@ -80,18 +80,18 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
-  [USER_INTERACTION]: fn(6866).ChatIcon,
-  [USER_CALLED]: fn(12747).PhoneIcon,
-  [USER_ADD]: fn(6025).FriendsIcon,
-  [GUILD_ADD]: fn(15334).ServerGridIcon,
-  [GUILD_INTERACTION]: fn(6868).ThreadIcon,
-  [PURCHASES]: fn(8163).CreditCardIcon,
-  [TOTAL_VOICE_MINUTES]: fn(6049).ClockIcon,
-  [GIFTS]: fn(12749).GiftIcon,
+  [USER_INTERACTION]: fn(6881).ChatIcon,
+  [USER_CALLED]: fn(12813).PhoneIcon,
+  [USER_ADD]: fn(6040).FriendsIcon,
+  [GUILD_ADD]: fn(15371).ServerGridIcon,
+  [GUILD_INTERACTION]: fn(6883).ThreadIcon,
+  [PURCHASES]: fn(8171).CreditCardIcon,
+  [TOTAL_VOICE_MINUTES]: fn(6064).ClockIcon,
+  [GIFTS]: fn(12815).GiftIcon,
 };
 ({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } =
-  fn(8420).TeenActionDisplayType);
-let createStyles = fn(5310);
+  fn(8430).TeenActionDisplayType);
+let createStyles = fn(5315);
 let obj3 = {
   row: {
     display: "flex",
@@ -136,7 +136,7 @@ obj3.header = { marginBottom: nativeDefault.space.PX_4 };
 let obj5 = { marginBottom: nativeDefault.space.PX_4 };
 obj3.icon = { tintColor: nativeDefault.colors.TEXT_BRAND };
 let closure_8 = createStyles.createStyles(obj3);
-createStyles = fn(5310);
+createStyles = fn(5315);
 let obj7 = { container: null, groupHeader: null };
 const obj6 = { tintColor: nativeDefault.colors.TEXT_BRAND };
 obj7.container = { display: "flex", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, width: "100%" };

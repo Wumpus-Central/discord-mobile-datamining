@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/archive/conjureArchiveRequests.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
 import conjureWorkerFetch from "../connection/conjureWorkerFetch.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
@@ -36,7 +36,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -100,7 +100,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
           return obj;
         } else {
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c6 = tmp;
@@ -153,13 +153,13 @@ export function describeImportFailure(importError) {
   }
   if (409 === status) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4451.I94Q7H);
+    let stringResult = intl3.string(_modDef4454.I94Q7H);
   } else if (400 === status) {
     const intl2 = util.intl;
-    stringResult = intl2.string(_modDef4451.ZXWxwN);
+    stringResult = intl2.string(_modDef4454.ZXWxwN);
   } else {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4451["Q+l4Hv"]);
+    stringResult = intl.string(_modDef4454["Q+l4Hv"]);
   }
   return stringResult;
 }

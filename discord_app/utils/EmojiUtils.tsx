@@ -9,9 +9,9 @@ import EmojiPackStore from "../modules/emojis/default_emojis/EmojiPackStore.tsx"
 import PermissionStore from "../stores/PermissionStore.tsx";
 import UserStore from "../stores/UserStore.tsx";
 
-const PremiumTypeUtils = currentUser(2115);
-const CreatorMonetizationRestrictionsUtils = currentUser(5235);
-const RoleSubscriptionEmojiUtils = currentUser(5264);
+const PremiumTypeUtils = currentUser(2116);
+const CreatorMonetizationRestrictionsUtils = currentUser(5240);
+const RoleSubscriptionEmojiUtils = currentUser(5269);
 require = fn;
 function getEmojiUnavailableReason(forceIncludeExternalGuilds) {
   ({ emoji, channel, guildId } = forceIncludeExternalGuilds);
@@ -182,10 +182,10 @@ let closure_21 = async function _getEmojiColors() {
   await EmojiUtilsPlatformedDefault.getEmojiColors(closure_0);
   return value;
 };
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({ isGuildTextChannelType: hasOwnProperty, isGuildVocalChannelType: closure_6 } = ChannelRecord);
 const Permissions = fn(1071).Permissions;
-const EmojiConstants = fn(1393);
+const EmojiConstants = fn(1394);
 ({
   EMOJI_MAX_FILESIZE: closure_10,
   EMOJI_MAX_LENGTH: closure_11,
@@ -193,7 +193,7 @@ const EmojiConstants = fn(1393);
   EmojiDisabledReasons,
 } = EmojiConstants);
 ({ EmojiIntention: closure_14, isExternalEmojiAllowedForIntention: closure_15 } = EmojiConstants);
-const PremiumTypes = fn(1392).PremiumTypes;
+const PremiumTypes = fn(1393).PremiumTypes;
 const items = [,];
 ({ PREMIUM_LOCKED: arr[0], ROLE_SUBSCRIPTION_LOCKED: arr[1] } = EmojiDisabledReasons);
 const set = new Set(items);

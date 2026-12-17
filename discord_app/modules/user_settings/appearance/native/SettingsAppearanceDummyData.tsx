@@ -1,19 +1,19 @@
 // discord_app/modules/user_settings/appearance/native/SettingsAppearanceDummyData.tsx
 import Constants from "../../../../Constants.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef15487 from "../../../../../_runtime/metro/15487__.js";
-import _modDef15532 from "../../../../../_runtime/metro/15532__.js";
-import _modDef17560 from "../../../../../_runtime/metro/17560__.js";
-import _modDef17561 from "../../../../../_runtime/metro/17561__.js";
-import _modDef17562 from "../../../../../_runtime/metro/17562__.js";
-import _modDef17563 from "../../../../../_runtime/metro/17563__.js";
-import _modDef17564 from "../../../../../_runtime/metro/17564__.js";
-import _modDef17565 from "../../../../../_runtime/metro/17565__.js";
-import _modDef17566 from "../../../../../_runtime/metro/17566__.js";
-import _modDef17567 from "../../../../../_runtime/metro/17567__.js";
-import _modDef17568 from "../../../../../_runtime/metro/17568__.js";
-import _modDef17569 from "../../../../../_runtime/metro/17569__.js";
-import _modDef17570 from "../../../../../_runtime/metro/17570__.js";
+import _modDef15524 from "../../../../../_runtime/metro/15524__.js";
+import _modDef15569 from "../../../../../_runtime/metro/15569__.js";
+import _modDef17596 from "../../../../../_runtime/metro/17596__.js";
+import _modDef17597 from "../../../../../_runtime/metro/17597__.js";
+import _modDef17598 from "../../../../../_runtime/metro/17598__.js";
+import _modDef17599 from "../../../../../_runtime/metro/17599__.js";
+import _modDef17600 from "../../../../../_runtime/metro/17600__.js";
+import _modDef17601 from "../../../../../_runtime/metro/17601__.js";
+import _modDef17602 from "../../../../../_runtime/metro/17602__.js";
+import _modDef17603 from "../../../../../_runtime/metro/17603__.js";
+import _modDef17604 from "../../../../../_runtime/metro/17604__.js";
+import _modDef17605 from "../../../../../_runtime/metro/17605__.js";
+import _modDef17606 from "../../../../../_runtime/metro/17606__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const StatusTypes = Constants.StatusTypes;
@@ -27,8 +27,8 @@ export default function _default() {
   obj2.title = intl.string(util.t.B6GPzA);
   const intl2 = util.intl;
   obj2.subtitle = intl2.string(util.t["Tnrh/k"]);
-  obj2.image = _modDef17560;
-  const items1 = [_modDef17561, _modDef17562, _modDef17563, _modDef17564, _modDef17565];
+  obj2.image = _modDef17596;
+  const items1 = [_modDef17597, _modDef17598, _modDef17599, _modDef17600, _modDef17601];
   obj2.avatars = items1;
   const items2 = [obj2];
   const obj3 = { title: null, subtitle: null, kind: "voice-chat", image: null };
@@ -36,7 +36,7 @@ export default function _default() {
   obj3.title = intl3.string(util.t.YAgqmE);
   const intl4 = util.intl;
   obj3.subtitle = intl4.string(util.t["9YJgal"]);
-  obj3.image = _modDef17566;
+  obj3.image = _modDef17602;
   items2[1] = obj3;
   obj.cards = items2;
   items[1] = obj;
@@ -55,7 +55,7 @@ export default function _default() {
   obj4.title = intl6.string(util.t["mK5Zd+"]);
   const intl7 = util.intl;
   obj4.preview = intl7.string(util.t.cvvVUV);
-  obj4.avatar1 = _modDef17567;
+  obj4.avatar1 = _modDef17603;
   items[2] = obj4;
   const obj5 = {
     id: "4",
@@ -73,8 +73,8 @@ export default function _default() {
   obj5.title = intl9.string(util.t.FpJH9k);
   const intl10 = util.intl;
   obj5.preview = intl10.string(util.t.F1WIrQ);
-  obj5.avatar1 = _modDef17568;
-  obj5.avatar2 = _modDef17569;
+  obj5.avatar1 = _modDef17604;
+  obj5.avatar2 = _modDef17605;
   items[3] = obj5;
   const obj6 = {
     id: "5",
@@ -91,7 +91,7 @@ export default function _default() {
   obj6.title = intl12.string(util.t.PHbyD7);
   const intl13 = util.intl;
   obj6.preview = intl13.string(util.t.GSuP1s);
-  obj6.avatar1 = _modDef15532;
+  obj6.avatar1 = _modDef15569;
   obj6.status = StatusTypes.IDLE;
   items[4] = obj6;
   const obj7 = {
@@ -109,8 +109,8 @@ export default function _default() {
   obj7.title = intl15.string(util.t["0HGnUV"]);
   const intl16 = util.intl;
   obj7.preview = intl16.string(util.t["VYL+vm"]);
-  obj7.avatar1 = _modDef15487;
-  obj7.avatar2 = _modDef17563;
+  obj7.avatar1 = _modDef15524;
+  obj7.avatar2 = _modDef17599;
   items[5] = obj7;
   const obj8 = { id: "10", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null };
   const intl17 = util.intl;
@@ -119,7 +119,7 @@ export default function _default() {
   obj8.title = intl18.string(util.t["z+f+zN"]);
   const intl19 = util.intl;
   obj8.preview = intl19.string(util.t.Wy2xnv);
-  obj8.avatar1 = _modDef17569;
+  obj8.avatar1 = _modDef17605;
   items[6] = obj8;
   const obj9 = {
     id: "11",
@@ -136,8 +136,8 @@ export default function _default() {
   obj9.title = intl21.string(util.t["AYOqO/"]);
   const intl22 = util.intl;
   obj9.preview = intl22.string(util.t.OrbvPP);
-  obj9.avatar1 = _modDef17564;
-  obj9.avatar2 = _modDef15487;
+  obj9.avatar1 = _modDef17600;
+  obj9.avatar2 = _modDef15524;
   items[7] = obj9;
   const obj10 = {
     id: "12",
@@ -154,7 +154,7 @@ export default function _default() {
   obj10.title = intl24.string(util.t["86rWJp"]);
   const intl25 = util.intl;
   obj10.preview = intl25.string(util.t.dFT4dX);
-  obj10.avatar1 = _modDef17570;
+  obj10.avatar1 = _modDef17606;
   obj10.status = StatusTypes.DND;
   items[8] = obj10;
   const obj11 = { id: "13", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null };
@@ -164,7 +164,7 @@ export default function _default() {
   obj11.title = intl27.string(util.t["z3+vGV"]);
   const intl28 = util.intl;
   obj11.preview = intl28.string(util.t.Zj8Sl1);
-  obj11.avatar1 = _modDef17564;
+  obj11.avatar1 = _modDef17600;
   items[9] = obj11;
   const obj12 = {
     id: "15",
@@ -181,7 +181,7 @@ export default function _default() {
   obj12.title = intl30.string(util.t["8SENG2"]);
   const intl31 = util.intl;
   obj12.preview = intl31.string(util.t["2ziAWp"]);
-  obj12.avatar1 = _modDef17562;
+  obj12.avatar1 = _modDef17598;
   obj12.status = StatusTypes.DND;
   items[10] = obj12;
   return items;

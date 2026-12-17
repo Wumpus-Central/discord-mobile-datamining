@@ -1,7 +1,7 @@
 // discord_app/modules/guild_settings/native/GuildSettingsModal.tsx
 import util from "../../../intl/index.native.tsx";
 import discord_common_AnalyticsUtils from "../../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import _modDef2695 from "../../game_organizations/GameOrganizations.messages.js";
+import _modDef2698 from "../../game_organizations/GameOrganizations.messages.js";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import GuildSettingsActionCreatorsDefault from "../GuildSettingsActionCreators.tsx";
 import GuildSettingsModalChannelsActionCreatorsDefault from "../GuildSettingsModalChannelsActionCreators.tsx";
@@ -303,7 +303,7 @@ export default function GuildSettingsModal() {
       obj3[constants.VANITY_URL] = obj32;
       const obj33 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_LINKED_GAME_ORGANIZATION, title: null, render: null };
       const intl29 = util.intl;
-      obj33.title = intl29.string(_modDef2695["81y3Y1"]);
+      obj33.title = intl29.string(_modDef2698["81y3Y1"]);
       obj33.render = function render() {
         obj = {};
         const merged = Object.assign(obj);

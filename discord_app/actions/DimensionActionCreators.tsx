@@ -25,10 +25,10 @@ export default {
     }
     DispatcherDefault.dispatch({ type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId, scrollTop, channelIds: items });
   },
-  channelListScrollTo(guildId, dMFromUserId) {
+  channelListScrollTo(result3, dMFromUserId) {
     DispatcherDefault.dispatch({
       type: "UPDATE_CHANNEL_LIST_DIMENSIONS",
-      guildId,
+      guildId: result3,
       scrollTo: dMFromUserId,
       channelIds: [],
     });

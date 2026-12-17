@@ -65,21 +65,21 @@ function UsernameStatusMessage(arg0) {
   return tmp6;
 }
 let closure_3 = ["username"];
-const RegistrationUIStore = fn(18338);
+const RegistrationUIStore = fn(18377);
 ({ setRegistrationErrors: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_12 = createStyles.createStyles({ status: { width: "90%" }, inputHint: { width: "100%" } });
 let obj2 = { entering: null, exiting: null };
-const FadeIn = fn(1660).FadeIn;
+const FadeIn = fn(1661).FadeIn;
 obj2.entering = FadeIn.duration(300);
-const FadeOut = fn(1660).FadeOut;
+const FadeOut = fn(1661).FadeOut;
 obj2.exiting = FadeOut.duration(300);
 let obj3 = { layout: null };
-const LinearTransition = fn(1660).LinearTransition;
-const Easing = fn(1660).Easing;
-obj3.layout = LinearTransition.easing(Easing.inOut(fn(1660).Easing.quad)).duration(300);
+const LinearTransition = fn(1661).LinearTransition;
+const Easing = fn(1661).Easing;
+obj3.layout = LinearTransition.easing(Easing.inOut(fn(1661).Easing.quad)).duration(300);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterUsernameInput.tsx");
 
@@ -158,14 +158,14 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   let str2;
-  if (type === tmp14(16862).NameValidationState.ERROR) {
+  if (type === tmp14(16898).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: null };
   obj3.status = str2;
   obj3.submitBehavior = submitBehavior;
   const items3 = [
-    closure_9(setUsername(7040).TextInput, obj3),
+    closure_9(setUsername(7055).TextInput, obj3),
     closure_9(UsernameStatusMessage, { usernameStatus, isUsernameFocused: tmp5[0] }),
   ];
   obj6.children = items3;

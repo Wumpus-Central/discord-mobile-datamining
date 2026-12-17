@@ -1,10 +1,10 @@
 // discord_app/modules/messages/native/renderer/row_data/embeds/coded_links/GameOrganizationInviteEmbed.tsx
 import nativeDefault from "../../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../../intl/index.native.tsx";
-import _modDef2693 from "../../../../../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2696 from "../../../../../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
 import ColorUtils from "../../../../../../../utils/ColorUtils.tsx";
-import _modDef6831 from "../../../../../../../../_runtime/metro/06831__.js";
-import _modDef7522 from "../../../../../../../../_runtime/metro/07522__.js";
+import _modDef6846 from "../../../../../../../../_runtime/metro/06846__.js";
+import _modDef7537 from "../../../../../../../../_runtime/metro/07537__.js";
 import RowGeneratorStyleSheet from "../../../RowGeneratorStyleSheet.tsx";
 import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
 import renderer_EmbedUtils from "../../../EmbedUtils.tsx";
@@ -12,18 +12,18 @@ import getGameOrganizationInviteCtaStateDefault from "../../../../../../game_org
 import canGoToGameOrganizationGuildDefault from "../../../../../../game_organization_invites/canGoToGameOrganizationGuild.tsx";
 import isGameOrganizationFullDefault from "../../../../../../game_organizations/isGameOrganizationFull.tsx";
 import getGameOrganizationGameDisplay from "../../../../../../game_organizations/getGameOrganizationGameDisplay.tsx";
-import _modDef12346 from "../../../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
+import _modDef12357 from "../../../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
 import GameOrganizationInviteStore from "../../../../../../game_organization_invites/GameOrganizationInviteStore.tsx";
 import GameOrganizationApplicationConfigStore from "../../../../../../game_organizations/GameOrganizationApplicationConfigStore.tsx";
 import GameOrganizationGameStore from "../../../../../../game_organizations/GameOrganizationGameStore.tsx";
 import GuildStore from "../../../../../../../stores/GuildStore.tsx";
 
 require = fn;
-const CodedLinkExtendedType = fn(13094).CodedLinkExtendedType;
-const GameOrganizationInviteConstants = fn(11667);
+const CodedLinkExtendedType = fn(13159).CodedLinkExtendedType;
+const GameOrganizationInviteConstants = fn(11677);
 ({ GameOrganizationDisplayNouns: closure_8, GameOrganizationInviteStates: closure_9 } =
   GameOrganizationInviteConstants);
-const InviteTypes = fn(5942).InviteTypes;
+const InviteTypes = fn(5958).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/coded_links/GameOrganizationInviteEmbed.tsx",
@@ -45,18 +45,18 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         const merged1 = Object.assign(obj3);
         const intl2 = util.intl;
         const obj5 = { displayNoun: constants.GUILD };
-        obj4.headerText = intl2.formatToPlainString(_modDef2693["jKi+kc"], obj5);
+        obj4.headerText = intl2.formatToPlainString(_modDef2696["jKi+kc"], obj5);
         const intl3 = util.intl;
-        obj4.titleText = intl3.string(_modDef2693["2/aTr2"]);
+        obj4.titleText = intl3.string(_modDef2696["2/aTr2"]);
         const intl4 = util.intl;
         const obj6 = { displayNoun: constants.GUILD };
-        obj4.subtitle = intl4.formatToPlainString(_modDef2693["L/fHgw"], obj6);
+        obj4.subtitle = intl4.formatToPlainString(_modDef2696["L/fHgw"], obj6);
         const internal3 = nativeDefault.internal;
         obj4.titleColor = RowGeneratorStyleSheet.processColorOrThrow(
           internal3.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL),
         );
         obj4.showInvalidIcon = true;
-        obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7522);
+        obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7537);
         obj4.embedCanBeTapped = false;
         obj4.canBeAccepted = false;
         return obj4;
@@ -86,10 +86,10 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         const merged2 = Object.assign(obj3);
         const intl6 = util.intl;
         const obj9 = { displayNoun };
-        obj8.headerText = intl6.formatToPlainString(_modDef2693["jKi+kc"], obj9);
+        obj8.headerText = intl6.formatToPlainString(_modDef2696["jKi+kc"], obj9);
         ({ name: obj16.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = _modDef12346;
+          iconUrl = _modDef12357;
         }
         obj8.thumbnailUrl = iconUrl;
         obj8.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;
@@ -107,12 +107,12 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
           if (null != maxMembers) {
             const intl = util.intl;
             const obj10 = { count: memberCount, max: maxMembers };
-            formatToPlainStringResult = intl.formatToPlainString(_modDef2693.VuENGl, obj10);
+            formatToPlainStringResult = intl.formatToPlainString(_modDef2696.VuENGl, obj10);
           }
         }
         obj8.memberCountText = formatToPlainStringResult;
         const tmp26Result5 = getGameOrganizationGameDisplay;
-        obj8.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6831);
+        obj8.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6846);
         const description = organization.description;
         obj8.bodyText = description;
         const tmp26Result6 = renderer_EmbedUtils;

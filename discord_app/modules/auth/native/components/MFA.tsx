@@ -19,11 +19,11 @@ export default function ConnectedMFA() {
     obj = {};
   }
   ({ inContainer, isMultiAccount } = obj);
-  const navigation = isMultiAccount(1507).useNavigation();
+  const navigation = isMultiAccount(1508).useNavigation();
   if (inContainer) {
-    inContainer = navigation(7395)();
+    inContainer = navigation(7410)();
   }
-  const obj2 = isMultiAccount(1507);
+  const obj2 = isMultiAccount(1508);
   items = [AuthenticationStore];
   const items1 = [isMultiAccount];
   const stateFromStores = isMultiAccount(504).useStateFromStores(
@@ -68,7 +68,7 @@ export default function ConnectedMFA() {
       tmp13 = obj4;
     }
     obj3.headerRightContainerStyle = tmp13;
-    return jsx(isMultiAccount(17966).MFAModal, obj3);
+    return jsx(isMultiAccount(18002).MFAModal, obj3);
   } else {
     const tmpResult2 = isMultiAccount(1362);
     tmp4(575).space;

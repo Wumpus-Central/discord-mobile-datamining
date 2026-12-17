@@ -34,6 +34,32 @@ export function transitionToChannel(id, openTextInVoiceIfVoiceChannel) {
     const CHANNELResult = Routes.CHANNEL(guildIdForGenericRedirect, channel.id);
   }
 }
+export function transitionToChannelFromDirectNavigation(id2, openTextInVoiceIfVoiceChannel) {
+  const channel = ChannelStore.getChannel(id2);
+  if (null != channel) {
+    const guildIdForDirectNavigation = useGuildIdForChannelRoute.getGuildIdForDirectNavigation(
+      channel,
+      "transitionToChannelFromDirectNavigation",
+    );
+    preloadChannelDefault(channel.guild_id, channel.id);
+    const obj = { openChannel: true };
+    const obj3 = router_utils;
+    const merged = Object.assign(openTextInVoiceIfVoiceChannel);
+    obj3.transitionTo(Routes.CHANNEL(guildIdForDirectNavigation, channel.id), obj);
+    let prop;
+    if (openTextInVoiceIfVoiceChannel != null) {
+      prop = openTextInVoiceIfVoiceChannel.openTextInVoiceIfVoiceChannel;
+    }
+    if (prop) {
+      prop = channel.isGuildVocal();
+    }
+    if (prop) {
+      ChannelRTCActionCreatorsDefault.updateChatOpen(channel.id, true);
+      const tmp5Result = ChannelRTCActionCreatorsDefault;
+    }
+    return guildIdForDirectNavigation;
+  }
+}
 export function transitionToThread(channel, arg1) {
   _modDef38(null != channel.parent_id, "Thread must have a parent ID.");
   const guildIdForGenericRedirect = useGuildIdForChannelRoute.getGuildIdForGenericRedirect(channel);
@@ -94,6 +120,16 @@ export function transitionToMessage(id, id2, arg2) {
     obj2.transitionTo(Routes.CHANNEL(guildIdForGenericRedirect, channel.id, id2), obj3);
     const CHANNELResult = Routes.CHANNEL(guildIdForGenericRedirect, channel.id, id2);
   }
+}
+export function transitionToMessageFromDirectNavigation(id, arg1, arg2) {
+  const guildIdForDirectNavigation = useGuildIdForChannelRoute.getGuildIdForDirectNavigation(
+    id,
+    "transitionToMessageFromDirectNavigation",
+  );
+  const obj2 = router_utils;
+  const obj3 = { openChannel: true };
+  const merged = Object.assign(arg2);
+  obj2.transitionTo(Routes.CHANNEL(guildIdForDirectNavigation, id.id, arg1), obj3);
 }
 export function transitionToStaticChannelRoute(guildId, channelId, arg2) {
   const obj = router_utils;

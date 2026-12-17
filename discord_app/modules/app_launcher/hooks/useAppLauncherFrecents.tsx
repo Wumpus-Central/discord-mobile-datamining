@@ -99,12 +99,12 @@ function useFrecentApps(onlyActivityApps) {
     return found2;
   }, items5);
 }
-const FetchState = fn(7679).FetchState;
-const WATCH_YOUTUBE_PROD_APP_ID = fn(2151).WATCH_YOUTUBE_PROD_APP_ID;
-const ApplicationCommandConstants = fn(6800);
+const FetchState = fn(7694).FetchState;
+const WATCH_YOUTUBE_PROD_APP_ID = fn(2152).WATCH_YOUTUBE_PROD_APP_ID;
+const ApplicationCommandConstants = fn(6815);
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
 let filters = { commandTypes: null };
-let items = [fn(2124).ApplicationCommandType.CHAT, fn(2124).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2125).ApplicationCommandType.CHAT, fn(2125).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 filters.commandTypes = items;
 const options = {
   placeholderCount: 0,

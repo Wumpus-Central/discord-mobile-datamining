@@ -1,7 +1,7 @@
 // discord_app/actions/native/EmailVerificationModalActionCreators.tsx
 import Constants from "../../Constants.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../_runtime/02127_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../ModalActionCreators.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -19,7 +19,7 @@ export default {
       AnalyticsUtilsDefault.track(AnalyticEvents.USER_ACCOUNT_EMAIL_CHANGE_ATTEMPTED);
     }
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(6953, dependencyMap.paths),
+      asyncRequireImpl(6968, dependencyMap.paths),
       { isChangeEmail: flag },
       EMAIL_VERIFICATION_MODAL_KEY,
     );

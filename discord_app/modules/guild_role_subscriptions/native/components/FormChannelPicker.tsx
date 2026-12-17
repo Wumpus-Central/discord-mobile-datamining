@@ -1,5 +1,5 @@
 // discord_app/modules/guild_role_subscriptions/native/components/FormChannelPicker.tsx
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useChannelNameDefault from "../../../channel/useChannelName.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -19,13 +19,13 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    let TextIcon = tmp(17517).getChannelIconComponentOrDefault(stateFromStores);
-    const tmpResult = tmp(17517);
+    let TextIcon = tmp(17553).getChannelIconComponentOrDefault(stateFromStores);
+    const tmpResult = tmp(17553);
   } else {
-    TextIcon = tmp(6875).TextIcon;
+    TextIcon = tmp(6890).TextIcon;
   }
   let obj2 = {
-    icon: jsx(channelId(6927).TableRow.Icon, { IconComponent: TextIcon }),
+    icon: jsx(channelId(6942).TableRow.Icon, { IconComponent: TextIcon }),
     label: null,
     arrow: true,
     onPress: null,
@@ -34,7 +34,7 @@ export default function FormChannelPicker(channelId) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp(1114).intl;
     obj3.children = intl.string(tmp(1114).t.r2ptsz);
-    tmp5Result = jsx(tmp(5831).Text, { variant: "body-md/medium", color: "text-muted", children: null });
+    tmp5Result = jsx(tmp(5846).Text, { variant: "body-md/medium", color: "text-muted", children: null });
   }
   obj2.label = tmp5Result;
   obj2.onPress = function handleSelectChannel() {
@@ -46,10 +46,10 @@ export default function FormChannelPicker(channelId) {
     }
     obj2.selectedChannelId = id;
     obj2.onChannelSelected = onChannelSelected;
-    obj.openLazy(asyncRequireImpl(21134, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(21178, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
   };
-  return jsx(channelId(6927).TableRow, {
-    icon: jsx(channelId(6927).TableRow.Icon, { IconComponent: TextIcon }),
+  return jsx(channelId(6942).TableRow, {
+    icon: jsx(channelId(6942).TableRow.Icon, { IconComponent: TextIcon }),
     label: null,
     arrow: true,
     onPress: null,

@@ -75,14 +75,14 @@ function TieredTenureBadgeItem(arg0) {
   return tmp9Result;
 }
 const View = fn(17).View;
-const PremiumConstants = fn(1392);
+const PremiumConstants = fn(1393);
 ({ PremiumTypes: closure_6, TieredTenureBadge: metroImportDefault } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const TIERED_TENURE_BADGE_ACTION_SHEET = "TIERED_TENURE_BADGE_ACTION_SHEET";
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   headerContainer: { paddingHorizontal: 24, alignItems: "center" },
   title: { marginTop: 8, paddingHorizontal: 12, textAlign: "center" },
@@ -118,10 +118,6 @@ const result = size.fileFinishedImporting(
 
 export default function TieredTenureBadgeActionSheet(userId) {
   userId = userId.userId;
-  let flag = userId.shouldShowCTA;
-  if (flag === undefined) {
-    flag = true;
-  }
   let tieredTenureBadgeDataForUser;
   const tmp = closure_13();
   importDefault = tmp;
@@ -239,6 +235,7 @@ export default function TieredTenureBadgeActionSheet(userId) {
     obj14.text = intl4.string(tmp2(tmp3[13]).t.hvVgAZ);
     obj14.onPress = callback;
     obj13.children = closure_10(tmp11Result, obj14);
+    let tmp27 = obj13;
   } else {
     const obj15 = { loading, text: null, onPress: null };
     const intl3 = tmp2(tmp3[13]).intl;
@@ -252,13 +249,10 @@ export default function TieredTenureBadgeActionSheet(userId) {
     obj15.text = string2Result;
     obj15.onPress = onPress;
     obj13.children = closure_10(tmp11Result, obj15);
+    tmp27 = obj13;
   }
   const tmp19Result = closure_11(View, obj9);
-  let tmp29;
-  if (flag) {
-    tmp29 = tmp21Result;
-  }
-  const obj16 = { scrollable: true, startExpanded: true, footer: tmp29, children: null };
+  const obj16 = { scrollable: true, startExpanded: true, footer: closure_10(View, tmp27), children: null };
   const obj17 = { contentContainerStyle: null, children: null };
   const items5 = [tmp.container, { paddingBottom: bottom + 64 }];
   obj17.contentContainerStyle = items5;

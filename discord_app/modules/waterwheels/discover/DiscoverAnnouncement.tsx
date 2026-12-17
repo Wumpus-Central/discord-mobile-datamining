@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/discover/DiscoverAnnouncement.tsx
 import DurationsDefault from "../../../utils/Durations.tsx";
-import _modDef2176 from "../../../../_runtime/metro/02176__.js";
+import _modDef2177 from "../../../../_runtime/metro/02177__.js";
 import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment.tsx";
 import parseWaterwheelsCard from "../cards/parseWaterwheelsCard.tsx";
 import WaterwheelsCardTypes from "../cards/WaterwheelsCardTypes.tsx";
@@ -42,7 +42,7 @@ export function parseDiscoverAnnouncement(announcement) {
                               if (typeof layout.timestamp === "string") {
                                 tmp3Result = null;
                                 if (obj4.test(layout.timestamp)) {
-                                  tmp3Result = _modDef2176(layout.timestamp, _modDef2176.ISO_8601, true);
+                                  tmp3Result = _modDef2177(layout.timestamp, _modDef2177.ISO_8601, true);
                                 }
                                 obj4 = /(?:Z|[\+\x2D]00(?::?00)?)$/;
                               }

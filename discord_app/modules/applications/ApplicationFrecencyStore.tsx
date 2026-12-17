@@ -28,7 +28,7 @@ function handleUserSettingsProtoStoreChange() {
   );
 }
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-let items = [fn(2124).ApplicationCommandType.CHAT, fn(2124).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2125).ApplicationCommandType.CHAT, fn(2125).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 let global = { pendingUsages: [] };
 let obj = {
   computeBonus() {

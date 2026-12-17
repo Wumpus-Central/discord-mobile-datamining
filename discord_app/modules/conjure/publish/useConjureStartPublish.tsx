@@ -10,13 +10,13 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-function reviewBlocked(projectId, busy) {
+function reviewBlocked(id, busy) {
   let approvalPendingResult = true === busy.busy;
   if (!approvalPendingResult) {
-    approvalPendingResult = useConjurePublishAction.approvalPending(projectId);
+    approvalPendingResult = useConjurePublishAction.approvalPending(id);
   }
   if (!approvalPendingResult) {
-    approvalPendingResult = ConjurePublishStatusStore.isProjectPublishing(projectId);
+    approvalPendingResult = ConjurePublishStatusStore.isProjectPublishing(id);
   }
   return approvalPendingResult;
 }
@@ -57,7 +57,7 @@ let closure_11 = async function _startConjurePublish() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -106,30 +106,30 @@ let closure_11 = async function _startConjurePublish() {
         if (!tmp11) {
           c6 = 3;
         } else if (
-          !(function needsReview(projectId, busy) {
-            project = project.getProject(projectId);
+          !(function needsReview(id, busy) {
+            project = project.getProject(id);
             if (null != project) {
               let approvalPendingResult = true === busy.busy;
               if (!approvalPendingResult) {
-                approvalPendingResult = projectId(10948).approvalPending(projectId);
-                const obj2 = projectId(10948);
+                approvalPendingResult = projectId(10958).approvalPending(id);
+                const obj2 = projectId(10958);
               }
               if (!approvalPendingResult) {
-                approvalPendingResult = closure_1_7.isProjectPublishing(projectId);
+                approvalPendingResult = closure_1_7.isProjectPublishing(id);
               }
               if (!approvalPendingResult) {
-                const publishStatus = closure_1_7.getPublishStatus(projectId);
+                const publishStatus = closure_1_7.getPublishStatus(id);
                 guild = null;
                 if (null != project.guild_id) {
                   guild = guild.getGuild(project.guild_id);
                 }
-                const result = projectId(7922).conjureAllowableBotPermissions(
+                const result = projectId(7938).conjureAllowableBotPermissions(
                   project,
                   guild,
-                  project.getIntegrationStatus(projectId),
+                  project.getIntegrationStatus(id),
                 );
-                const obj3 = projectId(7922);
-                let tmp13 = null != projectId(19344).conjurePublishReviewReason(project, publishStatus, result);
+                const obj3 = projectId(7938);
+                let tmp13 = null != projectId(12569).conjurePublishReviewReason(project, publishStatus, result);
                 if (!tmp13) {
                   let safetyHold;
                   if (publishStatus != null) {
@@ -141,22 +141,22 @@ let closure_11 = async function _startConjurePublish() {
                     if (publishStatus != null) {
                       views = publishStatus.views;
                     }
-                    let result1 = projectId(19345).conjureViewPlacementNeeded(views);
+                    let result1 = projectId(19379).conjureViewPlacementNeeded(views);
                     if (!result1) {
                       let views1;
                       if (publishStatus != null) {
                         views1 = publishStatus.views;
                       }
                       const obj4 = { personal: "user" === project.install_scope };
-                      result1 = projectId(19343).conjurePendingViewPlacementDiffers(
+                      result1 = projectId(19378).conjurePendingViewPlacementDiffers(
                         views1,
-                        pending.getPending(projectId),
+                        pending.getPending(id),
                         obj4,
                       );
-                      const tmp8Result4 = projectId(19343);
+                      const tmp8Result4 = projectId(19378);
                     }
                     tmp15 = result1;
-                    const tmp8Result3 = projectId(19345);
+                    const tmp8Result3 = projectId(19379);
                   }
                   tmp13 = tmp15;
                 }

@@ -11,7 +11,9 @@ export default function getChannelIdForEmbeddedSurface(type) {
       if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
         if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-            const OVERLAY = EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
+            if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
+              const OVERLAY = EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
+            }
           }
         }
       }
@@ -28,7 +30,9 @@ export function getProxyTicketChannelId(surface) {
       if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
         if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-            const OVERLAY = EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
+            if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
+              const OVERLAY = EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
+            }
           }
         }
       }

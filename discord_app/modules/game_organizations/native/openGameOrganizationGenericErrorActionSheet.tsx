@@ -1,0 +1,14 @@
+// discord_app/modules/game_organizations/native/openGameOrganizationGenericErrorActionSheet.tsx
+import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
+import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
+import GameOrganizationsConstants from "../GameOrganizationsConstants.tsx";
+import size from "../../../../_runtime/metro/00002__.js";
+
+let closure_3 = GameOrganizationsConstants.GAME_ORGANIZATION_GENERIC_ERROR_ACTION_SHEET_KEY;
+const result = size.fileFinishedImporting(
+  "modules/game_organizations/native/openGameOrganizationGenericErrorActionSheet.tsx",
+);
+
+export default function openGameOrganizationGenericErrorActionSheet(arg0) {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(21003, dependencyMap.paths), closure_3, arg0);
+}

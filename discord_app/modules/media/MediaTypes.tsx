@@ -79,6 +79,7 @@ export function toUnfurledMediaItem(media) {
     loadingState: media.loading_state,
     contentScanMetadata: null,
     flags: null,
+    attachmentId: null,
   };
   let tmp;
   if (null != media.content_scan_metadata) {
@@ -92,6 +93,7 @@ export function toUnfurledMediaItem(media) {
     num = 0;
   }
   size.flags = num;
+  size.attachmentId = media.attachment_id;
   return size;
 }
 export { messageAttachmentToUnfurledMediaItem };

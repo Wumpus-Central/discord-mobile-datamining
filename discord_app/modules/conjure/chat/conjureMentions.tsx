@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/chat/conjureMentions.tsx
-import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
 import UserUtils from "../../../utils/UserUtils.tsx";
 import conjureMessageAuthors from "conjureMessageAuthors.tsx";
 import conjureFileMentions from "conjureFileMentions.tsx";
@@ -180,32 +180,32 @@ export function useRequestConjureMentionedUsers(text) {
   );
 }
 export function withConjureMentionNames(text) {
-  const f119785 = (arg0) => user.getUser(arg0);
-  const f119786 = (arg0) => attachment.getAttachment(arg0);
+  const f120073 = (arg0) => user.getUser(arg0);
+  const f120074 = (arg0) => attachment.getAttachment(arg0);
   return text.replace(closure_6, (arg0, arg1, arg2) => {
     if (null == arg1) {
       let str2 = arg2;
       if (arg2 == null) {
         str2 = "";
       }
-      const tmp7Result = f138456(str2);
+      const tmp7Result = f138798(str2);
       let name;
       if (tmp7Result != null) {
         name = tmp7Result.name;
       }
       if (name == null) {
         const intl = closure_0(1114).intl;
-        name = intl.string(_modDef4451.ff9Q4C);
+        name = intl.string(_modDef4454.ff9Q4C);
       }
       const _HermesInternal2 = HermesInternal;
       return "@" + name;
     } else {
       let combined = arg0;
-      const tmp3 = f138455(arg1);
+      const tmp3 = f138797(arg1);
       if (null != tmp3) {
         const _HermesInternal = HermesInternal;
-        combined = "@" + closure_0(5365).getName(tmp3);
-        const obj = closure_0(5365);
+        combined = "@" + closure_0(5370).getName(tmp3);
+        const obj = closure_0(5370);
       }
       return combined;
     }
@@ -218,32 +218,32 @@ export function useConjureMentionNames(text) {
   return require("initialize").useStateFromStores(
     items,
     () => {
-      const f138455 = (arg0) => user.getUser(arg0);
-      const f138456 = (arg0) => attachment.getAttachment(arg0);
+      const f138797 = (arg0) => user.getUser(arg0);
+      const f138798 = (arg0) => attachment.getAttachment(arg0);
       return text.replace(re6, (arg0, arg1, arg2) => {
         if (null == arg1) {
           let str2 = arg2;
           if (arg2 == null) {
             str2 = "";
           }
-          const tmp7Result = f138456(str2);
+          const tmp7Result = f138798(str2);
           let name;
           if (tmp7Result != null) {
             name = tmp7Result.name;
           }
           if (name == null) {
             const intl = closure_0(1114).intl;
-            name = intl.string(_modDef4451.ff9Q4C);
+            name = intl.string(_modDef4454.ff9Q4C);
           }
           const _HermesInternal2 = HermesInternal;
           return "@" + name;
         } else {
           let combined = arg0;
-          const tmp3 = f138455(arg1);
+          const tmp3 = f138797(arg1);
           if (null != tmp3) {
             const _HermesInternal = HermesInternal;
-            combined = "@" + closure_0(5365).getName(tmp3);
-            const obj = closure_0(5365);
+            combined = "@" + closure_0(5370).getName(tmp3);
+            const obj = closure_0(5370);
           }
           return combined;
         }

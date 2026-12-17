@@ -76,7 +76,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -104,9 +104,9 @@ export function useWishlistButtonState(onRemoveSuccess) {
                     const obj6 = { value, done: true };
                     return obj6;
                   } else {
-                    const AccessibilityAnnouncer2 = closure_0(tmp86[9]).AccessibilityAnnouncer;
-                    const intl2 = closure_0(tmp86[10]).intl;
-                    AccessibilityAnnouncer2.announce(intl2.string(closure_0(tmp86[10]).t.DSXOiP));
+                    const AccessibilityAnnouncer2 = closure_0(tmp94[9]).AccessibilityAnnouncer;
+                    const intl2 = closure_0(tmp94[10]).intl;
+                    AccessibilityAnnouncer2.announce(intl2.string(closure_0(tmp94[10]).t.DSXOiP));
                     if (closure_129_3 != null) {
                       closure_129_3();
                     }
@@ -121,7 +121,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
                       c4 = 4;
                       c5 = 1;
                       const obj7 = {
-                        value: tmp4(tmp86[8]).removeSkuFromWishlist(tmp73, skuId, analyticsLocations),
+                        value: tmp4(tmp94[8]).removeSkuFromWishlist(tmp81, skuId, analyticsLocations),
                         done: false,
                       };
                       return obj7;
@@ -131,7 +131,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
                   c3 = 4;
                   c4 = 6;
                   c5 = 1;
-                  const obj8 = { value: tmp4(tmp86[8]).addSkuToWishlist(skuId, analyticsLocations), done: false };
+                  const obj8 = { value: tmp4(tmp94[8]).addSkuToWishlist(skuId, analyticsLocations), done: false };
                   return obj8;
                 }
               }
@@ -139,22 +139,22 @@ export function useWishlistButtonState(onRemoveSuccess) {
               c3 = 0;
               closure_129_8(null);
               closure_129_10(false);
-              throw tmp86;
+              throw tmp94;
             } else if (2 === tmp9) {
               c3 = 0;
               closure_129_8(null);
               closure_129_10(false);
-              throw tmp86;
+              throw tmp94;
             } else if (3 === tmp9) {
               c3 = 1;
-              closure_128_0 = tmp86;
+              closure_128_0 = tmp94;
               if (closure_129_4 != null) {
-                tmp47(closure_128_0);
+                tmp55(closure_128_0);
               }
             } else if (4 !== tmp9) {
               if (5 === tmp9) {
                 c3 = 2;
-                closure_128_1 = tmp86;
+                closure_128_1 = tmp94;
                 if (closure_129_4 != null) {
                   tmp28(closure_128_1);
                 }
@@ -170,9 +170,9 @@ export function useWishlistButtonState(onRemoveSuccess) {
                 return obj;
               } else {
                 if (!closure_129_5) {
-                  const AccessibilityAnnouncer = closure_0(tmp86[9]).AccessibilityAnnouncer;
-                  const intl = closure_0(tmp86[10]).intl;
-                  AccessibilityAnnouncer.announce(intl.string(closure_0(tmp86[10]).t["3T2jbf"]));
+                  const AccessibilityAnnouncer = closure_0(tmp94[9]).AccessibilityAnnouncer;
+                  const intl = closure_0(tmp94[10]).intl;
+                  AccessibilityAnnouncer.announce(intl.string(closure_0(tmp94[10]).t["3T2jbf"]));
                 }
                 if (closure_129_2 != null) {
                   closure_129_2();
@@ -186,15 +186,15 @@ export function useWishlistButtonState(onRemoveSuccess) {
             c3 = 0;
             closure_129_8(null);
             closure_129_10(false);
-          } catch (tmp86) {
+          } catch (tmp94) {
             if (tmp5 === c3) {
               c5 = tmp3;
-              throw tmp86;
-            } else if (tmp2 === tmp88) {
+              throw tmp94;
+            } else if (tmp2 === tmp96) {
               c4 = tmp2;
-            } else if (tmp === tmp88) {
+            } else if (tmp === tmp96) {
               c4 = tmp;
-            } else if (tmp3 === tmp88) {
+            } else if (tmp3 === tmp96) {
               c4 = tmp3;
             } else {
               c4 = tmp6;

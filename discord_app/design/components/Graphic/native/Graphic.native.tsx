@@ -39,40 +39,109 @@ function AnimatedAssetGraphic(fit) {
     </View>
   );
 }
+function IllustrationGraphic(size) {
+  ({ illustration, fit } = size);
+  if (fit === undefined) {
+    fit = "pad";
+  }
+  let DEFAULT_ILLOCON_GRAPHIC_SIZE = size.size;
+  if (DEFAULT_ILLOCON_GRAPHIC_SIZE === undefined) {
+    DEFAULT_ILLOCON_GRAPHIC_SIZE = native.DEFAULT_ILLOCON_GRAPHIC_SIZE;
+  }
+  const tmp3 = closure_7();
+  if (obj.isIlloconComponent(illustration)) {
+    const obj2 = {
+      accessibilityElementsHidden: true,
+      importantForAccessibility: "no-hide-descendants",
+      children: null,
+    };
+    const obj3 = { accessible: false, size: DEFAULT_ILLOCON_GRAPHIC_SIZE };
+    obj2.children = <illustration accessible={false} size={DEFAULT_ILLOCON_GRAPHIC_SIZE} />;
+    let tmp4Result = (
+      <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+        {null}
+      </View>
+    );
+  } else {
+    const obj4 = {
+      style: tmp3.image,
+      accessibilityElementsHidden: true,
+      importantForAccessibility: "no-hide-descendants",
+      children: null,
+    };
+    let str = "contain";
+    if ("crop" === fit) {
+      str = "cover";
+    }
+    size = { accessible: false, width: "100%", height: "100%", resizeMode: str };
+    obj4.children = <illustration accessible={false} width="100%" height="100%" resizeMode={str} />;
+    tmp4Result = (
+      <View style={tmp3.image} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+        {null}
+      </View>
+    );
+  }
+  return tmp4Result;
+}
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const ASPECT_RATIO_MAP = { "21/9": 2.3333333333333335, "16/9": 1.7777777777777777, "6/4": 1.5, "2/1": 2, "1/1": 1 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_7 = createStyles.createStyles({
   container: { width: "100%", justifyContent: "center", alignItems: "center", overflow: "hidden" },
   image: { width: "100%", height: "100%" },
 });
-const size = fn(2);
+let size = fn(2);
 const result = size.fileFinishedImporting("design/components/Graphic/native/Graphic.native.tsx");
 
 export { ASPECT_RATIO_MAP };
 export function Graphic(aspectRatio) {
   let str = aspectRatio.aspectRatio;
   let merged = Object.assign(aspectRatio, Object.assign({ aspectRatio: 0, style: 0 }));
-  [][0] = merged;
-  if (null == str) {
-    const obj = merged(5370);
-    if (obj.isAnimatedAsset(merged)) {
-      let animatedAssetAspectRatio = merged(10889).getAnimatedAssetAspectRatio(merged.animation);
-      const tmp4Result = merged(10889);
+  items = [merged];
+  let graphicOwnAspectRatio;
+  const memo = noop.useMemo(() => {
+    if (obj.isImage(merged)) {
+      const obj2 = {};
+      merged = Object.assign(tmp3);
+      let tmp4 = <ImageGraphic />;
+    } else {
+      if (tmpResult.isRive(tmp3)) {
+        const obj3 = {};
+        const merged1 = Object.assign(tmp3);
+        tmp4 = <RiveGraphic />;
+      } else {
+        if (tmpResult3.isAnimatedAsset(tmp3)) {
+          const obj4 = {};
+          const merged2 = Object.assign(tmp3);
+          tmp4 = <AnimatedAssetGraphic />;
+        } else {
+          tmp4 = null;
+          if (tmpResult4.isIllustration(tmp3)) {
+            const obj5 = {};
+            const merged3 = Object.assign(tmp3);
+            tmp4 = <IllustrationGraphic />;
+          }
+          tmpResult4 = native;
+        }
+        tmpResult3 = native;
+      }
+      tmpResult = GraphicTypes;
     }
-    let obj2 = { style: null, children: null };
-    items = [tmp2.container, ,];
-    let obj3 = { aspectRatio: animatedAssetAspectRatio };
-    items[1] = obj3;
-    items[2] = aspectRatio.style;
-    obj2.style = items;
-    obj2.children = tmp3;
-    return <View style={null}>{null}</View>;
+    return tmp4;
+  }, items);
+  if (null == str) {
+    const obj = merged(5375);
+    graphicOwnAspectRatio = obj.getGraphicOwnAspectRatio(merged);
   }
-  if (str == null) {
-    str = "16/9";
+  if (graphicOwnAspectRatio == null) {
+    if (str == null) {
+      str = "16/9";
+    }
+    graphicOwnAspectRatio = obj[str];
   }
-  animatedAssetAspectRatio = obj[str];
-  tmp2 = closure_7();
+  let obj2 = { style: null, children: memo };
+  const items1 = [closure_7().container, { aspectRatio: graphicOwnAspectRatio }, aspectRatio.style];
+  obj2.style = items1;
+  return <View style={null}>{memo}</View>;
 }

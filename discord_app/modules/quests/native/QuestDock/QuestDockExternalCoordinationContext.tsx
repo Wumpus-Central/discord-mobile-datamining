@@ -6,10 +6,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6176);
+const QuestConstants = fn(6191);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-let closure_5 = fn(17332).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
+let closure_5 = fn(17368).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
 const jsx = fn(21).jsx;
 const SECOND = DurationsDefault.Millis.SECOND;
 let obj = {
@@ -18,12 +18,12 @@ let obj = {
   lastScrollEventSourceId: null,
   questDockOffset: null,
 };
-let ReanimatedHelperTypes = fn(7514);
+let ReanimatedHelperTypes = fn(7529);
 obj.restingQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
 obj.setRestingQuestDockMode = function setRestingQuestDockMode() {};
-ReanimatedHelperTypes = fn(7514);
+ReanimatedHelperTypes = fn(7529);
 obj.lastScrollEventSourceId = ReanimatedHelperTypes.createFakeSharedValue(null);
-ReanimatedHelperTypes = fn(7514);
+ReanimatedHelperTypes = fn(7529);
 obj.questDockOffset = ReanimatedHelperTypes.createFakeSharedValue(0);
 let context = noop.createContext(obj);
 const PlatformUtils = fn(1382);
@@ -44,16 +44,14 @@ export const QuestDockExternalCoordinationContext = context;
 export const QuestDockExternalCoordinationContextProvider = noop.memo(
   function QuestDockExternalCoordinationContextProviderInner(children) {
     sharedValue = sharedValue(sharedValue1[6]).useSharedValue(null);
-    const obj = sharedValue(sharedValue1[6]);
+    let obj = sharedValue(sharedValue1[6]);
     sharedValue1 = sharedValue(sharedValue1[6]).useSharedValue(0);
-    let obj2 = sharedValue(sharedValue1[6]);
+    const obj2 = sharedValue(sharedValue1[6]);
     const sharedValue2 = sharedValue(sharedValue1[6]).useSharedValue(setRestingQuestDockMode.COLLAPSED);
     items = [sharedValue2, sharedValue1];
     setRestingQuestDockMode = sharedValue2.useCallback((mode, creativeId) => {
       const result = sharedValue1.set(0);
-      if (sharedValue2.get() !== mode) {
-        const result1 = sharedValue2.set(mode);
-      }
+      const result1 = sharedValue2.set(mode);
       if (mode !== QuestDockMode.RESET_TO_PREVIOUS) {
         const result2 = QuestActionCreators.updatePrevRestingQuestDockMode(mode, creativeId);
       }
@@ -95,7 +93,7 @@ export function useExternalScrollEventHandler(id) {
     { autoTrackExposure: false },
   ).autoCloseEnabled;
   noop = autoCloseEnabled;
-  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(autoCloseEnabled);
+  const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(autoCloseEnabled);
   c3 = sharedValue;
   items = [autoCloseEnabled, sharedValue];
   const effect = noop.useEffect(() => {
@@ -121,7 +119,7 @@ export function useExternalScrollEventHandler(id) {
     }
   }, []);
   const obj2 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const obj3 = require("../../../../../_runtime/metro/01660__.js");
+  const obj3 = require("../../../../../_runtime/metro/01661__.js");
   const items2 = [c10, restingQuestDockMode];
   _require = undefined;
   [tmp8, tmp9] = items2;
@@ -134,7 +132,7 @@ export function useExternalScrollEventHandler(id) {
   QuestDockExternalCoordinationContextTsx1.__closure = items3;
   QuestDockExternalCoordinationContextTsx1.__workletHash = 4531016347305;
   QuestDockExternalCoordinationContextTsx1.__initData = tmp8;
-  const items4 = [c11, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, callback1];
+  const items4 = [c11, require("../../../../../_runtime/metro/01714__.js").scheduleOnRN, callback1];
   _require = undefined;
   dependencyMap = undefined;
   [tmp10, tmp11, tmp12] = items4;
@@ -152,14 +150,14 @@ export function useExternalScrollEventHandler(id) {
   QuestDockExternalCoordinationContextTsx2.__closure = items5;
   QuestDockExternalCoordinationContextTsx2.__workletHash = 3450868736561;
   QuestDockExternalCoordinationContextTsx2.__initData = tmp10;
-  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     QuestDockExternalCoordinationContextTsx1,
     QuestDockExternalCoordinationContextTsx2,
   );
-  const obj4 = require("../../../../../_runtime/metro/01660__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
-  const tmp2Result = require("../../../../../_runtime/metro/01660__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const obj4 = require("../../../../../_runtime/metro/01661__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  const tmp2Result = require("../../../../../_runtime/metro/01661__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
   c5 = sharedValue2;
   const items6 = [sharedValue2];
   const effect1 = obj.useEffect(() => {
@@ -178,7 +176,7 @@ export function useExternalScrollEventHandler(id) {
     sharedValue1,
     lastScrollEventSourceId,
     id,
-    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01714__.js").scheduleOnRN,
     callback1,
     c9,
     callback,

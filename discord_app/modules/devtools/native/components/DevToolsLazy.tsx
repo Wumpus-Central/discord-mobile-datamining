@@ -1,6 +1,6 @@
 // discord_app/modules/devtools/native/components/DevToolsLazy.tsx
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import NativeUserDefaultsModuleDefault from "../../../../../discord_common/js/packages/rtn-codegen/js/NativeUserDefaultsModule.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import DeveloperExperimentStore from "../../../../stores/DeveloperExperimentStore.tsx";
@@ -11,11 +11,11 @@ const jsx = fn(21).jsx;
 let items = [
   {
     input: "o",
-    modifierFlags: fn(5826).KeyModifierFlags.keyModifierControl,
+    modifierFlags: fn(5841).KeyModifierFlags.keyModifierControl,
     eventName: "keyCommandShowDevTools",
     discoverabilityTitle: "Open DevTools Panel",
     onKeyCommand() {
-      asyncRequireImpl(16654, dependencyMap.paths).then((navigateToDevTools) => {
+      asyncRequireImpl(16690, dependencyMap.paths).then((navigateToDevTools) => {
         navigateToDevTools.navigateToDevTools();
       });
       return true;
@@ -44,10 +44,10 @@ export default function DevToolsLazy() {
     obj = PlatformUtils;
   });
   const obj2 = stateFromStores(504);
-  const keyCommands = stateFromStores(5826).useKeyCommands(stateFromStores ? items : []);
+  const keyCommands = stateFromStores(5841).useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(18325).default, {});
+      return jsx(tmp(18364).default, {});
     }
   }
   return null;

@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/preview/useConjurePreviewBot.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
 import conjureBotPermissions from "../publish/conjureBotPermissions.tsx";
 import useConjurePublishAction from "../publish/useConjurePublishAction.tsx";
 import conjurePreviewBotConnection from "conjurePreviewBotConnection.tsx";
@@ -24,7 +24,7 @@ let closure_11 = async function _retryConjurePreviewBot(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -107,8 +107,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   }
   let usesPreviewAppResult = "guild" === install_scope && null != id.guild_id;
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(5490).usesPreviewApp(id);
-    const obj = id(5490);
+    usesPreviewAppResult = id(5496).usesPreviewApp(id);
+    const obj = id(5496);
   }
   if (usesPreviewAppResult) {
     let tmp7 = "bot" === arg2;
@@ -132,8 +132,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(7887).approvesConjureProjectPermissions(approvable_bot_permissions);
-    const obj2 = id(7887);
+    usesPreviewAppResult = id(7902).approvesConjureProjectPermissions(approvable_bot_permissions);
+    const obj2 = id(7902);
   }
   items = [ConjureConnectionStore];
   const items1 = [id];
@@ -196,12 +196,12 @@ export function conjurePreviewBotInstallFailedMessage(arg0, arg1) {
   if (null != guild) {
     if (PermissionStore.can(Permissions.MANAGE_GUILD, guild)) {
       const intl2 = util.intl;
-      let stringResult = intl2.string(_modDef4451.omAJZf);
+      let stringResult = intl2.string(_modDef4454.omAJZf);
     }
     return stringResult;
   }
   const intl = util.intl;
-  stringResult = intl.string(_modDef4451.ThLkCA);
+  stringResult = intl.string(_modDef4454.ThLkCA);
 }
 export function retryConjurePreviewBot() {
   const self = this;

@@ -1,6 +1,6 @@
 // discord_app/modules/zoom_layout/ZoomLayoutPager.native.tsx
-import _modDef1660 from "../../../_runtime/metro/01660__.js";
-import LegacyBaseButton from "../../../_runtime/07094_LegacyBaseButton.js";
+import _modDef1661 from "../../../_runtime/metro/01661__.js";
+import LegacyBaseButton from "../../../_runtime/07109_LegacyBaseButton.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
 let obj = {};
-let merged = Object.assign(fn(5848).springStandard);
+let merged = Object.assign(fn(5863).springStandard);
 obj.stiffness = 100;
 obj.overshootClamping = true;
 let closure_8 = {
@@ -107,13 +107,13 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   );
   const first = tmp[0];
   closure_16 = tmp[1];
-  const sharedValue = require("../../../_runtime/metro/01660__.js").useSharedValue(first);
-  const obj2 = require("../../../_runtime/metro/01660__.js");
-  const sharedValue1 = require("../../../_runtime/metro/01660__.js").useSharedValue(first);
-  const obj3 = require("../../../_runtime/metro/01660__.js");
-  const sharedValue2 = require("../../../_runtime/metro/01660__.js").useSharedValue(first);
-  const obj4 = require("../../../_runtime/metro/01660__.js");
-  const sharedValue3 = require("../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const sharedValue = require("../../../_runtime/metro/01661__.js").useSharedValue(first);
+  const obj2 = require("../../../_runtime/metro/01661__.js");
+  const sharedValue1 = require("../../../_runtime/metro/01661__.js").useSharedValue(first);
+  const obj3 = require("../../../_runtime/metro/01661__.js");
+  const sharedValue2 = require("../../../_runtime/metro/01661__.js").useSharedValue(first);
+  const obj4 = require("../../../_runtime/metro/01661__.js");
+  const sharedValue3 = require("../../../_runtime/metro/01661__.js").useSharedValue(false);
   let bound = Math.max(num, num + pageCount - 1);
   items = [onPageChanged];
   const callback = noop.useCallback((arg0) => {
@@ -124,7 +124,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   }, items);
   let items1 = [
     c8,
-    require("../../../_runtime/metro/01660__.js").cancelAnimation,
+    require("../../../_runtime/metro/01661__.js").cancelAnimation,
     sharedValue1,
     sharedValue3,
     onEndDrag,
@@ -169,7 +169,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
     num,
     bound,
     sharedValue,
-    require("../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../_runtime/metro/01714__.js").scheduleOnRN,
     callback,
     isPaging,
     onMomentumBegin,
@@ -541,7 +541,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
     }
     return tmpResult;
   }, items8);
-  const obj5 = require("../../../_runtime/metro/01660__.js");
+  const obj5 = require("../../../_runtime/metro/01661__.js");
   let items9 = [closure_16, sharedValue1];
   _require = undefined;
   [tmp38, tmp39] = items9;
@@ -576,11 +576,11 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   ZoomLayoutPagerNativeTsx10.__closure = items12;
   ZoomLayoutPagerNativeTsx10.__workletHash = 6537398792622;
   ZoomLayoutPagerNativeTsx10.__initData = tmp40;
-  const animatedReaction = require("../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../_runtime/metro/01661__.js").useAnimatedReaction(
     ZoomLayoutPagerNativeTsx9,
     ZoomLayoutPagerNativeTsx10,
   );
-  const tmp3Result = require("../../../_runtime/metro/01660__.js");
+  const tmp3Result = require("../../../_runtime/metro/01661__.js");
   const items13 = [sharedValue1, selectedPage, isPaging];
   _require = undefined;
   c1 = undefined;
@@ -627,7 +627,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   ZoomLayoutPagerNativeTsx12.__closure = items16;
   ZoomLayoutPagerNativeTsx12.__workletHash = 13333240995776;
   ZoomLayoutPagerNativeTsx12.__initData = tmp48;
-  const animatedReaction1 = require("../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction1 = require("../../../_runtime/metro/01661__.js").useAnimatedReaction(
     ZoomLayoutPagerNativeTsx11,
     ZoomLayoutPagerNativeTsx12,
   );
@@ -668,7 +668,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
     const size = { position: "absolute", top: 0, width, height };
     return size;
   }, items19);
-  const tmp3Result3 = require("../../../_runtime/metro/01660__.js");
+  const tmp3Result3 = require("../../../_runtime/metro/01661__.js");
   const items20 = [sharedValue3, sharedValue1];
   _require = undefined;
   [tmp56, tmp57] = items20;
@@ -686,9 +686,9 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   ZoomLayoutPagerNativeTsx13.__closure = items21;
   ZoomLayoutPagerNativeTsx13.__workletHash = 935818257811;
   ZoomLayoutPagerNativeTsx13.__initData = tmp56;
-  closure_26 = require("../../../_runtime/metro/01660__.js").useAnimatedStyle(ZoomLayoutPagerNativeTsx13);
+  closure_26 = require("../../../_runtime/metro/01661__.js").useAnimatedStyle(ZoomLayoutPagerNativeTsx13);
   const obj6 = { gesture: memo1, children: null };
-  const tmp3Result4 = require("../../../_runtime/metro/01660__.js");
+  const tmp3Result4 = require("../../../_runtime/metro/01661__.js");
   obj6.children = (
     <c5 collapsable={false} style={memo3}>
       {memo2.map((item) => {
@@ -707,7 +707,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
         obj.style = items;
         obj.children = _undefined8(item);
         return jsx(
-          _modDef1660.View,
+          _modDef1661.View,
           { accessibilityElementsHidden: item !== first, importantForAccessibility: null, style: null, children: null },
           item,
         );

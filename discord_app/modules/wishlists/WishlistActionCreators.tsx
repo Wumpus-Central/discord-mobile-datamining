@@ -42,7 +42,7 @@ function maybeDispatchAdditionalActions(wishlist_items) {
     const tmpResult = StorefrontUtils;
   }
 }
-const getWishlistSkuIds = fn(8874).getWishlistSkuIds;
+const getWishlistSkuIds = fn(8884).getWishlistSkuIds;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, Endpoints: closure_11, PaymentGateways: closure_12 } = Constants);
 const size = fn(2);
@@ -117,7 +117,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -257,7 +257,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -375,7 +375,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -474,9 +474,9 @@ export default {
       }
     })();
   },
-  reorderWishlistItem(arg0, arg1, arg2) {
+  reorderWishlistItem(arg0, id, arg2) {
     closure_0 = arg0;
-    closure_1 = arg1;
+    closure_1 = id;
     ({
       previousSkuId: dependencyMap,
       nextSkuId: asyncGeneratorStep,

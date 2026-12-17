@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/collaborators/native/ConjureInviteButton.tsx
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useConjureInviteGuildIdDefault from "../useConjureInviteGuildId.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -17,17 +17,17 @@ export default function ConjureInviteButton(projectId) {
   if (null != tmp3) {
     const obj = { variant: "icon-only", icon: null, onPress: null, accessibilityLabel: null };
     const obj2 = { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    obj.icon = jsx(projectId(6030).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
+    obj.icon = jsx(projectId(6045).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
     obj.onPress = function onPress() {
       return ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(19392, dependencyMap.paths),
+        asyncRequireImpl(19423, dependencyMap.paths),
         "ConjureInviteSheet",
         { projectId, guildId },
       );
     };
     const intl = projectId(1114).intl;
-    obj.accessibilityLabel = intl.string(tmp(4451)["08CnFY"]);
-    tmp4 = jsx(projectId(8178).IconButton, {
+    obj.accessibilityLabel = intl.string(tmp(4454)["08CnFY"]);
+    tmp4 = jsx(projectId(8186).IconButton, {
       variant: "icon-only",
       icon: null,
       onPress: null,

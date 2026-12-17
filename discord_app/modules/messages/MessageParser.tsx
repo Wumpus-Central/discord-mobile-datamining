@@ -1,5 +1,4 @@
 // discord_app/modules/messages/MessageParser.tsx
-import applyDefault from "../../../_runtime/00012_apply.js";
 import util from "../../intl/index.native.tsx";
 import UserSettings from "../user_settings/UserSettings.tsx";
 import UnicodeEmojisDefault from "../emojis/UnicodeEmojis.tsx";
@@ -12,7 +11,6 @@ import MarkupTextRule2 from "../markup/MarkupTextRule.tsx";
 import AutocompleteBoundaryUtils from "../channel_autocomplete/AutocompleteBoundaryUtils.tsx";
 import parseContentForSuppressNotifications from "../suppress_notifications/parseContentForSuppressNotifications.tsx";
 import getGuildOrPackEmojiByNameDefault from "../emojis/utils/getGuildOrPackEmojiByName.tsx";
-import IsolateString from "../bidi/IsolateString.tsx";
 import EmojiStore from "../emojis/EmojiStore.tsx";
 import ActiveJoinedThreadsStore from "../threads/ActiveJoinedThreadsStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
@@ -24,11 +22,98 @@ import PermissionStore from "../../stores/PermissionStore.tsx";
 import RelationshipStore from "../../stores/RelationshipStore.tsx";
 import StreamerModeStore from "../../stores/StreamerModeStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
-import t_mod from "../../../_runtime/metro/02075__.js";
+import t_mod from "../../../_runtime/metro/02076__.js";
+import apply from "../../../_runtime/00012_apply.js";
 
+const require = globalThis.__r;
 const MarkupTextRuleDefault = MarkupTextRule2;
 
 require = fn;
+function matchPrefix(arg0, str, arr, arg3) {
+  if (str[0] === arg0) {
+    str = str.substring(arg0.length);
+    let tmp3 = (function getPrefixLookup(arr) {
+      value = weakMap.get(arr);
+      if (null != value) {
+        return value;
+      } else {
+        const obj2 = { children: null, entries: null };
+        let _Map = Map;
+        let map = new Map();
+        obj2.children = map;
+        obj2.entries = [];
+        const item = arr.forEach((text) => {
+          let tmp = obj2;
+          const formatted = text.text.toLowerCase();
+          const iter = formatted[Symbol.iterator]();
+          const nextResult = iter.next();
+          while (iter !== undefined) {
+            let children = tmp.children;
+            let tmp4 = nextResult;
+            value = children.get(nextResult);
+            let tmp7 = value;
+            if (null == value) {
+              let obj = { children: null, entries: null };
+              let _Map = Map;
+              let tmp8 = new.target;
+              let tmp9 = new.target;
+              let map = new Map();
+              obj.children = map;
+              obj.entries = [];
+              tmp7 = obj;
+              let children2 = tmp.children;
+              let result = children2.set(tmp4, obj);
+            }
+            tmp = tmp7;
+            continue;
+          }
+          const entries = tmp.entries;
+          entries.push(text);
+        });
+        let result = weakMap.set(arr, obj2);
+        return obj2;
+      }
+    })(arr);
+    let formatted = str.toLowerCase();
+    let obj = formatted[Symbol.iterator]();
+    while (obj !== undefined) {
+      let children = tmp3.children;
+      value = children.get(tmp8);
+      tmp3 = value;
+      if (null == value) {
+        obj.return();
+        break;
+      } else {
+        let entries = tmp3.entries;
+        for (const item10027 of entries) {
+          let tmp15 = null == item10027;
+          if (!tmp15) {
+            let tmp17 = item10027.text === str;
+            if (tmp17) {
+              tmp17 = item10027.text !== str;
+            }
+            tmp15 = tmp17;
+          }
+          if (!tmp15) {
+            let tmp20 = item10027.text !== str;
+            if (tmp20) {
+              tmp20 = item10027.text.length > item10027.text.length;
+            }
+            tmp15 = tmp20;
+          }
+          continue;
+        }
+        continue;
+      }
+      let tmp25;
+      if (null != item10027) {
+        items = [arg0 + item10027.text, item10027.id, arg3];
+        tmp25 = items;
+      }
+      return tmp25;
+    }
+  }
+}
 function rebuild(arr, arg1, arg2, arg3) {
   closure_0 = arg1;
   closure_1 = arg2;
@@ -36,13 +121,13 @@ function rebuild(arr, arg1, arg2, arg3) {
   content = "";
   items = [];
   const item = arr.forEach((content) => {
-    (function handleEmoji(emojiContext, type, fn) {
-      if (null != fn) {
+    (function handleEmoji(emojiContext, type, f130522) {
+      if (null != f130522) {
         if ("customEmoticon" === type.type) {
-          fn(type.emoji, false);
+          f130522(type.emoji, false);
         }
         if ("emoticon" === type.type) {
-          const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
+          const result = closure_1_1(5261).translateSurrogatesToInlineEmoji(type.content);
           let match = regex.exec(result);
           if (null !== match) {
             while (true) {
@@ -55,7 +140,7 @@ function rebuild(arr, arg1, arg2, arg3) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = fn(byId, tmp11);
+                    let tmp12 = f130522(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -63,19 +148,19 @@ function rebuild(arr, arg1, arg2, arg3) {
                   }
                 }
               }
-              let obj2 = obj(5256);
+              let obj2 = closure_1_1(5261);
               byId = obj2.getByName(match[2]);
             }
           }
-          obj = obj(5256);
+          const obj = closure_1_1(5261);
         }
       }
-    })(isNotification, content, dependencyMap);
+    })(closure_0, content, f130522);
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
         const obj3 = { position: closure_3.length, length: content.content.length, id: content.id };
-        ActiveJoinedThreadsStore.push(obj3);
+        closure_4.push(obj3);
         closure_3 = closure_3 + content.content;
       } else {
         if ("codeBlock" !== type) {
@@ -84,15 +169,16 @@ function rebuild(arr, arg1, arg2, arg3) {
               if ("roleMention" !== type) {
                 if ("gameMention" !== type) {
                   if ("channel" !== type) {
-                    closure_3 = closure_3 + obj(content.content);
+                    closure_3 = closure_3 + closure_1(content.content);
                   }
                 }
               }
             }
           }
         }
-        if (true === isNotification.isNotification) {
-          closure_3 = closure_3 + IsolateString.isolate(content.content);
+        if (true === closure_0.isNotification) {
+          closure_3 = closure_3 + closure_0(8739).isolate(content.content);
+          let obj2 = closure_0(8739);
         } else {
           closure_3 = closure_3 + content.content;
         }
@@ -100,13 +186,13 @@ function rebuild(arr, arg1, arg2, arg3) {
     } else {
       const _Array = Array;
       if (content.content.constructor === Array) {
-        const tmp24 = rebuild(content.content, isNotification, obj, dependencyMap);
+        const tmp24 = rebuild(content.content, closure_0, closure_1, f130522);
         const emoji = tmp24.emoji;
         for (const item10008 of emoji) {
-          obj = { position: null, length: null, id: null };
+          let obj = { position: null, length: null, id: null };
           obj.position = closure_3.length + item10008.position;
           ({ length: obj.length, id: obj.id } = item10008);
-          let arr2 = ActiveJoinedThreadsStore.push(obj);
+          let arr2 = closure_4.push(obj);
           continue;
         }
         closure_3 = closure_3 + tmp24.content;
@@ -115,7 +201,7 @@ function rebuild(arr, arg1, arg2, arg3) {
   });
   return { content, emoji: items };
 }
-function createParserState(getGuildId, arr) {
+function createParserState(getGuildId, mentionGames) {
   let guildId;
   if (getGuildId != null) {
     guildId = getGuildId.getGuildId();
@@ -136,7 +222,7 @@ function createParserState(getGuildId, arr) {
     let mapped1 = mapped;
     if (null != currentUser) {
       let obj = { userId: currentUser.id, nick: null };
-      arr = mapped.push(obj);
+      mapped.push(obj);
       mapped1 = mapped;
     }
   } else if (null != guildId) {
@@ -145,7 +231,8 @@ function createParserState(getGuildId, arr) {
   } else {
     mapped1 = [];
   }
-  const tmp11Result = applyDefault(
+  const tmp11 = require("apply");
+  const tmp11Result = require("apply")(
     mapped1.reduce((arr, userId) => {
       userId = userId.userId;
       user = user.getUser(userId);
@@ -161,7 +248,8 @@ function createParserState(getGuildId, arr) {
   } else {
     sortedRoles = [];
   }
-  const found = applyDefault(sortedRoles).filter((mentionable) => {
+  const tmp13 = require("apply");
+  const found = require("apply")(sortedRoles).filter((mentionable) => {
     mentionable = closure_1;
     if (!closure_1) {
       mentionable = mentionable.mentionable;
@@ -169,16 +257,16 @@ function createParserState(getGuildId, arr) {
     return mentionable;
   });
   const mapped2 = found.map((id) => ({ id: id.id, text: id.name }));
-  const tmp13Result = applyDefault(sortedRoles);
-  const tmp9Result = applyDefault;
-  const mapped3 = applyDefault(GuildChannelStore.getTextChannelNameDisambiguations(guildId)).map((id) => ({
+  const tmp13Result = require("apply")(sortedRoles);
+  const tmp9Result = require("apply");
+  const mapped3 = require("apply")(GuildChannelStore.getTextChannelNameDisambiguations(guildId)).map((id) => ({
     id: id.id,
     text: id.name,
   }));
   if (null != guildId) {
     const tmp9Result3 = tmp9(12);
-    const found1 = tmp9(12)(guildId(6174).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
-    const tmp9Result1Result = tmp9(12)(guildId(6174).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
+    const found1 = tmp9(12)(guildId(6189).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
+    const tmp9Result1Result = tmp9(12)(guildId(6189).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
     const flatMapResult = found1.flatMap((item) =>
       GuildChannelStore.getChannels(guildId)[item].map((channel) => {
         channel = channel.channel;
@@ -261,15 +349,15 @@ function createParserState(getGuildId, arr) {
     isNotification: false,
   };
   const customEmoticonRegex = disambiguatedEmojiContext.getCustomEmoticonRegex();
-  const tmp9ResultResult = applyDefault(GuildChannelStore.getTextChannelNameDisambiguations(guildId));
-  if (null != arr) {
+  const tmp9ResultResult = require("apply")(GuildChannelStore.getTextChannelNameDisambiguations(guildId));
+  if (null != mentionGames) {
     const _Array = Array;
-    let arr2 = Array.from(arr.values());
+    let arr2 = Array.from(mentionGames.values());
   } else {
     arr2 = [];
   }
-  const tmp9Result4 = applyDefault;
-  obj2.games = applyDefault(arr2).map((id) => ({ id: id.id, text: id.name }));
+  const tmp9Result4 = require("apply");
+  obj2.games = require("apply")(arr2).map((id) => ({ id: id.id, text: id.name }));
   const combined = mapped3.concat(items);
   obj2.channels = combined.concat(mapped4);
   obj2.emojiContext = disambiguatedEmojiContext;
@@ -300,23 +388,23 @@ function unparseWithMeta(content1, id, isNotification) {
   if (isNotification) {
     translateSurrogatesToInlineEmoji = NOOP;
   } else {
-    translateSurrogatesToInlineEmoji = translateSurrogatesToInlineEmoji(5256).translateSurrogatesToInlineEmoji;
+    translateSurrogatesToInlineEmoji = translateSurrogatesToInlineEmoji(5261).translateSurrogatesToInlineEmoji;
   }
   const obj = { inline: true, guild, channelId: id, isNotification };
-  const obj4 = translateSurrogatesToInlineEmoji(2075);
+  const obj4 = translateSurrogatesToInlineEmoji(2076);
   dependencyMap = undefined;
   content = "";
   items = [];
-  const item = translateSurrogatesToInlineEmoji(2075)
+  const item = translateSurrogatesToInlineEmoji(2076)
     .parserFor(omitResult)(content1, { inline: true, guild, channelId: id, isNotification })
     .forEach((content) => {
-      (function handleEmoji(emojiContext, type, fn) {
-        if (null != fn) {
+      (function handleEmoji(emojiContext, type, f130522) {
+        if (null != f130522) {
           if ("customEmoticon" === type.type) {
-            fn(type.emoji, false);
+            f130522(type.emoji, false);
           }
           if ("emoticon" === type.type) {
-            const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
+            const result = closure_1_1(5261).translateSurrogatesToInlineEmoji(type.content);
             let match = regex.exec(result);
             if (null !== match) {
               while (true) {
@@ -329,7 +417,7 @@ function unparseWithMeta(content1, id, isNotification) {
                     }
                     if (byId) {
                       let tmp11 = type.isShortcut || false;
-                      let tmp12 = fn(byId, tmp11);
+                      let tmp12 = f130522(byId, tmp11);
                     }
                     match = regex.exec(result);
                     if (null === match) {
@@ -337,19 +425,19 @@ function unparseWithMeta(content1, id, isNotification) {
                     }
                   }
                 }
-                let obj2 = obj(5256);
+                let obj2 = closure_1_1(5261);
                 byId = obj2.getByName(match[2]);
               }
             }
-            obj = obj(5256);
+            const obj = closure_1_1(5261);
           }
         }
-      })(isNotification, content, dependencyMap);
+      })(closure_0, content, f130522);
       if (typeof content.content === "string") {
         const type = content.type;
         if ("emoji" === type) {
           const obj3 = { position: closure_3.length, length: content.content.length, id: content.id };
-          ActiveJoinedThreadsStore.push(obj3);
+          closure_4.push(obj3);
           closure_3 = closure_3 + content.content;
         } else {
           if ("codeBlock" !== type) {
@@ -358,15 +446,16 @@ function unparseWithMeta(content1, id, isNotification) {
                 if ("roleMention" !== type) {
                   if ("gameMention" !== type) {
                     if ("channel" !== type) {
-                      closure_3 = closure_3 + obj(content.content);
+                      closure_3 = closure_3 + closure_1(content.content);
                     }
                   }
                 }
               }
             }
           }
-          if (true === isNotification.isNotification) {
-            closure_3 = closure_3 + IsolateString.isolate(content.content);
+          if (true === closure_0.isNotification) {
+            closure_3 = closure_3 + closure_0(8739).isolate(content.content);
+            let obj2 = closure_0(8739);
           } else {
             closure_3 = closure_3 + content.content;
           }
@@ -374,13 +463,13 @@ function unparseWithMeta(content1, id, isNotification) {
       } else {
         const _Array = Array;
         if (content.content.constructor === Array) {
-          const tmp24 = rebuild(content.content, isNotification, obj, dependencyMap);
+          const tmp24 = rebuild(content.content, closure_0, closure_1, f130522);
           const emoji = tmp24.emoji;
           for (const item10008 of emoji) {
-            obj = { position: null, length: null, id: null };
+            let obj = { position: null, length: null, id: null };
             obj.position = closure_3.length + item10008.position;
             ({ length: obj.length, id: obj.id } = item10008);
-            let arr2 = ActiveJoinedThreadsStore.push(obj);
+            let arr2 = closure_4.push(obj);
             continue;
           }
           closure_3 = closure_3 + tmp24.content;
@@ -389,17 +478,18 @@ function unparseWithMeta(content1, id, isNotification) {
     });
   return { content, emoji: items };
 }
-let closure_7 = fn(5241).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5246).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ Permissions: closure_15, MARKDOWN_SPOILER_REGEXP, MARKDOWN_STATIC_ROUTE_NAME_REGEXP } = Constants);
-const GAME_MENTION_SENTINEL = fn(6801).GAME_MENTION_SENTINEL;
-const EmojiIntention = fn(1393).EmojiIntention;
-let tmp3 = /^<@!?(\d+)>/;
-const tmp4 = /^<@&(\d+)>/;
-const tmp5 = /^<#(\d+)>/;
-let tmp6 = /^<a?:(\w+):(\d+)>/;
-const re18 = /(@everyone|@here|@Clyde)\b/;
-const re19 = /^[^\s]+@[^\s]+\.[^\s.]+/;
+const GAME_MENTION_SENTINEL = fn(6816).GAME_MENTION_SENTINEL;
+const EmojiIntention = fn(1394).EmojiIntention;
+const weakMap = new WeakMap();
+const weakMap1 = new WeakMap();
+let tmp5 = /^<@!?(\d+)>/;
+let tmp6 = /^<@&(\d+)>/;
+let tmp7 = /^<#(\d+)>/;
+let tmp8 = /^<a?:(\w+):(\d+)>/;
+const re21 = /(@everyone|@here|@Clyde)\b/;
 let obj = {
   link: null,
   autolink: null,
@@ -464,225 +554,111 @@ obj.codeBlock = {
 };
 let obj2 = { match: null, parse: null };
 let t = t_mod;
-obj2.match = t.anyScopeRegex(tmp3);
+obj2.match = t.anyScopeRegex(tmp5);
 obj2.parse = function parse(content) {
   return { type: "text", content: content[0] };
 };
 obj.rawUserMention = obj2;
 let obj3 = { match: null, parse: null };
 let t = t_mod;
-obj3.match = t.anyScopeRegex(tmp4);
+obj3.match = t.anyScopeRegex(tmp6);
 obj3.parse = function parse(content) {
   return { type: "text", content: content[0] };
 };
 obj.rawRoleMention = obj3;
 let obj4 = { match: null, parse: null };
 let t = t_mod;
-obj4.match = t.anyScopeRegex(tmp5);
+obj4.match = t.anyScopeRegex(tmp7);
 obj4.parse = function parse(content) {
   return { type: "text", content: content[0] };
 };
 obj.rawChannelMention = obj4;
 let obj5 = { match: null, parse: null };
 let t = t_mod;
-obj5.match = t.anyScopeRegex(tmp6);
+obj5.match = t.anyScopeRegex(tmp8);
 obj5.parse = function parse(content) {
   return { type: "text", content: content[0] };
 };
 obj.rawEmoji = obj5;
 obj.mention = {
-  match(str, games, str2) {
-    const parts = str2.split(" ");
-    if (null == tmp3) {
-      if (re19.test(tmp2)) {
+  match(arg0, games, str) {
+    if ("@" !== arg0[0]) {
+      if (arg0[0] !== GAME_MENTION_SENTINEL) {
+        return null;
+      }
+    }
+    const parts = str.split(" ");
+    const sum = parts.pop() + arg0;
+    if (null == tmp2) {
+      const searchResult = sum.search(/\s/);
+      let substr = sum;
+      if (-1 !== searchResult) {
+        substr = sum.slice(0, searchResult);
+      }
+      const index = substr.indexOf("@", 1);
+      let flag = false;
+      if (-1 !== index) {
+        let obj = /\.[^.]/g;
+        obj.lastIndex = index + 2;
+        flag = obj.test(substr);
+      }
+      if (flag) {
         return null;
       }
     } else {
       const AUTOCOMPLETE_BOUNDARY_CHARACTERS_SET = AutocompleteBoundaryUtils.AUTOCOMPLETE_BOUNDARY_CHARACTERS_SET;
     }
-    games = games.games;
-    c0 = GAME_MENTION_SENTINEL;
-    closure_1 = str;
-    let mention = "gameMention";
-    closure_3 = undefined;
-    let firstResult;
-    if (str[0] === GAME_MENTION_SENTINEL) {
-      closure_3 = str.substring(arr.length);
-      const found = games
-        .sortBy((text) => -text.text.length)
-        .filter((text) => {
-          const formatted = closure_1.toLowerCase();
-          return 1 === formatted.indexOf(text.text.toLowerCase());
-        });
-      const sortByResult = games.sortBy((text) => -text.text.length);
-      const mapped = found
-        .sortBy((text) => {
-          let num = 1;
-          if (text.text === closure_3) {
-            num = 0;
-          }
-          return num;
-        })
-        .map((text) => {
-          items = [closure_0 + text.text, text.id, channel];
-          return items;
-        });
-      firstResult = mapped.first();
-      const sortByResult1 = found.sortBy((text) => {
-        let num = 1;
-        if (text.text === closure_3) {
-          num = 0;
-        }
-        return num;
-      });
-    }
-    if (null != firstResult) {
-      return firstResult;
+    const tmp9 = matchPrefix(GAME_MENTION_SENTINEL, arg0, games.games, "gameMention");
+    if (null != tmp9) {
+      return tmp9;
+    } else if ("@" !== arg0[0]) {
+      return null;
     } else {
-      const users = games.users;
-      c0 = "@";
-      closure_1 = str;
-      mention = "mention";
-      closure_3 = undefined;
-      let firstResult1;
-      if (str[0] === "@") {
-        closure_3 = str.substring("@".length);
-        const found1 = users
-          .sortBy((text) => -text.text.length)
-          .filter((text) => {
-            const formatted = closure_1.toLowerCase();
-            return 1 === formatted.indexOf(text.text.toLowerCase());
-          });
-        const sortByResult2 = users.sortBy((text) => -text.text.length);
-        const mapped1 = found1
-          .sortBy((text) => {
-            let num = 1;
-            if (text.text === closure_3) {
-              num = 0;
-            }
-            return num;
-          })
-          .map((text) => {
-            items = [closure_0 + text.text, text.id, channel];
-            return items;
-          });
-        firstResult1 = mapped1.first();
-        const sortByResult3 = found1.sortBy((text) => {
-          let num = 1;
-          if (text.text === closure_3) {
-            num = 0;
-          }
-          return num;
-        });
-      }
-      if (null != firstResult1) {
-        return firstResult1;
+      const tmp8Result = matchPrefix("@", arg0, games.users, "mention");
+      if (null != tmp8Result) {
+        return tmp8Result;
       } else {
-        const mentionableRoles = games.mentionableRoles;
-        c0 = "@";
-        closure_1 = str;
-        mention = "roleMention";
-        closure_3 = undefined;
-        let firstResult2;
-        if (str[0] === "@") {
-          closure_3 = str.substring("@".length);
-          const found2 = mentionableRoles
-            .sortBy((text) => -text.text.length)
-            .filter((text) => {
-              const formatted = closure_1.toLowerCase();
-              return 1 === formatted.indexOf(text.text.toLowerCase());
-            });
-          const sortByResult4 = mentionableRoles.sortBy((text) => -text.text.length);
-          const mapped2 = found2
-            .sortBy((text) => {
-              let num = 1;
-              if (text.text === closure_3) {
-                num = 0;
-              }
-              return num;
-            })
-            .map((text) => {
-              items = [closure_0 + text.text, text.id, channel];
-              return items;
-            });
-          firstResult2 = mapped2.first();
-          const sortByResult5 = found2.sortBy((text) => {
-            let num = 1;
-            if (text.text === closure_3) {
-              num = 0;
-            }
-            return num;
-          });
-        }
-        if (null != firstResult2) {
-          return firstResult2;
+        const tmp8Result3 = matchPrefix("@", arg0, games.mentionableRoles, "roleMention");
+        if (null != tmp8Result3) {
+          return tmp8Result3;
         } else {
-          const users1 = games.users;
-          const mapped3 = users1.map((text) => {
-            const obj = {};
-            const merged = Object.assign(text);
-            obj.text = text.text.split("#")[0];
-            return obj;
-          });
-          c0 = "@";
-          closure_1 = str;
-          mention = "mention";
-          closure_3 = undefined;
-          let firstResult3;
-          if (str[0] === "@") {
-            closure_3 = str.substring("@".length);
-            const found3 = mapped3
-              .sortBy((text) => -text.text.length)
-              .filter((text) => {
-                const formatted = closure_1.toLowerCase();
-                return 1 === formatted.indexOf(text.text.toLowerCase());
-              });
-            const sortByResult6 = mapped3.sortBy((text) => -text.text.length);
-            const mapped4 = found3
-              .sortBy((text) => {
-                let num = 1;
-                if (text.text === closure_3) {
-                  num = 0;
-                }
-                return num;
-              })
-              .map((text) => {
-                items = [closure_0 + text.text, text.id, channel];
-                return items;
-              });
-            firstResult3 = mapped4.first();
-            const sortByResult7 = found3.sortBy((text) => {
-              let num = 1;
-              if (text.text === closure_3) {
-                num = 0;
-              }
-              return num;
+          value = weakMap1.get(games.users);
+          if (null == value) {
+            const users = games.users;
+            const mapped = users.map((text) => {
+              const obj = {};
+              const merged = Object.assign(text);
+              obj.text = text.text.split("#")[0];
+              return obj;
             });
+            const result = weakMap1.set(games.users, mapped);
+            value = mapped;
           }
-          if (null == firstResult3) {
+          const tmp8Result4 = matchPrefix("@", arg0, value, "mention");
+          if (null == tmp8Result4) {
             return null;
           } else {
-            const match = re18.exec(str);
+            const match = re21.exec(arg0);
             if (null != match) {
-              if (firstResult3[0].length <= match[0].length) {
+              if (tmp8Result4[0].length <= match[0].length) {
                 return null;
               }
             }
-            if ("" === str2) {
+            if ("" === str) {
               const SILENT_RE = parseContentForSuppressNotifications.SILENT_RE;
-              const match1 = SILENT_RE.exec(str);
+              const match1 = SILENT_RE.exec(arg0);
               if (null != match1) {
-                if (firstResult3[0].length <= match1[0].length) {
+                if (tmp8Result4[0].length <= match1[0].length) {
                   return null;
                 }
               }
             }
-            return firstResult3;
+            return tmp8Result4;
           }
         }
       }
     }
-    tmp3 = str2[str2.length - 1];
+    tmp2 = str[str.length - 1];
   },
   parse(arg0) {
     [, tmp, tmp2] = arg0;
@@ -707,45 +683,10 @@ obj.channel = {
   match(str, channels) {
     channels = channels.channels;
     closure_0 = undefined;
-    closure_1 = undefined;
-    let firstResult1;
+    let tmp;
     if (str[0] === "#") {
       if ('"' !== str[1]) {
-        closure_0 = "#";
-        closure_1 = str;
-        const channel = "channel";
-        let firstResult;
-        if ("channel"[0] === "#") {
-          closure_3 = str.substring("#".length);
-          const found = channels
-            .sortBy((text) => -text.text.length)
-            .filter((text) => {
-              const formatted = closure_1.toLowerCase();
-              return 1 === formatted.indexOf(text.text.toLowerCase());
-            });
-          const sortByResult = channels.sortBy((text) => -text.text.length);
-          const mapped = found
-            .sortBy((text) => {
-              let num = 1;
-              if (text.text === closure_3) {
-                num = 0;
-              }
-              return num;
-            })
-            .map((text) => {
-              items = [closure_0 + text.text, text.id, channel];
-              return items;
-            });
-          firstResult = mapped.first();
-          const sortByResult1 = found.sortBy((text) => {
-            let num = 1;
-            if (text.text === closure_3) {
-              num = 0;
-            }
-            return num;
-          });
-        }
-        firstResult1 = firstResult;
+        tmp = matchPrefix("#", str, channels, "channel");
       } else {
         let num2 = 2;
         let num = 2;
@@ -767,21 +708,21 @@ obj.channel = {
             }
           }
         }
-        closure_0 = str.substring(0, num + 1);
-        closure_1 = useChannelName.unescapeChannelName(str.substring(2, num));
-        const found1 = channels.sortBy((text) => -text.text.length).filter((text) => closure_1 === text.text);
-        const mapped1 = found1.map((id) => {
-          items = [closure_0, id.id, "channel"];
-          return items;
-        });
-        firstResult1 = mapped1.first();
-        const sortByResult2 = channels.sortBy((text) => -text.text.length);
+        const substr = str.substring(0, num + 1);
+        closure_0 = useChannelName.unescapeChannelName(str.substring(2, num));
+        const found = channels.find((text) => closure_0 === text.text);
+        let tmp9;
+        if (null != found) {
+          items = [substr, found.id, "channel"];
+          tmp9 = items;
+        }
+        tmp = tmp9;
       }
     }
-    if (firstResult1 == null) {
-      firstResult1 = null;
+    if (tmp == null) {
+      tmp = null;
     }
-    return firstResult1;
+    return tmp;
   },
   parse(arg0) {
     return { type: "text", content: "<#" + arg0[1] + ">" };
@@ -880,7 +821,7 @@ obj.customEmoticons = {
     return obj;
   },
 };
-const obj7 = {};
+let obj7 = {};
 Object.assign(MarkupTextRuleDefault);
 obj7.match = function match(arg0, textExclusions) {
   if (typeof textExclusions.textExclusions === "string") {
@@ -896,7 +837,7 @@ obj7.match = function match(arg0, textExclusions) {
   }
 };
 obj.text = obj7;
-const obj8 = {
+let obj8 = {
   inlineCode: null,
   codeBlock: null,
   mention: null,
@@ -930,7 +871,7 @@ obj8.codeBlock = {
 };
 const obj9 = { match: null, parse: null };
 let t = t_mod;
-obj9.match = t.anyScopeRegex(tmp3);
+obj9.match = t.anyScopeRegex(tmp5);
 obj9.parse = function parse(arg0, arg1, channelId) {
   ({ isNotification, guild } = channelId);
   closure_0 = undefined;
@@ -992,7 +933,7 @@ obj9.parse = function parse(arg0, arg1, channelId) {
           str5 = "#" + combined1.padStart(4, "0");
         }
         str4 = str5;
-        tmp13Result4 = applyDefault;
+        tmp13Result4 = require("apply");
       }
       const obj5 = { content: null };
       const _HermesInternal3 = HermesInternal;
@@ -1004,7 +945,7 @@ obj9.parse = function parse(arg0, arg1, channelId) {
 obj8.mention = obj9;
 let obj10 = { match: null, parse: null };
 let t = t_mod;
-obj10.match = t.anyScopeRegex(tmp4);
+obj10.match = t.anyScopeRegex(tmp6);
 obj10.parse = function parse(content, arg1, guild) {
   guild = guild.guild;
   if (null != guild) {
@@ -1021,7 +962,7 @@ obj10.parse = function parse(content, arg1, guild) {
 obj8.roleMention = obj10;
 const obj11 = { match: null, parse: null };
 let t = t_mod;
-obj11.match = t.anyScopeRegex(tmp5);
+obj11.match = t.anyScopeRegex(tmp7);
 obj11.parse = function parse(arg0) {
   const channel = ChannelStore.getChannel(arg0[1]);
   if (null == channel) {
@@ -1035,7 +976,7 @@ obj11.parse = function parse(arg0) {
 obj8.channel = obj11;
 const obj12 = { match: null, parse: null };
 let t = t_mod;
-obj12.match = t.anyScopeRegex(tmp6);
+obj12.match = t.anyScopeRegex(tmp8);
 obj12.parse = function parse(arg0, arg1, guild) {
   [, name, tmp] = arg0;
   guild = guild.guild;
@@ -1053,7 +994,7 @@ obj12.parse = function parse(arg0, arg1, guild) {
 obj8.emoji = obj12;
 const obj13 = { match: null, parse: null };
 let t = t_mod;
-obj13.match = t.anyScopeRegex(fn(6812).soundmojiRawFormatRegex);
+obj13.match = t.anyScopeRegex(fn(6827).soundmojiRawFormatRegex);
 obj13.parse = function parse(arg0) {
   [, tmp, tmp2] = arg0;
   return { content: "<sound:" + tmp + ":" + tmp2 + ">" };
@@ -1114,8 +1055,29 @@ let item = items.forEach((item) => {
   });
 });
 let t = t_mod;
-let closure_21 = t.parserFor(obj);
-const re22 = /(?:<a?:\w+:(\d+)>)|:(?:([^\s:]+?)(?:::skin-tone-\d)?:)/g;
+let closure_23 = t.parserFor(obj);
+let t = t_mod;
+let closure_24 = t.parserFor(
+  apply.mapValues(obj, (arg0, arg1) => {
+    closure_0 = arg0;
+    let obj = {};
+    let merged = Object.assign(arg0);
+    if ("text" === arg1) {
+      let fn = (arr, matchText) => matchText.matchText(arr);
+    } else {
+      fn = arg0.match;
+    }
+    obj.match = fn;
+    obj.parse = function parse(arg0, arg1, arg2) {
+      const obj = {};
+      const merged = Object.assign(closure_0.parse(arg0, arg1, arg2));
+      obj.source = arg0[0];
+      return obj;
+    };
+    return obj;
+  }),
+);
+const re25 = /(?:<a?:\w+:(\d+)>)|:(?:([^\s:]+?)(?:::skin-tone-\d)?:)/g;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/MessageParser.tsx");
 
@@ -1125,12 +1087,11 @@ export default {
     let tmp = arg2;
     let obj;
     if (tmp == null) {
-      tmp = createParserState(getGuildId, arr);
+      tmp = createParserState(getGuildId, mentionGames);
     }
     obj = { content, tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
-    arr = closure_21(obj.content, tmp);
     closure_129_0 = tmp;
-    closure_129_1 = obj(5256).translateInlineEmojiToSurrogates;
+    closure_129_1 = obj(5261).translateInlineEmojiToSurrogates;
     closure_129_2 = (emoji, arg1) => {
       obj = EmojiUtilsDefault;
       if (obj.isEmojiPremiumLocked(obj2)) {
@@ -1143,14 +1104,14 @@ export default {
     };
     closure_129_3 = "";
     closure_129_4 = [];
-    const item = arr.forEach((content) => {
-      (function handleEmoji(emojiContext, type, fn) {
-        if (null != fn) {
+    const item = closure_23(obj.content, tmp).forEach((content) => {
+      (function handleEmoji(emojiContext, type, f130522) {
+        if (null != f130522) {
           if ("customEmoticon" === type.type) {
-            fn(type.emoji, false);
+            f130522(type.emoji, false);
           }
           if ("emoticon" === type.type) {
-            const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
+            const result = closure_1_1(5261).translateSurrogatesToInlineEmoji(type.content);
             let match = regex.exec(result);
             if (null !== match) {
               while (true) {
@@ -1163,7 +1124,7 @@ export default {
                     }
                     if (byId) {
                       let tmp11 = type.isShortcut || false;
-                      let tmp12 = fn(byId, tmp11);
+                      let tmp12 = f130522(byId, tmp11);
                     }
                     match = regex.exec(result);
                     if (null === match) {
@@ -1171,19 +1132,19 @@ export default {
                     }
                   }
                 }
-                let obj2 = obj(5256);
+                let obj2 = closure_1_1(5261);
                 byId = obj2.getByName(match[2]);
               }
             }
-            obj = obj(5256);
+            const obj = closure_1_1(5261);
           }
         }
-      })(isNotification, content, dependencyMap);
+      })(closure_0, content, f130522);
       if (typeof content.content === "string") {
         const type = content.type;
         if ("emoji" === type) {
           const obj3 = { position: closure_3.length, length: content.content.length, id: content.id };
-          ActiveJoinedThreadsStore.push(obj3);
+          closure_4.push(obj3);
           closure_3 = closure_3 + content.content;
         } else {
           if ("codeBlock" !== type) {
@@ -1192,15 +1153,16 @@ export default {
                 if ("roleMention" !== type) {
                   if ("gameMention" !== type) {
                     if ("channel" !== type) {
-                      closure_3 = closure_3 + obj(content.content);
+                      closure_3 = closure_3 + closure_1(content.content);
                     }
                   }
                 }
               }
             }
           }
-          if (true === isNotification.isNotification) {
-            closure_3 = closure_3 + IsolateString.isolate(content.content);
+          if (true === closure_0.isNotification) {
+            closure_3 = closure_3 + closure_0(8739).isolate(content.content);
+            let obj2 = closure_0(8739);
           } else {
             closure_3 = closure_3 + content.content;
           }
@@ -1208,13 +1170,13 @@ export default {
       } else {
         const _Array = Array;
         if (content.content.constructor === Array) {
-          const tmp24 = rebuild(content.content, isNotification, obj, dependencyMap);
+          const tmp24 = rebuild(content.content, closure_0, closure_1, f130522);
           const emoji = tmp24.emoji;
           for (const item10008 of emoji) {
-            obj = { position: null, length: null, id: null };
+            let obj = { position: null, length: null, id: null };
             obj.position = closure_3.length + item10008.position;
             ({ length: obj.length, id: obj.id } = item10008);
-            let arr2 = ActiveJoinedThreadsStore.push(obj);
+            let arr2 = closure_4.push(obj);
             continue;
           }
           closure_3 = closure_3 + tmp24.content;
@@ -1225,7 +1187,7 @@ export default {
     return obj;
   },
   parsePreprocessor(getGuildId, arg1) {
-    return closure_21(arg1, createParserState(getGuildId));
+    return closure_23(arg1, createParserState(getGuildId));
   },
   unparse(content, id, isNotification) {
     return unparseWithMeta(content, id, isNotification).content;
@@ -1238,14 +1200,14 @@ export function parseAndRebuild(arg0, arg1, arg2) {
   dependencyMap = arg2;
   c3 = "";
   closure_4 = [];
-  const item = closure_21(arg0, arg1).forEach((content) => {
-    (function handleEmoji(emojiContext, type, fn) {
-      if (null != fn) {
+  const item = closure_23(arg0, arg1).forEach((content) => {
+    (function handleEmoji(emojiContext, type, f130522) {
+      if (null != f130522) {
         if ("customEmoticon" === type.type) {
-          fn(type.emoji, false);
+          f130522(type.emoji, false);
         }
         if ("emoticon" === type.type) {
-          const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
+          const result = closure_1_1(5261).translateSurrogatesToInlineEmoji(type.content);
           let match = regex.exec(result);
           if (null !== match) {
             while (true) {
@@ -1258,7 +1220,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = fn(byId, tmp11);
+                    let tmp12 = f130522(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -1266,19 +1228,19 @@ export function parseAndRebuild(arg0, arg1, arg2) {
                   }
                 }
               }
-              let obj2 = obj(5256);
+              let obj2 = closure_1_1(5261);
               byId = obj2.getByName(match[2]);
             }
           }
-          obj = obj(5256);
+          const obj = closure_1_1(5261);
         }
       }
-    })(isNotification, content, dependencyMap);
+    })(closure_0, content, f130522);
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
         const obj3 = { position: closure_3.length, length: content.content.length, id: content.id };
-        ActiveJoinedThreadsStore.push(obj3);
+        closure_4.push(obj3);
         closure_3 = closure_3 + content.content;
       } else {
         if ("codeBlock" !== type) {
@@ -1287,15 +1249,16 @@ export function parseAndRebuild(arg0, arg1, arg2) {
               if ("roleMention" !== type) {
                 if ("gameMention" !== type) {
                   if ("channel" !== type) {
-                    closure_3 = closure_3 + obj(content.content);
+                    closure_3 = closure_3 + closure_1(content.content);
                   }
                 }
               }
             }
           }
         }
-        if (true === isNotification.isNotification) {
-          closure_3 = closure_3 + IsolateString.isolate(content.content);
+        if (true === closure_0.isNotification) {
+          closure_3 = closure_3 + closure_0(8739).isolate(content.content);
+          let obj2 = closure_0(8739);
         } else {
           closure_3 = closure_3 + content.content;
         }
@@ -1303,13 +1266,13 @@ export function parseAndRebuild(arg0, arg1, arg2) {
     } else {
       const _Array = Array;
       if (content.content.constructor === Array) {
-        const tmp24 = rebuild(content.content, isNotification, obj, dependencyMap);
+        const tmp24 = rebuild(content.content, closure_0, closure_1, f130522);
         const emoji = tmp24.emoji;
         for (const item10008 of emoji) {
-          obj = { position: null, length: null, id: null };
+          let obj = { position: null, length: null, id: null };
           obj.position = closure_3.length + item10008.position;
           ({ length: obj.length, id: obj.id } = item10008);
-          let arr2 = ActiveJoinedThreadsStore.push(obj);
+          let arr2 = closure_4.push(obj);
           continue;
         }
         closure_3 = closure_3 + tmp24.content;
@@ -1318,4 +1281,282 @@ export function parseAndRebuild(arg0, arg1, arg2) {
   });
   return c3;
 }
+export function parseMessageContentSegments(result1, parserState) {
+  closure_0 = parserState;
+  items = [0];
+  let num = 0;
+  if (0 < result1.length) {
+    do {
+      let tmp = result1[num];
+      if ("\u000C" !== tmp) {
+        if ("\t" === tmp) {
+          let arr = items.push(num, num, num);
+        }
+        let tmp5 = "\r" === tmp && "\n" === result1[num + 1];
+        let sum = num;
+        if (tmp5) {
+          sum = num + 1;
+        }
+        let arr2 = items.push(sum + 1);
+        let tmp3 = sum;
+      } else {
+        items[items.length - 1] = num + 1;
+        tmp3 = num;
+      }
+      num = tmp3 + 1;
+    } while (num < result1.length);
+  }
+  dependencyMap = 0;
+  const preprocessResult = items(2076).preprocess(result1);
+  const EmojiStore = preprocessResult;
+  const uint8Array = new Uint8Array(preprocessResult.length + 1);
+  if (null != parserState.textExclusions) {
+    if ("" !== parserState.textExclusions) {
+      let obj2 = /[^0-9A-Za-z\s\u00ff-\uffff]/;
+    }
+    for (let num3 = 0; num3 < preprocessResult.length; num3 = num3 + 1) {
+      let tmp10 = preprocessResult[num3];
+      let isMatch = obj2.test(tmp10);
+      if (!isMatch) {
+        isMatch = preprocessResult.startsWith("\n\n", num3);
+      }
+      if (isMatch) {
+        uint8Array[num3] = 1;
+      }
+      if (":" === tmp10) {
+        let sum1 = num3 + 1;
+        if (sum1 < preprocessResult.length) {
+          let obj3 = /\S/;
+          if (obj3.test(preprocessResult[sum1])) {
+            let diff = num3 - 1;
+            if (0 <= diff) {
+              let obj4 = /\w/;
+              if (obj4.test(preprocessResult[diff])) {
+                uint8Array[diff] = 1;
+                let diff1 = diff - 1;
+                while (0 <= diff1) {
+                  let obj5 = /\w/;
+                  diff = diff1;
+                  if (!obj5.test(preprocessResult[diff1])) {
+                    break;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      if ("." === tmp10) {
+        let diff2 = num3 - 1;
+        if (0 <= diff2) {
+          let obj6 = /[0-9]/;
+          if (obj6.test(preprocessResult[diff2])) {
+            uint8Array[diff2] = 1;
+            let diff3 = diff2 - 1;
+            while (0 <= diff3) {
+              let obj7 = /[0-9]/;
+              diff2 = diff3;
+              if (!obj7.test(preprocessResult[diff3])) {
+                break;
+              }
+            }
+          }
+        }
+      }
+      if ("\n" === tmp10) {
+        let diff4 = num3 - 2;
+        if (0 <= diff4) {
+          if (" " === preprocessResult[diff4]) {
+            if (" " === preprocessResult[diff4 + 1]) {
+              uint8Array[diff4] = 1;
+              let diff5 = diff4 - 1;
+              while (0 <= diff5) {
+                if (" " !== preprocessResult[diff5]) {
+                  break;
+                } else {
+                  diff4 = diff5;
+                  if (" " !== preprocessResult[diff5 + 1]) {
+                    break;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    if (null != parserState.textExclusions) {
+      if ("" !== parserState.textExclusions) {
+        const _RegExp = RegExp;
+        const regExp = new RegExp(parserState.textExclusions, "g");
+        let match = regExp.exec(preprocessResult);
+        if (null != match) {
+          do {
+            uint8Array[match.index] = 1;
+            regExp.lastIndex = match.index + 1;
+            match = regExp.exec(preprocessResult);
+          } while (null != match);
+        }
+      }
+    }
+    const _Uint32Array = Uint32Array;
+    const uint32Array = new Uint32Array(preprocessResult.length + 1);
+    uint32Array[preprocessResult.length] = preprocessResult.length;
+    let diff6 = preprocessResult.length - 1;
+    if (0 <= diff6) {
+      do {
+        let tmp29 = diff6;
+        if (1 !== uint8Array[diff6]) {
+          tmp29 = uint32Array[diff6 + 1];
+        }
+        uint32Array[diff6] = tmp29;
+        diff6 = diff6 - 1;
+      } while (0 <= diff6);
+    }
+    obj8 = {};
+    const merged = Object.assign(parserState);
+    obj8.matchText = function matchText(arr) {
+      const diff = preprocessResult.length - arr.length;
+      items = [arr.slice(0, uint32Array[diff + 1] - diff)];
+      return items;
+    };
+    return closure_24(result1, obj8).map((source) => {
+      closure_2 = closure_2 + source.source.length;
+      let obj = { source: source.source, sourceOffsets: items.slice(closure_2, closure_2 + 1), content: null };
+      items = [source];
+      closure_1 = UnicodeEmojisDefault.translateInlineEmojiToSurrogates;
+      const f130522 = () => {};
+      content = "";
+      closure_4 = [];
+      const item = items.forEach((content) => {
+        (function handleEmoji(emojiContext, type, f130522) {
+          if (null != f130522) {
+            if ("customEmoticon" === type.type) {
+              f130522(type.emoji, false);
+            }
+            if ("emoticon" === type.type) {
+              const result = closure_1_1(5261).translateSurrogatesToInlineEmoji(type.content);
+              let match = regex.exec(result);
+              if (null !== match) {
+                while (true) {
+                  if (null != match[1]) {
+                    if ("" !== match[1]) {
+                      let byId;
+                      if (emojiContext.emojiContext) {
+                        emojiContext = emojiContext.emojiContext;
+                        byId = emojiContext.getById(match[1]);
+                      }
+                      if (byId) {
+                        let tmp11 = type.isShortcut || false;
+                        let tmp12 = f130522(byId, tmp11);
+                      }
+                      match = regex.exec(result);
+                      if (null === match) {
+                        break;
+                      }
+                    }
+                  }
+                  let obj2 = closure_1_1(5261);
+                  byId = obj2.getByName(match[2]);
+                }
+              }
+              const obj = closure_1_1(5261);
+            }
+          }
+        })(closure_0, content, f130522);
+        if (typeof content.content === "string") {
+          const type = content.type;
+          if ("emoji" === type) {
+            const obj3 = { position: closure_3.length, length: content.content.length, id: content.id };
+            closure_4.push(obj3);
+            closure_3 = closure_3 + content.content;
+          } else {
+            if ("codeBlock" !== type) {
+              if ("inlineCode" !== type) {
+                if ("mention" !== type) {
+                  if ("roleMention" !== type) {
+                    if ("gameMention" !== type) {
+                      if ("channel" !== type) {
+                        closure_3 = closure_3 + closure_1(content.content);
+                      }
+                    }
+                  }
+                }
+              }
+            }
+            if (true === closure_0.isNotification) {
+              closure_3 = closure_3 + closure_0(8739).isolate(content.content);
+              let obj2 = closure_0(8739);
+            } else {
+              closure_3 = closure_3 + content.content;
+            }
+          }
+        } else {
+          const _Array = Array;
+          if (content.content.constructor === Array) {
+            const tmp24 = rebuild(content.content, closure_0, closure_1, f130522);
+            const emoji = tmp24.emoji;
+            for (const item10008 of emoji) {
+              let obj = { position: null, length: null, id: null };
+              obj.position = closure_3.length + item10008.position;
+              ({ length: obj.length, id: obj.id } = item10008);
+              let arr2 = closure_4.push(obj);
+              continue;
+            }
+            closure_3 = closure_3 + tmp24.content;
+          }
+        }
+      });
+      obj.content = content;
+      return obj;
+    });
+  }
+  obj2 = /[^0-9A-Za-z\s\u00c0-\uffff]/;
+  let obj = items(2076);
+}
 export { createParserState };
+export function createParserStateCache() {
+  function invalidate() {
+    c1 = undefined;
+  }
+  items = [
+    GuildStore,
+    GuildMemberStore,
+    UserStore,
+    GuildRoleStore,
+    GuildChannelStore,
+    PermissionStore,
+    ChannelStore,
+    RelationshipStore,
+    ActiveJoinedThreadsStore,
+  ];
+  items[9] = items;
+  let item = items.forEach((addChangeListener) => addChangeListener.addChangeListener(invalidate));
+  return {
+    get(getGuildId, arr) {
+      let tmp = null != c1;
+      if (tmp) {
+        tmp = closure_0 === getGuildId;
+      }
+      if (!tmp) {
+        closure_0 = getGuildId;
+        c1 = createParserState(getGuildId);
+      }
+      const obj = {};
+      const merged = Object.assign(c1);
+      if (null != arr) {
+        const _Array = Array;
+        items = Array.from(arr.values());
+      } else {
+        items = [];
+      }
+      const tmp5 = require("apply");
+      obj.games = require("apply")(items).map((id) => ({ id: id.id, text: id.name }));
+      return obj;
+    },
+    dispose() {
+      const item = items.forEach((removeChangeListener) => removeChangeListener.removeChangeListener(invalidate));
+      c1 = undefined;
+    },
+  };
+}

@@ -13,7 +13,7 @@ let closure_3 = async function _fetchConjureWorker(arg0) {
       let obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -68,7 +68,7 @@ let closure_3 = async function _fetchConjureWorker(arg0) {
           };
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {

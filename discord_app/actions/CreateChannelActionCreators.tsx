@@ -87,7 +87,7 @@ export default {
       trackedActionData: null,
       rejectWithError: null,
     };
-    const tmpResult = permissionOverwrites(5983);
+    const tmpResult = permissionOverwrites(5693);
     request.trackedActionData = {
       event: guildId(1267).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {

@@ -19,7 +19,7 @@ export default function validateConjureAppFrame(arg0) {
     return tmp3;
   } else {
     const obj = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-    const tmp8 = new RPCErrorDefault(obj, "Only a Conjuring app can use this API");
+    const tmp8 = new RPCErrorDefault(obj, "Only a Conjure app can use this API");
     throw tmp8;
   }
 }

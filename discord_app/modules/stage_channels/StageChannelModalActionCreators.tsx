@@ -20,7 +20,7 @@ let closure_10 = async function _connectOrLurkStage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -48,7 +48,7 @@ let closure_10 = async function _connectOrLurkStage(arg0) {
           closure_131_4 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -202,15 +202,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(8076).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(8092).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(8076);
+    const obj2 = flag2(8092);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(8076).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(8076);
+      flag2(8092).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(8092);
     }
   }
 }

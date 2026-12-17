@@ -1,5 +1,5 @@
 // discord_app/modules/guild_scheduled_events/native/components/GuildEventSchedule.tsx
-import _modDef2176 from "../../../../../_runtime/metro/02176__.js";
+import _modDef2177 from "../../../../../_runtime/metro/02177__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
@@ -12,15 +12,15 @@ export default function GuildEventSchedule(schedule) {
   schedule = schedule.schedule;
   const onChange = schedule.onChange;
   ({ guildEvent, recurrenceId } = schedule);
-  const tmp2 = onChange(2176)();
-  const addResult = onChange(2176)().add(schedule(9225).MAX_DAYS_AHEAD_AN_EVENT_CAN_START, "days");
+  const tmp2 = onChange(2177)();
+  const addResult = onChange(2177)().add(schedule(9235).MAX_DAYS_AHEAD_AN_EVENT_CAN_START, "days");
   items = [schedule.startDate];
-  const memo = noop.useMemo(() => _modDef2176(schedule.startDate).add(15, "minutes"), items);
-  let obj = onChange(2176)();
-  const addResult1 = onChange(2176)().add(schedule(9225).MAX_DAYS_AHEAD_AN_EVENT_CAN_END, "days");
+  const memo = noop.useMemo(() => _modDef2177(schedule.startDate).add(15, "minutes"), items);
+  let obj = onChange(2177)();
+  const addResult1 = onChange(2177)().add(schedule(9235).MAX_DAYS_AHEAD_AN_EVENT_CAN_END, "days");
   if (null != recurrenceId) {
-    addResult.add(tmp3(9225).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
-    addResult1.add(tmp3(9225).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
+    addResult.add(tmp3(9235).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
+    addResult1.add(tmp3(9235).MAX_YEARS_AHEAD_RECURRING_EVENT, "years");
   }
   const obj2 = {
     date: schedule.startDate,
@@ -39,7 +39,7 @@ export default function GuildEventSchedule(schedule) {
   obj2.dateLabel = intl.string(schedule(1114).t.kKOIwJ);
   const intl2 = tmp3(1114).intl;
   obj2.timeLabel = intl2.string(schedule(1114).t["6dGmCD"]);
-  const children = [closure_4(schedule(9246).GuildEventDatetime, obj2)];
+  const children = [closure_4(schedule(9256).GuildEventDatetime, obj2)];
   let tmp9Result = null != guildEvent.scheduled_end_time;
   if (tmp9Result) {
     const obj4 = {
@@ -59,7 +59,7 @@ export default function GuildEventSchedule(schedule) {
     obj4.dateLabel = intl3.string(tmp3(1114).t.CTLgZJ);
     const intl4 = tmp3(1114).intl;
     obj4.timeLabel = intl4.string(tmp3(1114).t.j2RuXF);
-    tmp9Result = closure_4(tmp3(9246).GuildEventDatetime, obj4);
+    tmp9Result = closure_4(tmp3(9256).GuildEventDatetime, obj4);
   }
   children[1] = tmp9Result;
   return closure_6(closure_5, { children });

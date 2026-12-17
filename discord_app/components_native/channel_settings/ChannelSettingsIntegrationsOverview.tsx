@@ -16,14 +16,14 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 require = fn;
 function LinkedLobbyFormSection(channel) {
   channel = channel.channel;
-  importDefault = channel(1507).useNavigation();
-  const obj = channel(1507);
+  importDefault = channel(1508).useNavigation();
+  const obj = channel(1508);
   const linkedLobby = channel.linkedLobby;
   application_id = undefined;
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7743).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7758).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
@@ -35,16 +35,16 @@ function LinkedLobbyFormSection(channel) {
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(6927).TableRow, obj4);
-    tmp5 = closure_6(tmp(7018).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(6942).TableRow, obj4);
+    tmp5 = closure_6(tmp(7033).TableRowGroup, obj3);
   }
   return tmp5;
 }
-fn(5165).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
+fn(5170).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 const obj2 = {
   screenContainer: {
     flex: 1,

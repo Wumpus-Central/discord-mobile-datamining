@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/clarification/ConjureClarification.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
 import useChannelName from "../../channel/useChannelName.tsx";
 import conjureChatTurns from "../chat/conjureChatTurns.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -54,15 +54,15 @@ let closure_7 = {
 };
 let closure_8 = { channel: "#", role: "@", user: "@", project: "", server: "" };
 let obj = { channel: null, role: null, user: null, project: null, server: null };
-let items = [_modDef4451["9+dfPT"], _modDef4451.pGSJqE];
+let items = [_modDef4454["9+dfPT"], _modDef4454.pGSJqE];
 obj.channel = items;
-let items1 = [_modDef4451["2VkCoD"], _modDef4451.c8YlX8];
+let items1 = [_modDef4454["2VkCoD"], _modDef4454.c8YlX8];
 obj.role = items1;
-let items2 = [_modDef4451.GZIAxl, _modDef4451["4bptbQ"]];
+let items2 = [_modDef4454.GZIAxl, _modDef4454["4bptbQ"]];
 obj.user = items2;
-const items3 = [_modDef4451.twlOb6, _modDef4451.twlOb6];
+const items3 = [_modDef4454.twlOb6, _modDef4454.twlOb6];
 obj.project = items3;
-const items4 = [_modDef4451.ZWXDeI, _modDef4451.ZWXDeI];
+const items4 = [_modDef4454.ZWXDeI, _modDef4454.ZWXDeI];
 obj.server = items4;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/clarification/ConjureClarification.tsx");
@@ -135,7 +135,7 @@ export function clarificationDraftPlaceholder(options) {
   if (tmp2) {
     tmp2 = null == options.input;
   }
-  const tmp4 = _modDef4451;
+  const tmp4 = _modDef4454;
   return intl.string(tmp2 ? tmp4.yLN1x6 : tmp4["tOC+tn"]);
 }
 export function isClarificationComplete(questions, arg1) {
@@ -339,7 +339,7 @@ export function uploadNoteAnswer(upload, multi, str) {
               if (tmp != str.attachment) {
                 const obj2 = { kind: "image", attachment: str.attachment, text: null };
                 const intl = util.intl;
-                obj2.text = intl.string(_modDef4451.wTsP5l);
+                obj2.text = intl.string(_modDef4454.wTsP5l);
                 tmp2 = obj2;
               } else {
                 const options = upload.options;

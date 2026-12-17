@@ -1,5 +1,5 @@
 // discord_app/modules/premium/gifting/native/openGiftingBadgeInfoActionSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/openGi
 
 export default function openGiftingBadgeInfoActionSheet() {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10583, dependencyMap.paths),
+    asyncRequireImpl(10593, dependencyMap.paths),
     "GiftingBadgeInfoActionSheet",
   );
 }

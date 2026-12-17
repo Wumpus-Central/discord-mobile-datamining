@@ -4,13 +4,14 @@ import useGuildOnboardingAvailableDefault from "../guild_onboarding/useGuildOnbo
 import useCanSeeEventsInChannelListDefault from "../guild_scheduled_events/useCanSeeEventsInChannelList.tsx";
 import useHasAllocateBoostPermissionDefault from "../premium/powerups/hooks/useHasAllocateBoostPermission.tsx";
 import useTotalPossibleBoostCountDefault from "../premium/powerups/hooks/useTotalPossibleBoostCount.tsx";
+import useShowConjureChannelDefault from "../conjure/server_workspace/useShowConjureChannel.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import GuildOnboardingHomeSettingsStore from "../guild_onboarding_home/GuildOnboardingHomeSettingsStore.tsx";
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelListGuildActionRow = fn(9882).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9892).ChannelListGuildActionRow;
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/useGuildActionRows.tsx");
@@ -39,15 +40,14 @@ export default function useGuildActionRows(id) {
     items1,
   );
   const obj6 = require("useStateFromStores");
-  const canAccessConjure = require("ConjureUtils").useCanAccessConjure(id, "useGuildActionRows");
-  const obj7 = require("ConjureUtils");
+  const tmp9 = useShowConjureChannelDefault(id);
   const tmp10 = useIsNewMemberDefault(id.id);
   const allActionsCompleted = require("MemberActionUtils").useAllActionsCompleted(id.id);
-  const obj8 = require("MemberActionUtils");
+  const obj7 = require("MemberActionUtils");
   const canAccessMemberSafetyPage = require("MemberSafetyPermissionsUtils").useCanAccessMemberSafetyPage(id.id);
-  const obj9 = require("MemberSafetyPermissionsUtils");
+  const obj8 = require("MemberSafetyPermissionsUtils");
   const canUseGuildSpace = require("canUseGuildSpace").useCanUseGuildSpace(id.id, "useGuildActionRows");
-  const obj10 = require("canUseGuildSpace");
+  const obj9 = require("canUseGuildSpace");
   const tmp14 = useGuildOnboardingAvailableDefault(id);
   const features = id.features;
   const optInEnabledForGuild = require("isOptInEnabled").useOptInEnabledForGuild(id.id);
@@ -55,18 +55,18 @@ export default function useGuildActionRows(id) {
   ({ features: features2, features: features3 } = id);
   const hasItem1 = features2.has(GuildFeatures.COMMUNITY);
   const hasItem2 = features3.has(GuildFeatures.ENABLED_MODERATION_EXPERIENCE_FOR_NON_COMMUNITY);
-  const obj11 = require("isOptInEnabled");
+  const obj10 = require("isOptInEnabled");
   const tmp20 = useHasAllocateBoostPermissionDefault(id.id);
   const tmp21 = useTotalPossibleBoostCountDefault(id);
   const isGuildOfficialMessagesEnabled = require("GuildOfficialMessageUtils").useIsGuildOfficialMessagesEnabled(
     id.id,
     "useGuildActionRows",
   );
-  const obj12 = require("GuildOfficialMessageUtils");
+  const obj11 = require("GuildOfficialMessageUtils");
   const gameServerEnabled = require("GameServerExperiment").useGameServerEnabled(id.id, "useGuildActionRows");
   const features4 = id.features;
   const hasItem3 = features4.has(GuildFeatures.GAME_SERVERS);
-  const obj13 = require("GameServerExperiment");
+  const obj12 = require("GameServerExperiment");
   const isGameServerTabAlwaysOnEnabled = require("GameServerTabAlwaysOnExperiment").useIsGameServerTabAlwaysOnEnabled(
     "useGuildActionRows",
   );
@@ -74,7 +74,7 @@ export default function useGuildActionRows(id) {
   if (gameServerEnabled) {
     if (isGameServerTabAlwaysOnEnabled) {
       if (!hasItem3) {
-        let items2 = [tmp3(5146).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        let items2 = [tmp3(5151).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       if (hasItem) {
@@ -140,7 +140,7 @@ export default function useGuildActionRows(id) {
                   items3.push(ChannelListGuildActionRow.GAME_SERVERS_EMPTY);
                 }
               }
-              if (canAccessConjure) {
+              if (tmp9) {
                 items3.push(ChannelListGuildActionRow.GUILD_CONJURE);
               }
               return items3;
@@ -158,5 +158,5 @@ export default function useGuildActionRows(id) {
     }
   }
   items2 = [];
-  const obj14 = require("GameServerTabAlwaysOnExperiment");
+  const obj13 = require("GameServerTabAlwaysOnExperiment");
 }

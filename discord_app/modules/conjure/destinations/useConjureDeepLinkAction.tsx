@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/destinations/useConjureDeepLinkAction.tsx
 import discord_common_shallowEqualDefault from "../../../../discord_common/js/packages/shallow-equal/shallowEqual.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
 import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import useConjurePublishAction from "../publish/useConjurePublishAction.tsx";
 import conjurePinnableProject from "../rail/conjurePinnableProject.tsx";
@@ -43,7 +43,7 @@ function areResolvedDeepLinksEqual(kind, kind2) {
     }
   }
 }
-const canPublishProject = fn(5489).canPublishProject;
+const canPublishProject = fn(5495).canPublishProject;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/useConjureDeepLinkAction.tsx");
@@ -286,7 +286,7 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
           return arg0;
         },
       };
-      obj.labelOverride = intl.formatToPlainString(_modDef4451["35VEu5"], obj4);
+      obj.labelOverride = intl.formatToPlainString(_modDef4454["35VEu5"], obj4);
       obj.onPress = function onPress() {
         return closure_0(guildId[14]).openConjureSentPatchNotes(stateFromStores.sent);
       };

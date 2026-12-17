@@ -2,16 +2,16 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import MemberVerificationTypes from "../../guild_member_verification/MemberVerificationTypes.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef13409 from "../../../../_runtime/metro/13409__.js";
-import _modDef18789 from "../../../../_runtime/metro/18789__.js";
-import _modDef18790 from "../../../../_runtime/metro/18790__.js";
-import _modDef18791 from "../../../../_runtime/metro/18791__.js";
+import _modDef13475 from "../../../../_runtime/metro/13475__.js";
+import _modDef18829 from "../../../../_runtime/metro/18829__.js";
+import _modDef18830 from "../../../../_runtime/metro/18830__.js";
+import _modDef18831 from "../../../../_runtime/metro/18831__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { badgeImageContainer: null, badgeImage: null };
 let size = {
   position: "absolute",
@@ -27,7 +27,7 @@ let size = {
   overflow: "hidden",
 };
 obj2.badgeImageContainer = size;
-const size1 = { height: 16, width: 16, opacity: fn(6173).DARK_1_LIGHT_08 };
+const size1 = { height: 16, width: 16, opacity: fn(6188).DARK_1_LIGHT_08 };
 obj2.badgeImage = size1;
 let closure_5 = createStyles.createStyles(obj2);
 size = fn(2);
@@ -37,15 +37,15 @@ export default function GuildsBarGuildJoinRequestBadge(joinRequestState) {
   joinRequestState = joinRequestState.joinRequestState;
   const tmp = closure_5();
   if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.REJECTED === joinRequestState) {
-    let tmp4 = _modDef18789;
+    let tmp4 = _modDef18829;
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED === joinRequestState) {
-    tmp4 = _modDef18790;
+    tmp4 = _modDef18830;
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.STARTED === joinRequestState) {
-    tmp4 = _modDef18791;
+    tmp4 = _modDef18831;
   } else {
     tmp4 = null;
     if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.APPROVED === joinRequestState) {
-      tmp4 = _modDef13409;
+      tmp4 = _modDef13475;
     }
   }
   let tmp9 = null;

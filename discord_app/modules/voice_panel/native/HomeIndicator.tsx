@@ -67,8 +67,8 @@ HomeIndicator["_updatePropsStack"] = function _updatePropsStack() {
     const obj2 = autoHideHomeIndicator(1266);
     const tmp2 = undefined !== prefersDeferringSystemGestures && prefersDeferringSystemGestures;
     if (obj3.isAndroid()) {
-      const result = closure_1(1647).setNavigationBarVisible(!tmp);
-      const obj4 = closure_1(1647);
+      const result = closure_1(1648).setNavigationBarVisible(!tmp);
+      const obj4 = closure_1(1648);
     } else if (DCDHomeIndicator.DCDHomeIndicator) {
       DCDHomeIndicator = tmp5.DCDHomeIndicator;
       DCDHomeIndicator.setPrefersAutoHidden(tmp);

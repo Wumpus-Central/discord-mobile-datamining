@@ -3,10 +3,10 @@ import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import ThreadConstants from "../modules/threads/ThreadConstants.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef2176 from "../../_runtime/metro/02176__.js";
+import _modDef2177 from "../../_runtime/metro/02177__.js";
 import ChannelRecord from "../records/ChannelRecord.tsx";
 import ThreadSortOrder from "../../discord_common/js/shared/shared-constants/ThreadSortOrder.tsx";
-import ForumLayout from "../../discord_common/js/shared/shared-constants/ForumLayout.tsx";
+import ForumLayout2 from "../../discord_common/js/shared/shared-constants/ForumLayout.tsx";
 import GuildRecordUtils from "../utils/GuildRecordUtils.tsx";
 import ReactionUtils from "../modules/reactions/ReactionUtils.tsx";
 import UnicodeEmojisDefault from "../modules/emojis/UnicodeEmojis.tsx";
@@ -17,7 +17,7 @@ import Constants from "../Constants.tsx";
 import apply from "../../_runtime/00012_apply.js";
 import size from "../../_runtime/metro/00002__.js";
 
-function normalizeChannelPropertyForCompare(item, toJSResult, type) {
+function normalizeChannelPropertyForCompare(item, toJSResult, type, arg3) {
   let str = toJSResult;
   if ("topic_" === item) {
     if (str == null) {
@@ -25,11 +25,11 @@ function normalizeChannelPropertyForCompare(item, toJSResult, type) {
     }
     return str;
   } else if ("defaultAutoArchiveDuration" === item) {
-    let tmp21 = str;
+    let tmp24 = str;
     if (str == null) {
-      tmp21 = closure_17;
+      tmp24 = closure_17;
     }
-    return tmp21;
+    return tmp24;
   } else if ("defaultSortOrder" === item) {
     let LATEST_ACTIVITY = str;
     if (str == null) {
@@ -38,14 +38,14 @@ function normalizeChannelPropertyForCompare(item, toJSResult, type) {
     return LATEST_ACTIVITY;
   } else if ("defaultForumLayout" === item) {
     if (type === constants2.GUILD_MEDIA) {
-      return ForumLayout.ForumLayout.GRID;
+      return ForumLayout2.ForumLayout.GRID;
     } else {
-      if (null == str) {
-        let LIST = ForumLayout.ForumLayout.LIST;
-      } else {
-        LIST = str;
+      if (null != str) {
+        if (str !== ForumLayout2.ForumLayout.DEFAULT) {
+          return str;
+        }
       }
-      return LIST;
+      const ForumLayout = ForumLayout2.ForumLayout;
     }
   } else {
     if ("rateLimitPerUser_" !== item) {
@@ -110,7 +110,7 @@ function _createInvite(code) {
   }
   obj.guild = fromInviteGuildResult;
   ({ uses: obj.uses, max_uses: obj.maxUses, max_age: obj.maxAge } = code);
-  obj.createdAt = _modDef2176(code.created_at);
+  obj.createdAt = _modDef2177(code.created_at);
   ({ type: obj.type, roles: obj.roles } = code);
   return new InviteRecord(obj);
 }
@@ -205,9 +205,10 @@ let closure_26 = apply.debounce(() => {
       require = toJSResult;
       closure_1 = closure_5.toJS();
       const type = toJSResult.type;
+      closure_3 = channel.isGameInvitesChannel();
       let everyResult = closure_24.every((item) => {
-        const tmp = normalizeChannelPropertyForCompare(item, toJSResult[item], type);
-        const tmp2 = normalizeChannelPropertyForCompare(item, closure_1[item], type);
+        const tmp = normalizeChannelPropertyForCompare(item, toJSResult[item], type, closure_3);
+        const tmp2 = normalizeChannelPropertyForCompare(item, closure_1[item], type, closure_3);
         return apply.isEqual(tmp, tmp2);
       });
       if (everyResult) {

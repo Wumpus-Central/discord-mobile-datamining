@@ -10,7 +10,7 @@ import PremiumGiftingIntentStore from "../PremiumGiftingIntentStore.tsx";
 import GiftIntentReconcilingManager from "../shared/GiftIntentReconcilingManager.tsx";
 
 require = fn;
-const PremiumConstants = fn(1392);
+const PremiumConstants = fn(1393);
 ({ GiftIntentSecondaryAction: metroImportDefault, GiftIntentType: closure_8 } = PremiumConstants);
 class MobileGiftIntentCardManager extends tmp3 {}
 const prototype = MobileGiftIntentCardManager.prototype;
@@ -29,9 +29,9 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
           if (
             self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)
           ) {
-            const result = tmp(10580).logMessageGiftIntentShown(found);
+            const result = tmp(10590).logMessageGiftIntentShown(found);
             const userAffinity = self.getUserAffinity(found);
-            const tmpResult = tmp(10580);
+            const tmpResult = tmp(10590);
             const obj = {
               name: tmp(1267).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION,
               type: tmp(1267).ImpressionTypes.VIEW,
@@ -45,8 +45,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             obj2.dm_affinity = dmProbability;
             obj2.channel_id = id;
             obj.properties = obj2;
-            tmp(5838).trackImpression(obj);
-            const tmpResult2 = tmp(5838);
+            tmp(5853).trackImpression(obj);
+            const tmpResult2 = tmp(5853);
           }
         } else {
           MessageStore.whenReady(id, () => {

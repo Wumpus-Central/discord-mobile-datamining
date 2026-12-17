@@ -2,15 +2,15 @@
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 let size = {
-  id: "fileFinishedImporting",
+  id: "fill",
   mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: "sku",
-  showSecondaryPIP: null,
+  containerHeight: "body-xs/medium",
+  showSecondaryPIP: "text-default",
   scale: null,
 };
-const ReanimatedHelperTypes = fn(7514);
+const ReanimatedHelperTypes = fn(7529);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);
 const context = noop.createContext(size);
 size = fn(2);

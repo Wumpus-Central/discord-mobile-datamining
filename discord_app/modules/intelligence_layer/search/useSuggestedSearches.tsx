@@ -4,8 +4,8 @@ import SuggestedSearchStore from "SuggestedSearchStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const EMPTY_SUGGESTED_SEARCHES = fn(12031).EMPTY_SUGGESTED_SEARCHES;
-let closure_4 = fn(12032).SUGGESTED_SEARCHES_WINDOW_SIZE;
+const EMPTY_SUGGESTED_SEARCHES = fn(12042).EMPTY_SUGGESTED_SEARCHES;
+let closure_4 = fn(12043).SUGGESTED_SEARCHES_WINDOW_SIZE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/useSuggestedSearches.tsx");
 

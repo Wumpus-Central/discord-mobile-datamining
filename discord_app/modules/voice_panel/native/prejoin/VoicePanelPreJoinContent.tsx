@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
+import _modDef1661 from "../../../../../_runtime/metro/01661__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useTrackImpressionDefault from "../../../app_analytics/useTrackImpression.tsx";
 import StreamKeyUtils from "../../../go_live/utils/StreamKeyUtils.tsx";
@@ -82,7 +82,7 @@ function StreamPreview(channelId) {
     const items3 = [closure_25(stream(tmp3[33]).Text, obj5)];
     const obj7 = { style: tmp.previewImageWrapper, children: null };
     const tmp2Result = tmp2(tmp3[32]);
-    const obj8 = { mode: context.mode, disabled: !stateFromStores1, stream, onPress: callback };
+    const obj8 = { mode: context.mode, disabled: !stateFromStores1, stream, illustrated: true, onPress: callback };
     obj7.children = closure_25(stream(tmp3[35]).VoicePanelStreamPreview, obj8);
     items3[1] = closure_25(tmp2(tmp3[32]), obj7);
     obj2.children = items3;
@@ -131,7 +131,7 @@ function ActivityInfo(activity) {
   VoicePanelPreJoinContentTsx1.__closure = items2;
   VoicePanelPreJoinContentTsx1.__workletHash = 4150408530277;
   VoicePanelPreJoinContentTsx1.__initData = tmp9;
-  const items3 = [closure_32, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp8, EDGE_GUTTER];
+  const items3 = [closure_32, require("../../../../../_runtime/metro/01714__.js").scheduleOnRN, tmp8, EDGE_GUTTER];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -153,11 +153,11 @@ function ActivityInfo(activity) {
   VoicePanelPreJoinContentTsx2.__closure = items4;
   VoicePanelPreJoinContentTsx2.__workletHash = 12447763002016;
   VoicePanelPreJoinContentTsx2.__initData = tmp11;
-  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     VoicePanelPreJoinContentTsx1,
     VoicePanelPreJoinContentTsx2,
   );
-  let obj4 = require("../../../../../_runtime/metro/01660__.js");
+  let obj4 = require("../../../../../_runtime/metro/01661__.js");
   const tmp4Result = require("getEmbeddedActivityJoinability");
   embeddedActivityJoinability = tmp4Result.useEmbeddedActivityJoinability({
     userId: AuthenticationStore.getId(),
@@ -181,7 +181,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -205,12 +205,12 @@ function ActivityInfo(activity) {
                   analyticsLocations: num3,
                 };
                 v3 = num3;
-                const obj7 = { value: v3(14427).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14462).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
-              const voiceChannel = _undefined2(6144).selectVoiceChannel(channelId);
-              const obj2 = _undefined2(6144);
+              const voiceChannel = _undefined2(6159).selectVoiceChannel(channelId);
+              const obj2 = _undefined2(6159);
             }
           } else {
             num3 = 1;
@@ -249,7 +249,7 @@ function ActivityInfo(activity) {
     const intl = tmp4(1114).intl;
     let obj7 = { n: arr2.length };
     obj6.children = intl.format(tmp4(1114).t["n/IJ6Y"], obj7);
-    const items6 = [closure_25(tmp4(5831).Text, obj6)];
+    const items6 = [closure_25(tmp4(5846).Text, obj6)];
     const obj8 = {
       activeOpacity: 0.7,
       onPress: callback,
@@ -258,12 +258,12 @@ function ActivityInfo(activity) {
       children: null,
     };
     const obj9 = { style: tmp.previewImage, children: null };
-    const tmp2Result = tmp2(6781);
+    const tmp2Result = tmp2(6796);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20317), obj10);
-    const items7 = [closure_25(tmp2(6781), obj9)];
+    obj9.children = closure_25(tmp2(20346), obj10);
+    const items7 = [closure_25(tmp2(6796), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
-    const tmp2Result3 = tmp2(6781);
+    const tmp2Result3 = tmp2(6796);
     const obj12 = {
       text: null,
       size: "sm",
@@ -284,15 +284,15 @@ function ActivityInfo(activity) {
     }
     tmp27[0] = iconURL;
     obj14.source = tmp27;
-    obj12.icon = closure_25(tmp4(5845).Button.Icon, obj14);
+    obj12.icon = closure_25(tmp4(5860).Button.Icon, obj14);
     obj12.onPress = callback;
-    obj11.children = closure_25(tmp4(5845).Button, obj12);
-    items7[1] = closure_25(tmp2(6781), obj11);
+    obj11.children = closure_25(tmp4(5860).Button, obj12);
+    items7[1] = closure_25(tmp2(6796), obj11);
     obj8.children = items7;
-    items6[1] = closure_26(tmp4(6936).PressableOpacity, obj8);
+    items6[1] = closure_26(tmp4(6951).PressableOpacity, obj8);
     obj5.children = items6;
     tmp21Result = closure_26(tmp2Result, obj5);
-    const tmp2Result4 = tmp2(6781);
+    const tmp2Result4 = tmp2(6796);
   }
   return tmp21Result;
 }
@@ -447,11 +447,11 @@ function PreJoinTransitioner(arg0) {
     transitionState,
     require("native").TransitionStates.YEETED,
     require("springPresets").Reanimated3DefaultSpringConfig,
-    require("../../../../../_runtime/metro/01660__.js").interpolate,
+    require("../../../../../_runtime/metro/01661__.js").interpolate,
     useReducedMotion,
     MODE_CHANGE_PHYSICS,
     closure_39,
-    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01714__.js").scheduleOnRN,
     transitionCleanUp,
   ];
   _require = undefined;
@@ -542,7 +542,7 @@ function PreJoinTransitioner(arg0) {
   VoicePanelPreJoinContentTsx4.__workletHash = 16834140678724;
   VoicePanelPreJoinContentTsx4.__initData = tmp6;
   let items2 = [preJoinContentSize];
-  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
     VoicePanelPreJoinContentTsx4,
   );
   const callback = obj.useCallback((nativeEvent) => {
@@ -550,30 +550,30 @@ function PreJoinTransitioner(arg0) {
   }, items2);
   const obj3 = { style: animatedStyle, collapsable: false, children: null };
   const obj4 = { onLayout: callback, collapsable: false, style: tmp2.contentWrapper, children: null };
-  let obj2 = require("../../../../../_runtime/metro/01660__.js");
+  let obj2 = require("../../../../../_runtime/metro/01661__.js");
   const obj5 = {};
   const merged1 = Object.assign(merged);
   obj4.children = closure_25(closure_38, obj5);
   obj3.children = closure_25(NativeViewDefault, obj4);
-  return closure_25(_modDef1660.View, obj3);
+  return closure_25(_modDef1661.View, obj3);
 }
 function renderItem(arg0, arg1, transitionState, transitionCleanUp) {
   const merged = Object.assign(arg1);
   return closure_1_25(PreJoinTransitioner, { transitionState, transitionCleanUp }, arg0);
 }
 const StyleSheet = fn(17).StyleSheet;
-const MODE_CHANGE_PHYSICS = fn(11769).MODE_CHANGE_PHYSICS;
-const EDGE_GUTTER = fn(11772).EDGE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(11779).MODE_CHANGE_PHYSICS;
+const EDGE_GUTTER = fn(11782).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(15815).VoiceChannelWarningSurfaces;
-const Features = fn(5520).Features;
+const constants4 = fn(15853).VoiceChannelWarningSurfaces;
+const Features = fn(5526).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   contentWrapper: {
-    paddingTop: EDGE_GUTTER + fn(11775).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+    paddingTop: EDGE_GUTTER + fn(11785).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
     gap: 24,
     paddingBottom: 16,
   },
@@ -589,7 +589,7 @@ let obj = {
   consolePreJoinPadding: null,
 };
 let obj3 = {
-  paddingTop: EDGE_GUTTER + fn(11775).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+  paddingTop: EDGE_GUTTER + fn(11785).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
   gap: 24,
   paddingBottom: 16,
 };
@@ -858,10 +858,10 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/prejoin/VoicePanelPreJoinContent.tsx");
 
 export default noop.memo(function VoicePanelPreJoinWrapper() {
-  const context = noop.useContext(guildId(11768));
+  const context = noop.useContext(guildId(11778));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18990)(channelId);
+  const tmp2 = guildId(19028)(channelId);
   dependencyMap = tmp2;
   items = [
     SortedVoiceStateStore,
@@ -911,7 +911,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       }
     },
     items1,
-    channelId(20332).areVoicePanelPreJoinContentPropsEqual,
+    channelId(20361).areVoicePanelPreJoinContentPropsEqual,
   );
-  return closure_25(channelId(5370).TransitionItem, { item: stateFromStores, renderItem });
+  return closure_25(channelId(5375).TransitionItem, { item: stateFromStores, renderItem });
 });

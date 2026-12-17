@@ -30,7 +30,7 @@ const Constants = fn(1071);
 ({ PLACEHOLDER_TAG: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   container: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
@@ -185,7 +185,7 @@ export default function _default(arg0) {
         substr = trimmed.substring(1);
         tmp2 = substr;
       }
-      const validateDiscordTagResult = sourcePage(8096).validateDiscordTag(tmp2);
+      const validateDiscordTagResult = sourcePage(8112).validateDiscordTag(tmp2);
       if (null != validateDiscordTagResult) {
         let obj3 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: validateDiscordTagResult };
         closure_6(obj3);
@@ -195,7 +195,7 @@ export default function _default(arg0) {
         const obj6 = {
           discordTag: tmp2,
           context: { location: "Search - Add Friend Search" },
-          errorUxConfig: sourcePage(8092).RelationshipErrorUXConfig.SHOW_ONLY_IF_ACTION_NEEDED,
+          errorUxConfig: sourcePage(8108).RelationshipErrorUXConfig.SHOW_ONLY_IF_ACTION_NEEDED,
           note: null,
         };
         let tmp9;
@@ -203,8 +203,8 @@ export default function _default(arg0) {
           tmp9 = trimmed1;
         }
         obj6.note = tmp9;
-        const obj5 = ref(8092);
-        ref(8092)
+        const obj5 = ref(8108);
+        ref(8108)
           .sendRequest(obj6)
           .then(
             () => {
@@ -276,9 +276,9 @@ export default function _default(arg0) {
               }
             },
           );
-        const sendRequestResult = ref(8092).sendRequest(obj6);
+        const sendRequestResult = ref(8108).sendRequest(obj6);
       }
-      let obj = sourcePage(8096);
+      let obj = sourcePage(8112);
     }
   }
   ({ style, onFocus, autoFocusInput, headerText, ref } = arg0);
@@ -391,7 +391,7 @@ export default function _default(arg0) {
   obj5.style = items6;
   let intl = sourcePage(1114).intl;
   obj5.children = intl.string(sourcePage(1114).t.Yi6Mpu);
-  const items7 = [closure_9(sourcePage(5831).Text, obj5), ,];
+  const items7 = [closure_9(sourcePage(5846).Text, obj5), ,];
   let obj6 = {
     returnKeyType: "done",
     submitBehavior: "submit",
@@ -408,7 +408,7 @@ export default function _default(arg0) {
     }
   }
   obj6.status = str2;
-  items7[1] = closure_9(sourcePage(7525).TextArea, obj6);
+  items7[1] = closure_9(sourcePage(7540).TextArea, obj6);
   if (first1.status === constants2.ERROR) {
     if (first1.field === constants3.MESSAGE) {
       const obj7 = { errorMessage: first1.message };
@@ -428,14 +428,14 @@ export default function _default(arg0) {
     obj10.disabled = str.trim().length <= 0;
     obj10.onPress = handleSubmitEditing;
     obj10.loading = first1.status === constants2.LOADING;
-    items8[2] = closure_9(sourcePage(5845).Button, obj10);
+    items8[2] = closure_9(sourcePage(5860).Button, obj10);
     obj8.children = items8;
     return closure_10(closure_11, obj8);
   }
   const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: null };
   let intl2 = sourcePage(1114).intl;
   obj11.children = intl2.string(sourcePage(1114).t.UtfQNw);
-  tmp16Result = closure_9(sourcePage(5831).Text, obj11);
+  tmp16Result = closure_9(sourcePage(5846).Text, obj11);
   let obj = { status: constants2.NONE };
   let obj3 = {
     textState,

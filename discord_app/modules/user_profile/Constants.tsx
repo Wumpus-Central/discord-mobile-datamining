@@ -38,6 +38,9 @@ export const UserProfileSubsections = {
   NOTE: "NOTE",
   RECENT_ACTIVITY: "RECENT_ACTIVITY",
 };
+export function getUserProfileWidgetScrollTarget(arg0) {
+  return "widget-" + arg0;
+}
 export const UserProfileActivityDisplays = { LIVE: "live", RECENT: "recent", VOICE: "voice" };
 export const TrackUserProfileLayouts = {
   POPOUT: "POPOUT",
@@ -213,6 +216,7 @@ export const TrackUserProfileActions = {
   HIDE_STYLES_PANEL: "HIDE_STYLES_PANEL",
   VIEW_NEW_CONTENT_NOTICE: "VIEW_NEW_CONTENT_NOTICE",
   PRESS_NEW_CONTENT_WISHLIST: "PRESS_NEW_CONTENT_WISHLIST",
+  PRESS_NEW_CONTENT_WIDGETS: "PRESS_NEW_CONTENT_WIDGETS",
   VIEW_NEW_CONTENT_TAB_BADGE: "VIEW_NEW_CONTENT_TAB_BADGE",
   VIEW_NEW_CONTENT_SIDEBAR: "VIEW_NEW_CONTENT_SIDEBAR",
   VIEW_BADGES_UNREAD_INDICATOR: "VIEW_BADGES_UNREAD_INDICATOR",

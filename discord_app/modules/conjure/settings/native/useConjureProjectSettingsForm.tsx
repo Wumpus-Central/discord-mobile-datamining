@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/settings/native/useConjureProjectSettingsForm.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
-import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
+import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../../projects/ConjureProjectTypes.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ConjureSharingModeSheet from "../../share/native/ConjureSharingModeSheet.tsx";
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, collaboratorRolesSubLabel: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.collaboratorRolesSubLabel = { gap: nativeDefault.space.PX_8 };
@@ -94,7 +94,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     if (showsManageServerDefault) {
       let obj = { id: "anyone_with_manage_server", label: null };
       const intl = util.intl;
-      obj.label = intl.string(_modDef4451.Ukbq9W);
+      obj.label = intl.string(_modDef4454.Ukbq9W);
       items = [obj];
       let mapped = items;
     } else {
@@ -126,7 +126,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   const callback = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.openLazy(
-      asyncRequireImpl(14013, dependencyMap.paths),
+      asyncRequireImpl(12589, dependencyMap.paths),
       ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY,
       {
         options: sharingOptions,
@@ -153,7 +153,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
           } else if (1 === tmp7) {
             sharingOptions = 0;
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c3 = 3;
             throw value;
@@ -192,7 +192,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
               v2(sharingOptions[17])(obj);
             } else {
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
           sharingOptions = 0;

@@ -116,7 +116,7 @@ function ProfileEffectSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(8805)(previewSkuId);
+  const tmp2 = purchase(8815)(previewSkuId);
   const product = tmp2.product;
   c0 = product;
   purchase = tmp2.purchase;
@@ -140,21 +140,21 @@ function ProfileEffectSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  const items1 = [closure_9(purchase(8957), { user, guildId, profileEffect: memo, maxWidth: 250 })];
+  const items1 = [closure_9(purchase(8967), { user, guildId, profileEffect: memo, maxWidth: 250 })];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;
-  items1[1] = closure_9(purchase(5858), obj2);
+  items1[1] = closure_9(purchase(5873), obj2);
   obj.children = items1;
   return closure_10(closure_5, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const isProfileEffectRecord = fn(8431).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8441).isProfileEffectRecord;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   container: { flex: 1 },
   previewContainer: { overflow: "hidden", height: 300, alignItems: "center" },
@@ -180,13 +180,13 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   if (str == null) {
     str = "";
   }
-  const tmp4Result = isTryItOut(8885)(str);
+  const tmp4Result = isTryItOut(8895)(str);
   dependencyMap = tmp4Result;
   const tmp6 = selectedProfileEffect(memo.useState(currentProfileEffect), 2);
   selectedProfileEffect = tmp6[0];
-  const tmp4 = isTryItOut(8885);
-  let obj = guildId(8802);
-  const analyticsLocations = isTryItOut(7737)(tmp2(7764).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
+  const tmp4 = isTryItOut(8895);
+  let obj = guildId(8812);
+  const analyticsLocations = isTryItOut(7752)(tmp2(7779).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
   items = [guildId, tmp4Result];
   memo = memo.useMemo(() => {
     const obj = {
@@ -242,8 +242,8 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   const obj4 = { title: null };
   const intl = guildId(1114).intl;
   obj4.title = intl.string(guildId(1114).t["/6nv6N"]);
-  obj3.header = closure_9(guildId(7722).BottomSheetTitleHeader, obj4);
-  const tmp2Result = isTryItOut(7737);
+  obj3.header = closure_9(guildId(7737).BottomSheetTitleHeader, obj4);
+  const tmp2Result = isTryItOut(7752);
   const items3 = [
     closure_9(closure_5, {
       style: tmp.container,
@@ -288,9 +288,9 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   obj6.isTryItOut = isTryItOut;
   obj6.onApply = callback1;
   obj6.analyticsLocations = analyticsLocations;
-  obj6.analyticsSource = isTryItOut(7764).EDIT_PROFILE_EFFECT_SHEET;
-  items3[1] = closure_9(isTryItOut(8804), obj6);
+  obj6.analyticsSource = isTryItOut(7779).EDIT_PROFILE_EFFECT_SHEET;
+  items3[1] = closure_9(isTryItOut(8814), obj6);
   obj3.children = items3;
-  obj2.children = closure_10(guildId(7723).BottomSheet, obj3);
-  return closure_9(guildId(7737).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_10(guildId(7738).BottomSheet, obj3);
+  return closure_9(guildId(7752).AnalyticsLocationProvider, obj2);
 }

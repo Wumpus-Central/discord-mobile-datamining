@@ -1,13 +1,13 @@
 // discord_app/modules/game_organizations/native/GameOrganizationCard.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2693 from "../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2696 from "../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import GroupIcon from "../../../design/components/Icon/native/redesign/generated/GroupIcon.tsx";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
-import _modDef7751 from "../../../../_runtime/metro/07751__.js";
+import _modDef7766 from "../../../../_runtime/metro/07766__.js";
 import getGameOrganizationGameDisplay from "../getGameOrganizationGameDisplay.tsx";
 import GameOrganizationIconDefault from "../../game_organization_invites/native/GameOrganizationIcon.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -16,7 +16,7 @@ require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { details: { flex: 1 }, gameIcon: null };
 let size = { width: PX_16, height: PX_16, borderRadius: nativeDefault.radii.xs };
 obj2.gameIcon = size;
@@ -71,7 +71,7 @@ export default function GameOrganizationCard(trailing) {
       if (null != maxMembers) {
         const intl = util.intl;
         const obj8 = { count: memberCount, max: maxMembers };
-        formatToPlainStringResult = intl.formatToPlainString(_modDef2693.VuENGl, obj8);
+        formatToPlainStringResult = intl.formatToPlainString(_modDef2696.VuENGl, obj8);
       }
       const obj9 = { variant: "body-sm/medium", color: "text-subtle", children: formatToPlainStringResult };
       items2[1] = React3(Text_Text.Text, obj9);
@@ -93,7 +93,7 @@ export default function GameOrganizationCard(trailing) {
       const obj12 = { uri: gameOrganizationGameIconURL };
       let tmp10Result2 = obj12;
     } else {
-      tmp10Result2 = _modDef7751;
+      tmp10Result2 = _modDef7766;
     }
     const obj13 = { source: tmp10Result2, style: Text.gameIcon };
     const items3 = [React3(tmp8Result, obj13)];

@@ -279,12 +279,11 @@ class ChatInputAppCommandManager {
         current.updateStyles(obj);
       }
     }, items7);
-    items8 = [, , , ,];
+    items8 = [, , ,];
     items8[0] = stateFromStores2;
     items8[1] = first;
     items8[2] = chatInputRef;
     items8[3] = chatInputStateRef;
-    items8[4] = callback1;
     effect2 = closure_5.useEffect(() => {
       const current = ref.current;
       if (null != stateFromStores2) {
@@ -308,9 +307,6 @@ class ChatInputAppCommandManager {
               }
               const current2 = chatInputRef.current;
               current2.setText(replaced);
-              chatInputStateRef.current.textPrev = str;
-              chatInputStateRef.current.text = replaced;
-              callback1();
             }
             const arr = closure_2_11(chatInputStateRef.current.text);
           }
@@ -328,13 +324,13 @@ class ChatInputAppCommandManager {
     return null;
   }
 }
-const ChannelAutocompleteConstants = fn(6801);
+const ChannelAutocompleteConstants = fn(6816);
 ({
   extractGameMentionIds: closure_11,
   GAME_MENTION_RAW_RE_GLOBAL: closure_12,
   GAME_MENTION_SENTINEL: map1,
 } = ChannelAutocompleteConstants);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = {
   commandOption: {
     backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND,

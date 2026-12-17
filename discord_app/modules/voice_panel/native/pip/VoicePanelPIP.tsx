@@ -1,10 +1,10 @@
 // discord_app/modules/voice_panel/native/pip/VoicePanelPIP.tsx
 import util from "../../../../intl/index.native.tsx";
-import _mod1713 from "../../../../../_runtime/metro/01713__.js";
+import _mod1714 from "../../../../../_runtime/metro/01714__.js";
 import embeddedActivityLocationUtils from "../../../activities/utils/embeddedActivityLocationUtils.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import ExternalPipDefault from "../../../external_pip/ExternalPip.android.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07109_LegacyBaseButton.js";
 import FramesActionCreatorsDefault from "../../../frames/FramesActionCreators.native.tsx";
 import EmbeddedActivitiesActionCreatorsAll from "../../../activities/EmbeddedActivitiesActionCreators.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -529,7 +529,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F148013 */ function() { ... });
+          found = allTouches.filter(/* F148378 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -553,7 +553,7 @@ class VoicePanelPIPTiles {
       VoicePanelPIPTsx8.__workletHash = 6786919878348;
       VoicePanelPIPTsx8.__initData = tmp14;
       const onTouchesDownResult = result.onTouchesDown(VoicePanelPIPTsx7);
-      const items4 = [closure_29, getTouchesCentroid, getTouchesSpread, c17, callback2, 8, closure_1_21, VoicePanelPIPUtils.clampPIPScale, closure_1_23, c19, closure_1_22, c11, c7, c6, LegacyBaseButton.State.BEGAN, 10, VoicePanelPIPUtils.getClampedPIPPosition, c12, VoicePanelPIPUtils.getScaledPIPContainerHeight, closure_1_20, c15, updateSharedValueIfChangedDefault, c13, _mod1713.scheduleOnRN, utils_triggerIOSHapticDefault];
+      const items4 = [closure_29, getTouchesCentroid, getTouchesSpread, c17, callback2, 8, closure_1_21, VoicePanelPIPUtils.clampPIPScale, closure_1_23, c19, closure_1_22, c11, c7, c6, LegacyBaseButton.State.BEGAN, 10, VoicePanelPIPUtils.getClampedPIPPosition, c12, VoicePanelPIPUtils.getScaledPIPContainerHeight, closure_1_20, c15, updateSharedValueIfChangedDefault, c13, _mod1714.scheduleOnRN, utils_triggerIOSHapticDefault];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -700,7 +700,7 @@ class VoicePanelPIPTiles {
       VoicePanelPIPTsx9.__workletHash = 8630118255631;
       VoicePanelPIPTsx9.__initData = tmp23;
       const onTouchesUpResult = result.onTouchesDown(VoicePanelPIPTsx7).onTouchesUp(VoicePanelPIPTsx8);
-      const items6 = [closure_30, c17, closure_1_24, c15, updateSharedValueIfChangedDefault, c13, _undefined15, _mod1713.scheduleOnRN, ExternalPipDefault.updateSourceTrackingView, callback2, VoicePanelPIPScaleCache.setVoicePanelPIPScaleCached, closure_1_21];
+      const items6 = [closure_30, c17, closure_1_24, c15, updateSharedValueIfChangedDefault, c13, _undefined15, _mod1714.scheduleOnRN, ExternalPipDefault.updateSourceTrackingView, callback2, VoicePanelPIPScaleCache.setVoicePanelPIPScaleCached, closure_1_21];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -773,7 +773,7 @@ class VoicePanelPIPTiles {
       const TapResult = Gesture2.Tap();
       const tmp3 = c1;
       const enabledResult = Gesture2.Tap().enabled(tmp4);
-      items = [closure_32, _mod1713.scheduleOnRN, c8];
+      items = [closure_32, _mod1714.scheduleOnRN, c8];
       c0 = undefined;
       c1 = undefined;
       [tmp7, tmp8, tmp9] = items;
@@ -793,7 +793,7 @@ class VoicePanelPIPTiles {
       const numberOfTapsResult = Gesture2.Tap().enabled(tmp4).maxDistance(30).onStart(VoicePanelPIPTsx12).numberOfTaps(2);
       const TapResult1 = Gesture3.Tap();
       const enabledResult1 = Gesture3.Tap().enabled(true);
-      const items2 = [closure_33, tmp3, _mod1713.scheduleOnRN, c0, closure_1_25, c9, closure_1_26, c4, closure_1_27, c10, c5];
+      const items2 = [closure_33, tmp3, _mod1714.scheduleOnRN, c0, closure_1_25, c9, closure_1_26, c4, closure_1_27, c10, c5];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -888,7 +888,7 @@ class VoicePanelPIPTiles {
     memo2 = obj.useMemo(() => {
       const Gesture = LegacyBaseButton.Gesture;
       const TapResult = Gesture.Tap();
-      items = [closure_34, _mod1713.scheduleOnRN, closure_1_30];
+      items = [closure_34, _mod1714.scheduleOnRN, closure_1_30];
       c0 = undefined;
       c1 = undefined;
       [tmp, tmp2, tmp3] = items;
@@ -1208,16 +1208,16 @@ function renderPIPWrapper(arg0, arg1, transitionState, transitionCleanUp) {
 }
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
-const VoicePanelConstants = fn(11769);
+const VoicePanelConstants = fn(11779);
 ({ DRAWER_SPRING_PHYSICS: closure_9, VoicePanelModes: closure_10, SECONDARY_PIP_TOP_MARGIN } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11767).VoicePanelControlsModes;
-const VoicePanelPIPConstants = fn(20199);
+let VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
+const VoicePanelPIPConstants = fn(20228);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
-const ActivityPanelModes = fn(5503).ActivityPanelModes;
-const isLaunched = fn(5501).isLaunched;
+const ActivityPanelModes = fn(5509).ActivityPanelModes;
+const isLaunched = fn(5507).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { container: { position: "absolute", zIndex: 10 }, pipContentWrapper: { backgroundColor: "black" }, inAppElevationShadow: {}, pipMask: null, multiPipContainer: null, pushToTalkContainer: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -1305,12 +1305,12 @@ function usePIPTileHandoff() {
 let closure_41 = noop.memo(function PIPWrapper(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
-  const pipHandoff = noop.useContext(transitionCleanUp(11768)).pipHandoff;
-  const mode = transitionState(11779).usePIPState().mode;
-  const obj = transitionState(11779);
-  const pIPCardsSettled = transitionState(11777).usePIPCardsSettled(pipHandoff);
-  const obj2 = transitionState(11777);
-  const pIPPanelLayoutCommitted = transitionState(11777).usePIPPanelLayoutCommitted(pipHandoff);
+  const pipHandoff = noop.useContext(transitionCleanUp(11778)).pipHandoff;
+  const mode = transitionState(11789).usePIPState().mode;
+  const obj = transitionState(11789);
+  const pIPCardsSettled = transitionState(11787).usePIPCardsSettled(pipHandoff);
+  const obj2 = transitionState(11787);
+  const pIPPanelLayoutCommitted = transitionState(11787).usePIPPanelLayoutCommitted(pipHandoff);
   items = [transitionState, pIPPanelLayoutCommitted, transitionCleanUp];
   const effect = noop.useEffect(() => {
     if (tmp) {

@@ -62,7 +62,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           const intl2 = tmp15(1114).intl;
           let stringResult = intl2.string(tmp15(1114).t.ccGCTu);
         } else {
-          const tmp15Result = tmp15(1632);
+          const tmp15Result = tmp15(1633);
           const intl = tmp15(1114).intl;
           const string = intl.string;
           const t = tmp15(1114).t;
@@ -71,7 +71,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           } else {
             stringResult = string(t.wuQpJD);
           }
-          isMetaQuestResult = tmp15(1632).isMetaQuest();
+          isMetaQuestResult = tmp15(1633).isMetaQuest();
         }
         if (null === tmp14.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
           if (null != subscription) {
@@ -86,7 +86,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           if (null != tmp) {
             if (tmp.shouldAllowExternalManagement) {
               if (!tmp15Result3.isIOS()) {
-                tmp15(1632);
+                tmp15(1633);
               }
               let status;
               if (subscription != null) {
@@ -121,7 +121,7 @@ export function getExternalManagementMessage(subscription, arg1) {
                 const intl5 = tmp15(1114).intl;
                 const t2 = tmp15(1114).t;
                 obj2.text = intl5.string(tmp10 ? t2.tqSSSA : t2["olSp/D"]);
-                jsx(tmp15(10437).LinkButton, {
+                jsx(tmp15(10447).LinkButton, {
                   containerStyle: { justifyContent: "flex-start" },
                   onPress() {
                     if (null != _null) {

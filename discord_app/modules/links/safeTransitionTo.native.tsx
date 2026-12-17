@@ -7,7 +7,17 @@ import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import GuildStore from "../../stores/GuildStore.tsx";
 
 require = fn;
-let closure_6 = async function _safeTransitionTo(arg0) {
+function safeTransitionTo() {
+  const self = this;
+  const apply = closure_7.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_7 = async function _safeTransitionTo(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -18,7 +28,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -139,7 +149,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "fileBytes" };
+        closure_2 = { guildId: "isArray" };
       }
       c5 = 2;
       c6 = 1;
@@ -158,13 +168,7 @@ const Routes = fn(1071).Routes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/links/safeTransitionTo.native.tsx");
 
-export default function safeTransitionTo() {
-  const self = this;
-  const apply = closure_6.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
+export default safeTransitionTo;
+export function safeTransitionToForDirectNavigation(path, arg1) {
+  return safeTransitionTo(path, arg1);
 }

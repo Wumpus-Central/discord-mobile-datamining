@@ -4,6 +4,8 @@ import util from "../intl/index.native.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import shared from "../design/shared.tsx";
 import UserUtilsDefault from "../utils/UserUtils.tsx";
+import QualtricsActionCreatorsDefault from "../modules/qualtrics/QualtricsActionCreators.tsx";
+import SurveyActionTypes from "../../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx";
 import AlertActionCreatorsDefault from "AlertActionCreators.tsx";
 import openQuarantineModeInfoModalDefault from "../modules/quarantine/openQuarantineModeInfoModal.native.tsx";
 import ContextMenuActionCreators from "ContextMenuActionCreators.tsx";
@@ -13,8 +15,6 @@ import ClaimAccountModalActionCreatorsAll from "../modules/claim_account/ClaimAc
 import UserLimitedAccessUtils from "../modules/user_limited_access/UserLimitedAccessUtils.tsx";
 import FriendsUtils from "../utils/FriendsUtils.tsx";
 import getRequestFailureMessageDefault from "../modules/network/getRequestFailureMessage.tsx";
-import QualtricsActionCreatorsDefault from "../modules/qualtrics/QualtricsActionCreators.tsx";
-import SurveyActionTypes from "../../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import RelationshipStore from "../stores/RelationshipStore.tsx";
@@ -52,8 +52,8 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp23 = require;
         tmp24 = obj;
       }
-      obj = tmp23(6736).closeContextMenu();
-      const tmp23Result = tmp23(6736);
+      obj = tmp23(6751).closeContextMenu();
+      const tmp23Result = tmp23(6751);
       AlertActionCreatorsDefault.show(tmp24);
     }
   } else {
@@ -137,9 +137,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const SafetyToastType = fn(8082).SafetyToastType;
+const SafetyToastType = fn(8098).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8093).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8109).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -169,7 +169,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -467,8 +467,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8087).showFailedToast();
-        const AccessibilityAnnouncer = userId(5317).AccessibilityAnnouncer;
+        channelId(8103).showFailedToast();
+        const AccessibilityAnnouncer = userId(5322).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });
@@ -495,8 +495,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8087).showFailedToast();
-        const AccessibilityAnnouncer = userId(5317).AccessibilityAnnouncer;
+        channelId(8103).showFailedToast();
+        const AccessibilityAnnouncer = userId(5322).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });

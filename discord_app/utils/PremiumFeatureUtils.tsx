@@ -1,5 +1,6 @@
 // discord_app/utils/PremiumFeatureUtils.tsx
 import PremiumTypeUtils from "PremiumTypeUtils.tsx";
+import UploadLimits from "../modules/media_uploads/UploadLimits.tsx";
 import EclairExperiment2 from "../modules/premium/experiments/EclairExperiment.tsx";
 import OverridePremiumTypeStore from "../modules/premium/OverridePremiumTypeStore.tsx";
 
@@ -19,13 +20,13 @@ function getUserMaxFileSize(currentUser) {
       PremiumTypeUtils;
     }
     if (currentUser.premiumType === timestampProducer.TIER_2) {
-      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6642);
+      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6657);
       getNitroFileUploadLimitBytes = nitroFileUploadLimitBytes.getNitroFileUploadLimitBytes;
       obj = { location: "getUserMaxFileSize" };
       let fileSize = getNitroFileUploadLimitBytes(obj);
     } else {
       if (currentUser.premiumType === tmp4.TIER_0) {
-        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10076);
+        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10086);
         if (nitroFileUploadLimitBytes1.getIsEclairEnabled("getUserMaxFileSize")) {
           fileSize = hasOwnProperty;
         }
@@ -37,7 +38,7 @@ function getUserMaxFileSize(currentUser) {
 }
 const Constants = fn(1071);
 ({ MAX_ATTACHMENT_SIZE: c3, MAX_STAFF_ATTACHMENT_SIZE: closure_4 } = Constants);
-const PremiumConstants = fn(1392);
+const PremiumConstants = fn(1393);
 ({
   MAX_ECLAIR_SIZE: hasOwnProperty,
   PremiumTypes: closure_6,
@@ -60,4 +61,10 @@ export function hasEclairUploadLimit(currentUser, PremiumUpsellActionSheet) {
     enabled = EclairExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
   }
   return enabled;
+}
+export function trackEclairUploadExposure(items) {
+  if (items.some((item) => item > UploadLimits.FREE_UPLOAD_LIMIT_BYTES)) {
+    const EclairExperiment = EclairExperiment2.EclairExperiment;
+    const config = EclairExperiment.getConfig({ location: "uploadFileOver20MB" });
+  }
 }

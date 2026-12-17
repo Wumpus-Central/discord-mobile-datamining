@@ -28,7 +28,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -59,16 +59,16 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         } else {
           closure_128_0 = value;
           if (null != closure_128_0) {
-            tmp5(5740).hideActionSheet(title);
-            const obj = tmp5(5740);
+            tmp5(5755).hideActionSheet(title);
+            const obj = tmp5(5755);
             const obj7 = { text: closure_128_0.message, variant: "success" };
-            tmp5(6022).open(title, obj7);
+            tmp5(6037).open(title, obj7);
             const _setTimeout = setTimeout;
             const timerId = setTimeout(() => closure_1_0.open(), 300);
-            const obj2 = tmp5(6022);
+            const obj2 = tmp5(6037);
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         c3 = tmp;
@@ -254,7 +254,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 ConjureMoveProjectSheet = "ConjureMoveProjectSheet";
 const ConjureMoveProjectDestinationSheet = "ConjureMoveProjectDestinationSheet";
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, progress: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.progress = { paddingBottom: nativeDefault.space.PX_16 };

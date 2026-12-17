@@ -6,7 +6,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1455);
 const apexExperiment = ApexExperiment.createApexExperiment({
   name: "2026-11-waterwheels-discover",
   kind: "user",

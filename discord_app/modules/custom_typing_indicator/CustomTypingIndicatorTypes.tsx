@@ -1,6 +1,6 @@
 // discord_app/modules/custom_typing_indicator/CustomTypingIndicatorTypes.tsx
 import user from "../../../discord_common/js/packages/protos/discord_protos/users/v1/user.tsx";
-import _modDef1413 from "../../../_runtime/metro/01413__.js";
+import _modDef1414 from "../../../_runtime/metro/01414__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG = {
@@ -32,7 +32,7 @@ export function toCustomTypingIndicatorEmoji(id) {
 export { EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG };
 export function getCustomTypingIndicatorConfigToSave(arg0) {
   let tmp = null;
-  if (!_modDef1413(arg0, obj)) {
+  if (!_modDef1414(arg0, obj)) {
     tmp = arg0;
   }
   return tmp;
@@ -41,7 +41,7 @@ export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
   let tmp = null;
   if (null != arg0) {
     let tmp5 = null;
-    if (!_modDef1413(arg0, obj)) {
+    if (!_modDef1414(arg0, obj)) {
       tmp5 = arg0;
     }
     tmp = tmp5;
@@ -49,7 +49,7 @@ export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
   let tmp6 = null;
   if (null != arg1) {
     let tmp10 = null;
-    if (!_modDef1413(arg1, obj)) {
+    if (!_modDef1414(arg1, obj)) {
       tmp10 = arg1;
     }
     tmp6 = tmp10;
@@ -80,7 +80,7 @@ export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
         return obj;
       });
       ({ animation: obj2.animation, typingSuggestion: obj2.typing_suggestion } = tmp6);
-      let tmp15Result = _modDef1413(obj, obj3);
+      let tmp15Result = _modDef1414(obj, obj3);
     }
     return tmp15Result;
   }

@@ -1,7 +1,7 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDragPreview.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1660 from "../../../../_runtime/metro/01660__.js";
-import _mod5226 from "../../../../_runtime/metro/05226__.js";
+import _modDef1661 from "../../../../_runtime/metro/01661__.js";
+import _mod5231 from "../../../../_runtime/metro/05231__.js";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildsBarDnDStore from "GuildsBarDnDStore.tsx";
@@ -37,8 +37,8 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx1.__closure = items1;
   GuildsBarDragPreviewTsx1.__workletHash = 1882650321947;
   GuildsBarDragPreviewTsx1.__initData = tmp5;
-  const derivedValue = require("../../../../_runtime/metro/01660__.js").useDerivedValue(GuildsBarDragPreviewTsx1);
-  const obj2 = require("../../../../_runtime/metro/01660__.js");
+  const derivedValue = require("../../../../_runtime/metro/01661__.js").useDerivedValue(GuildsBarDragPreviewTsx1);
+  const obj2 = require("../../../../_runtime/metro/01661__.js");
   const items2 = [closure_12, scrollPosition, windowSize, listInsets, dragRegion, draggedHeight];
   _require = undefined;
   importDefault = undefined;
@@ -70,8 +70,8 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx2.__closure = items3;
   GuildsBarDragPreviewTsx2.__workletHash = 14975465511473;
   GuildsBarDragPreviewTsx2.__initData = tmp10;
-  const derivedValue1 = require("../../../../_runtime/metro/01660__.js").useDerivedValue(GuildsBarDragPreviewTsx2);
-  const tmp2Result = require("../../../../_runtime/metro/01660__.js");
+  const derivedValue1 = require("../../../../_runtime/metro/01661__.js").useDerivedValue(GuildsBarDragPreviewTsx2);
+  const tmp2Result = require("../../../../_runtime/metro/01661__.js");
   const items4 = [
     closure_14,
     dropPosition,
@@ -84,7 +84,7 @@ function PreviewItem(overState) {
     require("spring/spring").withSpring,
     c10,
     closure_13,
-    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
     dropComplete,
   ];
   _require = undefined;
@@ -175,18 +175,18 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx4.__workletHash = 1941615705344;
   GuildsBarDragPreviewTsx4.__initData = tmp17;
   const items6 = [overState, overNode];
-  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(GuildsBarDragPreviewTsx4);
+  const animatedStyle = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(GuildsBarDragPreviewTsx4);
   const memo = noop.useMemo(() => {
     if ("convert-after" === c1) {
       if (null != c0) {
         const element = {
           type: GuildsNodeType.FOLDER,
           id: -1,
-          parentId: "format",
+          parentId: "formatToPlainString",
           name: "t",
-          color: "assign",
-          expanded: "hideActionSheet",
-          children: null,
+          color: "apply",
+          expanded: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000151914217495577,
+          children: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000015569406483711044,
         };
         items = [tmp2];
         element.children = items;
@@ -210,7 +210,7 @@ function PreviewItem(overState) {
   obj4.items = items8;
   obj4.getItemKey = getItemPreviewKey;
   obj3.children = jsx(require("native").TransitionGroup, obj4);
-  return jsx(_modDef1660.View, obj3);
+  return jsx(_modDef1661.View, obj3);
 }
 function getItemPreviewKey(id) {
   return "" + id.id;
@@ -231,12 +231,12 @@ function AnimatedItemPreview(cleanUp) {
   if (transitionState === require("native").TransitionStates.ENTERED) {
     num = 0;
   }
-  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(num);
+  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(num);
   importDefault = sharedValue;
   if (isHomeDrawerEnabled) {
     isHomeDrawerEnabled = !tmp9;
   }
-  let obj3 = require("../../../../_runtime/metro/01660__.js");
+  let obj3 = require("../../../../_runtime/metro/01661__.js");
   const tmp8 = GuildsNodeType;
   items = [
     closure_19,
@@ -247,7 +247,7 @@ function AnimatedItemPreview(cleanUp) {
     closure_18,
     transitionState,
     require("native").TransitionStates.YEETED,
-    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
     cleanUp.cleanUp,
   ];
   _require = undefined;
@@ -370,7 +370,7 @@ function AnimatedItemPreview(cleanUp) {
   GuildsBarDragPreviewTsx6.__closure = items1;
   GuildsBarDragPreviewTsx6.__workletHash = 4236966999142;
   GuildsBarDragPreviewTsx6.__initData = tmp10;
-  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(GuildsBarDragPreviewTsx6);
+  const animatedStyle = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(GuildsBarDragPreviewTsx6);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -398,30 +398,30 @@ function AnimatedItemPreview(cleanUp) {
     };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(18782), obj5);
+    let tmp22Result = tmp22(tmp4(18822), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
     if (isHomeDrawerEnabled) {
-      tmp25 = transitionState === tmp2(5370).TransitionStates.YEETED;
+      tmp25 = transitionState === tmp2(5375).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(18802), obj6);
-    const tmp4Result = tmp4(18802);
+    tmp22Result = tmp22(tmp4(18842), obj6);
+    const tmp4Result = tmp4(18842);
   }
   obj4.children = tmp22Result;
-  return jsx(_modDef1660.View, obj4);
+  return jsx(_modDef1661.View, obj4);
 }
-let GuildsNodeType = fn(6167).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(18771).GUILD_ITEM_INSET_LEFT;
+let GuildsNodeType = fn(6182).GuildsNodeType;
+const GUILD_ITEM_INSET_LEFT = fn(18811).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
-let createStyles = fn(5310);
+let createStyles = fn(5315);
 let closure_8 = createStyles.createStyles({
   dragPreview: { position: "absolute", left: 0 },
   animatedPreviewStyle: { position: "absolute" },
   dragPreviewHome: { right: 0 },
 });
-createStyles = fn(5310);
+createStyles = fn(5315);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { animatedPreviewStyleHome: null };
   const rect = { left: 0, right: 0, transformOrigin: null };
@@ -507,10 +507,10 @@ export default noop.memo(function GuildsBarDragPreview() {
             dropPosition: "Button",
             gestureState: true,
             scrollPosition: "/assets/images/platforms",
-            dragRegion: 255,
-            windowSize: 255,
+            dragRegion: 24,
+            windowSize: 24,
             dropComplete: null,
-            listInsets: "58031e8cd71ba255d9d80c351eb0d4d4",
+            listInsets: "07d32c275cec4eea23627ed6a4c37375",
           };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;
@@ -530,7 +530,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       }
       return null;
     }
-  }, _mod5226.shallow);
+  }, _mod5231.shallow);
   let tmp2 = null;
   if (null != tmp) {
     let obj = {};

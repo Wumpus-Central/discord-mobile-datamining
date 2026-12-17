@@ -176,11 +176,11 @@ export function parseWidgetUpdatedAt(widgets) {
     return obj;
   }
 }
-export function getNewWidgets(arr, arg1) {
-  closure_0 = arg1;
-  if (null != arr) {
-    if (null != arg1) {
-      const found = arr.filter((id) => {
+export function getNewWidgets(widgets, profileReadStateSectionAckedAt) {
+  closure_0 = profileReadStateSectionAckedAt;
+  if (null != widgets) {
+    if (null != profileReadStateSectionAckedAt) {
+      const found = widgets.filter((id) => {
         id = id.id;
         let tmp = null != id;
         if (tmp) {

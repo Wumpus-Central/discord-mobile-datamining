@@ -2,23 +2,23 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import ConstantsIOS from "../../../../ConstantsIOS.tsx";
 import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05858_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05873_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef8709 from "../../../../../_runtime/metro/08709__.js";
+import _modDef8719 from "../../../../../_runtime/metro/08719__.js";
 import PremiumImages from "../PremiumImages.tsx";
 import PremiumImage from "../PremiumImage.tsx";
-import _modDef14351 from "../../../../../_runtime/metro/14351__.js";
-import _modDef14352 from "../../../../../_runtime/metro/14352__.js";
+import _modDef14386 from "../../../../../_runtime/metro/14386__.js";
+import _modDef14387 from "../../../../../_runtime/metro/14387__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const PremiumTypes = fn(1392).PremiumTypes;
-const getPremiumGradientColor = fn(6113).getPremiumGradientColor;
+const PremiumTypes = fn(1393).PremiumTypes;
+const getPremiumGradientColor = fn(6128).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = {
   header: { marginTop: 24, padding: 16 },
   textLogoTier0: { width: 158, height: 32 },
@@ -62,11 +62,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14351;
+    let tmp5Result = _modDef14386;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14352;
+    tmp5Result = _modDef14387;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8709;
+    tmp5Result = _modDef8719;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);

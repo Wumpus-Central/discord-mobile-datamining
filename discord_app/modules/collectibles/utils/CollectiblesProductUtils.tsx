@@ -3,7 +3,7 @@ import CollectiblesItemType from "../../../../discord_common/js/shared/shared-co
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
 require = fn;
-const isProfileEffectRecord = fn(8431).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8441).isProfileEffectRecord;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_4, PriceSetAssignmentPurchaseTypes: hasOwnProperty } = Constants);
 const size = fn(2);
@@ -62,9 +62,9 @@ export function getHasOrbPrice(arg0) {
   }
   return null != found;
 }
-export function getHasNonOrbPrice(isFirstParty) {
+export function getHasNonOrbPrice(skuId) {
   let prices;
-  if (isFirstParty.prices[constants.MOBILE] != null) {
+  if (skuId.prices[constants.MOBILE] != null) {
     const countryPrices = tmp.countryPrices;
     if (countryPrices != null) {
       prices = countryPrices.prices;

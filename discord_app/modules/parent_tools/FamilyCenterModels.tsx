@@ -4,23 +4,23 @@ import Record from "../../lib/Record.tsx";
 
 require = fn;
 const frozen = Object.freeze({
-  0: fn(1403).DayOfWeek.SUNDAY,
-  1: fn(1403).DayOfWeek.MONDAY,
-  2: fn(1403).DayOfWeek.TUESDAY,
-  3: fn(1403).DayOfWeek.WEDNESDAY,
-  4: fn(1403).DayOfWeek.THURSDAY,
-  5: fn(1403).DayOfWeek.FRIDAY,
-  6: fn(1403).DayOfWeek.SATURDAY,
+  0: fn(1404).DayOfWeek.SUNDAY,
+  1: fn(1404).DayOfWeek.MONDAY,
+  2: fn(1404).DayOfWeek.TUESDAY,
+  3: fn(1404).DayOfWeek.WEDNESDAY,
+  4: fn(1404).DayOfWeek.THURSDAY,
+  5: fn(1404).DayOfWeek.FRIDAY,
+  6: fn(1404).DayOfWeek.SATURDAY,
 });
 let closure_3 = Object.freeze({
-  [fn(1403).DayOfWeek.DAY_OF_WEEK_UNSPECIFIED]: 0,
-  [fn(1403).DayOfWeek.MONDAY]: 1,
-  [fn(1403).DayOfWeek.TUESDAY]: 2,
-  [fn(1403).DayOfWeek.WEDNESDAY]: 3,
-  [fn(1403).DayOfWeek.THURSDAY]: 4,
-  [fn(1403).DayOfWeek.FRIDAY]: 5,
-  [fn(1403).DayOfWeek.SATURDAY]: 6,
-  [fn(1403).DayOfWeek.SUNDAY]: 0,
+  [fn(1404).DayOfWeek.DAY_OF_WEEK_UNSPECIFIED]: 0,
+  [fn(1404).DayOfWeek.MONDAY]: 1,
+  [fn(1404).DayOfWeek.TUESDAY]: 2,
+  [fn(1404).DayOfWeek.WEDNESDAY]: 3,
+  [fn(1404).DayOfWeek.THURSDAY]: 4,
+  [fn(1404).DayOfWeek.FRIDAY]: 5,
+  [fn(1404).DayOfWeek.SATURDAY]: 6,
+  [fn(1404).DayOfWeek.SUNDAY]: 0,
 });
 let ScheduleRuleRecord;
 class ScheduleRuleRecord extends tmp2 {

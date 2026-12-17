@@ -17,5 +17,5 @@ export function setMediaModalFooterAction(footerAction) {
   });
 }
 export function clearMediaModalFooterAction() {
-  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "fileBytes" }));
+  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "isArray" }));
 }

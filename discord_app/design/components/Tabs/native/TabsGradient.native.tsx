@@ -1,10 +1,10 @@
 // discord_app/design/components/Tabs/native/TabsGradient.native.tsx
-import _mod1660 from "../../../../../_runtime/metro/01660__.js";
+import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05858_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05873_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const module_1660 = _mod1660;
+const module_1661 = _mod1661;
 
 require = fn;
 function useGradientAnimatedStyle(tmpResult) {
@@ -28,14 +28,14 @@ function useGradientAnimatedStyle(tmpResult) {
   TabsGradientNativeTsx1.__closure = items1;
   TabsGradientNativeTsx1.__workletHash = 15771419844398;
   TabsGradientNativeTsx1.__initData = tmp;
-  return _mod1660.useAnimatedStyle(TabsGradientNativeTsx1);
+  return _mod1661.useAnimatedStyle(TabsGradientNativeTsx1);
 }
 const HorizontalGradient = fn(1071).HorizontalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const LinearGradient = module_1660.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1661.createAnimatedComponent(LinearGradientDefault);
 let closure_8 = { mass: 1, damping: 30, stiffness: 250 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_9 = createStyles.createStyles({
   gradient: { width: 50, position: "absolute", top: 0, bottom: 0, zIndex: 100 },
   left: { left: 0 },
@@ -86,7 +86,7 @@ export default function TabsGradient(arg0) {
   TabsGradientNativeTsx2.__closure = items1;
   TabsGradientNativeTsx2.__workletHash = 12492797939716;
   TabsGradientNativeTsx2.__initData = tmp3;
-  const derivedValue = _mod1660.useDerivedValue(TabsGradientNativeTsx2);
+  const derivedValue = _mod1661.useDerivedValue(TabsGradientNativeTsx2);
   const items2 = [closure_13, scrollOffset, derivedValue, pageWidth];
   c0 = undefined;
   c1 = undefined;
@@ -107,8 +107,8 @@ export default function TabsGradient(arg0) {
   TabsGradientNativeTsx3.__closure = items3;
   TabsGradientNativeTsx3.__workletHash = 2315316338857;
   TabsGradientNativeTsx3.__initData = tmp7;
-  const tmpResult = _mod1660;
-  const tmp12 = useGradientAnimatedStyle(_mod1660.useDerivedValue(TabsGradientNativeTsx3));
+  const tmpResult = _mod1661;
+  const tmp12 = useGradientAnimatedStyle(_mod1661.useDerivedValue(TabsGradientNativeTsx3));
   const items4 = [closure_14, scrollOffset, derivedValue, pageWidth];
   c0 = undefined;
   c1 = undefined;
@@ -126,7 +126,7 @@ export default function TabsGradient(arg0) {
   TabsGradientNativeTsx4.__closure = items5;
   TabsGradientNativeTsx4.__workletHash = 2346791353228;
   TabsGradientNativeTsx4.__initData = tmp13;
-  const tmpResult2 = _mod1660;
+  const tmpResult2 = _mod1661;
   const tmp18 = closure_9();
   const items6 = [colors];
   const obj2 = { children: null };
@@ -155,7 +155,7 @@ export default function TabsGradient(arg0) {
   };
   const items9 = [, ,];
   ({ right: arr10[0], gradient: arr10[1] } = tmp18);
-  items9[2] = useGradientAnimatedStyle(_mod1660.useDerivedValue(TabsGradientNativeTsx4));
+  items9[2] = useGradientAnimatedStyle(_mod1661.useDerivedValue(TabsGradientNativeTsx4));
   obj4.style = items9;
   items8[1] = React4(LinearGradient, obj4);
   obj2.children = items8;
