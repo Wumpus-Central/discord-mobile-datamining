@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 23, scales: [2, 3], hash: "dad967f4b91a8b9097664b2a63d76758", name: "ic_verified_guild_icon_black_24px", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/auth/native/images", width: 330, height: 717, scales: [1], hash: "b1362f1f417418db6366da6b57e07d77", name: "login-bg-tall", type: "webp" });

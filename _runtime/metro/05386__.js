@@ -1,113 +1,57 @@
 // === Module 5386: ? ===
 
 // Module 5386
-import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _createClass from "_createClass" /* 42 */;
-import _classCallCheck_mod from "_classCallCheck" /* 41 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
-import _wrapNativeSuper from "_wrapNativeSuper" /* 158 */;
+import installWorkletsSupport_mod from "installWorkletsSupport" /* 5387 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
-}
-let _classCallCheck = _classCallCheck_mod;
-_possibleConstructorReturnDefault;
-get_ActivityIndicator = fn(17);
-({ NativeModules: c3, Platform } = get_ActivityIndicator);
-class ModuleNotFoundError {
-  constructor(arg0) {
-    self = this;
-    tmp = ModuleNotFoundError;
-    tmp2 = closure_0(this, ModuleNotFoundError);
-    NativeUnimoduleProxy = closure_3.NativeUnimoduleProxy;
-    ExponentConstants = undefined;
-    if (NativeUnimoduleProxy != null) {
-      modulesConstants = NativeUnimoduleProxy.modulesConstants;
-      if (modulesConstants != null) {
-        ExponentConstants = modulesConstants.ExponentConstants;
-      }
-    }
-    str = "react-native";
-    if (null != ExponentConstants) {
-      str2 = "expo";
-      if ("expo" === ExponentConstants.appOwnership) {
-        str2 = "expo-go";
-      }
-      str = str2;
-    }
-    if ("expo-go" === str) {
-      items = ["NitroModules are not supported in Expo Go! Use EAS (`expo prebuild`) or eject to a bare workflow instead."];
-      tmp12 = c2;
-      obj3 = c2(tmp);
-      tmp13 = closure_1;
-      tmp14 = closure_4;
-      if (closure_4()) {
-        tmp16 = globalThis;
-        _Reflect2 = Reflect;
-        constructResult = Reflect.construct(obj3, items, tmp12(self).constructor);
-      } else {
-        constructResult = obj3.apply(self, items);
-      }
-      return tmp13(tmp13(self, constructResult));
-    } else {
-      items1 = [];
-      str7 = "Make sure react-native-nitro-modules/NitroModules is correctly autolinked (run `npx react-native config` to verify)";
-      arr1 = items1.push("Make sure react-native-nitro-modules/NitroModules is correctly autolinked (run `npx react-native config` to verify)");
-      str8 = "Make sure you enabled the new architecture (TurboModules) and CodeGen properly generated the \"NativeNitroModules\"/NitroModules specs. See https://github.com/reactwg/react-native-new-architecture/blob/main/docs/enable-apps.md";
-      arr4 = items1.push("Make sure you enabled the new architecture (TurboModules) and CodeGen properly generated the \"NativeNitroModules\"/NitroModules specs. See https://github.com/reactwg/react-native-new-architecture/blob/main/docs/enable-apps.md");
-      str9 = "Make sure you are using react-native 0.75.0 or higher.";
-      arr5 = items1.push("Make sure you are using react-native 0.75.0 or higher.");
-      str10 = "Make sure you rebuilt the app.";
-      arr6 = items1.push("Make sure you rebuilt the app.");
-      str11 = "expo";
-      if ("expo" === str) {
-        str3 = "Make sure you ran `expo prebuild`.";
-        arr7 = items1.push("Make sure you ran `expo prebuild`.");
-      }
-      tmp5 = global;
-      str4 = "Make sure gradle is synced.";
-      arr8 = items1.push("Make sure gradle is synced.");
-      str5 = "\n* ";
-      str6 = "Failed to get NitroModules: The native \"NitroModules\" Turbo/Native-Module could not be found.\n* ";
-      items2 = [, ];
-      items2[0] = `Failed to get NitroModules: The native "NitroModules" Turbo/Native-Module could not be found.
-* ${arr3.join("\n* ")}`;
-      obj = { cause: null };
-      obj.cause = global;
-      items2[1] = obj;
-      tmp7 = c2;
-      obj2 = c2(tmp);
-      tmp9 = closure_4;
-      tmp8 = closure_1;
-      if (closure_4()) {
-        tmp11 = globalThis;
-        _Reflect = Reflect;
-        constructResult1 = Reflect.construct(obj2, items2, tmp7(self).constructor);
-      } else {
-        constructResult1 = obj2.apply(self, items2);
-      }
-      return tmp8(self, constructResult1);
-    }
-  }
-}
-_classCallCheck = ModuleNotFoundError;
-_inherits(ModuleNotFoundError, _wrapNativeSuper(Error));
+const require = globalThis.__r;
 
-export const ModuleNotFoundError = _createClass(ModuleNotFoundError);
+let installWorkletsSupport = installWorkletsSupport_mod;
+installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
+for (const key10017 in require("module_5392")) {
+  arg5[key10017] = require("module_5392")[key10017];
+  continue;
+}
+for (const key10021 in require("module_5393")) {
+  arg5[key10021] = require("module_5393")[key10021];
+  continue;
+}
+for (const key10025 in require("module_5394")) {
+  arg5[key10025] = require("module_5394")[key10025];
+  continue;
+}
+for (const key10029 in require("module_5395")) {
+  arg5[key10029] = require("module_5395")[key10029];
+  continue;
+}
+for (const key10033 in require("module_5396")) {
+  arg5[key10033] = require("module_5396")[key10033];
+  continue;
+}
+for (const key10037 in require("module_5397")) {
+  arg5[key10037] = require("module_5397")[key10037];
+  continue;
+}
+for (const key10041 in require("module_5388")) {
+  arg5[key10041] = require("module_5388")[key10041];
+  continue;
+}
+for (const key10045 in require("module_5398")) {
+  arg5[key10045] = require("module_5398")[key10045];
+  continue;
+}
+for (const key10049 in require("module_5399")) {
+  arg5[key10049] = require("module_5399")[key10049];
+  continue;
+}
+for (const key10053 in require("module_5400")) {
+  arg5[key10053] = require("module_5400")[key10053];
+  continue;
+}
+for (const key10057 in require("module_5401")) {
+  arg5[key10057] = require("module_5401")[key10057];
+  continue;
+}
+for (const key10061 in require("module_5402")) {
+  arg5[key10061] = require("module_5402")[key10061];
+  continue;
+}

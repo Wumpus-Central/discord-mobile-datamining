@@ -1,37 +1,7 @@
 // === Module 9268: ? ===
 
 // Module 9268
-import _mod9269 from "module_9269" /* 9269 */;
-import get_ActivityIndicator from "module_17" /* 17 */;
+import registerAsset from "module_1120" /* 1120 */;
 
-({ NativeModules: c3, Platform, TurboModuleRegistry: closure_4, requireNativeComponent: hasOwnProperty } = get_ActivityIndicator);
 
-export () => {
-  try {
-    return hasOwnProperty("RNDatePicker");
-  } catch (err) {
-    if (global.ignoreDatePickerWarning) {
-      return null;
-    } else {
-      const _Error = Error;
-      throw Error(_mod9269.getInstallationErrorMessage());
-    }
-  }
-}
-export () => {
-  try {
-    if (React4) {
-      RNDatePicker = React4.get("RNDatePicker");
-    } else {
-      RNDatePicker = RNDatePicker.RNDatePicker;
-    }
-    return RNDatePicker;
-  } catch (err) {
-    if (global.ignoreDatePickerWarning) {
-      return null;
-    } else {
-      const _Error = Error;
-      throw Error(_mod9269.getInstallationErrorMessage());
-    }
-  }
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 24, height: 24, scales: [2, 3], hash: "c0b223914028d0f8ec0bb5d35bcf3053", name: "ic_expand_more_24px", type: "png" });

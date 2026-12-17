@@ -1,44 +1,23 @@
 // === Module 7352: ? ===
 
 // Module 7352
-import _slicedToArray from "module_7307" /* 7307 */;
-
-const noop = fn(19);
-({ useCallback: c2, useEffect: c3, useState: closure_4 } = noop);
-
-export function useUnmountAwareTimeout() {
-  const first = _slicedToArray(closure_4(() => new Set()), 1)[0];
-  items = [first];
-  closure_3(() => () => {
-    const item = set.forEach((item) => closure_1_0.clearTimeout(item));
-    set.clear();
-  }, items);
-  const obj = { setTimeout: null };
-  const items1 = [first];
-  obj.setTimeout = closure_2((arg0, arg1) => {
-    const timerId = first.setTimeout(() => {
-      first.delete(timerId);
-      closure_0();
-    }, arg1);
-    arg0.add(timerId);
-  }, items1);
-  return obj;
+function _getPrototypeOf(arg0) {
+  if (Object.setPrototypeOf) {
+    let _Object = Object;
+    exports = getPrototypeOf.bind();
+  } else {
+    exports = (arg0) => {
+      let __proto__ = arg0.__proto__;
+      if (!__proto__) {
+        const _Object = Object;
+        __proto__ = Object.getPrototypeOf(arg0);
+      }
+      return __proto__;
+    };
+  }
+  module.exports = exports;
+  return exports(arg0);
 }
-export function useUnmountAwareAnimationFrame() {
-  const first = _slicedToArray(closure_4(() => new Set()), 1)[0];
-  items = [first];
-  closure_3(() => () => {
-    const item = set.forEach((item) => cancelAnimationFrame(item));
-    set.clear();
-  }, items);
-  const obj = { requestAnimationFrame: null };
-  const items1 = [first];
-  obj.requestAnimationFrame = closure_2((arg0) => {
-    const animationFrame = first.requestAnimationFrame((arg0) => {
-      first.delete(animationFrame);
-      closure_0(arg0);
-    });
-    arg0.add(animationFrame);
-  }, items1);
-  return obj;
-}
+let exports = _getPrototypeOf;
+
+export default _getPrototypeOf;

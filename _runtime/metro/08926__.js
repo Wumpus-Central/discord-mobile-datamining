@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images", width: 128, height: 128, scales: [1], hash: "4f7f3fd75f7cb227a323174042fe4559", name: "nameplate_avatar_placeholder_light_mode", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images", width: 132, height: 132, scales: [1], hash: "cf69a032f58ac253a00454baa17bc1df", name: "avatar_placeholder", type: "png" });

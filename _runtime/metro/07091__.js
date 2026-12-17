@@ -1,43 +1,16 @@
 // === Module 7091: ? ===
 
 // Module 7091
-import _mod7083 from "module_7083" /* 7083 */;
-import noop from "module_19" /* 19 */;
+import _mod19 from "module_19" /* 19 */;
+import BottomSheetContext from "BottomSheetContext" /* 7092 */;
 
-const require = globalThis.__r;
+const useContext = _mod19.useContext;
 
-({ useCallback: c2, useEffect: c3 } = noop);
-
-export (scrollableRef, value, scrollableContentOffsetY, value2) => {
-  _require = scrollableRef;
-  dependencyMap = value;
-  let tmp = focusHook;
-  if (focusHook === undefined) {
-    tmp = value2;
+export () => {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalContext);
+  if (null === tmp) {
+    throw "'BottomSheetModalContext' cannot be null!";
+  } else {
+    return tmp;
   }
-  const bottomSheetInternal = require("module_7074").useBottomSheetInternal();
-  const animatedScrollableType = bottomSheetInternal.animatedScrollableType;
-  const animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
-  const isContentHeightFixed = bottomSheetInternal.isContentHeightFixed;
-  const isScrollableRefreshable = bottomSheetInternal.isScrollableRefreshable;
-  const setScrollableRef = bottomSheetInternal.setScrollableRef;
-  const removeScrollableRef = bottomSheetInternal.removeScrollableRef;
-  items = [scrollableRef, value, value2, animatedScrollableType, animatedScrollableContentOffsetY, scrollableContentOffsetY, isScrollableRefreshable, isContentHeightFixed, setScrollableRef, removeScrollableRef];
-  tmp(scrollableContentOffsetY(() => {
-    animatedScrollableContentOffsetY.value = scrollableContentOffsetY.value;
-    animatedScrollableType.value = value;
-    isScrollableRefreshable.value = value2;
-    isContentHeightFixed.value = false;
-    const findNodeHandleResult = _mod7083.findNodeHandle(scrollableRef.current);
-    if (findNodeHandleResult) {
-      const obj2 = { id: findNodeHandleResult, node: scrollableRef };
-      setScrollableRef(obj2);
-    } else {
-      const _console = console;
-      console.warn("Couldn't find the scrollable node handle id!");
-    }
-    return () => {
-      removeScrollableRef(scrollableRef);
-    };
-  }, items));
 }

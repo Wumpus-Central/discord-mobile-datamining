@@ -1,20 +1,30 @@
 // === Module 7335: ? ===
 
 // Module 7335
-import _mod7320 from "module_7320" /* 7320 */;
-import _mod7336 from "module_7336" /* 7336 */;
-
-
-export default function _possibleConstructorReturn(arg0, fn) {
-  if (fn) {
-    _mod7320;
-    return fn;
+function _typeof(arg0) {
+  if (typeof Symbol === "function") {
+    let _Symbol = Symbol;
+    if (typeof Symbol.iterator === "symbol") {
+      exports = (arg0) => typeof arg0;
+    }
+    module.exports = exports;
+    return exports(arg0);
   }
-  if (undefined !== fn) {
-    const _TypeError = TypeError;
-    const typeError = new TypeError("Derived constructors may only return object or undefined");
-    throw typeError;
-  } else {
-    return _mod7336(arg0);
-  }
-};
+  exports = (arg0) => {
+    if (arg0) {
+      const _Symbol = Symbol;
+      if (typeof Symbol === "function") {
+        const _Symbol3 = Symbol;
+        if (arg0.constructor === Symbol) {
+          const _Symbol2 = Symbol;
+          let str = "symbol";
+        }
+        return str;
+      }
+    }
+    str = typeof arg0;
+  };
+}
+let exports = _typeof;
+
+export default _typeof;

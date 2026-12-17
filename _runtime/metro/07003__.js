@@ -1,18 +1,7 @@
 // === Module 7003: ? ===
 
 // Module 7003
-import HeaderHeightContext from "HeaderHeightContext" /* 7002 */;
-import noop from "module_19" /* 19 */;
+import _mod7004 from "module_7004" /* 7004 */;
 
-require = arg1;
 
-export function useHeaderHeight() {
-  const context = noop.useContext(HeaderHeightContext.HeaderHeightContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find the header height. Are you inside a screen in a navigator with a header?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export default _mod7004;

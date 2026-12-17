@@ -1,7 +1,17 @@
 // === Module 16408: ? ===
 
 // Module 16408
-import _mod16409 from "module_16409" /* 16409 */;
+import _mod16404 from "module_16404" /* 16404 */;
 
 
-export default (arg0) => _mod16409(arg0.length);
+export default !_mod16404(() => {
+  const fn = () => {
+
+  };
+  const bindResult = fn.bind();
+  let hasOwnPropertyResult = typeof bindResult !== "function";
+  if (typeof bindResult === "function") {
+    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
+  }
+  return hasOwnPropertyResult;
+});

@@ -2,24 +2,32 @@
 
 // Module 7340
 import _mod7341 from "module_7341" /* 7341 */;
+import _slicedToArray from "module_7322" /* 7322 */;
 
+require = fn;
+const noop = fn(19);
+({ useState: c3, useCallback: closure_4 } = noop);
 
-export default function _inherits(value, fn) {
-  if (typeof fn !== "function") {
-    if (null !== fn) {
-      const _TypeError = TypeError;
-      const typeError = new TypeError("Super expression must either be null or a function");
-      throw typeError;
+export function useLayoutState(arg0) {
+  const tmp = _slicedToArray(React3(arg0), 2);
+  closure_0 = tmp[1];
+  const recyclerViewContext = _mod7341.useRecyclerViewContext();
+  items = [tmp[0], ];
+  const items1 = [recyclerViewContext];
+  items[1] = React4((arg0, arg1) => {
+    closure_0 = arg0;
+    closure_0((arg0) => {
+      let tmpResult = closure_0;
+      if (typeof closure_0 === "function") {
+        tmpResult = tmp(arg0);
+      }
+      return tmpResult;
+    });
+    if (!arg1) {
+      if (recyclerViewContext != null) {
+        recyclerViewContext.layout();
+      }
     }
-  }
-  let prototype = fn;
-  if (fn) {
-    prototype = fn.prototype;
-  }
-  value.prototype = Object.create(prototype, { constructor: { value, writable: true, configurable: true } });
-  Object.defineProperty(value, "prototype", { writable: false });
-  if (fn) {
-    _mod7341(value, fn);
-  }
-  const obj = { constructor: { value, writable: true, configurable: true } };
-};
+  }, items1);
+  return items;
+}

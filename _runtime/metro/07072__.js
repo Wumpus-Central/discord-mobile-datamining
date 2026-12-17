@@ -1,16 +1,7 @@
 // === Module 7072: ? ===
 
 // Module 7072
-import _mod19 from "module_19" /* 19 */;
-import _mod7073 from "module_7073" /* 7073 */;
+import registerAsset from "module_1120" /* 1120 */;
 
-const useContext = _mod19.useContext;
 
-export () => {
-  const tmp = useContext(_mod7073.BottomSheetContext);
-  if (null === tmp) {
-    throw "'useBottomSheet' cannot be used out of the BottomSheet!";
-  } else {
-    return tmp;
-  }
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "1b06201c0ce237bba30c4db64f994263", name: "EyeIcon", type: "png" });

@@ -1,18 +1,30 @@
 // === Module 16388: ? ===
 
 // Module 16388
-import _mod16379 from "module_16379" /* 16379 */;
-import _mod16387 from "module_16387" /* 16387 */;
-import _mod16389 from "module_16389" /* 16389 */;
-import _mod16390 from "module_16390" /* 16390 */;
+const require = globalThis.__r;
 
+const require = arg1;
+const dependencyMap = arg6;
 
-export default _mod16379 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod16389("Symbol");
-  let tmpResultResult = _mod16387(tmp3);
-  if (tmpResultResult) {
-    tmpResultResult = _mod16390(tmp3.prototype, Object(arg0));
-    const tmpResult = _mod16390;
-  }
-  return tmpResultResult;
-});
+export function getSupportedNumberingSystems(locale) {
+  _require = locale;
+  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
+  return numberingSystemNames.filter((item) => (function isSupportedNumberingSystem(item, arg1) {
+    let str = arg1;
+    if (undefined === arg1) {
+      str = "en";
+    }
+    try {
+      const concat = "".concat;
+      const combined = "".concat(str, "-u-nu-");
+      const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(combined.concat(item));
+      if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
+        if ("123" === memoizedNumberFormat.format(123)) {
+          return false;
+        }
+      }
+      return true;
+    } catch (err) {
+    }
+  })(item, closure_0));
+}

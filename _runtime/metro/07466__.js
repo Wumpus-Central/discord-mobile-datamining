@@ -1,20 +1,18 @@
 // === Module 7466: ? ===
 
 // Module 7466
-import _mod17 from "module_17" /* 17 */;
 
-const constants = _mod17.Platform.constants;
-if (constants != null) {
-  const reactNativeVersion = constants.reactNativeVersion;
-}
-try {
-  let major;
-  if (reactNativeVersion != null) {
-    major = reactNativeVersion.major;
-  }
-  if (0 !== major) {
-    const InteractionManager = _mod17.InteractionManager;
-  }
-  exports.InteractionManager = InteractionManager;
-} catch (err) {
+export function throttle(arg0, arg1) {
+  closure_0 = arg0;
+  closure_1 = arg1;
+  return function() {
+    if (null == timeout) {
+      const self = this;
+      closure_0.apply(this, tmp);
+      const _setTimeout = setTimeout;
+      timeout = setTimeout(() => {
+        c2 = undefined;
+      }, closure_1);
+    }
+  };
 }

@@ -1,26 +1,16 @@
 // === Module 5570: ? ===
 
 // Module 5570
-import arrayPush from "arrayPush" /* 657 */;
-import stubArray from "stubArray" /* 658 */;
-import _mod659 from "module_659" /* 659 */;
-import _mod5566 from "module_5566" /* 5566 */;
+import _mod545 from "module_545" /* 545 */;
+import object from "object" /* 5571 */;
+import _mod5572 from "module_5572" /* 5572 */;
 
-if (Object.getOwnPropertySymbols) {
-  let fn = (arg0) => {
-    let tmp = arg0;
-    items = [];
-    if (arg0) {
-      do {
-        let tmp4 = arrayPush;
-        let tmp4Result = tmp4(items, stubArray(tmp));
-        tmp = _mod5566(tmp);
-      } while (tmp);
+
+export default function initCloneObject(arg0) {
+  if (typeof arg0.constructor === "function") {
+    if (!_mod545(arg0)) {
+      object(_mod5572(arg0));
     }
-    return items;
-  };
-} else {
-  fn = _mod659;
-}
-
-export default fn;
+    return {};
+  }
+};

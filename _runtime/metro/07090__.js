@@ -1,7 +1,9 @@
 // === Module 7090: ? ===
 
 // Module 7090
-import _mod17 from "module_17" /* 17 */;
+import _mod19 from "module_19" /* 19 */;
 
+const context = _mod19.createContext(null);
 
-export const findNodeHandle = _mod17.findNodeHandle;
+export const BottomSheetInternalContext = context;
+export const BottomSheetInternalProvider = context.Provider;

@@ -1,135 +1,159 @@
 // === Module 7166: ? ===
 
 // Module 7166
-import tagMessage from "tagMessage" /* 7098 */;
-import validateHitSlop from "validateHitSlop" /* 7126 */;
-import reanimatedWrapper from "reanimatedWrapper" /* 7138 */;
-import reanimatedUtils from "reanimatedUtils" /* 7154 */;
-import allowedNativeProps2 from "allowedNativeProps" /* 7155 */;
-import eventUtils from "eventUtils" /* 7167 */;
-import _slicedToArray from "module_32" /* 32 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
+import noop from "module_19" /* 19 */;
 
-require = fn;
-function resolveInternalConfigProps(disableReanimated) {
-  if (tmp3) {
-    disableReanimated.disableReanimated = true;
-  }
-  let useAnimated = disableReanimated.useAnimated;
-  if (!useAnimated) {
-    useAnimated = eventUtils.isNativeAnimatedEvent(disableReanimated.onUpdate);
-    const tmpResult = eventUtils;
-  }
-  disableReanimated.dispatchesAnimatedEvents = useAnimated;
-  if (disableReanimated.dispatchesAnimatedEvents) {
-    disableReanimated.disableReanimated = true;
-  }
-  disableReanimated = disableReanimated.disableReanimated;
-  let result = !disableReanimated;
-  if (!disableReanimated) {
-    result = undefined !== reanimatedWrapper.Reanimated;
-  }
-  if (result) {
-    result = reanimatedUtils.hasWorkletEventHandlers(disableReanimated);
-    const tmpResult3 = reanimatedUtils;
-  }
-  if (result) {
-    result = !disableReanimated.dispatchesAnimatedEvents;
-  }
-  disableReanimated.shouldUseReanimatedDetector = result;
-  tmp3 = tagMessage.isTestEnv() && undefined === disableReanimated.disableReanimated;
-  disableReanimated.needsPointerData = eventUtils.shouldHandleTouchEvents(disableReanimated);
-  const tmpResult4 = eventUtils;
-}
-const useMemo = fn(19).useMemo;
-const map = new Map();
-function DEFAULT_PROPS_TRANSFORMER(arg0) {
-  return arg0;
-}
-function isGestureEnabled(gestures) {
-  if (obj.isComposedGesture(gestures)) {
-    gestures = gestures.gestures;
-    let someResult = gestures.some(isGestureEnabled);
-  } else {
-    someResult = false !== reanimatedUtils.maybeUnpackValue(gestures.config.enabled);
-    const tmpResult = reanimatedUtils;
-  }
-  return someResult;
-}
-
-export { isGestureEnabled };
-export { resolveInternalConfigProps };
-export function prepareConfigForNativeSide(c0, shouldUseReanimatedDetector) {
-  const result = allowedNativeProps2.applyProductionTestIDFilter();
-  shouldUseReanimatedDetector = shouldUseReanimatedDetector.shouldUseReanimatedDetector;
-  if (shouldUseReanimatedDetector) {
-    shouldUseReanimatedDetector = !reanimatedUtils.maybeUnpackValue(shouldUseReanimatedDetector.runOnJS);
-    const tmp2Result = reanimatedUtils;
-  }
-  const obj2 = { dispatchesReanimatedEvents: shouldUseReanimatedDetector };
-  const PropsWhiteLists = allowedNativeProps2.PropsWhiteLists;
-  let EMPTY_WHITE_LIST = PropsWhiteLists.get(c0);
-  if (EMPTY_WHITE_LIST == null) {
-    EMPTY_WHITE_LIST = allowedNativeProps2.EMPTY_WHITE_LIST;
-  }
-  const entries = Object.entries(shouldUseReanimatedDetector);
-  while (tmp11 !== undefined) {
-    [first, tmp17] = tmp12;
-    let tmp16 = first;
-    let allowedNativeProps = allowedNativeProps2.allowedNativeProps;
-    if (!allowedNativeProps.has(first)) {
-      if (!EMPTY_WHITE_LIST.has(tmp16)) {
-        let PropsToFilter = allowedNativeProps2.PropsToFilter;
-        if (PropsToFilter.has(tmp16)) {
-          continue;
-        } else {
-          let _console = console;
-          let tmp19Result = tagMessage;
-          let _HermesInternal = HermesInternal;
-          let str = "";
-          let str2 = " is not a valid property for ";
-          let str3 = " and will be ignored.";
-          let warnResult = console.warn(tmp19Result.tagMessage("" + tmp16 + " is not a valid property for " + c0 + " and will be ignored."));
-          continue;
-        }
-        continue;
-      }
-    }
-    let tmp19Result3 = reanimatedUtils;
-    let maybeUnpackValueResult = tmp19Result3.maybeUnpackValue(tmp17);
-    if ("hitSlop" === tmp16) {
-      let tmp19Result4 = validateHitSlop;
-      let normalizeHitSlopResult = tmp19Result4.normalizeHitSlop(maybeUnpackValueResult);
+const Wrap = fn;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const call = valueOf.call;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    if (typeof call === "unknown") {
+      let callResult = valueOf();
     } else {
-      normalizeHitSlopResult = maybeUnpackValueResult;
+      callResult = call(constructResult);
     }
-    obj2[tmp16] = normalizeHitSlopResult;
+    closure_0 = !callResult;
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
-  return obj2;
 }
-export function useClonedAndRemappedConfig(gestureHandlerProps) {
-  closure_0 = gestureHandlerProps;
-  let tmp = map;
-  if (map === undefined) {
-    tmp = map;
-  }
-  closure_1 = tmp;
-  let tmp2 = transformHoverProps;
-  if (transformHoverProps === undefined) {
-    tmp2 = DEFAULT_PROPS_TRANSFORMER;
-  }
-  closure_2 = tmp2;
-  items = [gestureHandlerProps, tmp, tmp2];
-  return useMemo(() => {
-    const obj = {};
-    const merged = Object.assign(closure_0);
-    const item = closure_1.forEach((item, index) => {
-      if (index in obj) {
-        obj[item] = obj[index];
-        delete tmp[tmp2];
+class Wrap {
+  constructor() {
+    self = this;
+    items = [...arguments];
+    closure_0 = undefined;
+    tmp = c2(this, Wrap);
+    items1 = [...items];
+    tmp2 = closure_4;
+    obj = closure_4(Wrap);
+    tmp3 = closure_3;
+    if (closure_6()) {
+      tmp5 = globalThis;
+      _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items1);
+    }
+    tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.childInstance = null;
+    tmp3Result.hostInstance = null;
+    tmp3Result.childRef = undefined;
+    tmp3Result.attachedChildRef = undefined;
+    tmp3Result.childRefCleanup = undefined;
+    tmp3Result.handleChildRef = (childInstance) => {
+      closure_0.childInstance = childInstance;
+      const preferHostInstanceResult = Wrap(7157).preferHostInstance(childInstance);
+      const obj2 = Wrap(7157);
+      let tmp2 = null;
+      if (obj3.isHostInstance(preferHostInstanceResult)) {
+        tmp2 = preferHostInstanceResult;
       }
-    });
-    const tmp3 = closure_2(obj);
-    resolveInternalConfigProps(tmp3);
-    return tmp3;
-  }, items);
+      closure_0.hostInstance = tmp2;
+      closure_0.detachChildRef();
+      if (null != childInstance) {
+        closure_0.attachChildRef(childInstance);
+      }
+      obj3 = Wrap(7157);
+    };
+    return tmp3Result;
+  }
 }
+_inherits(Wrap, noop.Component);
+const entry = {
+  key: "getHostInstance",
+  value: function getHostInstance() {
+    return this.hostInstance;
+  }
+};
+let items = [
+  entry,
+  {
+    key: "getAnimatableRef",
+    value: function getAnimatableRef() {
+      let self = this;
+      if (obj.reanimatedRefreshesAnimatableRef()) {
+        self = Wrap(7157).resolveHostInstance(this);
+        const tmpResult = Wrap(7157);
+      }
+      return self;
+    }
+  },
+  {
+    key: "detachChildRef",
+    value: function detachChildRef() {
+      const self = this;
+      if (undefined !== this.childRefCleanup) {
+        self.childRefCleanup();
+      } else if (self.attachedChildRef) {
+        Wrap(7157).assignRef(self.attachedChildRef, null);
+        const obj = Wrap(7157);
+      }
+      self.childRefCleanup = undefined;
+      self.attachedChildRef = undefined;
+    }
+  },
+  {
+    key: "attachChildRef",
+    value: function attachChildRef(childInstance) {
+      this.attachedChildRef = this.childRef;
+      this.childRefCleanup = Wrap(7157).assignRef(this.attachedChildRef, childInstance);
+    }
+  },
+  {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate() {
+      const self = this;
+      let tmp = this.childRef !== this.attachedChildRef;
+      if (tmp) {
+        tmp = null !== self.childInstance;
+      }
+      if (tmp) {
+        self.detachChildRef();
+        self.attachChildRef(self.childInstance);
+      }
+    }
+  },
+  {
+    key: "render",
+    value: function render() {
+      try {
+        const self = this;
+        const Children = noop.Children;
+        const onlyResult = Children.only(this.props.children);
+        self.childRef = onlyResult.props.ref;
+        const obj2 = { collapsable: false, ref: self.handleChildRef };
+        return noop.cloneElement(onlyResult, obj2, onlyResult.props.children);
+      } catch (err) {
+        const _Error = Error;
+        const error = new Error(Wrap(7113).tagMessage("GestureDetector got more than one view as a child. If you want the gesture to work on multiple views, wrap them with a common parent and attach the gesture to that view."));
+        throw error;
+      }
+    }
+  }
+];
+const importDefaultResultResult = _createClass(Wrap, items);
+const Reanimated = fn(7153).Reanimated;
+let animatedComponent;
+if (Reanimated != null) {
+  if (Reanimated.default != null) {
+    animatedComponent = _default.createAnimatedComponent(importDefaultResultResult);
+  }
+}
+if (animatedComponent == null) {
+  animatedComponent = importDefaultResultResult;
+}
+
+export const Wrap = importDefaultResultResult;
+export const AnimatedWrap = animatedComponent;

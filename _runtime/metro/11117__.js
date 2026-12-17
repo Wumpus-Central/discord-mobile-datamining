@@ -1,7 +1,12 @@
 // === Module 11117: ? ===
 
 // Module 11117
-import registerAsset from "module_1120" /* 1120 */;
+import _mod11116 from "module_11116" /* 11116 */;
 
+require = arg1;
+const dependencyMap = arg6;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 32, scales: [2, 3], hash: "1c38f5bb6ba3d6a8df8f5570eaa55f8c", name: "ic_file_small_acrobat", type: "png" });
+export function keepLocalCopy(arg0) {
+  const NativeDocumentPicker = _mod11116.NativeDocumentPicker;
+  return NativeDocumentPicker.keepLocalCopy(arg0);
+}

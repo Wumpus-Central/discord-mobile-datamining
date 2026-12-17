@@ -1,107 +1,77 @@
 // === Module 7225: ? ===
 
 // Module 7225
-import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _classCallCheck_mod from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7180 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
+const require = globalThis.__r;
+
+require = arg1;
+let dependencyMap = arg6;
+
+export function useComposedGesture(type) {
+  _require = type;
+  const substr = [...arguments].slice();
+  const flatMapResult = substr.flatMap((type) => {
+    if (obj.isComposedGesture(type)) {
+      if (type.type === closure_0) {
+        let gestures = type.gestures;
+      }
+      return gestures;
     }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
+    gestures = [type];
+    obj = resolveInternalConfigProps;
+  });
+  dependencyMap = flatMapResult;
+  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
+    if (obj.isComposedGesture(handlerTags)) {
+      handlerTags = handlerTags.handlerTags;
+    } else {
+      handlerTags = [];
+      handlerTags[0] = handlerTags.handlerTag;
+    }
+    return handlerTags;
+  });
+  if (obj2.containsDuplicates(flatMapResult1)) {
+    const _Error2 = Error;
+    const error = new Error(tmp2(7113).tagMessage("Each gesture can be used only once in the gesture composition."));
+    throw error;
+  } else {
+    let obj = { shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector), dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents) };
+    if (obj.shouldUseReanimatedDetector) {
+      if (obj.dispatchesAnimatedEvents) {
+        const _Error = Error;
+        const error1 = new Error(tmp2(7113).tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."));
+        throw error1;
+      }
+    }
+    const Reanimated = tmp2(7153).Reanimated;
+    let composedEventHandler;
+    if (Reanimated != null) {
+      composedEventHandler = Reanimated.useComposedEventHandler(flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null));
+    }
+    const found = flatMapResult.filter((detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler);
+    let animatedEventHandler;
+    if (found.length > 0) {
+      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
+    }
+    const obj3 = { handlerTags: flatMapResult1, type, config: obj, detectorCallbacks: null, externalSimultaneousHandlers: null, gestures: null };
+    const obj4 = {
+      jsEventHandler(arg0) {
+          for (const item10007 of c1) {
+            if (item10007.detectorCallbacks.jsEventHandler) {
+              let detectorCallbacks = tmp.detectorCallbacks;
+              let jsEventHandlerResult = detectorCallbacks.jsEventHandler(arg0);
+            }
+            continue;
+          }
+        },
+      reanimatedEventHandler: composedEventHandler,
+      animatedEventHandler
     };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+    obj3.detectorCallbacks = obj4;
+    obj3.externalSimultaneousHandlers = [];
+    obj3.gestures = flatMapResult;
+    return obj3;
   }
+  obj2 = require("resolveInternalConfigProps");
 }
-let _classCallCheck = _classCallCheck_mod;
-_possibleConstructorReturnDefault;
-class TapGesture {
-  constructor() {
-    self = this;
-    tmp = closure_0(this, TapGesture);
-    tmp2 = c2;
-    obj = c2(TapGesture);
-    tmp3 = closure_1;
-    if (closure_3()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, undefined);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    tmp3Result.config = {};
-    tmp3Result.handlerName = "TapGestureHandler";
-    result = tmp3Result.shouldCancelWhenOutside(true);
-    return tmp3Result;
-  }
-}
-_classCallCheck = TapGesture;
-_inherits(TapGesture, fn(7114).BaseGesture);
-const entry = {
-  key: "minPointers",
-  value: function minPointers(minPointers) {
-    this.config.minPointers = minPointers;
-    return this;
-  }
-};
-const items = [
-  entry,
-  {
-    key: "numberOfTaps",
-    value: function numberOfTaps(numberOfTaps) {
-      this.config.numberOfTaps = numberOfTaps;
-      return this;
-    }
-  },
-  {
-    key: "maxDistance",
-    value: function maxDistance(maxDist) {
-      this.config.maxDist = maxDist;
-      return this;
-    }
-  },
-  {
-    key: "maxDuration",
-    value: function maxDuration(maxDurationMs) {
-      this.config.maxDurationMs = maxDurationMs;
-      return this;
-    }
-  },
-  {
-    key: "maxDelay",
-    value: function maxDelay(maxDelayMs) {
-      this.config.maxDelayMs = maxDelayMs;
-      return this;
-    }
-  },
-  {
-    key: "maxDeltaX",
-    value: function maxDeltaX(maxDeltaX) {
-      this.config.maxDeltaX = maxDeltaX;
-      return this;
-    }
-  },
-  {
-    key: "maxDeltaY",
-    value: function maxDeltaY(maxDeltaY) {
-      this.config.maxDeltaY = maxDeltaY;
-      return this;
-    }
-  }
-];
-
-export const TapGesture = _createClass(TapGesture, items);

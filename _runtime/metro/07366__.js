@@ -1,9 +1,18 @@
 // === Module 7366: ? ===
 
 // Module 7366
-import _mod17 from "module_17" /* 17 */;
-import FlashList from "FlashList" /* 7305 */;
+import noop from "module_19" /* 19 */;
 
-const Animated = _mod17.Animated;
+({ useRef: closure_0, useLayoutEffect: closure_1 } = noop);
 
-export default Animated.createAnimatedComponent(FlashList.FlashList);
+export () => {
+  const tmp = React(false);
+  closure_0 = tmp;
+  duration(() => {
+    closure_0.current = false;
+    return () => {
+      closure_1_0.current = true;
+    };
+  }, []);
+  return tmp;
+}

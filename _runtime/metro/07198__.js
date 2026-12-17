@@ -1,35 +1,34 @@
 // === Module 7198: ? ===
 
 // Module 7198
-import _mod17 from "module_17" /* 17 */;
+import reanimatedWrapper from "reanimatedWrapper" /* 7153 */;
+import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7180 */;
+import _mod7199 from "module_7199" /* 7199 */;
+import useReanimatedEventHandler from "useReanimatedEventHandler" /* 7201 */;
 
-const Platform = _mod17.Platform;
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
 
-export function getTVProps(focusable) {
-  if (Platform.isTV) {
-    let flag = focusable.focusable;
-    if (flag == null) {
-      flag = focusable.isTVSelectable;
+export function useGestureCallbacks(arg0, disableReanimated) {
+  const memoizedGestureCallbacks = resolveInternalConfigProps.useMemoizedGestureCallbacks(disableReanimated);
+  let reanimatedEventHandler;
+  if (!disableReanimated.disableReanimated) {
+    let tmp6 = memoizedGestureCallbacks;
+    if (true === disableReanimated.runOnJS) {
+      tmp6 = closure_2;
     }
-    if (flag == null) {
-      flag = true;
+    const Reanimated = reanimatedWrapper.Reanimated;
+    let handler;
+    if (Reanimated != null) {
+      handler = Reanimated.useHandler(tmp6);
     }
-    const obj2 = { isTVSelectable: flag };
-    let obj = obj2;
-  } else {
-    obj = {};
+    const tmpResult = useReanimatedEventHandler;
+    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(arg0, tmp6, handler, disableReanimated.changeEventCalculator, disableReanimated.fillInDefaultValues);
   }
-  return obj;
-}
-export function applyRelationProp(arg0, arg1, arg2) {
-  if (arg2) {
-    const _Array = Array;
-    if (Array.isArray(arg2)) {
-      items = [];
-      HermesBuiltin.arraySpread(arg2, 0);
-      HermesBuiltin.apply(items, arg0);
-    } else {
-      tmp4(arg2);
-    }
+  let animatedEventHandler;
+  if (disableReanimated.dispatchesAnimatedEvents) {
+    animatedEventHandler = disableReanimated.onUpdate;
   }
+  return { jsEventHandler: _mod7199.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated), reanimatedEventHandler, animatedEventHandler };
 }

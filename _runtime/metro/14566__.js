@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Slider/native/images", width: 130, height: 130, scales: [1], hash: "b06c17e714dab1fee205f0ba204c94ba", name: "SliderThumbDark", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stage_channels/native/images", width: 24, height: 24, scales: [2, 3], hash: "c92d320fd21bb0101a6666a8b816e255", name: "ic_raised_hand_list", type: "png" });

@@ -1,12 +1,16 @@
 // === Module 7087: ? ===
 
 // Module 7087
-function print() {
+import _mod19 from "module_19" /* 19 */;
+import _mod7088 from "module_7088" /* 7088 */;
 
-}
-const frozen = Object.freeze(print);
+const useContext = _mod19.useContext;
 
-export { print };
-export (arg0) => {
-  console.warn("[BottomSheet] could not enable logging on production!");
+export () => {
+  const tmp = useContext(_mod7088.BottomSheetContext);
+  if (null === tmp) {
+    throw "'useBottomSheet' cannot be used out of the BottomSheet!";
+  } else {
+    return tmp;
+  }
 }

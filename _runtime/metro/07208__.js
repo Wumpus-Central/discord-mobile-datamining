@@ -1,11 +1,19 @@
 // === Module 7208: ? ===
 
 // Module 7208
-import _mod7209 from "module_7209" /* 7209 */;
-import _mod7211 from "module_7211" /* 7211 */;
-import _mod7212 from "module_7212" /* 7212 */;
+import ComposedGestureName from "ComposedGestureName" /* 7171 */;
+import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7180 */;
+import _mod7197 from "module_7197" /* 7197 */;
 
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
 
-export const useCompetingGestures = _mod7209.useCompetingGestures;
-export const useExclusiveGestures = _mod7211.useExclusiveGestures;
-export const useSimultaneousGestures = _mod7212.useSimultaneousGestures;
+export function useManualGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7197.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+}

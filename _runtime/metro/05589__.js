@@ -1,12 +1,15 @@
 // === Module 5589: ? ===
 
 // Module 5589
-import shortOut from "shortOut" /* 5590 */;
-import overRest from "overRest" /* 5594 */;
-import flatten from "flatten" /* 5596 */;
+import _process from "_process" /* 539 */;
+import baseUnary from "baseUnary" /* 540 */;
+import baseIsSet from "baseIsSet" /* 5590 */;
 
+const tmp = _process && _process.isSet;
+if (tmp) {
+  let _module = baseUnary(tmp);
+} else {
+  _module = baseIsSet;
+}
 
-export default function flatRest(arg0) {
-  const tmp = shortOut;
-  return tmp(overRest(arg0, undefined, flatten), "" + arg0);
-};
+export default _module;

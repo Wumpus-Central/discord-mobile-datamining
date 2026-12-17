@@ -1,0 +1,7 @@
+// === Module 18523: ? ===
+
+// Module 18523
+import registerAsset from "module_1120" /* 1120 */;
+
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/main_tabs_v2/native/images", width: 64, height: 64, scales: [1], hash: "c2d81e2a9d6710b2a3da5c452b7639ff", name: "game-empty-state-controller", type: "png" });

@@ -1,11 +1,9 @@
 // === Module 7095: ? ===
 
 // Module 7095
-import _mod7096 from "module_7096" /* 7096 */;
+import _mod19 from "module_19" /* 19 */;
 
-require = arg1;
-const dependencyMap = arg6;
+const context = _mod19.createContext(null);
 
-export function initialize() {
-  _mod7096.startListening();
-}
+export const BottomSheetModalInternalContext = context;
+export const BottomSheetModalInternalProvider = context.Provider;

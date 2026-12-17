@@ -1,7 +1,16 @@
 // === Module 19988: ? ===
 
 // Module 19988
-import registerAsset from "module_1120" /* 1120 */;
+import _mod8154 from "module_8154" /* 8154 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/forum_channels", width: 343, height: 180, scales: [1], hash: "4344770a7977c211fcddc04a38055e0c", name: "channel_settings_grid_view_example_post", type: "png" });
+export default _mod8154((arg0, arg1, arg2) => {
+  let num = 1;
+  if (arg2) {
+    num = 0;
+  }
+  arg0[num].push(arg1);
+}, () => {
+  items = [[], []];
+  return items;
+});
