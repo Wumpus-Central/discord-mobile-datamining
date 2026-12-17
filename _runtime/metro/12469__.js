@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "618764da1964f4b4ddb385efeeadc471",
-  name: "camera_upload_light",
+  hash: "f32d9237628628dc39ab04879ac15862",
+  name: "ScreenArrowIcon",
   type: "png",
 });

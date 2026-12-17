@@ -1,6 +1,3 @@
 // _runtime/metro/16411__.js
 
-export default Math.trunc ||
-  function trunc(arg0) {
-    return 0 < +arg0 ? floor : ceil(+arg0);
-  };
+export default (arg0) => null == arg0;

@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs",
-  scales: [1],
-  hash: "c2ef4d902058cc5058baf9b7b6427397",
-  name: "no.messages.c2ef4d902058cc5058baf9b7b6427397.compiled.messages",
-  type: "jsona",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "c6597e29df99a6319981970d49c96987",
+  name: "MagicDoorIcon",
+  type: "png",
 });

@@ -1,8 +1,19 @@
 // _runtime/metro/16426__.js
-import _mod16404 from "16404__.js";
-import _mod16405 from "16405__.js";
-
-export default Object.keys ||
-  function keys(arg0) {
-    return _mod16405(arg0, _mod16404);
-  };
+let all = typeof document === "object";
+if (typeof document === "object") {
+  const _document = document;
+  all = document.all;
+}
+if (undefined === all) {
+  if (undefined !== all) {
+    let fn = (fn) => {
+      let tmp = typeof fn === "function";
+      if (typeof fn !== "function") {
+        tmp = fn === all;
+      }
+      return tmp;
+    };
+  }
+  module.exports = fn;
+}
+fn = (fn) => typeof fn === "function";

@@ -1,7 +1,16 @@
 // _runtime/metro/07366__.js
-import _mod17 from "00017__.js";
-import FlashList from "../07305_FlashList.js";
+import noop from "00019__.js";
 
-const Animated = _mod17.Animated;
+({ useRef: closure_0, useLayoutEffect: closure_1 } = noop);
 
-export default Animated.createAnimatedComponent(FlashList.FlashList);
+export () => {
+  const tmp = React(false);
+  closure_0 = tmp;
+  duration(() => {
+    closure_0.current = false;
+    return () => {
+      closure_1_0.current = true;
+    };
+  }, []);
+  return tmp;
+}

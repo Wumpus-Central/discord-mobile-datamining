@@ -1,16 +1,16 @@
 // _runtime/metro/05418__.js
-import c from "../05401_c.js";
-import _mod5414 from "05414__.js";
+import c from "../05406_c.js";
+import _mod5419 from "05419__.js";
 import _slicedToArray from "00032__.js";
 
 require = arg1;
-function getEnumProperty(enumProperty, arg1) {
-  return enumProperty.enumProperty(arg1);
+function getNumberProperty(numberProperty, arg1) {
+  return numberProperty.numberProperty(arg1);
 }
 
-export function useRiveEnum(device, instance) {
+export function useRiveNumber(chapterID, instance) {
   const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5414.useRiveProperty(instance, device, getEnumProperty);
+  [tmp3, tmp4, tmp5] = _mod5419.useRiveProperty(instance, chapterID, getNumberProperty);
   if (cResult[0] === tmp5) {
     if (cResult[1] === tmp4) {
       if (cResult[2] === tmp3) {

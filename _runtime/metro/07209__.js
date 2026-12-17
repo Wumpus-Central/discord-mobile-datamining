@@ -1,12 +1,17 @@
 // _runtime/metro/07209__.js
-import ComposedGestureName from "../07156_ComposedGestureName.js";
-import _mod7210 from "07210__.js";
+import ComposedGestureName from "../07171_ComposedGestureName.js";
+import resolveInternalConfigProps from "../07180_resolveInternalConfigProps.js";
+import _mod7197 from "07197__.js";
 
 require = arg1;
 const dependencyMap = arg6;
+let closure_2 = {};
 
-export function useCompetingGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
-  return _mod7210.useComposedGesture.apply(items1);
+export function useNativeGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7197.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
 }

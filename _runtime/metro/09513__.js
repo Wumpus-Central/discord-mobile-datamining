@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "eb011b89d6ca95998a19fc9752810bf1",
-  name: "MinecraftNeutralIcon-tertiary",
+  hash: "8c94b907df8972f3dc35ed38a2375c9f",
+  name: "EpicGamesNeutralIcon",
   type: "png",
 });

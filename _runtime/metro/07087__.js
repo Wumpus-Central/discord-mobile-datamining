@@ -1,10 +1,14 @@
 // _runtime/metro/07087__.js
-function print() {
+import _mod19 from "00019__.js";
+import _mod7088 from "07088__.js";
 
-}
-const frozen = Object.freeze(print);
+const useContext = _mod19.useContext;
 
-export { print };
-export (arg0) => {
-  console.warn("[BottomSheet] could not enable logging on production!");
+export () => {
+  const tmp = useContext(_mod7088.BottomSheetContext);
+  if (null === tmp) {
+    throw "'useBottomSheet' cannot be used out of the BottomSheet!";
+  } else {
+    return tmp;
+  }
 }

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "2924352e8a0c65e10087a9adff852eea",
-  name: "img_account_sync_mastodon_white",
+  hash: "924c5a5eda5a5885b3a2345095a2f59c",
+  name: "img_account_sync_tiktok_light",
   type: "png",
 });

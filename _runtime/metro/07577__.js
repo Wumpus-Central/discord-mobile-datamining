@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 24,
-  height: 24,
+  width: 255,
+  height: 255,
   scales: [1],
-  hash: "07d32c275cec4eea23627ed6a4c37375",
-  name: "img_account_sync_league_of_legends_light_and_dark",
-  type: "svg",
+  hash: "fa6d60b1a846a1bf675b40091d9cc3e8",
+  name: "img_account_sync_bluesky_white",
+  type: "png",
 });

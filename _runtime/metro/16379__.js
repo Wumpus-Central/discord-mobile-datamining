@@ -1,14 +1,8 @@
 // _runtime/metro/16379__.js
-import prop_mod from "16380__.js";
+const require = globalThis.__r;
 
-let prop = prop_mod;
-if (prop) {
-  const _Symbol = Symbol;
-  prop = !Symbol.sham;
-}
-if (prop) {
-  const _Symbol2 = Symbol;
-  prop = typeof Symbol.iterator === "symbol";
-}
+const require = arg1;
+const dependencyMap = arg6;
 
-export default prop;
+export const shouldPolyfill = require("16380__.js").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

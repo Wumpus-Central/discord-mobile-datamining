@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
+  httpServerLocation: "/assets/modules/display_name_styles/intl",
   scales: [1],
-  hash: "ef8aec40ac7b033c00d7a1ab24aa478b",
-  name: "cs.messages.ef8aec40ac7b033c00d7a1ab24aa478b.compiled.messages",
+  hash: "fe2a9f042f61947e2756baa4df7a5d7e",
+  name: "DisplayNameStyles.compiled.messages",
   type: "jsona",
 });

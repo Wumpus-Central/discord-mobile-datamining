@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
-  width: 300,
-  height: 120,
-  scales: [2, 3],
-  hash: "a5f6ed280bfa7452913e665fb649bb9c",
-  name: "img_stream_ended_darker",
+  httpServerLocation: "/assets/modules/voice_panel/native/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3, 4],
+  hash: "87af1eac5f6e8ada6427505502b6d55f",
+  name: "close",
   type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/spatial_audio",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zcGF0aWFsX2F1ZGlv",
   scales: [1],
-  hash: "057adeaab4e1e98798e5b230b2a1d439",
-  name: "SpatialAudio.compiled.messages",
+  hash: "65faff38be5f5905c8bcebe819731fdf",
+  name: "vi.messages.65faff38be5f5905c8bcebe819731fdf.compiled.messages",
   type: "jsona",
 });

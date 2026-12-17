@@ -1,16 +1,4 @@
 // _runtime/metro/07003__.js
-import HeaderHeightContext from "../07002_HeaderHeightContext.js";
-import noop from "00019__.js";
+import _mod7004 from "07004__.js";
 
-require = arg1;
-
-export function useHeaderHeight() {
-  const context = noop.useContext(HeaderHeightContext.HeaderHeightContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find the header height. Are you inside a screen in a navigator with a header?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export default _mod7004;

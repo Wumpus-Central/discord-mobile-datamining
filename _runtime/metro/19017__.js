@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/images/native/main_tabs",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "55929208ca176923ba23d97478360818",
-  name: "ic_guild_grid_24px",
+  hash: "a6de40e8388b714e9153c727bc648e49",
+  name: "Discord",
   type: "png",
 });

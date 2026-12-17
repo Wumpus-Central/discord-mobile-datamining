@@ -1,48 +1,18 @@
 // _runtime/metro/05765__.js
-import get_synchronousScreenUpdatesEnabled from "../05766_get_synchronousScreenUpdatesEnabled.js";
+import PATTERN_CHARS_mod from "../05766_PATTERN_CHARS.js";
 
-require = arg1;
-const dependencyMap = arg6;
+const obj = { success: null, error: null, warning: null, heartbeat: null, tripleClick: null, notification: null };
+let PATTERN_CHARS = PATTERN_CHARS_mod;
+obj.success = PATTERN_CHARS.pattern("oO.O");
+let PATTERN_CHARS = PATTERN_CHARS_mod;
+obj.error = PATTERN_CHARS.pattern("OO.OO");
+let PATTERN_CHARS = PATTERN_CHARS_mod;
+obj.warning = PATTERN_CHARS.pattern("O.O");
+let PATTERN_CHARS = PATTERN_CHARS_mod;
+obj.heartbeat = PATTERN_CHARS.pattern("oO--oO");
+let PATTERN_CHARS = PATTERN_CHARS_mod;
+obj.tripleClick = PATTERN_CHARS.pattern("o.o.o");
+let PATTERN_CHARS = PATTERN_CHARS_mod;
+obj.notification = PATTERN_CHARS.pattern("o-O=o");
 
-export const RNSLog = {
-  log(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  },
-  warn(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  },
-  error(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  },
-  info(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  },
-};
+export const Patterns = obj;

@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 128,
-  height: 128,
+  width: 500,
+  height: 500,
   scales: [1],
-  hash: "0ee968781cf47cf97daa28a5e3935050",
-  name: "img_meta_quest_light",
-  type: "png",
+  hash: "92530bd573dd795df92f429bb50bdfa5",
+  name: "img_account_sync_letterboxd_dark",
+  type: "svg",
 });

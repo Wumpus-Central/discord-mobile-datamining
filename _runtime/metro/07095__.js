@@ -1,9 +1,7 @@
 // _runtime/metro/07095__.js
-import _mod7096 from "07096__.js";
+import _mod19 from "00019__.js";
 
-require = arg1;
-const dependencyMap = arg6;
+const context = _mod19.createContext(null);
 
-export function initialize() {
-  _mod7096.startListening();
-}
+export const BottomSheetModalInternalContext = context;
+export const BottomSheetModalInternalProvider = context.Provider;

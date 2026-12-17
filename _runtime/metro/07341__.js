@@ -1,17 +1,13 @@
 // _runtime/metro/07341__.js
-function _setPrototypeOf(arg0, arg1) {
-  if (Object.setPrototypeOf) {
-    const _Object = Object;
-    exports = setPrototypeOf.bind();
-  } else {
-    exports = (arg0, arg1) => {
-      arg0.__proto__ = arg1;
-      return arg0;
-    };
-  }
-  module.exports = exports;
-  return exports(arg0, arg1);
-}
-let exports = _setPrototypeOf;
+import noop from "00019__.js";
 
-export default _setPrototypeOf;
+const useContext = noop.useContext;
+const context = noop.createContext(undefined);
+
+export const RecyclerViewContextProvider = context.Provider;
+export function useRecyclerViewContext() {
+  return useContext(context);
+}
+export function useFlashListContext() {
+  return useContext(context);
+}

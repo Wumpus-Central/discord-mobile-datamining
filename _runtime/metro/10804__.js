@@ -1,5 +1,13 @@
 // _runtime/metro/10804__.js
-import baseRest from "../08067_baseRest.js";
-import baseDelay from "../10805_baseDelay.js";
+import registerAsset from "01120__.js";
 
-export default baseRest((arg0, arg1) => baseDelay(arg0, 1, arg1));
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "1cda1329ef5dd669ec53160c74e5d945",
+  name: "ArrowSmallRightIcon",
+  type: "png",
+});

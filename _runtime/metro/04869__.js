@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Nvbm5lY3RlZF9hcHBz",
+  httpServerLocation: "/assets/modules/hexagon_campaign",
   scales: [1],
-  hash: "da2d3f2d02140c1dd689a20633f96146",
-  name: "cs.messages.da2d3f2d02140c1dd689a20633f96146.compiled.messages",
+  hash: "c02b3231e4f141f43158d992f01b59eb",
+  name: "HexagonCampaign.compiled.messages",
   type: "jsona",
 });

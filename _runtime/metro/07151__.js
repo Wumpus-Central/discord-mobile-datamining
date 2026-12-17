@@ -1,12 +1,11 @@
 // _runtime/metro/07151__.js
-import _classCallCheck from "00041__classCallCheck.js";
+import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
+import _classCallCheck_mod from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
+import _get from "00096__get.js";
 import _inherits from "../00098__inherits.js";
-import noop from "00019__.js";
 
-const Wrap = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -25,136 +24,73 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-class Wrap {
+let _classCallCheck = _classCallCheck_mod;
+_possibleConstructorReturnDefault;
+let items = [
+  {
+    code: "(function changeEventCalculator_Pnpm_hoverGestureTs1(current,previous){let changePayload;if(previous===undefined){changePayload={changeX:current.x,changeY:current.y};}else{changePayload={changeX:current.x-previous.x,changeY:current.y-previous.y};}return{...current,...changePayload};})",
+  },
+];
+[tmp4] = items;
+function changeEventCalculator(arg0, arg1) {
+  if (undefined === arg1) {
+    ({ x: obj2.changeX, y: obj2.changeY } = arg0);
+    let obj = { changeX: null, changeY: null };
+    const obj3 = { changeX: null, changeY: null };
+  } else {
+    obj = { changeX: arg0.x - arg1.x, changeY: arg0.y - arg1.y };
+  }
+  const merged = Object.assign(arg0);
+  const merged1 = Object.assign(obj);
+  return {};
+}
+changeEventCalculator.__workletHash = 8313798372423;
+changeEventCalculator.__initData = tmp4;
+class HoverGesture {
   constructor() {
     self = this;
-    items = [...arguments];
-    closure_0 = undefined;
-    tmp = c2(this, Wrap);
-    items1 = [...items];
-    tmp2 = closure_4;
-    obj = closure_4(Wrap);
-    tmp3 = closure_3;
-    if (closure_6()) {
+    tmp = closure_0(this, HoverGesture);
+    tmp2 = c2;
+    obj = c2(HoverGesture);
+    tmp3 = closure_1;
+    if (closure_4()) {
       tmp5 = globalThis;
       _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
     } else {
-      constructResult = obj.apply(self, items1);
+      constructResult = obj.apply(self, undefined);
     }
     tmp3Result = tmp3(self, constructResult);
-    closure_0 = tmp3Result;
-    tmp3Result.childInstance = null;
-    tmp3Result.hostInstance = null;
-    tmp3Result.childRef = undefined;
-    tmp3Result.attachedChildRef = undefined;
-    tmp3Result.childRefCleanup = undefined;
-    tmp3Result.handleChildRef = (childInstance) => {
-      closure_0.childInstance = childInstance;
-      const preferHostInstanceResult = Wrap(7142).preferHostInstance(childInstance);
-      const obj2 = Wrap(7142);
-      let tmp2 = null;
-      if (obj3.isHostInstance(preferHostInstanceResult)) {
-        tmp2 = preferHostInstanceResult;
-      }
-      closure_0.hostInstance = tmp2;
-      closure_0.detachChildRef();
-      if (null != childInstance) {
-        closure_0.attachChildRef(childInstance);
-      }
-      obj3 = Wrap(7142);
-    };
+    tmp3Result.config = {};
+    tmp3Result.handlerName = "HoverGestureHandler";
     return tmp3Result;
   }
 }
-_inherits(Wrap, noop.Component);
+_classCallCheck = HoverGesture;
+_inherits(HoverGesture, fn(7129).ContinousBaseGesture);
 const entry = {
-  key: "getHostInstance",
-  value: function getHostInstance() {
-    return this.hostInstance;
+  key: "effect",
+  value: function effect(hoverEffect) {
+    this.config.hoverEffect = hoverEffect;
+    return this;
   },
 };
-let items = [
+const items1 = [
   entry,
   {
-    key: "getAnimatableRef",
-    value: function getAnimatableRef() {
-      let self = this;
-      if (obj.reanimatedRefreshesAnimatableRef()) {
-        self = Wrap(7142).resolveHostInstance(this);
-        const tmpResult = Wrap(7142);
-      }
-      return self;
-    },
-  },
-  {
-    key: "detachChildRef",
-    value: function detachChildRef() {
+    key: "onChange",
+    value: function onChange(arg0) {
+      this.handlers.changeEventCalculator = hasOwnProperty;
       const self = this;
-      if (undefined !== this.childRefCleanup) {
-        self.childRefCleanup();
-      } else if (self.attachedChildRef) {
-        Wrap(7142).assignRef(self.attachedChildRef, null);
-        const obj = Wrap(7142);
+      let fn = _get(_getPrototypeOf(_classCallCheck.prototype), "onChange", this);
+      if (typeof fn === "function") {
+        fn = (items) => fn.apply(self, items);
       }
-      self.childRefCleanup = undefined;
-      self.attachedChildRef = undefined;
-    },
-  },
-  {
-    key: "attachChildRef",
-    value: function attachChildRef(childInstance) {
-      this.attachedChildRef = this.childRef;
-      this.childRefCleanup = Wrap(7142).assignRef(this.attachedChildRef, childInstance);
-    },
-  },
-  {
-    key: "componentDidUpdate",
-    value: function componentDidUpdate() {
-      const self = this;
-      let tmp = this.childRef !== this.attachedChildRef;
-      if (tmp) {
-        tmp = null !== self.childInstance;
-      }
-      if (tmp) {
-        self.detachChildRef();
-        self.attachChildRef(self.childInstance);
-      }
-    },
-  },
-  {
-    key: "render",
-    value: function render() {
-      try {
-        const self = this;
-        const Children = noop.Children;
-        const onlyResult = Children.only(this.props.children);
-        self.childRef = onlyResult.props.ref;
-        const obj2 = { collapsable: false, ref: self.handleChildRef };
-        return noop.cloneElement(onlyResult, obj2, onlyResult.props.children);
-      } catch (err) {
-        const _Error = Error;
-        const error = new Error(
-          Wrap(7098).tagMessage(
-            "GestureDetector got more than one view as a child. If you want the gesture to work on multiple views, wrap them with a common parent and attach the gesture to that view.",
-          ),
-        );
-        throw error;
-      }
+      items = [arg0];
+      return fn(items);
     },
   },
 ];
-const importDefaultResultResult = _createClass(Wrap, items);
-const Reanimated = fn(7138).Reanimated;
-let animatedComponent;
-if (Reanimated != null) {
-  if (Reanimated.default != null) {
-    animatedComponent = _default.createAnimatedComponent(importDefaultResultResult);
-  }
-}
-if (animatedComponent == null) {
-  animatedComponent = importDefaultResultResult;
-}
 
-export const Wrap = importDefaultResultResult;
-export const AnimatedWrap = animatedComponent;
+export const hoverGestureHandlerProps = ["hoverEffect"];
+export const HoverGesture = _createClass(HoverGesture, items1);

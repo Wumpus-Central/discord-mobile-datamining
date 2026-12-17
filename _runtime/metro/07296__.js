@@ -1,6 +1,4 @@
 // _runtime/metro/07296__.js
-import _mod17 from "00017__.js";
+import _modDef7297 from "07297__.js";
 
-const StyleSheet = _mod17.StyleSheet;
-
-export const styles = StyleSheet.create({ container: { flex: 1, overflow: "visible" } });
+export default _modDef7297;

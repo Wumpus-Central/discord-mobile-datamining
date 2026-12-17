@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/platforms",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
   scales: [1],
-  hash: "2735b94e62f2bc71613cf7e1aec9c3fe",
-  name: "img_account_sync_twitch_white",
-  type: "svg",
+  hash: "a2c13af4842f96250b032b9ee6a721c3",
+  name: "landing",
+  type: "lottiejson",
 });

@@ -1,15 +1,8 @@
 // _runtime/metro/07289__.js
-import createBottomSheetScrollableComponent from "../07290_createBottomSheetScrollableComponent.js";
-import BottomSheetSectionListDefault from "../07297_BottomSheetSectionList.js";
-import BottomSheetFlatListDefault from "../07298_BottomSheetFlatList.js";
-import BottomSheetScrollViewDefault from "../07299_BottomSheetScrollView.js";
-import BottomSheetVirtualizedListDefault from "../07300_BottomSheetVirtualizedList.js";
-import _modDef7301 from "07301__.js";
+import _mod17 from "00017__.js";
 
-export const createBottomSheetScrollableComponent =
-  createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
-export const BottomSheetSectionList = BottomSheetSectionListDefault;
-export const BottomSheetFlatList = BottomSheetFlatListDefault;
-export const BottomSheetScrollView = BottomSheetScrollViewDefault;
-export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
-export const BottomSheetFlashList = _modDef7301;
+const StyleSheet = _mod17.StyleSheet;
+
+export const styles = StyleSheet.create({
+  container: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 9999, pointerEvents: "box-none" },
+});

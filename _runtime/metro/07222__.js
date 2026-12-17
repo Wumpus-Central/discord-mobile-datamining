@@ -1,4 +1,11 @@
 // _runtime/metro/07222__.js
-import PressableDefault from "../07223_Pressable.js";
+const require = globalThis.__r;
 
-export default PressableDefault;
+for (const key10013 in require("07223__.js")) {
+  arg5[key10013] = require("07223__.js")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
+}

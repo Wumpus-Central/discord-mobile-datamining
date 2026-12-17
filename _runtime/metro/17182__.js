@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/virtual_currency/native/orb_wallet/svgs",
-  width: 50,
-  height: 37,
-  scales: [1],
-  hash: "2e363b0731271ecec5e35c52d433340f",
-  name: "claim_in_shop_graphic",
-  type: "svg",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "e5597814a0893b2321f6b666c9cfcb40",
+  name: "ClipsIcon",
+  type: "png",
 });

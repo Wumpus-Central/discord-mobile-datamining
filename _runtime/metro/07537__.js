@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
-  scales: [1],
-  hash: "a2c13af4842f96250b032b9ee6a721c3",
-  name: "landing",
-  type: "lottiejson",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "cb57655a680893ff0ad8eb9c16157cda",
+  name: "EnvelopeIcon",
+  type: "png",
 });

@@ -1,35 +1,19 @@
 // _runtime/metro/07461__.js
+import LegacyBaseButton from "../07109_LegacyBaseButton.js";
+import GestureHandlerRefContext from "../07462_GestureHandlerRefContext.js";
 import noop from "00019__.js";
 
-const View = fn(17).View;
+require = fn;
 const jsx = fn(21).jsx;
-try {
-  let closure_0 = fn(5759);
-  exports.MaybeScreenContainer = (enabled) => {
-    const merged = Object.assign(enabled, Object.assign({ enabled: 0 }));
-    if (null != closure_0) {
-      const obj2 = { enabled: enabled.enabled };
-      const merged1 = Object.assign(merged);
-      let tmp8 = <tmp2.ScreenContainer enabled={enabled.enabled} />;
-    } else {
-      const obj = {};
-      const merged2 = Object.assign(merged);
-      tmp8 = <View />;
-    }
-    return tmp8;
-  };
-  exports.MaybeScreen = (arg0) => {
-    ({ enabled, active } = arg0);
-    const merged = Object.assign(arg0, Object.assign({ enabled: 0, active: 0 }));
-    if (null != closure_0) {
-      const obj2 = { enabled, activityState: active };
-      const merged1 = Object.assign(merged);
-      let tmp8 = <tmp2.Screen enabled={enabled} activityState={active} />;
-    } else {
-      const obj = {};
-      const merged2 = Object.assign(merged);
-      tmp8 = <View />;
-    }
-    return tmp8;
-  };
-} catch (err) {}
+
+export function PanGestureHandler(arg0) {
+  const ref = noop.useRef(null);
+  const obj = { value: ref, children: null };
+  const obj2 = {};
+  const merged = Object.assign(arg0);
+  obj2.ref = ref;
+  obj.children = jsx(LegacyBaseButton.PanGestureHandler, {});
+  return jsx(GestureHandlerRefContext.GestureHandlerRefContext.Provider, { value: ref, children: null });
+}
+export const GestureHandlerRootView = fn(7109).GestureHandlerRootView;
+export const GestureState = fn(7109).State;

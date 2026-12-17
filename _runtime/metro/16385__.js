@@ -1,4 +1,23 @@
 // _runtime/metro/16385__.js
-import _mod16371 from "16371__.js";
 
-export default (arg0) => Object(_mod16371(arg0));
+export const collations = [
+  "big5han",
+  "compat",
+  "dict",
+  "direct",
+  "ducet",
+  "emoji",
+  "eor",
+  "gb2312",
+  "phonebk",
+  "phonetic",
+  "pinyin",
+  "reformed",
+  "search",
+  "searchjl",
+  "standard",
+  "stroke",
+  "trad",
+  "unihan",
+  "zhuyin",
+];

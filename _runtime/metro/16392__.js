@@ -1,12 +1,25 @@
 // _runtime/metro/16392__.js
-import _mod16387 from "16387__.js";
-import _mod16393 from "16393__.js";
+const require = globalThis.__r;
 
-export default (arg0) => {
-  if (_mod16387(arg0)) {
-    return arg0;
-  } else {
-    const tmp6 = new TypeError(_mod16393(arg0) + " is not a function");
-    throw tmp6;
-  }
-};
+const require = arg1;
+const dependencyMap = arg6;
+
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("16393__.js").units;
+  return units.filter((item) =>
+    (function isSupported(unit, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { style: "unit", unit };
+        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+        return memoizedNumberFormat.resolvedOptions().unit === unit;
+      } catch (err) {
+        return false;
+      }
+    })(item, closure_0),
+  );
+}

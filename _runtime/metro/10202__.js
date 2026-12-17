@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/MangaIcon",
+  httpServerLocation: "/assets/images/native/custom_app_icons/SunsetIcon",
   width: 60,
   height: 60,
   scales: [2, 3],
-  hash: "c95dda79dd2256b3ff93ba5baa549fb1",
-  name: "MangaIcon",
+  hash: "9f9f6665c181624b81b98f40c0532d57",
+  name: "SunsetIcon",
   type: "png",
 });

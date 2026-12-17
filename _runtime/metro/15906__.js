@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/conjure/presence/native/images",
-  width: 80,
-  height: 80,
-  scales: [2, 3],
-  hash: "ff7c4c4488fa3cafa77c3ef0a4e777e8",
-  name: "conjure_activity_dark",
+  httpServerLocation: "/assets/images/native/empties",
+  width: 120,
+  height: 96,
+  scales: [2],
+  hash: "e8874e4fc596af26bfde9d20b7f75908",
+  name: "search_empty_state_dark",
   type: "png",
 });

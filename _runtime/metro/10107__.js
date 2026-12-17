@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/upsell",
-  width: 120,
-  height: 80,
-  scales: [2, 3],
-  hash: "ff5825c454c175379e6be98cbe46511a",
-  name: "img_nitro_badge",
+  httpServerLocation: "/assets/modules/premium/roadblocks/native/images",
+  width: 101,
+  height: 66,
+  scales: [1],
+  hash: "057972d3e261e9df4e35d232305547cc",
+  name: "guild_identity_education_light_placeholder",
   type: "png",
 });

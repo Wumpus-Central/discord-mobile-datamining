@@ -1,12 +1,10 @@
 // _runtime/metro/16423__.js
-import _mod16361 from "16361__.js";
-import all from "16387__.js";
+import _mod16407 from "16407__.js";
+import _mod16424 from "16424__.js";
 
-let _moduleResult = all(_mod16361.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16361.WeakMap));
-  const obj = /native code/;
-}
+let closure_2 = _mod16407({}.hasOwnProperty);
 
-export default _moduleResult;
+export default Object.hasOwn ||
+  function hasOwn(arg0, arg1) {
+    return closure_2(_mod16424(arg0), arg1);
+  };

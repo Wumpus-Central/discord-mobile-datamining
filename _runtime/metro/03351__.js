@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ub3RpZmljYXRpb25z",
+  httpServerLocation: "/assets/modules/safety_flows",
   scales: [1],
-  hash: "2436ed73bf9c0fd813373a92560dba8f",
-  name: "cs.messages.2436ed73bf9c0fd813373a92560dba8f.compiled.messages",
+  hash: "12efa0c9427145050c56cbe811362f7d",
+  name: "SafetyFlows.compiled.messages",
   type: "jsona",
 });

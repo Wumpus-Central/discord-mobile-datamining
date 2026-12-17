@@ -1,150 +1,89 @@
 // _runtime/metro/09055__.js
-import colorPropType from "../09041_colorPropType.js";
-import _mod9045 from "09045__.js";
-import _mod9056 from "09056__.js";
-import emptyFunction_mod from "05350__.js";
-import "module_5350";
+import _mod9053 from "09053__.js";
+import _mod9058 from "09058__.js";
+import _mod9062 from "09062__.js";
+import flattenStyle from "09056__.js";
+import emptyFunction_mod from "05355__.js";
 
-const items = ["phoneNumber", "link", "address", "calendarEvent", "none", "all"];
-const obj = {};
-const module_9045 = Object.assign(_mod9045);
+const obj = {
+  accessible: null,
+  accessibilityLabel: null,
+  accessibilityHint: null,
+  accessibilityActions: null,
+  accessibilityIgnoresInvertColors: null,
+  accessibilityRole: null,
+  accessibilityState: null,
+  accessibilityValue: null,
+  accessibilityLiveRegion: null,
+  importantForAccessibility: null,
+  accessibilityViewIsModal: null,
+  accessibilityElementsHidden: null,
+  onAccessibilityAction: null,
+  onAccessibilityTap: null,
+  onMagicTap: null,
+  testID: null,
+  nativeID: null,
+  onResponderGrant: null,
+  onResponderMove: null,
+  onResponderReject: null,
+  onResponderRelease: null,
+  onResponderTerminate: null,
+  onResponderTerminationRequest: null,
+  onStartShouldSetResponder: null,
+  onStartShouldSetResponderCapture: null,
+  onMoveShouldSetResponder: null,
+  onMoveShouldSetResponderCapture: null,
+  hitSlop: null,
+  onLayout: null,
+  pointerEvents: null,
+  style: null,
+  removeClippedSubviews: null,
+  renderToHardwareTextureAndroid: null,
+  shouldRasterizeIOS: null,
+  collapsable: null,
+  needsOffscreenAlphaCompositing: null,
+};
+const module_9058 = flattenStyle(_mod9058);
+obj.accessible = emptyFunction.bool;
+obj.accessibilityLabel = emptyFunction.node;
+obj.accessibilityHint = emptyFunction.string;
 let emptyFunction = emptyFunction_mod;
-obj.autoCapitalize = emptyFunction.oneOf(["none", "sentences", "words", "characters"]);
+obj.accessibilityActions = emptyFunction.arrayOf(emptyFunction.string);
+obj.accessibilityIgnoresInvertColors = emptyFunction.bool;
 let emptyFunction = emptyFunction_mod;
-obj.autoCompleteType = emptyFunction.oneOf([
-  "cc-csc",
-  "cc-exp",
-  "cc-exp-month",
-  "cc-exp-year",
-  "cc-number",
-  "email",
-  "name",
-  "password",
-  "postal-code",
-  "street-address",
-  "tel",
-  "username",
-  "off",
-]);
-obj.autoCorrect = emptyFunction.bool;
-obj.spellCheck = emptyFunction.bool;
-obj.autoFocus = emptyFunction.bool;
-obj.allowFontScaling = emptyFunction.bool;
-obj.maxFontSizeMultiplier = emptyFunction.number;
-obj.editable = emptyFunction.bool;
+obj.accessibilityRole = emptyFunction.oneOf(_mod9062.DeprecatedAccessibilityRoles);
+obj.accessibilityState = emptyFunction.object;
+obj.accessibilityValue = emptyFunction.object;
 let emptyFunction = emptyFunction_mod;
-obj.keyboardType = emptyFunction.oneOf([
-  "default",
-  "email-address",
-  "numeric",
-  "phone-pad",
-  "number-pad",
-  "ascii-capable",
-  "numbers-and-punctuation",
-  "url",
-  "name-phone-pad",
-  "decimal-pad",
-  "twitter",
-  "web-search",
-  "ascii-capable-number-pad",
-  "visible-password",
-]);
+obj.accessibilityLiveRegion = emptyFunction.oneOf(["none", "polite", "assertive"]);
 let emptyFunction = emptyFunction_mod;
-obj.keyboardAppearance = emptyFunction.oneOf(["default", "light", "dark"]);
-let emptyFunction = emptyFunction_mod;
-obj.returnKeyType = emptyFunction.oneOf([
-  "done",
-  "go",
-  "next",
-  "search",
-  "send",
-  "none",
-  "previous",
-  "default",
-  "emergency-call",
-  "google",
-  "join",
-  "route",
-  "yahoo",
-]);
-obj.returnKeyLabel = emptyFunction.string;
-obj.maxLength = emptyFunction.number;
-obj.numberOfLines = emptyFunction.number;
-obj.disableFullscreenUI = emptyFunction.bool;
-obj.enablesReturnKeyAutomatically = emptyFunction.bool;
-obj.multiline = emptyFunction.bool;
-let emptyFunction = emptyFunction_mod;
-obj.textBreakStrategy = emptyFunction.oneOf(["simple", "highQuality", "balanced"]);
-obj.onBlur = emptyFunction.func;
-obj.onFocus = emptyFunction.func;
-obj.onChange = emptyFunction.func;
-obj.onChangeText = emptyFunction.func;
-obj.onContentSizeChange = emptyFunction.func;
-obj.onTextInput = emptyFunction.func;
-obj.onEndEditing = emptyFunction.func;
-obj.onSelectionChange = emptyFunction.func;
-obj.onSubmitEditing = emptyFunction.func;
-obj.onKeyPress = emptyFunction.func;
+obj.importantForAccessibility = emptyFunction.oneOf(["auto", "yes", "no", "no-hide-descendants"]);
+obj.accessibilityViewIsModal = emptyFunction.bool;
+obj.accessibilityElementsHidden = emptyFunction.bool;
+obj.onAccessibilityAction = emptyFunction.func;
+obj.onAccessibilityTap = emptyFunction.func;
+obj.onMagicTap = emptyFunction.func;
+obj.testID = emptyFunction.string;
+obj.nativeID = emptyFunction.string;
+obj.onResponderGrant = emptyFunction.func;
+obj.onResponderMove = emptyFunction.func;
+obj.onResponderReject = emptyFunction.func;
+obj.onResponderRelease = emptyFunction.func;
+obj.onResponderTerminate = emptyFunction.func;
+obj.onResponderTerminationRequest = emptyFunction.func;
+obj.onStartShouldSetResponder = emptyFunction.func;
+obj.onStartShouldSetResponderCapture = emptyFunction.func;
+obj.onMoveShouldSetResponder = emptyFunction.func;
+obj.onMoveShouldSetResponderCapture = emptyFunction.func;
+obj.hitSlop = _mod9053;
 obj.onLayout = emptyFunction.func;
-obj.onScroll = emptyFunction.func;
-obj.placeholder = emptyFunction.string;
-obj.placeholderTextColor = colorPropType;
-obj.scrollEnabled = emptyFunction.bool;
-obj.secureTextEntry = emptyFunction.bool;
-obj.selectionColor = colorPropType;
 let emptyFunction = emptyFunction_mod;
-obj.selection = emptyFunction.shape({ start: emptyFunction.number.isRequired, end: emptyFunction.number });
-obj.value = emptyFunction.string;
-obj.defaultValue = emptyFunction.string;
-let emptyFunction = emptyFunction_mod;
-obj.clearButtonMode = emptyFunction.oneOf(["never", "while-editing", "unless-editing", "always"]);
-obj.clearTextOnFocus = emptyFunction.bool;
-obj.selectTextOnFocus = emptyFunction.bool;
-obj.blurOnSubmit = emptyFunction.bool;
-obj.style = _mod9056.style;
-obj.underlineColorAndroid = colorPropType;
-obj.inlineImageLeft = emptyFunction.string;
-obj.inlineImagePadding = emptyFunction.number;
-obj.rejectResponderTermination = emptyFunction.bool;
-let emptyFunction = emptyFunction_mod;
-const items1 = [emptyFunction.oneOf(items)];
-let emptyFunction = emptyFunction_mod;
-items1[1] = emptyFunction.arrayOf(emptyFunction.oneOf(items));
-obj.dataDetectorTypes = emptyFunction.oneOfType(items1);
-obj.caretHidden = emptyFunction.bool;
-obj.contextMenuHidden = emptyFunction.bool;
-obj.inputAccessoryViewID = emptyFunction.string;
-let emptyFunction = emptyFunction_mod;
-obj.textContentType = emptyFunction.oneOf([
-  "none",
-  "URL",
-  "addressCity",
-  "addressCityAndState",
-  "addressState",
-  "countryName",
-  "creditCardNumber",
-  "emailAddress",
-  "familyName",
-  "fullStreetAddress",
-  "givenName",
-  "jobTitle",
-  "location",
-  "middleName",
-  "name",
-  "namePrefix",
-  "nameSuffix",
-  "nickname",
-  "organizationName",
-  "postalCode",
-  "streetAddressLine1",
-  "streetAddressLine2",
-  "sublocality",
-  "telephoneNumber",
-  "username",
-  "password",
-  "newPassword",
-  "oneTimeCode",
-]);
-obj.showSoftInputOnFocus = emptyFunction.bool;
+obj.pointerEvents = emptyFunction.oneOf(["box-none", "none", "box-only", "auto"]);
+obj.style = module_9058;
+obj.removeClippedSubviews = emptyFunction.bool;
+obj.renderToHardwareTextureAndroid = emptyFunction.bool;
+obj.shouldRasterizeIOS = emptyFunction.bool;
+obj.collapsable = emptyFunction.bool;
+obj.needsOffscreenAlphaCompositing = emptyFunction.bool;
 
 export default obj;

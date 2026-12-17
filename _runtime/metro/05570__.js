@@ -1,24 +1,13 @@
 // _runtime/metro/05570__.js
-import arrayPush from "../00657_arrayPush.js";
-import stubArray from "../00658_stubArray.js";
-import _mod659 from "00659__.js";
-import _mod5566 from "05566__.js";
+import _mod545 from "00545__.js";
+import object from "../05571_object.js";
+import _mod5572 from "05572__.js";
 
-if (Object.getOwnPropertySymbols) {
-  let fn = (arg0) => {
-    let tmp = arg0;
-    items = [];
-    if (arg0) {
-      do {
-        let tmp4 = arrayPush;
-        let tmp4Result = tmp4(items, stubArray(tmp));
-        tmp = _mod5566(tmp);
-      } while (tmp);
+export default function initCloneObject(arg0) {
+  if (typeof arg0.constructor === "function") {
+    if (!_mod545(arg0)) {
+      object(_mod5572(arg0));
     }
-    return items;
-  };
-} else {
-  fn = _mod659;
+    return {};
+  }
 }
-
-export default fn;

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "8490caddc6d6fe2d04f984b90b4d2807",
-  name: "XboxNeutralIcon",
+  hash: "54b1df301be8a48609dd405b7597a135",
+  name: "RobloxNeutralIcon",
   type: "png",
 });

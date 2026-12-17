@@ -1,0 +1,7 @@
+// _runtime/07401_TouchableOpacity.js
+
+export default {
+  TouchableOpacity: fn(7402).TouchableOpacity,
+  TouchableHighlight: fn(7402).TouchableHighlight,
+  TouchableWithoutFeedback: fn(7402).TouchableWithoutFeedback,
+};

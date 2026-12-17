@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls",
-  width: 24,
-  height: 24,
-  scales: [2],
-  hash: "8a55e707d10b75645d502c0d52325729",
-  name: "voice_bar_phone",
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
+  width: 16,
+  height: 16,
+  scales: [2, 3],
+  hash: "995cf1ae24b7152a7bf7c7b06c00fa19",
+  name: "ic_group",
   type: "png",
 });

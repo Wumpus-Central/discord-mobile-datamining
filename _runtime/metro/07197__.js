@@ -1,13 +1,109 @@
 // _runtime/metro/07197__.js
-import _mod17 from "00017__.js";
-import _mod26 from "00026__.js";
-import weakSet from "../00106_weakSet.js";
-import 00065__ from "00065__.js";
+import handlerIDToTag from "../07112_handlerIDToTag.js";
+import transformIntoHandlerTags from "../07140_transformIntoHandlerTags.js";
+import NativeProxy2 from "../07155_NativeProxy.js";
+import resolveInternalConfigProps from "../07180_resolveInternalConfigProps.js";
+import noop from "00019__.js";
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerButton", directEventTypes: { topButtonPress: { registrationName: "onButtonPress" }, topButtonPressIn: { registrationName: "onButtonPressIn" }, topButtonPressOut: { registrationName: "onButtonPressOut" }, topButtonLongPress: { registrationName: "onButtonLongPress" }, topButtonHoverIn: { registrationName: "onButtonHoverIn" }, topButtonHoverOut: { registrationName: "onButtonHoverOut" }, topButtonInteractionFinished: { registrationName: "onButtonInteractionFinished" } }, validAttributes: null };
-const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onButtonPress: true, onButtonPressIn: true, onButtonPressOut: true, onButtonLongPress: true, onButtonHoverIn: true, onButtonHoverOut: true, onButtonInteractionFinished: true }));
-__INTERNAL_VIEW_CONFIG.validAttributes = { hasLongPressHandler: true, moduleId: true, handlerTag: true, cancelOnLeave: true, gestureTestID: true, gestureHitSlop: true, exclusive: true, foreground: true, borderless: true, enabled: true, rippleColor: _mod26.colorAttribute, rippleRadius: true, touchSoundDisabled: true, pointerEvents: true, tapAnimationInDuration: true, tapAnimationOutDuration: true, longPressDuration: true, immediatePressOut: true, longPressAnimationOutDuration: true, needsOffscreenAlphaCompositing: true, activeOpacity: true, activeScale: true, activeUnderlayOpacity: true, hoverOpacity: true, hoverScale: true, hoverUnderlayOpacity: true, hoverAnimationInDuration: true, hoverAnimationOutDuration: true, defaultOpacity: true, defaultScale: true, defaultUnderlayOpacity: true, underlayColor: _mod26.colorAttribute, borderWidth: true, borderColor: _mod26.colorAttribute, borderStyle: true, overflow: true, borderLeftWidth: true, borderRightWidth: true, borderTopWidth: true, borderBottomWidth: true, borderStartWidth: true, borderEndWidth: true, borderLeftColor: _mod26.colorAttribute, borderRightColor: _mod26.colorAttribute, borderTopColor: _mod26.colorAttribute, borderBottomColor: _mod26.colorAttribute, borderStartColor: _mod26.colorAttribute, borderEndColor: _mod26.colorAttribute, borderBlockColor: _mod26.colorAttribute, borderBlockEndColor: _mod26.colorAttribute, borderBlockStartColor: _mod26.colorAttribute, borderRadius: true, borderTopLeftRadius: true, borderTopRightRadius: true, borderBottomLeftRadius: true, borderBottomRightRadius: true, borderTopStartRadius: true, borderTopEndRadius: true, borderBottomStartRadius: true, borderBottomEndRadius: true, borderEndEndRadius: true, borderEndStartRadius: true, borderStartEndRadius: true, borderStartStartRadius: true };
+const require = globalThis.__r;
 
-export default module_65.get("RNGestureHandlerButton", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+({ useEffect: c2, useMemo: c3 } = noop);
+
+export function useGesture(Fling, clonedAndRemappedConfig) {
+  _require = Fling;
+  dependencyMap = clonedAndRemappedConfig;
+  const tmp2 = jsEventHandler(() => type(config[1]).getNextHandlerTag(), []);
+  const handlerTag = tmp2;
+  if (clonedAndRemappedConfig.disableReanimated !== jsEventHandler(() => config.disableReanimated, [])) {
+    const _Error2 = Error;
+    const error = new Error(
+      require("tagMessage").tagMessage(
+        'The "disableReanimated" property must not be changed after the handler is created.',
+      ),
+    );
+    throw error;
+  } else {
+    const gestureCallbacks = require("07198__.js").useGestureCallbacks(tmp2, clonedAndRemappedConfig);
+    jsEventHandler = gestureCallbacks.jsEventHandler;
+    const reanimatedEventHandler = gestureCallbacks.reanimatedEventHandler;
+    const animatedEventHandler = gestureCallbacks.animatedEventHandler;
+    if (clonedAndRemappedConfig.shouldUseReanimatedDetector) {
+      if (!reanimatedEventHandler) {
+        const _Error = Error;
+        const error1 = new Error(require("tagMessage").tagMessage("Failed to create reanimated event handlers."));
+        throw error1;
+      }
+    }
+    items = [tmp2, , ,];
+    ({ simultaneousWith: arr[1], requireToFail: arr[2], block: arr[3] } = clonedAndRemappedConfig);
+    const tmpResult = tmp(
+      () =>
+        resolveInternalConfigProps.prepareRelations(
+          { simultaneousWith: config.simultaneousWith, requireToFail: config.requireToFail, block: config.block },
+          closure_2,
+        ),
+      items,
+    );
+    const gestureRelations = tmpResult;
+    const items1 = [
+      tmp2,
+      Fling,
+      clonedAndRemappedConfig,
+      jsEventHandler,
+      reanimatedEventHandler,
+      animatedEventHandler,
+      tmpResult,
+    ];
+    const tmpResult2 = tmp(() => {
+      const obj = {
+        handlerTag,
+        type,
+        config,
+        detectorCallbacks: { jsEventHandler, animatedEventHandler, reanimatedEventHandler },
+        gestureRelations,
+      };
+      Object.defineProperties(obj, {
+        type: { enumerable: false },
+        config: { enumerable: false },
+        detectorCallbacks: { enumerable: false },
+        gestureRelations: { enumerable: false },
+      });
+      return obj;
+    }, items1);
+    closure_7 = tmpResult2;
+    const items2 = [Fling, tmp2];
+    handlerTag(() => {
+      let NativeProxy = NativeProxy2.NativeProxy;
+      NativeProxy.createGestureHandler(closure_0, closure_2, {});
+      let result = transformIntoHandlerTags.scheduleFlushOperations();
+      return () => {
+        const NativeProxy = closure_0(7155).NativeProxy;
+        NativeProxy.dropGestureHandler(handlerTag);
+        const result = closure_0(7140).scheduleFlushOperations();
+      };
+    }, items2);
+    const items3 = [tmp2, clonedAndRemappedConfig, Fling, tmpResult2];
+    handlerTag(() => {
+      const result = type(config[4]).prepareConfigForNativeSide(c0, config);
+      const NativeProxy = type(config[5]).NativeProxy;
+      const result1 = NativeProxy.setGestureHandlerConfig(closure_2, result);
+      c0 = false;
+      let obj = type(config[4]);
+      const result2 = type(config[6]).scheduleOperationToBeFlushed(() => {
+        if (!c0) {
+          resolveInternalConfigProps.bindSharedValues(closure_1, closure_2);
+        }
+      });
+      const obj2 = type(config[6]);
+      const result3 = type(config[6]).scheduleFlushOperations();
+      const obj3 = type(config[6]);
+      type(config[7]).registerGesture(closure_2, closure_7);
+      return () => {
+        c0 = true;
+        resolveInternalConfigProps.unbindSharedValues(closure_1, closure_2);
+        handlerIDToTag.unregisterGesture(closure_2);
+      };
+    }, items3);
+    return tmpResult2;
+  }
+}

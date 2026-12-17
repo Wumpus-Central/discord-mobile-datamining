@@ -1,16 +1,11 @@
 // _runtime/metro/07351__.js
-import noop from "00019__.js";
 
-({ useRef: closure_0, useLayoutEffect: closure_1 } = noop);
-
-export () => {
-  const tmp = React(false);
-  closure_0 = tmp;
-  duration(() => {
-    closure_0.current = false;
-    return () => {
-      closure_1_0.current = true;
-    };
-  }, []);
-  return tmp;
+export default function _assertThisInitialized(arg0) {
+  if (undefined === arg0) {
+    const _ReferenceError = ReferenceError;
+    const referenceError = new ReferenceError("this hasn't been initialised - super() hasn't been called");
+    throw referenceError;
+  } else {
+    return arg0;
+  }
 }

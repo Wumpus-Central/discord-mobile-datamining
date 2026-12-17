@@ -1,11 +1,5 @@
 // _runtime/metro/09568__.js
-import _mod9569 from "09569__.js";
-import _mod9576 from "09576__.js";
-import _mod9577 from "09577__.js";
-import find from "../09578_find.js";
-import combineFuncs from "../09579_combineFuncs.js";
-import compareDocumentPosition from "../09580_compareDocumentPosition.js";
-import _mod9581 from "09581__.js";
+import ElementType from "../09577_ElementType.js";
 
 const require = globalThis.__r;
 
@@ -15,97 +9,151 @@ if (this) {
   self2 = self.__createBinding;
 }
 if (self2) {
-  let fn = self;
+  let __setModuleDefault = self;
   if (self) {
-    fn = self.__exportStar;
+    __setModuleDefault = self.__setModuleDefault;
   }
-  if (!fn) {
-    fn = (obj, exports) => {
-      for (const key10007 in arg0) {
-        let tmp6 = "default" === key10007;
-        if (tmp6) {
-          if (tmp6) {
-            continue;
-          } else {
-            let tmp4 = self2(arg1, arg0, key10007);
-            continue;
-          }
-          continue;
-        } else {
-          let _Object = Object;
-          hasOwnProperty = Object.prototype.hasOwnProperty;
-          let call = hasOwnProperty.call;
-          if (typeof call === "unknown") {
-            let hasOwnPropertyResult = hasOwnProperty(key10007);
-          } else {
-            hasOwnPropertyResult = call(arg1, key10007);
+  if (__setModuleDefault) {
+    let fn = self;
+    if (self) {
+      fn = self.__importStar;
+    }
+    if (!fn) {
+      fn = (__esModule) => {
+        if (__esModule) {
+          if (__esModule.__esModule) {
+            return __esModule;
           }
         }
-      }
+        const obj = {};
+        if (null != __esModule) {
+          for (const key10009 in arg0) {
+            let tmp9 = "default" !== key10009;
+            if (!tmp9) {
+              if (!tmp9) {
+                continue;
+              } else {
+                let tmp6 = self2(obj, arg0, key10009);
+                continue;
+              }
+              continue;
+            } else {
+              let _Object = Object;
+              hasOwnProperty = Object.prototype.hasOwnProperty;
+              let call = hasOwnProperty.call;
+              if (typeof call === "unknown") {
+                let hasOwnPropertyResult = hasOwnProperty(key10009);
+              } else {
+                hasOwnPropertyResult = call(arg0, key10009);
+              }
+            }
+          }
+        }
+        __setModuleDefault(obj, __esModule);
+        return obj;
+      };
+    }
+    let fn2 = self;
+    if (self) {
+      fn2 = self.__importDefault;
+    }
+    if (!fn2) {
+      fn2 = (__esModule) => {
+        if (!__esModule) {
+          const obj = { default: __esModule };
+          let tmp = obj;
+        } else {
+          tmp = __esModule;
+        }
+        return tmp;
+      };
+    }
+    const _Object3 = Object;
+    function parseDocument(arg0, fn) {
+      const domHandler = new require("cloneNode").DomHandler(undefined, fn);
+      const parser = new require("QuoteType").Parser(domHandler, fn);
+      parser.end(arg0);
+      return domHandler.root;
+    }
+    function parseDOM(arg0, fn) {
+      const domHandler = new require("cloneNode").DomHandler(undefined, fn);
+      const parser = new require("QuoteType").Parser(domHandler, fn);
+      parser.end(arg0);
+      return domHandler.root.children;
+    }
+    exports.Parser = undefined;
+    exports.DomHandler = undefined;
+    exports.DefaultHandler = undefined;
+    exports.parseDocument = undefined;
+    exports.parseDOM = undefined;
+    exports.createDomStream = undefined;
+    exports.Tokenizer = undefined;
+    exports.ElementType = undefined;
+    exports.getFeed = undefined;
+    exports.parseFeed = undefined;
+    exports.DomUtils = undefined;
+    const _Object4 = Object;
+    let obj = {
+      enumerable: true,
+      get() {
+        return require("QuoteType").Parser;
+      },
     };
+    Object.defineProperty(exports, "Parser", obj);
+    const _Object5 = Object;
+    const obj2 = {
+      enumerable: true,
+      get() {
+        return require("cloneNode").DomHandler;
+      },
+    };
+    Object.defineProperty(exports, "DomHandler", obj2);
+    const _Object6 = Object;
+    const obj3 = {
+      enumerable: true,
+      get() {
+        return require("cloneNode").DomHandler;
+      },
+    };
+    Object.defineProperty(exports, "DefaultHandler", obj3);
+    exports.parseDocument = parseDocument;
+    exports.parseDOM = parseDOM;
+    exports.createDomStream = function createDomStream(arg0, fn, arg2) {
+      const parser = new require("QuoteType").Parser(new require("cloneNode").DomHandler(arg0, fn, arg2), fn);
+      return parser;
+    };
+    const _Object7 = Object;
+    const obj4 = {
+      enumerable: true,
+      get() {
+        return fn2(require("09570__.js")).default;
+      },
+    };
+    Object.defineProperty(exports, "Tokenizer", obj4);
+    exports.ElementType = fn(ElementType);
+    const _Object8 = Object;
+    const obj5 = {
+      enumerable: true,
+      get() {
+        return require("09578__.js").getFeed;
+      },
+    };
+    Object.defineProperty(exports, "getFeed", obj5);
+    let closure_5 = { xmlMode: true };
+    exports.parseFeed = function parseFeed(arg0, fn) {
+      let tmp = fn;
+      if (undefined === fn) {
+        tmp = closure_5;
+      }
+      const domHandler = new require("cloneNode").DomHandler(undefined, tmp);
+      const parser = new require("QuoteType").Parser(domHandler, tmp);
+      parser.end(arg0);
+      return require("09578__.js").getFeed(domHandler.root.children);
+    };
+    exports.DomUtils = fn(require("09578__.js"));
+  } else {
+    const _Object2 = Object;
   }
-  const _Object2 = Object;
-  exports.isTag = undefined;
-  exports.isCDATA = undefined;
-  exports.isText = undefined;
-  exports.isComment = undefined;
-  exports.isDocument = undefined;
-  exports.hasChildren = undefined;
-  fn(_mod9569, exports);
-  fn(_mod9576, exports);
-  fn(_mod9577, exports);
-  fn(find, exports);
-  fn(combineFuncs, exports);
-  fn(compareDocumentPosition, exports);
-  fn(_mod9581, exports);
-  const _Object3 = Object;
-  let obj = {
-    enumerable: true,
-    get() {
-      return require("cloneNode").isTag;
-    },
-  };
-  Object.defineProperty(exports, "isTag", obj);
-  const _Object4 = Object;
-  const obj2 = {
-    enumerable: true,
-    get() {
-      return require("cloneNode").isCDATA;
-    },
-  };
-  Object.defineProperty(exports, "isCDATA", obj2);
-  const _Object5 = Object;
-  const obj3 = {
-    enumerable: true,
-    get() {
-      return require("cloneNode").isText;
-    },
-  };
-  Object.defineProperty(exports, "isText", obj3);
-  const _Object6 = Object;
-  const obj4 = {
-    enumerable: true,
-    get() {
-      return require("cloneNode").isComment;
-    },
-  };
-  Object.defineProperty(exports, "isComment", obj4);
-  const _Object7 = Object;
-  const obj5 = {
-    enumerable: true,
-    get() {
-      return require("cloneNode").isDocument;
-    },
-  };
-  Object.defineProperty(exports, "isDocument", obj5);
-  const _Object8 = Object;
-  const obj6 = {
-    enumerable: true,
-    get() {
-      return require("cloneNode").hasChildren;
-    },
-  };
-  Object.defineProperty(exports, "hasChildren", obj6);
 } else {
   let _Object = Object;
 }

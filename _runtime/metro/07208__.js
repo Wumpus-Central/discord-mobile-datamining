@@ -1,8 +1,17 @@
 // _runtime/metro/07208__.js
-import _mod7209 from "07209__.js";
-import _mod7211 from "07211__.js";
-import _mod7212 from "07212__.js";
+import ComposedGestureName from "../07171_ComposedGestureName.js";
+import resolveInternalConfigProps from "../07180_resolveInternalConfigProps.js";
+import _mod7197 from "07197__.js";
 
-export const useCompetingGestures = _mod7209.useCompetingGestures;
-export const useExclusiveGestures = _mod7211.useExclusiveGestures;
-export const useSimultaneousGestures = _mod7212.useSimultaneousGestures;
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
+
+export function useManualGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7197.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+}
