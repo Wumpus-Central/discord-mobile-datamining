@@ -1,9 +1,9 @@
-// === Module 17493: openRoleSubscriptionsPurchasePage ===
+// === Module 17529: openRoleSubscriptionsPurchasePage ===
 
-// Module 17493 (openRoleSubscriptionsPurchasePage)
+// Module 17529 (openRoleSubscriptionsPurchasePage)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

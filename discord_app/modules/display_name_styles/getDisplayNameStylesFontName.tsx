@@ -1,30 +1,30 @@
-// === Module 16711: getDisplayNameStylesFontName ===
+// === Module 16747: getDisplayNameStylesFontName ===
 
-// Module 16711 (getDisplayNameStylesFontName)
-import _modDef3445 from "module_3445" /* 3445 */;
-import _modDef4835 from "module_4835" /* 4835 */;
+// Module 16747 (getDisplayNameStylesFontName)
+import _modDef3448 from "module_3448" /* 3448 */;
+import _modDef4838 from "module_4838" /* 4838 */;
 
 const DISPLAY_NAME_STYLES_FONT_NAMES = {};
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.DEFAULT] = _modDef3445.ZEL6mz;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.CHERRY_BOMB] = _modDef3445.rN7cuX;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.CHICLE] = _modDef3445.CbHHnL;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.MUSEO_MODERNO] = _modDef3445.iEcEKO;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.NEO_CASTEL] = _modDef3445.DL7jLZ;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.PIXELIFY] = _modDef3445.jq4aRp;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.SINISTRE] = _modDef3445.jV9DN4;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.ZILLA_SLAB] = _modDef3445.KMR8rT;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.PLAYPEN_SANS] = _modDef3445.RP8HFf;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.ORBITRON] = _modDef3445.pwbAIk;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.NEW_ROCKER] = _modDef3445["Llo/Ia"];
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.KALAM] = _modDef3445.t9Les4;
-DISPLAY_NAME_STYLES_FONT_NAMES[fn(1400).DisplayNameFont.HEXAGON] = _modDef4835.ALTlzk;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.DEFAULT] = _modDef3448.ZEL6mz;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.CHERRY_BOMB] = _modDef3448.rN7cuX;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.CHICLE] = _modDef3448.CbHHnL;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.MUSEO_MODERNO] = _modDef3448.iEcEKO;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.NEO_CASTEL] = _modDef3448.DL7jLZ;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.PIXELIFY] = _modDef3448.jq4aRp;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.SINISTRE] = _modDef3448.jV9DN4;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.ZILLA_SLAB] = _modDef3448.KMR8rT;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.PLAYPEN_SANS] = _modDef3448.RP8HFf;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.ORBITRON] = _modDef3448.pwbAIk;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.NEW_ROCKER] = _modDef3448["Llo/Ia"];
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.KALAM] = _modDef3448.t9Les4;
+DISPLAY_NAME_STYLES_FONT_NAMES[fn(1401).DisplayNameFont.HEXAGON] = _modDef4838.ALTlzk;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/display_name_styles/getDisplayNameStylesFontName.tsx");
 
 export default function getDisplayNameStylesFontName(arg0) {
   let ZEL6mz = obj[arg0];
   if (ZEL6mz == null) {
-    ZEL6mz = _modDef3445.ZEL6mz;
+    ZEL6mz = _modDef3448.ZEL6mz;
   }
   return ZEL6mz;
 };

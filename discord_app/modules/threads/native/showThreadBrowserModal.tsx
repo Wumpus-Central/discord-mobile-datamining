@@ -1,9 +1,9 @@
-// === Module 10995: showThreadBrowserModal ===
+// === Module 11005: showThreadBrowserModal ===
 
-// Module 10995 (showThreadBrowserModal)
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import ThreadUtils from "ThreadUtils" /* 8389 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10764 */;
+// Module 11005 (showThreadBrowserModal)
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import ThreadUtils from "ThreadUtils" /* 8399 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10774 */;
 import size from "module_2" /* 2 */;
 
 const constants = ChannelDetailsConstants.ChannelDetailsNavigatorScreens;

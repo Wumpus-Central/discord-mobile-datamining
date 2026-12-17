@@ -1,10 +1,10 @@
-// === Module 17297: OrbsArcadeRewardRing ===
+// === Module 17333: OrbsArcadeRewardRing ===
 
-// Module 17297 (OrbsArcadeRewardRing)
-import _mod1660 from "module_1660" /* 1660 */;
+// Module 17333 (OrbsArcadeRewardRing)
+import _mod1661 from "module_1661" /* 1661 */;
 import noop from "module_19" /* 19 */;
 
-const module_1660 = _mod1660;
+const module_1661 = _mod1661;
 
 require = fn;
 function RingArc(arcLength) {
@@ -29,11 +29,11 @@ function RingArc(arcLength) {
   OrbsArcadeRewardRingTsx1.__closure = items1;
   OrbsArcadeRewardRingTsx1.__workletHash = 15686336593485;
   OrbsArcadeRewardRingTsx1.__initData = tmp;
-  return <closure_4 d={d} fill="none" stroke={color} strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={arcLength} animatedProps={_mod1660.useAnimatedProps(OrbsArcadeRewardRingTsx1)} />;
+  return <closure_4 d={d} fill="none" stroke={color} strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={arcLength} animatedProps={_mod1661.useAnimatedProps(OrbsArcadeRewardRingTsx1)} />;
 }
 const StyleSheet = fn(17).StyleSheet;
 const jsx = fn(21).jsx;
-let closure_4 = module_1660.createAnimatedComponent(fn(8181).Path);
+let closure_4 = module_1661.createAnimatedComponent(fn(8189).Path);
 let closure_5 = { code: "(function OrbsArcadeRewardRingTsx1(){let[arcLength,progress]=this.__closure;return{strokeDashoffset:arcLength*(1-progress.get()),strokeOpacity:progress.get()>0?1:0};})" };
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeRewardRing.tsx");

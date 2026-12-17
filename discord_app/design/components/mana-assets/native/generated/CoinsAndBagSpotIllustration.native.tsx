@@ -1,19 +1,19 @@
-// === Module 21057: CoinsAndBagSpotIllustration ===
+// === Module 21101: CoinsAndBagSpotIllustration ===
 
-// Module 21057 (CoinsAndBagSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7027 */;
-import _modDef21058 from "module_21058" /* 21058 */;
-import _modDef21059 from "module_21059" /* 21059 */;
-import _modDef21060 from "module_21060" /* 21060 */;
+// Module 21101 (CoinsAndBagSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7042 */;
+import _modDef21102 from "module_21102" /* 21102 */;
+import _modDef21103 from "module_21103" /* 21103 */;
+import _modDef21104 from "module_21104" /* 21104 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21058 }, 3: null };
-let obj2 = { uri: _modDef21058 };
-obj[2] = { uri: _modDef21059 };
-const obj3 = { uri: _modDef21059 };
-obj[3] = { uri: _modDef21060 };
+let obj = { 1: null, 2: { uri: _modDef21102 }, 3: null };
+let obj2 = { uri: _modDef21102 };
+obj[2] = { uri: _modDef21103 };
+const obj3 = { uri: _modDef21103 };
+obj[3] = { uri: _modDef21104 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CoinsAndBagSpotIllustration.native.tsx");
 

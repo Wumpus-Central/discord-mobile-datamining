@@ -1,9 +1,9 @@
-// === Module 11018: setUserStatus ===
+// === Module 11028: setUserStatus ===
 
-// Module 11018 (setUserStatus)
+// Module 11028 (setUserStatus)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7687 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7702 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7887 */;
 
 const require = fn;
 let closure_7 = async function _setUserStatus() {
@@ -34,13 +34,13 @@ let closure_7 = async function _setUserStatus() {
     const obj2 = { value: "" + Date.now() };
   }, closure_130_0(closure_130_2[7]).UserSettingsDelay.INFREQUENT_USER_ACTION);
   closure_129_6 = (function getStatusUpdateAnnouncement(DND, arg1) {
-    const humanizeStatusResult = value(5365).humanizeStatus(DND);
+    const humanizeStatusResult = value(5370).humanizeStatus(DND);
     if ("0" === arg1) {
       const intl3 = value(1114).intl;
       const obj2 = { statusLabel: humanizeStatusResult };
       return intl3.formatToPlainString(value(1114).t.dO2aLi, obj2);
     } else {
-      const statusExpiryParts = value(11019).getStatusExpiryParts(arg1);
+      const statusExpiryParts = value(11029).getStatusExpiryParts(arg1);
       const timeString = statusExpiryParts.timeString;
       if ("today" === statusExpiryParts.kind) {
         const intl2 = value(1114).intl;
@@ -53,7 +53,7 @@ let closure_7 = async function _setUserStatus() {
       }
       return formatToPlainStringResult;
     }
-    const obj = value(5365);
+    const obj = value(5370);
   })(closure_129_0, closure_129_5);
   const AccessibilityAnnouncer = closure_130_0(closure_130_2[9]).AccessibilityAnnouncer;
   AccessibilityAnnouncer.announce(closure_129_6);
@@ -78,14 +78,14 @@ let closure_7 = async function _setUserStatus() {
     closure_130_1(closure_130_2[10]).track(closure_130_6.USER_STATUS_UPDATED, closure_129_7);
     closure_130_1(closure_130_2[10]);
   }
-  await "IconComponent";
+  await "JSON";
   closure_1 = tmp2;
   ({ nextStatus: closure_129_0, prevStatus: closure_129_1, analyticsContext: closure_129_2, durationMillis: closure_129_3, disableTracking } = value);
   if (disableTracking === undefined) {
     disableTracking = false;
   }
   closure_129_4 = disableTracking;
-  return "format";
+  return "formatToPlainString";
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

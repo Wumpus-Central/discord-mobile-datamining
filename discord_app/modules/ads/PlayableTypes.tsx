@@ -1,11 +1,12 @@
-// === Module 9944: PlayableTypes ===
+// === Module 9954: PlayableTypes ===
 
-// Module 9944 (PlayableTypes)
-import AssetUtils from "AssetUtils" /* 9930 */;
+// Module 9954 (PlayableTypes)
+import AssetUtils from "AssetUtils" /* 9940 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/PlayableTypes.tsx");
 
+export const PlayableLoadResult = { LOADED: "loaded", CLOSED_BEFORE_LOAD: "closed_before_load" };
 export const PlayableTimerPauseReason = { COACHMARK: "COACHMARK", EXTERNAL_LINK: "EXTERNAL_LINK", LOADING: "LOADING" };
 export function playableCtaFromServer(url) {
   const obj = { url: url.url, buttonLabel: url.button_label, android: null, ios: null };

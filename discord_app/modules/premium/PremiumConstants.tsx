@@ -1,11 +1,11 @@
-// === Module 1392: PremiumConstants ===
+// === Module 1393: PremiumConstants ===
 
-// Module 1392 (PremiumConstants)
+// Module 1393 (PremiumConstants)
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import util from "util" /* 1114 */;
-import EmojiConstants from "EmojiConstants" /* 1393 */;
-import BadgeRarity from "BadgeRarity" /* 1394 */;
-import gift_intent_type from "gift_intent_type" /* 1395 */;
+import EmojiConstants from "EmojiConstants" /* 1394 */;
+import BadgeRarity from "BadgeRarity" /* 1395 */;
+import gift_intent_type from "gift_intent_type" /* 1396 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

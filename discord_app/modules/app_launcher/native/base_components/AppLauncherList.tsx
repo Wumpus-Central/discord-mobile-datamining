@@ -1,17 +1,17 @@
-// === Module 13307: AppLauncherList ===
+// === Module 13373: AppLauncherList ===
 
-// Module 13307 (AppLauncherList)
+// Module 13373 (AppLauncherList)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import mergeProps from "mergeProps" /* 5472 */;
-import Search_SearchBar from "Search/SearchBar" /* 7491 */;
-import _modDef13308 from "module_13308" /* 13308 */;
+import mergeProps from "mergeProps" /* 5478 */;
+import Search_SearchBar from "Search/SearchBar" /* 7506 */;
+import _modDef13374 from "module_13374" /* 13374 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_6 = createStyles.createStyles({ searchBarContainer: { marginBottom: 16 }, emptyState: { backgroundColor: "transparent", justifyContent: "flex-start" }, emptyStateImage: { flex: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/base_components/AppLauncherList.tsx");
@@ -20,26 +20,26 @@ export function AppLauncherList(ref) {
   ref = ref.ref;
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   let appLauncherFlashListProps;
-  const bottom = appLauncherFlashListProps(1635)().bottom;
-  appLauncherFlashListProps = ref(13233).useAppLauncherFlashListProps();
+  const bottom = appLauncherFlashListProps(1636)().bottom;
+  appLauncherFlashListProps = ref(13299).useAppLauncherFlashListProps();
   items = [appLauncherFlashListProps.scrollerRef, ref];
   const memo = noop.useMemo(() => mergeProps.mergeRefs(appLauncherFlashListProps.scrollerRef, ref), items);
   const obj3 = { contentContainerStyle: null, scrollIndicatorInsets: { bottom }, ref: memo };
   const items1 = [{ paddingBottom: bottom }, merged.contentContainerStyle];
   obj3.contentContainerStyle = items1;
-  const obj = ref(13233);
+  const obj = ref(13299);
   const merged1 = Object.assign(merged);
   ({ onScroll: obj2.animatedOnScroll, gestureRef: obj2.simultaneousHandlers, animatedProps: obj2.animatedProps } = appLauncherFlashListProps);
-  return jsx(appLauncherFlashListProps(13233), { contentContainerStyle: null, scrollIndicatorInsets: { bottom }, ref: memo });
+  return jsx(appLauncherFlashListProps(13299), { contentContainerStyle: null, scrollIndicatorInsets: { bottom }, ref: memo });
 }
 export function AppLauncherListEmptyState() {
   const tmp = closure_6();
-  const obj = { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13308, darkSource: _modDef13308, title: null, body: null };
+  const obj = { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13374, darkSource: _modDef13374, title: null, body: null };
   const intl = util.intl;
   obj.title = intl.string(util.t.vYocDz);
   const intl2 = util.intl;
   obj.body = intl2.string(util.t.V6nAfF);
-  return jsx(native.EmptyState, { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13308, darkSource: _modDef13308, title: null, body: null });
+  return jsx(native.EmptyState, { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13374, darkSource: _modDef13374, title: null, body: null });
 }
 export function AppLauncherListSearchBar(arg0) {
   const obj = { style: closure_6().searchBarContainer, children: null };

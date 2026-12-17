@@ -1,6 +1,6 @@
-// === Module 15303: conjureLinkEmbeds ===
+// === Module 15340: conjureLinkEmbeds ===
 
-// Module 15303 (conjureLinkEmbeds)
+// Module 15340 (conjureLinkEmbeds)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -9,12 +9,15 @@ import noop from "module_19" /* 19 */;
 const require = fn;
 function conjureLinkUrls(arr) {
   if (arr.includes("http")) {
-    let match = arr.match(URLUtilsDefault.URL_REGEX);
+    const str2 = arr.replace(/```[\s\S]*?```/g, " ");
+    const str3 = arr.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ");
+    let match = arr.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ").replace(/[<>`]/g, " ").match(URLUtilsDefault.URL_REGEX);
     if (match == null) {
       match = [];
     }
+    const found = match.filter((item) => /^https?:\/\//i.test(item));
     const _Set = Set;
-    set = new Set(match.filter((item) => /^https?:\/\//i.test(item)));
+    set = new Set(found.map(trimMatchedUrl));
     items = [];
     HermesBuiltin.arraySpread(set, 0);
     return items.slice(0, 4);
@@ -22,9 +25,53 @@ function conjureLinkUrls(arr) {
     return [];
   }
 }
+function trimMatchedUrl(arr) {
+  const obj = { "(": 0, ")": 0, "[": 0, "]": 0, "{": 0, "}": 0 };
+  for (let num = 0; num < arr.length; num = num + 1) {
+    let tmp = arr[num];
+    if (tmp in obj) {
+      obj[tmp] = obj[tmp] + 1;
+    }
+  }
+  let length = arr.length;
+  let tmp3 = length;
+  if (length > 0) {
+    while (true) {
+      let tmp4 = arr[length - 1];
+      if (set1.has(tmp4)) {
+        let diff = length - 1;
+        length = diff;
+        tmp3 = diff;
+        if (diff <= 0) {
+          break;
+        }
+      } else {
+        let tmp8 = closure_9[tmp4];
+        tmp3 = length;
+        if (null == tmp8) {
+          break;
+        } else {
+          tmp3 = length;
+          if (obj[tmp4] <= obj[tmp8]) {
+            break;
+          } else {
+            obj[tmp4] = obj[tmp4] - 1;
+            diff = length - 1;
+          }
+        }
+      }
+      break;
+    }
+  }
+  let substr = arr;
+  if (tmp3 !== arr.length) {
+    substr = arr.slice(0, tmp3);
+  }
+  return substr;
+}
 function prefetchConjureLinkEmbeds(arg0) {
   const self = this;
-  const apply = closure_10.apply;
+  const apply = closure_13.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -32,7 +79,7 @@ function prefetchConjureLinkEmbeds(arg0) {
   }
   return applyArgumentsResult;
 }
-let closure_10 = async function _prefetchConjureLinkEmbeds(arg0) {
+let closure_13 = async function _prefetchConjureLinkEmbeds(arg0) {
   if (c12 === 2) {
     c12 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -43,7 +90,7 @@ let closure_10 = async function _prefetchConjureLinkEmbeds(arg0) {
       let obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     while (true) {
@@ -225,19 +272,21 @@ let closure_10 = async function _prefetchConjureLinkEmbeds(arg0) {
         } else {
           c10 = 2;
           dependencyMap.return();
-          throw prefetchConjureLinkEmbeds;
+          throw closure_1_9;
         }
         c10 = 0;
         let deleteResult2 = closure_136_7.delete(closure_135_0);
       }
       c10 = 0;
       let deleteResult3 = closure_136_7.delete(closure_135_0);
-      throw prefetchConjureLinkEmbeds;
+      throw closure_1_9;
     }
   }
 };
 let map = new Map();
 let set = new Set();
+const set1 = new Set([".", ",", ";", ":", "'", "\""]);
+let closure_9 = { ")": "(", "]": "[", "}": "{" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureLinkEmbeds.tsx");
 
@@ -247,41 +296,49 @@ export { conjureLinkUrls };
 export { prefetchConjureLinkEmbeds };
 export function readyConjureLinkEmbeds(trimmed) {
   if (trimmed.includes("http")) {
-    let match = trimmed.match(URLUtilsDefault.URL_REGEX);
+    const str2 = trimmed.replace(/```[\s\S]*?```/g, " ");
+    const str3 = trimmed.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ");
+    let match = trimmed.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ").replace(/[<>`]/g, " ").match(URLUtilsDefault.URL_REGEX);
     if (match == null) {
       match = [];
     }
+    const found = match.filter((item) => /^https?:\/\//i.test(item));
     const _Set = Set;
-    set = new Set(match.filter((item) => /^https?:\/\//i.test(item)));
+    set = new Set(found.map(trimMatchedUrl));
     items = [];
     HermesBuiltin.arraySpread(set, 0);
     let substr = items.slice(0, 4);
+    const str4 = trimmed.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ").replace(/[<>`]/g, " ");
   } else {
     substr = [];
   }
   value = map.get(substr.join(" "));
-  let tmp12;
+  let tmp13;
   if (null != value) {
     if (value.length > 0) {
-      tmp12 = value;
+      tmp13 = value;
     }
   }
-  return tmp12;
+  return tmp13;
 }
 export function useConjureLinkPrefetch(arg0) {
   closure_0 = arg0;
   items = [arg0];
   const effect = noop.useEffect(() => {
     if (timeout.includes("http")) {
-      let match = str.match(URLUtilsDefault.URL_REGEX);
+      const str3 = str.replace(/```[\s\S]*?```/g, " ");
+      const str4 = str.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ");
+      let match = str.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ").replace(/[<>`]/g, " ").match(URLUtilsDefault.URL_REGEX);
       if (match == null) {
         match = [];
       }
+      const found = match.filter((item) => /^https?:\/\//i.test(item));
       const _Set = Set;
-      set = new Set(match.filter((item) => /^https?:\/\//i.test(item)));
+      set = new Set(found.map(trimMatchedUrl));
       items = [];
       HermesBuiltin.arraySpread(set, 0);
       let substr = items.slice(0, 4);
+      const str5 = str.replace(/```[\s\S]*?```/g, " ").replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ").replace(/[<>`]/g, " ");
     } else {
       substr = [];
     }
@@ -298,7 +355,7 @@ export function useConjureLinkPrefetch(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -326,7 +383,7 @@ export function useConjureLinkPrefetch(arg0) {
               return obj;
             } else {
               c0 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp7) {
             c0 = tmp;

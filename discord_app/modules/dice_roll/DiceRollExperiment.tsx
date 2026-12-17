@@ -1,7 +1,7 @@
-// === Module 14360: DiceRollExperiment ===
+// === Module 14395: DiceRollExperiment ===
 
-// Module 14360 (DiceRollExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 14395 (DiceRollExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-05-dice-roll-slash-command", defaultConfig: { enabled: false }, variations: null };

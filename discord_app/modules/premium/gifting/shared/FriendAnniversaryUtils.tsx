@@ -1,7 +1,7 @@
-// === Module 8722: FriendAnniversaryUtils ===
+// === Module 8732: FriendAnniversaryUtils ===
 
-// Module 8722 (FriendAnniversaryUtils)
-import _modDef2176 from "module_2176" /* 2176 */;
+// Module 8732 (FriendAnniversaryUtils)
+import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/shared/FriendAnniversaryUtils.tsx");
@@ -19,10 +19,10 @@ export function isFriendAnniversary(date) {
     let date1 = new Date(date);
     let tmp7 = date1;
     let setFullYearResult = date1.setFullYear(fullYear + tmp2);
-    let obj4 = _modDef2176(date1);
+    let obj4 = _modDef2177(date1);
     if (!obj4.isSame(date, "day")) {
       let _Math = Math;
-      let obj5 = _modDef2176(date);
+      let obj5 = _modDef2177(date);
       if (Math.abs(obj5.diff(tmp7, "days")) <= 7) {
         obj2.return();
         let flag = true;
@@ -34,7 +34,7 @@ export function isFriendAnniversary(date) {
   return false;
 }
 export function yearsSince(friendsSince) {
-  return Math.round(_modDef2176().diff(friendsSince, "months") / 12);
+  return Math.round(_modDef2177().diff(friendsSince, "months") / 12);
 }
 export function categorizeFriendAnniversariesByAffinity(arr, fn, flag) {
   const highestAffinity = new Set();

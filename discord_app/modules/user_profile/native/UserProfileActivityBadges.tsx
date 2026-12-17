@@ -1,28 +1,28 @@
-// === Module 15909: UserProfileActivityBadges ===
+// === Module 15947: UserProfileActivityBadges ===
 
-// Module 15909 (UserProfileActivityBadges)
+// Module 15947 (UserProfileActivityBadges)
 import nativeDefault from "native" /* 575 */;
-import ActivityTypes from "ActivityTypes" /* 5693 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5694 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import GroupIcon from "GroupIcon" /* 6884 */;
-import AppsIcon2 from "AppsIcon" /* 6901 */;
-import GameControllerIcon from "GameControllerIcon" /* 7996 */;
-import utils from "utils" /* 8781 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9453 */;
-import TvIcon from "TvIcon" /* 10717 */;
-import MusicIcon from "MusicIcon" /* 10722 */;
-import TopicsIcon from "TopicsIcon" /* 12382 */;
-import HourglassIcon from "HourglassIcon" /* 15206 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15911 */;
-import Badges from "Badges" /* 15912 */;
+import ActivityTypes from "ActivityTypes" /* 5708 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5709 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import GroupIcon from "GroupIcon" /* 6899 */;
+import AppsIcon2 from "AppsIcon" /* 6916 */;
+import GameControllerIcon from "GameControllerIcon" /* 8012 */;
+import utils from "utils" /* 8791 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9463 */;
+import TvIcon from "TvIcon" /* 10727 */;
+import MusicIcon from "MusicIcon" /* 10732 */;
+import TopicsIcon from "TopicsIcon" /* 12393 */;
+import HourglassIcon from "HourglassIcon" /* 15247 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15949 */;
+import Badges from "Badges" /* 15950 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_6 = createStyles.createStyles({ container: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 }, bold: { fontWeight: "bold" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileActivityBadges.tsx");

@@ -1,29 +1,29 @@
-// === Module 8695: ReferralTrialEmbedRedesign ===
+// === Module 8705: ReferralTrialEmbedRedesign ===
 
-// Module 8695 (ReferralTrialEmbedRedesign)
+// Module 8705 (ReferralTrialEmbedRedesign)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
-import PremiumUtils from "PremiumUtils" /* 2181 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import createStyles from "createStyles" /* 5310 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
-import _modDef8693 from "module_8693" /* 8693 */;
-import ProductIds from "ProductIds" /* 8696 */;
-import _modDef8697 from "module_8697" /* 8697 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8698 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
-import SubscriptionStore from "SubscriptionStore" /* 2186 */;
-import UserOfferStore from "UserOfferStore" /* 6127 */;
-import IAPStore from "IAPStore" /* 6110 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
+import PremiumUtils from "PremiumUtils" /* 2182 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import createStyles from "createStyles" /* 5315 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
+import _modDef8703 from "module_8703" /* 8703 */;
+import ProductIds from "ProductIds" /* 8706 */;
+import _modDef8707 from "module_8707" /* 8707 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8708 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
+import SubscriptionStore from "SubscriptionStore" /* 2187 */;
+import UserOfferStore from "UserOfferStore" /* 6142 */;
+import IAPStore from "IAPStore" /* 6125 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-let closure_9 = fn(1392).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_9 = fn(1393).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/ReferralTrialEmbedRedesign.tsx");
 
@@ -63,7 +63,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             obj4.helpdeskArticle = obj5;
             const obj6 = { titleText: formatToPlainStringResult, titleColor, headerImageUrl: null, headerText: null, headerColor: null, backgroundColor: null, borderColor: null, learnMoreLink: null };
             const tmp40Result9 = HelpdeskUtilsDefault;
-            obj6.headerImageUrl = _modDef8697;
+            obj6.headerImageUrl = _modDef8707;
             const intl12 = util.intl;
             obj6.headerText = intl12.string(util.t.HtTvXA);
             obj6.headerColor = headerTextColor;
@@ -172,7 +172,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
                     const intl7 = util.intl;
                     obj13.acceptLabelText = intl7.string(util.t.bXTClc);
                     obj13.acceptLabelColor = acceptLabelColor;
-                    obj13.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8693);
+                    obj13.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8703);
                     tmp30 = obj13;
                     const tmp38Result5 = renderer_EmbedUtils;
                   }
@@ -221,7 +221,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             const formatToPartsResult = intl11.formatToParts(util.t.yisueA, obj4);
           }
         }
-        const obj19 = { titleText: "", titleColor, headerImageUrl: _modDef8697, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: null, bodyTextColor: null, canBeAccepted: false };
+        const obj19 = { titleText: "", titleColor, headerImageUrl: _modDef8707, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: null, bodyTextColor: null, canBeAccepted: false };
         const intl9 = util.intl;
         obj19.bodyText = intl9.string(util.t.eEz1N5);
         obj19.bodyTextColor = bodyTextColor;

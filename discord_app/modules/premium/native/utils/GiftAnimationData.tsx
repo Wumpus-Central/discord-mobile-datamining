@@ -1,18 +1,8 @@
-// === Module 10661: GiftAnimationData ===
+// === Module 10671: GiftAnimationData ===
 
-// Module 10661 (GiftAnimationData)
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8724 */;
-import _mod10662 from "module_10662" /* 10662 */;
-import _mod10663 from "module_10663" /* 10663 */;
-import _mod10664 from "module_10664" /* 10664 */;
-import _mod10665 from "module_10665" /* 10665 */;
-import _mod10666 from "module_10666" /* 10666 */;
-import _mod10667 from "module_10667" /* 10667 */;
-import _mod10668 from "module_10668" /* 10668 */;
-import _mod10669 from "module_10669" /* 10669 */;
-import _mod10670 from "module_10670" /* 10670 */;
-import _mod10671 from "module_10671" /* 10671 */;
+// Module 10671 (GiftAnimationData)
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8734 */;
 import _mod10672 from "module_10672" /* 10672 */;
 import _mod10673 from "module_10673" /* 10673 */;
 import _mod10674 from "module_10674" /* 10674 */;
@@ -27,6 +17,16 @@ import _mod10682 from "module_10682" /* 10682 */;
 import _mod10683 from "module_10683" /* 10683 */;
 import _mod10684 from "module_10684" /* 10684 */;
 import _mod10685 from "module_10685" /* 10685 */;
+import _mod10686 from "module_10686" /* 10686 */;
+import _mod10687 from "module_10687" /* 10687 */;
+import _mod10688 from "module_10688" /* 10688 */;
+import _mod10689 from "module_10689" /* 10689 */;
+import _mod10690 from "module_10690" /* 10690 */;
+import _mod10691 from "module_10691" /* 10691 */;
+import _mod10692 from "module_10692" /* 10692 */;
+import _mod10693 from "module_10693" /* 10693 */;
+import _mod10694 from "module_10694" /* 10694 */;
+import _mod10695 from "module_10695" /* 10695 */;
 import size from "module_2" /* 2 */;
 
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
@@ -45,67 +45,67 @@ export function getLottieType(giftStyle) {
 export function getGiftAnimationData(giftStyle, ACTION) {
   if (PremiumGiftStyles.STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10662;
+      return _mod10672;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10663;
+      return _mod10673;
     } else {
-      return _mod10664;
+      return _mod10674;
     }
   } else if (PremiumGiftStyles.CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10665;
+      return _mod10675;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10666;
+      return _mod10676;
     } else {
-      return _mod10667;
+      return _mod10677;
     }
   } else if (PremiumGiftStyles.CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10668;
+      return _mod10678;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10669;
+      return _mod10679;
     } else {
-      return _mod10670;
+      return _mod10680;
     }
   } else if (PremiumGiftStyles.COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10671;
+      return _mod10681;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10672;
+      return _mod10682;
     } else {
-      return _mod10673;
+      return _mod10683;
     }
   } else if (PremiumGiftStyles.SEASONAL_STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10674;
+      return _mod10684;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10675;
+      return _mod10685;
     } else {
-      return _mod10676;
+      return _mod10686;
     }
   } else if (PremiumGiftStyles.SEASONAL_CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10677;
+      return _mod10687;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10678;
+      return _mod10688;
     } else {
-      return _mod10679;
+      return _mod10689;
     }
   } else if (PremiumGiftStyles.SEASONAL_CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10680;
+      return _mod10690;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10681;
+      return _mod10691;
     } else {
-      return _mod10682;
+      return _mod10692;
     }
   } else if (PremiumGiftStyles.SEASONAL_COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10683;
+      return _mod10693;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10684;
+      return _mod10694;
     } else {
-      return _mod10685;
+      return _mod10695;
     }
   } else {
     if (PremiumGiftStyles.SNOWGLOBE !== giftStyle) {

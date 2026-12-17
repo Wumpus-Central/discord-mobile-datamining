@@ -1,25 +1,25 @@
-// === Module 10869: InstantInviteRow ===
+// === Module 10880: InstantInviteRow ===
 
-// Module 10869 (InstantInviteRow)
+// Module 10880 (InstantInviteRow)
 import nativeDefault from "native" /* 575 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10809 */;
-import InviteQueue from "InviteQueue" /* 10871 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10819 */;
+import InviteQueue from "InviteQueue" /* 10882 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10808 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10820 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10818 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10830 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const InviteQueueDefault = InviteQueue;
 
 require = fn;
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10870);
+const InstantInviteSendStateStore = fn(10881);
 ({ setSendState: closure_9, useInstantInviteSendStates: closure_10 } = InstantInviteSendStateStore);
-const InviteSendStates = fn(5942).InviteSendStates;
+const InviteSendStates = fn(5958).InviteSendStates;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { acronym: null };
 let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, alignItems: "center", justifyContent: "center", overflow: "hidden", marginTop: 0, marginRight: 10, borderColor: nativeDefault.colors.BORDER_MUTED, borderStyle: "solid", borderWidth: 2 };
 obj.acronym = size;

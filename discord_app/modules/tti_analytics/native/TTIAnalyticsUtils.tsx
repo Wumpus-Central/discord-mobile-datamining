@@ -1,23 +1,23 @@
-// === Module 9838: TTIAnalyticsUtils ===
+// === Module 9848: TTIAnalyticsUtils ===
 
-// Module 9838 (TTIAnalyticsUtils)
+// Module 9848 (TTIAnalyticsUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import DeviceUtils from "DeviceUtils" /* 5267 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5646 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9911 */;
-import AppStartInfo2 from "AppStartInfo" /* 9912 */;
+import DeviceUtils from "DeviceUtils" /* 5272 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5652 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9921 */;
+import AppStartInfo2 from "AppStartInfo" /* 9922 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CacheStore from "CacheStore" /* 9839 */;
-import ExperimentStore from "ExperimentStore" /* 5729 */;
+import CacheStore from "CacheStore" /* 9849 */;
+import ExperimentStore from "ExperimentStore" /* 5744 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1381 */;
 
@@ -115,7 +115,7 @@ let closure_27 = async function _consumeAppOpenBadgeState() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -192,7 +192,7 @@ let closure_29 = async function _getLastBackgroundedAt() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -268,7 +268,7 @@ let closure_31 = async function _trackAppUIViewedAsync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -384,7 +384,7 @@ let closure_31 = async function _trackAppUIViewedAsync(arg0) {
           }
         })();
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp6) {
       c6 = tmp;
@@ -403,7 +403,7 @@ let closure_32 = async function _logLegacyAppUiViewed(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -460,7 +460,7 @@ let closure_32 = async function _logLegacyAppUiViewed(arg0) {
         const merged2 = Object.assign(closure_133_0);
         closure_134_1(closure_134_2[22]).track(closure_134_11.APP_UI_VIEWED, obj9, { logEventProperties: true });
         c8 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp7) {
       c8 = tmp;
@@ -489,7 +489,7 @@ let closure_36 = async function _trackAppUIViewed() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -694,7 +694,7 @@ let closure_36 = async function _trackAppUIViewed() {
           })(closure_131_11);
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp90) {
       c6 = tmp;
@@ -734,7 +734,7 @@ let closure_38 = async function _trackAppLaunchCompletedAsync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -770,7 +770,7 @@ let closure_38 = async function _trackAppLaunchCompletedAsync(arg0) {
         closure_133_0 = ExperimentStore(closure_3, closure_2, value);
         closure_132_1(closure_132_2[22]).track(closure_132_11.APP_LAUNCH_COMPLETED, closure_133_0, { logEventProperties: true });
         c8 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp21) {
       c8 = tmp;
@@ -779,8 +779,8 @@ let closure_38 = async function _trackAppLaunchCompletedAsync(arg0) {
   }
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACCEPT_INVITE_MODAL_KEY = fn(9910).ACCEPT_INVITE_MODAL_KEY;
-const StaticChannelRoutes = fn(5168).StaticChannelRoutes;
+const ACCEPT_INVITE_MODAL_KEY = fn(9920).ACCEPT_INVITE_MODAL_KEY;
+const StaticChannelRoutes = fn(5173).StaticChannelRoutes;
 const jsx = fn(21).jsx;
 const v1 = fn(1272);
 const load_id = v1.v4();

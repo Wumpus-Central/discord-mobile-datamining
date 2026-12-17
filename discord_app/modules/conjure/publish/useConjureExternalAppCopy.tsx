@@ -1,10 +1,10 @@
-// === Module 19193: useConjureExternalAppCopy ===
+// === Module 19231: useConjureExternalAppCopy ===
 
-// Module 19193 (useConjureExternalAppCopy)
+// Module 19231 (useConjureExternalAppCopy)
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
+import _modDef4454 from "module_4454" /* 4454 */;
 import noop from "module_19" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
 
 const require = globalThis.__r;
 
@@ -63,14 +63,14 @@ export default function useConjureExternalAppCopy(arg0) {
       let stringResult = externalAppTitle;
       if (externalAppTitle == null) {
         const intl = util.intl;
-        stringResult = intl.string(_modDef4451.sU2td9);
+        stringResult = intl.string(_modDef4454.sU2td9);
       }
       const obj = { title: stringResult, body: null, disabled: null };
       let formatResult = externalAppBody;
       if (externalAppBody == null) {
         const intl2 = util.intl;
         const obj2 = { app: tmp };
-        formatResult = intl2.format(_modDef4451.BaALfi, obj2);
+        formatResult = intl2.format(_modDef4454.BaALfi, obj2);
       }
       obj.body = formatResult;
       obj.disabled = externalAppDisabled;

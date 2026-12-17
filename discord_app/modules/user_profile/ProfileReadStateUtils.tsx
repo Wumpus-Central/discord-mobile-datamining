@@ -1,8 +1,8 @@
-// === Module 7931: ProfileReadStateUtils ===
+// === Module 7947: ProfileReadStateUtils ===
 
-// Module 7931 (ProfileReadStateUtils)
+// Module 7947 (ProfileReadStateUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7932 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7948 */;
 import size from "module_2" /* 2 */;
 
 function parseTimestamp(arg0) {
@@ -178,11 +178,11 @@ export function parseWidgetUpdatedAt(widgets) {
     return obj;
   }
 }
-export function getNewWidgets(arr, arg1) {
-  closure_0 = arg1;
-  if (null != arr) {
-    if (null != arg1) {
-      const found = arr.filter((id) => {
+export function getNewWidgets(widgets, profileReadStateSectionAckedAt) {
+  closure_0 = profileReadStateSectionAckedAt;
+  if (null != widgets) {
+    if (null != profileReadStateSectionAckedAt) {
+      const found = widgets.filter((id) => {
         id = id.id;
         let tmp = null != id;
         if (tmp) {

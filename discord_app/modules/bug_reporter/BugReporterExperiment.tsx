@@ -1,7 +1,7 @@
-// === Module 11132: BugReporterExperiment ===
+// === Module 11142: BugReporterExperiment ===
 
-// Module 11132 (BugReporterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 11142 (BugReporterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-01-bug-reporter", kind: "user", defaultConfig: { hasBugReporterAccess: false }, variations: null };

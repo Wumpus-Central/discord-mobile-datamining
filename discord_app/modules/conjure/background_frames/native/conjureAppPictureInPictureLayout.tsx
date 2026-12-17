@@ -1,8 +1,8 @@
-// === Module 20204: conjureAppPictureInPictureLayout ===
+// === Module 20233: conjureAppPictureInPictureLayout ===
 
-// Module 20204 (conjureAppPictureInPictureLayout)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2152 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11770 */;
+// Module 20233 (conjureAppPictureInPictureLayout)
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11780 */;
 import size from "module_2" /* 2 */;
 
 const PIP_WINDOW_OFFSET = MorphablePanelConstants.PIP_WINDOW_OFFSET;

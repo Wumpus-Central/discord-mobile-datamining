@@ -1,6 +1,6 @@
-// === Module 9526: useGameProfileHeroBackgroundURL ===
+// === Module 9536: useGameProfileHeroBackgroundURL ===
 
-// Module 9526 (useGameProfileHeroBackgroundURL)
+// Module 9536 (useGameProfileHeroBackgroundURL)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

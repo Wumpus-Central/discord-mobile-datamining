@@ -1,8 +1,8 @@
-// === Module 15307: PresenceActivityFiltering ===
+// === Module 15344: PresenceActivityFiltering ===
 
-// Module 15307 (PresenceActivityFiltering)
-import Server from "Server" /* 2124 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+// Module 15344 (PresenceActivityFiltering)
+import Server from "Server" /* 2125 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 
 require = fn;
 const size = fn(2);

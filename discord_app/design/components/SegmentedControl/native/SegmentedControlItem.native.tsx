@@ -1,12 +1,12 @@
-// === Module 9367: SegmentedControlItem ===
+// === Module 9377: SegmentedControlItem ===
 
-// Module 9367 (SegmentedControlItem)
+// Module 9377 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8998 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 9008 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = { mass: 0.3, damping: 13, stiffness: 250, overshootClamping: true };
-let createStyles = fn(5310);
+let createStyles = fn(5315);
 let closure_8 = createStyles.createStyles((arg0) => {
   const item = { borderRadius: nativeDefault.radii.lg, paddingVertical: null, flexDirection: "row", justifyContent: "center" };
   let num = 8;
@@ -25,7 +25,7 @@ let closure_8 = createStyles.createStyles((arg0) => {
   item.paddingVertical = num;
   return { item, label: { flexDirection: "column", alignItems: "center", gap: 8 } };
 });
-createStyles = fn(5310);
+createStyles = fn(5315);
 let closure_9 = createStyles.createStyleProperties({ inactive: nativeDefault.colors.TEXT_MUTED, active: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, pressed: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE });
 let closure_10 = { code: "(function SegmentedControlItemNativeTsx1(){let[workletColorsInactive,pressed,index,activeIndex,workletColorsPressed,workletColorsActive,withSpring,SPRING_CONFIG]=this.__closure;let color=workletColorsInactive;const isPressActive=pressed.get()>=0;const isPressed=pressed.get()===index;const isActive=Math.round(activeIndex.get())===index;if(isPressed){color=workletColorsPressed;}else if(isPressActive){color=workletColorsInactive;}else if(isActive){color=workletColorsActive;}return{color:withSpring(color,SPRING_CONFIG,'animate-always')};})" };
 const size = fn(2);
@@ -78,7 +78,7 @@ export function SegmentedControlItem(index) {
   const obj3 = { style: null, onPress, onPressIn, onPressOut, accessibilityRole: "tab", accessibilityState: derivedStateFromSharedValue, accessibilityHint: null, children: null };
   const items2 = [tmp.item, style];
   obj3.style = items2;
-  const animatedStyle = _mod1660.useAnimatedStyle(SegmentedControlItemNativeTsx1);
+  const animatedStyle = _mod1661.useAnimatedStyle(SegmentedControlItemNativeTsx1);
   let formatToPlainStringResult;
   if (tmp3Result.isAndroid()) {
     const intl = util.intl;

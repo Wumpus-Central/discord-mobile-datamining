@@ -1,18 +1,18 @@
-// === Module 17523: InputModeSetting ===
+// === Module 17559: InputModeSetting ===
 
-// Module 17523 (InputModeSetting)
+// Module 17559 (InputModeSetting)
 import util from "util" /* 1114 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 
 require = fn;
-const InputModes = fn(5520).InputModes;
-const SettingBuilders = fn(11962);
+const InputModes = fn(5526).InputModes;
+const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["pS+K2L"]);
   },
-  parent: fn(8561).MobileUserSettings.VOICE,
+  parent: fn(8571).MobileUserSettings.VOICE,
   useTrailing: function useInputModeSettingTrailing() {
     items = [MediaEngineStore];
     if (obj.useStateFromStores(items, () => mode.getMode()) === InputModes.PUSH_TO_TALK) {
@@ -24,7 +24,7 @@ const pressable = SettingBuilders.createPressable({
     }
     return stringResult;
   },
-  onPress: fn(14561).handleInputModePress,
+  onPress: fn(14596).handleInputModePress,
   useSearchTerms() {
     const intl = util.intl;
     items = [intl.string(util.t.nuFtHH)];

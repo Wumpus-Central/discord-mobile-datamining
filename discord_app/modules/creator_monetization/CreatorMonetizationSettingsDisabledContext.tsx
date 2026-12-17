@@ -1,7 +1,7 @@
-// === Module 21107: CreatorMonetizationSettingsDisabledContext ===
+// === Module 21151: CreatorMonetizationSettingsDisabledContext ===
 
-// Module 21107 (CreatorMonetizationSettingsDisabledContext)
-import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7812 */;
+// Module 21151 (CreatorMonetizationSettingsDisabledContext)
+import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7827 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

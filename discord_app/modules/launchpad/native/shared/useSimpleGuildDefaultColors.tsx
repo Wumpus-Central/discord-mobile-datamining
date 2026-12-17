@@ -1,8 +1,8 @@
-// === Module 20158: useSimpleGuildDefaultColors ===
+// === Module 20187: useSimpleGuildDefaultColors ===
 
-// Module 20158 (useSimpleGuildDefaultColors)
+// Module 20187 (useSimpleGuildDefaultColors)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const obj = { iconBackground: { color: nativeDefault.colors.BACKGROUND_MOD_STRONG }, iconBackgroundBrand: null, iconStroke: null };

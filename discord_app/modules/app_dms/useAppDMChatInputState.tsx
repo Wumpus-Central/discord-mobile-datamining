@@ -1,18 +1,18 @@
-// === Module 14827: useAppDMChatInputState ===
+// === Module 14866: useAppDMChatInputState ===
 
-// Module 14827 (useAppDMChatInputState)
+// Module 14866 (useAppDMChatInputState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8892 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import ApplicationRecord from "ApplicationRecord" /* 2149 */;
-import UserStore from "UserStore" /* 1390 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import ApplicationRecord from "ApplicationRecord" /* 2150 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = fn;
-const useQueryState = fn(10050).useQueryState;
+const useQueryState = fn(10060).useQueryState;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-let items = [fn(2124).ApplicationCommandType.PRIMARY_ENTRY_POINT, fn(2124).ApplicationCommandType.CHAT, fn(2124).ApplicationCommandType.MESSAGE, fn(2124).ApplicationCommandType.USER];
+let items = [fn(2125).ApplicationCommandType.PRIMARY_ENTRY_POINT, fn(2125).ApplicationCommandType.CHAT, fn(2125).ApplicationCommandType.MESSAGE, fn(2125).ApplicationCommandType.USER];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_dms/useAppDMChatInputState.tsx");
 

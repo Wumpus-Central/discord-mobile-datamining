@@ -1,15 +1,15 @@
-// === Module 7933: UserActionCreators ===
+// === Module 7949: UserActionCreators ===
 
-// Module 7933 (UserActionCreators)
+// Module 7949 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import AnalyticsSchema from "AnalyticsSchema" /* 1351 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -25,7 +25,7 @@ let closure_9 = async function _fetchProfile(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -62,7 +62,7 @@ let closure_9 = async function _fetchProfile(arg0) {
           closure_131_12 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -159,7 +159,7 @@ let closure_9 = async function _fetchProfile(arg0) {
         }
         c6 = 0;
         c8 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp91) {
       closure_5 = tmp91;
@@ -187,7 +187,7 @@ let closure_10 = async function _fetchMutualFriends() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -244,7 +244,7 @@ let closure_10 = async function _fetchMutualFriends() {
           closure_131_1(closure_131_2[7]).dispatch(obj11);
           c5 = 0;
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp32) {
         closure_4 = tmp32;

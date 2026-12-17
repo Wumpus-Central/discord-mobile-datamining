@@ -1,10 +1,10 @@
-// === Module 10783: getNavigationModalPresentation ===
+// === Module 10793: getNavigationModalPresentation ===
 
-// Module 10783 (getNavigationModalPresentation)
-import useWindowDimensions from "useWindowDimensions" /* 1501 */;
-import DeviceUtils from "DeviceUtils" /* 5267 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7396 */;
-import DeviceOrientation from "DeviceOrientation" /* 9059 */;
+// Module 10793 (getNavigationModalPresentation)
+import useWindowDimensions from "useWindowDimensions" /* 1502 */;
+import DeviceUtils from "DeviceUtils" /* 5272 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7411 */;
+import DeviceOrientation from "DeviceOrientation" /* 9069 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

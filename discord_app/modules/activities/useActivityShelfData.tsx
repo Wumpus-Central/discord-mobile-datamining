@@ -1,12 +1,12 @@
-// === Module 13161: useActivityShelfData ===
+// === Module 13227: useActivityShelfData ===
 
-// Module 13161 (useActivityShelfData)
+// Module 13227 (useActivityShelfData)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import TestModeStore from "TestModeStore" /* 5505 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
+import UserStore from "UserStore" /* 1391 */;
+import TestModeStore from "TestModeStore" /* 5511 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
 
 const require = globalThis.__r;
 
@@ -78,7 +78,7 @@ export function useActivityShelfData(guildId) {
       if (supported_platforms == null) {
         supported_platforms = [];
       }
-      const tmp = stateFromStores(12404);
+      const tmp = stateFromStores(12415);
       return supported_platforms.includes(tmp(guildId(1382).getOS()));
     });
     const found1 = found.filter((activity) => {

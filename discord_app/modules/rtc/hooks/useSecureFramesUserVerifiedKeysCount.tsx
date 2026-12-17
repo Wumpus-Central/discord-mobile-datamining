@@ -1,9 +1,9 @@
-// === Module 9440: useSecureFramesUserVerifiedKeysCount ===
+// === Module 9450: useSecureFramesUserVerifiedKeysCount ===
 
-// Module 9440 (useSecureFramesUserVerifiedKeysCount)
-import _mod9413 from "module_9413" /* 9413 */;
+// Module 9450 (useSecureFramesUserVerifiedKeysCount)
+import _mod9423 from "module_9423" /* 9423 */;
 import noop from "module_19" /* 19 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9412 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9422 */;
 
 require = fn;
 const size = fn(2);
@@ -20,7 +20,7 @@ export function useSecureFramesUserVerifiedKeysCount(userId) {
     } else {
       const _Uint8Array = Uint8Array;
       const uint8Array = new Uint8Array(keyToOmit);
-      return _mod9413.serializeKey(uint8Array);
+      return _mod9423.serializeKey(uint8Array);
     }
   }, items);
   const items1 = [VerifiedKeyStore];

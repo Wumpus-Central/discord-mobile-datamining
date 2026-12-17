@@ -1,19 +1,19 @@
-// === Module 15195: UserProfileApplicationWidgetBottomProgressLayout ===
+// === Module 15236: UserProfileApplicationWidgetBottomProgressLayout ===
 
-// Module 15195 (UserProfileApplicationWidgetBottomProgressLayout)
+// Module 15236 (UserProfileApplicationWidgetBottomProgressLayout)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15145 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15188 */;
-import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15189 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15186 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15229 */;
+import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15230 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { root: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, image: null, content: null, progressContainer: null, progress: null, textContent: null, textLeft: null, progressText: null };
 let size = { width: 48, height: 48, borderRadius: nativeDefault.radii.sm, overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj2.image = size;
@@ -45,7 +45,7 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
   const fieldValue = resolveFieldValue(image, items);
   const singleStringOrSkeleton = resolvedValuesFromUserApplicationIdentityProfile.resolveSingleStringOrSkeleton(objective, "name", resolveFieldValue);
   const tmp2Result = resolvedValuesFromUserApplicationIdentityProfile;
-  const singleStringOrSkeleton1 = resolvedValuesFromUserApplicationIdentityProfile.resolveSingleStringOrSkeleton(objective, "description", resolveFieldValue);
+  const singleStringOrSkeleton1 = resolvedValuesFromUserApplicationIdentityProfile.resolveSingleStringOrSkeleton(objective, "description", resolveFieldValue, false);
   const progress = bottomConfig.components.progress;
   let current;
   if (progress != null) {
@@ -115,7 +115,10 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
     const obj14 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 2, style: emojiOverflowStyle1, children: singleStringOrSkeleton1.text };
     let tmp17Result3 = tmp17(Text_Text.Text, obj14);
   } else {
-    tmp17Result3 = tmp17(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "body-xs/medium" });
+    tmp17Result3 = null;
+    if ("skeleton" === singleStringOrSkeleton1.status) {
+      tmp17Result3 = tmp17(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "body-xs/medium" });
+    }
   }
   items6[1] = tmp17Result3;
   obj12.children = items6;

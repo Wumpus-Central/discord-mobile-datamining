@@ -1,12 +1,12 @@
-// === Module 18167: useShopAllCatalogPages ===
+// === Module 18203: useShopAllCatalogPages ===
 
-// Module 18167 (useShopAllCatalogPages)
+// Module 18203 (useShopAllCatalogPages)
 import initializeDefault from "initialize" /* 504 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9664 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9674 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8855 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8426 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8865 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8436 */;
 
 require = fn;
 function getCategoryForCollection(id) {

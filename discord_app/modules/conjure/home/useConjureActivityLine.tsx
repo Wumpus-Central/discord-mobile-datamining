@@ -1,10 +1,10 @@
-// === Module 19398: useConjureActivityLine ===
+// === Module 19429: useConjureActivityLine ===
 
-// Module 19398 (useConjureActivityLine)
-import conjureChatTurns from "conjureChatTurns" /* 7878 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 19400 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19401 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+// Module 19429 (useConjureActivityLine)
+import conjureChatTurns from "conjureChatTurns" /* 7893 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 19431 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19432 */;
+import ConjureChatStore from "ConjureChatStore" /* 7892 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ export default function useConjureActivityLine(arg0) {
   items = [ConjureChatStore];
   const items1 = [arg0];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ConjureChatStore.getModelRetry(closure_0), items1);
-  const tmp2 = stateFromStores(19399)(stateFromStores);
+  const tmp2 = stateFromStores(19430)(stateFromStores);
   dependencyMap = tmp2;
   const obj = require("initialize");
   const items2 = [ConjureChatStore];

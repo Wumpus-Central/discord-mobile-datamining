@@ -1,22 +1,22 @@
-// === Module 5918: ChannelUtils ===
+// === Module 5934: ChannelUtils ===
 
-// Module 5918 (ChannelUtils)
+// Module 5934 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import Server from "Server" /* 2124 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import ChannelListUtils from "ChannelListUtils" /* 5919 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5955 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import Server from "Server" /* 2125 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import ChannelListUtils from "ChannelListUtils" /* 5935 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5936 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5971 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5522 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -483,13 +483,13 @@ export function previousTextChannelRouteForGuild(id) {
     id = defaultChannel.id;
   }
 }
-export function getChannelPermalink(guild_id, id, id2, id3) {
+export function getChannelPermalink(guild_id, channelId, id, id2) {
   let str = "";
-  if (null != id3) {
+  if (null != id2) {
     const _HermesInternal = HermesInternal;
-    str = "?summaryId=" + id3;
+    str = "?summaryId=" + id2;
   }
-  return "" + location.protocol + "//" + location.host + collapsedCategories.CHANNEL(guild_id, id, id2) + str;
+  return "" + location.protocol + "//" + location.host + collapsedCategories.CHANNEL(guild_id, channelId, id) + str;
 }
 export function getChannelThreadPermalink(guildId, id, id2, result) {
   if (null != guildId) {

@@ -1,7 +1,7 @@
-// === Module 18144: AnimatedAssetAndroidMaskedVideoExperiment ===
+// === Module 18180: AnimatedAssetAndroidMaskedVideoExperiment ===
 
-// Module 18144 (AnimatedAssetAndroidMaskedVideoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18180 (AnimatedAssetAndroidMaskedVideoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-11-animated-asset-android-masked-video", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

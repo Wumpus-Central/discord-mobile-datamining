@@ -1,26 +1,26 @@
-// === Module 18497: HappeningNowCardActiveChannel ===
+// === Module 18536: HappeningNowCardActiveChannel ===
 
-// Module 18497 (HappeningNowCardActiveChannel)
+// Module 18536 (HappeningNowCardActiveChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
-import ActiveChannelsStore from "ActiveChannelsStore" /* 15772 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import TypingStore from "TypingStore" /* 12616 */;
-import UserStore from "UserStore" /* 1390 */;
+import ActiveChannelsStore from "ActiveChannelsStore" /* 15810 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import TypingStore from "TypingStore" /* 12682 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
-const MAX_STORED_MESSAGES = fn(15772).MAX_STORED_MESSAGES;
-let closure_10 = fn(17576).HappeningNowCardTrackingType;
+const MAX_STORED_MESSAGES = fn(15810).MAX_STORED_MESSAGES;
+let closure_10 = fn(17612).HappeningNowCardTrackingType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_15 = createStyles.createStyles({ content: { flexShrink: 1, marginLeft: 4, gap: 2 }, avatarsWrapper: { marginBottom: 2 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowCardActiveChannel.tsx");

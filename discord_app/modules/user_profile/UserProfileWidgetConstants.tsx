@@ -1,36 +1,36 @@
-// === Module 7926: UserProfileWidgetConstants ===
+// === Module 7942: UserProfileWidgetConstants ===
 
-// Module 7926 (UserProfileWidgetConstants)
+// Module 7942 (UserProfileWidgetConstants)
 import util from "util" /* 1114 */;
-import _modDef2661 from "module_2661" /* 2661 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+import _modDef2664 from "module_2664" /* 2664 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 
 require = fn;
-const items = [fn(7924).WidgetType.CLIPS_GALLERY, fn(7924).WidgetType.APPLICATION, fn(7924).WidgetType.FAVORITE_GAMES, fn(7924).WidgetType.PLAYED_GAMES, fn(7924).WidgetType.CURRENT_GAMES, fn(7924).WidgetType.WANT_TO_PLAY_GAMES];
-const items1 = [fn(7924).WidgetType.FAVORITE_GAMES];
-const items2 = [fn(7924).WidgetType.CURRENT_GAMES, fn(7924).WidgetType.FAVORITE_GAMES, fn(7924).WidgetType.CLIPS_GALLERY];
+const items = [fn(7940).WidgetType.CLIPS_GALLERY, fn(7940).WidgetType.APPLICATION, fn(7940).WidgetType.FAVORITE_GAMES, fn(7940).WidgetType.PLAYED_GAMES, fn(7940).WidgetType.CURRENT_GAMES, fn(7940).WidgetType.WANT_TO_PLAY_GAMES];
+const items1 = [fn(7940).WidgetType.FAVORITE_GAMES];
+const items2 = [fn(7940).WidgetType.CURRENT_GAMES, fn(7940).WidgetType.FAVORITE_GAMES, fn(7940).WidgetType.CLIPS_GALLERY];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileWidgetConstants.tsx");
 
 export const WIDGET_SORT_ORDER = items;
 export const WIDGET_TITLES_BY_TYPE = {
-  [fn(7924).WidgetType.FAVORITE_GAMES]: () => {
+  [fn(7940).WidgetType.FAVORITE_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.Rpf6Ak);
   },
-  [fn(7924).WidgetType.CURRENT_GAMES]: () => {
+  [fn(7940).WidgetType.CURRENT_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.zs6NsE);
   },
-  [fn(7924).WidgetType.WANT_TO_PLAY_GAMES]: () => {
+  [fn(7940).WidgetType.WANT_TO_PLAY_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.I509Dl);
   },
-  [fn(7924).WidgetType.PLAYED_GAMES]: () => {
+  [fn(7940).WidgetType.PLAYED_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.QTq6Pf);
   },
-  [fn(7924).WidgetType.APPLICATION]: (applicationId) => {
+  [fn(7940).WidgetType.APPLICATION]: (applicationId) => {
     const application = ApplicationStore.getApplication(applicationId.applicationId);
     let str;
     if (application != null) {
@@ -41,9 +41,9 @@ export const WIDGET_TITLES_BY_TYPE = {
     }
     return str;
   },
-  [fn(7924).WidgetType.CLIPS_GALLERY]: () => {
+  [fn(7940).WidgetType.CLIPS_GALLERY]: () => {
     const intl = util.intl;
-    return intl.string(_modDef2661.zY8Ghg);
+    return intl.string(_modDef2664.zY8Ghg);
   }
 };
 export const WIDGETS_SUPPORTING_COMMENT = items1;

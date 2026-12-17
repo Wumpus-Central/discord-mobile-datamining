@@ -1,6 +1,6 @@
-// === Module 8315: AppStoreAgeSignalReportedEvent ===
+// === Module 8323: AppStoreAgeSignalReportedEvent ===
 
-// Module 8315 (AppStoreAgeSignalReportedEvent)
+// Module 8323 (AppStoreAgeSignalReportedEvent)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;

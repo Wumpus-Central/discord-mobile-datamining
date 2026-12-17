@@ -1,9 +1,9 @@
-// === Module 20395: VoicePanelLeaveStageButton ===
+// === Module 20424: VoicePanelLeaveStageButton ===
 
-// Module 20395 (VoicePanelLeaveStageButton)
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8081 */;
+// Module 20424 (VoicePanelLeaveStageButton)
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8097 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -13,13 +13,13 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/controls/b
 export default function LeaveStageButton(arg0) {
   let stateFromStores;
   ({ props, wrapperSpecs } = arg0);
-  const channelId = noop.useContext(stateFromStores(11768)).channelId;
+  const channelId = noop.useContext(stateFromStores(11778)).channelId;
   items = [ChannelStore];
   const items1 = [channelId];
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   const obj = channelId(504);
   const tmp = stateFromStores;
-  const voicePanelButtonStyles = channelId(20373).useVoicePanelButtonStyles(wrapperSpecs);
+  const voicePanelButtonStyles = channelId(20402).useVoicePanelButtonStyles(wrapperSpecs);
   let tmp6 = null;
   if (null != stateFromStores) {
     const element = {
@@ -35,8 +35,8 @@ export default function LeaveStageButton(arg0) {
     element.accessibilityLabel = intl.string(tmp3(1114).t.ezLpY6);
     element.style = voicePanelButtonStyles.iconBg;
     const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-    element.children = jsx(tmp3(14517).GroupArrowDownIcon, { color: voicePanelButtonStyles.iconFill.color });
-    tmp6 = jsx(tmp(20374), {
+    element.children = jsx(tmp3(14552).GroupArrowDownIcon, { color: voicePanelButtonStyles.iconFill.color });
+    tmp6 = jsx(tmp(20403), {
       onPress() {
           return StageChannelActionCreators.audienceAckRequestToSpeak(stateFromStores, true);
         },
@@ -45,7 +45,7 @@ export default function LeaveStageButton(arg0) {
       style: null,
       children: null
     });
-    const tmpResult = tmp(20374);
+    const tmpResult = tmp(20403);
   }
   return tmp6;
 };

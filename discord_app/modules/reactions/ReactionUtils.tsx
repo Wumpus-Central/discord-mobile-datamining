@@ -1,17 +1,17 @@
-// === Module 5254: ReactionUtils ===
+// === Module 5259: ReactionUtils ===
 
-// Module 5254 (ReactionUtils)
+// Module 5259 (ReactionUtils)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8543 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticsSections: closure_4, AnalyticEvents: hasOwnProperty } = Constants);
-const constants3 = fn(5255).NotificationSettingsUpdateType;
+const constants3 = fn(5260).NotificationSettingsUpdateType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/ReactionUtils.tsx");
 

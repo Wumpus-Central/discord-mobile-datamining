@@ -1,24 +1,24 @@
-// === Module 14798: VoiceChannelHeader ===
+// === Module 14837: VoiceChannelHeader ===
 
-// Module 14798 (VoiceChannelHeader)
+// Module 14837 (VoiceChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import useChannelNameDefault from "useChannelName" /* 5927 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6857 */;
-import Pressables from "Pressables" /* 6936 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
-import _modDef10977 from "module_10977" /* 10977 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12309 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14542 */;
-import CallStateHooks from "CallStateHooks" /* 14799 */;
-import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14800 */;
-import OngoingCallTimerDefault from "OngoingCallTimer" /* 14801 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import useChannelNameDefault from "useChannelName" /* 5943 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6872 */;
+import Pressables from "Pressables" /* 6951 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10817 */;
+import _modDef10987 from "module_10987" /* 10987 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12320 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14577 */;
+import CallStateHooks from "CallStateHooks" /* 14838 */;
+import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14839 */;
+import OngoingCallTimerDefault from "OngoingCallTimer" /* 14840 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
 
 const CallStateHooksDefault = CallStateHooks;
 
@@ -148,7 +148,7 @@ class VoiceChannelHeader {
   }
 }
 function AddMemberButton(onPress) {
-  const obj = { onPress: onPress.onPress, iconSource: _modDef10977, iconStyle: closure_12().icons, accessibilityLabel: null };
+  const obj = { onPress: onPress.onPress, iconSource: _modDef10987, iconStyle: closure_12().icons, accessibilityLabel: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t["6Qgrev"]);
   return refs(IconButton, obj);
@@ -165,7 +165,7 @@ const Constants = fn(1071);
 ({ Permissions: metroImportDefault, AnalyticsPages: closure_8, InstantInviteSources: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { alignSelf: "stretch", flexDirection: "row", paddingVertical: 10, paddingHorizontal: 16, alignItems: "center" }, middle: { flex: 1, justifyContent: "space-around", marginHorizontal: 16 }, icons: { flexDirection: "row", tintColor: nativeDefault.colors.WHITE }, subtitle: null, subtitleWrapper: null };
 let obj3 = { flexDirection: "row", tintColor: nativeDefault.colors.WHITE };
 obj2.subtitle = { fontSize: 12, lineHeight: 16, color: nativeDefault.colors.WHITE };

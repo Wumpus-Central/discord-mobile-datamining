@@ -1,13 +1,13 @@
-// === Module 20360: useDrawerToggle ===
+// === Module 20389: useDrawerToggle ===
 
-// Module 20360 (useDrawerToggle)
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18913 */;
+// Module 20389 (useDrawerToggle)
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18954 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelControlsModes = fn(11767).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
 let closure_5 = { code: "(function useDrawerToggleTsx1(){let[controlsSpecs,workletVoicePanelControlsModesDrawer]=this.__closure;return controlsSpecs.get().mode===workletVoicePanelControlsModesDrawer;})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/useDrawerToggle.tsx");
@@ -28,7 +28,7 @@ export default function useDrawerToggle(arg0) {
   useDrawerToggleTsx1.__closure = items1;
   useDrawerToggleTsx1.__workletHash = 15533413110619;
   useDrawerToggleTsx1.__initData = tmp5;
-  const derivedValue = require("module_1660").useDerivedValue(useDrawerToggleTsx1);
+  const derivedValue = require("module_1661").useDerivedValue(useDrawerToggleTsx1);
   const tmp9 = require("useStateFromSharedValue")(derivedValue);
   const items2 = [arg0, dismissPanel, connected, controlsSpecs];
   const callback = dismissPanel.useCallback(() => {
@@ -42,7 +42,7 @@ export default function useDrawerToggle(arg0) {
     }
   }, items2);
   const obj3 = { isDrawerOpen: tmp9, handlePress: callback, accessibilityLabel: null, ariaHidden: null };
-  const obj2 = require("module_1660");
+  const obj2 = require("module_1661");
   const intl = tmp4(tmp2[6]).intl;
   const string = intl.string;
   const t = tmp4(tmp2[6]).t;

@@ -1,10 +1,10 @@
-// === Module 10897: LazyLoadedThreadManager ===
+// === Module 10907: LazyLoadedThreadManager ===
 
-// Module 10897 (LazyLoadedThreadManager)
+// Module 10907 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 
 const require = fn;
 function initialize() {
@@ -57,9 +57,9 @@ function loadThread(channelId) {
       } else {
         const _location = location;
         let obj2 = { path: null, exact: true };
-        const RouteParam = tmp13(5360).RouteParam;
-        const tmp13Result = tmp13(5347);
-        const RouteParam2 = tmp13(5360).RouteParam;
+        const RouteParam = tmp13(5365).RouteParam;
+        const tmp13Result = tmp13(5352);
+        const RouteParam2 = tmp13(5365).RouteParam;
         obj2.path = closure_9.CHANNEL(RouteParam.guildId(), RouteParam2.channelId(), ":messageId");
         importDefault = tmp13Result.matchPath(location.pathname, obj2);
         const HTTP = tmp13(1288).HTTP;
@@ -105,11 +105,11 @@ function loadThread(channelId) {
     }
   }
 }
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({ createChannelRecordFromServer: closure_4, THREAD_CHANNEL_TYPES: hasOwnProperty } = ChannelRecord);
 const Constants = fn(1071);
 ({ Endpoints: closure_8, Routes: closure_9 } = Constants);
-const isStaticChannelRoute = fn(5168).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5173).isStaticChannelRoute;
 const dependencyMap = {};
 let c12 = false;
 const size = fn(2);
@@ -133,7 +133,7 @@ export default {
       let nextResult = iter.next();
       while (iter !== undefined) {
         let tmp9 = nextResult;
-        if (nextResult !== items1(8535).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+        if (nextResult !== items1(8545).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
           if (!isStaticChannelRoute(tmp9)) {
             if (null == ChannelStore.getChannel(tmp9)) {
               let tmp18 = dependencyMap[tmp9];

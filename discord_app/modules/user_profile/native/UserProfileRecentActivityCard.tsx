@@ -1,28 +1,28 @@
-// === Module 16027: UserProfileRecentActivityCard ===
+// === Module 16066: UserProfileRecentActivityCard ===
 
-// Module 16027 (UserProfileRecentActivityCard)
+// Module 16066 (UserProfileRecentActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import StringUtils from "StringUtils" /* 2160 */;
-import shared from "shared" /* 5317 */;
-import native from "native" /* 5370 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import Pressables from "Pressables" /* 6936 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7737 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8295 */;
-import utils from "utils" /* 8781 */;
-import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8784 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8890 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9483 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15901 */;
-import BadgesAll from "Badges" /* 15912 */;
-import TrendingType from "TrendingType" /* 15917 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15924 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15925 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import StringUtils from "StringUtils" /* 2161 */;
+import shared from "shared" /* 5322 */;
+import native from "native" /* 5375 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import Pressables from "Pressables" /* 6951 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7752 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8303 */;
+import utils from "utils" /* 8791 */;
+import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8794 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8900 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9493 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9502 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15939 */;
+import BadgesAll from "Badges" /* 15950 */;
+import TrendingType from "TrendingType" /* 15955 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15962 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15963 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -70,8 +70,8 @@ let obj = {
     return true;
   }
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8781).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8781).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8791).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8791).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -129,7 +129,7 @@ items[5] = {
     return tmp3;
   }
 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj7 = { body: null, content: null, imageContainer: null, imageAspectRatio: null, posterImageAspectRatio: null, largeImage: null, smallImageBackground: null, smallImage: null, badges: null, badgeCell: null };
 let obj6 = {
   Badge: BadgesAll.MarathonBadge,
@@ -321,7 +321,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "fileBytes" };
+          obj8 = { title: "isArray" };
         }
         tmpResult6 = ContentInventoryTypes;
       }

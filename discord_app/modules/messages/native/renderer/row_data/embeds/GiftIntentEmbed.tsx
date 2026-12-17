@@ -1,20 +1,20 @@
-// === Module 8720: GiftIntentEmbed ===
+// === Module 8730: GiftIntentEmbed ===
 
-// Module 8720 (GiftIntentEmbed)
+// Module 8730 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import _modDef6029 from "module_6029" /* 6029 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8724 */;
-import _modDef8730 from "module_8730" /* 8730 */;
-import _modDef8731 from "module_8731" /* 8731 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8721 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import _modDef6044 from "module_6044" /* 6044 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8734 */;
+import _modDef8740 from "module_8740" /* 8740 */;
+import _modDef8741 from "module_8741" /* 8741 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8731 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const GiftIntentType = fn(1392).GiftIntentType;
-const createStyles = fn(5310);
+const GiftIntentType = fn(1393).GiftIntentType;
+const createStyles = fn(5315);
 let closure_6 = createStyles.createNativeStyleProperties({ headerTextColor: nativeDefault.colors.TEXT_STRONG, subHeaderTextColor: nativeDefault.colors.TEXT_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderColor: nativeDefault.colors.BORDER_MUTED });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/GiftIntentEmbed.tsx");
@@ -65,11 +65,11 @@ export function createGiftIntentEmbed(message, theme) {
         obj9.giftIntentType = giftIntentType;
         ({ headerTextColor: obj4.headerTextColor, subHeaderTextColor: obj4.subHeaderTextColor, backgroundColor: obj4.backgroundColor, borderColor: obj4.borderColor } = closure_6(theme));
         const tmp6 = closure_6(theme);
-        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6029);
+        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6044);
         const intl3 = util.intl;
         obj9.primaryCtaLabel = intl3.string(util.t.ilhtIa);
-        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8730);
-        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8731);
+        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8740);
+        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8741);
         const intl4 = util.intl;
         obj9.secondaryCtaAccessibilityLabel = intl4.string(util.t.I5gL2H);
         return obj9;

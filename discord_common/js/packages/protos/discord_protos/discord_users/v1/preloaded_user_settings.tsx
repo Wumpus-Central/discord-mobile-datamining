@@ -2064,7 +2064,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
 }
 const prototype13 = VoiceAndVideoSettings$Type.prototype;
 prototype13["create"] = function create(partialSettings) {
-  const obj = { videoBackgroundFilterDesktop: { oneofKind: "fileBytes" } };
+  const obj = { videoBackgroundFilterDesktop: { oneofKind: "isArray" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {

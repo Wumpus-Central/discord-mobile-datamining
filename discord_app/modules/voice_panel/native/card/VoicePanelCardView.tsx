@@ -1,17 +1,17 @@
-// === Module 20297: VoicePanelCardView ===
+// === Module 20326: VoicePanelCardView ===
 
-// Module 20297 (VoicePanelCardView)
+// Module 20326 (VoicePanelCardView)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
-import native from "native" /* 5370 */;
-import Suspender from "Suspender" /* 5782 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20298 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
+import native from "native" /* 5375 */;
+import Suspender from "Suspender" /* 5797 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20327 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 
 const require = globalThis.__r;
 
@@ -73,7 +73,7 @@ function CardContentFreezer(children) {
   VoicePanelCardViewTsx4.__closure = items1;
   VoicePanelCardViewTsx4.__workletHash = 13976123982266;
   VoicePanelCardViewTsx4.__initData = tmp11;
-  const items2 = [closure_24, require("module_1713").scheduleOnRN, tmp9];
+  const items2 = [closure_24, require("module_1714").scheduleOnRN, tmp9];
   _require = undefined;
   importDefault = undefined;
   [tmp19, tmp20, tmp21] = items2;
@@ -91,7 +91,7 @@ function CardContentFreezer(children) {
   VoicePanelCardViewTsx5.__closure = items3;
   VoicePanelCardViewTsx5.__workletHash = 5067780860290;
   VoicePanelCardViewTsx5.__initData = tmp19;
-  const animatedReaction = require("module_1660").useAnimatedReaction(VoicePanelCardViewTsx4, VoicePanelCardViewTsx5);
+  const animatedReaction = require("module_1661").useAnimatedReaction(VoicePanelCardViewTsx4, VoicePanelCardViewTsx5);
   require("VoicePanelPIPCardThaw");
   if (!isDockEnabled) {
     tmp8 = obj.usePIPState().mode === VoicePanelPIPModes.IN_APP && !tmp24;
@@ -119,7 +119,7 @@ function CardContentFreezer(children) {
     }
   }, items4);
   const tmp29 = tmp8 && require("useRefValue")(ref);
-  const obj3 = require("module_1660");
+  const obj3 = require("module_1661");
   const tmp10 = c10;
   let tmp30 = tmp29;
   if (tmp29) {
@@ -272,23 +272,23 @@ function CardContentFreezer(children) {
   VoicePanelCardViewTsx3.__closure = items7;
   VoicePanelCardViewTsx3.__workletHash = 6649058918060;
   VoicePanelCardViewTsx3.__initData = tmp35;
-  animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelCardViewTsx3);
+  animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelCardViewTsx3);
   const items8 = [animatedStyle, tmp29, children];
   return noop.useMemo(() => {
     obj = { style: animatedStyle, children: null };
     const obj2 = { freeze, children: <timestampProducer collapsable={false} style={hasOwnProperty.absoluteFill}>{children}</timestampProducer> };
     obj.children = jsx(Suspender.Freeze, { freeze, children: <timestampProducer collapsable={false} style={hasOwnProperty.absoluteFill}>{children}</timestampProducer> });
-    return jsx(_modDef1660.View, { style: animatedStyle, children: null });
+    return jsx(_modDef1661.View, { style: animatedStyle, children: null });
   }, items8);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11769);
+const VoicePanelConstants = fn(11779);
 ({ LAYOUT_PHYSICS: closure_9, VoicePanelModes: closure_10, UI_SHOW_HIDE_PHYSICS, VOICE_PANEL_CHUNK_DIVISOR } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11767).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20199).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11772).EDGE_GUTTER;
-const isUserParticipant = fn(5513).isUserParticipant;
+let VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20228).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(11782).EDGE_GUTTER;
+const isUserParticipant = fn(5519).isUserParticipant;
 const jsx = fn(21).jsx;
 let obj = {};
 const merged = Object.assign(UI_SHOW_HIDE_PHYSICS);
@@ -334,7 +334,7 @@ export default noop.memo(function VoicePanelCardView(viewableChunks) {
   VoicePanelCardViewTsx1.__closure = items1;
   VoicePanelCardViewTsx1.__workletHash = 4293143028920;
   VoicePanelCardViewTsx1.__initData = tmp6;
-  const items2 = [closure_21, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, require("module_1713").scheduleOnRN, callback];
+  const items2 = [closure_21, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, require("module_1714").scheduleOnRN, callback];
   _require = undefined;
   chunkedParticipants = undefined;
   stateFromStoresArray = undefined;
@@ -355,8 +355,8 @@ export default noop.memo(function VoicePanelCardView(viewableChunks) {
   VoicePanelCardViewTsx2.__closure = items3;
   VoicePanelCardViewTsx2.__workletHash = 9848593615087;
   VoicePanelCardViewTsx2.__initData = tmp8;
-  const animatedReaction = require("module_1660").useAnimatedReaction(VoicePanelCardViewTsx1, VoicePanelCardViewTsx2);
-  let obj2 = require("module_1660");
+  const animatedReaction = require("module_1661").useAnimatedReaction(VoicePanelCardViewTsx1, VoicePanelCardViewTsx2);
+  let obj2 = require("module_1661");
   chunkedParticipants = require("useVoicePanelParticipants").useChunkedParticipants(channelId, tmp3);
   const tmp5Result = require("useVoicePanelParticipants");
   const items4 = [ChannelRTCStore];

@@ -1,7 +1,7 @@
-// === Module 5547: DirectVideoStream ===
+// === Module 5553: DirectVideoStream ===
 
-// Module 5547 (DirectVideoStream)
-import inject from "inject" /* 2140 */;
+// Module 5553 (DirectVideoStream)
+import inject from "inject" /* 2141 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

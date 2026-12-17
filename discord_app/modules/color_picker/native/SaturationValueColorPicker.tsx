@@ -1,16 +1,16 @@
-// === Module 12645: SaturationValueColorPicker ===
+// === Module 12711: SaturationValueColorPicker ===
 
-// Module 12645 (SaturationValueColorPicker)
+// Module 12711 (SaturationValueColorPicker)
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12643 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12709 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function ColorBox(arg0) {
@@ -32,7 +32,7 @@ function ColorBox(arg0) {
   SaturationValueColorPickerTsx1.__closure = items1;
   SaturationValueColorPickerTsx1.__workletHash = 16511625483345;
   SaturationValueColorPickerTsx1.__initData = tmp7;
-  const items2 = [closure_10, _mod1713.scheduleOnRN, tmp4];
+  const items2 = [closure_10, _mod1714.scheduleOnRN, tmp4];
   c0 = undefined;
   c1 = undefined;
   [tmp10, tmp11, tmp12] = items2;
@@ -57,7 +57,7 @@ function ColorBox(arg0) {
   SaturationValueColorPickerTsx2.__closure = items3;
   SaturationValueColorPickerTsx2.__workletHash = 3512294390005;
   SaturationValueColorPickerTsx2.__initData = tmp10;
-  const animatedReaction = _mod1660.useAnimatedReaction(SaturationValueColorPickerTsx1, SaturationValueColorPickerTsx2);
+  const animatedReaction = _mod1661.useAnimatedReaction(SaturationValueColorPickerTsx1, SaturationValueColorPickerTsx2);
   const obj2 = { style: null, colors: null, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 }, children: null };
   const items4 = [tmp.colorBox, colorBoxStyle];
   obj2.style = items4;
@@ -75,7 +75,7 @@ function ColorBox(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { justifyContent: "center", alignItems: "center", position: "relative" }, selector: null, colorBox: null, colorBoxInner: null };
 let size = { top: 0, left: 0, position: "absolute", width: 24, height: 24, borderRadius: nativeDefault.radii.md, borderWidth: 2 };
 obj2.selector = size;
@@ -112,7 +112,7 @@ export default function SaturationValueColorPicker(value) {
   const tmp6 = c3(noop.useState(0), 2);
   first2 = tmp6[0];
   closure_9 = tmp6[1];
-  items = [closure_12, saturation, require("ColorPickerUtils").normalizeValue, first, value, first1, onPanUpdate, require("module_1713").scheduleOnRN];
+  items = [closure_12, saturation, require("ColorPickerUtils").normalizeValue, first, value, first1, onPanUpdate, require("module_1714").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -138,7 +138,7 @@ export default function SaturationValueColorPicker(value) {
   SaturationValueColorPickerTsx3.__workletHash = 12886468679050;
   SaturationValueColorPickerTsx3.__initData = tmp10;
   obj3.onBegin = SaturationValueColorPickerTsx3;
-  const items2 = [closure_13, saturation, require("ColorPickerUtils").normalizeValue, first, value, first1, onPanUpdate, require("module_1713").scheduleOnRN];
+  const items2 = [closure_13, saturation, require("ColorPickerUtils").normalizeValue, first, value, first1, onPanUpdate, require("module_1714").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -163,7 +163,7 @@ export default function SaturationValueColorPicker(value) {
   SaturationValueColorPickerTsx4.__workletHash = 11287600813869;
   SaturationValueColorPickerTsx4.__initData = tmp18;
   obj3.onUpdate = SaturationValueColorPickerTsx4;
-  const items4 = [closure_14, onPanFinalize, require("module_1713").scheduleOnRN];
+  const items4 = [closure_14, onPanFinalize, require("module_1714").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   [tmp26, tmp27, tmp28] = items4;
@@ -212,7 +212,7 @@ export default function SaturationValueColorPicker(value) {
   SaturationValueColorPickerTsx6.__closure = items7;
   SaturationValueColorPickerTsx6.__workletHash = 2440308818282;
   SaturationValueColorPickerTsx6.__initData = tmp30;
-  const animatedStyle = require("module_1660").useAnimatedStyle(SaturationValueColorPickerTsx6);
+  const animatedStyle = require("module_1661").useAnimatedStyle(SaturationValueColorPickerTsx6);
   const callback = obj.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
     _undefined6(layout.width);
@@ -251,7 +251,7 @@ export default function SaturationValueColorPicker(value) {
   const items10 = [tmp.container, style, memo];
   obj4.style = items10;
   const callback2 = obj.useCallback((nativeEvent) => {
-    items = [closure_16, nativeEvent.nativeEvent.actionName, c0, ColorPickerUtils.normalizeValue, 0.05, c1, c2, _mod1713.scheduleOnRN, c3];
+    items = [closure_16, nativeEvent.nativeEvent.actionName, c0, ColorPickerUtils.normalizeValue, 0.05, c1, c2, _mod1714.scheduleOnRN, c3];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -311,7 +311,7 @@ export default function SaturationValueColorPicker(value) {
     SaturationValueColorPickerTsx7.__closure = items1;
     SaturationValueColorPickerTsx7.__workletHash = 5122729182483;
     SaturationValueColorPickerTsx7.__initData = tmp;
-    _mod1713.scheduleOnUI(SaturationValueColorPickerTsx7);
+    _mod1714.scheduleOnUI(SaturationValueColorPickerTsx7);
   }, items9);
   const obj5 = { gesture: panGesture, children: null };
   const obj6 = { accessible: true, accessibilityLabel: null, accessibilityHint: null, accessibilityActions: null, onAccessibilityAction: null, onLayout: null, hitSlop: null, children: null };
@@ -329,7 +329,7 @@ export default function SaturationValueColorPicker(value) {
   const obj7 = { onLayout: callback1, pointerEvents: "box-none", style: null };
   const items12 = [tmp.selector, animatedStyle, selectorStyle];
   obj7.style = items12;
-  items11[1] = c6(_modDef1660.View, obj7);
+  items11[1] = c6(_modDef1661.View, obj7);
   obj4.children = items11;
   return closure_7(c5, obj4);
 };

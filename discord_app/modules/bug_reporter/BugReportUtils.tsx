@@ -1,12 +1,12 @@
-// === Module 11092: bug_reporter/BugReportUtils ===
+// === Module 11102: bug_reporter/BugReportUtils ===
 
-// Module 11092 (bug_reporter/BugReportUtils)
+// Module 11102 (bug_reporter/BugReportUtils)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
-import DebugUploadManager from "DebugUploadManager" /* 11093 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
+import DebugUploadManager from "DebugUploadManager" /* 11103 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -33,7 +33,7 @@ let closure_8 = async function _submitReport(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

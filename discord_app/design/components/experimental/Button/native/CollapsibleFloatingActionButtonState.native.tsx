@@ -1,7 +1,7 @@
-// === Module 9255: CollapsibleFloatingActionButtonState ===
+// === Module 9265: CollapsibleFloatingActionButtonState ===
 
-// Module 9255 (CollapsibleFloatingActionButtonState)
-import _mod1660 from "module_1660" /* 1660 */;
+// Module 9265 (CollapsibleFloatingActionButtonState)
+import _mod1661 from "module_1661" /* 1661 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -10,7 +10,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("design/components/experimental/Button/native/CollapsibleFloatingActionButtonState.native.tsx");
 
 export function useCollapsibleFloatingActionButtonState() {
-  const obj = { collapseText: _mod1660.useSharedValue(0) };
+  const obj = { collapseText: _mod1661.useSharedValue(0) };
   return obj;
 }
 export function useCollapsibleFloatingActionButtonScroll(collapsibleFloatingActionButtonState) {
@@ -19,7 +19,7 @@ export function useCollapsibleFloatingActionButtonScroll(collapsibleFloatingActi
   if (UNDETERMINED === undefined) {
     num = 0;
   }
-  const sharedValue = _mod1660.useSharedValue(num);
+  const sharedValue = _mod1661.useSharedValue(num);
   items = [_undefined2, num, sharedValue, 10, collapseText, 10];
   c0 = undefined;
   c1 = undefined;

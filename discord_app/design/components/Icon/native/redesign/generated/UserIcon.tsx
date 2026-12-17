@@ -1,9 +1,9 @@
-// === Module 12568: UserIcon ===
+// === Module 12632: UserIcon ===
 
-// Module 12568 (UserIcon)
+// Module 12632 (UserIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod12569 from "module_12569" /* 12569 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod12633 from "module_12633" /* 12633 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12569, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12633, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

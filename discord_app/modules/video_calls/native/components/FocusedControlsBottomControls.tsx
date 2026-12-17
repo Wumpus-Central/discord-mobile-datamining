@@ -1,24 +1,24 @@
-// === Module 14497: FocusedControlsBottomControls ===
+// === Module 14532: FocusedControlsBottomControls ===
 
-// Module 14497 (FocusedControlsBottomControls)
+// Module 14532 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7728 */;
-import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 10036 */;
-import CallPTTButton from "CallPTTButton" /* 11755 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14498 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7743 */;
+import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 10046 */;
+import CallPTTButton from "CallPTTButton" /* 11765 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14533 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5915 */;
+import TextStyles from "TextStyles" /* 5931 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 const CallPTTButtonDefault = CallPTTButton;
 
 require = fn;
@@ -58,18 +58,18 @@ function FocusedControlsExpanded(availableHeight) {
   FocusedControlsBottomControlsTsx1.__initData = tmp7;
   const obj2 = { style: { height: availableHeight }, children: null };
   const obj3 = { scrollEnabled, children: null };
-  const animatedStyle = _mod1660.useAnimatedStyle(FocusedControlsBottomControlsTsx1);
+  const animatedStyle = _mod1661.useAnimatedStyle(FocusedControlsBottomControlsTsx1);
   const obj4 = { style: null, onLayout: callback, children: expandedControls };
   const items3 = [tmp.expandedControlsContainer, animatedStyle];
   obj4.style = items3;
-  obj3.children = state(_modDef1660.View, obj4);
+  obj3.children = state(_modDef1661.View, obj4);
   obj2.children = state(metroImportDefault, obj3);
   return state(width, obj2);
 }
 function FocusedControlsBottomDrawerTooltip(positionY) {
   const tmp = closure_17();
   const canShowTooltip = useCanShowTooltip.useCanShowTooltip(ConstantsIOS.TooltipNames.SCREENSHARE_SWIPE_UP_CONTROLS, true);
-  _mod1660;
+  _mod1661;
   items = [closure_22, positionY.positionY, 20];
   c0 = undefined;
   c1 = undefined;
@@ -92,7 +92,7 @@ function FocusedControlsBottomDrawerTooltip(positionY) {
     const intl = util.intl;
     obj5.label = intl.string(util.t.zYzy2i);
     obj2.children = state(native.Tooltip, obj5);
-    tmp10 = state(_modDef1660.View, obj2);
+    tmp10 = state(_modDef1661.View, obj2);
   }
   return tmp10;
 }
@@ -117,7 +117,7 @@ function FocusedControlsAboveActionBarView(arg0) {
   FocusedControlsBottomControlsTsx3.__initData = tmp4;
   const obj2 = { accessible: true, onPress: onPressHeader, accessibilityRole: "button", accessibilityLabel: "Group DM", accessibilityHint: "Press to start a new conversation", accessibilityState: { expanded: isExpanded }, children: null };
   const obj3 = { style: tmp.aboveActionBarContainer, children: null };
-  const animatedStyle = _mod1660.useAnimatedStyle(FocusedControlsBottomControlsTsx3);
+  const animatedStyle = _mod1661.useAnimatedStyle(FocusedControlsBottomControlsTsx3);
   const items2 = [state(FocusedControlsBottomDrawerTooltip, { positionY }), state(ActionSheetHeaderBar.ActionSheetHeaderBar, {}), ];
   let tmp9Result = null != aboveActionBar;
   if (tmp9Result) {
@@ -125,7 +125,7 @@ function FocusedControlsAboveActionBarView(arg0) {
     const items3 = [tmp.aboveActionBarChildrenContainer, animatedStyle];
     obj4.style = items3;
     obj4.children = aboveActionBar;
-    tmp9Result = state(_modDef1660.View, obj4);
+    tmp9Result = state(_modDef1661.View, obj4);
   }
   items2[2] = tmp9Result;
   obj3.children = items2;
@@ -740,9 +740,9 @@ class FocusedControlsBottomDrawer {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, TouchableWithoutFeedback: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const ChannelCallStore = fn(10004);
+const ChannelCallStore = fn(10014);
 ({ clearFocusTimer: closure_8, resetFocusTimer: closure_9 } = ChannelCallStore);
-const ChannelCallConstants = fn(10005);
+const ChannelCallConstants = fn(10015);
 ({ BOX_MODE_THRESHOLD_WIDTH: closure_10, BOX_MODE_ACTIONSHEET_HEIGHT: closure_11 } = ChannelCallConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_12, Fonts } = Constants);
@@ -754,7 +754,7 @@ function EXTENDED_CONTROLS_OFFSET_Y(arg0) {
 function EXTENDED_CONTROLS_LANDSCAPE_OFFSET_Y(arg0) {
 
 }
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { bottomDrawerContainer: null, visualEffectView: null, visualEffectViewBackground: null, expandedControlsContainer: null, aboveActionBarContainer: null, aboveActionBarChildrenContainer: null, ptbButton: null, tooltipStyle: null, containerStyle: null, labelStyle: null };
 const rect = { position: "absolute", left: 0, right: 0, bottom: 0, borderRadius: nativeDefault.radii.sm };
 obj2.bottomDrawerContainer = rect;

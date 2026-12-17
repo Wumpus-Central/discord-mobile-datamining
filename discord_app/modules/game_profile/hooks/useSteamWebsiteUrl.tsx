@@ -1,8 +1,8 @@
-// === Module 9496: useSteamWebsiteUrl ===
+// === Module 9506: useSteamWebsiteUrl ===
 
-// Module 9496 (useSteamWebsiteUrl)
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9497 */;
-import GameStore from "GameStore" /* 2147 */;
+// Module 9506 (useSteamWebsiteUrl)
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9507 */;
+import GameStore from "GameStore" /* 2148 */;
 
 const require = globalThis.__r;
 
@@ -29,7 +29,7 @@ export function useSteamWebsiteUrl(id) {
         return null;
       } else {
         const websites = game.websites;
-        const found = websites.find((category) => category.category === id(9495).ThirdPartyGameApplicationWebsiteCategory.STEAM);
+        const found = websites.find((category) => category.category === id(9505).ThirdPartyGameApplicationWebsiteCategory.STEAM);
         if (found != null) {
           const url = found.url;
         }
@@ -37,8 +37,8 @@ export function useSteamWebsiteUrl(id) {
         const found1 = thirdPartySkus.filter((distributor) => {
           let tmp = distributor.distributor === constants.STEAM;
           if (tmp) {
-            tmp = !id(2160).isNullOrEmpty(distributor.id);
-            const obj = id(2160);
+            tmp = !id(2161).isNullOrEmpty(distributor.id);
+            const obj = id(2161);
           }
           return tmp;
         });

@@ -1,7 +1,7 @@
-// === Module 10574: AndroidNitroGiftOrdersExperiment ===
+// === Module 10584: AndroidNitroGiftOrdersExperiment ===
 
-// Module 10574 (AndroidNitroGiftOrdersExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 10584 (AndroidNitroGiftOrdersExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-android-nitro-gift-orders", kind: "user", defaultConfig: { enabled: false }, variations: null };

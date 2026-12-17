@@ -1,12 +1,12 @@
-// === Module 11660: computeScrollData ===
+// === Module 11670: computeScrollData ===
 
-// Module 11660 (computeScrollData)
-import Client from "Client" /* 6629 */;
-import NativeChatUtils from "NativeChatUtils" /* 11661 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+// Module 11670 (computeScrollData)
+import Client from "Client" /* 6644 */;
+import NativeChatUtils from "NativeChatUtils" /* 11671 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 require = fn;
-const RowGeneratorConstants = fn(8492);
+const RowGeneratorConstants = fn(8502);
 ({ RowType: c3, SeparatorType: closure_4 } = RowGeneratorConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat/native/computeScrollData.tsx");

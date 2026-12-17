@@ -1,25 +1,25 @@
-// === Module 20153: LaunchPadPullTab ===
+// === Module 20182: LaunchPadPullTab ===
 
-// Module 20153 (LaunchPadPullTab)
+// Module 20182 (LaunchPadPullTab)
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13154 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19191 */;
-import showLaunchPadDefault from "showLaunchPad" /* 20062 */;
-import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20154 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13220 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19229 */;
+import showLaunchPadDefault from "showLaunchPad" /* 20093 */;
+import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20183 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const Pressable = fn(17).Pressable;
-const LaunchPadConstants = fn(11958);
+const LaunchPadConstants = fn(11968);
 ({ LAUNCH_PAD_MARGIN: closure_4, LAUNCH_PAD_PULL_TAB_BORDER_RADIUS } = LaunchPadConstants);
 const LAUNCH_PAD_PULL_TAB_HEIGHT = LaunchPadConstants.LAUNCH_PAD_PULL_TAB_HEIGHT;
 ({ LAUNCH_PAD_PULL_TAB_HIT_SLOP: metroImportDefault, LAUNCH_PAD_PULL_TAB_MINIMIZED_OFFSET: closure_8, LAUNCH_PAD_PULL_TAB_SCALE_FACTOR: closure_9, LAUNCH_PAD_PULL_TAB_SCALE_OFFSET: closure_10, LAUNCH_PAD_PULL_TAB_WIDTH, LAUNCH_PAD_SPRING_CONFIG: closure_11 } = LaunchPadConstants);
-const CHAT_INPUT_HEIGHT = fn(13119).CHAT_INPUT_HEIGHT;
+const CHAT_INPUT_HEIGHT = fn(13184).CHAT_INPUT_HEIGHT;
 let jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { pullTab: null, pullTabButton: null, pullTabOpened: null, pullTabClosed: null };
 let size = { position: "absolute", right: 0, width: LAUNCH_PAD_PULL_TAB_WIDTH, height: LAUNCH_PAD_PULL_TAB_HEIGHT, borderTopLeftRadius: LAUNCH_PAD_PULL_TAB_BORDER_RADIUS, borderBottomLeftRadius: LAUNCH_PAD_PULL_TAB_BORDER_RADIUS, borderWidth: 1, borderTopWidth: 1, borderColor: "rgba(0, 0, 0, 0.08)" };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_MOBILE_NAVIGATOR_X);
@@ -42,7 +42,7 @@ export default noop.memo(function LaunchPadPullTab(gestureState) {
   const tmp = closure_14();
   let tmp4 = useWindowDimensionsSharedValueDefault();
   const tmp5 = useLaunchPadPullTabMinimizedDefault({ launchPadSharedState, launchPadPullTabState });
-  items = [closure_17, tmp5, gestureState.gestureState, c8, require("module_1660").interpolate, launchPadSharedState, tmp4, launchPadPullTabState, c5, require("module_1660").interpolateColor, c4, tmp.pullTabClosed.backgroundColor, tmp.pullTabOpened.backgroundColor, require("spring/spring").withSpring, c11];
+  items = [closure_17, tmp5, gestureState.gestureState, c8, require("module_1661").interpolate, launchPadSharedState, tmp4, launchPadPullTabState, c5, require("module_1661").interpolateColor, c4, tmp.pullTabClosed.backgroundColor, tmp.pullTabOpened.backgroundColor, require("spring/spring").withSpring, c11];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -134,12 +134,12 @@ export default noop.memo(function LaunchPadPullTab(gestureState) {
   LaunchPadPullTabTsx3.__closure = items1;
   LaunchPadPullTabTsx3.__workletHash = 9280703221520;
   LaunchPadPullTabTsx3.__initData = tmp8;
-  const animatedStyle = require("module_1660").useAnimatedStyle(LaunchPadPullTabTsx3);
-  const obj = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(LaunchPadPullTabTsx3);
+  const obj = require("module_1661");
   const tmp7 = c4;
   const tmp24 = useAnimatedKeyboardHeightDefault();
-  const sharedValue = require("module_1660").useSharedValue(undefined);
-  const tmp6Result = require("module_1660");
+  const sharedValue = require("module_1661").useSharedValue(undefined);
+  const tmp6Result = require("module_1661");
   let items2 = [closure_15, tmp24];
   _require = undefined;
   [tmp26, tmp27] = items2;
@@ -232,7 +232,7 @@ export default noop.memo(function LaunchPadPullTab(gestureState) {
   LaunchPadPullTabTsx2.__closure = items5;
   LaunchPadPullTabTsx2.__workletHash = 14150743699512;
   LaunchPadPullTabTsx2.__initData = tmp28;
-  const animatedReaction = require("module_1660").useAnimatedReaction(LaunchPadPullTabTsx1, LaunchPadPullTabTsx2);
+  const animatedReaction = require("module_1661").useAnimatedReaction(LaunchPadPullTabTsx1, LaunchPadPullTabTsx2);
   const obj2 = { style: null, children: null };
   const items6 = [tmp.pullTab, animatedStyle];
   obj2.style = items6;
@@ -247,5 +247,5 @@ export default noop.memo(function LaunchPadPullTab(gestureState) {
   obj3.onPress = showLaunchPadDefault;
   obj3.children = jsx(require("ChannelListMagnifyingGlassIcon").ChannelListMagnifyingGlassIcon, { size: "xs" });
   obj2.children = <c3 accessibilityRole="button" accessibilityLabel={null} hitSlop={null} style={null} onTouchStart={null} onPress={null}>{null}</c3>;
-  return jsx(_modDef1660.View, { style: null, children: null });
+  return jsx(_modDef1661.View, { style: null, children: null });
 });

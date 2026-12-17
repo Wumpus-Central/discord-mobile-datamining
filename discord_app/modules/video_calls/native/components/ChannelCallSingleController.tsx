@@ -1,15 +1,15 @@
-// === Module 14628: ChannelCallSingleController ===
+// === Module 14663: ChannelCallSingleController ===
 
-// Module 14628 (ChannelCallSingleController)
+// Module 14663 (ChannelCallSingleController)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ParticipantTypes = fn(5513).ParticipantTypes;
+const ParticipantTypes = fn(5519).ParticipantTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/components/ChannelCallSingleController.tsx");
@@ -32,13 +32,13 @@ export function ChannelCallSingleController(selectedParticipant) {
       return null;
     } else {
       let tmp18 = channel;
-      tmp18 = tmp18(selectedParticipant.user.id === tmp15 ? 14629 : 14631);
+      tmp18 = tmp18(selectedParticipant.user.id === tmp15 ? 14664 : 14666);
       let obj2 = { participant: selectedParticipant, channel };
       <tmp18 participant={selectedParticipant} channel={channel} />;
     }
   } else if (ParticipantTypes.USER === type) {
     let obj = { participant: selectedParticipant, channel };
-    return jsx(channel(14632), { participant: selectedParticipant, channel });
+    return jsx(channel(14667), { participant: selectedParticipant, channel });
   } else if (ParticipantTypes.HIDDEN_STREAM === type) {
     return null;
   } else if (ParticipantTypes.ACTIVITY === type) {

@@ -1,9 +1,9 @@
-// === Module 21043: useCreatorMonetizationEligibilityItems ===
+// === Module 21087: useCreatorMonetizationEligibilityItems ===
 
-// Module 21043 (useCreatorMonetizationEligibilityItems)
+// Module 21087 (useCreatorMonetizationEligibilityItems)
 import util from "util" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import formatDurationFromDaysDefault from "formatDurationFromDays" /* 21046 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import formatDurationFromDaysDefault from "formatDurationFromDays" /* 21090 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
           tmp13();
         }
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp16) {
         c2 = tmp;
         throw tmp16;
@@ -135,8 +135,8 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
       let handleContactSupportClick;
       if (!noRecentViolations) {
         handleContactSupportClick = function handleContactSupportClick() {
-          const tmp = onEligibilityBecameStale(6015);
-          return tmp(onEligibilityBecameStale(2196).getSubmitRequestURL());
+          const tmp = onEligibilityBecameStale(6030);
+          return tmp(onEligibilityBecameStale(2197).getSubmitRequestURL());
         };
       }
       obj2.actionHandler = handleContactSupportClick;

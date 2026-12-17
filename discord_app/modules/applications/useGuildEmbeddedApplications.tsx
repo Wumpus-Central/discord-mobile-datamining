@@ -1,11 +1,11 @@
-// === Module 9294: useGuildEmbeddedApplications ===
+// === Module 9304: useGuildEmbeddedApplications ===
 
-// Module 9294 (useGuildEmbeddedApplications)
+// Module 9304 (useGuildEmbeddedApplications)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7753 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 
 const require = fn;
 const initialize = fn(504);
@@ -42,7 +42,7 @@ let closure_3 = asyncGeneratorStep(async (arg0, arg1, arg2) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -70,7 +70,7 @@ let closure_3 = asyncGeneratorStep(async (arg0, arg1, arg2) => {
         return obj;
       }
       c3 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     } catch (tmp11) {
       c3 = tmp;
       throw tmp11;

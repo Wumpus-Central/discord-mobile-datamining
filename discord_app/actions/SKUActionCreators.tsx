@@ -1,16 +1,16 @@
-// === Module 10388: SKUActionCreators ===
+// === Module 10398: SKUActionCreators ===
 
-// Module 10388 (SKUActionCreators)
+// Module 10398 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import BillingUtils from "BillingUtils" /* 5126 */;
-import StoreUtils from "StoreUtils" /* 6061 */;
-import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6081 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
-import TestModeUtils from "TestModeUtils" /* 10389 */;
+import BillingUtils from "BillingUtils" /* 5131 */;
+import StoreUtils from "StoreUtils" /* 6076 */;
+import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6096 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8481 */;
+import TestModeUtils from "TestModeUtils" /* 10399 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8815 */;
-import SKUStore from "SKUStore" /* 6699 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8825 */;
+import SKUStore from "SKUStore" /* 6714 */;
 
 require = fn;
 let closure_8 = async function _fetchSKU() {
@@ -28,7 +28,7 @@ let closure_8 = async function _fetchSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ let closure_9 = async function _fetchPublicSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -194,7 +194,7 @@ let closure_10 = async function _fetchPublishedSKU(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -302,7 +302,7 @@ let closure_11 = async function _fetchTestSKUsForApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -328,7 +328,7 @@ let closure_11 = async function _fetchTestSKUsForApplication(arg0) {
           let body;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -387,7 +387,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -416,7 +416,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -511,7 +511,7 @@ let closure_13 = async function _grantChannelBranchEntitlement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -596,7 +596,7 @@ let closure_15 = async function _orderSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -689,7 +689,7 @@ let closure_16 = async function _purchaseSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -930,7 +930,7 @@ let closure_18 = async function _resendPaymentVerificationEmail() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

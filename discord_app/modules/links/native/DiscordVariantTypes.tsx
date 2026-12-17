@@ -1,6 +1,6 @@
-// === Module 18876: DiscordVariantTypes ===
+// === Module 18917: DiscordVariantTypes ===
 
-// Module 18876 (DiscordVariantTypes)
+// Module 18917 (DiscordVariantTypes)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

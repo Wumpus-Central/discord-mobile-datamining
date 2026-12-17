@@ -1,9 +1,9 @@
-// === Module 7961: conjureManagedCopyConnection ===
+// === Module 7977: conjureManagedCopyConnection ===
 
-// Module 7961 (conjureManagedCopyConnection)
+// Module 7977 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7943 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7908 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7959 */;
 
 const require = globalThis.__r;
 

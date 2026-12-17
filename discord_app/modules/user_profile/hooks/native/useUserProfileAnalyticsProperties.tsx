@@ -1,9 +1,9 @@
-// === Module 15850: useUserProfileAnalyticsProperties ===
+// === Module 15888: useUserProfileAnalyticsProperties ===
 
-// Module 15850 (useUserProfileAnalyticsProperties)
+// Module 15888 (useUserProfileAnalyticsProperties)
 import noop from "module_19" /* 19 */;
 
-const UserProfileAnalyticsTypes = fn(8866).UserProfileAnalyticsTypes;
+const UserProfileAnalyticsTypes = fn(8876).UserProfileAnalyticsTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/hooks/native/useUserProfileAnalyticsProperties.tsx");
 

@@ -37,16 +37,25 @@ function transitionTo(CHANNELResult, source) {
     const merged = Object.assign(source);
     const _HermesInternal3 = HermesInternal;
     logger.log("transitionTo - Transitioning to " + CHANNELResult);
+    source = undefined;
     if (source != null) {
       source = source.source;
     }
+    sourceLocationStack = undefined;
     if (source != null) {
       sourceLocationStack = source.sourceLocationStack;
     }
+    let tmp26Result;
+    if (global != null) {
+      tmp26Result = tmp26(obj, _extends.location.pathname);
+    }
+    if (tmp26Result == null) {
+      tmp26Result = obj;
+    }
     const _location2 = _extends.location;
-    let tmp24 = _location2.pathname === obj.pathname;
-    if (tmp24) {
-      const search = obj.search;
+    let tmp29 = _location2.pathname === tmp26Result.pathname;
+    if (tmp29) {
+      const search = tmp26Result.search;
       let str9 = "";
       if (null != search) {
         str9 = "";
@@ -61,10 +70,10 @@ function transitionTo(CHANNELResult, source) {
           }
         }
       }
-      tmp24 = _location2.search === str9;
+      tmp29 = _location2.search === str9;
     }
-    if (tmp24) {
-      const hash = obj.hash;
+    if (tmp29) {
+      const hash = tmp26Result.hash;
       let str12 = "";
       if (null != hash) {
         str12 = "";
@@ -79,15 +88,19 @@ function transitionTo(CHANNELResult, source) {
           }
         }
       }
-      tmp24 = _location2.hash === str12;
+      tmp29 = _location2.hash === str12;
     }
-    if (tmp24) {
-      const replaced = _extends.replace(obj);
-      c3 = source;
-    } else if (null != source) {
-      _extends.push(obj);
+    if (tmp29) {
+      const replaced = _extends.replace(tmp26Result);
+    } else {
+      if (tmp26Result !== obj) {
+        _extends.push(tmp26Result);
+      } else if (null != source) {
+        _extends.push(obj);
+      }
+      _extends.push(CHANNELResult);
     }
-    _extends.push(CHANNELResult);
+    c3 = source;
   }
 }
 ({ Routes: hasOwnProperty, PageAnalyticsLocations: closure_6, ComponentActions: metroImportDefault } = Constants);
@@ -96,9 +109,9 @@ const items = [Constants.RelativeMarketingURLs.DEVELOPER_PORTAL];
 const set = new Set();
 let _extends = _extends_mod;
 _extends = _extends.createMemoryHistory();
-let closure_11 = _extends.listen((arg0, arg1) => {
+let closure_12 = _extends.listen((arg0, arg1) => {
   if ("REPLACE" !== arg1) {
-    closure_11();
+    closure_12();
   }
 });
 const result = size.fileFinishedImporting("modules/routing/router_utils.tsx");
@@ -113,6 +126,9 @@ export function addNavigationBlocker(arg0) {
 export function shouldNavigate() {
   const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
   return !ComponentDispatch.hasSubscribers(constants2.MODAL_CLOSE);
+}
+export function setChannelRouteRewriter(arg0) {
+  global = arg0;
 }
 export { transitionTo };
 export function transitionToGuild(guildId, channelId, messageId, source) {

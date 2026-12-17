@@ -1,22 +1,22 @@
-// === Module 19997: SearchNavigatorScreen ===
+// === Module 20028: SearchNavigatorScreen ===
 
-// Module 19997 (SearchNavigatorScreen)
+// Module 20028 (SearchNavigatorScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5486 */;
-import Pressables from "Pressables" /* 6936 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6959 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
-import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19715 */;
-import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19724 */;
-import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 19998 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5492 */;
+import Pressables from "Pressables" /* 6951 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6974 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10710 */;
+import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19746 */;
+import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19755 */;
+import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 20029 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, tabs: null, back: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.tabs = { flex: 1, marginTop: nativeDefault.space.PX_16 };
@@ -31,10 +31,10 @@ export default function SearchNavigatorScreen(navigation) {
   const searchContext = navigation.route.params.searchContext;
   const tmp = closure_8();
   importDefault = tmp;
-  const searchSuggestionsGesture = navigation(19713).useSearchSuggestionsGesture(searchContext);
+  const searchSuggestionsGesture = navigation(19744).useSearchSuggestionsGesture(searchContext);
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
   items = [navigation.goBack, tmp.back];
-  let obj = navigation(19713);
+  let obj = navigation(19744);
   let obj2 = { children: null };
   const memo = noop.useMemo(() => {
     const obj = { children: null };
@@ -57,8 +57,8 @@ export default function SearchNavigatorScreen(navigation) {
   items3[1] = closure_5(View, { style: tmp.tabs, children: closure_5(SearchScreenLayoutDefault, { searchContext, width: useBaseAppContainerDimensionsDefault().width }) });
   obj5.children = items3;
   obj4.children = closure_6(View, obj5);
-  obj3.children = closure_5(navigation(18850).NonCollapsableGestureDetector, obj4);
-  items1[1] = closure_5(navigation(19713).SearchSuggestionsProvider, obj3);
+  obj3.children = closure_5(navigation(18891).NonCollapsableGestureDetector, obj4);
+  items1[1] = closure_5(navigation(19744).SearchSuggestionsProvider, obj3);
   obj2.children = items1;
   return closure_6(closure_7, obj2);
 };

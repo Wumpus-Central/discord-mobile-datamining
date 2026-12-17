@@ -1,16 +1,16 @@
-// === Module 16028: useProfileNewContent ===
+// === Module 16067: useProfileNewContent ===
 
-// Module 16028 (useProfileNewContent)
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7931 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7932 */;
-import WishlistStore from "WishlistStore" /* 8873 */;
-import UserStore from "UserStore" /* 1390 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
+// Module 16067 (useProfileNewContent)
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7947 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7948 */;
+import WishlistStore from "WishlistStore" /* 8883 */;
+import UserStore from "UserStore" /* 1391 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = { hasNewWishlistItems: false, newWishlistItemCount: 0, shouldLogExposure: false };
+let closure_6 = { hasNewWishlistItems: false, newWishlistItemCount: 0, shouldLogExposure: false, hasNewWidgets: false, shouldLogWidgetExposure: false };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useProfileNewContent.tsx");
 
@@ -23,10 +23,12 @@ export default function useProfileNewContent(id) {
   const isItemShown = obj.isItemShown;
   let profileReadStateConfigPeek;
   profileReadStateConfigPeek = require("ProfileReadStateExperiment").useProfileReadStateConfigPeek();
-  const tmp2 = isItemShown(profileReadStateConfigPeek[4])(id);
-  let wishlist = tmp2;
-  let obj2 = require("ProfileReadStateExperiment");
-  items = [UserProfileStore, UserStore];
+  const obj2 = require("ProfileReadStateExperiment");
+  const profileWidgetReadStateConfigPeek = require("ProfileWidgetReadStateExperiment").useProfileWidgetReadStateConfigPeek();
+  const tmp3 = isItemShown(profileReadStateConfigPeek[5])(id);
+  let currentUser = tmp3;
+  const obj3 = require("ProfileWidgetReadStateExperiment");
+  items = [UserProfileStore, currentUser];
   let items1 = [id, profileReadStateConfigPeek];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
     if (null != profileReadStateConfigPeek) {
@@ -52,30 +54,32 @@ export default function useProfileNewContent(id) {
     }
     return null;
   }, items1);
-  const obj3 = require("initialize");
+  const obj4 = require("initialize");
   const fetchWishlist = require("useWishlistHooks").useFetchWishlist({ wishlistId: stateFromStores, userId: id.id });
-  const obj4 = require("useWishlistHooks");
-  const obj5 = { wishlistId: stateFromStores, userId: id.id };
-  const items2 = [UserProfileStore, UserStore, wishlist];
-  const items3 = [id, profileReadStateConfigPeek, tmp2, isItemShown];
+  const obj5 = require("useWishlistHooks");
+  const obj6 = { wishlistId: stateFromStores, userId: id.id };
+  const items2 = [UserProfileStore, currentUser, profileWidgetReadStateConfigPeek];
+  const items3 = [id, profileReadStateConfigPeek, profileWidgetReadStateConfigPeek, tmp3, isItemShown];
   return require("initialize").useStateFromStoresObject(items2, () => {
-    if (null != profileReadStateConfigPeek) {
-      currentUser = currentUser.getCurrentUser();
-      id = undefined;
-      if (currentUser != null) {
-        id = currentUser.id;
-      }
-      if (profileReadStateSectionAckedAt.id !== id) {
-        profileReadStateSectionAckedAt = profileReadStateSectionAckedAt.getProfileReadStateSectionAckedAt(tmp7.id, id(profileReadStateConfigPeek[6]).ProfileReadStateSection.WISHLIST);
-        if (null == profileReadStateSectionAckedAt) {
-          return closure_1_6;
-        } else {
+    currentUser = currentUser.getCurrentUser();
+    id = undefined;
+    if (currentUser != null) {
+      id = currentUser.id;
+    }
+    if (profileReadStateSectionAckedAt.id === id) {
+      return closure_1_6;
+    } else {
+      profileReadStateSectionAckedAt = profileReadStateSectionAckedAt.getProfileReadStateSectionAckedAt(tmp.id, id(profileReadStateConfigPeek[7]).ProfileReadStateSection.WISHLIST);
+      let num = 0;
+      if (null != profileReadStateConfigPeek) {
+        num = 0;
+        if (null != profileReadStateSectionAckedAt) {
           let firstWishlistId = null;
-          if (wishlist) {
-            firstWishlistId = obj2.getFirstWishlistId(tmp7.id);
+          if (currentUser) {
+            firstWishlistId = obj3.getFirstWishlistId(tmp.id);
           }
           if (null != firstWishlistId) {
-            wishlist = wishlist.getWishlist(firstWishlistId);
+            const wishlist = profileWidgetReadStateConfigPeek.getWishlist(firstWishlistId);
             items = undefined;
             if (wishlist != null) {
               items = wishlist.items;
@@ -87,7 +91,7 @@ export default function useProfileNewContent(id) {
           } else {
             items1 = [];
           }
-          const length = items1.filter((addedAt) => {
+          items1.filter((addedAt) => {
             let flag;
             if (isItemShown != null) {
               flag = isItemShown(addedAt);
@@ -100,16 +104,26 @@ export default function useProfileNewContent(id) {
             }
             return flag;
           }).length;
-          let enabled = tmp.enabled;
-          if (enabled) {
-            enabled = length > 0;
-          }
-          let obj = { hasNewWishlistItems: enabled, newWishlistItemCount: length, shouldLogExposure: length > 0 };
-          return obj;
         }
-        obj2 = profileReadStateSectionAckedAt;
       }
+      let num2 = 0;
+      if (null != profileWidgetReadStateConfigPeek) {
+        const widgets = obj3.getWidgets(tmp.id);
+        num2 = tmp14(profileReadStateConfigPeek[8]).getNewWidgets(widgets, obj3.getProfileReadStateSectionAckedAt(tmp.id, tmp14(profileReadStateConfigPeek[7]).ProfileReadStateSection.WIDGETS)).length;
+        const tmp14Result = tmp14(profileReadStateConfigPeek[8]);
+      }
+      let enabled;
+      if (profileReadStateConfigPeek != null) {
+        enabled = profileReadStateConfigPeek.enabled;
+      }
+      let obj = { hasNewWishlistItems: true === enabled && num > 0, newWishlistItemCount: num, shouldLogExposure: num > 0, hasNewWidgets: null, shouldLogWidgetExposure: null };
+      let enabled1;
+      if (profileWidgetReadStateConfigPeek != null) {
+        enabled1 = profileWidgetReadStateConfigPeek.enabled;
+      }
+      obj.hasNewWidgets = true === enabled1 && num2 > 0;
+      obj.shouldLogWidgetExposure = num2 > 0;
+      return obj;
     }
-    return closure_1_6;
   }, items3);
 };

@@ -1,9 +1,9 @@
-// === Module 11262: NatureIcon ===
+// === Module 11272: NatureIcon ===
 
-// Module 11262 (NatureIcon)
+// Module 11272 (NatureIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod11263 from "module_11263" /* 11263 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod11273 from "module_11273" /* 11273 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function NatureIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11263, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11273, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

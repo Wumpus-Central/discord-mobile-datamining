@@ -1,6 +1,6 @@
-// === Module 9023: getMessageThumbnailRange ===
+// === Module 9033: getMessageThumbnailRange ===
 
-// Module 9023 (getMessageThumbnailRange)
+// Module 9033 (getMessageThumbnailRange)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/getMessageThumbnailRange.tsx");

@@ -1,12 +1,12 @@
-// === Module 14904: MediaViewerItemPresenter ===
+// === Module 14943: MediaViewerItemPresenter ===
 
-// Module 14904 (MediaViewerItemPresenter)
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14884 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14901 */;
-import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14906 */;
+// Module 14943 (MediaViewerItemPresenter)
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14923 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14940 */;
+import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14945 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1660 = tmp5(1660);
+const _modDef1661 = tmp5(1661);
 require = fn;
 function MediaViewerItemPresenter(windowHeight) {
   ({ source, originLayout, renderMedia, windowWidth } = windowHeight);
@@ -103,7 +103,7 @@ function MediaViewerItemPresenter(windowHeight) {
   }
   const obj3 = require("useStateFromSharedValue");
   const obj4 = noop;
-  let items2 = [c9, entranceAnimationDriver, require("module_1660").interpolate, require("module_1660").Extrapolation.CLAMP, height2, height, width2, width, diff1, diff, c8, num3];
+  let items2 = [c9, entranceAnimationDriver, require("module_1661").interpolate, require("module_1661").Extrapolation.CLAMP, height2, height, width2, width, diff1, diff, c8, num3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -155,7 +155,7 @@ function MediaViewerItemPresenter(windowHeight) {
   MediaViewerItemPresenterTsx1.__workletHash = 9631865854156;
   MediaViewerItemPresenterTsx1.__initData = tmp22;
   let items4 = [windowWidth, windowHeight, width, height];
-  const animatedStyle = require("module_1660").useAnimatedStyle(MediaViewerItemPresenterTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(MediaViewerItemPresenterTsx1);
   const memo = obj4.useMemo(() => {
     const obj = { container: null, child: null, presenter: { position: "relative", overflow: "hidden", opacity: 1 } };
     const size = { width, height, alignItems: "center", justifyContent: "center" };
@@ -169,7 +169,7 @@ function MediaViewerItemPresenter(windowHeight) {
   const obj10 = { style: null, children: items1 };
   let items5 = [memo.presenter, animatedStyle];
   obj10.style = items5;
-  obj9.children = jsx(_modDef1660.View, { style: null, children: items1 });
+  obj9.children = jsx(_modDef1661.View, { style: null, children: items1 });
   obj8.children = <c4 style={memo.child}>{null}</c4>;
   return <c4 style={memo.container}>{null}</c4>;
 }
@@ -180,7 +180,7 @@ let closure_7 = { platformStyles: { position: "absolute", width: "100%", height:
 const PlatformUtils = fn(1382);
 if (PlatformUtils.isAndroid()) {
   const _parseInt = parseInt;
-  obj2 = fn(5267);
+  obj2 = fn(5272);
 }
 let closure_9 = { code: "(function MediaViewerItemPresenterTsx1(){let[entranceAnimationDriver,interpolate,workletExtrapolationClamp,startHeight,sourceHeight,startWidth,sourceWidth,startTranslateY,startTranslateX,BORDER_RADIUS_END,startScale]=this.__closure;const entranceValue=entranceAnimationDriver.get();function interpolateProxy(from,to){return interpolate(entranceValue,from,to,workletExtrapolationClamp);}return{height:interpolateProxy([0,1],[startHeight,sourceHeight]),width:interpolateProxy([0,1],[startWidth,sourceWidth]),top:interpolateProxy([0,1],[startTranslateY,0]),left:interpolateProxy([0,1],[startTranslateX,0]),borderRadius:interpolateProxy([0,0.25],[16,BORDER_RADIUS_END]),transform:[{scale:interpolateProxy([0,1],[startScale,1])}]};})" };
 let size = fn(2);

@@ -1,11 +1,11 @@
-// === Module 11016: conjureDMAppChannel ===
+// === Module 11026: conjureDMAppChannel ===
 
-// Module 11016 (conjureDMAppChannel)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5696 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+// Module 11026 (conjureDMAppChannel)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5711 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7994 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -57,7 +57,7 @@ export function useDMAppChannelApplicationId(stateFromStores) {
     if (tmpResult.hasApplicationFlag(data, constants.DM_OPENS_ACTIVITY)) {
       id = data.id;
     }
-    tmpResult = tmp(7978);
+    tmpResult = tmp(7994);
   }
   return id;
 }

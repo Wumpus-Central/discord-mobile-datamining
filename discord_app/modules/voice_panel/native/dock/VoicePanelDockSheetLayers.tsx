@@ -1,25 +1,25 @@
-// === Module 20273: VoicePanelDockSheetLayers ===
+// === Module 20302: VoicePanelDockSheetLayers ===
 
-// Module 20273 (VoicePanelDockSheetLayers)
+// Module 20302 (VoicePanelDockSheetLayers)
 import native from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import Portal from "Portal" /* 5903 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8998 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18933 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20274 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import Portal from "Portal" /* 5919 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9008 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 15981 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20303 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const VoicePanelDockSlotStore = fn(13538);
+const VoicePanelDockSlotStore = fn(13604);
 ({ VoicePanelDockHiddenContext: hasOwnProperty, useShareVoicePanelDockState: closure_6 } = VoicePanelDockSlotStore);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { dockSheetLayers: null, dockSurfaceClip: null, dockSurfaceShadow: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -60,7 +60,7 @@ export default function VoicePanelDockSheetLayers(wrapperTransformStyles) {
   VoicePanelDockSheetLayersTsx1.__closure = items1;
   VoicePanelDockSheetLayersTsx1.__workletHash = 3684693226456;
   VoicePanelDockSheetLayersTsx1.__initData = tmp7;
-  const animatedStyle = _mod1660.useAnimatedStyle(VoicePanelDockSheetLayersTsx1);
+  const animatedStyle = _mod1661.useAnimatedStyle(VoicePanelDockSheetLayersTsx1);
   const tmpResult = useDockBoxShadowDefault;
   const tmp13 = useStateFromSharedValueDefault(isDockInLayout);
   const tmpResultResult = useDockBoxShadowDefault(native.Shadow.SHADOW_TOP_HIGH);
@@ -87,7 +87,7 @@ export default function VoicePanelDockSheetLayers(wrapperTransformStyles) {
   VoicePanelDockSheetLayersTsx2.__closure = items3;
   VoicePanelDockSheetLayersTsx2.__workletHash = 4900754012109;
   VoicePanelDockSheetLayersTsx2.__initData = tmp14;
-  const animatedStyle1 = _mod1660.useAnimatedStyle(VoicePanelDockSheetLayersTsx2);
+  const animatedStyle1 = _mod1661.useAnimatedStyle(VoicePanelDockSheetLayersTsx2);
   let obj2 = { style: null, accessibilityElementsHidden: tmp13, importantForAccessibility: null, children: null };
   const items4 = [tmp4.dockSheetLayers, animatedStyle1];
   obj2.style = items4;
@@ -101,19 +101,19 @@ export default function VoicePanelDockSheetLayers(wrapperTransformStyles) {
   const obj5 = { style: null, pointerEvents: "none" };
   const items5 = [tmp4.dockSurfaceShadow, { boxShadow: tmpResultResult }, wrapperSurfaceLayerStyles];
   obj5.style = items5;
-  const items6 = [metroImportDefault(_modDef1660.View, obj5), ];
+  const items6 = [metroImportDefault(_modDef1661.View, obj5), ];
   const obj6 = { style: null, layout: voicePanelLayoutTransitionDefault, children: null };
   const items7 = [tmp4.dockSurfaceClip, wrapperSurfaceStyles];
   obj6.style = items7;
-  const tmp6Result = _mod1660;
-  obj6.children = metroImportDefault(_modDef1660.View, { style: animatedStyle, onLayout: handleDockSheetLayout, children: metroImportDefault(redux.Provider, { value: tmp13, children }) });
-  items6[1] = metroImportDefault(_modDef1660.View, obj6);
+  const tmp6Result = _mod1661;
+  obj6.children = metroImportDefault(_modDef1661.View, { style: animatedStyle, onLayout: handleDockSheetLayout, children: metroImportDefault(redux.Provider, { value: tmp13, children }) });
+  items6[1] = metroImportDefault(_modDef1661.View, obj6);
   obj4.children = items6;
-  obj2.children = React5(_modDef1660.View, obj4);
-  const items8 = [metroImportDefault(_modDef1660.View, obj2), ];
+  obj2.children = React5(_modDef1661.View, obj4);
+  const items8 = [metroImportDefault(_modDef1661.View, obj2), ];
   const obj8 = { style: tmp4.dockSheetLayers, pointerEvents: "box-none", children: null };
   const obj7 = { style: animatedStyle, onLayout: handleDockSheetLayout, children: metroImportDefault(redux.Provider, { value: tmp13, children }) };
-  obj8.children = metroImportDefault(_modDef1660.View, { ref: dockPTTMeasureHostRef, style: wrapperTransformStyles, pointerEvents: "box-none", collapsable: false, children: metroImportDefault(Portal.PortalHost, { name: dockPTTPortalHostName }) });
+  obj8.children = metroImportDefault(_modDef1661.View, { ref: dockPTTMeasureHostRef, style: wrapperTransformStyles, pointerEvents: "box-none", collapsable: false, children: metroImportDefault(Portal.PortalHost, { name: dockPTTPortalHostName }) });
   items8[1] = metroImportDefault(React4, obj8);
   obj3.children = items8;
   return React5(React6, obj3);

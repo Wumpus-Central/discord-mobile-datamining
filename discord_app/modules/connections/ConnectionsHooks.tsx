@@ -1,20 +1,20 @@
-// === Module 9866: ConnectionsHooks ===
+// === Module 9876: ConnectionsHooks ===
 
-// Module 9866 (ConnectionsHooks)
+// Module 9876 (ConnectionsHooks)
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformsDefault from "Platforms" /* 7548 */;
+import PlatformsDefault from "Platforms" /* 7563 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
-import UserStore from "UserStore" /* 1390 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const Constants = fn(1071);
 ({ ACTIVITY_PLATFORM_TYPES: metroImportDefault, PlatformTypes } = Constants);
-const KeyboardKeysUpdated = fn(9867).KeyboardKeysUpdated;
+const KeyboardKeysUpdated = fn(9877).KeyboardKeysUpdated;
 let closure_10 = { [PlatformTypes.INSTAGRAM]: ["1036753656588017764"] };
 let items = [PlatformTypes.INSTAGRAM, new Date(2023, 1, 18).getTime()];
 let items1 = [items];
@@ -134,7 +134,7 @@ export function useEmptyStatePlatforms() {
   closure_129_0 = false;
   items = [UserStore];
   closure_129_1 = fn(504).useStateFromStores(items, () => currentUser.getCurrentUser());
-  const PlayStationVoiceExperiment = fn(9869).PlayStationVoiceExperiment;
+  const PlayStationVoiceExperiment = fn(9879).PlayStationVoiceExperiment;
   closure_129_2 = PlayStationVoiceExperiment.useConfig({ location: "f2f7ef_1" }).allowPlayStationStaging;
   fn = (dependencyMap) => {
     if (dependencyMap.type === PlatformTypes.PLAYSTATION_STAGING) {

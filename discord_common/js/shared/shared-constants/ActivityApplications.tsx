@@ -1,6 +1,6 @@
-// === Module 2155: ActivityApplications ===
+// === Module 2156: ActivityApplications ===
 
-// Module 2155 (ActivityApplications)
+// Module 2156 (ActivityApplications)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ActivityApplications.tsx");

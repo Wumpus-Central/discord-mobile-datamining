@@ -1,11 +1,11 @@
-// === Module 5689: VideoBackgroundUtils ===
+// === Module 5705: VideoBackgroundUtils ===
 
-// Module 5689 (VideoBackgroundUtils)
+// Module 5705 (VideoBackgroundUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 
 require = fn;
 function isAnimatedBackgroundOption(type) {
@@ -92,7 +92,7 @@ function getEffectDetailAnalyticsName(lastUsedVideoBackgroundOption) {
   }
   return str;
 }
-const VideoBackgroundConstants = fn(5685);
+const VideoBackgroundConstants = fn(5701);
 ({ DefaultVideoBackground: hasOwnProperty, VideoFilterType: closure_6, ANIMATED_DEFAULT_VIDEO_BACKGROUNDS: metroImportDefault } = VideoBackgroundConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -165,7 +165,7 @@ export function trackBackgroundOptionDeleted(type) {
 }
 export function getVideoBackgroundProtoFromOption(type) {
   if (null == type) {
-    let obj = { oneofKind: "fileBytes" };
+    let obj = { oneofKind: "isArray" };
   } else {
     let tmp = null != type && typeof type === "object";
     if (tmp) {

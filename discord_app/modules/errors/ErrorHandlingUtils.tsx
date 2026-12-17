@@ -1,6 +1,6 @@
-// === Module 8478: ErrorHandlingUtils ===
+// === Module 8488: ErrorHandlingUtils ===
 
-// Module 8478 (ErrorHandlingUtils)
+// Module 8488 (ErrorHandlingUtils)
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import size from "module_2" /* 2 */;

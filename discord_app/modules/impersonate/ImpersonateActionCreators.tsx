@@ -1,19 +1,19 @@
-// === Module 6735: ImpersonateActionCreators ===
+// === Module 6750: ImpersonateActionCreators ===
 
-// Module 6735 (ImpersonateActionCreators)
+// Module 6750 (ImpersonateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 5222 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import ImpersonateStore from "ImpersonateStore" /* 5216 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 5227 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import ImpersonateStore from "ImpersonateStore" /* 5221 */;
 
 require = fn;
 function updateImpersonating(guildId, type) {
@@ -47,7 +47,7 @@ function updateImpersonating(guildId, type) {
 }
 const Constants = fn(1071);
 ({ Permissions: closure_11, Routes: closure_12, AnalyticEvents: map1 } = Constants);
-const isStaticChannelRoute = fn(5168).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5173).isStaticChannelRoute;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/impersonate/ImpersonateActionCreators.tsx");
 

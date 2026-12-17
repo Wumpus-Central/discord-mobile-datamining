@@ -1,26 +1,26 @@
-// === Module 6055: parseURL ===
+// === Module 6070: parseURL ===
 
-// Module 6055 (parseURL)
+// Module 6070 (parseURL)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import FingerprintUtils from "FingerprintUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import UrlDefault from "Url" /* 1385 */;
-import _modDef1494 from "module_1494" /* 1494 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
-import _modDef2075 from "module_2075" /* 2075 */;
-import LinkUtils from "LinkUtils" /* 5875 */;
-import findCodedLinks from "findCodedLinks" /* 5928 */;
-import CodedLink from "CodedLink" /* 5932 */;
-import Authorize from "Authorize" /* 5945 */;
-import conjureProjectLink from "conjureProjectLink" /* 5953 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6058 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6059 */;
-import QRLoginUtils from "QRLoginUtils" /* 6086 */;
-import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 6087 */;
-import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 6088 */;
-import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 6089 */;
+import _modDef1495 from "module_1495" /* 1495 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
+import _modDef2076 from "module_2076" /* 2076 */;
+import LinkUtils from "LinkUtils" /* 5891 */;
+import findCodedLinks from "findCodedLinks" /* 5944 */;
+import CodedLink from "CodedLink" /* 5948 */;
+import Authorize from "Authorize" /* 5961 */;
+import conjureProjectLink from "conjureProjectLink" /* 5969 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6073 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6074 */;
+import QRLoginUtils from "QRLoginUtils" /* 6101 */;
+import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 6102 */;
+import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 6103 */;
+import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 6104 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -28,7 +28,7 @@ function parseQuery(arg0) {
   try {
     const _Object = Object;
     const _Object2 = Object;
-    const entries = Object.entries(_modDef1494.parse(arg0));
+    const entries = Object.entries(_modDef1495.parse(arg0));
     return Object.fromEntries(entries.map((item) => {
       [tmp, tmp2] = item;
       items = [tmp, ];
@@ -47,9 +47,9 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, GuildSettingsSections: hasOwnProperty, GuildSettingsSubsections: closure_6, LinkingTypes: metroImportDefault } = Constants);
 const CollectiblesShopConstants = fn(1073);
 ({ CollectibleShopTab: closure_8, CollectiblesMobileShopScreen: closure_9 } = CollectiblesShopConstants);
-const CONVERSATION_QUERY_PARAM = fn(5876).CONVERSATION_QUERY_PARAM;
-const UPDATE_CONFIG = fn(6056).UPDATE_CONFIG;
-const PaymentConstants = fn(6057);
+const CONVERSATION_QUERY_PARAM = fn(5892).CONVERSATION_QUERY_PARAM;
+const UPDATE_CONFIG = fn(6071).UPDATE_CONFIG;
+const PaymentConstants = fn(6072);
 ({ MobileWebRedirectCheckoutDeepLinkActions: closure_12, MobileWebRedirectCheckoutDeepLinkQueryKeys: map1 } = PaymentConstants);
 const re14 = /feature\/([\w-]+)/;
 const re15 = /feature\/boost\/([0-9]+)/;
@@ -75,7 +75,7 @@ export default function parseURL(ctaLink) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const sanitizeUrlResult = _modDef2075.sanitizeUrl(ctaLink);
+  const sanitizeUrlResult = _modDef2076.sanitizeUrl(ctaLink);
   if (null == sanitizeUrlResult) {
     const obj3 = { payload: null };
     const obj4 = { type: metroImportDefault.NONE };
@@ -299,7 +299,7 @@ export default function parseURL(ctaLink) {
                 if (query == null) {
                   str5 = "";
                 }
-                let ad_creative_ids = _modDef1494.parse(str5).ad_creative_ids;
+                let ad_creative_ids = _modDef1495.parse(str5).ad_creative_ids;
                 if (ad_creative_ids == null) {
                   ad_creative_ids = [];
                 }
@@ -311,14 +311,14 @@ export default function parseURL(ctaLink) {
                   obj41.payload = obj43;
                   return obj41;
                 }
-                const tmpResult13 = _modDef1494;
+                const tmpResult13 = _modDef1495;
               }
               if (null != pathname.match(re27)) {
                 let str27 = query;
                 if (query == null) {
                   str27 = "";
                 }
-                let ad_creative_ids1 = _modDef1494.parse(str27).ad_creative_ids;
+                let ad_creative_ids1 = _modDef1495.parse(str27).ad_creative_ids;
                 if (ad_creative_ids1 == null) {
                   ad_creative_ids1 = [];
                 }

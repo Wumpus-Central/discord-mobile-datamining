@@ -1,18 +1,18 @@
-// === Module 17489: ManageSubscriptionCard ===
+// === Module 17525: ManageSubscriptionCard ===
 
-// Module 17489 (ManageSubscriptionCard)
+// Module 17525 (ManageSubscriptionCard)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
-import PremiumUtils from "PremiumUtils" /* 2181 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import LinkingDefault from "Linking" /* 6019 */;
-import GuildIconDefault from "GuildIcon" /* 6778 */;
-import Pressables from "Pressables" /* 6936 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13088 */;
-import FormSeparatorDefault from "FormSeparator" /* 17490 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17495 */;
+import PremiumUtils from "PremiumUtils" /* 2182 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import LinkingDefault from "Linking" /* 6034 */;
+import GuildIconDefault from "GuildIcon" /* 6793 */;
+import Pressables from "Pressables" /* 6951 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13153 */;
+import FormSeparatorDefault from "FormSeparator" /* 17526 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17531 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -108,7 +108,7 @@ function CardBody(isTrial) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -124,13 +124,13 @@ function CardBody(isTrial) {
           } else {
             closure_128_0 = undefined;
             const _Date = Date;
-            const resubscribeAction = tmp5(17487).getResubscribeAction(subscription, isTrial, Date.now());
-            if (resubscribeAction !== tmp5(17487).ResubscribeAction.TRIAL_ALERT) {
-              if (resubscribeAction !== tmp5(17487).ResubscribeAction.PURCHASE_PAGE) {
+            const resubscribeAction = tmp5(17523).getResubscribeAction(subscription, isTrial, Date.now());
+            if (resubscribeAction !== tmp5(17523).ResubscribeAction.TRIAL_ALERT) {
+              if (resubscribeAction !== tmp5(17523).ResubscribeAction.PURCHASE_PAGE) {
                 dependencyMap = 1;
                 _slicedToArray(true);
                 closure_128_0 = false;
-                if (resubscribeAction === tmp5(17487).ResubscribeAction.NATIVE_PURCHASE) {
+                if (resubscribeAction === tmp5(17523).ResubscribeAction.NATIVE_PURCHASE) {
                   c4 = 3;
                   c5 = 1;
                   const obj5 = { value: resubscribeSubscription(), done: false };
@@ -138,11 +138,11 @@ function CardBody(isTrial) {
                 } else {
                   c4 = 2;
                   c5 = 1;
-                  const obj6 = { value: tmp36(6062).resubscribeToSubscription(subscription, analyticsLocations), done: false };
+                  const obj6 = { value: tmp36(6077).resubscribeToSubscription(subscription, analyticsLocations), done: false };
                   return obj6;
                 }
               } else {
-                tmp3(17493)(guildId);
+                tmp3(17529)(guildId);
               }
             } else {
               const obj7 = { body: null, confirmText: null, isDismissable: true };
@@ -150,11 +150,11 @@ function CardBody(isTrial) {
               obj7.body = intl.string(tmp5(1114).t.NL7DFi);
               const intl2 = tmp5(1114).intl;
               obj7.confirmText = intl2.string(tmp5(1114).t["NX+WJN"]);
-              tmp3(5739).show(obj7);
-              const obj9 = tmp3(5739);
+              tmp3(5754).show(obj7);
+              const obj9 = tmp3(5754);
             }
             c5 = 3;
-            const obj8 = tmp5(17487);
+            const obj8 = tmp5(17523);
           }
         } else if (1 === tmp8) {
           dependencyMap = 0;
@@ -339,10 +339,10 @@ function CardBody(isTrial) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ Routes: closure_8, UserSettingsSections: closure_9 } = Constants);
-const StaticChannelRoute = fn(5168).StaticChannelRoute;
+const StaticChannelRoute = fn(5173).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { padding: 0 }, cardContent: { padding: 16 }, resubscribeButtonContainer: { backgroundColor: nativeDefault.colors.CARD_MUTED_BG, padding: 16 }, separator: { paddingHorizontal: 16 }, header: null, headerContent: null, headerTitlesContainer: null, expandIconExpanded: null, cardRow: null, paymentOverDueWarning: null, headerStatusContainer: null, headerStatusCancel: null, headerStatusTrial: null, headerStatusPastDue: null };
 let obj3 = { backgroundColor: nativeDefault.colors.CARD_MUTED_BG, padding: 16 };
 obj2.header = { borderRadius: nativeDefault.modules.mobile.CARD_DEFAULT_RADIUS, overflow: "hidden" };
@@ -373,7 +373,7 @@ export default function ManageSubscriptionCard(subscription) {
   ({ listing, guild, expanded, subscriptionInfo, groupListing, handleToggleExpanded } = useManageSubscriptionCardDataDefault(subscription));
   const tmp3 = useManageSubscriptionCardDataDefault(subscription);
   const tmp4 = subscription;
-  importDefault = subscription(1507).useNavigation();
+  importDefault = subscription(1508).useNavigation();
   let tmp6Result = null;
   if (null != groupListing) {
     tmp6Result = null;
@@ -411,7 +411,7 @@ export default function ManageSubscriptionCard(subscription) {
         }
         items[1] = expanded;
         obj2.children = items;
-        tmp6Result = closure_12(tmp4(6929).Card, obj2);
+        tmp6Result = closure_12(tmp4(6944).Card, obj2);
       }
     }
   }

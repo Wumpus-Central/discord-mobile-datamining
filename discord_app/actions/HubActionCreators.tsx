@@ -1,10 +1,10 @@
-// === Module 13896: HubActionCreators ===
+// === Module 13962: HubActionCreators ===
 
-// Module 13896 (HubActionCreators)
+// Module 13962 (HubActionCreators)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TypeUtils from "TypeUtils" /* 5173 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import TypeUtils from "TypeUtils" /* 5178 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -110,7 +110,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -197,7 +197,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ export default {
                 return obj8;
               } else {
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (1 === tmp7) {

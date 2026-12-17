@@ -1,9 +1,9 @@
-// === Module 7823: SocialLayerStorefrontStore ===
+// === Module 7838: SocialLayerStorefrontStore ===
 
-// Module 7823 (SocialLayerStorefrontStore)
+// Module 7838 (SocialLayerStorefrontStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 function handleUserSettingsStoreUpdate() {
@@ -102,6 +102,17 @@ prototype["getConfig"] = function getConfig() {
     config = null;
   }
   return config;
+};
+prototype["getGameShopTemplate"] = function getGameShopTemplate() {
+  const config = this.getConfig();
+  let gameShopTemplate;
+  if (config != null) {
+    gameShopTemplate = config.gameShopTemplate;
+  }
+  if (gameShopTemplate == null) {
+    gameShopTemplate = null;
+  }
+  return gameShopTemplate;
 };
 prototype["getConfigForApplicationId"] = function getConfigForApplicationId(id) {
   return closure_20[id];

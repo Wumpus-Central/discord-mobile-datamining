@@ -1,16 +1,16 @@
-// === Module 20310: VoicePanelNoStageSpeakersCard ===
+// === Module 20339: VoicePanelNoStageSpeakersCard ===
 
-// Module 20310 (VoicePanelNoStageSpeakersCard)
+// Module 20339 (VoicePanelNoStageSpeakersCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4581 from "module_4581" /* 4581 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import NativeViewDefault from "NativeView" /* 6781 */;
+import _modDef4584 from "module_4584" /* 4584 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import NativeViewDefault from "NativeView" /* 6796 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { container: null, label: null };
 let size = { width: "100%", height: "100%", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.VOICE_VIDEO_VIDEO_TILE_BACKGROUND };
 obj.container = size;
@@ -24,7 +24,7 @@ export default noop.memo(function VoicePanelNoStageSpeakersCard() {
   const obj = { style: tmp.container, children: null };
   const obj2 = { style: tmp.label, variant: "heading-sm/semibold", color: "text-overlay-light", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef4581["P63Z/o"]);
+  obj2.children = intl.string(_modDef4584["P63Z/o"]);
   obj.children = jsx(Text_Text.Heading, { style: tmp.label, variant: "heading-sm/semibold", color: "text-overlay-light", children: null });
   return jsx(NativeViewDefault, { style: tmp.container, children: null });
 });

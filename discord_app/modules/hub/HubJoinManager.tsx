@@ -1,10 +1,10 @@
-// === Module 13906: HubJoinManager ===
+// === Module 13972: HubJoinManager ===
 
-// Module 13906 (HubJoinManager)
+// Module 13972 (HubJoinManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToGuild from "transitionToGuild" /* 9090 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import LifecycleManager from "LifecycleManager" /* 2128 */;
+import transitionToGuild from "transitionToGuild" /* 9100 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import LifecycleManager from "LifecycleManager" /* 2129 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;

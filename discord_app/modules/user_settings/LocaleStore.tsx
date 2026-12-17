@@ -1,9 +1,9 @@
-// === Module 2197: LocaleStore ===
+// === Module 2198: LocaleStore ===
 
-// Module 2197 (LocaleStore)
+// Module 2198 (LocaleStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordNativeDefault from "DiscordNative" /* 5124 */;
+import DiscordNativeDefault from "DiscordNative" /* 5129 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
@@ -19,7 +19,7 @@ let closure_6 = async function _getSystemLocale() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -101,7 +101,7 @@ function handleUpdate() {
   }
   return flag;
 }
-const setAppLocale = fn(2198).setAppLocale;
+const setAppLocale = fn(2199).setAppLocale;
 let locale = fn(1114).intl.currentLocale;
 let global = fn(1114).systemLocale;
 (function getSystemLocale() {

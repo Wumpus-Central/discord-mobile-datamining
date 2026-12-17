@@ -1,18 +1,18 @@
-// === Module 19658: ConjureHomeFeaturedProjects ===
+// === Module 19689: ConjureHomeFeaturedProjects ===
 
-// Module 19658 (ConjureHomeFeaturedProjects)
+// Module 19689 (ConjureHomeFeaturedProjects)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Card from "Card" /* 6929 */;
-import _modDef6995 from "module_6995" /* 6995 */;
-import LocalSvgDefault from "LocalSvg" /* 17180 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19626 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19630 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Card from "Card" /* 6944 */;
+import _modDef7010 from "module_7010" /* 7010 */;
+import LocalSvgDefault from "LocalSvg" /* 17216 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19657 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19661 */;
 import noop from "module_19" /* 19 */;
-import inlineStyles from "inlineStyles" /* 8181 */;
+import inlineStyles from "inlineStyles" /* 8189 */;
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
 
@@ -29,15 +29,15 @@ const sum = PX_40 + 2 * PX_4;
 let size = { width: "100%", height: "100%", children: null };
 let obj = { children: null };
 let size1 = { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null };
-let items = [jsx(fn(8181).Rect, { width: "100%", height: "100%", fill: "white" }), ];
+let items = [jsx(fn(8189).Rect, { width: "100%", height: "100%", fill: "white" }), ];
 const size2 = { x: PX_12 - PX_4, y: "100%", translateY: -sum / 2, width: sum, height: sum, rx: nativeDefault.radii.sm + PX_4, fill: "black" };
-items[1] = jsx(fn(8181).Rect, { x: PX_12 - PX_4, y: "100%", translateY: -sum / 2, width: sum, height: sum, rx: nativeDefault.radii.sm + PX_4, fill: "black" });
+items[1] = jsx(fn(8189).Rect, { x: PX_12 - PX_4, y: "100%", translateY: -sum / 2, width: sum, height: sum, rx: nativeDefault.radii.sm + PX_4, fill: "black" });
 size1.children = items;
-obj.children = jsxs(fn(8181).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
-let items1 = [jsx(fn(8181).Defs, { children: null }), jsx(fn(8181).Rect, { width: "100%", height: "100%", mask: "url(#cover)" })];
+obj.children = jsxs(fn(8189).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
+let items1 = [jsx(fn(8189).Defs, { children: null }), jsx(fn(8189).Rect, { width: "100%", height: "100%", mask: "url(#cover)" })];
 size.children = items1;
 const maskElement = <inlineStyles width="100%" height="100%">{null}</inlineStyles>;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { grid: { gap: nativeDefault.space.PX_12 }, row: null, cell: null, card: null, thumbnail: null, backdrop: null, content: null, icon: null, body: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.row = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
@@ -98,7 +98,7 @@ let closure_9 = noop.memo(function FeaturedProject(inspiration) {
     const _HermesInternal = HermesInternal;
     obj10.accessibilityLabel = "" + inspiration.name + ", " + inspiration.shortPrompt;
     const intl = util.intl;
-    obj10.accessibilityHint = intl.string(_modDef4451["6CQjTy"]);
+    obj10.accessibilityHint = intl.string(_modDef4454["6CQjTy"]);
     obj10.children = tmp9;
   }
   return jsx(Card.Card, obj10);

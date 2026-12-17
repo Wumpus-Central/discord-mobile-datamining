@@ -1,20 +1,20 @@
-// === Module 18616: GuildMemberDashChannelRow ===
+// === Module 18655: GuildMemberDashChannelRow ===
 
-// Module 18616 (GuildMemberDashChannelRow)
+// Module 18655 (GuildMemberDashChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6725 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5350 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6740 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_4, Routes: hasOwnProperty } = Constants);
-const StaticChannelRoute = fn(5168).StaticChannelRoute;
+const StaticChannelRoute = fn(5173).StaticChannelRoute;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
-let obj2 = { container: { marginVertical: fn(5868).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, badge: null, badgeText: null };
-let obj3 = { marginVertical: fn(5868).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
+const createStyles = fn(5315);
+let obj2 = { container: { marginVertical: fn(5883).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, badge: null, badgeText: null };
+let obj3 = { marginVertical: fn(5883).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
 obj2.badge = { backgroundColor: nativeDefault.colors.BADGE_SECONDARY_BACKGROUND };
 const obj4 = { backgroundColor: nativeDefault.colors.BADGE_SECONDARY_BACKGROUND };
 obj2.badgeText = { color: nativeDefault.colors.BADGE_SECONDARY_TEXT };
@@ -27,7 +27,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   const tmp = closure_8();
   const id = guild.id;
-  let num = id(18617).useSubmittedGuildJoinRequestTotal({ guildId: id });
+  let num = id(18656).useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
   }
@@ -44,10 +44,10 @@ export default function GuildMemberDashChannelRow(arg0) {
   const callback = noop.useCallback(() => {
     router_utils.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13467).ChannelModes;
+  const ChannelModes = tmp2(13533).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
   let obj2 = { onPress: callback, style: tmp.container, accessible: true, accessibilityLabel: null, accessibilityState: null, mode: null, name: null, icon: null, channelInfo: null };
-  let obj = id(18617);
+  let obj = id(18656);
   const intl = tmp2(1114).intl;
   obj2.accessibilityLabel = intl.string(id(1114).t["9Oq93m"]);
   obj2.accessibilityState = { selected };
@@ -56,9 +56,9 @@ export default function GuildMemberDashChannelRow(arg0) {
   const intl2 = tmp2(1114).intl;
   obj3.name = intl2.string(id(1114).t["9Oq93m"]);
   obj3.mode = tmp7;
-  obj2.name = jsx(id(13467).BaseChannelName, { name: null, mode: null });
-  const tmp9 = hasItem(13467);
-  obj2.icon = jsx(id(13467).BaseChannelIcon, { mode: tmp7, IconComponent: id(6884).GroupIcon });
+  obj2.name = jsx(id(13533).BaseChannelName, { name: null, mode: null });
+  const tmp9 = hasItem(13533);
+  obj2.icon = jsx(id(13533).BaseChannelIcon, { mode: tmp7, IconComponent: id(6899).GroupIcon });
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: null };

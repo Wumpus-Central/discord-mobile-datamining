@@ -1,26 +1,26 @@
-// === Module 13223: RecommendationsBanner ===
+// === Module 13289: RecommendationsBanner ===
 
-// Module 13223 (RecommendationsBanner)
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8778 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8885 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8967 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13179 */;
+// Module 13289 (RecommendationsBanner)
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8788 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8895 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8977 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13245 */;
 import noop from "module_19" /* 19 */;
-import UserRecord from "UserRecord" /* 1409 */;
+import UserRecord from "UserRecord" /* 1410 */;
 
 const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ BANNER_HEIGHT: closure_6, EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_9 = createStyles.createStyles({ imageContainer: { width: "100%", height: "100%" }, image: { width: "100%", height: "100%" } });
 let closure_10 = noop.memo(function RecommendationBannerEmbedded(applicationId) {
   let heroMediaDimensions;
-  let obj = heroMediaDimensions(12372);
-  heroMediaDimensions = heroMediaDimensions(13215).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
+  let obj = heroMediaDimensions(12383);
+  heroMediaDimensions = heroMediaDimensions(13281).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
   const tmp4 = useEmbeddedActivityBackgroundDefault({ applicationId: applicationId.applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] });
   importDefault = tmp4;
   items = [heroMediaDimensions, tmp4];

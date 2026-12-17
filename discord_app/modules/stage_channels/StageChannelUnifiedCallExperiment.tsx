@@ -1,8 +1,8 @@
-// === Module 11729: StageChannelUnifiedCallExperiment ===
+// === Module 11739: StageChannelUnifiedCallExperiment ===
 
-// Module 11729 (StageChannelUnifiedCallExperiment)
+// Module 11739 (StageChannelUnifiedCallExperiment)
 import Constants from "Constants" /* 1071 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1454 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;

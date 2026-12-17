@@ -1,12 +1,12 @@
-// === Module 16522: context ===
+// === Module 16561: context ===
 
-// Module 16522 (context)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import Constants_mod from "Constants" /* 5989 */;
+// Module 16561 (context)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7870 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import Constants_mod from "Constants" /* 6004 */;
 import Constants_mod from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16541 */;
 import size from "module_2" /* 2 */;
 
 let Constants = Constants_mod;
@@ -26,12 +26,16 @@ let obj2 = {
         if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-              if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
+              if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO === type) {
+                const _Error2 = Error;
+                const error = new Error("Demo frames have no RPC context");
+                throw error;
+              } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
                 let obj2 = { type: surface.type };
               } else {
                 const _Error = Error;
-                const error = new Error("Unknown embedded surface type");
-                throw error;
+                const error1 = new Error("Unknown embedded surface type");
+                throw error1;
               }
             }
             const obj4 = { surface: obj2, launch: null, platform: null };

@@ -1,9 +1,9 @@
-// === Module 20826: BoostGemOutlineIcon ===
+// === Module 20855: BoostGemOutlineIcon ===
 
-// Module 20826 (BoostGemOutlineIcon)
+// Module 20855 (BoostGemOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod20827 from "module_20827" /* 20827 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod20856 from "module_20856" /* 20856 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BoostGemOutlineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20827, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20856, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

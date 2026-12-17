@@ -1,12 +1,12 @@
-// === Module 14632: SingleVideoCall ===
+// === Module 14667: SingleVideoCall ===
 
-// Module 14632 (SingleVideoCall)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+// Module 14667 (SingleVideoCall)
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const ChannelCallStore = fn(10004);
+const ChannelCallStore = fn(10014);
 ({ resetFocus: closure_4, toggleFocus: hasOwnProperty } = ChannelCallStore);
 const jsx = fn(21).jsx;
 const size = fn(2);

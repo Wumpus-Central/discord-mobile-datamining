@@ -1,14 +1,14 @@
-// === Module 15068: SafetyPolicyNoticeEmbed ===
+// === Module 15109: SafetyPolicyNoticeEmbed ===
 
-// Module 15068 (SafetyPolicyNoticeEmbed)
+// Module 15109 (SafetyPolicyNoticeEmbed)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8118 */;
-import _modDef8177 from "module_8177" /* 8177 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
-import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15069 */;
-import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15070 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8126 */;
+import _modDef8185 from "module_8185" /* 8185 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
+import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15110 */;
+import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15111 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -56,7 +56,7 @@ export function createSafetyPolicyNoticeEmbed(message) {
             const obj = { titleText: null, titleIcon: null, subtitleText: null, descriptionText: null, ctaText: null, classificationId: null };
             const intl = util.intl;
             obj.titleText = intl.string(util.t["4CxGXi"]);
-            obj.titleIcon = renderer_EmbedUtils.getAssetUriForEmbed(Image.resolveAssetSource(_modDef8177));
+            obj.titleIcon = renderer_EmbedUtils.getAssetUriForEmbed(Image.resolveAssetSource(_modDef8185));
             const obj3 = SafetyWarningAgeUtils;
             const daysAgo = SafetyWarningAgeUtils.getDaysAgo(parsed);
             obj.subtitleText = obj3.formatSafetyWarningAge(daysAgo, SafetyWarningAgeTextExperiment.getIsSafetyWarningAgeTextEnabled("safety_warning_system_message"));

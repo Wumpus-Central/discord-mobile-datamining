@@ -1,11 +1,11 @@
-// === Module 19663: ConjurePerfTraceFormat ===
+// === Module 19694: ConjurePerfTraceFormat ===
 
-// Module 19663 (ConjurePerfTraceFormat)
+// Module 19694 (ConjurePerfTraceFormat)
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7956 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19664 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19665 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7972 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19695 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19696 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -158,7 +158,7 @@ export function perfNodeTimeLabel(marker) {
 }
 export function perfSmallerLabel(row) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4451.nGUkob, { count: row.count });
+  return intl.formatToPlainString(_modDef4454.nGUkob, { count: row.count });
 }
 export function perfTickLabel(totalMs) {
   if (0 === totalMs) {

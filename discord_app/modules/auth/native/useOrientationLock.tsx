@@ -1,10 +1,10 @@
-// === Module 18399: useOrientationLock ===
+// === Module 18438: useOrientationLock ===
 
-// Module 18399 (useOrientationLock)
-import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
-import DeviceUtils from "DeviceUtils" /* 5267 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7395 */;
-import DeviceOrientation from "DeviceOrientation" /* 9059 */;
+// Module 18438 (useOrientationLock)
+import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
+import DeviceUtils from "DeviceUtils" /* 5272 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7410 */;
+import DeviceOrientation from "DeviceOrientation" /* 9069 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

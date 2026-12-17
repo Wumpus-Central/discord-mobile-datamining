@@ -1,24 +1,24 @@
-// === Module 12669: TransferOwnership ===
+// === Module 12735: TransferOwnership ===
 
-// Module 12669 (TransferOwnership)
+// Module 12735 (TransferOwnership)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import GuildIcon from "GuildIcon" /* 6778 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import GuildIcon from "GuildIcon" /* 6793 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const TransferOwnershipConstants = fn(12668);
+const TransferOwnershipConstants = fn(12734);
 ({ TransferOwnershipModalScenes: closure_9, TransferOwnershipVerificationTypes: closure_10 } = TransferOwnershipConstants);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { background: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, header: null, arrow: null, avatarsWrapper: null, avatarFauxBorder: null, otherUserAvatar: null, aka: null, miniAvatar: null, miniGuildIcon: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.header = { alignItems: "center", paddingVertical: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -53,7 +53,7 @@ export default function TransferOwnership(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -72,7 +72,7 @@ export default function TransferOwnership(guild) {
               if (null != mfaEnabled.email) {
                 v1 = 1;
                 dependencyMap = 1;
-                const obj6 = { value: v1(9330).sendTransferOwnershipPincode(user.id), done: false };
+                const obj6 = { value: v1(9340).sendTransferOwnershipPincode(user.id), done: false };
                 return obj6;
               }
             }
@@ -80,16 +80,16 @@ export default function TransferOwnership(guild) {
             if (mfaEnabled.mfaEnabled) {
               MFA = constants2.MFA;
             }
-            const obj4 = v1(9330);
-            v1(9330).transferOwnership(user.id, id.id, MFA).then(() => {
-              v1(12666).close();
-              const obj = v1(12666);
-              v1(9330).close();
-              const obj2 = v1(9330);
-              const result = closure_1_0(6021).showTransferOwnershipSuccess();
+            const obj4 = v1(9340);
+            v1(9340).transferOwnership(user.id, id.id, MFA).then(() => {
+              v1(12732).close();
+              const obj = v1(12732);
+              v1(9340).close();
+              const obj2 = v1(9340);
+              const result = closure_1_0(6036).showTransferOwnershipSuccess();
             }, NOOP);
             dependencyMap = 3;
-            const transferOwnershipResult = v1(9330).transferOwnership(user.id, id.id, MFA);
+            const transferOwnershipResult = v1(9340).transferOwnership(user.id, id.id, MFA);
           }
         } else if (arg0 === 1) {
           dependencyMap = 3;
@@ -136,11 +136,11 @@ export default function TransferOwnership(guild) {
       return tmp2(tmp3, obj5);
     }
   }
-  const token = guild(5822).useToken(toUser(575).modules.mobile.TABLE_ROW_PADDING);
+  const token = guild(5837).useToken(toUser(575).modules.mobile.TABLE_ROW_PADDING);
   let tmp5 = closure_15();
-  let obj = guild(5822);
-  dependencyMap = guild(1507).useNavigation();
-  let obj2 = guild(1507);
+  let obj = guild(5837);
+  dependencyMap = guild(1508).useNavigation();
+  let obj2 = guild(1508);
   items = [UserStore];
   stateFromStores = guild(504).useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
@@ -150,22 +150,22 @@ export default function TransferOwnership(guild) {
   let obj3 = guild(504);
   [tmp8, c4] = noop.useState(false);
   const tmp7 = _slicedToArray(noop.useState(false), 2);
-  nickname = toUser(5926).getNickname(guild.id, undefined, toUser);
+  nickname = toUser(5942).getNickname(guild.id, undefined, toUser);
   const hasAvatarForGuildResult = toUser.hasAvatarForGuild(guild.id);
   c7 = hasAvatarForGuildResult;
   let obj5 = { style: tmp5.background, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
   let obj6 = { style: null, children: null };
-  let obj4 = toUser(5926);
+  let obj4 = toUser(5942);
   obj6.style = { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token };
   const obj8 = { style: tmp5.header, children: null };
   const obj9 = { source: null, style: null };
   const obj7 = { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token };
   const tmp12 = c7;
-  obj9.source = toUser(12670);
+  obj9.source = toUser(12736);
   obj9.style = tmp5.arrow;
-  const items1 = [closure_12(toUser(6027), obj9), , , ];
+  const items1 = [closure_12(toUser(6042), obj9), , , ];
   const obj10 = { style: tmp5.avatarsWrapper, children: null };
-  const tmp15 = toUser(6027);
+  const tmp15 = toUser(6042);
   const items2 = [closure_12(guild(1189).Avatar, { user: stateFromStores, guildId: guild.id, size: guild(1189).AvatarSizes.XXLARGE }), ];
   const obj12 = { style: tmp5.avatarFauxBorder, children: null };
   const obj13 = { user: toUser, guildId: "isArray", size: guild(1189).AvatarSizes.XXLARGE, style: tmp5.otherUserAvatar };
@@ -173,13 +173,13 @@ export default function TransferOwnership(guild) {
   items2[1] = closure_12(nickname, obj12);
   obj10.children = items2;
   items1[1] = closure_14(nickname, obj10);
-  items1[2] = closure_12(guild(5831).Text, { variant: "body-xs/medium", color: "text-default", children: guild.name });
+  items1[2] = closure_12(guild(5846).Text, { variant: "body-xs/medium", color: "text-default", children: guild.name });
   if (null == nickname) {
     if (!hasAvatarForGuildResult) {
       const intl = tmp(1114).intl;
-      const obj15 = { GuildHook: GuildWithSmallIcon, user: tmp3(5365).getUserTag(toUser) };
+      const obj15 = { GuildHook: GuildWithSmallIcon, user: tmp3(5370).getUserTag(toUser) };
       let formatResult = intl.format(tmp(1114).t["2XLnG0"], obj15);
-      const tmp3Result = tmp3(5365);
+      const tmp3Result = tmp3(5370);
     }
     const obj16 = { variant: "body-md/medium", color: "text-default", children: formatResult };
     items1[3] = closure_12(tmp16, obj16, "transfer-ownership-details");
@@ -219,13 +219,13 @@ export default function TransferOwnership(guild) {
     }
     const obj18 = { checked: tmp8, label: null, onPress: null };
     const intl3 = tmp(1114).intl;
-    const obj19 = { username: tmp3(5365).getUserTag(toUser) };
+    const obj19 = { username: tmp3(5370).getUserTag(toUser) };
     obj18.label = intl3.format(tmp(1114).t.xm6ACJ, obj19);
     obj18.onPress = function handleConfirmToggle(arg0) {
       _undefined(arg0);
     };
-    obj17.children = closure_12(tmp(6926).TableCheckboxRow, obj18);
-    items3[1] = closure_12(tmp(7018).TableRowGroup, obj17);
+    obj17.children = closure_12(tmp(6941).TableCheckboxRow, obj18);
+    items3[1] = closure_12(tmp(7033).TableRowGroup, obj17);
     const obj20 = {
       onPress: function handleTransfer() {
           const self = this;
@@ -243,7 +243,7 @@ export default function TransferOwnership(guild) {
     const intl4 = tmp(1114).intl;
     obj20.text = intl4.string(tmp(1114).t.jqqLb6);
     obj20.disabled = !tmp8;
-    items3[2] = closure_12(tmp(5845).Button, obj20);
+    items3[2] = closure_12(tmp(5860).Button, obj20);
     obj6.children = items3;
     obj5.children = closure_14(tmp14, obj6);
     return closure_12(tmp12, obj5);
@@ -252,7 +252,7 @@ export default function TransferOwnership(guild) {
   const obj21 = { GuildHook: GuildWithSmallIcon, user: null, AKAHook: null };
   const obj11 = { user: stateFromStores, guildId: guild.id, size: guild(1189).AvatarSizes.XXLARGE };
   const obj14 = { variant: "body-xs/medium", color: "text-default", children: guild.name };
-  obj21.user = toUser(5365).getUserTag(toUser);
+  obj21.user = toUser(5370).getUserTag(toUser);
   obj21.AKAHook = function NicknameAKA() {
     const tmp = closure_15();
     items = [gesture(Text_Text.Text, { style: tmp.aka, variant: "body-sm/semibold", color: "text-default", children: ["AKA", " "] }), , ];
@@ -272,5 +272,5 @@ export default function TransferOwnership(guild) {
     return gesture(state, obj3);
   };
   formatResult = intl2.format(tmp(1114).t.E90vgp, obj21);
-  const tmp3Result4 = toUser(5365);
+  const tmp3Result4 = toUser(5370);
 };

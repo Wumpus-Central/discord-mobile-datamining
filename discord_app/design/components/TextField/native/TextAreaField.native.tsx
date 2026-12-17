@@ -1,24 +1,24 @@
-// === Module 7526: TextAreaField ===
+// === Module 7541: TextAreaField ===
 
-// Module 7526 (TextAreaField)
+// Module 7541 (TextAreaField)
 import nativeDefault from "native" /* 575 */;
-import InputFieldContainer from "InputFieldContainer" /* 7060 */;
+import InputFieldContainer from "InputFieldContainer" /* 7075 */;
 import noop from "module_19" /* 19 */;
 
 const util = prop(1114);
-const native = prop(5470);
-const useToken = prop(5822);
-const Text_Text = prop(5831);
-const useScaledTextLineHeight = prop(5869);
-const useTextField = prop(7048);
-const NativeTextInput = prop(7063);
-const propsForNativeTextInput = prop(7388);
-const useCharacterLimitAnnouncement = prop(7527);
+const native = prop(5476);
+const useToken = prop(5837);
+const Text_Text = prop(5846);
+const useScaledTextLineHeight = prop(5884);
+const useTextField = prop(7063);
+const NativeTextInput = prop(7078);
+const propsForNativeTextInput = prop(7403);
+const useCharacterLimitAnnouncement = prop(7542);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_6 = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {

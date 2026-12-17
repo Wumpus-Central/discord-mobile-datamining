@@ -1,9 +1,9 @@
-// === Module 14089: useMaybeFetchEquippedCollectibleProducts ===
+// === Module 14126: useMaybeFetchEquippedCollectibleProducts ===
 
-// Module 14089 (useMaybeFetchEquippedCollectibleProducts)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9662 */;
+// Module 14126 (useMaybeFetchEquippedCollectibleProducts)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9672 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function useEquippedCollectibleSkuIds(currentUserId, guildId) {

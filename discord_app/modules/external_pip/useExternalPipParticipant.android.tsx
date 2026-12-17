@@ -1,15 +1,15 @@
-// === Module 20197: useExternalPipParticipant ===
+// === Module 20226: useExternalPipParticipant ===
 
-// Module 20197 (useExternalPipParticipant)
-import participantHasVideo from "participantHasVideo" /* 11774 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20198 */;
+// Module 20226 (useExternalPipParticipant)
+import participantHasVideo from "participantHasVideo" /* 11784 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20227 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15823 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15861 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 
 require = fn;
 function getExternalPipSelectedParticipant(batchedStoreListener, selectedParticipantId1, speakerId) {
@@ -43,9 +43,9 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
     obj = closure_9;
   }
 }
-const ParticipantTypes = fn(5513).ParticipantTypes;
-const VoicePanelModes = fn(11769).VoicePanelModes;
-let closure_9 = { participantType: "format", selectedParticipantId: "default", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "Myanmar" };
+const ParticipantTypes = fn(5519).ParticipantTypes;
+const VoicePanelModes = fn(11779).VoicePanelModes;
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "scales" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");

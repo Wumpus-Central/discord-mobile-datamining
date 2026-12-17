@@ -1,21 +1,21 @@
-// === Module 7982: ? ===
+// === Module 7998: ? ===
 
-// Module 7982
+// Module 7998
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
-import _modDef7983 from "module_7983" /* 7983 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
+import _modDef7999 from "module_7999" /* 7999 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, gap: 16, paddingHorizontal: 16, justifyContent: "center", flexDirection: "column" }, inner: { flex: 1, flexDirection: "column", alignItems: "center", justifyContent: "center" }, text: { marginTop: 24, textAlign: "center" }, image: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, gap: 16, paddingHorizontal: 16, justifyContent: "center", flexDirection: "column" };
 obj2.image = { tintColor: nativeDefault.colors.TEXT_FEEDBACK_WARNING };
@@ -28,7 +28,7 @@ export default function ErrorResult(error) {
   const tmp = closure_6();
   const obj = { bottom: true, style: tmp.container, children: null };
   const obj2 = { style: tmp.inner, children: null };
-  const obj3 = { source: _modDef7983, style: tmp.image };
+  const obj3 = { source: _modDef7999, style: tmp.image };
   items = [React4(FastImageDefault, obj3), ];
   const obj4 = { style: tmp.text, variant: "body-md/medium", children: null };
   if (error == null) {

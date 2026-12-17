@@ -1,19 +1,19 @@
-// === Module 18988: VoicePanelDockPTTButton ===
+// === Module 19026: VoicePanelDockPTTButton ===
 
-// Module 18988 (VoicePanelDockPTTButton)
+// Module 19026 (VoicePanelDockPTTButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11756 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11766 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11793);
+const VoicePanelDockConstants = fn(11803);
 ({ DOCK_ROW_HEIGHT, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
@@ -39,7 +39,7 @@ getDockPTTIndicatorDrag.__closure = items1;
 getDockPTTIndicatorDrag.__workletHash = 14207531924828;
 getDockPTTIndicatorDrag.__initData = tmp5;
 const diff = result - 1;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { ring: { padding: diff, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.md }, buttonShadow: null };
 let obj3 = { padding: diff, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.md };
 obj.buttonShadow = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
@@ -120,13 +120,13 @@ export default noop.memo(function VoicePanelDockPTTButton(measureGlowOffset) {
       let withTiming = require;
       let obj2 = dependencyMap;
       if (useReducedMotion.get()) {
-        withTiming = withTiming(5857).withTiming;
+        withTiming = withTiming(5872).withTiming;
         obj2 = { duration: 150 };
         let withTimingResult3 = withTiming(0, obj2);
-        const withTimingResult2 = withTiming(5857);
+        const withTimingResult2 = withTiming(5872);
       } else {
-        withTimingResult3 = withTiming(5842).withSpring(0, closure_10);
-        const withTimingResult4 = withTiming(5842);
+        withTimingResult3 = withTiming(5857).withSpring(0, closure_10);
+        const withTimingResult4 = withTiming(5857);
       }
       const result2 = sharedValue4.set(withTimingResult3);
     }
@@ -184,7 +184,7 @@ export default noop.memo(function VoicePanelDockPTTButton(measureGlowOffset) {
     const PanResult = Gesture.Pan();
     const enabledResult = Gesture.Pan().enabled(!isScreenReaderEnabled);
     let result = Gesture.Pan().enabled(!isScreenReaderEnabled).manualActivation(true).shouldCancelWhenOutside(false);
-    items = [closure_13, _mod1713.scheduleOnRN, closure_13];
+    items = [closure_13, _mod1714.scheduleOnRN, closure_13];
     c0 = undefined;
     c1 = undefined;
     [tmp3, tmp4, tmp5] = items;
@@ -263,7 +263,7 @@ export default noop.memo(function VoicePanelDockPTTButton(measureGlowOffset) {
     VoicePanelDockPTTButtonTsx4.__workletHash = 2024555727413;
     VoicePanelDockPTTButtonTsx4.__initData = tmp13;
     const onTouchesDownResult = result.onBegin(VoicePanelDockPTTButtonTsx2).onTouchesDown(VoicePanelDockPTTButtonTsx3);
-    const items6 = [closure_16, _mod1713.scheduleOnRN, closure_14];
+    const items6 = [closure_16, _mod1714.scheduleOnRN, closure_14];
     c0 = undefined;
     c1 = undefined;
     [tmp19, tmp20, tmp21] = items6;

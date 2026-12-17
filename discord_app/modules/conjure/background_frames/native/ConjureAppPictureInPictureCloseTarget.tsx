@@ -1,27 +1,27 @@
-// === Module 20207: ConjureAppPictureInPictureCloseTarget ===
+// === Module 20236: ConjureAppPictureInPictureCloseTarget ===
 
-// Module 20207 (ConjureAppPictureInPictureCloseTarget)
+// Module 20236 (ConjureAppPictureInPictureCloseTarget)
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import DoorExitIcon from "DoorExitIcon" /* 13952 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20204 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import DoorExitIcon from "DoorExitIcon" /* 14018 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20233 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let closure_5 = { mass: 0.4, damping: 18, stiffness: 300 };
 let closure_6 = { duration: 150 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { target: null, fill: null };
-let size = { position: "absolute", top: 0, left: 0, width: fn(20204).CLOSE_TARGET_SIZE, height: fn(20204).CLOSE_TARGET_SIZE, borderRadius: fn(20204).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
+let size = { position: "absolute", top: 0, left: 0, width: fn(20233).CLOSE_TARGET_SIZE, height: fn(20233).CLOSE_TARGET_SIZE, borderRadius: fn(20233).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 obj2.target = size;
-const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderRadius: fn(20204).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.STATUS_DANGER };
+const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderRadius: fn(20233).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.STATUS_DANGER };
 obj2.fill = rect;
 let closure_7 = createStyles.createStyles(obj2);
 let closure_8 = { code: "(function ConjureAppPictureInPictureCloseTargetTsx1(){let[withTiming,shown,FADE,x,CLOSE_TARGET_SIZE,withSpring,y,SPRING,hovered,HOVERED_SCALE]=this.__closure;return{opacity:withTiming(shown.get()?1:0,FADE),transform:[{translateX:x-CLOSE_TARGET_SIZE/2},{translateY:withSpring(y-CLOSE_TARGET_SIZE/2+(shown.get()?0:CLOSE_TARGET_SIZE),SPRING)},{scale:withSpring(hovered.get()?HOVERED_SCALE:1,SPRING)}]};})" };
@@ -81,7 +81,7 @@ export default function ConjureAppPictureInPictureCloseTarget(shown) {
   ConjureAppPictureInPictureCloseTargetTsx1.__closure = items1;
   ConjureAppPictureInPictureCloseTargetTsx1.__workletHash = 2190508399799;
   ConjureAppPictureInPictureCloseTargetTsx1.__initData = tmp5;
-  const animatedStyle = _mod1660.useAnimatedStyle(ConjureAppPictureInPictureCloseTargetTsx1);
+  const animatedStyle = _mod1661.useAnimatedStyle(ConjureAppPictureInPictureCloseTargetTsx1);
   const items2 = [closure_9, timing_timing.withTiming, hovered, closure_6];
   c0 = undefined;
   c1 = undefined;
@@ -102,18 +102,18 @@ export default function ConjureAppPictureInPictureCloseTarget(shown) {
   ConjureAppPictureInPictureCloseTargetTsx2.__closure = items3;
   ConjureAppPictureInPictureCloseTargetTsx2.__workletHash = 5767236237381;
   ConjureAppPictureInPictureCloseTargetTsx2.__initData = tmp17;
-  const animatedStyle1 = _mod1660.useAnimatedStyle(ConjureAppPictureInPictureCloseTargetTsx2);
+  const animatedStyle1 = _mod1661.useAnimatedStyle(ConjureAppPictureInPictureCloseTargetTsx2);
   let obj2 = { style: null, pointerEvents: "none", importantForAccessibility: "no-hide-descendants", children: null };
   const items4 = [tmp.target, animatedStyle];
   obj2.style = items4;
-  const tmp2Result = _mod1660;
+  const tmp2Result = _mod1661;
   const items5 = [React3(DoorExitIcon.DoorExitIcon, { size: "md", color: nativeDefault.colors.ICON_STRONG }), ];
   let obj4 = { style: null, children: null };
   const items6 = [tmp.fill, animatedStyle1];
   obj4.style = items6;
   let obj3 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
   obj4.children = React3(DoorExitIcon.DoorExitIcon, { size: "md", color: nativeDefault.colors.WHITE });
-  items5[1] = React3(_modDef1660.View, obj4);
+  items5[1] = React3(_modDef1661.View, obj4);
   obj2.children = items5;
-  return React4(_modDef1660.View, obj2);
+  return React4(_modDef1661.View, obj2);
 };

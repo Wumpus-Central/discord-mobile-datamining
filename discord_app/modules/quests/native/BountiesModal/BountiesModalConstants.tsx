@@ -1,6 +1,6 @@
-// === Module 17200: BountiesModalConstants ===
+// === Module 17236: BountiesModalConstants ===
 
-// Module 17200 (BountiesModalConstants)
+// Module 17236 (BountiesModalConstants)
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getBountyVideoEndPeekScale_BountiesModalConstantsTsx1(progress,targetScale){return 1+(targetScale-1)*progress;})" }];

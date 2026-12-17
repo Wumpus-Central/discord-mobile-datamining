@@ -1,6 +1,6 @@
-// === Module 12346: ? ===
+// === Module 12357: ? ===
 
-// Module 12346
+// Module 12357
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js");

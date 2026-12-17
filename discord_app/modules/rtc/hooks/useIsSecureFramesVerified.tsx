@@ -1,12 +1,12 @@
-// === Module 9409: useIsSecureFramesVerified ===
+// === Module 9419: useIsSecureFramesVerified ===
 
-// Module 9409 (useIsSecureFramesVerified)
-import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
+// Module 9419 (useIsSecureFramesVerified)
+import StreamKeyUtils from "StreamKeyUtils" /* 5908 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SecureFramesVerifiedStore from "SecureFramesVerifiedStore" /* 9410 */;
-import TransientKeyStore from "TransientKeyStore" /* 9411 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9412 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SecureFramesVerifiedStore from "SecureFramesVerifiedStore" /* 9420 */;
+import TransientKeyStore from "TransientKeyStore" /* 9421 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9422 */;
 
 require = fn;
 const size = fn(2);

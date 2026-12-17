@@ -1,15 +1,15 @@
-// === Module 8943: NameplateCardPreview ===
+// === Module 8953: NameplateCardPreview ===
 
-// Module 8943 (NameplateCardPreview)
+// Module 8953 (NameplateCardPreview)
 import _mod17 from "module_17" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import utils from "utils" /* 2116 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
-import NameplateDummyUserPreview from "NameplateDummyUserPreview" /* 8922 */;
+import utils from "utils" /* 2117 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
+import NameplateDummyUserPreview from "NameplateDummyUserPreview" /* 8932 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = _mod17.View;

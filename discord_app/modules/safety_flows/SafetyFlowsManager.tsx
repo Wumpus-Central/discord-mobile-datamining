@@ -1,8 +1,8 @@
-// === Module 21240: SafetyFlowsManager ===
+// === Module 21284: SafetyFlowsManager ===
 
-// Module 21240 (SafetyFlowsManager)
-import openSafetyFlow from "openSafetyFlow" /* 21241 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+// Module 21284 (SafetyFlowsManager)
+import openSafetyFlow from "openSafetyFlow" /* 21285 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 function handleConnectionOpenSupplemental() {

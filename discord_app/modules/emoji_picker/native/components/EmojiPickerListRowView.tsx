@@ -1,8 +1,8 @@
-// === Module 11218: EmojiPickerListRowView ===
+// === Module 11228: EmojiPickerListRowView ===
 
-// Module 11218 (EmojiPickerListRowView)
+// Module 11228 (EmojiPickerListRowView)
 import _mod17 from "module_17" /* 17 */;
-import EmojiPickerRowViewNativeComponentDefault from "EmojiPickerRowViewNativeComponent" /* 11219 */;
+import EmojiPickerRowViewNativeComponentDefault from "EmojiPickerRowViewNativeComponent" /* 11229 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

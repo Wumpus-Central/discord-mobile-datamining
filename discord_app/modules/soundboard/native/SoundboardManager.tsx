@@ -1,16 +1,16 @@
-// === Module 16615: SoundboardManager ===
+// === Module 16651: SoundboardManager ===
 
-// Module 16615 (SoundboardManager)
+// Module 16651 (SoundboardManager)
 import LoggerDefault from "Logger" /* 3 */;
-import SoundUtils from "SoundUtils" /* 11029 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11941 */;
-import getVolumeForSoundDefault from "getVolumeForSound" /* 16617 */;
-import getSoundboardSoundURLDefault from "getSoundboardSoundURL" /* 16618 */;
+import SoundUtils from "SoundUtils" /* 11039 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11951 */;
+import getVolumeForSoundDefault from "getVolumeForSound" /* 16653 */;
+import getSoundboardSoundURLDefault from "getSoundboardSoundURL" /* 16654 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SoundboardStore from "SoundboardStore" /* 5514 */;
-import BaseSoundboardManager from "BaseSoundboardManager" /* 16616 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SoundboardStore from "SoundboardStore" /* 5520 */;
+import BaseSoundboardManager from "BaseSoundboardManager" /* 16652 */;
 
 require = fn;
 let map = new Map();
@@ -90,9 +90,9 @@ const prototype = function SoundboardManager() {
       const result = applyArgumentsResult(tmp3[6]).reportSoundFinishedPlaying(closure_129_2, closure_129_3);
       applyArgumentsResult(tmp3[6]);
     }
-    await "IconComponent";
+    await "JSON";
     ({ sound: closure_129_0, soundKey: closure_129_1, soundId: closure_129_2, userId: closure_129_3 } = applyArgumentsResult);
-    return "format";
+    return "formatToPlainString";
   });
   applyArgumentsResult._playSoundWithListener = function() {
     const self = this;

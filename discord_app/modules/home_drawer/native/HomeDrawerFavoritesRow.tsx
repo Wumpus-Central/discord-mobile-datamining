@@ -1,9 +1,9 @@
-// === Module 18801: HomeDrawerFavoritesRow ===
+// === Module 18841: HomeDrawerFavoritesRow ===
 
-// Module 18801 (HomeDrawerFavoritesRow)
+// Module 18841 (HomeDrawerFavoritesRow)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18795 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18835 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 9314: ShieldUserIcon ===
+// === Module 9324: ShieldUserIcon ===
 
-// Module 9314 (ShieldUserIcon)
+// Module 9324 (ShieldUserIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod8770 from "module_8770" /* 8770 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod8780 from "module_8780" /* 8780 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ShieldUserIcon(tmp2Result) {
   }
   const merged = Object.assign(tmp2Result, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8770, color: INTERACTIVE_ICON_DEFAULT, style: tmp2Result.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8780, color: INTERACTIVE_ICON_DEFAULT, style: tmp2Result.style });
 }

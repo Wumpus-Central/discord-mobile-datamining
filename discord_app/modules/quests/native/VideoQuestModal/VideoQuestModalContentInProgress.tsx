@@ -1,21 +1,21 @@
-// === Module 17374: VideoQuestModalContentInProgress ===
+// === Module 17410: VideoQuestModalContentInProgress ===
 
-// Module 17374 (VideoQuestModalContentInProgress)
+// Module 17410 (VideoQuestModalContentInProgress)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import QuestTypes from "QuestTypes" /* 6179 */;
-import AdCreativeType from "AdCreativeType" /* 6183 */;
-import Pressables from "Pressables" /* 6936 */;
-import showShareActionSheet from "showShareActionSheet" /* 9092 */;
-import QuestUtils from "QuestUtils" /* 9811 */;
-import captureAdUserAction from "captureAdUserAction" /* 9819 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
-import AssetUtils from "AssetUtils" /* 9930 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9940 */;
-import VideoQuestModalCloseButtonDefault from "VideoQuestModalCloseButton" /* 17391 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import QuestTypes from "QuestTypes" /* 6194 */;
+import AdCreativeType from "AdCreativeType" /* 6198 */;
+import Pressables from "Pressables" /* 6951 */;
+import showShareActionSheet from "showShareActionSheet" /* 9102 */;
+import QuestUtils from "QuestUtils" /* 9821 */;
+import captureAdUserAction from "captureAdUserAction" /* 9829 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9841 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9931 */;
+import AssetUtils from "AssetUtils" /* 9940 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9950 */;
+import VideoQuestModalCloseButtonDefault from "VideoQuestModalCloseButton" /* 17427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import n_mod from "module_671" /* 671 */;
@@ -23,7 +23,7 @@ import n_mod from "module_671" /* 671 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const QuestConstants = fn(6176);
+const QuestConstants = fn(6191);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
@@ -47,7 +47,7 @@ const importDefaultResult3Result = n(nativeDefault.unsafe_rawColors.PLUM_23);
 items1[1] = n(nativeDefault.unsafe_rawColors.PLUM_23).alpha(0.4).hex();
 const contentInsets = { bottom: 158, top: 64, left: 16, right: 16 };
 const contentInsets2 = { bottom: 16, left: 16, right: 16 };
-let createStyles = fn(5310);
+let createStyles = fn(5315);
 let closure_19 = createStyles.createStyles((arg0) => {
   const obj = { wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, flex: 1 }, wrapperPortrait: null, videoLandscape: null, videoLandscape9by16: null, landscapeContentScroll: null, landscapeContentScrollContent: null, videoLandscapeFullscreen: null, videoWrapper: null, videoWrapperLandscape: null, videoWrapperFullscreen: null, videoContentWrapper: null, videoContentWrapperLandscape: null, videoContentWrapperPortrait: null, rewardContainer: null, rewardContentCentered: null, modalBackground: null, questDetailsLandscape: null, questDetailsPrimary: null, questDetailsSecondary: null, footer: null, closeButtonLandscape: null, gradientTop: null, gradientBottom: null, textShadow: null, viewRewardBtn: null, playerThumbnail: null, cloudsBackground: null, questDetailsSubheader: null };
   const obj3 = { borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg, justifyContent: null };
@@ -151,8 +151,8 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
     str2 = str;
     if (null != num) {
       let str3 = "lg";
-      if (diff < tmp(17375).QUEST_PROGRESS_DIAMETER_BY_SIZE.lg + num) {
-        if (diff >= tmp(17375).QUEST_PROGRESS_DIAMETER_BY_SIZE["md-lg"] + num) {
+      if (diff < tmp(17411).QUEST_PROGRESS_DIAMETER_BY_SIZE.lg + num) {
+        if (diff >= tmp(17411).QUEST_PROGRESS_DIAMETER_BY_SIZE["md-lg"] + num) {
           str = "md-lg";
         }
         str3 = str;
@@ -160,16 +160,16 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
       str2 = str3;
     }
   }
-  const sum = tmp(17375).QUEST_PROGRESS_DIAMETER_BY_SIZE.md + num;
+  const sum = tmp(17411).QUEST_PROGRESS_DIAMETER_BY_SIZE.md + num;
   const sum1 = sum + 2 * nativeDefault.space.PX_16;
   const tmp10 = c3(duration.useState(null), 2);
-  sharedValue = require("module_1660").useSharedValue(0);
+  sharedValue = require("module_1661").useSharedValue(0);
   items1 = [sharedValue];
   const effect = obj2.useEffect(() => {
     const result = sharedValue.set(1);
   }, items1);
-  const tmpResult = require("module_1660");
-  const items2 = [closure_20, require("module_1660").withDelay, 3000, require("timing/timing").withTiming, sharedValue, 1000];
+  const tmpResult = require("module_1661");
+  const items2 = [closure_20, require("module_1661").withDelay, 3000, require("timing/timing").withTiming, sharedValue, 1000];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -186,8 +186,8 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
   VideoQuestModalContentInProgressTsx1.__closure = items3;
   VideoQuestModalContentInProgressTsx1.__workletHash = 5543062958124;
   VideoQuestModalContentInProgressTsx1.__initData = tmp19;
-  const derivedValue = require("module_1660").useDerivedValue(VideoQuestModalContentInProgressTsx1);
-  const tmpResult9 = require("module_1660");
+  const derivedValue = require("module_1661").useDerivedValue(VideoQuestModalContentInProgressTsx1);
+  const tmpResult9 = require("module_1661");
   const items4 = [closure_21, derivedValue];
   _require = undefined;
   [tmp26, tmp27] = items4;
@@ -201,8 +201,8 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
   VideoQuestModalContentInProgressTsx2.__closure = items5;
   VideoQuestModalContentInProgressTsx2.__workletHash = 17462465943368;
   VideoQuestModalContentInProgressTsx2.__initData = tmp26;
-  const animatedStyle = require("module_1660").useAnimatedStyle(VideoQuestModalContentInProgressTsx2);
-  const tmpResult10 = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(VideoQuestModalContentInProgressTsx2);
+  const tmpResult10 = require("module_1661");
   const items6 = [closure_22, derivedValue];
   _require = undefined;
   [tmp29, tmp30] = items6;
@@ -216,8 +216,8 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
   VideoQuestModalContentInProgressTsx3.__closure = items7;
   VideoQuestModalContentInProgressTsx3.__workletHash = 13717822573141;
   VideoQuestModalContentInProgressTsx3.__initData = tmp29;
-  const animatedStyle1 = require("module_1660").useAnimatedStyle(VideoQuestModalContentInProgressTsx3);
-  const tmpResult11 = require("module_1660");
+  const animatedStyle1 = require("module_1661").useAnimatedStyle(VideoQuestModalContentInProgressTsx3);
+  const tmpResult11 = require("module_1661");
   const items8 = [closure_23, derivedValue];
   _require = undefined;
   [tmp32, tmp33] = items8;
@@ -234,7 +234,7 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
   VideoQuestModalContentInProgressTsx4.__closure = items9;
   VideoQuestModalContentInProgressTsx4.__workletHash = 10873072975680;
   VideoQuestModalContentInProgressTsx4.__initData = tmp32;
-  const animatedProps = require("module_1660").useAnimatedProps(VideoQuestModalContentInProgressTsx4);
+  const animatedProps = require("module_1661").useAnimatedProps(VideoQuestModalContentInProgressTsx4);
   const tmp35 = useSafeAreaInsetsDefault();
   const items10 = [isFullscreen, setIsFullscreen];
   const callback2 = obj2.useCallback((arg0) => {
@@ -285,7 +285,7 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
   const obj7 = { onClose: handleClose, style: null };
   const items14 = [tmp3.closeButtonLandscape, ];
   let tmp41 = isFullscreen;
-  const tmpResult12 = require("module_1660");
+  const tmpResult12 = require("module_1661");
   if (isFullscreen) {
     tmp41 = null != tmp35;
   }
@@ -317,8 +317,8 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
     obj13.style = items18;
     obj13.animatedProps = animatedProps;
     const obj15 = { size: str2, onTextBlockLayout: callback1 };
-    obj13.children = closure_11(tmp15(17392), obj15);
-    const items19 = [closure_11(tmp15(1660).View, obj13), ];
+    obj13.children = closure_11(tmp15(17428), obj15);
+    const items19 = [closure_11(tmp15(1661).View, obj13), ];
     const items20 = [tmp3.rewardContentCentered, , ];
     const tmpResult13 = tmp(1382);
     const obj16 = { style: null, pointerEvents: "none", children: null };
@@ -329,30 +329,30 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
     let isAndroidResult = tmp(1382).isAndroid();
     if (isAndroidResult) {
       const obj17 = { align: "top", style: tmp3.cloudsBackground };
-      isAndroidResult = closure_11(tmp15(17371), obj17);
+      isAndroidResult = closure_11(tmp15(17407), obj17);
     }
     const items21 = [isAndroidResult, ];
     const obj18 = { assetUrl: null, maxHeight: 90, maxWidth: null };
     const tmpResult14 = tmp(1382);
-    const tmp15Result2 = tmp15(17393);
-    obj18.assetUrl = tmp(9930).getQuestAsset(quest, tmp(9930).QuestAssetType.LOGO_TYPE, "dark").url;
+    const tmp15Result2 = tmp15(17429);
+    obj18.assetUrl = tmp(9940).getQuestAsset(quest, tmp(9940).QuestAssetType.LOGO_TYPE, "dark").url;
     obj18.maxWidth = contentWidth - 120;
     items21[1] = closure_11(tmp15Result2, obj18);
     obj16.children = items21;
-    items19[1] = closure_12(tmp15(1660).View, obj16);
+    items19[1] = closure_12(tmp15(1661).View, obj16);
     obj11.children = items19;
     const items22 = [closure_12(tmp39, obj11), , ];
     const obj19 = { align: "top", style: tmp3.cloudsBackground };
-    items22[1] = closure_11(tmp15(17371), obj19);
+    items22[1] = closure_11(tmp15(17407), obj19);
     const obj20 = { direction: "vertical", spacing: tmp15(575).space.PX_24, style: tmp3.questDetailsLandscape, children: null };
     const obj21 = { direction: "horizontal", justify: "space-between", spacing: tmp15(575).space.PX_8, children: null };
     const obj22 = { style: tmp3.questDetailsPrimary, onPress: handleAdvertiserDetailsPress, children: null };
     const obj23 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: quest.config.messages.gameTitle };
-    const items23 = [closure_11(tmp(5831).Text, obj23), ];
+    const items23 = [closure_11(tmp(5846).Text, obj23), ];
     const obj24 = { variant: "heading-xs/semibold", color: "text-subtle", children: quest.config.messages.gamePublisher };
-    items23[1] = closure_11(tmp(5831).Text, obj24);
+    items23[1] = closure_11(tmp(5846).Text, obj24);
     obj22.children = items23;
-    const items24 = [closure_12(tmp(6936).PressableOpacity, obj22), ];
+    const items24 = [closure_12(tmp(6951).PressableOpacity, obj22), ];
     const obj25 = { style: tmp3.questDetailsSecondary, children: null };
     const obj26 = { quest, location: null, sourceQuestContent: null };
     class VideoQuestModalContentInProgressTsx1 {
@@ -363,10 +363,10 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
     }
     obj26.location = constants.VIDEO_MODAL_MOBILE;
     obj26.sourceQuestContent = sourceQuestContent;
-    obj25.children = closure_11(tmp15(17394), obj26);
+    obj25.children = closure_11(tmp15(17430), obj26);
     items24[1] = closure_11(tmp39, obj25);
     obj21.children = items24;
-    const items25 = [closure_12(tmp(5830).Stack, obj21), , ];
+    const items25 = [closure_12(tmp(5845).Stack, obj21), , ];
     let tmp37Result = null != memo;
     if (tmp37Result) {
       const obj27 = { onPress: handleAdvertiserDetailsPress, children: null };
@@ -374,15 +374,15 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
       const obj29 = { uri: memo.url };
       obj28.source = obj29;
       obj28.style = tmp3.playerThumbnail;
-      obj27.children = closure_11(tmp15(6027), obj28);
-      tmp37Result = closure_11(tmp(6936).PressableOpacity, obj27);
+      obj27.children = closure_11(tmp15(6042), obj28);
+      tmp37Result = closure_11(tmp(6951).PressableOpacity, obj27);
     }
     items25[1] = tmp37Result;
     const obj30 = { direction: "horizontal", spacing: tmp15(575).space.PX_16, children: null };
     const obj31 = { grow: true, variant: "expressive", onPress: handlePrimaryCtaPress, text: null };
-    const Button = tmp(5845).Button;
-    const tmpResult15 = tmp(9930);
-    obj31.text = tmp(9940).getExternalCtaLabel(quest);
+    const Button = tmp(5860).Button;
+    const tmpResult15 = tmp(9940);
+    obj31.text = tmp(9950).getExternalCtaLabel(quest);
     const items26 = [, , ];
     class VideoQuestModalContentInProgressTsx2 {
       constructor() {
@@ -394,28 +394,28 @@ let closure_24 = noop.memo(function LandscapeLayout(quest) {
       const obj32 = { accessibilityLabel: null, icon: null, onPress: null, variant: "secondary" };
       const intl = tmp(1114).intl;
       obj32.accessibilityLabel = intl.string(tmp(1114).t.Ej3B3Y);
-      obj32.icon = tmp15(9347);
+      obj32.icon = tmp15(9357);
       obj32.onPress = handleShareQuest;
-      isShareable = closure_11(tmp(8178).IconButton, obj32);
+      isShareable = closure_11(tmp(8186).IconButton, obj32);
     }
     items26[1] = isShareable;
     if (tmp37Result3) {
       const obj33 = { accessibilityLabel: null, icon: null, onPress: null, variant: "secondary" };
       const intl2 = tmp(1114).intl;
       obj33.accessibilityLabel = intl2.string(tmp(1114).t.cfY4PE);
-      obj33.icon = tmp15(10794);
+      obj33.icon = tmp15(10804);
       obj33.onPress = onNavigateToPostWatchVideo;
-      tmp37Result3 = closure_11(tmp(8178).IconButton, obj33);
+      tmp37Result3 = closure_11(tmp(8186).IconButton, obj33);
     }
     items26[2] = tmp37Result3;
     obj30.children = items26;
-    items25[2] = closure_12(tmp(5830).Stack, obj30);
+    items25[2] = closure_12(tmp(5845).Stack, obj30);
     obj20.children = items25;
-    items22[2] = closure_12(tmp(5830).Stack, obj20);
+    items22[2] = closure_12(tmp(5845).Stack, obj20);
     obj10.children = items22;
     obj9.children = closure_12(tmp39, obj10);
     tmp37Result4 = closure_11(closure_7, obj9);
-    const tmpResult16 = tmp(9940);
+    const tmpResult16 = tmp(9950);
   }
   items15[1] = tmp37Result4;
   obj4.children = items15;
@@ -580,7 +580,7 @@ let closure_25 = noop.memo(function PortraitLayout(arg0) {
   }
   const tmpResult2 = contentWidth(memo[28]);
 });
-createStyles = fn(5310);
+createStyles = fn(5315);
 let obj = { footerButton: null };
 const alphaResult3 = n(nativeDefault.unsafe_rawColors.PLUM_23).alpha(0.4);
 obj.footerButton = { padding: nativeDefault.space.PX_8 };
@@ -612,7 +612,7 @@ export default noop.memo(function VideoQuestModalContentInProgress(arg0) {
   ({ captionsEnabled, toggleCaptions } = videoQuestCaptionsEnabled);
   const callback = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(17398, dependencyMap.paths), "transcript-" + quest.id, { quest });
+    obj.openLazy(asyncRequireImpl(17434, dependencyMap.paths), "transcript-" + quest.id, { quest });
   }, items2);
   let obj2 = sourceQuestContent(getQuestImpressionId[46]);
   getQuestImpressionId = sourceQuestContent(getQuestImpressionId[50]).useGetQuestImpressionId();

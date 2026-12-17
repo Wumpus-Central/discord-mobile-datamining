@@ -1,14 +1,14 @@
-// === Module 13432: GuildDirectoryMoreMenu ===
+// === Module 13498: GuildDirectoryMoreMenu ===
 
-// Module 13432 (GuildDirectoryMoreMenu)
+// Module 13498 (GuildDirectoryMoreMenu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import ReportModals from "ReportModals" /* 8395 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13426 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13433 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13435 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import ReportModals from "ReportModals" /* 8405 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13492 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13499 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13501 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     let obj = { label: null, IconComponent: null, action: null };
     let intl = entry(1114).intl;
     obj.label = intl.string(entry(1114).t.XnuOvN);
-    obj.IconComponent = entry(10130).PencilIcon;
+    obj.IconComponent = entry(10140).PencilIcon;
     obj.action = function handleEdit() {
       GuildDirectoryEditDescriptionModalActionCreatorsDefault.open({ entry });
     };
@@ -35,7 +35,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     let obj2 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl2 = entry(1114).intl;
     obj2.label = intl2.string(entry(1114).t.KUxYWH);
-    obj2.IconComponent = entry(6047).TrashIcon;
+    obj2.IconComponent = entry(6062).TrashIcon;
     obj2.action = function handleRemove() {
       const obj2 = { title: null, body: null, onConfirm: null, confirmColor: null, confirmText: null, cancelText: null, onCancel: null, isDismissable: false };
       const intl = util.intl;
@@ -61,7 +61,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     const obj3 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl3 = entry(1114).intl;
     obj3.label = intl3.string(entry(1114).t.Aen9eh);
-    obj3.IconComponent = entry(11270).FlagIcon;
+    obj3.IconComponent = entry(11280).FlagIcon;
     obj3.action = function handleReport() {
       const result = ReportModals.showReportModalForGuildDirectoryEntry(entry);
     };
@@ -79,11 +79,11 @@ export default function GuildDirectoryMoreMenu(entry) {
           obj.variant = "secondary";
           const intl = entry(1114).intl;
           obj.accessibilityLabel = intl.string(entry(1114).t.PdRCRg);
-          obj.icon = jsx(entry(7985).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-          return jsx(entry(8178).IconButton, { ref: ref.ref });
+          obj.icon = jsx(entry(8001).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+          return jsx(entry(8186).IconButton, { ref: ref.ref });
         }
     };
-    tmp9 = jsx(entry(10131).ContextMenu, {
+    tmp9 = jsx(entry(10141).ContextMenu, {
       items,
       children(ref) {
           const merged = Object.assign(ref, Object.assign({ ref: 0 }));
@@ -93,8 +93,8 @@ export default function GuildDirectoryMoreMenu(entry) {
           obj.variant = "secondary";
           const intl = entry(1114).intl;
           obj.accessibilityLabel = intl.string(entry(1114).t.PdRCRg);
-          obj.icon = jsx(entry(7985).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-          return jsx(entry(8178).IconButton, { ref: ref.ref });
+          obj.icon = jsx(entry(8001).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+          return jsx(entry(8186).IconButton, { ref: ref.ref });
         }
     });
   }

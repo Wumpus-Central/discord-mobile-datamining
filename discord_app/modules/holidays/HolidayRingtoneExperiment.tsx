@@ -1,7 +1,7 @@
-// === Module 20560: HolidayRingtoneExperiment ===
+// === Module 20589: HolidayRingtoneExperiment ===
 
-// Module 20560 (HolidayRingtoneExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20589 (HolidayRingtoneExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-holiday-ringtone", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

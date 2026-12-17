@@ -1,6 +1,6 @@
-// === Module 17866: NativeDiskUsageModule ===
+// === Module 17902: NativeDiskUsageModule ===
 
-// Module 17866 (NativeDiskUsageModule)
+// Module 17902 (NativeDiskUsageModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

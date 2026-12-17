@@ -1,11 +1,11 @@
-// === Module 7897: ConjurePublishStatusStore ===
+// === Module 7912: ConjurePublishStatusStore ===
 
-// Module 7897 (ConjurePublishStatusStore)
+// Module 7912 (ConjurePublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7898 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7913 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 
 require = fn;
 const map = new Map();
@@ -49,8 +49,8 @@ prototype["getPublishApprovalCopy"] = function getPublishApprovalCopy(arg0) {
   }
   return value;
 };
-prototype["getPublishProgress"] = function getPublishProgress(projectId) {
-  value = map3.get(projectId);
+prototype["getPublishProgress"] = function getPublishProgress(id) {
+  value = map3.get(id);
   if (value == null) {
     value = null;
   }

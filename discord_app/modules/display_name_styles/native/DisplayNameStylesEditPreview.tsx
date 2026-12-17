@@ -1,24 +1,23 @@
-// === Module 17637: DisplayNameStylesEditPreview ===
+// === Module 17673: DisplayNameStylesEditPreview ===
 
-// Module 17637 (DisplayNameStylesEditPreview)
+// Module 17673 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import _modDef3445 from "module_3445" /* 3445 */;
-import DateUtils from "DateUtils" /* 5135 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8791 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8801 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8968 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10018 */;
-import UsernameWithEffects from "UsernameWithEffects" /* 10549 */;
-import types from "types" /* 10550 */;
+import _modDef3448 from "module_3448" /* 3448 */;
+import DateUtils from "DateUtils" /* 5140 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8801 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8811 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8978 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10028 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10559 */;
+import types from "types" /* 10560 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 14964 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
-
-const UsernameWithEffectsDefault = UsernameWithEffects;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
 
 require = fn;
 function ChatPreview(chatMessage) {
@@ -29,66 +28,59 @@ function ChatPreview(chatMessage) {
   }
   chatMessage = chatMessage.chatMessage;
   const tmp = closure_10();
-  const tmp5 = Text_Text.TextStyleSheet[variant];
-  let num = tmp5.fontSize;
-  if (num == null) {
-    num = 0;
-  }
-  const tmp6Result = closure_11(UsernameWithEffects.getMaxDisplayNameLineHeight(num, tmp5.lineHeight));
+  const tmp5 = closure_11(useMaxDisplayNameLineHeight.useMaxDisplayNameLineHeight(variant));
   const avatarDecoration = useAvatarDecoration.useAvatarDecoration(user, guildId);
   const pendingAvatarDecoration = usePendingAvatarSettingsDefault({ guildId, isTryItOut }).pendingAvatarDecoration;
-  const tmp2Result = useAvatarDecoration;
   items = [AccessibilityStore];
   const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let tmp12 = avatarDecoration;
+  let tmp10 = avatarDecoration;
   const memo = noop.useMemo(() => {
     const obj = DateUtils;
     return obj.calendarFormat(new Date(), true);
   }, []);
   if (undefined !== pendingAvatarDecoration) {
-    tmp12 = pendingAvatarDecoration;
+    tmp10 = pendingAvatarDecoration;
   }
-  const obj2 = { style: tmp.chatContainer, pointerEvents: "none", children: null };
+  const obj4 = { style: tmp.chatContainer, pointerEvents: "none", children: null };
   if (undefined !== avatarSrcOverride) {
-    const obj3 = { source: null, size: null, avatarDecoration: null };
-    const tmp2Result4 = profile_customization_ProfileCustomizationUtils;
-    obj3.source = tmp2Result4.getAvatarSource(user, guildId, avatarSrcOverride, stateFromStores);
-    obj3.size = native.AvatarSizes.NORMAL;
-    obj3.avatarDecoration = tmp12;
-    let obj4 = obj3;
+    const obj5 = { source: null, size: null, avatarDecoration: null };
+    const tmp2Result = profile_customization_ProfileCustomizationUtils;
+    obj5.source = tmp2Result.getAvatarSource(user, guildId, avatarSrcOverride, stateFromStores);
+    obj5.size = native.AvatarSizes.NORMAL;
+    obj5.avatarDecoration = tmp10;
+    let obj6 = obj5;
   } else {
-    obj4 = { user, size: native.AvatarSizes.NORMAL, guildId, avatarDecoration: tmp12, animate: !stateFromStores };
+    obj6 = { user, size: native.AvatarSizes.NORMAL, guildId, avatarDecoration: tmp10, animate: !stateFromStores };
   }
-  const items1 = [metroImportDefault(native.Avatar, obj4), ];
-  const obj5 = { style: tmp.chatContent, children: null };
-  const obj6 = { style: null, children: null };
-  const items2 = [tmp.chatHeader, tmp6Result.chatHeaderStable];
-  obj6.style = items2;
-  const obj7 = { userId: user.id, guildId, userName: displayName, variant, effectDisplayType: null, lineClamp: 1, pendingDisplayNameStyles: null, style: null };
-  const tmp2Result3 = initialize;
-  obj7.effectDisplayType = types.EffectDisplayType.PLAIN;
-  obj7.pendingDisplayNameStyles = displayNameStyles;
-  obj7.style = tmp.chatUsername;
-  const items3 = [metroImportDefault(UsernameWithEffectsDefault, obj7), metroImportDefault(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", style: tmp.chatTimestamp, children: memo })];
-  obj6.children = items3;
-  const items4 = [React5(View, obj6), ];
-  const obj9 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: null };
+  const items1 = [metroImportDefault(native.Avatar, obj6), ];
+  const obj7 = { style: tmp.chatContent, children: null };
+  const obj8 = { style: null, children: null };
+  const items2 = [tmp.chatHeader, tmp5.chatHeaderStable];
+  obj8.style = items2;
+  const obj9 = { userId: user.id, guildId, userName: displayName, variant, effectDisplayType: null, lineClamp: 1, pendingDisplayNameStyles: null, style: null };
+  obj9.effectDisplayType = types.EffectDisplayType.PLAIN;
+  obj9.pendingDisplayNameStyles = displayNameStyles;
+  obj9.style = tmp.chatUsername;
+  const items3 = [metroImportDefault(UsernameWithEffectsDefault, obj9), metroImportDefault(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", style: tmp.chatTimestamp, children: memo })];
+  obj8.children = items3;
+  const items4 = [React5(View, obj8), ];
+  const obj11 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: null };
   if (chatMessage == null) {
     const intl = util.intl;
-    chatMessage = intl.string(_modDef3445.h5Cuej);
+    chatMessage = intl.string(_modDef3448.h5Cuej);
   }
-  obj9.children = chatMessage;
-  items4[1] = metroImportDefault(Text_Text.Text, obj9);
-  obj5.children = items4;
-  items1[1] = React5(View, obj5);
-  obj2.children = items1;
-  return React5(View, obj2);
+  obj11.children = chatMessage;
+  items4[1] = metroImportDefault(Text_Text.Text, obj11);
+  obj7.children = items4;
+  items1[1] = React5(View, obj7);
+  obj4.children = items1;
+  return React5(View, obj4);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "body-md/semibold";
-let createStyles = fn(5310);
+let createStyles = fn(5315);
 let obj2 = { previewSection: { marginBottom: nativeDefault.space.PX_24, alignItems: "center", alignSelf: "center", width: "100%", maxWidth: 360 }, previewSectionTilted: { marginBottom: 0 }, profilePreviewTilted: null, chatPreviewWrapper: null, chatPreviewWrapperTilted: null, nameplatePreviewWrapper: null, chatContainer: null, chatContent: null, chatHeader: null, chatUsername: null, chatTimestamp: null, chatMessageText: null };
 let obj4 = { transform: null };
 let items = [{ rotate: "-2.63deg" }];
@@ -109,12 +101,12 @@ obj2.chatUsername = { flexShrink: 1, minWidth: 0 };
 obj2.chatTimestamp = { marginTop: -8, flexShrink: 0 };
 obj2.chatMessageText = {};
 let closure_10 = createStyles.createStyles(obj2);
-createStyles = fn(5310);
+createStyles = fn(5315);
 let closure_11 = createStyles.createStyles((minHeight) => {
   const obj = { chatHeaderStable: { minHeight } };
   return obj;
 });
-createStyles = fn(5310);
+createStyles = fn(5315);
 let closure_12 = createStyles.createStyles((scale) => {
   const obj = { appIconTilted: null };
   const rect = { position: "absolute", top: 64, right: 0, borderRadius: nativeDefault.radii.xl, borderCurve: "continuous", borderWidth: 0, transform: null };

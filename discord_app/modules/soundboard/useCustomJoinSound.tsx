@@ -1,12 +1,12 @@
-// === Module 14575: useCustomJoinSound ===
+// === Module 14610: useCustomJoinSound ===
 
-// Module 14575 (useCustomJoinSound)
+// Module 14610 (useCustomJoinSound)
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_3 = fn(6815).CUSTOM_CALL_SOUND_GLOBAL_GUILD_ID;
+let closure_3 = fn(6830).CUSTOM_CALL_SOUND_GLOBAL_GUILD_ID;
 const CustomSoundType = { GLOBAL: 0, [0]: "GLOBAL", GUILD: 1, [1]: "GUILD" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/useCustomJoinSound.tsx");

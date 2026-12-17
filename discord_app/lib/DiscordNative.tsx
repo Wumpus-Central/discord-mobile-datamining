@@ -1,6 +1,6 @@
-// === Module 5124: DiscordNative ===
+// === Module 5129: DiscordNative ===
 
-// Module 5124 (DiscordNative)
+// Module 5129 (DiscordNative)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/DiscordNative.tsx");

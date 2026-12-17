@@ -1,9 +1,9 @@
-// === Module 19656: importConjureArchiveAsNewProject ===
+// === Module 19687: importConjureArchiveAsNewProject ===
 
-// Module 19656 (importConjureArchiveAsNewProject)
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
-import conjureArchiveRequests from "conjureArchiveRequests" /* 19266 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19644 */;
+// Module 19687 (importConjureArchiveAsNewProject)
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7907 */;
+import conjureArchiveRequests from "conjureArchiveRequests" /* 19301 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19675 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function importConjureArchiveAsNewProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -76,7 +76,7 @@ export default function importConjureArchiveAsNewProject(arg0) {
             } else {
               c4 = 0;
               c6 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c6 = 3;

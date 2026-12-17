@@ -1,6 +1,6 @@
-// === Module 17266: ? ===
+// === Module 17302: ? ===
 
-// Module 17266
+// Module 17302
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BountiesPosterSpotIllustration-3x.png.js");

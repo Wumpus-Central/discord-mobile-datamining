@@ -1,7 +1,7 @@
-// === Module 13612: getGuildPowerupFormattedDateString ===
+// === Module 13678: getGuildPowerupFormattedDateString ===
 
-// Module 13612 (getGuildPowerupFormattedDateString)
-import LocaleStore from "LocaleStore" /* 2197 */;
+// Module 13678 (getGuildPowerupFormattedDateString)
+import LocaleStore from "LocaleStore" /* 2198 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getGuildPowerupFormattedDateString.tsx");

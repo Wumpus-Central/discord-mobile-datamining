@@ -1,12 +1,12 @@
-// === Module 17760: SwipeRightToLeftScreen ===
+// === Module 17796: SwipeRightToLeftScreen ===
 
-// Module 17760 (SwipeRightToLeftScreen)
-import SettingBuilders from "SettingBuilders" /* 11962 */;
-import SettingLayoutDefault from "SettingLayout" /* 16844 */;
+// Module 17796 (SwipeRightToLeftScreen)
+import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingLayoutDefault from "SettingLayout" /* 16880 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8561).MobileUserSettings;
+const MobileUserSettings = fn(8571).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/chat/native/SwipeRightToLeftScreen.tsx");

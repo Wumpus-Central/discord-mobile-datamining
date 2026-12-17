@@ -1,25 +1,25 @@
-// === Module 18984: VoicePanelDockControls ===
+// === Module 19022: VoicePanelDockControls ===
 
-// Module 18984 (VoicePanelDockControls)
+// Module 19022 (VoicePanelDockControls)
 import native from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import IconButton from "IconButton" /* 8178 */;
-import _modDef9197 from "module_9197" /* 9197 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13539 */;
-import _modDef13640 from "module_13640" /* 13640 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18933 */;
-import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18969 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18982 */;
-import SoundboardNewIcon from "SoundboardNewIcon" /* 18985 */;
-import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18988 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18991 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
+import IconButton from "IconButton" /* 8186 */;
+import _modDef9207 from "module_9207" /* 9207 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13605 */;
+import _modDef13706 from "module_13706" /* 13706 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 15981 */;
+import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 19007 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 19020 */;
+import SoundboardNewIcon from "SoundboardNewIcon" /* 19023 */;
+import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 19026 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 19029 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import VoicePanelStore from "VoicePanelStore" /* 8077 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import VoicePanelStore from "VoicePanelStore" /* 8093 */;
 
 const nativeDefault = native;
 const useSoundboardConfigDefault = useSoundboardConfig;
@@ -81,9 +81,9 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1114).intl;
   obj.accessibilityLabel = intl.string(channelId(1114).t["6vrfgt"]);
-  obj.icon = _modDef9197;
+  obj.icon = _modDef9207;
   obj.onPress = callback;
-  return closure_9(channelId(8178).IconButton, obj);
+  return closure_9(channelId(8186).IconButton, obj);
 }
 function DockSoundboardButton(disabled) {
   disabled = disabled.disabled;
@@ -104,7 +104,7 @@ function DockSoundboardButton(disabled) {
     const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
   } else {
-    tmp5Result = _modDef13640;
+    tmp5Result = _modDef13706;
   }
   obj3.icon = tmp5Result;
   obj3.onPress = onPress;
@@ -117,8 +117,8 @@ const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5310);
-let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11793).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS }, soundboardButton: { justifyContent: "center", alignItems: "center" } };
+const createStyles = fn(5315);
+let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11803).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS }, soundboardButton: { justifyContent: "center", alignItems: "center" } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
 const size = fn(2);

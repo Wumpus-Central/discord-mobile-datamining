@@ -1,16 +1,16 @@
-// === Module 16817: EditProfileFrameActionSheet ===
+// === Module 16853: EditProfileFrameActionSheet ===
 
-// Module 16817 (EditProfileFrameActionSheet)
+// Module 16853 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8796 */;
-import useShopProductItems from "useShopProductItems" /* 8803 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 16819 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8806 */;
+import useShopProductItems from "useShopProductItems" /* 8813 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8892 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 16855 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8451 */;
 
 const require = globalThis.__r;
 
@@ -106,7 +106,7 @@ function ProfileFrameSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(8805)(previewSkuId);
+  const tmp2 = purchase(8815)(previewSkuId);
   const product = tmp2.product;
   c0 = product;
   purchase = tmp2.purchase;
@@ -130,21 +130,21 @@ function ProfileFrameSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  const items1 = [closure_9(purchase(10547), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
+  const items1 = [closure_9(purchase(10557), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;
-  items1[1] = closure_9(purchase(5858), obj2);
+  items1[1] = closure_9(purchase(5873), obj2);
   obj.children = items1;
   return closure_10(closure_5, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const isProfileFrameRecord = fn(8432).isProfileFrameRecord;
+const isProfileFrameRecord = fn(8442).isProfileFrameRecord;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flex: 1 }, previewContainer: { overflow: "hidden", height: 300, alignItems: "center" }, previewGradient: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

@@ -1,12 +1,12 @@
-// === Module 17434: QuestDockGestureDetector ===
+// === Module 17470: QuestDockGestureDetector ===
 
-// Module 17434 (QuestDockGestureDetector)
-import _mod1713 from "module_1713" /* 1713 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11800 */;
-import QuestDockUtils from "QuestDockUtils" /* 17331 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17431 */;
+// Module 17470 (QuestDockGestureDetector)
+import _mod1714 from "module_1714" /* 1714 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11810 */;
+import QuestDockUtils from "QuestDockUtils" /* 17367 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17467 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,13 +32,13 @@ function useQuestDockSwipeGesture() {
   const isVisibleToUser = noop.useContext(QuestDockVisibilityContextDefault).isVisibleToUser;
   let obj3 = require("QuestDockHooks");
   let point = { absoluteX: 0, absoluteY: 0, x: 0, y: 0, height: 0, isDrawer: restingQuestDockMode.get() === windowDimensions.EXPANDED, active: false };
-  const sharedValue = require("module_1660").useSharedValue(point);
-  const obj4 = require("module_1660");
+  const sharedValue = require("module_1661").useSharedValue(point);
+  const obj4 = require("module_1661");
   let tmp9 = windowDimensions;
-  const sharedValue1 = require("module_1660").useSharedValue(0);
-  const obj6 = require("module_1660");
-  const sharedValue2 = require("module_1660").useSharedValue(isVisibleToUser);
-  let obj7 = require("module_1660");
+  const sharedValue1 = require("module_1661").useSharedValue(0);
+  const obj6 = require("module_1661");
+  const sharedValue2 = require("module_1661").useSharedValue(isVisibleToUser);
+  let obj7 = require("module_1661");
   const youBarTotalHeight = require("useYouBarTotalHeight").useYouBarTotalHeight();
   let obj8 = require("useYouBarTotalHeight");
   const youBarHorizontalMargin = require("useYouBarMargins").useYouBarHorizontalMargin();
@@ -178,7 +178,7 @@ function useQuestDockSwipeGesture() {
     QuestDockGestureDetectorTsx2.__workletHash = 3431492154013;
     QuestDockGestureDetectorTsx2.__initData = tmp14;
     const onTouchesDownResult = result.onTouchesDown(QuestDockGestureDetectorTsx1);
-    const items4 = [closure_20, sharedValue, minExpandedContentHeight, c3, QuestDockMode, closure_2_16, refs, c2, youBarTotalHeight, QuestDockUtils.getQuestDockExpandedWidth, windowDimensions, _undefined7, closure_2_11, timestampProducer, colors, QuestDockUtils.getQuestDockClosedWidth, youBarHorizontalMargin, hasOwnProperty, gesture, questDockOffset, _mod1713.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, metroImportDefault, QuestDockUtils.getQuestDockCollapsedWidth];
+    const items4 = [closure_20, sharedValue, minExpandedContentHeight, c3, QuestDockMode, closure_2_16, refs, c2, youBarTotalHeight, QuestDockUtils.getQuestDockExpandedWidth, windowDimensions, _undefined7, closure_2_11, timestampProducer, colors, QuestDockUtils.getQuestDockClosedWidth, youBarHorizontalMargin, hasOwnProperty, gesture, questDockOffset, _mod1714.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, metroImportDefault, QuestDockUtils.getQuestDockCollapsedWidth];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -389,7 +389,7 @@ function useQuestDockSwipeGesture() {
     QuestDockGestureDetectorTsx3.__workletHash = 16327529222102;
     QuestDockGestureDetectorTsx3.__initData = tmp25;
     const onTouchesMoveResult = result.onTouchesDown(QuestDockGestureDetectorTsx1).onTouchesMove(QuestDockGestureDetectorTsx2);
-    const items6 = [constants, application_id, restingQuestDockMode, QuestDockMode, sharedValue, closure_2_11, _mod1713.scheduleOnRN, c1, setRestingQuestDockMode, c0];
+    const items6 = [constants, application_id, restingQuestDockMode, QuestDockMode, sharedValue, closure_2_11, _mod1714.scheduleOnRN, c1, setRestingQuestDockMode, c0];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -485,7 +485,7 @@ function useQuestDockSwipeGesture() {
   QuestDockGestureDetectorTsx5.__closure = items3;
   QuestDockGestureDetectorTsx5.__workletHash = 4342354480469;
   QuestDockGestureDetectorTsx5.__initData = tmp17;
-  let items4 = [closure_23, tmp9, require("module_1713").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes];
+  let items4 = [closure_23, tmp9, require("module_1714").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -526,11 +526,11 @@ function useQuestDockSwipeGesture() {
   QuestDockGestureDetectorTsx6.__closure = items5;
   QuestDockGestureDetectorTsx6.__workletHash = 6602612210534;
   QuestDockGestureDetectorTsx6.__initData = tmp20;
-  const animatedReaction = require("module_1660").useAnimatedReaction(QuestDockGestureDetectorTsx5, QuestDockGestureDetectorTsx6);
+  const animatedReaction = require("module_1661").useAnimatedReaction(QuestDockGestureDetectorTsx5, QuestDockGestureDetectorTsx6);
   return memo;
 }
-const QuestDockMode = fn(6176).QuestDockMode;
-const QuestDockConstants = fn(17332);
+const QuestDockMode = fn(6191).QuestDockMode;
+const QuestDockConstants = fn(17368);
 ({ QUEST_DOCK_COLLAPSED_HEIGHT: hasOwnProperty, QUEST_DOCK_CLOSED_HEIGHT: closure_6, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: metroImportDefault, QUEST_DOCK_GESTURE_VERTICAL_DELTA_MINIMUM: closure_8, QUEST_DOCK_GESTURE_CLOSED_VERTICAL_DELTA_MINIMUM: closure_9, QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT: closure_10, QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT: closure_11, QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY: closure_12, QUEST_DOCK_GESTURE_TOUCH_MOVE_COUNT_THRESHOLD: map1, QUEST_DOCK_GESTURE_COLLAPSED_Y_OFFSET_FACTOR: closure_14, QUEST_DOCK_GESTURE_CLOSED_Y_OFFSET_FACTOR: closure_15, QUEST_DOCK_GESTURE_EXPANDED_EXCESS_HEIGHT_FACTOR: closure_16 } = QuestDockConstants);
 const jsx = fn(21).jsx;
 let closure_18 = { code: "(function QuestDockGestureDetectorTsx1(event){let[touchMoveCount,initialGestureOffset,questDockWrapperSpecs,restingQuestDockMode,QuestDockMode]=this.__closure;touchMoveCount.set(0);initialGestureOffset.set({absoluteX:event.changedTouches[0].absoluteX,absoluteY:event.changedTouches[0].absoluteY,x:questDockWrapperSpecs.get().x,y:questDockWrapperSpecs.get().y,height:questDockWrapperSpecs.get().height,isDrawer:restingQuestDockMode.get()===QuestDockMode.EXPANDED,active:false});})" };

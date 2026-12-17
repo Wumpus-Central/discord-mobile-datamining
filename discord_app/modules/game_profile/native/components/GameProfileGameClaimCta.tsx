@@ -1,6 +1,6 @@
-// === Module 9690: GameProfileGameClaimCta ===
+// === Module 9700: GameProfileGameClaimCta ===
 
-// Module 9690 (GameProfileGameClaimCta)
+// Module 9700 (GameProfileGameClaimCta)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -27,7 +27,7 @@ export default function GameProfileGameClaimCta(trackAction) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -41,10 +41,10 @@ export default function GameProfileGameClaimCta(trackAction) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            trackAction(v3(9492).GameProfileTrackActionActions.ClaimGame);
+            trackAction(v3(9502).GameProfileTrackActionActions.ClaimGame);
             v1 = 1;
             v3 = 1;
-            const obj4 = { value: v1(9691).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9695).LoginHandoffSource.GAME_CLAIM), done: false };
+            const obj4 = { value: v1(9701).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9705).LoginHandoffSource.GAME_CLAIM), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -56,7 +56,7 @@ export default function GameProfileGameClaimCta(trackAction) {
           return obj;
         } else {
           v3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp5) {
         v3 = tmp;
@@ -78,7 +78,7 @@ export default function GameProfileGameClaimCta(trackAction) {
       const intl = trackAction(1114).intl;
       obj.text = intl.string(trackAction(1114).t["mqg+to"]);
       obj.onPress = callback;
-      tmp2 = jsx(trackAction(5845).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+      tmp2 = jsx(trackAction(5860).Button, { variant: "secondary", size: "md", text: null, onPress: null });
     }
   }
   return tmp2;

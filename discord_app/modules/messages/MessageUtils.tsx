@@ -1,9 +1,9 @@
-// === Module 11007: MessageUtils ===
+// === Module 11017: MessageUtils ===
 
-// Module 11007 (MessageUtils)
-import AgeGateUtils from "AgeGateUtils" /* 5973 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
+// Module 11017 (MessageUtils)
+import AgeGateUtils from "AgeGateUtils" /* 5989 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const size = fn(2);

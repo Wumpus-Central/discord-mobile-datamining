@@ -1,6 +1,6 @@
-// === Module 12965: ? ===
+// === Module 13031: ? ===
 
-// Module 12965
+// Module 13031
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_shoes_04_bionic.webp.js");

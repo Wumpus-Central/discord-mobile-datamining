@@ -1,14 +1,14 @@
-// === Module 20400: VoicePanelControlsDrawer ===
+// === Module 20429: VoicePanelControlsDrawer ===
 
-// Module 20400 (VoicePanelControlsDrawer)
+// Module 20429 (VoicePanelControlsDrawer)
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import Suspender from "Suspender" /* 5782 */;
-import useRefValueDefault from "useRefValue" /* 6780 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
-import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13399 */;
-import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20401 */;
-import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20413 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import Suspender from "Suspender" /* 5797 */;
+import useRefValueDefault from "useRefValue" /* 6795 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
+import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13465 */;
+import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20430 */;
+import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20442 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,11 +21,11 @@ function renderChat(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11769);
+const VoicePanelConstants = fn(11779);
 ({ MODE_CHANGE_PHYSICS: metroImportDefault, VoicePanelModes: closure_8 } = VoicePanelConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { drawer: { flex: 1, zIndex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_11 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function LazyContentFreezer(shown) {
@@ -112,8 +112,8 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx1.__closure = items1;
   VoicePanelControlsDrawerTsx1.__workletHash = 12678028952961;
   VoicePanelControlsDrawerTsx1.__initData = tmp11;
-  const animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelControlsDrawerTsx1);
-  const obj2 = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelControlsDrawerTsx1);
+  const obj2 = require("module_1661");
   const items2 = [closure_15, wrapperSpecs, mode];
   _require = undefined;
   importDefault = undefined;
@@ -130,7 +130,7 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx2.__closure = items3;
   VoicePanelControlsDrawerTsx2.__workletHash = 7594507638980;
   VoicePanelControlsDrawerTsx2.__initData = tmp20;
-  const items4 = [closure_16, require("cheapWorkletShallowEqual").cheapWorkletArrayShallowEqual, constants.PANEL, require("module_1713").scheduleOnRN, tmp7];
+  const items4 = [closure_16, require("cheapWorkletShallowEqual").cheapWorkletArrayShallowEqual, constants.PANEL, require("module_1714").scheduleOnRN, tmp7];
   closure_129_0 = undefined;
   closure_129_1 = undefined;
   closure_129_2 = undefined;
@@ -164,7 +164,7 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx3.__closure = items5;
   VoicePanelControlsDrawerTsx3.__workletHash = 11815398056982;
   VoicePanelControlsDrawerTsx3.__initData = tmp23;
-  const animatedReaction = require("module_1660").useAnimatedReaction(VoicePanelControlsDrawerTsx2, VoicePanelControlsDrawerTsx3);
+  const animatedReaction = require("module_1661").useAnimatedReaction(VoicePanelControlsDrawerTsx2, VoicePanelControlsDrawerTsx3);
   const items6 = [openTab];
   const items7 = [gestureSpecs];
   const callback = obj.useCallback((isVisible) => React6(VoicePanelVoiceControlsDefault, { isVisible, openTab }), items6);
@@ -172,11 +172,11 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   const obj3 = { style: null, children: null };
   const items8 = [tmp4.drawer, animatedStyle];
   obj3.style = items8;
-  const tmp10Result = require("module_1660");
+  const tmp10Result = require("module_1661");
   let tmp32 = null;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj4 = { channelId, tab, wrapperSpecs, mode };
-    tmp32 = closure_9(tmp(20397), obj4);
+    tmp32 = closure_9(tmp(20426), obj4);
   }
   const items9 = [tmp32, , , ];
   let tmp36 = !tmp6;
@@ -195,6 +195,6 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   }
   items9[3] = closure_9(closure_12, { shown: tmp38, renderContent: callback1 });
   obj3.children = items9;
-  return closure_10(_modDef1660.View, obj3);
+  return closure_10(_modDef1661.View, obj3);
 });
 export const LazyContentFreezer = memoResult;

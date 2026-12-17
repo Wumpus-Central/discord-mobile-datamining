@@ -1,9 +1,9 @@
-// === Module 15086: useUserProfileWidgets ===
+// === Module 15127: useUserProfileWidgets ===
 
-// Module 15086 (useUserProfileWidgets)
+// Module 15127 (useUserProfileWidgets)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import WidgetStore from "WidgetStore" /* 15085 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import WidgetStore from "WidgetStore" /* 15126 */;
 
 const require = globalThis.__r;
 

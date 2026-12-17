@@ -1,35 +1,35 @@
-// === Module 19383: ConjureEditorReplyPreview ===
+// === Module 19414: ConjureEditorReplyPreview ===
 
-// Module 19383 (ConjureEditorReplyPreview)
+// Module 19414 (ConjureEditorReplyPreview)
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import shared from "shared" /* 5317 */;
-import conjureMentions from "conjureMentions" /* 19384 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import shared from "shared" /* 5322 */;
+import conjureMentions from "conjureMentions" /* 19415 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+import ConjureChatStore from "ConjureChatStore" /* 7892 */;
 
 require = fn;
 function ReplyBubble(onPress) {
   const summary = onPress.summary;
   const tmp = closure_7();
   items = [summary.text];
-  const conjureMentionNames = summary(19384).useConjureMentionNames(summary.text);
+  const conjureMentionNames = summary(19415).useConjureMentionNames(summary.text);
   const effect = noop.useEffect(() => {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(conjureMentions.withConjureMentionNames(summary.text), "polite");
   }, items);
-  const obj2 = { entering: summary(1660).FadeIn, exiting: summary(1660).FadeOut, style: tmp.bubble, children: null };
+  const obj2 = { entering: summary(1661).FadeIn, exiting: summary(1661).FadeOut, style: tmp.bubble, children: null };
   const obj3 = { variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onPress.onOpenChat, accessibilityHint: null, children: null };
   const intl = summary(1114).intl;
-  obj3.accessibilityHint = intl.string(_modDef4451.Xgqbtc);
-  obj3.children = jsx(summary(5831).Text, { variant: "body-md/normal", color: "text-default", lineClamp: 2, children: conjureMentionNames });
-  obj2.children = jsx(summary(6929).Card, { variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onPress.onOpenChat, accessibilityHint: null, children: null });
-  return jsx(_modDef1660.View, { entering: summary(1660).FadeIn, exiting: summary(1660).FadeOut, style: tmp.bubble, children: null });
+  obj3.accessibilityHint = intl.string(_modDef4454.Xgqbtc);
+  obj3.children = jsx(summary(5846).Text, { variant: "body-md/normal", color: "text-default", lineClamp: 2, children: conjureMentionNames });
+  obj2.children = jsx(summary(6944).Card, { variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onPress.onOpenChat, accessibilityHint: null, children: null });
+  return jsx(_modDef1661.View, { entering: summary(1661).FadeIn, exiting: summary(1661).FadeOut, style: tmp.bubble, children: null });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { bubble: null, card: null };
 const rect = { position: "absolute", left: nativeDefault.space.PX_32, right: nativeDefault.space.PX_32, bottom: nativeDefault.space.PX_20 };
 obj2.bubble = rect;

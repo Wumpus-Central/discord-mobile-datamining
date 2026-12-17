@@ -1,12 +1,12 @@
-// === Module 6051: BrowserManager ===
+// === Module 6066: BrowserManager ===
 
-// Module 6051 (BrowserManager)
+// Module 6066 (BrowserManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
-import LinkingDefault from "Linking" /* 6019 */;
-import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 6052 */;
-import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 6053 */;
+import LinkingDefault from "Linking" /* 6034 */;
+import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 6067 */;
+import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 6068 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const NativeBrowserManagerModuleDefault = NativeBrowserManagerModule;
@@ -23,7 +23,7 @@ let closure_8 = async function _browserManagerClearWebsiteData() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -54,7 +54,7 @@ let closure_8 = async function _browserManagerClearWebsiteData() {
         return obj;
       }
       c0 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     } catch (tmp8) {
       c0 = tmp;
       throw tmp8;

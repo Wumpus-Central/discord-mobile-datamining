@@ -1,8 +1,8 @@
-// === Module 9207: useHandleJoinThreadVoice ===
+// === Module 9217: useHandleJoinThreadVoice ===
 
-// Module 9207 (useHandleJoinThreadVoice)
+// Module 9217 (useHandleJoinThreadVoice)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
 
 const require = fn;
 const size = fn(2);
@@ -51,7 +51,7 @@ export default function useHandleJoinThreadVoice(arg0) {
     } else {
       value.openGuildVoiceModal(closure_129_0, "Thread Header");
       c3 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
     await guildId(c2[4])(c2[6], c2.paths);
     return value.openMemberVerificationModal(closure_128_0);

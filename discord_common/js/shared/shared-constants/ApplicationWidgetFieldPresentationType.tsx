@@ -1,6 +1,6 @@
-// === Module 15149: ApplicationWidgetFieldPresentationType ===
+// === Module 15190: ApplicationWidgetFieldPresentationType ===
 
-// Module 15149 (ApplicationWidgetFieldPresentationType)
+// Module 15190 (ApplicationWidgetFieldPresentationType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetFieldPresentationType.tsx");

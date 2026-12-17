@@ -1,11 +1,11 @@
-// === Module 15885: sendUserProfileShareLink ===
+// === Module 15923: sendUserProfileShareLink ===
 
-// Module 15885 (sendUserProfileShareLink)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import MessageParserDefault from "MessageParser" /* 8725 */;
-import formatResults from "formatResults" /* 9107 */;
+// Module 15923 (sendUserProfileShareLink)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import MessageParserDefault from "MessageParser" /* 8735 */;
+import formatResults from "formatResults" /* 9117 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 let closure_6 = async function _resolveUserProfileShareDestinations() {
@@ -37,7 +37,7 @@ let closure_7 = async function _sendToChannel(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -115,7 +115,7 @@ let closure_8 = async function _sendUserProfileShareLink() {
   });
   return closure_130_3;
 };
-const MessageSendLocation = fn(5315).MessageSendLocation;
+const MessageSendLocation = fn(5320).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/sendUserProfileShareLink.tsx");
 

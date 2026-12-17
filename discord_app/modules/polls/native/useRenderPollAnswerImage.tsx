@@ -1,20 +1,20 @@
-// === Module 13350: useRenderPollAnswerImage ===
+// === Module 13416: useRenderPollAnswerImage ===
 
-// Module 13350 (useRenderPollAnswerImage)
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import EmojiTypes from "EmojiTypes" /* 5259 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import EmojiDefault from "Emoji" /* 7703 */;
+// Module 13416 (useRenderPollAnswerImage)
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import EmojiTypes from "EmojiTypes" /* 5264 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import EmojiDefault from "Emoji" /* 7718 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-const DraftType = fn(8354).DraftType;
-const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
+const DraftType = fn(8362).DraftType;
+const EMOJI_URL_BASE_SIZE = fn(1394).EMOJI_URL_BASE_SIZE;
 const jsx = fn(21).jsx;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/polls/native/useRenderPollAnswerImage.tsx");

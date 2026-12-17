@@ -1,12 +1,12 @@
-// === Module 18212: CollectiblesShopSearchResults ===
+// === Module 18251: CollectiblesShopSearchResults ===
 
-// Module 18212 (CollectiblesShopSearchResults)
+// Module 18251 (CollectiblesShopSearchResults)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9655 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18213 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9665 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18252 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import "apply";
@@ -27,8 +27,8 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-const data = apply.chunk(apply.range(fn(18208).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
-const createStyles = fn(5310);
+const data = apply.chunk(apply.range(fn(18249).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
+const createStyles = fn(5315);
 let closure_11 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { flex: 1 }, gridContent: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: PX_24, paddingBottom }, row: { flexDirection: "row", gap: PX_12, marginBottom: PX_12 }, skeletonTile: null, status: null, statusImage: null, statusText: null };
   const obj2 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: PX_24, paddingBottom };
@@ -79,7 +79,7 @@ export default function _default() {
   const obj2 = require("usePageState");
   const pageState2 = require("usePageState").usePageState((isFetchingResults) => isFetchingResults.isFetchingResults);
   const obj3 = require("usePageState");
-  const pageState3 = require("usePageState").usePageState((searchError) => null != searchError.searchError);
+  const pageState3 = require("usePageState").usePageState((searchErrorReason) => null != searchErrorReason.searchErrorReason);
   const obj4 = require("usePageState");
   const collectiblesShopSearchProducts = require("useCollectiblesShopSearchProducts").useCollectiblesShopSearchProducts(pageState);
   products = collectiblesShopSearchProducts.products;

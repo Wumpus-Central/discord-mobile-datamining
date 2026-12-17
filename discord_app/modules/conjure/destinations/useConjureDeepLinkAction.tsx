@@ -1,18 +1,18 @@
-// === Module 19236: useConjureDeepLinkAction ===
+// === Module 19270: useConjureDeepLinkAction ===
 
-// Module 19236 (useConjureDeepLinkAction)
+// Module 19270 (useConjureDeepLinkAction)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import conjureAppInServer from "conjureAppInServer" /* 7922 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10948 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 19237 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import conjureAppInServer from "conjureAppInServer" /* 7938 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10958 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 19271 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ function areResolvedDeepLinksEqual(kind, kind2) {
     }
   }
 }
-const canPublishProject = fn(5489).canPublishProject;
+const canPublishProject = fn(5495).canPublishProject;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/useConjureDeepLinkAction.tsx");
@@ -275,7 +275,7 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
             return arg0;
           }
       };
-      obj.labelOverride = intl.formatToPlainString(_modDef4451["35VEu5"], obj4);
+      obj.labelOverride = intl.formatToPlainString(_modDef4454["35VEu5"], obj4);
       obj.onPress = function onPress() {
         return closure_0(guildId[14]).openConjureSentPatchNotes(stateFromStores.sent);
       };

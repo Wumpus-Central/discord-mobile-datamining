@@ -1,22 +1,21 @@
-// === Module 19363: useInlineFrameOAuthNavigation ===
+// === Module 12560: useInlineFrameOAuthNavigation ===
 
-// Module 19363 (useInlineFrameOAuthNavigation)
+// Module 12560 (useInlineFrameOAuthNavigation)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 
 require = fn;
-const isLaunched = fn(5501).isLaunched;
+const isLaunched = fn(5507).isLaunched;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_8 = fn(12547).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_8 = fn(12561).OAUTH2_AUTHORIZE_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/useInlineFrameOAuthNavigation.tsx");
 
-export default function useInlineFrameOAuthNavigation(arg0) {
-  closure_0 = arg0;
-  items = [arg0];
+export default function useInlineFrameOAuthNavigation(id) {
+  items = [id];
   const effect = noop.useEffect(() => {
     function dismissOAuthModal() {
       if (c1) {
@@ -49,7 +48,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -102,7 +101,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
     if (null != c0) {
       c0 = false;
       c1 = false;
-      let ComponentDispatch = closure_0(dependencyMap[9]).ComponentDispatch;
+      let ComponentDispatch = id(dependencyMap[9]).ComponentDispatch;
       const subscription = ComponentDispatch.subscribe(SHOW_OAUTH2_MODAL.SHOW_OAUTH2_MODAL, showOAuth2Modal);
       return () => {
         c0 = true;

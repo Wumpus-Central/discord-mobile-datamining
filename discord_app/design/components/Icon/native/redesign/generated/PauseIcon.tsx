@@ -1,9 +1,9 @@
-// === Module 9006: PauseIcon ===
+// === Module 9016: PauseIcon ===
 
-// Module 9006 (PauseIcon)
+// Module 9016 (PauseIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod9007 from "module_9007" /* 9007 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod9017 from "module_9017" /* 9017 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PauseIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9007, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9017, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

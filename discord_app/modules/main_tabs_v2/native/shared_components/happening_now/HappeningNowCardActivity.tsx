@@ -1,27 +1,28 @@
-// === Module 18482: HappeningNowCardActivity ===
+// === Module 18521: HappeningNowCardActivity ===
 
-// Module 18482 (HappeningNowCardActivity)
+// Module 18521 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ColorUtils from "ColorUtils" /* 5307 */;
-import ActivityTypes from "ActivityTypes" /* 5693 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14663 */;
-import useLiveStageData from "useLiveStageData" /* 18480 */;
-import _modDef18483 from "module_18483" /* 18483 */;
-import _modDef18484 from "module_18484" /* 18484 */;
-import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18491 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ColorUtils from "ColorUtils" /* 5312 */;
+import ActivityTypes from "ActivityTypes" /* 5708 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14695 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14702 */;
+import useLiveStageData from "useLiveStageData" /* 18519 */;
+import _modDef18522 from "module_18522" /* 18522 */;
+import _modDef18523 from "module_18523" /* 18523 */;
+import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18530 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5166 */;
-import UserStore from "UserStore" /* 1390 */;
+import StageInstanceStore from "StageInstanceStore" /* 5171 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function IconOrPreview(arg0) {
   ({ userId, activity, stream, game } = arg0);
   importDefault = undefined;
   dependencyMap = undefined;
-  const tmp = closure_15();
+  const tmp = closure_16();
   _require = tmp;
   let guildId;
   if (stream != null) {
@@ -60,14 +61,14 @@ function IconOrPreview(arg0) {
     if (activity != null) {
       large_image1 = activity.assets.large_image;
     }
-    items = [closure_13, closure_13];
+    items = [closure_14, closure_14];
     assetImage = require("ApplicationAssetUtils").getAssetImage(application_id, large_image1, items);
     const obj = require("ApplicationAssetUtils");
   }
   if (null == assetImage) {
     let iconURL;
     if (game != null) {
-      iconURL = game.getIconURL(closure_13);
+      iconURL = game.getIconURL(closure_14);
     }
     assetImage = iconURL;
   }
@@ -91,7 +92,7 @@ function IconOrPreview(arg0) {
     if (activity != null) {
       small_image1 = activity.assets.small_image;
     }
-    let items1 = [closure_13, closure_13];
+    let items1 = [closure_14, closure_14];
     assetImage = require("ApplicationAssetUtils").getAssetImage(application_id1, small_image1, items1);
     let obj2 = require("ApplicationAssetUtils");
   }
@@ -125,16 +126,17 @@ function IconOrPreview(arg0) {
     const items3 = [hexWithOpacityResult, tmp.cardImageAssetBackground];
     if (null != stream) {
       let obj3 = { style: memo, children: null };
-      const obj8 = { stream, children: null, style: null, ctaText: null, disabled: true };
+      const obj8 = { stream, children: null, style: null, renderFallback: null, ctaText: null, disabled: true };
       ({ cardImageStreamLive: obj13.style, stageStreamLiveText: obj13.textStyle } = tmp);
-      obj8.children = closure_10(tmp28(1189).LiveTag, { style: null, textStyle: null, allowFontScaling: false });
+      obj8.children = closure_11(tmp28(1189).LiveTag, { style: null, textStyle: null, allowFontScaling: false });
       obj8.style = tmp.cardImageStreamPreview;
+      obj8.renderFallback = renderStreamPreviewFallback;
       const intl5 = tmp28(1114).intl;
       obj8.ctaText = intl5.string(tmp28(1114).t["7Xq/nV"]);
-      obj3.children = closure_10(tmp2(14660), obj8);
-      return closure_10(closure_4, obj3);
+      obj3.children = closure_11(tmp2(14699), obj8);
+      return closure_11(closure_5, obj3);
     } else {
-      if (tmp2(10726)(activity)) {
+      if (tmp2(10736)(activity)) {
         const intl4 = tmp28(1114).intl;
         let stringResult = intl4.string(tmp28(1114).t.rmnkz4);
       } else {
@@ -142,10 +144,10 @@ function IconOrPreview(arg0) {
         if (activity != null) {
           type = activity.type;
         }
-        if (type === tmp28(5693).ActivityTypes.LISTENING) {
+        if (type === tmp28(5708).ActivityTypes.LISTENING) {
           const intl3 = tmp28(1114).intl;
           stringResult = intl3.string(tmp28(1114).t.kUEnxN);
-        } else if (tmp2(15834)(activity)) {
+        } else if (tmp2(15872)(activity)) {
           const intl2 = tmp28(1114).intl;
           stringResult = intl2.string(tmp28(1114).t.T0uYK9);
         } else {
@@ -153,7 +155,7 @@ function IconOrPreview(arg0) {
           if (activity != null) {
             type1 = activity.type;
           }
-          if (type1 !== tmp28(5693).ActivityTypes.CUSTOM_STATUS) {
+          if (type1 !== tmp28(5708).ActivityTypes.CUSTOM_STATUS) {
             const intl = tmp28(1114).intl;
             stringResult = intl.string(tmp28(1114).t["2TbM/G"]);
           }
@@ -162,9 +164,9 @@ function IconOrPreview(arg0) {
       const obj10 = { style: memo, accessibilityLabel: stringResult, children: null };
       const obj11 = { style: tmp35, children: null };
       const obj12 = { style: tmp.cardImageAsset, source: memoizedImageSourceResult };
-      obj11.children = closure_10(tmp2(6027), obj12);
-      obj10.children = closure_10(closure_4, obj11);
-      return closure_10(closure_4, obj10);
+      obj11.children = closure_11(tmp2(6042), obj12);
+      obj10.children = closure_11(closure_5, obj11);
+      return closure_11(closure_5, obj10);
     }
     const obj7 = require("ColorUtils");
   } else {
@@ -177,13 +179,23 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18493);
+      tmp2Result4 = tmp2(18532);
     }
   }
 }
+function JoinStreamIllustration() {
+  return closure_1_11(hasOwnProperty, { style: absoluteFill.absoluteFill, children: closure_1_11(ExperimentalJoinStreamAbstractUI.ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) });
+}
+function renderStreamPreviewFallback(arg0) {
+  let tmp = null;
+  if (!arg0) {
+    tmp = closure_1_11(JoinStreamIllustration, {});
+  }
+  return tmp;
+}
 function StageStreamAvatars(stage) {
   stage = stage.stage;
-  const tmp = closure_15();
+  const tmp = closure_16();
   const liveStageData = useLiveStageData.useLiveStageData(stage);
   const obj2 = { style: tmp.avatarStackContainer, children: null };
   ({ audienceCount, audienceFriends } = liveStageData);
@@ -194,19 +206,19 @@ function StageStreamAvatars(stage) {
   obj3.guildId = stage.guild_id;
   obj3.userCount = audienceCount + 1;
   obj3.avatarSize = native.AvatarSizes.SIZE_16;
-  obj2.children = refs(HappeningNowAvatarStack.HappeningNowAvatarStack, obj3);
-  return refs(React4, obj2);
+  obj2.children = closure_1_11(HappeningNowAvatarStack.HappeningNowAvatarStack, obj3);
+  return closure_1_11(hasOwnProperty, obj2);
 }
 get_ActivityIndicator = fn(17);
-({ PixelRatio, View: closure_4 } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17576);
-({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: metroImportDefault, STATUS_CUTOUT_SMALL: closure_8, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
+({ PixelRatio, StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
+const HappeningNowConstants = fn(17612);
+({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: closure_8, STATUS_CUTOUT_SMALL: closure_9, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
-({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
+({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18483, _modDef18484];
-const createStyles = fn(5310);
+let items = [_modDef18522, _modDef18523];
+const createStyles = fn(5315);
 let obj = { content: { flexShrink: 1, gap: 2 }, avatarStackContainer: { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 }, cardAvatar: { marginBottom: 2 }, cardImage: { height: HAPPENING_NOW_CONTENT_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, marginRight: 12, position: "relative" }, cardImageStream: { height: HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, position: "relative" }, cardImageAsset: null, cardImageAssetContainer: null, cardImageAssetBackground: null, cardImageStreamPreview: null, cardImageStreamLive: null, stageStreamLiveText: null, stagePreviewWrapper: null };
 let obj3 = { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 };
 obj.cardImageAsset = { flex: 1, width: "100%", borderRadius: nativeDefault.radii.sm - 1 };
@@ -219,7 +231,7 @@ obj.cardImageStreamPreview = { borderRadius: nativeDefault.radii.sm, overflow: "
 obj.cardImageStreamLive = { top: 4, left: 4, position: "absolute" };
 obj.stageStreamLiveText = { fontSize: 10, lineHeight: 13, fontFamily: fn(1082).Fonts.PRIMARY_BOLD };
 obj.stagePreviewWrapper = { marginRight: 12, flexDirection: "column", height: "100%" };
-let closure_15 = createStyles.createStyles(obj);
+let closure_16 = createStyles.createStyles(obj);
 let obj6 = { borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowCardActivity.tsx");
@@ -235,11 +247,10 @@ export default noop.memo(function ActivityCard(userId) {
   if (panelVariant === undefined) {
     panelVariant = false;
   }
-  let stateFromStores;
-  const tmp = closure_15();
+  const tmp = closure_16();
   const analyticsLocations = guildId(index[12])().analyticsLocations;
-  items = [stateFromStores];
-  stateFromStores = userId(index[13]).useStateFromStores(items, () => UserStore.getUser(userId));
+  items = [UserStore];
+  const stateFromStores = userId(index[13]).useStateFromStores(items, () => UserStore.getUser(userId));
   let obj = userId(index[13]);
   application_id = undefined;
   if (activity != null) {
@@ -247,7 +258,7 @@ export default noop.memo(function ActivityCard(userId) {
   }
   const getOrFetchApplication = userId(index[14]).useGetOrFetchApplication(application_id);
   let obj2 = userId(index[14]);
-  const items1 = [analyticsLocations];
+  const items1 = [stateFromStores];
   const stateFromStores1 = userId(index[13]).useStateFromStores(items1, () => {
     let channelId;
     if (stream != null) {
@@ -302,16 +313,16 @@ export default noop.memo(function ActivityCard(userId) {
     obj2.destination_channel_id = channelId;
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     if (null != stream) {
-      asyncRequireImpl(12435, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
-      const promise2 = asyncRequireImpl(12435, dependencyMap.paths);
+      asyncRequireImpl(12446, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
+      const promise2 = asyncRequireImpl(12446, dependencyMap.paths);
     } else {
-      asyncRequireImpl(5882, dependencyMap.paths).then((result) => result.default({ userId, localUser, sourceAnalyticsLocations }));
-      const promise = asyncRequireImpl(5882, dependencyMap.paths);
+      asyncRequireImpl(5898, dependencyMap.paths).then((result) => result.default({ userId, localUser, sourceAnalyticsLocations }));
+      const promise = asyncRequireImpl(5898, dependencyMap.paths);
     }
   }, items2);
   if (null == stateFromStores) {
     const obj3 = { panelVariant };
-    return closure_10(tmp4(tmp3[20]).HappeningNowCardPlaceholder, obj3);
+    return closure_11(tmp4(tmp3[20]).HappeningNowCardPlaceholder, obj3);
   } else {
     let str2 = "full";
     if (!fullwidth) {
@@ -328,47 +339,47 @@ export default noop.memo(function ActivityCard(userId) {
     }
     if (type2 === tmp4(tmp3[15]).ActivityTypes.CUSTOM_STATUS) {
       const obj4 = { fullwidth, user: stateFromStores, guildId, activity, userTitle: name, onPress: callback, panelVariant };
-      let tmp21Result2 = closure_10(tmp4(tmp3[22]).CustomStatusActivityCard, obj4);
+      let tmp21Result2 = closure_11(tmp4(tmp3[22]).CustomStatusActivityCard, obj4);
     } else {
       const obj5 = { onPress: callback, width: str2, IconComponent: GameControllerIcon, panelVariant, children: null };
       if (null != stateFromStores1) {
         const obj6 = { style: tmp.stagePreviewWrapper, children: null };
         const obj7 = { style: tmp.cardImageStream, children: null };
         const obj8 = { userId: stateFromStores.id, activity, game: getOrFetchApplication, stream };
-        obj7.children = closure_10(IconOrPreview, obj8);
-        const items3 = [closure_10(stream, obj7), ];
+        obj7.children = closure_11(IconOrPreview, obj8);
+        const items3 = [closure_11(analyticsLocations, obj7), ];
         let tmp21Result = null;
         if (null != stateFromStores1) {
           const obj9 = { user: stateFromStores, stage: stateFromStores1 };
-          tmp21Result = closure_10(StageStreamAvatars, obj9);
+          tmp21Result = closure_11(StageStreamAvatars, obj9);
         }
         const obj10 = { children: null };
         items3[1] = tmp21Result;
         obj6.children = items3;
-        const items4 = [closure_11(stream, obj6), ];
+        const items4 = [closure_12(analyticsLocations, obj6), ];
         const obj11 = { stage: stateFromStores1, renderingContext, guildId, streamingUser: stateFromStores };
-        items4[1] = closure_10(tmp4(tmp3[24]).HappeningNowLiveStageContent, obj11);
+        items4[1] = closure_11(tmp4(tmp3[24]).HappeningNowLiveStageContent, obj11);
         obj10.children = items4;
         let obj12 = obj10;
       } else {
         obj12 = { children: null };
         const obj13 = { style: tmp.cardImage, children: null };
         const obj14 = { userId: stateFromStores.id, activity, game: getOrFetchApplication, stream };
-        obj13.children = closure_10(IconOrPreview, obj14);
-        const items5 = [closure_10(stream, obj13), ];
+        obj13.children = closure_11(IconOrPreview, obj14);
+        const items5 = [closure_11(analyticsLocations, obj13), ];
         const obj15 = { style: tmp.content, children: null };
         const obj16 = { user: stateFromStores, avatarDecoration: stateFromStores.avatarDecoration, size: tmp4(tmp3[25]).AvatarSizes.XSMALL, guildId, status, style: tmp.cardAvatar, autoStatusCutout };
-        const items6 = [closure_10(tmp4(tmp3[25]).Avatar, obj16), , ];
+        const items6 = [closure_11(tmp4(tmp3[25]).Avatar, obj16), , ];
         const obj17 = { noMargin: true, children: name };
-        items6[1] = closure_10(tmp4(tmp3[23]).HappeningNowCardHeader, obj17);
+        items6[1] = closure_11(tmp4(tmp3[23]).HappeningNowCardHeader, obj17);
         const obj18 = { activity, stream };
-        items6[2] = closure_10(tmp4(tmp3[26]).HappeningNowActivityCardSubtitle, obj18);
+        items6[2] = closure_11(tmp4(tmp3[26]).HappeningNowActivityCardSubtitle, obj18);
         obj15.children = items6;
-        items5[1] = closure_11(stream, obj15);
+        items5[1] = closure_12(analyticsLocations, obj15);
         obj12.children = items5;
       }
-      obj5.children = closure_11(closure_12, obj12);
-      tmp21Result2 = closure_10(tmp2(tmp3[23]), obj5);
+      obj5.children = closure_12(closure_13, obj12);
+      tmp21Result2 = closure_11(tmp2(tmp3[23]), obj5);
       const tmp2Result2 = tmp2(tmp3[23]);
     }
     return tmp21Result2;

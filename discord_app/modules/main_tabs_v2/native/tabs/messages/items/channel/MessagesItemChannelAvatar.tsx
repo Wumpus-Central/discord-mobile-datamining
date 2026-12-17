@@ -1,19 +1,19 @@
-// === Module 18441: MessagesItemChannelAvatar ===
+// === Module 18480: MessagesItemChannelAvatar ===
 
-// Module 18441 (MessagesItemChannelAvatar)
+// Module 18480 (MessagesItemChannelAvatar)
 import nativeDefault from "native" /* 575 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10147 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5692 */;
-import TypingStore from "TypingStore" /* 12616 */;
-import UserStore from "UserStore" /* 1390 */;
+import PresenceStore from "PresenceStore" /* 5707 */;
+import TypingStore from "TypingStore" /* 12682 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = fn;
-const MUTED_OPACITY_CONTENT = fn(5868).MUTED_OPACITY_CONTENT;
+const MUTED_OPACITY_CONTENT = fn(5883).MUTED_OPACITY_CONTENT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_10 = createStyles.createStyles((arg0) => {
   const avatar = { borderRadius: nativeDefault.radii.round, marginRight: nativeDefault.modules.mobile.MESSAGES_ITEM_CHANNEL_AVATAR_MARGIN_END, width: nativeDefault.modules.mobile.MESSAGES_ITEM_CHANNEL_AVATAR_SIZE, height: nativeDefault.modules.mobile.MESSAGES_ITEM_CHANNEL_AVATAR_SIZE, opacity: null };
   let num = 1;
@@ -105,7 +105,7 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
   } else {
     tmp11Result = null;
     if (null != stateFromStores2) {
-      const obj7 = { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "3f01a1632b7b3f6a33f45775933e09e8", style: "el.messages.3f01a1632b7b3f6a33f45775933e09e8.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true };
+      const obj7 = { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "beb606540fb0bcfdf5b856a2e20f66a8", style: "es-419.messages.beb606540fb0bcfdf5b856a2e20f66a8.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true };
       let tmp12 = null;
       if (!stateFromStores2.isSystemUser()) {
         tmp12 = status;
@@ -116,7 +116,7 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
       obj7.size = REFRESH_MEDIUM_32;
       obj7.animate = stateFromStores1;
       obj7.typing = stateFromStores;
-      tmp11Result = jsx(tmp3(1189).Avatar, { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "3f01a1632b7b3f6a33f45775933e09e8", style: "el.messages.3f01a1632b7b3f6a33f45775933e09e8.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true });
+      tmp11Result = jsx(tmp3(1189).Avatar, { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "beb606540fb0bcfdf5b856a2e20f66a8", style: "es-419.messages.beb606540fb0bcfdf5b856a2e20f66a8.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true });
     }
   }
   return tmp11Result;

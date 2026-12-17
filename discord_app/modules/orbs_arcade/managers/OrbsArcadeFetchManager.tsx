@@ -1,17 +1,17 @@
-// === Module 21192: OrbsArcadeFetchManager ===
+// === Module 21236: OrbsArcadeFetchManager ===
 
-// Module 21192 (OrbsArcadeFetchManager)
+// Module 21236 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17284 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17285 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17289 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17320 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17321 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17325 */;
+import FramesStore from "FramesStore" /* 5506 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17283 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17319 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
-const FramesConstants = fn(5501);
+const FramesConstants = fn(5507);
 ({ getFrameLaunchParams: hasOwnProperty, MAIN_SURFACE: closure_6, makeFrameId: metroImportDefault } = FramesConstants);
 const MINUTE = DurationsDefault.Millis.MINUTE;
 let closure_9 = 5 * DurationsDefault.Millis.MINUTE;

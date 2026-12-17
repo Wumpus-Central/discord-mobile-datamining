@@ -1,31 +1,31 @@
-// === Module 18429: useHomeDrawerGesture ===
+// === Module 18468: useHomeDrawerGesture ===
 
-// Module 18429 (useHomeDrawerGesture)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import useChatLayoutDefault from "useChatLayout" /* 5484 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11959 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18424 */;
+// Module 18468 (useHomeDrawerGesture)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import useChatLayoutDefault from "useChatLayout" /* 5490 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11969 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18463 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18423 */;
-import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18430 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18462 */;
+import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18469 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let computeMaxX = fn(18423).computeMaxX;
+let computeMaxX = fn(18462).computeMaxX;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const GestureConstants = fn(11794);
+const GestureConstants = fn(11804);
 ({ FLING_MIN_DISTANCE: closure_9, FLING_MIN_VELOCITY: closure_10, PULL_GESTURE_ACTIVATION_DISTANCE: closure_11, PULL_GESTURE_RESISTANCE } = GestureConstants);
 ({ PULL_GESTURE_SNAP_TIMING: map1, PULL_GESTURE_UNSNAP_TIMING: closure_14 } = GestureConstants);
-const LaunchPadTypes = fn(11958).LaunchPadTypes;
+const LaunchPadTypes = fn(11968).LaunchPadTypes;
 let c16 = 144;
 let result = 144 * (1 - 1 / PULL_GESTURE_RESISTANCE);
 let closure_18 = 48 + result;
@@ -51,17 +51,17 @@ let closure_37 = { code: "(function useHomeDrawerGestureTsx18(event){let[gesture
 let closure_38 = { code: "(function useHomeDrawerGestureTsx19(event){let[activationOffsetX,dragOffsetX,FLING_MIN_VELOCITY,FLING_MIN_DISTANCE,snappedByDrag,fireThrow,INITIAL_OPEN_WIDTH,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,workletHapticFeedbackTypesSoft,shouldOpenFromPosition,settleDrawer,didSettle,gestureState,trackServerDrawerInteract,workletServerDrawerInteractActionOpen,workletServerDrawerInteractActionPeek]=this.__closure;const flingDistanceX=activationOffsetX.get()+dragOffsetX.get();const passesOpeningVelocity=event.velocityX>FLING_MIN_VELOCITY;const passesMinDistance=flingDistanceX>FLING_MIN_DISTANCE;const isBlockedByDragSnap=snappedByDrag.get();const isOpeningFling=passesOpeningVelocity&&passesMinDistance;const shouldAttemptThrow=isOpeningFling&&!isBlockedByDragSnap;if(shouldAttemptThrow){fireThrow();}let shouldOpen;if(isOpeningFling){shouldOpen=true;if(flingDistanceX<INITIAL_OPEN_WIDTH){scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);}}else if(event.velocityX<-FLING_MIN_VELOCITY&&flingDistanceX<-FLING_MIN_DISTANCE){shouldOpen=false;scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesSoft);}else{shouldOpen=shouldOpenFromPosition();}settleDrawer(shouldOpen);didSettle.set(true);const wasOpenAtStart=gestureState.get().panelX>0;if(shouldOpen&&!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,workletServerDrawerInteractActionOpen);}else if(!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,workletServerDrawerInteractActionPeek);}})" };
 let closure_39 = { code: "(function useHomeDrawerGestureTsx20(){let[gestureState,didSettle,settleDrawer,shouldOpenFromPosition,isPanelTouchActive,scheduleOnRN,noteInteraction,dragOffsetX,activationOffsetX]=this.__closure;if(gestureState.get().active&&!didSettle.get()){settleDrawer(shouldOpenFromPosition());}isPanelTouchActive.set(false);scheduleOnRN(noteInteraction);gestureState.set({active:false,initialX:0,initialY:0,panelX:0});dragOffsetX.set(0);activationOffsetX.set(0);})" };
 let obj = { gesture: null, panelStyles: null, gestureState: null, panelX: null, panelTranslateX: null, guildsBarDrawerStyle: null, guildsBarPullX: null };
-let Gesture = fn(7094).Gesture;
+let Gesture = fn(7109).Gesture;
 obj.gesture = Gesture.Pan();
 obj.panelStyles = {};
-let ReanimatedHelperTypes = fn(7514);
+let ReanimatedHelperTypes = fn(7529);
 obj.gestureState = ReanimatedHelperTypes.createFakeSharedValue({ active: false, initialX: 0, initialY: 0, panelX: 0 });
-ReanimatedHelperTypes = fn(7514);
+ReanimatedHelperTypes = fn(7529);
 obj.panelX = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7514);
+ReanimatedHelperTypes = fn(7529);
 obj.panelTranslateX = ReanimatedHelperTypes.createFakeSharedValue(0);
 obj.guildsBarDrawerStyle = {};
-ReanimatedHelperTypes = fn(7514);
+ReanimatedHelperTypes = fn(7529);
 obj.guildsBarPullX = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext({ homeDrawerState: obj, enableHome: false, landOnHome: false });
 const size = fn(2);
@@ -85,23 +85,23 @@ export function useHomeGesture() {
   const setPanelX = tmp4.setPanelX;
   const isPanelTouchActive = tmp4.isPanelTouchActive;
   const noteInteraction = tmp4.noteInteraction;
-  const sharedValue = require("module_1660").useSharedValue(0);
-  let obj = require("module_1660");
-  const sharedValue1 = require("module_1660").useSharedValue(0);
-  const obj2 = require("module_1660");
-  const sharedValue2 = require("module_1660").useSharedValue(false);
-  const obj3 = require("module_1660");
-  const sharedValue3 = require("module_1660").useSharedValue(false);
+  const sharedValue = require("module_1661").useSharedValue(0);
+  let obj = require("module_1661");
+  const sharedValue1 = require("module_1661").useSharedValue(0);
+  const obj2 = require("module_1661");
+  const sharedValue2 = require("module_1661").useSharedValue(false);
+  const obj3 = require("module_1661");
+  const sharedValue3 = require("module_1661").useSharedValue(false);
   c13 = sharedValue3;
-  const obj4 = require("module_1660");
-  const sharedValue4 = require("module_1660").useSharedValue(false);
-  const obj5 = require("module_1660");
-  const sharedValue5 = require("module_1660").useSharedValue(0);
-  const obj6 = require("module_1660");
-  const sharedValue6 = require("module_1660").useSharedValue(false);
-  const obj7 = require("module_1660");
-  const sharedValue7 = require("module_1660").useSharedValue(false);
-  const obj8 = require("module_1660");
+  const obj4 = require("module_1661");
+  const sharedValue4 = require("module_1661").useSharedValue(false);
+  const obj5 = require("module_1661");
+  const sharedValue5 = require("module_1661").useSharedValue(0);
+  const obj6 = require("module_1661");
+  const sharedValue6 = require("module_1661").useSharedValue(false);
+  const obj7 = require("module_1661");
+  const sharedValue7 = require("module_1661").useSharedValue(false);
+  const obj8 = require("module_1661");
   const navigation = require("Link").useNavigation();
   const callback = noop.useCallback((action) => {
     panelX(_undefined2[10]).track(_undefined5.SERVER_DRAWER_INTERACT, { action });
@@ -121,10 +121,10 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx1.__closure = items1;
   useHomeDrawerGestureTsx1.__workletHash = 3177392550602;
   useHomeDrawerGestureTsx1.__initData = tmp14;
-  derivedValue = require("module_1660").useDerivedValue(useHomeDrawerGestureTsx1);
-  const IMPACT_MEDIUM = tmp(5742).HapticFeedbackTypes.IMPACT_MEDIUM;
-  const SOFT = tmp(5742).HapticFeedbackTypes.SOFT;
-  const obj12 = require("module_1660");
+  derivedValue = require("module_1661").useDerivedValue(useHomeDrawerGestureTsx1);
+  const IMPACT_MEDIUM = tmp(5757).HapticFeedbackTypes.IMPACT_MEDIUM;
+  const SOFT = tmp(5757).HapticFeedbackTypes.SOFT;
+  const obj12 = require("module_1661");
   let items2 = [IMPACT_MEDIUM, derivedValue];
   _require = undefined;
   [tmp19, tmp20] = items2;
@@ -135,7 +135,7 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx2.__closure = items3;
   useHomeDrawerGestureTsx2.__workletHash = 2182322128830;
   useHomeDrawerGestureTsx2.__initData = tmp19;
-  let items4 = [SOFT, gestureState, sharedValue3, snapX, require("timing/timing").withTiming, sharedValue7, c13, require("module_1713").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, IMPACT_MEDIUM, sharedValue5, sharedValue4, sharedValue7, sharedValue6, SOFT];
+  let items4 = [SOFT, gestureState, sharedValue3, snapX, require("timing/timing").withTiming, sharedValue7, c13, require("module_1714").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, IMPACT_MEDIUM, sharedValue5, sharedValue4, sharedValue7, sharedValue6, SOFT];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -175,7 +175,7 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx3.__closure = items5;
   useHomeDrawerGestureTsx3.__workletHash = 10374003197166;
   useHomeDrawerGestureTsx3.__initData = tmp22;
-  const animatedReaction = require("module_1660").useAnimatedReaction(useHomeDrawerGestureTsx2, useHomeDrawerGestureTsx3);
+  const animatedReaction = require("module_1661").useAnimatedReaction(useHomeDrawerGestureTsx2, useHomeDrawerGestureTsx3);
   const tmp38 = useWindowDimensionsDefault();
   closure_23 = tmp38;
   const tmp39 = useSafeAreaInsetsDefault();
@@ -189,14 +189,14 @@ export function useHomeGesture() {
   }
   const tmp21 = sharedValue7;
   tmp41 = tmp40 === sharedValue5.GESTURE_FULL || tmp40 === sharedValue5.GESTURE_EDGE;
-  const tmpResult = require("module_1660");
+  const tmpResult = require("module_1661");
   let isFocused = enableHome;
   if (enableHome) {
     isFocused = tmpResult11.useIsFocused();
   }
   tmpResult11 = require("Link");
-  const sharedValue8 = require("module_1660").useSharedValue(0);
-  const tmpResult12 = require("module_1660");
+  const sharedValue8 = require("module_1661").useSharedValue(0);
+  const tmpResult12 = require("module_1661");
   let enablePeekHint = enableHome;
   if (enableHome) {
     enablePeekHint = config.enablePeekHint;
@@ -333,8 +333,8 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx4.__closure = items11;
   useHomeDrawerGestureTsx4.__workletHash = 13135043941592;
   useHomeDrawerGestureTsx4.__initData = tmp55;
-  const derivedValue1 = require("module_1660").useDerivedValue(useHomeDrawerGestureTsx4);
-  const tmpResult15 = require("module_1660");
+  const derivedValue1 = require("module_1661").useDerivedValue(useHomeDrawerGestureTsx4);
+  const tmpResult15 = require("module_1661");
   let items12 = [closure_24, derivedValue1];
   _require = undefined;
   [tmp60, tmp61] = items12;
@@ -348,8 +348,8 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx5.__closure = items13;
   useHomeDrawerGestureTsx5.__workletHash = 3831081045453;
   useHomeDrawerGestureTsx5.__initData = tmp60;
-  const animatedStyle = require("module_1660").useAnimatedStyle(useHomeDrawerGestureTsx5);
-  const tmpResult16 = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(useHomeDrawerGestureTsx5);
+  const tmpResult16 = require("module_1661");
   let items14 = [enableHome, isOpenTarget, isPanelTouchActive, derivedValue1];
   [tmp63, tmp64, tmp65, tmp66] = items14;
   function useHomeDrawerGestureTsx6() {
@@ -384,8 +384,8 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx7.__closure = items17;
   useHomeDrawerGestureTsx7.__workletHash = 818068477594;
   useHomeDrawerGestureTsx7.__initData = tmp67;
-  const animatedReaction1 = require("module_1660").useAnimatedReaction(useHomeDrawerGestureTsx6, useHomeDrawerGestureTsx7);
-  const tmpResult17 = require("module_1660");
+  const animatedReaction1 = require("module_1661").useAnimatedReaction(useHomeDrawerGestureTsx6, useHomeDrawerGestureTsx7);
+  const tmpResult17 = require("module_1661");
   let items18 = [drawerOpen, derivedValue1, sharedValue4, navigation, 48, tmp21];
   _require = undefined;
   [tmp70, tmp71, tmp72, tmp73, tmp74, tmp75] = items18;
@@ -411,8 +411,8 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx8.__closure = items19;
   useHomeDrawerGestureTsx8.__workletHash = 4744333108989;
   useHomeDrawerGestureTsx8.__initData = tmp70;
-  const derivedValue2 = require("module_1660").useDerivedValue(useHomeDrawerGestureTsx8);
-  const tmpResult18 = require("module_1660");
+  const derivedValue2 = require("module_1661").useDerivedValue(useHomeDrawerGestureTsx8);
+  const tmpResult18 = require("module_1661");
   const items20 = [num2, require("reanimated/AccessibilityPreferencesSharedValue").accessibilityPreferencesSharedValue, derivedValue2, 12, sharedValue5, 16];
   _require = undefined;
   importDefault = undefined;
@@ -433,8 +433,8 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx9.__closure = items21;
   useHomeDrawerGestureTsx9.__workletHash = 7013202740043;
   useHomeDrawerGestureTsx9.__initData = tmp77;
-  const derivedValue3 = require("module_1660").useDerivedValue(useHomeDrawerGestureTsx9);
-  const tmpResult19 = require("module_1660");
+  const derivedValue3 = require("module_1661").useDerivedValue(useHomeDrawerGestureTsx9);
+  const tmpResult19 = require("module_1661");
   const items22 = [ref, derivedValue3];
   _require = undefined;
   [tmp84, tmp85] = items22;
@@ -448,7 +448,7 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx10.__closure = items23;
   useHomeDrawerGestureTsx10.__workletHash = 3575476532345;
   useHomeDrawerGestureTsx10.__initData = tmp84;
-  const guildsBarDrawerStyle = require("module_1660").useAnimatedStyle(useHomeDrawerGestureTsx10);
+  const guildsBarDrawerStyle = require("module_1661").useAnimatedStyle(useHomeDrawerGestureTsx10);
   const items24 = [gestureState, panelX, snapX, isOpenTarget, sharedValue2, sharedValue3, derivedValue, sharedValue4, derivedValue2, sharedValue5, sharedValue6, sharedValue7, sharedValue, sharedValue1, isFocused, maxX, isPanelTouchActive, noteInteraction, callback, IMPACT_MEDIUM, SOFT];
   const memo = obj11.useMemo(() => {
     items = [closure_30, c1, derivedValue, result];
@@ -465,7 +465,7 @@ export function useHomeGesture() {
     visualPanelX.__closure = items1;
     visualPanelX.__workletHash = 2869044857423;
     visualPanelX.__initData = tmp3;
-    const items2 = [closure_31, c3, c1, timing_timing.withTiming, c6, HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING, c2, _mod1713.scheduleOnRN, NavigationRouteUtils.setHomeDrawerState];
+    const items2 = [closure_31, c3, c1, timing_timing.withTiming, c6, HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING, c2, _mod1714.scheduleOnRN, NavigationRouteUtils.setHomeDrawerState];
     [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items2;
     function settleDrawer(arg0) {
       result = _undefined.set(arg0);
@@ -481,7 +481,7 @@ export function useHomeGesture() {
     settleDrawer.__closure = items3;
     settleDrawer.__workletHash = 14466862505699;
     settleDrawer.__initData = tmp12;
-    const items4 = [closure_32, sharedValue7, sharedValue4, sharedValue5, _mod1660.clamp, derivedValue2, 12, 16, _mod1660.withSequence, timing_timing.withTiming, HomeDrawerAnimations.HOME_DRAWER_FLING_THROW_TIMING, HomeDrawerAnimations.HOME_DRAWER_FLING_RETURN_TIMING];
+    const items4 = [closure_32, sharedValue7, sharedValue4, sharedValue5, _mod1661.clamp, derivedValue2, 12, 16, _mod1661.withSequence, timing_timing.withTiming, HomeDrawerAnimations.HOME_DRAWER_FLING_THROW_TIMING, HomeDrawerAnimations.HOME_DRAWER_FLING_RETURN_TIMING];
     c1 = undefined;
     c2 = undefined;
     c4 = undefined;
@@ -656,7 +656,7 @@ export function useHomeGesture() {
     useHomeDrawerGestureTsx18.__workletHash = 17074708416812;
     useHomeDrawerGestureTsx18.__initData = tmp75;
     const onTouchesMoveResult = result.maxPointers(1).onBegin(useHomeDrawerGestureTsx16).onTouchesMove(useHomeDrawerGestureTsx17);
-    const items16 = [closure_38, c11, c10, refs, React6, sharedValue6, fireThrow, c16, _mod1713.scheduleOnRN, HapticUtils.triggerHapticFeedback, IMPACT_MEDIUM, SOFT, shouldOpenFromPosition, settleDrawer, c12, c4, callback, OPEN, PEEK];
+    const items16 = [closure_38, c11, c10, refs, React6, sharedValue6, fireThrow, c16, _mod1714.scheduleOnRN, HapticUtils.triggerHapticFeedback, IMPACT_MEDIUM, SOFT, shouldOpenFromPosition, settleDrawer, c12, c4, callback, OPEN, PEEK];
     c4 = undefined;
     c9 = undefined;
     c10 = undefined;
@@ -715,7 +715,7 @@ export function useHomeGesture() {
     useHomeDrawerGestureTsx19.__workletHash = 4257361677009;
     useHomeDrawerGestureTsx19.__initData = tmp87;
     const onChangeResult = result.maxPointers(1).onBegin(useHomeDrawerGestureTsx16).onTouchesMove(useHomeDrawerGestureTsx17).onChange(useHomeDrawerGestureTsx18);
-    const items18 = [closure_39, c4, c12, settleDrawer, shouldOpenFromPosition, tmp53, _mod1713.scheduleOnRN, c9, c10, c11];
+    const items18 = [closure_39, c4, c12, settleDrawer, shouldOpenFromPosition, tmp53, _mod1714.scheduleOnRN, c9, c10, c11];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -755,7 +755,7 @@ export function useHomeGesture() {
     return obj;
   }, items25);
   const items26 = [memo1, enableHome, landOnHome];
-  const tmpResult20 = require("module_1660");
+  const tmpResult20 = require("module_1661");
   return {
     gesture: memo,
     panelStyles: animatedStyle,

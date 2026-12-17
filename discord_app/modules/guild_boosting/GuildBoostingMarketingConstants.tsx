@@ -1,9 +1,9 @@
-// === Module 13680: GuildBoostingMarketingConstants ===
+// === Module 13746: GuildBoostingMarketingConstants ===
 
-// Module 13680 (GuildBoostingMarketingConstants)
+// Module 13746 (GuildBoostingMarketingConstants)
 import util from "util" /* 1114 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 const BoostedGuildTiers = Constants.BoostedGuildTiers;

@@ -1,7 +1,7 @@
-// === Module 9831: AnalyticsTypes ===
+// === Module 9841: AnalyticsTypes ===
 
-// Module 9831 (AnalyticsTypes)
-import QuestTypes from "QuestTypes" /* 6179 */;
+// Module 9841 (AnalyticsTypes)
+import QuestTypes from "QuestTypes" /* 6194 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Object.keys(QuestTypes.QuestContent);

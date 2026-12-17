@@ -1,6 +1,6 @@
-// === Module 19645: createConjureProject ===
+// === Module 19676: createConjureProject ===
 
-// Module 19645 (createConjureProject)
+// Module 19676 (createConjureProject)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_5 = async function _createConjureProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -37,7 +37,7 @@ let closure_5 = async function _createConjureProject(arg0) {
           closure_130_2 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -84,7 +84,7 @@ let closure_5 = async function _createConjureProject(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(7934);
+const ConjureConnectionStore = fn(7950);
 ({ ensureConnection: c3, stageModelSettings: closure_4 } = ConjureConnectionStore);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/create/createConjureProject.tsx");

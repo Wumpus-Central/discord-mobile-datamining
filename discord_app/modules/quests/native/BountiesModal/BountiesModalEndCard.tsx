@@ -1,16 +1,16 @@
-// === Module 17255: BountiesModalEndCard ===
+// === Module 17291: BountiesModalEndCard ===
 
-// Module 17255 (BountiesModalEndCard)
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import timingPresets from "timingPresets" /* 6766 */;
+// Module 17291 (BountiesModalEndCard)
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import timingPresets from "timingPresets" /* 6781 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
@@ -31,7 +31,7 @@ export default function BountiesModalEndCard(visible) {
   visible = visible.visible;
   ({ bounty, sourceQuestContent } = visible);
   const tmp = closure_7();
-  _mod1660;
+  _mod1661;
   items = [closure_8, timing_timing.withTiming, visible, timingPresets.timingStandard];
   c0 = undefined;
   c1 = undefined;
@@ -73,7 +73,7 @@ export default function BountiesModalEndCard(visible) {
       }
     }
     obj.children = items3;
-    visible = timestampProducer(_modDef1660.View, obj);
+    visible = timestampProducer(_modDef1661.View, obj);
   }
   return visible;
 };

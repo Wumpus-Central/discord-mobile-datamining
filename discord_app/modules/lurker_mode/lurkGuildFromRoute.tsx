@@ -1,12 +1,13 @@
-// === Module 12127: lurkGuildFromRoute ===
+// === Module 12138: lurkGuildFromRoute ===
 
-// Module 12127 (lurkGuildFromRoute)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+// Module 12138 (lurkGuildFromRoute)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 
-const require = fn;
+require = fn;
 let closure_7 = async function _lurk(arg0) {
   if (c7 === 2) {
     c7 = 3;
@@ -18,7 +19,7 @@ let closure_7 = async function _lurk(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -107,33 +108,38 @@ const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/lurker_mode/lurkGuildFromRoute.tsx");
 
-export default function lurkGuildFromRoute(guildId) {
-  if (null != GuildStore.getGuild(guildId)) {
+export default function lurkGuildFromRoute(id) {
+  if (null != GuildStore.getGuild(id)) {
     return Promise.resolve(true);
   } else {
-    const sessionId = AuthenticationStore.getSessionId();
-    if (obj2.isValidGuildId(guildId)) {
-      if (null != sessionId) {
-        const _HermesInternal = HermesInternal;
-        const combined = "" + sessionId + ":" + guildId;
-        value = map.get(combined);
-        if (null == value) {
-          const tmp4 = (function lurk() {
-            const self = this;
-            const apply = closure_1_7.apply;
-            if (typeof apply === "unknown") {
-              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-            } else {
-              applyArgumentsResult = apply(self, arguments);
-            }
-            return applyArgumentsResult;
-          })(guildId, combined);
-          const result = map.set(combined, tmp4);
-          value = tmp4;
+    if (obj3.isPseudoGuildViewId(id)) {
+      return Promise.resolve(false);
+    } else {
+      const sessionId = AuthenticationStore.getSessionId();
+      if (tmp11Result.isValidGuildId(id)) {
+        if (null != sessionId) {
+          const _HermesInternal = HermesInternal;
+          const combined = "" + sessionId + ":" + id;
+          value = map.get(combined);
+          if (null == value) {
+            const tmp6 = (function lurk() {
+              const self = this;
+              const apply = closure_1_7.apply;
+              if (typeof apply === "unknown") {
+                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+              } else {
+                applyArgumentsResult = apply(self, arguments);
+              }
+              return applyArgumentsResult;
+            })(id, combined);
+            const result = map.set(combined, tmp6);
+            value = tmp6;
+          }
+          return value;
         }
-        return value;
       }
+      return Promise.resolve(false);
     }
-    return Promise.resolve(false);
+    obj3 = PseudoGuildLookup;
   }
 };

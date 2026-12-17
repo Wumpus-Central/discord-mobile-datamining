@@ -1,13 +1,16 @@
-// === Module 12598: ForumChannelStore ===
+// === Module 12664: ForumChannelStore ===
 
-// Module 12598 (ForumChannelStore)
+// Module 12664 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8363 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8371 */;
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8372 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+
+const require = globalThis.__r;
 
 const require = fn;
 let set = new Set();
-let obj = { layoutType: fn(5171).ForumLayout.LIST, sortOrder: fn(5170).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(5172).ThreadSearchTagSetting.MATCH_SOME };
+let obj = { layoutType: fn(5176).ForumLayout.LIST, sortOrder: fn(5175).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(5177).ThreadSearchTagSetting.MATCH_SOME };
 let closure_6 = function ForumChannelStoreState(set, get) {
   obj = Object.create(new.target.prototype);
   obj.channelStates = {};
@@ -19,7 +22,9 @@ let closure_6 = function ForumChannelStoreState(set, get) {
     const merged1 = Object.assign(channelState);
     const merged2 = Object.assign(arg1);
     channelStates[channelId] = {};
-    channelStates(dependencyMap[4]).batchUpdates(() => {
+    ForumChannelAnalyticsManagerDefault.setLayout(channelId, channelStates[channelId].layoutType);
+    const obj2 = {};
+    channelStates(1266).batchUpdates(() => {
       channelStates = { channelStates };
       return channelStates.set(channelStates);
     });
@@ -32,7 +37,7 @@ let closure_6 = function ForumChannelStoreState(set, get) {
       if (null == tmp6) {
         const channel = ChannelStore.getChannel(channelId);
         _modDef38(null != channel, "[Forum Channel Store] The channel should not be missing.");
-        obj = { layoutType: channel.getDefaultLayout(), sortOrder: channel.getDefaultSortOrder(), tagFilter: set, tagSetting: channel.getDefaultTagSetting() };
+        obj = { layoutType: getForumChannelLayoutDefault(channel), sortOrder: channel.getDefaultSortOrder(), tagFilter: set, tagSetting: channel.getDefaultTagSetting() };
         tmp6 = obj;
       }
       return tmp6;
@@ -57,10 +62,9 @@ let closure_6 = function ForumChannelStoreState(set, get) {
     obj.setChannelState(channelId, obj);
     ForumChannelAnalyticsManagerDefault.setSortOrder(sortOrder);
   };
-  obj.setLayoutType = function setLayoutType(channelId, c7) {
+  obj.setLayoutType = function setLayoutType(channelId, c8) {
     obj = { layoutType };
     obj.setChannelState(channelId, obj);
-    ForumChannelAnalyticsManagerDefault.setLayout(layoutType);
   };
   obj.setTagSetting = function setTagSetting(channelId, tagSetting) {
     obj = { tagSetting };
@@ -84,7 +88,9 @@ let closure_7 = module_560.create((set, get) => {
       const merged1 = Object.assign(channelState);
       const merged2 = Object.assign(arg1);
       channelStates[channelId] = {};
-      channelStates(dependencyMap[4]).batchUpdates(() => {
+      ForumChannelAnalyticsManagerDefault.setLayout(channelId, channelStates[channelId].layoutType);
+      const obj2 = {};
+      channelStates(1266).batchUpdates(() => {
         channelStates = { channelStates };
         return channelStates.set(channelStates);
       });
@@ -97,7 +103,7 @@ let closure_7 = module_560.create((set, get) => {
         if (null == tmp6) {
           const channel = ChannelStore.getChannel(channelId);
           _modDef38(null != channel, "[Forum Channel Store] The channel should not be missing.");
-          obj = { layoutType: channel.getDefaultLayout(), sortOrder: channel.getDefaultSortOrder(), tagFilter: set, tagSetting: channel.getDefaultTagSetting() };
+          obj = { layoutType: getForumChannelLayoutDefault(channel), sortOrder: channel.getDefaultSortOrder(), tagFilter: set, tagSetting: channel.getDefaultTagSetting() };
           tmp6 = obj;
         }
         return tmp6;
@@ -122,10 +128,9 @@ let closure_7 = module_560.create((set, get) => {
       obj.setChannelState(channelId, obj);
       ForumChannelAnalyticsManagerDefault.setSortOrder(sortOrder);
     };
-    obj.setLayoutType = function setLayoutType(channelId, c7) {
+    obj.setLayoutType = function setLayoutType(channelId, c8) {
       obj = { layoutType };
       obj.setChannelState(channelId, obj);
-      ForumChannelAnalyticsManagerDefault.setLayout(layoutType);
     };
     obj.setTagSetting = function setTagSetting(channelId, tagSetting) {
       obj = { tagSetting };
@@ -145,13 +150,28 @@ const result = size.fileFinishedImporting("modules/forums/ForumChannelStore.tsx"
 export function useForumChannelStore(parent_id) {
   _require = parent_id;
   obj = closure_7();
+  const gameInvitesListViewEnabled = require("GameInvitesListViewExperiment").useGameInvitesListViewEnabled();
+  const obj2 = require("GameInvitesListViewExperiment");
+  const tmp = _require;
   items = [ChannelStore];
-  if (null == obj2.useStateFromStores(items, () => ChannelStore.getChannel(closure_0))) {
-    let channelState = obj;
+  const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(closure_0));
+  if (null == stateFromStores) {
+    return obj;
   } else {
-    channelState = obj.getChannelState(parent_id);
+    const channelState = obj.getChannelState(parent_id);
+    let tmp5 = channelState;
+    if (stateFromStores.isGameInvitesChannel()) {
+      tmp5 = channelState;
+      if (!gameInvitesListViewEnabled) {
+        const obj4 = {};
+        const merged = Object.assign(channelState);
+        obj4.layoutType = tmp(5176).ForumLayout.GRID;
+        tmp5 = obj4;
+      }
+    }
+    return tmp5;
   }
-  return channelState;
+  const obj3 = require("initialize");
 }
 export function useForumChannelStoreApi() {
   return closure_7;

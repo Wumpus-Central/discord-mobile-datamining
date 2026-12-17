@@ -1,36 +1,36 @@
-// === Module 12009: MessagesRenderer ===
+// === Module 12020: MessagesRenderer ===
 
-// Module 12009 (MessagesRenderer)
+// Module 12020 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import KeyboardTypes from "KeyboardTypes" /* 1633 */;
-import CodedLink from "CodedLink" /* 5932 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5940 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import QuestTypes from "QuestTypes" /* 6179 */;
-import Client from "Client" /* 6629 */;
-import QuestActionCreators from "QuestActionCreators" /* 9817 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11618 */;
-import computeScrollData from "computeScrollData" /* 11660 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11661 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11663 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11665 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11994 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12010 */;
-import MessagesHandlers from "MessagesHandlers" /* 12023 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12081 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12361 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13112 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 13113 */;
+import KeyboardTypes from "KeyboardTypes" /* 1634 */;
+import CodedLink from "CodedLink" /* 5948 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5956 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import QuestTypes from "QuestTypes" /* 6194 */;
+import Client from "Client" /* 6644 */;
+import QuestActionCreators from "QuestActionCreators" /* 9827 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11628 */;
+import computeScrollData from "computeScrollData" /* 11670 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11671 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11673 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11675 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12004 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12021 */;
+import MessagesHandlers from "MessagesHandlers" /* 12034 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12092 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12372 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13177 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 13178 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
 
 require = fn;
 function handleTapShowAltText(description) {
@@ -55,9 +55,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(10023).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5223).getUserCommunicationDisabledVersion;
-const Changeset = fn(8492).Changeset;
+let closure_6 = fn(10033).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5228).getUserCommunicationDisabledVersion;
+const Changeset = fn(8502).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);
@@ -135,7 +135,7 @@ class MessagesRenderer {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -168,7 +168,7 @@ class MessagesRenderer {
                     const tmp26 = findMessageIndex(tmp11(tmp12[22]).castChannelIdAsMessageId(channel.id));
                     if (null == tmp26) {
                       previousMessages = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     } else {
                       const obj8 = { animated: !useReducedMotion };
                       tmp11(tmp12[17]).scrollTo(ref.current, tmp26, obj8);

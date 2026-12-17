@@ -1,11 +1,11 @@
-// === Module 9553: useGameProfileReviewDisplayData ===
+// === Module 9563: useGameProfileReviewDisplayData ===
 
-// Module 9553 (useGameProfileReviewDisplayData)
+// Module 9563 (useGameProfileReviewDisplayData)
 import util from "util" /* 1114 */;
-import GameDetectionTypes from "GameDetectionTypes" /* 2169 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9497 */;
-import calculateSteamReviewScoreDescription from "calculateSteamReviewScoreDescription" /* 9543 */;
-import GameProfileReviewUtils from "GameProfileReviewUtils" /* 9544 */;
+import GameDetectionTypes from "GameDetectionTypes" /* 2170 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9507 */;
+import calculateSteamReviewScoreDescription from "calculateSteamReviewScoreDescription" /* 9553 */;
+import GameProfileReviewUtils from "GameProfileReviewUtils" /* 9554 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

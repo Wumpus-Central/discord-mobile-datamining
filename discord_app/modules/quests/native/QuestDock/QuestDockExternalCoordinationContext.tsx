@@ -1,28 +1,28 @@
-// === Module 17336: QuestDockExternalCoordinationContext ===
+// === Module 17372: QuestDockExternalCoordinationContext ===
 
-// Module 17336 (QuestDockExternalCoordinationContext)
+// Module 17372 (QuestDockExternalCoordinationContext)
 import DurationsDefault from "Durations" /* 1088 */;
-import QuestActionCreators from "QuestActionCreators" /* 9817 */;
+import QuestActionCreators from "QuestActionCreators" /* 9827 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6176);
+const QuestConstants = fn(6191);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-let closure_5 = fn(17332).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
+let closure_5 = fn(17368).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
 const jsx = fn(21).jsx;
 const SECOND = DurationsDefault.Millis.SECOND;
 let obj = { restingQuestDockMode: null, setRestingQuestDockMode: null, lastScrollEventSourceId: null, questDockOffset: null };
-let ReanimatedHelperTypes = fn(7514);
+let ReanimatedHelperTypes = fn(7529);
 obj.restingQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
 obj.setRestingQuestDockMode = function setRestingQuestDockMode() {
 
 };
-ReanimatedHelperTypes = fn(7514);
+ReanimatedHelperTypes = fn(7529);
 obj.lastScrollEventSourceId = ReanimatedHelperTypes.createFakeSharedValue(null);
-ReanimatedHelperTypes = fn(7514);
+ReanimatedHelperTypes = fn(7529);
 obj.questDockOffset = ReanimatedHelperTypes.createFakeSharedValue(0);
 let context = noop.createContext(obj);
 const PlatformUtils = fn(1382);
@@ -36,16 +36,14 @@ let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDo
 export const QuestDockExternalCoordinationContext = context;
 export const QuestDockExternalCoordinationContextProvider = noop.memo(function QuestDockExternalCoordinationContextProviderInner(children) {
   sharedValue = sharedValue(sharedValue1[6]).useSharedValue(null);
-  const obj = sharedValue(sharedValue1[6]);
+  let obj = sharedValue(sharedValue1[6]);
   sharedValue1 = sharedValue(sharedValue1[6]).useSharedValue(0);
-  let obj2 = sharedValue(sharedValue1[6]);
+  const obj2 = sharedValue(sharedValue1[6]);
   const sharedValue2 = sharedValue(sharedValue1[6]).useSharedValue(setRestingQuestDockMode.COLLAPSED);
   items = [sharedValue2, sharedValue1];
   setRestingQuestDockMode = sharedValue2.useCallback((mode, creativeId) => {
     const result = sharedValue1.set(0);
-    if (sharedValue2.get() !== mode) {
-      const result1 = sharedValue2.set(mode);
-    }
+    const result1 = sharedValue2.set(mode);
     if (mode !== QuestDockMode.RESET_TO_PREVIOUS) {
       const result2 = QuestActionCreators.updatePrevRestingQuestDockMode(mode, creativeId);
     }
@@ -68,7 +66,7 @@ export function useExternalScrollEventHandler(id) {
   const MobileQuestDockClosedStateExperiment = require("MobileQuestDockClosedStateExperiment").MobileQuestDockClosedStateExperiment;
   const autoCloseEnabled = MobileQuestDockClosedStateExperiment.useConfig({ location: QuestsExperimentLocations.QUESTS_BAR_MOBILE }, { autoTrackExposure: false }).autoCloseEnabled;
   noop = autoCloseEnabled;
-  const sharedValue = require("module_1660").useSharedValue(autoCloseEnabled);
+  const sharedValue = require("module_1661").useSharedValue(autoCloseEnabled);
   c3 = sharedValue;
   items = [autoCloseEnabled, sharedValue];
   const effect = noop.useEffect(() => {
@@ -94,7 +92,7 @@ export function useExternalScrollEventHandler(id) {
     }
   }, []);
   const obj2 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const obj3 = require("module_1660");
+  const obj3 = require("module_1661");
   const items2 = [c10, restingQuestDockMode];
   _require = undefined;
   [tmp8, tmp9] = items2;
@@ -107,7 +105,7 @@ export function useExternalScrollEventHandler(id) {
   QuestDockExternalCoordinationContextTsx1.__closure = items3;
   QuestDockExternalCoordinationContextTsx1.__workletHash = 4531016347305;
   QuestDockExternalCoordinationContextTsx1.__initData = tmp8;
-  const items4 = [c11, require("module_1713").scheduleOnRN, callback1];
+  const items4 = [c11, require("module_1714").scheduleOnRN, callback1];
   _require = undefined;
   dependencyMap = undefined;
   [tmp10, tmp11, tmp12] = items4;
@@ -125,11 +123,11 @@ export function useExternalScrollEventHandler(id) {
   QuestDockExternalCoordinationContextTsx2.__closure = items5;
   QuestDockExternalCoordinationContextTsx2.__workletHash = 3450868736561;
   QuestDockExternalCoordinationContextTsx2.__initData = tmp10;
-  const animatedReaction = require("module_1660").useAnimatedReaction(QuestDockExternalCoordinationContextTsx1, QuestDockExternalCoordinationContextTsx2);
-  const obj4 = require("module_1660");
-  const sharedValue1 = require("module_1660").useSharedValue(0);
-  const tmp2Result = require("module_1660");
-  const sharedValue2 = require("module_1660").useSharedValue(false);
+  const animatedReaction = require("module_1661").useAnimatedReaction(QuestDockExternalCoordinationContextTsx1, QuestDockExternalCoordinationContextTsx2);
+  const obj4 = require("module_1661");
+  const sharedValue1 = require("module_1661").useSharedValue(0);
+  const tmp2Result = require("module_1661");
+  const sharedValue2 = require("module_1661").useSharedValue(false);
   c5 = sharedValue2;
   const items6 = [sharedValue2];
   const effect1 = obj.useEffect(() => {
@@ -140,7 +138,7 @@ export function useExternalScrollEventHandler(id) {
       clearTimeout(closure_0);
     };
   }, items6);
-  const items7 = [c12, sharedValue2, restingQuestDockMode, c3, sharedValue1, lastScrollEventSourceId, id, require("module_1713").scheduleOnRN, callback1, c9, callback, setRestingQuestDockMode, sharedValue, c5];
+  const items7 = [c12, sharedValue2, restingQuestDockMode, c3, sharedValue1, lastScrollEventSourceId, id, require("module_1714").scheduleOnRN, callback1, c9, callback, setRestingQuestDockMode, sharedValue, c5];
   _require = undefined;
   dependencyMap = undefined;
   noop = undefined;

@@ -1,15 +1,15 @@
-// === Module 19703: ConjureFrameUpdateBar ===
+// === Module 19734: ConjureFrameUpdateBar ===
 
-// Module 19703 (ConjureFrameUpdateBar)
+// Module 19734 (ConjureFrameUpdateBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Pressables from "Pressables" /* 6936 */;
-import RefreshIcon from "RefreshIcon" /* 14015 */;
-import restartFrames from "restartFrames" /* 14816 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Pressables from "Pressables" /* 6951 */;
+import RefreshIcon from "RefreshIcon" /* 12591 */;
+import restartFrames from "restartFrames" /* 14855 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 
 require = fn;
 class ConjureFrameUpdateBarContent {
@@ -32,10 +32,10 @@ class ConjureFrameUpdateBarContent {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(19699).useConjureFrameUpdateAvailable;
+let closure_6 = fn(19730).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flex: 1 }, bar: null, text: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, zIndex: 100, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, flexDirection: "row", alignItems: "center", minHeight: 45, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 };
 obj2.bar = rect;

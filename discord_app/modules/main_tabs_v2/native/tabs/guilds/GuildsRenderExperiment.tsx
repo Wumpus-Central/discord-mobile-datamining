@@ -1,7 +1,7 @@
-// === Module 18421: GuildsRenderExperiment ===
+// === Module 18460: GuildsRenderExperiment ===
 
-// Module 18421 (GuildsRenderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18460 (GuildsRenderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-guilds-render-experiment", kind: "user", defaultConfig: { enabled: false }, variations: null };

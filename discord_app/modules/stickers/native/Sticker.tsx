@@ -1,13 +1,13 @@
-// === Module 11083: Sticker ===
+// === Module 11093: Sticker ===
 
-// Module 11083 (Sticker)
+// Module 11093 (Sticker)
 import util from "util" /* 1114 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import StickersTypes from "StickersTypes" /* 6231 */;
-import StickersUtils from "StickersUtils" /* 6625 */;
-import _modDef7704 from "module_7704" /* 7704 */;
-import _modDef7705 from "module_7705" /* 7705 */;
-import NativeLottieView from "NativeLottieView" /* 8583 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import StickersTypes from "StickersTypes" /* 6246 */;
+import StickersUtils from "StickersUtils" /* 6640 */;
+import _modDef7719 from "module_7719" /* 7719 */;
+import _modDef7720 from "module_7720" /* 7720 */;
+import NativeLottieView from "NativeLottieView" /* 8593 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -68,9 +68,9 @@ export default function Sticker(opaque) {
     const size2 = { height: size, width: size, opacity: num };
     obj4.style = size2;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      let tmp11Result = _modDef7704;
+      let tmp11Result = _modDef7719;
     } else {
-      tmp11Result = _modDef7705;
+      tmp11Result = _modDef7720;
     }
     obj4.placeholder = tmp11Result;
     const obj5 = { uri: str };

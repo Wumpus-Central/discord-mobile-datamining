@@ -1,7 +1,7 @@
-// === Module 12489: useGameOrganizationApplicationConfig ===
+// === Module 12500: useGameOrganizationApplicationConfig ===
 
-// Module 12489 (useGameOrganizationApplicationConfig)
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11670 */;
+// Module 12500 (useGameOrganizationApplicationConfig)
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11680 */;
 
 const require = globalThis.__r;
 

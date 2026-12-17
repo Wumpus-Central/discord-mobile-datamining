@@ -1,11 +1,11 @@
-// === Module 5815: Backdrop ===
+// === Module 5830: Backdrop ===
 
-// Module 5815 (Backdrop)
+// Module 5830 (Backdrop)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import native from "native" /* 5370 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import native from "native" /* 5375 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let closure_6 = {};
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { fill: StyleSheet.absoluteFillObject, backdrop: { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM }, backdropOpaque: null, accessibilityDismiss: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM };
 obj2.backdropOpaque = { backgroundColor: nativeDefault.colors.MOBILE_BACKGROUND_SCRIM_OPAQUE };
@@ -82,7 +82,7 @@ export function Backdrop(animatedProps) {
     obj8.style = items3;
     items2[1] = React4(tmp8, obj8);
     obj3.children = items2;
-    return hasOwnProperty(_modDef1660.View, obj3);
+    return hasOwnProperty(_modDef1661.View, obj3);
   }
   obj = native;
 }

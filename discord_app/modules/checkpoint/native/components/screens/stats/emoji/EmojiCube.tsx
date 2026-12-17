@@ -1,10 +1,10 @@
-// === Module 13053: EmojiCube ===
+// === Module 13118: EmojiCube ===
 
-// Module 13053 (EmojiCube)
+// Module 13118 (EmojiCube)
 import nativeDefault from "native" /* 575 */;
-import EmojiDefault from "Emoji" /* 7703 */;
+import EmojiDefault from "Emoji" /* 7718 */;
 import _slicedToArray from "module_32" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 const require = fn;
 function createFaceTransforms(items, items2, items1) {
@@ -40,8 +40,8 @@ const importDefaultResultResult = _slicedToArray(createFaceTransforms(items, ite
 [tmp7, tmp8] = createFaceTransforms(items1, items2, items4);
 const importDefaultResultResult1 = _slicedToArray(createFaceTransforms(items1, items2, items4), 2);
 [tmp10, tmp11] = createFaceTransforms(items, items2, items1);
-const createStyles = fn(5310);
-let obj2 = { container: { position: "relative", width: 200, height: 200 }, face: { position: "absolute", top: 0, left: 0, width: 200, height: 200 }, emoji: { position: "absolute", top: 0, left: 0, width: 200, height: 200, borderWidth: 2, borderColor: fn(6243).CHECKPOINT_PRIMARY, overflow: "hidden" }, customEmoji: { width: 196, height: 196 }, textEmoji: null, topFace: null, leftFace: null, rightFace: null, topEmoji: null, leftEmoji: null, rightEmoji: null };
+const createStyles = fn(5315);
+let obj2 = { container: { position: "relative", width: 200, height: 200 }, face: { position: "absolute", top: 0, left: 0, width: 200, height: 200 }, emoji: { position: "absolute", top: 0, left: 0, width: 200, height: 200, borderWidth: 2, borderColor: fn(6258).CHECKPOINT_PRIMARY, overflow: "hidden" }, customEmoji: { width: 196, height: 196 }, textEmoji: null, topFace: null, leftFace: null, rightFace: null, topEmoji: null, leftEmoji: null, rightEmoji: null };
 let PlatformUtils = fn(1362);
 let num = 196;
 if (PlatformUtils.isIOS()) {
@@ -86,8 +86,8 @@ export default function EmojiCube(emoji) {
     }
     obj4.animated = tmp5;
     obj4.size = 196 * scale;
-    emojiURL = emojiURL(1417).getEmojiURL(obj4);
-    const obj3 = emojiURL(1417);
+    emojiURL = emojiURL(1418).getEmojiURL(obj4);
+    const obj3 = emojiURL(1418);
   }
   const tmp6 = closure_7();
   dependencyMap = tmp6;

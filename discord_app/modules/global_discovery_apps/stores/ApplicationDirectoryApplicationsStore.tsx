@@ -1,9 +1,9 @@
-// === Module 7739: ApplicationDirectoryApplicationsStore ===
+// === Module 7754: ApplicationDirectoryApplicationsStore ===
 
-// Module 7739 (ApplicationDirectoryApplicationsStore)
+// Module 7754 (ApplicationDirectoryApplicationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 
 let obj = { FETCHING: 0, [0]: "FETCHING", FETCHED: 1, [1]: "FETCHED", ERROR: 2, [2]: "ERROR" };
 obj = {};

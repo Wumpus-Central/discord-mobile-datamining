@@ -1,27 +1,27 @@
-// === Module 19460: ConjureTipSwap ===
+// === Module 19491: ConjureTipSwap ===
 
-// Module 19460 (ConjureTipSwap)
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
+// Module 19491 (ConjureTipSwap)
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function TipFade(children) {
   _require = undefined;
-  const sharedValue = require("module_1660").useSharedValue(0);
+  const sharedValue = require("module_1661").useSharedValue(0);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     const obj2 = { duration: 260, easing: null };
-    const Easing = _mod1660.Easing;
-    obj2.easing = Easing.out(_mod1660.Easing.ease);
+    const Easing = _mod1661.Easing;
+    obj2.easing = Easing.out(_mod1661.Easing.ease);
     const result = _undefined.set(timing_timing.withTiming(1, obj2));
     return () => c0(dependencyMap[2]).cancelAnimation(_undefined);
   }, items);
-  const obj = require("module_1660");
+  const obj = require("module_1661");
   const items1 = [closure_6, sharedValue];
   _require = undefined;
   [tmp4, tmp5] = items1;
@@ -35,8 +35,8 @@ function TipFade(children) {
   ConjureTipSwapTsx2.__closure = items2;
   ConjureTipSwapTsx2.__workletHash = 3658078359029;
   ConjureTipSwapTsx2.__initData = tmp4;
-  const style = require("module_1660").useAnimatedStyle(ConjureTipSwapTsx2);
-  return jsx(_modDef1660.View, { style, children: children.children });
+  const style = require("module_1661").useAnimatedStyle(ConjureTipSwapTsx2);
+  return jsx(_modDef1661.View, { style, children: children.children });
 }
 const jsx = fn(21).jsx;
 let closure_5 = { code: "(function ConjureTipSwapTsx1(){let[offset]=this.__closure;return{transform:[{translateY:offset.get()}]};})" };
@@ -47,17 +47,17 @@ let result = size.fileFinishedImporting("modules/conjure/tips/native/ConjureTipS
 export default function ConjureTipSwap(presentation) {
   presentation = presentation.presentation;
   _require = undefined;
-  const sharedValue = require("module_1660").useSharedValue(10);
+  const sharedValue = require("module_1661").useSharedValue(10);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     const obj2 = { duration: 240, easing: null };
-    const Easing = _mod1660.Easing;
-    obj2.easing = Easing.out(_mod1660.Easing.ease);
+    const Easing = _mod1661.Easing;
+    obj2.easing = Easing.out(_mod1661.Easing.ease);
     const result = _undefined.set(timing_timing.withTiming(0, obj2));
     return () => c0(dependencyMap[2]).cancelAnimation(_undefined);
   }, items);
-  let obj = require("module_1660");
+  let obj = require("module_1661");
   const items1 = [closure_5, sharedValue];
   _require = undefined;
   [tmp4, tmp5] = items1;
@@ -75,9 +75,9 @@ export default function ConjureTipSwap(presentation) {
   ConjureTipSwapTsx1.__closure = items2;
   ConjureTipSwapTsx1.__workletHash = 9975598309254;
   ConjureTipSwapTsx1.__initData = tmp4;
-  const animatedStyle = require("module_1660").useAnimatedStyle(ConjureTipSwapTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(ConjureTipSwapTsx1);
   const obj3 = { style: animatedStyle, children: null };
-  let obj2 = require("module_1660");
+  let obj2 = require("module_1661");
   obj3.children = <TipFade key={presentation}>{presentation.render(presentation)}</TipFade>;
-  return jsx(_modDef1660.View, { style: animatedStyle, children: null });
+  return jsx(_modDef1661.View, { style: animatedStyle, children: null });
 };

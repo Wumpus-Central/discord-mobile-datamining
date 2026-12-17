@@ -1,14 +1,14 @@
-// === Module 19271: useConjureProjectServerChange ===
+// === Module 19306: useConjureProjectServerChange ===
 
-// Module 19271 (useConjureProjectServerChange)
-import conjureServerProject from "conjureServerProject" /* 5491 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureChangeRows from "conjureChangeRows" /* 19273 */;
+// Module 19306 (useConjureProjectServerChange)
+import conjureServerProject from "conjureServerProject" /* 5497 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
+import conjureChangeRows from "conjureChangeRows" /* 19308 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 
 const require = globalThis.__r;
 
@@ -146,7 +146,7 @@ export default function useConjureProjectServerChange(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

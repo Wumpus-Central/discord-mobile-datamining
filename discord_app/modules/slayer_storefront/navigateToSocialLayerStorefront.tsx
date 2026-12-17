@@ -1,12 +1,12 @@
-// === Module 10505: navigateToSocialLayerStorefront ===
+// === Module 10515: navigateToSocialLayerStorefront ===
 
-// Module 10505 (navigateToSocialLayerStorefront)
+// Module 10515 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1100 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7821 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10506 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7836 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10516 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7838 */;
 
 require = fn;
 function navigateToSocialLayerStorefrontWithGuildPreview() {
@@ -30,7 +30,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -56,7 +56,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
           let guild3;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -109,7 +109,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
               }
             } else {
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
         } else if (2 === tmp5) {

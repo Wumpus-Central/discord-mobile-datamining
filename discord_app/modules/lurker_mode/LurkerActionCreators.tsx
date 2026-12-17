@@ -1,10 +1,10 @@
-// === Module 15236: LurkerActionCreators ===
+// === Module 15277: LurkerActionCreators ===
 
-// Module 15236 (LurkerActionCreators)
+// Module 15277 (LurkerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import LurkingStore from "LurkingStore" /* 5243 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import LurkingStore from "LurkingStore" /* 5248 */;
 
 const require = fn;
 function stopLurkingAll() {
@@ -31,7 +31,7 @@ let closure_8 = async function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ let closure_8 = async function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp13) {
         c1 = tmp;
         throw tmp13;
@@ -143,13 +143,13 @@ let closure_9 = async function _stopLurking() {
     c4 = 3;
     return { value, done: true };
   }
-  await "IconComponent";
+  await "JSON";
   let tmp19 = closure_0;
   if (closure_0 === undefined) {
     tmp19 = null;
   }
   closure_129_0 = tmp19;
-  return "format";
+  return "formatToPlainString";
 };
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);

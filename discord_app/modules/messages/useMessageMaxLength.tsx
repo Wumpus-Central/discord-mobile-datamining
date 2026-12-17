@@ -1,9 +1,9 @@
-// === Module 10063: useMessageMaxLength ===
+// === Module 10073: useMessageMaxLength ===
 
-// Module 10063 (useMessageMaxLength)
+// Module 10073 (useMessageMaxLength)
 import initialize from "initialize" /* 504 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import UserStore from "UserStore" /* 1390 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const Constants = fn(1071);

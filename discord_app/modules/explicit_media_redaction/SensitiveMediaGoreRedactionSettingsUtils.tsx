@@ -1,13 +1,13 @@
-// === Module 8416: SensitiveMediaGoreRedactionSettingsUtils ===
+// === Module 8426: SensitiveMediaGoreRedactionSettingsUtils ===
 
-// Module 8416 (SensitiveMediaGoreRedactionSettingsUtils)
+// Module 8426 (SensitiveMediaGoreRedactionSettingsUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5970 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8413 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5986 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8423 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function resolveGoreSettingWithDefaults(isFriend) {

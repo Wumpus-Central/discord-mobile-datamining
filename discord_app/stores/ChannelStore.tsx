@@ -1,22 +1,22 @@
-// === Module 5162: ChannelStore ===
+// === Module 5167: ChannelStore ===
 
-// Module 5162 (ChannelStore)
+// Module 5167 (ChannelStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
-import ChannelReaderDefault from "ChannelReader" /* 5210 */;
-import deserializeChannels from "deserializeChannels" /* 5211 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5212 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
+import ChannelReaderDefault from "ChannelReader" /* 5215 */;
+import deserializeChannels from "deserializeChannels" /* 5216 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5217 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5163 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5168 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const deserializeChannelsDefault = deserializeChannels;
 
@@ -41,7 +41,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               closure_17.log("load returned null; early returning (guild: " + guild_id + ", database: " + databaseResult + ")");
             } else {
               [arr, tmp41] = result;
-              tmp4(5211)(arr);
+              tmp4(5216)(arr);
               if (Full !== tmp2.Basic) {
                 closure_34 = closure_34 + 1;
               }
@@ -479,12 +479,15 @@ function addThreadIfMissing(id) {
 function handlePseudoGuildsUpdate() {
   closure_28 = {};
   const pseudoGuilds = PseudoGuildLookup.getPseudoGuilds();
-  for (const item10011 of pseudoGuilds) {
-    let channels = item10011.channels;
-    let categoryRecords = channels.getCategoryRecords();
-    for (const item10019 of categoryRecords) {
-      closure_28[item10019.id] = item10019;
-      continue;
+  for (const item10012 of pseudoGuilds) {
+    let availability = item10012.availability;
+    if (availability.isAvailable()) {
+      let channels = item10012.channels;
+      let categoryRecords = channels.getCategoryRecords();
+      for (const item10025 of categoryRecords) {
+        closure_28[item10025.id] = item10025;
+        continue;
+      }
     }
     continue;
   }
@@ -497,10 +500,10 @@ function guildChannelCount(id) {
   }
   return length;
 }
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({ createChannelRecordFromServer: closure_6, isPrivate: metroImportDefault, GUILD_CHANNEL_TYPES: closure_8, THREAD_CHANNEL_TYPES: closure_9, ALL_CHANNEL_TYPES: closure_10, castChannelRecord: closure_11 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5168).ChannelFlags;
+const ChannelFlags = fn(5173).ChannelFlags;
 let closure_17 = new LoggerDefault("ChannelStore");
 let closure_18 = {};
 let dependencyMap2 = {};
@@ -550,7 +553,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
       dependencyMap = closure_31;
-      return tmp(5209).tryLoadOrResetCacheGatewayAsync("loadChannels", asyncGeneratorStep(async () => {
+      return tmp(5214).tryLoadOrResetCacheGatewayAsync("loadChannels", asyncGeneratorStep(async () => {
         if (c7 === 2) {
           c7 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -561,7 +564,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           while (true) {

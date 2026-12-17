@@ -1,22 +1,22 @@
-// === Module 9211: NUFChannelsManager ===
+// === Module 9221: NUFChannelsManager ===
 
-// Module 9211 (NUFChannelsManager)
+// Module 9221 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import UserUtils from "UserUtils" /* 5365 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import UserStore from "UserStore" /* 1390 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import UserUtils from "UserUtils" /* 5370 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import UserStore from "UserStore" /* 1391 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildMemberFlags = fn(5229).GuildMemberFlags;
+const GuildMemberFlags = fn(5234).GuildMemberFlags;
 const WATERWHEELS = fn(1072).WATERWHEELS;
 let c10 = "2020_02_nuf_channels";
 let c11 = "2020_02_nuf_voice_channels";
@@ -86,7 +86,7 @@ class NUFChannelsManager extends tmp2 {
               const tmpResult4 = UserUtils;
             }
             if (isNewUserResult) {
-              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9212, dependencyMap.paths), "NUFChannelsActionSheet");
+              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9222, dependencyMap.paths), "NUFChannelsActionSheet");
               const Storage2 = Storage3.Storage;
               const result = Storage2.set(c10, true);
             }
@@ -101,8 +101,8 @@ class NUFChannelsManager extends tmp2 {
       value = Storage.get(closure_1_11);
       let isNewUserResult = !value;
       if (!value) {
-        isNewUserResult = applyArgumentsResult(5365).isNewUser(currentUser.getCurrentUser());
-        const tmpResult = applyArgumentsResult(5365);
+        isNewUserResult = applyArgumentsResult(5370).isNewUser(currentUser.getCurrentUser());
+        const tmpResult = applyArgumentsResult(5370);
       }
       return isNewUserResult;
     };

@@ -1,15 +1,16 @@
-// === Module 12002: conjureProjectLinkCard ===
+// === Module 12012: conjureProjectLinkCard ===
 
-// Module 12002 (conjureProjectLinkCard)
-import useMessageAuthor from "useMessageAuthor" /* 6616 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9809 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12003 */;
+// Module 12012 (conjureProjectLinkCard)
+import useMessageAuthor from "useMessageAuthor" /* 6631 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9819 */;
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12013 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12014 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12001 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
 
 require = fn;
 function readConjureProjectLinkCard(applicationId, ticket, memo2) {
@@ -33,7 +34,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
                 const owner_user_id = project.owner_user_id;
                 const user = UserStore.getUser(owner_user_id);
                 const result = ConjureMobileExperiment.isConjureMobileEnabled("ConjureProjectLinkCard");
-                const obj2 = { type: "ready", application, ownerId: owner_user_id, creatorName: null, creatorAvatarUrl: null, projectTypes: null, canRemix: null, canMakeYourOwn: null };
+                const obj2 = { type: "ready", application: conjureShareApplicationDefault(application, project), ownerId: owner_user_id, creatorName: null, creatorAvatarUrl: null, projectTypes: null, canRemix: null, canMakeYourOwn: null };
                 let nick = null;
                 if (null != user) {
                   nick = useMessageAuthor.getUserAuthor(user, ChannelStore.getChannel(memo2.channelId)).nick;
@@ -74,8 +75,8 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   }
   return null;
 }
-let closure_2 = ["application"];
-const canRemixProject = fn(5489).canRemixProject;
+let closure_3 = ["application"];
+const canRemixProject = fn(5495).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
 
@@ -90,7 +91,7 @@ export function conjureProjectLinkCardKey(applicationId, ticket, memo2) {
         const _JSON = JSON;
         const obj = {};
         ({ name, description, icon, coverImage } = tmp.application);
-        const merged = Object.assign(_objectWithoutProperties(tmp, closure_2));
+        const merged = Object.assign(_objectWithoutProperties(tmp, closure_3));
         items = [name, description, icon, coverImage];
         obj.application = items;
         return JSON.stringify(obj);

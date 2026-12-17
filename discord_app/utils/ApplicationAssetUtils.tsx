@@ -1,13 +1,13 @@
-// === Module 7869: ApplicationAssetUtils ===
+// === Module 7884: ApplicationAssetUtils ===
 
-// Module 7869 (ApplicationAssetUtils)
+// Module 7884 (ApplicationAssetUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7870 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7885 */;
 
 require = fn;
 function updateAssets() {
@@ -71,7 +71,7 @@ let closure_18 = async function _resolveExternalAssets(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     while (true) {
@@ -137,7 +137,7 @@ let closure_18 = async function _resolveExternalAssets(arg0) {
         throw closure_1_6;
       }
       c9 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   }
 };
@@ -318,7 +318,7 @@ let closure_22 = async function _fetchAssetIds(arg0) {
     num13 = 1;
   }
   closure_131_2 = num13;
-  return "format";
+  return "formatToPlainString";
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_6, PlatformTypes } = Constants);

@@ -1,11 +1,11 @@
-// === Module 16802: HexagonCampaignDisplayNameStylePromo ===
+// === Module 16838: HexagonCampaignDisplayNameStylePromo ===
 
-// Module 16802 (HexagonCampaignDisplayNameStylePromo)
+// Module 16838 (HexagonCampaignDisplayNameStylePromo)
 import nativeDefault from "native" /* 575 */;
-import _modDef4835 from "module_4835" /* 4835 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16804 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16806 */;
+import _modDef4838 from "module_4838" /* 4838 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16840 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16842 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { promo: { height: 32, justifyContent: "center", paddingBottom: 2, paddingLeft: nativeDefault.space.PX_12, paddingRight: nativeDefault.space.PX_8 }, link: { textDecorationLine: "underline" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -37,9 +37,9 @@ export default function HexagonCampaignDisplayNameStylePromo(showLearnMore) {
           return React4(Text_Text.Text, { variant: "footnote/medium", color: "text-strong", style: link.link, accessibilityRole: "link", onPress: openHexagonCampaignLearnMore.openHexagonCampaignLearnMore, children }, arg1);
         }
     };
-    let formatResult = intl.format(_modDef4835.eb99JA, obj3);
+    let formatResult = intl.format(_modDef4838.eb99JA, obj3);
   } else {
-    formatResult = intl.string(_modDef4835.WyZOg3);
+    formatResult = intl.string(_modDef4838.WyZOg3);
   }
   items[1] = closure_4(require("Text/Text").Text, { variant: "footnote/medium", color: "text-default", lineClamp: 1, children: formatResult });
   obj2.children = items;

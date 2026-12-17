@@ -1,14 +1,14 @@
-// === Module 12084: ChannelsAndRolesModal ===
+// === Module 12095: ChannelsAndRolesModal ===
 
-// Module 12084 (ChannelsAndRolesModal)
+// Module 12095 (ChannelsAndRolesModal)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10772 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12085 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10782 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12096 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 
 require = fn;
 function ChannelsAndRolesScreen(guildId) {
@@ -69,10 +69,10 @@ function ChannelsAndRolesScreen(guildId) {
   obj2 = segmentedControlState;
 }
 const View = fn(17).View;
-const GuildOnboardingTab = fn(7540).GuildOnboardingTab;
+const GuildOnboardingTab = fn(7555).GuildOnboardingTab;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { screen: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, tabBar: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.tabBar = { paddingHorizontal: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_16 };

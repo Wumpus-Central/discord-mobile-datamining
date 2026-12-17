@@ -1,13 +1,13 @@
-// === Module 18647: UnknownChannel ===
+// === Module 18686: UnknownChannel ===
 
-// Module 18647 (UnknownChannel)
+// Module 18686 (UnknownChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useChannelNameDefault from "useChannelName" /* 5927 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
-import ChannelItemDefault from "ChannelItem" /* 18523 */;
+import useChannelNameDefault from "useChannelName" /* 5943 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10771 */;
+import ChannelItemDefault from "ChannelItem" /* 18562 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,12 +18,12 @@ function handlePress() {
   obj2.icon = CircleInformationIcon.CircleInformationIcon;
   ToastActionCreatorsDefault.open("UNKNOWN_CHANNEL_UPDATE_DISCORD", obj2);
 }
-const UnreadSetting = fn(6171).UnreadSetting;
+const UnreadSetting = fn(6186).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
-let obj = { container: { marginVertical: fn(5868).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
+const createStyles = fn(5315);
+let obj = { container: { marginVertical: fn(5883).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_6 = createStyles.createStyles(obj);
-const obj3 = { marginVertical: fn(5868).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
+const obj3 = { marginVertical: fn(5883).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel_list_v2/native/items/UnknownChannel.tsx");
 

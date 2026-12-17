@@ -1,11 +1,11 @@
-// === Module 18236: SettingsSecureFramesVerificationsScreen ===
+// === Module 18275: SettingsSecureFramesVerificationsScreen ===
 
-// Module 18236 (SettingsSecureFramesVerificationsScreen)
+// Module 18275 (SettingsSecureFramesVerificationsScreen)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9428 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9438 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function VerificationListItem(userId) {
@@ -24,8 +24,8 @@ function VerificationListItem(userId) {
   obj.subLabel = memo;
   obj.start = start;
   obj.end = end;
-  obj.trailing = jsx(userId(6936).PressableHighlight, { onPress: callback, children: jsx(userId(7011).XSmallIcon, {}) });
-  return jsx(userId(6927).TableRow, { label: null, subLabel: null, start: null, end: null, trailing: null });
+  obj.trailing = jsx(userId(6951).PressableHighlight, { onPress: callback, children: jsx(userId(7026).XSmallIcon, {}) });
+  return jsx(userId(6942).TableRow, { label: null, subLabel: null, start: null, end: null, trailing: null });
 }
 function SectionListItem(children) {
   const tmp = closure_7();
@@ -65,17 +65,17 @@ function ClearVerificationsListFooter(userId) {
   const obj2 = { variant: "body-md/semibold", color: "text-feedback-critical", children: null };
   const intl = userId(1114).intl;
   obj2.children = intl.string(userId(1114).t["2xL5lu"]);
-  obj.label = jsx(userId(5831).Text, { variant: "body-md/semibold", color: "text-feedback-critical", children: null });
+  obj.label = jsx(userId(5846).Text, { variant: "body-md/semibold", color: "text-feedback-critical", children: null });
   const obj3 = { variant: "body-xs/medium", color: "text-subtle", children: null };
   const intl2 = userId(1114).intl;
   obj3.children = intl2.string(userId(1114).t.kgAfXN);
-  obj.subLabel = jsx(userId(5831).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
+  obj.subLabel = jsx(userId(5846).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
   obj.onPress = callback;
-  return jsx(userId(6927).TableRow, { label: null, subLabel: null, onPress: null, start: true, end: true });
+  return jsx(userId(6942).TableRow, { label: null, subLabel: null, onPress: null, start: true, end: true });
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_7 = createStyles.createStyles({ list: { flexGrow: 1 }, listContent: { paddingVertical: 32, paddingHorizontal: 16 }, listFooter: { marginTop: 32 }, section: { marginBottom: 8 } });
 const constants = { VERIFICATION: "VERIFICATION", SECTION: "SECTION" };
 const size = fn(2);
@@ -83,14 +83,14 @@ let result = size.fileFinishedImporting("modules/user_settings/privacy_and_safet
 
 export default function SettingsSecureFramesVerificationsScreen() {
   const tmp = closure_7();
-  userId = userId(7434).useSettingNavigationRoute().params.userId;
-  let obj = userId(7434);
-  const navigation = userId(1507).useNavigation();
-  const obj2 = userId(1507);
+  userId = userId(7449).useSettingNavigationRoute().params.userId;
+  let obj = userId(7449);
+  const navigation = userId(1508).useNavigation();
+  const obj2 = userId(1508);
   items = [UserStore];
   const stateFromStores = userId(504).useStateFromStores(items, () => UserStore.getUser(userId));
   const obj3 = userId(504);
-  dependencyMap = navigation(5365).getFormattedName(stateFromStores, false);
+  dependencyMap = navigation(5370).getFormattedName(stateFromStores, false);
   const layoutEffect = secureFramesUserVerifiedKeys.useLayoutEffect(() => {
     let obj = { title: null, headerTitle: null };
     let intl = util.intl;
@@ -104,8 +104,8 @@ export default function SettingsSecureFramesVerificationsScreen() {
     };
     navigation.setOptions(obj);
   });
-  const obj4 = navigation(5365);
-  secureFramesUserVerifiedKeys = userId(18232).useSecureFramesUserVerifiedKeys(userId);
+  const obj4 = navigation(5370);
+  secureFramesUserVerifiedKeys = userId(18271).useSecureFramesUserVerifiedKeys(userId);
   const items1 = [userId, secureFramesUserVerifiedKeys];
   const items2 = [navigation, secureFramesUserVerifiedKeys];
   const memo = secureFramesUserVerifiedKeys.useMemo(() => {
@@ -126,8 +126,8 @@ export default function SettingsSecureFramesVerificationsScreen() {
   }, items2);
   const obj6 = { style: tmp.list, children: null };
   const obj7 = { keyExtractor, getItemType, renderItem, data: memo, contentContainerStyle: tmp.listContent, ListFooterComponent: null };
-  const obj5 = userId(18232);
+  const obj5 = userId(18271);
   obj7.ListFooterComponent = <View style={tmp.listFooter}><ClearVerificationsListFooter userId={userId} /></View>;
-  obj6.children = jsx(userId(7697).FlashList, { keyExtractor, getItemType, renderItem, data: memo, contentContainerStyle: tmp.listContent, ListFooterComponent: null });
+  obj6.children = jsx(userId(7712).FlashList, { keyExtractor, getItemType, renderItem, data: memo, contentContainerStyle: tmp.listContent, ListFooterComponent: null });
   return <View style={tmp.list}>{null}</View>;
 };

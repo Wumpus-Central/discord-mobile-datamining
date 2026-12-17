@@ -1,8 +1,8 @@
-// === Module 6056: MobileNativeUpdateConstants ===
+// === Module 6071: MobileNativeUpdateConstants ===
 
-// Module 6056 (MobileNativeUpdateConstants)
+// Module 6071 (MobileNativeUpdateConstants)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import hooks from "module_2176" /* 2176 */;
+import hooks from "module_2177" /* 2177 */;
 
 let tmp3 = null;
 if (undefined !== process.env.INTERNAL_UPDATE_URL) {

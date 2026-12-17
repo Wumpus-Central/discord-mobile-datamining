@@ -1,26 +1,26 @@
-// === Module 11077: Notification ===
+// === Module 11087: Notification ===
 
-// Module 11077 (Notification)
+// Module 11087 (Notification)
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11021 */;
-import NotificationContentDefault from "NotificationContent" /* 11078 */;
-import NotificationProgressDefault from "NotificationProgress" /* 11080 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11031 */;
+import NotificationContentDefault from "NotificationContent" /* 11088 */;
+import NotificationProgressDefault from "NotificationProgress" /* 11090 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
-const InAppNotificationConstants = fn(11022);
+const InAppNotificationConstants = fn(11032);
 ({ MIN_SWIPE_VELOCITY: closure_4, STARTED_SWIPE_THRESHOLD: hasOwnProperty, NOTIFICATION_MAX_WIDTH } = InAppNotificationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { shadow: null, container: null };
 let obj3 = {};
 let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
@@ -70,12 +70,12 @@ export function NotificationPressable(notification) {
   const initialized = inAppNotificationContext.initialized;
   const panning = inAppNotificationContext.panning;
   let obj2 = require("InAppNotificationContext");
-  const sharedValue = require("module_1660").useSharedValue(1);
+  const sharedValue = require("module_1661").useSharedValue(1);
   let items1 = [sharedValue];
   const items2 = [sharedValue];
   const callback = guildId.useCallback(() => sharedValue.set(0.95), items1);
   const callback1 = guildId.useCallback(() => sharedValue.set(1), items2);
-  const obj3 = require("module_1660");
+  const obj3 = require("module_1661");
   const items3 = [panning, require("spring/spring").withSpring, sharedValue, initialized];
   _require = undefined;
   importDefault = undefined;
@@ -95,10 +95,10 @@ export function NotificationPressable(notification) {
   NotificationTsx1.__closure = items4;
   NotificationTsx1.__workletHash = 8384259234867;
   NotificationTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1660").useAnimatedStyle(NotificationTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(NotificationTsx1);
   const memo1 = obj.useMemo(() => ({ foreground: true }), []);
-  const obj4 = require("module_1660");
-  sharedValue1 = require("module_1660").useSharedValue(100);
+  const obj4 = require("module_1661");
+  sharedValue1 = require("module_1661").useSharedValue(100);
   closure_14 = tmp17;
   const items5 = [initialized, panning, notification, sharedValue1, handleDismissNotification, notification.duration !== Infinity];
   const effect = obj.useEffect(() => {
@@ -107,8 +107,8 @@ export function NotificationPressable(notification) {
         if (closure_14) {
           value = sharedValue1.get();
           const obj = timing_timing;
-          const obj2 = { duration: value / 100 * tmp, easing: _mod1660.Easing.linear };
-          items = [closure_12, _mod1713.scheduleOnRN, handleDismissNotification];
+          const obj2 = { duration: value / 100 * tmp, easing: _mod1661.Easing.linear };
+          items = [closure_12, _mod1714.scheduleOnRN, handleDismissNotification];
           c0 = undefined;
           c1 = undefined;
           [tmp11, tmp12, tmp13] = items;
@@ -193,5 +193,5 @@ export function NotificationPressable(notification) {
   items11[1] = tmp23Result;
   obj6.children = items11;
   obj5.children = velocityY(require("Pressables").PressableHighlight, obj6);
-  return notificationGestureY(_modDef1660.View, obj5);
+  return notificationGestureY(_modDef1661.View, obj5);
 }

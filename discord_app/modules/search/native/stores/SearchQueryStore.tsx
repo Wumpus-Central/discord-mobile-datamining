@@ -1,15 +1,15 @@
-// === Module 12045: SearchQueryStore ===
+// === Module 12056: SearchQueryStore ===
 
-// Module 12045 (SearchQueryStore)
+// Module 12056 (SearchQueryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import SearchUtils from "SearchUtils" /* 12038 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12046 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import SearchUtils from "SearchUtils" /* 12049 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12057 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function getInitialTags(searchContext) {
@@ -46,9 +46,9 @@ function getInitialTags(searchContext) {
     return items;
   }
 }
-const SearchConstants = fn(9190);
+const SearchConstants = fn(9200);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_6, SearchQueryTagTypes: metroImportDefault } = SearchConstants);
-const SearchFilterAddLocations = fn(9189).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9199).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ SearchTokenTypes: closure_9, SearchTypes: closure_10 } = Constants);
 const prototype = function SearchQueryStateManager(searchContext) {
@@ -194,7 +194,7 @@ const prototype = function SearchQueryStateManager(searchContext) {
   return obj;
 }.prototype;
 const map = new Map();
-const FunctionUtils = fn(2168);
+const FunctionUtils = fn(2169);
 let closure_14 = FunctionUtils.cachedFunction((arg0) => new prototype(arg0));
 const Store = initializeDefault.Store;
 class NativeSearchQueryStore extends Store {

@@ -1,7 +1,7 @@
-// === Module 1636: SafeAreaStore ===
+// === Module 1637: SafeAreaStore ===
 
-// Module 1636 (SafeAreaStore)
-import SafeAreaConstants from "SafeAreaConstants" /* 1637 */;
+// Module 1637 (SafeAreaStore)
+import SafeAreaConstants from "SafeAreaConstants" /* 1638 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

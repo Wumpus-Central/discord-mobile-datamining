@@ -1,11 +1,11 @@
-// === Module 18841: GuildsBarTopFade ===
+// === Module 18881: GuildsBarTopFade ===
 
-// Module 18841 (GuildsBarTopFade)
+// Module 18881 (GuildsBarTopFade)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import useAppFrameDefault from "useAppFrame" /* 12130 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import useAppFrameDefault from "useAppFrame" /* 12141 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ function TopFade(scrollPosition) {
     return items;
   }, items);
   const obj2 = require("client_themes/ClientThemesUtils");
-  const items1 = [closure_9, require("module_1660").interpolate, scrollPosition.scrollPosition, PX_4, require("module_1660").Extrapolation];
+  const items1 = [closure_9, require("module_1661").interpolate, scrollPosition.scrollPosition, PX_4, require("module_1661").Extrapolation];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -53,17 +53,17 @@ function TopFade(scrollPosition) {
   GuildsBarTopFadeTsx1.__closure = items2;
   GuildsBarTopFadeTsx1.__workletHash = 7925936247861;
   GuildsBarTopFadeTsx1.__initData = tmp8;
-  const animatedStyle = require("module_1660").useAnimatedStyle(GuildsBarTopFadeTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(GuildsBarTopFadeTsx1);
   const obj3 = { pointerEvents: "none", style: null, children: jsx(LinearGradientDefault, { style: tmp.gradient, colors: memo, start, end }) };
   const items3 = [tmp.container, animatedStyle];
   obj3.style = items3;
-  return jsx(_modDef1660.View, { pointerEvents: "none", style: null, children: jsx(LinearGradientDefault, { style: tmp.gradient, colors: memo, start, end }) });
+  return jsx(_modDef1661.View, { pointerEvents: "none", style: null, children: jsx(LinearGradientDefault, { style: tmp.gradient, colors: memo, start, end }) });
 }
 const jsx = fn(21).jsx;
 const PX_4 = nativeDefault.space.PX_4;
 const start = { x: 0, y: 0 };
 const end = { x: 0, y: 1 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_8 = createStyles.createStyles({ container: { position: "absolute", top: 0, left: 0, right: 0, height: PX_4 }, gradient: { flex: 1 } });
 let closure_9 = { code: "(function GuildsBarTopFadeTsx1(){let[interpolate,scrollPosition,FADE_HEIGHT,Extrapolation]=this.__closure;return{opacity:interpolate(scrollPosition.get(),[0,FADE_HEIGHT],[0,1],Extrapolation.CLAMP)};})" };
 const size = fn(2);

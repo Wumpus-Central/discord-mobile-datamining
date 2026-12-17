@@ -1,19 +1,19 @@
-// === Module 21197: NativeExperimentBridgeManager ===
+// === Module 21241: NativeExperimentBridgeManager ===
 
-// Module 21197 (NativeExperimentBridgeManager)
+// Module 21241 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9916 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9917 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11733 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21198 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9926 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9927 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11743 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21242 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 function syncYYTextReplacementExperiment() {
@@ -44,7 +44,7 @@ let closure_11 = async function _initializeExperiments() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -75,7 +75,7 @@ let closure_11 = async function _initializeExperiments() {
         closure_128_9 = true;
         closure_128_10();
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp10) {
       c2 = tmp;
@@ -128,7 +128,7 @@ function updateAndroidExperiments() {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let MediaPlaybackExperiment = fn(9031);
+let MediaPlaybackExperiment = fn(9041);
 MediaPlaybackExperiment = MediaPlaybackExperiment.initializeMediaPlaybackExperiment();
 let c9 = false;
 !(function initializeExperiments() {

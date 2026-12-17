@@ -1,6 +1,6 @@
-// === Module 13608: getExpiringGuildEntitlements ===
+// === Module 13674: getExpiringGuildEntitlements ===
 
-// Module 13608 (getExpiringGuildEntitlements)
+// Module 13674 (getExpiringGuildEntitlements)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getExpiringGuildEntitlements.tsx");

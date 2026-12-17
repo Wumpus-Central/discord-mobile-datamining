@@ -1,19 +1,19 @@
-// === Module 14479: ChannelCallNavigator ===
+// === Module 14514: ChannelCallNavigator ===
 
-// Module 14479 (ChannelCallNavigator)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 10998 */;
-import VoiceChatModalContext from "VoiceChatModalContext" /* 10999 */;
-import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13948 */;
-import StageChannelCallNavigatorDefault from "StageChannelCallNavigator" /* 14481 */;
+// Module 14514 (ChannelCallNavigator)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 11008 */;
+import VoiceChatModalContext from "VoiceChatModalContext" /* 11009 */;
+import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 14014 */;
+import StageChannelCallNavigatorDefault from "StageChannelCallNavigator" /* 14516 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14480 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14515 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function CallWithVoiceChat(channel) {
@@ -50,9 +50,9 @@ function CallWithVoiceChat(channel) {
   ChannelCallNavigatorTsx1.__closure = items1;
   ChannelCallNavigatorTsx1.__workletHash = 5995455083313;
   ChannelCallNavigatorTsx1.__initData = tmp8;
-  const animatedStyle = _mod1660.useAnimatedStyle(ChannelCallNavigatorTsx1);
-  const tmp5Result = _mod1660;
-  const items2 = [closure_16, _mod1660.interpolate, translateX, result];
+  const animatedStyle = _mod1661.useAnimatedStyle(ChannelCallNavigatorTsx1);
+  const tmp5Result = _mod1661;
+  const items2 = [closure_16, _mod1661.interpolate, translateX, result];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -81,14 +81,14 @@ function CallWithVoiceChat(channel) {
   ChannelCallNavigatorTsx2.__workletHash = 11313415463254;
   ChannelCallNavigatorTsx2.__initData = tmp12;
   let num;
-  const animatedStyle1 = _mod1660.useAnimatedStyle(ChannelCallNavigatorTsx2);
+  const animatedStyle1 = _mod1661.useAnimatedStyle(ChannelCallNavigatorTsx2);
   if (translateX != null) {
     num = translateX.get();
   }
   if (num == null) {
     num = 0;
   }
-  const tmp5Result3 = _mod1660;
+  const tmp5Result3 = _mod1661;
   [tmp19, tmp20] = noop.useState(num > 0);
   const tmp18 = _slicedToArray(noop.useState(num > 0), 2);
   const items4 = [closure_17, translateX];
@@ -111,7 +111,7 @@ function CallWithVoiceChat(channel) {
   ChannelCallNavigatorTsx3.__closure = items5;
   ChannelCallNavigatorTsx3.__workletHash = 1580434919674;
   ChannelCallNavigatorTsx3.__initData = tmp21;
-  const items6 = [closure_18, _mod1713.scheduleOnRN, tmp20];
+  const items6 = [closure_18, _mod1714.scheduleOnRN, tmp20];
   c0 = undefined;
   c1 = undefined;
   [tmp23, tmp24, tmp25] = items6;
@@ -135,7 +135,7 @@ function CallWithVoiceChat(channel) {
   ChannelCallNavigatorTsx4.__closure = items7;
   ChannelCallNavigatorTsx4.__workletHash = 8767813904799;
   ChannelCallNavigatorTsx4.__initData = tmp23;
-  const animatedReaction = _mod1660.useAnimatedReaction(ChannelCallNavigatorTsx3, ChannelCallNavigatorTsx4);
+  const animatedReaction = _mod1661.useAnimatedReaction(ChannelCallNavigatorTsx3, ChannelCallNavigatorTsx4);
   let obj2 = { style: null, children: null };
   const items8 = [tmp.textInVoiceContainer, animatedStyle];
   obj2.style = items8;
@@ -149,7 +149,7 @@ function CallWithVoiceChat(channel) {
   const obj5 = { pointerEvents: "box-none", style: null };
   const items10 = [animatedStyle1, StyleSheet.absoluteFill];
   obj5.style = items10;
-  items9[1] = application_id(_modDef1660.View, obj5);
+  items9[1] = application_id(_modDef1661.View, obj5);
   obj3.children = items9;
   const items11 = [state(timestampProducer, obj3), ];
   const obj6 = { style: tmp.textContainer, children: null };
@@ -161,13 +161,13 @@ function CallWithVoiceChat(channel) {
   obj6.children = tmp31Result;
   items11[1] = application_id(timestampProducer, obj6);
   obj2.children = items11;
-  return state(_modDef1660.View, obj2);
+  return state(_modDef1661.View, obj2);
 }
 function MainCallScreen(channel) {
   channel = channel.channel;
   let isConnectedToVoiceChannel;
   const tmp = closure_14();
-  isConnectedToVoiceChannel = isConnectedToVoiceChannel(10008).useIsConnectedToVoiceChannel(channel);
+  isConnectedToVoiceChannel = isConnectedToVoiceChannel(10018).useIsConnectedToVoiceChannel(channel);
   const id = noop.useId();
   items = [isConnectedToVoiceChannel, id];
   const effect = noop.useEffect(() => {
@@ -178,14 +178,14 @@ function MainCallScreen(channel) {
       const safeAreaDisableLock = state.requestSafeAreaDisableLock({ key, lockEnabled: false });
     };
   }, items);
-  let obj = isConnectedToVoiceChannel(10008);
-  const isChannelContentGated = isConnectedToVoiceChannel(5973).useIsChannelContentGated(channel);
+  let obj = isConnectedToVoiceChannel(10018);
+  const isChannelContentGated = isConnectedToVoiceChannel(5989).useIsChannelContentGated(channel);
   const effect1 = noop.useEffect(() => {
     function dismissOAuthModal() {
       if (c0) {
-        id(5878).popWithKey(closure_2_11);
+        id(5894).popWithKey(closure_2_11);
         c0 = false;
-        const obj = id(5878);
+        const obj = id(5894);
       }
     }
     function showOAuth2Modal() {
@@ -209,7 +209,7 @@ function MainCallScreen(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -244,7 +244,7 @@ function MainCallScreen(channel) {
           } else {
             closure_129_0 = true;
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp7) {
           c3 = tmp;
@@ -259,19 +259,19 @@ function MainCallScreen(channel) {
       const ComponentDispatch = isConnectedToVoiceChannel(1109).ComponentDispatch;
       ComponentDispatch.unsubscribe(ComponentActions.SHOW_OAUTH2_MODAL, showOAuth2Modal);
       if (c0) {
-        id(5878).popWithKey(closure_2_11);
+        id(5894).popWithKey(closure_2_11);
         c0 = false;
-        const obj = id(5878);
+        const obj = id(5894);
       }
     };
   }, []);
-  isConnectedToVoiceChannel(14542);
+  isConnectedToVoiceChannel(14577);
   if (isChannelContentGated) {
-    let obj3 = { onReturnToSafety: id(5878).pop, guildId: null, channelId: null };
+    let obj3 = { onReturnToSafety: id(5894).pop, guildId: null, channelId: null };
     ({ guild_id: obj6.guildId, id: obj6.channelId } = channel);
-    let tmp14Result2 = closure_12(id(11764), obj3);
+    let tmp14Result2 = closure_12(id(11774), obj3);
     let tmp11 = closure_12;
-    const tmp20 = id(11764);
+    const tmp20 = id(11774);
   } else {
     if (!tmp10) {
       if (!channel.isVocalThread()) {
@@ -284,27 +284,27 @@ function MainCallScreen(channel) {
     let tmp14Result = null;
     if (channel.isGuildStageVoice()) {
       let obj7 = { channel };
-      tmp14Result = closure_12(id(14481), obj7);
+      tmp14Result = closure_12(id(14516), obj7);
     }
     obj5.children = tmp14Result;
     tmp14Result2 = closure_12(closure_6, obj5);
     tmp11 = closure_12;
   }
-  let obj2 = isConnectedToVoiceChannel(5973);
-  const tmp21 = id(5477)();
-  const tmp22 = id(14493);
+  let obj2 = isConnectedToVoiceChannel(5989);
+  const tmp21 = id(5483)();
+  const tmp22 = id(14528);
   const tmp2Result = isConnectedToVoiceChannel(1382);
   const tmp23 = isConnectedToVoiceChannel(1382).isAndroid() || !isConnectedToVoiceChannel;
-  return tmp11(tmp22, { forceHide: isConnectedToVoiceChannel(1382).isAndroid() || !isConnectedToVoiceChannel, showWhenParticipantOnScreen: !isConnectedToVoiceChannel, children: tmp11(isConnectedToVoiceChannel(5370).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }) });
+  return tmp11(tmp22, { forceHide: isConnectedToVoiceChannel(1382).isAndroid() || !isConnectedToVoiceChannel, showWhenParticipantOnScreen: !isConnectedToVoiceChannel, children: tmp11(isConnectedToVoiceChannel(5375).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }) });
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const ChannelCallScreens = fn(10005).ChannelCallScreens;
+const ChannelCallScreens = fn(10015).ChannelCallScreens;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_11 = fn(12547).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_11 = fn(12561).OAUTH2_AUTHORIZE_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { flex: { flex: 1, alignSelf: "stretch" }, textInVoiceContainer: null, voiceContainer: null, textContainer: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -347,6 +347,6 @@ export default function ChannelCallNavigator(channel) {
     },
     initialRouteName: ChannelCallScreens.MAIN_CALL_SCREEN
   };
-  obj.children = closure_12(channel(7439).Navigator, obj2);
+  obj.children = closure_12(channel(7454).Navigator, obj2);
   return closure_12(GuildThemeGuildIdOverrideContextDefault.Provider, obj);
 };

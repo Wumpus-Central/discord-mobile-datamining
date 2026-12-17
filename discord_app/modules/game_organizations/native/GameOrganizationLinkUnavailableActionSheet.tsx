@@ -1,11 +1,11 @@
-// === Module 12529: GameOrganizationLinkUnavailableActionSheet ===
+// === Module 12540: GameOrganizationLinkUnavailableActionSheet ===
 
-// Module 12529 (GameOrganizationLinkUnavailableActionSheet)
+// Module 12540 (GameOrganizationLinkUnavailableActionSheet)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
-import _modDef2693 from "module_2693" /* 2693 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
-import PromoSheet from "PromoSheet" /* 10887 */;
+import _modDef2696 from "module_2696" /* 2696 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7737 */;
+import PromoSheet from "PromoSheet" /* 10898 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -20,7 +20,7 @@ export default function GameOrganizationLinkUnavailableActionSheet(arg0) {
   if ("link_unavailable" === status) {
     const intl2 = util.intl;
     const obj2 = { gameName };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef2693.yoPvEj, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef2696.yoPvEj, obj2);
   }
   obj.description = formatToPlainStringResult;
   return jsx(PromoSheet.PromoSheet, { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), title: null, description: null });

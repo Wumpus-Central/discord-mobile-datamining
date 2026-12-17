@@ -1,6 +1,6 @@
-// === Module 9769: resolveLocalizedProperties ===
+// === Module 9779: resolveLocalizedProperties ===
 
-// Module 9769 (resolveLocalizedProperties)
+// Module 9779 (resolveLocalizedProperties)
 import _slicedToArray from "module_32" /* 32 */;
 
 function isLocalizedStringLike(localizations) {

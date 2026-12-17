@@ -1,22 +1,22 @@
-// === Module 18977: SoundboardSoundPreviewActionSheet ===
+// === Module 19015: SoundboardSoundPreviewActionSheet ===
 
-// Module 18977 (SoundboardSoundPreviewActionSheet)
+// Module 19015 (SoundboardSoundPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11941 */;
-import SoundboardUtils from "SoundboardUtils" /* 14569 */;
-import trackSoundPreviewedDefault from "trackSoundPreviewed" /* 18978 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11951 */;
+import SoundboardUtils from "SoundboardUtils" /* 14604 */;
+import trackSoundPreviewedDefault from "trackSoundPreviewed" /* 19016 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
-import SoundboardStore from "SoundboardStore" /* 5514 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
+import SoundboardStore from "SoundboardStore" /* 5520 */;
 
 require = fn;
 const View = fn(17).View;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { soundPresentation: { borderWidth: 2, borderColor: "transparent", borderRadius: nativeDefault.radii.lg, paddingBottom: nativeDefault.space.PX_16 }, soundPresentationPlaying: null, emoji: null, emojiFastImage: null, emojiText: null, text: null, buttonContainer: null, icon: null, primaryIcon: null };
 let obj3 = { borderWidth: 2, borderColor: "transparent", borderRadius: nativeDefault.radii.lg, paddingBottom: nativeDefault.space.PX_16 };
 obj2.soundPresentationPlaying = { borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED };

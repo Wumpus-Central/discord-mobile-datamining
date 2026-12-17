@@ -1,9 +1,9 @@
-// === Module 20592: setupLoadFromMessageManagerHandlers ===
+// === Module 20621: setupLoadFromMessageManagerHandlers ===
 
-// Module 20592 (setupLoadFromMessageManagerHandlers)
+// Module 20621 (setupLoadFromMessageManagerHandlers)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8381 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8391 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 
 let closure_2 = 5 * DurationsDefault.Millis.SECOND;
 const size = fn(2);

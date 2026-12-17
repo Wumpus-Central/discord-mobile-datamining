@@ -1,9 +1,9 @@
-// === Module 2186: SubscriptionStore ===
+// === Module 2187: SubscriptionStore ===
 
-// Module 2186 (SubscriptionStore)
+// Module 2187 (SubscriptionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1391 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 function reset() {
@@ -17,8 +17,8 @@ function reset() {
   c16 = false;
   c17 = null;
 }
-const isNoneSubscription = fn(2178).isNoneSubscription;
-const SubscriptionRecord = fn(2187).SubscriptionRecord;
+const isNoneSubscription = fn(2179).isNoneSubscription;
+const SubscriptionRecord = fn(2188).SubscriptionRecord;
 const Constants = fn(1071);
 ({ SubscriptionStatusTypes: closure_4, SubscriptionTypes: hasOwnProperty } = Constants);
 let obj = null;

@@ -1,6 +1,6 @@
-// === Module 10322: ? ===
+// === Module 10332: ? ===
 
-// Module 10322
+// Module 10332
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_wumpus_nitro_rev-2x.png.js");

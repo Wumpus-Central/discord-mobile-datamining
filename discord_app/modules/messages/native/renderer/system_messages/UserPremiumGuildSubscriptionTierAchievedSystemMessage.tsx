@@ -1,15 +1,15 @@
-// === Module 8589: UserPremiumGuildSubscriptionTierAchievedSystemMessage ===
+// === Module 8599: UserPremiumGuildSubscriptionTierAchievedSystemMessage ===
 
-// Module 8589 (UserPremiumGuildSubscriptionTierAchievedSystemMessage)
+// Module 8599 (UserPremiumGuildSubscriptionTierAchievedSystemMessage)
 import util from "util" /* 1114 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
-import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8587 */;
-import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8588 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8590 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8561 */;
+import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8597 */;
+import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8598 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8600 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
 
 require = fn;
 const size = fn(2);

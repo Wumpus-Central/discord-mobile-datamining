@@ -1,11 +1,11 @@
-// === Module 17514: EmojiIcon ===
+// === Module 17550: EmojiIcon ===
 
-// Module 17514 (EmojiIcon)
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import EmojiDefault from "Emoji" /* 7703 */;
-import _modDef11207 from "module_11207" /* 11207 */;
-import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17515 */;
+// Module 17550 (EmojiIcon)
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import EmojiDefault from "Emoji" /* 7718 */;
+import _modDef11217 from "module_11217" /* 11217 */;
+import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17551 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ export default function EmojiIcon(size) {
       const obj2 = { resizeMode: "contain", style: null, source: null };
       size = { width: num, height: num };
       obj2.style = size;
-      obj2.source = _modDef11207;
+      obj2.source = _modDef11217;
       tmp4 = jsx(FastImageDefault, { resizeMode: "contain", style: null, source: null });
     }
     let tmp8Result = tmp4;

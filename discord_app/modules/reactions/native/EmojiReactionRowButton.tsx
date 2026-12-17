@@ -1,27 +1,27 @@
-// === Module 12262: EmojiReactionRowButton ===
+// === Module 12273: EmojiReactionRowButton ===
 
-// Module 12262 (EmojiReactionRowButton)
+// Module 12273 (EmojiReactionRowButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import EmojiTypes from "EmojiTypes" /* 5259 */;
-import shared from "shared" /* 5317 */;
-import Pressables from "Pressables" /* 6936 */;
-import EmojiDefault from "Emoji" /* 7703 */;
-import ReactionIcon from "ReactionIcon" /* 9607 */;
+import EmojiTypes from "EmojiTypes" /* 5264 */;
+import shared from "shared" /* 5322 */;
+import Pressables from "Pressables" /* 6951 */;
+import EmojiDefault from "Emoji" /* 7718 */;
+import ReactionIcon from "ReactionIcon" /* 9617 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Platform = fn(17).Platform;
-const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1394).EMOJI_URL_BASE_SIZE;
 const jsx = fn(21).jsx;
-let createStyles = fn(5310);
+let createStyles = fn(5315);
 let closure_6 = createStyles.createStyles((width) => {
   const obj = { emojiContainer: null };
   const size = { width, height: width, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.MOBILE_EMOJI_BUTTON_BACKGROUND, borderRadius: nativeDefault.modules.button.BORDER_RADIUS, overflow: "hidden" };
   obj.emojiContainer = size;
   return obj;
 });
-createStyles = fn(5310);
+createStyles = fn(5315);
 let closure_7 = createStyles.createStyles((width, fontSize, lineHeight) => {
   const obj = { emojiImage: { width, height: width }, emojiText: null };
   const size = { lineHeight, fontSize, color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, textAlign: "center", width: lineHeight, height: lineHeight };
@@ -82,7 +82,7 @@ export function EmojiReactionRowButton(emoji) {
     }
     obj5.name = str;
     if (null != animated.id) {
-      const emojiURL = getEmojiURL(1417);
+      const emojiURL = getEmojiURL(1418);
       getEmojiURL = emojiURL.getEmojiURL;
       obj = { id: null, animated: null, size: null };
       ({ id: obj.id, animated } = animated);

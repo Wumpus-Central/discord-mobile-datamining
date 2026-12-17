@@ -1,20 +1,20 @@
-// === Module 17585: LightModeThemeSetting ===
+// === Module 17621: LightModeThemeSetting ===
 
-// Module 17585 (LightModeThemeSetting)
+// Module 17621 (LightModeThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17586 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17622 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
 const SystemTheme = fn(1197).SystemTheme;
-const SettingBuilders = fn(11962);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.NoFvjZ);
   },
-  parent: fn(8561).MobileUserSettings.APPEARANCE,
+  parent: fn(8571).MobileUserSettings.APPEARANCE,
   usePredicate: function useSyncedModePickerVisible() {
     items = [ThemeStore];
     return initialize.useStateFromStores(items, () => sameAsDeviceThemeEnabled.isSameAsDeviceThemeEnabled());

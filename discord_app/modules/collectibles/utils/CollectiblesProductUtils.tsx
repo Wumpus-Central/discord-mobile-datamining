@@ -1,11 +1,11 @@
-// === Module 8436: CollectiblesProductUtils ===
+// === Module 8446: CollectiblesProductUtils ===
 
-// Module 8436 (CollectiblesProductUtils)
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+// Module 8446 (CollectiblesProductUtils)
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const isProfileEffectRecord = fn(8431).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8441).isProfileEffectRecord;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_4, PriceSetAssignmentPurchaseTypes: hasOwnProperty } = Constants);
 const size = fn(2);
@@ -64,9 +64,9 @@ export function getHasOrbPrice(arg0) {
   }
   return null != found;
 }
-export function getHasNonOrbPrice(isFirstParty) {
+export function getHasNonOrbPrice(skuId) {
   let prices;
-  if (isFirstParty.prices[constants.MOBILE] != null) {
+  if (skuId.prices[constants.MOBILE] != null) {
     const countryPrices = tmp.countryPrices;
     if (countryPrices != null) {
       prices = countryPrices.prices;

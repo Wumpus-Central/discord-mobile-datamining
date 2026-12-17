@@ -1,9 +1,9 @@
-// === Module 20450: useFormattedEndTime ===
+// === Module 20479: useFormattedEndTime ===
 
-// Module 20450 (useFormattedEndTime)
+// Module 20479 (useFormattedEndTime)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const size = fn(2);

@@ -5,7 +5,7 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5368 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5373 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -96,7 +96,7 @@ prototype["getState"] = function getState() {
     const obj2 = { theme, customTheme: prop };
     let obj = obj2;
   } else {
-    obj = { theme: "fileFinishedImporting", customTheme: "AnalyticEvents" };
+    obj = { theme: "t", customTheme: "formatToPlainString" };
   }
   return obj;
 };

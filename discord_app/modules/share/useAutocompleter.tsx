@@ -1,7 +1,7 @@
-// === Module 13972: useAutocompleter ===
+// === Module 14039: useAutocompleter ===
 
-// Module 13972 (useAutocompleter)
-import sortByMatchScoreDefault from "sortByMatchScore" /* 9109 */;
+// Module 14039 (useAutocompleter)
+import sortByMatchScoreDefault from "sortByMatchScore" /* 9119 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ export default function useAutocompleter(searchOptions) {
   searchOptions = searchOptions.searchOptions;
   dependencyMap = undefined;
   [tmp2, c1] = noop.useState({ results: [], query: "" });
-  const tmp3 = searchOptions(6789)(() => {
+  const tmp3 = searchOptions(6804)(() => {
     const obj = new sortByMatchScoreDefault((results, query) => {
       closure_1_1({ results, query });
     });

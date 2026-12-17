@@ -1,18 +1,18 @@
-// === Module 8959: useProfileTheme ===
+// === Module 8969: useProfileTheme ===
 
-// Module 8959 (useProfileTheme)
+// Module 8969 (useProfileTheme)
 import initialize from "initialize" /* 504 */;
 import shims from "shims" /* 574 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import shared from "shared" /* 5317 */;
-import useThemeDefault from "useTheme" /* 6120 */;
-import useAvatarColor from "useAvatarColor" /* 8778 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8871 */;
+import shared from "shared" /* 5322 */;
+import useThemeDefault from "useTheme" /* 6135 */;
+import useAvatarColor from "useAvatarColor" /* 8788 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8881 */;
 import _slicedToArray from "module_32" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 require = fn;
-const useEffectiveThemeOverride = fn(8960).useEffectiveThemeOverride;
+const useEffectiveThemeOverride = fn(8970).useEffectiveThemeOverride;
 const ThemeTypes = fn(1071).ThemeTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/hooks/useProfileTheme.tsx");

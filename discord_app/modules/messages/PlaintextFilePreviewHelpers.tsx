@@ -1,7 +1,7 @@
-// === Module 12293: PlaintextFilePreviewHelpers ===
+// === Module 12304: PlaintextFilePreviewHelpers ===
 
-// Module 12293 (PlaintextFilePreviewHelpers)
-import AttachmentConstants from "AttachmentConstants" /* 11608 */;
+// Module 12304 (PlaintextFilePreviewHelpers)
+import AttachmentConstants from "AttachmentConstants" /* 11618 */;
 import size from "module_2" /* 2 */;
 
 const PLAINTEXT_FILE_EXTENSIONS = AttachmentConstants.PLAINTEXT_FILE_EXTENSIONS;

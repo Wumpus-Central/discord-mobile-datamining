@@ -1,7 +1,7 @@
-// === Module 5151: ShopMarketingFatigueExperiment ===
+// === Module 5156: ShopMarketingFatigueExperiment ===
 
-// Module 5151 (ShopMarketingFatigueExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 5156 (ShopMarketingFatigueExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-shop-marketing-fatigue", kind: "user", defaultConfig: { enforceFatigue: false }, variations: null };

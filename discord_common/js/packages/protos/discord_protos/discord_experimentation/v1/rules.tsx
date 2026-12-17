@@ -1,6 +1,6 @@
-// === Module 5938: rules ===
+// === Module 5954: rules ===
 
-// Module 5938 (rules)
+// Module 5954 (rules)
 import _mod1199 from "module_1199" /* 1199 */;
 import wrappers from "wrappers" /* 1229 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -568,7 +568,7 @@ class Filter$Type extends MessageType3 {
 }
 const prototype3 = Filter$Type.prototype;
 prototype3["create"] = function create(partialSettings) {
-  obj = { filter: { oneofKind: "fileBytes" }, negate: false };
+  obj = { filter: { oneofKind: "isArray" }, negate: false };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -1598,7 +1598,7 @@ class ClientLocation_Location$Type extends MessageType13 {
 }
 const prototype13 = ClientLocation_Location$Type.prototype;
 prototype13["create"] = function create(partialSettings) {
-  obj = { location: { oneofKind: "fileBytes" } };
+  obj = { location: { oneofKind: "isArray" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {

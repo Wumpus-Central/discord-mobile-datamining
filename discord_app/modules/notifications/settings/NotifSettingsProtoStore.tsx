@@ -1,11 +1,11 @@
-// === Module 15718: NotifSettingsProtoStore ===
+// === Module 15756: NotifSettingsProtoStore ===
 
-// Module 15718 (NotifSettingsProtoStore)
+// Module 15756 (NotifSettingsProtoStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1236 */;
-import notification_settings from "notification_settings" /* 15719 */;
-import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15721 */;
+import notification_settings from "notification_settings" /* 15757 */;
+import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15759 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -151,7 +151,7 @@ function acceptEffectiveSettings(effectiveSettings) {
   return tmp;
 }
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-let DeclarativeSettings = fn(15719).DeclarativeSettings;
+let DeclarativeSettings = fn(15757).DeclarativeSettings;
 let closure_11 = DeclarativeSettings.create();
 let c12;
 let c13;

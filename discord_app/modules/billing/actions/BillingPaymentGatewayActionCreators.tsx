@@ -1,13 +1,13 @@
-// === Module 6074: BillingPaymentGatewayActionCreators ===
+// === Module 6089: BillingPaymentGatewayActionCreators ===
 
-// Module 6074 (BillingPaymentGatewayActionCreators)
+// Module 6089 (BillingPaymentGatewayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6063 */;
-import _mod6075 from "module_6075" /* 6075 */;
-import StripeUtilsAll from "StripeUtils" /* 6077 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6078 */;
+import _mod6090 from "module_6090" /* 6090 */;
+import StripeUtilsAll from "StripeUtils" /* 6092 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -43,7 +43,7 @@ let closure_13 = async function _createCardToken(arg0, arg1) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let closure_13 = async function _createCardToken(arg0, arg1) {
             let error;
             if (null != closure_0) {
               if (null != element) {
-                element = element.getElement(_mod6075.CardNumberElement);
+                element = element.getElement(_mod6090.CardNumberElement);
                 if (null == element) {
                   throw BillingSharedActionCreators.failBillingConfirmation("payment_method_confirmation", "Unable to load card elements from Stripe");
                 } else {
@@ -227,7 +227,7 @@ let closure_19 = async function _submitElementsForPaymentElement(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -253,7 +253,7 @@ let closure_19 = async function _submitElementsForPaymentElement(arg0) {
           closure_130_2 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -317,7 +317,7 @@ let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -346,7 +346,7 @@ let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
           let error;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -421,7 +421,7 @@ let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -444,7 +444,7 @@ let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
           closure_129_3 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -497,7 +497,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -586,7 +586,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
               let billing_details;
               c10 = 3;
               c11 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           break;
           case 1:
@@ -669,7 +669,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                         }
                         const intl = closure_0(1114).intl;
                         const defaultErrorMessage = intl.string(closure_0(1114).t.khEaRI);
-                        return closure_0(6063).failBillingConfirmation("payment_method_confirmation", message, { captureException: true, defaultErrorMessage, selectedElementType, tags: { flow: "payment_elements" } });
+                        return closure_0(6078).failBillingConfirmation("payment_method_confirmation", message, { captureException: true, defaultErrorMessage, selectedElementType, tags: { flow: "payment_elements" } });
                       }).setupIntent;
                       closure_134_4.current = setupIntent;
                       payment_method = setupIntent.payment_method;
@@ -846,7 +846,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -876,7 +876,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -1035,7 +1035,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1068,7 +1068,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
           let adyen_redirect_url;
           c12 = 1;
           c13 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1207,7 +1207,7 @@ let closure_32 = async function _createStripePaymentSourceToken(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

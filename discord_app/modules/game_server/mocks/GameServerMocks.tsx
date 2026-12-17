@@ -1,8 +1,8 @@
-// === Module 13599: GameServerMocks ===
+// === Module 13665: GameServerMocks ===
 
-// Module 13599 (GameServerMocks)
-import GameServerProviderType from "GameServerProviderType" /* 8603 */;
-import GameServerStatus from "GameServerStatus" /* 13600 */;
+// Module 13665 (GameServerMocks)
+import GameServerProviderType from "GameServerProviderType" /* 8613 */;
+import GameServerStatus from "GameServerStatus" /* 13666 */;
 import size from "module_2" /* 2 */;
 
 const obj = { id: "1", name: "GameServer #1", cost: 3, specifications: null };

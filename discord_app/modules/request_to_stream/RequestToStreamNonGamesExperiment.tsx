@@ -1,7 +1,7 @@
-// === Module 12392: RequestToStreamNonGamesExperiment ===
+// === Module 12403: RequestToStreamNonGamesExperiment ===
 
-// Module 12392 (RequestToStreamNonGamesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 12403 (RequestToStreamNonGamesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-request-to-stream-non-games", kind: "guild", defaultConfig: { enabled: false }, variations: null };

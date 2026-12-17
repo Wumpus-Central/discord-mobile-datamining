@@ -1,19 +1,19 @@
-// === Module 13074: FinalizeTraitPicker ===
+// === Module 13139: FinalizeTraitPicker ===
 
-// Module 13074 (FinalizeTraitPicker)
+// Module 13139 (FinalizeTraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef3669 from "module_3669" /* 3669 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6288 */;
-import CheckpointTrait from "CheckpointTrait" /* 6289 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6611 */;
-import TraitOptionItem from "TraitOptionItem" /* 13076 */;
-import TraitPicker from "TraitPicker" /* 13077 */;
-import useTraitPicker from "useTraitPicker" /* 13080 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13084 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13085 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13086 */;
+import _modDef3672 from "module_3672" /* 3672 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6303 */;
+import CheckpointTrait from "CheckpointTrait" /* 6304 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6626 */;
+import TraitOptionItem from "TraitOptionItem" /* 13141 */;
+import TraitPicker from "TraitPicker" /* 13142 */;
+import useTraitPicker from "useTraitPicker" /* 13145 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13149 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13150 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13151 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -60,11 +60,11 @@ function NoOutfitColorways(minHeight) {
   items[1] = tmp4;
   const obj3 = { variant: "body-lg/medium", color: "text-default", children: null };
   const intl = util.intl;
-  obj3.children = intl.string(_modDef3669.zsYYN1);
+  obj3.children = intl.string(_modDef3672.zsYYN1);
   const items1 = [React4(Text_Text.Text, obj3), ];
   const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.description, children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef3669.BkuqWx);
+  obj4.children = intl2.string(_modDef3672.BkuqWx);
   items1[1] = React4(Text_Text.Text, obj4);
   obj2.children = items1;
   return timestampProducer(View, obj2);
@@ -83,9 +83,9 @@ function OptionListSpacer(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5310);
-let obj2 = { message: { paddingHorizontal: fn(13075).CONTENT_INSET }, description: null };
-let obj3 = { paddingHorizontal: fn(13075).CONTENT_INSET };
+const createStyles = fn(5315);
+let obj2 = { message: { paddingHorizontal: fn(13140).CONTENT_INSET }, description: null };
+let obj3 = { paddingHorizontal: fn(13140).CONTENT_INSET };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

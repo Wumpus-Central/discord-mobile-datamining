@@ -1,7 +1,7 @@
-// === Module 9602: maybeCreateMessageRecordFromSnapshot ===
+// === Module 9612: maybeCreateMessageRecordFromSnapshot ===
 
-// Module 9602 (maybeCreateMessageRecordFromSnapshot)
-import isForwardMessageDefault from "isForwardMessage" /* 6698 */;
+// Module 9612 (maybeCreateMessageRecordFromSnapshot)
+import isForwardMessageDefault from "isForwardMessage" /* 6713 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forwarding/maybeCreateMessageRecordFromSnapshot.tsx");

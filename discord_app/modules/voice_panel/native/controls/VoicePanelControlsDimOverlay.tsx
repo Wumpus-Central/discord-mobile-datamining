@@ -1,16 +1,16 @@
-// === Module 20399: VoicePanelControlsDimOverlay ===
+// === Module 20428: VoicePanelControlsDimOverlay ===
 
-// Module 20399 (VoicePanelControlsDimOverlay)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+// Module 20428 (VoicePanelControlsDimOverlay)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(15571).BACKDROP_OPAQUE_MAX_OPACITY;
-const VoicePanelConstants = fn(11769);
+let closure_4 = fn(15608).BACKDROP_OPAQUE_MAX_OPACITY;
+const VoicePanelConstants = fn(11779);
 ({ PANEL_CONTROLS_HEIGHT_PHYSICS: hasOwnProperty, VoicePanelModes: closure_6 } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11767).VoicePanelControlsModes;
+let VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
 let jsx = fn(21).jsx;
 let closure_9 = { code: "(function VoicePanelControlsDimOverlayTsx1(){let[windowDimensions,getDrawerSpec,safeArea,controlsSpecs,workletVoicePanelControlsModesDrawer,mode,workletVoicePanelModesPanel,interpolate,wrapperSpecs,BACKDROP_OPAQUE_MAX_OPACITY]=this.__closure;const{height:height}=windowDimensions.get();const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(height,safeArea.get().top);if(controlsSpecs.get().mode!==workletVoicePanelControlsModesDrawer||mode.get()!==workletVoicePanelModesPanel){return 0;}return interpolate(wrapperSpecs.get().height,[minHeight,maxHeight],[0,BACKDROP_OPAQUE_MAX_OPACITY],'clamp');})" };
 let closure_10 = { code: "(function VoicePanelControlsDimOverlayTsx2(){let[overlayOpacity]=this.__closure;return overlayOpacity.get()>=0.35;})" };
@@ -24,7 +24,7 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   const setControlsMode = context.setControlsMode;
   _require = setControlsMode;
   ({ windowDimensions, controlsSpecs, safeArea, mode } = context);
-  items = [c9, windowDimensions, require("VoicePanelControlUtils").getDrawerSpec, safeArea, controlsSpecs, VoicePanelControlsModes.DRAWER, mode, constants.PANEL, require("module_1660").interpolate, wrapperSpecs.wrapperSpecs, c4];
+  items = [c9, windowDimensions, require("VoicePanelControlUtils").getDrawerSpec, safeArea, controlsSpecs, VoicePanelControlsModes.DRAWER, mode, constants.PANEL, require("module_1661").interpolate, wrapperSpecs.wrapperSpecs, c4];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -67,9 +67,9 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   VoicePanelControlsDimOverlayTsx1.__closure = items1;
   VoicePanelControlsDimOverlayTsx1.__workletHash = 4496784302759;
   VoicePanelControlsDimOverlayTsx1.__initData = tmp4;
-  const derivedValue = require("module_1660").useDerivedValue(VoicePanelControlsDimOverlayTsx1);
+  const derivedValue = require("module_1661").useDerivedValue(VoicePanelControlsDimOverlayTsx1);
   let obj = noop;
-  const obj2 = require("module_1660");
+  const obj2 = require("module_1661");
   const items2 = [closure_10, derivedValue];
   _require = undefined;
   [tmp16, tmp17] = items2;
@@ -82,8 +82,8 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   VoicePanelControlsDimOverlayTsx2.__closure = items3;
   VoicePanelControlsDimOverlayTsx2.__workletHash = 14055617662103;
   VoicePanelControlsDimOverlayTsx2.__initData = tmp16;
-  const derivedValue1 = require("module_1660").useDerivedValue(VoicePanelControlsDimOverlayTsx2);
-  const tmp3Result = require("module_1660");
+  const derivedValue1 = require("module_1661").useDerivedValue(VoicePanelControlsDimOverlayTsx2);
+  const tmp3Result = require("module_1661");
   const items4 = [closure_11, require("spring/spring").withSpring, derivedValue, c5, require("AccessibilityPreferencesSharedValue").accessibilityPreferencesSharedValue, derivedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -110,8 +110,8 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   VoicePanelControlsDimOverlayTsx3.__closure = items5;
   VoicePanelControlsDimOverlayTsx3.__workletHash = 6945037469681;
   VoicePanelControlsDimOverlayTsx3.__initData = tmp19;
-  const style = require("module_1660").useAnimatedStyle(VoicePanelControlsDimOverlayTsx3);
-  const tmp3Result3 = require("module_1660");
+  const style = require("module_1661").useAnimatedStyle(VoicePanelControlsDimOverlayTsx3);
+  const tmp3Result3 = require("module_1661");
   const items6 = [closure_12, derivedValue1];
   _require = undefined;
   [tmp26, tmp27] = items6;
@@ -129,7 +129,7 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   VoicePanelControlsDimOverlayTsx4.__workletHash = 10220341121843;
   VoicePanelControlsDimOverlayTsx4.__initData = tmp26;
   const items8 = [setControlsMode];
-  const animatedProps = require("module_1660").useAnimatedProps(VoicePanelControlsDimOverlayTsx4);
+  const animatedProps = require("module_1661").useAnimatedProps(VoicePanelControlsDimOverlayTsx4);
   const onDismiss = obj.useCallback(() => {
     _undefined({ mode: VoicePanelControlsModes.FLOATING_DEFAULT });
   }, items8);

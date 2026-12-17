@@ -1,6 +1,6 @@
-// === Module 11835: ? ===
+// === Module 11845: ? ===
 
-// Module 11835
+// Module 11845
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SafetyBookletSpotIllustration-3x.png.js");

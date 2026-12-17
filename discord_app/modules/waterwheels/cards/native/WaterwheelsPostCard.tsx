@@ -1,25 +1,25 @@
-// === Module 18711: WaterwheelsPostCard ===
+// === Module 18751: WaterwheelsPostCard ===
 
-// Module 18711 (WaterwheelsPostCard)
+// Module 18751 (WaterwheelsPostCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import themes from "themes" /* 5332 */;
-import native from "native" /* 5370 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import LinkIcon from "LinkIcon" /* 6036 */;
-import PlatformsDefault from "Platforms" /* 7548 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9078 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18709 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import themes from "themes" /* 5337 */;
+import native from "native" /* 5375 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import LinkIcon from "LinkIcon" /* 6051 */;
+import PlatformsDefault from "Platforms" /* 7563 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9088 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18749 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { content: { gap: nativeDefault.space.PX_12 }, standardContent: null, header: null, copy: null, icon: null, sectionIcon: null, connectionCard: null, connectionArt: null, connectionArtImage: null, connectionProviderArt: null, connectionCopy: null, connectionText: null, fallback: null, media: null, postAction: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.standardContent = { gap: nativeDefault.space.PX_8 };

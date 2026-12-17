@@ -1,15 +1,15 @@
-// === Module 10872: InviteButton ===
+// === Module 10883: InviteButton ===
 
-// Module 10872 (InviteButton)
+// Module 10883 (InviteButton)
 import util from "util" /* 1114 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const InviteSendStates = fn(5942).InviteSendStates;
+const InviteSendStates = fn(5958).InviteSendStates;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createStyles({ buttonWrapper: { minWidth: 66, flexDirection: "row" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/instant_invite/native/components/InviteButton.tsx");

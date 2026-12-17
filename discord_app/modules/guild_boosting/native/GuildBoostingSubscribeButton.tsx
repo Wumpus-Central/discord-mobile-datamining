@@ -1,10 +1,10 @@
-// === Module 13702: GuildBoostingSubscribeButton ===
+// === Module 13768: GuildBoostingSubscribeButton ===
 
-// Module 13702 (GuildBoostingSubscribeButton)
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13652 */;
+// Module 13768 (GuildBoostingSubscribeButton)
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13718 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8591 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8601 */;
 
 require = fn;
 let closure_14 = async function _handleBoostPress() {
@@ -21,7 +21,7 @@ let closure_14 = async function _handleBoostPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -59,7 +59,7 @@ let closure_14 = async function _handleBoostPress() {
         } else {
           closure_131_0(closure_131_2[10]).closeApplyBoostModal();
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         c5 = tmp;
@@ -69,10 +69,10 @@ let closure_14 = async function _handleBoostPress() {
   })();
 };
 let View = fn(17).View;
-let closure_7 = fn(6165).PremiumGuildSubscribeModalScenes;
+let closure_7 = fn(6180).PremiumGuildSubscribeModalScenes;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_8, AnalyticsObjectTypes: closure_9, AnalyticsPages: closure_10, NOOP: closure_11 } = Constants);
-const FractionalPremiumStates = fn(1392).FractionalPremiumStates;
+const FractionalPremiumStates = fn(1393).FractionalPremiumStates;
 let jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_boosting/native/GuildBoostingSubscribeButton.tsx");

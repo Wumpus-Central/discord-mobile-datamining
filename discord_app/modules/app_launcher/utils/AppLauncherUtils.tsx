@@ -1,22 +1,22 @@
-// === Module 12402: AppLauncherUtils ===
+// === Module 12413: AppLauncherUtils ===
 
-// Module 12402 (AppLauncherUtils)
+// Module 12413 (AppLauncherUtils)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import Server from "Server" /* 2124 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2158 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12373 */;
-import getPlatformDefault from "getPlatform" /* 12404 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12406 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import Server from "Server" /* 2125 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2159 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7994 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12384 */;
+import getPlatformDefault from "getPlatform" /* 12415 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12417 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10050 */;
-import ApplicationRecord from "ApplicationRecord" /* 2149 */;
-import AppLauncherStore from "AppLauncherStore" /* 12403 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10060 */;
+import ApplicationRecord from "ApplicationRecord" /* 2150 */;
+import AppLauncherStore from "AppLauncherStore" /* 12414 */;
 
 const require = globalThis.__r;
 
@@ -67,8 +67,8 @@ function getShelfBadgeTypeIfActive(application) {
 }
 let closure_3 = ["fakeAppIconURL"];
 const ApplicationFlags = fn(1071).ApplicationFlags;
-const BuiltInSectionId = fn(6800).BuiltInSectionId;
-const MessageSendLocation = fn(5315).MessageSendLocation;
+const BuiltInSectionId = fn(6815).BuiltInSectionId;
+const MessageSendLocation = fn(5320).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherUtils.tsx");
 
@@ -169,7 +169,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -237,7 +237,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp39) {
         commandTargetId = tmp39;

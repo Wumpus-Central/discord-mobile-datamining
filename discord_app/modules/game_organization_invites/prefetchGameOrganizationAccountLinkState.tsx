@@ -1,11 +1,11 @@
-// === Module 12528: prefetchGameOrganizationAccountLinkState ===
+// === Module 12539: prefetchGameOrganizationAccountLinkState ===
 
-// Module 12528 (prefetchGameOrganizationAccountLinkState)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
+// Module 12539 (prefetchGameOrganizationAccountLinkState)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7753 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7679 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11666 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7694 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11676 */;
 
 const require = fn;
 let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
@@ -19,7 +19,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       } else if (1 === tmp7) {
         c4 = 0;
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;
@@ -95,8 +95,8 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
     }
   }
 };
-const FetchState = fn(7679).FetchState;
-let closure_8 = fn(11667).GameOrganizationInviteStates;
+const FetchState = fn(7694).FetchState;
+let closure_8 = fn(11677).GameOrganizationInviteStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/prefetchGameOrganizationAccountLinkState.tsx");
 

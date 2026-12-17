@@ -1,20 +1,20 @@
-// === Module 13049: CheckpointEmojiStatsScreen ===
+// === Module 13114: CheckpointEmojiStatsScreen ===
 
-// Module 13049 (CheckpointEmojiStatsScreen)
+// Module 13114 (CheckpointEmojiStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1347 from "module_1347" /* 1347 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import _modDef3669 from "module_3669" /* 3669 */;
-import EmojiDefault from "Emoji" /* 7703 */;
-import CheckpointTextDefault from "CheckpointText" /* 13007 */;
-import useCheckpointPressSoundDefault from "useCheckpointPressSound" /* 13017 */;
-import CheckpointPressableDefault from "CheckpointPressable" /* 13020 */;
-import _modDef13050 from "module_13050" /* 13050 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import _modDef3672 from "module_3672" /* 3672 */;
+import EmojiDefault from "Emoji" /* 7718 */;
+import CheckpointTextDefault from "CheckpointText" /* 13073 */;
+import useCheckpointPressSoundDefault from "useCheckpointPressSound" /* 13083 */;
+import CheckpointPressableDefault from "CheckpointPressable" /* 13086 */;
+import _modDef13115 from "module_13115" /* 13115 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import CheckpointStore from "CheckpointStore" /* 12772 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import CheckpointStore from "CheckpointStore" /* 12838 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ function EmojiChip(emoji) {
   ({ rank, isActive, isReducedMotion, onSelect: importDefault } = emoji);
   const tmp = closure_12();
   const obj = {
-    source: _modDef13050,
+    source: _modDef13115,
     onPress() {
       return importDefault(emoji);
     }
@@ -49,7 +49,7 @@ function EmojiChip(emoji) {
   }
   obj3.shadowColor = str;
   const intl = util.intl;
-  obj3.accessibilityLabel = intl.formatToPlainString(_modDef3669["S5+pRg"], { emojiName: emoji.name, rank });
+  obj3.accessibilityLabel = intl.formatToPlainString(_modDef3672["S5+pRg"], { emojiName: emoji.name, rank });
   obj3.accessibilityState = { selected: isActive };
   obj3.onPressIn = onPressIn;
   obj3.onPress = onPressWithSound;
@@ -67,12 +67,12 @@ function EmojiChip(emoji) {
   return refs(tmp2Result3, obj3);
 }
 const View = fn(17).View;
-const CheckpointConstants = fn(6243);
+const CheckpointConstants = fn(6258);
 ({ CHECKPOINT_PRIMARY: closure_8, CHECKPOINT_DARK_CYAN } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = { name: "\u{1F622}", animated: false };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { width: "100%", flexGrow: 1, gap: nativeDefault.space.PX_40, paddingBottom: nativeDefault.space.PX_64 }, emojiCubeContainer: { flexGrow: 1, height: "50%", justifyContent: "center", alignItems: "center" }, copy: { flexShrink: 1 }, title: null, titleText: null, titleSpacing: null, number: null, emojis: null, emojiChip: null, emoji: null, customEmoji: null, textEmoji: null, rankText: null, wideContainer: null, wideCubeContainer: null, wideCopy: null };
 let obj3 = { width: "100%", flexGrow: 1, gap: nativeDefault.space.PX_40, paddingBottom: nativeDefault.space.PX_64 };
 obj2.title = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
@@ -103,8 +103,8 @@ obj10.color = nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT;
 obj2.textEmoji = obj10;
 obj2.rankText = { fontSize: 14, lineHeight: 18 };
 let obj8 = { gap: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_8, borderWidth: 1, borderColor: CHECKPOINT_DARK_CYAN, backgroundColor: nativeDefault.colors.BLACK };
-obj2.wideContainer = { flexGrow: 1, flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13015).CHECKPOINT_WIDE_MAX_WIDTH };
-let obj12 = { flexGrow: 1, flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13015).CHECKPOINT_WIDE_MAX_WIDTH };
+obj2.wideContainer = { flexGrow: 1, flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13081).CHECKPOINT_WIDE_MAX_WIDTH };
+let obj12 = { flexGrow: 1, flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13081).CHECKPOINT_WIDE_MAX_WIDTH };
 obj2.wideCubeContainer = { width: "50%", alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingRight: nativeDefault.space.PX_32 };
 let obj13 = { width: "50%", alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingRight: nativeDefault.space.PX_32 };
 obj2.wideCopy = { width: "50%", paddingLeft: nativeDefault.space.PX_32 };
@@ -114,9 +114,9 @@ let result = size.fileFinishedImporting("modules/checkpoint/native/components/sc
 
 export default function CheckpointEmojiStatsScreen() {
   const tmp = closure_12();
-  const tmp4 = emoji(13015)();
+  const tmp4 = emoji(13081)();
   const checkpointScreenContentHeight = require("CheckpointScreen").useCheckpointScreenContentHeight(true);
-  const result = Math.min(Math.min(emoji(1501)({ ignoreKeyboard: true }).width, require("useIsCheckpointWide").CHECKPOINT_WIDE_MAX_WIDTH) / 2, checkpointScreenContentHeight) / 392;
+  const result = Math.min(Math.min(emoji(1502)({ ignoreKeyboard: true }).width, require("useIsCheckpointWide").CHECKPOINT_WIDE_MAX_WIDTH) / 2, checkpointScreenContentHeight) / 392;
   const obj = require("CheckpointScreen");
   items = [AccessibilityStore];
   _require = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
@@ -177,22 +177,22 @@ export default function CheckpointEmojiStatsScreen() {
   const intl = tmp5(1114).intl;
   const string = intl.string;
   if (tmp15) {
-    let stringResult = string(tmp2(3637).vnG9Sx);
+    let stringResult = string(tmp2(3640).vnG9Sx);
   } else {
-    stringResult = string(tmp2(3669).ZTDCIv);
+    stringResult = string(tmp2(3672).ZTDCIv);
   }
   let formatToPlainStringResult;
   if (stateFromStores2) {
     if (null != checkpointTopPercent) {
       const intl2 = tmp5(1114).intl;
       const obj6 = { percent: checkpointTopPercent };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp2(3669).I1qKWG, obj6);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp2(3672).I1qKWG, obj6);
     }
   }
   if (tmp15) {
-    let EmojiSlightlySmilingFaceIcon = tmp5(13051).EmojiFrowningFaceIcon;
+    let EmojiSlightlySmilingFaceIcon = tmp5(13116).EmojiFrowningFaceIcon;
   } else {
-    EmojiSlightlySmilingFaceIcon = tmp5(12789).EmojiSlightlySmilingFaceIcon;
+    EmojiSlightlySmilingFaceIcon = tmp5(12855).EmojiSlightlySmilingFaceIcon;
   }
   const obj7 = { centered: tmp4, children: null };
   const obj8 = { style: tmp4 ? tmp.wideContainer : tmp.container, children: null };
@@ -200,12 +200,12 @@ export default function CheckpointEmojiStatsScreen() {
   const tmp5Result = require("CheckpointStatsUtils");
   const obj10 = { emoji, scale: null };
   let tmp24;
-  const tmp2Result = emoji(13005);
+  const tmp2Result = emoji(13071);
   if (tmp4) {
     tmp24 = result;
   }
   obj10.scale = tmp24;
-  obj9.children = closure_9(emoji(13053), obj10);
+  obj9.children = closure_9(emoji(13118), obj10);
   const items4 = [closure_9(View, obj9), ];
   const obj11 = { style: tmp4 ? tmp.wideCopy : tmp.copy, children: null };
   const items5 = [tmp.title, ];
@@ -218,35 +218,35 @@ export default function CheckpointEmojiStatsScreen() {
   const items6 = [closure_9(EmojiSlightlySmilingFaceIcon, { size: "xs", color }), ];
   const obj14 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
   const obj13 = { size: "xs", color };
-  const tmp2Result4 = emoji(13053);
+  const tmp2Result4 = emoji(13118);
   obj14.children = stringResult.toLocaleUpperCase();
-  items6[1] = closure_9(emoji(13007), obj14);
+  items6[1] = closure_9(emoji(13073), obj14);
   obj12.children = items6;
   const items7 = [closure_10(View, obj12), , , , ];
   let tmp19Result = tmp14;
   if (tmp14) {
     const obj15 = { value: stateFromStores1.numEmojisSent };
-    tmp19Result = closure_9(tmp2(13035), obj15);
+    tmp19Result = closure_9(tmp2(13100), obj15);
   }
   items7[1] = tmp19Result;
   if (stateFromStores2) {
-    const obj16 = { accessible: true, accessibilityLabel: tmp5(13037).formatCheckpointStatAccessibilityLabel("emoji", rounded), style: tmp.number, children: null };
+    const obj16 = { accessible: true, accessibilityLabel: tmp5(13102).formatCheckpointStatAccessibilityLabel("emoji", rounded), style: tmp.number, children: null };
     const obj17 = { end: rounded };
-    obj16.children = closure_9(tmp2(13036), obj17);
+    obj16.children = closure_9(tmp2(13101), obj17);
     stateFromStores2 = closure_9(View, obj16);
-    const tmp5Result3 = tmp5(13037);
+    const tmp5Result3 = tmp5(13102);
   }
   items7[2] = stateFromStores2;
   const obj18 = { variant: "heading-lg/medium", accessibilityLabel: formatToPlainStringResult, children: null };
-  const tmp2Result5 = emoji(13007);
+  const tmp2Result5 = emoji(13073);
   if (tmp14) {
     const intl6 = tmp5(1114).intl;
-    const obj19 = { numEmojis: tmp5(6614).formatCheckpointCompactNumber(stateFromStores1.numEmojisSent) };
-    let formatToPlainStringResult1 = intl6.formatToPlainString(tmp2(3669)["660/Rr"], obj19);
-    const tmp5Result4 = tmp5(6614);
+    const obj19 = { numEmojis: tmp5(6629).formatCheckpointCompactNumber(stateFromStores1.numEmojisSent) };
+    let formatToPlainStringResult1 = intl6.formatToPlainString(tmp2(3672)["660/Rr"], obj19);
+    const tmp5Result4 = tmp5(6629);
   } else if (tmp15) {
     const intl5 = tmp5(1114).intl;
-    formatToPlainStringResult1 = intl5.string(tmp2(3637).BHbwK1);
+    formatToPlainStringResult1 = intl5.string(tmp2(3640).BHbwK1);
   } else if (null != checkpointTopPercent) {
     const intl4 = tmp5(1114).intl;
     const obj20 = {
@@ -255,14 +255,14 @@ export default function CheckpointEmojiStatsScreen() {
           return closure_1_9(first(onSelect[30]), { children }, arg1);
         }
     };
-    formatToPlainStringResult1 = intl4.format(tmp2(3669).o7vDrk, obj20);
+    formatToPlainStringResult1 = intl4.format(tmp2(3672).o7vDrk, obj20);
   } else {
     const intl3 = tmp5(1114).intl;
     const obj21 = { numEmojis: rounded };
-    formatToPlainStringResult1 = intl3.format(tmp2(3669).NFptic, obj21);
+    formatToPlainStringResult1 = intl3.format(tmp2(3672).NFptic, obj21);
   }
   obj18.children = formatToPlainStringResult1;
-  items7[3] = closure_9(emoji(13007), obj18);
+  items7[3] = closure_9(emoji(13073), obj18);
   let tmp19Result2 = !tmp15;
   if (!tmp15) {
     const obj22 = {

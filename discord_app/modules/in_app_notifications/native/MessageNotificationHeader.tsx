@@ -1,18 +1,18 @@
-// === Module 11079: MessageNotificationHeader ===
+// === Module 11089: MessageNotificationHeader ===
 
-// Module 11079 (MessageNotificationHeader)
+// Module 11089 (MessageNotificationHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
-import ChatIcon2 from "ChatIcon" /* 6866 */;
-import ThreadIcon2 from "ThreadIcon" /* 6868 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
+import ChatIcon2 from "ChatIcon" /* 6881 */;
+import ThreadIcon2 from "ThreadIcon" /* 6883 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function LocationText(channel) {
@@ -61,7 +61,7 @@ function LocationText(channel) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, headerContent: { flex: 1, flexDirection: "row", alignItems: "center" }, primaryText: { flexShrink: 1, marginRight: 2 }, secondaryTextContainer: { flexDirection: "row", alignItems: "center", gap: 2, flex: 1, overflow: "hidden" }, separator: { marginHorizontal: 2 }, icon: { width: 16, height: 16 }, secondaryText: { flex: 1 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

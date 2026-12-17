@@ -1,10 +1,10 @@
-// === Module 21201: UserSettingsNativeBridgeManager ===
+// === Module 21245: UserSettingsNativeBridgeManager ===
 
-// Module 21201 (UserSettingsNativeBridgeManager)
+// Module 21245 (UserSettingsNativeBridgeManager)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9917 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9927 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 const prototype = function UserSettingsNativeBridgeManager() {

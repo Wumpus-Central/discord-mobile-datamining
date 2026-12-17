@@ -1,10 +1,10 @@
-// === Module 17603: ExactSearchResultCountsSetting ===
+// === Module 17639: ExactSearchResultCountsSetting ===
 
-// Module 17603 (ExactSearchResultCountsSetting)
+// Module 17639 (ExactSearchResultCountsSetting)
 import util from "util" /* 1114 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

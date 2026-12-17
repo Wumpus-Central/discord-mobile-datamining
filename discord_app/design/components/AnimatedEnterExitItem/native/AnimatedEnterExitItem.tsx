@@ -1,7 +1,7 @@
-// === Module 8837: AnimatedEnterExitItem ===
+// === Module 8847: AnimatedEnterExitItem ===
 
-// Module 8837 (AnimatedEnterExitItem)
-import native from "native" /* 5370 */;
+// Module 8847 (AnimatedEnterExitItem)
+import native from "native" /* 5375 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function AnimatedRenderItem(arg0) {
   if (state === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("module_1660").useSharedValue(num);
+  const sharedValue = require("module_1661").useSharedValue(num);
   items = [state, sharedValue];
   const effect = noop.useEffect(() => {
     if (c0 === native.TransitionStates.YEETED) {
@@ -24,8 +24,8 @@ function AnimatedRenderItem(arg0) {
       const result1 = _undefined2.set(1);
     }
   }, items);
-  const obj = require("module_1660");
-  const items1 = [c6, useReducedMotion, shouldAnimate, state, require("native").TransitionStates.YEETED, exiting, sharedValue, require("module_1713").scheduleOnRN, cleanUp, entering];
+  const obj = require("module_1661");
+  const items1 = [c6, useReducedMotion, shouldAnimate, state, require("native").TransitionStates.YEETED, exiting, sharedValue, require("module_1714").scheduleOnRN, cleanUp, entering];
   _require = undefined;
   dependencyMap = undefined;
   noop = undefined;
@@ -75,8 +75,8 @@ function AnimatedRenderItem(arg0) {
   AnimatedEnterExitItemTsx1.__closure = items2;
   AnimatedEnterExitItemTsx1.__workletHash = 14571247100504;
   AnimatedEnterExitItemTsx1.__initData = tmp5;
-  const animatedStyle = require("module_1660").useAnimatedStyle(AnimatedEnterExitItemTsx1);
-  const tmpResult = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(AnimatedEnterExitItemTsx1);
+  const tmpResult = require("module_1661");
   const items3 = [c7, state, require("native").TransitionStates.YEETED, sharedValue, null != exiting, useReducedMotion];
   _require = undefined;
   dependencyMap = undefined;
@@ -107,7 +107,7 @@ function AnimatedRenderItem(arg0) {
   AnimatedEnterExitItemTsx2.__closure = items4;
   AnimatedEnterExitItemTsx2.__workletHash = 16979503193968;
   AnimatedEnterExitItemTsx2.__initData = tmp16;
-  const items5 = [c8, require("module_1713").scheduleOnRN, cleanUp];
+  const items5 = [c8, require("module_1714").scheduleOnRN, cleanUp];
   _require = undefined;
   dependencyMap = undefined;
   [tmp22, tmp23, tmp24] = items5;
@@ -130,8 +130,8 @@ function AnimatedRenderItem(arg0) {
   AnimatedEnterExitItemTsx3.__closure = items6;
   AnimatedEnterExitItemTsx3.__workletHash = 2831055465835;
   AnimatedEnterExitItemTsx3.__initData = tmp22;
-  const animatedReaction = require("module_1660").useAnimatedReaction(AnimatedEnterExitItemTsx2, AnimatedEnterExitItemTsx3);
-  const tmpResult2 = require("module_1660");
+  const animatedReaction = require("module_1661").useAnimatedReaction(AnimatedEnterExitItemTsx2, AnimatedEnterExitItemTsx3);
+  const tmpResult2 = require("module_1661");
   return c4(c3, { children: renderItem(item, animatedStyle) });
 }
 function renderAnimatedItem(key, arg1, state, cleanUp) {

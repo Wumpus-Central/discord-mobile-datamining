@@ -1,9 +1,9 @@
-// === Module 16582: isConjureAppChannelFrame ===
+// === Module 16621: isConjureAppChannelFrame ===
 
-// Module 16582 (isConjureAppChannelFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12407 */;
+// Module 16621 (isConjureAppChannelFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7915 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12418 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/background_frames/isConjureAppChannelFrame.tsx");

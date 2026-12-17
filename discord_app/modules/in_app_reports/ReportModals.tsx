@@ -1,19 +1,19 @@
-// === Module 8395: ReportModals ===
+// === Module 8405: ReportModals ===
 
-// Module 8395 (ReportModals)
-import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import MenuTypes from "MenuTypes" /* 8396 */;
-import showReportModal from "showReportModal" /* 8397 */;
-import VoiceCallReportSession from "VoiceCallReportSession" /* 8398 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8401 */;
+// Module 8405 (ReportModals)
+import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import MenuTypes from "MenuTypes" /* 8407 */;
+import showReportModal from "showReportModal" /* 8408 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8411 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StageInstanceStore from "StageInstanceStore" /* 5166 */;
-import MessageRecord from "MessageRecord" /* 5253 */;
-import UserRecord from "UserRecord" /* 1409 */;
+import StageInstanceStore from "StageInstanceStore" /* 5171 */;
+import MessageRecord from "MessageRecord" /* 5258 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import VoiceCallReportStore from "VoiceCallReportStore" /* 8406 */;
 
 require = fn;
-let closure_8 = async function _submitHamReportForFirstDM() {
+let closure_10 = async function _submitHamReportForFirstDM() {
   closure_1 = arg1;
   c3 = 0;
   c5 = 0;
@@ -37,7 +37,7 @@ let closure_8 = async function _submitHamReportForFirstDM() {
     return value;
   })();
 };
-let closure_9 = async function _submitReportForInappropriateConversationSafetyAlert() {
+let closure_11 = async function _submitReportForInappropriateConversationSafetyAlert() {
   closure_1 = arg1;
   closure_2 = arg2;
   c4 = 0;
@@ -66,6 +66,7 @@ let closure_9 = async function _submitReportForInappropriateConversationSafetyAl
     return value;
   })();
 };
+let closure_8 = fn(8406).getVoiceCallMediaSessionId;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/ReportModals.tsx");
@@ -116,22 +117,19 @@ export function showStaffTestReportModalForGuild(guild_id, arg1, onSubmit) {
   obj4.showReportModal({ name: MenuTypes.ReportNames.GUILD, record: guild_id }, { variant: "staff" }, { onSubmit });
 }
 export function showReportModalForVoiceCall(id, location) {
-  const voiceCallReportSession = VoiceCallReportSession.getVoiceCallReportSession(id.id);
-  let reportId;
-  if (voiceCallReportSession != null) {
-    reportId = voiceCallReportSession.reportId;
+  const tmp = closure_8(id.id);
+  if (null == VoiceCallReportStore.getReportId(tmp)) {
+    const obj2 = { channel_id: null, guild_id: null, media_session_id: null };
+    ({ id: obj4.channel_id, guild_id: obj4.guild_id } = id);
+    obj2.media_session_id = tmp;
+    const obj3 = { report_type: MenuTypes.ReportNames.VOICE_CALL, location };
+    const merged = Object.assign(obj2);
+    AppAnalyticsUtilsDefault.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, obj3);
   }
-  if (null == reportId) {
-    const obj4 = { channel_id: null, guild_id: null };
-    ({ id: obj2.channel_id, guild_id: obj2.guild_id } = id);
-    const obj5 = { report_type: MenuTypes.ReportNames.VOICE_CALL, location };
-    const merged = Object.assign(obj4);
-    AppAnalyticsUtilsDefault.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, obj5);
-  }
-  const tmpResult = showReportModal;
-  tmpResult.showReportModal({ name: MenuTypes.ReportNames.VOICE_CALL, record: id }, {}, { isEligibleForFeedback: false, location });
-  const obj6 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id };
-  const obj7 = { isEligibleForFeedback: false, location };
+  const obj = showReportModal;
+  obj.showReportModal({ name: MenuTypes.ReportNames.VOICE_CALL, record: id, location }, {}, { isEligibleForFeedback: false, location });
+  const obj10 = { isEligibleForFeedback: false, location };
+  const obj6 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
 }
 export function showReportModalForStageChannel(channel, onSubmit) {
   const stageInstanceByChannel = StageInstanceStore.getStageInstanceByChannel(channel.id);
@@ -170,7 +168,7 @@ export function showReportModalForFirstDM(id, onSubmit) {
 }
 export function submitHamReportForFirstDM() {
   const self = this;
-  const apply = closure_8.apply;
+  const apply = closure_10.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -227,7 +225,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "fileFinishedImporting", channel_id: "AnalyticEvents" });
+  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" });
   const obj2 = { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" };
   const obj3 = showReportModal;
@@ -235,7 +233,7 @@ export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
 }
 export function submitReportForInappropriateConversationSafetyAlert() {
   const self = this;
-  const apply = closure_9.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

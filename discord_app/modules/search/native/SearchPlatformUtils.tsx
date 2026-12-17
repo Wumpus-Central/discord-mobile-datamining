@@ -1,26 +1,26 @@
-// === Module 12030: SearchPlatformUtils ===
+// === Module 12041: SearchPlatformUtils ===
 
-// Module 12030 (SearchPlatformUtils)
+// Module 12041 (SearchPlatformUtils)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
-import LinkIcon from "LinkIcon" /* 6036 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7064 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8996 */;
-import ClydeIcon from "ClydeIcon" /* 10648 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 12033 */;
-import SearchUtils from "SearchUtils" /* 12038 */;
-import TrackingDefault from "Tracking" /* 12052 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12053 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12061 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12074 */;
-import SmartSearchActionCreatorsAll from "SmartSearchActionCreators" /* 12079 */;
-import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 12080 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 12031 */;
-import SearchMessageStore from "SearchMessageStore" /* 8382 */;
-import SearchQueryStore from "SearchQueryStore" /* 12045 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
+import LinkIcon from "LinkIcon" /* 6051 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7079 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9006 */;
+import ClydeIcon from "ClydeIcon" /* 10658 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12044 */;
+import SearchUtils from "SearchUtils" /* 12049 */;
+import TrackingDefault from "Tracking" /* 12063 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12064 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12072 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12085 */;
+import SmartSearchActionCreatorsAll from "SmartSearchActionCreators" /* 12090 */;
+import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 12091 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12042 */;
+import SearchMessageStore from "SearchMessageStore" /* 8392 */;
+import SearchQueryStore from "SearchQueryStore" /* 12056 */;
 import apply_mod from "apply" /* 12 */;
 
 const require = globalThis.__r;
@@ -162,13 +162,13 @@ function fetchInitialMessages(searchContext) {
   } else {
     const searchTabFetchId = require("SearchUtils").getSearchTabFetchId(searchContext, searchTabs[0], queryString);
     if (!SearchMessageStore.getIsFetching(searchTabFetchId)) {
-      const result = queryString(12074).clearAllSearchMesssages();
-      const obj3 = queryString(12074);
+      const result = queryString(12085).clearAllSearchMesssages();
+      const obj3 = queryString(12085);
       const obj5 = { searchContext };
-      queryString(12052).trackSearchStarted(obj5);
-      const obj4 = queryString(12052);
-      const queryContextualProperties = queryString(12052).getQueryContextualProperties(searchContext);
-      const obj6 = queryString(12052);
+      queryString(12063).trackSearchStarted(obj5);
+      const obj4 = queryString(12063);
+      const queryContextualProperties = queryString(12063).getQueryContextualProperties(searchContext);
+      const obj6 = queryString(12063);
       const obj8 = {
         contextualProperties: queryContextualProperties,
         searchContext,
@@ -191,14 +191,14 @@ function fetchInitialMessages(searchContext) {
       }
       const obj9 = { cursor };
       obj8.pagination = obj9;
-      const obj7 = queryString(12074);
-      obj8.trackExactTotalHits = tmp6(5138).SearchResultExactCountEnabled.getSetting();
+      const obj7 = queryString(12085);
+      obj8.trackExactTotalHits = tmp6(5143).SearchResultExactCountEnabled.getSetting();
       obj8.searchMode = constants5.NEWEST;
-      const SearchResultExactCountEnabled = tmp6(5138).SearchResultExactCountEnabled;
-      obj8.searchAnalyticsIds = tmp6(12038).getSearchAnalyticsIds(searchContext, queryString(12053));
+      const SearchResultExactCountEnabled = tmp6(5143).SearchResultExactCountEnabled;
+      obj8.searchAnalyticsIds = tmp6(12049).getSearchAnalyticsIds(searchContext, queryString(12064));
       const tabMessages = obj7.fetchTabMessages(obj8);
-      const tmp6Result = tmp6(12038);
-      const obj10 = { searchContext, searchQueryString: queryString, SearchSessionAnalyticsManager: queryString(12053) };
+      const tmp6Result = tmp6(12049);
+      const obj10 = { searchContext, searchQueryString: queryString, SearchSessionAnalyticsManager: queryString(12064) };
       const answer = SmartSearchActionCreatorsAll.fetchAnswer(obj10);
     }
     const obj = require("SearchUtils");
@@ -211,13 +211,13 @@ function syncAutocomplete(searchContext) {
   const selectionScope = SearchUtils.getSelectionScope(tokenizeQueryResult, queryString.length - 1, queryString.length - 1);
   const result = SearchActionCreatorsDefault.updateAutocompleteQuery({ searchContext, tokens: tokenizeQueryResult, cursorScope: selectionScope, queryString });
 }
-const SearchConstants = fn(9190);
+const SearchConstants = fn(9200);
 ({ CHANNEL_SEARCH_INITIAL_MESSAGE_TABS: metroImportDefault, MAX_SEARCH_RESULTS_LIMIT: closure_8, MESSAGE_SEARCH_RESULT_TABS: closure_9, SEARCH_INITIAL_MESSAGE_TABS: closure_10, SEARCH_TABS_TO_SEARCH_QUERY_LIMITS: closure_11, SearchFileTypes: closure_12, SearchLinkTypes: map1, SearchMediaTypes: closure_14 } = SearchConstants);
-const SearchPlatformConstants = fn(12047);
+const SearchPlatformConstants = fn(12058);
 ({ PLATFORM_REGEX_ICON_PAIRS: closure_15, SEARCH_TEXT_INPUT_DEBOUNCE_TIME } = SearchPlatformConstants);
 const Constants = fn(1071);
 ({ MessageFlags: closure_16, SearchModes: closure_17, SearchTypes: closure_18 } = Constants);
-let closure_19 = fn(12032).SUGGESTED_SEARCHES_WINDOW_SIZE;
+let closure_19 = fn(12043).SUGGESTED_SEARCHES_WINDOW_SIZE;
 let obj = { performKeyboardAwareNavigation, delayUntilNavigationComplete, getUrlIcon, getGridItemBorderStyles, getMediaGridItemStyles, getGridItemSpacingStyles, toSearchBarTag, fetchInitialMessages, fetchInitialMessagesDebounced: null, fetchNextMessages: null, syncAutocomplete: null, syncAutocompleteDebounced: null, navigateToSearchWithPrefetch: null, subscribeSearchQueryState: null, subscribeTextInputValue: null };
 let apply = apply_mod;
 obj.fetchInitialMessagesDebounced = apply.debounce(fetchInitialMessages, SEARCH_TEXT_INPUT_DEBOUNCE_TIME);
@@ -252,14 +252,14 @@ obj.fetchNextMessages = function fetchNextMessages(searchContext, tab, onFetchSu
       }
       const obj6 = { cursor };
       obj5.pagination = obj6;
-      const obj4 = queryString(12074);
+      const obj4 = queryString(12085);
       const tmp17 = queryString;
-      obj5.trackExactTotalHits = tmp2(5138).SearchResultExactCountEnabled.getSetting();
+      obj5.trackExactTotalHits = tmp2(5143).SearchResultExactCountEnabled.getSetting();
       obj5.searchMode = constants5.NEWEST;
-      const SearchResultExactCountEnabled2 = tmp2(5138).SearchResultExactCountEnabled;
-      obj5.searchAnalyticsIds = tmp2(12038).getSearchAnalyticsIds(searchContext, tmp17(12053));
+      const SearchResultExactCountEnabled2 = tmp2(5143).SearchResultExactCountEnabled;
+      obj5.searchAnalyticsIds = tmp2(12049).getSearchAnalyticsIds(searchContext, tmp17(12064));
       tabMessages = obj4.fetchTabMessages(obj5);
-      const tmp2Result = tmp2(12038);
+      const tmp2Result = tmp2(12049);
     }
     return tabMessages;
   } else {
@@ -275,7 +275,7 @@ obj.fetchNextMessages = function fetchNextMessages(searchContext, tab, onFetchSu
     } else if (null == totalCount) {
       const tmp10 = null != cursor1;
     }
-    SearchResultExactCountEnabled = tmp2(5138).SearchResultExactCountEnabled;
+    SearchResultExactCountEnabled = tmp2(5143).SearchResultExactCountEnabled;
   }
   const obj2 = require("SearchUtils");
 };
@@ -305,10 +305,10 @@ obj.subscribeSearchQueryState = function subscribeSearchQueryState(c0, fn, fn2, 
   closure_2 = fn2;
   let tmp = arg3;
   function callback() {
-    const tmp = f103717(SearchQueryStore.getManager(closure_0));
+    const tmp = f103915(SearchQueryStore.getManager(closure_0));
     if (null == closure_3) {
       closure_3 = tmp;
-      f103718(tmp, closure_3);
+      f103916(tmp, closure_3);
     }
   }
   const tmp2 = fn(SearchQueryStore.getManager(c0));
@@ -325,8 +325,8 @@ obj.subscribeSearchQueryState = function subscribeSearchQueryState(c0, fn, fn2, 
 obj.subscribeTextInputValue = function subscribeTextInputValue(searchContext, debounceResult, arg2) {
   searchContext = debounceResult;
   let flag = arg2;
-  const f103717 = (getTextInputValue) => ({ textInputValue: getTextInputValue.getTextInputValue(), textInputChangedFromInput: getTextInputValue.getTextValueChangedFromInput() });
-  const f103718 = (textInputValue, textInputValue2) => {
+  const f103915 = (getTextInputValue) => ({ textInputValue: getTextInputValue.getTextInputValue(), textInputChangedFromInput: getTextInputValue.getTextValueChangedFromInput() });
+  const f103916 = (textInputValue, textInputValue2) => {
     textInputValue = undefined;
     if (textInputValue2 != null) {
       textInputValue = textInputValue2.textInputValue;
@@ -334,10 +334,10 @@ obj.subscribeTextInputValue = function subscribeTextInputValue(searchContext, de
     searchContext(textInputValue.textInputValue, textInputValue, textInputValue.textInputChangedFromInput);
   };
   function callback() {
-    const tmp = f103717(SearchQueryStore.getManager(closure_0));
+    const tmp = f103915(SearchQueryStore.getManager(closure_0));
     if (null == closure_3) {
       closure_3 = tmp;
-      f103718(tmp, closure_3);
+      f103916(tmp, closure_3);
     }
   }
   const manager = SearchQueryStore.getManager(searchContext);
@@ -357,7 +357,7 @@ let result = size.fileFinishedImporting("modules/search/native/SearchPlatformUti
 
 export default obj;
 export function getMedia(channelDetailsSearchContext, found) {
-  guildIdFromSearchContext = guildIdFromSearchContext(12038).getGuildIdFromSearchContext(channelDetailsSearchContext);
+  guildIdFromSearchContext = guildIdFromSearchContext(12049).getGuildIdFromSearchContext(channelDetailsSearchContext);
   items = [];
   let item = found.forEach((getContentMessage) => {
     closure_0 = getContentMessage;
@@ -406,9 +406,9 @@ export function getMedia(channelDetailsSearchContext, found) {
         obj = MediaSourceUtil;
       });
     }
-    let result = guildIdFromSearchContext(8996).extractMediaFromMessageComponents(getContentMessage, contentMessage, closure_0);
+    let result = guildIdFromSearchContext(9006).extractMediaFromMessageComponents(getContentMessage, contentMessage, closure_0);
     const iter = result[Symbol.iterator]();
-    let obj = guildIdFromSearchContext(8996);
+    let obj = guildIdFromSearchContext(9006);
     while (iter !== undefined) {
       let obj6 = { type: constants.COMPONENT, messageId: null, channelId: null, author: null, mediaIndex: null, sources: null, unfurledMediaItem: null };
       ({ id: obj2.messageId, channel_id: obj2.channelId, author: obj2.author } = getContentMessage);
@@ -426,7 +426,7 @@ export function getMedia(channelDetailsSearchContext, found) {
       mediaIndex.push(obj7);
       mediaIndex = mediaIndex + 1;
     }
-    obj3 = guildIdFromSearchContext(1408);
+    obj3 = guildIdFromSearchContext(1409);
   });
   return items;
 }

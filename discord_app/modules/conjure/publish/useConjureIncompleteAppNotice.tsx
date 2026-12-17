@@ -1,9 +1,9 @@
-// === Module 19405: useConjureIncompleteAppNotice ===
+// === Module 19436: useConjureIncompleteAppNotice ===
 
-// Module 19405 (useConjureIncompleteAppNotice)
+// Module 19436 (useConjureIncompleteAppNotice)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 
 const require = globalThis.__r;
 
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/conjure/publish/useConjureInc
 
 export default function useConjureIncompleteAppNotice(arg0) {
   _require = arg0;
-  const tmp3 = guildId(10948)(arg0);
+  const tmp3 = guildId(10958)(arg0);
   guildId = undefined;
   if (tmp3 != null) {
     guildId = tmp3.guildId;
@@ -52,9 +52,9 @@ export default function useConjureIncompleteAppNotice(arg0) {
     if (tmp7[0] !== arg0) {
       const intl = require("util").intl;
       if ("channel" === missingSurface) {
-        let Lm7IRC = tmp(4451)["1cm4fj"];
+        let Lm7IRC = tmp(4454)["1cm4fj"];
       } else {
-        Lm7IRC = tmp(4451).Lm7IRC;
+        Lm7IRC = tmp(4454).Lm7IRC;
       }
       let str2 = stateFromStores;
       if (stateFromStores == null) {

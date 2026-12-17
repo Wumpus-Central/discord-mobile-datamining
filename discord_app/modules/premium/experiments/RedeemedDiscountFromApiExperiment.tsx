@@ -1,7 +1,7 @@
-// === Module 10216: RedeemedDiscountFromApiExperiment ===
+// === Module 10226: RedeemedDiscountFromApiExperiment ===
 
-// Module 10216 (RedeemedDiscountFromApiExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 10226 (RedeemedDiscountFromApiExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-11-redeemed-discount-from-api", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

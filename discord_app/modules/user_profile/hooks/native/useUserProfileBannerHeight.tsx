@@ -1,8 +1,8 @@
-// === Module 15854: useUserProfileBannerHeight ===
+// === Module 15892: useUserProfileBannerHeight ===
 
-// Module 15854 (useUserProfileBannerHeight)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import Constants from "Constants" /* 7789 */;
+// Module 15892 (useUserProfileBannerHeight)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import Constants from "Constants" /* 7804 */;
 import size from "module_2" /* 2 */;
 
 const BANNER_ASPECT_RATIO = Constants.BANNER_ASPECT_RATIO;

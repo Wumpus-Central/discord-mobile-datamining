@@ -1,7 +1,7 @@
-// === Module 12404: getPlatform ===
+// === Module 12415: getPlatform ===
 
-// Module 12404 (getPlatform)
-import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2153 */;
+// Module 12415 (getPlatform)
+import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2154 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getPlatform.tsx");

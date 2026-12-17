@@ -1,12 +1,12 @@
-// === Module 5871: transitionToChannel ===
+// === Module 5886: transitionToChannel ===
 
-// Module 5871 (transitionToChannel)
+// Module 5886 (transitionToChannel)
 import _modDef38 from "module_38" /* 38 */;
 import router_utils from "router_utils" /* 1100 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5872 */;
-import preloadChannelDefault from "preloadChannel" /* 5873 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5887 */;
+import preloadChannelDefault from "preloadChannel" /* 5889 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 const Routes = fn(1071).Routes;
@@ -34,6 +34,29 @@ export function transitionToChannel(id, openTextInVoiceIfVoiceChannel) {
       const tmp7Result = ChannelRTCActionCreatorsDefault;
     }
     const CHANNELResult = Routes.CHANNEL(guildIdForGenericRedirect, channel.id);
+  }
+}
+export function transitionToChannelFromDirectNavigation(id2, openTextInVoiceIfVoiceChannel) {
+  const channel = ChannelStore.getChannel(id2);
+  if (null != channel) {
+    const guildIdForDirectNavigation = useGuildIdForChannelRoute.getGuildIdForDirectNavigation(channel, "transitionToChannelFromDirectNavigation");
+    preloadChannelDefault(channel.guild_id, channel.id);
+    const obj = { openChannel: true };
+    const obj3 = router_utils;
+    const merged = Object.assign(openTextInVoiceIfVoiceChannel);
+    obj3.transitionTo(Routes.CHANNEL(guildIdForDirectNavigation, channel.id), obj);
+    let prop;
+    if (openTextInVoiceIfVoiceChannel != null) {
+      prop = openTextInVoiceIfVoiceChannel.openTextInVoiceIfVoiceChannel;
+    }
+    if (prop) {
+      prop = channel.isGuildVocal();
+    }
+    if (prop) {
+      ChannelRTCActionCreatorsDefault.updateChatOpen(channel.id, true);
+      const tmp5Result = ChannelRTCActionCreatorsDefault;
+    }
+    return guildIdForDirectNavigation;
   }
 }
 export function transitionToThread(channel, arg1) {
@@ -96,6 +119,13 @@ export function transitionToMessage(id, id2, arg2) {
     obj2.transitionTo(Routes.CHANNEL(guildIdForGenericRedirect, channel.id, id2), obj3);
     const CHANNELResult = Routes.CHANNEL(guildIdForGenericRedirect, channel.id, id2);
   }
+}
+export function transitionToMessageFromDirectNavigation(id, arg1, arg2) {
+  const guildIdForDirectNavigation = useGuildIdForChannelRoute.getGuildIdForDirectNavigation(id, "transitionToMessageFromDirectNavigation");
+  const obj2 = router_utils;
+  const obj3 = { openChannel: true };
+  const merged = Object.assign(arg2);
+  obj2.transitionTo(Routes.CHANNEL(guildIdForDirectNavigation, id.id, arg1), obj3);
 }
 export function transitionToStaticChannelRoute(guildId, channelId, arg2) {
   const obj = router_utils;

@@ -1,12 +1,12 @@
-// === Module 8165: ShowExpressiveModalSubtitleAltFlag ===
+// === Module 8173: ShowExpressiveModalSubtitleAltFlag ===
 
-// Module 8165 (ShowExpressiveModalSubtitleAltFlag)
+// Module 8173 (ShowExpressiveModalSubtitleAltFlag)
 import initialize from "initialize" /* 504 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8117 */;
-import SafetyHubStore from "SafetyHubStore" /* 8144 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8125 */;
+import SafetyHubStore from "SafetyHubStore" /* 8152 */;
 
 require = fn;
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1455);
 let obj2 = { kind: "user", name: "2026-08-show-expressive-modal-subtitle-alt", defaultConfig: { enabled: false }, variations: null };
 const obj3 = { 1: null };
 obj3[1] = { enabled: true };

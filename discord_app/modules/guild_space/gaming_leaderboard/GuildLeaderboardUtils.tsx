@@ -1,11 +1,11 @@
-// === Module 10743: GuildLeaderboardUtils ===
+// === Module 10753: GuildLeaderboardUtils ===
 
-// Module 10743 (GuildLeaderboardUtils)
+// Module 10753 (GuildLeaderboardUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
-import _modDef2761 from "module_2761" /* 2761 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5231 */;
-import GuildLeaderboardStatCopy from "GuildLeaderboardStatCopy" /* 10744 */;
+import _modDef2764 from "module_2764" /* 2764 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5236 */;
+import GuildLeaderboardStatCopy from "GuildLeaderboardStatCopy" /* 10754 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -31,7 +31,7 @@ export function getLeaderboardWinnerBadgeText(activeLeaderboardWinnerData) {
 export function getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData) {
   const statName = GuildLeaderboardStatCopy;
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef2761.ZaOAtm, { statName: statName.getStatName(activeLeaderboardLeaderData.currentLeaderStat).name });
+  return intl.formatToPlainString(_modDef2764.ZaOAtm, { statName: statName.getStatName(activeLeaderboardLeaderData.currentLeaderStat).name });
 }
 export function getLeaderboardWinnerDetailText(decodeWinnerDataResult) {
   let num = decodeWinnerDataResult.winningStreak;
@@ -41,7 +41,7 @@ export function getLeaderboardWinnerDetailText(decodeWinnerDataResult) {
   if (num > 1) {
     const intl5 = util.intl;
     const obj2 = { streakCount: num };
-    return intl5.formatToPlainString(_modDef2761["ZCFDN+"], obj2);
+    return intl5.formatToPlainString(_modDef2764["ZCFDN+"], obj2);
   } else {
     const winningValue = decodeWinnerDataResult.winningValue;
     if (null != winningValue) {
@@ -58,21 +58,21 @@ export function getLeaderboardWinnerDetailText(decodeWinnerDataResult) {
             if (0 === rounded1) {
               const intl4 = util.intl;
               const obj3 = { minutes: result };
-              let formatToPlainStringResult = intl4.formatToPlainString(_modDef2761["/272et"], obj3);
+              let formatToPlainStringResult = intl4.formatToPlainString(_modDef2764["/272et"], obj3);
             } else {
               const intl3 = util.intl;
               const time = { hours: rounded1, minutes: result };
-              formatToPlainStringResult = intl3.formatToPlainString(_modDef2761.GC7N5H, time);
+              formatToPlainStringResult = intl3.formatToPlainString(_modDef2764.GC7N5H, time);
             }
             return formatToPlainStringResult;
           } else if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED === winningStat) {
             const intl2 = util.intl;
             const obj4 = { days: winningValue };
-            return intl2.formatToPlainString(_modDef2761.IXdbVJ, obj4);
+            return intl2.formatToPlainString(_modDef2764.IXdbVJ, obj4);
           } else if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED === winningStat) {
             const intl = util.intl;
             const obj = { count: winningValue };
-            return intl.formatToPlainString(_modDef2761["/VAMco"], obj);
+            return intl.formatToPlainString(_modDef2764["/VAMco"], obj);
           } else {
             return null;
           }
@@ -84,7 +84,7 @@ export function getLeaderboardWinnerDetailText(decodeWinnerDataResult) {
 }
 export function getLeaderboardLeaderDetailText() {
   const intl = util.intl;
-  return intl.string(_modDef2761.jCZgxQ);
+  return intl.string(_modDef2764.jCZgxQ);
 }
 export function encodeWinnerData(activeLeaderboardWinnerData) {
   let num = activeLeaderboardWinnerData.winningStat;

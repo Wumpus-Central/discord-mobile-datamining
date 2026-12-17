@@ -1,6 +1,6 @@
-// === Module 13392: ChatInputAccessibilityDivider ===
+// === Module 13458: ChatInputAccessibilityDivider ===
 
-// Module 13392 (ChatInputAccessibilityDivider)
+// Module 13458 (ChatInputAccessibilityDivider)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import noop from "module_19" /* 19 */;

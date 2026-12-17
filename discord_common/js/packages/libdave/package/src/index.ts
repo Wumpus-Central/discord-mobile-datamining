@@ -1,10 +1,10 @@
-// === Module 9414: generateDisplayableCode ===
+// === Module 9424: generateDisplayableCode ===
 
-// Module 9414 (generateDisplayableCode)
-import DisplayableCode from "DisplayableCode" /* 9415 */;
-import KeyFingerprint from "KeyFingerprint" /* 9416 */;
-import PairwiseFingerprint from "PairwiseFingerprint" /* 9417 */;
-import KeySerialization from "KeySerialization" /* 9426 */;
+// Module 9424 (generateDisplayableCode)
+import DisplayableCode from "DisplayableCode" /* 9425 */;
+import KeyFingerprint from "KeyFingerprint" /* 9426 */;
+import PairwiseFingerprint from "PairwiseFingerprint" /* 9427 */;
+import KeySerialization from "KeySerialization" /* 9436 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdave/package/src/index.ts");

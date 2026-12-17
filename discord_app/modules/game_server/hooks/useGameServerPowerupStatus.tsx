@@ -1,10 +1,10 @@
-// === Module 13689: useGameServerPowerupStatus ===
+// === Module 13755: useGameServerPowerupStatus ===
 
-// Module 13689 (useGameServerPowerupStatus)
+// Module 13755 (useGameServerPowerupStatus)
 import util from "util" /* 1114 */;
-import _modDef2921 from "module_2921" /* 2921 */;
+import _modDef2924 from "module_2924" /* 2924 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8597 */;
+import GameServerStore from "GameServerStore" /* 8607 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ export default function useGameServerPowerupStatus(arg0) {
     }
     return entitlements;
   }, items1);
-  const tmp2 = stateFromStores(13673)(arg0);
+  const tmp2 = stateFromStores(13739)(arg0);
   dependencyMap = tmp2;
   const items2 = [tmp2, stateFromStores];
   return noop.useMemo(() => {
@@ -39,7 +39,7 @@ export default function useGameServerPowerupStatus(arg0) {
       } else {
         obj3 = { type: "active", statusText: null };
         const intl = util.intl;
-        obj3.statusText = intl.string(_modDef2921.FFLkmx);
+        obj3.statusText = intl.string(_modDef2924.FFLkmx);
       }
       return obj3;
     }

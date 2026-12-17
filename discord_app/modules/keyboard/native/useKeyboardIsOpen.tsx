@@ -1,10 +1,10 @@
-// === Module 7064: useKeyboardIsOpen ===
+// === Module 7079: useKeyboardIsOpen ===
 
-// Module 7064 (useKeyboardIsOpen)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1505 */;
-import KeyboardTypes from "KeyboardTypes" /* 1633 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1503 */;
+// Module 7079 (useKeyboardIsOpen)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1506 */;
+import KeyboardTypes from "KeyboardTypes" /* 1634 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1504 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ export default function useKeyboardIsOpen() {
   if (flag === undefined) {
     flag = false;
   }
-  importDefault = flag(1504).useAppEntryKey();
+  importDefault = flag(1505).useAppEntryKey();
   return KeyboardUIStoreDefault((arg0) => {
     const systemKeyboardOpen = tmp.systemKeyboardOpen;
     if (flag) {

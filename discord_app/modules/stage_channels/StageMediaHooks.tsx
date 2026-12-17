@@ -1,10 +1,10 @@
-// === Module 6149: StageMediaHooks ===
+// === Module 6164: StageMediaHooks ===
 
-// Module 6149 (StageMediaHooks)
-import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6150 */;
+// Module 6164 (StageMediaHooks)
+import StageChannelParticipants from "StageChannelParticipants" /* 6169 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6165 */;
 
 const require = globalThis.__r;
 

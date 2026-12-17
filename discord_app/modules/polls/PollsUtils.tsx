@@ -1,25 +1,25 @@
-// === Module 8530: PollsUtils ===
+// === Module 8540: PollsUtils ===
 
-// Module 8530 (PollsUtils)
+// Module 8540 (PollsUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import v1 from "v1" /* 1272 */;
-import utils_StringUtils from "utils/StringUtils" /* 2161 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
-import useMessageAuthor from "useMessageAuthor" /* 6616 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8535 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8531 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import utils_StringUtils from "utils/StringUtils" /* 2162 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
+import useMessageAuthor from "useMessageAuthor" /* 6631 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8545 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8541 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 
 const require = globalThis.__r;
 
 require = fn;
 function getSampleOfVoterUsernamesForAnswer(message, id) {
   const channelId = message.getChannelId();
-  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(8533).ReactionTypes.VOTE);
+  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(8543).ReactionTypes.VOTE);
   channel = ChannelStore.getChannel(channelId);
   let guildId = null;
   if (null != channel) {
@@ -94,7 +94,7 @@ function formatVoterTooltipText(arr, arg1) {
     return intl.formatToPlainString(util.t.yVX6kE, obj);
   }
 }
-const PollsConstants = fn(8534);
+const PollsConstants = fn(8544);
 ({ POLL_RESULT_MESSAGE_POLL_TITLE_MAX_VISIBLE_CHARS: closure_8, VOTES_TOOLTIP_MAX_USERS: closure_9 } = PollsConstants);
 const Constants = fn(1071);
 ({ ChannelTypesSets: closure_10, Permissions: closure_11 } = Constants);
@@ -102,7 +102,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/polls/PollsUtils.tsx");
 
 export function generateEmptyPollAnswer() {
-  const obj = { text: "t", image: "format", localCreationAnswerId: v1.v4() };
+  const obj = { text: "t", image: "formatToPlainString", localCreationAnswerId: v1.v4() };
   return obj;
 }
 export function generateLocalCreationAnswerId() {

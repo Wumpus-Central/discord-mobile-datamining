@@ -1,12 +1,12 @@
-// === Module 18086: UserSettingsDesignSystemLegacyButton ===
+// === Module 18122: UserSettingsDesignSystemLegacyButton ===
 
-// Module 18086 (UserSettingsDesignSystemLegacyButton)
+// Module 18122 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import Form from "Form" /* 8325 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import Form from "Form" /* 8333 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -210,7 +210,7 @@ const obj40 = { look: fn(1189).ButtonLooks.OUTLINED, color: fn(1189).ButtonColor
 items[40] = { look: fn(1189).ButtonLooks.OUTLINED, color: fn(1189).ButtonColors.WHITE, size: fn(1189).ButtonSizes.SMALL, shrink: false, count: 1 };
 let items1 = [fn(1189).ButtonColors.WHITE];
 let set = new Set(items1);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 const obj43 = { comboRow: null, darkText: null, darkBg: null, comparisonRow: null, comparisonButtons: null, comparisonSide: null, container: null, header: null };
 const obj41 = { look: fn(1189).ButtonLooks.OUTLINED, color: fn(1189).ButtonColors.WHITE, size: fn(1189).ButtonSizes.SMALL, shrink: false, count: 1 };
 obj43.comboRow = { gap: 4, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 };

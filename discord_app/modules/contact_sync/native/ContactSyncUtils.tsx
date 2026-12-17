@@ -1,19 +1,19 @@
-// === Module 13800: ContactSyncUtils ===
+// === Module 13866: ContactSyncUtils ===
 
-// Module 13800 (ContactSyncUtils)
+// Module 13866 (ContactSyncUtils)
 import initialize from "initialize" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
-import LinkingDefault from "Linking" /* 6019 */;
-import ContactSyncManager from "ContactSyncManager" /* 13801 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import LinkingDefault from "Linking" /* 6034 */;
+import ContactSyncManager from "ContactSyncManager" /* 13867 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
 
 require = fn;
 let closure_18 = async function _uploadContacts(arg0) {
@@ -27,7 +27,7 @@ let closure_18 = async function _uploadContacts(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -54,7 +54,7 @@ let closure_18 = async function _uploadContacts(arg0) {
           let body;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -99,9 +99,9 @@ let closure_18 = async function _uploadContacts(arg0) {
   }
 };
 const NativeModules = fn(17).NativeModules;
-const ContactSyncPersistedStore = fn(13799);
+const ContactSyncPersistedStore = fn(13865);
 ({ useContactSyncStore: closure_6, clearDismissState: metroImportDefault, deleteStoredContacts: closure_8 } = ContactSyncPersistedStore);
-const ContactSyncConstants = fn(13798);
+const ContactSyncConstants = fn(13864);
 ({ CONTACT_SYNC_MODAL_KEY: closure_9, ContactPermissions: closure_10, ContactSyncSuggestionsSetting: closure_11 } = ContactSyncConstants);
 const Constants = fn(1071);
 ({ Endpoints: closure_12, PlatformTypes: map1, FriendDiscoveryFlags: closure_14, HelpdeskArticles: closure_15 } = Constants);

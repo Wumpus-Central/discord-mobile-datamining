@@ -1,20 +1,20 @@
-// === Module 18248: DataAndPrivacySetting ===
+// === Module 18287: DataAndPrivacySetting ===
 
-// Module 18248 (DataAndPrivacySetting)
+// Module 18287 (DataAndPrivacySetting)
 import util from "util" /* 1114 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 17021 */;
-import RequestYourDataSetting from "RequestYourDataSetting" /* 17024 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 17057 */;
+import RequestYourDataSetting from "RequestYourDataSetting" /* 17060 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(11962);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.OAuOHD);
   },
   parent: null,
-  IconComponent: fn(14766).ShieldLockIcon,
+  IconComponent: fn(14805).ShieldLockIcon,
   screen: {
     route: fn(1071).UserSettingsSections.DATA_AND_PRIVACY,
     getComponent() {

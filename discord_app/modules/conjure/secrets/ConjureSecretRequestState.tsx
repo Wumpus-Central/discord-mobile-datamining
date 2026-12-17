@@ -1,9 +1,9 @@
-// === Module 19414: ConjureSecretRequestState ===
+// === Module 19445: ConjureSecretRequestState ===
 
-// Module 19414 (ConjureSecretRequestState)
+// Module 19445 (ConjureSecretRequestState)
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import conjureChatTurns from "conjureChatTurns" /* 7878 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import conjureChatTurns from "conjureChatTurns" /* 7893 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,47 +11,16 @@ require = fn;
 function isSecretsSavedMessage(content) {
   const trimmed = content.content.trim();
   const intl = util.intl;
-  let tmp5 = trimmed === intl.string(_modDef4451.UGqnoV);
+  let tmp5 = trimmed === intl.string(_modDef4454.UGqnoV);
   if (!tmp5) {
     const intl2 = util.intl;
-    tmp5 = trimmed === intl2.string(_modDef4451.sMQt5O);
+    tmp5 = trimmed === intl2.string(_modDef4454.sMQt5O);
   }
   return tmp5;
 }
-function isSavedMcpCard(secretRequest) {
-  secretRequest = secretRequest.secretRequest;
-  let over_mcp;
-  if (secretRequest != null) {
-    over_mcp = secretRequest.over_mcp;
-  }
-  let tmp2 = true === over_mcp;
-  if (tmp2) {
-    let tmp3 = true !== secretRequest.finished;
-    if (!tmp3) {
-      let hasItem = null != secretRequest.request_id;
-      if (hasItem) {
-        hasItem = set.has(secretRequest.request_id);
-      }
-      tmp3 = hasItem;
-    }
-    tmp2 = tmp3;
-  }
-  return tmp2;
-}
-let set = new Set();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/secrets/ConjureSecretRequestState.tsx");
 
-export function markMcpSecretRequestSaved(request_id) {
-  if (null != request_id) {
-    set.add(request_id);
-  }
-}
-export function unmarkMcpSecretRequestSaved(request_id) {
-  if (null != request_id) {
-    set.delete(request_id);
-  }
-}
 export function secretRequestStatuses(memo, secrets) {
   let set1 = null;
   if (null != secrets) {
@@ -67,7 +36,7 @@ export function secretRequestStatuses(memo, secrets) {
   if (0 <= diff) {
     while (true) {
       let tmp7 = memo[diff];
-      set = flag;
+      let render_id = flag;
       let tmp10 = flag;
       let tmp11 = flag2;
       if (null != tmp7) {
@@ -80,18 +49,14 @@ export function secretRequestStatuses(memo, secrets) {
           if (fields == null) {
             fields = [];
           }
-          tmp10 = set;
+          tmp10 = render_id;
           tmp11 = flag2;
           if (0 !== fields.length) {
             let obj2 = conjureChatTurns;
-            tmp10 = set;
+            set = obj2.turnSettled(tmp7);
+            tmp10 = render_id;
             tmp11 = flag2;
-            if (obj2.turnSettled(tmp7)) {
-              let render_id = set;
-              if (!set) {
-                set = isSavedMcpCard;
-                render_id = isSavedMcpCard(tmp7);
-              }
+            if (set) {
               if (render_id) {
                 if (null == set1) {
                   let result = map.set(tmp7.render_id, "pending");
@@ -118,8 +83,8 @@ export function secretRequestStatuses(memo, secrets) {
             }
           }
         } else {
-          let tmp12 = set;
-          if (!set) {
+          let tmp12 = render_id;
+          if (!render_id) {
             tmp12 = isSecretsSavedMessage(tmp7);
           }
           tmp10 = tmp12;

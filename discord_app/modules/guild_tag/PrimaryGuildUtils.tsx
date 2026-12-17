@@ -1,6 +1,6 @@
-// === Module 1411: PrimaryGuildUtils ===
+// === Module 1412: PrimaryGuildUtils ===
 
-// Module 1411 (PrimaryGuildUtils)
+// Module 1412 (PrimaryGuildUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_tag/PrimaryGuildUtils.tsx");

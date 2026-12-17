@@ -1,6 +1,6 @@
-// === Module 7841: getGuildModeratorReportingEnabled ===
+// === Module 7856: getGuildModeratorReportingEnabled ===
 
-// Module 7841 (getGuildModeratorReportingEnabled)
+// Module 7856 (getGuildModeratorReportingEnabled)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/report_to_mod/getGuildModeratorReportingEnabled.tsx");

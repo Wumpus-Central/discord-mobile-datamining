@@ -1,16 +1,16 @@
-// === Module 20220: useMorphablePanelGesture ===
+// === Module 20249: useMorphablePanelGesture ===
 
-// Module 20220 (useMorphablePanelGesture)
-import _mod1713 from "module_1713" /* 1713 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11773 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 20218 */;
-import triggerIOSHapticDefault from "triggerIOSHaptic" /* 20221 */;
+// Module 20249 (useMorphablePanelGesture)
+import _mod1714 from "module_1714" /* 1714 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11783 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 20247 */;
+import triggerIOSHapticDefault from "triggerIOSHaptic" /* 20250 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MorphablePanelConstants = fn(11770);
+const MorphablePanelConstants = fn(11780);
 ({ IS_IOS: closure_4, MIN_PAN_GESTURE_MOVE: hasOwnProperty, MorphablePanelModes } = MorphablePanelConstants);
 ({ PANEL_TAP_GESTURE_MAX_DISTANCE: metroImportDefault, PIP_POP_HEIGHT: closure_8, POP_RESISTANCE: closure_9 } = MorphablePanelConstants);
 let closure_10 = { code: "(function useMorphablePanelGestureTsx1(){let[onTapGestureStart]=this.__closure;var _onTapGestureStart;(_onTapGestureStart=onTapGestureStart)===null||_onTapGestureStart===void 0||_onTapGestureStart();})" };
@@ -87,7 +87,7 @@ export default function useMorphablePanelGesture(mode) {
     useMorphablePanelGestureTsx2.__workletHash = 14379709923637;
     useMorphablePanelGestureTsx2.__initData = tmp9;
     const maxPointersResult = Gesture3.Pan().enabled(flag).manualActivation(true).maxPointers(1);
-    const items4 = [closure_12, React4, sharedValue, BEGAN, MorphablePanelUtils.calculateXYDiff, mode, PANEL, PIP, hasOwnProperty, _mod1713.scheduleOnRN, triggerIOSHapticDefault, updateSharedValueIfChangedDefault, wrapperOffset];
+    const items4 = [closure_12, React4, sharedValue, BEGAN, MorphablePanelUtils.calculateXYDiff, mode, PANEL, PIP, hasOwnProperty, _mod1714.scheduleOnRN, triggerIOSHapticDefault, updateSharedValueIfChangedDefault, wrapperOffset];
     [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31] = items4;
     function useMorphablePanelGestureTsx3(state, activate) {
       if (c0) {
@@ -135,7 +135,7 @@ export default function useMorphablePanelGesture(mode) {
     useMorphablePanelGestureTsx3.__workletHash = 10047646379909;
     useMorphablePanelGestureTsx3.__initData = tmp19;
     const onBeginResult = result.onBegin(useMorphablePanelGestureTsx2);
-    const items6 = [closure_13, mode, PIP, top, sharedValue, React6, React5, _mod1713.scheduleOnRN, HapticUtils.triggerHapticFeedback, IMPACT_MEDIUM, updateSharedValueIfChangedDefault, wrapperOffset];
+    const items6 = [closure_13, mode, PIP, top, sharedValue, React6, React5, _mod1714.scheduleOnRN, HapticUtils.triggerHapticFeedback, IMPACT_MEDIUM, updateSharedValueIfChangedDefault, wrapperOffset];
     [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43] = items6;
     function useMorphablePanelGestureTsx4(absoluteY) {
       if (c0 !== c1) {

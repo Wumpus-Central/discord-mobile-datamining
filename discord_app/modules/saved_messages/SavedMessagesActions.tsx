@@ -1,9 +1,9 @@
-// === Module 11694: SavedMessagesActions ===
+// === Module 11704: SavedMessagesActions ===
 
-// Module 11694 (SavedMessagesActions)
+// Module 11704 (SavedMessagesActions)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11691 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11701 */;
 
 require = fn;
 let closure_6 = async function _upsertSavedMessage() {
@@ -27,7 +27,7 @@ let closure_10 = async function _fetchSavedMessages() {
   const request = { url: constants.GET_SAVED_MESSAGES, query: { bookmark_ids: true }, rejectWithError: HTTPUtils.rejectWithMigratedError() };
   await HTTP.get(request);
   await closure_129_1(closure_129_2[5]).dispatch({ type: "SAVED_MESSAGES_UPDATE", reminders: [], bookmarkIds: [], messages: [] });
-  await "IconComponent";
+  await "JSON";
   closure_128_0 = value;
   const body = closure_128_0.body;
   const obj13 = { type: "SAVED_MESSAGES_UPDATE", reminders: null, bookmarkIds: body.bookmark_ids, messages: closure_129_0(closure_129_2[4]).getSavedMessagesRawMessages(body.reminders) };
@@ -47,7 +47,7 @@ let closure_11 = async function _fetchBookmarks() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -79,7 +79,7 @@ let closure_11 = async function _fetchBookmarks() {
           let body;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {

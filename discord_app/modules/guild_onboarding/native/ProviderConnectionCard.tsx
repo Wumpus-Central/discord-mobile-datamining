@@ -1,11 +1,11 @@
-// === Module 7756: ProviderConnectionCard ===
+// === Module 7771: ProviderConnectionCard ===
 
-// Module 7756 (ProviderConnectionCard)
+// Module 7771 (ProviderConnectionCard)
 import native from "native" /* 1189 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import shared from "shared" /* 5317 */;
-import LinkIcon from "LinkIcon" /* 6036 */;
-import PlatformsDefault from "Platforms" /* 7548 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import shared from "shared" /* 5322 */;
+import LinkIcon from "LinkIcon" /* 6051 */;
+import PlatformsDefault from "Platforms" /* 7563 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -56,7 +56,7 @@ export default function ProviderConnectionCard(connection) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -72,7 +72,7 @@ export default function ProviderConnectionCard(connection) {
             } else {
               const obj4 = {};
               const obj5 = v3(1259);
-              const merged = Object.assign(provider_id(5690).collectGuildAnalyticsMetadata(guildId));
+              const merged = Object.assign(provider_id(5706).collectGuildAnalyticsMetadata(guildId));
               obj4.connection_type = "provider";
               provider_id = connection.provider_id;
               if (provider_id == null) {
@@ -95,7 +95,7 @@ export default function ProviderConnectionCard(connection) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           v3 = tmp;

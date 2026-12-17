@@ -1,8 +1,8 @@
-// === Module 14996: VoiceChannelBadgeExperiment ===
+// === Module 15037: VoiceChannelBadgeExperiment ===
 
-// Module 14996 (VoiceChannelBadgeExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5730 */;
-import createExperiment from "module_5727" /* 5727 */;
+// Module 15037 (VoiceChannelBadgeExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5745 */;
+import createExperiment from "module_5742" /* 5742 */;
 import size from "module_2" /* 2 */;
 
 const obj = { id: "2026-03_voice_badge", kind: "guild", commonTriggerPoint: ExperimentConstants.CommonTriggerPoints.VOICE_CALL, label: "Display Voice Channel Badge", defaultConfig: { enabled: false }, treatments: null };

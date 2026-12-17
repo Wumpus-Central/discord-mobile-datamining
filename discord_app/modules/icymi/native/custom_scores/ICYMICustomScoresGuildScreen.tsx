@@ -1,22 +1,22 @@
-// === Module 19050: ICYMICustomScoresGuildScreen ===
+// === Module 19088: ICYMICustomScoresGuildScreen ===
 
-// Module 19050 (ICYMICustomScoresGuildScreen)
+// Module 19088 (ICYMICustomScoresGuildScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import ICYMIUtils from "ICYMIUtils" /* 9073 */;
-import ChannelListState from "ChannelListState" /* 9876 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13088 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19052 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ICYMIUtils from "ICYMIUtils" /* 9083 */;
+import ChannelListState from "ChannelListState" /* 9886 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13153 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19090 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelListStore from "ChannelListStore" /* 9874 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import ICYMIStore from "ICYMIStore" /* 9062 */;
+import ChannelListStore from "ChannelListStore" /* 9884 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import ICYMIStore from "ICYMIStore" /* 9072 */;
 
 require = fn;
 function ICYMICustomScoreChannelRow(channelId) {
@@ -108,7 +108,7 @@ function keyExtractor(kind, arg1) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_12 }, guildHeader: null, categoryHeader: null, channelNameContainer: null, channelMutedIcon: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.guildHeader = { marginBottom: nativeDefault.space.PX_32 };
@@ -151,9 +151,9 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   const items2 = [ICYMIStore];
   const stateFromStores1 = navigation(504).useStateFromStores(items2, () => ICYMIStore.getCustomGuildScore(guildId));
   const tmp2Result = navigation(504);
-  const numberToCustomScoreResult = navigation(9073).numberToCustomScore(stateFromStores1);
+  const numberToCustomScoreResult = navigation(9083).numberToCustomScore(stateFromStores1);
   noop = numberToCustomScoreResult;
-  const tmp2Result3 = navigation(9073);
+  const tmp2Result3 = navigation(9083);
   const items3 = [ChannelListStore];
   guildChannels = navigation(504).useStateFromStoresObject(items3, () => ChannelListStore.getGuild(guildId)).guildChannels;
   const items4 = [numberToCustomScoreResult, guildChannels];
@@ -260,11 +260,11 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
     }
   }, items5);
   let obj4 = { contentInset: null, showsVerticalScrollIndicator: false, renderItem: null, data: null, keyExtractor: null };
-  const rect = { bottom: guildId(1635)().bottom, top: guildId(575).space.PX_12 };
+  const rect = { bottom: guildId(1636)().bottom, top: guildId(575).space.PX_12 };
   obj4.contentInset = rect;
   obj4.renderItem = callback;
   obj4.data = memo;
   obj4.keyExtractor = keyExtractor;
-  obj3.children = closure_11(navigation(7697).AnimatedFlashList, obj4);
+  obj3.children = closure_11(navigation(7712).AnimatedFlashList, obj4);
   return closure_11(guildChannels, obj3);
 };

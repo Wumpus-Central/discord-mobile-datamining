@@ -1,14 +1,14 @@
-// === Module 11792: VoicePanelDockLayout ===
+// === Module 11802: VoicePanelDockLayout ===
 
-// Module 11792 (VoicePanelDockLayout)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+// Module 11802 (VoicePanelDockLayout)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import VoicePanelStore from "VoicePanelStore" /* 8077 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import VoicePanelStore from "VoicePanelStore" /* 8093 */;
 
 const require = globalThis.__r;
 
-const MainTabsNavigatorPanelContextDefault = tmp6(11799);
+const MainTabsNavigatorPanelContextDefault = tmp6(11809);
 const require = fn;
 function useChatDockHeight() {
   let tmp = VoicePanelStore((voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0);
@@ -59,7 +59,7 @@ function useChatDockHeight() {
     return hasItem;
   });
 }
-const getVoicePanelDockHeight = fn(11793).getVoicePanelDockHeight;
+const getVoicePanelDockHeight = fn(11803).getVoicePanelDockHeight;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockLayout.tsx");
 

@@ -1,18 +1,18 @@
-// === Module 11352: CommandPermissionUtils ===
+// === Module 11362: CommandPermissionUtils ===
 
-// Module 11352 (CommandPermissionUtils)
+// Module 11362 (CommandPermissionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import Server from "Server" /* 2124 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7968 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8387 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10055 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import Server from "Server" /* 2125 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6815 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7984 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8397 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10065 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 function computeAllowedForUser(permissions, guild_id, userId, roleIds, isImpersonating) {

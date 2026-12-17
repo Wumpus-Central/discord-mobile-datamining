@@ -1,15 +1,15 @@
-// === Module 10128: ScheduledMessageCard ===
+// === Module 10138: ScheduledMessageCard ===
 
-// Module 10128 (ScheduledMessageCard)
+// Module 10138 (ScheduledMessageCard)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10123 */;
-import ForLaterCardStatusHeader from "ForLaterCardStatusHeader" /* 10145 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10146 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10133 */;
+import ForLaterCardStatusHeader from "ForLaterCardStatusHeader" /* 10155 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10156 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 function ScheduledMessageCardStatusHeader(scheduledMessage) {
@@ -34,7 +34,7 @@ const View = fn(17).View;
 const Routes = fn(1071).Routes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { card: { gap: 16, marginBottom: 16 }, cardDivider: { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, attachmentCount: { flexDirection: "row", alignItems: "center", gap: 4 }, pendingRemoval: { alignItems: "center", paddingVertical: 16 } };
 let closure_9 = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };

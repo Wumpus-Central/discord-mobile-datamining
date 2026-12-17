@@ -1,9 +1,9 @@
-// === Module 13256: getCollectionItemAssetUrl ===
+// === Module 13322: getCollectionItemAssetUrl ===
 
-// Module 13256 (getCollectionItemAssetUrl)
+// Module 13322 (getCollectionItemAssetUrl)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

@@ -1,23 +1,23 @@
-// === Module 21254: ParentalConsentConnectionHeader ===
+// === Module 21298: ParentalConsentConnectionHeader ===
 
-// Module 21254 (ParentalConsentConnectionHeader)
+// Module 21298 (ParentalConsentConnectionHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import _modDef3317 from "module_3317" /* 3317 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import _modDef3320 from "module_3320" /* 3320 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5995 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5310);
-let obj2 = { row: { height: fn(7013).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 }, logOut: null };
-let obj3 = { height: fn(7013).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 };
+const createStyles = fn(5315);
+let obj2 = { row: { height: fn(7028).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 }, logOut: null };
+let obj3 = { height: fn(7028).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.logOut = { position: "absolute", left: nativeDefault.space.PX_16 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -47,7 +47,7 @@ export function ParentalConsentConnectionNavbar() {
     children: null
   };
   const intl = util.intl;
-  obj4.children = intl.string(_modDef3317["3HuGuY"]);
+  obj4.children = intl.string(_modDef3320["3HuGuY"]);
   const items1 = [hasOwnProperty(Text_Text.Text, obj4), ];
   let tmp5Result = null != stateFromStores;
   if (tmp5Result) {

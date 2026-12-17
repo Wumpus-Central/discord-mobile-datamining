@@ -1,16 +1,16 @@
-// === Module 17402: QuestJoinServerRewardTitle ===
+// === Module 17438: QuestJoinServerRewardTitle ===
 
-// Module 17402 (QuestJoinServerRewardTitle)
+// Module 17438 (QuestJoinServerRewardTitle)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import useFontScale from "useFontScale" /* 5852 */;
-import OrbsIcon from "OrbsIcon" /* 8844 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9935 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import useFontScale from "useFontScale" /* 5867 */;
+import OrbsIcon from "OrbsIcon" /* 8854 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9945 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function FittedRewardName(name) {
@@ -66,7 +66,7 @@ function FittedRewardName(name) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = { title: { flexShrink: 1 }, container: { width }, uppercase: { textTransform: "uppercase" }, orbs: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, orbIconWrapper: null, orbIcon: null, measure: null };
   const obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

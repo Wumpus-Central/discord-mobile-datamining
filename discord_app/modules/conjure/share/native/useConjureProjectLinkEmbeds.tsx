@@ -1,19 +1,19 @@
-// === Module 12000: useConjureProjectLinkEmbeds ===
+// === Module 12010: useConjureProjectLinkEmbeds ===
 
-// Module 12000 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12002 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12004 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12006 */;
+// Module 12010 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12012 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12015 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12017 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12001 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
 
 const require = globalThis.__r;
 

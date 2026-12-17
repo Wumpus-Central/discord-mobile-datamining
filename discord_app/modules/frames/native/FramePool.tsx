@@ -1,15 +1,15 @@
-// === Module 20182: FramePool ===
+// === Module 20211: FramePool ===
 
-// Module 20182 (FramePool)
+// Module 20211 (FramePool)
 import initialize from "initialize" /* 504 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9992 */;
-import makeIframeIdDefault from "makeIframeId" /* 14433 */;
-import WebViewContext from "WebViewContext" /* 14459 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16585 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10002 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12564 */;
+import makeIframeIdDefault from "makeIframeId" /* 14468 */;
+import WebViewContext from "WebViewContext" /* 14494 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ function PooledFrame(frame) {
   [tmp2, tmp3] = iframeId(noop.useState(() => ({ iframeId: makeIframeIdDefault(), proxyTicket })), 2);
   dependencyMap = tmp3;
   if (tmp2.proxyTicket !== proxyTicket) {
-    const obj2 = { iframeId: proxyTicket(14433)(), proxyTicket };
+    const obj2 = { iframeId: proxyTicket(14468)(), proxyTicket };
     tmp3(obj2);
   }
   iframeId = tmp2.iframeId;
@@ -46,7 +46,7 @@ function PooledFrame(frame) {
       return obj;
     });
   }, []);
-  let syncExternalStore = noop.useSyncExternalStore(proxyTicket(16585).subscribe, () => FramePoolManagerDefault.getWinningTargetState(id));
+  let syncExternalStore = noop.useSyncExternalStore(proxyTicket(12564).subscribe, () => FramePoolManagerDefault.getWinningTargetState(id));
   const obj3 = { frame, iframeId, onActivityCrash: callback, presentation: null };
   const tmp = iframeId(noop.useState(() => ({ iframeId: makeIframeIdDefault(), proxyTicket })), 2);
   if (syncExternalStore == null) {
@@ -54,13 +54,13 @@ function PooledFrame(frame) {
     syncExternalStore = obj4;
   }
   obj3.presentation = syncExternalStore;
-  return jsx(proxyTicket(20183), { frame, iframeId, onActivityCrash: callback, presentation: null }, iframeId);
+  return jsx(proxyTicket(20212), { frame, iframeId, onActivityCrash: callback, presentation: null }, iframeId);
 }
 const View = fn(17).View;
-const FramesConstants = fn(5501);
+const FramesConstants = fn(5507);
 ({ FrameLayoutModes: metroImportDefault, isLaunched: closure_8 } = FramesConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_10 = createStyles.createStyles({ pool: { position: "absolute", opacity: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/FramePool.tsx");

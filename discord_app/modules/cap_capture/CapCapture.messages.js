@@ -1,15 +1,15 @@
-// === Module 2264: ? ===
+// === Module 2265: ? ===
 
-// Module 2264
+// Module 2265
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
-import _mod2265 from "module_2265" /* 2265 */;
+import _mod2266 from "module_2266" /* 2266 */;
 import module_1154_mod from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;
 
 let module_1154 = module_1154_mod;
 const loader = module_1154.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2265);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2266);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

@@ -1,16 +1,16 @@
-// === Module 19597: useConjurePublishScheduleProposal ===
+// === Module 19628: useConjurePublishScheduleProposal ===
 
-// Module 19597 (useConjurePublishScheduleProposal)
-import _modDef4451 from "module_4451" /* 4451 */;
+// Module 19628 (useConjurePublishScheduleProposal)
+import _modDef4454 from "module_4454" /* 4454 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const canPublishProject = fn(5489).canPublishProject;
+const canPublishProject = fn(5495).canPublishProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishScheduleProposal.tsx");
 
@@ -42,7 +42,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -103,9 +103,9 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
   let formatToPlainStringResult = null;
   if (trigger.next_run_at > _slicedToArray(noop.useState(() => Date.now()), 1)[0]) {
     let intl = tmp(1114).intl;
-    const obj2 = { time: tmp(19323).formatPublishScheduleTime(trigger.next_run_at) };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4451.orZDqY, obj2);
-    const tmpResult = tmp(19323);
+    const obj2 = { time: tmp(19358).formatPublishScheduleTime(trigger.next_run_at) };
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4454.orZDqY, obj2);
+    const tmpResult = tmp(19358);
   }
   let obj3 = { summary: null, firstPublish: null, status: null, error: null, onTurnOn: null };
   const tmp4 = _slicedToArray(noop.useState("idle"), 2);

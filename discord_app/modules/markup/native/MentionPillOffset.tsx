@@ -1,6 +1,6 @@
-// === Module 6923: MentionPillOffset ===
+// === Module 6938: MentionPillOffset ===
 
-// Module 6923 (MentionPillOffset)
+// Module 6938 (MentionPillOffset)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 7957: ConjurePerfTraceCategorySet ===
+// === Module 7973: ConjurePerfTraceCategorySet ===
 
-// Module 7957 (ConjurePerfTraceCategorySet)
+// Module 7973 (ConjurePerfTraceCategorySet)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceCategorySet.tsx");

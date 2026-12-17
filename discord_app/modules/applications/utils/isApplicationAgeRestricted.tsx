@@ -1,8 +1,8 @@
-// === Module 11353: isApplicationAgeRestricted ===
+// === Module 11363: isApplicationAgeRestricted ===
 
-// Module 11353 (isApplicationAgeRestricted)
-import utils from "utils" /* 6907 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+// Module 11363 (isApplicationAgeRestricted)
+import utils from "utils" /* 6922 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 
 require = fn;
 const size = fn(2);

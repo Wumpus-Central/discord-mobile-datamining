@@ -1,13 +1,13 @@
-// === Module 14424: getEmbeddedActivityJoinability ===
+// === Module 14459: getEmbeddedActivityJoinability ===
 
-// Module 14424 (getEmbeddedActivityJoinability)
-import ChannelUtils from "ChannelUtils" /* 5918 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14425 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import UserStore from "UserStore" /* 1390 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+// Module 14459 (getEmbeddedActivityJoinability)
+import ChannelUtils from "ChannelUtils" /* 5934 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14460 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import UserStore from "UserStore" /* 1391 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
 
 require = fn;
 function getEmbeddedActivityJoinability(arg0) {

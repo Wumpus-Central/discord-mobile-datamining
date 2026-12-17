@@ -1,22 +1,22 @@
-// === Module 19630: conjureHomeInspirationArt ===
+// === Module 19661: conjureHomeInspirationArt ===
 
-// Module 19630 (conjureHomeInspirationArt)
-import _mod19631 from "module_19631" /* 19631 */;
-import _mod19632 from "module_19632" /* 19632 */;
-import _mod19633 from "module_19633" /* 19633 */;
-import _mod19634 from "module_19634" /* 19634 */;
-import _mod19635 from "module_19635" /* 19635 */;
-import _mod19636 from "module_19636" /* 19636 */;
-import _mod19637 from "module_19637" /* 19637 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19638 */;
-import _mod19639 from "module_19639" /* 19639 */;
+// Module 19661 (conjureHomeInspirationArt)
+import _mod19662 from "module_19662" /* 19662 */;
+import _mod19663 from "module_19663" /* 19663 */;
+import _mod19664 from "module_19664" /* 19664 */;
+import _mod19665 from "module_19665" /* 19665 */;
+import _mod19666 from "module_19666" /* 19666 */;
+import _mod19667 from "module_19667" /* 19667 */;
+import _mod19668 from "module_19668" /* 19668 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19669 */;
+import _mod19670 from "module_19670" /* 19670 */;
 import size from "module_2" /* 2 */;
 
-const obj = { "server-calendar": _mod19631, "cowboy-chat-bot": _mod19632, "library-voice-channel": _mod19633, "flappy-discord": _mod19634, "no-yelling": _mod19635, "what-should-we-play": _mod19636, "kd-tracker": _mod19637 };
+const obj = { "server-calendar": _mod19662, "cowboy-chat-bot": _mod19663, "library-voice-channel": _mod19664, "flappy-discord": _mod19665, "no-yelling": _mod19666, "what-should-we-play": _mod19667, "kd-tracker": _mod19668 };
 let result = size.fileFinishedImporting("modules/conjure/home/native/conjureHomeInspirationArt.tsx");
 
 export default obj;
-export const CONJURE_HOME_INSPIRATION_BACKDROP = _mod19639;
+export const CONJURE_HOME_INSPIRATION_BACKDROP = _mod19670;
 export function conjureHomeCarouselEntries() {
   const result = conjureHomeInspirationEntries.conjureHomeInspirationEntries();
   return result.filter((item) => null != obj[item.id]);

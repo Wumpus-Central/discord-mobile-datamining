@@ -1,13 +1,13 @@
-// === Module 12509: GameOrganizationLinkedServerCard ===
+// === Module 12520: GameOrganizationLinkedServerCard ===
 
-// Module 12509 (GameOrganizationLinkedServerCard)
+// Module 12520 (GameOrganizationLinkedServerCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import GuildIcon from "GuildIcon" /* 6778 */;
-import Card from "Card" /* 6929 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import GuildIcon from "GuildIcon" /* 6793 */;
+import Card from "Card" /* 6944 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;
@@ -16,8 +16,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const XLARGE = fn(6778).GuildIconSizes.XLARGE;
-const createStyles = fn(5310);
+const XLARGE = fn(6793).GuildIconSizes.XLARGE;
+const createStyles = fn(5315);
 const obj2 = { card: { padding: nativeDefault.space.PX_16 }, icon: null, info: null, autoWidth: null, dot: null, onlineDot: null, membersDot: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.icon = { borderRadius: nativeDefault.radii.lg };

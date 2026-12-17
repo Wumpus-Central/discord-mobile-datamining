@@ -1,10 +1,10 @@
-// === Module 18450: AddFriendsScreenUtils ===
+// === Module 18489: AddFriendsScreenUtils ===
 
-// Module 18450 (AddFriendsScreenUtils)
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10705 */;
+// Module 18489 (AddFriendsScreenUtils)
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10715 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 const require = fn;
 let closure_7 = async function _sendWave(arg0) {
@@ -18,7 +18,7 @@ let closure_7 = async function _sendWave(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -46,7 +46,7 @@ let closure_7 = async function _sendWave(arg0) {
           let dMFromUserId;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp8) {
@@ -139,7 +139,7 @@ let closure_7 = async function _sendWave(arg0) {
   }
 };
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const MessageSendLocation = fn(5315).MessageSendLocation;
+const MessageSendLocation = fn(5320).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/components/AddFriendsScreenUtils.tsx");
 
@@ -162,6 +162,6 @@ export function sendWave() {
   return applyArgumentsResult;
 }
 export function addContactSuggestion(user) {
-  const obj2 = { userId: user.id, context: { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL }, type: "IconComponent", fromFriendSuggestion: null };
+  const obj2 = { userId: user.id, context: { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL }, type: "JSON", fromFriendSuggestion: null };
   RelationshipActionCreatorsDefault.addRelationship(obj2);
 }

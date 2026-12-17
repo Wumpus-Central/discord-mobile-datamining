@@ -1,10 +1,10 @@
-// === Module 15030: useEmbeddedActivityParticipantAvatarUris ===
+// === Module 15071: useEmbeddedActivityParticipantAvatarUris ===
 
-// Module 15030 (useEmbeddedActivityParticipantAvatarUris)
+// Module 15071 (useEmbeddedActivityParticipantAvatarUris)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import UserStore from "UserStore" /* 1390 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const size = fn(2);

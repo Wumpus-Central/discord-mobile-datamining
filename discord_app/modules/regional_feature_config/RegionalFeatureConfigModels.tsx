@@ -1,7 +1,7 @@
-// === Module 5963: RegionalFeatureConfigModels ===
+// === Module 5979: RegionalFeatureConfigModels ===
 
-// Module 5963 (RegionalFeatureConfigModels)
-import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5964 */;
+// Module 5979 (RegionalFeatureConfigModels)
+import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5980 */;
 import size from "module_2" /* 2 */;
 
 class SettingsConfig {

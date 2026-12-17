@@ -1,12 +1,12 @@
-// === Module 16958: AccountBlockedUsersSetting ===
+// === Module 16994: AccountBlockedUsersSetting ===
 
-// Module 16958 (AccountBlockedUsersSetting)
+// Module 16994 (AccountBlockedUsersSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 
 require = fn;
-const SettingBuilders = fn(11962);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
@@ -18,8 +18,8 @@ const route = SettingBuilders.createRoute({
     const intl = util.intl;
     return intl.format(util.t["r91W/h"], { numberOfBlockedUsers });
   },
-  IconComponent: fn(11848).DenyIcon,
-  parent: fn(8561).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  IconComponent: fn(11858).DenyIcon,
+  parent: fn(8571).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   screen: {
     route: fn(1071).UserSettingsSections.BLOCKED_USERS_V2,
     getComponent() {

@@ -1,24 +1,24 @@
-// === Module 18932: VoicePanelDockStatusViews ===
+// === Module 18971: VoicePanelDockStatusViews ===
 
-// Module 18932 (VoicePanelDockStatusViews)
+// Module 18971 (VoicePanelDockStatusViews)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6857 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13541 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6872 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13607 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import SoundboardStore from "SoundboardStore" /* 5514 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import SpeakingStore from "SpeakingStore" /* 6151 */;
-import UserStore from "UserStore" /* 1390 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import SoundboardStore from "SoundboardStore" /* 5520 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import SpeakingStore from "SpeakingStore" /* 6166 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -26,13 +26,13 @@ require = fn;
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
-let closure_13 = fn(18931).useDockUserPlayingSoundboardId;
-const VoicePanelDockConstants = fn(11793);
+let closure_13 = fn(18970).useDockUserPlayingSoundboardId;
+const VoicePanelDockConstants = fn(11803);
 ({ DOCK_FADE_TIMING: closure_14, DOCK_TILE_RADIUS, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
 const sum = DOCK_TILE_SIZE + 4;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { face: null, avatar: null, avatarImage: null, ring: null, halo: null, haloDisc: null, guildIcon: null, guildIconAsset: null, avatarShadow: null, titleRow: null, title: null, soundboardEmoji: null, soundboardEmojiText: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -79,7 +79,7 @@ let closure_22 = noop.memo(function DockSpeakingRing(speaking) {
   const tmp3 = closure_19();
   const token = require("useToken").useToken(ICON_VOICE_SPEAKING);
   let obj = require("useToken");
-  const sharedValue = require("module_1660").useSharedValue(0);
+  const sharedValue = require("module_1661").useSharedValue(0);
   items = [sharedValue, speaking];
   const effect = noop.useEffect(() => {
     let num = 0;
@@ -88,7 +88,7 @@ let closure_22 = noop.memo(function DockSpeakingRing(speaking) {
     }
     const result = _undefined2.set(spring_spring.withSpring(num, { mass: 0.3, damping: 16, stiffness: 400 }));
   }, items);
-  const obj2 = require("module_1660");
+  const obj2 = require("module_1661");
   const items1 = [closure_21, sharedValue, DOCK_TILE_SIZE, closure_18];
   _require = undefined;
   importDefault = undefined;
@@ -110,11 +110,11 @@ let closure_22 = noop.memo(function DockSpeakingRing(speaking) {
   VoicePanelDockStatusViewsTsx2.__closure = items2;
   VoicePanelDockStatusViewsTsx2.__workletHash = 15493241536198;
   VoicePanelDockStatusViewsTsx2.__initData = tmp8;
-  const animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelDockStatusViewsTsx2);
+  const animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelDockStatusViewsTsx2);
   const obj4 = { style: null, pointerEvents: "none" };
   const items3 = [tmp3.ring, { borderColor: token }, animatedStyle];
   obj4.style = items3;
-  return closure_16(_modDef1660.View, obj4);
+  return closure_16(_modDef1661.View, obj4);
 });
 let closure_23 = { code: "(function VoicePanelDockStatusViewsTsx3(){let[progress,RING_BOX,HALO_SPEAKING_SIZE]=this.__closure;const value=progress.get();const startScale=RING_BOX/HALO_SPEAKING_SIZE;return{opacity:0.15*Math.min(value*2,1),transform:[{scale:startScale+(1-startScale)*value}]};})" };
 let closure_24 = noop.memo(function DockSpeakerHalo(isSpeaking) {
@@ -129,7 +129,7 @@ let closure_24 = noop.memo(function DockSpeakerHalo(isSpeaking) {
   let obj = require("useToken");
   const voicePanelDockSpeakerLevelProps = require("useVoicePanelDockLevelProps").useVoicePanelDockSpeakerLevelProps();
   const obj2 = require("useVoicePanelDockLevelProps");
-  const sharedValue = require("module_1660").useSharedValue(0);
+  const sharedValue = require("module_1661").useSharedValue(0);
   items = [sharedValue, isSpeaking];
   const effect = noop.useEffect(() => {
     let num = 0;
@@ -138,7 +138,7 @@ let closure_24 = noop.memo(function DockSpeakerHalo(isSpeaking) {
     }
     const result = _undefined2.set(spring_spring.withSpring(num, { mass: 0.3, damping: 16, stiffness: 400 }));
   }, items);
-  const obj3 = require("module_1660");
+  const obj3 = require("module_1661");
   const items1 = [closure_23, sharedValue, closure_18, 42];
   _require = undefined;
   importDefault = undefined;
@@ -160,12 +160,12 @@ let closure_24 = noop.memo(function DockSpeakerHalo(isSpeaking) {
   VoicePanelDockStatusViewsTsx3.__closure = items2;
   VoicePanelDockStatusViewsTsx3.__workletHash = 4795763946999;
   VoicePanelDockStatusViewsTsx3.__initData = tmp9;
-  const animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelDockStatusViewsTsx3);
+  const animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelDockStatusViewsTsx3);
   const obj5 = { style: null, pointerEvents: "none", children: null };
   const items3 = [tmp3.halo, animatedStyle];
   obj5.style = items3;
   const obj6 = { style: StyleSheet.absoluteFill, userId: isSpeaking.userId };
-  const obj4 = require("module_1660");
+  const obj4 = require("module_1661");
   const merged = Object.assign(voicePanelDockSpeakerLevelProps);
   obj6.minScale = 0.84;
   obj6.maxScale = 1;
@@ -174,7 +174,7 @@ let closure_24 = noop.memo(function DockSpeakerHalo(isSpeaking) {
   obj7.style = items4;
   obj6.children = closure_16(View, obj7);
   obj5.children = closure_16(LiveVoiceLevelViewDefault, obj6);
-  return closure_16(_modDef1660.View, obj5);
+  return closure_16(_modDef1661.View, obj5);
 });
 let closure_25 = { code: "(function VoicePanelDockStatusViewsTsx4(){let[interpolate,dim,dimmedOpacity]=this.__closure;return{opacity:interpolate(dim.get(),[0,1],[1,dimmedOpacity])};})" };
 size = fn(2);
@@ -185,11 +185,11 @@ export function DockChannelIcon(streaming) {
   let channelId;
   let guildId;
   const tmp = closure_19();
-  const tmp4Result = guildId(18933)(channelId(575).Shadow.SHADOW_MEDIUM);
-  const context = noop.useContext(guildId(11768));
+  const tmp4Result = guildId(15981)(channelId(575).Shadow.SHADOW_MEDIUM);
+  const context = noop.useContext(guildId(11778));
   channelId = context.channelId;
   guildId = context.guildId;
-  const tmp4 = guildId(18933);
+  const tmp4 = guildId(15981);
   items = [GuildStore];
   const items1 = [guildId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
@@ -223,13 +223,13 @@ export function DockChannelIcon(streaming) {
     obj3.style = items4;
     const obj5 = { streaming, children: null };
     const obj6 = { guild: stateFromStores, size: null, style: null };
-    const tmp2Result = tmp2(18934);
-    obj6.size = tmp5(6778).GuildIconSizes.SMALL_32;
+    const tmp2Result = tmp2(18972);
+    obj6.size = tmp5(6793).GuildIconSizes.SMALL_32;
     obj6.style = tmp.guildIconAsset;
-    obj5.children = closure_16(tmp2(6778), obj6);
+    obj5.children = closure_16(tmp2(6793), obj6);
     obj3.children = closure_16(tmp2Result, obj5);
     let tmp13 = closure_16(View, obj3);
-    const tmp2Result3 = tmp2(6778);
+    const tmp2Result3 = tmp2(6793);
   } else {
     tmp13 = null;
     if (null != stateFromStores1) {
@@ -241,9 +241,9 @@ export function DockChannelIcon(streaming) {
       const obj9 = { streaming, children: null };
       const obj10 = { user: stateFromStores1, guildId: "t", size: tmp5(1189).AvatarSizes.REFRESH_MEDIUM_32 };
       obj9.children = closure_16(tmp5(1189).Avatar, obj10);
-      obj7.children = closure_16(tmp2(18934), obj9);
+      obj7.children = closure_16(tmp2(18972), obj9);
       tmp13 = closure_16(View, obj7);
-      const tmp2Result4 = tmp2(18934);
+      const tmp2Result4 = tmp2(18972);
     }
   }
   return tmp13;
@@ -275,12 +275,12 @@ export function DockChannelTitle() {
     return channelName;
   }, items3);
   if (stateFromStores) {
-    let VoiceNormalIcon = tmp4(6893).VoiceLockIcon;
+    let VoiceNormalIcon = tmp4(6908).VoiceLockIcon;
   } else {
-    VoiceNormalIcon = tmp4(6896).VoiceNormalIcon;
+    VoiceNormalIcon = tmp4(6911).VoiceNormalIcon;
   }
   const obj2 = channelId(504);
-  const items4 = [closure_16(VoiceNormalIcon, { size: "sm", color: nativeDefault.colors.ICON_DEFAULT }), closure_16(channelId(5831).Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.title, children: stateFromStores1 })];
+  const items4 = [closure_16(VoiceNormalIcon, { size: "sm", color: nativeDefault.colors.ICON_DEFAULT }), closure_16(channelId(5846).Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.title, children: stateFromStores1 })];
   obj3.children = items4;
   return closure_17(View, obj3);
 }
@@ -322,7 +322,7 @@ export function DockUserTitle(userId) {
     soundId = null;
   }
   const obj4 = require("initialize");
-  sharedValue = require("module_1660").useSharedValue(1);
+  sharedValue = require("module_1661").useSharedValue(1);
   noop = obj.useRef(true);
   const items4 = [sharedValue, soundId];
   const effect = obj.useEffect(() => {
@@ -333,7 +333,7 @@ export function DockUserTitle(userId) {
       const result1 = sharedValue.set(timing_timing.withTiming(1, gesture));
     }
   }, items4);
-  const tmp5Result = require("module_1660");
+  const tmp5Result = require("module_1661");
   const items5 = [AccessibilityStore];
   const stateFromStores2 = require("initialize").useStateFromStores(items5, () => useReducedMotion.useReducedMotion);
   const tmp5Result3 = require("initialize");
@@ -360,7 +360,7 @@ export function DockUserTitle(userId) {
   VoicePanelDockStatusViewsTsx1.__workletHash = 6072831087442;
   VoicePanelDockStatusViewsTsx1.__initData = tmp15;
   let str = "text-default";
-  const animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelDockStatusViewsTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelDockStatusViewsTsx1);
   if (null == stateFromStores1) {
     str = "text-default";
     if (userId.dimmed) {
@@ -399,7 +399,7 @@ export function DockUserTitle(userId) {
   obj8.children = name;
   items9[1] = closure_16(require("Text/Text").Text, obj8);
   obj6.children = items9;
-  return closure_17(require("module_1660").View, obj6);
+  return closure_17(require("module_1661").View, obj6);
 }
 export function DockFace(userId) {
   userId = userId.userId;
@@ -441,7 +441,7 @@ export function DockFace(userId) {
   if (dimmed) {
     num = 1;
   }
-  sharedValue = require("module_1660").useSharedValue(num);
+  sharedValue = require("module_1661").useSharedValue(num);
   const items5 = [sharedValue, dimmed];
   const effect = obj.useEffect(() => {
     let num = 0;
@@ -450,8 +450,8 @@ export function DockFace(userId) {
     }
     const result = sharedValue.set(timing_timing.withTiming(num, gesture));
   }, items5);
-  const tmp5Result = require("module_1660");
-  const items6 = [closure_25, require("module_1660").interpolate, sharedValue, 0.5];
+  const tmp5Result = require("module_1661");
+  const items6 = [closure_25, require("module_1661").interpolate, sharedValue, 0.5];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -469,7 +469,7 @@ export function DockFace(userId) {
   VoicePanelDockStatusViewsTsx4.__closure = items7;
   VoicePanelDockStatusViewsTsx4.__workletHash = 4994476425561;
   VoicePanelDockStatusViewsTsx4.__initData = tmp13;
-  const animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelDockStatusViewsTsx4);
+  const animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelDockStatusViewsTsx4);
   const obj4 = { style: null, pointerEvents: "none", children: null };
   const items8 = [tmp.face, animatedStyle];
   obj4.style = items8;
@@ -488,10 +488,10 @@ export function DockFace(userId) {
   if (null != memo) {
     const obj7 = { style: tmp.avatar, children: null };
     const obj8 = { style: tmp.avatarImage, source: memo };
-    obj7.children = closure_16(tmp2(6027), obj8);
+    obj7.children = closure_16(tmp2(6042), obj8);
     tmp24 = closure_16(View, obj7);
   }
   items9[2] = tmp24;
   obj4.children = items9;
-  return closure_17(_modDef1660.View, obj4);
+  return closure_17(_modDef1661.View, obj4);
 }

@@ -1,10 +1,10 @@
-// === Module 11732: speakOnStage ===
+// === Module 11742: speakOnStage ===
 
-// Module 11732 (speakOnStage)
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6153 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8081 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
+// Module 11742 (speakOnStage)
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5983 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6168 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8097 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8120 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/stage_channels/native/speakOnStage.tsx");

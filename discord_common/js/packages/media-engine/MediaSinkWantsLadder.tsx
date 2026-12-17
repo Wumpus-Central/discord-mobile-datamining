@@ -1,7 +1,7 @@
-// === Module 5556: MediaSinkWantsLadder ===
+// === Module 5562: MediaSinkWantsLadder ===
 
-// Module 5556 (MediaSinkWantsLadder)
-import Constants from "Constants" /* 5520 */;
+// Module 5562 (MediaSinkWantsLadder)
+import Constants from "Constants" /* 5526 */;
 import size from "module_2" /* 2 */;
 
 ({ defaultVideoQualityOptions: closure_0, VIDEO_QUALITY_FRAMERATE: closure_1, VIDEO_QUALITY_FRAMERATE_MUTED_2: c2, VIDEO_QUALITY_FRAMERATE_MUTED: c3 } = Constants);

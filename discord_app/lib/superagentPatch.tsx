@@ -1,13 +1,13 @@
-// === Module 20427: superagentPatch ===
+// === Module 20456: superagentPatch ===
 
-// Module 20427 (superagentPatch)
+// Module 20456 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _createForOfIteratorHelperDefault from "_createForOfIteratorHelper" /* 1289 */;
-import getTimeZoneDefault from "getTimeZone" /* 20430 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 20433 */;
+import getTimeZoneDefault from "getTimeZone" /* 20459 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 20462 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5729 */;
+import ExperimentStore from "ExperimentStore" /* 5744 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 function isAnalyticsEndpoint(pathname) {
@@ -22,9 +22,9 @@ function isAnalyticsEndpoint(pathname) {
 const AbortCodes = fn(1071).AbortCodes;
 let closure_6 = ["https://cdn.discordapp.com/bad-domains/updated_hashes.json", "https://cdn.discordapp.com/bad-domains/hashes.json"];
 _createForOfIteratorHelperDefault.parse[""] = JSON.parse;
-const idGenerator = new fn(20428).IdGenerator();
+const idGenerator = new fn(20457).IdGenerator();
 const re8 = /\/api(\/v\d+)?\/science/;
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1455);
 let obj2 = { name: "2026-07-reject-with-error-kill-switch", kind: "user", defaultConfig: { migrationKilled: false }, variations: null };
 let obj3 = { 1: null };
 obj3[1] = { migrationKilled: true };
@@ -54,7 +54,7 @@ HTTPUtils.setRequestPatch({
   prepareRequest(promise) {
     const _default = promise(502).default;
     const _default2 = promise(1364).default;
-    const _default3 = promise(1390).default;
+    const _default3 = promise(1391).default;
     importDefault = performance.now();
     if ("/" === promise.url[0]) {
       promise.url = tmp(1288).getAPIBaseURL() + promise.url;
@@ -66,7 +66,7 @@ HTTPUtils.setRequestPatch({
         const result = promise.set("Authorization", _default.getToken());
       }
       const tmpResult = tmp(1288);
-      const result1 = tmp(20429).updateDynamicSuperProperties();
+      const result1 = tmp(20458).updateDynamicSuperProperties();
       const superPropertiesBase64 = _default4.getSuperPropertiesBase64();
       if (null != superPropertiesBase64) {
         const result2 = promise.set("X-Super-Properties", superPropertiesBase64);
@@ -113,7 +113,7 @@ HTTPUtils.setRequestPatch({
             return reduced.join(",");
           })(items));
         }
-        const result6 = promise.set("X-Discord-Locale", promise(2197).default.locale);
+        const result6 = promise.set("X-Discord-Locale", promise(2198).default.locale);
         const tmp20 = getTimeZoneDefault();
         if (null != tmp20) {
           const result7 = promise.set("X-Discord-Timezone", tmp20);
@@ -134,13 +134,13 @@ HTTPUtils.setRequestPatch({
         if (tmp26) {
           const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
         }
-        const trafficContextHeaderValue = tmp(20431).getTrafficContextHeaderValue();
+        const trafficContextHeaderValue = tmp(20460).getTrafficContextHeaderValue();
         let tmp29 = null != trafficContextHeaderValue;
         if (tmp29) {
           tmp29 = "" !== trafficContextHeaderValue;
         }
         if (tmp29) {
-          const result10 = promise.set(tmp(20431).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+          const result10 = promise.set(tmp(20460).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
         }
         if (_default2.isTracingRequests) {
           const currentUser = _default3.getCurrentUser();
@@ -172,10 +172,10 @@ HTTPUtils.setRequestPatch({
           } catch (err) {
           }
         }
-        const tmpResult4 = tmp(20431);
+        const tmpResult4 = tmp(20460);
       }
       promise.unset("X-Installation-ID");
-      const tmpResult3 = tmp(20429);
+      const tmpResult3 = tmp(20458);
     }
     importAll = (function shouldTrackHttpRequest(url) {
       return !isAnalyticsEndpoint(url);
@@ -277,7 +277,7 @@ HTTPUtils.setRequestPatch({
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        items = [statusCode(2126)(20436, dependencyMap.paths), statusCode(2126)(6065, dependencyMap.paths)];
+        items = [statusCode(2127)(20465, dependencyMap.paths), statusCode(2127)(6080, dependencyMap.paths)];
         const allPromises = Promise.all(items);
         const nextPromise = Promise.all(items).then((result) => {
           const iter = result[Symbol.iterator]();
@@ -376,12 +376,12 @@ HTTPUtils.setRequestPatch({
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = statusCode(2126)(17964, dependencyMap.paths);
-          statusCode(2126)(17964, dependencyMap.paths).then((openMFAModal) => {
+          const promise4 = statusCode(2127)(18000, dependencyMap.paths);
+          statusCode(2127)(18000, dependencyMap.paths).then((openMFAModal) => {
             openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
           }).catch(interceptCancel);
           flag = true;
-          const nextPromise2 = statusCode(2126)(17964, dependencyMap.paths).then((openMFAModal) => {
+          const nextPromise2 = statusCode(2127)(18000, dependencyMap.paths).then((openMFAModal) => {
             openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
           });
         }
@@ -393,11 +393,11 @@ HTTPUtils.setRequestPatch({
       code1 = body4.code;
     }
     if (obj.isLimitedAccessErrorCode(statusCode.statusCode, code1)) {
-      tmp7(2126)(6707, dependencyMap.paths).then((result) => {
+      tmp7(2127)(6722, dependencyMap.paths).then((result) => {
         result.default();
       });
       flag = false;
-      const promise3 = tmp7(2126)(6707, dependencyMap.paths);
+      const promise3 = tmp7(2127)(6722, dependencyMap.paths);
     } else {
       const body5 = statusCode.body;
       let code2;
@@ -405,7 +405,7 @@ HTTPUtils.setRequestPatch({
         code2 = body5.code;
       }
       if (tmp7Result.isLimitedAccessErrorCode(statusCode.statusCode, code2)) {
-        tmp7(2126)(5895, dependencyMap.paths).then((result) => {
+        tmp7(2127)(5911, dependencyMap.paths).then((result) => {
           const body = statusCode.body;
           let guild_id;
           if (body != null) {
@@ -414,7 +414,7 @@ HTTPUtils.setRequestPatch({
           result.default(guild_id);
         });
         flag = false;
-        const promise2 = tmp7(2126)(5895, dependencyMap.paths);
+        const promise2 = tmp7(2127)(5911, dependencyMap.paths);
       } else {
         if (403 === statusCode.statusCode) {
           const body6 = statusCode.body;
@@ -423,11 +423,11 @@ HTTPUtils.setRequestPatch({
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            tmp7(2126)(20448, dependencyMap.paths).then((openRestrictedHoursModal) => {
+            tmp7(2127)(20477, dependencyMap.paths).then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
             flag = false;
-            const promise = tmp7(2126)(20448, dependencyMap.paths);
+            const promise = tmp7(2127)(20477, dependencyMap.paths);
           }
         }
         flag = 400 === statusCode.statusCode;
@@ -444,9 +444,9 @@ HTTPUtils.setRequestPatch({
           flag = false;
         }
       }
-      tmp7Result = tmp7(20447);
+      tmp7Result = tmp7(20476);
     }
-    obj = statusCode(8095);
+    obj = statusCode(8111);
   }
 });
 HTTPUtils = fn(1288);
@@ -461,7 +461,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -484,10 +484,10 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
           } else {
             dependencyMap = 1;
             c4 = 1;
-            const obj4 = { value: tmp2(1483).awaitOnline(), done: false };
+            const obj4 = { value: tmp2(1484).awaitOnline(), done: false };
             return obj4;
           }
-          obj8 = tmp2(1483);
+          obj8 = tmp2(1484);
         }
       } else if (arg0 === 1) {
         c4 = 3;

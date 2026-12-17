@@ -1,11 +1,11 @@
-// === Module 18286: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting ===
+// === Module 18325: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting ===
 
-// Module 18286 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
+// Module 18325 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
 import util from "util" /* 1114 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8748 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16982 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16986 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8758 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17018 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17022 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
 
 require = fn;
 function useGoreContentNonFriendsDmSettingValue() {
@@ -24,7 +24,7 @@ function useGoreContentNonFriendsDmSettingValue() {
 function onGoreContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    const obj = selectedTeenId(16986);
+    const obj = selectedTeenId(17022);
     const obj3 = { title: null, subtitle: null, handlePress: null, currentValue: null, excluded: null };
     const intl = selectedTeenId(1114).intl;
     obj3.title = intl.string(selectedTeenId(1114).t["16/3Bi"]);
@@ -36,17 +36,17 @@ function onGoreContentNonFriendsDmOnPress() {
     obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
     items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
-    const result = selectedTeenId(16992).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(16992);
+    const result = selectedTeenId(17028).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(17028);
   }
 }
-const SettingBuilders = fn(11962);
+const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;
     return intl.string(util.t["Yh+HX1"]);
   },
-  parent: fn(8561).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
+  parent: fn(8571).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
   useTrailing: useGoreContentNonFriendsDmSettingValue,
   onPress: onGoreContentNonFriendsDmOnPress,
   unsearchable: true

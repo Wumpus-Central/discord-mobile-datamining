@@ -1,25 +1,25 @@
-// === Module 20032: RestrictedMessagePreviewActions ===
+// === Module 20063: RestrictedMessagePreviewActions ===
 
-// Module 20032 (RestrictedMessagePreviewActions)
+// Module 20063 (RestrictedMessagePreviewActions)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import ReportModals from "ReportModals" /* 8395 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10705 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13742 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
+import ReportModals from "ReportModals" /* 8405 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10715 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13808 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 
 require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_6, RelationshipTypes: metroImportDefault } = Constants);
-let closure_8 = fn(11842).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_8 = fn(11852).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { gap: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_12 }, buttonRow: null };
 let obj3 = { gap: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_12 };
 obj2.buttonRow = { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_8 };
@@ -65,7 +65,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   }, items5);
   const items7 = [user.id];
   const callback4 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11843, dependencyMap.paths), closure_8, { userId: user.id, channelId: channel.id });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11853, dependencyMap.paths), closure_8, { userId: user.id, channelId: channel.id });
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = noop.useCallback(() => {

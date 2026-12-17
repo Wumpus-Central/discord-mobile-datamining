@@ -1,20 +1,20 @@
-// === Module 12567: MentionableSelectOptionParts ===
+// === Module 12631: MentionableSelectOptionParts ===
 
-// Module 12567 (MentionableSelectOptionParts)
+// Module 12631 (MentionableSelectOptionParts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6251 */;
-import RoleIconUtils from "RoleIconUtils" /* 7770 */;
-import RoleIconDefault from "RoleIcon" /* 7787 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9314 */;
-import DiscordTagDefault from "DiscordTag" /* 9379 */;
-import UserIcon from "UserIcon" /* 12568 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6266 */;
+import RoleIconUtils from "RoleIconUtils" /* 7785 */;
+import RoleIconDefault from "RoleIcon" /* 7802 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9324 */;
+import DiscordTagDefault from "DiscordTag" /* 9389 */;
+import UserIcon from "UserIcon" /* 12632 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import PresenceStore from "PresenceStore" /* 5692 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import PresenceStore from "PresenceStore" /* 5707 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function UserOptionTag(user) {
@@ -33,7 +33,7 @@ const Constants = fn(1071);
 ({ Fonts, DEFAULT_ROLE_COLOR_HEX: metroImportDefault } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { name: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, fontFamily: Fonts.PRIMARY_MEDIUM, fontSize: 12, lineHeight: 16 }, discriminator: null, roleCountContainer: null, roleCountText: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, fontFamily: Fonts.PRIMARY_MEDIUM, fontSize: 12, lineHeight: 16 };
 obj2.discriminator = { color: nativeDefault.colors.TEXT_MUTED, fontFamily: Fonts.PRIMARY_MEDIUM, fontSize: 12 };

@@ -1,24 +1,24 @@
-// === Module 17023: UseDataToCustomizeDiscordSetting ===
+// === Module 17059: UseDataToCustomizeDiscordSetting ===
 
-// Module 17023 (UseDataToCustomizeDiscordSetting)
+// Module 17059 (UseDataToCustomizeDiscordSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import common_AlertDefault from "common/Alert" /* 5863 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16982 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 17021 */;
-import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17022 */;
-import ConsentStore from "ConsentStore" /* 5981 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import common_AlertDefault from "common/Alert" /* 5878 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17018 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 17057 */;
+import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17058 */;
+import ConsentStore from "ConsentStore" /* 5997 */;
 
 require = fn;
 const Consents = fn(1071).Consents;
-const SettingBuilders = fn(11962);
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.MNKzyg);
   },
-  parent: fn(8561).MobileUserSettings.DATA_AND_PRIVACY,
+  parent: fn(8571).MobileUserSettings.DATA_AND_PRIVACY,
   useValue: function useDataToCustomizeDiscordSettingValue() {
     items = [ConsentStore];
     return initialize.useStateFromStores(items, () => ConsentStore.hasConsented(constants.PERSONALIZATION));

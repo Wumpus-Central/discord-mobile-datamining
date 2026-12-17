@@ -1,22 +1,22 @@
-// === Module 19717: SearchBarActivityIcon ===
+// === Module 19748: SearchBarActivityIcon ===
 
-// Module 19717 (SearchBarActivityIcon)
+// Module 19748 (SearchBarActivityIcon)
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import SearchUtils from "SearchUtils" /* 12038 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import SearchUtils from "SearchUtils" /* 12049 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8382 */;
-import SearchQueryStore from "SearchQueryStore" /* 12045 */;
+import SearchMessageStore from "SearchMessageStore" /* 8392 */;
+import SearchQueryStore from "SearchQueryStore" /* 12056 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-let closure_7 = fn(9190).SEARCH_MESSAGE_TAB_SENTINEL;
+let closure_7 = fn(9200).SEARCH_MESSAGE_TAB_SENTINEL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { spinnerColor: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT }, spinner: { width: 18, height: 18, alignItems: "center", justifyContent: "center", position: "absolute" }, icon: { marginLeft: 12, marginRight: 4 } };
 let closure_11 = createStyles.createStyles(obj);
 let obj4 = { START: 0, [0]: "START", END: 1, [1]: "END" };
@@ -48,7 +48,7 @@ export default noop.memo(function SearchBarActivityIcon(searchContext) {
     return tmp3;
   }, items1);
   let obj = require("useStateFromStores");
-  const sharedValue = require("module_1660").useSharedValue(obj4.START);
+  const sharedValue = require("module_1661").useSharedValue(obj4.START);
   const items2 = [stateFromStores, sharedValue];
   const effect = noop.useEffect(() => {
     const withTiming = timing_timing.withTiming;
@@ -58,8 +58,8 @@ export default noop.memo(function SearchBarActivityIcon(searchContext) {
       const result1 = set(withTiming(obj4.START));
     }
   }, items2);
-  const obj2 = require("module_1660");
-  const items3 = [closure_14, require("module_1660").interpolate, sharedValue, items];
+  const obj2 = require("module_1661");
+  const items3 = [closure_14, require("module_1661").interpolate, sharedValue, items];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -74,10 +74,10 @@ export default noop.memo(function SearchBarActivityIcon(searchContext) {
   SearchBarActivityIconTsx1.__closure = items4;
   SearchBarActivityIconTsx1.__workletHash = 14380742529421;
   SearchBarActivityIconTsx1.__initData = tmp8;
-  const animatedStyle = require("module_1660").useAnimatedStyle(SearchBarActivityIconTsx1);
-  const obj3 = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(SearchBarActivityIconTsx1);
+  const obj3 = require("module_1661");
   const tmp7 = items;
-  const items5 = [closure_15, require("module_1660").interpolate, sharedValue, tmp7];
+  const items5 = [closure_15, require("module_1661").interpolate, sharedValue, tmp7];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -92,17 +92,17 @@ export default noop.memo(function SearchBarActivityIcon(searchContext) {
   SearchBarActivityIconTsx2.__closure = items6;
   SearchBarActivityIconTsx2.__workletHash = 4711746497812;
   SearchBarActivityIconTsx2.__initData = tmp13;
-  const animatedStyle1 = require("module_1660").useAnimatedStyle(SearchBarActivityIconTsx2);
+  const animatedStyle1 = require("module_1661").useAnimatedStyle(SearchBarActivityIconTsx2);
   obj4 = { style: animatedStyle, children: null };
   const obj5 = { color: tmp.spinnerColor.color, style: null };
   const items7 = [, ];
   ({ icon: arr8[0], spinner: arr8[1] } = tmp);
   obj5.style = items7;
   obj4.children = closure_8(ActivityIndicator, obj5);
-  const items8 = [closure_8(_modDef1660.View, obj4), ];
+  const items8 = [closure_8(_modDef1661.View, obj4), ];
   const obj6 = { style: animatedStyle1, children: null };
   const obj7 = { style: tmp.icon, size: null, color: "interactive-text-default" };
-  const tmp2Result = require("module_1660");
+  const tmp2Result = require("module_1661");
   let str = "xs";
   if (tmp2Result2.isAndroid()) {
     str = "sm";
@@ -110,7 +110,7 @@ export default noop.memo(function SearchBarActivityIcon(searchContext) {
   const obj8 = { children: null };
   obj7.size = str;
   obj6.children = closure_8(require("MagnifyingGlassIcon").MagnifyingGlassIcon, obj7);
-  items8[1] = closure_8(_modDef1660.View, obj6);
+  items8[1] = closure_8(_modDef1661.View, obj6);
   obj8.children = items8;
   return closure_10(closure_9, obj8);
 });

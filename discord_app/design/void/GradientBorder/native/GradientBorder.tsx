@@ -1,9 +1,9 @@
-// === Module 16210: GradientBorder ===
+// === Module 16249: GradientBorder ===
 
-// Module 16210 (GradientBorder)
+// Module 16249 (GradientBorder)
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import _mod6084 from "module_6084" /* 6084 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import _mod6099 from "module_6099" /* 6099 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

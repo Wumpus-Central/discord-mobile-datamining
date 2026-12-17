@@ -1,15 +1,15 @@
-// === Module 15799: GuildOfficialMessagesStore ===
+// === Module 15837: GuildOfficialMessagesStore ===
 
-// Module 15799 (GuildOfficialMessagesStore)
+// Module 15837 (GuildOfficialMessagesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function updateGuildState(guildId, fn) {

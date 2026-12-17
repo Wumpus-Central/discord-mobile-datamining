@@ -1,6 +1,6 @@
-// === Module 17180: LocalSvg ===
+// === Module 17216: LocalSvg ===
 
-// Module 17180 (LocalSvg)
+// Module 17216 (LocalSvg)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -29,7 +29,7 @@ export default function LocalSvg(asset) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ export default function LocalSvg(asset) {
               tmp5(closure_128_0);
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           c3 = tmp;
@@ -87,5 +87,5 @@ export default function LocalSvg(asset) {
     };
   }, items);
   const merged1 = Object.assign(merged);
-  return jsx(asset(8181).SvgXml, { xml: tmp2[0] });
+  return jsx(asset(8189).SvgXml, { xml: tmp2[0] });
 };

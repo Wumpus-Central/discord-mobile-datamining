@@ -1,18 +1,18 @@
-// === Module 8389: ThreadUtils ===
+// === Module 8399: ThreadUtils ===
 
-// Module 8389 (ThreadUtils)
+// Module 8399 (ThreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8367 */;
-import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8390 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7701 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8377 */;
+import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8400 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
 
 const require = globalThis.__r;
 
@@ -127,8 +127,8 @@ export function useLastMessageTimestamp(thread) {
   }
   let valueOfResult = null;
   if (null != createTimestamp) {
-    valueOfResult = _modDef2176(createTimestamp).valueOf();
-    const obj3 = _modDef2176(createTimestamp);
+    valueOfResult = _modDef2177(createTimestamp).valueOf();
+    const obj3 = _modDef2177(createTimestamp);
   }
   if (extractTimestampResult == null) {
     extractTimestampResult = valueOfResult;

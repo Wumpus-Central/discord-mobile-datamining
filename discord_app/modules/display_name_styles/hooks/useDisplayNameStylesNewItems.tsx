@@ -1,13 +1,13 @@
-// === Module 17618: useDisplayNameStylesNewItems ===
+// === Module 17654: useDisplayNameStylesNewItems ===
 
-// Module 17618 (useDisplayNameStylesNewItems)
+// Module 17654 (useDisplayNameStylesNewItems)
 import noop from "module_19" /* 19 */;
-import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16798 */;
+import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16834 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const DisplayNameStylesConstants = fn(1399);
+const DisplayNameStylesConstants = fn(1400);
 ({ FLYWHEEL_EFFECTS: closure_4, FLYWHEEL_FONTS: hasOwnProperty } = DisplayNameStylesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesNewItems.tsx");

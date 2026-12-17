@@ -1,6 +1,6 @@
-// === Module 5168: ChannelConstants ===
+// === Module 5173: ChannelConstants ===
 
-// Module 5168 (ChannelConstants)
+// Module 5173 (ChannelConstants)
 import size from "module_2" /* 2 */;
 
 const StaticChannelRoute = { CONJURE: "conjuring", CONJURE_PROJECT: "conjure", ROLE_SUBSCRIPTIONS: "role-subscriptions", SERVER_MONETIZATION_ONBOARDING: "server-monetization-onboarding", GAME_SHOP: "game-shop", GUILD_SHOP: "shop", MEMBER_APPLICATIONS: "member-applications", GUILD_HOME: "@home", CHANNEL_BROWSER: "channel-browser", GUILD_ONBOARDING: "onboarding", CUSTOMIZE_COMMUNITY: "customize-community", MEMBER_SAFETY: "member-safety", GUILD_BOOSTS: "boosts", GAME_SERVERS: "game-servers", REPORT_TO_MOD: "report-to-mod", GUILD_OFFICIAL_MESSAGES: "official-messages", GUILD_SPACE: "guild-space" };
@@ -27,5 +27,6 @@ export function isGuildHomeChannel(channelId) {
 export const ChannelFlags = frozen;
 export const MAX_CHANNEL_TOPIC_LENGTH = 1024;
 export const MAX_FORUM_CHANNEL_TOPIC_LENGTH = 4096;
+export const MAX_GUILD_CHANNELS = 500;
 export const StaticChannelId = obj2;
 export const StaticChannelIds = new Set(Object.values(obj2));

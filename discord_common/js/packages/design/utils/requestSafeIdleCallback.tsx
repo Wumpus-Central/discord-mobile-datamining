@@ -1,6 +1,6 @@
-// === Module 11158: requestSafeIdleCallback ===
+// === Module 11168: requestSafeIdleCallback ===
 
-// Module 11158 (requestSafeIdleCallback)
+// Module 11168 (requestSafeIdleCallback)
 import GlobalUtils from "utils/GlobalUtils" /* 1374 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 17681: EmojiUpsideDownFaceIcon ===
+// === Module 17717: EmojiUpsideDownFaceIcon ===
 
-// Module 17681 (EmojiUpsideDownFaceIcon)
+// Module 17717 (EmojiUpsideDownFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod17682 from "module_17682" /* 17682 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod17718 from "module_17718" /* 17718 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiUpsideDownFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17682, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17718, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

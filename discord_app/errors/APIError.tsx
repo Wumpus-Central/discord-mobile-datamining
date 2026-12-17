@@ -1,6 +1,6 @@
-// === Module 5985: APIError ===
+// === Module 6000: APIError ===
 
-// Module 5985 (APIError)
+// Module 6000 (APIError)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

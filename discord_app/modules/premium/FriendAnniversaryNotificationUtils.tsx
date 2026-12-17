@@ -1,10 +1,10 @@
-// === Module 17796: FriendAnniversaryNotificationUtils ===
+// === Module 17832: FriendAnniversaryNotificationUtils ===
 
-// Module 17796 (FriendAnniversaryNotificationUtils)
+// Module 17832 (FriendAnniversaryNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import NotificationConstants from "NotificationConstants" /* 5255 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import NotificationConstants from "NotificationConstants" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

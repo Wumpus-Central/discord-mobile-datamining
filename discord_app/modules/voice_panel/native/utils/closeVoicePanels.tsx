@@ -1,6 +1,6 @@
-// === Module 9993: closeVoicePanels ===
+// === Module 10003: closeVoicePanels ===
 
-// Module 9993 (closeVoicePanels)
+// Module 10003 (closeVoicePanels)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
-// === Module 9848: isLimitedChannel ===
+// === Module 9858: isLimitedChannel ===
 
-// Module 9848 (isLimitedChannel)
-import ChannelStore from "ChannelStore" /* 5162 */;
+// Module 9858 (isLimitedChannel)
+import ChannelStore from "ChannelStore" /* 5167 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
 
 const ChannelTypes = fn(1071).ChannelTypes;

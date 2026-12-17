@@ -1,7 +1,7 @@
-// === Module 15900: RequestToStreamNewEntryPointExperiment ===
+// === Module 15938: RequestToStreamNewEntryPointExperiment ===
 
-// Module 15900 (RequestToStreamNewEntryPointExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
+// Module 15938 (RequestToStreamNewEntryPointExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1456 */;
 
 const obj = { kind: "user", name: "2026-09-request-to-stream-new-entry-point", defaultConfig: { showReminderPanel: false }, variations: null };
 const obj2 = { 1: null };

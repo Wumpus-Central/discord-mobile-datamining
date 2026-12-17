@@ -1,10 +1,10 @@
-// === Module 18985: SoundboardNewIcon ===
+// === Module 19023: SoundboardNewIcon ===
 
-// Module 18985 (SoundboardNewIcon)
+// Module 19023 (SoundboardNewIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod18986 from "module_18986" /* 18986 */;
-import _mod18987 from "module_18987" /* 18987 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod19024 from "module_19024" /* 19024 */;
+import _mod19025 from "module_19025" /* 19025 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,8 +26,8 @@ export function SoundboardNewIcon(secondaryColor) {
   const merged = Object.assign(secondaryColor, Object.assign({ style: 0, color: 0, secondaryColor: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod18986, color, style }), ];
-  const obj3 = { source: _mod18987, color: ICON_BRAND, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod19024, color, style }), ];
+  const obj3 = { source: _mod19025, color: ICON_BRAND, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

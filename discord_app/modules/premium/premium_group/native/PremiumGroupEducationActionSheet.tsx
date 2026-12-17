@@ -1,16 +1,16 @@
-// === Module 14276: PremiumGroupEducationActionSheet ===
+// === Module 14311: PremiumGroupEducationActionSheet ===
 
-// Module 14276 (PremiumGroupEducationActionSheet)
+// Module 14311 (PremiumGroupEducationActionSheet)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2195 */;
-import _modDef3865 from "module_3865" /* 3865 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7044 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2196 */;
+import _modDef3868 from "module_3868" /* 3868 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7059 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;
@@ -30,7 +30,7 @@ export default function PremiumGroupEducationActionSheet(children) {
   const items1 = [timestampProducer(View, obj3), ];
   const obj6 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.helpdeskText, children: null };
   const intl = util.intl;
-  obj6.children = intl.format(_modDef3865.ah1Ecm, { helpCenterLink: HELP_CENTER_LINK });
+  obj6.children = intl.format(_modDef3868.ah1Ecm, { helpCenterLink: HELP_CENTER_LINK });
   items1[1] = hasOwnProperty(Text_Text.Text, obj6);
   obj2.children = items1;
   obj.children = timestampProducer(View, obj2);

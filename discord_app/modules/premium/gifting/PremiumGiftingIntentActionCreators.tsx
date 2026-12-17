@@ -1,18 +1,18 @@
-// === Module 10580: PremiumGiftingIntentActionCreators ===
+// === Module 10590: PremiumGiftingIntentActionCreators ===
 
-// Module 10580 (PremiumGiftingIntentActionCreators)
+// Module 10590 (PremiumGiftingIntentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MessageStore from "MessageStore" /* 6238 */;
+import MessageStore from "MessageStore" /* 6253 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GiftIntentType = fn(1392).GiftIntentType;
+const GiftIntentType = fn(1393).GiftIntentType;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);

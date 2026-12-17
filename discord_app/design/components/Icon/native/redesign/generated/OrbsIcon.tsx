@@ -1,9 +1,9 @@
-// === Module 8844: OrbsIcon ===
+// === Module 8854: OrbsIcon ===
 
-// Module 8844 (OrbsIcon)
+// Module 8854 (OrbsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod8845 from "module_8845" /* 8845 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod8855 from "module_8855" /* 8855 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function OrbsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8845, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8855, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

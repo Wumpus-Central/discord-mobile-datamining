@@ -1,11 +1,11 @@
-// === Module 13163: useDeveloperActivityShelfItems ===
+// === Module 13229: useDeveloperActivityShelfItems ===
 
-// Module 13163 (useDeveloperActivityShelfItems)
+// Module 13229 (useDeveloperActivityShelfItems)
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5506 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5512 */;
 
 const require = fn;
-let closure_4 = fn(2151).DEFAULT_EMBEDDED_ACTIVITY_CONFIG;
+let closure_4 = fn(2152).DEFAULT_EMBEDDED_ACTIVITY_CONFIG;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/useDeveloperActivityShelfItems.tsx");
 

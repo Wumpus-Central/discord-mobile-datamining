@@ -1,7 +1,7 @@
-// === Module 16660: UserProfileMobileEditingRefreshExperiment ===
+// === Module 16696: UserProfileMobileEditingRefreshExperiment ===
 
-// Module 16660 (UserProfileMobileEditingRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16696 (UserProfileMobileEditingRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-user-profile-mobile-editing-refresh", kind: "user", defaultConfig: { enabled: false, defaultSection: "content" }, variations: null };

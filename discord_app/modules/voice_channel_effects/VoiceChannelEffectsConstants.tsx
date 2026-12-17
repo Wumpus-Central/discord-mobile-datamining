@@ -1,6 +1,6 @@
-// === Module 14394: VoiceChannelEffectsConstants ===
+// === Module 14429: VoiceChannelEffectsConstants ===
 
-// Module 14394 (VoiceChannelEffectsConstants)
+// Module 14429 (VoiceChannelEffectsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_effects/VoiceChannelEffectsConstants.tsx");

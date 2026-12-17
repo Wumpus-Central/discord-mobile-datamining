@@ -1,9 +1,9 @@
-// === Module 20540: trackVoiceFeedback ===
+// === Module 20569: trackVoiceFeedback ===
 
-// Module 20540 (trackVoiceFeedback)
+// Module 20569 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 
 let closure_6 = async function _trackVoiceFeedback() {
   const settings = closure_133_5.getSettings();
@@ -60,11 +60,11 @@ let closure_6 = async function _trackVoiceFeedback() {
   obj7.audio_output_mode = closure_132_20;
   const merged = Object.assign(closure_132_21);
   closure_133_0(closure_133_1[4]).track(closure_132_0, obj7);
-  await "IconComponent";
+  await "JSON";
   closure_4 = tmp2;
   closure_132_0 = closure_0;
   ({ rating: closure_132_1, category: closure_132_2, reasonCode: closure_132_3, reasonDescription: closure_132_4, variant: closure_132_5, feedback: closure_132_6, analyticsData: closure_132_7 } = closure_1);
-  return "format";
+  return "formatToPlainString";
 };
 let closure_2 = ["output_audio_route_type"];
 const size = fn(2);

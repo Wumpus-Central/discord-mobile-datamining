@@ -1,12 +1,12 @@
-// === Module 9896: GuildVersions ===
+// === Module 9906: GuildVersions ===
 
-// Module 9896 (GuildVersions)
+// Module 9906 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 
 require = fn;
 let closure_6 = new LoggerDefault("GuildVersions");
@@ -75,7 +75,7 @@ prototype["getCommittedVersions"] = function getCommittedVersions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,10 +1,10 @@
-// === Module 5965: AgeVerificationStore ===
+// === Module 5981: AgeVerificationStore ===
 
-// Module 5965 (AgeVerificationStore)
+// Module 5981 (AgeVerificationStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function invalidateAgeVerificationMethodsV2() {

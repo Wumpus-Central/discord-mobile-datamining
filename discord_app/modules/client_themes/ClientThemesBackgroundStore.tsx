@@ -1,20 +1,20 @@
-// === Module 5334: ClientThemesBackgroundStore ===
+// === Module 5339: ClientThemesBackgroundStore ===
 
-// Module 5334 (ClientThemesBackgroundStore)
+// Module 5339 (ClientThemesBackgroundStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
-import UserUtils from "UserUtils" /* 5365 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5369 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+import UserUtils from "UserUtils" /* 5370 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5374 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function getAppliedHexagonCampaignPreset() {
@@ -175,9 +175,9 @@ function handleUserSettingsProtoStoreUpdate() {
     user = undefined;
   }
 }
-const isGuildTextChannelType = fn(5165).isGuildTextChannelType;
+const isGuildTextChannelType = fn(5170).isGuildTextChannelType;
 const dependencyMap = fn(1243).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5335).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5340).HexagonCampaignPerk;
 const SystemThemeState = fn(1197).SystemThemeState;
 let closure_15 = true;
 let c16 = false;

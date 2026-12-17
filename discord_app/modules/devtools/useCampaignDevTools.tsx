@@ -1,15 +1,15 @@
-// === Module 18015: useCampaignDevTools ===
+// === Module 18051: useCampaignDevTools ===
 
-// Module 18015 (useCampaignDevTools)
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9764 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17985 */;
+// Module 18051 (useCampaignDevTools)
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9774 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 18021 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1391 */;
-import PromotionsStore from "PromotionsStore" /* 9713 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import UserStore from "UserStore" /* 1390 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
+import PromotionsStore from "PromotionsStore" /* 9723 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function setCampaignNitro(value) {
@@ -21,7 +21,7 @@ function setCampaignNitro(value) {
   }
   const result = OverridePremiumTypeActions.updateClientPremiumTypeOverride(value, UserStore.getCurrentUser());
 }
-const prop = fn(1392).PREMIUM_TYPE_OVERRIDE_OPTIONS;
+const prop = fn(1393).PREMIUM_TYPE_OVERRIDE_OPTIONS;
 let items = [
   { id: "actual", value: "actual", label: "Use actual Nitro status" },
   ...prop.map((id) => {
@@ -48,7 +48,7 @@ let closure_13 = module_560.create((arg0) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ let closure_13 = module_560.create((arg0) => {
             closure_129_0({ campaignsLoading: false });
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp43) {
         if (tmp5 === c3) {
@@ -151,7 +151,7 @@ export default function useCampaignDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -273,7 +273,7 @@ export default function useCampaignDevTools() {
   const items1 = [closure_7];
   const stateFromStoresArray = campaigns(504).useStateFromStoresArray(items1, () => closure_7.campaignOverrideRows);
   let obj3 = campaigns(504);
-  const tmp8 = reload(18016)(stateFromStores, stateFromStoresArray);
+  const tmp8 = reload(18052)(stateFromStores, stateFromStoresArray);
   const items2 = [locale];
   stateFromStores1 = campaigns(504).useStateFromStores(items2, () => locale.locale);
   let end_date;
@@ -287,8 +287,8 @@ export default function useCampaignDevTools() {
   if (componentsLoading) {
     let items4 = [];
   } else {
-    items4 = tmp3(9764).campaignPreviewActions(tmp11, stateFromStoresArray, found);
-    const tmp3Result = tmp3(9764);
+    items4 = tmp3(9774).campaignPreviewActions(tmp11, stateFromStoresArray, found);
+    const tmp3Result = tmp3(9774);
   }
   let obj4 = campaigns(504);
   const items5 = [end_date];
@@ -333,8 +333,8 @@ export default function useCampaignDevTools() {
   obj5.previewActions = items4;
   if (!componentsLoading) {
     if (null != found) {
-      tmp3(9764).campaignDetails(found, stateFromStoresArray);
-      const tmp3Result4 = tmp3(9764);
+      tmp3(9774).campaignDetails(found, stateFromStoresArray);
+      const tmp3Result4 = tmp3(9774);
     }
     obj5.details = [];
     obj5.nitro = str;

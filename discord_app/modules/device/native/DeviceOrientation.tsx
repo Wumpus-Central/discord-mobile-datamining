@@ -1,11 +1,11 @@
-// === Module 9059: DeviceOrientation ===
+// === Module 9069: DeviceOrientation ===
 
-// Module 9059 (DeviceOrientation)
+// Module 9069 (DeviceOrientation)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import DeviceUtils from "DeviceUtils" /* 5267 */;
+import DeviceUtils from "DeviceUtils" /* 5272 */;
 import noop from "module_19" /* 19 */;
-import get_ActivityIndicator_mod from "module_9060" /* 9060 */;
+import get_ActivityIndicator_mod from "module_9070" /* 9070 */;
 
 require = fn;
 function handleOrientationChange(initialOrientation) {
@@ -268,15 +268,15 @@ const listener = AppState.addEventListener("change", function applyLockStateOnAp
       get_ActivityIndicator.ignoreAutoRotate(true);
       c10 = false;
       if ("LANDSCAPE" === orientationLock) {
-        obj4(9060).lockToLandscapeLeft();
+        obj4(9070).lockToLandscapeLeft();
         obj4 = ReactBatchUpdates;
         obj4.batchUpdates(() => {
           obj3.setState({ orientationLock: "LANDSCAPE" });
         });
-        const obj4Result = obj4(9060);
+        const obj4Result = obj4(9070);
       } else {
-        obj4(9060).lockToPortrait();
-        const obj = obj4(9060);
+        obj4(9070).lockToPortrait();
+        const obj = obj4(9070);
         ReactBatchUpdates.batchUpdates(() => {
           obj3.setState({ orientationLock: "PORTRAIT" });
         });

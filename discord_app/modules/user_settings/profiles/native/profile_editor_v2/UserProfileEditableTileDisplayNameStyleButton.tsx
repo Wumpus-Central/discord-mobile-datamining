@@ -1,6 +1,6 @@
-// === Module 16716: UserProfileEditableTileDisplayNameStyleButton ===
+// === Module 16752: UserProfileEditableTileDisplayNameStyleButton ===
 
-// Module 16716 (UserProfileEditableTileDisplayNameStyleButton)
+// Module 16752 (UserProfileEditableTileDisplayNameStyleButton)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { preview: { maxWidth: "100%", paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -19,34 +19,34 @@ const result = size.fileFinishedImporting("modules/user_settings/profiles/native
 export default function _default(disabled) {
   ({ user, guildId } = disabled);
   const tmp = closure_8();
-  const nativeStackNavigation = guildId(1507).useNativeStackNavigation();
-  const obj = guildId(1507);
-  const displayNameAfterSave = guildId(16717).useDisplayNameAfterSave(user, guildId);
-  const obj2 = guildId(16717);
-  const guildMemberOrUserPendingDisplayNameStyles = guildId(8798).useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
+  const nativeStackNavigation = guildId(1508).useNativeStackNavigation();
+  const obj = guildId(1508);
+  const displayNameAfterSave = guildId(16753).useDisplayNameAfterSave(user, guildId);
+  const obj2 = guildId(16753);
+  const guildMemberOrUserPendingDisplayNameStyles = guildId(8808).useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
   ({ userDisplayNameStyles, guildDisplayNameStyles, pendingDisplayNameStyles } = guildMemberOrUserPendingDisplayNameStyles);
-  const obj3 = guildId(8798);
-  let profilePreviewValue = guildId(8798).getProfilePreviewValue({ userValue: userDisplayNameStyles, guildValue: guildDisplayNameStyles, pendingValue: pendingDisplayNameStyles, guildId });
+  const obj3 = guildId(8808);
+  let profilePreviewValue = guildId(8808).getProfilePreviewValue({ userValue: userDisplayNameStyles, guildValue: guildDisplayNameStyles, pendingValue: pendingDisplayNameStyles, guildId });
   items = [nativeStackNavigation, guildId];
   const callback = noop.useCallback(() => {
     AnalyticsUtilsDefault.track(constants.DISPLAY_NAME_STYLES_FROM_SETTINGS);
     nativeStackNavigation.navigate(constants2.DISPLAY_NAME_STYLES, { guildId });
   }, items);
   const obj5 = { variant: "growingBar", onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
-  const obj4 = guildId(8798);
+  const obj4 = guildId(8808);
   const intl = guildId(1114).intl;
   obj5.accessibilityLabel = intl.string(guildId(1114).t.vKBV4A);
-  const tmp10 = nativeStackNavigation(16709);
-  obj5.accessibilityValue = guildId(16710).getDisplayNameStyleAccessibleValue(profilePreviewValue);
+  const tmp10 = nativeStackNavigation(16745);
+  obj5.accessibilityValue = guildId(16746).getDisplayNameStyleAccessibleValue(profilePreviewValue);
   const obj7 = { style: tmp.preview, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj8 = { userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
-  const obj6 = guildId(16710);
+  const obj6 = guildId(16746);
   if (profilePreviewValue == null) {
     profilePreviewValue = null;
   }
   obj8.pendingDisplayNameStyles = profilePreviewValue;
-  obj8.effectDisplayType = guildId(10550).EffectDisplayType.STATIC;
-  obj7.children = jsx(nativeStackNavigation(10549), { userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
+  obj8.effectDisplayType = guildId(10560).EffectDisplayType.STATIC;
+  obj7.children = jsx(nativeStackNavigation(10559), { userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
   obj5.children = <View style={tmp.preview} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">{null}</View>;
   return <tmp10 variant="growingBar" onPress={callback} disabled={disabled.disabled} accessibilityLabel={null} accessibilityValue={null}>{null}</tmp10>;
 };

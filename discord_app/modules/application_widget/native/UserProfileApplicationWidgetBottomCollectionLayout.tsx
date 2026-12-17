@@ -1,12 +1,12 @@
-// === Module 15196: UserProfileApplicationWidgetBottomCollectionLayout ===
+// === Module 15237: UserProfileApplicationWidgetBottomCollectionLayout ===
 
-// Module 15196 (UserProfileApplicationWidgetBottomCollectionLayout)
+// Module 15237 (UserProfileApplicationWidgetBottomCollectionLayout)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15145 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15188 */;
-import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15189 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15186 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15229 */;
+import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15230 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ function CollectionItem(arg0) {
   const fieldValue = resolveFieldValue(image, items);
   const singleStringOrSkeleton = resolvedValuesFromUserApplicationIdentityProfile.resolveSingleStringOrSkeleton(componentConfig, "name", resolveFieldValue);
   const tmp2Result = resolvedValuesFromUserApplicationIdentityProfile;
-  const singleStringOrSkeleton1 = resolvedValuesFromUserApplicationIdentityProfile.resolveSingleStringOrSkeleton(componentConfig, "description", resolveFieldValue);
+  const singleStringOrSkeleton1 = resolvedValuesFromUserApplicationIdentityProfile.resolveSingleStringOrSkeleton(componentConfig, "description", resolveFieldValue, false);
   const obj3 = { style: tmp.item, children: null };
   if (null != fieldValue) {
     const obj4 = { source: null, style: null, resizeMode: "contain" };
@@ -31,28 +31,31 @@ function CollectionItem(arg0) {
     obj4.source = obj5;
     obj4.style = tmp.itemImage;
     let tmp13 = React4(FastImageDefault, obj4);
-    let tmp14 = React4;
+    let tmp12 = React4;
   } else {
+    tmp12 = React4;
     const obj6 = { style: tmp.itemImage };
     tmp13 = React4(UserProfileApplicationWidgetSkeletons.ImageSkeleton, obj6);
-    tmp14 = React4;
   }
   const items1 = [tmp13, ];
   const obj7 = { style: tmp.itemContent, children: null };
   if ("value" === singleStringOrSkeleton.status) {
     const obj8 = { variant: "body-xs/medium", lineClamp: 2, style: emojiOverflowStyle, children: singleStringOrSkeleton.text };
-    let tmp14Result = tmp14(Text_Text.Text, obj8);
+    let tmp12Result = tmp12(Text_Text.Text, obj8);
   } else {
-    tmp14Result = tmp14(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
+    tmp12Result = tmp12(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
   }
-  const items2 = [tmp14Result, ];
+  const items2 = [tmp12Result, ];
   if ("value" === singleStringOrSkeleton1.status) {
     const obj9 = { variant: "footnote/medium", color: "text-subtle", lineClamp: 2, style: emojiOverflowStyle1, children: singleStringOrSkeleton1.text };
-    let tmp14Result2 = tmp14(Text_Text.Text, obj9);
+    let tmp12Result2 = tmp12(Text_Text.Text, obj9);
   } else {
-    tmp14Result2 = tmp14(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
+    tmp12Result2 = null;
+    if ("skeleton" === singleStringOrSkeleton1.status) {
+      tmp12Result2 = tmp12(UserProfileApplicationWidgetSkeletons.TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
+    }
   }
-  items2[1] = tmp14Result2;
+  items2[1] = tmp12Result2;
   obj7.children = items2;
   items1[1] = hasOwnProperty(View, obj7);
   obj3.children = items1;
@@ -61,7 +64,7 @@ function CollectionItem(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { grid: { flexDirection: "row", flexWrap: "wrap", rowGap: nativeDefault.space.PX_16, columnGap: nativeDefault.space.PX_16 }, item: null, itemImage: null, itemContent: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", rowGap: nativeDefault.space.PX_16, columnGap: nativeDefault.space.PX_16 };
 obj2.item = { width: "47%", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };

@@ -1,10 +1,10 @@
-// === Module 6131: UserTrialOfferRecord ===
+// === Module 6146: UserTrialOfferRecord ===
 
-// Module 6131 (UserTrialOfferRecord)
-import Record from "Record" /* 1410 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6132 */;
+// Module 6146 (UserTrialOfferRecord)
+import Record from "Record" /* 1411 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6147 */;
 
-let closure_1 = fn(1392).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_1 = fn(1393).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 let UserTrialOfferRecord;
 class UserTrialOfferRecord extends tmp2 {
   constructor(arg0) {

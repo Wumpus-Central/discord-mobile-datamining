@@ -1,27 +1,27 @@
-// === Module 17580: SettingsAppearanceGradientBackground ===
+// === Module 17616: SettingsAppearanceGradientBackground ===
 
-// Module 17580 (SettingsAppearanceGradientBackground)
+// Module 17616 (SettingsAppearanceGradientBackground)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import timingPresets from "timingPresets" /* 6766 */;
-import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17581 */;
-import getGradientStartPontDefault from "getGradientStartPont" /* 17582 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import timingPresets from "timingPresets" /* 6781 */;
+import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17617 */;
+import getGradientStartPontDefault from "getGradientStartPont" /* 17618 */;
 import noop from "module_19" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17550 */;
-import module_1660_mod from "module_1660" /* 1660 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17586 */;
+import module_1661_mod from "module_1661" /* 1661 */;
 
 const require = globalThis.__r;
 
 require = fn;
 let StyleSheet = fn(17).StyleSheet;
 let jsx = fn(21).jsx;
-let module_1660 = fn(1660);
-let num = module_1660.processColor("rgba(0, 0, 0, 0)");
+let module_1661 = fn(1661);
+let num = module_1661.processColor("rgba(0, 0, 0, 0)");
 if (num == null) {
   num = 0;
 }
-let module_1660 = module_1660_mod;
-let closure_7 = module_1660.createAnimatedComponent(fn(5858).LinearGradientNativeComponent);
+let module_1661 = module_1661_mod;
+let closure_7 = module_1661.createAnimatedComponent(fn(5873).LinearGradientNativeComponent);
 let obj = { colors: null, locations: [], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 0 } };
 let items = [num, num];
 obj.colors = items;
@@ -66,10 +66,10 @@ export default noop.memo(function SettingsAppearanceGradientBackground(isDimmed)
   }
   closure_129_0 = tmp8;
   const obj2 = require("SettingsAppearancePickerUtils");
-  const sharedValue = require("module_1660").useSharedValue({ themePrev: tmp8, themeCurrent: tmp8 });
+  const sharedValue = require("module_1661").useSharedValue({ themePrev: tmp8, themeCurrent: tmp8 });
   closure_129_1 = sharedValue;
-  const tmp5Result = require("module_1660");
-  const sharedValue1 = require("module_1660").useSharedValue(0);
+  const tmp5Result = require("module_1661");
+  const sharedValue1 = require("module_1661").useSharedValue(0);
   closure_129_2 = sharedValue1;
   const items1 = [tmp8, sharedValue, sharedValue1, launchWelcomeSystemTheme];
   const effect = obj.useEffect(() => {
@@ -78,16 +78,16 @@ export default noop.memo(function SettingsAppearanceGradientBackground(isDimmed)
     obj = { themePrev: _undefined.get().themeCurrent, themeCurrent };
     const result2 = _undefined2.set(timing_timing.withTiming(1, timingPresets.timingStandard));
   }, items1);
-  const tmp5Result4 = require("module_1660");
-  const sharedValue2 = require("module_1660").useSharedValue({ width: 0, height: 0 });
+  const tmp5Result4 = require("module_1661");
+  const sharedValue2 = require("module_1661").useSharedValue({ width: 0, height: 0 });
   const items2 = [sharedValue2];
   const callback = obj.useCallback((nativeEvent) => {
     nativeEvent = nativeEvent.nativeEvent;
     const size = { width: nativeEvent.layout.width, height: nativeEvent.layout.height };
     const result = _undefined5.set(size);
   }, items2);
-  const tmp5Result5 = require("module_1660");
-  const items3 = [closure_9, sharedValue2, noop, sharedValue, require("module_1660").interpolate, sharedValue1, getGradientStartPontDefault, require("module_1660").processColor, require("module_1660").interpolateColor];
+  const tmp5Result5 = require("module_1661");
+  const items3 = [closure_9, sharedValue2, noop, sharedValue, require("module_1661").interpolate, sharedValue1, getGradientStartPontDefault, require("module_1661").processColor, require("module_1661").interpolateColor];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -150,7 +150,7 @@ export default noop.memo(function SettingsAppearanceGradientBackground(isDimmed)
   SettingsAppearanceGradientBackgroundTsx1.__workletHash = 1728256022641;
   SettingsAppearanceGradientBackgroundTsx1.__initData = tmp15;
   const obj3 = { style: StyleSheet.absoluteFill, onLayout: callback };
-  const animatedProps = require("module_1660").useAnimatedProps(SettingsAppearanceGradientBackgroundTsx1);
+  const animatedProps = require("module_1661").useAnimatedProps(SettingsAppearanceGradientBackgroundTsx1);
   const merged = Object.assign(noop);
   obj3.animatedProps = animatedProps;
   return <c7 style={StyleSheet.absoluteFill} onLayout={callback} />;

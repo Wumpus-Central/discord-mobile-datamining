@@ -1,6 +1,6 @@
-// === Module 8838: MeasurementUtils ===
+// === Module 8848: MeasurementUtils ===
 
-// Module 8838 (MeasurementUtils)
+// Module 8848 (MeasurementUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function retryMeasurements() {
@@ -24,7 +24,7 @@ let closure_4 = async function _retryMeasurements(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -53,7 +53,7 @@ let closure_4 = async function _retryMeasurements(arg0) {
           closure_133_5 = undefined;
           c9 = 1;
           c10 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

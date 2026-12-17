@@ -1,6 +1,6 @@
-// === Module 18420: TabsPerformanceTracker ===
+// === Module 18459: TabsPerformanceTracker ===
 
-// Module 18420 (TabsPerformanceTracker)
+// Module 18459 (TabsPerformanceTracker)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
@@ -32,7 +32,7 @@ export function useTrackTabPerformance(GUILDS) {
         tmp3.layoutEffectTime = performance.now();
         items = [
           closure_1_7,
-          GUILDS(1713).scheduleOnRN,
+          GUILDS(1714).scheduleOnRN,
           function log() {
                 if (tmp2) {
                   const _performance = performance;
@@ -61,8 +61,8 @@ export function useTrackTabPerformance(GUILDS) {
         TabsPerformanceTrackerTsx1.__closure = items1;
         TabsPerformanceTrackerTsx1.__workletHash = 9222398850673;
         TabsPerformanceTrackerTsx1.__initData = tmp9;
-        GUILDS(1713).scheduleOnUI(TabsPerformanceTrackerTsx1);
-        const obj2 = GUILDS(1713);
+        GUILDS(1714).scheduleOnUI(TabsPerformanceTrackerTsx1);
+        const obj2 = GUILDS(1714);
       }
     }
     let obj = dependencyMap2[tmp2];
@@ -80,7 +80,7 @@ export function useTrackTabPerformance(GUILDS) {
         tmp3.effectTime = performance.now();
         items = [
           closure_1_8,
-          GUILDS(1713).scheduleOnRN,
+          GUILDS(1714).scheduleOnRN,
           function log() {
                 if (tmp2) {
                   const _performance = performance;
@@ -109,8 +109,8 @@ export function useTrackTabPerformance(GUILDS) {
         TabsPerformanceTrackerTsx2.__closure = items1;
         TabsPerformanceTrackerTsx2.__workletHash = 6249772318354;
         TabsPerformanceTrackerTsx2.__initData = tmp9;
-        GUILDS(1713).scheduleOnUI(TabsPerformanceTrackerTsx2);
-        const obj2 = GUILDS(1713);
+        GUILDS(1714).scheduleOnUI(TabsPerformanceTrackerTsx2);
+        const obj2 = GUILDS(1714);
       }
     }
     let obj = dependencyMap2[tmp2];

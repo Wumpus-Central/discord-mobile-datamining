@@ -1,8 +1,8 @@
-// === Module 5666: FrontierTuningExperiment ===
+// === Module 5672: FrontierTuningExperiment ===
 
-// Module 5666 (FrontierTuningExperiment)
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5615 */;
-import ApexExperiment from "apex/ApexExperiment" /* 1455 */;
+// Module 5672 (FrontierTuningExperiment)
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5621 */;
+import ApexExperiment from "apex/ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { maxBitrate: null, maxResolution: null, maxFPS: null, maskReportedQuality: false };

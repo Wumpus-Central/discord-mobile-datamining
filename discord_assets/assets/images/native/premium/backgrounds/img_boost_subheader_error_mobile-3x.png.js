@@ -1,6 +1,6 @@
-// === Module 10242: ? ===
+// === Module 10252: ? ===
 
-// Module 10242
+// Module 10252
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/backgrounds/img_boost_subheader_error_mobile-3x.png.js");

@@ -32,3 +32,6 @@ export const crash = LIBDISCORE_JSI.crash;
 export const generateLaunchSignature = LIBDISCORE_JSI.generateLaunchSignature;
 export const getFluxApi = LIBDISCORE_JSI.getFluxApi;
 export const isLibdiscoreInitialized = initLibdiscore.isLibdiscoreInitialized;
+export function getApexLaunchLatch() {
+  return LIBDISCORE_JSI.ApexLaunchLatch;
+}

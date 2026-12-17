@@ -1,15 +1,15 @@
-// === Module 17327: PlayableStore ===
+// === Module 17363: PlayableStore ===
 
-// Module 17327 (PlayableStore)
+// Module 17363 (PlayableStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AdCreativeType from "AdCreativeType" /* 6183 */;
-import PlayableTypes from "PlayableTypes" /* 9944 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9946 */;
-import PlayableAnalytics from "PlayableAnalytics" /* 17328 */;
-import FramesStore from "FramesStore" /* 5500 */;
-import AppStateStore from "AppStateStore" /* 2125 */;
+import AdCreativeType from "AdCreativeType" /* 6198 */;
+import PlayableTypes from "PlayableTypes" /* 9954 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9956 */;
+import PlayableAnalytics from "PlayableAnalytics" /* 17364 */;
+import FramesStore from "FramesStore" /* 5506 */;
+import AppStateStore from "AppStateStore" /* 2126 */;
 
 require = fn;
 function pauseOrResumeTimer(startedAt) {
@@ -72,11 +72,12 @@ function markPageLoaded(pauseReasons) {
   }
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FramesConstants = fn(5501);
-({ asLaunched: closure_9, makeFrameId: closure_10, MAIN_SURFACE: closure_11 } = FramesConstants);
-let c12 = 30000;
+const FramesConstants = fn(5507);
+({ asLaunched: closure_10, makeFrameId: closure_11, MAIN_SURFACE: closure_12 } = FramesConstants);
+let c13 = 30000;
 let c3 = null;
 let obj = null;
+let c5 = null;
 let set = new Set();
 const Store = initializeDefault.Store;
 class PlayableStore extends Store {
@@ -186,7 +187,7 @@ prototype["getCompletionRemainingMs"] = function getCompletionRemainingMs(playin
   let bound = null;
   if (null != playedMs) {
     const _Math = Math;
-    bound = Math.max(0, c12 - playedMs);
+    bound = Math.max(0, c13 - playedMs);
   }
   return bound;
 };
@@ -194,6 +195,7 @@ PlayableStore.displayName = "PlayableStore";
 obj = {
   LOGOUT: function handleLogout() {
     c3 = null;
+    c5 = null;
     set = new Set();
   },
   PLAYABLE_LAUNCH: function handlePlayableLaunch(playable) {
@@ -221,7 +223,7 @@ obj = {
           return false;
         } else {
           _null.frameId = frame.id;
-          const tmp14 = React6(frame);
+          const tmp14 = refs(frame);
           let iframeId;
           if (tmp14 != null) {
             iframeId = tmp14.data.iframeId;
@@ -261,108 +263,166 @@ obj = {
     if (obj != null) {
       frameId1 = obj.frameId;
     }
+    let tmp2 = null;
     if (frameId1 === frameId) {
+      tmp2 = obj;
+    }
+    let playable1;
+    if (tmp2 != null) {
+      playable1 = tmp2.playable;
+    }
+    let impressionId1;
+    if (tmp2 != null) {
+      impressionId1 = tmp2.impressionId;
+    }
+    let impressionId = impressionId1;
+    let playable = playable1;
+    if (null != _null) {
+      impressionId = impressionId1;
+      playable = playable1;
+      if (frameId === closure_1_11(_null.playable.applicationId, application_id)) {
+        playable = _null.playable;
+        impressionId = _null.impressionId;
+      }
+    }
+    if (null != playable) {
+      const obj2 = { iframeId, frameId, playableId: playable.id, impressionId, startedAt: null };
+      const _Date = Date;
+      obj2.startedAt = Date.now();
+      c5 = obj2;
+      const obj3 = { event: AnalyticEvents.AD_PLAYABLE_LOAD_STARTED, properties: null };
+      const obj4 = { load_attempt_id: iframeId };
+      obj3.properties = obj4;
+      PlayableAnalytics.trackPlayableEvent(playable.id, impressionId, obj3);
+    }
+    let frameId2;
+    if (obj != null) {
+      frameId2 = obj.frameId;
+    }
+    if (frameId2 === frameId) {
       if (obj.iframeId !== iframeId) {
         obj = {};
         const merged = Object.assign(obj);
         obj.iframeId = iframeId;
         const LOADING = PlayableTypes.PlayableTimerPauseReason.LOADING;
-        let frameId2;
+        let frameId3;
         if (obj != null) {
-          frameId2 = obj.frameId;
+          frameId3 = obj.frameId;
         }
-        if (frameId2 === frameId) {
+        if (frameId3 === frameId) {
           const pauseReasons = obj.pauseReasons;
           if (!pauseReasons.has(LOADING)) {
             const _Set = Set;
             set = new Set(obj.pauseReasons);
             set.add(LOADING);
-            const obj2 = {};
+            const obj6 = {};
             const merged1 = Object.assign(obj);
-            obj2.pauseReasons = set;
-            obj = obj2;
-            pauseOrResumeTimer(obj2);
+            obj6.pauseReasons = set;
+            obj = obj6;
+            pauseOrResumeTimer(obj6);
           }
         }
       }
       return obj.iframeId !== iframeId;
     } else {
       const frame = FramesStore.getFrame(frameId);
-      let playable;
+      let playable2;
       if (_null != null) {
-        playable = _null.playable;
+        playable2 = _null.playable;
       }
-      let tmp3 = null != playable;
-      if (tmp3) {
+      let tmp12 = null != playable2;
+      if (tmp12) {
         let applicationId;
         if (frame != null) {
           applicationId = frame.applicationId;
         }
-        tmp3 = playable.applicationId === applicationId;
+        tmp12 = playable2.applicationId === applicationId;
       }
-      if (tmp3) {
-        let frameId3;
+      if (tmp12) {
+        let frameId4;
         if (_null != null) {
-          frameId3 = _null.frameId;
+          frameId4 = _null.frameId;
         }
-        let tmp6 = frameId3 === frameId;
-        if (tmp6) {
+        let tmp15 = frameId4 === frameId;
+        if (tmp15) {
           if (_null != null) {
-            const impressionId = _null.impressionId;
+            const impressionId2 = _null.impressionId;
           }
           _null = null;
-          let frameId4;
+          let frameId5;
           if (obj != null) {
-            frameId4 = obj.frameId;
+            frameId5 = obj.frameId;
           }
-          if (frameId4 !== frameId) {
-            const obj3 = { playable, impressionId, frameId, iframeId, hasLoaded: false, playedMsBeforeRun: 0, pauseReasons: null, rewardReached: false, completionReached: false, startedAt: null };
+          if (frameId5 !== frameId) {
+            const obj7 = { playable: playable2, impressionId: impressionId2, frameId, iframeId, hasLoaded: false, playedMsBeforeRun: 0, pauseReasons: null, rewardReached: false, completionReached: false, startedAt: null };
             const _Set2 = Set;
             items = [PlayableTypes.PlayableTimerPauseReason.LOADING];
             const set1 = new Set(items);
-            obj3.pauseReasons = set1;
-            obj = obj3;
+            obj7.pauseReasons = set1;
+            obj = obj7;
             if (FramesStore.isPageLoaded(frameId, iframeId)) {
               markPageLoaded(obj);
             }
           }
-          tmp6 = flag;
+          tmp15 = flag;
         }
-        tmp3 = tmp6;
+        tmp12 = tmp15;
       }
-      return tmp3;
+      return tmp12;
     }
   },
   FRAME_PAGE_LOADED: function handleFramePageLoaded(arg0) {
     ({ frameId, iframeId } = arg0);
+    let iframeId1;
+    if (_null2 != null) {
+      iframeId1 = _null2.iframeId;
+    }
+    if (iframeId1 === iframeId) {
+      _null2 = null;
+      obj = PlayableAnalytics;
+      const obj2 = { event: AnalyticEvents.AD_PLAYABLE_LOAD_ENDED, properties: null };
+      const obj3 = { load_attempt_id: _null2.iframeId, result: PlayableTypes.PlayableLoadResult.LOADED, duration_ms: null };
+      const _Date = Date;
+      ({ playableId, impressionId } = _null2);
+      obj3.duration_ms = Date.now() - _null2.startedAt;
+      obj2.properties = obj3;
+      obj.trackPlayableEvent(playableId, impressionId, obj2);
+    }
     let frameId1;
     if (obj != null) {
       frameId1 = obj.frameId;
     }
-    let tmp2 = frameId1 === frameId;
-    if (tmp2) {
-      tmp2 = obj.iframeId === iframeId;
+    let tmp3 = frameId1 === frameId;
+    if (tmp3) {
+      tmp3 = obj.iframeId === iframeId;
     }
-    if (tmp2) {
+    if (tmp3) {
       let isPageLoadedResult = FramesStore.isPageLoaded(frameId, iframeId);
       if (isPageLoadedResult) {
         isPageLoadedResult = markPageLoaded(obj);
       }
-      tmp2 = isPageLoadedResult;
+      tmp3 = isPageLoadedResult;
     }
-    return tmp2;
+    return tmp3;
   },
-  FRAME_IFRAME_UNMOUNT: function handleFrameIframeUnmount(frameId) {
-    frameId = frameId.frameId;
+  FRAME_IFRAME_UNMOUNT: function handleFrameIframeUnmount(arg0) {
+    ({ frameId, iframeId } = arg0);
+    let iframeId1;
+    if (_null2 != null) {
+      iframeId1 = _null2.iframeId;
+    }
+    if (iframeId1 === iframeId) {
+      _null2 = null;
+    }
     let frameId1;
     if (obj != null) {
       frameId1 = obj.frameId;
     }
-    let tmp2 = frameId1 === frameId;
-    if (tmp2) {
-      tmp2 = obj.iframeId === frameId.iframeId;
+    let tmp3 = frameId1 === frameId;
+    if (tmp3) {
+      tmp3 = obj.iframeId === iframeId;
     }
-    if (tmp2) {
+    if (tmp3) {
       const LOADING = PlayableTypes.PlayableTimerPauseReason.LOADING;
       let frameId2;
       if (obj != null) {
@@ -383,31 +443,45 @@ obj = {
           flag = true;
         }
       }
-      tmp2 = flag;
+      tmp3 = flag;
     }
-    return tmp2;
+    return tmp3;
   },
   FRAME_STOP: function handleFrameStop(arg0) {
     ({ frameId, applicationId } = arg0);
+    let frameId1;
+    if (_null2 != null) {
+      frameId1 = _null2.frameId;
+    }
+    if (frameId1 === frameId) {
+      _null2 = null;
+      obj = PlayableAnalytics;
+      const obj2 = { event: AnalyticEvents.AD_PLAYABLE_LOAD_ENDED, properties: null };
+      const obj3 = { load_attempt_id: _null2.iframeId, result: PlayableTypes.PlayableLoadResult.CLOSED_BEFORE_LOAD, duration_ms: null };
+      const _Date = Date;
+      ({ playableId, impressionId } = _null2);
+      obj3.duration_ms = Date.now() - _null2.startedAt;
+      obj2.properties = obj3;
+      obj.trackPlayableEvent(playableId, impressionId, obj2);
+    }
     let applicationId1;
     if (_null != null) {
       applicationId1 = _null.playable.applicationId;
     }
-    let tmp2 = applicationId1 === applicationId;
-    if (tmp2) {
-      tmp2 = frameId === refs(applicationId, closure_1_11);
+    let tmp3 = applicationId1 === applicationId;
+    if (tmp3) {
+      tmp3 = frameId === closure_1_11(applicationId, application_id);
     }
-    if (tmp2) {
+    if (tmp3) {
       _null = null;
     }
     if (null != obj) {
       if (obj.frameId === frameId) {
         const playedMs = playableStore.getPlayedMs(obj.playable.id);
-        obj = PlayableAnalytics;
-        const obj2 = { event: AnalyticEvents.AD_PLAYABLE_CLOSED, properties: null };
-        const obj3 = { elapsed_ms: playedMs, threshold_met: obj.rewardReached, reward_timer_seconds: obj.playable.rewardTimerSeconds };
-        obj2.properties = obj3;
-        obj.trackPlayableEvent(obj.playable.id, obj.impressionId, obj2);
+        const obj5 = { event: AnalyticEvents.AD_PLAYABLE_CLOSED, properties: null };
+        const obj6 = { elapsed_ms: playedMs, threshold_met: obj.rewardReached, reward_timer_seconds: obj.playable.rewardTimerSeconds };
+        obj5.properties = obj6;
+        PlayableAnalytics.trackPlayableEvent(obj.playable.id, obj.impressionId, obj5);
         obj = null;
       }
     }
@@ -422,7 +496,7 @@ obj = {
           const merged = Object.assign(obj);
           obj.rewardReached = true;
           const _Math = Math;
-          const bound = Math.min(1, playableStore.getPlayedMs(playableId) / c12);
+          const bound = Math.min(1, playableStore.getPlayedMs(playableId) / c13);
           const obj3 = { event: AnalyticEvents.AD_PLAYABLE_PROGRESSED, properties: null };
           const obj4 = { progress: bound, threshold_met: obj.rewardReached, reward_timer_seconds: obj.playable.rewardTimerSeconds };
           obj3.properties = obj4;

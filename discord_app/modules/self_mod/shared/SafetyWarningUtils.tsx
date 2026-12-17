@@ -1,8 +1,8 @@
-// === Module 11825: SafetyWarningUtils ===
+// === Module 11835: SafetyWarningUtils ===
 
-// Module 11825 (SafetyWarningUtils)
+// Module 11835 (SafetyWarningUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

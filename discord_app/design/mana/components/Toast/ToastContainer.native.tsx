@@ -1,10 +1,10 @@
-// === Module 15637: ToastContainer ===
+// === Module 15674: ToastContainer ===
 
-// Module 15637 (ToastContainer)
+// Module 15674 (ToastContainer)
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5375 */;
-import OverlayViewDefault from "OverlayView" /* 5758 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5380 */;
+import OverlayViewDefault from "OverlayView" /* 5773 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,17 +15,17 @@ function AnimatedToast(cleanUp) {
   cleanUp = cleanUp.cleanUp;
   ({ entry, enterDelayMs } = cleanUp);
   let tmp = c13();
-  const sharedValue = require("module_1660").useSharedValue(0);
-  obj = require("module_1660");
+  const sharedValue = require("module_1661").useSharedValue(0);
+  obj = require("module_1661");
   const tmp2 = _require;
-  const sharedValue1 = require("module_1660").useSharedValue(c8.HIDDEN);
+  const sharedValue1 = require("module_1661").useSharedValue(c8.HIDDEN);
   _slicedToArray = sharedValue1;
-  obj2 = require("module_1660");
-  const sharedValue2 = require("module_1660").useSharedValue(false);
+  obj2 = require("module_1661");
+  const sharedValue2 = require("module_1661").useSharedValue(false);
   noop = sharedValue2;
   [first, c6] = noop.useState(false);
-  const obj3 = require("module_1660");
-  items = [c15, position, sharedValue, sharedValue2, sharedValue1, c9, _slicedToArray(noop.useState(enterDelayMs), 1)[0], require("module_1660").interpolate, c10, require("module_1660").withDelay, require("timing/timing").withTiming, c11, c14, state, require("TransitionGroup/TransitionGroup").TransitionStates.YEETED, require("module_1713").scheduleOnRN, cleanUp];
+  const obj3 = require("module_1661");
+  items = [c15, position, sharedValue, sharedValue2, sharedValue1, c9, _slicedToArray(noop.useState(enterDelayMs), 1)[0], require("module_1661").interpolate, c10, require("module_1661").withDelay, require("timing/timing").withTiming, c11, c14, state, require("TransitionGroup/TransitionGroup").TransitionStates.YEETED, require("module_1714").scheduleOnRN, cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -139,7 +139,7 @@ function AnimatedToast(cleanUp) {
   ToastContainerNativeTsx2.__workletHash = 16835657819611;
   ToastContainerNativeTsx2.__initData = tmp9;
   let items2 = [sharedValue1, cleanUp, sharedValue2, first, state];
-  const animatedStyle = require("module_1660").useAnimatedStyle(ToastContainerNativeTsx2);
+  const animatedStyle = require("module_1661").useAnimatedStyle(ToastContainerNativeTsx2);
   const effect = obj4.useEffect(() => {
     if (c0 === TransitionGroup_TransitionGroup.TransitionStates.YEETED) {
       if (_undefined4.get()) {
@@ -165,8 +165,8 @@ function AnimatedToast(cleanUp) {
   let items4 = [tmp.toast, "top" === position ? tmp.toastTop : tmp.toastBottom, animatedStyle];
   obj6.style = items4;
   const merged = Object.assign(entry.toast);
-  obj6.children = jsx(tmp2(15633).Toast, {});
-  return jsx(_modDef1660.View, obj6);
+  obj6.children = jsx(tmp2(15670).Toast, {});
+  return jsx(_modDef1661.View, obj6);
 }
 function getItemKey(key) {
   return String(key.key);
@@ -182,10 +182,10 @@ let items = [, ];
 let obj2 = { duration: null, easing: null };
 const ANIMATION_DURATION_MS = nativeDefault.modules.toast.ANIMATION_DURATION_MS;
 obj2.duration = ANIMATION_DURATION_MS.resolve({});
-obj2.easing = fn(1660).Easing.linear;
+obj2.easing = fn(1661).Easing.linear;
 const QUEUE_ENTER_DELAY_MS = nativeDefault.modules.toast.QUEUE_ENTER_DELAY_MS;
 let closure_12 = QUEUE_ENTER_DELAY_MS.resolve({});
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj4 = { container: null, bounds: null, toast: null, toastTop: null, toastBottom: null };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

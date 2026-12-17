@@ -1,24 +1,24 @@
-// === Module 17458: QuestDockVideoBackground ===
+// === Module 17494: QuestDockVideoBackground ===
 
-// Module 17458 (QuestDockVideoBackground)
+// Module 17494 (QuestDockVideoBackground)
 import _modDef671 from "module_671" /* 671 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2030 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8998 */;
-import QuestDockUtils from "QuestDockUtils" /* 17331 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17333 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17431 */;
-import useIsQuestDockModeActiveOrExitingDefault from "useIsQuestDockModeActiveOrExiting" /* 17459 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2031 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9008 */;
+import QuestDockUtils from "QuestDockUtils" /* 17367 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17369 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17467 */;
+import useIsQuestDockModeActiveOrExitingDefault from "useIsQuestDockModeActiveOrExiting" /* 17495 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 const require = globalThis.__r;
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function QuestDockBackgroundMediaFade(arg0) {
@@ -45,17 +45,17 @@ function QuestDockBackgroundMediaFade(arg0) {
   QuestDockVideoBackgroundTsx1.__closure = items1;
   QuestDockVideoBackgroundTsx1.__workletHash = 17022773946287;
   QuestDockVideoBackgroundTsx1.__initData = tmp3;
-  const animatedStyle = _mod1660.useAnimatedStyle(QuestDockVideoBackgroundTsx1);
+  const animatedStyle = _mod1661.useAnimatedStyle(QuestDockVideoBackgroundTsx1);
   const obj2 = { style: null, children };
   const items2 = [tmp.media, style, animatedStyle];
   obj2.style = items2;
-  return gesture(_modDef1660.View, obj2);
+  return gesture(_modDef1661.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ AppState: hasOwnProperty, Pressable: closure_6, StyleSheet, View: metroImportDefault } = get_ActivityIndicator);
-const QuestConstants = fn(6176);
+const QuestConstants = fn(6191);
 ({ QuestDockMode: closure_9, QuestsExperimentLocations: closure_10 } = QuestConstants);
-const QuestDockConstants = fn(17332);
+const QuestDockConstants = fn(17368);
 ({ QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_11, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED: closure_12 } = QuestDockConstants);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
@@ -63,7 +63,7 @@ const jsxProd = fn(21);
 let closure_16 = [0, 0.1, 0.8, 1];
 const locations = [0, 0.33, 0.76, 1];
 const QuestDockBackgroundCollapsedMediaMode = { PAUSED: "paused", HIDDEN: "hidden" };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { backgroundWrapper: null, backgroundImage: null, backgroundImageWrapper: null, backgroundVideo: null, media: null, backgroundGradient: null, backdrop: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -173,8 +173,8 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
   QuestDockVideoBackgroundTsx2.__closure = items4;
   QuestDockVideoBackgroundTsx2.__workletHash = 3758457817349;
   QuestDockVideoBackgroundTsx2.__initData = tmp14;
-  const animatedStyle = require("module_1660").useAnimatedStyle(QuestDockVideoBackgroundTsx2);
-  let obj3 = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(QuestDockVideoBackgroundTsx2);
+  let obj3 = require("module_1661");
   const tmp22 = useIsQuestDockModeActiveOrExitingDefault(constants.EXPANDED);
   const tmp23 = _slicedToArray;
   [tmp25, c8] = noop.useState("active" !== c5.currentState);
@@ -206,8 +206,8 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
     isRendered = null != videoUrl;
   }
   if (isRendered) {
-    isRendered = tmp4(9811).isHeroVideoSupported(imageUrl.videoMimetype);
-    const tmp4Result = tmp4(9811);
+    isRendered = tmp4(9821).isHeroVideoSupported(imageUrl.videoMimetype);
+    const tmp4Result = tmp4(9821);
   }
   if (isRendered) {
     let tmp28 = !tmp2;
@@ -218,7 +218,7 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
   }
   const tmp24 = _slicedToArray(noop.useState("active" !== c5.currentState), 2);
   const isAndroidResult = require("PlatformUtils").isAndroid();
-  const QuestBarAndroidVideoExperiment = tmp4(17460).QuestBarAndroidVideoExperiment;
+  const QuestBarAndroidVideoExperiment = tmp4(17496).QuestBarAndroidVideoExperiment;
   if (isRendered) {
     let tmp32 = !isAndroidResult;
     if (isAndroidResult) {
@@ -287,7 +287,7 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
   QuestDockVideoBackgroundTsx3.__workletHash = 1846993177152;
   QuestDockVideoBackgroundTsx3.__initData = tmp40;
   let tmp49 = null;
-  const animatedStyle1 = require("module_1660").useAnimatedStyle(QuestDockVideoBackgroundTsx3);
+  const animatedStyle1 = require("module_1661").useAnimatedStyle(QuestDockVideoBackgroundTsx3);
   if (isRendered) {
     tmp49 = null;
     if (null != videoUrl) {
@@ -295,7 +295,7 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
       const obj5 = { uri: videoUrl };
       obj4.source = obj5;
       obj4.paused = tmp8 !== tmp12.EXPANDED;
-      tmp49 = closure_14(tmp4(9029).VideoComponent, obj4);
+      tmp49 = closure_14(tmp4(9039).VideoComponent, obj4);
     }
   }
   let tmp52 = tmp49;
@@ -315,8 +315,8 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
       obj8.style = items11;
       const obj9 = { uri: imageUrl };
       obj8.source = obj9;
-      obj7.children = closure_14(tmp7(6027), obj8);
-      tmp55 = closure_14(tmp7(1660).View, obj7);
+      obj7.children = closure_14(tmp7(6042), obj8);
+      tmp55 = closure_14(tmp7(1661).View, obj7);
     } else {
       tmp55 = null;
     }
@@ -353,6 +353,6 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
   items14[2] = closure_14(LinearGradientDefault, obj14);
   items14[3] = foregroundContent;
   obj10.children = items14;
-  return closure_15(_modDef1660.View, obj10);
+  return closure_15(_modDef1661.View, obj10);
 });
 export { QuestDockBackgroundCollapsedMediaMode };

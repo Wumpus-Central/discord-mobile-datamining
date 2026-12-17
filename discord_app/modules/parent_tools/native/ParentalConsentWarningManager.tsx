@@ -1,14 +1,14 @@
-// === Module 20649: ParentalConsentWarningManager ===
+// === Module 20678: ParentalConsentWarningManager ===
 
-// Module 20649 (ParentalConsentWarningManager)
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 17034 */;
-import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20656 */;
-import ActionSheetStore from "ActionSheetStore" /* 5741 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
-import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 17033 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+// Module 20678 (ParentalConsentWarningManager)
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 17070 */;
+import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20685 */;
+import ActionSheetStore from "ActionSheetStore" /* 5756 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
+import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 17069 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 function maybePresentModal(daysRemaining) {
@@ -46,10 +46,10 @@ function maybePresentModal(daysRemaining) {
   }
   if (tmp5) {
     const obj = { daysRemaining };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20650, dependencyMap.paths), "ParentalConsentWarningModal", obj);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20679, dependencyMap.paths), "ParentalConsentWarningModal", obj);
   }
 }
-const FamilyCenterConstants = fn(8420);
+const FamilyCenterConstants = fn(8430);
 ({ UserLinkStatus: metroImportDefault, UserLinkType: closure_8 } = FamilyCenterConstants);
 const AppStates = fn(1071).AppStates;
 const prototype = function ParentalConsentWarningManager() {

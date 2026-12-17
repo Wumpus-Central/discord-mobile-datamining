@@ -1,17 +1,17 @@
-// === Module 18980: PremiumSoundboardFeatureUpsell ===
+// === Module 19018: PremiumSoundboardFeatureUpsell ===
 
-// Module 18980 (PremiumSoundboardFeatureUpsell)
+// Module 19018 (PremiumSoundboardFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10113 */;
-import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11235 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10123 */;
+import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11245 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createStyles((arg0) => {
   const obj = { container: null };
   const rect = { position: "absolute", bottom: arg0 + nativeDefault.space.PX_12, left: 0, right: 0, marginHorizontal: nativeDefault.space.PX_12 };

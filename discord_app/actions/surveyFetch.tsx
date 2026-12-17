@@ -1,12 +1,12 @@
-// === Module 8100: surveyFetch ===
+// === Module 5692: surveyFetch ===
 
-// Module 8100 (surveyFetch)
+// Module 5692 (surveyFetch)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TypeUtils from "TypeUtils" /* 5173 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import TypeUtils from "TypeUtils" /* 5178 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

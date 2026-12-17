@@ -1,9 +1,9 @@
-// === Module 13312: AppLauncherTextInputOption ===
+// === Module 13378: AppLauncherTextInputOption ===
 
-// Module 13312 (AppLauncherTextInputOption)
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 11186 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11631 */;
+// Module 13378 (AppLauncherTextInputOption)
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11196 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11641 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,10 +11,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const EmojiIntention = fn(1393).EmojiIntention;
+const EmojiIntention = fn(1394).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_9 = createStyles.createStyles({ content: { flex: 1, flexDirection: "row", alignItems: "center" }, stringOptionInput: { maxHeight: 100, flex: 1, padding: 0, paddingTop: 0 }, expressionButton: { marginVertical: -8, marginRight: -8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/native/options/text_input/AppLauncherTextInputOption.tsx");
@@ -117,7 +117,7 @@ export default function AppLauncherTextInputOption(initialValue) {
   const obj5 = { style: null, children: null };
   const items3 = [inputStyles.padding, tmp.content];
   obj5.style = items3;
-  const obj6 = { ref, autoFocus: false, value, style: null, selectionColor: "t", maxLength: "off", autoComplete: null, onChangeText: null, onSelectionChange: null, onFocus: null, onBlur: null, onEndEditing: "center", textAlignVertical: "default", returnKeyType: true, multiline: null, keyboardType: null, onPressIn: "__restoreDefaultValues" };
+  const obj6 = { ref, autoFocus: false, value, style: null, selectionColor: "t", maxLength: "off", autoComplete: null, onChangeText: null, onSelectionChange: null, onFocus: null, onBlur: null, onEndEditing: "center", textAlignVertical: "default", returnKeyType: true, multiline: null, keyboardType: null, onPressIn: "_isClientDoneProcessing" };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;
   let maxLength;

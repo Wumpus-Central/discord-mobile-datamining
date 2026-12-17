@@ -1,6 +1,6 @@
-// === Module 6697: isSystemMessage ===
+// === Module 6712: isSystemMessage ===
 
-// Module 6697 (isSystemMessage)
+// Module 6712 (isSystemMessage)
 import MessageTypes from "MessageTypes" /* 1087 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 9808: ConjureYouBarPinStore ===
+// === Module 9818: ConjureYouBarPinStore ===
 
-// Module 9808 (ConjureYouBarPinStore)
+// Module 9818 (ConjureYouBarPinStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

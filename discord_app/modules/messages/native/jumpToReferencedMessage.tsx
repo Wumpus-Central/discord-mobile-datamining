@@ -1,7 +1,7 @@
-// === Module 12760: jumpToReferencedMessage ===
+// === Module 12826: jumpToReferencedMessage ===
 
-// Module 12760 (jumpToReferencedMessage)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
+// Module 12826 (jumpToReferencedMessage)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -20,7 +20,7 @@ let closure_4 = async function _jumpToReferencedMessage(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

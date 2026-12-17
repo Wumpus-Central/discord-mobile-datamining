@@ -1,7 +1,7 @@
-// === Module 15755: DebugExperiment ===
+// === Module 15793: DebugExperiment ===
 
-// Module 15755 (DebugExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15793 (DebugExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-03-debug-experiment", kind: "user", defaultConfig: {}, variations: null };

@@ -1,11 +1,11 @@
-// === Module 9300: GuildProfileStore ===
+// === Module 9310: GuildProfileStore ===
 
-// Module 9300 (GuildProfileStore)
+// Module 9310 (GuildProfileStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildProfileBuilders from "GuildProfileBuilders" /* 6731 */;
+import GuildProfileBuilders from "GuildProfileBuilders" /* 6746 */;
 import size from "module_2" /* 2 */;
 
 function handleUpdateStart(guildId) {

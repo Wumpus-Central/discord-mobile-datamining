@@ -1,13 +1,13 @@
-// === Module 11928: GiftCodeActionCreators ===
+// === Module 11938: GiftCodeActionCreators ===
 
-// Module 11928 (GiftCodeActionCreators)
+// Module 11938 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5134 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11929 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5139 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11939 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8435 */;
 
 require = fn;
 function resolveGiftCode() {
@@ -31,7 +31,7 @@ let closure_11 = async function _resolveGiftCode(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_11 = async function _resolveGiftCode(arg0) {
           let product;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {
@@ -207,11 +207,11 @@ let closure_12 = async function _deliverGiftCodes() {
     return value.body;
   })();
 };
-let closure_6 = fn(8433).isUnknownCollectiblesItemRecord;
+let closure_6 = fn(8443).isUnknownCollectiblesItemRecord;
 const Constants = fn(1071);
 ({ COLLECTIBLES_APPLICATION_ID: metroImportDefault, Endpoints: closure_8, RPCCommands: closure_9 } = Constants);
-let closure_10 = fn(1392).PREMIUM_SUBSCRIPTION_APPLICATION;
-const merged = Object.assign(fn(11930).default);
+let closure_10 = fn(1393).PREMIUM_SUBSCRIPTION_APPLICATION;
+const merged = Object.assign(fn(11940).default);
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GiftCodeActionCreators.tsx");
 
@@ -265,7 +265,7 @@ export default {
       const request = { url: constants.USER_GIFT_CODE_CREATE, body: { sku_id, subscription_plan_id: tmp3, gift_style }, oldFormErrors: true, rejectWithError: true };
       await HTTP.post(request);
       tmp3(gift_style[6]).dispatch({ type: "GIFT_CODE_CREATE_FAILURE", skuId: closure_129_0, subscriptionPlanId: closure_129_1 });
-      await "IconComponent";
+      await "JSON";
       closure_128_0 = value;
       tmp3(gift_style[6]).dispatch({ type: "GIFT_CODE_CREATE_SUCCESS", giftCode: closure_128_0.body });
       return closure_128_0.body;

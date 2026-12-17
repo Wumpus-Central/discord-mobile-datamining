@@ -1,35 +1,53 @@
-// === Module 5360: RouteUtils ===
+// === Module 5365: RouteUtils ===
 
-// Module 5360 (RouteUtils)
+// Module 5365 (RouteUtils)
 import RouteConstants from "RouteConstants" /* 1072 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import RouteParam from "RouteParam" /* 5361 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import RouteParam from "RouteParam" /* 5366 */;
 import size from "module_2" /* 2 */;
 
 const PSEUDO_GUILD_IDS = RouteConstants.PSEUDO_GUILD_IDS;
 const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;
-const re2 = /^\d+$/;
+const re4 = /^\d+$/;
 const result = size.fileFinishedImporting("modules/routing/RouteUtils.tsx");
 
 export const RouteParam = RouteParam.RouteParam;
 export function isPseudoGuildId(guildId) {
-  return PSEUDO_GUILD_IDS.includes(guildId);
+  let hasItem = PSEUDO_GUILD_IDS.includes(guildId);
+  if (!hasItem) {
+    hasItem = PseudoGuildLookup.isPseudoGuildViewId(guildId);
+  }
+  return hasItem;
 }
 export function isValidGuildId(guildId) {
-  let tmp = null != guildId;
-  if (tmp) {
-    let hasItem = PSEUDO_GUILD_IDS.includes(guildId);
-    if (!hasItem) {
-      hasItem = re2.test(guildId);
+  if (null == guildId) {
+    return tmp;
+  } else {
+    let obj = require;
+    let pseudoGuild = dependencyMap;
+    if (obj2.isPseudoGuildViewId(guildId)) {
+      obj = obj(5187);
+      pseudoGuild = obj.getPseudoGuild(guildId);
+      let isMatch = null != pseudoGuild;
+    } else {
+      let hasItem = PSEUDO_GUILD_IDS.includes(guildId);
+      if (!hasItem) {
+        hasItem = obj(5187).isPseudoGuildViewId(guildId);
+        const objResult = obj(5187);
+      }
+      isMatch = hasItem;
+      if (!isMatch) {
+        isMatch = re4.test(guildId);
+      }
     }
-    tmp = hasItem;
+    obj2 = PseudoGuildLookup;
   }
-  return tmp;
 }
 export function isValidChannelId(channelId) {
   let tmp = null == channelId;
   if (!tmp) {
-    let isMatch = re2.test(channelId);
+    let isMatch = re4.test(channelId);
     if (!isMatch) {
       isMatch = isStaticChannelRoute(channelId);
     }

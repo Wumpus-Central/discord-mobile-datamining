@@ -1,12 +1,12 @@
-// === Module 12655: GuildMemberUtils ===
+// === Module 12721: GuildMemberUtils ===
 
-// Module 12655 (GuildMemberUtils)
+// Module 12721 (GuildMemberUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import UserStore from "UserStore" /* 1390 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -103,7 +103,7 @@ function canBanMember(user, guild) {
   }
   return tmp4;
 }
-const GuildMemberFlags = fn(5229).GuildMemberFlags;
+const GuildMemberFlags = fn(5234).GuildMemberFlags;
 const Permissions = fn(1071).Permissions;
 let c9 = 86400000;
 const size = fn(2);

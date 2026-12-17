@@ -1,19 +1,19 @@
-// === Module 12756: FamilyShieldSpotIllustration ===
+// === Module 12822: FamilyShieldSpotIllustration ===
 
-// Module 12756 (FamilyShieldSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7027 */;
-import _modDef12757 from "module_12757" /* 12757 */;
-import _modDef12758 from "module_12758" /* 12758 */;
-import _modDef12759 from "module_12759" /* 12759 */;
+// Module 12822 (FamilyShieldSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7042 */;
+import _modDef12823 from "module_12823" /* 12823 */;
+import _modDef12824 from "module_12824" /* 12824 */;
+import _modDef12825 from "module_12825" /* 12825 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12757 }, 3: null };
-let obj2 = { uri: _modDef12757 };
-obj[2] = { uri: _modDef12758 };
-const obj3 = { uri: _modDef12758 };
-obj[3] = { uri: _modDef12759 };
+let obj = { 1: null, 2: { uri: _modDef12823 }, 3: null };
+let obj2 = { uri: _modDef12823 };
+obj[2] = { uri: _modDef12824 };
+const obj3 = { uri: _modDef12824 };
+obj[3] = { uri: _modDef12825 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FamilyShieldSpotIllustration.native.tsx");
 

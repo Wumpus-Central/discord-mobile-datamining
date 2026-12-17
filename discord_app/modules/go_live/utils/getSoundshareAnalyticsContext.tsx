@@ -1,7 +1,7 @@
-// === Module 15651: getSoundshareAnalyticsContext ===
+// === Module 15688: getSoundshareAnalyticsContext ===
 
-// Module 15651 (getSoundshareAnalyticsContext)
-import RunningGameStore from "RunningGameStore" /* 2146 */;
+// Module 15688 (getSoundshareAnalyticsContext)
+import RunningGameStore from "RunningGameStore" /* 2147 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/go_live/utils/getSoundshareAnalyticsContext.tsx");

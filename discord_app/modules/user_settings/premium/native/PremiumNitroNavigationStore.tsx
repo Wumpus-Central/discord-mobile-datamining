@@ -1,10 +1,10 @@
-// === Module 10440: PremiumNitroNavigationStore ===
+// === Module 10450: PremiumNitroNavigationStore ===
 
-// Module 10440 (PremiumNitroNavigationStore)
-import ZustandStore from "ZustandStore" /* 5900 */;
+// Module 10450 (PremiumNitroNavigationStore)
+import ZustandStore from "ZustandStore" /* 5916 */;
 import size from "module_2" /* 2 */;
 
-const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "fileBytes" }));
+const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "isArray" }));
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumNitroNavigationStore.tsx");
 
 export default zustandStore;

@@ -1,14 +1,14 @@
-// === Module 10048: IgnoreThermalStateAlert ===
+// === Module 10058: IgnoreThermalStateAlert ===
 
-// Module 10048 (IgnoreThermalStateAlert)
-import common_AlertDefault from "common/Alert" /* 5863 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10049 */;
+// Module 10058 (IgnoreThermalStateAlert)
+import common_AlertDefault from "common/Alert" /* 5878 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10059 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/native/IgnoreThermalStateAlert.tsx");
@@ -32,11 +32,11 @@ export function IgnoreThermalStateAlert(onConfirm) {
   const obj2 = { style: tmp2.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl3 = onConfirm(1114).intl;
   obj2.children = intl3.string(onConfirm(1114).t.v5X4fZ);
-  items = [closure_3(onConfirm(5831).Text, obj2), ];
+  items = [closure_3(onConfirm(5846).Text, obj2), ];
   const obj3 = { style: tmp2.text, variant: "body-md/medium", children: null };
   const intl4 = onConfirm(1114).intl;
   obj3.children = intl4.string(onConfirm(1114).t.VOgTjy);
-  items[1] = closure_3(onConfirm(5831).Text, obj3);
+  items[1] = closure_3(onConfirm(5846).Text, obj3);
   obj.children = items;
   return closure_4(common_AlertDefault, obj);
 }

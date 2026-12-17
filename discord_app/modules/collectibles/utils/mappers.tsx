@@ -1,6 +1,6 @@
-// === Module 2112: mappers ===
+// === Module 2113: mappers ===
 
-// Module 2112 (mappers)
+// Module 2113 (mappers)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/mappers.tsx");

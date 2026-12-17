@@ -1,13 +1,13 @@
-// === Module 11877: notficationSettingsChannelFlagUtils ===
+// === Module 11887: notficationSettingsChannelFlagUtils ===
 
-// Module 11877 (notficationSettingsChannelFlagUtils)
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11070 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+// Module 11887 (notficationSettingsChannelFlagUtils)
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7701 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7706 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11080 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
 
 require = fn;
-const UnreadSetting = fn(6171).UnreadSetting;
+const UnreadSetting = fn(6186).UnreadSetting;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notifications/settings/utils/notficationSettingsChannelFlagUtils.tsx");

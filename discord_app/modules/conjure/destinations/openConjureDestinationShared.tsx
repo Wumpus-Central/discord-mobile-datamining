@@ -1,14 +1,14 @@
-// === Module 10911: openConjureDestinationShared ===
+// === Module 10921: openConjureDestinationShared ===
 
-// Module 10911 (openConjureDestinationShared)
+// Module 10921 (openConjureDestinationShared)
 import router_utils from "router_utils" /* 1100 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7916 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import transitionToGuild from "transitionToGuild" /* 9090 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10912 */;
-import openFrameDefault from "openFrame" /* 10914 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7931 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
+import transitionToGuild from "transitionToGuild" /* 9100 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9340 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10922 */;
+import openFrameDefault from "openFrame" /* 10924 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 21308: timerUtils ===
+// === Module 21352: timerUtils ===
 
-// Module 21308 (timerUtils)
+// Module 21352 (timerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,10 +1,10 @@
-// === Module 16010: LibraryApplicationStatisticsActionCreators ===
+// === Module 16049: LibraryApplicationStatisticsActionCreators ===
 
-// Module 16010 (LibraryApplicationStatisticsActionCreators)
+// Module 16049 (LibraryApplicationStatisticsActionCreators)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16009 */;
+import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16048 */;
 
 require = fn;
 let closure_7 = async function _fetchActivityStatistics() {
@@ -18,7 +18,7 @@ let closure_7 = async function _fetchActivityStatistics() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

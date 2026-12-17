@@ -1,7 +1,7 @@
-// === Module 18871: SortableListView ===
+// === Module 18912: SortableListView ===
 
-// Module 18871 (SortableListView)
-import _mod7697 from "module_7697" /* 7697 */;
+// Module 18912 (SortableListView)
+import _mod7712 from "module_7712" /* 7712 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -530,7 +530,7 @@ prototype["render"] = function render() {
     index = active.rowData.index;
   }
   obj3.extraData = "" + props.disableSorting + ":" + index + ":" + self.state.hoverIndex;
-  const items1 = [timestampProducer(_mod7697.FlashList, obj3), self.renderActive()];
+  const items1 = [timestampProducer(_mod7712.FlashList, obj3), self.renderActive()];
   obj.children = items1;
   return metroImportDefault(React3, obj);
 };

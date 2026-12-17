@@ -1,11 +1,11 @@
-// === Module 9865: MemberSafetySupplementalUtils ===
+// === Module 9875: MemberSafetySupplementalUtils ===
 
-// Module 9865 (MemberSafetySupplementalUtils)
+// Module 9875 (MemberSafetySupplementalUtils)
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import shared from "shared" /* 5317 */;
-import PlatformsDefault from "Platforms" /* 7548 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 9866 */;
+import shared from "shared" /* 5322 */;
+import PlatformsDefault from "Platforms" /* 7563 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9876 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -36,7 +36,7 @@ let closure_13 = async function _fetchMemberSupplemental(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

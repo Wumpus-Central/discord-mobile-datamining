@@ -1,18 +1,18 @@
-// === Module 14958: OrbCheckoutModalContext ===
+// === Module 14999: OrbCheckoutModalContext ===
 
-// Module 14958 (OrbCheckoutModalContext)
+// Module 14999 (OrbCheckoutModalContext)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7830 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14959 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7845 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 15000 */;
 import noop from "module_19" /* 19 */;
-import OrderRecord from "OrderRecord" /* 6096 */;
+import OrderRecord from "OrderRecord" /* 6111 */;
 import v1 from "v1" /* 1272 */;
 import size from "module_2" /* 2 */;
 
 ({ useContext: c2, useMemo: c3 } = noop);
 const jsx = jsxProd.jsx;
-let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "formatToPlainString", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: false, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: null, isRedeemingBlocked: false, orbProductContext: null, orbChargeAmount: false, onRedeemVirtualCurrency: null };
+let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: false, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: null, isRedeemingBlocked: false, orbProductContext: null, orbChargeAmount: false, onRedeemVirtualCurrency: null };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
 obj.onRedeemVirtualCurrency = function onRedeemVirtualCurrency() {

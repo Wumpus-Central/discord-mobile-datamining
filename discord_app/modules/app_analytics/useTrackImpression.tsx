@@ -1,16 +1,16 @@
-// === Module 5838: useTrackImpression ===
+// === Module 5853: useTrackImpression ===
 
-// Module 5838 (useTrackImpression)
+// Module 5853 (useTrackImpression)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtils2 from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef1347 from "module_1347" /* 1347 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import uniqueIdDefault from "uniqueId" /* 5839 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import uniqueIdDefault from "uniqueId" /* 5854 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
 
 require = fn;
 function trackImpression(type) {
@@ -115,7 +115,7 @@ export default function useTrackImpression(current, arg1) {
   noop = noop.useRef(undefined);
   noop.useRef(undefined);
   noop.useRef(undefined);
-  obj(5840)(() => {
+  obj(5855)(() => {
     if (obj.trackOnInitialLoad) {
       trackImpressionEffect();
     }

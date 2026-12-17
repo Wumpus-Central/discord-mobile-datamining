@@ -1,12 +1,12 @@
-// === Module 15812: handleBlockedOrIgnoredUserVoiceChannelJoin ===
+// === Module 15850: handleBlockedOrIgnoredUserVoiceChannelJoin ===
 
-// Module 15812 (handleBlockedOrIgnoredUserVoiceChannelJoin)
-import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15814 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+// Module 15850 (handleBlockedOrIgnoredUserVoiceChannelJoin)
+import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15852 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 
 require = fn;
-let closure_4 = fn(15813).userBlockedWarningInCooldown;
+let closure_4 = fn(15851).userBlockedWarningInCooldown;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/shared_space_warnings/handleBlockedOrIgnoredUserVoiceChannelJoin.tsx");
 

@@ -1,10 +1,10 @@
-// === Module 18661: useIsGuildEligibleForRoleSubscriptionsUpsell ===
+// === Module 18700: useIsGuildEligibleForRoleSubscriptionsUpsell ===
 
-// Module 18661 (useIsGuildEligibleForRoleSubscriptionsUpsell)
+// Module 18700 (useIsGuildEligibleForRoleSubscriptionsUpsell)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

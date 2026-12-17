@@ -1,16 +1,16 @@
-// === Module 1451: ImageLoaderUtils ===
+// === Module 1452: ImageLoaderUtils ===
 
-// Module 1451 (ImageLoaderUtils)
+// Module 1452 (ImageLoaderUtils)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1452 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
-import privDefault from "priv" /* 1458 */;
-import networkAwareRetryDefault from "networkAwareRetry" /* 1482 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1483 */;
-import _modDef1494 from "module_1494" /* 1494 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1497 */;
-import ImageUtils from "ImageUtils" /* 1498 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2029 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1453 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1454 */;
+import privDefault from "priv" /* 1459 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 1483 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
+import _modDef1495 from "module_1495" /* 1495 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
+import ImageUtils from "ImageUtils" /* 1499 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2030 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -51,7 +51,7 @@ let closure_9 = async function _loadImageAsset(arg0) {
     c3 = 0;
     if (closure_129_2.aborted) {
       c4 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     } else {
       closure_129_1 = null;
       (function handleImageLoad(arg0, arg1) {
@@ -91,7 +91,7 @@ let closure_10 = async function _callbackWhenOnline(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -118,7 +118,7 @@ let closure_10 = async function _callbackWhenOnline(arg0) {
       } else if (1 === tmp6) {
         c5 = 0;
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;
@@ -133,7 +133,7 @@ let closure_10 = async function _callbackWhenOnline(arg0) {
           closure_131_0(false, closure_131_1);
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp18) {
       if (tmp3 === c5) {
@@ -167,10 +167,10 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       [tmp8, tmp9] = src.split("?");
       const tmp7 = _slicedToArray(src.split("?"), 2);
-      const parsed = _modDef1494.parse(tmp9);
+      const parsed = _modDef1495.parse(tmp9);
       delete tmp2[tmp];
       items = [tmp8, parsed];
-      const tmp4Result = _modDef1494;
+      const tmp4Result = _modDef1495;
       [tmp12, tmp13] = items;
       if (null != format) {
         tmp13.format = format;
@@ -228,7 +228,7 @@ function getSrcWithWidthAndHeight(quality) {
       const fitResult = ImageUtils.fit(size1);
       let text = tmp12;
       if (!tmp4Result3.isEmpty(tmp13)) {
-        _modDef1494;
+        _modDef1495;
         text = `${tmp12}?${obj11.stringify(tmp13)}`;
       }
       return text;

@@ -1,12 +1,12 @@
-// === Module 13806: RedesignContactSyncDiscoverabilityFooter ===
+// === Module 13872: RedesignContactSyncDiscoverabilityFooter ===
 
-// Module 13806 (RedesignContactSyncDiscoverabilityFooter)
+// Module 13872 (RedesignContactSyncDiscoverabilityFooter)
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import TableRowGroup from "TableRowGroup" /* 7018 */;
-import TableSwitchRow from "TableSwitchRow" /* 7782 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import TableRowGroup from "TableRowGroup" /* 7033 */;
+import TableSwitchRow from "TableSwitchRow" /* 7797 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

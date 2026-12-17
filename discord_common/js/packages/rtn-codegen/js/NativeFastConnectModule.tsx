@@ -1,6 +1,6 @@
-// === Module 16257: NativeFastConnectModule ===
+// === Module 16296: NativeFastConnectModule ===
 
-// Module 16257 (NativeFastConnectModule)
+// Module 16296 (NativeFastConnectModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

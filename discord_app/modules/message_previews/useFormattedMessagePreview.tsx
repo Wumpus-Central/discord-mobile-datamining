@@ -1,17 +1,17 @@
-// === Module 11020: useFormattedMessagePreview ===
+// === Module 11030: useFormattedMessagePreview ===
 
-// Module 11020 (useFormattedMessagePreview)
+// Module 11030 (useFormattedMessagePreview)
 import apply from "apply" /* 12 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import util from "util" /* 1114 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6616 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6698 */;
-import useIsCallActiveDefault from "useIsCallActive" /* 8569 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8574 */;
-import VoiceSessionUtils from "VoiceSessionUtils" /* 8712 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6631 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6713 */;
+import useIsCallActiveDefault from "useIsCallActive" /* 8579 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8584 */;
+import VoiceSessionUtils from "VoiceSessionUtils" /* 8722 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 

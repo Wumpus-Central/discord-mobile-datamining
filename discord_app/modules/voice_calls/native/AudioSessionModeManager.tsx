@@ -1,17 +1,17 @@
-// === Module 20474: AudioSessionModeManager ===
+// === Module 20503: AudioSessionModeManager ===
 
-// Module 20474 (AudioSessionModeManager)
-import VoicePermissionManager from "VoicePermissionManager" /* 20475 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6152 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
+// Module 20503 (AudioSessionModeManager)
+import VoicePermissionManager from "VoicePermissionManager" /* 20504 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6167 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
-import AppStateStore from "AppStateStore" /* 2125 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import AppStateStore from "AppStateStore" /* 2126 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 function handleAVAudioSessionMode() {

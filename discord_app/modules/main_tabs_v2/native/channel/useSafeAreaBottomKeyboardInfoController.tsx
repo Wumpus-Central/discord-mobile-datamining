@@ -1,14 +1,14 @@
-// === Module 11802: useSafeAreaBottomKeyboardInfoController ===
+// === Module 11812: useSafeAreaBottomKeyboardInfoController ===
 
-// Module 11802 (useSafeAreaBottomKeyboardInfoController)
-import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1647 */;
-import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2024 */;
+// Module 11812 (useSafeAreaBottomKeyboardInfoController)
+import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1648 */;
+import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2025 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let MetaQuestUtils = fn(1632);
+let MetaQuestUtils = fn(1633);
 MetaQuestUtils = MetaQuestUtils.isMetaQuest();
 let closure_5 = { code: "(function useSafeAreaBottomKeyboardInfoControllerTsx1(e){let[scheduleOnRN,workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,IS_SYSTEM_KEYBOARD_EXTERNAL,keyboardOverlapsCurrentAppEntry,keyboardOpenedHeight]=this.__closure;scheduleOnRN(workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,'onStart',e.height);if(IS_SYSTEM_KEYBOARD_EXTERNAL)return;if(e.height>0&&keyboardOverlapsCurrentAppEntry.get()){keyboardOpenedHeight.set(e.height);}})" };
 let closure_6 = { code: "(function useSafeAreaBottomKeyboardInfoControllerTsx2(e){let[scheduleOnRN,workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,IS_SYSTEM_KEYBOARD_EXTERNAL,keyboardOverlapsCurrentAppEntry,keyboardOpenedHeight]=this.__closure;scheduleOnRN(workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,'onEnd',e.height);if(IS_SYSTEM_KEYBOARD_EXTERNAL)return;if(e.height>0&&keyboardOverlapsCurrentAppEntry.get()){keyboardOpenedHeight.set(e.height);}})" };
@@ -20,7 +20,7 @@ export default function useSafeAreaBottomKeyboardInfoController() {
   _require = appEntryKey;
   let num = 0;
   if (!c4) {
-    const KeyboardController = tmp(1649).KeyboardController;
+    const KeyboardController = tmp(1650).KeyboardController;
     const stateResult = KeyboardController.state();
     let num2;
     if (stateResult != null) {
@@ -39,7 +39,7 @@ export default function useSafeAreaBottomKeyboardInfoController() {
     if (isAndroidResult) {
       let tmp11 = NativeSafeAreaInsetsModuleDefault.getImeInsets(false, appEntryKey) > 0;
       if (!tmp11) {
-        let APP_ENTRY_KEYS = tmp(1648).APP_ENTRY_KEYS;
+        let APP_ENTRY_KEYS = tmp(1649).APP_ENTRY_KEYS;
         let someResult = APP_ENTRY_KEYS.some((item) => {
           let tmp = item !== closure_0;
           if (tmp) {
@@ -64,11 +64,11 @@ export default function useSafeAreaBottomKeyboardInfoController() {
     num3 = num;
   }
   let obj = require("AppEntryKeyContext");
-  const keyboardOpenedHeight = require("module_1660").useSharedValue(num3);
-  const tmpResult5 = require("module_1660");
-  const keyboardOpenOrOpening = require("module_1660").useSharedValue(tmp7);
-  const tmpResult6 = require("module_1660");
-  const keyboardOverlapsCurrentAppEntry = require("module_1660").useSharedValue(tmp7);
+  const keyboardOpenedHeight = require("module_1661").useSharedValue(num3);
+  const tmpResult5 = require("module_1661");
+  const keyboardOpenOrOpening = require("module_1661").useSharedValue(tmp7);
+  const tmpResult6 = require("module_1661");
+  const keyboardOverlapsCurrentAppEntry = require("module_1661").useSharedValue(tmp7);
   noop = keyboardOverlapsCurrentAppEntry;
   items = [appEntryKey, keyboardOpenOrOpening, keyboardOpenedHeight, keyboardOverlapsCurrentAppEntry];
   const effect = noop.useEffect(() => {
@@ -152,8 +152,8 @@ export default function useSafeAreaBottomKeyboardInfoController() {
     }
   }, items);
   const keyboardControllerWorkletEvent = KeyboardStateDebuggingDefault.keyboardControllerWorkletEvent;
-  const tmpResult7 = require("module_1660");
-  const items1 = [closure_5, require("module_1713").scheduleOnRN, keyboardControllerWorkletEvent, c4, keyboardOverlapsCurrentAppEntry, keyboardOpenedHeight];
+  const tmpResult7 = require("module_1661");
+  const items1 = [closure_5, require("module_1714").scheduleOnRN, keyboardControllerWorkletEvent, c4, keyboardOverlapsCurrentAppEntry, keyboardOpenedHeight];
   _require = undefined;
   c4 = undefined;
   [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23] = items1;
@@ -175,7 +175,7 @@ export default function useSafeAreaBottomKeyboardInfoController() {
   useSafeAreaBottomKeyboardInfoControllerTsx1.__workletHash = 13090011129344;
   useSafeAreaBottomKeyboardInfoControllerTsx1.__initData = tmp18;
   obj2.onStart = useSafeAreaBottomKeyboardInfoControllerTsx1;
-  const items3 = [closure_6, require("module_1713").scheduleOnRN, keyboardControllerWorkletEvent, c4, keyboardOverlapsCurrentAppEntry, keyboardOpenedHeight];
+  const items3 = [closure_6, require("module_1714").scheduleOnRN, keyboardControllerWorkletEvent, c4, keyboardOverlapsCurrentAppEntry, keyboardOpenedHeight];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;

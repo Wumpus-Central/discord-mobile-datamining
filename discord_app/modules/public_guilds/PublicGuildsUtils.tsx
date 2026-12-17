@@ -1,11 +1,11 @@
-// === Module 8634: PublicGuildsUtils ===
+// === Module 8644: PublicGuildsUtils ===
 
-// Module 8634 (PublicGuildsUtils)
+// Module 8644 (PublicGuildsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import isCrosspostDefault from "isCrosspost" /* 8636 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8635 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import isCrosspostDefault from "isCrosspost" /* 8646 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8645 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ export function isPublicSystemMessage(message) {
   return tmp;
 }
 export function getPublicSystemMessageAvatar() {
-  return require("module_8637");
+  return require("module_8647");
 }
 export function trackEnableCommunityFlow(fromStep) {
   const obj = AnalyticsUtilsDefault;

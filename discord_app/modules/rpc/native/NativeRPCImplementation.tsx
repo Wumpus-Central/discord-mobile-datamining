@@ -1,29 +1,29 @@
-// === Module 16507: NativeRPCImplementation ===
+// === Module 16546: NativeRPCImplementation ===
 
-// Module 16507 (NativeRPCImplementation)
-import NativeRPCServerDefault from "NativeRPCServer" /* 7856 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14440 */;
-import commands_activitiesDefault from "commands/activities" /* 16568 */;
-import audioSessionDefault from "audioSession" /* 16569 */;
-import authDefault from "auth" /* 16570 */;
-import screenCaptureDefault from "screenCapture" /* 16572 */;
-import setRunsInBackgroundDefault from "setRunsInBackground" /* 16573 */;
-import toastDefault from "toast" /* 16574 */;
-import frameRelaunchDeepLinkDefault from "frameRelaunchDeepLink" /* 16576 */;
-import pictureInPictureInteractiveDefault from "pictureInPictureInteractive" /* 16577 */;
-import voiceSettingsDefault from "voiceSettings" /* 16589 */;
-import userPopoutDefault from "userPopout" /* 16590 */;
-import unsupportedDefault from "unsupported" /* 16591 */;
-import crossPlatformRPCEventHandlersDefault from "crossPlatformRPCEventHandlers" /* 16592 */;
-import getNativeDiscordCustomThemeDefault from "getNativeDiscordCustomTheme" /* 16595 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+// Module 16546 (NativeRPCImplementation)
+import NativeRPCServerDefault from "NativeRPCServer" /* 7871 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14475 */;
+import commands_activitiesDefault from "commands/activities" /* 16607 */;
+import audioSessionDefault from "audioSession" /* 16608 */;
+import authDefault from "auth" /* 16609 */;
+import screenCaptureDefault from "screenCapture" /* 16611 */;
+import setRunsInBackgroundDefault from "setRunsInBackground" /* 16612 */;
+import toastDefault from "toast" /* 16613 */;
+import frameRelaunchDeepLinkDefault from "frameRelaunchDeepLink" /* 16615 */;
+import pictureInPictureInteractiveDefault from "pictureInPictureInteractive" /* 16616 */;
+import voiceSettingsDefault from "voiceSettings" /* 16624 */;
+import userPopoutDefault from "userPopout" /* 16625 */;
+import unsupportedDefault from "unsupported" /* 16626 */;
+import crossPlatformRPCEventHandlersDefault from "crossPlatformRPCEventHandlers" /* 16627 */;
+import getNativeDiscordCustomThemeDefault from "getNativeDiscordCustomTheme" /* 16630 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5339 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
 
-const merged = Object.assign(fn(16508).crossPlatformCommands);
+const merged = Object.assign(fn(16547).crossPlatformCommands);
 const activities = Object.assign(commands_activitiesDefault);
 const audioSession = Object.assign(audioSessionDefault);
 const auth = Object.assign(authDefault);
@@ -36,10 +36,10 @@ const voiceSettings = Object.assign(voiceSettingsDefault);
 const userPopout = Object.assign(userPopoutDefault);
 const unsupported = Object.assign(unsupportedDefault);
 Object.assign(crossPlatformRPCEventHandlersDefault);
-const discordEnvironmentEvents = fn(16594);
+const discordEnvironmentEvents = fn(16629);
 const merged13 = Object.assign(discordEnvironmentEvents.createDiscordEnvironmentEvents(true, getNativeDiscordCustomThemeDefault));
-const merged14 = Object.assign(fn(16596).screenCaptureEvents);
-const merged15 = Object.assign(fn(16597).voiceSettingsEventHandlers);
+const merged14 = Object.assign(fn(16631).screenCaptureEvents);
+const merged15 = Object.assign(fn(16632).voiceSettingsEventHandlers);
 const obj4 = { server: NativeRPCServerDefault, commands: {}, events: {}, stores: null, transports: null, registerTransportsForEmbeddedPlatform: null };
 const items = [ThemeStore, AccessibilityStore, UserSettingsProtoStore, ClientThemesBackgroundStore, CustomThemeMobileStore, StreamerModeStore];
 obj4.stores = items;

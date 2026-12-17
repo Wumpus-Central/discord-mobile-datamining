@@ -1,17 +1,17 @@
-// === Module 17766: SettingsNotificationScreen ===
+// === Module 17802: SettingsNotificationScreen ===
 
-// Module 17766 (SettingsNotificationScreen)
+// Module 17802 (SettingsNotificationScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Card from "Card" /* 6929 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7044 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13509 */;
-import SettingLayoutDefault from "SettingLayout" /* 16844 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17768 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17769 */;
-import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17770 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Card from "Card" /* 6944 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7059 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13575 */;
+import SettingLayoutDefault from "SettingLayout" /* 16880 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17804 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17805 */;
+import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17806 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,11 +51,11 @@ function SystemNotificationsSubLabel() {
   return React5(React6, { children });
 }
 const View = fn(17).View;
-let closure_5 = fn(17767).initializeAndroidNotificationSettingsStore;
-const MobileUserSettings = fn(8561).MobileUserSettings;
+let closure_5 = fn(17803).initializeAndroidNotificationSettingsStore;
+const MobileUserSettings = fn(8571).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { card: { marginBottom: 8, borderColor: nativeDefault.unsafe_rawColors.YELLOW_300, borderWidth: 1, borderRadius: nativeDefault.radii.lg }, cardContent: { flexDirection: "row", alignItems: "center", gap: 8 }, text: { flex: 1 } };
 let closure_10 = createStyles.createStyles(obj);
 let obj3 = { marginBottom: 8, borderColor: nativeDefault.unsafe_rawColors.YELLOW_300, borderWidth: 1, borderRadius: nativeDefault.radii.lg };

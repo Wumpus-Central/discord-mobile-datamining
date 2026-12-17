@@ -1,9 +1,9 @@
-// === Module 5811: AccessibilityView ===
+// === Module 5826: AccessibilityView ===
 
-// Module 5811 (AccessibilityView)
-import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5812 */;
+// Module 5826 (AccessibilityView)
+import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5827 */;
 import noop from "module_19" /* 19 */;
-import module_1660 from "module_1660" /* 1660 */;
+import module_1661 from "module_1661" /* 1661 */;
 
 class AccessibilityView {
   constructor(arg0) {
@@ -43,7 +43,7 @@ class AccessibilityView {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const animatedComponent = module_1660.createAnimatedComponent(AccessibilityView);
+const animatedComponent = module_1661.createAnimatedComponent(AccessibilityView);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/AccessibilityView/AccessibilityView.native.tsx");
 

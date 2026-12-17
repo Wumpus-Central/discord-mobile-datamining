@@ -1,14 +1,14 @@
-// === Module 8486: FamilyCenterUtils ===
+// === Module 8496: FamilyCenterUtils ===
 
-// Module 8486 (FamilyCenterUtils)
+// Module 8496 (FamilyCenterUtils)
 import util from "util" /* 1114 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import _modDef2889 from "module_2889" /* 2889 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8422 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import _modDef2892 from "module_2892" /* 2892 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8432 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
 
 require = fn;
-const FamilyCenterConstants = fn(8420);
+const FamilyCenterConstants = fn(8430);
 ({ ACTION_TO_TEXT: closure_4, FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty, FamilyCenterFailureCode: closure_6, TeenActionDisplayType: metroImportDefault, UserLinkStatus: closure_8, UserLinkType: closure_9 } = FamilyCenterConstants);
 let c10 = 86400;
 let c11 = 172800;
@@ -18,37 +18,37 @@ let result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterUtils.
 export function getEmptyActivityFormatter() {
   const obj = { today: null, yesterday: null, days: null };
   const intl = util.intl;
-  obj.today = intl.string(_modDef2889.VjIAQQ);
+  obj.today = intl.string(_modDef2892.VjIAQQ);
   const intl2 = util.intl;
-  obj.yesterday = intl2.string(_modDef2889["2a8xHY"]);
-  obj.days = _modDef2889.Xt6oND;
+  obj.yesterday = intl2.string(_modDef2892["2a8xHY"]);
+  obj.days = _modDef2892.Xt6oND;
   return obj;
 }
 export function getActivityWindowTimestampFormatter(arg0) {
   const obj = { today: null, yesterday: null, days: null };
   const intl = util.intl;
   const string = intl.string;
-  const tmp4 = _modDef2889;
+  const tmp4 = _modDef2892;
   if (arg0) {
     obj.today = string(tmp4["2AtcIs"]);
     const intl3 = util.intl;
-    obj.yesterday = intl3.string(_modDef2889.stOECr);
-    obj.days = _modDef2889.n8n5Ba;
+    obj.yesterday = intl3.string(_modDef2892.stOECr);
+    obj.days = _modDef2892.n8n5Ba;
     let tmp5 = obj;
   } else {
     obj.today = string(tmp4.g1ZX6m);
     const intl2 = util.intl;
-    obj.yesterday = intl2.string(_modDef2889.s3qSVt);
-    obj.days = _modDef2889.f1UJiC;
+    obj.yesterday = intl2.string(_modDef2892.s3qSVt);
+    obj.days = _modDef2892.f1UJiC;
     tmp5 = obj;
   }
   return tmp5;
 }
 export function formatUserActivityTimestamp(time, timestampFormatter, ACTIVITY_WINDOW_DAYS) {
-  const diffResult = _modDef2176().diff(_modDef2176(time), "s");
+  const diffResult = _modDef2177().diff(_modDef2177(time), "s");
   const tmp3 = timestampFormatter();
-  const obj = _modDef2176();
-  _modDef2176(time).format("LL");
+  const obj = _modDef2177();
+  _modDef2177(time).format("LL");
   if (diffResult < c10) {
     let yesterday = tmp3.today;
   } else if (diffResult < c11) {
@@ -67,9 +67,9 @@ export function formatUserActivityTimestamp(time, timestampFormatter, ACTIVITY_W
   return yesterday;
 }
 export function formatLinkTimestamp(arg0, SENT_TIMESTAMP_FORMATTER) {
-  const diffResult = _modDef2176().diff(_modDef2176(arg0), "s");
+  const diffResult = _modDef2177().diff(_modDef2177(arg0), "s");
   const time = SENT_TIMESTAMP_FORMATTER();
-  _modDef2176(arg0);
+  _modDef2177(arg0);
   if (diffResult < 60) {
     let yesterday = time.seconds;
   } else if (diffResult < 3600) {
@@ -177,7 +177,7 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === dms_sent) {
       const intl3 = util.intl;
       const obj2 = { callCount: call_count };
-      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2889["L/Cj7S"], obj2);
+      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2892["L/Cj7S"], obj2);
     }
     return formatToPlainStringResult;
   }
@@ -185,10 +185,10 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === call_count) {
       const intl2 = util.intl;
       const obj3 = { messageCount: dms_sent };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2889["6X1F0i"], obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2892["6X1F0i"], obj3);
     }
   }
   const intl = util.intl;
-  formatToPlainStringResult = intl.formatToPlainString(_modDef2889.IYqGMG, { messageCount: dms_sent, callCount: call_count });
+  formatToPlainStringResult = intl.formatToPlainString(_modDef2892.IYqGMG, { messageCount: dms_sent, callCount: call_count });
   const obj = { messageCount: dms_sent, callCount: call_count };
 }

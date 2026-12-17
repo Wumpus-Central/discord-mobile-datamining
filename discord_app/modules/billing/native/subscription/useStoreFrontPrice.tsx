@@ -1,7 +1,7 @@
-// === Module 10214: useStoreFrontPrice ===
+// === Module 10224: useStoreFrontPrice ===
 
-// Module 10214 (useStoreFrontPrice)
-import PremiumUtils from "PremiumUtils" /* 2181 */;
+// Module 10224 (useStoreFrontPrice)
+import PremiumUtils from "PremiumUtils" /* 2182 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

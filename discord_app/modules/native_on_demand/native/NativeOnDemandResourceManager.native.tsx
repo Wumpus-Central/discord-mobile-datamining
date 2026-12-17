@@ -1,11 +1,11 @@
-// === Module 20600: NativeOnDemandResourceManager ===
+// === Module 20629: NativeOnDemandResourceManager ===
 
-// Module 20600 (NativeOnDemandResourceManager)
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5671 */;
+// Module 20629 (NativeOnDemandResourceManager)
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5677 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import AppStateStore from "AppStateStore" /* 2125 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import AppStateStore from "AppStateStore" /* 2126 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 let require = fn;
 const AppStates = fn(1071).AppStates;
@@ -41,7 +41,7 @@ const prototype = function NativeOnDemandResourceManager() {
         const obj7 = { value, done: true };
         return obj7;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -69,8 +69,8 @@ const prototype = function NativeOnDemandResourceManager() {
                 if (modeOptions.getModeOptions().autoThreshold) {
                   const Storage = tmp5(510).Storage;
                   const result = Storage.set(constants2.RESTORE_AUTO_THRESHOLD_KEY, true);
-                  tmp2(5671).setMode(modeOptions.getMode(), { autoThreshold: false });
-                  const obj5 = tmp2(5671);
+                  tmp2(5677).setMode(modeOptions.getMode(), { autoThreshold: false });
+                  const obj5 = tmp2(5677);
                 }
                 if (state.getState() === constants.ACTIVE) {
                   applyArgumentsResult.hasFetchedKrisp = true;

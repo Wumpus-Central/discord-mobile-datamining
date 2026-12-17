@@ -1,21 +1,21 @@
-// === Module 20873: useModifyPermissions ===
+// === Module 20902: useModifyPermissions ===
 
-// Module 20873 (useModifyPermissions)
+// Module 20902 (useModifyPermissions)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8387 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20874 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8397 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
+import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20903 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import UserStore from "UserStore" /* 1390 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20872 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import UserStore from "UserStore" /* 1391 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20901 */;
 
 const require = globalThis.__r;
 

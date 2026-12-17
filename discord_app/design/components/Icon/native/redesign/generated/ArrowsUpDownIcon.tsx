@@ -1,9 +1,9 @@
-// === Module 13287: ArrowsUpDownIcon ===
+// === Module 13353: ArrowsUpDownIcon ===
 
-// Module 13287 (ArrowsUpDownIcon)
+// Module 13353 (ArrowsUpDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod13288 from "module_13288" /* 13288 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod13354 from "module_13354" /* 13354 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ArrowsUpDownIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13288, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13354, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

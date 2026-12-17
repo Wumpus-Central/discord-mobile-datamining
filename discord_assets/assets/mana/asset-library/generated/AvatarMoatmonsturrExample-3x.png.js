@@ -1,6 +1,6 @@
-// === Module 21077: ? ===
+// === Module 21121: ? ===
 
-// Module 21077
+// Module 21121
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-3x.png.js");

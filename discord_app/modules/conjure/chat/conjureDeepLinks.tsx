@@ -1,8 +1,8 @@
-// === Module 19232: conjureDeepLinks ===
+// === Module 19266: conjureDeepLinks ===
 
-// Module 19232 (conjureDeepLinks)
-import _modDef2075 from "module_2075" /* 2075 */;
-import ConjureLiveDestinationTypes from "ConjureLiveDestinationTypes" /* 19233 */;
+// Module 19266 (conjureDeepLinks)
+import _modDef2076 from "module_2076" /* 2076 */;
+import ConjureLiveDestinationTypes from "ConjureLiveDestinationTypes" /* 19267 */;
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("\\[([^\\]]+)\\]\\((conjure:\\/\\/[^\\s)]+)\\)");
@@ -19,7 +19,7 @@ export function hasConjureDeepLinks(arr) {
 export function createConjureDeepLinkRule(arg0) {
   closure_0 = arg0;
   return {
-    order: _modDef2075.defaultRules.link.order - 0.5,
+    order: _modDef2076.defaultRules.link.order - 0.5,
     requiredFirstCharacters: ["["],
     match(arg0) {
       return regex.exec(arg0);

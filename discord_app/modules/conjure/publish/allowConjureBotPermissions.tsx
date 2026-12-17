@@ -1,8 +1,8 @@
-// === Module 19451: allowConjureBotPermissions ===
+// === Module 19482: allowConjureBotPermissions ===
 
-// Module 19451 (allowConjureBotPermissions)
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
+// Module 19482 (allowConjureBotPermissions)
+import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7902 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let closure_5 = async function _allowConjureBotPermissions(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_5 = async function _allowConjureBotPermissions(arg0) {
           closure_132_4(closure_133_0, intl.formatToPlainString(closure_132_1(closure_132_2[5]).vdTDw0, obj7));
         }
         c7 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp32) {
       c7 = tmp;
@@ -79,7 +79,7 @@ let closure_5 = async function _allowConjureBotPermissions(arg0) {
     }
   }
 };
-const sendUserMessage = fn(7934).sendUserMessage;
+const sendUserMessage = fn(7950).sendUserMessage;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/allowConjureBotPermissions.tsx");
 

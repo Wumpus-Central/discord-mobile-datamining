@@ -1,6 +1,6 @@
-// === Module 5373: getNodeText ===
+// === Module 5378: getNodeText ===
 
-// Module 5373 (getNodeText)
+// Module 5378 (getNodeText)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

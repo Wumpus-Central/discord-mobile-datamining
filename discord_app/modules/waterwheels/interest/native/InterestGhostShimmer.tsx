@@ -1,82 +1,84 @@
-// === Module 18745: InterestGhostShimmer ===
+// === Module 18785: InterestGhostShimmer ===
 
-// Module 18745 (InterestGhostShimmer)
+// Module 18785 (InterestGhostShimmer)
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const InterestGamePickerConstants = fn(18705);
-({ GRID_COLUMNS: closure_8, GRID_COVER_HAIRLINE_WIDTH } = InterestGamePickerConstants);
+const InterestGamePickerConstants = fn(18745);
+const GRID_COVER_HAIRLINE_WIDTH = InterestGamePickerConstants.GRID_COVER_HAIRLINE_WIDTH;
 const GRID_GAP = InterestGamePickerConstants.GRID_GAP;
-({ TILE_ASPECT_RATIO: closure_11, SCREEN_HORIZONTAL_PADDING } = InterestGamePickerConstants);
+const TILE_ASPECT_RATIO = InterestGamePickerConstants.TILE_ASPECT_RATIO;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
-let obj2 = { overlay: { position: "absolute", top: 0, left: SCREEN_HORIZONTAL_PADDING }, maskGrid: { gap: GRID_GAP }, row: { flexDirection: "row" }, maskTile: { flex: 1, margin: GRID_COVER_HAIRLINE_WIDTH, backgroundColor: nativeDefault.colors.TEXT_STRONG }, base: null, band: null, gradient: null };
+const createStyles = fn(5315);
+let obj2 = { overlay: { position: "absolute", top: 0 }, maskGrid: { gap: GRID_GAP }, row: { flexDirection: "row" }, maskTile: { flex: 1, margin: GRID_COVER_HAIRLINE_WIDTH, backgroundColor: nativeDefault.colors.TEXT_STRONG }, base: null, band: null, gradient: null };
 let obj3 = { flex: 1, margin: GRID_COVER_HAIRLINE_WIDTH, backgroundColor: nativeDefault.colors.TEXT_STRONG };
 obj2.base = { flex: 1, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.band = { height: "100%" };
 obj2.gradient = { flex: 1 };
-let closure_13 = createStyles.createStyles(obj2);
-let closure_14 = { code: "(function InterestGhostShimmerTsx1(){let[width,progress]=this.__closure;return{transform:[{translateX:-2*width*(1-progress.get())}]};})" };
+let closure_12 = createStyles.createStyles(obj2);
+let closure_13 = { code: "(function InterestGhostShimmerTsx1(){let[width,progress]=this.__closure;return{transform:[{translateX:-2*width*(1-progress.get())}]};})" };
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGhostShimmer.tsx");
 
 export default function InterestGhostShimmer(count) {
   count = count.count;
   _require = count;
+  const columns = count.columns;
+  importDefault = columns;
   const tileWidth = count.tileWidth;
-  importDefault = tileWidth;
   const columnGap = count.columnGap;
   const radius = count.radius;
-  let first;
-  const tmp = closure_13();
-  noop = tmp;
-  items = [first];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => first.useReducedMotion);
+  let sharedValue;
+  c10 = undefined;
+  const tmp = closure_12();
+  const row = tmp;
+  items = [sharedValue];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => sharedValue.useReducedMotion);
   let obj = require("initialize");
   const token = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_MUTED);
   let obj2 = require("useToken");
   const token1 = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_SUBTLE);
   let obj3 = require("useToken");
-  const sharedValue = require("module_1660").useSharedValue(0);
-  const tmp8 = radius(noop.useState(false), 2);
-  first = tmp8[0];
-  closure_8 = tmp8[1];
-  const sum = tileWidth * closure_8 + columnGap * (closure_8 - 1);
-  const roundToNearestPixelResult = stateFromStores.roundToNearestPixel(tileWidth / closure_11);
-  c9 = roundToNearestPixelResult;
-  const bound = Math.min(4, Math.ceil(count / closure_8));
+  sharedValue = require("module_1661").useSharedValue(0);
+  const tmp8 = columnGap(radius.useState(false), 2);
+  const first = tmp8[0];
+  closure_9 = tmp8[1];
+  const sum = tileWidth * columns + columnGap * (columns - 1);
+  const roundToNearestPixelResult = row.roundToNearestPixel(tileWidth / c10);
+  c10 = roundToNearestPixelResult;
+  const bound = Math.min(4, Math.ceil(count / columns));
   let result = bound * roundToNearestPixelResult;
-  const sum1 = result + Math.max(0, bound - 1) * GRID_GAP;
-  const effect = noop.useEffect(() => {
-    const timeout = setTimeout(() => closure_1_8(true), 80);
+  const sum1 = result + Math.max(0, bound - 1) * closure_9;
+  const effect = radius.useEffect(() => {
+    const timeout = setTimeout(() => closure_1_9(true), 80);
     return () => clearTimeout(closure_0);
   }, []);
   const items1 = [sharedValue, stateFromStores, first];
-  const effect1 = noop.useEffect(() => {
+  const effect1 = radius.useEffect(() => {
     if (first) {
       if (!stateFromStores) {
         const result = sharedValue.set(0);
-        const obj = _mod1660;
-        const obj2 = _mod1660;
-        const obj4 = { duration: 1400, easing: _mod1660.Easing.linear };
+        const obj = _mod1661;
+        const obj2 = _mod1661;
+        const obj4 = { duration: 1400, easing: _mod1661.Easing.linear };
         const withTimingResult = timing_timing.withTiming(1, obj4);
-        const obj5 = _mod1660;
+        const obj5 = _mod1661;
         const result1 = sharedValue.set(obj.withRepeat(obj2.withSequence(withTimingResult, obj5.withDelay(350, timing_timing.withTiming(0, { duration: 0 }))), -1, false));
-        return () => c0(columnGap[10]).cancelAnimation(sharedValue);
+        return () => c0(tileWidth[10]).cancelAnimation(sharedValue);
       }
     }
   }, items1);
-  require("module_1660");
-  const items2 = [closure_14, sum, sharedValue];
+  require("module_1661");
+  const items2 = [closure_13, sum, sharedValue];
   _require = undefined;
   importDefault = undefined;
   [tmp18, tmp19, tmp20] = items2;
@@ -104,7 +106,7 @@ export default function InterestGhostShimmer(count) {
       if (tileWidth > 0) {
         let obj5 = { pointerEvents: "none", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, maskElement: null, children: null };
         const items4 = [tmp.overlay, ];
-        let size = { width: sum, height: sum1 };
+        let size = { left: count.sidePadding, width: sum, height: sum1 };
         items4[1] = size;
         obj5.style = items4;
         const obj6 = { style: tmp.maskGrid, children: null };
@@ -113,35 +115,35 @@ export default function InterestGhostShimmer(count) {
         obj6.children = Array.from(obj7, (arg0, key) => {
           let obj = {
             style: null,
-            children: Array.from({ length: Math.min(React5, c0 - key * React5) }, (arg0, key) => {
+            children: Array.from({ length: Math.min(c1, c0 - key * c1) }, (arg0, key) => {
               const obj = { style: null, children: null };
               const size = { width, height };
               obj.style = size;
               const obj2 = { style: null };
               items = [maskTile.maskTile, ];
-              const obj3 = { borderRadius: Math.max(0, radius - c9) };
+              const obj3 = { borderRadius: Math.max(0, radius - first) };
               items[1] = obj3;
               obj2.style = items;
-              obj.children = jsx(width(columnGap[13]), { style: null });
-              return <sharedValue key={key} style={null}>{null}</sharedValue>;
+              obj.children = jsx(c1(tileWidth[13]), { style: null });
+              return <stateFromStores key={key} style={null}>{null}</stateFromStores>;
             })
           };
           items = [row.row, { columnGap }];
           obj.style = items;
-          return <timestampProducer key={key} style={null}>{Array.from({ length: Math.min(React5, c0 - key * React5) }, (arg0, key) => {
+          return <timestampProducer key={key} style={null}>{Array.from({ length: Math.min(c1, c0 - key * c1) }, (arg0, key) => {
             const obj = { style: null, children: null };
             const size = { width, height };
             obj.style = size;
             const obj2 = { style: null };
             items = [maskTile.maskTile, ];
-            const obj3 = { borderRadius: Math.max(0, radius - c9) };
+            const obj3 = { borderRadius: Math.max(0, radius - first) };
             items[1] = obj3;
             obj2.style = items;
-            obj.children = jsx(width(columnGap[13]), { style: null });
-            return <sharedValue key={key} style={null}>{null}</sharedValue>;
+            obj.children = jsx(c1(tileWidth[13]), { style: null });
+            return <stateFromStores key={key} style={null}>{null}</stateFromStores>;
           })}</timestampProducer>;
         });
-        obj5.maskElement = <sharedValue style={tmp.maskGrid}>{null}</sharedValue>;
+        obj5.maskElement = <stateFromStores style={tmp.maskGrid}>{null}</stateFromStores>;
         const obj8 = { style: tmp.base, children: null };
         const obj9 = { style: null, children: null };
         const items5 = [tmp.band, , ];
@@ -157,7 +159,7 @@ export default function InterestGhostShimmer(count) {
         obj11.style = tmp.gradient;
         obj9.children = jsx(tmp4(tmp2[14]), { colors: null, start: null, end: null, style: null });
         obj8.children = jsx(tmp4(tmp2[10]).View, { style: null, children: null });
-        obj5.children = <sharedValue style={tmp.base}>{null}</sharedValue>;
+        obj5.children = <stateFromStores style={tmp.base}>{null}</stateFromStores>;
         tmp22 = jsx(tmp4(tmp2[12]), { pointerEvents: "none", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, maskElement: null, children: null });
         const tmp4Result = tmp4(tmp2[12]);
       }

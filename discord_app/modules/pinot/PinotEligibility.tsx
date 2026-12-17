@@ -1,11 +1,11 @@
-// === Module 9308: PinotEligibility ===
+// === Module 9318: PinotEligibility ===
 
-// Module 9308 (PinotEligibility)
+// Module 9318 (PinotEligibility)
 import Constants from "Constants" /* 1071 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import PinotTypes from "PinotTypes" /* 9309 */;
-import PinotConstants from "PinotConstants" /* 9289 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
+import PinotTypes from "PinotTypes" /* 9319 */;
+import PinotConstants from "PinotConstants" /* 9299 */;
 import size from "module_2" /* 2 */;
 
 function isChannelPinotPromotableForFeature(id, guild_id, guildFeature) {
@@ -45,7 +45,7 @@ obj[PinotTypes.PinotFeatureKey.CHANNEL_SUMMARIES] = { key: PinotTypes.PinotFeatu
 const obj2 = { key: PinotTypes.PinotFeatureKey.CHANNEL_SUMMARIES, guildFeature: PinotGuildFeatures.SWP_CHANNEL_SUMMARIES_DISABLED, channelFlag: PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED };
 obj[PinotTypes.PinotFeatureKey.CHANNEL_MESSAGES] = { key: PinotTypes.PinotFeatureKey.CHANNEL_MESSAGES, guildFeature: PinotGuildFeatures.SWP_CHANNEL_MESSAGES_DISABLED, channelFlag: PinotChannelFlags.SWP_CHANNEL_MESSAGES_EXCLUDED };
 const frozen = Object.freeze(obj);
-const items = [ChannelTypes.ChannelTypes.GUILD_TEXT, ChannelTypes.ChannelTypes.GUILD_ANNOUNCEMENT, ChannelTypes.ChannelTypes.GUILD_FORUM];
+const items = [ChannelTypes.ChannelTypes.GUILD_TEXT, ChannelTypes.ChannelTypes.GUILD_ANNOUNCEMENT, ChannelTypes.ChannelTypes.GUILD_FORUM, ChannelTypes.ChannelTypes.GUILD_MEDIA];
 const set = new Set(items);
 const result = size.fileFinishedImporting("modules/pinot/PinotEligibility.tsx");
 

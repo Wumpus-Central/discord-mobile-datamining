@@ -1,15 +1,15 @@
-// === Module 14897: MediaModalSpoilerOverlay ===
+// === Module 14936: MediaModalSpoilerOverlay ===
 
-// Module 14897 (MediaModalSpoilerOverlay)
+// Module 14936 (MediaModalSpoilerOverlay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
-import useToken from "useToken" /* 5822 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6876 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14874 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5832 */;
+import useToken from "useToken" /* 5837 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6891 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14913 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { spoilerOverlayContainer: { justifyContent: "center", alignContent: "center", flex: 1 }, obscureContentContainer: { gap: nativeDefault.space.PX_4, justifyContent: "center", alignItems: "center", alignSelf: "center" }, spoilerOverlayBackground: null };
 let obj4 = { paddingHorizontal: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, height: nativeDefault.space.PX_32, backgroundColor: null, flexGrow: 0, justifyContent: "center", alignItems: "center", alignSelf: "center" };
 let PlatformUtils = fn(1382);
@@ -76,7 +76,7 @@ export default noop.memo(function MediaModalSpoilerOverlay(source) {
     obj5 = timestampProducer(hasOwnProperty, obj5);
     items1[1] = obj5;
     obj3.children = items1;
-    metroImportDefault(_modDef1660.View, obj3);
+    metroImportDefault(_modDef1661.View, obj3);
     const tmp3Result = VisualEffectViewDefault;
   }
   tmp5 = _slicedToArray(useMediaItemSpoilerState.useMediaItemSpoilerState(index), 2);

@@ -1,11 +1,11 @@
-// === Module 9081: DiscoverAnnouncement ===
+// === Module 9091: DiscoverAnnouncement ===
 
-// Module 9081 (DiscoverAnnouncement)
+// Module 9091 (DiscoverAnnouncement)
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9076 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9077 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9078 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9086 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9087 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9088 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/waterwheels/discover/DiscoverAnnouncement.tsx");
@@ -39,7 +39,7 @@ export function parseDiscoverAnnouncement(announcement) {
                               if (typeof layout.timestamp === "string") {
                                 tmp3Result = null;
                                 if (obj4.test(layout.timestamp)) {
-                                  tmp3Result = _modDef2176(layout.timestamp, _modDef2176.ISO_8601, true);
+                                  tmp3Result = _modDef2177(layout.timestamp, _modDef2177.ISO_8601, true);
                                 }
                                 obj4 = /(?:Z|[\+\x2D]00(?::?00)?)$/;
                               }

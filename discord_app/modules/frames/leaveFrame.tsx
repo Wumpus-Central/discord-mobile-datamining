@@ -1,9 +1,9 @@
-// === Module 7921: leaveFrame ===
+// === Module 7937: leaveFrame ===
 
-// Module 7921 (leaveFrame)
+// Module 7937 (leaveFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 
 require = fn;
 const size = fn(2);
@@ -16,9 +16,9 @@ export function leaveFrame(id) {
   }
   const frame = FramesStore.getFrame(id);
   if (null != frame) {
-    ({ applicationId: obj5.applicationId, id: obj5.frameId } = frame);
-    DispatcherDefault.dispatch({ type: "FRAME_STOP", applicationId: null, frameId: null });
-    const obj7 = { type: "FRAME_STOP", applicationId: null, frameId: null };
+    ({ surface: obj5.surface, applicationId: obj5.applicationId, id: obj5.frameId } = frame);
+    DispatcherDefault.dispatch({ type: "FRAME_STOP", surface: null, applicationId: null, frameId: null });
+    const obj7 = { type: "FRAME_STOP", surface: null, applicationId: null, frameId: null };
   }
   obj = GlobalUtils;
 }

@@ -1,7 +1,7 @@
-// === Module 9869: PlayStationVoiceExperiment ===
+// === Module 9879: PlayStationVoiceExperiment ===
 
-// Module 9869 (PlayStationVoiceExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
+// Module 9879 (PlayStationVoiceExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1456 */;
 
 const obj = { kind: "user", name: "2026-03-churro", defaultConfig: { allowPlayStationStaging: false }, variations: null };
 const obj2 = { 1: null };

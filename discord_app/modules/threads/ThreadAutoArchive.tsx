@@ -1,11 +1,11 @@
-// === Module 10066: ThreadAutoArchive ===
+// === Module 10076: ThreadAutoArchive ===
 
-// Module 10066 (ThreadAutoArchive)
+// Module 10076 (ThreadAutoArchive)
 import memoizeDefault from "memoize" /* 594 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import util from "util" /* 1114 */;
-import _modDef2176 from "module_2176" /* 2176 */;
+import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
 
 function getAutoArchiveOptions() {
@@ -46,8 +46,8 @@ export function getAutoArchiveDurationText(arg0) {
     label = found.label;
   }
   if (label == null) {
-    label = _modDef2176.duration(arg0, "minutes").humanize();
-    const durationResult = _modDef2176.duration(arg0, "minutes");
+    label = _modDef2177.duration(arg0, "minutes").humanize();
+    const durationResult = _modDef2177.duration(arg0, "minutes");
   }
   return label;
 }

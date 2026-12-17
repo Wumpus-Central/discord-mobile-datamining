@@ -1,18 +1,18 @@
-// === Module 16848: SettingRendererUtils ===
+// === Module 16884: SettingRendererUtils ===
 
-// Module 16848 (SettingRendererUtils)
+// Module 16884 (SettingRendererUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7064 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7431 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingHookHarness from "SettingHookHarness" /* 16655 */;
-import SettingsRendererConfig from "SettingsRendererConfig" /* 16657 */;
-import SettingTreeManagerDefault from "SettingTreeManager" /* 16849 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11963 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7079 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7446 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7450 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import SettingHookHarness from "SettingHookHarness" /* 16691 */;
+import SettingsRendererConfig from "SettingsRendererConfig" /* 16693 */;
+import SettingTreeManagerDefault from "SettingTreeManager" /* 16885 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11973 */;
 import size from "module_2" /* 2 */;
 
 ({ ListItemType: c3, NodeType: closure_4, SUPPORTED_SEARCH_RESULT_NO_PARENT_RENDERER_TYPES: hasOwnProperty } = SettingRendererConstants);
@@ -30,7 +30,7 @@ export function onRouteSettingOnPress(arg0) {
         const timerId = setTimeout(() => {
           UserSettingsModalActionCreatorsDefault.setSection(closure_1_1.route);
           const obj3 = { destinationPane: closure_1_1.route, source: { page: constants.USER_SETTINGS } };
-          const result = navigation(7435).trackUserSettingsPaneViewed(obj3);
+          const result = navigation(7450).trackUserSettingsPaneViewed(obj3);
           navigation.navigate(closure_1_1.route);
         }, 100);
         const tmpResult3 = KeyboardManagerUtils;
@@ -59,7 +59,7 @@ export function getSettingTitle(id) {
   return cachedSettingTitle;
 }
 export function getSettingSearchableTitles() {
-  const entries = Object.entries(items(16657).SETTING_RENDERER_CONFIG);
+  const entries = Object.entries(items(16693).SETTING_RENDERER_CONFIG);
   items = [];
   const item = entries.forEach((item) => {
     [tmp, tmp2] = item;
@@ -80,7 +80,7 @@ export function getSettingSearchableTitles() {
 export function getSettingScreens() {
   items = [];
   set = new Set();
-  const entries = Object.entries(items(16657).SETTING_RENDERER_CONFIG);
+  const entries = Object.entries(items(16693).SETTING_RENDERER_CONFIG);
   const item = entries.forEach((item) => {
     [tmp, tmp2] = item;
     if (tmp2.type === constants2.ROUTE) {
@@ -95,7 +95,7 @@ export function getSettingScreens() {
 }
 export function getDesignSystemScreens() {
   items = [];
-  const entries = Object.entries(items(16657).SETTING_RENDERER_CONFIG);
+  const entries = Object.entries(items(16693).SETTING_RENDERER_CONFIG);
   const item = entries.forEach((item) => {
     [tmp, tmp2] = item;
     let tmp3 = tmp2.type === constants2.ROUTE;

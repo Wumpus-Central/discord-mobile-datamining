@@ -1,11 +1,11 @@
-// === Module 20828: useLoadGuildStickerWithCreator ===
+// === Module 20857: useLoadGuildStickerWithCreator ===
 
-// Module 20828 (useLoadGuildStickerWithCreator)
+// Module 20857 (useLoadGuildStickerWithCreator)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import GuildStickersStore from "GuildStickersStore" /* 6230 */;
+import UserStore from "UserStore" /* 1391 */;
+import GuildStickersStore from "GuildStickersStore" /* 6245 */;
 
 const require = globalThis.__r;
 

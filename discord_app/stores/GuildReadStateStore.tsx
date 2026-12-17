@@ -1,25 +1,25 @@
-// === Module 9171: GuildReadStateStore ===
+// === Module 9181: GuildReadStateStore ===
 
-// Module 9171 (GuildReadStateStore)
+// Module 9181 (GuildReadStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import ThreadActionUtils from "ThreadActionUtils" /* 5250 */;
-import NSFWContentGate from "NSFWContentGate" /* 6001 */;
-import isOptInEnabled from "isOptInEnabled" /* 9177 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9172 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9174 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6234 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import ThreadActionUtils from "ThreadActionUtils" /* 5255 */;
+import NSFWContentGate from "NSFWContentGate" /* 6016 */;
+import isOptInEnabled from "isOptInEnabled" /* 9187 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9182 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9184 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6249 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import UserStore from "UserStore" /* 1390 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function updateGuildUnreadSentinel(NULL_STRING_GUILD_ID) {
@@ -959,11 +959,11 @@ function handleRecentMentionsSuccess(messages) {
     }
   });
 }
-const ChannelRecord = fn(5165);
+const ChannelRecord = fn(5170);
 ({ getBasicAccessPermissions: closure_8, isGuildVocalChannelType: closure_9, isThread: closure_10 } = ChannelRecord);
-const isGuildNSFW = fn(5180).isGuildNSFW;
-const ChannelFlags = fn(5168).ChannelFlags;
-const ReadStateConstants = fn(6171);
+const isGuildNSFW = fn(5185).isGuildNSFW;
+const ChannelFlags = fn(5173).ChannelFlags;
+const ReadStateConstants = fn(6186);
 ({ ReadStateTypes: closure_21, UnreadSetting: closure_22 } = ReadStateConstants);
 const NULL_STRING_GUILD_ID = fn(1071).NULL_STRING_GUILD_ID;
 let guilds = {};

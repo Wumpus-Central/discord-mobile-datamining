@@ -1,6 +1,6 @@
-// === Module 12423: EmbeddedActivityLocationKind ===
+// === Module 12434: EmbeddedActivityLocationKind ===
 
-// Module 12423 (EmbeddedActivityLocationKind)
+// Module 12434 (EmbeddedActivityLocationKind)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EmbeddedActivityLocationKind.tsx");

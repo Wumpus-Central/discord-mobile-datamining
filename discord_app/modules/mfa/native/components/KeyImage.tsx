@@ -1,11 +1,11 @@
-// === Module 16947: KeyImage ===
+// === Module 16983: KeyImage ===
 
-// Module 16947 (KeyImage)
+// Module 16983 (KeyImage)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SecurityKeySpotIllustration from "SecurityKeySpotIllustration" /* 16948 */;
-import createStyles from "createStyles" /* 5310 */;
+import SecurityKeySpotIllustration from "SecurityKeySpotIllustration" /* 16984 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

@@ -1,22 +1,22 @@
-// === Module 19985: ChannelSettingsChangeRTCRegion ===
+// === Module 20016: ChannelSettingsChangeRTCRegion ===
 
-// Module 19985 (ChannelSettingsChangeRTCRegion)
+// Module 20016 (ChannelSettingsChangeRTCRegion)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import TableRadioGroup from "TableRadioGroup" /* 7016 */;
-import TableRadioRow from "TableRadioRow" /* 7019 */;
-import Form from "Form" /* 8325 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8349 */;
+import TableRadioGroup from "TableRadioGroup" /* 7031 */;
+import TableRadioRow from "TableRadioRow" /* 7034 */;
+import Form from "Form" /* 8333 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8357 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RegionStore from "RegionStore" /* 19930 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RegionStore from "RegionStore" /* 19961 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 const AUTOMATIC_RTC_REGION = "AUTOMATIC_RTC_REGION";
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { form: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_8 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
@@ -79,7 +79,7 @@ prototype["handleSetRegion"] = function handleSetRegion(arg0) {
     c0 = null;
     tmp = null;
   }
-  self(8349).updateChannel({ rtcRegion: tmp });
+  self(8357).updateChannel({ rtcRegion: tmp });
   self.setState({ submitting: true }, () => {
     ChannelSettingsActionCreatorsDefault.saveChannel(self.props.channel.id, { rtcRegion });
   });
@@ -104,7 +104,7 @@ prototype["render"] = function render() {
   const tmp = closure_8(this.context);
   return jsx(Form.Form, { style: closure_8(this.context).form, children: this.renderRegions() });
 };
-ChannelSettingsChangeRTCRegion.contextType = fn(5370).ThemeContext;
+ChannelSettingsChangeRTCRegion.contextType = fn(5375).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsChangeRTCRegion.tsx");
 

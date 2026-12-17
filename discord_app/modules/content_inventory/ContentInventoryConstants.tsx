@@ -1,6 +1,6 @@
-// === Module 9070: ContentInventoryConstants ===
+// === Module 9080: ContentInventoryConstants ===
 
-// Module 9070 (ContentInventoryConstants)
+// Module 9080 (ContentInventoryConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryConstants.tsx");

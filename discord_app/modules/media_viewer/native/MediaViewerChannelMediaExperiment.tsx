@@ -1,7 +1,7 @@
-// === Module 12027: MediaViewerChannelMediaExperiment ===
+// === Module 12038: MediaViewerChannelMediaExperiment ===
 
-// Module 12027 (MediaViewerChannelMediaExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 12038 (MediaViewerChannelMediaExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-12-media-viewer-channel-media", kind: "user", defaultConfig: { enabled: false }, variations: null };

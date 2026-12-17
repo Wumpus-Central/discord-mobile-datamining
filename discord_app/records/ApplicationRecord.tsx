@@ -1,16 +1,16 @@
-// === Module 2149: ApplicationRecord ===
+// === Module 2150: ApplicationRecord ===
 
-// Module 2149 (ApplicationRecord)
+// Module 2150 (ApplicationRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2157 */;
-import Record from "Record" /* 1410 */;
-import CompanyRecord from "CompanyRecord" /* 2150 */;
-import UserRecord from "UserRecord" /* 1409 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2158 */;
+import Record from "Record" /* 1411 */;
+import CompanyRecord from "CompanyRecord" /* 2151 */;
+import UserRecord from "UserRecord" /* 1410 */;
 
 require = fn;
-const Constants = fn(2151);
+const Constants = fn(2152);
 ({ END_GAME_APPLICATION_ID, POKER_NIGHT_APPLICATION_ID } = Constants);
 const ApplicationTypes = fn(1367).ApplicationTypes;
 let closure_7 = { [POKER_NIGHT_APPLICATION_ID]: 7, [END_GAME_APPLICATION_ID]: 12 };

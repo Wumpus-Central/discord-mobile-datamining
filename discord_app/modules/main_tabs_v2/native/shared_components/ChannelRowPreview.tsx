@@ -1,23 +1,23 @@
-// === Module 11041: ChannelRowPreview ===
+// === Module 11051: ChannelRowPreview ===
 
-// Module 11041 (ChannelRowPreview)
-import UserSettings from "UserSettings" /* 5138 */;
-import createStyles from "createStyles" /* 5310 */;
-import useToken from "useToken" /* 5822 */;
-import LinkIcon from "LinkIcon" /* 6036 */;
-import ImageIcon from "ImageIcon" /* 6882 */;
-import RowGeneratorDefault from "RowGenerator" /* 8491 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8495 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8773 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9194 */;
-import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9196 */;
-import AttachmentIcon from "AttachmentIcon" /* 10143 */;
-import MusicIcon from "MusicIcon" /* 10722 */;
-import VideoIcon from "VideoIcon" /* 11042 */;
-import StickerIcon from "StickerIcon" /* 11044 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11051 */;
+// Module 11051 (ChannelRowPreview)
+import UserSettings from "UserSettings" /* 5143 */;
+import createStyles from "createStyles" /* 5315 */;
+import useToken from "useToken" /* 5837 */;
+import LinkIcon from "LinkIcon" /* 6051 */;
+import ImageIcon from "ImageIcon" /* 6897 */;
+import RowGeneratorDefault from "RowGenerator" /* 8501 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8505 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8783 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9204 */;
+import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9206 */;
+import AttachmentIcon from "AttachmentIcon" /* 10153 */;
+import MusicIcon from "MusicIcon" /* 10732 */;
+import VideoIcon from "VideoIcon" /* 11052 */;
+import StickerIcon from "StickerIcon" /* 11054 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11061 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 
 const require = globalThis.__r;
 

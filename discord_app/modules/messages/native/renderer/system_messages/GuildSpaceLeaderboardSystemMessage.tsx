@@ -1,21 +1,21 @@
-// === Module 8736: GuildSpaceLeaderboardSystemMessage ===
+// === Module 8746: GuildSpaceLeaderboardSystemMessage ===
 
-// Module 8736 (GuildSpaceLeaderboardSystemMessage)
+// Module 8746 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5231 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8539 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
-import _modDef8737 from "module_8737" /* 8737 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5236 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8549 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8561 */;
+import _modDef8747 from "module_8747" /* 8747 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_MUTED });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildSpaceLeaderboardSystemMessage.tsx");
@@ -103,7 +103,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           obj4.previousUsernameOnClick = tmp22Result2Result;
           obj7.content = intl.formatToParts(mobileLeaderboardSystemMessage.message, obj4);
           const tmp22Result3 = formatUsernameOnClickDefault;
-          obj7.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8737);
+          obj7.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8747);
           obj7.iconTintColor = tmp13.iconTintColor;
           const merged1 = Object.assign(createCommonMessageDefault(theme));
           return obj7;

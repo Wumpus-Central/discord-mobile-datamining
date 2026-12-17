@@ -1,6 +1,6 @@
-// === Module 6005: HookErrorStore ===
+// === Module 6020: HookErrorStore ===
 
-// Module 6005 (HookErrorStore)
+// Module 6020 (HookErrorStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

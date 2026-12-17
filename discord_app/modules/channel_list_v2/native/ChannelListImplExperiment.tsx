@@ -1,7 +1,7 @@
-// === Module 18581: ChannelListImplExperiment ===
+// === Module 18620: ChannelListImplExperiment ===
 
-// Module 18581 (ChannelListImplExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18620 (ChannelListImplExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-channel-list-impl-v2", defaultConfig: { list: "fast", drawDistance: "viewport" }, variations: null };

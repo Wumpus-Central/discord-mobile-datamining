@@ -1,10 +1,10 @@
-// === Module 13989: useConjureProjectOwner ===
+// === Module 14056: useConjureProjectOwner ===
 
-// Module 13989 (useConjureProjectOwner)
+// Module 14056 (useConjureProjectOwner)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -73,7 +73,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
               v1(closure_129_0);
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           c4 = tmp;

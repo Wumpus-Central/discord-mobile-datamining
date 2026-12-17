@@ -1,9 +1,10 @@
-// === Module 10075: PremiumFeatureUtils ===
+// === Module 10085: PremiumFeatureUtils ===
 
-// Module 10075 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import EclairExperiment2 from "EclairExperiment" /* 10076 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1391 */;
+// Module 10085 (PremiumFeatureUtils)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import UploadLimits from "UploadLimits" /* 6691 */;
+import EclairExperiment2 from "EclairExperiment" /* 10086 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
 
 require = fn;
 function getUserMaxFileSize(currentUser) {
@@ -21,13 +22,13 @@ function getUserMaxFileSize(currentUser) {
       PremiumTypeUtils;
     }
     if (currentUser.premiumType === timestampProducer.TIER_2) {
-      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6642);
+      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6657);
       getNitroFileUploadLimitBytes = nitroFileUploadLimitBytes.getNitroFileUploadLimitBytes;
       obj = { location: "getUserMaxFileSize" };
       let fileSize = getNitroFileUploadLimitBytes(obj);
     } else {
       if (currentUser.premiumType === tmp4.TIER_0) {
-        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10076);
+        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10086);
         if (nitroFileUploadLimitBytes1.getIsEclairEnabled("getUserMaxFileSize")) {
           fileSize = hasOwnProperty;
         }
@@ -39,7 +40,7 @@ function getUserMaxFileSize(currentUser) {
 }
 const Constants = fn(1071);
 ({ MAX_ATTACHMENT_SIZE: c3, MAX_STAFF_ATTACHMENT_SIZE: closure_4 } = Constants);
-const PremiumConstants = fn(1392);
+const PremiumConstants = fn(1393);
 ({ MAX_ECLAIR_SIZE: hasOwnProperty, PremiumTypes: closure_6, PremiumUserLimits: metroImportDefault } = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/PremiumFeatureUtils.tsx");
@@ -58,4 +59,10 @@ export function hasEclairUploadLimit(currentUser, PremiumUpsellActionSheet) {
     enabled = EclairExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
   }
   return enabled;
+}
+export function trackEclairUploadExposure(items) {
+  if (items.some((item) => item > UploadLimits.FREE_UPLOAD_LIMIT_BYTES)) {
+    const EclairExperiment = EclairExperiment2.EclairExperiment;
+    const config = EclairExperiment.getConfig({ location: "uploadFileOver20MB" });
+  }
 }

@@ -1,13 +1,13 @@
-// === Module 14873: MediaViewerThumbnails ===
+// === Module 14912: MediaViewerThumbnails ===
 
-// Module 14873 (MediaViewerThumbnails)
+// Module 14912 (MediaViewerThumbnails)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
-import useToken from "useToken" /* 5822 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14874 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5832 */;
+import useToken from "useToken" /* 5837 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14913 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -31,7 +31,7 @@ function ObscuredView(source) {
       }
       const obj3 = { blurTheme: str, style: absoluteFill.absoluteFill, android_fallbackColor: tmp8 };
       obj2.children = React5(tmp7Result, obj3);
-      tmp10Result = React5(_modDef1660.View, obj2);
+      tmp10Result = React5(_modDef1661.View, obj2);
       tmpResult = PlatformUtils;
     } else {
       tmp10Result = null;
@@ -41,11 +41,11 @@ function ObscuredView(source) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const Constants = fn(9022);
+const Constants = fn(9032);
 ({ THUMBNAIL_WIDTH_MARGIN: metroImportDefault, THUMBNAIL_MARGIN, THUMBNAIL_HEIGHT } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_11 = createStyles.createStyles({ containerPortrait: { height: 60 }, thumbnailButtonPortrait: { overflow: "hidden", marginHorizontal: THUMBNAIL_MARGIN, borderRadius: 2 }, thumbnailImagePortrait: { height: THUMBNAIL_HEIGHT, width: "100%" } });
 let closure_12 = noop.memo(function MediaThumbnail(source) {
   source = source.source;
@@ -80,7 +80,7 @@ let closure_12 = noop.memo(function MediaThumbnail(source) {
   const items3 = [React5(FastImageDefault, { style: tmp.thumbnailImagePortrait, source: memo, enableAnimation: false }), React5(ObscuredView, { source, index })];
   obj2.children = items3;
   obj.children = React6(hasOwnProperty, obj2);
-  return React5(_modDef1660.View, obj);
+  return React5(_modDef1661.View, obj);
 });
 let closure_13 = { code: "(function MediaViewerThumbnailsTsx1(){let[scrollEnabled]=this.__closure;return{scrollEnabled:scrollEnabled.get()};})" };
 const size = fn(2);
@@ -133,19 +133,19 @@ export default function MediaViewerThumbnails(syncer) {
   MediaViewerThumbnailsTsx1.__workletHash = 12189184507540;
   MediaViewerThumbnailsTsx1.__initData = tmp10;
   const items6 = [headerBufferSize, bufferStyle];
-  const animatedProps = require("module_1660").useAnimatedProps(MediaViewerThumbnailsTsx1);
+  const animatedProps = require("module_1661").useAnimatedProps(MediaViewerThumbnailsTsx1);
   const items7 = [footerBufferSize, bufferStyle];
   const callback1 = obj2.useCallback(() => {
     const obj = { style: null };
     items = [{ width: headerBufferSize }, bufferStyle];
     obj.style = items;
-    return React5(_modDef1660.View, obj);
+    return React5(_modDef1661.View, obj);
   }, items6);
   const callback2 = obj2.useCallback(() => {
     const obj = { style: null };
     items = [{ width: footerBufferSize }, bufferStyle];
     obj.style = items;
-    return React5(_modDef1660.View, obj);
+    return React5(_modDef1661.View, obj);
   }, items7);
   return onSelect(tmp2(tmp3[15]).AnimatedFastList, { ref, style: tmp.containerPortrait, sections: memo2, stickyHeaderFooter: true, disableContentWrappers: true, automaticallyAdjustContentInsets: false, showsVerticalScrollIndicator: false, showsHorizontalScrollIndicator: false, initialScrollStart: memo1[selectedIndex - start], itemSize: footerBufferSize, renderItem: callback, onScroll, horizontal: true, headerSize: headerBufferSize, footerSize: footerBufferSize, renderHeader: callback1, renderFooter: callback2, onEndReached, endReachedThreshold: onEndReachedThreshold, chunkBase: screenWidth, snapToOffsets: memo1, animatedProps }, start);
 };

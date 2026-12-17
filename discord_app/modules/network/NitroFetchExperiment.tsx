@@ -1,8 +1,8 @@
-// === Module 9131: NitroFetchExperiment ===
+// === Module 9141: NitroFetchExperiment ===
 
-// Module 9131 (NitroFetchExperiment)
-import ApexExperiment2 from "ApexExperiment" /* 1454 */;
-import _mod9132 from "module_9132" /* 9132 */;
+// Module 9141 (NitroFetchExperiment)
+import ApexExperiment2 from "ApexExperiment" /* 1455 */;
+import _mod9142 from "module_9142" /* 9142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -11,7 +11,7 @@ function synchronizeNetworkLayer() {
   if (tmp !== closure_7) {
     if (tmp) {
       if (null == closure_8) {
-        closure_8 = _mod9132;
+        closure_8 = _mod9142;
       }
       global.XMLHttpRequest = closure_8.XMLHttpRequest;
     } else {
@@ -21,7 +21,7 @@ function synchronizeNetworkLayer() {
   }
 }
 const obj = { networkLayer: "react_native", messagePrefetchEnabled: false };
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1455);
 let closure_4 = ApexExperiment.createApexExperiment({ name: "2026-10-android-nitro-fetch", kind: "user", defaultConfig: obj, variations: { 0: obj, 1: { networkLayer: "nitro_fetch", messagePrefetchEnabled: false }, 2: { networkLayer: "nitro_fetch", messagePrefetchEnabled: true } } });
 const XMLHttpRequest = global.XMLHttpRequest;
 let c6 = false;
@@ -41,7 +41,7 @@ export function initializeNitroFetchExperiment() {
     if (tmp5 !== closure_7) {
       if (tmp5) {
         if (null == closure_8) {
-          closure_8 = tmp(9132);
+          closure_8 = tmp(9142);
         }
         tmp = global;
         _XMLHttpRequest = closure_8.XMLHttpRequest;

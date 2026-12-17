@@ -1,8 +1,8 @@
-// === Module 9087: ICYMIAnalyticsItemId ===
+// === Module 9097: ICYMIAnalyticsItemId ===
 
-// Module 9087 (ICYMIAnalyticsItemId)
-import ICYMITypes from "ICYMITypes" /* 9067 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9077 */;
+// Module 9097 (ICYMIAnalyticsItemId)
+import ICYMITypes from "ICYMITypes" /* 9077 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9087 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/ICYMIAnalyticsItemId.tsx");

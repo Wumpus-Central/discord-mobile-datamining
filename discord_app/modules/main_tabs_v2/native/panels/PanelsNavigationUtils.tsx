@@ -1,10 +1,10 @@
-// === Module 18403: PanelsNavigationUtils ===
+// === Module 18442: PanelsNavigationUtils ===
 
-// Module 18403 (PanelsNavigationUtils)
+// Module 18442 (PanelsNavigationUtils)
 import v1 from "v1" /* 1272 */;
-import CommonActions2 from "CommonActions" /* 1512 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import CommonActions2 from "CommonActions" /* 1513 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/PanelsNavigationUtils.tsx");

@@ -1,16 +1,16 @@
-// === Module 16697: SettingsHeaderBackButton ===
+// === Module 16733: SettingsHeaderBackButton ===
 
-// Module 16697 (SettingsHeaderBackButton)
+// Module 16733 (SettingsHeaderBackButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Pressables from "Pressables" /* 6936 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16698 */;
+import Pressables from "Pressables" /* 6951 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16734 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { backIcon: { borderRadius: nativeDefault.radii.round, marginTop: nativeDefault.space.PX_8 } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);

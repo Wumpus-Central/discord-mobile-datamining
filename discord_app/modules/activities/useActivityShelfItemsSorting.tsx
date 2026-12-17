@@ -1,6 +1,6 @@
-// === Module 13162: useActivityShelfItemsSorting ===
+// === Module 13228: useActivityShelfItemsSorting ===
 
-// Module 13162 (useActivityShelfItemsSorting)
+// Module 13228 (useActivityShelfItemsSorting)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -52,16 +52,16 @@ export default function useActivityShelfItemsSorting(arg0) {
       let label_type;
       if (embeddedActivityConfig != null) {
         const obj = items(1382);
-        const tmp7 = embeddedActivityConfig.client_platform_config[closure_1(12404)(undefined, obj.getOS(obj))];
+        const tmp7 = embeddedActivityConfig.client_platform_config[closure_1(12415)(undefined, obj.getOS(obj))];
         if (tmp7 != null) {
           label_type = tmp7.label_type;
         }
-        const tmp5 = closure_1(12404);
+        const tmp5 = closure_1(12415);
       }
       let tmp8 = null != label_type;
       if (tmp8) {
-        tmp8 = label_type === items(2124).EmbeddedActivityLabelTypes.NEW || label_type === items(2124).EmbeddedActivityLabelTypes.UPDATED;
-        const tmp11 = label_type === items(2124).EmbeddedActivityLabelTypes.NEW || label_type === items(2124).EmbeddedActivityLabelTypes.UPDATED;
+        tmp8 = label_type === items(2125).EmbeddedActivityLabelTypes.NEW || label_type === items(2125).EmbeddedActivityLabelTypes.UPDATED;
+        const tmp11 = label_type === items(2125).EmbeddedActivityLabelTypes.NEW || label_type === items(2125).EmbeddedActivityLabelTypes.UPDATED;
       }
       return tmp8;
     });

@@ -1,11 +1,11 @@
-// === Module 11728: VoicePanelUtils ===
+// === Module 11738: VoicePanelUtils ===
 
-// Module 11728 (VoicePanelUtils)
+// Module 11738 (VoicePanelUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11729 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import VoicePanelStore from "VoicePanelStore" /* 8077 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11739 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import VoicePanelStore from "VoicePanelStore" /* 8093 */;
 
 require = fn;
 const size = fn(2);

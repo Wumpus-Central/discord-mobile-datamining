@@ -1,6 +1,6 @@
-// === Module 13112: NavigationTTIDefinition ===
+// === Module 13177: NavigationTTIDefinition ===
 
-// Module 13112 (NavigationTTIDefinition)
+// Module 13177 (NavigationTTIDefinition)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import AnalyticsSchema from "AnalyticsSchema" /* 1351 */;
 import size from "module_2" /* 2 */;

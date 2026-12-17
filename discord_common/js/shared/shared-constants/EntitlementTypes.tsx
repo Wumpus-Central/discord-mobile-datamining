@@ -1,6 +1,6 @@
-// === Module 2180: EntitlementTypes ===
+// === Module 2181: EntitlementTypes ===
 
-// Module 2180 (EntitlementTypes)
+// Module 2181 (EntitlementTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { GIFTS: new Set([3, 6]), PREMIUM_APPS: null };

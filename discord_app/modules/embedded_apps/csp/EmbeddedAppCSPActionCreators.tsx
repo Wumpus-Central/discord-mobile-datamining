@@ -1,8 +1,8 @@
-// === Module 7906: EmbeddedAppCSPActionCreators ===
+// === Module 7921: EmbeddedAppCSPActionCreators ===
 
-// Module 7906 (EmbeddedAppCSPActionCreators)
+// Module 7921 (EmbeddedAppCSPActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import withTraceGrant from "withTraceGrant" /* 7907 */;
+import withTraceGrant from "withTraceGrant" /* 7922 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let closure_6 = async function _readPolicy(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_6 = async function _readPolicy(arg0) {
         c4 = 0;
         closure_130_4.delete(closure_129_0);
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp42) {
       closure_3 = tmp42;

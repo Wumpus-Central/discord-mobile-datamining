@@ -1,7 +1,7 @@
-// === Module 20193: ExternalPipAutoEnterExperiment ===
+// === Module 20222: ExternalPipAutoEnterExperiment ===
 
-// Module 20193 (ExternalPipAutoEnterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20222 (ExternalPipAutoEnterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-android-seamless-pip", defaultConfig: { autoEnterEnabled: false }, variations: null };

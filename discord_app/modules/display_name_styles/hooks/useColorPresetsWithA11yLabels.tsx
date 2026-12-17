@@ -1,7 +1,7 @@
-// === Module 17626: useColorPresetsWithA11yLabels ===
+// === Module 17662: useColorPresetsWithA11yLabels ===
 
-// Module 17626 (useColorPresetsWithA11yLabels)
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1398 */;
+// Module 17662 (useColorPresetsWithA11yLabels)
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1399 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ export default function useColorPresetsWithA11yLabels(arg0, arg1) {
       const obj2 = { number: index + 1, hexList: null };
       const mapped = colors.map(closure_1_0(1089).int2hex);
       obj2.hexList = mapped.join(", ");
-      obj.a11yLabel = intl.formatToPlainString(closure_1_1(3445).FHfTsV, obj2);
+      obj.a11yLabel = intl.formatToPlainString(closure_1_1(3448).FHfTsV, obj2);
       return obj;
     });
   }, items);

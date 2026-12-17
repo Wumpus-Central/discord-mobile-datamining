@@ -1,7 +1,7 @@
-// === Module 8972: useProfileTileGradient ===
+// === Module 8982: useProfileTileGradient ===
 
-// Module 8972 (useProfileTileGradient)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
+// Module 8982 (useProfileTileGradient)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8892 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

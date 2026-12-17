@@ -1,9 +1,9 @@
-// === Module 16024: maybeFetchContentInventoryOutbox ===
+// === Module 16063: maybeFetchContentInventoryOutbox ===
 
-// Module 16024 (maybeFetchContentInventoryOutbox)
+// Module 16063 (maybeFetchContentInventoryOutbox)
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16025 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8888 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16064 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8898 */;
 
 require = fn;
 const MINUTE = DurationsDefault.Millis.MINUTE;

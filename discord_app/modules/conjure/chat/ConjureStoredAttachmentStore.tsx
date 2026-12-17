@@ -1,6 +1,6 @@
-// === Module 19241: ConjureStoredAttachmentStore ===
+// === Module 19275: ConjureStoredAttachmentStore ===
 
-// Module 19241 (ConjureStoredAttachmentStore)
+// Module 19275 (ConjureStoredAttachmentStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,9 +1,9 @@
-// === Module 18122: DesignSystemsNavigatorSetting ===
+// === Module 18158: DesignSystemsNavigatorSetting ===
 
-// Module 18122 (DesignSystemsNavigatorSetting)
+// Module 18158 (DesignSystemsNavigatorSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

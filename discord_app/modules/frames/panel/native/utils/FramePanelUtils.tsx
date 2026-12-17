@@ -1,12 +1,12 @@
-// === Module 20580: FramePanelUtils ===
+// === Module 20609: FramePanelUtils ===
 
-// Module 20580 (FramePanelUtils)
+// Module 20609 (FramePanelUtils)
 import initialize from "initialize" /* 504 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 
 require = fn;
-const asLaunched = fn(5501).asLaunched;
-const ActivityPanelModes = fn(5503).ActivityPanelModes;
+const asLaunched = fn(5507).asLaunched;
+const ActivityPanelModes = fn(5509).ActivityPanelModes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/utils/FramePanelUtils.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 9394: AudioManagerActionCreator ===
+// === Module 9404: AudioManagerActionCreator ===
 
-// Module 9394 (AudioManagerActionCreator)
+// Module 9404 (AudioManagerActionCreator)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

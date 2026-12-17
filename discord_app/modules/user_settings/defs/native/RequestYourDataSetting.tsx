@@ -1,26 +1,26 @@
-// === Module 17024: RequestYourDataSetting ===
+// === Module 17060: RequestYourDataSetting ===
 
-// Module 17024 (RequestYourDataSetting)
+// Module 17060 (RequestYourDataSetting)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import _mod5226 from "module_5226" /* 5226 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7426 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import HarvesterUtils from "HarvesterUtils" /* 17025 */;
-import UserStore from "UserStore" /* 1390 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import _mod5231 from "module_5231" /* 5231 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7441 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import HarvesterUtils from "HarvesterUtils" /* 17061 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import identity from "module_1261" /* 1261 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 function useIsHarvestRequestDisabled() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
-  let harvestDisabledResult = closure_7((isRequesting) => isRequesting.isRequesting, _mod5226.shallow);
+  let harvestDisabledResult = closure_7((isRequesting) => isRequesting.isRequesting, _mod5231.shallow);
   let tmp6 = null == stateFromStores;
   if (!tmp6) {
     if (!harvestDisabledResult) {
@@ -43,13 +43,13 @@ const route = SettingBuilders.createRoute({
   parent: SettingsConstants.MobileUserSettings.DATA_AND_PRIVACY,
   useTrailing: function useHarvestRequestSettingTrailing() {
     let tmp = null;
-    if (closure_7((isRequesting) => isRequesting.isRequesting, _mod5226.shallow)) {
+    if (closure_7((isRequesting) => isRequesting.isRequesting, _mod5231.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;
   },
   useDescription: function useRequestYourDataSettingDescription() {
-    const tmp3 = closure_7((harvestRequest) => harvestRequest.harvestRequest, _mod5226.shallow);
+    const tmp3 = closure_7((harvestRequest) => harvestRequest.harvestRequest, _mod5231.shallow);
     const currentUser = UserStore.getCurrentUser();
     if (null == currentUser) {
       return null;
@@ -59,9 +59,9 @@ const route = SettingBuilders.createRoute({
     } else if (null == tmp3) {
       return null;
     } else {
-      const addResult = _modDef2176(tmp3.created_at).add(hasOwnProperty, "days");
+      const addResult = _modDef2177(tmp3.created_at).add(hasOwnProperty, "days");
       let formatToPlainStringResult = null;
-      if (!addResult.isBefore(_modDef2176())) {
+      if (!addResult.isBefore(_modDef2177())) {
         const intl = util.intl;
         const obj = { date: addResult.format("MMMM Do YYYY") };
         formatToPlainStringResult = intl.formatToPlainString(util.t.RNDlV9, obj);
@@ -73,7 +73,7 @@ const route = SettingBuilders.createRoute({
   usePreNavigationAction() {
     items = [UserStore];
     const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
-    let harvestDisabledResult = closure_7((isRequesting) => isRequesting.isRequesting, _mod5226.shallow);
+    let harvestDisabledResult = closure_7((isRequesting) => isRequesting.isRequesting, _mod5231.shallow);
     let tmp6 = null == stateFromStores;
     if (!tmp6) {
       if (!harvestDisabledResult) {

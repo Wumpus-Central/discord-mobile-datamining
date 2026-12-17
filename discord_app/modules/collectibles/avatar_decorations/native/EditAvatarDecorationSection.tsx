@@ -1,23 +1,23 @@
-// === Module 14981: EditAvatarDecorationSection ===
+// === Module 15022: EditAvatarDecorationSection ===
 
-// Module 14981 (EditAvatarDecorationSection)
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8917 */;
-import useAvatarDecorationSections from "useAvatarDecorationSections" /* 14976 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14982 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14983 */;
+// Module 15022 (EditAvatarDecorationSection)
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8927 */;
+import useAvatarDecorationSections from "useAvatarDecorationSections" /* 15017 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15023 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15024 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isAvatarDecorationRecord = fn(8430).isAvatarDecorationRecord;
-const AVATAR_DECORATION_SIZE = fn(1418).AVATAR_DECORATION_SIZE;
+const isAvatarDecorationRecord = fn(8440).isAvatarDecorationRecord;
+const AVATAR_DECORATION_SIZE = fn(1419).AVATAR_DECORATION_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
-let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(14982).GUTTER_SIZE }, rowSpacer: null };
-let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(14982).GUTTER_SIZE };
-obj.rowSpacer = { height: fn(14982).GUTTER_SIZE };
+const createStyles = fn(5315);
+let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15023).GUTTER_SIZE }, rowSpacer: null };
+let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15023).GUTTER_SIZE };
+obj.rowSpacer = { height: fn(15023).GUTTER_SIZE };
 let closure_10 = createStyles.createStyles(obj);
 const memoResult = noop.memo((size) => {
   ({ items, selectedSkuId: require, setSelectedAvatarDecoration } = size);

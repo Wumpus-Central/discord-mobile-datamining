@@ -1,6 +1,6 @@
-// === Module 15736: CallTransferTypes ===
+// === Module 15774: CallTransferTypes ===
 
-// Module 15736 (CallTransferTypes)
+// Module 15774 (CallTransferTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferTypes.tsx");

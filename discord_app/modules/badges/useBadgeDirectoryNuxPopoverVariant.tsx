@@ -1,11 +1,11 @@
-// === Module 15969: useBadgeDirectoryNuxPopoverVariant ===
+// === Module 16008: useBadgeDirectoryNuxPopoverVariant ===
 
-// Module 15969 (useBadgeDirectoryNuxPopoverVariant)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
-import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 15970 */;
+// Module 16008 (useBadgeDirectoryNuxPopoverVariant)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8997 */;
+import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 16009 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8992 */;
 
 require = fn;
 function useBadgeDirectoryNuxPopoverState(currentUserId) {

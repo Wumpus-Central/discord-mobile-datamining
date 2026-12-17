@@ -1,8 +1,8 @@
-// === Module 10638: StorefrontNativeUtils ===
+// === Module 10648: StorefrontNativeUtils ===
 
-// Module 10638 (StorefrontNativeUtils)
-import IAPStoreDefault from "IAPStore" /* 6110 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10212 */;
+// Module 10648 (StorefrontNativeUtils)
+import IAPStoreDefault from "IAPStore" /* 6125 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10222 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ export function useFormattedSKUPrice(sku) {
       const inAppSkus = GPlayActionCreators.loadInAppSkus(items);
     }
   }, items);
-  const items1 = [stateFromStores(6110)];
+  const items1 = [stateFromStores(6125)];
   const items2 = [tmp2];
   stateFromStores = require("initialize").useStateFromStores(items1, () => {
     let product = null;

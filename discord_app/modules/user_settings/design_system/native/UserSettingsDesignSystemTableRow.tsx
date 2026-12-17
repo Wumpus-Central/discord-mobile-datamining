@@ -1,31 +1,31 @@
-// === Module 18094: UserSettingsDesignSystemTableRow ===
+// === Module 18130: UserSettingsDesignSystemTableRow ===
 
-// Module 18094 (UserSettingsDesignSystemTableRow)
+// Module 18130 (UserSettingsDesignSystemTableRow)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1189 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6926 */;
-import TableRow from "TableRow" /* 6927 */;
-import TableRowIcon from "TableRowIcon" /* 6939 */;
-import TableRadioGroup from "TableRadioGroup" /* 7016 */;
-import TableRowGroup from "TableRowGroup" /* 7018 */;
-import TableRadioRow from "TableRadioRow" /* 7019 */;
-import TableSwitchRow from "TableSwitchRow" /* 7782 */;
-import RowButton from "RowButton" /* 8327 */;
-import SettingsIcon from "SettingsIcon" /* 10829 */;
-import _modDef16227 from "module_16227" /* 16227 */;
-import _modDef16228 from "module_16228" /* 16228 */;
-import _modDef16229 from "module_16229" /* 16229 */;
-import _modDef16230 from "module_16230" /* 16230 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6941 */;
+import TableRow from "TableRow" /* 6942 */;
+import TableRowIcon from "TableRowIcon" /* 6954 */;
+import TableRadioGroup from "TableRadioGroup" /* 7031 */;
+import TableRowGroup from "TableRowGroup" /* 7033 */;
+import TableRadioRow from "TableRadioRow" /* 7034 */;
+import TableSwitchRow from "TableSwitchRow" /* 7797 */;
+import RowButton from "RowButton" /* 8335 */;
+import SettingsIcon from "SettingsIcon" /* 10839 */;
+import _modDef16266 from "module_16266" /* 16266 */;
+import _modDef16267 from "module_16267" /* 16267 */;
+import _modDef16268 from "module_16268" /* 16268 */;
+import _modDef16269 from "module_16269" /* 16269 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import UserStore from "UserStore" /* 1390 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -217,26 +217,26 @@ export default function UserSettingsDesignSystemTableRow() {
   const obj65 = { title: "Online Status", hasIcons: true, defaultValue: "option1", onChange: onPress, children: null };
   const obj66 = { icon: null, label: "Online", value: "option1" };
   const obj63 = { IconComponent: SettingsIcon.SettingsIcon };
-  obj66.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-online", source: _modDef16230 });
+  obj66.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-online", source: _modDef16269 });
   const items9 = [closure_11(TableRadioRow.TableRadioRow, obj66), , , ];
   const obj68 = { icon: null, label: "Idle", value: "option2" };
-  const obj67 = { variant: "text-status-online", source: _modDef16230 };
-  obj68.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-idle", source: _modDef16227 });
+  const obj67 = { variant: "text-status-online", source: _modDef16269 };
+  obj68.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-idle", source: _modDef16266 });
   items9[1] = closure_11(TableRadioRow.TableRadioRow, obj68);
   const obj70 = { icon: null, label: "Do Not Disturb", value: "option3" };
-  const obj69 = { variant: "text-status-idle", source: _modDef16227 };
-  obj70.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-dnd", source: _modDef16228 });
+  const obj69 = { variant: "text-status-idle", source: _modDef16266 };
+  obj70.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-dnd", source: _modDef16267 });
   items9[2] = closure_11(TableRadioRow.TableRadioRow, obj70);
   const obj72 = { icon: null, label: "Invisible", value: "option4" };
-  const obj71 = { variant: "text-status-dnd", source: _modDef16228 };
-  obj72.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-offline", source: _modDef16229 });
+  const obj71 = { variant: "text-status-dnd", source: _modDef16267 };
+  obj72.icon = closure_11(TableRowIcon.TableRowIcon, { variant: "text-status-offline", source: _modDef16268 });
   items9[3] = closure_11(TableRadioRow.TableRadioRow, obj72);
   obj65.children = items9;
   items3[6] = closure_12(TableRadioGroup.TableRadioGroup, obj65);
   const obj74 = { spacing: 12, children: null };
   const items10 = [closure_11(Text_Text.Text, { variant: "heading-xs/semibold", children: "Row buttons" }), , , ];
   const obj75 = { icon: null, label: "Boost your server", onPress: null };
-  const obj73 = { variant: "text-status-offline", source: _modDef16229 };
+  const obj73 = { variant: "text-status-offline", source: _modDef16268 };
   obj75.icon = closure_11(TableRow.TableRow.Icon, { IconComponent: SettingsIcon.SettingsIcon });
   obj75.onPress = onPress;
   items10[1] = closure_11(RowButton.RowButton, obj75);

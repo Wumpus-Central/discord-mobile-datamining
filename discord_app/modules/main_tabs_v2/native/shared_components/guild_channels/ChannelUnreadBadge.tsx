@@ -1,19 +1,19 @@
-// === Module 18440: ChannelUnreadBadge ===
+// === Module 18479: ChannelUnreadBadge ===
 
-// Module 18440 (ChannelUnreadBadge)
-import useFontScale from "useFontScale" /* 5852 */;
-import shared_components_Badge from "shared_components/Badge" /* 9181 */;
-import ChannelListLayout from "ChannelListLayout" /* 11046 */;
+// Module 18479 (ChannelUnreadBadge)
+import useFontScale from "useFontScale" /* 5867 */;
+import shared_components_Badge from "shared_components/Badge" /* 9191 */;
+import ChannelListLayout from "ChannelListLayout" /* 11056 */;
 import noop from "module_19" /* 19 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;
 
 require = fn;
 const View = fn(17).View;
-const MUTED_OPACITY_CONTENT = fn(5868).MUTED_OPACITY_CONTENT;
-const UnreadSetting = fn(6171).UnreadSetting;
+const MUTED_OPACITY_CONTENT = fn(5883).MUTED_OPACITY_CONTENT;
+const UnreadSetting = fn(6186).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_7 = createStyles.createStyles({ unreadBadge: { flexGrow: 0, flexShrink: 0, position: "absolute" }, unreadBadgePanel: { marginLeft: -16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/guild_channels/ChannelUnreadBadge.tsx");

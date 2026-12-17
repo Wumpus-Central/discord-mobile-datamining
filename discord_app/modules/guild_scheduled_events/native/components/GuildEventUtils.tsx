@@ -1,16 +1,16 @@
-// === Module 9340: GuildEventUtils ===
+// === Module 9350: GuildEventUtils ===
 
-// Module 9340 (GuildEventUtils)
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
-import _modDef9261 from "module_9261" /* 9261 */;
-import LocationIcon2 from "LocationIcon" /* 9262 */;
+// Module 9350 (GuildEventUtils)
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
+import _modDef9271 from "module_9271" /* 9271 */;
+import LocationIcon2 from "LocationIcon" /* 9272 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/GuildEventUtils.tsx");
 
 export function getEventLocationIconSource(event, channel, stateFromStores2) {
   if (null != obj.getLocationFromEvent(event)) {
-    let tmp4 = _modDef9261;
+    let tmp4 = _modDef9271;
   } else {
     tmp4 = null;
     if (null != channel) {

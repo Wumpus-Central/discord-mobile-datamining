@@ -1,11 +1,11 @@
-// === Module 14000: ConjureAppProfileActions ===
+// === Module 12575: ConjureAppProfileActions ===
 
-// Module 14000 (ConjureAppProfileActions)
+// Module 12575 (ConjureAppProfileActions)
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10943 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12534 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12537 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 14001 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10953 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12577 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12597 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12598 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const ConjureAppProfileActions = "ConjureAppProfileActions";
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { actions: { flexDirection: "row", flexWrap: "wrap", marginHorizontal: -nativeDefault.space.PX_4, rowGap: nativeDefault.space.PX_8 }, action: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", marginHorizontal: -nativeDefault.space.PX_4, rowGap: nativeDefault.space.PX_8 };
 obj2.action = { flexGrow: 1, minWidth: "50%", maxWidth: "100%", paddingHorizontal: nativeDefault.space.PX_4 };
@@ -24,9 +24,9 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppProfileActions.tsx");
 
 export default function ConjureAppProfileActions(arg0) {
-  ({ guildId: require, onClose: importDefault } = arg0);
+  ({ guildId: require, linkRemix, onClose: importDefault } = arg0);
   let ownerProject;
-  ({ remixProject, editProject, linkRemix } = arg0);
+  ({ remixProject, editProject } = arg0);
   let tmp = closure_7();
   let stringResult = ownerProject;
   const tmp4 = require("useConjureAppProfileActions")(remixProject, editProject, linkRemix);
@@ -71,7 +71,7 @@ export default function ConjureAppProfileActions(arg0) {
         const obj9 = { style: tmp.action, children: null };
         const obj10 = { variant: "primary", size: "md", grow: true, text: null, onPress: null };
         const intl = require("util").intl;
-        obj10.text = intl.string(require("module_4451").XWgAfc);
+        obj10.text = intl.string(require("module_4454").XWgAfc);
         obj10.onPress = function onPress() {
           closure_1_1();
           openConjureSharedProjectRemixSheetDefault(copyProject, require, copyTicket);
@@ -81,12 +81,21 @@ export default function ConjureAppProfileActions(arg0) {
       }
       const items1 = [tmp10, ];
       const obj11 = { style: tmp.action, children: null };
-      const obj12 = { variant: "secondary", size: "md", grow: true, text: null, onPress: null };
       const intl2 = require("util").intl;
-      obj12.text = intl2.string(require("module_4451").ORN9V2);
-      obj12.onPress = function onPress() {
-        closure_1_1();
-        openConjureMakeYourOwnDefault(require);
+      if (null != linkRemix) {
+        let ORN9V2 = require("module_4454")["wjP/aC"];
+      } else {
+        ORN9V2 = require("module_4454").ORN9V2;
+      }
+      const obj12 = {
+        variant: "secondary",
+        size: "md",
+        grow: true,
+        text: intl2.string(ORN9V2),
+        onPress() {
+              closure_1_1();
+              openConjureMakeYourOwnDefault(require);
+            }
       };
       obj11.children = copyTicket(require("components/Button/Button").Button, obj12);
       items1[1] = copyTicket(tmp8, obj11);

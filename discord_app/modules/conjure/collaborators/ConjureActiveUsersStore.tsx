@@ -1,6 +1,6 @@
-// === Module 7939: ConjureActiveUsersStore ===
+// === Module 7955: ConjureActiveUsersStore ===
 
-// Module 7939 (ConjureActiveUsersStore)
+// Module 7955 (ConjureActiveUsersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

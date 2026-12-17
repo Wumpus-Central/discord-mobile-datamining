@@ -1,8 +1,8 @@
-// === Module 8929: ProfileFrame ===
+// === Module 8939: ProfileFrame ===
 
-// Module 8929 (ProfileFrame)
-import FastImageDefault from "FastImage" /* 6027 */;
-import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 8941 */;
+// Module 8939 (ProfileFrame)
+import FastImageDefault from "FastImage" /* 6042 */;
+import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 8951 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -130,7 +130,7 @@ function LiveProfileFrame(frame) {
   }, items);
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
-      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(8928)(frame, containerWidth));
+      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(8938)(frame, containerWidth));
       let obj = { style: tmp.container, children: memo.map((layer) => <ProfileFrameLayer key={layer.id} skuId={frame.skuId} layer={layer} overflowTop={overflowTop} overflowBottom={overflowBottom} overflowHorizontal={overflowHorizontal} containerWidth={containerWidth} containerHeight={containerHeight} />) };
       return <frameOrder style={tmp.container}>{memo.map((layer) => <ProfileFrameLayer key={layer.id} skuId={frame.skuId} layer={layer} overflowTop={overflowTop} overflowBottom={overflowBottom} overflowHorizontal={overflowHorizontal} containerWidth={containerWidth} containerHeight={containerHeight} />)}</frameOrder>;
     }
@@ -139,11 +139,11 @@ function LiveProfileFrame(frame) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_5 = fn(8930).useFramePreviewOverrideStore;
-const ProfileFrameConstants = fn(8939);
+let closure_5 = fn(8940).useFramePreviewOverrideStore;
+const ProfileFrameConstants = fn(8949);
 ({ PROFILE_FRAME_RESPONSIVE_RAIL_MIN_ASPECT_RATIO: closure_6, PROFILE_FRAME_Z_INDEX: metroImportDefault } = ProfileFrameConstants);
 let jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: null, layer: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

@@ -1,6 +1,6 @@
-// === Module 12929: ? ===
+// === Module 12995: ? ===
 
-// Module 12929
+// Module 12995
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_08_astronaut_martian.webp.js");

@@ -1,12 +1,12 @@
-// === Module 6779: ExpressionSourceRecord ===
+// === Module 6794: ExpressionSourceRecord ===
 
-// Module 6779 (ExpressionSourceRecord)
+// Module 6794 (ExpressionSourceRecord)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import SetUtils from "SetUtils" /* 5177 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import SetUtils from "SetUtils" /* 5182 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import Record from "Record" /* 1410 */;
+import Record from "Record" /* 1411 */;
 
 require = fn;
 function getEmojiSourceData() {
@@ -94,7 +94,7 @@ prototype["getIconSource"] = function getIconSource(size) {
   if (flag === undefined) {
     flag = false;
   }
-  return self(1417).getAnimatableSourceWithFallback(flag, (canAnimate) => AvatarUtilsDefault.getGuildIconSource({ id: self.id, size, icon: self.icon, canAnimate }));
+  return self(1418).getAnimatableSourceWithFallback(flag, (canAnimate) => AvatarUtilsDefault.getGuildIconSource({ id: self.id, size, icon: self.icon, canAnimate }));
 };
 prototype["hasFeature"] = function hasFeature(arg0) {
   const features = this.features;

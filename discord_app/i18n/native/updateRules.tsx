@@ -1,9 +1,9 @@
-// === Module 20426: updateRules ===
+// === Module 20455: updateRules ===
 
-// Module 20426 (updateRules)
+// Module 20455 (updateRules)
 import native from "native" /* 1189 */;
-import _modDef2075 from "module_2075" /* 2075 */;
-import LinkingDefault from "Linking" /* 6019 */;
+import _modDef2076 from "module_2076" /* 2076 */;
+import LinkingDefault from "Linking" /* 6034 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,7 +44,7 @@ class I18nLink {
     if (null == obj.onClick) {
       obj.onClick = () => {
         const obj = LinkingDefault;
-        return obj.openURL(_modDef2075.sanitizeUrl(node.target));
+        return obj.openURL(_modDef2076.sanitizeUrl(node.target));
       };
     }
     obj1 = { accessible: true, accessibilityRole: "link", onPress: obj.onClick, style: memo, children: output(node.content, state) };

@@ -1,11 +1,11 @@
-// === Module 15063: getRequestToStreamCTAAndIsDisabled ===
+// === Module 15104: getRequestToStreamCTAAndIsDisabled ===
 
-// Module 15063 (getRequestToStreamCTAAndIsDisabled)
+// Module 15104 (getRequestToStreamCTAAndIsDisabled)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
-import _modDef3541 from "module_3541" /* 3541 */;
-import isInviteActive from "isInviteActive" /* 12391 */;
-import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12444 */;
+import _modDef3544 from "module_3544" /* 3544 */;
+import isInviteActive from "isInviteActive" /* 12402 */;
+import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12455 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -20,7 +20,7 @@ export default function getRequestToStreamCTAAndIsDisabled(id, arg1) {
   const extractTimestampResult = SnowflakeUtilsDefault.extractTimestamp(id.id);
   const intl = util.intl;
   const string = intl.string;
-  const tmp10 = _modDef3541;
+  const tmp10 = _modDef3544;
   if (arg1) {
     let stringResult = string(tmp10.K0spYL);
   } else {
@@ -28,11 +28,11 @@ export default function getRequestToStreamCTAAndIsDisabled(id, arg1) {
   }
   if (tmp9) {
     const intl6 = util.intl;
-    let text = intl6.string(_modDef3541.u4QmWl);
+    let text = intl6.string(_modDef3544.u4QmWl);
     let isDisabled = true;
   } else if (id.author.id === id) {
     const intl5 = util.intl;
-    text = intl5.string(_modDef3541["8HU1M2"]);
+    text = intl5.string(_modDef3544["8HU1M2"]);
     isDisabled = true;
   } else {
     isDisabled = false;
@@ -40,22 +40,22 @@ export default function getRequestToStreamCTAAndIsDisabled(id, arg1) {
     if (!tmp3[0]) {
       if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.ALREADY_STREAMING === tmp4) {
         const intl4 = util.intl;
-        text = intl4.string(_modDef3541.P0wwmM);
+        text = intl4.string(_modDef3544.P0wwmM);
         isDisabled = true;
       } else if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.NOT_RUNNING_GAME === tmp4) {
         const intl3 = util.intl;
-        text = intl3.string(_modDef3541["43zohO"]);
+        text = intl3.string(_modDef3544["43zohO"]);
         isDisabled = true;
       } else if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.NOT_IN_VOICE_CHANNEL === tmp4) {
         const intl2 = util.intl;
-        text = intl2.string(_modDef3541.qRXats);
+        text = intl2.string(_modDef3544.qRXats);
         isDisabled = true;
       } else {
         isDisabled = false;
         text = stringResult;
         if (useCanFulfillStreamRequest.StreamRequestUnfulfillableReason.NO_PERMISSION === tmp4) {
           const intl7 = util.intl;
-          text = intl7.string(_modDef3541["fac+eE"]);
+          text = intl7.string(_modDef3544["fac+eE"]);
           isDisabled = true;
         }
       }

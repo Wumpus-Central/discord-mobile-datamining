@@ -1,6 +1,6 @@
-// === Module 9173: shouldRemoveSelfMention ===
+// === Module 9183: shouldRemoveSelfMention ===
 
-// Module 9173 (shouldRemoveSelfMention)
+// Module 9183 (shouldRemoveSelfMention)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

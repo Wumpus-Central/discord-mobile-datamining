@@ -1,0 +1,134 @@
+// === Module 12555: ConjureRecipientFrame ===
+
+// Module 12555 (ConjureRecipientFrame)
+import nativeDefault from "native" /* 575 */;
+import util from "util" /* 1114 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6787 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12556 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12560 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12562 */;
+import FrameStackLevel from "FrameStackLevel" /* 12566 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 12568 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12570 */;
+import noop from "module_19" /* 19 */;
+
+const require = globalThis.__r;
+
+require = fn;
+const View = fn(17).View;
+const FrameLayoutModes = fn(5507).FrameLayoutModes;
+const jsxProd = fn(21);
+({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
+const createStyles = fn(5315);
+let obj2 = { stage: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginHorizontal: -nativeDefault.space.PX_16, justifyContent: "center" }, notice: null, rows: null, row: null, name: null };
+let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginHorizontal: -nativeDefault.space.PX_16, justifyContent: "center" };
+obj2.notice = { padding: nativeDefault.space.PX_12 };
+let obj4 = { padding: nativeDefault.space.PX_12 };
+obj2.rows = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.sm };
+let obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.sm };
+obj2.row = { padding: nativeDefault.space.PX_12 };
+obj2.name = { flex: 1 };
+let closure_7 = createStyles.createStyles(obj2);
+const size = fn(2);
+const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureRecipientFrame.tsx");
+
+export default function ConjureRecipientFrame(shared) {
+  const tmp3 = closure_7();
+  ({ demo, state, frameId, retry } = useConjureRecipientFrameDefault(shared));
+  let id = null;
+  const tmp4 = useConjureRecipientFrameDefault(shared);
+  if (!demo) {
+    id = null;
+    if ("ready" === state) {
+      id = shared.shared.application.id;
+    }
+  }
+  useInlineFrameOAuthNavigationDefault(id);
+  const obj = { style: null, children: null };
+  items = [tmp3.stage, ];
+  items[1] = { height: 0.46 * useWindowDimensionsDefault().height };
+  obj.style = items;
+  if ("ready" === state) {
+    const obj3 = { frameId, level: FrameStackLevel.FrameStackLevel.AboveAppContent, presentation: null };
+    const obj4 = { layoutMode: FrameLayoutModes.FOCUSED };
+    obj3.presentation = obj4;
+    let tmp8Result = hasOwnProperty(FrameRenderTargetDefault, obj3);
+    let tmp15 = require;
+    const tmpResult = FrameRenderTargetDefault;
+  } else if ("loading" === state) {
+    tmp8Result = hasOwnProperty(ActivityIndicator_ActivityIndicator.ActivityIndicator, {});
+    tmp15 = require;
+  } else {
+    tmp15 = require;
+    const obj5 = { spacing: nativeDefault.space.PX_12, align: "center", style: tmp3.notice, children: null };
+    const intl3 = util.intl;
+    if ("pending" === state) {
+      let ierTQT = _modDef4454.ierTQT;
+    } else {
+      const tmpResult2 = _modDef4454;
+      ierTQT = demo ? tmpResult2.X0c9Bw : tmpResult2.yP8QfR;
+    }
+    const obj6 = { variant: "body-md/normal", color: "text-default", accessibilityRole: "alert", children: intl3.string(ierTQT) };
+    const items1 = [hasOwnProperty(Text_Text.Text, obj6), ];
+    let tmp10Result3 = null;
+    if ("failed" === state) {
+      const obj7 = { variant: "secondary", size: "sm", text: null, onPress: null };
+      const intl = tmp15(1114).intl;
+      obj7.text = intl.string(tmp15(1114).t["5911Lb"]);
+      obj7.onPress = retry;
+      tmp10Result3 = hasOwnProperty(tmp15(5860).Button, obj7);
+    }
+    items1[1] = tmp10Result3;
+    obj5.children = items1;
+    tmp8Result = timestampProducer(Stack_Stack.Stack, obj5);
+  }
+  obj.children = tmp8Result;
+  const children = [hasOwnProperty(View, obj), ];
+  let tmp10Result4 = null;
+  if (demo) {
+    const obj8 = { variant: "body-sm/normal", color: "text-subtle", style: tmp3.notice, children: null };
+    const intl2 = tmp15(1114).intl;
+    obj8.children = intl2.string(_modDef4454["cYSEh+"]);
+    tmp10Result4 = hasOwnProperty(tmp15(5846).Text, obj8);
+  }
+  children[1] = tmp10Result4;
+  return timestampProducer(View, { children });
+};
+export function ConjureShareIncludes(shared) {
+  shared = shared.shared;
+  const tmp = closure_7();
+  _require = tmp;
+  const arr = conjureShareIncludesDefault(shared.project, shared.application.name);
+  let tmp4 = null;
+  if (0 !== arr.length) {
+    let obj = { spacing: nativeDefault.space.PX_8, children: null };
+    const obj2 = { variant: "body-sm/medium", color: "text-subtle", children: null };
+    const intl = require("util").intl;
+    obj2.children = intl.string(_modDef4454.BqNMms);
+    items = [closure_5(require("Text/Text").Text, obj2), ];
+    const obj3 = {
+      style: tmp.rows,
+      children: arr.map((children) => {
+          ({ icon, hint } = children);
+          const obj = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_8, style: closure_0.row, children: null };
+          items = [hasOwnProperty(conjurePublishIncludeIcons.INCLUDE_ICONS[icon], { size: "xs", color: nativeDefault.colors.ICON_MUTED }), hasOwnProperty(Text_Text.Text, { variant: "body-md/medium", color: "text-default", style: closure_0.name, lineClamp: 1, children: children.label }), ];
+          let tmp4Result = null;
+          if (null != hint) {
+            const obj4 = { variant: "body-xs/normal", color: "text-subtle", children: hint };
+            tmp4Result = hasOwnProperty(Text_Text.Text, obj4);
+          }
+          items[2] = tmp4Result;
+          obj.children = items;
+          return timestampProducer(Stack_Stack.Stack, obj, icon);
+        })
+    };
+    items[1] = closure_5(View, obj3);
+    obj.children = items;
+    tmp4 = closure_6(require("Stack/Stack").Stack, obj);
+  }
+  return tmp4;
+}

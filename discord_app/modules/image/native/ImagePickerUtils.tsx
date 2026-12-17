@@ -1,7 +1,7 @@
-// === Module 6654: ImagePickerUtils ===
+// === Module 6669: ImagePickerUtils ===
 
-// Module 6654 (ImagePickerUtils)
-import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
+// Module 6669 (ImagePickerUtils)
+import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/image/native/ImagePickerUtils.tsx");

@@ -1,21 +1,21 @@
-// === Module 10882: FavoritesHooks ===
+// === Module 10893: FavoritesHooks ===
 
-// Module 10882 (FavoritesHooks)
+// Module 10893 (FavoritesHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2115 */;
-import FavoritesUtils from "FavoritesUtils" /* 5519 */;
-import FavoritesLimits from "FavoritesLimits" /* 10883 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import UserStore from "UserStore" /* 1390 */;
-import FavoriteStore from "FavoriteStore" /* 5517 */;
+import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2116 */;
+import FavoritesUtils from "FavoritesUtils" /* 5525 */;
+import FavoritesLimits from "FavoritesLimits" /* 10894 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import UserStore from "UserStore" /* 1391 */;
+import FavoriteStore from "FavoriteStore" /* 5523 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const MAX_FAVORITE_CHANNELS = fn(5518).MAX_FAVORITE_CHANNELS;
-const PremiumTypes = fn(1392).PremiumTypes;
+const MAX_FAVORITE_CHANNELS = fn(5524).MAX_FAVORITE_CHANNELS;
+const PremiumTypes = fn(1393).PremiumTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/favorites/FavoritesHooks.tsx");
 

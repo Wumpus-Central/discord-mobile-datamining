@@ -1,6 +1,6 @@
-// === Module 5873: preloadChannel ===
+// === Module 5889: preloadChannel ===
 
-// Module 5873 (preloadChannel)
+// Module 5889 (preloadChannel)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

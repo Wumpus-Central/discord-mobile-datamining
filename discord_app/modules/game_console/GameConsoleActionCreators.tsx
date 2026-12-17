@@ -1,15 +1,15 @@
-// === Module 14601: GameConsoleActionCreators ===
+// === Module 14636: GameConsoleActionCreators ===
 
-// Module 14601 (GameConsoleActionCreators)
+// Module 14636 (GameConsoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5679 */;
-import ConsoleHandoffType from "ConsoleHandoffType" /* 14602 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5685 */;
+import ConsoleHandoffType from "ConsoleHandoffType" /* 14637 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SessionsStore from "SessionsStore" /* 5510 */;
-import GameConsoleStore from "GameConsoleStore" /* 5509 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SessionsStore from "SessionsStore" /* 5516 */;
+import GameConsoleStore from "GameConsoleStore" /* 5515 */;
 
 require = fn;
 function disconnectRemote() {
@@ -91,7 +91,7 @@ let closure_12 = async function _getConnectNonce() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -175,7 +175,7 @@ let closure_14 = async function _fetchDevices() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -265,7 +265,7 @@ let closure_16 = async function _cancelCommand() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -313,7 +313,7 @@ let closure_16 = async function _cancelCommand() {
           const obj11 = { type: "GAME_CONSOLE_DEVICE_CANCEL_COMMAND_SUCCESS", platform: closure_131_0, deviceId: closure_131_1, commandId: closure_131_2 };
           closure_132_1(closure_132_2[6]).dispatch(obj11);
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         closure_5 = tmp28;

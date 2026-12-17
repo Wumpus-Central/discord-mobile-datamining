@@ -1,32 +1,32 @@
-// === Module 19092: ICYMICardInteractionRow ===
+// === Module 19130: ICYMICardInteractionRow ===
 
-// Module 19092 (ICYMICardInteractionRow)
+// Module 19130 (ICYMICardInteractionRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import ReactionUtils from "ReactionUtils" /* 5254 */;
-import ColorUtils from "ColorUtils" /* 5307 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import Pressables from "Pressables" /* 6936 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8532 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8558 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9101 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9164 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11618 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11631 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12230 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12264 */;
-import ICYMIShared from "ICYMIShared" /* 19084 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import ReactionUtils from "ReactionUtils" /* 5259 */;
+import ColorUtils from "ColorUtils" /* 5312 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import Pressables from "Pressables" /* 6951 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8542 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8543 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8568 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9084 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9111 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9174 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11628 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11641 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12241 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12275 */;
+import ICYMIShared from "ICYMIShared" /* 19122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8360 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6146 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8368 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6161 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
 
 const require = globalThis.__r;
 
@@ -305,11 +305,11 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ MessageFlags: closure_11, Permissions: closure_12, HorizontalGradient: map1 } = Constants);
-const EmojiIntention = fn(1393).EmojiIntention;
+const EmojiIntention = fn(1394).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
 let c18 = 20;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_19 = createStyles.createStyles(() => {
   const obj = { container: { flexDirection: "row", alignItems: "center", flexWrap: "wrap", justifyContent: "space-between" }, replyForwardButtonContainer: { flexDirection: "row", alignItems: "center", flexWrap: "wrap", gap: 6 }, emojisRowContainer: { position: "relative", flexDirection: "row", alignItems: "center", flexWrap: "wrap", gap: 6 }, emojisContainer: { position: "relative", flexDirection: "row", alignItems: "center", flexWrap: "wrap", gap: 6 }, emojiContainer: { flexDirection: "row", backgroundColor: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_BACKGROUND, borderRadius: nativeDefault.radii.sm, flexShrink: 3, paddingHorizontal: 8, gap: 6 }, innerEmojiContainer: { paddingVertical: 5 }, selectedInnerEmojiContainer: { paddingVertical: 4 }, addEmojiContainer: { minHeight: 30, alignItems: "center" }, disabled: { opacity: 0.4 }, defaultEmoji: null, emojiText: null, selectedInnerTextContainer: null, innerTextContainer: null, emojiImage: null, selected: null, gradient: null, overflowChevron: null, comments: null, commentCount: null, commentsIcon: null };
   const size = { width: v20, height: v20 };

@@ -1,9 +1,9 @@
-// === Module 12343: GameOrganizationIcon ===
+// === Module 12354: GameOrganizationIcon ===
 
-// Module 12343 (GameOrganizationIcon)
+// Module 12354 (GameOrganizationIcon)
 import nativeDefault from "native" /* 575 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2164 */;
-import FastImageDefault from "FastImage" /* 6027 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2165 */;
+import FastImageDefault from "FastImage" /* 6042 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,8 +12,8 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let obj = { guild: fn(12344).GuildFallbackAbstractUI, character: fn(12348).CharacterFallbackAbstractUI };
-const createStyles = fn(5310);
+let obj = { guild: fn(12355).GuildFallbackAbstractUI, character: fn(12359).CharacterFallbackAbstractUI };
+const createStyles = fn(5315);
 let closure_10 = createStyles.createStyles((width, borderRadius) => {
   obj = { icon: null, dimmedOverlay: null };
   const size = { width, height: width, borderRadius, overflow: "hidden" };

@@ -1,15 +1,15 @@
-// === Module 20661: PhoenixRolloutManager ===
+// === Module 20690: PhoenixRolloutManager ===
 
-// Module 20661 (PhoenixRolloutManager)
+// Module 20690 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 18052 */;
-import LaunchClient from "LaunchClient" /* 18054 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 18055 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20662 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 18088 */;
+import LaunchClient from "LaunchClient" /* 18090 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 18091 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20691 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13511 */;
+import MultiAccountStore from "MultiAccountStore" /* 13577 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 const PhoenixRolloutExperimentDefault = PhoenixRolloutExperiment;
 
@@ -35,7 +35,7 @@ let closure_10 = async function _withTimeout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -165,7 +165,7 @@ let closure_15 = async function _applyReevaluation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -315,10 +315,10 @@ let closure_16 = async function _applyPhoenixRollout(arg0) {
     c4 = 3;
     return { value, done: true };
   }
-  await "IconComponent";
+  await "JSON";
   closure_2 = tmp2;
   ({ userId: closure_129_0, forcedClient: closure_129_1, v: closure_129_2 } = closure_0);
-  return "format";
+  return "formatToPlainString";
 };
 let closure_18 = async function _applyAfter() {
   closure_1 = arg1;
@@ -389,7 +389,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(18054).LaunchClient.LEGACY;
+let LEGACY = fn(18090).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

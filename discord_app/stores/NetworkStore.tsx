@@ -1,9 +1,9 @@
-// === Module 5657: NetworkStore ===
+// === Module 5663: NetworkStore ===
 
-// Module 5657 (NetworkStore)
+// Module 5663 (NetworkStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1483 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

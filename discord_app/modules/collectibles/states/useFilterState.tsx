@@ -1,6 +1,6 @@
-// === Module 18209: useFilterState ===
+// === Module 18244: useFilterState ===
 
-// Module 18209 (useFilterState)
+// Module 18244 (useFilterState)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,8 +32,8 @@ let set1 = new Set();
 obj4.themeFilters = new Set();
 obj4.sort = sort;
 const module_560 = fn(560);
-const module_5901 = fn(5901);
-const obj11 = module_560.create(module_5901.subscribeWithSelector((arg0, arg1) => {
+const module_5917 = fn(5917);
+const obj11 = module_560.create(module_5917.subscribeWithSelector((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
   let obj = {};
@@ -67,8 +67,8 @@ const obj11 = module_560.create(module_5901.subscribeWithSelector((arg0, arg1) =
     }
     return tmp2;
   };
-  obj.onToggleItemType = function onToggleItemType(arg0) {
-    closure_0 = arg0;
+  obj.onToggleItemType = function onToggleItemType(itemType) {
+    closure_0 = itemType;
     closure_0((itemTypeFilters) => {
       set = new Set(itemTypeFilters.itemTypeFilters);
       if (set.has(closure_0)) {
@@ -220,8 +220,8 @@ const obj11 = module_560.create(module_5901.subscribeWithSelector((arg0, arg1) =
       }
     });
   };
-  obj.onSetSort = function onSetSort(sort) {
-    closure_0({ sort, queryPageOffset: 0, userHasSelectedSort: true });
+  obj.onSetSort = function onSetSort(found) {
+    closure_0({ sort: found, queryPageOffset: 0, userHasSelectedSort: true });
   };
   obj.onSetResponse = function onSetResponse(arg0) {
     closure_0 = arg0;
@@ -408,7 +408,7 @@ export function useFilterStateSubscription(arg0) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -538,7 +538,7 @@ export function useFilterStateSubscription(arg0) {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {

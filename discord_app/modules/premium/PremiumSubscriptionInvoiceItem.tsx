@@ -1,6 +1,6 @@
-// === Module 2191: PremiumSubscriptionInvoiceItem ===
+// === Module 2192: PremiumSubscriptionInvoiceItem ===
 
-// Module 2191 (PremiumSubscriptionInvoiceItem)
+// Module 2192 (PremiumSubscriptionInvoiceItem)
 import applyDefault from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

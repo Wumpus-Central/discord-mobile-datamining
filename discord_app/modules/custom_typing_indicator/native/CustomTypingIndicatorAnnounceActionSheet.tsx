@@ -1,25 +1,25 @@
-// === Module 13126: CustomTypingIndicatorAnnounceActionSheet ===
+// === Module 13191: CustomTypingIndicatorAnnounceActionSheet ===
 
-// Module 13126 (CustomTypingIndicatorAnnounceActionSheet)
+// Module 13191 (CustomTypingIndicatorAnnounceActionSheet)
 import nativeDefault from "native" /* 575 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5148 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5159).ContentDismissActionType;
+const ContentDismissActionType = fn(5164).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = { launch: null, new_presets: null };
-let items = [fn(1403).TypingSuggestion.UNSPECIFIED, fn(1403).TypingSuggestion.YAPPING, fn(1403).TypingSuggestion.OVERSHARING];
+let items = [fn(1404).TypingSuggestion.UNSPECIFIED, fn(1404).TypingSuggestion.YAPPING, fn(1404).TypingSuggestion.OVERSHARING];
 obj.launch = items;
-let items1 = [fn(1403).TypingSuggestion.CHIRPING, fn(1403).TypingSuggestion.KEYSMASHING, fn(1403).TypingSuggestion.PURRING];
+let items1 = [fn(1404).TypingSuggestion.CHIRPING, fn(1404).TypingSuggestion.KEYSMASHING, fn(1404).TypingSuggestion.PURRING];
 obj.new_presets = items1;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_11 = createStyles.createStyles(() => {
   obj = { content: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 }, examples: null, newBadge: null, title: null, body: null, actions: null, row: null, outerRow: null, innerRow: null, outerStack: null, innerStack: null };
   const obj2 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 };

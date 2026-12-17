@@ -1,11 +1,11 @@
-// === Module 14773: GuildEventCard ===
+// === Module 14812: GuildEventCard ===
 
-// Module 14773 (GuildEventCard)
+// Module 14812 (GuildEventCard)
 import nativeDefault from "native" /* 575 */;
-import ButtonGroup from "ButtonGroup" /* 6162 */;
-import GuildEventCardComponents from "GuildEventCardComponents" /* 9343 */;
+import ButtonGroup from "ButtonGroup" /* 6177 */;
+import GuildEventCardComponents from "GuildEventCardComponents" /* 9353 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 
 const require = globalThis.__r;
 
@@ -27,11 +27,11 @@ function GuildEventCardControls(onCloseAction) {
   return React5(ButtonGroup.ButtonGroup, obj2);
 }
 const View = fn(17).View;
-let closure_5 = fn(5941).isGuildScheduledEventActive;
-fn(5167).AGE_VERIFICATION_STAGE_CHANNEL_TYPES;
+let closure_5 = fn(5957).isGuildScheduledEventActive;
+fn(5172).AGE_VERIFICATION_STAGE_CHANNEL_TYPES;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { actionContainer: { paddingTop: nativeDefault.space.PX_16, paddingBottom: 0 } };
 const styles = createStyles.createStyles(obj);
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingBottom: 0 };

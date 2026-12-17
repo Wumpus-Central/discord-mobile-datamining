@@ -1,21 +1,21 @@
-// === Module 15887: UserProfileOverflowMenuItems ===
+// === Module 15925: UserProfileOverflowMenuItems ===
 
-// Module 15887 (UserProfileOverflowMenuItems)
+// Module 15925 (UserProfileOverflowMenuItems)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ToastUtils from "ToastUtils" /* 6021 */;
-import ClipboardUtils from "ClipboardUtils" /* 7771 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7777 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import ReportModals from "ReportModals" /* 8395 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13742 */;
-import BotReportChooser from "BotReportChooser" /* 15888 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ToastUtils from "ToastUtils" /* 6036 */;
+import ClipboardUtils from "ClipboardUtils" /* 7786 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7792 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
+import ReportModals from "ReportModals" /* 8405 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13808 */;
+import BotReportChooser from "BotReportChooser" /* 15926 */;
 import Constants from "Constants" /* 1071 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11842 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11852 */;
 import size from "module_2" /* 2 */;
 
 ({ AnalyticEvents: c3, AVATAR_MAX_SIZE: closure_4, NOOP: hasOwnProperty } = Constants);
@@ -43,7 +43,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.label = string(t.ytCpKs);
       obj.action = function action() {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp = asyncRequireImpl(11846, dependencyMap.paths);
+        const tmp = asyncRequireImpl(11856, dependencyMap.paths);
         obj.openLazy(tmp, metroImportDefault, {
           userId: user.id,
           channelId,
@@ -85,7 +85,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
     obj.label = intl.string(util.t.l4Emac);
     obj.action = function action() {
       const obj = ActionSheetActionCreatorsDefault;
-      const tmp = asyncRequireImpl(11843, dependencyMap.paths);
+      const tmp = asyncRequireImpl(11853, dependencyMap.paths);
       obj.openLazy(tmp, timestampProducer, {
         userId: user.id,
         channelId,
@@ -115,7 +115,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
       constants({ action: "REPORT", analyticsLocations });
       if (user.bot) {
         const obj4 = ActionSheetActionCreatorsDefault;
-        const tmp18 = asyncRequireImpl(15888, dependencyMap.paths);
+        const tmp18 = asyncRequireImpl(15926, dependencyMap.paths);
         const obj5 = { user, entrypoint, contextualGuildId, contextualChannelId };
         obj4.openLazy(tmp18, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj5, "replaceAll");
       } else {

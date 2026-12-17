@@ -1,13 +1,13 @@
-// === Module 9666: useSimilarGames ===
+// === Module 9676: useSimilarGames ===
 
-// Module 9666 (useSimilarGames)
-import useGameArtwork from "useGameArtwork" /* 9528 */;
-import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 9667 */;
-import GameStore from "GameStore" /* 2147 */;
-import UserStore from "UserStore" /* 1390 */;
+// Module 9676 (useSimilarGames)
+import useGameArtwork from "useGameArtwork" /* 9538 */;
+import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 9677 */;
+import GameStore from "GameStore" /* 2148 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-fn(9611).SIMILAR_GAMES_BLOCKED_GAME_IDS;
+fn(9621).SIMILAR_GAMES_BLOCKED_GAME_IDS;
 let closure_5 = [];
 const similarGames = [];
 const size = fn(2);
@@ -18,7 +18,7 @@ export default function useSimilarGames(arg0) {
   if (tmp) {
     tmp = !set.has(arg0);
   }
-  const similarGameIds = data(9610).useSimilarGameIds(arg0, tmp);
+  const similarGameIds = data(9620).useSimilarGameIds(arg0, tmp);
   ({ data, isLoading, error } = similarGameIds);
   if (!tmp) {
     let tmp6 = closure_5;
@@ -26,9 +26,9 @@ export default function useSimilarGames(arg0) {
     tmp6 = data;
   }
   data = tmp6;
-  const obj = data(9610);
-  const games = data(9458).useGames(tmp6);
-  const tmp3Result = data(9458);
+  const obj = data(9620);
+  const games = data(9468).useGames(tmp6);
+  const tmp3Result = data(9468);
   items = [GameStore];
   const items1 = [tmp6];
   const stateFromStores = data(504).useStateFromStores(items, () => data.some((item) => null == game.getGame(item) && !game.hasNoData(item) && !game.didFetchingFail(item)), items1);

@@ -1,14 +1,14 @@
-// === Module 12310: GroupDMNitroUpsellModel ===
+// === Module 12321: GroupDMNitroUpsellModel ===
 
-// Module 12310 (GroupDMNitroUpsellModel)
+// Module 12321 (GroupDMNitroUpsellModel)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import UserStore from "UserStore" /* 1390 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const MAX_GROUP_DM_PARTICIPANTS = fn(1071).MAX_GROUP_DM_PARTICIPANTS;
-const PremiumTypes = fn(1392).PremiumTypes;
+const PremiumTypes = fn(1393).PremiumTypes;
 const GroupDMNitroAcquisitionStrategy = { MARKETING: "marketing", CHECKOUT: "checkout" };
 let obj2 = { NONE: "none", MANAGE: "manage", MARKETING: "marketing", CHECKOUT: "checkout" };
 const size = fn(2);

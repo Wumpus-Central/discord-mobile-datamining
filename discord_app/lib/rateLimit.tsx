@@ -1,6 +1,6 @@
-// === Module 15710: rateLimit ===
+// === Module 15748: rateLimit ===
 
-// Module 15710 (rateLimit)
+// Module 15748 (rateLimit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/rateLimit.tsx");

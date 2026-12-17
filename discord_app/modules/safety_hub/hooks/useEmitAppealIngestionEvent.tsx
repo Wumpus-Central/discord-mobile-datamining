@@ -1,12 +1,12 @@
-// === Module 12716: useEmitAppealIngestionEvent ===
+// === Module 12782: useEmitAppealIngestionEvent ===
 
-// Module 12716 (useEmitAppealIngestionEvent)
+// Module 12782 (useEmitAppealIngestionEvent)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8144 */;
+import SafetyHubStore from "SafetyHubStore" /* 8152 */;
 
 const require = fn;
-let closure_5 = fn(8118).SafetyHubAnalyticsActionSource;
+let closure_5 = fn(8126).SafetyHubAnalyticsActionSource;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useEmitAppealIngestionEvent.tsx");

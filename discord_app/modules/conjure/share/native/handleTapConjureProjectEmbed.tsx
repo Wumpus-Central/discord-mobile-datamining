@@ -1,13 +1,14 @@
-// === Module 12533: handleTapConjureProjectEmbed ===
+// === Module 12545: handleTapConjureProjectEmbed ===
 
-// Module 12533 (handleTapConjureProjectEmbed)
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9809 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12007 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12534 */;
+// Module 12545 (handleTapConjureProjectEmbed)
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9819 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12018 */;
+import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 12546 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12598 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12001 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
 
 require = fn;
 let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
@@ -21,7 +22,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -37,10 +38,10 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
         } else {
           closure_5 = tmp4;
           closure_133_0 = closure_1;
-          closure_133_1 = closure_2;
+          closure_133_1 = dependencyMap;
           closure_133_2 = undefined;
           if ("description" !== closure_4) {
-            status = status.getStatus(closure_0, tmp31);
+            status = status.getStatus(closure_0, closure_1);
             let type;
             if (status != null) {
               type = status.type;
@@ -51,24 +52,28 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
             }
             closure_133_2 = project;
             if (null != project) {
-              if (obj3.isConjureMobileEnabled("handleTapConjureProjectEmbed")) {
-                if ("make_your_own" !== tmp34) {
-                  let type1;
-                  if (status != null) {
-                    type1 = status.type;
+              if ("preview" !== closure_4) {
+                if (obj3.isConjureMobileEnabled("handleTapConjureProjectEmbed")) {
+                  if ("make_your_own" !== closure_4) {
+                    let type1;
+                    if (status != null) {
+                      type1 = status.type;
+                    }
+                    c6 = 1;
+                    c7 = 1;
+                    const obj6 = { value: asyncRequireImpl(12597, dependencyMap.paths), done: false };
+                    return obj6;
+                  } else {
+                    openConjureMakeYourOwnDefault(dependencyMap.guildId);
                   }
-                  c6 = 1;
-                  c7 = 1;
-                  const obj6 = { value: asyncRequireImpl(12537, dependencyMap.paths), done: false };
-                  return obj6;
-                } else {
-                  openConjureMakeYourOwnDefault(tmp32);
                 }
+                obj3 = ConjureMobileExperiment;
+              } else {
+                openConjureAppProfileSheetDefault(closure_0, dependencyMap.guildId, closure_1, dependencyMap.channelId);
               }
-              obj3 = ConjureMobileExperiment;
             }
           } else {
-            const result = conjureProjectLinkExpansion.toggleConjureProjectLinkDescription(tmp33, closure_0);
+            const result = conjureProjectLinkExpansion.toggleConjureProjectLinkDescription(tmp38, closure_0);
           }
           c7 = 3;
         }
@@ -76,18 +81,18 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
         c7 = 3;
         throw value;
       } else if (arg0 !== 2) {
-        value.default(closure_133_2, closure_133_1, closure_133_0);
+        value.default(closure_133_2, closure_133_1.guildId, closure_133_0);
       }
       c7 = 3;
       const obj = { value, done: true };
       return obj;
-    } catch (tmp25) {
+    } catch (tmp30) {
       c7 = tmp;
-      throw tmp25;
+      throw tmp30;
     }
   }
 };
-const canRemixProject = fn(5489).canRemixProject;
+const canRemixProject = fn(5495).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

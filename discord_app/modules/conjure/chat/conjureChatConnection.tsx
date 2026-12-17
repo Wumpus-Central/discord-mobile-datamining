@@ -1,13 +1,13 @@
-// === Module 7951: conjureChatConnection ===
+// === Module 7967: conjureChatConnection ===
 
-// Module 7951 (conjureChatConnection)
+// Module 7967 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7881 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7952 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7896 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7908 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7968 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {
@@ -105,7 +105,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4451["913RMa"]);
+      const stringResult = intl.string(_modDef4454["913RMa"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -220,7 +220,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4451["0+RUWx"]);
+      const stringResult = intl.string(_modDef4454["0+RUWx"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -331,9 +331,7 @@ let obj2 = {
     if (fields.length > 0) {
       const obj2 = { type: "CONJURE_CHAT_TURN_PATCH", projectId: projectId.projectId, turnId: fields.turn_id, patch: null };
       obj3 = { secretRequest: null };
-      const obj7 = { request_id: null, over_mcp: null, fields: null, note: null, copy_values: null };
-      ({ request_id: obj4.request_id, over_mcp: obj4.over_mcp } = fields);
-      obj7.fields = fields;
+      const obj7 = { request_id: fields.request_id, fields, note: null, copy_values: null };
       ({ note: obj4.note, copy_values: obj4.copy_values } = fields);
       obj3.secretRequest = obj7;
       obj2.patch = obj3;

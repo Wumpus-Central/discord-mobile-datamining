@@ -1,13 +1,13 @@
-// === Module 8566: RemoveRecipientSystemMessage ===
+// === Module 8576: RemoveRecipientSystemMessage ===
 
-// Module 8566 (RemoveRecipientSystemMessage)
+// Module 8576 (RemoveRecipientSystemMessage)
 import util from "util" /* 1114 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8561 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const THREAD_CHANNEL_TYPES = ChannelRecord.THREAD_CHANNEL_TYPES;

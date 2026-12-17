@@ -1,13 +1,13 @@
-// === Module 20818: EmojiEmptyIllustration ===
+// === Module 20847: EmojiEmptyIllustration ===
 
-// Module 20818 (EmojiEmptyIllustration)
+// Module 20847 (EmojiEmptyIllustration)
 import noop from "module_19" /* 19 */;
-import "module_20819";
-import "module_20820";
-import "module_20821";
-import "module_20822";
-import "module_20823";
-import metadata from "module_20824" /* 20824 */;
+import "module_20848";
+import "module_20849";
+import "module_20850";
+import "module_20851";
+import "module_20852";
+import metadata from "module_20853" /* 20853 */;
 
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
@@ -15,28 +15,28 @@ let obj = { dark: null, darker: null, light: null };
 obj.dark = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7027).getAssetSource(obj2);
+  return metadata(7042).getAssetSource(obj2);
 };
 obj.darker = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7027).getAssetSource(obj2);
+  return metadata(7042).getAssetSource(obj2);
 };
 obj.light = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7027).getAssetSource(obj2);
+  return metadata(7042).getAssetSource(obj2);
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/native/EmojiEmptyIllustration.tsx");
 
 export function EmojiEmptyIllustration(arg0) {
-  obj = metadata(5370);
+  obj = metadata(5375);
   const theme = obj.useThemeContext().theme;
   const obj2 = {};
   const merged = Object.assign(arg0);
-  const tmp5 = metadata(6027);
-  obj2.source = metadata(9323).getIllustrationSource(theme, obj);
+  const tmp5 = metadata(6042);
+  obj2.source = metadata(9333).getIllustrationSource(theme, obj);
   let num = 181;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 272;

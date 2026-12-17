@@ -1,18 +1,18 @@
-// === Module 20183: FrameView ===
+// === Module 20212: FrameView ===
 
-// Module 20183 (FrameView)
+// Module 20212 (FrameView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import leaveFrame from "leaveFrame" /* 7921 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16585 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20185 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import leaveFrame from "leaveFrame" /* 7937 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12564 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20214 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 
 require = fn;
-const FrameLayoutModes = fn(5501).FrameLayoutModes;
+const FrameLayoutModes = fn(5507).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
@@ -113,8 +113,12 @@ export default function FrameView(frame) {
     fn = () => FramePoolManagerDefault.setWebViewLoaded(frame.id, iframeId);
   }
   obj3.onLoadEnd = fn;
-  const tmp17 = iframeId(layoutMode[18]);
-  obj3.allowPopups = frame(layoutMode[21]).allowPopups(data);
+  let allowPopupsResult = frame.surface.type !== tmp(tmp2[21]).EmbeddedSurfaceType.DEMO;
+  if (allowPopupsResult) {
+    allowPopupsResult = tmp(tmp2[22]).allowPopups(data);
+    const tmpResult8 = tmp(tmp2[22]);
+  }
+  obj3.allowPopups = allowPopupsResult;
   obj3.isPipOrGridMode = layoutMode === FrameLayoutModes.PIP;
   if (isLandscape) {
     landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;

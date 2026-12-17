@@ -1,7 +1,7 @@
-// === Module 15280: conjureInspectPoint ===
+// === Module 15317: conjureInspectPoint ===
 
-// Module 15280 (conjureInspectPoint)
-import conjurePreviewCall from "conjurePreviewCall" /* 15279 */;
+// Module 15317 (conjureInspectPoint)
+import conjurePreviewCall from "conjurePreviewCall" /* 15316 */;
 import size from "module_2" /* 2 */;
 
 function targetFromPreviewElement(element) {

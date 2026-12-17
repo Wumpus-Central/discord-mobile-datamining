@@ -1,6 +1,6 @@
-// === Module 7885: ApplicationWidgetConfigStore ===
+// === Module 7900: ApplicationWidgetConfigStore ===
 
-// Module 7885 (ApplicationWidgetConfigStore)
+// Module 7900 (ApplicationWidgetConfigStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;

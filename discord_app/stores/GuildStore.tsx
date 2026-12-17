@@ -1,14 +1,14 @@
-// === Module 5174: GuildStore ===
+// === Module 5179: GuildStore ===
 
-// Module 5174 (GuildStore)
+// Module 5179 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import SetUtils from "SetUtils" /* 5177 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5178 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5183 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5186 */;
-import PlainRecord from "PlainRecord" /* 5175 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
+import SetUtils from "SetUtils" /* 5182 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5183 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5188 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5191 */;
+import PlainRecord from "PlainRecord" /* 5180 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -40,15 +40,20 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        const pseudoGuild = PseudoGuildLookup.getPseudoGuild(guildId);
-        if (null != pseudoGuild) {
-          const identity = pseudoGuild.identity;
-          let guildRecord = identity.getGuildRecord();
+        if (obj.isPseudoGuildViewId(guildId)) {
+          const pseudoGuild = PseudoGuildLookup.getPseudoGuild(guildId);
+          let guildRecord;
+          if (pseudoGuild != null) {
+            const identity = pseudoGuild.identity;
+            guildRecord = identity.getGuildRecord();
+          }
+          value = guildRecord;
+          const tmpResult = PseudoGuildLookup;
         } else {
           const database = applyArgumentsResult.database;
-          guildRecord = database.get(guildId);
+          value = database.get(guildId);
         }
-        return guildRecord;
+        return value;
       }
     };
     database = applyArgumentsResult.database;
@@ -64,6 +69,9 @@ class GuildStore extends LibdiscoreStore {
   }
 }
 const prototype = GuildStore.prototype;
+prototype["initialize"] = function initialize() {
+  this.syncWith(PseudoGuildLookup.getPseudoGuildAvailabilityStores(), () => true);
+};
 prototype["stateWrapper"] = function stateWrapper() {
   return this.database;
 };

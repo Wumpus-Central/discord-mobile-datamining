@@ -1,12 +1,12 @@
-// === Module 19760: GuildTextChannelRow ===
+// === Module 19791: GuildTextChannelRow ===
 
-// Module 19760 (GuildTextChannelRow)
-import SearchUtils from "SearchUtils" /* 12038 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19748 */;
+// Module 19791 (GuildTextChannelRow)
+import SearchUtils from "SearchUtils" /* 12049 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19779 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_4 = fn(9190).CHANNEL_LIST_SEARCH_LAYOUT;
+let closure_4 = fn(9200).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/list/rows/GuildTextChannelRow.tsx");

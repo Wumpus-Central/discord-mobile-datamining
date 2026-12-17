@@ -1,17 +1,17 @@
-// === Module 20038: SettingsNavigator ===
+// === Module 20069: SettingsNavigator ===
 
-// Module 20038 (SettingsNavigator)
+// Module 20069 (SettingsNavigator)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16848 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 20039 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7450 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16884 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 20070 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16846 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16882 */;
 
 require = fn;
 function SettingHeaderBadge(badge) {
@@ -44,9 +44,9 @@ const Constants = fn(1071);
 ({ AnalyticsPages: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const NativeStackNavigator = fn(10773);
+const NativeStackNavigator = fn(10783);
 let closure_11 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { statusBarSpacer: { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, headerContainer: null, headerContainerRow: null, headerTitleWithBadge: null };
 let obj4 = { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj.headerContainer = { width: "100%", paddingHorizontal: nativeDefault.space.PX_8, marginTop: nativeDefault.space.PX_8 };

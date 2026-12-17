@@ -1,15 +1,15 @@
-// === Module 1500: utils/ImageUtils ===
+// === Module 1501: utils/ImageUtils ===
 
-// Module 1500 (utils/ImageUtils)
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1452 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
-import _modDef1494 from "module_1494" /* 1494 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1497 */;
-import useWindowDimensions from "useWindowDimensions" /* 1501 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2029 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2030 */;
+// Module 1501 (utils/ImageUtils)
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1420 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1453 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1454 */;
+import _modDef1495 from "module_1495" /* 1495 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
+import useWindowDimensions from "useWindowDimensions" /* 1502 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2030 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2031 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -24,7 +24,7 @@ function getSrcWithWidthAndHeight(animated) {
   }
   [tmp4, tmp5] = src.split("?");
   const tmp3 = _slicedToArray(src.split("?"), 2);
-  const parsed = _modDef1494.parse(tmp5);
+  const parsed = _modDef1495.parse(tmp5);
   delete tmp2[tmp];
   items = [tmp4, parsed];
   [tmp10, tmp11] = items;
@@ -73,7 +73,7 @@ function getSrcWithWidthAndHeight(animated) {
   const tmp9 = _slicedToArray(items, 2);
   let text = tmp10;
   if (!tmp6Result.isEmpty(tmp11)) {
-    _modDef1494;
+    _modDef1495;
     text = `${tmp10}?${obj6.stringify(tmp11)}`;
   }
   return text;

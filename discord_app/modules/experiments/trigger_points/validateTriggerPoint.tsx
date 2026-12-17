@@ -1,7 +1,7 @@
-// === Module 5734: validateTriggerPoint ===
+// === Module 5749: validateTriggerPoint ===
 
-// Module 5734 (validateTriggerPoint)
-import ExperimentStore from "ExperimentStore" /* 5729 */;
+// Module 5749 (validateTriggerPoint)
+import ExperimentStore from "ExperimentStore" /* 5744 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/experiments/trigger_points/validateTriggerPoint.tsx");

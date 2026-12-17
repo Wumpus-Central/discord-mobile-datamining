@@ -1,13 +1,13 @@
-// === Module 19601: useConjureMakePersonal ===
+// === Module 19632: useConjureMakePersonal ===
 
-// Module 19601 (useConjureMakePersonal)
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureChangeRows from "conjureChangeRows" /* 19273 */;
+// Module 19632 (useConjureMakePersonal)
+import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
+import conjureChangeRows from "conjureChangeRows" /* 19308 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
 
 const require = globalThis.__r;
 
@@ -109,7 +109,7 @@ export default function useConjureMakePersonal(id) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -129,19 +129,19 @@ export default function useConjureMakePersonal(id) {
             dependencyMap(null);
             const obj5 = { target: conjureRemoveTarget, hasPreviewBuild: stateFromStores };
             noop(obj5);
-            const result = user(10941).startConjureMoveSettling(user.id);
+            const result = user(10951).startConjureMoveSettling(user.id);
             dependencyMap = 1;
-            const obj8 = user(10941);
+            const obj8 = user(10951);
             c3 = 2;
             c4 = 1;
-            const obj6 = { value: user(7884).makeConjureProjectPersonal(user.id), done: false };
+            const obj6 = { value: user(7899).makeConjureProjectPersonal(user.id), done: false };
             return obj6;
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
-          const result1 = user(10941).cancelConjureMoveSettling(closure_129_0.id);
+          const result1 = user(10951).cancelConjureMoveSettling(closure_129_0.id);
           const intl2 = user(1114).intl;
-          closure_129_2(intl2.string(tmp3(4451)["d+wTRF"]));
+          closure_129_2(intl2.string(tmp3(4454)["d+wTRF"]));
           closure_129_5(null);
           closure_129_1(false);
           c4 = 3;
@@ -157,7 +157,7 @@ export default function useConjureMakePersonal(id) {
         } else {
           dependencyMap = 0;
           closure_129_1(false);
-          tmp3(10937)(closure_129_0, "removed");
+          tmp3(10947)(closure_129_0, "removed");
           integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
           let prop;
           if (integrationStatus != null) {
@@ -165,7 +165,7 @@ export default function useConjureMakePersonal(id) {
           }
           closure_128_0 = true === prop;
           const intl = user(1114).intl;
-          let obj = tmp3(4451);
+          let obj = tmp3(4454);
           if (closure_128_0) {
             let TWYUzf = obj.tOu7uv;
           } else {
@@ -191,8 +191,8 @@ export default function useConjureMakePersonal(id) {
   obj4.destructive = tmp13;
   let result = null;
   if (null != target) {
-    result = tmp4(12677).conjureRemoveAppKeptChannels(target);
-    const tmp4Result = tmp4(12677);
+    result = tmp4(12743).conjureRemoveAppKeptChannels(target);
+    const tmp4Result = tmp4(12743);
   }
   obj4.keptChannels = result;
   obj4.pending = tmp[0];

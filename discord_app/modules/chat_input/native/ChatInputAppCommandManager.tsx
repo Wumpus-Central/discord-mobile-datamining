@@ -1,17 +1,17 @@
-// === Module 13499: ChatInputAppCommandManager ===
+// === Module 13565: ChatInputAppCommandManager ===
 
-// Module 13499 (ChatInputAppCommandManager)
+// Module 13565 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import useGameProfileObscured from "useGameProfileObscured" /* 6906 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12592 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13500 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 6921 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12656 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13566 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8379 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8380 */;
-import GameStore from "GameStore" /* 2147 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6903 */;
-import UserStore from "UserStore" /* 1390 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8389 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8390 */;
+import GameStore from "GameStore" /* 2148 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6918 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function areResolvedGamesEqual(size, size2) {
@@ -254,12 +254,11 @@ class ChatInputAppCommandManager {
         current.updateStyles(obj);
       }
     }, items7);
-    items8 = [, , , , ];
+    items8 = [, , , ];
     items8[0] = stateFromStores2;
     items8[1] = first;
     items8[2] = chatInputRef;
     items8[3] = chatInputStateRef;
-    items8[4] = callback1;
     effect2 = closure_5.useEffect(() => {
       const current = ref.current;
       if (null != stateFromStores2) {
@@ -283,9 +282,6 @@ class ChatInputAppCommandManager {
               }
               const current2 = chatInputRef.current;
               current2.setText(replaced);
-              chatInputStateRef.current.textPrev = str;
-              chatInputStateRef.current.text = replaced;
-              callback1();
             }
             const arr = closure_2_11(chatInputStateRef.current.text);
           }
@@ -303,9 +299,9 @@ class ChatInputAppCommandManager {
     return null;
   }
 }
-const ChannelAutocompleteConstants = fn(6801);
+const ChannelAutocompleteConstants = fn(6816);
 ({ extractGameMentionIds: closure_11, GAME_MENTION_RAW_RE_GLOBAL: closure_12, GAME_MENTION_SENTINEL: map1 } = ChannelAutocompleteConstants);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { commandOption: { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.xs, fontSize: 14 }, commandErrorOption: null, gameMention: null, timestampMention: null, autocomplete: null };
 let obj3 = { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.xs, fontSize: 14 };
 obj.commandErrorOption = { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL, borderRadius: nativeDefault.radii.xs, fontSize: 14 };

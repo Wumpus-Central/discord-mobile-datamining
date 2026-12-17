@@ -1,9 +1,9 @@
-// === Module 10521: ProfileUpdateRequestUtils ===
+// === Module 10531: ProfileUpdateRequestUtils ===
 
-// Module 10521 (ProfileUpdateRequestUtils)
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7430 */;
-import getCurrentUserProfileDefault from "getCurrentUserProfile" /* 10522 */;
+// Module 10531 (ProfileUpdateRequestUtils)
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7445 */;
+import getCurrentUserProfileDefault from "getCurrentUserProfile" /* 10532 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/ProfileUpdateRequestUtils.tsx");

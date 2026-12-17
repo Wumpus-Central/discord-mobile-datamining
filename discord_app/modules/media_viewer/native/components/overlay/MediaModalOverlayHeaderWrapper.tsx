@@ -1,14 +1,14 @@
-// === Module 9099: MediaModalOverlayHeaderWrapper ===
+// === Module 9109: MediaModalOverlayHeaderWrapper ===
 
-// Module 9099 (MediaModalOverlayHeaderWrapper)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import NavigatorConstants from "NavigatorConstants" /* 7013 */;
+// Module 9109 (MediaModalOverlayHeaderWrapper)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import NavigatorConstants from "NavigatorConstants" /* 7028 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createStyles((paddingTop, arg1, arg2) => {
   const obj = { bar: { flexDirection: "row", alignItems: "center", height: NavigatorConstants.NAV_BAR_HEIGHT + paddingTop, paddingTop, paddingLeft: arg1 + 6, paddingRight: arg2 + 6 } };
   return obj;

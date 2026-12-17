@@ -1,9 +1,9 @@
-// === Module 18057: switchToPhoenix ===
+// === Module 18093: switchToPhoenix ===
 
-// Module 18057 (switchToPhoenix)
+// Module 18093 (switchToPhoenix)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 18052 */;
-import LaunchClient from "LaunchClient" /* 18054 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 18088 */;
+import LaunchClient from "LaunchClient" /* 18090 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -56,7 +56,7 @@ let closure_8 = async function _switchToPhoenix() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -118,7 +118,7 @@ let closure_9 = async function _cancelSwitchToPhoenix() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -146,7 +146,7 @@ let closure_9 = async function _cancelSwitchToPhoenix() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp8) {
       c0 = tmp;

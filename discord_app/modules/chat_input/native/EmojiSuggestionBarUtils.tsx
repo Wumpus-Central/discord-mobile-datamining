@@ -1,15 +1,15 @@
-// === Module 13524: EmojiSuggestionBarUtils ===
+// === Module 13590: EmojiSuggestionBarUtils ===
 
-// Module 13524 (EmojiSuggestionBarUtils)
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import native from "native" /* 5370 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
+// Module 13590 (EmojiSuggestionBarUtils)
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import native from "native" /* 5375 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10084 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 const require = globalThis.__r;
 
@@ -82,7 +82,7 @@ export function EmojiEntranceAnimation(children) {
   _require = index;
   const reducedMotion = children.reducedMotion;
   let sharedValue;
-  sharedValue = require("module_1660").useSharedValue(0);
+  sharedValue = require("module_1661").useSharedValue(0);
   items = [sharedValue, index, reducedMotion];
   const effect = noop.useEffect(() => {
     let num = 0;
@@ -90,9 +90,9 @@ export function EmojiEntranceAnimation(children) {
       num = 20 * c0;
     }
     obj2 = spring_spring;
-    const result = sharedValue.set(_mod1660.withDelay(num, obj2.withSpring(1, obj2)));
+    const result = sharedValue.set(_mod1661.withDelay(num, obj2.withSpring(1, obj2)));
   }, items);
-  let obj = require("module_1660");
+  let obj = require("module_1661");
   const tmp = sharedValue;
   const items1 = [closure_11, sharedValue];
   _require = undefined;
@@ -111,7 +111,7 @@ export function EmojiEntranceAnimation(children) {
   EmojiSuggestionBarUtilsTsx1.__closure = items2;
   EmojiSuggestionBarUtilsTsx1.__workletHash = 4604680595350;
   EmojiSuggestionBarUtilsTsx1.__initData = tmp4;
-  const style = require("module_1660").useAnimatedStyle(EmojiSuggestionBarUtilsTsx1);
+  const style = require("module_1661").useAnimatedStyle(EmojiSuggestionBarUtilsTsx1);
   return jsx(reducedMotion(tmp[6]).View, { style, children: children.children });
 }
 export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupiedHeightChange) {
@@ -119,7 +119,7 @@ export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupie
   closure_1 = cleanUp;
   dependencyMap = arg2;
   closure_3 = onOccupiedHeightChange;
-  const sharedValue = require("module_1660").useSharedValue(0);
+  const sharedValue = require("module_1661").useSharedValue(0);
   items = [transitionState, sharedValue, cleanUp, arg2, onOccupiedHeightChange];
   const effect = sharedValue.useEffect(() => {
     if (transitionState === native.TransitionStates.YEETED) {
@@ -127,7 +127,7 @@ export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupie
         tmp11(0);
       }
       const tmpResult = timing_timing;
-      items = [closure_12, _mod1713.scheduleOnRN, closure_1];
+      items = [closure_12, _mod1714.scheduleOnRN, closure_1];
       c0 = undefined;
       c1 = undefined;
       [tmp19, tmp20, tmp21] = items;
@@ -174,21 +174,21 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   items = [setDataImmediate];
   const stateFromStores = chatInputRef(504).useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   obj2 = chatInputRef(504);
-  analyticsLocations = chatInputStateRef(7737)(chatInputStateRef(7764).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp5 = chatInputStateRef(13484)(tmp[1], 16);
+  analyticsLocations = chatInputStateRef(7752)(chatInputStateRef(7779).EMOJI_SUGGESTIONS).analyticsLocations;
+  const tmp5 = chatInputStateRef(13550)(tmp[1], 16);
   setData = tmp5.setData;
   setDataImmediate = tmp5.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: null, maxCount: null, minUnlockedEmojis: null };
-  const tmp4 = chatInputStateRef(7737);
+  const tmp4 = chatInputStateRef(7752);
   if (focused) {
     focused = !suppressed;
   }
   obj3.enabled = focused;
   obj3.maxCount = MAX_SUGGESTIONS_LARGE;
   obj3.minUnlockedEmojis = minUnlockedEmojis;
-  const tmp7Result = chatInputStateRef(13525)(obj3);
+  const tmp7Result = chatInputStateRef(13591)(obj3);
   unlockedEmojis = tmp7Result.unlockedEmojis;
   queryEnd = tmp7Result.queryEnd;
   clear = tmp7Result.clear;
@@ -232,7 +232,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
       ref = queryEnd + combined.length;
     }
   }, items2);
-  const tmp7 = chatInputStateRef(13525);
+  const tmp7 = chatInputStateRef(13591);
   return {
     unlockedEmojis,
     lockedEmojis: tmp7Result.lockedEmojis,

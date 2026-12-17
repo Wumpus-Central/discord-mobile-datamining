@@ -1,90 +1,94 @@
-// === Module 16703: UserProfileEditorV2StylesSection ===
+// === Module 16739: UserProfileEditorV2StylesSection ===
 
-// Module 16703 (UserProfileEditorV2StylesSection)
+// Module 16739 (UserProfileEditorV2StylesSection)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import EditableTileGroup2 from "EditableTileGroup" /* 16704 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import EditableTileGroup2 from "EditableTileGroup" /* 16740 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
-const UserProfileEditableTileNameplateButtonDefault = tmp5(16705);
-const UserProfileEditableTileAvatarButtonDefault = tmp5(16712);
-const UserProfileEditableTileAvatarDecorationButtonDefault = tmp5(16715);
-const UserProfileEditableTileDisplayNameStyleButtonDefault = tmp5(16716);
-const UserProfileEditableTileBannerImageButtonDefault = tmp5(16718);
-const UserProfileEditableTileBannerColorButtonDefault = tmp5(16721);
-const UserProfileEditableTileProfileEffectButtonDefault = tmp5(16722);
+const UserProfileEditableTileNameplateButtonDefault = tmp5(16741);
+const UserProfileEditableTileAvatarButtonDefault = tmp5(16748);
+const UserProfileEditableTileAvatarDecorationButtonDefault = tmp5(16751);
+const UserProfileEditableTileDisplayNameStyleButtonDefault = tmp5(16752);
+const UserProfileEditableTileBannerImageButtonDefault = tmp5(16754);
+const UserProfileEditableTileBannerColorButtonDefault = tmp5(16757);
+const UserProfileEditableTileProfileEffectButtonDefault = tmp5(16758);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5310);
-let obj2 = { container: { paddingHorizontal: fn(7789).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };
+const createStyles = fn(5315);
+let obj2 = { container: { paddingHorizontal: fn(7804).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2StylesSection.tsx");
+let result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2StylesSection.tsx");
 
 export default function UserProfileEditorV2StylesSection(arg0) {
   ({ guildId, editingDisabled } = arg0);
-  let tmp10Result = dependencyMap;
+  let tmp9Result2 = dependencyMap;
   const tmp = closure_7();
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
   let tmp5 = importDefault;
-  PremiumUtilsDefault;
+  const result = PremiumUtilsDefault.canUsePremiumProfileCustomization(stateFromStores);
   if (null == stateFromStores) {
     return null;
   } else {
-    const obj2 = { style: tmp.container, children: null };
-    const obj3 = { heading: null, children: null };
+    const obj3 = { style: tmp.container, children: null };
+    const obj4 = { heading: null, children: null };
     const intl = util.intl;
-    obj3.heading = intl.string(util.t.x5CoXR);
-    const obj4 = { user: stateFromStores, guildId, disabled: editingDisabled };
-    obj3.children = hasOwnProperty(UserProfileEditableTileNameplateButtonDefault, obj4);
-    const items1 = [hasOwnProperty(EditableTileGroup2.EditableTileGroup, obj3), , , , ];
-    const obj5 = { heading: null, children: null };
+    obj4.heading = intl.string(util.t.x5CoXR);
+    const obj5 = { user: stateFromStores, guildId, disabled: editingDisabled };
+    obj4.children = hasOwnProperty(UserProfileEditableTileNameplateButtonDefault, obj5);
+    const items1 = [hasOwnProperty(EditableTileGroup2.EditableTileGroup, obj4), , , , ];
+    const obj6 = { heading: null, children: null };
     const intl2 = util.intl;
-    obj5.heading = intl2.string(util.t["50Nwpc"]);
-    const obj6 = { user: stateFromStores, guildId, disabled: editingDisabled };
-    const items2 = [hasOwnProperty(UserProfileEditableTileAvatarButtonDefault, obj6), ];
+    obj6.heading = intl2.string(util.t["50Nwpc"]);
     const obj7 = { user: stateFromStores, guildId, disabled: editingDisabled };
-    items2[1] = hasOwnProperty(UserProfileEditableTileAvatarDecorationButtonDefault, obj7);
-    obj5.children = items2;
-    items1[1] = timestampProducer(EditableTileGroup2.EditableTileGroup, obj5);
-    const obj8 = { heading: null, showNitroIcon: true, children: null };
-    const intl3 = util.intl;
-    obj8.heading = intl3.string(util.t.NEzEws);
-    const obj9 = { user: stateFromStores, guildId, disabled: editingDisabled };
-    obj8.children = hasOwnProperty(UserProfileEditableTileDisplayNameStyleButtonDefault, obj9);
-    items1[2] = hasOwnProperty(EditableTileGroup2.EditableTileGroup, obj8);
-    let EditableTileGroup = EditableTileGroup2.EditableTileGroup;
-    if (tmp7) {
-      const obj10 = { heading: null, showNitroIcon: true, children: null };
-      const intl5 = util.intl;
-      obj10.heading = intl5.string(util.t.Zenogr);
-      const obj11 = { user: stateFromStores, guildId, disabled: editingDisabled };
-      obj10.children = hasOwnProperty(UserProfileEditableTileBannerImageButtonDefault, obj11);
-      let obj12 = obj10;
-    } else {
-      obj12 = { heading: null, children: null };
-      const intl4 = util.intl;
-      obj12.heading = intl4.string(util.t["/X3fkf"]);
-      const obj13 = { user: stateFromStores, disabled: editingDisabled };
-      obj12.children = hasOwnProperty(UserProfileEditableTileBannerColorButtonDefault, obj13);
+    const items2 = [hasOwnProperty(UserProfileEditableTileAvatarButtonDefault, obj7), ];
+    const obj8 = { user: stateFromStores, guildId, disabled: editingDisabled };
+    items2[1] = hasOwnProperty(UserProfileEditableTileAvatarDecorationButtonDefault, obj8);
+    obj6.children = items2;
+    items1[1] = timestampProducer(EditableTileGroup2.EditableTileGroup, obj6);
+    let tmp9Result = result;
+    if (result) {
+      const obj9 = { heading: null, showNitroIcon: true, children: null };
+      const intl3 = util.intl;
+      obj9.heading = intl3.string(util.t.NEzEws);
+      const obj10 = { user: stateFromStores, guildId, disabled: editingDisabled };
+      obj9.children = hasOwnProperty(UserProfileEditableTileDisplayNameStyleButtonDefault, obj10);
+      tmp9Result = hasOwnProperty(EditableTileGroup2.EditableTileGroup, obj9);
     }
-    items1[3] = hasOwnProperty(EditableTileGroup, obj12);
+    items1[2] = tmp9Result;
+    let EditableTileGroup = EditableTileGroup2.EditableTileGroup;
+    if (result) {
+      const obj11 = { heading: null, showNitroIcon: true, children: null };
+      const intl5 = util.intl;
+      obj11.heading = intl5.string(util.t.Zenogr);
+      const obj12 = { user: stateFromStores, guildId, disabled: editingDisabled };
+      obj11.children = hasOwnProperty(UserProfileEditableTileBannerImageButtonDefault, obj12);
+      let obj13 = obj11;
+    } else {
+      obj13 = { heading: null, children: null };
+      const intl4 = util.intl;
+      obj13.heading = intl4.string(util.t["/X3fkf"]);
+      const obj14 = { user: stateFromStores, disabled: editingDisabled };
+      obj13.children = hasOwnProperty(UserProfileEditableTileBannerColorButtonDefault, obj14);
+    }
+    items1[3] = hasOwnProperty(EditableTileGroup, obj13);
     EditableTileGroup = EditableTileGroup2.EditableTileGroup;
-    const obj14 = { heading: null, children: null };
+    const obj15 = { heading: null, children: null };
     const intl6 = util.intl;
-    obj14.heading = intl6.string(util.t["Vfbar/"]);
+    obj15.heading = intl6.string(util.t["Vfbar/"]);
     tmp5 = UserProfileEditableTileProfileEffectButtonDefault;
-    const obj15 = { user: stateFromStores, guildId, disabled: editingDisabled };
-    tmp10Result = hasOwnProperty(tmp5, obj15);
-    obj14.children = tmp10Result;
-    items1[4] = hasOwnProperty(EditableTileGroup, obj14);
-    obj2.children = items1;
-    timestampProducer(View, obj2);
+    const obj16 = { user: stateFromStores, guildId, disabled: editingDisabled };
+    tmp9Result2 = hasOwnProperty(tmp5, obj16);
+    obj15.children = tmp9Result2;
+    items1[4] = hasOwnProperty(EditableTileGroup, obj15);
+    obj3.children = items1;
+    timestampProducer(View, obj3);
   }
 };

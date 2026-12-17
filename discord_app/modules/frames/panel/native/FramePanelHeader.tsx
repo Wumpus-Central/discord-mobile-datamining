@@ -1,17 +1,17 @@
-// === Module 20242: FramePanelHeader ===
+// === Module 20271: FramePanelHeader ===
 
-// Module 20242 (FramePanelHeader)
+// Module 20271 (FramePanelHeader)
 import initialize from "initialize" /* 504 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7743 */;
-import ActivityPanelHeader from "ActivityPanelHeader" /* 20223 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20225 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20229 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20230 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20238 */;
-import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 20243 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7758 */;
+import ActivityPanelHeader from "ActivityPanelHeader" /* 20252 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20254 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20258 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 20259 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20267 */;
+import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 20272 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 
 require = fn;
 function FramePanelHeaderContentInner(arg0) {
@@ -61,7 +61,7 @@ function FramePanelHeaderContentInner(arg0) {
   return React5(ActivityPanelHeader.BaseActivityPanelContent, obj3);
 }
 const View = fn(17).View;
-const asLaunched = fn(5501).asLaunched;
+const asLaunched = fn(5507).asLaunched;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_10 = noop.memo(function FramePanelHeaderContent(arg0) {

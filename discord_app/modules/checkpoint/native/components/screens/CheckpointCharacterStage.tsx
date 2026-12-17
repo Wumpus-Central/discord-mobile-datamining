@@ -1,11 +1,11 @@
-// === Module 12826: CheckpointCharacterStage ===
+// === Module 12892: CheckpointCharacterStage ===
 
-// Module 12826 (CheckpointCharacterStage)
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12827 */;
-import CheckpointCharacterDataBinding from "CheckpointCharacterDataBinding" /* 12993 */;
+// Module 12892 (CheckpointCharacterStage)
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12893 */;
+import CheckpointCharacterDataBinding from "CheckpointCharacterDataBinding" /* 13059 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12772 */;
+import CheckpointStore from "CheckpointStore" /* 12838 */;
 
 require = fn;
 function CheckpointCharacterStage(stage) {
@@ -110,7 +110,7 @@ function CheckpointCharacterStage(stage) {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flexGrow: 1 }, rive: null };
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.rive = {};

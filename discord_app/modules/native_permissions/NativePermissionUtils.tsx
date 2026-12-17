@@ -1,10 +1,10 @@
-// === Module 6659: NativePermissionUtils ===
+// === Module 6674: NativePermissionUtils ===
 
-// Module 6659 (NativePermissionUtils)
-import ProcessArgs2 from "ProcessArgs" /* 6660 */;
-import requestPermissionCore from "requestPermissionCore" /* 6661 */;
-import NativePermissionBaseUtils from "NativePermissionBaseUtils" /* 6662 */;
-import mobile_NativePermissionUtils from "mobile/NativePermissionUtils" /* 6665 */;
+// Module 6674 (NativePermissionUtils)
+import ProcessArgs2 from "ProcessArgs" /* 6675 */;
+import requestPermissionCore from "requestPermissionCore" /* 6676 */;
+import NativePermissionBaseUtils from "NativePermissionBaseUtils" /* 6677 */;
+import mobile_NativePermissionUtils from "mobile/NativePermissionUtils" /* 6680 */;
 import size from "module_2" /* 2 */;
 
 const ProcessArgs = ProcessArgs2.ProcessArgs;

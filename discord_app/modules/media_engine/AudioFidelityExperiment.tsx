@@ -1,8 +1,8 @@
-// === Module 16131: AudioFidelityExperiment ===
+// === Module 16170: AudioFidelityExperiment ===
 
-// Module 16131 (AudioFidelityExperiment)
+// Module 16170 (AudioFidelityExperiment)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-08-audio-fidelity", defaultConfig: { capSampleRate: false, capChannelCount: false, condition: "none" }, variations: null };

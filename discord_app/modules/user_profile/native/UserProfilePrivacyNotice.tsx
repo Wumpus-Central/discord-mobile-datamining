@@ -1,17 +1,17 @@
-// === Module 16039: UserProfilePrivacyNotice ===
+// === Module 16079: UserProfilePrivacyNotice ===
 
-// Module 16039 (UserProfilePrivacyNotice)
+// Module 16079 (UserProfilePrivacyNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import Pressables from "Pressables" /* 6936 */;
-import XSmallIcon from "XSmallIcon" /* 7011 */;
-import useUserIsTeen from "useUserIsTeen" /* 8417 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9799 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
+import Pressables from "Pressables" /* 6951 */;
+import XSmallIcon from "XSmallIcon" /* 7026 */;
+import useUserIsTeen from "useUserIsTeen" /* 8427 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9809 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,10 +20,10 @@ const require = globalThis.__r;
 require = fn;
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5159).ContentDismissActionType;
+const ContentDismissActionType = fn(5164).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO, borderWidth: 1, borderColor: nativeDefault.colors.ICON_FEEDBACK_INFO, borderRadius: nativeDefault.radii.sm, padding: nativeDefault.space.PX_12, flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_8 }, icon: { flexShrink: 0, marginTop: 2 }, text: { flex: 1 }, closeButton: { flexShrink: 0 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

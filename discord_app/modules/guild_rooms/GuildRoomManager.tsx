@@ -1,11 +1,11 @@
-// === Module 20554: GuildRoomManager ===
+// === Module 20583: GuildRoomManager ===
 
-// Module 20554 (GuildRoomManager)
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12159 */;
-import GuildRoomsExperiment from "GuildRoomsExperiment" /* 12184 */;
+// Module 20583 (GuildRoomManager)
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12170 */;
+import GuildRoomsExperiment from "GuildRoomsExperiment" /* 12195 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoomStore from "GuildRoomStore" /* 12161 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import GuildRoomStore from "GuildRoomStore" /* 12172 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 const channelId = null;

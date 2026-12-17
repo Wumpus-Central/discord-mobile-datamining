@@ -1,17 +1,17 @@
-// === Module 17820: AppIconRows ===
+// === Module 17856: AppIconRows ===
 
-// Module 17820 (AppIconRows)
+// Module 17856 (AppIconRows)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import AppIconTypes from "AppIconTypes" /* 5336 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5338 */;
-import AppIconUtils from "AppIconUtils" /* 14189 */;
-import AppIconRowDefault from "AppIconRow" /* 17821 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17822 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import AppIconTypes from "AppIconTypes" /* 5341 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5343 */;
+import AppIconUtils from "AppIconUtils" /* 14223 */;
+import AppIconRowDefault from "AppIconRow" /* 17857 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17858 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function BackwardsCompatibleAppIconRows(arg0) {
@@ -44,7 +44,7 @@ function BackwardsCompatibleAppIconRows(arg0) {
       obj.onLongPress = onLongPress;
       return createElement(AppIconRowDefault, {});
     });
-    obj.children = closure_8(merged(7018).TableRowGroup, obj2);
+    obj.children = closure_8(merged(7033).TableRowGroup, obj2);
     return closure_8(View, obj);
   }
 }
@@ -52,7 +52,7 @@ const View = fn(17).View;
 const createElement = fn(19).createElement;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_11 = createStyles.createStyles({ container: { padding: 16 }, bottomUpsellPadding: { paddingBottom: 56 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_icons/native/AppIconRows.tsx");

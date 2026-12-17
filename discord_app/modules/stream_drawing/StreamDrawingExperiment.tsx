@@ -1,18 +1,18 @@
-// === Module 15714: StreamDrawingExperiment ===
+// === Module 15752: StreamDrawingExperiment ===
 
-// Module 15714 (StreamDrawingExperiment)
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15712 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+// Module 15752 (StreamDrawingExperiment)
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15750 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-let ApexExperiment = fn(1454);
+let ApexExperiment = fn(1455);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-stream-drawing", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
-ApexExperiment = fn(1454);
+ApexExperiment = fn(1455);
 const apexExperiment1 = ApexExperiment.createApexExperiment({ name: "2026-11-stream-drawing-guild", kind: "guild", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stream_drawing/StreamDrawingExperiment.tsx");

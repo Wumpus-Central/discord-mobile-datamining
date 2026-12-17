@@ -1,6 +1,6 @@
-// === Module 15744: LayoutUtils ===
+// === Module 15782: LayoutUtils ===
 
-// Module 15744 (LayoutUtils)
+// Module 15782 (LayoutUtils)
 import size from "module_2" /* 2 */;
 
 function getAnchorCoordsFromLayoutSize(arg0, height) {
@@ -259,7 +259,7 @@ export function getLeftWidgetSpecs(arg0, arg1, width) {
     point = { x: 0, y: 0 };
   }
   ({ width, height } = arg1);
-  const rect = { top: top + point.y, left: left + point.x, bottom: "isArray", right: "IconComponent" };
+  const rect = { top: top + point.y, left: left + point.x, bottom: "isArray", right: "JSON" };
   ({ width: width2, height: height2 } = width);
   let num = 0;
   if (typeof width === "number") {
@@ -346,7 +346,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
     point = { x: 0, y: 0 };
   }
   ({ width, height } = arg1);
-  const rect = { top: top + point.y, left: "t", bottom: "AnalyticEvents", right: right - point.x };
+  const rect = { top: top + point.y, left: "t", bottom: "push", right: right - point.x };
   ({ width: width2, height: height2 } = width);
   let num = 0;
   if (typeof width === "number") {
@@ -427,7 +427,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "t", bottom: "String", left: "y", right: "IconComponent" };
+  const rect = { top: "loadJsonAsset", bottom: "unicodeVersion", left: "header", right: "no" };
   if (null != top2.top) {
     rect.top = top.top;
   }

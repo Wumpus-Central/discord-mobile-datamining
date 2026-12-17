@@ -1,14 +1,14 @@
-// === Module 9900: UserSearchItems ===
+// === Module 9910: UserSearchItems ===
 
-// Module 9900 (UserSearchItems)
+// Module 9910 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
-import UserSearchUtils from "UserSearchUtils" /* 9902 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
+import UserSearchUtils from "UserSearchUtils" /* 9912 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9901 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9911 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const RelationshipTypes = fn(1071).RelationshipTypes;
@@ -40,7 +40,7 @@ prototype["getAll"] = function getAll() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,9 +1,9 @@
-// === Module 8653: LinearSyntaxHighlightingExperiment ===
+// === Module 8663: LinearSyntaxHighlightingExperiment ===
 
-// Module 8653 (LinearSyntaxHighlightingExperiment)
-import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
-import MetricEvents from "MetricEvents" /* 6072 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8663 (LinearSyntaxHighlightingExperiment)
+import MonitoringAgentDefault from "MonitoringAgent" /* 6082 */;
+import MetricEvents from "MetricEvents" /* 6087 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-12-syntax-highlighting-2", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

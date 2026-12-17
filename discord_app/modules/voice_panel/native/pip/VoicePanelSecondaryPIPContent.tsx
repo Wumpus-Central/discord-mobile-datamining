@@ -1,27 +1,27 @@
-// === Module 20355: VoicePanelSecondaryPIPContent ===
+// === Module 20384: VoicePanelSecondaryPIPContent ===
 
-// Module 20355 (VoicePanelSecondaryPIPContent)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13214 */;
+// Module 20384 (VoicePanelSecondaryPIPContent)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13280 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import FramesStore from "FramesStore" /* 5500 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import FramesStore from "FramesStore" /* 5506 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 const require = globalThis.__r;
 
-const _modDef1660 = tmp(1660);
-const isVoiceEmbeddedActivityDefault = tmp(11915);
-const EmbeddedActivityViewDefault = tmp(14428);
-const FrameRenderTargetDefault = tmp(19366);
-const getActivityContainerPIPStylesSpecDefault = tmp(20219);
+const _modDef1661 = tmp(1661);
+const isVoiceEmbeddedActivityDefault = tmp(11925);
+const FrameRenderTargetDefault = tmp(12562);
+const EmbeddedActivityViewDefault = tmp(14463);
+const getActivityContainerPIPStylesSpecDefault = tmp(20248);
 const require = fn;
-const ActivityPanelModes = fn(5503).ActivityPanelModes;
-const FramesConstants = fn(5501);
+const ActivityPanelModes = fn(5509).ActivityPanelModes;
+const FramesConstants = fn(5507);
 ({ asLaunched: closure_8, FrameLayoutModes: closure_9, getPipOrientationLockStateForFrame: closure_10 } = FramesConstants);
-const ActivityLayoutMode = fn(12412).ActivityLayoutMode;
+const ActivityLayoutMode = fn(12423).ActivityLayoutMode;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_13 = createStyles.createStyles({ activityContainer: { flex: 1 }, wrapper: { position: "absolute", left: "50%", top: "50%" } });
 let closure_14 = { code: "(function VoicePanelSecondaryPIPContentTsx1(){let[workletPipStateScale,workletPipStateWidth,workletPipStateHeight,roundToNearestPixel]=this.__closure;const scale=workletPipStateScale.get();const width=workletPipStateWidth*scale;const height=workletPipStateHeight*scale;return{width:width,height:height,marginLeft:roundToNearestPixel(width/2)*-1,marginTop:roundToNearestPixel(height/2)*-1};})" };
 let closure_15 = { code: "(function VoicePanelSecondaryPIPContentTsx2(){let[workletPipStateScale,getActivityContainerPipStylesSpec,workletPipStateWidth,workletPipStateHeight,activePipOrientationLockState,windowDimensions]=this.__closure;const scale=workletPipStateScale.get();const{width:width,height:height,shouldVerticallyCenter:shouldVerticallyCenter,shouldHorizontallyCenter:shouldHorizontallyCenter,marginLeft:marginLeft,marginTop:marginTop}=getActivityContainerPipStylesSpec({pipWidth:workletPipStateWidth*scale,pipHeight:workletPipStateHeight*scale,pipOrientationLockState:activePipOrientationLockState,isLandscape:windowDimensions.get().landscape});return{width:width,height:height,left:shouldHorizontallyCenter?'50%':'0%',top:shouldVerticallyCenter?'50%':'0%',marginLeft:marginLeft,marginTop:marginTop};})" };
@@ -99,7 +99,7 @@ export default function VoicePanelSecondaryPIPContent() {
   VoicePanelSecondaryPIPContentTsx1.__workletHash = 9636054353245;
   VoicePanelSecondaryPIPContentTsx1.__initData = tmp8;
   let tmp14 = null != connectedEmbeddedActivity;
-  const animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelSecondaryPIPContentTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelSecondaryPIPContentTsx1);
   if (tmp14) {
     tmp14 = !isVoiceEmbeddedActivityDefault(connectedEmbeddedActivityChannelId);
   }
@@ -113,7 +113,7 @@ export default function VoicePanelSecondaryPIPContent() {
   if (tmp16) {
     pipOrientationLockState = framePipOrientationLockState;
   }
-  const obj6 = require("module_1660");
+  const obj6 = require("module_1661");
   const items5 = [closure_15, scale, getActivityContainerPIPStylesSpecDefault, width, height, pipOrientationLockState, noop.useContext(VoicePanelStateContextDefault).windowDimensions];
   _require = undefined;
   importDefault = undefined;
@@ -146,7 +146,7 @@ export default function VoicePanelSecondaryPIPContent() {
   VoicePanelSecondaryPIPContentTsx2.__closure = items6;
   VoicePanelSecondaryPIPContentTsx2.__workletHash = 8463173698796;
   VoicePanelSecondaryPIPContentTsx2.__initData = tmp18;
-  const animatedStyle1 = require("module_1660").useAnimatedStyle(VoicePanelSecondaryPIPContentTsx2);
+  const animatedStyle1 = require("module_1661").useAnimatedStyle(VoicePanelSecondaryPIPContentTsx2);
   if (!tmp14) {
     if (!tmp16) {
       return null;
@@ -164,11 +164,11 @@ export default function VoicePanelSecondaryPIPContent() {
     obj8.children = tmp27Result;
     obj8 = <tmp28 {...obj8} />;
     obj7.children = obj8;
-    jsx(_modDef1660.View, obj7);
+    jsx(_modDef1661.View, obj7);
   }
   const obj10 = { frameId: mainFrameId, level: require("FrameStackLevel").FrameStackLevel.AboveAppContent, presentation: null };
   obj = { layoutMode: constants.PIP };
   obj10.presentation = obj;
   tmp27Result = <tmp frameId={mainFrameId} level={require("FrameStackLevel").FrameStackLevel.AboveAppContent} presentation={null} />;
-  const tmp2Result = require("module_1660");
+  const tmp2Result = require("module_1661");
 };

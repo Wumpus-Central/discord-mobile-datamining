@@ -1,7 +1,7 @@
-// === Module 18188: FeaturedFirstCardCoachmarkAnchor ===
+// === Module 18224: FeaturedFirstCardCoachmarkAnchor ===
 
-// Module 18188 (FeaturedFirstCardCoachmarkAnchor)
-import WishlistButtonCoachmarkDefault from "WishlistButtonCoachmark" /* 18189 */;
+// Module 18224 (FeaturedFirstCardCoachmarkAnchor)
+import WishlistButtonCoachmarkDefault from "WishlistButtonCoachmark" /* 18225 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

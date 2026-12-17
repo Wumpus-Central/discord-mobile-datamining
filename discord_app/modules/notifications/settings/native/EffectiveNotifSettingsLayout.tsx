@@ -1,14 +1,14 @@
-// === Module 18314: EffectiveNotifSettingsLayout ===
+// === Module 18353: EffectiveNotifSettingsLayout ===
 
-// Module 18314 (EffectiveNotifSettingsLayout)
+// Module 18353 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3349 from "module_3349" /* 3349 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18315 */;
+import _modDef3352 from "module_3352" /* 3352 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18354 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15718 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15756 */;
 
 require = fn;
 function EffectiveSettingsHeader() {
@@ -30,22 +30,22 @@ function EffectiveSettingsHeader() {
     let obj = { style: tmp.notice, children: null };
     const obj2 = { type: "warning", role: "status", message: null, action: null };
     const intl = loading(1114).intl;
-    obj2.message = intl.string(_modDef3349.Nu2TMI);
+    obj2.message = intl.string(_modDef3352.Nu2TMI);
     const obj3 = { text: null, onPress: null, loading: null };
     const intl2 = loading(1114).intl;
     obj3.text = intl2.string(loading(1114).t["5911Lb"]);
     obj3.onPress = callback;
     obj3.loading = loading;
     obj2.action = obj3;
-    obj.children = closure_7(loading(8175).InlineNotice, obj2);
-    tmp8 = closure_7(loading(5830).Stack, obj);
+    obj.children = closure_7(loading(8183).InlineNotice, obj2);
+    tmp8 = closure_7(loading(5845).Stack, obj);
   }
   children[1] = tmp8;
   return closure_9(closure_8, { children });
 }
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { notice: { paddingTop: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj);
 const redux = noop.createContext({ unavailable: false, loading: false });

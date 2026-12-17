@@ -1,15 +1,15 @@
-// === Module 11634: DoubleTapEmojiUpdatedToast ===
+// === Module 11644: DoubleTapEmojiUpdatedToast ===
 
-// Module 11634 (DoubleTapEmojiUpdatedToast)
+// Module 11644 (DoubleTapEmojiUpdatedToast)
 import util from "util" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5829 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 require = fn;
-const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1394).EMOJI_URL_BASE_SIZE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/double_tap_to_react/native/DoubleTapEmojiUpdatedToast.tsx");
 

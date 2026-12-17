@@ -1,14 +1,14 @@
-// === Module 17064: FamilyCenterModalDataTooltip ===
+// === Module 17100: FamilyCenterModalDataTooltip ===
 
-// Module 17064 (FamilyCenterModalDataTooltip)
+// Module 17100 (FamilyCenterModalDataTooltip)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2889 from "module_2889" /* 2889 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8483 */;
-import Modal from "Modal" /* 12294 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12746 */;
+import _modDef2892 from "module_2892" /* 2892 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8493 */;
+import Modal from "Modal" /* 12305 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12812 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -32,10 +32,10 @@ function FamilyCenterModalDataTooltipScreen() {
   const intl = require("util").intl;
   obj = require("useAgeSpecificText");
   const intl2 = require("util").intl;
-  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2889.n6LOrh), intl2.string(_modDef2889.JNLpDZ));
+  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2892.n6LOrh), intl2.string(_modDef2892.JNLpDZ));
   _require = useIsParentExperienceDefault();
   importDefault = useSubscriptionParentalConsentEnabledDefault();
-  const stringResult = intl.string(_modDef2889.n6LOrh);
+  const stringResult = intl.string(_modDef2892.n6LOrh);
   const sortedActivityTypeConfigs = require("FamilyCenterUtils").getSortedActivityTypeConfigs();
   const obj3 = { children: null };
   const obj4 = { children: null };
@@ -64,9 +64,9 @@ function FamilyCenterModalDataTooltipScreen() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { [USER_INTERACTION]: fn(6866).ChatIcon, [USER_CALLED]: fn(12747).PhoneIcon, [USER_ADD]: fn(6025).FriendsIcon, [GUILD_ADD]: fn(15334).ServerGridIcon, [GUILD_INTERACTION]: fn(6868).ThreadIcon, [PURCHASES]: fn(8163).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(6049).ClockIcon, [GIFTS]: fn(12749).GiftIcon };
-({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8420).TeenActionDisplayType);
-let createStyles = fn(5310);
+let obj = { [USER_INTERACTION]: fn(6881).ChatIcon, [USER_CALLED]: fn(12813).PhoneIcon, [USER_ADD]: fn(6040).FriendsIcon, [GUILD_ADD]: fn(15371).ServerGridIcon, [GUILD_INTERACTION]: fn(6883).ThreadIcon, [PURCHASES]: fn(8171).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(6064).ClockIcon, [GIFTS]: fn(12815).GiftIcon };
+({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8430).TeenActionDisplayType);
+let createStyles = fn(5315);
 let obj3 = { row: { display: "flex", flexDirection: "row", width: "100%", alignItems: "center", marginBottom: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm }, content: { flexShrink: 1 }, iconContainer: null, header: null, icon: null };
 let size = { display: "flex", alignItems: "center", justifyContent: "center", width: 40, height: 40, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round, flexShrink: 0, marginRight: nativeDefault.space.PX_12 };
 obj3.iconContainer = size;
@@ -75,7 +75,7 @@ obj3.header = { marginBottom: nativeDefault.space.PX_4 };
 let obj5 = { marginBottom: nativeDefault.space.PX_4 };
 obj3.icon = { tintColor: nativeDefault.colors.TEXT_BRAND };
 let closure_8 = createStyles.createStyles(obj3);
-createStyles = fn(5310);
+createStyles = fn(5315);
 let obj7 = { container: null, groupHeader: null };
 const obj6 = { tintColor: nativeDefault.colors.TEXT_BRAND };
 obj7.container = { display: "flex", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, width: "100%" };

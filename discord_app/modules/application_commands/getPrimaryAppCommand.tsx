@@ -1,14 +1,14 @@
-// === Module 13253: getPrimaryAppCommand ===
+// === Module 13319: getPrimaryAppCommand ===
 
-// Module 13253 (getPrimaryAppCommand)
-import Server from "Server" /* 2124 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7968 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10054 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10056 */;
+// Module 13319 (getPrimaryAppCommand)
+import Server from "Server" /* 2125 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7984 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10064 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10066 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10050 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10060 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ let closure_10 = async function _getPrimaryAppCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -98,11 +98,11 @@ function queryForPrimaryAppCommand(withAffinitySuggestions, id) {
   obj.commandTypes = items;
   return ApplicationCommandIndexStore.query(withAffinitySuggestions, obj, { placeholderCount: 1, scoreMethod: ApplicationCommandQueryTypes.ScoreMethod.COMMAND_ONLY, applicationId: id, allowFetch: false, allowApplicationState: true }).commands[0];
 }
-let ApplicationCommandIndexStore = fn(10050);
+let ApplicationCommandIndexStore = fn(10060);
 ({ getOrFetchApplicationCommandIndexForTarget: hasOwnProperty, useQueryState: closure_6 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 let c8 = "no primary app command for application";
-let items = [fn(2124).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2125).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/getPrimaryAppCommand.tsx");
 

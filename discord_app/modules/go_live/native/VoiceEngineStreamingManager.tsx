@@ -1,25 +1,25 @@
-// === Module 15653: VoiceEngineStreamingManager ===
+// === Module 15690: VoiceEngineStreamingManager ===
 
-// Module 15653 (VoiceEngineStreamingManager)
+// Module 15690 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useWindowDimensions from "useWindowDimensions" /* 1501 */;
-import inject from "inject" /* 2140 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import StreamActionCreators from "StreamActionCreators" /* 12156 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12446 */;
-import PushNotificationDefault from "PushNotification" /* 13504 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15654 */;
+import useWindowDimensions from "useWindowDimensions" /* 1502 */;
+import inject from "inject" /* 2141 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5908 */;
+import StreamActionCreators from "StreamActionCreators" /* 12167 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12457 */;
+import PushNotificationDefault from "PushNotification" /* 13570 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15691 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import LifecycleManager from "LifecycleManager" /* 2128 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import LifecycleManager from "LifecycleManager" /* 2129 */;
 
 require = fn;
 function handleThumbnailUpload() {
@@ -48,7 +48,7 @@ let closure_16 = async function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -118,8 +118,8 @@ const Constants = fn(1071);
 ({ Base64JPEGPrefix: metroImportDefault, Endpoints: closure_8, NOOP_NULL: closure_9, IOS_BUNDLE_ID: closure_10 } = Constants);
 let obj2 = new LoggerDefault("VoiceEngineStreamingManager");
 obj2.enableNativeLogger(true);
-const timeout = new fn(5157).Timeout();
-const timeout1 = new fn(5157).Timeout();
+const timeout = new fn(5162).Timeout();
+const timeout1 = new fn(5162).Timeout();
 let closure_14 = [];
 const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
 class VoiceEngineStreamingManager extends tmp6 {
@@ -158,11 +158,11 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12156).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12167).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
-        const tmp2Result = closure_1(5874);
-        const participant = tmp2Result.selectParticipant(channel.id, tmp9(5892).encodeStreamKey(currentUserActiveStream));
+        const tmp2Result = closure_1(5890);
+        const participant = tmp2Result.selectParticipant(channel.id, tmp9(5908).encodeStreamKey(currentUserActiveStream));
         if ("android" === closure_17.platform) {
           closure_13.start(15000, () => {
             _modDef38(null != voiceEngine, "Voice Engine should be initialized in callback");
@@ -174,9 +174,9 @@ prototype["_initialize"] = function _initialize() {
             });
           });
         }
-        const tmp9Result = tmp9(5892);
+        const tmp9Result = tmp9(5908);
       }
-      obj2 = currentUserActiveStream(12156);
+      obj2 = currentUserActiveStream(12167);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1114).intl;

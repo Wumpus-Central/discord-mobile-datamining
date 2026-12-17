@@ -1,9 +1,9 @@
-// === Module 10630: WishlistRecommendationsStore ===
+// === Module 10640: WishlistRecommendationsStore ===
 
-// Module 10630 (WishlistRecommendationsStore)
+// Module 10640 (WishlistRecommendationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 
 function handleUserSettingsStoreUpdate() {
   if (locale === LocaleStore.locale) {

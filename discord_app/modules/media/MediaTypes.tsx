@@ -1,11 +1,11 @@
-// === Module 6250: MediaTypes ===
+// === Module 6265: MediaTypes ===
 
-// Module 6250 (MediaTypes)
+// Module 6265 (MediaTypes)
 import Constants from "Constants" /* 1071 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import Server from "Server" /* 2124 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5923 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import Server from "Server" /* 2125 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5939 */;
 import size from "module_2" /* 2 */;
 
 function messageAttachmentToUnfurledMediaItem(flags) {
@@ -48,7 +48,7 @@ export function toContentScanMetadata(version) {
 }
 export const UnfurledMediaItemFlags = obj2;
 export function toUnfurledMediaItem(media) {
-  const size = { url: media.url, proxyUrl: media.proxy_url, height: media.height, width: media.width, placeholder: media.placeholder, placeholderVersion: media.placeholder_version, contentType: media.content_type, originalContentType: media.original_content_type, loadingState: media.loading_state, contentScanMetadata: null, flags: null };
+  const size = { url: media.url, proxyUrl: media.proxy_url, height: media.height, width: media.width, placeholder: media.placeholder, placeholderVersion: media.placeholder_version, contentType: media.content_type, originalContentType: media.original_content_type, loadingState: media.loading_state, contentScanMetadata: null, flags: null, attachmentId: null };
   let tmp;
   if (null != media.content_scan_metadata) {
     ({ version: obj2.version, flags: obj2.flags } = media.content_scan_metadata);
@@ -61,6 +61,7 @@ export function toUnfurledMediaItem(media) {
     num = 0;
   }
   size.flags = num;
+  size.attachmentId = media.attachment_id;
   return size;
 }
 export { messageAttachmentToUnfurledMediaItem };

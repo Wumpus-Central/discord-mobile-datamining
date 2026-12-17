@@ -1,6 +1,6 @@
-// === Module 11988: DimensionActionCreators ===
+// === Module 11998: DimensionActionCreators ===
 
-// Module 11988 (DimensionActionCreators)
+// Module 11998 (DimensionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -20,8 +20,8 @@ export default {
     }
     DispatcherDefault.dispatch({ type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId, scrollTop, channelIds: items });
   },
-  channelListScrollTo(guildId, dMFromUserId) {
-    DispatcherDefault.dispatch({ type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId, scrollTo: dMFromUserId, channelIds: [] });
+  channelListScrollTo(result3, dMFromUserId) {
+    DispatcherDefault.dispatch({ type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId: result3, scrollTo: dMFromUserId, channelIds: [] });
   },
   clearChannelListScrollTo(guildId) {
     DispatcherDefault.dispatch({ type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId, scrollTo: null, channelIds: [] });

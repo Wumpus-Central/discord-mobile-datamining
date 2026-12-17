@@ -1,6 +1,6 @@
-// === Module 16943: AuthSessionsStore ===
+// === Module 16979: AuthSessionsStore ===
 
-// Module 16943 (AuthSessionsStore)
+// Module 16979 (AuthSessionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,17 +1,17 @@
-// === Module 19147: GuildRoleSubscriptionPurchaseCard ===
+// === Module 19185: GuildRoleSubscriptionPurchaseCard ===
 
-// Module 19147 (GuildRoleSubscriptionPurchaseCard)
+// Module 19185 (GuildRoleSubscriptionPurchaseCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import BottomSheetModal from "BottomSheetModal" /* 7066 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17499 */;
-import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17509 */;
-import Elements from "Elements" /* 19142 */;
-import SubscribeButtonDefault from "SubscribeButton" /* 19148 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import BottomSheetModal from "BottomSheetModal" /* 7081 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17535 */;
+import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17545 */;
+import Elements from "Elements" /* 19180 */;
+import SubscribeButtonDefault from "SubscribeButton" /* 19186 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, flex: 1 }, header: { padding: 16, paddingBottom: 24 }, content: null, headerText: null, headerDot: null, seperator: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, flex: 1 };
 obj2.content = { padding: 16, paddingTop: 24, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };

@@ -1,13 +1,13 @@
-// === Module 9903: FriendSuggestionStore ===
+// === Module 9913: FriendSuggestionStore ===
 
-// Module 9903 (FriendSuggestionStore)
+// Module 9913 (FriendSuggestionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9904 */;
-import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9905 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import UserStore from "UserStore" /* 1390 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9914 */;
+import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9915 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import UserStore from "UserStore" /* 1391 */;
 
 let dependencyMap = {};
 let c6 = false;

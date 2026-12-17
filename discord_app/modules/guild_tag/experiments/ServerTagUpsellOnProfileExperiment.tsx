@@ -1,7 +1,7 @@
-// === Module 14759: ServerTagUpsellOnProfileExperiment ===
+// === Module 14798: ServerTagUpsellOnProfileExperiment ===
 
-// Module 14759 (ServerTagUpsellOnProfileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 14798 (ServerTagUpsellOnProfileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-server-tag-upsell-on-profile", kind: "user", defaultConfig: { enabled: false, ignoreSubscriptionPlatform: false }, variations: null };

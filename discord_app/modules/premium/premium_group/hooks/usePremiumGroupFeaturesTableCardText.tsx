@@ -1,16 +1,16 @@
-// === Module 14242: usePremiumGroupFeaturesTableCardText ===
+// === Module 14277: usePremiumGroupFeaturesTableCardText ===
 
-// Module 14242 (usePremiumGroupFeaturesTableCardText)
+// Module 14277 (usePremiumGroupFeaturesTableCardText)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import user from "user" /* 1403 */;
-import _modDef3865 from "module_3865" /* 3865 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8691 */;
-import usePremiumGroupPrimaryNameDefault from "usePremiumGroupPrimaryName" /* 14243 */;
-import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import user from "user" /* 1404 */;
+import _modDef3868 from "module_3868" /* 3868 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8701 */;
+import usePremiumGroupPrimaryNameDefault from "usePremiumGroupPrimaryName" /* 14278 */;
+import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 
 require = fn;
-const PremiumGroupConstants = fn(2195);
+const PremiumGroupConstants = fn(2196);
 ({ getPremiumGroupProductName: closure_4, HELP_CENTER_LINK: hasOwnProperty } = PremiumGroupConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/premium_group/hooks/usePremiumGroupFeaturesTableCardText.tsx");
@@ -31,7 +31,7 @@ export default function usePremiumGroupFeaturesTableCardText(arg0, arg1) {
       if (null != tmp4) {
         const intl = util.intl;
         const obj3 = { primaryName: tmp4, premiumGroupProductName: React4() };
-        priceString = intl.format(_modDef3865.Nu9LNm, obj3);
+        priceString = intl.format(_modDef3868.Nu9LNm, obj3);
       }
     }
     let str = "...";
@@ -41,10 +41,10 @@ export default function usePremiumGroupFeaturesTableCardText(arg0, arg1) {
     if (arg0 === user.PremiumSubscriptionGroupRole.PRIMARY) {
       const intl3 = util.intl;
       const obj4 = { helpCenterLink, premiumGroupProductName: React4() };
-      let formatResult = intl3.format(_modDef3865["+R/K74"], obj4);
+      let formatResult = intl3.format(_modDef3868["+R/K74"], obj4);
     } else {
       const intl2 = util.intl;
-      const tmp3Result = _modDef3865;
+      const tmp3Result = _modDef3868;
       const obj5 = { helpCenterLink };
       formatResult = intl2.format(arg1 ? tmp3Result["xF+upx"] : tmp3Result.qqfnOm, obj5);
     }

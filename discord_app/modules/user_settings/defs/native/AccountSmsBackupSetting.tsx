@@ -1,20 +1,20 @@
-// === Module 16933: AccountSmsBackupSetting ===
+// === Module 16969: AccountSmsBackupSetting ===
 
-// Module 16933 (AccountSmsBackupSetting)
+// Module 16969 (AccountSmsBackupSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7486 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 16922 */;
-import account_MFAUtils from "account/MFAUtils" /* 16927 */;
-import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 16930 */;
-import UserStore from "UserStore" /* 1390 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7501 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 16958 */;
+import account_MFAUtils from "account/MFAUtils" /* 16963 */;
+import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 16966 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const UserFlags = fn(1071).UserFlags;
-let closure_5 = fn(7484).PHONE_VERIFICATION_MODAL_KEY;
+let closure_5 = fn(7499).PHONE_VERIFICATION_MODAL_KEY;
 const apply = fn(12);
 let closure_6 = apply.debounce(function toggleSMS(user) {
   user = user.user;
@@ -48,17 +48,17 @@ let closure_6 = apply.debounce(function toggleSMS(user) {
     const obj5 = { reason: null };
     let obj = ModalActionCreatorsDefault;
     obj5.reason = PhoneActionCreators.ChangePhoneReason.USER_SETTINGS_UPDATE;
-    obj.pushLazy(asyncRequireImpl(7483, dependencyMap.paths), obj5, closure_5);
-    const tmp5 = asyncRequireImpl(7483, dependencyMap.paths);
+    obj.pushLazy(asyncRequireImpl(7498, dependencyMap.paths), obj5, closure_5);
+    const tmp5 = asyncRequireImpl(7498, dependencyMap.paths);
   }
 }, 200);
-const SettingBuilders = fn(11962);
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.uHAJ5v);
   },
-  parent: fn(8561).MobileUserSettings.ACCOUNT,
+  parent: fn(8571).MobileUserSettings.ACCOUNT,
   useIsDisabled: function useAccountSMSBackupSettingIsDisabled() {
     items = [UserStore];
     const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
@@ -98,7 +98,7 @@ const toggle = SettingBuilders.createToggle({
     }
     return sMSBackupDisabledMessage;
   },
-  usePredicate: fn(16839).useIsTOTPEnabled
+  usePredicate: fn(16875).useIsTOTPEnabled
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountSmsBackupSetting.tsx");

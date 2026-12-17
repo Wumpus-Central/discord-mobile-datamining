@@ -1,17 +1,17 @@
-// === Module 16581: conjureBackgroundFramePlatform ===
+// === Module 16620: conjureBackgroundFramePlatform ===
 
-// Module 16581 (conjureBackgroundFramePlatform)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import transitionToChannel from "transitionToChannel" /* 5871 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9992 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16582 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16583 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16585 */;
-import FramesStore from "FramesStore" /* 5500 */;
+// Module 16620 (conjureBackgroundFramePlatform)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import transitionToChannel from "transitionToChannel" /* 5886 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10002 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12564 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16621 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16622 */;
+import FramesStore from "FramesStore" /* 5506 */;
 
 require = fn;
-const ActivityPanelModes = fn(5503).ActivityPanelModes;
-const FramesConstants = fn(5501);
+const ActivityPanelModes = fn(5509).ActivityPanelModes;
+const FramesConstants = fn(5507);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFramePlatform.native.tsx");

@@ -1,14 +1,14 @@
-// === Module 19605: useConjureDiscordAccessCard ===
+// === Module 19636: useConjureDiscordAccessCard ===
 
-// Module 19605 (useConjureDiscordAccessCard)
+// Module 19636 (useConjureDiscordAccessCard)
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import shared from "shared" /* 5317 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import shared from "shared" /* 5322 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjureChatStore from "ConjureChatStore" /* 7892 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
     const intl = util.intl;
     const intl2 = util.intl;
     let flag = false;
-    const stringResult = intl.string(_modDef4451.Mt9ElY);
+    const stringResult = intl.string(_modDef4454.Mt9ElY);
     const substr = messages.slice(findIndexResult + 1);
     const iter = substr[Symbol.iterator]();
     const nextResult = iter.next();
@@ -54,10 +54,10 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
       }
       continue;
     }
-    stringResult1 = intl2.string(_modDef4451.peWVwI);
+    stringResult1 = intl2.string(_modDef4454.peWVwI);
   }
 }
-const isProjectOwner = fn(5489).isProjectOwner;
+const isProjectOwner = fn(5495).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/discord_access/useConjureDiscordAccessCard.tsx");
 
@@ -117,7 +117,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -141,7 +141,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
                 dependencyMap = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj5 = { value: closure_0(7884).grantConjureDiscordAccess(closure_0), done: false };
+                const obj5 = { value: closure_0(7899).grantConjureDiscordAccess(closure_0), done: false };
                 return obj5;
               }
             }
@@ -152,9 +152,9 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
           closure_129_5.current = false;
           closure_129_6(false);
           const intl = closure_0(1114).intl;
-          closure_128_0 = intl.string(tmp3(4451)["xSbZZ/"]);
+          closure_128_0 = intl.string(tmp3(4454)["xSbZZ/"]);
           closure_129_7(closure_128_0);
-          const AccessibilityAnnouncer = closure_0(5317).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = closure_0(5322).AccessibilityAnnouncer;
           AccessibilityAnnouncer.announce(closure_128_0, "assertive");
           c4 = 3;
           const obj6 = { value: undefined, done: true };
@@ -166,11 +166,11 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
           dependencyMap = 0;
           closure_129_6(false);
           closure_129_4("allowed");
-          const AccessibilityAnnouncer2 = closure_0(5317).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer2 = closure_0(5322).AccessibilityAnnouncer;
           const intl2 = closure_0(1114).intl;
-          AccessibilityAnnouncer2.announce(intl2.string(tmp3(4451)["3uwqln"]), "polite");
+          AccessibilityAnnouncer2.announce(intl2.string(tmp3(4454)["3uwqln"]), "polite");
           const intl3 = closure_0(1114).intl;
-          closure_129_2(intl3.string(tmp3(4451).Mt9ElY));
+          closure_129_2(intl3.string(tmp3(4454).Mt9ElY));
         }
         dependencyMap = 0;
         c4 = 3;

@@ -1,6 +1,6 @@
-// === Module 7690: AutomaticLifecycleManager ===
+// === Module 7705: AutomaticLifecycleManager ===
 
-// Module 7690 (AutomaticLifecycleManager)
+// Module 7705 (AutomaticLifecycleManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

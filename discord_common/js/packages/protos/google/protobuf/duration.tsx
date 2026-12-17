@@ -1,6 +1,6 @@
-// === Module 5939: duration ===
+// === Module 5955: duration ===
 
-// Module 5939 (duration)
+// Module 5955 (duration)
 import _mod1199 from "module_1199" /* 1199 */;
 import _slicedToArray from "module_32" /* 32 */;
 

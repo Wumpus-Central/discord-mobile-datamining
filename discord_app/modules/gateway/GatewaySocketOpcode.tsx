@@ -1,6 +1,6 @@
-// === Module 2136: GatewaySocketOpcode ===
+// === Module 2137: GatewaySocketOpcode ===
 
-// Module 2136 (GatewaySocketOpcode)
+// Module 2137 (GatewaySocketOpcode)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/GatewaySocketOpcode.tsx");

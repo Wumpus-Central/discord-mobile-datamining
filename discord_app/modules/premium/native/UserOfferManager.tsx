@@ -1,9 +1,9 @@
-// === Module 20702: UserOfferManager ===
+// === Module 20731: UserOfferManager ===
 
-// Module 20702 (UserOfferManager)
-import UserStore from "UserStore" /* 1390 */;
-import UserOfferStore from "UserOfferStore" /* 6127 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+// Module 20731 (UserOfferManager)
+import UserStore from "UserStore" /* 1391 */;
+import UserOfferStore from "UserOfferStore" /* 6142 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 let require = fn;
 const prototype = function UserOfferManager() {
@@ -18,15 +18,15 @@ const prototype = function UserOfferManager() {
     currentUser = currentUser.getCurrentUser();
     let isPremiumResult = null == currentUser || !currentUser.verified;
     if (!isPremiumResult) {
-      isPremiumResult = applyArgumentsResult(2115).isPremium(currentUser);
-      const obj = applyArgumentsResult(2115);
+      isPremiumResult = applyArgumentsResult(2116).isPremium(currentUser);
+      const obj = applyArgumentsResult(2116);
     }
     if (!isPremiumResult) {
       isPremiumResult = fetchingOffer.isFetchingOffer();
     }
     if (!isPremiumResult) {
-      const userOffer = applyArgumentsResult(8705).fetchUserOffer("MobilePremiumOfferManager");
-      const obj2 = applyArgumentsResult(8705);
+      const userOffer = applyArgumentsResult(8715).fetchUserOffer("MobilePremiumOfferManager");
+      const obj2 = applyArgumentsResult(8715);
     }
   };
   return applyArgumentsResult;

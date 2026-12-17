@@ -1,7 +1,7 @@
-// === Module 20248: shouldShowSpeakingWhileMutedWarning ===
+// === Module 20277: shouldShowSpeakingWhileMutedWarning ===
 
-// Module 20248 (shouldShowSpeakingWhileMutedWarning)
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
+// Module 20277 (shouldShowSpeakingWhileMutedWarning)
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5936 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/shouldShowSpeakingWhileMutedWarning.tsx");

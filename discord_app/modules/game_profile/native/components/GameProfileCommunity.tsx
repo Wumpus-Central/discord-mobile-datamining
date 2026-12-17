@@ -1,12 +1,12 @@
-// === Module 9595: GameProfileCommunity ===
+// === Module 9605: GameProfileCommunity ===
 
-// Module 9595 (GameProfileCommunity)
-import transitionToGuild from "transitionToGuild" /* 9090 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
-import GameProfileSection from "GameProfileSection" /* 9590 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9591 */;
-import GameProfileGuildCard from "GameProfileGuildCard" /* 9596 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9597 */;
+// Module 9605 (GameProfileCommunity)
+import transitionToGuild from "transitionToGuild" /* 9100 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9502 */;
+import GameProfileSection from "GameProfileSection" /* 9600 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9601 */;
+import GameProfileGuildCard from "GameProfileGuildCard" /* 9606 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9607 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

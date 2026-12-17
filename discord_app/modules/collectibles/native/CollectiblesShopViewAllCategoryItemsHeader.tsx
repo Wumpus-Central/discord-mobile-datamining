@@ -1,19 +1,19 @@
-// === Module 18227: CollectiblesShopViewAllCategoryItemsHeader ===
+// === Module 18266: CollectiblesShopViewAllCategoryItemsHeader ===
 
-// Module 18227 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 18266 (CollectiblesShopViewAllCategoryItemsHeader)
 import util from "util" /* 1114 */;
-import useNavigation from "useNavigation" /* 1507 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import HeaderShared from "HeaderShared" /* 9168 */;
-import _modDef9179 from "module_9179" /* 9179 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14201 */;
+import useNavigation from "useNavigation" /* 1508 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import HeaderShared from "HeaderShared" /* 9178 */;
+import _modDef9189 from "module_9189" /* 9189 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14235 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_6 = createStyles.createStyles({ headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: 12, paddingLeft: 8 }, backButton: { flex: 1 }, logo: { flex: 2 }, logoImage: { height: 36 }, dummyRightButton: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopViewAllCategoryItemsHeader.tsx");
@@ -29,7 +29,7 @@ export default function CollectiblesShopViewAllCategoryItemsHeader(arg0) {
   obj4.paddingTop = youBarSettingsCustomHeaderPaddingTop;
   obj3.style = obj4;
   const obj5 = { style: tmp.backButton, children: null };
-  const obj6 = { source: _modDef9179, color: buttonColor, accessibilityLabel: null, onPress: null };
+  const obj6 = { source: _modDef9189, color: buttonColor, accessibilityLabel: null, onPress: null };
   const intl = util.intl;
   obj6.accessibilityLabel = intl.string(util.t["13/7kX"]);
   obj6.onPress = function onPress() {

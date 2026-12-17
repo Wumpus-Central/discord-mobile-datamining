@@ -5,6 +5,70 @@ import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import NativeCacheModuleDefault from "NativeCacheModule" /* 512 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
+function deliverStorageValue() {
+  const self = this;
+  const apply = closure_5.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_5 = async function _deliverStorageValue() {
+  closure_1 = arg1;
+  c3 = 0;
+  c4 = 0;
+  return (async (arg0, value) => {
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_2 = closure_1;
+            c3 = 1;
+            c4 = 1;
+            const obj4 = { value, done: false };
+            return obj4;
+          }
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          closure_2(value);
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp8) {
+        c4 = tmp;
+        throw tmp8;
+      }
+    }
+  })();
+};
 function parseValue(arg0) {
   let parsed = arg0;
   if (null != arg0) {
@@ -84,6 +148,9 @@ prototype["refresh"] = function refresh() {
     return items;
   });
 };
+prototype["keys"] = function keys() {
+  return Object.keys(this.storage);
+};
 prototype["parse"] = function parse(arg0) {
   const self = this;
   [tmp, tmp2] = arg0;
@@ -95,9 +162,8 @@ prototype["parse"] = function parse(arg0) {
     const secureKeys = self.secureKeys;
     if (secureKeys.has(arg1)) {
       closure_0 = arg1;
-      const result = DCDStrongboxManager.setItem(arg1, rawData);
-      result.then((result) => {
-        if (result) {
+      deliverStorageValue(DCDStrongboxManager.setItem(arg1, rawData), (arg0) => {
+        if (arg0) {
           self(dependencyMap[2]).removeItem(closure_0);
           const obj = self(dependencyMap[2]);
         }
@@ -126,8 +192,9 @@ prototype["getAfterRefresh"] = function getAfterRefresh(arg0) {
   closure_0 = arg0;
   const self = this;
   return (async () => {
-    await self.parsePromise.then(() => closure_1_1.get(closure_1_0));
-    return value;
+    closure_0 = tmp4;
+    await self.parsePromise;
+    return closure_128_1.get(closure_128_0);
   })();
 };
 prototype["asyncGet"] = function asyncGet(ContactSyncDMListCTADismissed, arg1, arg2) {
@@ -138,41 +205,25 @@ prototype["asyncGet"] = function asyncGet(ContactSyncDMListCTADismissed, arg1, a
   const secureKeys = this.secureKeys;
   if (secureKeys.has(ContactSyncDMListCTADismissed)) {
     value = self.getItem(ContactSyncDMListCTADismissed);
-    value.then((result) => {
-      if (null != result) {
-        const _Date = Date;
-        const timestamp = Date.now();
-        const tmp7 = parseValue(result);
-        const obj = { parsed: true, value: tmp7 };
-        self.storage[tmp] = obj;
-        const _Date2 = Date;
-        if (null != closure_0) {
-          AppStartPerformanceDefault.mark("\u{1F4BE}", tmp10, tmp9);
-        }
-        closure_2(tmp7);
-      } else {
-        closure_2(null);
-      }
-    });
   } else {
-    const value2 = NativeCacheModuleDefault.getItem(ContactSyncDMListCTADismissed);
-    value2.then((result) => {
-      if (null != result) {
-        const _Date = Date;
-        const timestamp = Date.now();
-        const tmp7 = parseValue(result);
-        const obj = { parsed: true, value: tmp7 };
-        self.storage[tmp] = obj;
-        const _Date2 = Date;
-        if (null != closure_0) {
-          AppStartPerformanceDefault.mark("\u{1F4BE}", tmp10, tmp9);
-        }
-        closure_2(tmp7);
-      } else {
-        closure_2(null);
-      }
-    });
+    value = NativeCacheModuleDefault.getItem(ContactSyncDMListCTADismissed);
   }
+  deliverStorageValue(value, (arg0) => {
+    if (null != arg0) {
+      const _Date = Date;
+      const timestamp = Date.now();
+      const tmp7 = parseValue(arg0);
+      const obj = { parsed: true, value: tmp7 };
+      self.storage[tmp] = obj;
+      const _Date2 = Date;
+      if (null != closure_0) {
+        AppStartPerformanceDefault.mark("\u{1F4BE}", tmp10, tmp9);
+      }
+      closure_2(tmp7);
+    } else {
+      closure_2(null);
+    }
+  });
 };
 prototype["asyncGetRaw"] = function asyncGetRaw(arg0, arg1) {
   closure_0 = arg0;
@@ -189,7 +240,7 @@ prototype["asyncGetRaw"] = function asyncGetRaw(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

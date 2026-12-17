@@ -1,28 +1,28 @@
-// === Module 7873: LocalActivityStore ===
+// === Module 7888: LocalActivityStore ===
 
-// Module 7873 (LocalActivityStore)
+// Module 7888 (LocalActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1347 from "module_1347" /* 1347 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import ActivityTypes from "ActivityTypes" /* 5693 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8008 */;
-import ActivityFlagUtils from "ActivityFlagUtils" /* 12399 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import ActivityTypes from "ActivityTypes" /* 5708 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8024 */;
+import ActivityFlagUtils from "ActivityFlagUtils" /* 12410 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import RunningGameStore from "RunningGameStore" /* 2146 */;
-import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7874 */;
-import FirstPartyRichPresenceStore from "FirstPartyRichPresenceStore" /* 7875 */;
-import SpotifyStore from "SpotifyStore" /* 7848 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import RunningGameStore from "RunningGameStore" /* 2147 */;
+import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7889 */;
+import FirstPartyRichPresenceStore from "FirstPartyRichPresenceStore" /* 7890 */;
+import SpotifyStore from "SpotifyStore" /* 7863 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import DetectableGameStore from "DetectableGameStore" /* 2166 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 15305 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SessionsStore from "SessionsStore" /* 5510 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import DetectableGameStore from "DetectableGameStore" /* 2167 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 15342 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SessionsStore from "SessionsStore" /* 5516 */;
 
 require = fn;
 function updateActivities() {

@@ -1,8 +1,8 @@
-// === Module 7909: frameLaunchTracing ===
+// === Module 7924: frameLaunchTracing ===
 
-// Module 7909 (frameLaunchTracing)
-import UserSettings from "UserSettings" /* 5138 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7910 */;
+// Module 7924 (frameLaunchTracing)
+import UserSettings from "UserSettings" /* 5143 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7925 */;
 
 require = fn;
 const size = fn(2);

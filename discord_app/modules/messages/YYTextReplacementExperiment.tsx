@@ -1,7 +1,7 @@
-// === Module 11733: YYTextReplacementExperiment ===
+// === Module 11743: YYTextReplacementExperiment ===
 
-// Module 11733 (YYTextReplacementExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 11743 (YYTextReplacementExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-01-yytext-replacement-ios", kind: "user", defaultConfig: { enabled: false }, variations: null };

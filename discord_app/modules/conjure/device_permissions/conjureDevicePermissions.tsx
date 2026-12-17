@@ -1,9 +1,9 @@
-// === Module 10921: conjureDevicePermissions ===
+// === Module 10931: conjureDevicePermissions ===
 
-// Module 10921 (conjureDevicePermissions)
+// Module 10931 (conjureDevicePermissions)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _modDef4451 from "module_4451" /* 4451 */;
+import _modDef4454 from "module_4454" /* 4454 */;
 import size from "module_2" /* 2 */;
 
 const obj = {
@@ -11,7 +11,7 @@ const obj = {
     isSupported: PlatformUtils.isDesktop,
     getLabel() {
       const intl = util.intl;
-      return intl.string(_modDef4451["2KIefJ"]);
+      return intl.string(_modDef4454["2KIefJ"]);
     }
   },
   connect_user_to_voice: {
@@ -20,7 +20,7 @@ const obj = {
     },
     getLabel() {
       const intl = util.intl;
-      return intl.string(_modDef4451["5Hp3Nx"]);
+      return intl.string(_modDef4454["5Hp3Nx"]);
     }
   }
 };
@@ -44,5 +44,5 @@ export function getConjureDevicePermissionLabel(permission) {
 }
 export function getConjureDevicePermissionPromptTitle(app) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4451.vBSfKU, { app });
+  return intl.formatToPlainString(_modDef4454.vBSfKU, { app });
 }

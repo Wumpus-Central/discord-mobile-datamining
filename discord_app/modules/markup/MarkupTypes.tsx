@@ -1,6 +1,6 @@
-// === Module 5865: MarkupTypes ===
+// === Module 5880: MarkupTypes ===
 
-// Module 5865 (MarkupTypes)
+// Module 5880 (MarkupTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/MarkupTypes.tsx");

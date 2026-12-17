@@ -1,11 +1,11 @@
-// === Module 19718: SearchFilterSuggestions ===
+// === Module 19749: SearchFilterSuggestions ===
 
-// Module 19718 (SearchFilterSuggestions)
+// Module 19749 (SearchFilterSuggestions)
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import native from "native" /* 5370 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12030 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19719 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import native from "native" /* 5375 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12041 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19750 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -44,9 +44,9 @@ function AnimatedEnterExitContainer(state) {
   state = state.state;
   _require = state;
   ({ children, cleanUp } = state);
-  const sharedValue = require("module_1660").useSharedValue(0);
-  const obj = require("module_1660");
-  items = [closure_12, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, closure_11, state, require("native").TransitionStates.YEETED, require("module_1713").scheduleOnRN, cleanUp];
+  const sharedValue = require("module_1661").useSharedValue(0);
+  const obj = require("module_1661");
+  items = [closure_12, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, closure_11, state, require("native").TransitionStates.YEETED, require("module_1714").scheduleOnRN, cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -115,7 +115,7 @@ function AnimatedEnterExitContainer(state) {
   SearchFilterSuggestionsTsx2.__workletHash = 3224614330269;
   SearchFilterSuggestionsTsx2.__initData = tmp3;
   let items2 = [sharedValue, state];
-  const style = require("module_1660").useAnimatedStyle(SearchFilterSuggestionsTsx2);
+  const style = require("module_1661").useAnimatedStyle(SearchFilterSuggestionsTsx2);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -123,12 +123,12 @@ function AnimatedEnterExitContainer(state) {
     }
     const result = _undefined.set(num);
   }, items2);
-  return jsx(_modDef1660.View, { style, children });
+  return jsx(_modDef1661.View, { style, children });
 }
 const View = fn(17).View;
-const SearchFilterAddLocations = fn(9189).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9199).SearchFilterAddLocations;
 let jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { card: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.card = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderRadius: nativeDefault.radii.lg, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 1 };
@@ -205,7 +205,7 @@ export default noop.memo(function SearchFilterSuggestions(searchContext) {
   SearchFilterSuggestionsTsx3.__closure = items2;
   SearchFilterSuggestionsTsx3.__workletHash = 6265244900562;
   SearchFilterSuggestionsTsx3.__initData = tmp10;
-  const items3 = [closure_16, require("module_1713").scheduleOnRN, tmp6[1], closure_14];
+  const items3 = [closure_16, require("module_1714").scheduleOnRN, tmp6[1], closure_14];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -225,7 +225,7 @@ export default noop.memo(function SearchFilterSuggestions(searchContext) {
   SearchFilterSuggestionsTsx4.__closure = items4;
   SearchFilterSuggestionsTsx4.__workletHash = 4953846866307;
   SearchFilterSuggestionsTsx4.__initData = tmp12;
-  const animatedReaction = require("module_1660").useAnimatedReaction(SearchFilterSuggestionsTsx3, SearchFilterSuggestionsTsx4);
+  const animatedReaction = require("module_1661").useAnimatedReaction(SearchFilterSuggestionsTsx3, SearchFilterSuggestionsTsx4);
   const items5 = [first, suggestionsMounted];
   const effect1 = obj3.useEffect(() => {
     const result = suggestionsMounted.set(first.length > 0);

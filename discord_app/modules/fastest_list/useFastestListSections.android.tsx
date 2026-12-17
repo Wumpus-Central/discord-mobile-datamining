@@ -1,7 +1,7 @@
-// === Module 7504: useFastestListSections ===
+// === Module 7519: useFastestListSections ===
 
-// Module 7504 (useFastestListSections)
-import FastestListItemTypeDefault from "FastestListItemType" /* 7505 */;
+// Module 7519 (useFastestListSections)
+import FastestListItemTypeDefault from "FastestListItemType" /* 7520 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

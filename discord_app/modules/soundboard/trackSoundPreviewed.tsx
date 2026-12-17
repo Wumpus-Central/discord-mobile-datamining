@@ -1,9 +1,9 @@
-// === Module 18978: trackSoundPreviewed ===
+// === Module 19016: trackSoundPreviewed ===
 
-// Module 18978 (trackSoundPreviewed)
+// Module 19016 (trackSoundPreviewed)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SoundboardUtils from "SoundboardUtils" /* 14569 */;
-import UserStore from "UserStore" /* 1390 */;
+import SoundboardUtils from "SoundboardUtils" /* 14604 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

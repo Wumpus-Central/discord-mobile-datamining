@@ -1,8 +1,8 @@
-// === Module 7978: ApplicationFlagUtils ===
+// === Module 7994: ApplicationFlagUtils ===
 
-// Module 7978 (ApplicationFlagUtils)
+// Module 7994 (ApplicationFlagUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 
 function getApplicationFlags(application) {
   if (null == application) {

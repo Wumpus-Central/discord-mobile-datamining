@@ -1,13 +1,13 @@
-// === Module 6625: StickersUtils ===
+// === Module 6640: StickersUtils ===
 
-// Module 6625 (StickersUtils)
+// Module 6640 (StickersUtils)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2031 */;
-import StickersTypes from "StickersTypes" /* 6231 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
+import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2032 */;
+import StickersTypes from "StickersTypes" /* 6246 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 
 require = fn;
 function getStickerExtensionFromFormatType(PNG) {
@@ -27,14 +27,14 @@ function getStickerExtensionFromFormatType(PNG) {
     throw error;
   }
 }
-const StickersConstants = fn(5141);
+const StickersConstants = fn(5146);
 ({ DEFAULT_STICKER_DIMENSIONS: closure_4, STICKER_APPLICATION_ID: hasOwnProperty, StickerAnimationSettings: closure_6 } = StickersConstants);
 const Endpoints = fn(1071).Endpoints;
 const API_ENDPOINT = GLOBAL_ENV.API_ENDPOINT;
 const MEDIA_PROXY_ENDPOINT = GLOBAL_ENV.MEDIA_PROXY_ENDPOINT;
 ({ PROJECT_ENV: closure_10, ASSET_ENDPOINT } = GLOBAL_ENV);
 const CDN_HOST = GLOBAL_ENV.CDN_HOST;
-const values = Object.values(fn(6231).StickerExtensions);
+const values = Object.values(fn(6246).StickerExtensions);
 const decodeURIComponentResult = decodeURIComponent(Endpoints.STICKER_ASSET("[\\d]+", "(" + values.join("|") + ")"));
 const regExp = new RegExp("(" + location.protocol + ASSET_ENDPOINT + "|" + location.protocol + MEDIA_PROXY_ENDPOINT + ")(" + decodeURIComponentResult + ")", "ig");
 const regExp1 = new RegExp("" + location.protocol + API_ENDPOINT + "(" + decodeURIComponentResult + ")", "ig");

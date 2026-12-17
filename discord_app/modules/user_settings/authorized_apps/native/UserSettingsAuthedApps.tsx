@@ -1,29 +1,29 @@
-// === Module 17128: UserSettingsAuthedApps ===
+// === Module 17164: UserSettingsAuthedApps ===
 
-// Module 17128 (UserSettingsAuthedApps)
+// Module 17164 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7431 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7745 */;
-import applications from "applications" /* 7975 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9295 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9304 */;
-import EmbedIcon from "EmbedIcon" /* 15275 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7446 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7450 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7760 */;
+import applications from "applications" /* 7991 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9305 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9314 */;
+import EmbedIcon from "EmbedIcon" /* 15312 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7679 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7694 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
-const FetchState = fn(7679).FetchState;
+const FetchState = fn(7694).FetchState;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { spinner: { padding: nativeDefault.space.PX_16 }, emptyText: null, headerDescription: null, appListHeader: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.emptyText = { marginTop: nativeDefault.space.PX_16 };
@@ -57,7 +57,7 @@ export function useAuthorizedApps() {
   const stateFromStoresObject = appAuthTokens(504).useStateFromStoresObject(items, () => ({ fetchState: authStore.getFetchState(), appAuthTokens: authStore.getNewestTokensForNonChildrenApplications() }));
   appAuthTokens = stateFromStoresObject.appAuthTokens;
   const obj = appAuthTokens(504);
-  const focusEffect = appAuthTokens(1508).useFocusEffect(noop.useCallback(() => AuthorizedAppsActionCreatorsDefault.fetch(), []));
+  const focusEffect = appAuthTokens(1509).useFocusEffect(noop.useCallback(() => AuthorizedAppsActionCreatorsDefault.fetch(), []));
   let tmp3 = 0 === appAuthTokens.length;
   if (tmp3) {
     tmp3 = stateFromStoresObject.fetchState !== FetchState.FETCHED;
@@ -100,7 +100,7 @@ export function AuthorizedAppsEmpty(loading) {
 export function AuthorizedAppRow(app) {
   app = app.app;
   ({ start, end } = app);
-  importDefault = app(1507).useNavigation();
+  importDefault = app(1508).useNavigation();
   const obj2 = {
     icon: closure_10(TableRowApplicationIconDefault, { application: app.application }),
     label: app.application.name,
@@ -114,5 +114,5 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  return closure_10(app(6927).TableRow, obj2);
+  return closure_10(app(6942).TableRow, obj2);
 }

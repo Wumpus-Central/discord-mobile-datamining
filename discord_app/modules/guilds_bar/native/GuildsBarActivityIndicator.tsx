@@ -1,53 +1,53 @@
-// === Module 18817: GuildsBarActivityIndicator ===
+// === Module 18857: GuildsBarActivityIndicator ===
 
-// Module 18817 (GuildsBarActivityIndicator)
+// Module 18857 (GuildsBarActivityIndicator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import useToken from "useToken" /* 5822 */;
-import NativeViewDefault from "NativeView" /* 6781 */;
-import _modDef6830 from "module_6830" /* 6830 */;
-import StageIcon from "StageIcon" /* 6892 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6896 */;
-import AppsIcon from "AppsIcon" /* 6901 */;
-import _modDef8344 from "module_8344" /* 8344 */;
-import _modDef9355 from "module_9355" /* 9355 */;
-import CalendarIcon from "CalendarIcon" /* 9357 */;
-import ScreenIcon from "ScreenIcon" /* 9669 */;
-import VideoIcon from "VideoIcon" /* 11042 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18816 */;
-import _modDef18818 from "module_18818" /* 18818 */;
-import _modDef18819 from "module_18819" /* 18819 */;
-import _modDef18820 from "module_18820" /* 18820 */;
+import useToken from "useToken" /* 5837 */;
+import NativeViewDefault from "NativeView" /* 6796 */;
+import _modDef6845 from "module_6845" /* 6845 */;
+import StageIcon from "StageIcon" /* 6907 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6911 */;
+import AppsIcon from "AppsIcon" /* 6916 */;
+import _modDef8352 from "module_8352" /* 8352 */;
+import _modDef9365 from "module_9365" /* 9365 */;
+import CalendarIcon from "CalendarIcon" /* 9367 */;
+import ScreenIcon from "ScreenIcon" /* 9679 */;
+import VideoIcon from "VideoIcon" /* 11052 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18856 */;
+import _modDef18858 from "module_18858" /* 18858 */;
+import _modDef18859 from "module_18859" /* 18859 */;
+import _modDef18860 from "module_18860" /* 18860 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function getMediaIcon(activeEvent) {
   if (activeEvent.activeEvent) {
-    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef9355 };
+    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef9365 };
     let tmp6 = obj2;
   } else if (tmp4) {
-    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8344 };
+    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8352 };
     tmp6 = obj3;
   } else if (tmp3) {
-    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18818 };
+    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18858 };
     tmp6 = obj4;
   } else if (tmp2) {
-    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18819 };
+    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18859 };
     tmp6 = obj5;
   } else if (tmp) {
-    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18820 };
+    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18860 };
     tmp6 = obj6;
   } else {
     tmp6 = null;
     if (tmp5) {
-      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6830 };
+      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6845 };
       tmp6 = obj;
     }
   }
   return tmp6;
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { activityWrapper: null, activityIconWrapper: null, activityIconWrapperActive: null, activityIcon: null };
 let size = { position: "absolute", top: -3, right: -3, justifyContent: "center", width: 22, height: 22, padding: 3, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.activityWrapper = size;

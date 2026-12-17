@@ -1,6 +1,6 @@
-// === Module 9704: GameProfileCommunitiesLocaleFilterStore ===
+// === Module 9714: GameProfileCommunitiesLocaleFilterStore ===
 
-// Module 9704 (GameProfileCommunitiesLocaleFilterStore)
+// Module 9714 (GameProfileCommunitiesLocaleFilterStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

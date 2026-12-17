@@ -1,13 +1,13 @@
-// === Module 6665: mobile/NativePermissionUtils ===
+// === Module 6680: mobile/NativePermissionUtils ===
 
-// Module 6665 (mobile/NativePermissionUtils)
+// Module 6680 (mobile/NativePermissionUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
-import useAlertStore from "useAlertStore" /* 5753 */;
-import openPrivacySettingsDefault from "openPrivacySettings" /* 6667 */;
+import useAlertStore from "useAlertStore" /* 5768 */;
+import openPrivacySettingsDefault from "openPrivacySettings" /* 6682 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import NativePermissionManagerModule_mod from "NativePermissionManagerModule" /* 6666 */;
+import NativePermissionManagerModule_mod from "NativePermissionManagerModule" /* 6681 */;
 
 require = fn;
 function combineStatuses() {
@@ -36,7 +36,7 @@ let closure_8 = async function _combineStatuses(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -99,7 +99,7 @@ let closure_8 = async function _combineStatuses(arg0) {
     }
   })();
 };
-const NativePermissionConstants = fn(6652);
+const NativePermissionConstants = fn(6667);
 ({ NativePermissionTypes, NativePermissionStatus: hasOwnProperty } = NativePermissionConstants);
 const jsx = fn(21).jsx;
 let PlatformUtils = fn(1382);
@@ -107,7 +107,7 @@ PlatformUtils = PlatformUtils.isAndroid();
 if (PlatformUtils) {
   PlatformUtils = fn(17).Platform.constants.Version <= 28;
 }
-let MetaQuestUtils = fn(1632);
+let MetaQuestUtils = fn(1633);
 MetaQuestUtils = MetaQuestUtils.isMetaQuest();
 if (PlatformUtils) {
   let items = [NativePermissionManagerModule.requestExternalStorageAuthorization];
@@ -140,7 +140,7 @@ if (MetaQuestUtils) {
 }
 HermesBuiltin.arraySpread(items9, tmp8);
 let NativePermissionIOSUtils;
-const NativePermissionBaseUtils = fn(6662).NativePermissionBaseUtils;
+const NativePermissionBaseUtils = fn(6677).NativePermissionBaseUtils;
 class NativePermissionIOSUtils extends NativePermissionBaseUtils {
 }
 const prototype = NativePermissionIOSUtils.prototype;

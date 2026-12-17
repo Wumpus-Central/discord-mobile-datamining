@@ -1,9 +1,9 @@
-// === Module 16188: queryAudioEffects ===
+// === Module 16227: queryAudioEffects ===
 
-// Module 16188 (queryAudioEffects)
+// Module 16227 (queryAudioEffects)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import DiscordNativeDefault from "DiscordNative" /* 5124 */;
-import _modDef16133 from "module_16133" /* 16133 */;
+import DiscordNativeDefault from "DiscordNative" /* 5129 */;
+import _modDef16172 from "module_16172" /* 16172 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -25,7 +25,7 @@ let closure_6 = async function _queryAudioEffects(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -57,7 +57,7 @@ let closure_6 = async function _queryAudioEffects(arg0, arg1, arg2) {
                 const obj7 = { value: Promise.reject(error), done: true };
                 return obj7;
               }
-              obj5 = _modDef16133;
+              obj5 = _modDef16172;
             } else {
               const _Error = Error;
               const error1 = new Error("Audio effects querying not supported on non-Windows platforms");
@@ -73,7 +73,7 @@ let closure_6 = async function _queryAudioEffects(arg0, arg1, arg2) {
           closure_132_5.error("Failed to probe audio effects for device", closure_131_2);
           closure_132_1(closure_132_2[7]).track(closure_132_4.AUDIO_EFFECTS_PROBE_COMPLETED, { succeeded: false });
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c8 = 3;
           throw value;

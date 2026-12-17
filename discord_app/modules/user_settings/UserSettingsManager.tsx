@@ -1,8 +1,8 @@
-// === Module 20701: UserSettingsManager ===
+// === Module 20730: UserSettingsManager ===
 
-// Module 20701 (UserSettingsManager)
-import UserSettings from "UserSettings" /* 5138 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+// Module 20730 (UserSettingsManager)
+import UserSettings from "UserSettings" /* 5143 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 let c2 = false;
@@ -30,7 +30,7 @@ prototype["ensureTimezoneUpdated"] = function ensureTimezoneUpdated() {
     const _Date = Date;
     const date = new Date();
     const timezoneOffset = date.getTimezoneOffset();
-    let TimezoneOffset = timezoneOffset(5138).TimezoneOffset;
+    let TimezoneOffset = timezoneOffset(5143).TimezoneOffset;
     if (TimezoneOffset.getSetting() !== timezoneOffset) {
       const _setImmediate = setImmediate;
       setImmediate(() => {

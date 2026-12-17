@@ -1,6 +1,6 @@
-// === Module 15828: GeoRestrictedGuildStore ===
+// === Module 15866: GeoRestrictedGuildStore ===
 
-// Module 15828 (GeoRestrictedGuildStore)
+// Module 15866 (GeoRestrictedGuildStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

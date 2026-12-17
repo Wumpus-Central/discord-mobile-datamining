@@ -1,7 +1,7 @@
-// === Module 14004: useConjureShareLinksEnabled ===
+// === Module 12580: useConjureShareLinksEnabled ===
 
-// Module 14004 (useConjureShareLinksEnabled)
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+// Module 12580 (useConjureShareLinksEnabled)
+import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -28,7 +28,7 @@ let closure_6 = async function _readShareLinksEnabled(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -118,7 +118,7 @@ export default function useConjureShareLinksEnabled(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ export default function useConjureShareLinksEnabled(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

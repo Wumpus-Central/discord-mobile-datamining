@@ -1,15 +1,15 @@
-// === Module 9822: DeveloperExperimentStore ===
+// === Module 9832: DeveloperExperimentStore ===
 
-// Module 9822 (DeveloperExperimentStore)
+// Module 9832 (DeveloperExperimentStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserStoreUtils from "UserStoreUtils" /* 1406 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStoreUtils from "UserStoreUtils" /* 1407 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const ExperimentBuckets = fn(5730).ExperimentBuckets;
-const Environments = fn(1407).Environments;
+const ExperimentBuckets = fn(5745).ExperimentBuckets;
+const Environments = fn(1408).Environments;
 let tmp2 = "production" === Environments.DEVELOPMENT;
 if (!tmp2) {
   const _window = window;
@@ -38,7 +38,7 @@ prototype["initialize"] = function initialize() {
     }
   };
   Object.defineProperties(this, obj);
-  closure_5 = self(1406).isStaffEnv(UserStore.getCurrentUser());
+  closure_5 = self(1407).isStaffEnv(UserStore.getCurrentUser());
   const timerId = setTimeout(() => Object.freeze(self));
 };
 prototype["getExperimentDescriptor"] = function getExperimentDescriptor() {

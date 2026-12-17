@@ -1,10 +1,10 @@
-// === Module 17371: QuestModalContentCloudBackground ===
+// === Module 17407: QuestModalContentCloudBackground ===
 
-// Module 17371 (QuestModalContentCloudBackground)
-import themes from "themes" /* 5332 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import useTheme from "useTheme" /* 6120 */;
+// Module 17407 (QuestModalContentCloudBackground)
+import themes from "themes" /* 5337 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import useTheme from "useTheme" /* 6135 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,18 +12,18 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = {};
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
   const obj2 = { wrapper: null, cloudsImage: null, cloudsImageLight: null, gradient: null, solidBackground: null };
-  const merged1 = Object.assign(arg0 ? { top: "fileBytes" } : { bottom: "fileBytes" });
+  const merged1 = Object.assign(arg0 ? { top: "isArray" } : { bottom: "isArray" });
   obj.height = 380;
   obj.zIndex = 1;
   obj2.wrapper = obj;
   const obj3 = {};
   const merged2 = Object.assign(absoluteFillObject.absoluteFillObject);
-  const merged3 = Object.assign(arg0 ? { top: "fileBytes" } : { bottom: "fileBytes" });
+  const merged3 = Object.assign(arg0 ? { top: "isArray" } : { bottom: "isArray" });
   if (arg0) {
     let obj4 = {};
   } else {
@@ -80,7 +80,7 @@ export default function QuestModalContentCloudBackground(align) {
     const obj6 = { style: null, source: null, resizeMode: null };
     const items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
     obj6.style = items2;
-    obj6.source = importDefault(isThemeDarkResult ? 17372 : 17373);
+    obj6.source = importDefault(isThemeDarkResult ? 17408 : 17409);
     obj6.resizeMode = str2;
     items1[1] = hasOwnProperty(FastImageDefault, obj6);
     obj3.children = items1;

@@ -1,10 +1,10 @@
-// === Module 15271: GuildSelector ===
+// === Module 15308: GuildSelector ===
 
-// Module 15271 (GuildSelector)
+// Module 15308 (GuildSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { selectorGroup: { display: "flex", flexDirection: "column", gap: 8 }, select: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderRadius: nativeDefault.radii.xs }, label: null, error: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderRadius: nativeDefault.radii.xs };
 obj2.label = { color: nativeDefault.colors.TEXT_SUBTLE, fontWeight: "500" };
@@ -41,15 +41,15 @@ export default function GuildSelector(disabled) {
       onGuildChange(dependencyMap[6]).hideActionSheet(GuildSelector);
     };
     obj2.selectedItem = selectedGuildId;
-    obj.openLazy(asyncRequireImpl(9257, dependencyMap.paths), GuildSelector, obj2);
-    const tmp = asyncRequireImpl(9257, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(9267, dependencyMap.paths), GuildSelector, obj2);
+    const tmp = asyncRequireImpl(9267, dependencyMap.paths);
   }, items);
   let found = guilds.find((id) => id.id === selectedGuildId);
   let obj = { style: tmp.selectorGroup, children: null };
   let obj2 = { variant: "body-sm/medium", color: "text-default", children: null };
   let intl = selectedGuildId(1114).intl;
   obj2.children = intl.string(selectedGuildId(1114).t["1DXFFd"]);
-  const items1 = [closure_7(selectedGuildId(5831).Text, obj2), , , ];
+  const items1 = [closure_7(selectedGuildId(5846).Text, obj2), , , ];
   let tmp6Result = null;
   if (null != error) {
     tmp6Result = null;
@@ -67,7 +67,7 @@ export default function GuildSelector(disabled) {
     const intl2 = selectedGuildId(1114).intl;
     name = intl2.string(selectedGuildId(1114).t.oM4E1A);
   }
-  items1[2] = closure_7(selectedGuildId(8325).FormRow, { label: name, disabled: disabled.disabled, trailing: closure_7(selectedGuildId(8325).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback });
+  items1[2] = closure_7(selectedGuildId(8333).FormRow, { label: name, disabled: disabled.disabled, trailing: closure_7(selectedGuildId(8333).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback });
   const obj5 = { style: tmp.label, children: null };
   const intl3 = selectedGuildId(1114).intl;
   obj5.children = intl3.format(selectedGuildId(1114).t.t9Jm9o, {});

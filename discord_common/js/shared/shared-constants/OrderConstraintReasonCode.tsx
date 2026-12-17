@@ -1,6 +1,6 @@
-// === Module 6103: OrderConstraintReasonCode ===
+// === Module 6118: OrderConstraintReasonCode ===
 
-// Module 6103 (OrderConstraintReasonCode)
+// Module 6118 (OrderConstraintReasonCode)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/OrderConstraintReasonCode.tsx");

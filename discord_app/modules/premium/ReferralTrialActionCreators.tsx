@@ -1,13 +1,13 @@
-// === Module 6130: ReferralTrialActionCreators ===
+// === Module 6145: ReferralTrialActionCreators ===
 
-// Module 6130 (ReferralTrialActionCreators)
+// Module 6145 (ReferralTrialActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6131 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6146 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import Backoff from "Backoff" /* 559 */;
 
 require = fn;
@@ -53,7 +53,7 @@ let closure_14 = async function _maybeFetchRecipientEligibility(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -141,7 +141,7 @@ let closure_15 = async function _createReferralTrials(arg0) {
         obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -241,7 +241,7 @@ let closure_16 = async function _createReferralTrial() {
       closure_130_1(closure_130_2[10]);
     }
   }
-  await "IconComponent";
+  await "JSON";
   closure_129_0 = value;
   let fromServer = null;
   if (null != closure_129_0.body) {
@@ -260,7 +260,7 @@ let closure_17 = async function _resolveReferralTrialOffer() {
   const HTTP = HTTPUtils.HTTP;
   await HTTP.get({ url: constants.REFERRAL_OFFER_ID_RESOLVE(closure_0), oldFormErrors: true, rejectWithError: false });
   closure_131_1(closure_131_2[8]).dispatch({ type: "BILLING_REFERRAL_RESOLVE_FAIL", userTrialOfferId: closure_130_0 });
-  await "IconComponent";
+  await "JSON";
   closure_130_1 = value;
   let fromServer = null;
   if (null != closure_130_1.body) {

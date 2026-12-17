@@ -1,20 +1,20 @@
-// === Module 6021: ToastUtils ===
+// === Module 6036: ToastUtils ===
 
-// Module 6021 (ToastUtils)
+// Module 6036 (ToastUtils)
 import util from "util" /* 1114 */;
 import v1 from "v1" /* 1272 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import FriendsIcon from "FriendsIcon" /* 6025 */;
-import UserPlatformIcon from "UserPlatformIcon" /* 6032 */;
-import UserMinusIcon from "UserMinusIcon" /* 6034 */;
-import LinkIcon from "LinkIcon" /* 6036 */;
-import SendMessageIcon from "SendMessageIcon" /* 6038 */;
-import CopyIcon from "CopyIcon" /* 6040 */;
-import DownloadIcon from "DownloadIcon" /* 6042 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import TrashIcon from "TrashIcon" /* 6047 */;
-import ClockIcon from "ClockIcon" /* 6049 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import FriendsIcon from "FriendsIcon" /* 6040 */;
+import UserPlatformIcon from "UserPlatformIcon" /* 6047 */;
+import UserMinusIcon from "UserMinusIcon" /* 6049 */;
+import LinkIcon from "LinkIcon" /* 6051 */;
+import SendMessageIcon from "SendMessageIcon" /* 6053 */;
+import CopyIcon from "CopyIcon" /* 6055 */;
+import DownloadIcon from "DownloadIcon" /* 6057 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
+import TrashIcon from "TrashIcon" /* 6062 */;
+import ClockIcon from "ClockIcon" /* 6064 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -40,8 +40,8 @@ export function presentFriendRequestAcceptedToast(dependencyMap) {
     stringResult = intl.formatToPlainString(util.t.b3eoD4, obj2);
   }
   const obj = ToastActionCreatorsDefault;
-  obj.open("TOAST_FRIEND_REQUEST_ACCEPTED", { text: stringResult, icon: tmp2(6030).UserPlusIcon, iconColor: "status-positive" });
-  const obj3 = { text: stringResult, icon: tmp2(6030).UserPlusIcon, iconColor: "status-positive" };
+  obj.open("TOAST_FRIEND_REQUEST_ACCEPTED", { text: stringResult, icon: tmp2(6045).UserPlusIcon, iconColor: "status-positive" });
+  const obj3 = { text: stringResult, icon: tmp2(6045).UserPlusIcon, iconColor: "status-positive" };
 }
 export function presentGameFriendRequestAcceptedToast() {
   const obj2 = { text: null, icon: null, iconColor: "status-positive" };

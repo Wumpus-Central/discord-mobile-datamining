@@ -1,27 +1,27 @@
-// === Module 16861: UserSettingsChangeUsername ===
+// === Module 16897: UserSettingsChangeUsername ===
 
-// Module 16861 (UserSettingsChangeUsername)
+// Module 16897 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function UsernameStatusMessage(showHint) {
   showHint = showHint.showHint;
-  const match = showHint(6084).match(showHint.usernameStatus);
-  let obj = { type: showHint(16862).NameValidationState.ERROR, message: null };
-  const P = showHint(6084).P;
+  const match = showHint(6099).match(showHint.usernameStatus);
+  let obj = { type: showHint(16898).NameValidationState.ERROR, message: null };
+  const P = showHint(6099).P;
   obj.message = P.select();
-  const str = showHint(6084);
-  const obj2 = { type: showHint(16862).NameValidationState.AVAILABLE, message: null };
-  const P2 = showHint(6084).P;
+  const str = showHint(6099);
+  const obj2 = { type: showHint(16898).NameValidationState.AVAILABLE, message: null };
+  const P2 = showHint(6099).P;
   obj2.message = P2.select();
-  const withResult = match.with(obj, (children) => closure_1_11(showHint(5831).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }));
-  return match.with(obj, (children) => closure_1_11(showHint(5831).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })).with(obj2, (children) => closure_1_11(showHint(5831).Text, { variant: "body-xs/medium", color: "text-feedback-positive", children })).otherwise(() => {
+  const withResult = match.with(obj, (children) => closure_1_11(showHint(5846).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }));
+  return match.with(obj, (children) => closure_1_11(showHint(5846).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })).with(obj2, (children) => closure_1_11(showHint(5846).Text, { variant: "body-xs/medium", color: "text-feedback-positive", children })).otherwise(() => {
     let tmp = null;
     if (showHint) {
       const obj = { variant: "body-xs/medium", color: "text-default", children: null };
@@ -37,7 +37,7 @@ get_ActivityIndicator = fn(17);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { background: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: { padding: 16 }, inputs: { flex: 1, flexDirection: "row", marginTop: 8 }, username: { flex: 2 }, discriminator: { flex: 1 }, divider: null, dividerInner: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.divider = { width: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginBottom: 8 };
@@ -138,12 +138,12 @@ export default function UserSettingsChangeUsername() {
           const tmp34 = first1;
         }
         user.discriminator = tmp34;
-        yield closure_2_2(7426).saveAccountChanges(user, { close: false });
+        yield closure_2_2(7441).saveAccountChanges(user, { close: false });
         closure_129_0 = value;
         if (!closure_129_0.ok) {
           const v6OrEarlierAPIError = new closure_0(1288).V6OrEarlierAPIError(closure_129_0);
           closure_129_1 = v6OrEarlierAPIError;
-          const CommonActions = closure_0(1508).CommonActions;
+          const CommonActions = closure_0(1509).CommonActions;
           closure_0.dispatch(CommonActions.navigate(constants.ACCOUNT_CHANGE_USERNAME));
           closure_1_6(closure_129_1);
           c4 = 3;

@@ -1,23 +1,23 @@
-// === Module 9839: CacheStore ===
+// === Module 9849: CacheStore ===
 
-// Module 9839 (CacheStore)
+// Module 9849 (CacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TryLoad from "TryLoad" /* 5209 */;
-import modules_MessagesDefault from "modules/Messages" /* 9840 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9852 */;
-import timeRequireDefault from "timeRequire" /* 9856 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9899 */;
+import TryLoad from "TryLoad" /* 5214 */;
+import modules_MessagesDefault from "modules/Messages" /* 9850 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9862 */;
+import timeRequireDefault from "timeRequire" /* 9866 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9909 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
 
 require = fn;
 function handleClearCaches(type) {
@@ -45,7 +45,7 @@ let closure_20 = async function _loadChannelHistory(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -126,7 +126,7 @@ let closure_21 = async function _loadEarlyCache(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -210,28 +210,28 @@ let closure_21 = async function _loadEarlyCache(arg0) {
             return applyArgumentsResult;
           })(closure_1_0, dependencyMap));
           if (null != closure_0) {
-            let timeAsyncResult = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: private_channels", async () => closure_1(5210).getAsync(closure_1_0, null));
+            let timeAsyncResult = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: private_channels", async () => closure_1(5215).getAsync(closure_1_0, null));
           } else {
             timeAsyncResult = Promise.resolve([]);
           }
           if (null == closure_0) {
             let resolved = Promise.resolve({});
           } else {
-            resolved = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: user_settings", async () => closure_1(9853).getAll(closure_1_0));
+            resolved = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: user_settings", async () => closure_1(9863).getAll(closure_1_0));
           }
           if (null == closure_0) {
             let resolved1 = Promise.resolve([]);
           } else {
-            resolved1 = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: read_states", async () => closure_1(9854).getAll(closure_1_0));
+            resolved1 = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: read_states", async () => closure_1(9864).getAll(closure_1_0));
           }
           if (null == closure_0) {
             let resolveResult = allResult.Promise.resolve([]);
             const _Promise5 = allResult.Promise;
           } else {
-            resolveResult = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: user_guild_settings", async () => closure_1(9855).getAll(closure_1_0));
+            resolveResult = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: user_guild_settings", async () => closure_1(9865).getAll(closure_1_0));
           }
-          timeRequireDefault("AllCacheStores", () => closure_1_0(9857));
-          timeRequireDefault("MobileAppDatabaseManager", () => closure_1_0(9887));
+          timeRequireDefault("AllCacheStores", () => closure_1_0(9867));
+          timeRequireDefault("MobileAppDatabaseManager", () => closure_1_0(9897));
           items = [
             result,
             measureAsyncResult,
@@ -415,7 +415,7 @@ let closure_23 = async function _loadInitialGuilds(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -452,7 +452,7 @@ let closure_23 = async function _loadInitialGuilds(arg0) {
               if (c22) {
                 c6 = 1;
                 c7 = 1;
-                const obj6 = { value: TryLoad.tryLoadAsync(async () => closure_1(10).timeAsync("\u{1F4BE}", "cache: guilds", async () => closure_2_1(9893).getAsync(closure_1_0))), done: false };
+                const obj6 = { value: TryLoad.tryLoadAsync(async () => closure_1(10).timeAsync("\u{1F4BE}", "cache: guilds", async () => closure_2_1(9903).getAsync(closure_1_0))), done: false };
                 return obj6;
               } else {
                 c6 = 2;
@@ -499,7 +499,7 @@ let closure_23 = async function _loadInitialGuilds(arg0) {
             if ("@me" !== closure_132_2) {
               c6 = 3;
               c7 = 1;
-              const obj13 = { value: closure_133_0(closure_133_2[25]).tryLoadAsync(async () => closure_1(9893).getOneAsync(closure_1_0, dependencyMap)), done: false };
+              const obj13 = { value: closure_133_0(closure_133_2[25]).tryLoadAsync(async () => closure_1(9903).getOneAsync(closure_1_0, dependencyMap)), done: false };
               return obj13;
             }
           }
@@ -540,7 +540,7 @@ let closure_24 = async function _loadInitialGuildChannels(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -635,7 +635,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -671,7 +671,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
                       items = [
                         closure_0(initialGuildId[25]).tryLoadAsync(async () => {
                           if (null != closure_1_0) {
-                            let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync("\u{1F4BE}", "cache: cache_version", async () => closure_2_1(9897).okAsync(closure_1_0));
+                            let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync("\u{1F4BE}", "cache: cache_version", async () => closure_2_1(9907).okAsync(closure_1_0));
                             const obj = closure_2_1(initialGuildId[14]);
                           } else {
                             timeAsyncResult = Promise.resolve(true);
@@ -685,7 +685,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
                       items[1] = closure_0(initialGuildId[25]).tryLoadAsync(async () => {
                         if (null != closure_1_0) {
                           if (!closure_2_22) {
-                            let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync("\u{1F4BE}", "cache: lazy guilds", async () => closure_2_1(9893).getAsync(closure_1_0));
+                            let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync("\u{1F4BE}", "cache: lazy guilds", async () => closure_2_1(9903).getAsync(closure_1_0));
                             const obj = closure_2_1(initialGuildId[14]);
                           }
                           return timeAsyncResult;
@@ -695,7 +695,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
                       let obj2 = closure_0(initialGuildId[25]);
                       items[2] = closure_0(initialGuildId[25]).tryLoadAsync(async () => {
                         if (null != closure_1_0) {
-                          let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync("\u{1F4BE}", "cache: basic_channels", async () => closure_2_1(9891).getAsync(closure_1_0));
+                          let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync("\u{1F4BE}", "cache: basic_channels", async () => closure_2_1(9901).getAsync(closure_1_0));
                           const obj2 = closure_2_1(initialGuildId[14]);
                         } else {
                           const obj = { all: [], stale: [], channels: [] };
@@ -880,7 +880,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
           }
         });
         c7 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp21) {
       c7 = tmp;
@@ -895,7 +895,7 @@ function resumeFluxAndSocket(arg0) {
   const Emitter = initializeDefault.Emitter;
   Emitter.batched(() => {
     try {
-      f146828();
+      f147188();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         c2 = true;
@@ -996,7 +996,7 @@ prototype["loadCacheAsync"] = function loadCacheAsync(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1126,13 +1126,13 @@ prototype["loadCacheAsync"] = function loadCacheAsync(arg0, arg1) {
                 c5 = 1;
                 const obj11 = {
                   value: (function dontLoadLateLazyCache() {
-                                const f146828 = () => closure_1(_true[24]).dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
+                                const f147188 = () => closure_1(_true[24]).dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
                                 const socket = closure_5.getSocket();
                                 dependencyMap = false;
                                 const Emitter = socket(504).Emitter;
                                 Emitter.batched(() => {
                                   try {
-                                    f146828();
+                                    f147188();
                                     dispatcher = dispatcher.dispatcher;
                                     if (dispatcher.hasStuffToDispatchNow()) {
                                       c2 = true;

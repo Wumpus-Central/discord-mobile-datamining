@@ -1,11 +1,11 @@
-// === Module 11145: showForumComposerCloseAlert ===
+// === Module 11155: showForumComposerCloseAlert ===
 
-// Module 11145 (showForumComposerCloseAlert)
+// Module 11155 (showForumComposerCloseAlert)
 import util from "util" /* 1114 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import useAlertStore from "useAlertStore" /* 5753 */;
-import AlertModal from "AlertModal" /* 5757 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import useAlertStore from "useAlertStore" /* 5768 */;
+import AlertModal from "AlertModal" /* 5772 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "forum-composer-close";

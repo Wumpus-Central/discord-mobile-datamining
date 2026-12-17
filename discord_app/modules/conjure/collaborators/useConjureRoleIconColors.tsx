@@ -1,10 +1,10 @@
-// === Module 19394: useConjureRoleIconColors ===
+// === Module 19425: useConjureRoleIconColors ===
 
-// Module 19394 (useConjureRoleIconColors)
+// Module 19425 (useConjureRoleIconColors)
 import _modDef671 from "module_671" /* 671 */;
-import conjureRoleDisplayColor2 from "conjureRoleDisplayColor" /* 19395 */;
+import conjureRoleDisplayColor2 from "conjureRoleDisplayColor" /* 19426 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 const require = globalThis.__r;
 

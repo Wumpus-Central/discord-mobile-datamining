@@ -1,7 +1,7 @@
-// === Module 10940: ConjureWebSocket ===
+// === Module 10950: ConjureWebSocket ===
 
-// Module 10940 (ConjureWebSocket)
-import shared from "shared" /* 5317 */;
+// Module 10950 (ConjureWebSocket)
+import shared from "shared" /* 5322 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
@@ -97,7 +97,7 @@ prototype["sendUserMessage"] = function sendUserMessage(content, nonce, attachme
     const _WebSocket = WebSocket;
     if (self.socket.readyState === WebSocket.OPEN) {
       const socket = self.socket;
-      const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, clarification_answers: tmp3, link_embeds: tmp4, theme: null };
+      const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, queue_behind_turn: tmp3, clarification_answers: tmp4, link_embeds: tmp5, theme: null };
       let str = "light";
       if (obj3.isThemeDark(ThemeStore.theme)) {
         str = "dark";

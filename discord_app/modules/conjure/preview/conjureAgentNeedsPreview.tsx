@@ -1,8 +1,8 @@
-// === Module 19199: conjureAgentNeedsPreview ===
+// === Module 19237: conjureAgentNeedsPreview ===
 
-// Module 19199 (conjureAgentNeedsPreview)
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15281 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+// Module 19237 (conjureAgentNeedsPreview)
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15318 */;
+import ConjureChatStore from "ConjureChatStore" /* 7892 */;
 
 const require = globalThis.__r;
 

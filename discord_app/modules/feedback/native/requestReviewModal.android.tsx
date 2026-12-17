@@ -1,8 +1,8 @@
-// === Module 15763: requestReviewModal ===
+// === Module 15801: requestReviewModal ===
 
-// Module 15763 (requestReviewModal)
+// Module 15801 (requestReviewModal)
 import LoggerDefault from "Logger" /* 3 */;
-import NativeAppRatingRequestModuleDefault from "NativeAppRatingRequestModule" /* 15764 */;
+import NativeAppRatingRequestModuleDefault from "NativeAppRatingRequestModule" /* 15802 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_4 = async function _requestReviewModal() {
@@ -16,7 +16,7 @@ let closure_4 = async function _requestReviewModal() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

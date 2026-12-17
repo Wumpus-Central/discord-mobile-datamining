@@ -1,6 +1,6 @@
-// === Module 19501: ? ===
+// === Module 19532: ? ===
 
-// Module 19501
+// Module 19532
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GoatIllocon-3x.png.js");

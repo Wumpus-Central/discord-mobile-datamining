@@ -1,22 +1,22 @@
-// === Module 16870: AccountPhoneSetting ===
+// === Module 16906: AccountPhoneSetting ===
 
-// Module 16870 (AccountPhoneSetting)
+// Module 16906 (AccountPhoneSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7486 */;
-import UserStore from "UserStore" /* 1390 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7501 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-let closure_4 = fn(7484).PHONE_VERIFICATION_MODAL_KEY;
-const SettingBuilders = fn(11962);
+let closure_4 = fn(7499).PHONE_VERIFICATION_MODAL_KEY;
+const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.dEYpSt);
   },
-  parent: fn(8561).MobileUserSettings.ACCOUNT,
+  parent: fn(8571).MobileUserSettings.ACCOUNT,
   useTrailing: function useAccountPhoneSettingTrailing() {
     items = [UserStore];
     return initialize.useStateFromStores(items, () => {
@@ -32,7 +32,7 @@ const pressable = SettingBuilders.createPressable({
     const obj2 = { allowDeletePhone: true, reason: null };
     const obj = ModalActionCreatorsDefault;
     obj2.reason = PhoneActionCreators.ChangePhoneReason.USER_SETTINGS_UPDATE;
-    obj.pushLazy(asyncRequireImpl(7483, dependencyMap.paths), obj2, closure_4);
+    obj.pushLazy(asyncRequireImpl(7498, dependencyMap.paths), obj2, closure_4);
   },
   withArrow: true
 });

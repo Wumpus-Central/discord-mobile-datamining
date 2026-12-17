@@ -1,15 +1,15 @@
-// === Module 20887: useIntegrationPermissionChannelSearch ===
+// === Module 20916: useIntegrationPermissionChannelSearch ===
 
-// Module 20887 (useIntegrationPermissionChannelSearch)
+// Module 20916 (useIntegrationPermissionChannelSearch)
 import util from "util" /* 1114 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20888 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
+import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20917 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5241 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5246 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function channelTerms(id) {
@@ -18,7 +18,7 @@ function channelTerms(id) {
   obj.names = items;
   return obj;
 }
-let GuildChannelStore = fn(5241);
+let GuildChannelStore = fn(5246);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: closure_4, GUILD_VOCAL_CHANNELS_KEY: hasOwnProperty } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Permissions = fn(1071).Permissions;

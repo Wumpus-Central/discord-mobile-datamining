@@ -1,7 +1,7 @@
-// === Module 20747: AutomodExperiment ===
+// === Module 20776: AutomodExperiment ===
 
-// Module 20747 (AutomodExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20776 (AutomodExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-automod-application-rules", kind: "guild", defaultConfig: { enabled: false }, variations: null };

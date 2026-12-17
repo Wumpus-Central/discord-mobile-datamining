@@ -1,6 +1,6 @@
-// === Module 20089: ? ===
+// === Module 20120: ? ===
 
-// Module 20089
+// Module 20120
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DisplayNameStylesV2AbstractUI-1x.png.js");

@@ -1,8 +1,8 @@
-// === Module 11789: AnimatedKeyboardExperiment ===
+// === Module 11799: AnimatedKeyboardExperiment ===
 
-// Module 11789 (AnimatedKeyboardExperiment)
+// Module 11799 (AnimatedKeyboardExperiment)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2025-08-animated-keyboard-android", kind: "user", defaultConfig: { enabled: false }, variations: null };

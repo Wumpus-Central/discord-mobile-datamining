@@ -1,6 +1,6 @@
-// === Module 18718: entry_data/ErrorBoundary ===
+// === Module 18758: entry_data/ErrorBoundary ===
 
-// Module 18718 (entry_data/ErrorBoundary)
+// Module 18758 (entry_data/ErrorBoundary)
 import _modAll19 from "module_19" /* 19 */;
 
 const PureComponent = _modAll19.PureComponent;

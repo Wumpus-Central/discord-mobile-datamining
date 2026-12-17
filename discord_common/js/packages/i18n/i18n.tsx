@@ -1,13 +1,12 @@
-// === Module 2035: i18n/i18n ===
+// === Module 2036: i18n/i18n ===
 
-// Module 2035 (i18n/i18n)
+// Module 2036 (i18n/i18n)
 import getSystemLocale from "getSystemLocale" /* 1353 */;
-import _modDef2036 from "module_2036" /* 2036 */;
-import parse from "parse" /* 2073 */;
+import _modDef2037 from "module_2037" /* 2037 */;
+import parse from "parse" /* 2074 */;
 
 require = fn;
-global.IntlMessageFormat = _modDef2036;
-const module_2045 = fn(2045);
+global.IntlMessageFormat = _modDef2037;
 const module_2046 = fn(2046);
 const module_2047 = fn(2047);
 const module_2048 = fn(2048);
@@ -35,6 +34,7 @@ const module_2069 = fn(2069);
 const module_2070 = fn(2070);
 const module_2071 = fn(2071);
 const module_2072 = fn(2072);
+const module_2073 = fn(2073);
 delete tmp2[tmp];
 const React2 = "en-US";
 class Provider {
@@ -132,10 +132,10 @@ _instance_members_initializer_I18N_ = function() {
       return _createProxy(obj3);
     } else {
       try {
-        return self(2073).getMessage(tmp4, locale);
+        return self(2074).getMessage(tmp4, locale);
       } catch (err) {
         if (typeof tmp3[tmp2] === "string") {
-          return self(2073).getMessage(tmp7, tmp);
+          return self(2074).getMessage(tmp7, tmp);
         } else {
           return "";
         }

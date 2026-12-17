@@ -1,14 +1,14 @@
-// === Module 13637: useGuildPowerupLevelPerks ===
+// === Module 13703: useGuildPowerupLevelPerks ===
 
-// Module 13637 (useGuildPowerupLevelPerks)
+// Module 13703 (useGuildPowerupLevelPerks)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import _modDef2921 from "module_2921" /* 2921 */;
+import _modDef2924 from "module_2924" /* 2924 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const PerkIcons = fn(1392).PerkIcons;
-const GUILD_FEATURE_TO_PERK = fn(8601).GUILD_FEATURE_TO_PERK;
+const PerkIcons = fn(1393).PerkIcons;
+const GUILD_FEATURE_TO_PERK = fn(8611).GUILD_FEATURE_TO_PERK;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupLevelPerks.tsx");
 
@@ -29,21 +29,21 @@ export default function useGuildPowerupLevelPerks(arg0) {
       const obj = { perkIcon: PerkIcons.EMOJI, description: null };
       const intl = util.intl;
       const obj2 = { totalEmojis: closure_0.features.total_emoji_slots, additionalEmojis: closure_0.features.additional_emoji_slots };
-      obj.description = intl.formatToPlainString(_modDef2921["NXvV0+"], obj2);
+      obj.description = intl.formatToPlainString(_modDef2924["NXvV0+"], obj2);
       items.push(obj);
     }
     if (includeStickers) {
       const obj3 = { perkIcon: PerkIcons.STICKER, description: null };
       const intl2 = util.intl;
       const obj4 = { totalStickers: closure_0.features.total_sticker_slots, additionalStickers: closure_0.features.additional_sticker_slots };
-      obj3.description = intl2.formatToPlainString(_modDef2921.ZEvvPz, obj4);
+      obj3.description = intl2.formatToPlainString(_modDef2924.ZEvvPz, obj4);
       items.push(obj3);
     }
     if (includeSoundboards) {
       const obj5 = { perkIcon: PerkIcons.SOUNDBOARD, description: null };
       const intl3 = util.intl;
       const obj6 = { totalSoundboards: closure_0.features.total_sound_slots, additionalSoundboards: closure_0.features.additional_sound_slots };
-      obj5.description = intl3.formatToPlainString(_modDef2921["s9u/E7"], obj6);
+      obj5.description = intl3.formatToPlainString(_modDef2924["s9u/E7"], obj6);
       items.push(obj5);
     }
     const features = closure_0.features.features;

@@ -1,13 +1,13 @@
-// === Module 17095: FamilyCenterEmpty ===
+// === Module 17131: FamilyCenterEmpty ===
 
-// Module 17095 (FamilyCenterEmpty)
-import Text_Text from "Text/Text" /* 5831 */;
+// Module 17131 (FamilyCenterEmpty)
+import Text_Text from "Text/Text" /* 5846 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_4 = createStyles.createStyles({ empty: { display: "flex", alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterEmpty.tsx");

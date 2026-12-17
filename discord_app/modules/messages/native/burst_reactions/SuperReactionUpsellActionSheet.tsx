@@ -1,16 +1,16 @@
-// === Module 11620: SuperReactionUpsellActionSheet ===
+// === Module 11630: SuperReactionUpsellActionSheet ===
 
-// Module 11620 (SuperReactionUpsellActionSheet)
+// Module 11630 (SuperReactionUpsellActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import _mod5279 from "module_5279" /* 5279 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10331 */;
-import SuperReactionLocalImageAnimationDefault from "SuperReactionLocalImageAnimation" /* 11628 */;
+import _mod5284 from "module_5284" /* 5284 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10218 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10341 */;
+import SuperReactionLocalImageAnimationDefault from "SuperReactionLocalImageAnimation" /* 11638 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -19,9 +19,9 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const AnalyticsPages = fn(1071).AnalyticsPages;
 const jsx = fn(21).jsx;
-const dismissibleContent = fn(5146).DismissibleContent.SUPER_REACTIONS_COACHMARK_MOBILE;
-let items = [fn(11621), fn(11622), fn(11623), fn(11624), fn(11622), fn(11625), fn(11626), fn(11627)];
-const createStyles = fn(5310);
+const dismissibleContent = fn(5151).DismissibleContent.SUPER_REACTIONS_COACHMARK_MOBILE;
+let items = [fn(11631), fn(11632), fn(11633), fn(11634), fn(11632), fn(11635), fn(11636), fn(11637)];
+const createStyles = fn(5315);
 let obj2 = { fill: null, nitroIcon: null, description: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

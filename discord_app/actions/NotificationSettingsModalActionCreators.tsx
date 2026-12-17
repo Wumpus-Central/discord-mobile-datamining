@@ -1,20 +1,20 @@
-// === Module 7691: NotificationSettingsModalActionCreators ===
+// === Module 7706: NotificationSettingsModalActionCreators ===
 
-// Module 7691 (NotificationSettingsModalActionCreators)
+// Module 7706 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import shared from "shared" /* 5317 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7688 */;
+import shared from "shared" /* 5322 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7701 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7703 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;
-fn(5255).NotificationSettingsUpdateType;
+fn(5260).NotificationSettingsUpdateType;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/NotificationSettingsModalActionCreators.tsx");
@@ -162,7 +162,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -178,13 +178,13 @@ export default {
             } else {
               closure_0 = tmp5;
               closure_128_0 = undefined;
-              const setFlagResult = closure_0(1408).setFlag(UserGuildSettingsStore.accountNotificationSettings.flags, closure_0, tmp2);
+              const setFlagResult = closure_0(1409).setFlag(UserGuildSettingsStore.accountNotificationSettings.flags, closure_0, tmp2);
               closure_128_0 = setFlagResult;
               const HTTP = closure_0(1288).HTTP;
               const request = { url: constants.ACCOUNT_NOTIFICATION_SETTINGS, body: null, rejectWithError: null };
               const obj5 = { flags: setFlagResult };
               request.body = obj5;
-              const obj10 = closure_0(1408);
+              const obj10 = closure_0(1409);
               request.rejectWithError = closure_0(1288).rejectWithMigratedError();
               dependencyMap = 1;
               c3 = 1;
@@ -217,7 +217,7 @@ export default {
             return obj;
           } else {
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c3 = tmp;

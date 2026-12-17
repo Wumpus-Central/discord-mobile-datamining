@@ -1,11 +1,11 @@
-// === Module 10512: createUseCollectiblesShopStyles ===
+// === Module 10522: createUseCollectiblesShopStyles ===
 
-// Module 10512 (createUseCollectiblesShopStyles)
+// Module 10522 (createUseCollectiblesShopStyles)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import tinycolorDefault from "tinycolor" /* 8435 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8871 */;
+import tinycolorDefault from "tinycolor" /* 8445 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8881 */;
 import _slicedToArray from "module_32" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 require = fn;
 const size = fn(2);

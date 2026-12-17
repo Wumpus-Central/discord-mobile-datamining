@@ -1,9 +1,9 @@
-// === Module 21044: useIsMFAEnabled ===
+// === Module 21088: useIsMFAEnabled ===
 
-// Module 21044 (useIsMFAEnabled)
+// Module 21088 (useIsMFAEnabled)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9341 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const MFALevels = fn(1071).MFALevels;

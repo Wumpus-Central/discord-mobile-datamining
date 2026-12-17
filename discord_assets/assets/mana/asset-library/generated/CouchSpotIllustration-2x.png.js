@@ -1,6 +1,6 @@
-// === Module 14376: ? ===
+// === Module 14411: ? ===
 
-// Module 14376
+// Module 14411
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CouchSpotIllustration-2x.png.js");

@@ -1,28 +1,28 @@
-// === Module 10178: PremiumUpsellAlert ===
+// === Module 10188: PremiumUpsellAlert ===
 
-// Module 10178 (PremiumUpsellAlert)
+// Module 10188 (PremiumUpsellAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PremiumUtils from "PremiumUtils" /* 2181 */;
-import createStyles2 from "createStyles" /* 5310 */;
-import shared from "shared" /* 5317 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5699 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import useThemeDefault from "useTheme" /* 6120 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6124 */;
-import assetHelpers from "assetHelpers" /* 7027 */;
-import TableSwitchRow from "TableSwitchRow" /* 7782 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10063 */;
-import _modDef10077 from "module_10077" /* 10077 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10078 */;
-import _modDef10207 from "module_10207" /* 10207 */;
+import PremiumUtils from "PremiumUtils" /* 2182 */;
+import createStyles2 from "createStyles" /* 5315 */;
+import shared from "shared" /* 5322 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5714 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import useThemeDefault from "useTheme" /* 6135 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6139 */;
+import assetHelpers from "assetHelpers" /* 7042 */;
+import TableSwitchRow from "TableSwitchRow" /* 7797 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10073 */;
+import _modDef10087 from "module_10087" /* 10087 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10088 */;
+import _modDef10217 from "module_10217" /* 10217 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function UpsellImage(image) {
@@ -97,7 +97,7 @@ function GlobalEmojiUpsell(arg0) {
     }
   }
   const obj5 = { alertWidth, upsellItem: null };
-  const obj6 = { image: _modDef10077, title: null, description: null };
+  const obj6 = { image: _modDef10087, title: null, description: null };
   const intl4 = util.intl;
   obj6.title = intl4.string(util.t.UNtcBV);
   obj6.description = formatResult1;
@@ -275,7 +275,7 @@ class PremiumUpsellAlert {
     obj24.confirmColor = formatToPlainString(closure_2[35]).ButtonColors.GREEN;
     obj24.confirmText = getNitroText;
     obj24.renderConfirmIcon = function renderConfirmIcon() {
-      const obj = { source: _modDef10207, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
+      const obj = { source: _modDef10217, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
       if (constants2.GLOBAL_EMOJI !== initialUpsellKey) {
         if (constants2.ANIMATED_EMOJI !== initialUpsellKey) {
           if (constants2.CUSTOM_PROFILES !== initialUpsellKey) {
@@ -387,14 +387,14 @@ class PremiumUpsellAlert {
   }
 }
 const View = fn(17).View;
-const PremiumConstants = fn(1392);
+const PremiumConstants = fn(1393);
 ({ PremiumSubscriptionSKUs: closure_8, PremiumTypes: closure_9 } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, UpsellTypes: closure_11 } = Constants);
-const getIcons = fn(10179).getIcons;
+const getIcons = fn(10189).getIcons;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { carousel: { alignItems: "center" }, upsellContainer: { alignItems: "center" }, premiumUpsellContainer: { alignItems: "center", paddingHorizontal: 8 }, nitroWheel: { width: 32, height: 32, marginVertical: -8 }, upsellImage: { height: 80, width: 120 }, upsellTitle: { marginBottom: 8, textAlign: "center" }, premiumUpsellTitle: { marginVertical: nativeDefault.space.PX_8, textAlign: "center" }, upsellDescription: { textAlign: "center" }, premiumUpsellDescription: { textAlign: "center" }, pageIndicatorStyle: { marginTop: 16 }, largerUpsellImage: { height: 154, width: 226 }, customProfileUpsellImage: { width: 240, height: 194 }, loadingIndicator: { height: 170 }, customAppIconUpsellLightImage: null, customAppIconsUpsellImage: null };
 let obj3 = { marginVertical: nativeDefault.space.PX_8, textAlign: "center" };
 obj2.customAppIconUpsellLightImage = { borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderWidth: 2 };
@@ -424,7 +424,7 @@ UpsellItem.prototype["render"] = function render() {
   obj.children = items1;
   return gesture(View, obj);
 };
-UpsellItem.contextType = fn(5370).ThemeContext;
+UpsellItem.contextType = fn(5375).ThemeContext;
 UpsellItem.defaultProps = { isInitial: false };
 let c28 = 500;
 let c29 = 32;

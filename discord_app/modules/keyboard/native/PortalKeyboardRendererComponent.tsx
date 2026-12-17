@@ -1,10 +1,10 @@
-// === Module 19375: PortalKeyboardRendererComponent ===
+// === Module 19406: PortalKeyboardRendererComponent ===
 
-// Module 19375 (PortalKeyboardRendererComponent)
-import useBackPressHandler from "useBackPressHandler" /* 5825 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8535 */;
+// Module 19406 (PortalKeyboardRendererComponent)
+import useBackPressHandler from "useBackPressHandler" /* 5840 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8545 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -19,7 +19,7 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
   ({ state, cleanUp } = item);
   let channel;
   let memo;
-  const tmp3 = state === channelId(5370).TransitionStates.YEETED;
+  const tmp3 = state === channelId(5375).TransitionStates.YEETED;
   dependencyMap = tmp3;
   items = [chatInputRef, tmp3];
   const layoutEffect = channel.useLayoutEffect(() => {
@@ -52,15 +52,15 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
   }, items2);
   if (null != memo) {
     if (undefined !== memo1) {
-      if (tmp(1633).KeyboardTypes.APP_LAUNCHER === type) {
-        const obj2 = { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12373).AppLauncherEntrypoint.TEXT };
-        return jsx(chatInputRef(13156), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12373).AppLauncherEntrypoint.TEXT });
-      } else if (tmp(1633).KeyboardTypes.MEDIA === type) {
+      if (tmp(1634).KeyboardTypes.APP_LAUNCHER === type) {
+        const obj2 = { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12384).AppLauncherEntrypoint.TEXT };
+        return jsx(chatInputRef(13222), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12384).AppLauncherEntrypoint.TEXT });
+      } else if (tmp(1634).KeyboardTypes.MEDIA === type) {
         const obj3 = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19376), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
-      } else if (tmp(1633).KeyboardTypes.EXPRESSION === type) {
+        return jsx(chatInputRef(19407), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+      } else if (tmp(1634).KeyboardTypes.EXPRESSION === type) {
         let obj = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19382), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19413), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

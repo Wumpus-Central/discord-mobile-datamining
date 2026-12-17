@@ -1,9 +1,9 @@
-// === Module 18809: VoiceSubtitle ===
+// === Module 18849: VoiceSubtitle ===
 
-// Module 18809 (VoiceSubtitle)
+// Module 18849 (VoiceSubtitle)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

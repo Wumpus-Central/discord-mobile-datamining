@@ -1,14 +1,14 @@
-// === Module 12309: openGroupDMAddMembers ===
+// === Module 12320: openGroupDMAddMembers ===
 
-// Module 12309 (openGroupDMAddMembers)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import ToastUtils from "ToastUtils" /* 6021 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12310 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12311 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12315 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12316 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
+// Module 12320 (openGroupDMAddMembers)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import ToastUtils from "ToastUtils" /* 6036 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12321 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12322 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12326 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12327 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {

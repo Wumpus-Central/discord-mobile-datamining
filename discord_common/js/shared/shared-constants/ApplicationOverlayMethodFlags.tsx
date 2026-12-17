@@ -1,6 +1,6 @@
-// === Module 2157: ApplicationOverlayMethodFlags ===
+// === Module 2158: ApplicationOverlayMethodFlags ===
 
-// Module 2157 (ApplicationOverlayMethodFlags)
+// Module 2158 (ApplicationOverlayMethodFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationOverlayMethodFlags.tsx");

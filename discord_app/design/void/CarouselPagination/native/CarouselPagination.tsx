@@ -1,18 +1,18 @@
-// === Module 16243: CarouselPagination ===
+// === Module 16282: CarouselPagination ===
 
-// Module 16243 (CarouselPagination)
+// Module 16282 (CarouselPagination)
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import Easing_Easing from "Easing/Easing" /* 15573 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import Easing_Easing from "Easing/Easing" /* 15610 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { container: { position: "relative", top: -16, marginBottom: -16, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_32 }, dot: null };
 let size = { width: 8, height: 8, borderRadius: nativeDefault.radii.xs, marginHorizontal: 4, backgroundColor: nativeDefault.colors.ICON_STRONG };
 obj.dot = size;
@@ -41,8 +41,8 @@ let closure_8 = noop.memo(function Dot(active) {
   CarouselPaginationTsx1.__closure = items1;
   CarouselPaginationTsx1.__workletHash = 5504332160978;
   CarouselPaginationTsx1.__initData = tmp4;
-  const derivedValue = _mod1660.useDerivedValue(CarouselPaginationTsx1);
-  const items2 = [closure_7, _mod1660.interpolate, derivedValue, _mod1660.interpolateColor, tmp.dot.backgroundColor, nativeDefault.unsafe_rawColors.BRAND_500];
+  const derivedValue = _mod1661.useDerivedValue(CarouselPaginationTsx1);
+  const items2 = [closure_7, _mod1661.interpolate, derivedValue, _mod1661.interpolateColor, tmp.dot.backgroundColor, nativeDefault.unsafe_rawColors.BRAND_500];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -63,11 +63,11 @@ let closure_8 = noop.memo(function Dot(active) {
   CarouselPaginationTsx2.__closure = items3;
   CarouselPaginationTsx2.__workletHash = 9539116065290;
   CarouselPaginationTsx2.__initData = tmp10;
-  const animatedStyle = _mod1660.useAnimatedStyle(CarouselPaginationTsx2);
+  const animatedStyle = _mod1661.useAnimatedStyle(CarouselPaginationTsx2);
   const obj2 = { style: null };
   const items4 = [tmp.dot, animatedStyle];
   obj2.style = items4;
-  return jsx(_modDef1660.View, { style: null });
+  return jsx(_modDef1661.View, { style: null });
 });
 size = fn(2);
 const result = size.fileFinishedImporting("design/void/CarouselPagination/native/CarouselPagination.tsx");

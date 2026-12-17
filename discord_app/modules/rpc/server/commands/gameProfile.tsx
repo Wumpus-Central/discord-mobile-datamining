@@ -1,7 +1,7 @@
-// === Module 16523: gameProfile ===
+// === Module 16562: gameProfile ===
 
-// Module 16523 (gameProfile)
-import createSocketGateDefault from "createSocketGate" /* 16519 */;
+// Module 16562 (gameProfile)
+import createSocketGateDefault from "createSocketGate" /* 16558 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -9,9 +9,9 @@ const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let closure_5 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16502);
+const CONTEXT_MENU_ICON_NAMES = fn(16541);
 obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_GAME_PROFILE, {
-  scope: fn(5989).RPC_EMBEDDED_APP_SCOPE,
+  scope: fn(6004).RPC_EMBEDDED_APP_SCOPE,
   handler(arg0) {
     ({ socket: require, args } = arg0);
     ({ game_id: importDefault, application_id: dependencyMap } = args);
@@ -26,7 +26,7 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -53,33 +53,33 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
                     value: closure_1_5.runExclusive(require, asyncGeneratorStep(async () => {
                                   const gameId = tmp2;
                                   closure_0 = tmp5;
-                                  await v1(16524)({ gameId, applicationId });
+                                  await v1(16563)({ gameId, applicationId });
                                   closure_128_0 = value;
                                   if (null != closure_128_0) {
                                     if (!obj11.isGameDisabled(closure_128_0)) {
-                                      closure_128_1 = iframeId(16494).tryValidateEmbeddedAppFrame(closure_0);
+                                      closure_128_1 = iframeId(16533).tryValidateEmbeddedAppFrame(closure_0);
                                       let appContextForIframeId = null;
                                       if (null != closure_128_1) {
                                         appContextForIframeId = null;
                                         if (obj2.isEmbeddedAppFrameVisible(closure_128_1.frame)) {
-                                          appContextForIframeId = iframeId(16525).getAppContextForIframeId(closure_129_0);
-                                          iframeId(16525);
+                                          appContextForIframeId = iframeId(16564).getAppContextForIframeId(closure_129_0);
+                                          iframeId(16564);
                                         }
-                                        obj2 = iframeId(16520);
+                                        obj2 = iframeId(16559);
                                       }
                                       closure_128_2 = appContextForIframeId;
                                       if (null != closure_128_2) {
                                         const obj10 = { gameId: closure_128_0.id, gameProfileModalChecks: null, source: null, appContext: null };
                                         obj10.gameProfileModalChecks = { shouldOpenGameProfile: true, gameId: closure_128_0.id };
-                                        obj10.source = iframeId(9492).GameProfileSources.Frame;
+                                        obj10.source = iframeId(9502).GameProfileSources.Frame;
                                         obj10.appContext = closure_128_2;
-                                        v1(9487).openGameProfileModal(obj10);
-                                        v1(9487);
+                                        v1(9497).openGameProfileModal(obj10);
+                                        v1(9497);
                                       }
                                       c3 = 3;
-                                      iframeId(16494);
+                                      iframeId(16533);
                                     }
-                                    obj11 = iframeId(9484);
+                                    obj11 = iframeId(9494);
                                   }
                                   return { opened: false };
                                 }), { opened: false }),

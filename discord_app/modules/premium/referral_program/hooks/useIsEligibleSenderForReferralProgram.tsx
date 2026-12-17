@@ -1,9 +1,9 @@
-// === Module 8699: useIsEligibleSenderForReferralProgram ===
+// === Module 8709: useIsEligibleSenderForReferralProgram ===
 
-// Module 8699 (useIsEligibleSenderForReferralProgram)
+// Module 8709 (useIsEligibleSenderForReferralProgram)
 import initialize from "initialize" /* 504 */;
-import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8700 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6129 */;
+import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8710 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6144 */;
 
 require = fn;
 const size = fn(2);

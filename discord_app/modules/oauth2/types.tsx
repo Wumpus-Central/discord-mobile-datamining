@@ -1,6 +1,6 @@
-// === Module 7981: types ===
+// === Module 7997: types ===
 
-// Module 7981 (types)
+// Module 7997 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/oauth2/types.tsx");

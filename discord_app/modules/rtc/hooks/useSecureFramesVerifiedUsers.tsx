@@ -1,8 +1,8 @@
-// === Module 18230: useSecureFramesVerifiedUsers ===
+// === Module 18269: useSecureFramesVerifiedUsers ===
 
-// Module 18230 (useSecureFramesVerifiedUsers)
+// Module 18269 (useSecureFramesVerifiedUsers)
 import initialize from "initialize" /* 504 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9412 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9422 */;
 
 require = fn;
 const size = fn(2);

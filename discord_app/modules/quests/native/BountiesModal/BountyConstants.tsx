@@ -1,6 +1,6 @@
-// === Module 17245: BountyConstants ===
+// === Module 17281: BountyConstants ===
 
-// Module 17245 (BountyConstants)
+// Module 17281 (BountyConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountyConstants.tsx");

@@ -1,8 +1,8 @@
-// === Module 16197: SentryTelemetry ===
+// === Module 16236: SentryTelemetry ===
 
-// Module 16197 (SentryTelemetry)
-import TelemetryRingNative2 from "TelemetryRingNative" /* 2133 */;
-import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2132 */;
+// Module 16236 (SentryTelemetry)
+import TelemetryRingNative2 from "TelemetryRingNative" /* 2134 */;
+import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2133 */;
 
 const TelemetryRingNative = TelemetryRingNative2;
 
@@ -21,7 +21,7 @@ const prototype = SentryTelemetryImpl.prototype;
 prototype["snapshotForBreadcrumbs"] = function snapshotForBreadcrumbs() {
   return this.snapshot(-1, closure_3);
 };
-let items = [fn(2133).TelemetryChannel.SENTRY];
+let items = [fn(2134).TelemetryChannel.SENTRY];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/channels/SentryTelemetry.tsx");
 

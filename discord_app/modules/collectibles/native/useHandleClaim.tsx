@@ -1,6 +1,6 @@
-// === Module 14968: useHandleClaim ===
+// === Module 15009: useHandleClaim ===
 
-// Module 14968 (useHandleClaim)
+// Module 15009 (useHandleClaim)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

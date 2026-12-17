@@ -1,7 +1,7 @@
-// === Module 15994: ClipsOnProfileSetterExperiment ===
+// === Module 16033: ClipsOnProfileSetterExperiment ===
 
-// Module 15994 (ClipsOnProfileSetterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16033 (ClipsOnProfileSetterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-07-clips-on-profile-setter", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

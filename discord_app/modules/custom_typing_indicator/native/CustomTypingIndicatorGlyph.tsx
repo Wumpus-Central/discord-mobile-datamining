@@ -1,13 +1,13 @@
-// === Module 13136: CustomTypingIndicatorGlyph ===
+// === Module 13201: CustomTypingIndicatorGlyph ===
 
-// Module 13136 (CustomTypingIndicatorGlyph)
-import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 13137 */;
+// Module 13201 (CustomTypingIndicatorGlyph)
+import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 13202 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createStyles({ emojiRow: { flexDirection: "row", alignItems: "center" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/native/CustomTypingIndicatorGlyph.tsx");
@@ -17,10 +17,10 @@ export default function CustomTypingIndicatorGlyph(config) {
   const size = config.size;
   let emojisKey;
   const tmp = closure_5();
-  dependencyMap = config(1412).getEffectiveCustomTypingIndicatorAnimation(config);
-  const obj = config(1412);
+  dependencyMap = config(1413).getEffectiveCustomTypingIndicatorAnimation(config);
+  const obj = config(1413);
   if (obj2.hasCustomTypingIndicatorEmojis(config.emojis)) {
-    emojisKey = tmp2(1412).getCustomTypingIndicatorEmojisKey(config.emojis);
+    emojisKey = tmp2(1413).getCustomTypingIndicatorEmojisKey(config.emojis);
     items = [tmp.emojiRow, ];
     if (null == size) {
       let PX_4 = size(575).space.PX_4;
@@ -37,5 +37,5 @@ export default function CustomTypingIndicatorGlyph(config) {
   } else {
     return jsx(tmp2(1189).Ellipsis, {});
   }
-  obj2 = config(1412);
+  obj2 = config(1413);
 };

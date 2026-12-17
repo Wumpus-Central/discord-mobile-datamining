@@ -1,6 +1,6 @@
-// === Module 5661: constants/DeviceState ===
+// === Module 5667: constants/DeviceState ===
 
-// Module 5661 (constants/DeviceState)
+// Module 5667 (constants/DeviceState)
 import size from "module_2" /* 2 */;
 
 const obj = { NOMINAL: "NOMINAL", FAIR: "FAIR", SERIOUS: "SERIOUS", CRITICAL: "CRITICAL", UNKNOWN: "UNKNOWN" };

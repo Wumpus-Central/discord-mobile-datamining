@@ -1,6 +1,6 @@
-// === Module 9640: useRedeemVirtualCurrency ===
+// === Module 9650: useRedeemVirtualCurrency ===
 
-// Module 9640 (useRedeemVirtualCurrency)
+// Module 9650 (useRedeemVirtualCurrency)
 import util from "util" /* 1114 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -65,7 +65,7 @@ export function useRedeemVirtualCurrency(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

@@ -1,6 +1,6 @@
-// === Module 6424: ? ===
+// === Module 6439: ? ===
 
-// Module 6424
+// Module 6439
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/cowpoke_denim.png.js");

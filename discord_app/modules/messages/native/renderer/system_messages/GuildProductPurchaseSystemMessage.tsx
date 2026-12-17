@@ -1,16 +1,16 @@
-// === Module 8624: GuildProductPurchaseSystemMessage ===
+// === Module 8634: GuildProductPurchaseSystemMessage ===
 
-// Module 8624 (GuildProductPurchaseSystemMessage)
+// Module 8634 (GuildProductPurchaseSystemMessage)
 import util from "util" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import useMessageAuthor from "useMessageAuthor" /* 6616 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8578 */;
-import MessageRecord from "MessageRecord" /* 5253 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1420 */;
+import useMessageAuthor from "useMessageAuthor" /* 6631 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8561 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8588 */;
+import MessageRecord from "MessageRecord" /* 5258 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;

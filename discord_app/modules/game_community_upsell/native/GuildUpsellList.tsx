@@ -1,18 +1,18 @@
-// === Module 18688: GuildUpsellList ===
+// === Module 18728: GuildUpsellList ===
 
-// Module 18688 (GuildUpsellList)
+// Module 18728 (GuildUpsellList)
 import nativeDefault from "native" /* 575 */;
-import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 18689 */;
+import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 18729 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17916 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17952 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const viewabilityConfig = { itemVisiblePercentThreshold: 50, minimumViewTime: 500 };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { hidden: { opacity: 0 }, gridItem: { flex: 1 }, leftColumn: { paddingRight: nativeDefault.space.PX_8 }, rightColumn: null };
 let obj3 = { paddingRight: nativeDefault.space.PX_8 };
 obj2.rightColumn = { paddingLeft: nativeDefault.space.PX_8 };
@@ -139,7 +139,7 @@ export function GuildUpsellList(numColumns) {
         }
       });
     }
-    await "IconComponent";
+    await "JSON";
     closure_128_7(false);
   }), items1);
   const effect = first.useEffect(() => {

@@ -1,8 +1,8 @@
-// === Module 16239: NitroWheel ===
+// === Module 16278: NitroWheel ===
 
-// Module 16239 (NitroWheel)
-import FastImageDefault from "FastImage" /* 6027 */;
-import _modDef10207 from "module_10207" /* 10207 */;
+// Module 16278 (NitroWheel)
+import FastImageDefault from "FastImage" /* 6042 */;
+import _modDef10217 from "module_10217" /* 10217 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
@@ -10,6 +10,6 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/void/NitroWheel/native/NitroWheel.tsx");
 
 export default function NitroWheel(style) {
-  const obj = { source: _modDef10207, style: style.style, resizeMode: "contain" };
-  return jsx(FastImageDefault, { source: _modDef10207, style: style.style, resizeMode: "contain" });
+  const obj = { source: _modDef10217, style: style.style, resizeMode: "contain" };
+  return jsx(FastImageDefault, { source: _modDef10217, style: style.style, resizeMode: "contain" });
 };

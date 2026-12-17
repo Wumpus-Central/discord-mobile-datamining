@@ -1,11 +1,11 @@
-// === Module 14926: useIsPremiumSubscriber ===
+// === Module 14966: useIsPremiumSubscriber ===
 
-// Module 14926 (useIsPremiumSubscriber)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import UserStore from "UserStore" /* 1390 */;
+// Module 14966 (useIsPremiumSubscriber)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const PremiumTypes = fn(1392).PremiumTypes;
+const PremiumTypes = fn(1393).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/useIsPremiumSubscriber.tsx");
 

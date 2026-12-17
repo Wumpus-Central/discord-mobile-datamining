@@ -1,8 +1,8 @@
-// === Module 20495: PastVcActivityMessagesExperiment ===
+// === Module 20524: PastVcActivityMessagesExperiment ===
 
-// Module 20495 (PastVcActivityMessagesExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5730 */;
-import createExperiment from "module_5727" /* 5727 */;
+// Module 20524 (PastVcActivityMessagesExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5745 */;
+import createExperiment from "module_5742" /* 5742 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2026-02_past_vc_activity_messages", label: "Past VC Activity Messages", commonTriggerPoint: ExperimentConstants.CommonTriggerPoints.VOICE_CALL, defaultConfig: { enabled: false }, treatments: null };

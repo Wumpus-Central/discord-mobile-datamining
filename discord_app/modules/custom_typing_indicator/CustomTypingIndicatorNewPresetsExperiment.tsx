@@ -1,7 +1,7 @@
-// === Module 17640: CustomTypingIndicatorNewPresetsExperiment ===
+// === Module 17676: CustomTypingIndicatorNewPresetsExperiment ===
 
-// Module 17640 (CustomTypingIndicatorNewPresetsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17676 (CustomTypingIndicatorNewPresetsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-11-cti-new-presets", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

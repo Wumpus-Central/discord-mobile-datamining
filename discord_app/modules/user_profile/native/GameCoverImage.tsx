@@ -1,21 +1,21 @@
-// === Module 15106: GameCoverImage ===
+// === Module 15147: GameCoverImage ===
 
-// Module 15106 (GameCoverImage)
+// Module 15147 (GameCoverImage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import GameCoverArt from "GameCoverArt" /* 9527 */;
+import GameCoverArt from "GameCoverArt" /* 9537 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { cover: null, coverArt: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
-obj.cover = { aspectRatio: fn(15078).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15078).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+obj.cover = { aspectRatio: fn(15119).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15119).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj.coverArt = { width: "100%", height: "100%" };
 let closure_4 = createStyles.createStyles(obj);
-const obj3 = { aspectRatio: fn(15078).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15078).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+const obj3 = { aspectRatio: fn(15119).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15119).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/GameCoverImage.tsx");
 

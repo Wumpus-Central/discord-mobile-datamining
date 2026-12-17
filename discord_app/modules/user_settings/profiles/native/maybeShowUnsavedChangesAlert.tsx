@@ -1,12 +1,12 @@
-// === Module 14920: maybeShowUnsavedChangesAlert ===
+// === Module 14959: maybeShowUnsavedChangesAlert ===
 
-// Module 14920 (maybeShowUnsavedChangesAlert)
+// Module 14959 (maybeShowUnsavedChangesAlert)
 import util from "util" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import useAlertStore2 from "useAlertStore" /* 5753 */;
-import AlertModal from "AlertModal" /* 5757 */;
-import ChatInputUtils from "ChatInputUtils" /* 5896 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import useAlertStore2 from "useAlertStore" /* 5768 */;
+import AlertModal from "AlertModal" /* 5772 */;
+import ChatInputUtils from "ChatInputUtils" /* 5912 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -26,7 +26,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
           c3 = 0;
           closure_129_3(false);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {

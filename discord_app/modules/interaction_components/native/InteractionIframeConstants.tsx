@@ -1,6 +1,6 @@
-// === Module 20568: InteractionIframeConstants ===
+// === Module 20597: InteractionIframeConstants ===
 
-// Module 20568 (InteractionIframeConstants)
+// Module 20597 (InteractionIframeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/native/InteractionIframeConstants.tsx");

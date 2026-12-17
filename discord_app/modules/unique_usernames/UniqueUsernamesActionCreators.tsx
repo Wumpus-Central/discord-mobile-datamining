@@ -1,6 +1,6 @@
-// === Module 16866: UniqueUsernamesActionCreators ===
+// === Module 16902: UniqueUsernamesActionCreators ===
 
-// Module 16866 (UniqueUsernamesActionCreators)
+// Module 16902 (UniqueUsernamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -74,7 +74,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

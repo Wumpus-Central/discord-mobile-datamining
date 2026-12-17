@@ -1,18 +1,18 @@
-// === Module 13106: createChannelStream ===
+// === Module 13171: createChannelStream ===
 
-// Module 13106 (createChannelStream)
+// Module 13171 (createChannelStream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 8546 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 12147 */;
-import tryInjectMessage from "tryInjectMessage" /* 13107 */;
-import PushFeedbackStore from "PushFeedbackStore" /* 11924 */;
-import EditMessageStore from "EditMessageStore" /* 11926 */;
-import UploadStore from "UploadStore" /* 8518 */;
+import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 8556 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 12158 */;
+import tryInjectMessage from "tryInjectMessage" /* 13172 */;
+import PushFeedbackStore from "PushFeedbackStore" /* 11934 */;
+import EditMessageStore from "EditMessageStore" /* 11936 */;
+import UploadStore from "UploadStore" /* 8528 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const RowGeneratorConstants = fn(8492);
+const RowGeneratorConstants = fn(8502);
 ({ Changeset: closure_6, LoadingType: metroImportDefault, RowType: closure_8, SeparatorType: closure_9 } = RowGeneratorConstants);
 const MessageFlags = fn(1071).MessageFlags;
 const size = fn(2);

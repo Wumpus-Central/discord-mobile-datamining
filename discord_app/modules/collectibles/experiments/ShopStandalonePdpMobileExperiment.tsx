@@ -1,7 +1,7 @@
-// === Module 8806: ShopStandalonePdpMobileExperiment ===
+// === Module 8816: ShopStandalonePdpMobileExperiment ===
 
-// Module 8806 (ShopStandalonePdpMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8816 (ShopStandalonePdpMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-08-shop-standalone-pdp-mobile", kind: "user", defaultConfig: { standalonePdpEnabled: false }, variations: { 0: { standalonePdpEnabled: false }, 1: { standalonePdpEnabled: true } } });

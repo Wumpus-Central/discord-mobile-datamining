@@ -1,17 +1,17 @@
-// === Module 16526: guilds ===
+// === Module 16565: guilds ===
 
-// Module 16526 (guilds)
-import GuildRecord from "GuildRecord" /* 5180 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5947 */;
-import Constants2 from "Constants" /* 5989 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import botScopedAccess from "botScopedAccess" /* 7864 */;
-import RPCHelpers from "RPCHelpers" /* 14449 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import GuildStore from "GuildStore" /* 5174 */;
+// Module 16565 (guilds)
+import GuildRecord from "GuildRecord" /* 5185 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5963 */;
+import Constants2 from "Constants" /* 6004 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import botScopedAccess from "botScopedAccess" /* 7879 */;
+import RPCHelpers from "RPCHelpers" /* 14484 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16541 */;
 import size from "module_2" /* 2 */;
 
 const getGuildIconURL = GuildRecord.getGuildIconURL;

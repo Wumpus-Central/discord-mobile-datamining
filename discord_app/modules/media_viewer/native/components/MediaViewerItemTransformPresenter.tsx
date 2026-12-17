@@ -1,8 +1,8 @@
-// === Module 14906: MediaViewerItemTransformPresenter ===
+// === Module 14945: MediaViewerItemTransformPresenter ===
 
-// Module 14906 (MediaViewerItemTransformPresenter)
-import _modDef1660 from "module_1660" /* 1660 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14901 */;
+// Module 14945 (MediaViewerItemTransformPresenter)
+import _modDef1661 from "module_1661" /* 1661 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14940 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -132,7 +132,7 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   }
   const obj3 = require("useStateFromSharedValue");
   const obj4 = noop;
-  let items2 = [c9, entranceAnimationDriver, require("module_1660").interpolate, require("module_1660").Extrapolation, width2, width, height2, height, diff, diff1, num3, c8];
+  let items2 = [c9, entranceAnimationDriver, require("module_1661").interpolate, require("module_1661").Extrapolation, width2, width, height2, height, diff, diff1, num3, c8];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -187,10 +187,10 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   MediaViewerItemTransformPresenterTsx2.__closure = items3;
   MediaViewerItemTransformPresenterTsx2.__workletHash = 7865873276369;
   MediaViewerItemTransformPresenterTsx2.__initData = tmp23;
-  const animatedStyle = require("module_1660").useAnimatedStyle(MediaViewerItemTransformPresenterTsx2);
+  const animatedStyle = require("module_1661").useAnimatedStyle(MediaViewerItemTransformPresenterTsx2);
   const tmp22 = c8;
-  const tmpResult = require("module_1660");
-  let items4 = [c10, entranceAnimationDriver, tmp22, require("module_1660").interpolate, width2, width, require("module_1660").Extrapolation, height2, height];
+  const tmpResult = require("module_1661");
+  let items4 = [c10, entranceAnimationDriver, tmp22, require("module_1661").interpolate, width2, width, require("module_1661").Extrapolation, height2, height];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -226,7 +226,7 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   MediaViewerItemTransformPresenterTsx3.__workletHash = 10330717925602;
   MediaViewerItemTransformPresenterTsx3.__initData = tmp36;
   const items6 = [windowWidth, windowHeight, width, height];
-  const animatedStyle1 = require("module_1660").useAnimatedStyle(MediaViewerItemTransformPresenterTsx3);
+  const animatedStyle1 = require("module_1661").useAnimatedStyle(MediaViewerItemTransformPresenterTsx3);
   const memo = obj4.useMemo(() => {
     obj = { container: null, child: null };
     const size = { width, height, alignItems: "center", justifyContent: "center" };
@@ -243,8 +243,8 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   const obj11 = { style: null, children: items1 };
   const items8 = [StyleSheet.absoluteFill, animatedStyle1];
   obj11.style = items8;
-  obj10.children = jsx(_modDef1660.View, { style: null, children: items1 });
-  obj9.children = jsx(_modDef1660.View, { style: null, children: null });
+  obj10.children = jsx(_modDef1661.View, { style: null, children: items1 });
+  obj9.children = jsx(_modDef1661.View, { style: null, children: null });
   obj8.children = <c4 style={memo.child}>{null}</c4>;
   return <c4 style={memo.container}>{null}</c4>;
 };

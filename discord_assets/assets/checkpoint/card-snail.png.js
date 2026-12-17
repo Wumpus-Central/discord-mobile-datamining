@@ -1,6 +1,6 @@
-// === Module 6260: ? ===
+// === Module 6275: ? ===
 
-// Module 6260
+// Module 6275
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-snail.png.js");

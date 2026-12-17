@@ -1,8 +1,8 @@
-// === Module 14135: useNextTenureBadge ===
+// === Module 14171: useNextTenureBadge ===
 
-// Module 14135 (useNextTenureBadge)
-import useTenureBadging from "useTenureBadging" /* 14132 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+// Module 14171 (useNextTenureBadge)
+import useTenureBadging from "useTenureBadging" /* 14168 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 ({ TIERED_TENURE_BADGE_ORDER: c2, TENURE_BADGES: c3 } = PremiumConstants);

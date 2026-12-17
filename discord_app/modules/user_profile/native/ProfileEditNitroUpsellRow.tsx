@@ -1,15 +1,15 @@
-// === Module 16668: ProfileEditNitroUpsellRow ===
+// === Module 16704: ProfileEditNitroUpsellRow ===
 
-// Module 16668 (ProfileEditNitroUpsellRow)
+// Module 16704 (ProfileEditNitroUpsellRow)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10110 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10113 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10120 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10123 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsPages: hasOwnProperty, AnalyticsSections: closure_6, UpsellTypes: metroImportDefault } = Constants);
-const PremiumUpsellTypes = fn(1392).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/ProfileEditNitroUpsellRow.tsx");

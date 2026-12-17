@@ -1,9 +1,9 @@
-// === Module 14714: CloudIcon ===
+// === Module 14753: CloudIcon ===
 
-// Module 14714 (CloudIcon)
+// Module 14753 (CloudIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod14715 from "module_14715" /* 14715 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod14754 from "module_14754" /* 14754 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CloudIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14715, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14754, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

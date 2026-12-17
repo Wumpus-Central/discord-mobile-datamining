@@ -1,18 +1,18 @@
-// === Module 8643: MarkupParsers ===
+// === Module 8653: MarkupParsers ===
 
-// Module 8643 (MarkupParsers)
+// Module 8653 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6921 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8644 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8648 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8653 */;
-import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8654 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8668 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8672 */;
-import priv from "priv" /* 1458 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6809 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6936 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8654 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8658 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8663 */;
+import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8664 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8678 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8682 */;
+import priv from "priv" /* 1459 */;
 import size from "module_2" /* 2 */;
 
 function parseMessageContentToAST(message, arg1, result) {

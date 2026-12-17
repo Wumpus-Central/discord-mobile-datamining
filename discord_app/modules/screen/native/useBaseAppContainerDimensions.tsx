@@ -1,8 +1,8 @@
-// === Module 5486: useBaseAppContainerDimensions ===
+// === Module 5492: useBaseAppContainerDimensions ===
 
-// Module 5486 (useBaseAppContainerDimensions)
-import useWindowDimensions from "useWindowDimensions" /* 1501 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1635 */;
+// Module 5492 (useBaseAppContainerDimensions)
+import useWindowDimensions from "useWindowDimensions" /* 1502 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1636 */;
 import noop from "module_19" /* 19 */;
 
 const useWindowDimensionsDefault = useWindowDimensions;

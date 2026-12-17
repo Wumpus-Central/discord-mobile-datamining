@@ -1,19 +1,19 @@
-// === Module 17326: QuestHooks ===
+// === Module 17362: QuestHooks ===
 
-// Module 17326 (QuestHooks)
-import QuestTypes from "QuestTypes" /* 6179 */;
-import AdCreativeType from "AdCreativeType" /* 6183 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9828 */;
-import AssetUtils from "AssetUtils" /* 9930 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17358 */;
+// Module 17362 (QuestHooks)
+import QuestTypes from "QuestTypes" /* 6194 */;
+import AdCreativeType from "AdCreativeType" /* 6198 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7753 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9838 */;
+import AssetUtils from "AssetUtils" /* 9940 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17394 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5741 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import BountyStore from "BountyStore" /* 9816 */;
-import QuestStore from "QuestStore" /* 9781 */;
-import PlayableStore from "PlayableStore" /* 17327 */;
+import ActionSheetStore from "ActionSheetStore" /* 5756 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import BountyStore from "BountyStore" /* 9826 */;
+import QuestStore from "QuestStore" /* 9791 */;
+import PlayableStore from "PlayableStore" /* 17363 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ require = fn;
 function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   _require = mobileQuestDock;
   const questDockQuest = require("AdCreativeUtils").getQuestDockQuest(mobileQuestDock);
-  const tmp4 = questDockAdCreativeId(7396)();
+  const tmp4 = questDockAdCreativeId(7411)();
   const obj = require("AdCreativeUtils");
   items = [QuestStore];
   let userStatus1;
@@ -31,8 +31,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    isDismissedResult = tmp(9825).isDismissed(questDockQuest.userStatus, tmp(6179).QuestContent.QUEST_BAR_MOBILE);
-    const tmpResult = tmp(9825);
+    isDismissedResult = tmp(9835).isDismissed(questDockQuest.userStatus, tmp(6194).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9835);
   }
   let claimedAt;
   if (questDockQuest != null) {
@@ -80,7 +80,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }, items6);
   if (require("AdCreativeType").AdCreativeType.NO_FILL === type) {
     return false;
-  } else if (tmp(6183).AdCreativeType.BOUNTY === type) {
+  } else if (tmp(6198).AdCreativeType.BOUNTY === type) {
     if (isEligibleForQuests) {
       isEligibleForQuests = !stateFromStores1;
     }
@@ -91,7 +91,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       isEligibleForQuests = !tmp4;
     }
     return isEligibleForQuests;
-  } else if (tmp(6183).AdCreativeType.PLAYABLE === type) {
+  } else if (tmp(6198).AdCreativeType.PLAYABLE === type) {
     let tmp19 = isEligibleForQuests;
     if (isEligibleForQuests) {
       tmp19 = !stateFromStores1;
@@ -103,7 +103,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       tmp19 = !tmp4;
     }
     return tmp19;
-  } else if (tmp(6183).AdCreativeType.QUEST === type) {
+  } else if (tmp(6198).AdCreativeType.QUEST === type) {
     if (stateFromStores) {
       if (!tmp10) {
         let tmp17 = null != questDockQuest && !tmp4;
@@ -115,9 +115,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   const tmpResult12 = require("initialize");
 }
-const QuestConstants = fn(6176);
+const QuestConstants = fn(6191);
 ({ QUEST_REWARD_CODE_CLAIM_BOTTOM_SHEET_KEY: closure_10, QuestVariants: closure_11 } = QuestConstants);
-const CAPTCHA_MODAL_KEY = fn(6073).CAPTCHA_MODAL_KEY;
+const CAPTCHA_MODAL_KEY = fn(6088).CAPTCHA_MODAL_KEY;
 const ThemeTypes = fn(1082).ThemeTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestHooks.native.tsx");
@@ -279,7 +279,7 @@ export function useMobileActivityQuest(quest) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -314,7 +314,7 @@ export function useMobileActivityQuest(quest) {
             return obj;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp12) {
           c0 = tmp;
           throw tmp12;

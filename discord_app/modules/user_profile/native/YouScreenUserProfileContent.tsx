@@ -1,41 +1,41 @@
-// === Module 19910: YouScreenUserProfileContent ===
+// === Module 19941: YouScreenUserProfileContent ===
 
-// Module 19910 (YouScreenUserProfileContent)
+// Module 19941 (YouScreenUserProfileContent)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8961 */;
-import UserProfileAvatarDefault from "UserProfileAvatar" /* 8976 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9799 */;
-import Tracking from "Tracking" /* 9810 */;
-import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 14915 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14924 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14934 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 15898 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 15957 */;
-import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 15968 */;
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15969 */;
-import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 15971 */;
-import BadgeDirectoryNuxCoachmarkDefault from "BadgeDirectoryNuxCoachmark" /* 15972 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15988 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16022 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16038 */;
-import UserProfileConnections from "UserProfileConnections" /* 16042 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16047 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16053 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16063 */;
-import BalanceWidgetMenu from "BalanceWidgetMenu" /* 18003 */;
-import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18863 */;
-import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19918 */;
-import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19919 */;
-import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19920 */;
-import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19921 */;
-import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19924 */;
-import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19926 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8971 */;
+import UserProfileAvatarDefault from "UserProfileAvatar" /* 8986 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9809 */;
+import Tracking from "Tracking" /* 9820 */;
+import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 14954 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14963 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14975 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 15936 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 15996 */;
+import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 16007 */;
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 16008 */;
+import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 16010 */;
+import BadgeDirectoryNuxCoachmarkDefault from "BadgeDirectoryNuxCoachmark" /* 16011 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16027 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16061 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16078 */;
+import UserProfileConnections from "UserProfileConnections" /* 16082 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16087 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16093 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16102 */;
+import BalanceWidgetMenu from "BalanceWidgetMenu" /* 18039 */;
+import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18904 */;
+import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19949 */;
+import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19950 */;
+import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19951 */;
+import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19952 */;
+import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19955 */;
+import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19957 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7887 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
 
 const UserProfileWishlistGridDefault = UserProfileWishlistGrid;
 const BalanceWidgetMenuDefault = BalanceWidgetMenu;
@@ -227,11 +227,11 @@ function YouScreenPrimaryInfoSection(arg0) {
   return colors(View, obj3);
 }
 const View = fn(17).View;
-const useIsContentShown = fn(5154).useIsContentShown;
-const UserProfileSections = fn(8866).UserProfileSections;
-let UserProfileThemeTypes = fn(7789).UserProfileThemeTypes;
-const ContentDismissActionType = fn(5159).ContentDismissActionType;
-let closure_12 = fn(16793).UserProfileEditAutoFocusElement;
+const useIsContentShown = fn(5159).useIsContentShown;
+const UserProfileSections = fn(8876).UserProfileSections;
+let UserProfileThemeTypes = fn(7804).UserProfileThemeTypes;
+const ContentDismissActionType = fn(5164).ContentDismissActionType;
+let closure_12 = fn(16829).UserProfileEditAutoFocusElement;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 const size = fn(2);

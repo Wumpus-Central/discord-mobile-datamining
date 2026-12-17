@@ -1,14 +1,14 @@
-// === Module 19374: PortalKeyboardRenderer ===
+// === Module 19405: PortalKeyboardRenderer ===
 
-// Module 19374 (PortalKeyboardRenderer)
+// Module 19405 (PortalKeyboardRenderer)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import KeyboardTypes from "KeyboardTypes" /* 1633 */;
-import native from "native" /* 5370 */;
-import useKeyboardType from "useKeyboardType" /* 5898 */;
-import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5899 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19375 */;
+import KeyboardTypes from "KeyboardTypes" /* 1634 */;
+import native from "native" /* 5375 */;
+import useKeyboardType from "useKeyboardType" /* 5914 */;
+import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5915 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19406 */;
 import noop from "module_19" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1503 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1504 */;
 
 require = fn;
 function transitionGroupGetItemKey(id) {
@@ -48,18 +48,18 @@ export function PortalKeyboardRenderer(portal) {
   const layoutEffect = noop.useLayoutEffect(() => PortalKeyboardUIStore3.registerPortalKeyboardRenderer(id), items);
   const layoutEffect1 = noop.useLayoutEffect(() => {
     closure_0 = closure_4(function onKeyboardStoreChange() {
-      const PortalKeyboardUIStore = closure_0(5899).PortalKeyboardUIStore;
+      const PortalKeyboardUIStore = closure_0(5915).PortalKeyboardUIStore;
       field = PortalKeyboardUIStore.getField("keyboard");
-      closure_0(5898);
+      closure_0(5914);
       if (tmp6) {
-        const result = closure_0(5899).closePortalKeyboardIfUnhandled();
-        const tmpResult = closure_0(5899);
+        const result = closure_0(5915).closePortalKeyboardIfUnhandled();
+        const tmpResult = closure_0(5915);
       }
       tmp6 = null != field && tmp5 !== field.type;
     });
     return () => {
       closure_0();
-      const result = id(5899).closePortalKeyboardIfUnhandled();
+      const result = id(5915).closePortalKeyboardIfUnhandled();
     };
   }, []);
   const layoutEffect2 = noop.useLayoutEffect(() => {
@@ -99,9 +99,9 @@ export function PortalKeyboardRenderer(portal) {
     obj = rootNavigationRef(dependencyMap[6]);
     tmp = rootNavigationRef;
   }, []);
-  let PortalKeyboardUIStore = id(5899).PortalKeyboardUIStore;
+  let PortalKeyboardUIStore = id(5915).PortalKeyboardUIStore;
   let field = PortalKeyboardUIStore.useField("keyboard");
-  const PortalKeyboardUIStore2 = id(5899).PortalKeyboardUIStore;
+  const PortalKeyboardUIStore2 = id(5915).PortalKeyboardUIStore;
   const field1 = PortalKeyboardUIStore2.useField("renderers");
   let tmp8 = 0 === field1.length;
   if (!tmp8) {
@@ -119,13 +119,13 @@ export function PortalKeyboardRenderer(portal) {
     }
     tmp3 = closure_6;
   }, items1);
-  const tmp11 = jsx(id(5370).TransitionGroup, { items: memo, getItemKey: transitionGroupGetItemKey, renderItem: transitionGroupRenderItem });
+  const tmp11 = jsx(id(5375).TransitionGroup, { items: memo, getItemKey: transitionGroupGetItemKey, renderItem: transitionGroupRenderItem });
   if (flag) {
     const obj3 = { children: tmp11 };
-    let tmp10Result = jsx(tmp5(5902).PortalKeyboard, { children: tmp11 });
+    let tmp10Result = jsx(tmp5(5918).PortalKeyboard, { children: tmp11 });
   } else {
     const obj4 = { value: true, children: tmp11 };
-    tmp10Result = jsx(tmp5(11229).PortalKeyboardInModalContext.Provider, { value: true, children: tmp11 });
+    tmp10Result = jsx(tmp5(11239).PortalKeyboardInModalContext.Provider, { value: true, children: tmp11 });
   }
   return tmp10Result;
 }

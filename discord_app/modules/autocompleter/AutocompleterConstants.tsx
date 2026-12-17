@@ -1,6 +1,6 @@
-// === Module 6700: autocompleter/AutocompleterConstants ===
+// === Module 6715: autocompleter/AutocompleterConstants ===
 
-// Module 6700 (autocompleter/AutocompleterConstants)
+// Module 6715 (autocompleter/AutocompleterConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/autocompleter/AutocompleterConstants.tsx");

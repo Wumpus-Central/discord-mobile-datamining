@@ -1,14 +1,14 @@
-// === Module 12129: AppFrameContainer ===
+// === Module 12140: AppFrameContainer ===
 
-// Module 12129 (AppFrameContainer)
+// Module 12140 (AppFrameContainer)
 import nativeDefault from "native" /* 575 */;
-import useAppFrameDefault from "useAppFrame" /* 12130 */;
+import useAppFrameDefault from "useAppFrame" /* 12141 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createStyles((arg0, arg1, arg2) => {
   const container = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingLeft: null, paddingRight: null };
   let num = 0;

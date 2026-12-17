@@ -1,12 +1,12 @@
-// === Module 9662: StorefrontProductActionCreators ===
+// === Module 9672: StorefrontProductActionCreators ===
 
-// Module 9662 (StorefrontProductActionCreators)
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9660 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9663 */;
+// Module 9672 (StorefrontProductActionCreators)
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9670 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9673 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9658 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8445 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9668 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8455 */;
 
 require = fn;
 let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
@@ -20,7 +20,7 @@ let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -47,7 +47,7 @@ let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
           closure_129_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -132,7 +132,7 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -161,7 +161,7 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
           closure_129_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -179,8 +179,8 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
             closure_129_4 = closure_129_0.filter((item) => {
               let storefrontPricingKey = closure_1_3;
               if (closure_1_3 === undefined) {
-                storefrontPricingKey = closure_0(9660).getStorefrontPricingKey();
-                const obj = closure_0(9660);
+                storefrontPricingKey = closure_0(9670).getStorefrontPricingKey();
+                const obj = closure_0(9670);
               }
               let diff = globalThis;
               let flag = false;
@@ -193,9 +193,9 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
                     flag = true;
                     if (null != fetchedAtForSku) {
                       if ("error" === fetchStateForSku) {
-                        let TWELVE_HOURS_MS = closure_0(9663).ERROR_STALE_THRESHOLD_MS;
+                        let TWELVE_HOURS_MS = closure_0(9673).ERROR_STALE_THRESHOLD_MS;
                       } else {
-                        TWELVE_HOURS_MS = closure_0(9663).TWELVE_HOURS_MS;
+                        TWELVE_HOURS_MS = closure_0(9673).TWELVE_HOURS_MS;
                       }
                       const _Date = diff.Date;
                       diff = _Date.now() - fetchedAtForSku;

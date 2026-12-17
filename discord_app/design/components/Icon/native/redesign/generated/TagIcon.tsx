@@ -1,9 +1,9 @@
-// === Module 8950: TagIcon ===
+// === Module 8960: TagIcon ===
 
-// Module 8950 (TagIcon)
+// Module 8960 (TagIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod8951 from "module_8951" /* 8951 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod8961 from "module_8961" /* 8961 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TagIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8951, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8961, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

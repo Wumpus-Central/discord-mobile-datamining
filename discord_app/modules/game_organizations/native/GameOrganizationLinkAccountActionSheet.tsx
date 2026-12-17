@@ -1,57 +1,41 @@
-// === Module 12530: GameOrganizationLinkAccountActionSheet ===
+// === Module 12541: GameOrganizationLinkAccountActionSheet ===
 
-// Module 12530 (GameOrganizationLinkAccountActionSheet)
-import _mod17 from "module_17" /* 17 */;
+// Module 12541 (GameOrganizationLinkAccountActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import getGameMediaRefURL from "getGameMediaRefURL" /* 2159 */;
-import _modDef2693 from "module_2693" /* 2693 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
-import GameIcon from "GameIcon" /* 7747 */;
-import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9593 */;
-import PromoSheet from "PromoSheet" /* 10887 */;
-import UserStore from "UserStore" /* 1390 */;
-import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
-import size_mod from "module_2" /* 2 */;
+import getGameMediaRefURL from "getGameMediaRefURL" /* 2160 */;
+import _modDef2696 from "module_2696" /* 2696 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7737 */;
+import GameIcon from "GameIcon" /* 7762 */;
+import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9603 */;
+import PromoSheet from "PromoSheet" /* 10898 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12542 */;
+import UserStore from "UserStore" /* 1391 */;
 
-const GameIconDefault = GameIcon;
-
-const View = _mod17.View;
-({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { linkDots: { flexDirection: "row", gap: nativeDefault.space.PX_8 }, linkDot: null };
-let size = { width: 7, height: 7, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.ICON_MUTED };
-obj.linkDot = size;
-let closure_7 = createStyles.createStyles(obj);
-let size = size_mod;
+require = fn;
+const jsx = fn(21).jsx;
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationLinkAccountActionSheet.tsx");
 
 export default function GameOrganizationLinkAccountActionSheet(arg0) {
   ({ application, game, displayNoun } = arg0);
   ({ gameName, onLinkAccount } = arg0);
-  const tmp = closure_7();
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = { header: hasOwnProperty(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), illustration: null, title: null, description: null, actions: null };
-  const obj3 = { direction: "horizontal", justify: "center", align: "center", spacing: nativeDefault.space.PX_10, children: null };
-  let tmp8 = application;
+  const obj2 = { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), illustration: null, title: null, description: null, actions: null };
+  let tmp7 = application;
   if (null != game) {
-    tmp8 = application;
-    if (tmp2Result.hasGameMediaRef(game.icon)) {
-      tmp8 = game;
+    tmp7 = application;
+    if (tmpResult.hasGameMediaRef(game.icon)) {
+      tmp7 = game;
     }
-    tmp2Result = getGameMediaRefURL;
+    tmpResult = getGameMediaRefURL;
   }
-  const tmp7 = GameIconDefault;
-  const items1 = [hasOwnProperty(tmp7, { game: tmp8, size: GameIcon.GameIconSizes.LARGE }), , ];
-  const obj5 = { style: tmp.linkDots, children: null };
-  const items2 = [hasOwnProperty(View, { style: tmp.linkDot }), hasOwnProperty(View, { style: tmp.linkDot }), hasOwnProperty(View, { style: tmp.linkDot })];
-  obj5.children = items2;
-  items1[1] = timestampProducer(View, obj5);
+  const obj3 = { start: null, end: null };
+  obj3.start = <tmp6 game={tmp7} size={GameIcon.GameIconSizes.LARGE} />;
   let avatarSource;
   if (stateFromStores != null) {
     avatarSource = stateFromStores.getAvatarSource(undefined);
@@ -59,23 +43,19 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   if (avatarSource == null) {
     avatarSource = null;
   }
-  const obj4 = { game: tmp8, size: GameIcon.GameIconSizes.LARGE };
-  const obj6 = { style: tmp.linkDot };
-  const obj7 = { style: tmp.linkDot };
-  const obj8 = { style: tmp.linkDot };
-  items1[2] = hasOwnProperty(native.Avatar, { source: avatarSource, size: native.AvatarSizes.XXLARGE });
-  obj3.children = items1;
-  obj2.illustration = timestampProducer(Stack_Stack.Stack, obj3);
+  const obj4 = { game: tmp7, size: GameIcon.GameIconSizes.LARGE };
+  obj3.end = jsx(native.Avatar, { source: avatarSource, size: native.AvatarSizes.XXLARGE });
+  obj2.illustration = <tmp5 start={null} end={null} />;
   const intl = util.intl;
-  obj2.title = intl.formatToPlainString(_modDef2693.a1DdcF, { gameName, displayNoun });
+  obj2.title = intl.formatToPlainString(_modDef2696.a1DdcF, { gameName, displayNoun });
   const intl2 = util.intl;
-  obj2.description = intl2.formatToPlainString(_modDef2693["xd+PSv"], { displayNoun });
-  const obj10 = { text: null, icon: null, iconPosition: "start", size: "lg", onPress: null };
+  obj2.description = intl2.formatToPlainString(_modDef2696["xd+PSv"], { displayNoun });
+  const obj6 = { text: null, icon: null, iconPosition: "start", size: "lg", onPress: null };
   const intl3 = util.intl;
-  obj10.text = intl3.string(_modDef2693.qD9GKX);
-  const obj9 = { source: avatarSource, size: native.AvatarSizes.XXLARGE };
-  obj10.icon = hasOwnProperty(ExperimentalGameControllerLinkIcon.ExperimentalGameControllerLinkIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-  obj10.onPress = onLinkAccount;
-  obj2.actions = hasOwnProperty(components_Button_Button.Button, obj10);
-  return hasOwnProperty(PromoSheet.PromoSheet, obj2);
+  obj6.text = intl3.string(_modDef2696.qD9GKX);
+  const obj5 = { source: avatarSource, size: native.AvatarSizes.XXLARGE };
+  obj6.icon = jsx(ExperimentalGameControllerLinkIcon.ExperimentalGameControllerLinkIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+  obj6.onPress = onLinkAccount;
+  obj2.actions = jsx(components_Button_Button.Button, { text: null, icon: null, iconPosition: "start", size: "lg", onPress: null });
+  return jsx(PromoSheet.PromoSheet, { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), illustration: null, title: null, description: null, actions: null });
 };

@@ -1,12 +1,12 @@
-// === Module 12424: confirmActivityChangeAlert ===
+// === Module 12435: confirmActivityChangeAlert ===
 
-// Module 12424 (confirmActivityChangeAlert)
+// Module 12435 (confirmActivityChangeAlert)
 import util from "util" /* 1114 */;
-import StringUtils from "StringUtils" /* 2160 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import StringUtils from "StringUtils" /* 2161 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const size = fn(2);

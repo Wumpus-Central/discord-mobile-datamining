@@ -1,21 +1,21 @@
-// === Module 9312: AddMembersActionSheet ===
+// === Module 9322: AddMembersActionSheet ===
 
-// Module 9312 (AddMembersActionSheet)
+// Module 9322 (AddMembersActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
-import RegexUtilsDefault from "RegexUtils" /* 5877 */;
-import GuildUtilsDefault from "GuildUtils" /* 6704 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9284 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
+import RegexUtilsDefault from "RegexUtils" /* 5893 */;
+import GuildUtilsDefault from "GuildUtils" /* 6719 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9294 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function _toPropertyKey(obj) {
@@ -354,12 +354,12 @@ class AddMembersBody {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_8, ScrollView: closure_9 } = get_ActivityIndicator);
-const ChannelPermissionsConstants = fn(8084);
+const ChannelPermissionsConstants = fn(8100);
 ({ RowType: closure_14, MEMBER_REQUEST_COUNT: closure_15 } = ChannelPermissionsConstants);
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, Fragment: closure_18, jsxs: closure_19 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flex: 1 }, inputContainer: { alignItems: "stretch", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12 }, tagRoleColor: { height: 12, width: 12, borderRadius: 6 }, tagAvatar: null, emptyState: null, emptyStateInActionSheet: null, emptyStateText: null, sectionRowWrapper: null, adminWarning: null };
 let size = { width: 16, height: 16, borderRadius: nativeDefault.radii.sm };
 obj2.tagAvatar = size;
@@ -393,16 +393,16 @@ export default function AddMembersActionSheet(channel) {
       if (tmp) {
         if (row.rowType === constants.ROLE) {
           closure_2 = closure_2 + 1;
-          closure_1_0.push(channel(5918).permissionOverwriteForRole(row.id, closure_0.type));
-          const obj = channel(5918);
+          closure_1_0.push(channel(5934).permissionOverwriteForRole(row.id, closure_0.type));
+          const obj = channel(5934);
         } else if (row.rowType === tmp2.MEMBER) {
           closure_1 = closure_1 + 1;
-          closure_1_0.push(channel(5918).permissionOverwriteForUser(row.id, closure_0.type));
-          const obj2 = channel(5918);
+          closure_1_0.push(channel(5934).permissionOverwriteForUser(row.id, closure_0.type));
+          const obj2 = channel(5934);
         }
       }
     });
-    await closure_0(9285).savePermissionUpdates(channel.id, items);
+    await closure_0(9295).savePermissionUpdates(channel.id, items);
     if (1 === tmp7) {
       dependencyMap = 0;
       c5 = 3;
@@ -410,11 +410,11 @@ export default function AddMembersActionSheet(channel) {
       c5 = 3;
       throw value;
     } else if (arg0 !== 2) {
-      const result = channel(6021).memberOrRoleAddedToast(closure_128_2, closure_128_1);
-      channel(6021);
-      tmp3(5740).hideActionSheet();
+      const result = channel(6036).memberOrRoleAddedToast(closure_128_2, closure_128_1);
+      channel(6036);
+      tmp3(5755).hideActionSheet();
       dependencyMap = 0;
-      tmp3(5740);
+      tmp3(5755);
     }
     return value;
   };
@@ -429,7 +429,7 @@ export default function AddMembersActionSheet(channel) {
     }
     return GuildStore.getGuild(guildId);
   });
-  let str = pendingAdditions(5927)(channel, true);
+  let str = pendingAdditions(5943)(channel, true);
   if (str == null) {
     str = "";
   }
@@ -454,12 +454,12 @@ export default function AddMembersActionSheet(channel) {
       }
       const obj4 = { scrollable: true, header: null, startExpanded: true, children: null };
       obj2.trailing = closure_17(tmp12, obj7);
-      obj4.header = closure_17(tmp4(7722).BottomSheetTitleHeader, obj2);
+      obj4.header = closure_17(tmp4(7737).BottomSheetTitleHeader, obj2);
       const obj5 = { style: tmp.container, children: null };
       const obj6 = { channel, guild: stateFromStores, permission: channel.accessPermissions, pendingAdditions, setPendingAdditions: tmp2[1], inActionSheet: true };
       obj5.children = closure_17(AddMembersBody, obj6);
       obj4.children = closure_17(closure_8, obj5);
-      return closure_17(tmp4(7723).BottomSheet, obj4);
+      return closure_17(tmp4(7738).BottomSheet, obj4);
     }
     obj7 = { size: "sm", text: null, onPress: null, variant: null, disabled: null };
     const intl = tmp4(1114).intl;

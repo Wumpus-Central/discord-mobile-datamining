@@ -1,14 +1,14 @@
-// === Module 10561: GiftCodeRecord ===
+// === Module 10571: GiftCodeRecord ===
 
-// Module 10561 (GiftCodeRecord)
-import _modDef2176 from "module_2176" /* 2176 */;
-import Record from "Record" /* 1410 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6132 */;
-import PromotionRecord from "PromotionRecord" /* 9714 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2178 */;
+// Module 10571 (GiftCodeRecord)
+import _modDef2177 from "module_2177" /* 2177 */;
+import Record from "Record" /* 1411 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6147 */;
+import PromotionRecord from "PromotionRecord" /* 9724 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2179 */;
 
 const require = fn;
-let closure_6 = fn(1392).PremiumSubscriptionSKUToPremiumType;
+let closure_6 = fn(1393).PremiumSubscriptionSKUToPremiumType;
 const frozen = Object.freeze({ PAYMENT_SOURCE_REQUIRED: 1, EXISTING_PREMIUM_SUBSCRIPTION_DISALLOWED: 2, NOT_SELF_REDEEMABLE: 4 });
 let GiftCodeRecord;
 class GiftCodeRecord extends tmp2 {
@@ -31,7 +31,7 @@ GiftCodeRecord["createFromServer"] = function createFromServer(user) {
   }
   let tmp5 = null;
   if (null != user.expires_at) {
-    tmp5 = _modDef2176(user.expires_at);
+    tmp5 = _modDef2177(user.expires_at);
   }
   const redeemed = user.redeemed;
   if (null != user.subscription_plan) {
@@ -90,8 +90,8 @@ prototype["isExpired"] = function isExpired() {
   const expiresAt = this.expiresAt;
   let isAfterResult = null != expiresAt;
   if (isAfterResult) {
-    isAfterResult = _modDef2176().isAfter(expiresAt);
-    const obj = _modDef2176();
+    isAfterResult = _modDef2177().isAfter(expiresAt);
+    const obj = _modDef2177();
   }
   return isAfterResult;
 };

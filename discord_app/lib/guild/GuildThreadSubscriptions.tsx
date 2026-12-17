@@ -1,7 +1,7 @@
-// === Module 15311: GuildThreadSubscriptions ===
+// === Module 15348: GuildThreadSubscriptions ===
 
-// Module 15311 (GuildThreadSubscriptions)
-import privDefault from "priv" /* 1458 */;
+// Module 15348 (GuildThreadSubscriptions)
+import privDefault from "priv" /* 1459 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("lib/guild/GuildThreadSubscriptions.tsx");

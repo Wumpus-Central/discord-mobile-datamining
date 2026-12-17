@@ -1,6 +1,6 @@
-// === Module 18045: useBenchmarkResults ===
+// === Module 18081: useBenchmarkResults ===
 
-// Module 18045 (useBenchmarkResults)
+// Module 18081 (useBenchmarkResults)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

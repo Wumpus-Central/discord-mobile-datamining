@@ -1,24 +1,24 @@
-// === Module 17030: FamilyCenterSetting ===
+// === Module 17066: FamilyCenterSetting ===
 
-// Module 17030 (FamilyCenterSetting)
+// Module 17066 (FamilyCenterSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2889 from "module_2889" /* 2889 */;
-import WarningIcon from "WarningIcon" /* 8176 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17031 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 17032 */;
+import _modDef2892 from "module_2892" /* 2892 */;
+import WarningIcon from "WarningIcon" /* 8184 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17067 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 17068 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11962);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2889.RZqaJn);
+    return intl.string(_modDef2892.RZqaJn);
   },
   parent: null,
-  IconComponent: fn(6884).GroupIcon,
+  IconComponent: fn(6899).GroupIcon,
   useTrailing: function useFamilyCenterTrailing() {
     const isParentalConsentBannerActive = useIsParentalConsentBannerActive.useIsParentalConsentBannerActive();
     const parentalConsentWarning = useParentalConsentWarning.useParentalConsentWarning();
@@ -37,7 +37,7 @@ const route = SettingBuilders.createRoute({
         if (daysRemaining >= 0) {
           const obj3 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING, accessible: true, accessibilityLabel: null };
           const intl = util.intl;
-          obj3.accessibilityLabel = intl.string(_modDef2889.wucWfE);
+          obj3.accessibilityLabel = intl.string(_modDef2892.wucWfE);
           tmp6 = jsx(WarningIcon.WarningIcon, { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING, accessible: true, accessibilityLabel: null });
         }
       }

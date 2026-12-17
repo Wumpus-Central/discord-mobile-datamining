@@ -1,17 +1,17 @@
-// === Module 5160: VersionedDismissibleContentUtils ===
+// === Module 5165: VersionedDismissibleContentUtils ===
 
-// Module 5160 (VersionedDismissibleContentUtils)
-import Server from "Server" /* 2124 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import TypeUtils from "TypeUtils" /* 5173 */;
-import CollectiblesMarketingSurface from "CollectiblesMarketingSurface" /* 14747 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16106 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16107 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8440 */;
+// Module 5165 (VersionedDismissibleContentUtils)
+import Server from "Server" /* 2125 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import TypeUtils from "TypeUtils" /* 5178 */;
+import CollectiblesMarketingSurface from "CollectiblesMarketingSurface" /* 14786 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16145 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16146 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8450 */;
 
 require = fn;
-let closure_4 = fn(1392).HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
+let closure_4 = fn(1393).HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/dismissible_content/VersionedDismissibleContentUtils.tsx");
 

@@ -1,11 +1,11 @@
-// === Module 14755: GuildProfileTraits ===
+// === Module 14794: GuildProfileTraits ===
 
-// Module 14755 (GuildProfileTraits)
+// Module 14794 (GuildProfileTraits)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import EmojiDefault from "Emoji" /* 7703 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5265 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import EmojiDefault from "Emoji" /* 7718 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ function GuildProfileTraitView(trait) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 const obj2 = { container: { display: "flex", flexDirection: "row", flexWrap: "wrap", gap: 8 }, trait: { display: "flex", flexDirection: "row", gap: 4, alignItems: "center", paddingHorizontal: 8, paddingVertical: 4, borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_SUBTLE }, emojiImage: { width: 16, height: 16 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,19 +1,19 @@
-// === Module 13383: ChatInputSendButton ===
+// === Module 13449: ChatInputSendButton ===
 
-// Module 13383 (ChatInputSendButton)
+// Module 13449 (ChatInputSendButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import useToken from "useToken" /* 5822 */;
-import SendMessageIcon from "SendMessageIcon" /* 6038 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13364 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13371 */;
-import VoiceMessageButtonDefault from "VoiceMessageButton" /* 13384 */;
-import useChatInputFloatingWidthDefault from "useChatInputFloatingWidth" /* 13389 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import useToken from "useToken" /* 5837 */;
+import SendMessageIcon from "SendMessageIcon" /* 6053 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13430 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13437 */;
+import VoiceMessageButtonDefault from "VoiceMessageButton" /* 13450 */;
+import useChatInputFloatingWidthDefault from "useChatInputFloatingWidth" /* 13455 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import SlowmodeStore from "SlowmodeStore" /* 10065 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import SlowmodeStore from "SlowmodeStore" /* 10075 */;
 
 require = fn;
 function renderChatInputSendButton(type, arg1, state, cleanup) {
@@ -142,13 +142,13 @@ function FloatingSlot(arg0) {
   const obj2 = { style: null, children };
   items = [{ height: buttonHeight }, useChatInputFloatingWidthDefault({ expanded: !sendVoiceMessageEnabled, collapsedWidth: buttonHeight + 2 * buttonMargin, expandedWidth: buttonWidth + 2 * buttonMargin }).animatedStyle];
   obj2.style = items;
-  return jsx(_modDef1660.View, { style: null, children });
+  return jsx(_modDef1661.View, { style: null, children });
 }
 const View = fn(17).View;
-let closure_8 = fn(13119).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+let closure_8 = fn(13184).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsx = fn(21).jsx;
 const constants = { BUTTON_SEND: "send-button", BUTTON_SEND_DISABLED: "send-button-disabled", BUTTON_SEND_VOICE_MESSAGE: "voice-message-button", BUTTON_SEND_VOICE_MESSAGE_DISABLED: "voice-message-button-disabled" };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_11 = createStyles.createStyles((width, height) => {
   const obj = { button: null, buttonActive: { backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND }, iconActive: null };
   const size = { width, height };

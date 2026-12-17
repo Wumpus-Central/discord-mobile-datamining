@@ -1,9 +1,9 @@
-// === Module 17206: useBountiesRecapOrbCount ===
+// === Module 17242: useBountiesRecapOrbCount ===
 
-// Module 17206 (useBountiesRecapOrbCount)
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17205 */;
+// Module 17242 (useBountiesRecapOrbCount)
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17241 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -72,7 +72,7 @@ export function useBountiesRecapOrbCount(arg0) {
   useBountiesRecapOrbCountTsx2.__closure = items1;
   useBountiesRecapOrbCountTsx2.__workletHash = 758066957163;
   useBountiesRecapOrbCountTsx2.__initData = tmp7;
-  const items2 = [_undefined4, _mod1713.scheduleOnRN, callback1, callback];
+  const items2 = [_undefined4, _mod1714.scheduleOnRN, callback1, callback];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -88,6 +88,6 @@ export function useBountiesRecapOrbCount(arg0) {
   useBountiesRecapOrbCountTsx3.__closure = items3;
   useBountiesRecapOrbCountTsx3.__workletHash = 6766118779745;
   useBountiesRecapOrbCountTsx3.__initData = tmp16;
-  const animatedReaction = _mod1660.useAnimatedReaction(useBountiesRecapOrbCountTsx2, useBountiesRecapOrbCountTsx3);
+  const animatedReaction = _mod1661.useAnimatedReaction(useBountiesRecapOrbCountTsx2, useBountiesRecapOrbCountTsx3);
   return tmp2;
 }

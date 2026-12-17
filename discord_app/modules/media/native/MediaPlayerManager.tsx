@@ -1,6 +1,6 @@
-// === Module 16613: MediaPlayerManager ===
+// === Module 16649: MediaPlayerManager ===
 
-// Module 16613 (MediaPlayerManager)
+// Module 16649 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,19 +8,19 @@ import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import VoicePanelStore from "VoicePanelStore" /* 8077 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import AppStateStore from "AppStateStore" /* 2125 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16614 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import VoicePanelStore from "VoicePanelStore" /* 8093 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import AppStateStore from "AppStateStore" /* 2126 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16650 */;
 import module_560 from "module_560" /* 560 */;
-import LifecycleManager from "LifecycleManager" /* 2128 */;
+import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,19 +34,19 @@ let closure_16 = new LoggerDefault("MediaPlayerManager");
 const useMediaPlayerManagerStore = module_560.create((arg0) => {
   closure_0 = arg0;
   const obj = {
-    activeMediaPlayerSource: "IconComponent",
-    mediaSourceMessage: "formatToPlainString",
-    canAccessMedia: "exports",
+    activeMediaPlayerSource: "JSON",
+    mediaSourceMessage: "String",
+    canAccessMedia: "fileBytes",
     isPlaying: false,
     wasPipClosedByUser: null,
     progress: null,
-    rate: "format",
-    showPip: "findValue",
+    rate: "formatToPlainString",
+    showPip: "gear",
     closePip() {
       ReactBatchUpdates.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: true
+    currentlyDisplayedChannelId: "brick"
   };
   return obj;
 });
@@ -286,7 +286,7 @@ prototype["handleMediaPlayerPlaybackSourceChanged"] = function handleMediaPlayer
     closure_16.verbose("Playback source changed: " + id);
     const activeMediaPlayerSource = state.activeMediaPlayerSource;
     if (!tmp6(activeMediaPlayerSource, source)) {
-      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "exports", rate: false, isPlaying: false, wasPipClosedByUser: "getEntriesByName" };
+      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "KeyboardBackgroundView" };
       let orFetchMediaSourceMessage;
       if (null != source) {
         orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(source);

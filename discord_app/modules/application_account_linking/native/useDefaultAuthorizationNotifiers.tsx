@@ -1,11 +1,11 @@
-// === Module 18674: useDefaultAuthorizationNotifiers ===
+// === Module 18714: useDefaultAuthorizationNotifiers ===
 
-// Module 18674 (useDefaultAuthorizationNotifiers)
+// Module 18714 (useDefaultAuthorizationNotifiers)
 import util from "util" /* 1114 */;
-import _modDef3899 from "module_3899" /* 3899 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import _modDef3902 from "module_3902" /* 3902 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
 import noop from "module_19" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2125 */;
+import AppStateStore from "AppStateStore" /* 2126 */;
 
 const require = globalThis.__r;
 
@@ -37,9 +37,9 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
   const tmp2 = flag;
   const items1 = [startAuthorization];
   const isInAppBrowserOpen = require("BrowserManager").useIsInAppBrowserOpen();
-  const callback = noop.useCallback((arg0) => {
+  const callback = noop.useCallback((displayNoun) => {
     closure_3.current = true;
-    return startAuthorization(arg0);
+    return startAuthorization(displayNoun);
   }, items1);
   if (stateFromStores) {
     stateFromStores = !isInAppBrowserOpen;
@@ -56,7 +56,7 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
             if (flag) {
               const obj2 = { text: null };
               const intl = util.intl;
-              obj2.text = intl.string(_modDef3899.uG6teD);
+              obj2.text = intl.string(_modDef3902.uG6teD);
               ToastActionCreatorsDefault.open("account-linked-toast", obj2);
             }
           }

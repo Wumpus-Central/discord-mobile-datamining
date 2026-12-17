@@ -1,10 +1,10 @@
-// === Module 14608: trackVoiceCallTransfer ===
+// === Module 14643: trackVoiceCallTransfer ===
 
-// Module 14608 (trackVoiceCallTransfer)
+// Module 14643 (trackVoiceCallTransfer)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SessionsStore from "SessionsStore" /* 5510 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SessionsStore from "SessionsStore" /* 5516 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

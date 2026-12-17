@@ -1,29 +1,29 @@
-// === Module 11258: EmojiPickerCategoriesItem ===
+// === Module 11268: EmojiPickerCategoriesItem ===
 
-// Module 11258 (EmojiPickerCategoriesItem)
+// Module 11268 (EmojiPickerCategoriesItem)
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import timingPresets from "timingPresets" /* 6766 */;
-import GuildIcon from "GuildIcon" /* 6778 */;
-import LockIcon from "LockIcon" /* 6890 */;
-import Pressables from "Pressables" /* 6936 */;
-import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11259 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import timingPresets from "timingPresets" /* 6781 */;
+import GuildIcon from "GuildIcon" /* 6793 */;
+import LockIcon from "LockIcon" /* 6905 */;
+import Pressables from "Pressables" /* 6951 */;
+import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11269 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 const GuildIconDefault = GuildIcon;
 
 require = fn;
 const View = fn(17).View;
-const EmojiCategoryTypes = fn(6191).EmojiCategoryTypes;
+const EmojiCategoryTypes = fn(6206).EmojiCategoryTypes;
 const Constants = fn(1071);
 ({ CATEGORY_ICON_RIPPLE_CONFIG: metroImportDefault, CATEGORY_ICON_SIZE, NODE_SIZE } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { itemInner: null, fadedItem: { backgroundColor: nativeDefault.colors.ICON_TRANSPARENT }, activeItem: null, guildItem: null, lockContainer: null, lock: null };
 let size = { justifyContent: "center", alignItems: "center", height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2 };
 obj.itemInner = size;
@@ -75,7 +75,7 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx1.__closure = items1;
   EmojiPickerCategoriesItemTsx1.__workletHash = 13103741049438;
   EmojiPickerCategoriesItemTsx1.__initData = tmp4;
-  const animatedStyle = _mod1660.useAnimatedStyle(EmojiPickerCategoriesItemTsx1);
+  const animatedStyle = _mod1661.useAnimatedStyle(EmojiPickerCategoriesItemTsx1);
   [tmp13, tmp14] = noop.useState(() => _undefined2.get() === c3);
   const tmp12 = _slicedToArray(noop.useState(() => _undefined2.get() === c3), 2);
   const items2 = [closure_12, categoryIndexActive, index];
@@ -91,7 +91,7 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx2.__closure = items3;
   EmojiPickerCategoriesItemTsx2.__workletHash = 5439677363570;
   EmojiPickerCategoriesItemTsx2.__initData = tmp15;
-  const items4 = [closure_13, _mod1713.scheduleOnRN, tmp14];
+  const items4 = [closure_13, _mod1714.scheduleOnRN, tmp14];
   c0 = undefined;
   c1 = undefined;
   [tmp18, tmp19, tmp20] = items4;
@@ -109,7 +109,7 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx3.__closure = items5;
   EmojiPickerCategoriesItemTsx3.__workletHash = 17327361424281;
   EmojiPickerCategoriesItemTsx3.__initData = tmp18;
-  const animatedReaction = _mod1660.useAnimatedReaction(EmojiPickerCategoriesItemTsx2, EmojiPickerCategoriesItemTsx3);
+  const animatedReaction = _mod1661.useAnimatedReaction(EmojiPickerCategoriesItemTsx2, EmojiPickerCategoriesItemTsx3);
   const items6 = [handlePressCategory, index, category];
   const callback = noop.useCallback(() => _undefined3(c3, c0), items6);
   const obj3 = { androidRippleConfig, style, onPress: callback, accessibilityRole: "tab", accessibilityLabel: null, accessibilityState: null, children: null };
@@ -140,6 +140,6 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   }
   items8[1] = locked;
   obj4.children = items8;
-  obj3.children = React6(_modDef1660.View, obj4);
+  obj3.children = React6(_modDef1661.View, obj4);
   return React5(Pressables.PressableOpacity, obj3);
 });

@@ -1,14 +1,14 @@
-// === Module 5154: DismissibleContentShownStateStore ===
+// === Module 5159: DismissibleContentShownStateStore ===
 
-// Module 5154 (DismissibleContentShownStateStore)
+// Module 5159 (DismissibleContentShownStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import isActionRequiredDefault from "isActionRequired" /* 5158 */;
+import isActionRequiredDefault from "isActionRequired" /* 5163 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5155 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5149 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5160 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5161 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5154 */;
 
 function withContent(currentlyShown, content) {
   let tmp = found;
@@ -66,7 +66,7 @@ let closure_15 = async function _arbitrateCandidates(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -366,7 +366,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -573,7 +573,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5157).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5162).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {
@@ -654,9 +654,9 @@ export function isStateInCooldown(shownFatigableCandidate) {
 }
 export function addCandidateContent(content) {
   closure_0 = content;
-  closure_1 = closure_0(5150).bypassesFatigue(content.content);
+  closure_1 = closure_0(5155).bypassesFatigue(content.content);
   dependencyMap = null;
-  let obj = closure_0(5150);
+  let obj = closure_0(5155);
   closure_0(1266).batchUpdates(() => {
     state.setState((candidates) => {
       const obj = {};

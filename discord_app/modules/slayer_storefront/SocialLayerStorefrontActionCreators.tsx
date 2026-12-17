@@ -1,12 +1,12 @@
-// === Module 10506: SocialLayerStorefrontActionCreators ===
+// === Module 10516: SocialLayerStorefrontActionCreators ===
 
-// Module 10506 (SocialLayerStorefrontActionCreators)
+// Module 10516 (SocialLayerStorefrontActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8815 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8825 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7838 */;
 
 const require = globalThis.__r;
 
@@ -32,7 +32,7 @@ let closure_13 = async function _fetchSocialLayerStorefront2(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -73,7 +73,7 @@ let closure_13 = async function _fetchSocialLayerStorefront2(arg0) {
           closure_132_17 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -271,7 +271,7 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -306,7 +306,7 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
           let storefront_metadata;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -431,7 +431,7 @@ let closure_22 = async function _fetchSocialLayerStorefrontEntries() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -536,7 +536,7 @@ let closure_23 = async function _fetchSocialLayerStorefrontById(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -713,7 +713,7 @@ let closure_26 = async function _fetchSocialLayerStorefrontConfig() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -752,7 +752,7 @@ let closure_26 = async function _fetchSocialLayerStorefrontConfig() {
         if (1 === tmp7) {
           c3 = 0;
           closure_130_1(closure_130_2[5]).dispatch({ type: "SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_FAILURE" });
-          const obj9 = closure_130_1(closure_130_2[5]);
+          const obj10 = closure_130_1(closure_130_2[5]);
         } else if (2 === tmp7) {
           if (arg0 === 1) {
             c5 = 3;
@@ -799,23 +799,31 @@ let closure_26 = async function _fetchSocialLayerStorefrontConfig() {
             let obj = { version: body.announcement_modal_config.version, applicationId: body.announcement_modal_config.application_id };
             closure_129_2 = obj;
           }
-          const obj11 = { type: "SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_SUCCESS", config: null };
-          const obj12 = { promotionalSkuIds: body.promotional_sku_ids, storefronts: closure_129_1, announcementModalConfig: closure_129_2 };
-          obj11.config = obj12;
-          closure_130_1(closure_130_2[5]).dispatch(obj11);
+          const obj9 = { promotionalSkuIds: body.promotional_sku_ids, gameShopTemplate: null, storefronts: null, announcementModalConfig: null };
+          let tmp21 = null;
+          if (null != body.game_shop_template) {
+            const obj12 = { tenantId: body.game_shop_template.tenant_id, templateId: body.game_shop_template.template_id };
+            tmp21 = obj12;
+          }
+          const obj13 = { type: "SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_SUCCESS", config: null };
+          obj9.gameShopTemplate = tmp21;
+          obj9.storefronts = closure_129_1;
+          obj9.announcementModalConfig = closure_129_2;
+          obj13.config = obj9;
+          closure_130_1(closure_130_2[5]).dispatch(obj13);
           c3 = 0;
           const obj2 = closure_130_1(closure_130_2[5]);
         }
         c3 = 0;
         c5 = 3;
-        const obj13 = { value, done: true };
-        return obj13;
+        const obj14 = { value, done: true };
+        return obj14;
       }
       c5 = 3;
-    } catch (tmp35) {
+    } catch (tmp41) {
       if (tmp4 === c3) {
         c5 = tmp2;
-        throw tmp35;
+        throw tmp41;
       } else {
         c4 = tmp;
       }

@@ -1,7 +1,7 @@
-// === Module 11161: getPreCompressionFileSize ===
+// === Module 11171: getPreCompressionFileSize ===
 
-// Module 11161 (getPreCompressionFileSize)
-import utils_UploadUtils from "utils/UploadUtils" /* 6651 */;
+// Module 11171 (getPreCompressionFileSize)
+import utils_UploadUtils from "utils/UploadUtils" /* 6666 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -16,7 +16,7 @@ let closure_3 = async function _getPreCompressionFileSize(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

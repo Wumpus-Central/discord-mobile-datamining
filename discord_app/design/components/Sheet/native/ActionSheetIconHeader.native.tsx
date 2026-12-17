@@ -1,14 +1,14 @@
-// === Module 11680: ActionSheetIconHeader ===
+// === Module 11690: ActionSheetIconHeader ===
 
-// Module 11680 (ActionSheetIconHeader)
-import Text_Text from "Text/Text" /* 5831 */;
+// Module 11690 (ActionSheetIconHeader)
+import Text_Text from "Text/Text" /* 5846 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_5 = createStyles.createStyles({ container: { paddingVertical: 0, flexDirection: "row", alignItems: "center", gap: 12 }, titles: { justifyContent: "center", flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Sheet/native/ActionSheetIconHeader.native.tsx");

@@ -1,9 +1,9 @@
-// === Module 5166: StageInstanceStore ===
+// === Module 5171: StageInstanceStore ===
 
-// Module 5166 (StageInstanceStore)
+// Module 5171 (StageInstanceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5172 */;
 import size from "module_2" /* 2 */;
 
 function handleStageInstanceCreateOrUpdate(instance) {

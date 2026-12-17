@@ -1,44 +1,44 @@
-// === Module 18851: YouBar ===
+// === Module 18892: YouBar ===
 
-// Module 18851 (YouBar)
+// Module 18892 (YouBar)
 import apply from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import native from "native" /* 5370 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
-import transitionToGuild from "transitionToGuild" /* 9090 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9807 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11799 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12376 */;
-import YouBarBackgroundDefault from "YouBarBackground" /* 18877 */;
-import YouBarUserDefault from "YouBarUser" /* 18879 */;
-import YouBarNotificationsButtonDefault from "YouBarNotificationsButton" /* 18888 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18889 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18890 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import native from "native" /* 5375 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
+import transitionToGuild from "transitionToGuild" /* 9100 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9817 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11809 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12387 */;
+import YouBarBackgroundDefault from "YouBarBackground" /* 18918 */;
+import YouBarUserDefault from "YouBarUser" /* 18920 */;
+import YouBarNotificationsButtonDefault from "YouBarNotificationsButton" /* 18929 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18930 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18931 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import UserStore from "UserStore" /* 1390 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5339 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const useIsSurveyInviteVisible = fn(18852).useIsSurveyInviteVisible;
-const YouBarConstants = fn(17335);
+const useIsSurveyInviteVisible = fn(18893).useIsSurveyInviteVisible;
+const YouBarConstants = fn(17371);
 ({ YOU_BAR_HEIGHT: closure_11, YOU_BAR_PADDING: closure_12, YOU_BAR_SPRING_CONFIG: map1, YOU_BAR_AVATAR_LARGE_SIZE: closure_14, YOU_BAR_AVATAR_SIZE: closure_15, YOU_BAR_BUTTON_HIT_SLOP: closure_16 } = YouBarConstants);
 const ME = fn(1071).ME;
-const ContentDismissActionType = fn(5159).ContentDismissActionType;
+const ContentDismissActionType = fn(5164).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20, Fragment: closure_21 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { dockRimRow: null, dockRim: null, youRow: null, youRowRight: null, youPressable: null };
 const rect = { position: "absolute", left: 0, right: 0, bottom: 0, elevation: nativeDefault.shadows.SHADOW_HIGH.elevation };
 obj.dockRimRow = rect;
@@ -76,7 +76,7 @@ let closure_27 = noop.memo(function YouBar() {
     str = str2;
   }
   if (isMobileRTCV2Enabled) {
-    let DOCK_SPACE_SPRING_CONFIG = tmp2(11805).DOCK_SPACE_SPRING_CONFIG;
+    let DOCK_SPACE_SPRING_CONFIG = tmp2(11815).DOCK_SPACE_SPRING_CONFIG;
   } else {
     DOCK_SPACE_SPRING_CONFIG = closure_13;
   }
@@ -96,8 +96,8 @@ let closure_27 = noop.memo(function YouBar() {
     return size;
   }, items);
   const tmp2Result16 = require("useConnectionBannerHeight");
-  const sharedValue = require("module_1660").useSharedValue(false);
-  const tmp2Result17 = require("module_1660");
+  const sharedValue = require("module_1661").useSharedValue(false);
+  const tmp2Result17 = require("module_1661");
   let items1 = [closure_23, require("spring/spring").withSpring, youBarBottomMargin, connectionBannerHeight, DOCK_SPACE_SPRING_CONFIG, sharedValue, null != str, closure_13];
   _require = undefined;
   importDefault = undefined;
@@ -130,8 +130,8 @@ let closure_27 = noop.memo(function YouBar() {
   YouBarTsx1.__closure = items2;
   YouBarTsx1.__workletHash = 9061810726804;
   YouBarTsx1.__initData = tmp17;
-  const animatedStyle = require("module_1660").useAnimatedStyle(YouBarTsx1);
-  const tmp2Result18 = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(YouBarTsx1);
+  const tmp2Result18 = require("module_1661");
   const waterwheelsDiscoverEnabled = require("WaterwheelsDiscoverExperiment").useWaterwheelsDiscoverEnabled("YouBar");
   const tmp2Result19 = require("WaterwheelsDiscoverExperiment");
   const tmp2Result20 = require("ICYMIExperiment");
@@ -229,7 +229,7 @@ let closure_27 = noop.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -263,7 +263,7 @@ let closure_27 = noop.memo(function YouBar() {
           const result1 = closure_128_0.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         c3 = tmp;
@@ -327,7 +327,7 @@ let closure_27 = noop.memo(function YouBar() {
   gesture = context.gesture;
   translateX = context.translateX;
   const tmp2Result25 = require("useYouBarAccessibilityLabel");
-  const sharedValue1 = require("module_1660").useSharedValue(0);
+  const sharedValue1 = require("module_1661").useSharedValue(0);
   const items10 = [callback3, gesture, sharedValue1, translateX];
   const memo3 = obj9.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
@@ -370,7 +370,7 @@ let closure_27 = noop.memo(function YouBar() {
     YouBarTsx3.__workletHash = 12226847969400;
     YouBarTsx3.__initData = tmp8;
     const onBeginResult = result.activeOffsetX(50).failOffsetX(-10).failOffsetY([-40, 40]).onBegin(YouBarTsx2);
-    const items4 = [closure_26, _mod1713.scheduleOnRN, callback3];
+    const items4 = [closure_26, _mod1714.scheduleOnRN, callback3];
     c0 = undefined;
     c1 = undefined;
     [tmp11, tmp12, tmp13] = items4;
@@ -403,7 +403,7 @@ let closure_27 = noop.memo(function YouBar() {
   let tmp53Result = tmp35;
   if (null != nameplate) {
     const obj6 = { nameplate, barWidth: diff, isQuestRendered: isMobileQuestDockRenderedBase, avatarSize: tmp49 };
-    tmp53Result = closure_19(tmp28(18878), obj6);
+    tmp53Result = closure_19(tmp28(18919), obj6);
   }
   items12[1] = tmp53Result;
   const obj7 = { gesture: memo3, children: null };
@@ -427,19 +427,19 @@ let closure_27 = noop.memo(function YouBar() {
   }
   if ("you_bar" === placement) {
     const obj11 = { hasNameplate: tmp35, canUnpin: tmp29.canPin };
-    let tmp53Result4 = closure_19(tmp28(18884), obj11);
+    let tmp53Result4 = closure_19(tmp28(18925), obj11);
   } else {
     tmp53Result4 = null;
     if (tmp27) {
       const obj12 = { hasNameplate: tmp35 };
-      tmp53Result4 = closure_19(tmp28(18886), obj12);
+      tmp53Result4 = closure_19(tmp28(18927), obj12);
     }
   }
   const items13 = [tmp53Result4, closure_19(YouBarNotificationsButtonDefault, { hasNameplate: null != nameplate })];
   obj10.children = items13;
   items12[3] = closure_20(ref, obj10);
   obj5.children = items12;
-  const children = [closure_20(_modDef1660.View, obj5), ];
+  const children = [closure_20(_modDef1661.View, obj5), ];
   let tmp53Result6 = isMobileRTCV2Enabled;
   if (isMobileRTCV2Enabled) {
     const obj13 = { style: null, pointerEvents: "none", collapsable: false, children: null };
@@ -447,10 +447,10 @@ let closure_27 = noop.memo(function YouBar() {
     obj13.style = items15;
     if (tmp53Result5) {
       const obj14 = { style: tmp.dockRim };
-      tmp53Result5 = closure_19(tmp28(13535), obj14);
+      tmp53Result5 = closure_19(tmp28(13601), obj14);
     }
     obj13.children = tmp53Result5;
-    tmp53Result6 = closure_19(tmp28(1660).View, obj13);
+    tmp53Result6 = closure_19(tmp28(1661).View, obj13);
   }
   children[1] = tmp53Result6;
   return closure_20(closure_21, { children });

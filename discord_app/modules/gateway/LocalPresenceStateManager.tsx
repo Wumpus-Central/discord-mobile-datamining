@@ -1,9 +1,9 @@
-// === Module 15708: LocalPresenceStateManager ===
+// === Module 15746: LocalPresenceStateManager ===
 
-// Module 15708 (LocalPresenceStateManager)
-import rateLimitDefault from "rateLimit" /* 15710 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
-import StateManager from "StateManager" /* 15709 */;
+// Module 15746 (LocalPresenceStateManager)
+import rateLimitDefault from "rateLimit" /* 15748 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7887 */;
+import StateManager from "StateManager" /* 15747 */;
 
 class LocalPresenceStateManager extends tmp2 {
   constructor(arg0) {

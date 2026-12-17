@@ -1,6 +1,6 @@
-// === Module 18974: SoundPlayerContext ===
+// === Module 19012: SoundPlayerContext ===
 
-// Module 18974 (SoundPlayerContext)
+// Module 19012 (SoundPlayerContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext({ audioRef: noop.createRef() });

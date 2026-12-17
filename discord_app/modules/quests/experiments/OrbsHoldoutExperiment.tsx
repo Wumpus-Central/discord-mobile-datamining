@@ -1,7 +1,7 @@
-// === Module 17185: OrbsHoldoutExperiment ===
+// === Module 17221: OrbsHoldoutExperiment ===
 
-// Module 17185 (OrbsHoldoutExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17221 (OrbsHoldoutExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-06-orbs-holdout", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

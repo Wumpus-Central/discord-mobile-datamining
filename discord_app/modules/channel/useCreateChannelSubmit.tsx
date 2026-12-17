@@ -1,7 +1,7 @@
-// === Module 9282: useCreateChannelSubmit ===
+// === Module 9292: useCreateChannelSubmit ===
 
-// Module 9282 (useCreateChannelSubmit)
-import CreateChannelActionCreatorsDefault from "CreateChannelActionCreators" /* 9283 */;
+// Module 9292 (useCreateChannelSubmit)
+import CreateChannelActionCreatorsDefault from "CreateChannelActionCreators" /* 9293 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -28,7 +28,7 @@ export default function useCreateChannelSubmit(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ export default function useCreateChannelSubmit(arg0) {
             let guild_id;
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -73,7 +73,7 @@ export default function useCreateChannelSubmit(arg0) {
             return obj5;
           } else {
             if (closure_131_3 === constants3.PREMIUM_CHANNEL) {
-              const obj6 = { id: closure_131_4, type: closure_0(2124).PermissionOverwriteType.ROLE, deny: constants2.VIEW_CHANNEL, allow: closure_2(1083).getFlag(0) };
+              const obj6 = { id: closure_131_4, type: closure_0(2125).PermissionOverwriteType.ROLE, deny: constants2.VIEW_CHANNEL, allow: closure_2(1083).getFlag(0) };
               closure_131_0.push(obj6);
               const obj10 = closure_2(1083);
             }
@@ -100,7 +100,7 @@ export default function useCreateChannelSubmit(arg0) {
           if (3 === tmp8) {
             c6 = 1;
             closure_131_14 = closure_5;
-            const AccessibilityAnnouncer = closure_0(5317).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = closure_0(5322).AccessibilityAnnouncer;
             const intl = closure_0(1114).intl;
             AccessibilityAnnouncer.announce(intl.string(closure_0(1114).t["0SbUzm"]));
             const body = closure_131_14.body;
@@ -131,7 +131,7 @@ export default function useCreateChannelSubmit(arg0) {
               id = closure_131_11.id;
               guild_id = closure_131_11.guild_id;
               if (null != id) {
-                const AccessibilityAnnouncer2 = closure_0(5317).AccessibilityAnnouncer;
+                const AccessibilityAnnouncer2 = closure_0(5322).AccessibilityAnnouncer;
                 const intl2 = closure_0(1114).intl;
                 const obj9 = { name: closure_131_5 };
                 AccessibilityAnnouncer2.announce(intl2.formatToPlainString(closure_0(1114).t.Wke70b, obj9));

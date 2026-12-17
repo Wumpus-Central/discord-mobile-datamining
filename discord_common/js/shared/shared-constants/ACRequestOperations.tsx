@@ -1,6 +1,6 @@
-// === Module 10384: ACRequestOperations ===
+// === Module 10394: ACRequestOperations ===
 
-// Module 10384 (ACRequestOperations)
+// Module 10394 (ACRequestOperations)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ACRequestOperations.tsx");

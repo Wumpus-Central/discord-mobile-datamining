@@ -1,28 +1,28 @@
-// === Module 15851: UserProfileActionSheet ===
+// === Module 15889: UserProfileActionSheet ===
 
-// Module 15851 (UserProfileActionSheet)
+// Module 15889 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5212 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import BottomSheetModal from "BottomSheetModal" /* 7066 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import UserActionCreators from "UserActionCreators" /* 7933 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8928 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8929 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8934 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15855 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5217 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
+import BottomSheetModal from "BottomSheetModal" /* 7081 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import UserActionCreators from "UserActionCreators" /* 7949 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8892 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8938 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8939 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8944 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15893 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import UserStore from "UserStore" /* 1390 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import UserStore from "UserStore" /* 1391 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
 
 const require = globalThis.__r;
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function UseAnimatedPosition(animatedPosition) {
@@ -51,12 +51,12 @@ function UseAnimatedPosition(animatedPosition) {
   UserProfileActionSheetTsx2.__closure = items3;
   UserProfileActionSheetTsx2.__workletHash = 15025652485949;
   UserProfileActionSheetTsx2.__initData = tmp3;
-  const animatedReaction = _mod1660.useAnimatedReaction(UserProfileActionSheetTsx1, UserProfileActionSheetTsx2);
+  const animatedReaction = _mod1661.useAnimatedReaction(UserProfileActionSheetTsx1, UserProfileActionSheetTsx2);
   return null;
 }
 function ActionSheetAlignedView(arg0) {
   ({ animatedPosition, animatedIndex, safeAreaTop, children } = arg0);
-  items = [closure_22, animatedPosition, safeAreaTop, _mod1660.interpolate, animatedIndex, _mod1660.Extrapolation.CLAMP];
+  items = [closure_22, animatedPosition, safeAreaTop, _mod1661.interpolate, animatedIndex, _mod1661.Extrapolation.CLAMP];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -78,21 +78,21 @@ function ActionSheetAlignedView(arg0) {
   UserProfileActionSheetTsx3.__closure = items1;
   UserProfileActionSheetTsx3.__workletHash = 12373581390592;
   UserProfileActionSheetTsx3.__initData = tmp2;
-  const animatedStyle = _mod1660.useAnimatedStyle(UserProfileActionSheetTsx3);
+  const animatedStyle = _mod1661.useAnimatedStyle(UserProfileActionSheetTsx3);
   const obj2 = { style: null, pointerEvents: "box-none", children };
   const items2 = [absoluteFill.absoluteFill, animatedStyle];
   obj2.style = items2;
-  return closure_1_16(_modDef1660.View, obj2);
+  return closure_1_16(_modDef1661.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7789).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7804).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, EMPTY_STRING_SNOWFLAKE_ID: map1, UserSettingsSections: closure_14 } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(7724).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7739).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_18 = createStyles.createStyles({ container: { flex: 1 }, profileContainer: { position: "relative" }, noPadding: { paddingHorizontal: 0 }, profileEffect: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 1 } });
 let closure_19 = { code: "(function UserProfileActionSheetTsx1(){let[value]=this.__closure;return value.get();})" };
 let closure_20 = { code: "(function UserProfileActionSheetTsx2(prepared){let[animatedPosition]=this.__closure;return animatedPosition.set(prepared);})" };
@@ -146,11 +146,11 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   }
   let tmp = closure_18();
   const tmp3 = localUser;
-  const sharedValue = require("module_1660").useSharedValue(0);
-  let obj = require("module_1660");
-  const sharedValue1 = require("module_1660").useSharedValue(-1);
+  const sharedValue = require("module_1661").useSharedValue(0);
+  let obj = require("module_1661");
+  const sharedValue1 = require("module_1661").useSharedValue(-1);
   const top = channelId(localUser[14])().top;
-  let obj2 = require("module_1660");
+  let obj2 = require("module_1661");
   items = [top];
   const stateFromStores = require("initialize").useStateFromStores(items, () => UserStore.getUser(c0));
   let obj4 = stateFromStores;
@@ -206,7 +206,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   const bottomSheetClose = bottomSheetRef.bottomSheetClose;
   const ref = onClose.useRef(null);
   const tmp2Result12 = require("useBottomSheetRef");
-  sharedValue2 = require("module_1660").useSharedValue(0);
+  sharedValue2 = require("module_1661").useSharedValue(0);
   const items5 = [sharedValue2];
   const memo = onClose.useMemo(() => {
     closure_0 = sharedValue2;
@@ -249,7 +249,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
       return obj3;
     };
   }, items5);
-  const tmp2Result13 = require("module_1660");
+  const tmp2Result13 = require("module_1661");
   const items6 = [closure_25, sharedValue2];
   _require = undefined;
   [tmp23, tmp24] = items6;
@@ -272,7 +272,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   UserProfileActionSheetTsx5.__closure = items7;
   UserProfileActionSheetTsx5.__workletHash = 4107598224583;
   UserProfileActionSheetTsx5.__initData = tmp23;
-  const animatedStyle = require("module_1660").useAnimatedStyle(UserProfileActionSheetTsx5);
+  const animatedStyle = require("module_1661").useAnimatedStyle(UserProfileActionSheetTsx5);
   const tmp26 = navigationReplace(onClose.useState(false), 2);
   first = tmp26[0];
   closure_18 = tmp26[1];
@@ -284,7 +284,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   }, []);
   const ProfileVisibility = tmp2(tmp3[20]).ProfileVisibility;
   const setting = ProfileVisibility.useSetting();
-  const tmp2Result14 = require("module_1660");
+  const tmp2Result14 = require("module_1661");
   const items8 = [stateFromStores];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items8, () => stateFromStores.getPendingChanges());
   avatarDecoration = undefined;

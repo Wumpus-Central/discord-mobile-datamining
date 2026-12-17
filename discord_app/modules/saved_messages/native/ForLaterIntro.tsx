@@ -1,21 +1,21 @@
-// === Module 11712: ForLaterIntro ===
+// === Module 11722: ForLaterIntro ===
 
-// Module 11712 (ForLaterIntro)
+// Module 11722 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import ClockIcon from "ClockIcon" /* 6049 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7790 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11687 */;
-import BookmarkIcon from "BookmarkIcon" /* 11699 */;
-import ReminderWatchSpotIllustration from "ReminderWatchSpotIllustration" /* 11713 */;
-import BookmarksSpotIllustration2 from "BookmarksSpotIllustration" /* 11717 */;
-import _modDef11721 from "module_11721" /* 11721 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import ClockIcon from "ClockIcon" /* 6064 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7739 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7805 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11697 */;
+import BookmarkIcon from "BookmarkIcon" /* 11709 */;
+import ReminderWatchSpotIllustration from "ReminderWatchSpotIllustration" /* 11723 */;
+import BookmarksSpotIllustration2 from "BookmarksSpotIllustration" /* 11727 */;
+import _modDef11731 from "module_11731" /* 11731 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 function IntroDemo(isReminder) {
@@ -24,7 +24,7 @@ function IntroDemo(isReminder) {
   const obj = { style: tmp.demo, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj2 = { style: tmp.messages, children: null };
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef11721 };
+  const obj4 = { uri: _modDef11731 };
   obj3.source = obj4;
   obj3.style = tmp.avatar;
   items = [hasOwnProperty(FastImageDefault, obj3), ];

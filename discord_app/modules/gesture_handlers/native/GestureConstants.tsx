@@ -1,15 +1,15 @@
-// === Module 11794: GestureConstants ===
+// === Module 11804: GestureConstants ===
 
-// Module 11794 (GestureConstants)
-import _mod1660 from "module_1660" /* 1660 */;
+// Module 11804 (GestureConstants)
+import _mod1661 from "module_1661" /* 1661 */;
 import size from "module_2" /* 2 */;
 
 const obj = { duration: 200, easing: null };
-const Easing = _mod1660.Easing;
-const Easing2 = _mod1660.Easing;
+const Easing = _mod1661.Easing;
+const Easing2 = _mod1661.Easing;
 obj.easing = Easing.out(Easing2.poly(4));
 const obj2 = { duration: 200, easing: null };
-const Easing3 = _mod1660.Easing;
+const Easing3 = _mod1661.Easing;
 obj2.easing = Easing3.bezier(0, 0, 0.2, 1);
 const result = size.fileFinishedImporting("modules/gesture_handlers/native/GestureConstants.tsx");
 

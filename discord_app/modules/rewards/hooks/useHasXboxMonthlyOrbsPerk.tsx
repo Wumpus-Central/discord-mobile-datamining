@@ -1,14 +1,14 @@
-// === Module 15807: useHasXboxMonthlyOrbsPerk ===
+// === Module 15845: useHasXboxMonthlyOrbsPerk ===
 
-// Module 15807 (useHasXboxMonthlyOrbsPerk)
+// Module 15845 (useHasXboxMonthlyOrbsPerk)
 import initialize from "initialize" /* 504 */;
-import PerksStateUtils from "PerksStateUtils" /* 1396 */;
-import user from "user" /* 1403 */;
-import PremiumUtils from "PremiumUtils" /* 2181 */;
-import UserStore from "UserStore" /* 1390 */;
+import PerksStateUtils from "PerksStateUtils" /* 1397 */;
+import user from "user" /* 1404 */;
+import PremiumUtils from "PremiumUtils" /* 2182 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const PremiumTypes = fn(1392).PremiumTypes;
+const PremiumTypes = fn(1393).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rewards/hooks/useHasXboxMonthlyOrbsPerk.tsx");
 

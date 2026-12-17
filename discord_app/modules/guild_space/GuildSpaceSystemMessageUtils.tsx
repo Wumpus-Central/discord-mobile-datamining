@@ -1,14 +1,14 @@
-// === Module 8536: GuildSpaceSystemMessageUtils ===
+// === Module 8546: GuildSpaceSystemMessageUtils ===
 
-// Module 8536 (GuildSpaceSystemMessageUtils)
+// Module 8546 (GuildSpaceSystemMessageUtils)
 import util from "util" /* 1114 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5231 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8537 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8538 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8539 */;
-import MessageRecord from "MessageRecord" /* 5253 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5236 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8547 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8548 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8549 */;
+import MessageRecord from "MessageRecord" /* 5258 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 13207: ApplicationCollectionSurface ===
+// === Module 13273: ApplicationCollectionSurface ===
 
-// Module 13207 (ApplicationCollectionSurface)
+// Module 13273 (ApplicationCollectionSurface)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationCollectionSurface.tsx");

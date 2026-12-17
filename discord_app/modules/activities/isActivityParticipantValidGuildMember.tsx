@@ -1,6 +1,6 @@
-// === Module 2123: isActivityParticipantValidGuildMember ===
+// === Module 2124: isActivityParticipantValidGuildMember ===
 
-// Module 2123 (isActivityParticipantValidGuildMember)
+// Module 2124 (isActivityParticipantValidGuildMember)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/isActivityParticipantValidGuildMember.tsx");

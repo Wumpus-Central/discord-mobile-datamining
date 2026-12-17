@@ -1,19 +1,24 @@
-// === Module 14012: mintConjureShareLink ===
+// === Module 12588: mintConjureShareLink ===
 
-// Module 14012 (mintConjureShareLink)
+// Module 12588 (mintConjureShareLink)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
 let closure_4 = async function _mintConjureShareLink(arg0) {
   closure_0 = arg0;
-  c3 = 0;
-  c2 = 0;
+  c4 = 0;
+  c5 = 0;
   return (async (arg0, value) => {
+    closure_3 = tmp2;
+    closure_2 = tmp5;
+    closure_130_0 = closure_0;
     const HTTP = HTTPUtils.HTTP;
     const request = { url: Endpoints.CONJURE_PROJECT_REMIX_TICKET(closure_0), body: { share_max_age }, rejectWithError: true };
     await HTTP.post(request);
-    return value.body.ticket;
+    const body = value.body;
+    closure_131_0(closure_131_1[3]).prepareShareDemo(closure_130_0);
+    return body.ticket;
   })();
 };
 const Endpoints = fn(1071).Endpoints;

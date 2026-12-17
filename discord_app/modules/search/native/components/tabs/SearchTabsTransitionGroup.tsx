@@ -1,9 +1,9 @@
-// === Module 19834: SearchTabsTransitionGroup ===
+// === Module 19865: SearchTabsTransitionGroup ===
 
-// Module 19834 (SearchTabsTransitionGroup)
-import _modDef1660 from "module_1660" /* 1660 */;
-import native from "native" /* 5370 */;
-import Tabs_Tabs from "Tabs/Tabs" /* 13733 */;
+// Module 19865 (SearchTabsTransitionGroup)
+import _modDef1661 from "module_1661" /* 1661 */;
+import native from "native" /* 5375 */;
+import Tabs_Tabs from "Tabs/Tabs" /* 13799 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,9 +20,9 @@ function AnimatedTabs(cleanUp) {
   if (transitionState === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("module_1660").useSharedValue(num);
-  let obj = require("module_1660");
-  items = [c7, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, c6, transitionState, require("native").TransitionStates.YEETED, require("module_1713").scheduleOnRN, cleanUp.cleanUp];
+  const sharedValue = require("module_1661").useSharedValue(num);
+  let obj = require("module_1661");
+  items = [c7, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, c6, transitionState, require("native").TransitionStates.YEETED, require("module_1714").scheduleOnRN, cleanUp.cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -88,7 +88,7 @@ function AnimatedTabs(cleanUp) {
   SearchTabsTransitionGroupTsx2.__workletHash = 9536393874898;
   SearchTabsTransitionGroupTsx2.__initData = tmp4;
   const items2 = [sharedValue, transitionState];
-  const animatedStyle = require("module_1660").useAnimatedStyle(SearchTabsTransitionGroupTsx2);
+  const animatedStyle = require("module_1661").useAnimatedStyle(SearchTabsTransitionGroupTsx2);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -97,7 +97,7 @@ function AnimatedTabs(cleanUp) {
     const result = _undefined2.set(num);
   }, items2);
   const obj3 = noop;
-  const tmpResult = require("module_1660");
+  const tmpResult = require("module_1661");
   const setting = require("UserSettings").SearchResultExactCountEnabled.useSetting();
   closure_129_0 = setting;
   const items3 = [setting];
@@ -111,7 +111,7 @@ function AnimatedTabs(cleanUp) {
     }
     combined = "(" + Tabs_Tabs.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = noop.useContext(tmp(13533).SwipeForMemberListContext);
+  const context = noop.useContext(tmp(13599).SwipeForMemberListContext);
   let disallowGesture;
   if (context != null) {
     disallowGesture = context.disallowGesture;
@@ -167,7 +167,7 @@ function AnimatedTabs(cleanUp) {
   SearchTabsTransitionGroupTsx5.__closure = items10;
   SearchTabsTransitionGroupTsx5.__workletHash = 11363431494552;
   SearchTabsTransitionGroupTsx5.__initData = tmp24;
-  const animatedReaction = require("module_1660").useAnimatedReaction(SearchTabsTransitionGroupTsx4, SearchTabsTransitionGroupTsx5);
+  const animatedReaction = require("module_1661").useAnimatedReaction(SearchTabsTransitionGroupTsx4, SearchTabsTransitionGroupTsx5);
   let obj2 = { style: animatedStyle, children: null };
   const obj4 = { state, grow: false, formatCount: callback, simultaneousHandlers: null, onEndDrag: null };
   gesture = undefined;
@@ -181,7 +181,7 @@ function AnimatedTabs(cleanUp) {
   }
   obj4.onEndDrag = tmp29;
   obj2.children = jsx(require("Tabs/Tabs").Tabs, obj4);
-  return jsx(_modDef1660.View, obj2);
+  return jsx(_modDef1661.View, obj2);
 }
 function renderItem(key, state, transitionState, cleanUp) {
   return <AnimatedTabs key={key} state={state} transitionState={transitionState} cleanUp={cleanUp} />;

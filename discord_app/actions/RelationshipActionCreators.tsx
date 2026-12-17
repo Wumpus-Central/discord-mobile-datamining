@@ -1,26 +1,26 @@
-// === Module 8092: RelationshipActionCreators ===
+// === Module 8108: RelationshipActionCreators ===
 
-// Module 8092 (RelationshipActionCreators)
+// Module 8108 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import shared from "shared" /* 5317 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6707 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6736 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8087 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8088 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8094 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8095 */;
-import FriendsUtils from "FriendsUtils" /* 8096 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8097 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8098 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8105 */;
+import shared from "shared" /* 5322 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5689 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5698 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6722 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6751 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8103 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8104 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8110 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8111 */;
+import FriendsUtils from "FriendsUtils" /* 8112 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8113 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
@@ -54,8 +54,8 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp23 = require;
         tmp24 = obj;
       }
-      obj = tmp23(6736).closeContextMenu();
-      const tmp23Result = tmp23(6736);
+      obj = tmp23(6751).closeContextMenu();
+      const tmp23Result = tmp23(6751);
       AlertActionCreatorsDefault.show(tmp24);
     }
   } else {
@@ -139,9 +139,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const SafetyToastType = fn(8082).SafetyToastType;
+const SafetyToastType = fn(8098).SafetyToastType;
 const items = [, ];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8093).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8109).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = { SHOW_ALWAYS: 0, [0]: "SHOW_ALWAYS", SHOW_ONLY_IF_ACTION_NEEDED: 1, [1]: "SHOW_ONLY_IF_ACTION_NEEDED" };
 let obj2 = {
   sendRequest(arg0) {
@@ -160,7 +160,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -398,8 +398,8 @@ let obj2 = {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       AccessibilityAnnouncer.announce(SafetyToastsUtils.getSafetyToastTypeContent(SafetyToastType.IGNORE_SUCCESS, userId, closure_1));
     }).catch(() => {
-      channelId(8087).showFailedToast();
-      const AccessibilityAnnouncer = userId(5317).AccessibilityAnnouncer;
+      channelId(8103).showFailedToast();
+      const AccessibilityAnnouncer = userId(5322).AccessibilityAnnouncer;
       const intl = userId(1114).intl;
       AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
     });
@@ -418,8 +418,8 @@ let obj2 = {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       AccessibilityAnnouncer.announce(SafetyToastsUtils.getSafetyToastTypeContent(SafetyToastType.UNIGNORE_SUCCESS, userId, closure_1));
     }).catch(() => {
-      channelId(8087).showFailedToast();
-      const AccessibilityAnnouncer = userId(5317).AccessibilityAnnouncer;
+      channelId(8103).showFailedToast();
+      const AccessibilityAnnouncer = userId(5322).AccessibilityAnnouncer;
       const intl = userId(1114).intl;
       AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
     });

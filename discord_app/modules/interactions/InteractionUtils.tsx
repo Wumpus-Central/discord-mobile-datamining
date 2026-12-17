@@ -1,15 +1,15 @@
-// === Module 8762: InteractionUtils ===
+// === Module 8772: InteractionUtils ===
 
-// Module 8762 (InteractionUtils)
+// Module 8772 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2124 */;
-import InteractionTypes from "InteractionTypes" /* 6247 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8763 */;
-import SkemaUtils from "SkemaUtils" /* 8764 */;
+import Server from "Server" /* 2125 */;
+import InteractionTypes from "InteractionTypes" /* 6262 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8773 */;
+import SkemaUtils from "SkemaUtils" /* 8774 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8511 */;
+import InteractionStore from "InteractionStore" /* 8521 */;
 
 require = fn;
 let closure_10 = async function _executeMessageComponentInteraction(arg0) {
@@ -34,7 +34,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
   } else if (2 === tmp7) {
     c3 = 0;
     c5 = 3;
-    return { value: "IconComponent", done: "IconComponent" };
+    return { value: "JSON", done: null };
   } else if (3 === tmp7) {
     if (arg0 === 1) {
       c5 = 3;
@@ -87,10 +87,10 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
     c5 = 3;
     return { value, done: true };
   }
-  await "IconComponent";
+  await "JSON";
   closure_2 = tmp3;
   ({ componentType: closure_129_0, messageId: closure_129_1, messageFlags: closure_129_2, customId: closure_129_3, componentId: closure_129_4, applicationId: closure_129_5, channelId: closure_129_6, guildId: closure_129_7, localState: closure_129_8 } = closure_0);
-  return "format";
+  return "formatToPlainString";
 };
 function mapMessageComponentLocalStateForAPI(type) {
   if (null == type) {
@@ -352,4 +352,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6245).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6260).interactionCallbackErrorReason;

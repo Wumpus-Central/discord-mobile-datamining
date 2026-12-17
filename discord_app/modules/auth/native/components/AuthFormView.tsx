@@ -1,12 +1,12 @@
-// === Module 7417: AuthFormView ===
+// === Module 7432: AuthFormView ===
 
-// Module 7417 (AuthFormView)
+// Module 7432 (AuthFormView)
 import nativeDefault from "native" /* 575 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6767 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7395 */;
-import WideAuthScrollContext from "WideAuthScrollContext" /* 7418 */;
-import AuthHeaderDefault from "AuthHeader" /* 7419 */;
-import AuthNavbarPlaceholderDefault from "AuthNavbarPlaceholder" /* 7420 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6782 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7410 */;
+import WideAuthScrollContext from "WideAuthScrollContext" /* 7433 */;
+import AuthHeaderDefault from "AuthHeader" /* 7434 */;
+import AuthNavbarPlaceholderDefault from "AuthNavbarPlaceholder" /* 7435 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_8 = createStyles.createStyles((arg0) => {
   const obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, flex: { flex: 1 }, content: null, subHeader: null };
   let num = 0;

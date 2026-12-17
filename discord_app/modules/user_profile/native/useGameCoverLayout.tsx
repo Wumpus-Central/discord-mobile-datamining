@@ -1,8 +1,8 @@
-// === Module 15096: useGameCoverLayout ===
+// === Module 15137: useGameCoverLayout ===
 
-// Module 15096 (useGameCoverLayout)
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8953 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15078 */;
+// Module 15137 (useGameCoverLayout)
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8963 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15119 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/useGameCoverLayout.tsx");

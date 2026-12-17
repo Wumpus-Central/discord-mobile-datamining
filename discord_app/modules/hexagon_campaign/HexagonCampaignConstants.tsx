@@ -1,13 +1,13 @@
-// === Module 5335: HexagonCampaignConstants ===
+// === Module 5340: HexagonCampaignConstants ===
 
-// Module 5335 (HexagonCampaignConstants)
+// Module 5340 (HexagonCampaignConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import DisplayNameFont from "DisplayNameFont" /* 1400 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1401 */;
-import user from "user" /* 1403 */;
-import AppIconTypes from "AppIconTypes" /* 5336 */;
-import HexagonCampaignDates from "HexagonCampaignDates" /* 5337 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import DisplayNameFont from "DisplayNameFont" /* 1401 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1402 */;
+import user from "user" /* 1404 */;
+import AppIconTypes from "AppIconTypes" /* 5341 */;
+import HexagonCampaignDates from "HexagonCampaignDates" /* 5342 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

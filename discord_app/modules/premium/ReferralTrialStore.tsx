@@ -1,11 +1,11 @@
-// === Module 6129: ReferralTrialStore ===
+// === Module 6144: ReferralTrialStore ===
 
-// Module 6129 (ReferralTrialStore)
+// Module 6144 (ReferralTrialStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6130 */;
-import UserStore from "UserStore" /* 1390 */;
+import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6145 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function emitChanges() {
@@ -91,7 +91,7 @@ prototype["checkAndFetchReferralsRemaining"] = function checkAndFetchReferralsRe
     const referralsRemaining = ReferralTrialActionCreators.fetchReferralsRemaining();
   }
 };
-prototype["getReferralsRemaining"] = function getReferralsRemaining(arg0) {
+prototype["getReferralsRemaining"] = function getReferralsRemaining() {
   let obj = arg0;
   if (arg0 === undefined) {
     obj = {};

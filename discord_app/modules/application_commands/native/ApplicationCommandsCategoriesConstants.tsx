@@ -1,6 +1,6 @@
-// === Module 13489: ApplicationCommandsCategoriesConstants ===
+// === Module 13555: ApplicationCommandsCategoriesConstants ===
 
-// Module 13489 (ApplicationCommandsCategoriesConstants)
+// Module 13555 (ApplicationCommandsCategoriesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandsCategoriesConstants.tsx");

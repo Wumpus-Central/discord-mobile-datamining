@@ -1,7 +1,7 @@
-// === Module 19934: openConjureDeleteAppChannelAlert ===
+// === Module 19965: openConjureDeleteAppChannelAlert ===
 
-// Module 19934 (openConjureDeleteAppChannelAlert)
-import useAlertStore from "useAlertStore" /* 5753 */;
+// Module 19965 (openConjureDeleteAppChannelAlert)
+import useAlertStore from "useAlertStore" /* 5768 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -24,7 +24,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -44,7 +44,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
                 noop(null);
                 dependencyMap = 1;
                 c3 = 1;
-                const obj4 = { value: tmp2(19935)(conjureServerApp), done: false };
+                const obj4 = { value: tmp2(19966)(conjureServerApp), done: false };
                 return obj4;
               }
             }
@@ -59,7 +59,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
             closure_129_1();
           } else {
             const intl = tmp3(1114).intl;
-            closure_128_0 = intl.string(tmp2(4451).PJ2Fkn);
+            closure_128_0 = intl.string(tmp2(4454).PJ2Fkn);
             closure_129_5(closure_128_0);
             const _Error = Error;
             const error = new Error(closure_128_0);
@@ -94,7 +94,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
   let intl = require("util").intl;
   obj2.title = intl.string(require("util").t["8D8Rsb"]);
   const tmp6 = checked(noop.useState(null), 2);
-  obj2.content = require("ConjureRemovedItems").formatWithAppTag(require("module_4451")["HmNT/r"], conjureServerApp.targetAppName);
+  obj2.content = require("ConjureRemovedItems").formatWithAppTag(require("module_4454")["HmNT/r"], conjureServerApp.targetAppName);
   if (items.length > 0) {
     let tmp8Result = null;
     if (items.length > 0) {

@@ -1,19 +1,19 @@
-// === Module 18750: InterestGameTray ===
+// === Module 18790: InterestGameTray ===
 
-// Module 18750 (InterestGameTray)
+// Module 18790 (InterestGameTray)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import _modDef2697 from "module_2697" /* 2697 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import GameCoverDefault from "GameCover" /* 18740 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import _modDef2700 from "module_2700" /* 2700 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import GameCoverDefault from "GameCover" /* 18780 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function playfulPileFrame(arg0, count, c8) {
@@ -124,25 +124,25 @@ function TrayCover(game) {
   }
   const first = _slicedToArray(noop.useState(firstRun), 1)[0];
   height = first;
-  sharedValue = require("module_1660").useSharedValue(diff);
-  let obj2 = require("module_1660");
-  sharedValue1 = require("module_1660").useSharedValue(sum);
-  let obj3 = require("module_1660");
-  sharedValue2 = require("module_1660").useSharedValue(rotation);
-  let obj4 = require("module_1660");
+  sharedValue = require("module_1661").useSharedValue(diff);
+  let obj2 = require("module_1661");
+  sharedValue1 = require("module_1661").useSharedValue(sum);
+  let obj3 = require("module_1661");
+  sharedValue2 = require("module_1661").useSharedValue(rotation);
+  let obj4 = require("module_1661");
   if (reduceMotion) {
     let num2 = 0;
   } else {
     num2 = 30;
   }
-  sharedValue3 = require("module_1660").useSharedValue(num2);
-  let obj5 = require("module_1660");
+  sharedValue3 = require("module_1661").useSharedValue(num2);
+  let obj5 = require("module_1661");
   if (reduceMotion) {
     let num3 = 1;
   } else {
     num3 = 0;
   }
-  sharedValue4 = require("module_1660").useSharedValue(num3);
+  sharedValue4 = require("module_1661").useSharedValue(num3);
   closure_13 = tmp13;
   num4 = 45;
   if (count <= 1) {
@@ -215,7 +215,7 @@ function TrayCover(game) {
       const result8 = sharedValue4.set(1);
     }
   }, items);
-  const tmp6Result = require("module_1660");
+  const tmp6Result = require("module_1661");
   const items1 = [closure_24, sharedValue2, , , , , , , ];
   let tmp15 = c17;
   items1[2] = c17;
@@ -261,7 +261,7 @@ function TrayCover(game) {
   InterestGameTrayTsx1.__closure = items2;
   InterestGameTrayTsx1.__workletHash = 992438485925;
   InterestGameTrayTsx1.__initData = tmp17;
-  const animatedStyle = require("module_1660").useAnimatedStyle(InterestGameTrayTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(InterestGameTrayTsx1);
   let obj6 = { style: null, pointerEvents: null, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const items3 = [tmp.item, { width: tmp15, height, zIndex: count - index }, animatedStyle];
   obj6.style = items3;
@@ -273,17 +273,17 @@ function TrayCover(game) {
   let obj7 = { style: tmp.art, children: null };
   let obj8 = { game, width: tmp15, imageWidth: null, compact: true };
   const tmp29 = c5;
-  const tmp6Result2 = require("module_1660");
+  const tmp6Result2 = require("module_1661");
   if (coverImageWidth > 0) {
     tmp15 = coverImageWidth;
   }
   obj8.imageWidth = tmp15;
   obj7.children = ref(GameCoverDefault, obj8);
   obj6.children = ref(tmp29, obj7);
-  return ref(_modDef1660.View, obj6);
+  return ref(_modDef1661.View, obj6);
 }
 const View = fn(17).View;
-const InterestGamePickerConstants = fn(18705);
+const InterestGamePickerConstants = fn(18745);
 ({ MAX_SELECTIONS: closure_6, INTEREST_GAME_TRAY_CARD_HEIGHT: metroImportDefault, INTEREST_GAME_TRAY_HEIGHT } = InterestGamePickerConstants);
 ({ SCREEN_HORIZONTAL_PADDING: closure_9, TRAY_ENTER_MS: closure_10, TRAY_HELPER_ENTER: closure_11, TRAY_HELPER_ENTER_DELAY_MS: closure_12, TRAY_HELPER_ENTER_SCALE: map1, TRAY_HELPER_EXIT_MS: closure_14 } = InterestGamePickerConstants);
 const jsxProd = fn(21);
@@ -294,7 +294,7 @@ let obj = { 1: null, 3: [24], 5: null, 10: [8, 33, 64] };
 obj[5] = [8, 35, 56, 76, 101];
 obj[10] = [8, 30, 49, 65, 79, 92, 106, 123, 142, 164];
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj3 = { tray: { flex: 1, minWidth: 66 + 2 * PX_8 }, viewportContainer: { flex: 1 }, viewport: { flex: 1 }, editViewportContainer: { marginBottom: -30 }, editViewport: { position: "absolute", bottom: 30, left: 0, right: 0, height: INTEREST_GAME_TRAY_HEIGHT }, item: null, art: null, helper: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 obj3.item = { position: "absolute", borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -351,7 +351,7 @@ export default function InterestGameTray(games) {
   }
   c8 = sum;
   let num = 111;
-  const sum1 = c8 + Math.max(tmp5(1635)().bottom, tmp5(575).space.PX_16);
+  const sum1 = c8 + Math.max(tmp5(1636)().bottom, tmp5(575).space.PX_16);
   if (flag) {
     num = 113;
   }
@@ -404,17 +404,17 @@ export default function InterestGameTray(games) {
     tmp12 = selectionCount >= 7;
   }
   closure_12 = tmp12;
-  sharedValue = require("module_1660").useSharedValue(0);
-  let obj2 = require("module_1660");
+  sharedValue = require("module_1661").useSharedValue(0);
+  let obj2 = require("module_1661");
   const tmp2 = _slicedToArray;
-  sharedValue1 = require("module_1660").useSharedValue(0);
-  let obj3 = require("module_1660");
+  sharedValue1 = require("module_1661").useSharedValue(0);
+  let obj3 = require("module_1661");
   if (firstRun) {
     let num3 = tmp9;
   } else {
     num3 = 0;
   }
-  sharedValue2 = require("module_1660").useSharedValue(num3);
+  sharedValue2 = require("module_1661").useSharedValue(num3);
   closure_16 = tmp17;
   let str = "none";
   if (games.length > 0) {
@@ -425,16 +425,16 @@ export default function InterestGameTray(games) {
     str = str2;
   }
   const intl = tmp13(1114).intl;
-  const stringResult = intl.string(_modDef2697.OiGO6k);
+  const stringResult = intl.string(_modDef2700.OiGO6k);
   const intl2 = tmp13(1114).intl;
   let obj5 = { games: null };
   const listFormat = new Intl.ListFormat(tmp13(1114).intl.currentLocale, { type: "conjunction" });
   const items2 = [...games];
   const reversed = items2.reverse();
   obj5.games = listFormat.format(reversed.map((name) => name.name));
-  const obj4 = require("module_1660");
+  const obj4 = require("module_1661");
   const intl3 = tmp13(1114).intl;
-  const formatToPlainStringResult = intl2.formatToPlainString(_modDef2697["V/fzLc"], obj5);
+  const formatToPlainStringResult = intl2.formatToPlainString(_modDef2700["V/fzLc"], obj5);
   const obj6 = { count: selectionCount, max };
   const items3 = [games.length > 0, onOpenSheet];
   const items4 = [firstRun, games.length > 0, reduceMotion, sharedValue2];
@@ -442,7 +442,7 @@ export default function InterestGameTray(games) {
     const Gesture = LegacyBaseButton.Gesture;
     const TapResult = Gesture.Tap();
     const enabledResult = Gesture.Tap().enabled(closure_16);
-    items = [closure_26, _mod1713.scheduleOnRN, onOpenSheet];
+    items = [closure_26, _mod1714.scheduleOnRN, onOpenSheet];
     c0 = undefined;
     c1 = undefined;
     [tmp, tmp2, tmp3] = items;
@@ -479,7 +479,7 @@ export default function InterestGameTray(games) {
     }
     const result = sharedValue2.set(withTimingResult);
   }, items4);
-  const formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2697.v9v0uY, { count: selectionCount, max });
+  const formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2700.v9v0uY, { count: selectionCount, max });
   const items5 = [closure_27, sharedValue2];
   _require = undefined;
   [tmp24, tmp25] = items5;
@@ -493,8 +493,8 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx3.__closure = items6;
   InterestGameTrayTsx3.__workletHash = 11524508386358;
   InterestGameTrayTsx3.__initData = tmp24;
-  const animatedStyle = require("module_1660").useAnimatedStyle(InterestGameTrayTsx3);
-  const tmp13Result = require("module_1660");
+  const animatedStyle = require("module_1661").useAnimatedStyle(InterestGameTrayTsx3);
+  const tmp13Result = require("module_1661");
   const items7 = [closure_28, games.length > 0, sharedValue2, c8];
   _require = undefined;
   importDefault = undefined;
@@ -519,10 +519,10 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx4.__workletHash = 17026634623886;
   InterestGameTrayTsx4.__initData = tmp27;
   const items9 = [sharedValue1, sharedValue, reduceMotion, tmp12];
-  const animatedStyle1 = require("module_1660").useAnimatedStyle(InterestGameTrayTsx4);
+  const animatedStyle1 = require("module_1661").useAnimatedStyle(InterestGameTrayTsx4);
   const effect1 = obj.useEffect(() => {
-    _mod1660.cancelAnimation(sharedValue);
-    _mod1660.cancelAnimation(sharedValue1);
+    _mod1661.cancelAnimation(sharedValue);
+    _mod1661.cancelAnimation(sharedValue1);
     if (c2) {
       const _Number = Number;
       let result = sharedValue.set(Number(closure_12));
@@ -531,10 +531,10 @@ export default function InterestGameTray(games) {
     } else if (closure_12) {
       const result2 = set(0);
       const result3 = sharedValue1.set(0);
-      const tmpResult = _mod1660;
+      const tmpResult = _mod1661;
       const result4 = sharedValue.set(tmpResult.withDelay(application_id, timing_timing.withTiming(1, closure_2_11)));
       const tmpResult5 = timing_timing;
-      const tmpResult6 = _mod1660;
+      const tmpResult6 = _mod1661;
       const result5 = sharedValue1.set(tmpResult6.withDelay(application_id, timing_timing.withTiming(1, closure_2_11)));
       const tmpResult7 = timing_timing;
     } else {
@@ -560,7 +560,7 @@ export default function InterestGameTray(games) {
       const result6 = set(tmpResult8.withTiming(0, obj5, "respect-motion-settings", InterestGameTrayTsx5));
     }
   }, items9);
-  const tmp13Result3 = require("module_1660");
+  const tmp13Result3 = require("module_1661");
   const items10 = [closure_30, sharedValue, sharedValue1, nativeDefault, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -585,8 +585,8 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx6.__closure = items11;
   InterestGameTrayTsx6.__workletHash = 12627776754807;
   InterestGameTrayTsx6.__initData = tmp33;
-  const animatedStyle2 = require("module_1660").useAnimatedStyle(InterestGameTrayTsx6);
-  const tmp13Result4 = require("module_1660");
+  const animatedStyle2 = require("module_1661").useAnimatedStyle(InterestGameTrayTsx6);
+  const tmp13Result4 = require("module_1661");
   [tmp40, tmp41] = tmp2(flag.useState({ games, selectionEmpty, displayed: games }), 2);
   c17 = tmp41;
   if (tmp40.games !== games) {
@@ -684,7 +684,7 @@ export default function InterestGameTray(games) {
   }
   obj11.children = mapped;
   obj10.children = sharedValue2(onOpenSheet, obj11);
-  const items17 = [sharedValue2(_modDef1660.View, obj10), ];
+  const items17 = [sharedValue2(_modDef1661.View, obj10), ];
   const obj12 = { pointerEvents: "none", style: null, accessibilityElementsHidden: !tmp12, importantForAccessibility: null, children: null };
   const items18 = [tmp.helper, animatedStyle2];
   obj12.style = items18;
@@ -695,12 +695,12 @@ export default function InterestGameTray(games) {
   obj12.importantForAccessibility = str4;
   const obj13 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: null, children: null };
   const intl4 = tmp13(1114).intl;
-  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef2697.v9v0uY, { count: selectionCount, max });
+  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef2700.v9v0uY, { count: selectionCount, max });
   const intl5 = tmp13(1114).intl;
-  obj13.children = intl5.format(_modDef2697["8g6QdR"], { count: selectionCount, max });
+  obj13.children = intl5.format(_modDef2700["8g6QdR"], { count: selectionCount, max });
   obj12.children = sharedValue2(require("Text/Text").Text, obj13);
-  items17[1] = sharedValue2(_modDef1660.View, obj12);
+  items17[1] = sharedValue2(_modDef1661.View, obj12);
   obj9.children = items17;
-  obj8.children = closure_16(_modDef1660.View, obj9);
+  obj8.children = closure_16(_modDef1661.View, obj9);
   return sharedValue2(require("LegacyBaseButton").GestureDetector, obj8);
 };

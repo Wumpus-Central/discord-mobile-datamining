@@ -1,8 +1,8 @@
-// === Module 9870: isSpam ===
+// === Module 9880: isSpam ===
 
-// Module 9870 (isSpam)
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8499 */;
-import UserStore from "UserStore" /* 1390 */;
+// Module 9880 (isSpam)
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8509 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const Constants = fn(1071);

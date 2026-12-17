@@ -1,8 +1,8 @@
-// === Module 9653: OneDayFractionalNitroExperiment ===
+// === Module 9663: OneDayFractionalNitroExperiment ===
 
-// Module 9653 (OneDayFractionalNitroExperiment)
-import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9654 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 9663 (OneDayFractionalNitroExperiment)
+import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9664 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-04-one-day-fractional-nitro", kind: "user", defaultConfig: false, variations: { 1: true } });

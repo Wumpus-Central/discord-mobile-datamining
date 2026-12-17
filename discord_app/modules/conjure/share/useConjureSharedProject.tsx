@@ -1,17 +1,18 @@
-// === Module 15254: useConjureSharedProject ===
+// === Module 12548: useConjureSharedProject ===
 
-// Module 15254 (useConjureSharedProject)
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12004 */;
+// Module 12548 (useConjureSharedProject)
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12013 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12015 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12001 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const canRemixProject = fn(5489).canRemixProject;
+const canRemixProject = fn(5495).canRemixProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharedProject.tsx");
 
@@ -112,7 +113,7 @@ export default function useConjureSharedProject(arg0) {
               } else if (null == stateFromStores2) {
                 obj = { type: "loading" };
               } else {
-                obj = { type: "ready", application: stateFromStores1, project: stateFromStores2, canRemix: null };
+                obj = { type: "ready", application: conjureShareApplicationDefault(stateFromStores1, stateFromStores2), project: stateFromStores2, canRemix: null };
                 let ticketValid = stateFromStores.ticketValid;
                 if (!ticketValid) {
                   ticketValid = canRemixProject(stateFromStores2);

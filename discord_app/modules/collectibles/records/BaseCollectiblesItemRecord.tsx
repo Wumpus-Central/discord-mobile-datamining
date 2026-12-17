@@ -1,7 +1,7 @@
-// === Module 2118: BaseCollectiblesItemRecord ===
+// === Module 2119: BaseCollectiblesItemRecord ===
 
-// Module 2118 (BaseCollectiblesItemRecord)
-import Record from "Record" /* 1410 */;
+// Module 2119 (BaseCollectiblesItemRecord)
+import Record from "Record" /* 1411 */;
 
 const prototype = function BaseCollectiblesItemRecord(skuId) {
   const tmp = new prototype(new.target);

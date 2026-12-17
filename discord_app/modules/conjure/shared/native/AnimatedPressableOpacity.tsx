@@ -1,16 +1,16 @@
-// === Module 19203: AnimatedPressableOpacity ===
+// === Module 19241: AnimatedPressableOpacity ===
 
-// Module 19203 (AnimatedPressableOpacity)
-import timing_timing from "timing/timing" /* 5857 */;
-import timingPresets from "timingPresets" /* 6766 */;
+// Module 19241 (AnimatedPressableOpacity)
+import timing_timing from "timing/timing" /* 5872 */;
+import timingPresets from "timingPresets" /* 6781 */;
 import noop from "module_19" /* 19 */;
-import module_1660 from "module_1660" /* 1660 */;
+import module_1661 from "module_1661" /* 1661 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-let closure_4 = module_1660.createAnimatedComponent(fn(17).Pressable);
+let closure_4 = module_1661.createAnimatedComponent(fn(17).Pressable);
 let closure_5 = { code: "(function AnimatedPressableOpacityTsx1(){let[pressed,PRESSED_OPACITY]=this.__closure;return{opacity:1-pressed.get()*(1-PRESSED_OPACITY)};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/shared/native/AnimatedPressableOpacity.tsx");
@@ -20,7 +20,7 @@ export default function AnimatedPressableOpacity(onPressIn) {
   _require = onPressIn;
   const onPressOut = onPressIn.onPressOut;
   const merged = Object.assign(onPressIn, Object.assign({ style: 0, onPressIn: 0, onPressOut: 0 }));
-  const sharedValue = require("module_1660").useSharedValue(0);
+  const sharedValue = require("module_1661").useSharedValue(0);
   items = [onPressIn, sharedValue];
   const items1 = [onPressOut, sharedValue];
   const callback = sharedValue.useCallback((arg0) => {
@@ -35,7 +35,7 @@ export default function AnimatedPressableOpacity(onPressIn) {
       tmp2(arg0);
     }
   }, items1);
-  const obj = require("module_1660");
+  const obj = require("module_1661");
   const items2 = [closure_5, sharedValue, 0.5];
   _require = undefined;
   dependencyMap = undefined;
@@ -51,7 +51,7 @@ export default function AnimatedPressableOpacity(onPressIn) {
   AnimatedPressableOpacityTsx1.__workletHash = 9343449537480;
   AnimatedPressableOpacityTsx1.__initData = tmp5;
   const obj3 = {};
-  const animatedStyle = require("module_1660").useAnimatedStyle(AnimatedPressableOpacityTsx1);
+  const animatedStyle = require("module_1661").useAnimatedStyle(AnimatedPressableOpacityTsx1);
   const merged1 = Object.assign(merged);
   const items4 = [onPressIn.style, animatedStyle];
   obj3.style = items4;

@@ -1,58 +1,95 @@
-// === Module 13534: ChatInputCharCounter ===
+// === Module 13600: ChatInputCharCounter ===
 
-// Module 13534 (ChatInputCharCounter)
+// Module 13600 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10084 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ MAX_MESSAGE_LENGTH: closure_6, UpsellTypes: metroImportDefault } = Constants);
-const PremiumUpsellTypes = fn(1392).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 } };
 let closure_11 = createStyles.createStyles(obj);
 class ChatCounter {
   constructor(arg0) {
     ({ style, analyticsLocations } = global);
-    closure_1 = undefined;
+    onSelectOverflow = global.onSelectOverflow;
     closure_2 = undefined;
     closure_3 = undefined;
     closure_4 = undefined;
+    closure_5 = undefined;
+    closure_6 = undefined;
     tmp = closure_11();
     tmp2 = analyticsLocations;
     tmp3 = closure_2;
     obj = analyticsLocations(closure_2[8]);
     items = [];
     items[0] = closure_5;
-    stateFromStores = obj.useStateFromStores(items, () => stateFromStores(maxLength[9]).canUseIncreasedMessageLength(currentUser.getCurrentUser()));
-    closure_1 = stateFromStores;
-    tmp5 = closure_1(closure_2[10])();
-    closure_2 = tmp5;
-    tmp6 = closure_3(closure_4.useState(0), 2);
-    [tmp7, closure_3] = tmp6;
-    diff = tmp7 - tmp5;
-    closure_4 = diff;
-    tmp9 = tmp7 > MAX_MESSAGE_LENGTH;
+    stateFromStores = obj.useStateFromStores(items, () => onSelectOverflow(stateFromStores[9]).canUseIncreasedMessageLength(_undefined.getCurrentUser()));
+    closure_2 = stateFromStores;
+    tmp5 = onSelectOverflow(closure_2[10])();
+    closure_3 = tmp5;
+    obj2 = analyticsLocations(closure_2[11]);
+    charCounterWarningThreshold = obj2.getCharCounterWarningThreshold(tmp5);
+    tmp7 = closure_3(closure_4.useState(0), 2);
+    [tmp8, closure_4] = tmp7;
+    diff = tmp8 - tmp5;
+    closure_5 = diff;
+    tmp10 = tmp8 > closure_6;
+    tmp11 = closure_3(closure_4.useState(null), 2);
+    [tmp12, closure_6] = tmp11;
     imperativeHandle = closure_4.useImperativeHandle(global.ref, () => ({
-      onMessageLengthChanged(length) {
-        closure_1_3(length);
+      onMessageLengthChanged(length, arg1) {
+        closure_0 = arg1;
+        closure_1_4(length);
+        closure_1_6((start) => {
+          start = undefined;
+          if (start != null) {
+            start = start.start;
+          }
+          let start1;
+          if (closure_0 != null) {
+            start1 = closure_0.start;
+          }
+          let tmp4 = closure_0;
+          if (start === start1) {
+            let end;
+            if (start != null) {
+              end = start.end;
+            }
+            let end1;
+            if (closure_0 != null) {
+              end1 = closure_0.end;
+            }
+            tmp4 = closure_0;
+            if (end === end1) {
+              tmp4 = start;
+            }
+          }
+          return tmp4;
+        });
       }
     }));
-    items1 = [, , , ];
+    items1 = [, , , , ];
     items1[0] = analyticsLocations;
     items1[1] = stateFromStores;
     items1[2] = tmp5;
     items1[3] = diff;
+    items1[4] = onSelectOverflow;
     callback = closure_4.useCallback(() => {
-      if (stateFromStores) {
-        if (c4 > 0) {
+      if (onSelectOverflow()) {
+        const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_LIGHT);
+      } else if (stateFromStores) {
+        if (c5 > 0) {
           const obj2 = { text: null };
           const intl = util.intl;
           obj2.text = intl.string(util.t.YSRIqa);
@@ -65,73 +102,91 @@ class ChatCounter {
           ToastActionCreatorsDefault.open("premium-message-length-info-toast", obj3);
         }
       } else {
-        const obj7 = { initialUpsellKey: constants.LONGER_MESSAGE, analyticsLocations, analyticsProperties: null };
-        const obj8 = { type: PremiumUpsellTypes.MESSAGE_LENGTH_UPSELL };
-        obj7.analyticsProperties = obj8;
-        const result = PremiumUpsellUtilsDefault.handleShowUpsellAlert(obj7);
+        const obj8 = { initialUpsellKey: constants.LONGER_MESSAGE, analyticsLocations, analyticsProperties: null };
+        const obj9 = { type: PremiumUpsellTypes.MESSAGE_LENGTH_UPSELL };
+        obj8.analyticsProperties = obj9;
+        const result1 = PremiumUpsellUtilsDefault.handleShowUpsellAlert(obj8);
       }
     }, items1);
     if (diff > 0) {
-      tmp17 = jsxs;
-      obj1 = { onPress: null, style: null, children: null };
+      tmp20 = jsxs;
+      obj1 = { onPress: null, style: null, accessibilityRole: null, accessibilityLabel: null, accessibilityValue: null, children: null };
       obj1.onPress = callback;
       items2 = [, ];
       items2[0] = tmp.container;
       items2[1] = style;
       obj1.style = items2;
-      tmp18 = jsx;
-      obj7 = { color: "text-feedback-critical", lineClamp: 1, variant: "footnote/semibold", children: null };
-      tmp19 = globalThis;
-      _HermesInternal = HermesInternal;
-      str = "-";
-      obj7.children = "-" + diff;
-      items3 = [, ];
-      items3[0] = jsx(tmp2(tmp3[15]).Text, obj7);
-      tmp18Result = null;
-      if (!stateFromStores) {
-        tmp18Result = tmp18(tmp2(tmp3[16]).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+      str = undefined;
+      if (null != tmp12) {
+        str = "button";
       }
-      items3[1] = tmp18Result;
+      obj1.accessibilityRole = str;
+      stringResult = undefined;
+      if (null != tmp12) {
+        intl = tmp2(tmp3[15]).intl;
+        stringResult = intl.string(tmp2(tmp3[15]).t.YSRIqa);
+      }
+      obj1.accessibilityLabel = stringResult;
+      tmp22 = undefined;
+      if (null != tmp12) {
+        obj10 = { text: null };
+        intl2 = tmp2(tmp3[15]).intl;
+        obj11 = { remainingCharacters: null };
+        obj11.remainingCharacters = -diff;
+        obj10.text = intl2.formatToPlainString(tmp2(tmp3[15]).t.fR1cof, obj11);
+        tmp22 = obj10;
+      }
+      obj1.accessibilityValue = tmp22;
+      tmp23 = jsx;
+      obj12 = { color: "text-feedback-critical", lineClamp: 1, variant: "footnote/semibold", children: null };
+      tmp24 = globalThis;
+      _HermesInternal = HermesInternal;
+      str2 = "-";
+      obj12.children = "-" + diff;
+      items3 = [, ];
+      items3[0] = jsx(tmp2(tmp3[17]).Text, obj12);
+      tmp23Result = null;
+      if (!stateFromStores) {
+        tmp23Result = tmp23(tmp2(tmp3[18]).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+      }
+      items3[1] = tmp23Result;
       obj1.children = items3;
-      tmp17Result = tmp17(tmp2(tmp3[14]).PressableOpacity, obj1);
+      tmp20Result = tmp20(tmp2(tmp3[16]).PressableOpacity, obj1);
+    } else if (diff >= -charCounterWarningThreshold) {
+      tmp17 = jsxs;
+      obj13 = { onPress: null, style: null, children: null };
+      obj13.onPress = callback;
+      items4 = [, ];
+      items4[0] = tmp.container;
+      items4[1] = style;
+      obj13.style = items4;
+      tmp18 = jsx;
+      obj14 = { color: "text-default", lineClamp: 1, variant: "footnote/semibold", children: null };
+      obj14.children = -diff;
+      items5 = [, ];
+      items5[0] = jsx(tmp2(tmp3[17]).Text, obj14);
+      tmp18Result = null;
+      if (tmp10) {
+        tmp18Result = tmp18(tmp2(tmp3[18]).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+      }
+      items5[1] = tmp18Result;
+      obj13.children = items5;
+      tmp20Result = tmp17(tmp2(tmp3[16]).PressableOpacity, obj13);
     } else {
-      num = 10;
-      if (diff >= -tmp5 / 10) {
-        tmp14 = jsxs;
-        obj8 = { onPress: null, style: null, children: null };
-        obj8.onPress = callback;
-        items4 = [, ];
-        items4[0] = tmp.container;
-        items4[1] = style;
-        obj8.style = items4;
-        tmp15 = jsx;
-        obj9 = { color: "text-default", lineClamp: 1, variant: "footnote/semibold", children: null };
-        obj9.children = -diff;
-        items5 = [, ];
-        items5[0] = jsx(tmp2(tmp3[15]).Text, obj9);
-        tmp15Result = null;
-        if (tmp9) {
-          tmp15Result = tmp15(tmp2(tmp3[16]).NitroWheelIcon, { size: "xs", color: "icon-muted" });
-        }
-        items5[1] = tmp15Result;
-        obj8.children = items5;
-        tmp17Result = tmp14(tmp2(tmp3[14]).PressableOpacity, obj8);
-      } else {
-        tmp17Result = null;
-        if (tmp9) {
-          tmp13 = jsx;
-          obj10 = { onPress: null, style: null, children: null };
-          obj10.onPress = callback;
-          items6 = [, ];
-          items6[0] = tmp.container;
-          items6[1] = style;
-          obj10.style = items6;
-          obj10.children = jsx(tmp2(tmp3[16]).NitroWheelIcon, { size: "xs", color: "icon-muted" });
-          tmp17Result = jsx(tmp2(tmp3[14]).PressableOpacity, obj10);
-        }
+      tmp20Result = null;
+      if (tmp10) {
+        tmp16 = jsx;
+        obj15 = { onPress: null, style: null, children: null };
+        obj15.onPress = callback;
+        items6 = [, ];
+        items6[0] = tmp.container;
+        items6[1] = style;
+        obj15.style = items6;
+        obj15.children = jsx(tmp2(tmp3[18]).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp20Result = jsx(tmp2(tmp3[16]).PressableOpacity, obj15);
       }
     }
-    return tmp17Result;
+    return tmp20Result;
   }
 }
 ChatCounter.displayName = "ChatInputCharCounter";

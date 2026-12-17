@@ -1,13 +1,13 @@
-// === Module 14422: AnimatedEffectEmoji ===
+// === Module 14457: AnimatedEffectEmoji ===
 
-// Module 14422 (AnimatedEffectEmoji)
+// Module 14457 (AnimatedEffectEmoji)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import native from "native" /* 1189 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import FastImageDefault from "FastImage" /* 6027 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import FastImageDefault from "FastImage" /* 6042 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ const View = fn(17).View;
 const jsx = fn(21).jsx;
 let closure_7 = 6 * DurationsDefault.Millis.SECOND;
 let closure_8 = 2 * DurationsDefault.Millis.SECOND;
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { voiceChannelEffectEmojiContainer: null, voiceChannelEffectEmojiContainerTileNotch: null, voiceChannelEffectEmoji: null, textEmoji: null, imageEmoji: null };
 const rect = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.round, position: "absolute", right: 16, top: 16 };
 obj2.voiceChannelEffectEmojiContainer = rect;
@@ -75,8 +75,8 @@ export default function AnimatedEffectEmoji(onComplete) {
       }
     };
   }, items1);
-  require("module_1660");
-  const items2 = [closure_11, require("module_1660").withSequence, require("timing/timing").withTiming, -120, require("module_1660").withDelay, stateFromStores, require("native").STANDARD_EASING];
+  require("module_1661");
+  const items2 = [closure_11, require("module_1661").withSequence, require("timing/timing").withTiming, -120, require("module_1661").withDelay, stateFromStores, require("native").STANDARD_EASING];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -128,12 +128,12 @@ export default function AnimatedEffectEmoji(onComplete) {
     const obj3 = { style: tmp.voiceChannelEffectEmoji, children: null };
     const obj4 = { url: null, surrogates: null };
     let tmp2Result = tmp2(1189);
-    obj4.url = tmp2(14393).getEffectUrl(emoji);
+    obj4.url = tmp2(14428).getEffectUrl(emoji);
     obj4.surrogates = emoji.name;
     obj3.children = <Emoji url={null} surrogates={null} />;
     obj2.children = <c4 style={tmp.voiceChannelEffectEmoji}>{null}</c4>;
-    tmp16Result = jsx(_modDef1660.View, { style: null, children: null });
-    const tmp2Result2 = tmp2(14393);
+    tmp16Result = jsx(_modDef1661.View, { style: null, children: null });
+    const tmp2Result2 = tmp2(14428);
   }
   return tmp16Result;
 };

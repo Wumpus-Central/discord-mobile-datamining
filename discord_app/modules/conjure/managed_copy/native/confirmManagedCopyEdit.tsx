@@ -1,9 +1,9 @@
-// === Module 19434: confirmManagedCopyEdit ===
+// === Module 19465: confirmManagedCopyEdit ===
 
-// Module 19434 (confirmManagedCopyEdit)
+// Module 19465 (confirmManagedCopyEdit)
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import AlertModal from "AlertModal" /* 5757 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import AlertModal from "AlertModal" /* 5772 */;
 import size from "module_2" /* 2 */;
 
 let c3 = false;
@@ -14,11 +14,11 @@ export default function confirmManagedCopyEdit(onConfirm) {
     c3 = true;
     const obj2 = { key: "conjure-managed-copy-edit-confirm", title: null, content: null, confirmText: null, cancelText: null, variant: "primary", onConfirm: null, onCloseCallback: null };
     const intl = util.intl;
-    obj2.title = intl.string(_modDef4451["5+rrdk"]);
+    obj2.title = intl.string(_modDef4454["5+rrdk"]);
     const intl2 = util.intl;
-    obj2.content = intl2.string(_modDef4451.vroUpo);
+    obj2.content = intl2.string(_modDef4454.vroUpo);
     const intl3 = util.intl;
-    obj2.confirmText = intl3.string(_modDef4451.m6iDSK);
+    obj2.confirmText = intl3.string(_modDef4454.m6iDSK);
     const intl4 = util.intl;
     obj2.cancelText = intl4.string(util.t["ETE/oC"]);
     obj2.onConfirm = onConfirm;

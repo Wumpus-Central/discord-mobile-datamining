@@ -1,10 +1,10 @@
-// === Module 20084: GooglePlayPriceChangeStore ===
+// === Module 20115: GooglePlayPriceChangeStore ===
 
-// Module 20084 (GooglePlayPriceChangeStore)
+// Module 20115 (GooglePlayPriceChangeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 
 require = fn;
 function onInitializeSync() {

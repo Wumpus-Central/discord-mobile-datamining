@@ -1,25 +1,25 @@
-// === Module 16819: EditProfileFrameSection ===
+// === Module 16855: EditProfileFrameSection ===
 
-// Module 16819 (EditProfileFrameSection)
+// Module 16855 (EditProfileFrameSection)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8927 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14982 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14983 */;
-import useProfileFrameSections from "useProfileFrameSections" /* 16818 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8937 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15023 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15024 */;
+import useProfileFrameSections from "useProfileFrameSections" /* 16854 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isProfileFrameRecord = fn(8432).isProfileFrameRecord;
-let closure_6 = fn(8939).PROFILE_FRAME_ASPECT_RATIO;
+const isProfileFrameRecord = fn(8442).isProfileFrameRecord;
+let closure_6 = fn(8949).PROFILE_FRAME_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
-const createStyles = fn(5310);
-let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(14982).GUTTER_SIZE }, rowSpacer: null, previewContainer: null };
-let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(14982).GUTTER_SIZE };
-obj.rowSpacer = { height: fn(14982).GUTTER_SIZE };
+const createStyles = fn(5315);
+let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15023).GUTTER_SIZE }, rowSpacer: null, previewContainer: null };
+let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15023).GUTTER_SIZE };
+obj.rowSpacer = { height: fn(15023).GUTTER_SIZE };
 obj.previewContainer = { width: "100%", height: "100%", paddingVertical: PX_8, overflow: "hidden", alignItems: "center", justifyContent: "center" };
 let closure_11 = createStyles.createStyles(obj);
 const memoResult = noop.memo((arg0) => {

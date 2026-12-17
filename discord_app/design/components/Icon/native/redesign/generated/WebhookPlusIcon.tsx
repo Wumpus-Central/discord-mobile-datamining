@@ -1,9 +1,9 @@
-// === Module 19972: WebhookPlusIcon ===
+// === Module 20003: WebhookPlusIcon ===
 
-// Module 19972 (WebhookPlusIcon)
+// Module 20003 (WebhookPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod19973 from "module_19973" /* 19973 */;
+import BaseIconImage from "BaseIconImage" /* 6041 */;
+import _mod20004 from "module_20004" /* 20004 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WebhookPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19973, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20004, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

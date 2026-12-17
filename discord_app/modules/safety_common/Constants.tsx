@@ -1,6 +1,6 @@
-// === Module 8082: Constants ===
+// === Module 8098: Constants ===
 
-// Module 8082 (Constants)
+// Module 8098 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_common/Constants.tsx");

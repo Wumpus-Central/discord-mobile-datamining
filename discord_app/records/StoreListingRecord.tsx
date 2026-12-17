@@ -1,9 +1,9 @@
-// === Module 16550: StoreListingRecord ===
+// === Module 16589: StoreListingRecord ===
 
-// Module 16550 (StoreListingRecord)
-import GameStoreAsset from "GameStoreAsset" /* 16551 */;
-import Record from "Record" /* 1410 */;
-import UserRecord from "UserRecord" /* 1409 */;
+// Module 16589 (StoreListingRecord)
+import GameStoreAsset from "GameStoreAsset" /* 16590 */;
+import Record from "Record" /* 1411 */;
+import UserRecord from "UserRecord" /* 1410 */;
 
 require = fn;
 let StoreListingRecord;

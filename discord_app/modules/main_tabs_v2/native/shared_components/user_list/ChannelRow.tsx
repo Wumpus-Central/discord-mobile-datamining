@@ -1,31 +1,31 @@
-// === Module 10760: ChannelRow ===
+// === Module 10770: ChannelRow ===
 
-// Module 10760 (ChannelRow)
+// Module 10770 (ChannelRow)
 import nativeDefault from "native" /* 575 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import DateUtils from "DateUtils" /* 5135 */;
-import shared_getNodeText from "shared/getNodeText" /* 5471 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import TextIcon2 from "TextIcon" /* 6875 */;
-import ForumIcon from "ForumIcon" /* 6883 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9341 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
-import GuildIconWithChannelType from "GuildIconWithChannelType" /* 14024 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import DateUtils from "DateUtils" /* 5140 */;
+import shared_getNodeText from "shared/getNodeText" /* 5477 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import TextIcon2 from "TextIcon" /* 6890 */;
+import ForumIcon from "ForumIcon" /* 6898 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9351 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10771 */;
+import GuildIconWithChannelType from "GuildIconWithChannelType" /* 14023 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
-let UserRowModes = fn(9106).UserRowModes;
-const ReadStateTypes = fn(6171).ReadStateTypes;
+let UserRowModes = fn(9116).UserRowModes;
+const ReadStateTypes = fn(6186).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { guildIcon: { flexShrink: 0, flexGrow: 0 }, subLabel: { display: "flex", flexDirection: "row", alignItems: "center" }, subLabelIcon: { width: 12, height: 12, marginRight: 2 }, subLabelSeparator: { marginHorizontal: nativeDefault.space.PX_4 }, threadName: { flexShrink: 1 } };
 let closure_15 = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: nativeDefault.space.PX_4 };
@@ -143,7 +143,7 @@ export default noop.memo(function ChannelRow(channel) {
         const obj4 = { children: null };
         const obj5 = { style: closure_8.subLabelSeparator, variant: "body-xs/medium", color: "text-subtle", children: "\u2022" };
         const items1 = [application_id(Text_Text.Text, obj5), ];
-        const obj6 = { variant: "body-xs/medium", color: "text-subtle", children: DateUtils.calendarFormatCompact(_modDef2176(tmp14)) };
+        const obj6 = { variant: "body-xs/medium", color: "text-subtle", children: DateUtils.calendarFormatCompact(_modDef2177(tmp14)) };
         items1[1] = application_id(Text_Text.Text, obj6);
         obj4.children = items1;
         tmp5Result = gesture(state, obj4);

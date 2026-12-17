@@ -1,15 +1,15 @@
-// === Module 13515: MultiAccountActionCreators ===
+// === Module 13581: MultiAccountActionCreators ===
 
-// Module 13515 (MultiAccountActionCreators)
+// Module 13581 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5995 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import MultiAccountStore from "MultiAccountStore" /* 13511 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import MultiAccountStore from "MultiAccountStore" /* 13577 */;
 
 const require = fn;
 const Constants = fn(1071);
@@ -32,7 +32,7 @@ export function validateMultiAccountTokens() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -57,7 +57,7 @@ export function validateMultiAccountTokens() {
             closure_130_5 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp7) {

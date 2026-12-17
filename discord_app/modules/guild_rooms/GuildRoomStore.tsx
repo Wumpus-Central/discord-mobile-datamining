@@ -1,13 +1,13 @@
-// === Module 12161: GuildRoomStore ===
+// === Module 12172: GuildRoomStore ===
 
-// Module 12161 (GuildRoomStore)
+// Module 12172 (GuildRoomStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRoomTypes from "GuildRoomTypes" /* 12162 */;
+import GuildRoomTypes from "GuildRoomTypes" /* 12173 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 
 require = fn;
 function resolveCreatingNotes(roomId, objects) {

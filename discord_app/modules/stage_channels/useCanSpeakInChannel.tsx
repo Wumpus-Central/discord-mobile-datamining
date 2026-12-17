@@ -1,8 +1,8 @@
-// === Module 10044: useCanSpeakInChannel ===
+// === Module 10054: useCanSpeakInChannel ===
 
-// Module 10044 (useCanSpeakInChannel)
+// Module 10054 (useCanSpeakInChannel)
 import initialize from "initialize" /* 504 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5936 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const useAudienceRequestToSpeakStateDefault = useAudienceRequestToSpeakState;

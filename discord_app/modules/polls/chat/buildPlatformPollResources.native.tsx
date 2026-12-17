@@ -1,15 +1,15 @@
-// === Module 12249: buildPlatformPollResources ===
+// === Module 12260: buildPlatformPollResources ===
 
-// Module 12249 (buildPlatformPollResources)
+// Module 12260 (buildPlatformPollResources)
 import nativeDefault from "native" /* 575 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import _modDef6947 from "module_6947" /* 6947 */;
-import _modDef7717 from "module_7717" /* 7717 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1420 */;
+import _modDef6962 from "module_6962" /* 6962 */;
+import _modDef7732 from "module_7732" /* 7732 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
-let closure_3 = apply.mapValues(fn(12250).pollStyleSets, (arg0) => {
+let closure_3 = apply.mapValues(fn(12261).pollStyleSets, (arg0) => {
   _require = arg0;
   closure_1 = require("createStyles").createNativeStyleProperties((arg0) => {
     let tmp = closure_0(nativeDefault, arg0);
@@ -41,8 +41,8 @@ export function buildPlatformPollResources(theme, layoutType) {
   closure_0 = theme;
   closure_1 = layoutType;
   const obj = { styles: apply.mapValues(closure_3, (fn) => fn(closure_0, closure_1)), selectedIcon: null, checkmarkIcon: null };
-  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7717);
-  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6947);
+  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7732);
+  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6962);
   return obj;
 }
 export function getAvatarUrl(currentUser, guildId) {

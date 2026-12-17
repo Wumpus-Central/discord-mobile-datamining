@@ -1,8 +1,8 @@
-// === Module 8141: AgeVerificationModal ===
+// === Module 8149: AgeVerificationModal ===
 
-// Module 8141 (AgeVerificationModal)
+// Module 8149 (AgeVerificationModal)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 6019 */;
+import LinkingDefault from "Linking" /* 6034 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -100,7 +100,7 @@ function AgeVerifyScreen(onComplete) {
 let jsx = fn(21).jsx;
 const originWhitelist = ["http://*", "https://*", "about:blank", "about:srcdoc"];
 const constants = { VERIFY_AGE: "VERIFY_AGE" };
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 const obj2 = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

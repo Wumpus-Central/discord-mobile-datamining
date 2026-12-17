@@ -1,7 +1,7 @@
-// === Module 16179: WindowsMediaFoundationGpuEncode ===
+// === Module 16218: WindowsMediaFoundationGpuEncode ===
 
-// Module 16179 (WindowsMediaFoundationGpuEncode)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16218 (WindowsMediaFoundationGpuEncode)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2025-12-wmf-gpu-encode", kind: "user", defaultConfig: { enabled: false }, variations: null };

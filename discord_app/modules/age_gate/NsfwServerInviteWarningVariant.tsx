@@ -1,11 +1,11 @@
-// === Module 12154: NsfwServerInviteWarningVariant ===
+// === Module 12165: NsfwServerInviteWarningVariant ===
 
-// Module 12154 (NsfwServerInviteWarningVariant)
+// Module 12165 (NsfwServerInviteWarningVariant)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5975 */;
-import AgeGroup2 from "AgeGroup" /* 6000 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5991 */;
+import AgeGroup2 from "AgeGroup" /* 6015 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;

@@ -1,13 +1,13 @@
-// === Module 20556: MemberVerificationApplicationManager ===
+// === Module 20585: MemberVerificationApplicationManager ===
 
-// Module 20556 (MemberVerificationApplicationManager)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6711 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6725 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5343 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+// Module 20585 (MemberVerificationApplicationManager)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5350 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6726 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6740 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5348 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 const prototype = function MemberVerificationApplicationManager() {

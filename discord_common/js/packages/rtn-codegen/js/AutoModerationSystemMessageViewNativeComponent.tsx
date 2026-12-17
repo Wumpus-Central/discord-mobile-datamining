@@ -1,6 +1,6 @@
-// === Module 10140: AutoModerationSystemMessageViewNativeComponent ===
+// === Module 10150: AutoModerationSystemMessageViewNativeComponent ===
 
-// Module 10140 (AutoModerationSystemMessageViewNativeComponent)
+// Module 10150 (AutoModerationSystemMessageViewNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

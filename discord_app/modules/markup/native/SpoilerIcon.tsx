@@ -1,7 +1,7 @@
-// === Module 12607: SpoilerIcon ===
+// === Module 12673: SpoilerIcon ===
 
-// Module 12607 (SpoilerIcon)
-import inlineStyles from "inlineStyles" /* 8181 */;
+// Module 12673 (SpoilerIcon)
+import inlineStyles from "inlineStyles" /* 8189 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

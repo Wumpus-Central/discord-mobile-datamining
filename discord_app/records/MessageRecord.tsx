@@ -1,12 +1,12 @@
-// === Module 5253: MessageRecord ===
+// === Module 5258: MessageRecord ===
 
-// Module 5253 (MessageRecord)
-import FlagUtils from "FlagUtils" /* 1408 */;
-import ReactionUtils from "ReactionUtils" /* 5254 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6698 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7968 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
-import Record from "Record" /* 1410 */;
+// Module 5258 (MessageRecord)
+import FlagUtils from "FlagUtils" /* 1409 */;
+import ReactionUtils from "ReactionUtils" /* 5259 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6713 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7984 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8543 */;
+import Record from "Record" /* 1411 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -524,9 +524,9 @@ prototype["isInteractionPlaceholder"] = function isInteractionPlaceholder() {
   }
   return isNonUserBotResult;
 };
-prototype["canDeleteOwnMessage"] = function canDeleteOwnMessage(id2) {
+prototype["canDeleteOwnMessage"] = function canDeleteOwnMessage(id1) {
   const self = this;
-  if (this.author.id === id2) {
+  if (this.author.id === id1) {
     return true;
   } else {
     const interactionMetadata2 = self.interactionMetadata;
@@ -542,7 +542,7 @@ prototype["canDeleteOwnMessage"] = function canDeleteOwnMessage(id2) {
     if (interactionMetadata != null) {
       id = interactionMetadata.user.id;
     }
-    let tmp2 = id === id2;
+    let tmp2 = id === id1;
     if (tmp2) {
       const _Object = Object;
       tmp2 = 1 === Object.keys(prop).length;

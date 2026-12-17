@@ -1,7 +1,7 @@
-// === Module 9654: PremiumGroupExperiment ===
+// === Module 9664: PremiumGroupExperiment ===
 
-// Module 9654 (PremiumGroupExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 9664 (PremiumGroupExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2025-12-katsudon", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

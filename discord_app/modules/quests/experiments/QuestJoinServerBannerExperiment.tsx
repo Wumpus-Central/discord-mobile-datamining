@@ -1,7 +1,7 @@
-// === Module 17404: QuestJoinServerBannerExperiment ===
+// === Module 17440: QuestJoinServerBannerExperiment ===
 
-// Module 17404 (QuestJoinServerBannerExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17440 (QuestJoinServerBannerExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-12-quest-join-server-banner", kind: "user", defaultConfig: { showBanner: false }, variations: { 0: { showBanner: false }, 1: { showBanner: true } } });

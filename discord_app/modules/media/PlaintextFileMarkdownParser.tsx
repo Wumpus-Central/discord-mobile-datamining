@@ -1,10 +1,10 @@
-// === Module 12286: PlaintextFileMarkdownParser ===
+// === Module 12297: PlaintextFileMarkdownParser ===
 
-// Module 12286 (PlaintextFileMarkdownParser)
-import findCodedLinks from "findCodedLinks" /* 5928 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5954 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 6802 */;
-import _modDef12287 from "module_12287" /* 12287 */;
+// Module 12297 (PlaintextFileMarkdownParser)
+import findCodedLinks from "findCodedLinks" /* 5944 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5970 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6817 */;
+import _modDef12298 from "module_12298" /* 12298 */;
 
 require = fn;
 function unmaskedLink(arr) {
@@ -429,7 +429,7 @@ function limitMarkdownText(children, remaining) {
     children.length = num;
   }
 }
-let closure_2 = new _modDef12287({ html: false, linkify: false, typographer: false }).use(fn(12292).dollarmathPlugin, { allow_space: false, allow_digits: false, allow_labels: false });
+let closure_2 = new _modDef12298({ html: false, linkify: false, typographer: false }).use(fn(12303).dollarmathPlugin, { allow_space: false, allow_digits: false, allow_labels: false });
 let c3 = 1024;
 const set = new Set(["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "li", "em", "strong", "s", "blockquote", "table", "thead", "tbody", "tr", "th", "td"]);
 const re5 = /(?:https?|steam):\/\/[^\s<]/i;

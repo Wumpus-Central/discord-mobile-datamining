@@ -1,6 +1,6 @@
-// === Module 13665: ? ===
+// === Module 13731: ? ===
 
-// Module 13665
+// Module 13731
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/powerups/badge-packs/group-animated.png.js");

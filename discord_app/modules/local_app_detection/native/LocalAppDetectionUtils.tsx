@@ -1,9 +1,9 @@
-// === Module 15790: LocalAppDetectionUtils ===
+// === Module 15828: LocalAppDetectionUtils ===
 
-// Module 15790 (LocalAppDetectionUtils)
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15789 */;
+// Module 15828 (LocalAppDetectionUtils)
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15827 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConsentStore from "ConsentStore" /* 5981 */;
+import ConsentStore from "ConsentStore" /* 5997 */;
 
 require = fn;
 function getDetectableApp(arg0) {
@@ -59,7 +59,7 @@ let closure_8 = async function _detectLocalApps(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -107,7 +107,7 @@ let closure_8 = async function _detectLocalApps(arg0) {
             obj7.result = closure_131_0;
             let dispatchResult = obj6.dispatch(obj7);
             c8 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp5) {
           c6 = 0;

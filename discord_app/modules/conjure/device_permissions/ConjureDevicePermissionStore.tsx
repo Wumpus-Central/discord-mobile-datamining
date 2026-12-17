@@ -1,6 +1,6 @@
-// === Module 10920: ConjureDevicePermissionStore ===
+// === Module 10930: ConjureDevicePermissionStore ===
 
-// Module 10920 (ConjureDevicePermissionStore)
+// Module 10930 (ConjureDevicePermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

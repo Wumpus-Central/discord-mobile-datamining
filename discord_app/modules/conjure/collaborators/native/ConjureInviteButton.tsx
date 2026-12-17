@@ -1,9 +1,9 @@
-// === Module 19390: ConjureInviteButton ===
+// === Module 19421: ConjureInviteButton ===
 
-// Module 19390 (ConjureInviteButton)
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19391 */;
+// Module 19421 (ConjureInviteButton)
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19422 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,13 +19,13 @@ export default function ConjureInviteButton(projectId) {
   if (null != tmp3) {
     const obj = { variant: "icon-only", icon: null, onPress: null, accessibilityLabel: null };
     const obj2 = { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    obj.icon = jsx(projectId(6030).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
+    obj.icon = jsx(projectId(6045).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
     obj.onPress = function onPress() {
-      return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19392, dependencyMap.paths), "ConjureInviteSheet", { projectId, guildId });
+      return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19423, dependencyMap.paths), "ConjureInviteSheet", { projectId, guildId });
     };
     const intl = projectId(1114).intl;
-    obj.accessibilityLabel = intl.string(tmp(4451)["08CnFY"]);
-    tmp4 = jsx(projectId(8178).IconButton, { variant: "icon-only", icon: null, onPress: null, accessibilityLabel: null });
+    obj.accessibilityLabel = intl.string(tmp(4454)["08CnFY"]);
+    tmp4 = jsx(projectId(8186).IconButton, { variant: "icon-only", icon: null, onPress: null, accessibilityLabel: null });
   }
   return tmp4;
 };

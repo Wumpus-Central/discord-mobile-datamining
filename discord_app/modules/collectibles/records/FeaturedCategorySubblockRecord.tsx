@@ -1,7 +1,7 @@
-// === Module 8459: FeaturedCategorySubblockRecord ===
+// === Module 8469: FeaturedCategorySubblockRecord ===
 
-// Module 8459 (FeaturedCategorySubblockRecord)
-import FeaturedSubblockType from "FeaturedSubblockType" /* 8460 */;
+// Module 8469 (FeaturedCategorySubblockRecord)
+import FeaturedSubblockType from "FeaturedSubblockType" /* 8470 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function FeaturedCategorySubblockRecord(unpublished_at) {

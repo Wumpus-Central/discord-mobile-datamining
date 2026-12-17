@@ -1,8 +1,8 @@
-// === Module 8913: ProfileEffectLayer ===
+// === Module 8923: ProfileEffectLayer ===
 
-// Module 8913 (ProfileEffectLayer)
-import FastImageDefault from "FastImage" /* 6027 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 8910 */;
+// Module 8923 (ProfileEffectLayer)
+import FastImageDefault from "FastImage" /* 6042 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 8920 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

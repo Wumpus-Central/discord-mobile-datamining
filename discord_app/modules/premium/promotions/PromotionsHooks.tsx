@@ -1,12 +1,12 @@
-// === Module 9712: PromotionsHooks ===
+// === Module 9722: PromotionsHooks ===
 
-// Module 9712 (PromotionsHooks)
+// Module 9722 (PromotionsHooks)
 import initialize from "initialize" /* 504 */;
-import PromotionUtils from "PromotionUtils" /* 9776 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9777 */;
+import PromotionUtils from "PromotionUtils" /* 9786 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9787 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import PromotionsStore from "PromotionsStore" /* 9713 */;
+import UserStore from "UserStore" /* 1391 */;
+import PromotionsStore from "PromotionsStore" /* 9723 */;
 
 const require = globalThis.__r;
 const PromotionsActionCreatorsDefault = PromotionsActionCreators;
@@ -60,7 +60,7 @@ function useEligibleActiveOutboundPromotions(arg0) {
     });
   }, items3);
 }
-const PremiumTypes = fn(1392).PremiumTypes;
+const PremiumTypes = fn(1393).PremiumTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/promotions/PromotionsHooks.tsx");
 

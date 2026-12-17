@@ -1,31 +1,31 @@
-// === Module 13474: AutocompleteWrapper ===
+// === Module 13540: AutocompleteWrapper ===
 
-// Module 13474 (AutocompleteWrapper)
+// Module 13540 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import KeyboardTypes from "KeyboardTypes" /* 1633 */;
-import Server from "Server" /* 2124 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6701 */;
-import TimestampUtils from "TimestampUtils" /* 6820 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7478 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import GameSearchSession from "GameSearchSession" /* 9117 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9118 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9698 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11170 */;
-import AutocompleteOptions from "AutocompleteOptions" /* 11342 */;
-import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11355 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13356 */;
-import Autocomplete from "Autocomplete" /* 13475 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13486 */;
+import KeyboardTypes from "KeyboardTypes" /* 1634 */;
+import Server from "Server" /* 2125 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6716 */;
+import TimestampUtils from "TimestampUtils" /* 6835 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7493 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
+import GameSearchSession from "GameSearchSession" /* 9127 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9128 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9708 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10084 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11180 */;
+import AutocompleteOptions from "AutocompleteOptions" /* 11352 */;
+import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11365 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13422 */;
+import Autocomplete from "Autocomplete" /* 13541 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13552 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8380 */;
-import EmojiStore from "EmojiStore" /* 6188 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
-import StickersStore from "StickersStore" /* 6229 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8390 */;
+import EmojiStore from "EmojiStore" /* 6203 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import StickersStore from "StickersStore" /* 6244 */;
 
 require = fn;
 function getItemKey(type, arg1) {
@@ -74,21 +74,21 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_11, WHITESPACE_RE: closure_12, AnalyticEvents: map1, UpsellTypes: closure_14 } = Constants);
-const BOOLEAN_CHOICES = fn(6800).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(11171);
+const BOOLEAN_CHOICES = fn(6815).BOOLEAN_CHOICES;
+const ApplicationCommandsConstants = fn(11181);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(6801);
+const ChannelAutocompleteConstants = fn(6816);
 ({ MENTION_SENTINEL: closure_18, CHANNEL_SENTINEL: closure_19, EMOJI_SENTINEL: closure_20, COMMAND_SENTINEL: closure_21, GAME_MENTION_INPUT_PREFIX: closure_22, TIMESTAMP_MENTION_INPUT_PREFIX: closure_23 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11343).AutocompleteTypes;
-const EmojiInteractionPoint = fn(1393).EmojiInteractionPoint;
+const AutocompleteTypes = fn(11353).AutocompleteTypes;
+const EmojiInteractionPoint = fn(1394).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
 let c29 = "body-sm/semibold";
 const hairlineWidth = StyleSheet.hairlineWidth;
 let c31 = 200;
 let closure_32 = { allowSpaces: true, maxQueryLength: 64 };
-let obj = { allowSpaces: true, maxQueryLength: fn(6904).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
-const createStyles = fn(5310);
+let obj = { allowSpaces: true, maxQueryLength: fn(6919).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
+const createStyles = fn(5315);
 let closure_34 = createStyles.createStyles((borderRadius, borderWidth, borderTopWidth, marginHorizontal, marginBottom) => {
   obj = { autocompletePositionRelative: { position: "relative" }, autocompleteWrapper: null, autocompleteContainer: null, autocomplete: null, applicationCommands: null, resultsList: null, sectionDivider: null, sectionTitle: null, stickersAutocompleteList: null, stickersAutocompleteContent: null };
   let str = "absolute";
@@ -845,7 +845,7 @@ class ACWrapper {
     items18 = [];
     items18[0] = autocompleteType;
     effect6 = obj5.useEffect(() => autocompleteType === AutocompleteTypes.GAME_MENTIONS ? (() => {
-      const gameSearchSession = analyticsLocations(9117).getGameSearchSession(analyticsLocations(9698).GameSearchSurface.CHAT_MENTION, analyticsLocations(9118).GameSearchFilterGroup.DEFAULT);
+      const gameSearchSession = analyticsLocations(9127).getGameSearchSession(analyticsLocations(9708).GameSearchSurface.CHAT_MENTION, analyticsLocations(9128).GameSearchFilterGroup.DEFAULT);
       return gameSearchSession.end();
     }) : undefined, items18);
     closure_52 = obj5.useRef(null);

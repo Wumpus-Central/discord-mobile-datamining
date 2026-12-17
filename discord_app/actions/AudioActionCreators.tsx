@@ -1,23 +1,25 @@
-// === Module 5671: AudioActionCreators ===
+// === Module 5677: AudioActionCreators ===
 
-// Module 5671 (AudioActionCreators)
+// Module 5677 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5635 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5678 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5679 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5683 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5709 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5641 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5684 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5685 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5689 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5698 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5699 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5724 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5672 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5675 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import UserStore from "UserStore" /* 1390 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5678 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5681 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function trackDeviceChanged(inputDevices, inputDeviceId, found, Video) {
@@ -77,8 +79,8 @@ function trackDeviceChanged(inputDevices, inputDeviceId, found, Video) {
 }
 const Constants = fn(1071);
 ({ InputModes: closure_11, AnalyticEvents: closure_12 } = Constants);
-const SoundOutputChannel = fn(5677).SoundOutputChannel;
-const MediaEngineContextTypes = fn(5520).MediaEngineContextTypes;
+const SoundOutputChannel = fn(5683).SoundOutputChannel;
+const MediaEngineContextTypes = fn(5526).MediaEngineContextTypes;
 let obj = new LoggerDefault("AudioActionCreators");
 obj.enableNativeLogger(true);
 let closure_16 = debounceDefault((target_user_id, context, volume) => {
@@ -272,9 +274,20 @@ export default {
   setSpatialAudio(arg0, arg1) {
     if (typeof isNotSupported === "function") {
       const self = this;
-      const result = SpatialAudioStore.isSpatialAudioEnabled();
+      let result = SpatialAudioStore.isSpatialAudioEnabled();
       trackVoiceAndVideoSettingsUpdateDefault("spatial_audio_enabled", arg0, result, arg1);
       const result1 = this.setSpatialAudioEnabled(arg0);
+      if (result) {
+        result = isSpatialAudioActiveResult;
+      }
+      if (result) {
+        result = !arg0;
+      }
+      if (result) {
+        QualtricsActionCreatorsDefault.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.SPATIAL_AUDIO_OPT_OUT);
+        const tmp6Result = QualtricsActionCreatorsDefault;
+      }
+      isSpatialAudioActiveResult = SpatialAudioStore.isSpatialAudioActive();
     } else {
       throw new TypeError("Trying to call a non-function");
     }
@@ -638,7 +651,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -656,7 +669,7 @@ export default {
               isNotSupported();
               v1 = 1;
               dependencyMap = 1;
-              const obj4 = { value: v1(5635)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()), done: false };
+              const obj4 = { value: v1(5641)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -670,7 +683,7 @@ export default {
             const obj6 = { type: "AUDIO_SET_DEBUG_LOGGING", enabled: closure_128_0 };
             v1(572).dispatch(obj6);
             dependencyMap = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           dependencyMap = tmp;
@@ -719,7 +732,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -737,7 +750,7 @@ export default {
               isNotSupported();
               v1 = 1;
               dependencyMap = 1;
-              const obj4 = { value: v1(5635)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()), done: false };
+              const obj4 = { value: v1(5641)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -751,7 +764,7 @@ export default {
             const obj6 = { type: "AUDIO_SET_SUBSYSTEM", subsystem: closure_128_0 };
             v1(572).dispatch(obj6);
             dependencyMap = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           dependencyMap = tmp;

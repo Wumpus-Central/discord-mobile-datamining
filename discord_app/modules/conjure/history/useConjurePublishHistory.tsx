@@ -1,10 +1,10 @@
-// === Module 19227: useConjurePublishHistory ===
+// === Module 19261: useConjurePublishHistory ===
 
-// Module 19227 (useConjurePublishHistory)
+// Module 19261 (useConjurePublishHistory)
 import util from "util" /* 1114 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 19228 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 19262 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,8 +16,8 @@ let result = size.fileFinishedImporting("modules/conjure/history/useConjurePubli
 
 export function publishHistoryTitle(publishedAt) {
   const intl = util.intl;
-  const obj = { date: _modDef2176(publishedAt).format("LLL") };
-  return intl.formatToPlainString(_modDef4451["/spQzC"], obj);
+  const obj = { date: _modDef2177(publishedAt).format("LLL") };
+  return intl.formatToPlainString(_modDef4454["/spQzC"], obj);
 }
 export function useConjurePublishHistory(projectId) {
   _require = projectId;

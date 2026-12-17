@@ -1,19 +1,19 @@
-// === Module 13895: HubEmailConnectionDescriptionActionsheet ===
+// === Module 13961: HubEmailConnectionDescriptionActionsheet ===
 
-// Module 13895 (HubEmailConnectionDescriptionActionsheet)
+// Module 13961 (HubEmailConnectionDescriptionActionsheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import useMountEffect from "useMountEffect" /* 5840 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import useMountEffect from "useMountEffect" /* 5855 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7737 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

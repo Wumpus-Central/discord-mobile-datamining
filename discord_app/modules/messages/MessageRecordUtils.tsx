@@ -1,21 +1,21 @@
-// === Module 6240: MessageRecordUtils ===
+// === Module 6255: MessageRecordUtils ===
 
-// Module 6240 (MessageRecordUtils)
+// Module 6255 (MessageRecordUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5928 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6059 */;
-import useMessageAuthor from "useMessageAuthor" /* 6616 */;
-import isMessageMentioned from "isMessageMentioned" /* 6621 */;
-import transformMessagPollDefault from "transformMessagPoll" /* 6622 */;
-import EmbedUtils from "EmbedUtils" /* 6623 */;
-import StickersUtils from "StickersUtils" /* 6625 */;
-import InteractionRecord from "InteractionRecord" /* 6241 */;
-import MessageRecord_mod from "MessageRecord" /* 5253 */;
-import UserRecord from "UserRecord" /* 1409 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5944 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6074 */;
+import useMessageAuthor from "useMessageAuthor" /* 6631 */;
+import isMessageMentioned from "isMessageMentioned" /* 6636 */;
+import transformMessagPollDefault from "transformMessagPoll" /* 6637 */;
+import EmbedUtils from "EmbedUtils" /* 6638 */;
+import StickersUtils from "StickersUtils" /* 6640 */;
+import InteractionRecord from "InteractionRecord" /* 6256 */;
+import MessageRecord_mod from "MessageRecord" /* 5258 */;
+import UserRecord from "UserRecord" /* 1410 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 const isMessageMentionedDefault = isMessageMentioned;
@@ -202,11 +202,11 @@ function createMessageRecord(message, arg1) {
     if (null != call.ended_timestamp) {
       const _Date = Date;
       const date = new Date(call.ended_timestamp);
-      tmp47Result = _modDef2176(date);
+      tmp47Result = _modDef2177(date);
     }
     let durationResult = null;
     if (null != tmp47Result) {
-      durationResult = _modDef2176.duration(tmp47Result.diff(tmp43));
+      durationResult = _modDef2177.duration(tmp47Result.diff(tmp43));
     }
     const obj11 = { participants: call.participants, endedTimestamp: tmp47Result, duration: durationResult };
     tmp44 = obj11;
@@ -324,7 +324,7 @@ function isCurrentReactionType(count_details) {
   }
   return tmp;
 }
-let MessageRecord = fn(5253);
+let MessageRecord = fn(5258);
 ({ MessageSnapshotRecord: closure_4, MinimalMessageRecord: hasOwnProperty } = MessageRecord);
 let MessageRecord = MessageRecord_mod;
 const Constants = fn(1071);
@@ -361,11 +361,11 @@ export function updateMessageRecord(message, message2) {
         if (null != call.ended_timestamp) {
           const _Date = Date;
           const date = new Date(call.ended_timestamp);
-          tmp = _modDef2176(date);
+          tmp = _modDef2177(date);
         }
         let durationResult = null;
         if (null != tmp) {
-          durationResult = _modDef2176.duration(tmp.diff(tmp46));
+          durationResult = _modDef2177.duration(tmp.diff(tmp46));
         }
         const obj3 = { participants: call.participants, endedTimestamp: tmp, duration: durationResult };
         tmp13 = obj3;

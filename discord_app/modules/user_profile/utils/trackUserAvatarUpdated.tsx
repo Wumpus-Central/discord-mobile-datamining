@@ -1,10 +1,10 @@
-// === Module 7429: trackUserAvatarUpdated ===
+// === Module 7444: trackUserAvatarUpdated ===
 
-// Module 7429 (trackUserAvatarUpdated)
+// Module 7444 (trackUserAvatarUpdated)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7430 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7445 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

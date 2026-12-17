@@ -1,10 +1,10 @@
-// === Module 18345: RegistrationUtils ===
+// === Module 18384: RegistrationUtils ===
 
-// Module 18345 (RegistrationUtils)
+// Module 18384 (RegistrationUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
-import InviteStore from "InviteStore" /* 5929 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9598 */;
+import InviteStore from "InviteStore" /* 5945 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9608 */;
 
 const require = globalThis.__r;
 
@@ -81,9 +81,9 @@ function trackRegTransition(overrideRegistrationOptions) {
   obj2.to_step = toStep;
   AnalyticsUtilsDefault.track(AnalyticEvents.REGISTER_TRANSITION, obj2);
 }
-const RegistrationUIStore = fn(18338);
+const RegistrationUIStore = fn(18377);
 ({ clearRegistrationErrorMessage: closure_6, useRegistrationUIStore: metroImportDefault } = RegistrationUIStore);
-const RegistrationConstants = fn(18339);
+const RegistrationConstants = fn(18378);
 ({ RegisterTransitionSteps: closure_8, RegistrationTransitionActionTypes: closure_9 } = RegistrationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
@@ -154,7 +154,7 @@ export function BackButtonWithTracking(arg0) {
       tmp();
     }
   };
-  return jsx(require("module_6962").HeaderBackButton, {});
+  return jsx(require("module_6977").HeaderBackButton, {});
 }
 export function getCommonErrorDetails(error_code) {
   if (-1 === error_code) {

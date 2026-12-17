@@ -1,9 +1,9 @@
-// === Module 9459: GameActionCreators ===
+// === Module 9469: GameActionCreators ===
 
-// Module 9459 (GameActionCreators)
+// Module 9469 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameStore from "GameStore" /* 2147 */;
+import GameStore from "GameStore" /* 2148 */;
 
 function requestGames() {
   const self = this;
@@ -66,14 +66,14 @@ let closure_9 = async function _fetchGamesWithSupplementalData(arg0) {
     c5 = 3;
     return { value, done: true };
   }
-  await "IconComponent";
+  await "JSON";
   closure_130_0 = closure_0;
   let flag = closure_1;
   if (closure_1 === undefined) {
     flag = false;
   }
   closure_130_1 = flag;
-  return "format";
+  return "formatToPlainString";
 };
 const Endpoints = fn(1071).Endpoints;
 let closure_0 = asyncGeneratorStep(async (arg0) => {
@@ -87,7 +87,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -116,7 +116,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
         return obj;
       } else {
         v3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp10) {
       v3 = tmp;
@@ -124,7 +124,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5157).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5162).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {

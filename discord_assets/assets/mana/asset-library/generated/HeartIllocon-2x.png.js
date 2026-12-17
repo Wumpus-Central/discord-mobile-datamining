@@ -1,6 +1,6 @@
-// === Module 13842: ? ===
+// === Module 13908: ? ===
 
-// Module 13842
+// Module 13908
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HeartIllocon-2x.png.js");

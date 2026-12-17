@@ -1,14 +1,14 @@
-// === Module 10122: ScheduledMessagesUtils ===
+// === Module 10132: ScheduledMessagesUtils ===
 
-// Module 10122 (ScheduledMessagesUtils)
+// Module 10132 (ScheduledMessagesUtils)
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import ChatInputUtils from "ChatInputUtils" /* 5896 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10123 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import ChatInputUtils from "ChatInputUtils" /* 5912 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8387 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10133 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ let closure_5 = async function _editScheduledMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -138,11 +138,11 @@ function openSendTimeActionSheet(title) {
   title = title.title;
   ({ startDate: importDefault, scheduledMessageId: dependencyMap, onSelect: asyncGeneratorStep, onClear } = title);
   ({ key, entryPoint, isEditing, channelId } = title);
-  const result = title(10123).trackScheduledMessageTimePickerOpened({ entryPoint, isEditing, channelId });
-  let obj = title(10123);
+  const result = title(10133).trackScheduledMessageTimePickerOpened({ entryPoint, isEditing, channelId });
+  let obj = title(10133);
   let obj3 = { key, header: { title }, hasIcons: false, options: null };
-  let obj2 = title(7776);
-  const presetScheduledTimes = title(10123).getPresetScheduledTimes();
+  let obj2 = title(7791);
+  const presetScheduledTimes = title(10133).getPresetScheduledTimes();
   items = [
     ...presetScheduledTimes.map((label) => {
       title = label.value;
@@ -161,14 +161,14 @@ function openSendTimeActionSheet(title) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     const obj2 = ModalActionCreatorsDefault;
     const obj3 = { title, defaultValue, minimumDate: null, maximumDate: null, getError: null, createReminder: null, onClose: null };
-    const tmp2 = asyncRequireImpl(10162, dependencyMap.paths);
+    const tmp2 = asyncRequireImpl(10172, dependencyMap.paths);
     obj3.minimumDate = ScheduledMessageUtils.getEarliestScheduledTime();
     obj3.maximumDate = ScheduledMessageUtils.getLatestScheduledTime(closure_1_2);
     obj3.getError = function getError(isBefore) {
-      return title(10123).getScheduledTimeError(isBefore, dependencyMap);
+      return title(10133).getScheduledTimeError(isBefore, dependencyMap);
     };
     obj3.createReminder = function createReminder(arg0) {
-      return closure_1_3(defaultValue(2176)(arg0));
+      return closure_1_3(defaultValue(2177)(arg0));
     };
     obj3.onClose = ModalActionCreatorsDefault.pop;
     obj2.pushLazy(tmp2, obj3, "scheduled-message-custom-time", { presentation: "modal" });
@@ -187,7 +187,7 @@ function openSendTimeActionSheet(title) {
   HermesBuiltin.arraySpread(items2, tmp4 + 1);
   obj3.options = items;
   const result1 = obj2.showSimpleActionSheet(obj3);
-  let obj4 = title(10123);
+  let obj4 = title(10133);
 }
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/scheduled_messages/native/ScheduledMessagesUtils.native.tsx");
@@ -213,10 +213,10 @@ export function openScheduleMessageActionSheet(id, ATTACH_MENU, scheduledTimesta
   const intl = require("util").intl;
   obj2.title = intl.string(require("util").t["3+ii4F"]);
   if (null != currentTimestamp) {
-    let defaultScheduledTime = _modDef2176(currentTimestamp);
+    let defaultScheduledTime = _modDef2177(currentTimestamp);
   } else {
-    defaultScheduledTime = tmp2(10123).getDefaultScheduledTime();
-    const tmp2Result = tmp2(10123);
+    defaultScheduledTime = tmp2(10133).getDefaultScheduledTime();
+    const tmp2Result = tmp2(10133);
   }
   obj2.startDate = defaultScheduledTime;
   obj2.onSelect = function onSelect(toISOString) {
@@ -236,7 +236,7 @@ export function pickScheduledMessageTime(arg0) {
   const intl = util.intl;
   obj.title = intl.string(util.t["3+ii4F"]);
   if (null != currentTimestamp) {
-    let defaultScheduledTime = _modDef2176(currentTimestamp);
+    let defaultScheduledTime = _modDef2177(currentTimestamp);
   } else {
     defaultScheduledTime = ScheduledMessageUtils.getDefaultScheduledTime();
     const tmp2Result = ScheduledMessageUtils;
@@ -252,17 +252,17 @@ export function pickScheduledMessageTime(arg0) {
   openSendTimeActionSheet(obj);
 }
 export function showScheduledMessagesModal() {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10125, dependencyMap.paths), {}, "scheduled-messages-modal", { presentation: "modal" });
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10135, dependencyMap.paths), {}, "scheduled-messages-modal", { presentation: "modal" });
 }
 export function openScheduledMessageEditContentModal(scheduledMessage) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10159, dependencyMap.paths), { scheduledMessage }, "scheduled-message-edit-content", { presentation: "modal" });
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10169, dependencyMap.paths), { scheduledMessage }, "scheduled-message-edit-content", { presentation: "modal" });
 }
 export function openRescheduleMessageActionSheet(scheduledMessageId, sendAtTimestamp, channelId) {
   _require = scheduledMessageId;
   const obj = { key: "reschedule-message", title: null, startDate: null, scheduledMessageId: null, onSelect: null, entryPoint: null, isEditing: true, channelId: null };
   const intl = require("util").intl;
   obj.title = intl.string(require("util").t.jbdHj3);
-  obj.startDate = _modDef2176(sendAtTimestamp);
+  obj.startDate = _modDef2177(sendAtTimestamp);
   obj.scheduledMessageId = scheduledMessageId;
   obj.onSelect = function onSelect(toISOString) {
     return editScheduledMessage(closure_0, { scheduledTimestamp: toISOString.toISOString() });

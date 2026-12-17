@@ -1,11 +1,11 @@
-// === Module 8680: transformNativeMarkupMention ===
+// === Module 8690: transformNativeMarkupMention ===
 
-// Module 8680 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5865 */;
-import MarkupRules from "MarkupRules" /* 6799 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6807 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6824 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8681 */;
+// Module 8690 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5880 */;
+import MarkupRules from "MarkupRules" /* 6814 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6822 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6839 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8691 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -27,9 +27,9 @@ export function transformNativeMention(value, allowGameMentions) {
     obj5.id = str1;
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "assign", everyoneOrHere: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000245129248568943 }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "apply", everyoneOrHere: 1090519491 }, allowGameMentions);
   } else if ("here" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "assign", everyoneOrHere: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002917898140164783 }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "apply", everyoneOrHere: 1090519491 }, allowGameMentions);
   } else if ("role" === type) {
     return MarkupRules.hydrateRoleMention(value.value.toString(), allowGameMentions);
   } else if ("game" === type) {

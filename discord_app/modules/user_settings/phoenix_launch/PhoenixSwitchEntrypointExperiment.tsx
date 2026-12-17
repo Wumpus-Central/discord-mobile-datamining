@@ -1,7 +1,7 @@
-// === Module 18050: PhoenixSwitchEntrypointExperiment ===
+// === Module 18086: PhoenixSwitchEntrypointExperiment ===
 
-// Module 18050 (PhoenixSwitchEntrypointExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18086 (PhoenixSwitchEntrypointExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-phoenix-switch-entrypoint", kind: "user", defaultConfig: { enabled: false, requiresNitro: true }, variations: null };

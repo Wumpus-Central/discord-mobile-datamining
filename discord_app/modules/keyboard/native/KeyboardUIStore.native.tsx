@@ -1,21 +1,21 @@
-// === Module 1505: KeyboardUIStore ===
+// === Module 1506: KeyboardUIStore ===
 
-// Module 1505 (KeyboardUIStore)
+// Module 1506 (KeyboardUIStore)
 import Storage5 from "Storage" /* 510 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1631 */;
-import KeyboardTypes from "KeyboardTypes" /* 1633 */;
-import ChatInputFocused from "ChatInputFocused" /* 1634 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1635 */;
-import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1647 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1649 */;
-import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2024 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1632 */;
+import KeyboardTypes from "KeyboardTypes" /* 1634 */;
+import ChatInputFocused from "ChatInputFocused" /* 1635 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1636 */;
+import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1648 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1650 */;
+import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2025 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import module_560 from "module_560" /* 560 */;
-import SafeAreaStore from "SafeAreaStore" /* 1636 */;
+import SafeAreaStore from "SafeAreaStore" /* 1637 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -240,7 +240,7 @@ KeyboardEvents.addListener(str, (height) => {
     tmp = APP_ENTRY_KEYS[Symbol.iterator]();
   }));
   const obj3 = obj2(1266);
-  obj2(2025).onKeyboardChanged(true);
+  obj2(2026).onKeyboardChanged(true);
   const item = set1.forEach((fn) => fn(false));
 });
 const KeyboardEvents2 = KeyboardChatScrollView.KeyboardEvents;

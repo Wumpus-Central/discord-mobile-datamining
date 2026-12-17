@@ -1,17 +1,17 @@
-// === Module 19983: IntegrationsSettingsEditLinkedLobby ===
+// === Module 20014: IntegrationsSettingsEditLinkedLobby ===
 
-// Module 19983 (IntegrationsSettingsEditLinkedLobby)
+// Module 20014 (IntegrationsSettingsEditLinkedLobby)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { screenContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, header: { alignItems: "center", marginTop: 8, marginBottom: 32, gap: 12 }, divider: null };
 let size = { height: 1, width: 48, backgroundColor: nativeDefault.colors.BORDER_STRONG };
 obj2.divider = size;

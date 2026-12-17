@@ -1,7 +1,7 @@
-// === Module 13550: useChangelogIdFromChannel ===
+// === Module 13616: useChangelogIdFromChannel ===
 
-// Module 13550 (useChangelogIdFromChannel)
-import MessageStore from "MessageStore" /* 6238 */;
+// Module 13616 (useChangelogIdFromChannel)
+import MessageStore from "MessageStore" /* 6253 */;
 
 const require = globalThis.__r;
 

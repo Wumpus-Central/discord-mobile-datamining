@@ -1,18 +1,18 @@
-// === Module 20553: GuildPowerupsManager ===
+// === Module 20582: GuildPowerupsManager ===
 
-// Module 20553 (GuildPowerupsManager)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5722 */;
-import GameServerExperiment2 from "GameServerExperiment" /* 7842 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8593 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13603 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13622 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18569 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+// Module 20582 (GuildPowerupsManager)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5737 */;
+import GameServerExperiment2 from "GameServerExperiment" /* 7857 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8603 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13669 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13688 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18608 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8610 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 
 require = fn;
 class GuildPowerupsManager extends tmp2 {

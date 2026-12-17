@@ -1,8 +1,8 @@
-// === Module 5917: canJoinVoiceChannel ===
+// === Module 5933: canJoinVoiceChannel ===
 
-// Module 5917 (canJoinVoiceChannel)
+// Module 5933 (canJoinVoiceChannel)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
 import size from "module_2" /* 2 */;
 
 const isPrivate = ChannelRecord.isPrivate;

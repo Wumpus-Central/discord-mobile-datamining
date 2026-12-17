@@ -1,16 +1,16 @@
-// === Module 21314: TTITestAction ===
+// === Module 21358: TTITestAction ===
 
-// Module 21314 (TTITestAction)
+// Module 21358 (TTITestAction)
 import LoggerDefault from "Logger" /* 3 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9911 */;
-import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20582 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9921 */;
+import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20611 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5729 */;
+import ExperimentStore from "ExperimentStore" /* 5744 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5346 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5351 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ let closure_20 = async function _captureNavigationTTI(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -181,7 +181,7 @@ let closure_20 = async function _captureNavigationTTI(arg0) {
           }
           closure_132_18("error", "Artificial content delay requires a cold message cache");
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
         c6 = 3;
       }
@@ -192,7 +192,7 @@ let closure_20 = async function _captureNavigationTTI(arg0) {
   }
 };
 function resetNavigationToDMs() {
-  return closure_0(5481).navigateToRootTab({ screen: "guilds", guildId, resetRoot: true, forceNavigate: true, drawerOpen: false });
+  return closure_0(5487).navigateToRootTab({ screen: "guilds", guildId, resetRoot: true, forceNavigate: true, drawerOpen: false });
 }
 let closure_22 = async function _navigateToDMs() {
   await new Promise((arg0) => closure_1_6(arg0));
@@ -270,7 +270,7 @@ let closure_25 = async function _setupTTITest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -308,7 +308,7 @@ let closure_25 = async function _setupTTITest(arg0) {
             closure_130_13 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         break;
         case 1:
@@ -385,7 +385,7 @@ let closure_25 = async function _setupTTITest(arg0) {
           } else {
             closure_131_18("error", tmp143.message);
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         break;
         case 3:
@@ -502,7 +502,7 @@ let closure_25 = async function _setupTTITest(arg0) {
                 } else {
                   closure_131_18("error", closure_130_8.message);
                   c7 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 if (!closure_130_1) {
@@ -552,7 +552,7 @@ let closure_25 = async function _setupTTITest(arg0) {
               } else {
                 closure_131_18("error", closure_130_13.message);
                 c7 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               if (!closure_130_1) {
@@ -653,7 +653,7 @@ let closure_25 = async function _setupTTITest(arg0) {
             } else {
               closure_131_18("error", closure_130_12.message);
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
         break;
@@ -687,7 +687,7 @@ let closure_25 = async function _setupTTITest(arg0) {
               closure_131_18("success", "Setup Complete");
             }
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
       }
     } catch (tmp191) {
@@ -722,7 +722,7 @@ let closure_27 = async function _apiLogin(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -866,13 +866,13 @@ let closure_27 = async function _apiLogin(arg0) {
         items = ["LOGIN_FAILURE", "PASSWORDLESS_FAILURE", "LOGIN_ACCOUNT_SCHEDULED_FOR_DELETION", "LOGIN_ACCOUNT_DISABLED", "LOGIN_PHONE_IP_AUTHORIZATION_REQUIRED"];
         function _loop(iter) {
           obj = password(572);
-          const f148051 = () => {
+          const f148416 = () => {
             const error = new Error("Unable to login " + login + ". Login failed with action '" + obj + "'");
             iter(error);
           };
           function handler(arg0) {
             obj.unsubscribe(closure_1, handler);
-            return f148051(arg0);
+            return f148416(arg0);
           }
           const subscription = obj.subscribe(iter, handler);
         }
@@ -882,7 +882,7 @@ let closure_27 = async function _apiLogin(arg0) {
           continue;
         }
         closure_1_28(password(572), "LOGIN_SUCCESS", (token) => closure_0(token.token));
-        password(5979).login({ login, password });
+        password(5995).login({ login, password });
       });
       c6 = 1;
       c7 = 1;
@@ -900,12 +900,12 @@ function subscribeOnce(subscribe, arg1, arg2) {
   closure_2 = arg2;
   function handler(arg0) {
     obj.unsubscribe(closure_1, handler);
-    return f148051(arg0);
+    return f148416(arg0);
   }
   return subscribe.subscribe("LOGIN_SUCCESS", handler);
 }
-const applicationReady = fn(20424).applicationReady;
-fn(5883).addPostConnectionCallback;
+const applicationReady = fn(20453).applicationReady;
+fn(5899).addPostConnectionCallback;
 const Constants = fn(1071);
 ({ ME: closure_11, Routes: closure_12 } = Constants);
 const logger = new LoggerDefault("TTITestAction");
@@ -967,34 +967,34 @@ let obj = {
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(11099).resetComponentProfiler();
+    const result = closure_0(11109).resetComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "reset-component-profiler" });
-    obj = closure_0(11099);
+    obj = closure_0(11109);
     const obj2 = { type: "response", status: "success", message: "reset-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(11099).pauseComponentProfiler();
+    const result = closure_0(11109).pauseComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "pause-component-profiler" });
-    obj = closure_0(11099);
+    obj = closure_0(11109);
     const obj2 = { type: "response", status: "success", message: "pause-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(11099).resumeComponentProfiler();
+    const result = closure_0(11109).resumeComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "resume-component-profiler" });
-    obj = closure_0(11099);
+    obj = closure_0(11109);
     const obj2 = { type: "response", status: "success", message: "resume-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    obj = { stats: closure_0(11099).dumpStats() };
+    obj = { stats: closure_0(11109).dumpStats() };
     const merged = Object.assign(obj);
     const json = JSON.stringify({ type: "response", status: "success", message: "dump-component-profiler-stats" });
-    const obj2 = closure_0(11099);
+    const obj2 = closure_0(11109);
     const obj3 = { type: "response", status: "success", message: "dump-component-profiler-stats" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
@@ -1054,7 +1054,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1077,7 +1077,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
           const obj4 = { ClientInfoUtils: null, ComponentProfiler: null, Dispatcher: null, ExperimentStore: null, NativeJankStats: null, ProcessUtils: null, AnalyticsUtils: null, TTITestAction: null };
           const obj5 = { getConstants: closure_0(1381).getConstants };
           obj4.ClientInfoUtils = obj5;
-          const obj6 = { resetComponentProfiler: closure_0(11099).resetComponentProfiler, resumeComponentProfiler: closure_0(11099).resumeComponentProfiler, pauseComponentProfiler: closure_0(11099).pauseComponentProfiler, dumpStats: closure_0(11099).dumpStats };
+          const obj6 = { resetComponentProfiler: closure_0(11109).resetComponentProfiler, resumeComponentProfiler: closure_0(11109).resumeComponentProfiler, pauseComponentProfiler: closure_0(11109).pauseComponentProfiler, dumpStats: closure_0(11109).dumpStats };
           obj4.ComponentProfiler = obj6;
           obj4.Dispatcher = Dispatcher;
           obj4.ExperimentStore = ExperimentStore;
@@ -1098,7 +1098,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -1112,7 +1112,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
                   return obj;
                 } else {
                   c0 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp4) {
                 c0 = tmp;

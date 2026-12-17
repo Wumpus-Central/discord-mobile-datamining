@@ -1,16 +1,16 @@
-// === Module 7922: conjureAppInServer ===
+// === Module 7938: conjureAppInServer ===
 
-// Module 7922 (conjureAppInServer)
+// Module 7938 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7807 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
+import ConjureUtils from "ConjureUtils" /* 7822 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7902 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -62,7 +62,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -213,16 +213,16 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5241).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5246).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
 
 export { conjureProductionBotUserId };
 export { conjurePreviewBotUserId };
-export function readConjureBotInGuild(project, guild_id) {
-  closure_0 = guild_id;
-  if (null == guild_id) {
+export function readConjureBotInGuild(project, c2) {
+  closure_0 = c2;
+  if (null == c2) {
     return null;
   } else {
     const application = ApplicationStore.getApplication(project.application_id);
@@ -350,7 +350,7 @@ export function readConjureAppServerPresence(project) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5490);
+              obj2 = application_id(5496);
             }
             str2 = tmp7;
           }

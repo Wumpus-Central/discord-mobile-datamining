@@ -1,8 +1,8 @@
-// === Module 2190: InvoiceRecord ===
+// === Module 2191: InvoiceRecord ===
 
-// Module 2190 (InvoiceRecord)
-import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2191 */;
-import Record from "Record" /* 1410 */;
+// Module 2191 (InvoiceRecord)
+import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2192 */;
+import Record from "Record" /* 1411 */;
 
 require = fn;
 const PaymentGateways = fn(1071).PaymentGateways;

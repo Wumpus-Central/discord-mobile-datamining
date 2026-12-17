@@ -1,8 +1,8 @@
-// === Module 8432: ProfileFrameRecord ===
+// === Module 8442: ProfileFrameRecord ===
 
-// Module 8432 (ProfileFrameRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2118 */;
+// Module 8442 (ProfileFrameRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2119 */;
 
 require = fn;
 const prototype = function ProfileFrameRecord(arg0) {

@@ -1,13 +1,15 @@
-// === Module 10838: InstantInviteQRCodeActionSheet ===
+// === Module 10848: InstantInviteQRCodeActionSheet ===
 
-// Module 10838 (InstantInviteQRCodeActionSheet)
+// Module 10848 (InstantInviteQRCodeActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6778 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10839 */;
+import GuildIconDefault from "GuildIcon" /* 6793 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8963 */;
+import StackOrSideBySideDefault from "StackOrSideBySide" /* 10849 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10850 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -15,17 +17,18 @@ const Constants = fn(1071);
 ({ InstantInviteSources: metroImportDefault, RelationshipTypes: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5310);
-let obj2 = { container: { padding: nativeDefault.space.PX_12, display: "flex", alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_24 }, iconContainer: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, justifyContent: "center", alignItems: "center" }, icon: null, code: null };
+const PX_8 = nativeDefault.space.PX_8;
+const createStyles = fn(5315);
+let obj2 = { container: { padding: nativeDefault.space.PX_12, display: "flex", alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_24 }, codeColumn: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center" }, description: { flex: 1 }, iconContainer: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, justifyContent: "center", alignItems: "center" }, icon: null, code: null };
 let obj3 = { padding: nativeDefault.space.PX_12, display: "flex", alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_24 };
 obj2.icon = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.lg + nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.WHITE };
-obj2.code = { alignSelf: "center" };
-let closure_11 = createStyles.createStyles(obj2);
+obj2.code = { alignSelf: "center", padding: PX_8 };
+let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/instant_invite/native/components/InstantInviteQRCodeActionSheet.tsx");
 
 export default function InstantInviteQRCodeActionSheet(location) {
-  const tmp = closure_11();
+  const tmp = closure_12();
   if (location.location === constants.ADD_FRIENDS_MODAL) {
     const intl2 = presentFriendRequestAcceptedToast(1114).intl;
     let stringResult = intl2.string(presentFriendRequestAcceptedToast(1114).t.VUNqoc);
@@ -55,11 +58,19 @@ export default function InstantInviteQRCodeActionSheet(location) {
     if (null != channel2) {
       tmp13 = null;
       if (null != GuildStore.getGuild(channel2.guild_id)) {
-        const obj4 = { guild: GuildStore.getGuild(channel2.guild_id), size: tmp6(6778).GuildIconSizes.LARGE };
+        const obj4 = { guild: GuildStore.getGuild(channel2.guild_id), size: tmp6(6793).GuildIconSizes.LARGE };
         tmp13 = closure_9(GuildIconDefault, obj4);
       }
     }
-    presentFriendRequestAcceptedToast = tmp6(6021).presentFriendRequestAcceptedToast;
+    const tmp18 = useMeasuredLayoutDefault();
+    const width = tmp18.width;
+    let num2 = 240;
+    ({ ref, onLayout } = tmp18);
+    if (null != width) {
+      num2 = tmp6(12).clamp(width - 2 * PX_8, 0, 240);
+      const tmp6Result2 = tmp6(12);
+    }
+    presentFriendRequestAcceptedToast = tmp6(6036).presentFriendRequestAcceptedToast;
     const items1 = [presentFriendRequestAcceptedToast];
     const effect = noop.useEffect(() => {
       function handleRelationshipAdd(relationship) {
@@ -75,48 +86,51 @@ export default function InstantInviteQRCodeActionSheet(location) {
     }, items1);
     const obj5 = { header: null, children: null };
     const obj6 = { title: stringResult };
-    obj5.header = closure_9(tmp6(7722).BottomSheetTitleHeader, obj6);
+    obj5.header = closure_9(tmp6(7737).BottomSheetTitleHeader, obj6);
     const obj7 = { style: tmp.container, children: null };
-    const obj9 = { text: location.link, size: 240, style: tmp.code, accessibilityLabel: null };
+    const obj9 = { ref, onLayout, style: tmp.codeColumn, children: null };
+    const obj10 = { text: location.link, size: num2, style: tmp.code, accessibilityLabel: null };
     let plainText;
+    const tmp17Result = StackOrSideBySideDefault;
     if (tmp12 != null) {
       plainText = tmp12.plainText;
     }
-    obj9.accessibilityLabel = plainText;
-    const items2 = [closure_9(components_native_QRCodeDefault, obj9), ];
-    let tmp19Result = null != tmp13;
-    if (tmp19Result) {
-      const obj10 = { style: tmp.iconContainer, children: null };
-      const obj11 = { style: tmp.icon, children: tmp13 };
-      obj10.children = closure_9(View, obj11);
-      tmp19Result = closure_9(View, obj10);
+    obj10.accessibilityLabel = plainText;
+    const items2 = [closure_9(components_native_QRCodeDefault, obj10), ];
+    let tmp22Result = null != tmp13;
+    if (tmp22Result) {
+      const obj11 = { style: tmp.iconContainer, children: null };
+      const obj12 = { style: tmp.icon, children: tmp13 };
+      obj11.children = closure_9(View, obj12);
+      tmp22Result = closure_9(View, obj11);
     }
-    const obj12 = { children: null };
-    items2[1] = tmp19Result;
-    obj12.children = items2;
-    const items3 = [closure_10(View, obj12), ];
-    let tmp19Result2 = null != tmp12;
-    if (tmp19Result2) {
-      const obj13 = { variant: "body-md/normal", children: tmp12.visible };
-      tmp19Result2 = closure_9(tmp6(5831).Text, obj13);
+    const obj13 = { children: null };
+    items2[1] = tmp22Result;
+    obj13.children = items2;
+    obj9.children = closure_10(View, obj13);
+    const items3 = [closure_9(View, obj9), ];
+    let tmp22Result2 = null != tmp12;
+    if (tmp22Result2) {
+      const obj14 = { variant: "body-md/normal", style: tmp.description, children: tmp12.visible };
+      tmp22Result2 = closure_9(tmp6(5846).Text, obj14);
     }
-    items3[1] = tmp19Result2;
+    items3[1] = tmp22Result2;
     obj7.children = items3;
-    obj5.children = closure_10(View, obj7);
-    return closure_9(tmp6(7779).ActionSheet, obj5);
+    obj5.children = closure_10(tmp17Result, obj7);
+    return closure_9(tmp6(7794).ActionSheet, obj5);
   }
   tmp12 = null;
   if (_location === constants.ADD_FRIENDS_MODAL) {
     tmp12 = null;
     if (null != stateFromStores) {
-      const obj14 = { visible: null, plainText: null };
+      const obj15 = { visible: null, plainText: null };
       const intl3 = tmp6(1114).intl;
-      const obj15 = { name: stateFromStores.username };
-      obj14.visible = intl3.format(tmp6(1114).t.zDGAfl, obj15);
-      const intl4 = tmp6(1114).intl;
       const obj16 = { name: stateFromStores.username };
-      obj14.plainText = intl4.formatToPlainString(tmp6(1114).t.zDGAfl, obj16);
-      tmp12 = obj14;
+      obj15.visible = intl3.format(tmp6(1114).t.zDGAfl, obj16);
+      const intl4 = tmp6(1114).intl;
+      const obj17 = { name: stateFromStores.username };
+      obj15.plainText = intl4.formatToPlainString(tmp6(1114).t.zDGAfl, obj17);
+      tmp12 = obj15;
     }
   }
   const tmp6Result = tmp6(504);

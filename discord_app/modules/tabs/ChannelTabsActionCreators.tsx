@@ -1,22 +1,22 @@
-// === Module 13969: ChannelTabsActionCreators ===
+// === Module 14036: ChannelTabsActionCreators ===
 
-// Module 13969 (ChannelTabsActionCreators)
+// Module 14036 (ChannelTabsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import FavoritesUtils from "FavoritesUtils" /* 5519 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import transitionToChannel from "transitionToChannel" /* 5871 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 13967 */;
-import TabsExperiment from "TabsExperiment" /* 13968 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import TypingStore from "TypingStore" /* 12616 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import UserStore from "UserStore" /* 1390 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 13966 */;
+import FavoritesUtils from "FavoritesUtils" /* 5525 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import transitionToChannel from "transitionToChannel" /* 5886 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 14034 */;
+import TabsExperiment from "TabsExperiment" /* 14035 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import TypingStore from "TypingStore" /* 12682 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import UserStore from "UserStore" /* 1391 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 14033 */;
 
 const require = globalThis.__r;
 
@@ -550,14 +550,14 @@ export function navigateActiveTabHistory(arg0) {
               const uRL = new URL(tmp11);
               ({ pathname, search, hash } = uRL);
               const _HermesInternal = HermesInternal;
-              const tabLocationForPath = tmp(13967).getTabLocationForPath("" + pathname + search + hash);
+              const tabLocationForPath = tmp(14034).getTabLocationForPath("" + pathname + search + hash);
               let isSameTabLocationResult = null != tabLocationForPath;
               if (isSameTabLocationResult) {
-                isSameTabLocationResult = tmp(13967).isSameTabLocation(tabLocationForPath, tmp30);
-                const tmpResult2 = tmp(13967);
+                isSameTabLocationResult = tmp(14034).isSameTabLocation(tabLocationForPath, tmp30);
+                const tmpResult2 = tmp(14034);
               }
               flag = isSameTabLocationResult;
-              const tmpResult = tmp(13967);
+              const tmpResult = tmp(14034);
             }
           }
           if (!flag) {

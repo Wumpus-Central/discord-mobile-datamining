@@ -1,6 +1,6 @@
-// === Module 7786: getHigherContrastColor ===
+// === Module 7801: getHigherContrastColor ===
 
-// Module 7786 (getHigherContrastColor)
+// Module 7801 (getHigherContrastColor)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _slicedToArray from "module_32" /* 32 */;
 

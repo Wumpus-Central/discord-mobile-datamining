@@ -1,23 +1,23 @@
-// === Module 10697: UsersFastList ===
+// === Module 10707: UsersFastList ===
 
-// Module 10697 (UsersFastList)
+// Module 10707 (UsersFastList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import TableRow from "TableRow" /* 6927 */;
-import Pressables from "Pressables" /* 6936 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9184 */;
-import useFastestListTableRowPlaceholderConfig from "useFastestListTableRowPlaceholderConfig" /* 10699 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
-import UserRowDefault from "UserRow" /* 10703 */;
-import GroupDMRowDefault from "GroupDMRow" /* 10758 */;
-import ChannelRowDefault from "ChannelRow" /* 10760 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import TableRow from "TableRow" /* 6942 */;
+import Pressables from "Pressables" /* 6951 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9194 */;
+import useFastestListTableRowPlaceholderConfig from "useFastestListTableRowPlaceholderConfig" /* 10709 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10710 */;
+import UserRowDefault from "UserRow" /* 10713 */;
+import GroupDMRowDefault from "GroupDMRow" /* 10768 */;
+import ChannelRowDefault from "ChannelRow" /* 10770 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 require = fn;
 function Placeholder(arg0) {
@@ -35,11 +35,11 @@ function PlaceholderSection() {
   return metroImportDefault(View, {});
 }
 const View = fn(17).View;
-const UsersFastListConstants = fn(10698);
+const UsersFastListConstants = fn(10708);
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PADDING_BETWEEN_SECTIONS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj = { sectionHeader: { flex: 1, overflow: "hidden" }, stickySectionContent: { top: -1 * UsersFastListConstants.USERS_LIST_SECTION_BOTTOM_PADDING }, stickyHeader: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, list: null, emptySection: null, section: null, interactiveSection: null, titlePressable: null, titleRow: null, badgeWrapper: null, badge: null };
 let obj3 = { top: -1 * UsersFastListConstants.USERS_LIST_SECTION_BOTTOM_PADDING };
 let obj4 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
@@ -116,7 +116,7 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
   UsersFastListTsx1.__closure = items3;
   UsersFastListTsx1.__workletHash = 5651317094590;
   UsersFastListTsx1.__initData = tmp7;
-  const derivedValue = _mod1660.useDerivedValue(UsersFastListTsx1);
+  const derivedValue = _mod1661.useDerivedValue(UsersFastListTsx1);
   const items4 = [closure_14, derivedValue, tmp.stickyHeader.backgroundColor];
   c0 = undefined;
   c1 = undefined;
@@ -134,13 +134,13 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
   UsersFastListTsx2.__closure = items5;
   UsersFastListTsx2.__workletHash = 14519522093954;
   UsersFastListTsx2.__initData = tmp11;
-  animatedStyle = _mod1660.useAnimatedStyle(UsersFastListTsx2);
+  animatedStyle = _mod1661.useAnimatedStyle(UsersFastListTsx2);
   const items6 = [tmp.sectionHeader, animatedStyle];
   const memo2 = noop.useMemo(() => {
     items = [closure_3.sectionHeader, animatedStyle];
     return items;
   }, items6);
-  const tmp3Result = _mod1660;
+  const tmp3Result = _mod1661;
   const items7 = [closure_15, derivedValue];
   c0 = undefined;
   [tmp16, tmp17] = items7;
@@ -157,7 +157,7 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
   UsersFastListTsx3.__closure = items8;
   UsersFastListTsx3.__workletHash = 4870088856322;
   UsersFastListTsx3.__initData = tmp16;
-  const animatedStyle1 = _mod1660.useAnimatedStyle(UsersFastListTsx3);
+  const animatedStyle1 = _mod1661.useAnimatedStyle(UsersFastListTsx3);
   if (null == title) {
     if (null == actionTitle) {
       const obj4 = { style: tmp.emptySection };
@@ -215,11 +215,11 @@ let closure_16 = noop.memo(function UserSectionInner(arg0) {
     let tmp35 = !disableThemedGradient;
     if (!disableThemedGradient) {
       const obj15 = { style: animatedStyle1, children: metroImportDefault(ThemedGradientDefault, { absolute: true, tall: true, wide: true, mix: true }) };
-      tmp35 = metroImportDefault(_modDef1660.View, obj15);
+      tmp35 = metroImportDefault(_modDef1661.View, obj15);
     }
     const items12 = [tmp35, tmp19Result5];
     obj14.children = items12;
-    tmp19Result6 = React5(_modDef1660.View, obj14);
+    tmp19Result6 = React5(_modDef1661.View, obj14);
   }
   return tmp19Result6;
 });

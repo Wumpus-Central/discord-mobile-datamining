@@ -1,28 +1,36 @@
-// === Module 5487: getGuildTransitionRoute ===
+// === Module 5493: getGuildTransitionRoute ===
 
-// Module 5487 (getGuildTransitionRoute)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import ConjureUtils from "ConjureUtils" /* 7807 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7821 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7834 */;
-import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5488 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5494 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5495 */;
+// Module 5493 (getGuildTransitionRoute)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import ConjureUtils from "ConjureUtils" /* 7822 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7836 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7849 */;
+import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5494 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5500 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5501 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ME: closure_9, WATERWHEELS: closure_10 } = Constants);
-const StaticChannelRoute = fn(5168).StaticChannelRoute;
+const StaticChannelRoute = fn(5173).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");
 
 export function getGuildTransitionRoute(id) {
-  if (id === refs) {
+  const pseudoGuild = PseudoGuildLookup.getPseudoGuild(id);
+  let entryRoute;
+  if (pseudoGuild != null) {
+    const navigation = pseudoGuild.navigation;
+    entryRoute = navigation.getEntryRoute();
+  }
+  if (null != entryRoute) {
+    return entryRoute;
+  } else if (id === refs) {
     return [null, null];
   } else {
     const channelId = SelectedChannelStore.getChannelId(id);
@@ -32,16 +40,16 @@ export function getGuildTransitionRoute(id) {
       id = defaultChannel.id;
     }
     if (id == null) {
-      let tmp3;
+      let tmp7;
       if (id === React6) {
         const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
         let first;
         if (privateChannelIds.length > 0) {
           first = privateChannelIds[0];
         }
-        tmp3 = first;
+        tmp7 = first;
       }
-      id = tmp3;
+      id = tmp7;
     }
     if (channelId === StaticChannelRoute.GUILD_ONBOARDING) {
       if (!GuildOnboardingStore.shouldShowOnboarding(id)) {
@@ -50,57 +58,59 @@ export function getGuildTransitionRoute(id) {
       }
     }
     if (channelId === StaticChannelRoute.GUILD_HOME) {
-      if (!obj.canSeeOnboardingHome(id)) {
+      if (!tmpResult.canSeeOnboardingHome(id)) {
         const items1 = [id, null];
         return items1;
       }
-      obj = OnboardingHomeUtils;
+      tmpResult = OnboardingHomeUtils;
     }
     if (channelId === StaticChannelRoute.GUILD_SPACE) {
       const items2 = [, ];
-      if (obj5.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
+      if (tmpResult6.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
         items2[0] = channelId;
         items2[1] = null;
-        let tmp26 = items2;
+        let tmp21 = items2;
       } else {
         items2[0] = id;
         items2[1] = null;
-        tmp26 = items2;
+        tmp21 = items2;
       }
-      return tmp26;
+      return tmp21;
     } else {
       if (channelId === StaticChannelRoute.GAME_SHOP) {
-        if (obj2.canSeeGameShop(id)) {
+        if (tmpResult7.canSeeGameShop(id)) {
           const items3 = [channelId, null];
           return items3;
         }
-        obj2 = SlayerStorefrontUtils;
+        tmpResult7 = SlayerStorefrontUtils;
       }
       if (channelId !== StaticChannelRoute.CONJURE) {
         if (channelId !== StaticChannelRoute.CONJURE_PROJECT) {
           const channel = ChannelStore.getChannel(channelId);
           if (null != channel) {
             if (!channel.isGuildVocal()) {
-              const pseudoGuild = PseudoGuildLookup.getPseudoGuild(id);
-              if (null != pseudoGuild) {
-                const channels = pseudoGuild.channels;
-                if (!channels.containsChannel(channel)) {
-                  let items4 = [id, null];
+              if (tmpResult8.isPseudoGuildViewId(id)) {
+                const pseudoGuild1 = PseudoGuildLookup.getPseudoGuild(id);
+                if (pseudoGuild1 != null) {
+                  const channels = pseudoGuild1.channels;
+                  channels.containsChannel(channel);
                 }
-                return items4;
+                const tmpResult9 = PseudoGuildLookup;
               }
-              const items5 = [channelId, null];
-              items4 = items5;
+              let items4 = [channelId, null];
+              tmpResult8 = PseudoGuildLookup;
             }
+            return items4;
           }
-          const items6 = [id, null];
-          return items6;
+          const items5 = [id, null];
+          items4 = items5;
         }
       }
       const guild = GuildStore.getGuild(id);
       let canAccessConjureResult = null != guild;
       if (canAccessConjureResult) {
         canAccessConjureResult = ConjureUtils.canAccessConjure(guild, "getChannelIdForGuildTransition");
+        const tmpResult10 = ConjureUtils;
       }
       if (canAccessConjureResult) {
         let returnProjectId = null;
@@ -108,15 +118,15 @@ export function getGuildTransitionRoute(id) {
           returnProjectId = ConjureServerProjectRouteStore.getReturnProjectId(id);
         }
         if (null != returnProjectId) {
-          const items7 = [StaticChannelRoute.CONJURE_PROJECT, returnProjectId];
-          let items8 = items7;
+          const items6 = [StaticChannelRoute.CONJURE_PROJECT, returnProjectId];
+          let items7 = items6;
         } else {
-          items8 = [CONJURE_PROJECT, null];
+          items7 = [CONJURE_PROJECT, null];
         }
-        return items8;
+        return items7;
       } else {
-        const items9 = [id, null];
-        return items9;
+        const items8 = [id, null];
+        return items8;
       }
     }
   }

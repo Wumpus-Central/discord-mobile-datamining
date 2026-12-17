@@ -1,20 +1,20 @@
-// === Module 13154: useWindowDimensionsSharedValue ===
+// === Module 13220: useWindowDimensionsSharedValue ===
 
-// Module 13154 (useWindowDimensionsSharedValue)
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11773 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13155 */;
-import module_1660_mod from "module_1660" /* 1660 */;
-import useWindowDimensions_mod from "useWindowDimensions" /* 1501 */;
+// Module 13220 (useWindowDimensionsSharedValue)
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11783 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13221 */;
+import module_1661_mod from "module_1661" /* 1661 */;
+import useWindowDimensions_mod from "useWindowDimensions" /* 1502 */;
 import size from "module_2" /* 2 */;
 
-let module_1660 = module_1660_mod;
+let module_1661 = module_1661_mod;
 let useWindowDimensions = useWindowDimensions_mod;
 const merged = Object.assign(useWindowDimensions.getWindowDimensions());
-const mutable = module_1660.makeMutable({});
-let module_1660 = module_1660_mod;
+const mutable = module_1661.makeMutable({});
+let module_1661 = module_1661_mod;
 let useWindowDimensions = useWindowDimensions_mod;
 const merged1 = Object.assign(useWindowDimensions.getWindowDimensions({ ignoreKeyboard: true }));
-const mutable1 = module_1660.makeMutable({});
+const mutable1 = module_1661.makeMutable({});
 subscribeToWindowDimensionsDefault((arg0, arg1) => {
   updateSharedValueIfChangedDefault(mutable, arg0);
   updateSharedValueIfChangedDefault(mutable1, arg1);

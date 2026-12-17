@@ -1,11 +1,11 @@
-// === Module 15221: InAppReportsLeaveVoiceCallElement ===
+// === Module 15262: InAppReportsLeaveVoiceCallElement ===
 
-// Module 15221 (InAppReportsLeaveVoiceCallElement)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+// Module 15262 (InAppReportsLeaveVoiceCallElement)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -18,7 +18,7 @@ export default function LeaveVoiceCallElement(channel) {
   const reportId = channel.reportId;
   dependencyMap = undefined;
   _slicedToArray = undefined;
-  const tmp2 = reportId(5927)(channel);
+  const tmp2 = reportId(5943)(channel);
   [tmp4, c2] = noop.useState(false);
   const tmp3 = _slicedToArray(noop.useState(false), 2);
   items = [SelectedChannelStore];
@@ -32,8 +32,8 @@ export default function LeaveVoiceCallElement(channel) {
   const obj3 = { variant: "body-xs/medium", color: "text-subtle", children: null };
   const intl2 = tmp5(1114).intl;
   obj3.children = intl2.formatToPlainString(channel(1114).t["TUtm8/"], { channelName: tmp2 });
-  obj2.subLabel = jsx(channel(5831).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
-  obj2.icon = jsx(channel(9196).PhoneHangUpIcon, { color: "text-feedback-critical" });
+  obj2.subLabel = jsx(channel(5846).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
+  obj2.icon = jsx(channel(9206).PhoneHangUpIcon, { color: "text-feedback-critical" });
   obj2.disabled = tmp4;
   obj2.onPress = function leaveCall() {
     let tmp = closure_3;
@@ -48,5 +48,5 @@ export default function LeaveVoiceCallElement(channel) {
       _undefined(true);
     }
   };
-  return jsx(channel(6927).TableRow, { label: null, subLabel: null, icon: null, variant: "danger", disabled: null, onPress: null });
+  return jsx(channel(6942).TableRow, { label: null, subLabel: null, icon: null, variant: "danger", disabled: null, onPress: null });
 };

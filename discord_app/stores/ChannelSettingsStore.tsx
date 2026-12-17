@@ -1,25 +1,25 @@
-// === Module 8350: ChannelSettingsStore ===
+// === Module 8358: ChannelSettingsStore ===
 
-// Module 8350 (ChannelSettingsStore)
+// Module 8358 (ChannelSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5170 */;
-import ForumLayout from "ForumLayout" /* 5171 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
-import ReactionUtils from "ReactionUtils" /* 5254 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
-import InviteRecord from "InviteRecord" /* 8062 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5175 */;
+import ForumLayout2 from "ForumLayout" /* 5176 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
+import ReactionUtils from "ReactionUtils" /* 5259 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
+import InviteRecord from "InviteRecord" /* 8078 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Constants from "Constants" /* 1071 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 
-function normalizeChannelPropertyForCompare(item, toJSResult, type) {
+function normalizeChannelPropertyForCompare(item, toJSResult, type, arg3) {
   let str = toJSResult;
   if ("topic_" === item) {
     if (str == null) {
@@ -27,11 +27,11 @@ function normalizeChannelPropertyForCompare(item, toJSResult, type) {
     }
     return str;
   } else if ("defaultAutoArchiveDuration" === item) {
-    let tmp21 = str;
+    let tmp24 = str;
     if (str == null) {
-      tmp21 = closure_17;
+      tmp24 = closure_17;
     }
-    return tmp21;
+    return tmp24;
   } else if ("defaultSortOrder" === item) {
     let LATEST_ACTIVITY = str;
     if (str == null) {
@@ -40,14 +40,14 @@ function normalizeChannelPropertyForCompare(item, toJSResult, type) {
     return LATEST_ACTIVITY;
   } else if ("defaultForumLayout" === item) {
     if (type === constants2.GUILD_MEDIA) {
-      return ForumLayout.ForumLayout.GRID;
+      return ForumLayout2.ForumLayout.GRID;
     } else {
-      if (null == str) {
-        let LIST = ForumLayout.ForumLayout.LIST;
-      } else {
-        LIST = str;
+      if (null != str) {
+        if (str !== ForumLayout2.ForumLayout.DEFAULT) {
+          return str;
+        }
       }
-      return LIST;
+      const ForumLayout = ForumLayout2.ForumLayout;
     }
   } else {
     if ("rateLimitPerUser_" !== item) {
@@ -99,7 +99,7 @@ function _createInvite(code) {
   }
   obj.guild = fromInviteGuildResult;
   ({ uses: obj.uses, max_uses: obj.maxUses, max_age: obj.maxAge } = code);
-  obj.createdAt = _modDef2176(code.created_at);
+  obj.createdAt = _modDef2177(code.created_at);
   ({ type: obj.type, roles: obj.roles } = code);
   return new InviteRecord(obj);
 }
@@ -170,9 +170,10 @@ let closure_26 = apply.debounce(() => {
       require = toJSResult;
       closure_1 = closure_5.toJS();
       const type = toJSResult.type;
+      closure_3 = channel.isGameInvitesChannel();
       let everyResult = closure_24.every((item) => {
-        const tmp = normalizeChannelPropertyForCompare(item, toJSResult[item], type);
-        const tmp2 = normalizeChannelPropertyForCompare(item, closure_1[item], type);
+        const tmp = normalizeChannelPropertyForCompare(item, toJSResult[item], type, closure_3);
+        const tmp2 = normalizeChannelPropertyForCompare(item, closure_1[item], type, closure_3);
         return apply.isEqual(tmp, tmp2);
       });
       if (everyResult) {

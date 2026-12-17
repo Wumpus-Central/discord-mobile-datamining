@@ -1,6 +1,6 @@
-// === Module 8109: GuildTemplateActionCreators ===
+// === Module 8117: GuildTemplateActionCreators ===
 
-// Module 8109 (GuildTemplateActionCreators)
+// Module 8117 (GuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import Constants from "Constants" /* 1071 */;
@@ -33,7 +33,7 @@ export default {
                     closure_0 = closure_1_0;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F95264 */ function() { ... });
+                      let nextPromise = resolved.then(/* F95453 */ function() { ... });
                     } else {
                       nextPromise = closure_2_5.get(closure_1_0);
                       if (null == nextPromise) {
@@ -43,10 +43,10 @@ export default {
                         let obj4 = { url: closure_2_3.UNRESOLVED_GUILD_TEMPLATE(closure_1_0), oldFormErrors: true, rejectWithError: true };
                         let value = HTTP.get(obj4);
                         let tmp2Result = closure_2_1(closure_2_2[1]);
-                        let cleanupPromise = value.then(/* F95265 */ function() { ... }, /* F95266 */ function() { ... }).finally(/* F95267 */ function() { ... });
+                        let cleanupPromise = value.then(/* F95454 */ function() { ... }, /* F95455 */ function() { ... }).finally(/* F95456 */ function() { ... });
                         let result = closure_2_5.set(closure_1_0, cleanupPromise);
                         nextPromise = cleanupPromise;
-                        let nextPromise1 = value.then(/* F95265 */ function() { ... }, /* F95266 */ function() { ... });
+                        let nextPromise1 = value.then(/* F95454 */ function() { ... }, /* F95455 */ function() { ... });
                       }
                     }
                     return nextPromise;

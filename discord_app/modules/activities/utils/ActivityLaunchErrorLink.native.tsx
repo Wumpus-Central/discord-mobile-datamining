@@ -1,7 +1,7 @@
-// === Module 10000: ActivityLaunchErrorLink ===
+// === Module 10010: ActivityLaunchErrorLink ===
 
-// Module 10000 (ActivityLaunchErrorLink)
-import IntlLink from "IntlLink" /* 10001 */;
+// Module 10010 (ActivityLaunchErrorLink)
+import IntlLink from "IntlLink" /* 10011 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

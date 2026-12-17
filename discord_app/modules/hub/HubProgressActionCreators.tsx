@@ -1,13 +1,13 @@
-// === Module 10817: HubProgressActionCreators ===
+// === Module 10827: HubProgressActionCreators ===
 
-// Module 10817 (HubProgressActionCreators)
-import FlagUtils from "FlagUtils" /* 1408 */;
-import GuildStore from "GuildStore" /* 5174 */;
+// Module 10827 (HubProgressActionCreators)
+import FlagUtils from "FlagUtils" /* 1409 */;
+import GuildStore from "GuildStore" /* 5179 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const HUB_PROGRESS_STEP_ORDER = fn(10818).HUB_PROGRESS_STEP_ORDER;
+const HUB_PROGRESS_STEP_ORDER = fn(10828).HUB_PROGRESS_STEP_ORDER;
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hub/HubProgressActionCreators.tsx");
@@ -22,7 +22,7 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     }
     if (hasItem) {
       items = [JOIN_GUILD];
-      const result = items(5143).updateUserGuildSettings(guildId, (hubProgress) => {
+      const result = items(5148).updateUserGuildSettings(guildId, (hubProgress) => {
         let flag = false;
         for (const item10008 of closure_0) {
           let obj = FlagUtils;
@@ -34,8 +34,8 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
           continue;
         }
         return flag;
-      }, items(5143).UserSettingsDelay.INFREQUENT_USER_ACTION);
-      const obj = items(5143);
+      }, items(5148).UserSettingsDelay.INFREQUENT_USER_ACTION);
+      const obj = items(5148);
     }
   }
 }

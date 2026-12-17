@@ -1,8 +1,8 @@
-// === Module 20963: LinkedGameOrganizationManagement ===
+// === Module 21011: LinkedGameOrganizationManagement ===
 
-// Module 20963 (LinkedGameOrganizationManagement)
+// Module 21011 (LinkedGameOrganizationManagement)
 import nativeDefault from "native" /* 575 */;
-import RolePillDefault from "RolePill" /* 10874 */;
+import RolePillDefault from "RolePill" /* 10885 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ const View = fn(17).View;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -24,7 +24,7 @@ export default function LinkedGameOrganizationManagement(arg0) {
   const tmp = closure_7();
   _require = require("useNavigation").useNavigation();
   const id = guild.id;
-  const tmp5 = id(20964)(guild, gameOrganization);
+  const tmp5 = id(21012)(guild, gameOrganization);
   ({ roles, channelLinks } = tmp5);
   let tmp9Result6 = channelLinks.length > 0;
   let tmp9Result5 = roles.length > 0;
@@ -34,29 +34,29 @@ export default function LinkedGameOrganizationManagement(arg0) {
   let tmp9Result = null;
   const obj = require("useNavigation");
   if (canUnlink) {
-    const obj4 = { guildId: id };
-    tmp9Result = closure_5(tmp4(20967), obj4);
+    const obj4 = { guildId: id, gameOrganization };
+    tmp9Result = closure_5(tmp4(21014), obj4);
   }
   obj3.trailing = tmp9Result;
-  items = [closure_5(id(20966), obj3), , , ];
+  items = [closure_5(id(21005), obj3), , , ];
   let tmp9Result4 = tmp9Result5;
   if (tmp9Result5) {
     const obj5 = { title: null, description: null, onPress: null, children: null };
     const intl = tmp2(1114).intl;
-    obj5.title = intl.string(tmp4(2695).WAlYvN);
+    obj5.title = intl.string(tmp4(2698).WAlYvN);
     const intl2 = tmp2(1114).intl;
-    obj5.description = intl2.string(tmp4(2695).YS7wFr);
+    obj5.description = intl2.string(tmp4(2698).YS7wFr);
     let fn = null;
     if (canManageRoles) {
       fn = () => closure_0.push(GuildSettingsSections.ROLES);
     }
     obj5.onPress = fn;
     const obj6 = { children: null };
-    const tmp4Result = tmp4(20968);
+    const tmp4Result = tmp4(21006);
     obj6.children = roles.map((role) => hasOwnProperty(RolePillDefault, { role, guildId: id }, role.id));
-    obj5.children = closure_5(tmp4(20969), obj6);
+    obj5.children = closure_5(tmp4(21007), obj6);
     tmp9Result4 = closure_5(tmp4Result, obj5);
-    const tmp4Result3 = tmp4(20969);
+    const tmp4Result3 = tmp4(21007);
   }
   items[1] = tmp9Result4;
   if (tmp9Result5) {
@@ -70,18 +70,18 @@ export default function LinkedGameOrganizationManagement(arg0) {
   if (tmp9Result6) {
     const obj8 = { title: null, description: null, onPress: null, children: null };
     const intl3 = tmp2(1114).intl;
-    obj8.title = intl3.string(tmp4(2695)["/HzaEf"]);
+    obj8.title = intl3.string(tmp4(2698)["/HzaEf"]);
     const intl4 = tmp2(1114).intl;
-    obj8.description = intl4.string(tmp4(2695)["6w1vpt"]);
+    obj8.description = intl4.string(tmp4(2698)["6w1vpt"]);
     let fn2 = null;
     if (canManageLinkedChannels) {
       fn2 = () => closure_0.push(GuildSettingsSections.LOBBIES_LINKED);
     }
     obj8.onPress = fn2;
     const obj9 = { links: channelLinks };
-    obj8.children = closure_5(tmp4(20970), obj9);
-    tmp9Result6 = closure_5(tmp4(20968), obj8);
-    const tmp4Result4 = tmp4(20968);
+    obj8.children = closure_5(tmp4(21008), obj9);
+    tmp9Result6 = closure_5(tmp4(21006), obj8);
+    const tmp4Result4 = tmp4(21006);
   }
   items[3] = tmp9Result6;
   obj2.children = items;

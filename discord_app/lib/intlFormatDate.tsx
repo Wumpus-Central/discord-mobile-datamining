@@ -1,7 +1,7 @@
-// === Module 16112: intlFormatDate ===
+// === Module 16151: intlFormatDate ===
 
-// Module 16112 (intlFormatDate)
-import LocaleStore from "LocaleStore" /* 2197 */;
+// Module 16151 (intlFormatDate)
+import LocaleStore from "LocaleStore" /* 2198 */;
 
 const require = fn;
 function makeIntlFormatter(locale, arg1) {

@@ -1,15 +1,15 @@
-// === Module 14986: EditCollectiblesPreviewDetails ===
+// === Module 15027: EditCollectiblesPreviewDetails ===
 
-// Module 14986 (EditCollectiblesPreviewDetails)
+// Module 15027 (EditCollectiblesPreviewDetails)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import DateUtils from "DateUtils" /* 5135 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8437 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8805 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import DateUtils from "DateUtils" /* 5140 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8447 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8815 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 
 require = fn;
 function EditCollectiblesPreviewDescription(arg0) {
@@ -111,7 +111,7 @@ function EditCollectiblesPreviewDescription(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let closure_8 = createStyles.createStyles({ productDetailsContainer: { width: "100%", marginVertical: 12, alignItems: "center", gap: 2 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/EditCollectiblesPreviewDetails.tsx");

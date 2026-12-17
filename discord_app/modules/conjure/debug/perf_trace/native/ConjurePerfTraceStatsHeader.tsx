@@ -1,10 +1,10 @@
-// === Module 19662: ConjurePerfTraceStatsHeader ===
+// === Module 19693: ConjurePerfTraceStatsHeader ===
 
-// Module 19662 (ConjurePerfTraceStatsHeader)
+// Module 19693 (ConjurePerfTraceStatsHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7957 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19663 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7973 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19694 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let createStyles = fn(5310);
+let createStyles = fn(5315);
 let obj2 = { slot0: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND }, slot1: null, slot2: null, slot3: null, slot4: null, slot5: null, slot6: null, slot7: null, slot8: null, slot9: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.slot1 = { backgroundColor: nativeDefault.colors.ICON_FEEDBACK_NOTIFICATION };
@@ -34,7 +34,7 @@ obj2.slot8 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 const obj11 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 obj2.slot9 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 let closure_6 = createStyles.createStyles(obj2);
-createStyles = fn(5310);
+createStyles = fn(5315);
 const obj14 = { header: null, bar: null, legend: null, legendItem: null, swatch: null };
 const obj12 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 obj14.header = { gap: nativeDefault.space.PX_4 };

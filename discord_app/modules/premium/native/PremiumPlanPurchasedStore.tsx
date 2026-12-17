@@ -1,15 +1,15 @@
-// === Module 6092: PremiumPlanPurchasedStore ===
+// === Module 6107: PremiumPlanPurchasedStore ===
 
-// Module 6092 (PremiumPlanPurchasedStore)
+// Module 6107 (PremiumPlanPurchasedStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6093 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import ActionSheetStore from "ActionSheetStore" /* 5741 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6108 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import ActionSheetStore from "ActionSheetStore" /* 5756 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const PremiumConstants = fn(1392);
+const PremiumConstants = fn(1393);
 ({ PREMIUM_PLAN_SELECTION_ACTION_SHEET_KEY: closure_4, PremiumTypes: hasOwnProperty } = PremiumConstants);
 const module_560 = fn(560);
 const obj3 = module_560.create(() => ({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: null }));
@@ -84,6 +84,6 @@ export function reset() {
         str = "dismissed";
       }
     }
-    obj3.setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "unicodeVersion" });
+    obj3.setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "clearTimeout" });
   });
 }

@@ -1,14 +1,14 @@
-// === Module 16494: validateEmbeddedAppFrame ===
+// === Module 16533: validateEmbeddedAppFrame ===
 
-// Module 16494 (validateEmbeddedAppFrame)
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2158 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7854 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import RPCHelpers from "RPCHelpers" /* 14449 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15284 */;
+// Module 16533 (validateEmbeddedAppFrame)
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2159 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7869 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7870 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7915 */;
+import RPCHelpers from "RPCHelpers" /* 14484 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15321 */;
 
 require = fn;
 function validateEmbeddedAppFrame(socket) {
@@ -48,9 +48,12 @@ function validateFrame(transport, arg1) {
                     tmp21 = tmp23;
                   } else {
                     tmp21 = null;
-                    if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-                      const surface = tmp19.surface;
+                    if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
                       tmp21 = null;
+                      if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
+                        const surface = tmp19.surface;
+                        tmp21 = null;
+                      }
                     }
                   }
                 }

@@ -1,16 +1,16 @@
-// === Module 12160: _guildRoomConnect ===
+// === Module 12171: _guildRoomConnect ===
 
-// Module 12160 (_guildRoomConnect)
+// Module 12171 (_guildRoomConnect)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import GuildRoomTypes from "GuildRoomTypes" /* 12162 */;
-import GuildRoomSeats from "GuildRoomSeats" /* 12163 */;
-import GuildRoomAnalytics from "GuildRoomAnalytics" /* 12182 */;
-import GuildRoomsExperiment from "GuildRoomsExperiment" /* 12184 */;
+import GuildRoomTypes from "GuildRoomTypes" /* 12173 */;
+import GuildRoomSeats from "GuildRoomSeats" /* 12174 */;
+import GuildRoomAnalytics from "GuildRoomAnalytics" /* 12193 */;
+import GuildRoomsExperiment from "GuildRoomsExperiment" /* 12195 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoomStore from "GuildRoomStore" /* 12161 */;
+import GuildRoomStore from "GuildRoomStore" /* 12172 */;
 
 require = fn;
 let closure_8 = async function _guildRoomConnect(arg0) {
@@ -24,7 +24,7 @@ let closure_8 = async function _guildRoomConnect(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     while (true) {
@@ -151,7 +151,7 @@ let closure_8 = async function _guildRoomConnect(arg0) {
           }
           c11 = 0;
           c13 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         c11 = 1;
@@ -177,7 +177,7 @@ let closure_9 = async function _guildRoomUpdate(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -328,7 +328,7 @@ let closure_9 = async function _guildRoomUpdate(arg0) {
           }
           c6 = 0;
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp81) {
         closure_5 = tmp81;
@@ -419,7 +419,7 @@ let closure_16 = async function _createGuildRoomNote(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -473,7 +473,7 @@ let closure_16 = async function _createGuildRoomNote(arg0) {
           }
           c7 = 0;
           c9 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         closure_6 = tmp27;
@@ -498,7 +498,7 @@ let closure_17 = async function _deleteGuildRoomNote(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -536,7 +536,7 @@ let closure_17 = async function _deleteGuildRoomNote(arg0) {
           const obj = closure_132_0(closure_132_2[8]);
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp15) {
       c6 = tmp;

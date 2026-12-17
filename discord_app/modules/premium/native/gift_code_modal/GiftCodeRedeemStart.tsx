@@ -1,26 +1,26 @@
-// === Module 11932: GiftCodeRedeemStart ===
+// === Module 11942: GiftCodeRedeemStart ===
 
-// Module 11932 (GiftCodeRedeemStart)
+// Module 11942 (GiftCodeRedeemStart)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6059 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7821 */;
-import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8957 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10506 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10547 */;
-import NameplatePreview from "NameplatePreview" /* 10548 */;
-import GiftCodeRedeemModal from "GiftCodeRedeemModal" /* 11931 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11941 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11948 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6074 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7836 */;
+import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8967 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10516 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10557 */;
+import NameplatePreview from "NameplatePreview" /* 10558 */;
+import GiftCodeRedeemModal from "GiftCodeRedeemModal" /* 11941 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11951 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11958 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GiftCodeStore from "GiftCodeStore" /* 11927 */;
-import UserStore from "UserStore" /* 1390 */;
-import SKUStore from "SKUStore" /* 6699 */;
+import GiftCodeStore from "GiftCodeStore" /* 11937 */;
+import UserStore from "UserStore" /* 1391 */;
+import SKUStore from "SKUStore" /* 6714 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -29,7 +29,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, GiftCodeModalStates: closure_12, NOOP: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { container: { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, body: { flex: 1, alignItems: "center", justifyContent: "center", paddingTop: 28 }, bodyWithMessage: { flex: 0 }, nameplateContainer: { width: "100%" }, nameplateContainerOffCenter: { paddingBottom: 56 }, message: { gap: 8 }, text: { textAlign: "center", paddingHorizontal: 32 }, footer: { paddingHorizontal: 24, paddingBottom: 12 }, renewsText: null, confettiBackground: null, confettiImage: null, emojiContainer: null, imageWrapper: null, collectiblesAsset: null, collectiblesAssetBundle: null, giftCardAsset: null, linkAccountIcon: null };
 let obj3 = { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.renewsText = { textAlign: "center", paddingHorizontal: 32, marginTop: nativeDefault.space.PX_8 };

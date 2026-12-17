@@ -1,7 +1,7 @@
-// === Module 2113: CollectiblesAssetUtils ===
+// === Module 2114: CollectiblesAssetUtils ===
 
-// Module 2113 (CollectiblesAssetUtils)
-import mappers from "mappers" /* 2112 */;
+// Module 2114 (CollectiblesAssetUtils)
+import mappers from "mappers" /* 2113 */;
 import size from "module_2" /* 2 */;
 
 let str = "https://cdn.discordapp.com";

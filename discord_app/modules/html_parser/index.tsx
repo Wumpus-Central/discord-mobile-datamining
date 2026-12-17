@@ -1,10 +1,10 @@
-// === Module 9556: findTextStart ===
+// === Module 9566: findTextStart ===
 
-// Module 9556 (findTextStart)
-import _mod9558 from "module_9558" /* 9558 */;
-import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9582 */;
-import HTMLParserLinkUtils from "HTMLParserLinkUtils" /* 9583 */;
-import HTMLParserConstants from "HTMLParserConstants" /* 9557 */;
+// Module 9566 (findTextStart)
+import _mod9568 from "module_9568" /* 9568 */;
+import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9592 */;
+import HTMLParserLinkUtils from "HTMLParserLinkUtils" /* 9593 */;
+import HTMLParserConstants from "HTMLParserConstants" /* 9567 */;
 import size from "module_2" /* 2 */;
 
 function findTextStart(arr) {
@@ -332,7 +332,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
   obj.links = [];
   obj.lists = [];
   obj.held = [];
-  const Parser = obj(9558).Parser;
+  const Parser = obj(9568).Parser;
   const fn = () => HermesBuiltin.applyArguments(new.target, new.target);
   class fn extends Parser {
     onclosetag(arg0, arg1) {
@@ -511,7 +511,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
                                       const str = markup.slice(startIndex, startIndex + arg0.length + 2);
                                     }
                     };
-                    const parser = new _mod9558.Parser(obj, { decodeEntities: true, recognizeSelfClosing: true });
+                    const parser = new _mod9568.Parser(obj, { decodeEntities: true, recognizeSelfClosing: true });
                     parser.end(markup);
                     let map1 = map;
                   } else {
@@ -613,7 +613,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
           appendText(obj, substr);
         }
     };
-    let parser = new obj(9558).Parser(obj3, { decodeEntities: true });
+    let parser = new obj(9568).Parser(obj3, { decodeEntities: true });
     parser.end(str.replace(/</g, "&lt;"));
   }
   const runs = obj.runs;

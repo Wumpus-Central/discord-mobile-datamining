@@ -1,15 +1,15 @@
-// === Module 17313: OrbsArcadeRewardUnlockedSheet ===
+// === Module 17349: OrbsArcadeRewardUnlockedSheet ===
 
-// Module 17313 (OrbsArcadeRewardUnlockedSheet)
+// Module 17349 (OrbsArcadeRewardUnlockedSheet)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17283 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17319 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { chain: { marginHorizontal: nativeDefault.space.PX_8 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,7 +1,7 @@
-// === Module 17974: TotpScreen ===
+// === Module 18010: TotpScreen ===
 
-// Module 17974 (TotpScreen)
-import MFA from "MFA" /* 17975 */;
+// Module 18010 (TotpScreen)
+import MFA from "MFA" /* 18011 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -49,7 +49,7 @@ export default function TotpScreen(finish) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

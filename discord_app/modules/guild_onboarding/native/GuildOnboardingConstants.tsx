@@ -1,6 +1,6 @@
-// === Module 7536: GuildOnboardingConstants ===
+// === Module 7551: GuildOnboardingConstants ===
 
-// Module 7536 (GuildOnboardingConstants)
+// Module 7551 (GuildOnboardingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding/native/GuildOnboardingConstants.tsx");

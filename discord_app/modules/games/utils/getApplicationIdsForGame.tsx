@@ -1,8 +1,8 @@
-// === Module 9989: getApplicationIdsForGame ===
+// === Module 9999: getApplicationIdsForGame ===
 
-// Module 9989 (getApplicationIdsForGame)
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import GameStore from "GameStore" /* 2147 */;
+// Module 9999 (getApplicationIdsForGame)
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import GameStore from "GameStore" /* 2148 */;
 
 const require = globalThis.__r;
 

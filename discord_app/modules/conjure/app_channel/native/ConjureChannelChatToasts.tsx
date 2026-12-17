@@ -1,13 +1,13 @@
-// === Module 19704: ConjureChannelChatToasts ===
+// === Module 19735: ConjureChannelChatToasts ===
 
-// Module 19704 (ConjureChannelChatToasts)
+// Module 19735 (ConjureChannelChatToasts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import UserUtils from "UserUtils" /* 5365 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Card from "Card" /* 6929 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19705 */;
+import UserUtils from "UserUtils" /* 5370 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Card from "Card" /* 6944 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19736 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,7 +46,7 @@ function ChatToast(message) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5310);
+const createStyles = fn(5315);
 let obj2 = { column: null, opaque: null, card: null, body: null };
 const rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_12, left: nativeDefault.space.PX_12, alignItems: "flex-end", gap: nativeDefault.space.PX_8 };
 obj2.column = rect;

@@ -1,23 +1,23 @@
-// === Module 19841: SearchAutocompleteStore ===
+// === Module 19872: SearchAutocompleteStore ===
 
-// Module 19841 (SearchAutocompleteStore)
+// Module 19872 (SearchAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1413 from "module_1413" /* 1413 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6174 */;
-import GuildUtilsDefault from "GuildUtils" /* 6704 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9112 */;
-import SearchUtils from "SearchUtils" /* 12038 */;
-import SearchTokens from "SearchTokens" /* 12039 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12042 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
-import UserStore from "UserStore" /* 1390 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12041 */;
+import _modDef1414 from "module_1414" /* 1414 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6189 */;
+import GuildUtilsDefault from "GuildUtils" /* 6719 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9122 */;
+import SearchUtils from "SearchUtils" /* 12049 */;
+import SearchTokens from "SearchTokens" /* 12050 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12053 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import UserStore from "UserStore" /* 1391 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12052 */;
 
 const SearchTokensDefault = SearchTokens;
 
@@ -221,7 +221,7 @@ function rebuildAutocompleteResults(c14) {
 const Constants = fn(1071);
 ({ SearchPopoutModes: closure_10, SearchTokenTypes } = Constants);
 const ME = Constants.ME;
-fn(6700).AutocompleterResultTypes;
+fn(6715).AutocompleterResultTypes;
 let c14 = null;
 let closure_15 = [];
 const map = new Map();
@@ -253,7 +253,7 @@ SearchAutocompleteStoreClass.displayName = "SearchAutocompleteStore";
 const searchAutocompleteStoreClass = new SearchAutocompleteStoreClass(DispatcherDefault, {
   SEARCH_AUTOCOMPLETE_INITIALIZE: function handleSearchAutocompleteInitialize(searchContext) {
     searchContext = searchContext.searchContext;
-    if (!_modDef1413(c14, searchContext)) {
+    if (!_modDef1414(c14, searchContext)) {
       c14 = searchContext;
       SearchUtils.clearTokenCache();
     }
@@ -261,7 +261,7 @@ const searchAutocompleteStoreClass = new SearchAutocompleteStoreClass(Dispatcher
   },
   SEARCH_AUTOCOMPLETE_QUERY_UPDATE: function handleSearchAutocompleteQueryUpdate(arg0) {
     ({ searchContext, tokens, cursorScope } = arg0);
-    if (!_modDef1413(c14, searchContext)) {
+    if (!_modDef1414(c14, searchContext)) {
       c14 = searchContext;
       SearchUtils.clearTokenCache();
     }

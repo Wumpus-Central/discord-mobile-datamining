@@ -1,6 +1,6 @@
-// === Module 8855: StorefrontCollectionStore ===
+// === Module 8865: StorefrontCollectionStore ===
 
-// Module 8855 (StorefrontCollectionStore)
+// Module 8865 (StorefrontCollectionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

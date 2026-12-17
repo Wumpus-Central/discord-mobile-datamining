@@ -1,15 +1,15 @@
-// === Module 5500: FramesStore ===
+// === Module 5506: FramesStore ===
 
-// Module 5500 (FramesStore)
+// Module 5506 (FramesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5504 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5507 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5508 */;
-import FramesConstants from "FramesConstants" /* 5501 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5510 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5513 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5514 */;
+import FramesConstants from "FramesConstants" /* 5507 */;
 import size from "module_2" /* 2 */;
 
 function computeMuted(poolVisibility, userMuted) {
@@ -546,16 +546,26 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     }
     return tmp2;
   },
-  FRAME_PAGE_LOADED: function handleFramePageLoaded(frameId) {
-    frameId = frameId.frameId;
+  FRAME_PAGE_LOADED: function handleFramePageLoaded(arg0) {
+    ({ frameId, demoStatus } = arg0);
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
       let tmp4 = React5(value);
       if (tmp4) {
         const data = value.data;
-        if (!(data.iframeId === tmp && !data.pageLoaded)) {
-          tmp4 = tmp6;
+        let tmp5 = data.iframeId === tmp;
+        if (tmp5) {
+          const pageLoaded = data.pageLoaded;
+          let tmp6 = !pageLoaded;
+          if (pageLoaded) {
+            tmp6 = null != demoStatus && null == data.demoStatus;
+            const tmp7 = null != demoStatus && null == data.demoStatus;
+          }
+          tmp5 = tmp6;
+        }
+        if (!tmp5) {
+          tmp4 = tmp8;
         } else {
           let obj2 = {};
           const merged = Object.assign(value);
@@ -563,20 +573,20 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(data2);
           obj3.pageLoaded = true;
+          obj3.demoStatus = demoStatus;
           let launch = data2.launch;
           if (data2.launch.waitForPreviewContent) {
             const obj4 = {};
             launch = Object.assign(launch);
             obj4.waitForPreviewContent = false;
-            let tmp13 = obj4;
+            let tmp15 = obj4;
           } else {
-            tmp13 = launch;
+            tmp15 = launch;
           }
-          obj3.launch = tmp13;
+          obj3.launch = tmp15;
           obj2.data = obj3;
           obj2 = map.set(frameId, obj2);
         }
-        const tmp5 = data.iframeId === tmp && !data.pageLoaded;
       }
       flag = tmp4;
     }
@@ -596,6 +606,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(value.data);
           obj3.iframeId = iframeId;
+          obj3.demoStatus = undefined;
           obj3.pageLoaded = false;
           obj3.pictureInPictureInteractive = false;
           const merged2 = Object.assign(closure_13);

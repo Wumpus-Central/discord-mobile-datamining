@@ -1,21 +1,21 @@
-// === Module 11763: AdminRestrictedServerUtils ===
+// === Module 11773: AdminRestrictedServerUtils ===
 
-// Module 11763 (AdminRestrictedServerUtils)
+// Module 11773 (AdminRestrictedServerUtils)
 import Constants from "Constants" /* 1071 */;
-import _modDef3705 from "module_3705" /* 3705 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
-import AgeGroup from "AgeGroup" /* 6000 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
-import useUserIsTeen from "useUserIsTeen" /* 8417 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5976 */;
+import _modDef3708 from "module_3708" /* 3708 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5983 */;
+import AgeGroup from "AgeGroup" /* 6015 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8120 */;
+import useUserIsTeen from "useUserIsTeen" /* 8427 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5992 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 const util = format(1114);
-const AgeNoticeExperiment = format(5977);
+const AgeNoticeExperiment = format(5993);
 function handleOpenRestrictedServerTicket() {
   AgeVerificationActionCreatorsDefault.openUrl(timestampProducer);
 }
@@ -41,31 +41,31 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
   [][0] = PermissionStore;
   if (flag) {
     const obj2 = { guild: stateFromStores, ageGroup, isAdmin: tmp5 };
-    const adminRestrictedServerGateAgeGroup = tmp(5999).getAdminRestrictedServerGateAgeGroup(obj2);
+    const adminRestrictedServerGateAgeGroup = tmp(6014).getAdminRestrictedServerGateAgeGroup(obj2);
     if (null == adminRestrictedServerGateAgeGroup) {
       return null;
     } else {
       const obj3 = { title: null, description: null, agreement: null, disagreement: null, modalType: null, onAgree: null, onDisagree: null };
       const intl = tmp(1114).intl;
-      obj3.title = intl.string(_modDef3705["Zu/c2d"]);
+      obj3.title = intl.string(_modDef3708["Zu/c2d"]);
       let intl2 = tmp(1114).intl;
       let string = intl2.string;
-      if (adminRestrictedServerGateAgeGroup === tmp(6000).AgeGroup.TEEN) {
-        let F1bZkG = _modDef3705.JtvMPB;
+      if (adminRestrictedServerGateAgeGroup === tmp(6015).AgeGroup.TEEN) {
+        let F1bZkG = _modDef3708.JtvMPB;
       } else {
-        F1bZkG = _modDef3705.F1bZkG;
+        F1bZkG = _modDef3708.F1bZkG;
       }
       obj3.description = string(F1bZkG);
       const intl3 = tmp(1114).intl;
       obj3.agreement = intl3.string(tmp(1114).t.FDSSia);
       intl2 = tmp(1114).intl;
       string = intl2.string;
-      obj3.disagreement = string(_modDef3705.UThTzx);
-      obj3.modalType = tmp(5967).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED;
+      obj3.disagreement = string(_modDef3708.UThTzx);
+      obj3.modalType = tmp(5983).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED;
       obj3.onAgree = handleConfirmAgeForRestrictedServer;
       obj3.onDisagree = handleOpenRestrictedServerTicket;
     }
-    const tmpResult = tmp(5999);
+    const tmpResult = tmp(6014);
   } else {
     return null;
   }
@@ -83,11 +83,11 @@ export function useRestrictedServerSettingNotice(stateFromStores) {
         const intl2 = util.intl;
         format = intl2.format;
         obj = { handleOnSubmitTicketHook: handleOpenRestrictedServerTicket };
-        let formatResult1 = format(_modDef3705.OHS3mC, obj);
+        let formatResult1 = format(_modDef3708.OHS3mC, obj);
       } else {
         const intl = util.intl;
         const obj3 = { handleOnSubmitTicketHook: handleOpenRestrictedServerTicket, handleOnConfirmAgeHook: handleConfirmAgeForRestrictedServer };
-        formatResult1 = intl.format(_modDef3705.dA3UoS, obj3);
+        formatResult1 = intl.format(_modDef3708.dA3UoS, obj3);
       }
     }
     formatResult = AgeNoticeExperiment;

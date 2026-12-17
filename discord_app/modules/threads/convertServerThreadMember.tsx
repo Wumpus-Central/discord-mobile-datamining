@@ -1,6 +1,6 @@
-// === Module 8392: convertServerThreadMember ===
+// === Module 8402: convertServerThreadMember ===
 
-// Module 8392 (convertServerThreadMember)
+// Module 8402 (convertServerThreadMember)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/threads/convertServerThreadMember.tsx");

@@ -1,9 +1,9 @@
-// === Module 18589: useActiveEventOrStageInstanceChannel ===
+// === Module 18628: useActiveEventOrStageInstanceChannel ===
 
-// Module 18589 (useActiveEventOrStageInstanceChannel)
-import useGuildScheduledEvents from "useGuildScheduledEvents" /* 9222 */;
-import useLiveStageChannelsDefault from "useLiveStageChannels" /* 18588 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+// Module 18628 (useActiveEventOrStageInstanceChannel)
+import useGuildScheduledEvents from "useGuildScheduledEvents" /* 9232 */;
+import useLiveStageChannelsDefault from "useLiveStageChannels" /* 18627 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 const size = fn(2);

@@ -1,15 +1,15 @@
-// === Module 21247: SafetyFlowsUtils ===
+// === Module 21291: SafetyFlowsUtils ===
 
-// Module 21247 (SafetyFlowsUtils)
+// Module 21291 (SafetyFlowsUtils)
 import util from "util" /* 1114 */;
-import _modDef3317 from "module_3317" /* 3317 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import constants from "constants" /* 20707 */;
-import types from "types" /* 21242 */;
+import _modDef3320 from "module_3320" /* 3320 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import constants from "constants" /* 20736 */;
+import types from "types" /* 21286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
@@ -39,7 +39,7 @@ function navigateToScreenForTask(arr, task_type) {
     ModalActionCreatorsDefault.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
     const obj3 = { text: null, variant: "success" };
     const intl = util.intl;
-    obj3.text = intl.string(_modDef3317["/fHz9S"]);
+    obj3.text = intl.string(_modDef3320["/fHz9S"]);
     ToastActionCreatorsDefault.open("SAFETY_FLOWS_VERIFY_EMAIL_SUCCESS", obj3);
   } else {
     task_type = task_type.task_type;
@@ -115,7 +115,7 @@ export function useOnTaskComplete() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ export function useOnTaskComplete() {
             closure_129_0 = value;
             navigateToScreenForTask(data, closure_129_0);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c4 = tmp;

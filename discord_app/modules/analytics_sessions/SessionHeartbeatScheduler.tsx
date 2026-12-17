@@ -1,6 +1,6 @@
-// === Module 6142: SessionHeartbeatScheduler ===
+// === Module 6157: SessionHeartbeatScheduler ===
 
-// Module 6142 (SessionHeartbeatScheduler)
+// Module 6157 (SessionHeartbeatScheduler)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
@@ -8,16 +8,16 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SessionUtils from "SessionUtils" /* 9824 */;
-import SessionForegroundUtils2 from "SessionForegroundUtils" /* 9925 */;
-import SessionRouteUtils2 from "SessionRouteUtils" /* 15381 */;
-import MonotonicClock from "MonotonicClock" /* 15382 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15384 */;
+import SessionUtils from "SessionUtils" /* 9834 */;
+import SessionForegroundUtils2 from "SessionForegroundUtils" /* 9935 */;
+import SessionRouteUtils2 from "SessionRouteUtils" /* 15418 */;
+import MonotonicClock from "MonotonicClock" /* 15419 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15421 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6143 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import IdleStore from "IdleStore" /* 6158 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 
 require = fn;
 function trackHeartbeat() {
@@ -41,7 +41,7 @@ let closure_26 = async function _trackHeartbeat() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -240,7 +240,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -279,7 +279,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
           }
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp16) {
       c3 = tmp;
@@ -365,7 +365,7 @@ let closure_39 = async function _getSession() {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -392,7 +392,7 @@ let closure_39 = async function _getSession() {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: 1 };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -523,9 +523,9 @@ let c18 = 0;
 let c19 = 0;
 let closure_20 = { state: "uninitialized" };
 let state = RTCConnectionStore.getState();
-const SessionForegroundUtils = fn(9925);
+const SessionForegroundUtils = fn(9935);
 let closure_22 = SessionForegroundUtils.isForegrounded();
-const SessionRouteUtils = fn(15381);
+const SessionRouteUtils = fn(15418);
 let closure_23 = SessionRouteUtils.isActiveUserRoute();
 let token = AuthenticationStore.getToken();
 const size = fn(2);

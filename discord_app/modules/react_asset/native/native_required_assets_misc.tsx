@@ -1,13 +1,12 @@
-// === Module 21298: native_required_assets_misc ===
+// === Module 21342: native_required_assets_misc ===
 
-// Module 21298 (native_required_assets_misc)
-import _modDef1420 from "module_1420" /* 1420 */;
+// Module 21342 (native_required_assets_misc)
 import _modDef1421 from "module_1421" /* 1421 */;
 import _modDef1422 from "module_1422" /* 1422 */;
 import _modDef1423 from "module_1423" /* 1423 */;
 import _modDef1424 from "module_1424" /* 1424 */;
 import _modDef1425 from "module_1425" /* 1425 */;
-import _modDef1438 from "module_1438" /* 1438 */;
+import _modDef1426 from "module_1426" /* 1426 */;
 import _modDef1439 from "module_1439" /* 1439 */;
 import _modDef1440 from "module_1440" /* 1440 */;
 import _modDef1441 from "module_1441" /* 1441 */;
@@ -15,15 +14,16 @@ import _modDef1442 from "module_1442" /* 1442 */;
 import _modDef1443 from "module_1443" /* 1443 */;
 import _modDef1444 from "module_1444" /* 1444 */;
 import _modDef1445 from "module_1445" /* 1445 */;
-import _modDef21299 from "module_21299" /* 21299 */;
-import _modDef21300 from "module_21300" /* 21300 */;
-import _modDef21301 from "module_21301" /* 21301 */;
-import _modDef21302 from "module_21302" /* 21302 */;
-import _modDef21303 from "module_21303" /* 21303 */;
-import _modDef21304 from "module_21304" /* 21304 */;
-import _modDef21305 from "module_21305" /* 21305 */;
+import _modDef1446 from "module_1446" /* 1446 */;
+import _modDef21343 from "module_21343" /* 21343 */;
+import _modDef21344 from "module_21344" /* 21344 */;
+import _modDef21345 from "module_21345" /* 21345 */;
+import _modDef21346 from "module_21346" /* 21346 */;
+import _modDef21347 from "module_21347" /* 21347 */;
+import _modDef21348 from "module_21348" /* 21348 */;
+import _modDef21349 from "module_21349" /* 21349 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_misc.tsx");
 
-export const NATIVE_REQUIRED_ASSETS_MISC = { DefaultAvatar0: _modDef1420, DefaultAvatar1: _modDef1421, DefaultAvatar2: _modDef1422, DefaultAvatar3: _modDef1423, DefaultAvatar4: _modDef1424, DefaultAvatar5: _modDef1425, DefaultGroup0: _modDef1438, DefaultGroup1: _modDef1439, DefaultGroup2: _modDef1440, DefaultGroup3: _modDef1441, DefaultGroup4: _modDef1442, DefaultGroup5: _modDef1443, DefaultGroup6: _modDef1444, DefaultGroup7: _modDef1445, PoopDark: _modDef21299, PoopLight: _modDef21300, RoleSubscriptionBadge: _modDef21301, RoleSubscriptionLanyard: _modDef21302, RoleSubscriptionPurchaseCard: _modDef21303, SummaryIndicatorEnd: _modDef21304, SummaryIndicatorStart: _modDef21305 };
+export const NATIVE_REQUIRED_ASSETS_MISC = { DefaultAvatar0: _modDef1421, DefaultAvatar1: _modDef1422, DefaultAvatar2: _modDef1423, DefaultAvatar3: _modDef1424, DefaultAvatar4: _modDef1425, DefaultAvatar5: _modDef1426, DefaultGroup0: _modDef1439, DefaultGroup1: _modDef1440, DefaultGroup2: _modDef1441, DefaultGroup3: _modDef1442, DefaultGroup4: _modDef1443, DefaultGroup5: _modDef1444, DefaultGroup6: _modDef1445, DefaultGroup7: _modDef1446, PoopDark: _modDef21343, PoopLight: _modDef21344, RoleSubscriptionBadge: _modDef21345, RoleSubscriptionLanyard: _modDef21346, RoleSubscriptionPurchaseCard: _modDef21347, SummaryIndicatorEnd: _modDef21348, SummaryIndicatorStart: _modDef21349 };

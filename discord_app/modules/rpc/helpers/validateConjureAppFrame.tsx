@@ -1,14 +1,14 @@
-// === Module 16495: validateConjureAppFrame ===
+// === Module 16534: validateConjureAppFrame ===
 
-// Module 16495 (validateConjureAppFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7968 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12407 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16494 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+// Module 16534 (validateConjureAppFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7984 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12418 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16533 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 
 require = fn;
 const RPCErrors = fn(1071).RPCErrors;
@@ -21,7 +21,7 @@ export default function validateConjureAppFrame(arg0) {
     return tmp3;
   } else {
     const obj = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-    const tmp8 = new RPCErrorDefault(obj, "Only a Conjuring app can use this API");
+    const tmp8 = new RPCErrorDefault(obj, "Only a Conjure app can use this API");
     throw tmp8;
   }
 };

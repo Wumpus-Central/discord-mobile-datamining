@@ -1,9 +1,9 @@
-// === Module 5615: StreamSettingsConstants ===
+// === Module 5621: StreamSettingsConstants ===
 
-// Module 5615 (StreamSettingsConstants)
+// Module 5621 (StreamSettingsConstants)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 const BoostedGuildTiers = Constants.BoostedGuildTiers;
