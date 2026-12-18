@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 500,
-  height: 500,
+  width: 255,
+  height: 255,
   scales: [1],
-  hash: "57552675781bb78988e96bf2a1886940",
-  name: "img_account_sync_letterboxd_light",
-  type: "svg",
+  hash: "c79a547370020e3c89b0c02086f0c3fe",
+  name: "img_account_sync_tiktok_dark",
+  type: "png",
 });

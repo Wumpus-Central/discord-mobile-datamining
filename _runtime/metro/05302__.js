@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/burst_reactions/mobile",
+  httpServerLocation: "/assets/images/burst_reactions",
   scales: [1],
-  hash: "4f60e81dad43672cfe3071baff64a8b1",
-  name: "SuperReactions_Mobile_Bubbles_v2",
+  hash: "752e95e30d864d3a77fd270ba3427a81",
+  name: "BurstReaction_Tube_v01_Lottie",
   type: "lottiejson",
 });

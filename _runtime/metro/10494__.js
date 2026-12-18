@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 96,
   height: 56,
   scales: [1],
-  hash: "8c96b9f60d90cbc3169545a28300c86e",
-  name: "member_pricing",
+  hash: "107c44fe454e6280365c9c3cd786ac16",
+  name: "emoji",
   type: "png",
 });

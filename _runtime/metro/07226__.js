@@ -1,14 +1,18 @@
 // _runtime/metro/07226__.js
-import ComposedGestureName from "../07171_ComposedGestureName.js";
-import _mod7225 from "07225__.js";
+import noop from "00019__.js";
 
-require = arg1;
-const dependencyMap = arg6;
+const jsx = fn(21).jsx;
 
-export function useExclusiveGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
-  const applyResult = _mod7225.useComposedGesture.apply(items1);
-  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
-  return applyResult;
+export default function _default(simultaneousWith) {
+  const merged = Object.assign(simultaneousWith);
+  return jsx(
+    importDefault(
+      null != simultaneousWith.simultaneousWith ||
+        null != simultaneousWith.requireToFail ||
+        null != simultaneousWith.block
+        ? 7227
+        : 7238,
+    ),
+    {},
+  );
 }

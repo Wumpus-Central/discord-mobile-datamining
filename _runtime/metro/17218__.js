@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/virtual_currency/native/orb_wallet/svgs",
-  width: 50,
-  height: 37,
-  scales: [1],
-  hash: "2e363b0731271ecec5e35c52d433340f",
-  name: "claim_in_shop_graphic",
-  type: "svg",
+  httpServerLocation: "/assets/modules/parent_tools/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "87391322b2483c883b3f5fd1ac4080a9",
+  name: "ic_eye",
+  type: "png",
 });

@@ -1,14 +1,19 @@
 // _runtime/metro/07265__.js
-import _mod19 from "00019__.js";
-import _mod7093 from "07093__.js";
+import _modDef7262 from "07262__.js";
+import noop from "00019__.js";
 
-const useContext = _mod19.useContext;
+const jsx = fn(21).jsx;
 
-export () => {
-  const tmp = useContext(_mod7093.BottomSheetGestureHandlersContext);
-  if (null === tmp) {
-    throw "'useBottomSheetGestureHandlers' cannot be used out of the BottomSheet!";
-  } else {
-    return tmp;
+export default function _default(delayLongPress) {
+  let num = delayLongPress.delayLongPress;
+  if (num === undefined) {
+    num = 600;
   }
+  let extraButtonProps = delayLongPress.extraButtonProps;
+  if (extraButtonProps === undefined) {
+    extraButtonProps = { rippleColor: "transparent", exclusive: true };
+  }
+  const merged = Object.assign(delayLongPress, Object.assign({ delayLongPress: 0, extraButtonProps: 0 }));
+  const merged1 = Object.assign(merged);
+  return jsx(_modDef7262, { delayLongPress: num, extraButtonProps });
 }

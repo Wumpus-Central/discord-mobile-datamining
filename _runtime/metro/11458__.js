@@ -1,14 +1,14 @@
 // _runtime/metro/11458__.js
-import repeatedTimeunitPattern from "../11373_repeatedTimeunitPattern.js";
-import AbstractParserWithWordBoundaryChecking from "../11380_AbstractParserWithWordBoundaryChecking.js";
-import _mod11454 from "11454__.js";
+import repeatedTimeunitPattern from "../11394_repeatedTimeunitPattern.js";
+import AbstractParserWithWordBoundaryChecking from "../11401_AbstractParserWithWordBoundaryChecking.js";
+import _mod11456 from "11456__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 
-const PTMonthNameLittleEndianParser = require;
+const FRMonthNameLittleEndianParser = require;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -28,19 +28,23 @@ function _isNativeReflectConstruct() {
   } catch (err) {}
 }
 const regExp = new RegExp(
-  "([0-9]{1,2})(?:\u00BA|\u00AA|\u00B0)?(?:\\s*(?:desde|de|\\-|\\\u2013|ao?|\\s)\\s*([0-9]{1,2})(?:\u00BA|\u00AA|\u00B0)?)?\\s*(?:de)?\\s*(?:-|/|\\s*(?:de|,)?\\s*)(" +
-    repeatedTimeunitPattern.matchAnyPattern(_mod11454.MONTH_DICTIONARY) +
-    ")(?:\\s*(?:de|,)?\\s*(" +
-    _mod11454.YEAR_PATTERN +
-    "))?(?=\\W|$)",
+  "(?:on\\s*?)?(" +
+    _mod11456.ORDINAL_NUMBER_PATTERN +
+    ")(?:\\s*(?:au|\\-|\\\u2013|jusqu'au?|\\s)\\s*(" +
+    _mod11456.ORDINAL_NUMBER_PATTERN +
+    "))?(?:-|/|\\s*(?:de)?\\s*)(" +
+    repeatedTimeunitPattern.matchAnyPattern(_mod11456.MONTH_DICTIONARY) +
+    ")(?:(?:-|/|,?\\s*)(" +
+    _mod11456.YEAR_PATTERN +
+    "(?![^\\s]\\d)))?(?=\\W|$)",
   "i",
 );
-class PTMonthNameLittleEndianParser {
+class FRMonthNameLittleEndianParser {
   constructor() {
     self = this;
-    tmp = c2(this, PTMonthNameLittleEndianParser);
+    tmp = c2(this, FRMonthNameLittleEndianParser);
     tmp2 = closure_4;
-    obj = closure_4(PTMonthNameLittleEndianParser);
+    obj = closure_4(FRMonthNameLittleEndianParser);
     tmp3 = closure_3;
     if (hasOwnProperty()) {
       tmp7 = globalThis;
@@ -55,7 +59,7 @@ class PTMonthNameLittleEndianParser {
     return tmp3(self, constructResult);
   }
 }
-_inherits(PTMonthNameLittleEndianParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+_inherits(FRMonthNameLittleEndianParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
 const entry = {
   key: "innerPattern",
   value: function innerPattern() {
@@ -68,33 +72,32 @@ const items = [
     key: "innerExtract",
     value: function innerExtract(createParsingResult, index) {
       const parsingResult = createParsingResult.createParsingResult(index.index, index[0]);
-      const tmp4 = PTMonthNameLittleEndianParser(11454).MONTH_DICTIONARY[index[3].toLowerCase(index[3])];
-      const parsed = parseInt(index[1]);
-      if (parsed > 31) {
+      const tmp4 = FRMonthNameLittleEndianParser(11456).MONTH_DICTIONARY[index[3].toLowerCase(index[3])];
+      const result = FRMonthNameLittleEndianParser(11456).parseOrdinalNumberPattern(index[1]);
+      if (result > 31) {
         index.index = index.index + index[1].length;
         return null;
       } else {
         const start4 = parsingResult.start;
         start4.assign("month", tmp4);
         const start5 = parsingResult.start;
-        start5.assign("day", parsed);
+        start5.assign("day", result);
         if (index[4]) {
           const start2 = parsingResult.start;
-          start2.assign("year", PTMonthNameLittleEndianParser(11454).parseYear(index[4]));
+          start2.assign("year", FRMonthNameLittleEndianParser(11456).parseYear(index[4]));
         } else {
           const start = parsingResult.start;
           start.imply(
             "year",
-            PTMonthNameLittleEndianParser(11374).findYearClosestToRef(createParsingResult.refDate, parsed, tmp4),
+            FRMonthNameLittleEndianParser(11395).findYearClosestToRef(createParsingResult.refDate, result, tmp4),
           );
         }
         if (index[2]) {
-          const _parseInt = parseInt;
           const start3 = parsingResult.start;
-          const parsed1 = parseInt(index[2]);
+          const result1 = FRMonthNameLittleEndianParser(11456).parseOrdinalNumberPattern(index[2]);
           parsingResult.end = start3.clone();
           const end = parsingResult.end;
-          end.assign("day", parsed1);
+          end.assign("day", result1);
         }
         return parsingResult;
       }
@@ -102,4 +105,4 @@ const items = [
   },
 ];
 
-export default _createClass(PTMonthNameLittleEndianParser, items);
+export default _createClass(FRMonthNameLittleEndianParser, items);

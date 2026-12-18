@@ -1,13 +1,14 @@
 // _runtime/metro/08277__.js
-import _modDef8213 from "08213__.js";
+import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
+import _modDef8228 from "08228__.js";
+import _modDef8278 from "08278__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const Pattern = importDefault;
+const SvgImage = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -26,15 +27,18 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
+_possibleConstructorReturnDefault;
+const Image = fn(17).Image;
 const jsx = fn(21).jsx;
-class Pattern {
+const re9 = /\s+/;
+class SvgImage {
   constructor() {
     self = this;
-    tmp = c2(this, Pattern);
-    tmp2 = closure_4;
-    obj = closure_4(Pattern);
-    tmp3 = closure_3;
-    if (closure_6()) {
+    tmp = closure_3(this, SvgImage);
+    tmp2 = hasOwnProperty;
+    obj = hasOwnProperty(SvgImage);
+    tmp3 = closure_4;
+    if (closure_8()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -47,64 +51,66 @@ class Pattern {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Pattern, _modDef8213);
+_inherits(SvgImage, _modDef8228);
 const entry = {
   key: "render",
   value: function render() {
     const self = this;
     const props = this.props;
-    ({ patternTransform, patternUnits, patternContentUnits } = props);
-    ({ transform, id, x, y, width, height, children, viewBox, preserveAspectRatio } = props);
-    if (!patternTransform) {
-      patternTransform = transform;
+    ({ preserveAspectRatio, href } = props);
+    ({ x, y, width, height } = props);
+    if (undefined === href) {
+      href = props.xlinkHref;
     }
-    if (!patternTransform) {
-      patternTransform = props;
+    if (preserveAspectRatio) {
+      let parts = preserveAspectRatio.trim().split(re9);
+      const str = preserveAspectRatio.trim();
+    } else {
+      parts = [];
     }
-    const tmp3Result = Pattern(8197)(patternTransform);
     const size = {
       x,
       y,
       width,
       height,
-      name: id,
-      matrix: tmp3Result,
-      patternTransform: tmp3Result,
-      patternUnits: null,
-      patternContentUnits: null,
+      onLoad: props.onLoad,
+      meetOrSlice: SvgImage(8217).meetOrSliceTypes[tmp3] || 0,
+      align: null,
+      src: null,
     };
-    let num = patternUnits;
-    if (patternUnits) {
-      num = Pattern(8269)[patternUnits];
+    [tmp2, tmp3] = parts;
+    const tmp6 = SvgImage(8217).meetOrSliceTypes[tmp3] || 0;
+    size.align = SvgImage(8217).alignEnum[tmp2] || "xMidYMid";
+    let assetSource = null;
+    if (href) {
+      let tmp10 = href;
+      if (typeof href === "string") {
+        const obj = { uri: href };
+        tmp10 = obj;
+      }
+      assetSource = Image.resolveAssetSource(tmp10);
     }
-    if (!num) {
-      num = 0;
-    }
-    size.patternUnits = num;
-    let num2 = 1;
-    if (patternContentUnits) {
-      num2 = Pattern(8269)[patternContentUnits];
-    }
-    size.patternContentUnits = num2;
-    const obj = {
+    size.src = assetSource;
+    const obj2 = {
       ref(arg0) {
         return self.refMethod(arg0);
       },
     };
-    const tmp3 = Pattern(8197);
-    const merged = Object.assign(size);
-    const merged1 = Object.assign(Pattern(8202)({ viewBox, preserveAspectRatio }));
-    obj.children = children;
-    return jsx(Pattern(8278), {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      },
-    });
+    const tmp7 = SvgImage(8217).alignEnum[tmp2] || "xMidYMid";
+    const merged = Object.assign(SvgImage(8219).withoutXY(this, props));
+    const merged1 = Object.assign(size);
+    return (
+      <tmp11
+        ref={function ref(arg0) {
+          return self.refMethod(arg0);
+        }}
+      />
+    );
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Pattern, items);
-importDefaultResultResult.displayName = "Pattern";
-importDefaultResultResult.defaultProps = { x: "0%", y: "0%", width: "100%", height: "100%" };
+const importDefaultResultResult = _createClass(SvgImage, items);
+importDefaultResultResult.displayName = "Image";
+importDefaultResultResult.defaultProps = { x: 0, y: 0, width: 0, height: 0, preserveAspectRatio: "xMidYMid meet" };
 
 export default importDefaultResultResult;

@@ -1,21 +1,29 @@
 // _runtime/metro/05798__.js
-import get_ActivityIndicator from "00017__.js";
+import _mod17 from "00017__.js";
 
-({ BackHandler: closure_0, Platform } = get_ActivityIndicator);
-const items = ["ios", "android"];
+const Image = _mod17.Image;
 
-export const isSearchBarAvailableForCurrentPlatform = items.includes("android");
-export const isHeaderBarButtonsAvailableForCurrentPlatform = false;
-export function executeNativeBackPress() {
-  React.exitApp();
-  return true;
-}
-export function parseBooleanToOptionalBooleanNativeProp(fullScreenSwipeEnabled) {
-  if (undefined === fullScreenSwipeEnabled) {
-    return "undefined";
-  } else if (true === fullScreenSwipeEnabled) {
-    return "true";
-  } else if (false === fullScreenSwipeEnabled) {
-    return "false";
+export function parseAndroidIconToNativeProps(icon) {
+  if (icon) {
+    if ("imageSource" === icon.type) {
+      const assetSource = Image.resolveAssetSource(icon.imageSource);
+      if (!assetSource) {
+        const _console = console;
+        console.error("[RNScreens] Failed to resolve an asset.");
+      }
+      const obj2 = { imageIconResource: assetSource };
+      return obj2;
+    } else if ("drawableResource" === icon.type) {
+      const obj = { drawableIconResourceName: icon.name };
+      return obj;
+    } else {
+      const _Error = Error;
+      const error = new Error(
+        "[RNScreens] Incorrect icon format for Android. You must provide `imageSource` or `drawableResource`.",
+      );
+      throw error;
+    }
+  } else {
+    return {};
   }
 }

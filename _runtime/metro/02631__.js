@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/go_live/web/modal",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nb19saXZlL3dlYi9tb2RhbA==",
   scales: [1],
-  hash: "f889c5b7c8371c3cc603ea58338ab84f",
-  name: "GoLiveModal.compiled.messages",
+  hash: "2ef75b8631c2a185c93470ca01c27fd2",
+  name: "ru.messages.2ef75b8631c2a185c93470ca01c27fd2.compiled.messages",
   type: "jsona",
 });

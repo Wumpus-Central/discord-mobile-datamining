@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=",
+  httpServerLocation: "/assets/modules/discord_labs/labs",
   scales: [1],
-  hash: "81a89c3d47da3bd869ec817699c644b6",
-  name: "el.messages.81a89c3d47da3bd869ec817699c644b6.compiled.messages",
+  hash: "4d44e8e608db2d5a26cd67b4094d93aa",
+  name: "TestLabs.compiled.messages",
   type: "jsona",
 });

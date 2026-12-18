@@ -3,10 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation:
-    "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zZXR0aW5ncy9zZXJ2ZXJfbW9uZXRpemF0aW9uL2d1aWxkX3RoZW1lL3dlYg==",
+  httpServerLocation: "/assets/modules/guild_settings/discovery/web",
   scales: [1],
-  hash: "1fef9372b2fd9bea8dccfc9f968cd9c8",
-  name: "es-419.messages.1fef9372b2fd9bea8dccfc9f968cd9c8.compiled.messages",
+  hash: "a26ceacfc2245261972e6150da72ce7b",
+  name: "GuildSettingsDiscoveryLandingPage.compiled.messages",
   type: "jsona",
 });

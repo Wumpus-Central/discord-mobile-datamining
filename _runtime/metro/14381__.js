@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting/seasonal",
-  width: 144,
-  height: 150,
+  httpServerLocation: "/assets/images/native/premium/plan_selection",
+  width: 64,
+  height: 64,
   scales: [1],
-  hash: "9326b8f858addb08d8cfb2f4710ba77a",
-  name: "coffee_idle",
+  hash: "e56e37c53edc4951356b726ba43f79c4",
+  name: "img_wumpus_nitro_classic_boost",
   type: "png",
 });

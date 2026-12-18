@@ -1,9 +1,28 @@
 // _runtime/metro/05407__.js
-import _mod19 from "00019__.js";
+import c from "../05391_c.js";
+import _mod5404 from "05404__.js";
+import _slicedToArray from "00032__.js";
 
-const constants = _mod19.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;
+require = arg1;
+function getBooleanProperty(booleanProperty, arg1) {
+  return booleanProperty.booleanProperty(arg1);
+}
 
-export (arg0) => {
-  const H = constants.H;
-  return H.useMemoCache(arg0);
+export function useRiveBoolean(reducedMotion, instance) {
+  const cResult = c.c(4);
+  [tmp3, tmp4, tmp5] = _mod5404.useRiveProperty(instance, reducedMotion, getBooleanProperty);
+  if (cResult[0] === tmp5) {
+    if (cResult[1] === tmp4) {
+      if (cResult[2] === tmp3) {
+        let tmp6 = cResult[3];
+      }
+      return tmp6;
+    }
+  }
+  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
+  cResult[0] = tmp5;
+  cResult[1] = tmp4;
+  cResult[2] = tmp3;
+  cResult[3] = obj3;
+  tmp6 = obj3;
 }

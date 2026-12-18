@@ -1,55 +1,37 @@
 // _runtime/metro/05386__.js
-import installWorkletsSupport_mod from "../05387_installWorkletsSupport.js";
+import _mod17 from "00017__.js";
+import _modAll65 from "00065__.js";
 
-const require = globalThis.__r;
+const Platform = _mod17.Platform;
 
-let installWorkletsSupport = installWorkletsSupport_mod;
-installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
-for (const key10017 in require("05392__.js")) {
-  arg5[key10017] = require("05392__.js")[key10017];
-  continue;
-}
-for (const key10021 in require("05393__.js")) {
-  arg5[key10021] = require("05393__.js")[key10021];
-  continue;
-}
-for (const key10025 in require("05394__.js")) {
-  arg5[key10025] = require("05394__.js")[key10025];
-  continue;
-}
-for (const key10029 in require("05395__.js")) {
-  arg5[key10029] = require("05395__.js")[key10029];
-  continue;
-}
-for (const key10033 in require("05396__.js")) {
-  arg5[key10033] = require("05396__.js")[key10033];
-  continue;
-}
-for (const key10037 in require("05397__.js")) {
-  arg5[key10037] = require("05397__.js")[key10037];
-  continue;
-}
-for (const key10041 in require("05388__.js")) {
-  arg5[key10041] = require("05388__.js")[key10041];
-  continue;
-}
-for (const key10045 in require("05398__.js")) {
-  arg5[key10045] = require("05398__.js")[key10045];
-  continue;
-}
-for (const key10049 in require("05399__.js")) {
-  arg5[key10049] = require("05399__.js")[key10049];
-  continue;
-}
-for (const key10053 in require("05400__.js")) {
-  arg5[key10053] = require("05400__.js")[key10053];
-  continue;
-}
-for (const key10057 in require("05401__.js")) {
-  arg5[key10057] = require("05401__.js")[key10057];
-  continue;
-}
-for (const key10061 in require("05402__.js")) {
-  arg5[key10061] = require("05402__.js")[key10061];
-  continue;
+export function getHostComponent(RiveView, arg1) {
+  closure_0 = arg1;
+  if (null == _modAll65) {
+    const _Error = Error;
+    const error = new Error("NativeComponentRegistry is not available on android!");
+    throw error;
+  } else {
+    return _modAll65.get(RiveView, () => {
+      const tmp = closure_0();
+      const validAttributes = tmp.validAttributes;
+      (function wrapValidAttributes(validAttributes) {
+        const keys = Object.keys(validAttributes);
+        for (const item10009 of keys) {
+          let obj = {
+            diff(arg0, arg1) {
+              return arg0 !== arg1;
+            },
+            process(arg0) {
+              return arg0;
+            },
+          };
+          arg0[item10009] = obj;
+          continue;
+        }
+        return validAttributes;
+      })(validAttributes);
+      tmp.validAttributes = validAttributes;
+      return tmp;
+    });
+  }
 }

@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 255,
-  height: 255,
+  width: 24,
+  height: 24,
   scales: [1],
-  hash: "0d539ec6a23aeae492549e52511d1db8",
-  name: "img_account_sync_x_light",
-  type: "png",
+  hash: "eee65ba7b1514e4ac5eb13df20b9cde9",
+  name: "img_account_sync_reddit_light_and_dark",
+  type: "svg",
 });

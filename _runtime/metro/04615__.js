@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdGFnZV9jaGFubmVscw==",
   scales: [1],
-  hash: "20835721aacb58176a0300e99d2699f8",
-  name: "StageChannel.compiled.messages",
+  hash: "f201be13ffb6cf56aee92c544196e33f",
+  name: "ru.messages.f201be13ffb6cf56aee92c544196e33f.compiled.messages",
   type: "jsona",
 });

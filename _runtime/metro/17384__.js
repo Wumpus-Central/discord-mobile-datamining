@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "6572d140954790b36ebb034e8accf006",
-  name: "UndoIcon",
+  hash: "6abfee45e74bcd203f98d0b7a2a2c9af",
+  name: "TranscriptOutlineIcon",
   type: "png",
 });

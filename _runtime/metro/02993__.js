@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/gifting",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2dpZnRpbmc=",
   scales: [1],
-  hash: "9828da678219fed549e6986d671ca2e3",
-  name: "DiscordAnniversary.compiled.messages",
+  hash: "ecf20d6ccfdb3efd3351189b6f63d800",
+  name: "zh-CN.messages.ecf20d6ccfdb3efd3351189b6f63d800.compiled.messages",
   type: "jsona",
 });

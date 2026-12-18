@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 16,
-  height: 16,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "0f6b20d64ea2c11c7a61bdc865e0643b",
-  name: "ic_spotify_white_16px",
+  hash: "b5a936051680509c0100afebb2debea8",
+  name: "ShieldUserIcon",
   type: "png",
 });

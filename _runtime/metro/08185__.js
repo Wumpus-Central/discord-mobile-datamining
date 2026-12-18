@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "ef2e4520c6c90d142994f338601f4002",
-  name: "WarningIcon",
+  hash: "b04e363869889767a126da0fcdcaf9c8",
+  name: "AppleNeutralIcon",
   type: "png",
 });

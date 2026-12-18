@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting/standard",
-  width: 144,
-  height: 150,
+  httpServerLocation: "/assets/images/native/premium/plan_selection",
+  width: 80,
+  height: 80,
   scales: [1],
-  hash: "c4e1982e9b2ef93acb5f2236a23782fc",
-  name: "coffee_idle",
+  hash: "efc48aacb0f78e1462efe2b15e5ef702",
+  name: "img_boost",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/guild_boosting/perks",
-  width: 30,
-  height: 30,
+  httpServerLocation: "/assets/images/native/uikit",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "1e3b48d91e5d1a57c5c0dcf0e9c39aca",
-  name: "role_2",
+  hash: "79585be4d9f723f2272b0b672ab42ccd",
+  name: "ic_settings_white_24px",
   type: "png",
 });

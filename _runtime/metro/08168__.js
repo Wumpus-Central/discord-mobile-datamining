@@ -1,13 +1,7 @@
 // _runtime/metro/08168__.js
-import registerAsset from "01120__.js";
+import baseAssignValue from "../00667_baseAssignValue.js";
+import _mod8169 from "08169__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "f6beefc7c46ba35914164c9b6ddbe0f6",
-  name: "GoogleNeutralIcon",
-  type: "png",
+export default _mod8169((arg0, arg1, arg2) => {
+  baseAssignValue(arg0, arg2, arg1);
 });

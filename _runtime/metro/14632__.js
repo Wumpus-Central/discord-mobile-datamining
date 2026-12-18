@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls/light_theme",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "494f8fec7816d9dd79747ac9155bc550",
-  name: "voice_bar_mute_off",
+  httpServerLocation: "/assets/design/components/Slider/native/images",
+  width: 130,
+  height: 130,
+  scales: [1],
+  hash: "b06c17e714dab1fee205f0ba204c94ba",
+  name: "SliderThumbDark",
   type: "png",
 });

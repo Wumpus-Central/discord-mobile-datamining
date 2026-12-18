@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/empties",
-  width: 150,
-  height: 150,
-  scales: [2, 3],
-  hash: "e8a1ca4b2fed2cda940e645e0f79dbd9",
-  name: "img_no_results_dark",
+  httpServerLocation: "/assets/images/native/wumpus",
+  width: 84,
+  height: 66,
+  scales: [1],
+  hash: "6220c6fc32c3a2a05a977c59f0c7790d",
+  name: "wumpus-ash",
   type: "png",
 });

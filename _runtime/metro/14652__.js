@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native",
+  width: 65.5,
+  height: 29.5,
   scales: [2, 3],
-  hash: "3a0a739d09631e39e6913327bffa2600",
-  name: "ic_volume",
+  hash: "51756b74b0b3dcb31f8ea83114627168",
+  name: "krisp_logo_light",
   type: "png",
 });

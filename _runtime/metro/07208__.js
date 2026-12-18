@@ -1,17 +1,42 @@
 // _runtime/metro/07208__.js
-import ComposedGestureName from "../07171_ComposedGestureName.js";
-import resolveInternalConfigProps from "../07180_resolveInternalConfigProps.js";
-import _mod7197 from "07197__.js";
+import reanimatedWrapper from "../07163_reanimatedWrapper.js";
+import resolveInternalConfigProps from "../07190_resolveInternalConfigProps.js";
+import _mod7209 from "07209__.js";
+import useReanimatedEventHandler from "../07211_useReanimatedEventHandler.js";
 
 require = arg1;
 const dependencyMap = arg6;
 let closure_2 = {};
 
-export function useManualGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export function useGestureCallbacks(arg0, disableReanimated) {
+  const memoizedGestureCallbacks = resolveInternalConfigProps.useMemoizedGestureCallbacks(disableReanimated);
+  let reanimatedEventHandler;
+  if (!disableReanimated.disableReanimated) {
+    let tmp6 = memoizedGestureCallbacks;
+    if (true === disableReanimated.runOnJS) {
+      tmp6 = closure_2;
+    }
+    const Reanimated = reanimatedWrapper.Reanimated;
+    let handler;
+    if (Reanimated != null) {
+      handler = Reanimated.useHandler(tmp6);
+    }
+    const tmpResult = useReanimatedEventHandler;
+    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(
+      arg0,
+      tmp6,
+      handler,
+      disableReanimated.changeEventCalculator,
+      disableReanimated.fillInDefaultValues,
+    );
   }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod7197.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+  let animatedEventHandler;
+  if (disableReanimated.dispatchesAnimatedEvents) {
+    animatedEventHandler = disableReanimated.onUpdate;
+  }
+  return {
+    jsEventHandler: _mod7209.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated),
+    reanimatedEventHandler,
+    animatedEventHandler,
+  };
 }

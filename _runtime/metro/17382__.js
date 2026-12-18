@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "3ba857c31c01ecf1567374bfd4da8171",
-  name: "RedoIcon",
+  hash: "d4b8535e8fda48cfe70d5688d1051d12",
+  name: "ClosedCaptionsOutlineIcon",
   type: "png",
 });

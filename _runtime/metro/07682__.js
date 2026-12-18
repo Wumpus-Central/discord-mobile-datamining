@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 255,
-  height: 255,
+  width: 500,
+  height: 500,
   scales: [1],
-  hash: "7700e8b6e3143c87285472edb9723d43",
-  name: "img_domain_dark",
-  type: "png",
+  hash: "92530bd573dd795df92f429bb50bdfa5",
+  name: "img_account_sync_letterboxd_dark",
+  type: "svg",
 });

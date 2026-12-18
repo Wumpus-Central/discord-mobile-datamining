@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "f32d9237628628dc39ab04879ac15862",
-  name: "ScreenArrowIcon",
+  httpServerLocation: "/assets/modules/activities/images",
+  width: 445,
+  height: 482,
+  scales: [1],
+  hash: "233c3445fe2c4836b8b040d9a3922f60",
+  name: "announcement_birb",
   type: "png",
 });

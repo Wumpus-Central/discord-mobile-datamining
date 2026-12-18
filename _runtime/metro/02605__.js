@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nb19saXZlL3dlYi9tb2RhbA==",
+  httpServerLocation: "/assets/modules/collectibles/native/search",
   scales: [1],
-  hash: "38db3a0349491965cb68956b320d320d",
-  name: "el.messages.38db3a0349491965cb68956b320d320d.compiled.messages",
+  hash: "d9dde82e8e46b5e7088cc0b0e6609ed4",
+  name: "CollectiblesShopSearchFilterSheet.compiled.messages",
   type: "jsona",
 });

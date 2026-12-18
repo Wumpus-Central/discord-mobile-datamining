@@ -1,13 +1,16 @@
 // _runtime/metro/10807__.js
-import registerAsset from "01120__.js";
+import noop from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/instant_invite/native/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "ff0787bdfe8164338278d2c417e963a2",
-  name: "share-android",
-  type: "png",
-});
+let context = noop.createContext(undefined);
+
+export const AnimatedHeaderHeightContext = context;
+export function useAnimatedHeaderHeight() {
+  context = noop.useContext(context);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find the header height. Are you inside a screen in a native stack navigator?");
+    throw error;
+  } else {
+    return context;
+  }
+}

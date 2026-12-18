@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "a31dcad33e17aebec69c2bc953578b8c",
-  name: "ChevronLargeLeftIcon",
+  hash: "88649cc905f8610641d77b5f0a1b135c",
+  name: "FlagIcon",
   type: "png",
 });

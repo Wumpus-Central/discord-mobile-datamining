@@ -1,360 +1,194 @@
 // _runtime/metro/07129__.js
-import c2 from "00093__possibleConstructorReturn.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _inherits from "../00098__inherits.js";
-import _createClass from "00042__createClass.js";
-import _classCallCheck from "00041__classCallCheck.js";
+import ButtonComponentDefault from "../07221_ButtonComponent.js";
+import _mod7223 from "07223__.js";
+import _objectWithoutProperties from "00109__objectWithoutProperties.js";
+import noop from "00019__.js";
+import 07130__ from "07130__.js";
 
-let ContinousBaseGesture = arg1;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
+require = fn;
+let closure_2 = ["onLongPress", "onPress", "onActiveStateChange"];
+let closure_3 = ["children", "style", "activeOpacity", "underlayColor"];
+let closure_4 = ["children", "style", "ref"];
+const useRef = fn(19).useRef;
+get_ActivityIndicator = fn(17);
+const Animated = get_ActivityIndicator.Animated;
+({ Platform, StyleSheet } = get_ActivityIndicator);
+const jsxProd = fn(21);
+({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
+const ButtonComponent = module_7130(ButtonComponentDefault, { shouldCancelWhenOutside: false, shouldActivateOnStart: false });
+class RawButton {
+  constructor(arg0) {
+    obj = {};
+    merged = Object.assign(global);
+    obj.needsOffscreenAlphaCompositing = true;
+    return jsx(closure_11, obj);
+  }
+}
+class BaseButton {
+  constructor(arg0) {
+    closure_0 = global;
+    closure_1 = useRef(false);
+    closure_2 = useRef(undefined);
+    num = global.delayLongPress;
+    if (num == null) {
+      num = 600;
     }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
+    c3 = num;
+    ({ onLongPress, onPress, onActiveStateChange } = global);
+    tmp = closure_5(global, closure_2);
+    wrappedLongPress = function wrappedLongPress() {
+      closure_1.current = true;
+      if (closure_1_4 != null) {
+        tmp();
+      }
     };
-    return _isNativeReflectConstruct();
-  } catch (err) {}
-}
-class Gesture {
-  constructor() {
-    tmp = closure_4(this, Gesture);
-    return;
+    obj = closure_0(closure_1[6]);
+    tVProps = obj.getTVProps(tmp);
+    obj1 = {};
+    merged = Object.assign(tmp);
+    merged1 = Object.assign(tVProps);
+    obj1.onBegin = function onBegin(pointerInside) {
+      if (pointerInside.pointerInside) {
+        if (useRef != null) {
+          tmp(true);
+        }
+        closure_1.current = false;
+        if (closure_1_4) {
+          const _setTimeout = setTimeout;
+          closure_2.current = setTimeout(wrappedLongPress, num);
+        }
+        const onBegin = delayLongPress.onBegin;
+        if (onBegin != null) {
+          onBegin(pointerInside);
+        }
+      }
+    };
+    obj1.onActivate = function onActivate(pointerInside) {
+      pointerInside = pointerInside.pointerInside;
+      if (!pointerInside) {
+        pointerInside = undefined === ref2.current;
+      }
+      if (!pointerInside) {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(ref2.current);
+        ref2.current = undefined;
+      }
+      const onActivate = delayLongPress.onActivate;
+      if (onActivate != null) {
+        onActivate(pointerInside);
+      }
+    };
+    obj1.onDeactivate = function onDeactivate(arg0) {
+      const onDeactivate = delayLongPress.onDeactivate;
+      if (onDeactivate != null) {
+        onDeactivate(arg0);
+      }
+    };
+    obj1.onFinalize = function onFinalize(canceled) {
+      if (useRef != null) {
+        tmp(false);
+      }
+      let current = canceled.canceled;
+      if (!current) {
+        current = ref.current;
+      }
+      if (!current) {
+        if (_objectWithoutProperties != null) {
+          tmp4(canceled.pointerInside);
+        }
+      }
+      if (undefined !== ref2.current) {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(ref2.current);
+        ref2.current = undefined;
+      }
+      const onFinalize = delayLongPress.onFinalize;
+      if (onFinalize != null) {
+        onFinalize(canceled);
+      }
+    };
+    return jsx(RawButton, obj1);
   }
 }
-const importDefaultResult1Result = _createClass(Gesture);
-let c6 = 0;
-class BaseGesture {
-  constructor() {
-    self = this;
-    tmp = closure_4(this, ContinousBaseGesture);
-    tmp2 = closure_3;
-    obj = closure_3(ContinousBaseGesture);
-    tmp3 = c2;
-    if (hasOwnProperty()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, undefined);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    tmp3Result.gestureId = -1;
-    tmp3Result.handlerTag = -1;
-    tmp3Result.handlerName = "";
-    tmp3Result.config = {};
-    tmp3Result.handlers = { gestureId: -1, handlerTag: -1, isWorklet: [] };
-    tmp7 = +closure_6;
-    closure_6 = tmp7 + 1;
-    tmp3Result.gestureId = tmp7;
-    tmp3Result.handlers.gestureId = tmp3Result.gestureId;
-    return tmp3Result;
-  }
-}
-ContinousBaseGesture = BaseGesture;
-_inherits(BaseGesture, importDefaultResult1Result);
-const entry = {
-  key: "addDependency",
-  value: function addDependency(blocksHandlers, arg1) {
-    if (this.config[blocksHandlers]) {
-      const _Array = Array;
-      let combined = Array().concat(tmp, arg1);
-      const ArrayResult = Array();
-    } else {
-      combined = [arg1];
-    }
-    this.config[blocksHandlers] = combined;
-  },
-};
-let items = [
-  entry,
-  {
-    key: "withRef",
-    value: function withRef(ref) {
-      this.config.ref = ref;
-      return this;
-    },
-  },
-  {
-    key: "isWorklet",
-    value: function isWorklet(__workletHash) {
-      return undefined !== __workletHash.__workletHash;
-    },
-  },
-  {
-    key: "onBegin",
-    value: function onBegin(onBegin) {
-      this.handlers.onBegin = onBegin;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.BEGAN] = this.isWorklet(onBegin);
-      return this;
-    },
-  },
-  {
-    key: "onStart",
-    value: function onStart(onStart) {
-      this.handlers.onStart = onStart;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.START] = this.isWorklet(onStart);
-      return this;
-    },
-  },
-  {
-    key: "onEnd",
-    value: function onEnd(onEnd) {
-      this.handlers.onEnd = onEnd;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.END] = this.isWorklet(onEnd);
-      return this;
-    },
-  },
-  {
-    key: "onFinalize",
-    value: function onFinalize(onFinalize) {
-      this.handlers.onFinalize = onFinalize;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.FINALIZE] = this.isWorklet(onFinalize);
-      return this;
-    },
-  },
-  {
-    key: "onTouchesDown",
-    value: function onTouchesDown(MediaViewerPagerTsx2) {
-      this.config.needsPointerData = true;
-      this.handlers.onTouchesDown = MediaViewerPagerTsx2;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.TOUCHES_DOWN] =
-        this.isWorklet(MediaViewerPagerTsx2);
-      return this;
-    },
-  },
-  {
-    key: "onTouchesMove",
-    value: function onTouchesMove(QuestDockGestureDetectorTsx2) {
-      this.config.needsPointerData = true;
-      this.handlers.onTouchesMove = QuestDockGestureDetectorTsx2;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.TOUCHES_MOVE] =
-        this.isWorklet(QuestDockGestureDetectorTsx2);
-      return this;
-    },
-  },
-  {
-    key: "onTouchesUp",
-    value: function onTouchesUp(CameraPreviewTsx1) {
-      this.config.needsPointerData = true;
-      this.handlers.onTouchesUp = CameraPreviewTsx1;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.TOUCHES_UP] = this.isWorklet(CameraPreviewTsx1);
-      return this;
-    },
-  },
-  {
-    key: "onTouchesCancelled",
-    value: function onTouchesCancelled(SortableGestureDetectorNativeTsx13) {
-      this.config.needsPointerData = true;
-      this.handlers.onTouchesCancelled = SortableGestureDetectorNativeTsx13;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.TOUCHES_CANCEL] = this.isWorklet(
-        SortableGestureDetectorNativeTsx13,
-      );
-      return this;
-    },
-  },
-  {
-    key: "enabled",
-    value: function enabled(enabled) {
-      this.config.enabled = enabled;
-      return this;
-    },
-  },
-  {
-    key: "shouldCancelWhenOutside",
-    value: function shouldCancelWhenOutside(shouldCancelWhenOutside) {
-      this.config.shouldCancelWhenOutside = shouldCancelWhenOutside;
-      return this;
-    },
-  },
-  {
-    key: "hitSlop",
-    value: function hitSlop(pressRetentionOffset) {
-      this.config.hitSlop = pressRetentionOffset;
-      return this;
-    },
-  },
-  {
-    key: "activeCursor",
-    value: function activeCursor(activeCursor) {
-      this.config.activeCursor = activeCursor;
-      return this;
-    },
-  },
-  {
-    key: "mouseButton",
-    value: function mouseButton(mouseButton) {
-      this.config.mouseButton = mouseButton;
-      return this;
-    },
-  },
-  {
-    key: "runOnJS",
-    value: function runOnJS(runOnJS) {
-      this.config.runOnJS = runOnJS;
-      return this;
-    },
-  },
-  {
-    key: "simultaneousWithExternalGesture",
-    value: function simultaneousWithExternalGesture() {
-      const self = this;
-      items = [...arguments];
-      const iter = items[Symbol.iterator]();
-      const nextResult = iter.next();
-      while (iter !== undefined) {
-        if (nextResult) {
-          let addDependencyResult = self.addDependency("simultaneousWith", tmp2);
-        }
-        continue;
-      }
-      return self;
-    },
-  },
-  {
-    key: "requireExternalGestureToFail",
-    value: function requireExternalGestureToFail() {
-      const self = this;
-      items = [...arguments];
-      const iter = items[Symbol.iterator]();
-      const nextResult = iter.next();
-      while (iter !== undefined) {
-        if (nextResult) {
-          let addDependencyResult = self.addDependency("requireToFail", tmp2);
-        }
-        continue;
-      }
-      return self;
-    },
-  },
-  {
-    key: "blocksExternalGesture",
-    value: function blocksExternalGesture() {
-      const self = this;
-      items = [...arguments];
-      const iter = items[Symbol.iterator]();
-      const nextResult = iter.next();
-      while (iter !== undefined) {
-        if (nextResult) {
-          let addDependencyResult = self.addDependency("blocksHandlers", tmp2);
-        }
-        continue;
-      }
-      return self;
-    },
-  },
-  {
-    key: "withTestId",
-    value: function withTestId(testId) {
-      this.config.testId = testId;
-      return this;
-    },
-  },
-  {
-    key: "cancelsTouchesInView",
-    value: function cancelsTouchesInView(cancelsTouchesInView) {
-      this.config.cancelsTouchesInView = cancelsTouchesInView;
-      return this;
-    },
-  },
-  {
-    key: "initialize",
-    value: function initialize() {
-      const self = this;
-      this.handlerTag = ContinousBaseGesture(7131).getNextHandlerTag();
-      const obj2 = {};
-      const merged = Object.assign(this.handlers);
-      obj2.handlerTag = this.handlerTag;
-      this.handlers = obj2;
-      if (this.config.ref) {
-        self.config.ref.current = self;
-      }
-    },
-  },
-  {
-    key: "toGestureArray",
-    value: function toGestureArray() {
-      items = [this];
-      return items;
-    },
-  },
-  {
-    key: "prepare",
-    value: function prepare() {},
-  },
-  {
-    key: "shouldUseReanimated",
-    get() {
-      let tmp = true !== this.config.runOnJS;
-      if (tmp) {
-        const isWorklet = this.handlers.isWorklet;
-        tmp = !isWorklet.includes(false);
-      }
-      if (tmp) {
-        tmp = !ContinousBaseGesture(7113).isRemoteDebuggingEnabled();
-        const obj = ContinousBaseGesture(7113);
-      }
-      return tmp;
-    },
-  },
-];
-const importDefaultResult1Result1 = _createClass(BaseGesture, items);
-class ContinousBaseGesture {
-  constructor() {
-    self = this;
-    tmp = closure_4(this, ContinousBaseGesture);
-    tmp2 = closure_3;
-    obj = closure_3(ContinousBaseGesture);
-    tmp3 = c2;
-    if (hasOwnProperty()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
-  }
-}
-_inherits(ContinousBaseGesture, importDefaultResult1Result1);
-const entry1 = {
-  key: "onUpdate",
-  value: function onUpdate(onUpdate) {
-    this.handlers.onUpdate = onUpdate;
-    this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.UPDATE] = this.isWorklet(onUpdate);
-    return this;
-  },
-};
-const items1 = [
-  entry1,
-  {
-    key: "onChange",
-    value: function onChange(onChange) {
-      this.handlers.onChange = onChange;
-      this.handlers.isWorklet[ContinousBaseGesture(7130).CallbackType.CHANGE] = this.isWorklet(onChange);
-      return this;
-    },
-  },
-  {
-    key: "manualActivation",
-    value: function manualActivation(tmp4Result) {
-      this.config.manualActivation = tmp4Result;
-      return this;
-    },
-  },
-];
+let closure_14 = Animated.createAnimatedComponent(BaseButton);
+const underlay = StyleSheet.create({ underlay: { position: "absolute", left: 0, right: 0, bottom: 0, top: 0 } });
 
-export const Gesture = importDefaultResult1Result;
-export const BaseGesture = importDefaultResult1Result1;
-export const ContinousBaseGesture = _createClass(ContinousBaseGesture, items1);
+export { RawButton };
+export { BaseButton };
+export (children) => {
+  let onActiveStateChange = children;
+  ({ style, activeOpacity, underlayColor } = children);
+  let str = "black";
+  if (undefined !== underlayColor) {
+    str = underlayColor;
+  }
+  value = new Animated.Value(0);
+  if (style == null) {
+    style = {};
+  }
+  const flattenResult = StyleSheet.flatten(style);
+  const obj = {};
+  const merged = Object.assign(_objectWithoutProperties(children, closure_3));
+  obj.style = flattenResult;
+  obj.onActiveStateChange = function onActiveStateChange(arg0) {
+    onActiveStateChange = onActiveStateChange.onActiveStateChange;
+    if (onActiveStateChange != null) {
+      onActiveStateChange(arg0);
+    }
+  };
+  items = [underlay.underlay, { opacity: useRef(value).current }, ];
+  const obj2 = { backgroundColor: str, borderRadius: null, borderTopLeftRadius: null, borderTopRightRadius: null, borderBottomLeftRadius: null, borderBottomRightRadius: null };
+  let borderRadius;
+  if (flattenResult != null) {
+    borderRadius = flattenResult.borderRadius;
+  }
+  obj2.borderRadius = borderRadius;
+  let borderTopLeftRadius;
+  if (flattenResult != null) {
+    borderTopLeftRadius = flattenResult.borderTopLeftRadius;
+  }
+  obj2.borderTopLeftRadius = borderTopLeftRadius;
+  let borderTopRightRadius;
+  if (flattenResult != null) {
+    borderTopRightRadius = flattenResult.borderTopRightRadius;
+  }
+  obj2.borderTopRightRadius = borderTopRightRadius;
+  let prop;
+  if (flattenResult != null) {
+    prop = flattenResult.borderBottomLeftRadius;
+  }
+  obj2.borderBottomLeftRadius = prop;
+  let prop1;
+  if (flattenResult != null) {
+    prop1 = flattenResult.borderBottomRightRadius;
+  }
+  obj2.borderBottomRightRadius = prop1;
+  items[2] = obj2;
+  const items1 = [React6(Animated.View, { style: items }), children.children];
+  obj.children = items1;
+  return refs(BaseButton, obj);
+}
+export (ref) => {
+  let onActiveStateChange = ref;
+  value = new Animated.Value(1);
+  const current = useRef(value).current;
+  ref = ref.ref;
+  ({ children, style } = ref);
+  const obj = { borderless: true };
+  const merged = Object.assign(_objectWithoutProperties(ref, closure_4));
+  if (ref == null) {
+    ref = null;
+  }
+  obj.ref = ref;
+  obj.onActiveStateChange = function onActiveStateChange(arg0) {
+    onActiveStateChange = onActiveStateChange.onActiveStateChange;
+    if (onActiveStateChange != null) {
+      onActiveStateChange(arg0);
+    }
+  };
+  items = [style, false];
+  obj.style = items;
+  obj.children = children;
+  return React6(closure_14, obj);
+}
+export const PureNativeButton = ButtonComponentDefault;

@@ -1,18 +1,12 @@
 // _runtime/metro/08154__.js
-import _mod514 from "00514__.js";
-import baseIteratee from "../00583_baseIteratee.js";
-import arrayAggregator from "../08155_arrayAggregator.js";
-import baseAggregator from "../08156_baseAggregator.js";
+const re0 = /[|\\{}()[\]^$+*?.-]/g;
 
-export default function createAggregator(arg0, arg1) {
-  closure_0 = arg0;
-  closure_1 = arg1;
-  return (arg0, arg1) => {
-    if (_mod514(arg0)) {
-      let tmpResult = arrayAggregator;
-    } else {
-      tmpResult = baseAggregator;
-    }
-    return tmpResult(arg0, closure_0, baseIteratee(arg1, 2), closure_1 ? closure_1() : {});
-  };
-}
+export default (str) => {
+  if (typeof str !== "string") {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Expected a string");
+    throw typeError;
+  } else {
+    return str.replace(re0, "\\$&");
+  }
+};

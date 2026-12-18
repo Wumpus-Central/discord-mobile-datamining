@@ -1,4 +1,7 @@
 // _runtime/metro/07105__.js
-import _mod17 from "00017__.js";
+import _mod19 from "00019__.js";
 
-export const findNodeHandle = _mod17.findNodeHandle;
+const context = _mod19.createContext(null);
+
+export const BottomSheetModalInternalContext = context;
+export const BottomSheetModalInternalProvider = context.Provider;

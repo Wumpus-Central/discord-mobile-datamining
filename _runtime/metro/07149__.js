@@ -1,13 +1,6 @@
 // _runtime/metro/07149__.js
-import get_ActivityIndicator from "00017__.js";
+import _mod17 from "00017__.js";
 
-const NativeModules = get_ActivityIndicator.NativeModules;
-let PlatformConstants;
-if (NativeModules != null) {
-  PlatformConstants = NativeModules.PlatformConstants;
-}
-if (PlatformConstants == null) {
-  PlatformConstants = get_ActivityIndicator.Platform.constants;
-}
+const TurboModuleRegistry = _mod17.TurboModuleRegistry;
 
-export default PlatformConstants;
+export default TurboModuleRegistry.getEnforcing("RNGestureHandlerModule");

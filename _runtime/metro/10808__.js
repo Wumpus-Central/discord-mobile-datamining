@@ -1,13 +1,32 @@
 // _runtime/metro/10808__.js
-import registerAsset from "01120__.js";
+import _slicedToArray from "00032__.js";
+import noop from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "c6de0a8018201efe397c6bc1961474a0",
-  name: "ic_minus_circle_24px",
-  type: "png",
-});
+export function useDismissedRouteError(state) {
+  const setNextDismissedKey = _slicedToArray(noop.useState(null), 2);
+  const first = setNextDismissedKey[0];
+  let tmp3 = null;
+  if (first) {
+    const routes = state.routes;
+    const found = routes.find((key) => key.key === first);
+    let name;
+    if (found != null) {
+      name = found.name;
+    }
+    tmp3 = name;
+  }
+  name = tmp3;
+  items = [tmp3];
+  const effect = noop.useEffect(() => {
+    if (name) {
+      const _HermesInternal = HermesInternal;
+      const _console = console;
+      console.error(
+        "The screen '" +
+          tmp +
+          "' was removed natively but didn't get removed from JS state. This can happen if the action was prevented in a 'beforeRemove' listener, which is not fully supported in native-stack.\n\nConsider using a 'usePreventRemove' hook with 'headerBackButtonMenuEnabled: false' to prevent users from natively going back multiple screens.",
+      );
+    }
+  }, items);
+  return { setNextDismissedKey: setNextDismissedKey[1] };
+}

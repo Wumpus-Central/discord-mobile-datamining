@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/avatars",
-  width: 161,
-  height: 161,
-  scales: [1],
-  hash: "0bdcf228295d7206b9649c79781a956c",
-  name: "cap_2",
+  httpServerLocation: "/assets/modules/quests/native/images",
+  width: 47.5,
+  height: 45,
+  scales: [2, 3],
+  hash: "fb15886eed062b1ec5a318fb46ec24f1",
+  name: "wreath_dark",
   type: "png",
 });

@@ -1,29 +1,48 @@
 // _runtime/metro/05789__.js
-import _mod17 from "00017__.js";
+import get_synchronousScreenUpdatesEnabled from "../05790_get_synchronousScreenUpdatesEnabled.js";
 
-const Image = _mod17.Image;
+require = arg1;
+const dependencyMap = arg6;
 
-export function parseAndroidIconToNativeProps(icon) {
-  if (icon) {
-    if ("imageSource" === icon.type) {
-      const assetSource = Image.resolveAssetSource(icon.imageSource);
-      if (!assetSource) {
-        const _console = console;
-        console.error("[RNScreens] Failed to resolve an asset.");
-      }
-      const obj2 = { imageIconResource: assetSource };
-      return obj2;
-    } else if ("drawableResource" === icon.type) {
-      const obj = { drawableIconResourceName: icon.name };
-      return obj;
-    } else {
-      const _Error = Error;
-      const error = new Error(
-        "[RNScreens] Incorrect icon format for Android. You must provide `imageSource` or `drawableResource`.",
-      );
-      throw error;
+export const RNSLog = {
+  log(arg0) {
+    const substr = [...arguments].slice();
+    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
+      const _console = console;
+      items = [arg0];
+      HermesBuiltin.arraySpread(substr, 1);
+      const _console2 = console;
+      HermesBuiltin.apply(items, console);
     }
-  } else {
-    return {};
-  }
-}
+  },
+  warn(arg0) {
+    const substr = [...arguments].slice();
+    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
+      const _console = console;
+      items = [arg0];
+      HermesBuiltin.arraySpread(substr, 1);
+      const _console2 = console;
+      HermesBuiltin.apply(items, console);
+    }
+  },
+  error(arg0) {
+    const substr = [...arguments].slice();
+    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
+      const _console = console;
+      items = [arg0];
+      HermesBuiltin.arraySpread(substr, 1);
+      const _console2 = console;
+      HermesBuiltin.apply(items, console);
+    }
+  },
+  info(arg0) {
+    const substr = [...arguments].slice();
+    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
+      const _console = console;
+      items = [arg0];
+      HermesBuiltin.arraySpread(substr, 1);
+      const _console2 = console;
+      HermesBuiltin.apply(items, console);
+    }
+  },
+};

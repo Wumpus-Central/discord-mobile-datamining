@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/ZGVzaWdu",
+  httpServerLocation: "/assets/modules/stream_drawing/web",
   scales: [1],
-  hash: "c7fa29ecfa112e5d72c9d0cdfbe095ed",
-  name: "el.messages.c7fa29ecfa112e5d72c9d0cdfbe095ed.compiled.messages",
+  hash: "2735901bc34f10bba00cdf94b0bf4e71",
+  name: "StreamDrawing.compiled.messages",
   type: "jsona",
 });

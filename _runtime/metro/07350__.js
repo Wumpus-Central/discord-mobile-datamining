@@ -1,17 +1,31 @@
 // _runtime/metro/07350__.js
-import _mod7335 from "07335__.js";
 import _mod7351 from "07351__.js";
+import _slicedToArray from "07332__.js";
 
-export default function _possibleConstructorReturn(arg0, fn) {
-  if (fn) {
-    _mod7335;
-    return fn;
-  }
-  if (undefined !== fn) {
-    const _TypeError = TypeError;
-    const typeError = new TypeError("Derived constructors may only return object or undefined");
-    throw typeError;
-  } else {
-    return _mod7351(arg0);
-  }
+require = fn;
+const noop = fn(19);
+({ useState: c3, useCallback: closure_4 } = noop);
+
+export function useLayoutState(arg0) {
+  const tmp = _slicedToArray(React3(arg0), 2);
+  closure_0 = tmp[1];
+  const recyclerViewContext = _mod7351.useRecyclerViewContext();
+  items = [tmp[0]];
+  const items1 = [recyclerViewContext];
+  items[1] = React4((arg0, arg1) => {
+    closure_0 = arg0;
+    closure_0((arg0) => {
+      let tmpResult = closure_0;
+      if (typeof closure_0 === "function") {
+        tmpResult = tmp(arg0);
+      }
+      return tmpResult;
+    });
+    if (!arg1) {
+      if (recyclerViewContext != null) {
+        recyclerViewContext.layout();
+      }
+    }
+  }, items1);
+  return items;
 }

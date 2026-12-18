@@ -302,7 +302,7 @@ let closure_8 = async function _instrumentStream(arg0) {
                 responseTimestamp: 0,
                 promptTokens: "isArray",
                 completionTokens: "apply",
-                totalTokens: "url",
+                totalTokens: "item",
                 chatCompletionToolCalls: {},
                 responsesApiToolCalls: [],
               };
