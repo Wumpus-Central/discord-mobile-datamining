@@ -1,33 +1,7 @@
 // === Module 10353: ? ===
 
 // Module 10353
-const require = globalThis.__r;
+import registerAsset from "module_1120" /* 1120 */;
 
-for (const key10013 in require("module_10354")) {
-  arg5[key10013] = require("module_10354")[key10013];
-  continue;
-}
-for (const key10017 in require("ReplacementModesAndroid")) {
-  arg5[key10017] = require("ReplacementModesAndroid")[key10017];
-  continue;
-}
-for (const key10021 in require("purchaseUpdatedListener")) {
-  arg5[key10021] = require("purchaseUpdatedListener")[key10021];
-  continue;
-}
-for (const key10025 in require("module_10368")) {
-  arg5[key10025] = require("module_10368")[key10025];
-  continue;
-}
-for (const key10029 in require("module_10369")) {
-  arg5[key10029] = require("module_10369")[key10029];
-  continue;
-}
-for (const key10033 in require("PurchaseError")) {
-  arg5[key10033] = require("PurchaseError")[key10033];
-  continue;
-}
-for (const key10037 in require("module_10370")) {
-  arg5[key10037] = require("module_10370")[key10037];
-  continue;
-}
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/illustrations", width: 153, height: 121, scales: [2, 3], hash: "285e979e530f2dfb10749ec34ebaf83a", name: "img_tier_0_clouds", type: "png" });

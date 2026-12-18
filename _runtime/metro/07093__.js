@@ -1,10 +1,7 @@
 // === Module 7093: ? ===
 
 // Module 7093
-import _mod19 from "module_19" /* 19 */;
+import BottomSheetDefault from "BottomSheet" /* 7094 */;
 
-const createContext = _mod19.createContext;
-const context = createContext(null);
 
-export const BottomSheetGestureHandlersContext = context;
-export const BottomSheetDraggableContext = createContext(null);
+export default BottomSheetDefault;

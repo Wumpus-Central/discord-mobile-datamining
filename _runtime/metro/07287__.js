@@ -1,9 +1,13 @@
 // === Module 7287: ? ===
 
 // Module 7287
-import BottomSheetFooter from "BottomSheetFooter" /* 7288 */;
-import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7290 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
+const obj = { container: null };
+const obj2 = {};
+const merged = Object.assign(StyleSheet.absoluteFillObject);
+obj2.pointerEvents = "box-none";
+obj.container = obj2;
 
-export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
-export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;
+export const styles = StyleSheet.create(obj);

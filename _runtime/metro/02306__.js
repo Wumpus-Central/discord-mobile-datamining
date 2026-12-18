@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "d96d245a2a311aba412982190c5de2d0", name: "es-419.messages.d96d245a2a311aba412982190c5de2d0.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/intl", scales: [1], hash: "98d34faea5426396437d3abacfcf5859", name: "Mana.compiled.messages", type: "jsona" });

@@ -9,7 +9,7 @@ importDefault = arg2;
 const dependencyMap = arg6;
 let msecs = 0;
 
-export default function v1(c2, arg1, arg2) {
+export default function v1(paths, arg1, arg2) {
   let unsafeStringifyResult = arg1;
   let num = arg1;
   if (arg1) {
@@ -23,8 +23,8 @@ export default function v1(c2, arg1, arg2) {
     const _Array = Array;
     array = new Array(16);
   }
-  let obj = c2;
-  if (!c2) {
+  let obj = paths;
+  if (!paths) {
     obj = {};
   }
   const tmp7 = undefined !== obj.clockseq ? obj.clockseq : closure_4;

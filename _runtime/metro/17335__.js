@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/quests/images", scales: [1], hash: "27b1f51e0ae848583bc818c3551f50b2", name: "confetti", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/virtual_currency/native/orb_wallet/svgs", width: 56, height: 37, scales: [1], hash: "377389c9144977b74c1cf1d53250b6ef", name: "nitro_upsell_graphic", type: "svg" });

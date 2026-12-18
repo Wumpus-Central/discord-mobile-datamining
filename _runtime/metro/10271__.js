@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 17, height: 15, scales: [1], hash: "bc184b9700cd60fe174890cb6745f927", name: "img_bundle_mobile", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 44, height: 28, scales: [1], hash: "384ced6a0c40c5c807aa1e3fd4aaca34", name: "img_boost_hands", type: "png" });

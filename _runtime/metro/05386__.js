@@ -1,57 +1,39 @@
 // === Module 5386: ? ===
 
 // Module 5386
-import installWorkletsSupport_mod from "installWorkletsSupport" /* 5387 */;
+import _mod17 from "module_17" /* 17 */;
+import _modAll65 from "module_65" /* 65 */;
 
-const require = globalThis.__r;
+const Platform = _mod17.Platform;
 
-let installWorkletsSupport = installWorkletsSupport_mod;
-installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
-for (const key10017 in require("module_5392")) {
-  arg5[key10017] = require("module_5392")[key10017];
-  continue;
-}
-for (const key10021 in require("module_5393")) {
-  arg5[key10021] = require("module_5393")[key10021];
-  continue;
-}
-for (const key10025 in require("module_5394")) {
-  arg5[key10025] = require("module_5394")[key10025];
-  continue;
-}
-for (const key10029 in require("module_5395")) {
-  arg5[key10029] = require("module_5395")[key10029];
-  continue;
-}
-for (const key10033 in require("module_5396")) {
-  arg5[key10033] = require("module_5396")[key10033];
-  continue;
-}
-for (const key10037 in require("module_5397")) {
-  arg5[key10037] = require("module_5397")[key10037];
-  continue;
-}
-for (const key10041 in require("module_5388")) {
-  arg5[key10041] = require("module_5388")[key10041];
-  continue;
-}
-for (const key10045 in require("module_5398")) {
-  arg5[key10045] = require("module_5398")[key10045];
-  continue;
-}
-for (const key10049 in require("module_5399")) {
-  arg5[key10049] = require("module_5399")[key10049];
-  continue;
-}
-for (const key10053 in require("module_5400")) {
-  arg5[key10053] = require("module_5400")[key10053];
-  continue;
-}
-for (const key10057 in require("module_5401")) {
-  arg5[key10057] = require("module_5401")[key10057];
-  continue;
-}
-for (const key10061 in require("module_5402")) {
-  arg5[key10061] = require("module_5402")[key10061];
-  continue;
+export function getHostComponent(RiveView, arg1) {
+  closure_0 = arg1;
+  if (null == _modAll65) {
+    const _Error = Error;
+    const error = new Error("NativeComponentRegistry is not available on android!");
+    throw error;
+  } else {
+    return _modAll65.get(RiveView, () => {
+      const tmp = closure_0();
+      const validAttributes = tmp.validAttributes;
+      (function wrapValidAttributes(validAttributes) {
+        const keys = Object.keys(validAttributes);
+        for (const item10009 of keys) {
+          let obj = {
+            diff(arg0, arg1) {
+                return arg0 !== arg1;
+              },
+            process(arg0) {
+                return arg0;
+              }
+          };
+          arg0[item10009] = obj;
+          continue;
+        }
+        return validAttributes;
+      })(validAttributes);
+      tmp.validAttributes = validAttributes;
+      return tmp;
+    });
+  }
 }

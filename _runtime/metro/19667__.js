@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/home/images", width: 640, height: 360, scales: [1], hash: "5bc764754b2550fc4b93c5fb5c51008c", name: "conjure-home-movie-night", type: "svg" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/preview/images", width: 1920, height: 1018, scales: [1], hash: "7411b537f8491be980e9ec41477a904b", name: "overlay-frame-bg", type: "webp" });

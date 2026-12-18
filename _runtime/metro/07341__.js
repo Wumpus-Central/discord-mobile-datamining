@@ -1,15 +1,11 @@
 // === Module 7341: ? ===
 
 // Module 7341
-import noop from "module_19" /* 19 */;
 
-const useContext = noop.useContext;
-const context = noop.createContext(undefined);
-
-export const RecyclerViewContextProvider = context.Provider;
-export function useRecyclerViewContext() {
-  return useContext(context);
-}
-export function useFlashListContext() {
-  return useContext(context);
-}
+export default function _classCallCheck(arg0, arg1) {
+  if (!(arg0 instanceof arg1)) {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Cannot call a class as a function");
+    throw typeError;
+  }
+};

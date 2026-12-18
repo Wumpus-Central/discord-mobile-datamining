@@ -1,15 +1,8 @@
 // === Module 7149: ? ===
 
 // Module 7149
-import get_ActivityIndicator from "module_17" /* 17 */;
+import _mod17 from "module_17" /* 17 */;
 
-const NativeModules = get_ActivityIndicator.NativeModules;
-let PlatformConstants;
-if (NativeModules != null) {
-  PlatformConstants = NativeModules.PlatformConstants;
-}
-if (PlatformConstants == null) {
-  PlatformConstants = get_ActivityIndicator.Platform.constants;
-}
+const TurboModuleRegistry = _mod17.TurboModuleRegistry;
 
-export default PlatformConstants;
+export default TurboModuleRegistry.getEnforcing("RNGestureHandlerModule");

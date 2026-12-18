@@ -1,43 +1,17 @@
 // === Module 7106: ? ===
 
 // Module 7106
-import _mod7098 from "module_7098" /* 7098 */;
-import noop from "module_19" /* 19 */;
+import _mod19 from "module_19" /* 19 */;
+import BottomSheetContext from "BottomSheetContext" /* 7102 */;
 
-const require = globalThis.__r;
+const useContext = _mod19.useContext;
 
-({ useCallback: c2, useEffect: c3 } = noop);
-
-export (scrollableRef, value, scrollableContentOffsetY, value2) => {
-  _require = scrollableRef;
-  dependencyMap = value;
-  let tmp = focusHook;
-  if (focusHook === undefined) {
-    tmp = value2;
-  }
-  const bottomSheetInternal = require("module_7089").useBottomSheetInternal();
-  const animatedScrollableType = bottomSheetInternal.animatedScrollableType;
-  const animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
-  const isContentHeightFixed = bottomSheetInternal.isContentHeightFixed;
-  const isScrollableRefreshable = bottomSheetInternal.isScrollableRefreshable;
-  const setScrollableRef = bottomSheetInternal.setScrollableRef;
-  const removeScrollableRef = bottomSheetInternal.removeScrollableRef;
-  items = [scrollableRef, value, value2, animatedScrollableType, animatedScrollableContentOffsetY, scrollableContentOffsetY, isScrollableRefreshable, isContentHeightFixed, setScrollableRef, removeScrollableRef];
-  tmp(scrollableContentOffsetY(() => {
-    animatedScrollableContentOffsetY.value = scrollableContentOffsetY.value;
-    animatedScrollableType.value = value;
-    isScrollableRefreshable.value = value2;
-    isContentHeightFixed.value = false;
-    const findNodeHandleResult = _mod7098.findNodeHandle(scrollableRef.current);
-    if (findNodeHandleResult) {
-      const obj2 = { id: findNodeHandleResult, node: scrollableRef };
-      setScrollableRef(obj2);
-    } else {
-      const _console = console;
-      console.warn("Couldn't find the scrollable node handle id!");
+export function useBottomSheetModalInternal(arg0) {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalInternalContext);
+  if (true !== arg0) {
+    if (null === tmp) {
+      throw "'BottomSheetModalInternalContext' cannot be null!";
     }
-    return () => {
-      removeScrollableRef(scrollableRef);
-    };
-  }, items));
+  }
+  return tmp;
 }

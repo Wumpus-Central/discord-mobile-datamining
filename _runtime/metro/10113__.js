@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 98, height: 57, scales: [1], hash: "0329afa6216fbd67aa77a59bda7a4c32", name: "img_nitro_longer_message_upsell_light_placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 39, height: 26, scales: [1], hash: "f9e30b8abab92c376664c5bf26cd4785", name: "img_nitro_file_upload_placeholder", type: "png" });

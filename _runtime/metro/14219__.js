@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/referral_program/native/images", width: 180, height: 180, scales: [1], hash: "9bedcc17cf3bce9e8e5303c8c807f6ed", name: "Glow", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images", width: 78, height: 63.666666666666664, scales: [3], hash: "12db988a3aa80fa68601a7975c65f9c1", name: "asset_emerald_badge_small", type: "webp" });

@@ -1,7 +1,7 @@
 // === Module 79: insetsDiffer ===
 
 // Module 79 (insetsDiffer)
-let closure_0 = { top: "loadJsonAsset", left: "unicodeVersion", right: "header", bottom: "no" };
+let closure_0 = { top: "options", left: "clearTimeout", right: "replace", bottom: "y" };
 
 export default function insetsDiffer(arg0, arg1) {
   let rect = arg0;

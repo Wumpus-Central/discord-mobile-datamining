@@ -1,16 +1,11 @@
 // === Module 7226: ? ===
 
 // Module 7226
-import ComposedGestureName from "ComposedGestureName" /* 7171 */;
-import _mod7225 from "module_7225" /* 7225 */;
+import noop from "module_19" /* 19 */;
 
-require = arg1;
-const dependencyMap = arg6;
+const jsx = fn(21).jsx;
 
-export function useExclusiveGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
-  const applyResult = _mod7225.useComposedGesture.apply(items1);
-  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
-  return applyResult;
-}
+export default function _default(simultaneousWith) {
+  const merged = Object.assign(simultaneousWith);
+  return jsx(importDefault(null != simultaneousWith.simultaneousWith || null != simultaneousWith.requireToFail || null != simultaneousWith.block ? 7227 : 7238), {});
+};

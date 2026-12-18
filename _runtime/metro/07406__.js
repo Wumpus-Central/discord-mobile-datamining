@@ -1,7 +1,51 @@
 // === Module 7406: ? ===
 
 // Module 7406
-import registerAsset from "module_1120" /* 1120 */;
+import jsxProd from "jsxProd" /* 21 */;
+import _mod7096 from "module_7096" /* 7096 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
+import noop_mod from "module_19" /* 19 */;
 
+let noop = noop_mod;
+({ useCallback: c2, useEffect: c3 } = noop);
+({ memo, forwardRef } = noop);
+let noop = noop_mod;
+const jsx = jsxProd.jsx;
+const memoResult = memo(forwardRef((onFocus, ref) => {
+  onFocus = onFocus.onFocus;
+  const onBlur = onFocus.onBlur;
+  const merged = Object.assign(onFocus, Object.assign({ onFocus: 0, onBlur: 0 }));
+  const shouldHandleKeyboardEvents = _mod7096.useBottomSheetInternal().shouldHandleKeyboardEvents;
+  items = [onFocus, shouldHandleKeyboardEvents];
+  const items1 = [onBlur, shouldHandleKeyboardEvents];
+  const items2 = [shouldHandleKeyboardEvents];
+  const tmp2 = React2((arg0) => {
+    shouldHandleKeyboardEvents.value = true;
+    if (onFocus) {
+      tmp(arg0);
+    }
+  }, items);
+  React3(() => () => {
+    shouldHandleKeyboardEvents.value = false;
+  }, items2);
+  const tmp3 = React2((arg0) => {
+    shouldHandleKeyboardEvents.value = false;
+    if (onBlur) {
+      tmp(arg0);
+    }
+  }, items1);
+  const merged1 = Object.assign(merged);
+  return jsx(LegacyBaseButton.TextInput, {
+    ref,
+    onFocus: tmp2,
+    onBlur: React2((arg0) => {
+      shouldHandleKeyboardEvents.value = false;
+      if (onBlur) {
+        tmp(arg0);
+      }
+    }, items1)
+  });
+}));
+memoResult.displayName = "BottomSheetTextInput";
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "2f67acde4c60441cfd2d6684d11b6d76", name: "ic_close_circle_24px", type: "png" });
+export default memoResult;

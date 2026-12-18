@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 30, height: 30, scales: [1], hash: "0f0dadf38c5cc5402a36701732ec2e22", name: "img_bundle_banner", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 138, height: 45, scales: [1], hash: "6d5196682bd1780f0f3ce9c76b33f86f", name: "img_boost_subheader_error_mobile", type: "png" });

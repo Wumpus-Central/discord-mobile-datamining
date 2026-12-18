@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "9156da14dd427803cd429ed392cd1add", name: "BurstReaction_Puzzle_v01_Lottie", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "8171e107672505c744f0715c113a21ff", name: "BurstReaction_Arcade_v01", type: "lottiejson" });

@@ -133,7 +133,7 @@ let items = [
     key: "setUser",
     value: function setUser(user) {
       if (!user) {
-        user = { email: "loadJsonAsset", id: "unicodeVersion", ip_address: "header", username: "no" };
+        user = { email: "options", id: "clearTimeout", ip_address: "replace", username: "y" };
       }
       const self = this;
       this._user = user;

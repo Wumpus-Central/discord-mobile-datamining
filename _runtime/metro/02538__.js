@@ -1,7 +1,0 @@
-// === Module 2538: ? ===
-
-// Module 2538
-import registerAsset from "module_1120" /* 1120 */;
-
-
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9naWZ0X2NhcmRzL21lc3NhZ2Vz", scales: [1], hash: "bed6763233ebd1b3f65a724b4cfec303", name: "es-ES.messages.bed6763233ebd1b3f65a724b4cfec303.compiled.messages", type: "jsona" });

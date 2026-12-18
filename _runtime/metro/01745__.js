@@ -425,7 +425,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "t", contentType: "formatToPlainString" };
+              obj2 = { data: "resolve", contentType: "unicodeVersion" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

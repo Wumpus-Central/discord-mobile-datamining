@@ -1,0 +1,65 @@
+// === Module 8316: RNSVGCircle ===
+
+// Module 8316 (RNSVGCircle)
+import _modDef8216 from "module_8216" /* 8216 */;
+import _modDef8227 from "module_8227" /* 8227 */;
+import _modDef8235 from "module_8235" /* 8235 */;
+import _modDef8237 from "module_8237" /* 8237 */;
+import _modDef8239 from "module_8239" /* 8239 */;
+import _modDef8241 from "module_8241" /* 8241 */;
+import _modDef8243 from "module_8243" /* 8243 */;
+import _modDef8247 from "module_8247" /* 8247 */;
+import _modDef8250 from "module_8250" /* 8250 */;
+import _modDef8257 from "module_8257" /* 8257 */;
+import _modDef8259 from "module_8259" /* 8259 */;
+import _modDef8261 from "module_8261" /* 8261 */;
+import _modDef8263 from "module_8263" /* 8263 */;
+import _modDef8274 from "module_8274" /* 8274 */;
+import _modDef8276 from "module_8276" /* 8276 */;
+import _modDef8278 from "module_8278" /* 8278 */;
+import _modDef8280 from "module_8280" /* 8280 */;
+import _modDef8282 from "module_8282" /* 8282 */;
+import _modDef8286 from "module_8286" /* 8286 */;
+import _modDef8289 from "module_8289" /* 8289 */;
+import _modDef8291 from "module_8291" /* 8291 */;
+import _modDef8293 from "module_8293" /* 8293 */;
+import _modDef8298 from "module_8298" /* 8298 */;
+import _modDef8300 from "module_8300" /* 8300 */;
+import _modDef8303 from "module_8303" /* 8303 */;
+import pointDefault from "point" /* 8306 */;
+import _modDef8307 from "module_8307" /* 8307 */;
+import _modDef8309 from "module_8309" /* 8309 */;
+import _modDef8311 from "module_8311" /* 8311 */;
+import _modDef8317 from "module_8317" /* 8317 */;
+
+
+export const RNSVGCircle = _modDef8235;
+export const RNSVGClipPath = _modDef8237;
+export const RNSVGDefs = _modDef8239;
+export const RNSVGEllipse = _modDef8241;
+export const RNSVGForeignObject = _modDef8276;
+export const RNSVGGroup = _modDef8227;
+export const RNSVGImage = _modDef8278;
+export const RNSVGLinearGradient = _modDef8282;
+export const RNSVGLine = _modDef8280;
+export const RNSVGMarker = _modDef8286;
+export const RNSVGMask = _modDef8289;
+export const RNSVGPath = _modDef8291;
+export const RNSVGPattern = _modDef8293;
+export const RNSVGRadialGradient = _modDef8298;
+export const RNSVGRect = _modDef8300;
+export const RNSVGSvgAndroid = _modDef8216;
+export const RNSVGSvgIOS = _modDef8317;
+export const RNSVGSymbol = _modDef8303;
+export const RNSVGText = _modDef8307;
+export const RNSVGTextPath = _modDef8309;
+export const RNSVGTSpan = pointDefault;
+export const RNSVGUse = _modDef8311;
+export const RNSVGFilter = _modDef8274;
+export const RNSVGFeBlend = _modDef8243;
+export const RNSVGFeColorMatrix = _modDef8247;
+export const RNSVGFeComposite = _modDef8250;
+export const RNSVGFeFlood = _modDef8261;
+export const RNSVGFeGaussianBlur = _modDef8257;
+export const RNSVGFeMerge = _modDef8263;
+export const RNSVGFeOffset = _modDef8259;

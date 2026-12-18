@@ -1,5 +1,8 @@
 // === Module 9068: ? ===
 
 // Module 9068
+import emptyFunction from "module_5489" /* 5489 */;
 
-export default { SRT: "application/x-subrip", TTML: "application/ttml+xml", VTT: "text/vtt" };
+const rect = { top: emptyFunction.number, left: emptyFunction.number, bottom: emptyFunction.number, right: emptyFunction.number };
+
+export default emptyFunction.shape(rect);

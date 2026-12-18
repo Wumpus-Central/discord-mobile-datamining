@@ -1,12 +1,22 @@
 // === Module 5593: ? ===
 
 // Module 5593
-import baseGetAllKeys from "baseGetAllKeys" /* 656 */;
-import _mod5576 from "module_5576" /* 5576 */;
-import keysIn from "keysIn" /* 5578 */;
+import _mod523 from "module_523" /* 523 */;
 
+let prototype;
+if (_mod523) {
+  prototype = _mod523.prototype;
+}
+let valueOf;
+if (prototype) {
+  valueOf = prototype.valueOf;
+}
 
-export default function getAllKeysIn(arg0) {
-  const tmp = baseGetAllKeys;
-  return tmp(arg0, keysIn, _mod5576);
+export default function cloneSymbol(arg0) {
+  if (valueOf) {
+    const call = valueOf.call;
+    Object(typeof call === "unknown" ? valueOf() : call(arg0));
+  } else {
+    return {};
+  }
 };

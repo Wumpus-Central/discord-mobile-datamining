@@ -1,9 +1,5 @@
 // === Module 5388: ? ===
 
 // Module 5388
-const require = globalThis.__r;
 
-for (const key10013 in require("module_5389")) {
-  arg5[key10013] = require("module_5389")[key10013];
-  continue;
-}
+export default { uiViewClassName: "RiveView", supportsRawText: false, bubblingEventTypes: {}, directEventTypes: {}, validAttributes: { artboardName: true, stateMachineName: true, autoPlay: true, file: true, alignment: true, fit: true, layoutScaleFactor: true, dataBind: true, onError: true, hybridRef: true } };

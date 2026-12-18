@@ -1,17 +1,12 @@
 // === Module 7304: ? ===
 
 // Module 7304
-import createBottomSheetScrollableComponent from "createBottomSheetScrollableComponent" /* 7305 */;
-import BottomSheetSectionListDefault from "BottomSheetSectionList" /* 7312 */;
-import BottomSheetFlatListDefault from "BottomSheetFlatList" /* 7313 */;
-import BottomSheetScrollViewDefault from "BottomSheetScrollView" /* 7314 */;
-import BottomSheetVirtualizedListDefault from "BottomSheetVirtualizedList" /* 7315 */;
-import _modDef7316 from "module_7316" /* 7316 */;
+import _mod17 from "module_17" /* 17 */;
+import value2 from "value2" /* 7092 */;
 
+const StyleSheet = _mod17.StyleSheet;
+const obj = { container: { padding: 10, cursor: "grab" }, indicator: null };
+const size = { alignSelf: "center", width: 7.5 * value2.WINDOW_WIDTH / 100, height: 4, borderRadius: 4, backgroundColor: "rgba(0, 0, 0, 0.75)" };
+obj.indicator = size;
 
-export const createBottomSheetScrollableComponent = createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
-export const BottomSheetSectionList = BottomSheetSectionListDefault;
-export const BottomSheetFlatList = BottomSheetFlatListDefault;
-export const BottomSheetScrollView = BottomSheetScrollViewDefault;
-export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
-export const BottomSheetFlashList = _modDef7316;
+export const styles = StyleSheet.create(obj);

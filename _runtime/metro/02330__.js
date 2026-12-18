@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/timestamp_autocomplete", scales: [1], hash: "f6764f9143f26dbf4c1d107fd40d88f9", name: "TimestampEditor.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "b63b6f9abb7f18acd9ab7b5aa815e5e1", name: "ru.messages.b63b6f9abb7f18acd9ab7b5aa815e5e1.compiled.messages", type: "jsona" });

@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/application_account_linking", scales: [1], hash: "64fd5d480fb1dda29858486f47b7f09f", name: "AccountLinking.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "6479234f4280595af653a46f9415bad9", name: "ru.messages.6479234f4280595af653a46f9415bad9.compiled.messages", type: "jsona" });

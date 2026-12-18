@@ -1,13 +1,7 @@
 // === Module 17873: ? ===
 
 // Module 17873
-import _mod17878 from "module_17878" /* 17878 */;
-import module_9019 from "module_9019" /* 9019 */;
-
-const require = globalThis.__r;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export const getYoutubeMeta = require("module_17874").getYoutubeMeta;
-export const PLAYER_STATES = require("PLAY_MODE").PLAYER_STATES_NAMES;
-export const PLAYER_ERRORS = require("PLAY_MODE").PLAYER_ERROR_NAMES;
-export default module_9019(_mod17878).default;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/images/flags", width: 70, height: 47, scales: [1], hash: "8d1d548a64761f0c5b1d7c9e00ae66a6", name: "fr", type: "png" });

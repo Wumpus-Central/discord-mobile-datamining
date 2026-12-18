@@ -11,7 +11,7 @@ export function useHandler(ChannelListLegendListTsx1, items26) {
   _require = ChannelListLegendListTsx1;
   const tmp = closure_3(null);
   if (null === tmp.current) {
-    tmp.current = { context: "t", prevHandlers: "formatToPlainString" };
+    tmp.current = { context: "resolve", prevHandlers: "unicodeVersion" };
   }
   const current = tmp.current;
   let obj = require("areDependenciesEqual");
