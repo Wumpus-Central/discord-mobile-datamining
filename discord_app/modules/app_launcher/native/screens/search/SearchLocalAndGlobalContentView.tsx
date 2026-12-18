@@ -37,20 +37,20 @@ function CommandRow(arg0) {
   let hasOptions;
   let onPressSend;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  const appLauncherIconSource = hasOptions(13238).getAppLauncherIconSource(application);
+  const appLauncherIconSource = hasOptions(13268).getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13243), obj2);
+    tmp4 = closure_10(onPressSend(13273), obj2);
   }
-  obj = hasOptions(13238);
-  const tmpResult = hasOptions(13302);
+  obj = hasOptions(13268);
+  const tmpResult = hasOptions(13325);
   const commandRowSend = tmpResult.useCommandRowSend({
     command,
     context,
     beforeExecuteCommand,
     onExecuteCommand,
-    sectionName: hasOptions(12384).AppLauncherSectionName.SEARCH,
+    sectionName: hasOptions(12414).AppLauncherSectionName.SEARCH,
   });
   hasOptions = commandRowSend.hasOptions;
   onPressSend = commandRowSend.onPressSend;
@@ -89,16 +89,16 @@ function CommandRow(arg0) {
     context,
     beforeExecuteCommand,
     onExecuteCommand,
-    sectionName: hasOptions(12384).AppLauncherSectionName.SEARCH,
+    sectionName: hasOptions(12414).AppLauncherSectionName.SEARCH,
   };
-  obj4.subLabel = hasOptions(12413).getSectionName(application);
+  obj4.subLabel = hasOptions(12443).getSectionName(application);
   obj4.start = isFirstRow;
   obj4.end = isLastRow;
   obj4.onPress = onPress;
   obj4.accessibilityActions = memo;
   obj4.onAccessibilityAction = callback;
-  obj4.trailing = closure_10(onPressSend(13302), { hasOptions, sending: commandRowSend.sending, onPressSend });
-  return closure_10(hasOptions(6942).TableRow, obj4);
+  obj4.trailing = closure_10(onPressSend(13325), { hasOptions, sending: commandRowSend.sending, onPressSend });
+  return closure_10(hasOptions(6952).TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {
   let flag = isFirstRow.isFirstRow;
@@ -188,8 +188,8 @@ function CommandsExpandableList(expandedOverride) {
   });
 }
 const View = fn(17).View;
-const getSection = fn(10060).getSection;
-const FetchState = fn(13257).FetchState;
+const getSection = fn(10076).getSection;
+const FetchState = fn(13287).FetchState;
 const AppLauncherNativeConstants = fn(1507);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;
@@ -208,7 +208,7 @@ const array = new Array(6);
 let closure_17 = array.fill("placeholder");
 const array2 = new Array(3);
 let closure_18 = array2.fill({ type: obj.PLACERHOLDER });
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj3 = {
   sectionHeader: { marginBottom: 8 },
   list: {

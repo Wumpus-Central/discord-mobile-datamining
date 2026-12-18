@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import _mod1714 from "../../../../../_runtime/metro/01714__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05873_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05882_LinearGradient.js";
 import showUserProfileActionSheetDefault from "../../../user_profile/native/showUserProfileActionSheet.tsx";
 import StreamKeyUtils from "../../../go_live/utils/StreamKeyUtils.tsx";
 import useAnalyticsLocationsDefault from "../../../app_analytics/useAnalyticsLocations.tsx";
@@ -28,7 +28,7 @@ import SpeakingStore from "../../../../stores/SpeakingStore.tsx";
 const require = globalThis.__r;
 const module_1661_mod = _mod1661;
 
-const NativeViewDefault = tmp10(6796);
+const NativeViewDefault = tmp10(6806);
 require = fn;
 function SelfStreamCard(stream) {
   stream = stream.stream;
@@ -108,7 +108,7 @@ function SelfStreamCard(stream) {
     obj3.children = items4;
     return closure_26(tmp11, obj3);
   } else {
-    let Text = tmp2(5846).Text;
+    let Text = tmp2(5855).Text;
     let obj6 = {
       style: tmp.selfStreamFocusedSubtitle,
       variant: "body-sm/medium",
@@ -132,7 +132,7 @@ function SelfStreamCard(stream) {
     string = intl3.string;
     stringResult = string(tmp2(1114).t.CpkXwZ);
     obj7.text = stringResult;
-    Text = isSelf(tmp2(5860).Button, obj7);
+    Text = isSelf(tmp2(5869).Button, obj7);
     obj6[1] = Text;
     t1.children = obj6;
     closure_26(closure_25, t1);
@@ -577,7 +577,7 @@ function AnimatedWrapper(arg0) {
   VoicePanelCardTsx16.__workletHash = 4820810141640;
   VoicePanelCardTsx16.__initData = tmp18;
   const derivedValue1 = require("../../../../../_runtime/metro/01661__.js").useDerivedValue(VoicePanelCardTsx16);
-  const tmp6Result12 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result13 = require("../../../../../_runtime/metro/01661__.js");
   const items4 = [closure_56, connected, c20, safeArea, windowDimensions, contentDimensions, wrapperDimensions];
   _require = undefined;
   importDefault = undefined;
@@ -613,7 +613,7 @@ function AnimatedWrapper(arg0) {
   closure_129_1 = tmp8;
   closure_129_2 = transitionState;
   const derivedValue2 = require("../../../../../_runtime/metro/01661__.js").useDerivedValue(VoicePanelCardTsx17);
-  const tmp6Result13 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result14 = require("../../../../../_runtime/metro/01661__.js");
   const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(transitionState);
   closure_129_3 = sharedValue;
   const tmp34 = c3(noop.useState(true), 2);
@@ -632,7 +632,7 @@ function AnimatedWrapper(arg0) {
       _undefined3(arg0 !== c0);
     }
   }, items6);
-  const tmp6Result14 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result15 = require("../../../../../_runtime/metro/01661__.js");
   const items7 = [closure_48, focused];
   _require = undefined;
   [tmp37, tmp38] = items7;
@@ -672,7 +672,7 @@ function AnimatedWrapper(arg0) {
     VoicePanelCardTsx10,
     VoicePanelCardTsx11,
   );
-  const tmp6Result15 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result16 = require("../../../../../_runtime/metro/01661__.js");
   const items11 = [closure_50, tmp5, focused, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -788,10 +788,10 @@ function AnimatedWrapper(arg0) {
   if (!isDockEnabled) {
     tmp58 = pIPState.mode === VoicePanelPIPModes.IN_APP;
   }
-  const tmp6Result16 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result17 = require("../../../../../_runtime/metro/01661__.js");
   const token = require("useToken").useToken(tmp(575).modules.mobile.VOICE_TILE_BORDER_RADIUS);
   ({ containerHeight, height, scale, showSecondaryPIP, width } = pIPState);
-  const tmp6Result17 = require("useToken");
+  const tmp6Result18 = require("useToken");
   const items15 = [
     closure_58,
     coords,
@@ -1228,9 +1228,9 @@ function AnimatedWrapper(arg0) {
     onDoubleTap: null,
     onLongPress: null,
   };
-  const tmp6Result18 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result19 = require("../../../../../_runtime/metro/01661__.js");
   const tmpResult = useTapGesturesDefault;
-  if (tmp6Result19.isStableActivityParticipant(tmp8)) {
+  if (tmp6Result20.isStableActivityParticipant(tmp8)) {
     const fn = () => {
       value = _undefined4.get();
       id = undefined;
@@ -1244,7 +1244,7 @@ function AnimatedWrapper(arg0) {
       }
     };
   } else if (isSelf) {
-    const tmp6Result20 = tmp6(20308);
+    const tmp6Result21 = tmp6(20391);
   }
   obj4.onDoubleTap = fn;
   let fn2;
@@ -1256,7 +1256,7 @@ function AnimatedWrapper(arg0) {
   }
   obj4.onLongPress = fn2;
   const items17 = [pipHandoff, id, tmp58];
-  tmp6Result19 = require("useStableParticipant");
+  tmp6Result20 = require("useStableParticipant");
   const layoutEffect1 = obj.useLayoutEffect(() => {
     showSecondaryPIP.syncCardPIPLayout(c0, c11);
   }, items17);
@@ -1293,17 +1293,13 @@ function AnimatedWrapper(arg0) {
       return () => _undefined(c2[16]).cancelAnimation(sharedValue1);
     }
   }, items20);
+  const tmp6Result22 = require("../../../../../_runtime/metro/01661__.js");
   ({ thawing, pipCardSize } = pipHandoff.cardThaw);
-  const items21 = [
-    closure_60,
-    tmp58,
-    pipCardSize,
-    tmp10,
-    thawing,
-    require("spring/spring").withSpring,
-    layoutPhysics,
-    wrapperOffset,
-  ];
+  const items21 = [closure_60, tmp58, pipCardSize, tmp10, thawing, , ,];
+  const voicePanelGridAlignmentCardRef = require("VoicePanelGridAlignmentSentry").useVoicePanelGridAlignmentCardRef(id);
+  items21[5] = require("spring/spring").withSpring;
+  items21[6] = layoutPhysics;
+  items21[7] = wrapperOffset;
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -1311,7 +1307,7 @@ function AnimatedWrapper(arg0) {
   noop = undefined;
   c5 = undefined;
   c6 = undefined;
-  [tmp113, tmp114, tmp115, tmp116, tmp117, tmp118, tmp119, tmp120] = items21;
+  [tmp114, tmp115, tmp116, tmp117, tmp118, tmp119, tmp120, tmp121] = items21;
   class VoicePanelCardTsx21 {
     constructor(arg0) {
       size = {
@@ -1354,15 +1350,15 @@ function AnimatedWrapper(arg0) {
       return obj1;
     }
   }
-  const items22 = [tmp114, tmp115, tmp116, tmp117, tmp118, tmp119, tmp120];
+  const items22 = [tmp115, tmp116, tmp117, tmp118, tmp119, tmp120, tmp121];
   VoicePanelCardTsx21.__closure = items22;
   VoicePanelCardTsx21.__workletHash = 7671746057522;
-  VoicePanelCardTsx21.__initData = tmp113;
+  VoicePanelCardTsx21.__initData = tmp114;
   const items23 = [tmp10, tmp58, layoutPhysics, pipCardSize, thawing, wrapperOffset];
   const callback2 = obj.useCallback(VoicePanelCardTsx21, items23);
   let obj5 = { gesture: tmpResultResult, children: null };
-  const obj6 = { nativeID: null, style: null, layout: null, children: null };
-  const tmp6Result21 = require("../../../../../_runtime/metro/01661__.js");
+  const obj6 = { ref: voicePanelGridAlignmentCardRef, nativeID: null, style: null, layout: null, children: null };
+  const tmp6Result23 = require("VoicePanelGridAlignmentSentry");
   obj6.nativeID = require("getExternalPipTileNativeId").getExternalPipTileNativeId("card", id);
   const items24 = [tmp3.positionWrapper, animatedStyle];
   obj6.style = items24;
@@ -1374,9 +1370,9 @@ function AnimatedWrapper(arg0) {
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const Pressable = get_ActivityIndicator.Pressable;
-const StreamVolumeMovedStore = fn(15987);
+const StreamVolumeMovedStore = fn(16111);
 ({ clearStreamVolumeMovedHint: closure_11, consumeStreamVolumeMovedHint: closure_12 } = StreamVolumeMovedStore);
-const VoicePanelConstants = fn(11779);
+const VoicePanelConstants = fn(11800);
 ({
   VoicePanelCTACard: map1,
   VoicePanelModes: closure_14,
@@ -1384,16 +1380,16 @@ const VoicePanelConstants = fn(11779);
   SPEAKING_PHYSICS: closure_16,
   VoicePanelCardItemType: closure_17,
 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20228).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11782).EDGE_GUTTER;
+const VoicePanelControlsModes = fn(11798).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20311).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(11803).EDGE_GUTTER;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const ParticipantTypes = fn(5519).ParticipantTypes;
-const SCALE_PHYSICS = fn(11780).SCALE_PHYSICS;
+const ParticipantTypes = fn(5521).ParticipantTypes;
+const SCALE_PHYSICS = fn(11801).SCALE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_24, Fragment: closure_25, jsxs: closure_26 } = jsxProd);
 let module_1661 = module_1661_mod;
-let closure_27 = module_1661.createAnimatedComponent(fn(5846).Text);
+let closure_27 = module_1661.createAnimatedComponent(fn(5855).Text);
 let module_1661 = module_1661_mod;
 const LinearGradient = module_1661.createAnimatedComponent(LinearGradientDefault);
 let tmp6 = fn(1189).AVATAR_SIZE_MAP[fn(undefined, 1189).AvatarSizes.XXLARGE];
@@ -1402,7 +1398,7 @@ let merged = Object.assign(SCALE_PHYSICS);
 obj.stiffness = 150;
 let closure_30 = { duration: 200 };
 let closure_31 = { duration: 0 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   positionWrapper: null,
   userRoundedCard: null,
@@ -1704,8 +1700,8 @@ let closure_42 = noop.memo(function AnimatedUserCardInner(guildId) {
   let cachedSourceFromURI;
   const animatedStyle1 = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(VoicePanelCardTsx6);
   if (null != avatarURI) {
-    cachedSourceFromURI = tmp6(8955).getCachedSourceFromURI(avatarURI);
-    const tmp6Result4 = tmp6(8955);
+    cachedSourceFromURI = tmp6(8970).getCachedSourceFromURI(avatarURI);
+    const tmp6Result4 = tmp6(8970);
   }
   const items4 = [guildId, channelId, userId, controlsSpecs];
   const callback = noop.useCallback(() => {
@@ -1729,9 +1725,9 @@ let closure_42 = noop.memo(function AnimatedUserCardInner(guildId) {
     let tmp25 = isSelf;
   } else {
     const size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 80, height: 80, style: tmp.image };
-    tmp21Result = isSelf(tmp2(6042), size);
+    tmp21Result = isSelf(tmp2(6051), size);
     tmp25 = isSelf;
-    const tmp2Result = tmp2(6042);
+    const tmp2Result = tmp2(6051);
   }
   const obj3 = { style: tmp.userRoundedCard, layout, children: null };
   const obj4 = { style: null, layout, children: null };
@@ -1752,7 +1748,7 @@ let closure_42 = noop.memo(function AnimatedUserCardInner(guildId) {
   const items6 = [tmp25Result];
   if (null == cachedSourceFromURI) {
     const obj6 = { style: tmp.avatarPlaceholder };
-    let tmp25Result3 = tmp25(tmp2(6796), obj6);
+    let tmp25Result3 = tmp25(tmp2(6806), obj6);
   } else {
     const obj7 = { layout, children: null };
     let prop;
@@ -1847,7 +1843,7 @@ let items = [
   {
     code: "(function layoutTransitionFunction_VoicePanelCardTsx14(values,physics,disableAnimation=false){let[withSpring]=this.__closure;const shouldAnimate=!disableAnimation?'respect-motion-settings':'animate-never';return{animations:{originX:withSpring(values.targetOriginX,physics,shouldAnimate),originY:withSpring(values.targetOriginY,physics,shouldAnimate),width:withSpring(values.targetWidth,physics,shouldAnimate),height:withSpring(values.targetHeight,physics,shouldAnimate)},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})",
   },
-  fn(5857).withSpring,
+  fn(5866).withSpring,
 ];
 let closure_129_0;
 [tmp14, tmp15] = items;
@@ -1949,9 +1945,9 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
     type1 = tmp6.type;
   }
   if (type1 === ParticipantTypes.STREAM) {
-    let DEFAULT = tmp4(5547).MediaEngineContextTypes.STREAM;
+    let DEFAULT = tmp4(5552).MediaEngineContextTypes.STREAM;
   } else {
-    DEFAULT = tmp4(5547).MediaEngineContextTypes.DEFAULT;
+    DEFAULT = tmp4(5552).MediaEngineContextTypes.DEFAULT;
   }
   const tmpResultResult = useVideoStreamErrorDefault(DEFAULT, str);
   useCameraEncodeErrorDefault(str);
@@ -2038,8 +2034,8 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
   const memo = noop.useMemo(
     () => ({
       mass: closure_1_15.mass,
-      damping: _undefined(_undefined2[61])(closure_1_15.damping - 2, closure_1_15.damping + 2),
-      stiffness: _undefined(_undefined2[61])(closure_1_15.stiffness - 20, closure_1_15.stiffness + 20),
+      damping: _undefined(_undefined2[62])(closure_1_15.damping - 2, closure_1_15.damping + 2),
+      stiffness: _undefined(_undefined2[62])(closure_1_15.stiffness - 20, closure_1_15.stiffness + 20),
     }),
     [],
   );
@@ -2076,13 +2072,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
   if (item.type === closure_17.CTA) {
     const id3 = item.id;
     if (closure_13.NO_VIDEO_PARTICIPANTS === id3) {
-      let tmp41Result = isSelf(tmp(20337), {});
+      let tmp41Result = isSelf(tmp(20421), {});
       let tmp39 = isSelf;
     } else if (closure_13.CALLER_DISCONNECTED === id3) {
-      tmp41Result = isSelf(tmp(20338), {});
+      tmp41Result = isSelf(tmp(20422), {});
       tmp39 = isSelf;
     } else if (closure_13.NO_STAGE_SPEAKERS === id3) {
-      tmp41Result = isSelf(tmp(20339), {});
+      tmp41Result = isSelf(tmp(20423), {});
       tmp39 = isSelf;
     }
     const obj4 = {
@@ -2101,7 +2097,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
     let tmp39Result = null != tmp6;
     if (tmp39Result) {
       const obj5 = { isRinging: tmp9, participant: tmp6, label: null, layout: null };
-      const tmpResult3 = tmp(20351);
+      const tmpResult3 = tmp(20435);
       let userNick;
       if (tmp4Result13.isStableParticipantWithUser(tmp6)) {
         userNick = tmp6.userNick;
@@ -2109,10 +2105,10 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       obj5.label = userNick;
       obj5.layout = callback;
       tmp39Result = tmp39(tmpResult3, obj5);
-      tmp4Result13 = tmp4(20308);
+      tmp4Result13 = tmp4(20391);
     }
     items7[1] = tmp39Result;
-    let result = tmp4(20308).isStableParticipantWithUser(tmp6);
+    let result = tmp4(20391).isStableParticipantWithUser(tmp6);
     if (result) {
       const obj6 = { speakingOrPlayingSoundboard: sharedValue2, id, userId: tmp6.user.id, isSelf, layout: callback };
       result = tmp39(closure_47, obj6);
@@ -2146,7 +2142,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
               }
               obj7.streamId = streamId;
               obj7.isScrollVisible = derivedValue;
-              const VideoSpinnerContext = tmp4(14415).VideoSpinnerContext;
+              const VideoSpinnerContext = tmp4(14446).VideoSpinnerContext;
               obj7.videoSpinnerContext = isSelf ? VideoSpinnerContext.SELF_VIDEO : VideoSpinnerContext.REMOTE_VIDEO;
               obj7.sharedCoords = cardLayoutCoordsSubscription;
               if (isCall) {
@@ -2154,13 +2150,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
               }
               obj7.focusOnReady = isCall;
               obj7.layout = callback;
-              let tmp43Result = tmp43(tmp(20328), obj7);
-              const tmpResult4 = tmp(20328);
+              let tmp43Result = tmp43(tmp(20411), obj7);
+              const tmpResult4 = tmp(20411);
             }
             const obj8 = { avError: tmpResultResult, userId: user.id, style: null };
             user = StyleSheet.absoluteFill;
             obj8.style = user;
-            tmp43Result = isSelf(tmp(20340), obj8);
+            tmp43Result = isSelf(tmp(20424), obj8);
             tmp43 = isSelf;
           }
         }
@@ -2207,19 +2203,18 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       tmp39 = isSelf;
     } else if (ParticipantTypes.ACTIVITY === type2) {
       const obj12 = { sharedVisible: sharedValue1, applicationId: tmp6.applicationId, layout: callback };
-      tmp41Result = isSelf(tmp(20341), obj12, tmp6.id);
+      tmp41Result = isSelf(tmp(20425), obj12, tmp6.id);
       tmp39 = isSelf;
     }
   }
-  const obj13 = {
+  tmp41Result = isSelf(closure_42, {
     isRinging: tmp9,
     avatarURI: "Array",
-    avatarDecoration: "apply",
+    avatarDecoration: "AnalyticEvents",
     layout: callback,
     layoutPhysics: memo,
     channelId,
-  };
-  tmp41Result = isSelf(closure_42, obj13);
+  });
   tmp39 = isSelf;
   const tmp4Result12 = require("../../../../../_runtime/metro/01661__.js");
 });

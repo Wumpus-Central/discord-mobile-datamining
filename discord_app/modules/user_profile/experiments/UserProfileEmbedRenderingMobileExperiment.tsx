@@ -16,6 +16,6 @@ const result = size.fileFinishedImporting(
   "modules/user_profile/experiments/UserProfileEmbedRenderingMobileExperiment.tsx",
 );
 
-export function getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager) {
-  return config.getConfig({ location: MessageCodedLinkManager }).enabled;
+export function getIsUserProfileEmbedRenderingMobileEnabled(Messages) {
+  return config.getConfig({ location: Messages }).enabled;
 }

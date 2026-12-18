@@ -460,11 +460,11 @@ function MethodsScreen(onClose) {
   return tmp20Result;
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const TRUSTED_PROVIDERS_URL = fn(5982).TRUSTED_PROVIDERS_URL;
+const TRUSTED_PROVIDERS_URL = fn(5991).TRUSTED_PROVIDERS_URL;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" },
   container: { alignSelf: "stretch" },

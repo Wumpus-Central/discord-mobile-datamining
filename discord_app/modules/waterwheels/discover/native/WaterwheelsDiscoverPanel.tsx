@@ -2,8 +2,8 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import openUserSettings from "../../../user_settings/core/native/openUserSettings.tsx";
 import WaterwheelsDiscoverContentTypesExperiment from "../WaterwheelsDiscoverContentTypesExperiment.tsx";
-import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics.tsx";
 import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation.tsx";
+import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics.tsx";
 import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -531,19 +531,19 @@ function WaterwheelsDiscoverFeed(enabled) {
         closure_1 = text;
         const obj2 = { key: text, content: null };
         const obj3 = { guildId: guildId.guildId, guildName: guildId.name, footerAction: null };
-        let obj = dependencyMap(5755);
-        obj3.footerAction = closure_15(dependencyMap(18736).ServerActionButton, {
+        let obj = dependencyMap(5764);
+        obj3.footerAction = closure_15(dependencyMap(18838).ServerActionButton, {
           server: guildId,
           fullWidth: true,
           onAction: function handleSheetAction(type, arg1) {
-            if (type.type === closure_0(9088).WaterwheelsActionType.OPEN_GUILD) {
-              youBarTotalHeight(5755).hideActionSheet(text);
-              const obj = youBarTotalHeight(5755);
+            if (type.type === closure_0(9103).WaterwheelsActionType.OPEN_GUILD) {
+              youBarTotalHeight(5764).hideActionSheet(text);
+              const obj = youBarTotalHeight(5764);
             }
             closure_0(type, arg1);
           },
         });
-        obj2.content = closure_15(closure_1(18731), obj3);
+        obj2.content = closure_15(closure_1(15558), obj3);
         obj.showActionSheet(obj2);
       })(guildId, (arg0, arg1) => callback2(closure_0, arg0, arg1));
     } catch (err) {}
@@ -715,7 +715,7 @@ const WaterwheelsDiscoverPanel = "WaterwheelsDiscoverPanel";
 let closure_19 = [];
 const PX_40 = nativeDefault.space.PX_40;
 let c21 = 0;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   content: { flex: 1 },
   feed: { flex: 1 },
@@ -735,8 +735,8 @@ let result = size.fileFinishedImporting("modules/waterwheels/discover/native/Wat
 export default function WaterwheelsDiscoverPanel(style) {
   let waterwheelsDiscoverEnabled;
   let tmp = closure_22();
-  waterwheelsDiscoverEnabled = waterwheelsDiscoverEnabled(9082).useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel);
-  let obj = waterwheelsDiscoverEnabled(9082);
+  waterwheelsDiscoverEnabled = waterwheelsDiscoverEnabled(9097).useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel);
+  let obj = waterwheelsDiscoverEnabled(9097);
   items = [AuthenticationStore, UserStore, ApexExperimentStore];
   const stateFromStoresObject = waterwheelsDiscoverEnabled(504).useStateFromStoresObject(items, () => {
     currentUser = currentUser.getCurrentUser();
@@ -765,7 +765,7 @@ export default function WaterwheelsDiscoverPanel(style) {
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: null };
     const obj5 = {
-      onReset: tmp2(18755).retryWaterwheelsDiscover,
+      onReset: tmp2(18853).retryWaterwheelsDiscover,
       onError(arg0) {
         return gateReady(dependencyMap[38]).captureException(arg0, { tags: { feature: "waterwheels_discover" } });
       },
@@ -776,9 +776,9 @@ export default function WaterwheelsDiscoverPanel(style) {
     };
     const obj6 = { enabled: waterwheelsDiscoverEnabled };
     obj5.children = closure_15(WaterwheelsDiscoverFeed, obj6);
-    obj4.children = closure_15(tmp2(12295).ErrorBoundary, obj5, stateFromStoresObject.userId);
+    obj4.children = closure_15(tmp2(12325).ErrorBoundary, obj5, stateFromStoresObject.userId);
     tmp7Result = closure_15(closure_7, obj4);
   }
   obj3.children = tmp7Result;
-  return closure_15(gateReady(18496), obj3);
+  return closure_15(gateReady(18602), obj3);
 }

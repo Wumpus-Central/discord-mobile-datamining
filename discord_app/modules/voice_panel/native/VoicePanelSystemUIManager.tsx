@@ -9,9 +9,9 @@ import ChannelRTCStore from "../../calls/ChannelRTCStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11779).VoicePanelModes;
-const VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
-const ParticipantTypes = fn(5519).ParticipantTypes;
+const VoicePanelModes = fn(11800).VoicePanelModes;
+const VoicePanelControlsModes = fn(11798).VoicePanelControlsModes;
+const ParticipantTypes = fn(5521).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 let closure_12 = {
@@ -179,7 +179,7 @@ export default noop.memo(function VoicePanelSystemUIManager() {
   let tmp25 = null;
   if (tmp6[0]) {
     const obj2 = { hidden: !tmp5, barStyle: "light-content" };
-    tmp25 = closure_9(tmp(10029), obj2);
+    tmp25 = closure_9(tmp(10045), obj2);
   }
   const obj3 = { children: null };
   const items6 = [

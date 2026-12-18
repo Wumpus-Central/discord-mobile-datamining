@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/QuestProgressIndicator.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import inlineStyles from "../../../../_runtime/08189_inlineStyles.js";
+import inlineStyles from "../../../../_runtime/08204_inlineStyles.js";
 import noop_mod from "../../../../_runtime/metro/00019__.js";
 import get_ActivityIndicator from "../../../../_runtime/metro/00017__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";

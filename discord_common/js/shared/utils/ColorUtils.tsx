@@ -153,13 +153,13 @@ export function int2hsl(color, arg1) {
   }
   return combined;
 }
-export function hex2rgb(PRIMARY_200) {
+export function hex2rgb(token) {
   let alphaResult = ROLE_ICON_BACKGROUND_ALPHA;
   if (ROLE_ICON_BACKGROUND_ALPHA === undefined) {
     alphaResult = null;
   }
-  if (obj.valid(PRIMARY_200)) {
-    const obj2 = _modDef671(PRIMARY_200);
+  if (obj.valid(token)) {
+    const obj2 = _modDef671(token);
     if (alphaResult == null) {
       alphaResult = obj2.alpha();
     }

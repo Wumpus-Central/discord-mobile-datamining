@@ -8,10 +8,10 @@ import GuildMemberStore from "../../../stores/GuildMemberStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const COLLECTIBLES_PREVIEW_SIZE = fn(7804).COLLECTIBLES_PREVIEW_SIZE;
+const COLLECTIBLES_PREVIEW_SIZE = fn(7814).COLLECTIBLES_PREVIEW_SIZE;
 const NOOP = fn(1082).NOOP;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { previewContainer: null, noneIcon: null };
 let size = {
   height: COLLECTIBLES_PREVIEW_SIZE,
@@ -56,13 +56,13 @@ export default function UserProfileNameplateEditButton(user) {
   }
   obj3.guildValue = nameplate2;
   obj3.guildId = guildId;
-  const profilePreviewValue = user(8808).getProfilePreviewValue(obj3);
-  const obj2 = user(8808);
+  const profilePreviewValue = user(8823).getProfilePreviewValue(obj3);
+  const obj2 = user(8823);
   let skuId;
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
-  const fetchNameplate = user(16857).useFetchNameplate(skuId);
+  const fetchNameplate = user(16979).useFetchNameplate(skuId);
   ({ nameplateProduct, nameplateData, nameplateRecord, isFetching } = fetchNameplate);
   if (null != guildId) {
     let nameplate3;
@@ -99,7 +99,7 @@ export default function UserProfileNameplateEditButton(user) {
     obj4.buttonText = intl5.string(tmp3(1114).t.MKDeyL);
     obj4.onPress = NOOP;
     obj4.leading = <closure_4 animating size="large" />;
-    return jsx(tmp3(16771).UserProfileEditFormButton, {
+    return jsx(tmp3(16893).UserProfileEditFormButton, {
       label: null,
       buttonText: null,
       onPress: null,
@@ -138,15 +138,15 @@ export default function UserProfileNameplateEditButton(user) {
         if (null != nameplateProduct) {
           const obj8 = { style: tmp.previewContainer, children: null };
           const obj9 = { nameplate: nameplateData, fullOpacity: true, isSquarePreview: true };
-          obj8.children = jsx(guildId(8933), { nameplate: nameplateData, fullOpacity: true, isSquarePreview: true });
+          obj8.children = jsx(guildId(8948), { nameplate: nameplateData, fullOpacity: true, isSquarePreview: true });
           let tmp15Result = <closure_5 style={tmp.previewContainer}>{null}</closure_5>;
         }
         obj6.leading = tmp15Result;
-        return jsx(tmp3(16771).UserProfileEditFormButton, obj6);
+        return jsx(tmp3(16893).UserProfileEditFormButton, obj6);
       }
     }
-    const obj10 = { source: guildId(15025), style: tmp.noneIcon };
-    tmp15Result = jsx(tmp3(1189).Icon, { source: guildId(15025), style: tmp.noneIcon });
+    const obj10 = { source: guildId(15056), style: tmp.noneIcon };
+    tmp15Result = jsx(tmp3(1189).Icon, { source: guildId(15056), style: tmp.noneIcon });
   }
-  const tmp3Result = user(16857);
+  const tmp3Result = user(16979);
 }

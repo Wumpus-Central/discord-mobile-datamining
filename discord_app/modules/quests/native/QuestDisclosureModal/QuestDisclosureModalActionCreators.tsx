@@ -67,8 +67,8 @@ export default {
     const merged1 = Object.assign(tmp6);
     obj9.isTargetedDisclosure = isTargetedDisclosure;
     obj9.returnRef = returnRef;
-    obj4.pushLazy(asyncRequireImpl(17388, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
-    const tmp5 = asyncRequireImpl(17388, dependencyMap.paths);
+    obj4.pushLazy(asyncRequireImpl(17506, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
+    const tmp5 = asyncRequireImpl(17506, dependencyMap.paths);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(QUEST_DISCLOSURE_MODAL);

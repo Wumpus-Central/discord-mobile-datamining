@@ -3,8 +3,8 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 import DurationsDefault from "../../../utils/Durations.tsx";
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import RPCErrorDefault from "../RPCError.tsx";
-import FrameLaunchTimingTypes from "../../frames/timing/FrameLaunchTimingTypes.tsx";
 import FrameLaunchTimingManager from "../../frames/timing/FrameLaunchTimingManager.native.tsx";
+import FrameLaunchTimingTypes from "../../frames/timing/FrameLaunchTimingTypes.tsx";
 import RPCOpcodesDefault from "../RPCOpcodes.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -12,7 +12,7 @@ import EmbeddedActivitiesStore from "../../activities/EmbeddedActivitiesStore.ts
 import FramesStore from "../../frames/FramesStore.tsx";
 
 require = fn;
-let Constants = fn(6004);
+let Constants = fn(6013);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({
@@ -22,7 +22,7 @@ Constants = fn(1071);
   RPCErrors: closure_12,
   RPCCommands: map1,
 } = Constants);
-const asLaunched = fn(5507).asLaunched;
+const asLaunched = fn(5509).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -69,9 +69,9 @@ class PostMessageTransport extends EventEmitter {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
           const obj = closure_1_1(1259);
-          obj2.channel_id = closure_1_0(5237).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(5237);
-          obj2.guild_id = closure_1_0(5237).getEmbeddedActivityLocationGuildId(tmp2.location);
+          obj2.channel_id = closure_1_0(5249).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(5249);
+          obj2.guild_id = closure_1_0(5249).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });

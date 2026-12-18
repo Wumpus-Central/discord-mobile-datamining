@@ -368,11 +368,11 @@ function getSyncedPermissionOverwrites(guild_id, appChannelBotUserId) {
   }
   return obj;
 }
-const ChannelRecord = fn(5170);
+const ChannelRecord = fn(5182);
 ({ THREAD_CHANNEL_TYPES: metroImportDefault, ChannelRecordBase: closure_8 } = ChannelRecord);
-const GuildRecord = fn(5185);
+const GuildRecord = fn(5197);
 ({ getGuildEveryoneRoleId: closure_9, isGuildOwner: closure_10 } = GuildRecord);
-const hasPermission = fn(5223).hasPermission;
+const hasPermission = fn(5235).hasPermission;
 const Constants = fn(1071);
 const Permissions = Constants.Permissions;
 ({
@@ -444,7 +444,7 @@ let closure_29 = BigFlagUtils.combine(
   Permissions.READ_MESSAGE_HISTORY,
   Permissions.CHANGE_NICKNAME,
 );
-const items1 = [fn(5234).GuildMemberFlags.IS_GUEST, ...fn(5253).AUTOMOD_QUARANTINED_PROFILE_FLAGS];
+const items1 = [fn(5246).GuildMemberFlags.IS_GUEST, ...fn(5265).AUTOMOD_QUARANTINED_PROFILE_FLAGS];
 const reduced = items1.reduce((acc, item) => acc | item, 0);
 let BigFlagUtils = BigFlagUtils_mod;
 const size = fn(2);

@@ -7,7 +7,7 @@ import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationS
 require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const constants = fn(1081).ProfileCustomizationSubsection;
-const UserProfileSettingsStore = fn(8802);
+const UserProfileSettingsStore = fn(8817);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/profile_customization/openProfileSettings.tsx");
 

@@ -282,7 +282,9 @@ invites = {
       obj = {};
     } else {
       CLOSED = FormStates.OPEN;
-      closure_5 = channel;
+      const result = channel.set("nsfw", channel.isNSFW());
+      closure_5 = result;
+      channel = result;
       _location = null;
       if ("location" in channelId) {
         _location = null;
@@ -295,29 +297,26 @@ invites = {
         subsection = channelId.subsection;
       }
       closure_4 = subsection;
-      if (null != channel) {
-        channel = channel.set("nsfw", channel.isNSFW());
-      }
       channel2 = obj.getChannel(channel.parent_id);
       overwriteId = channel.getGuildId();
       if (channel.isModeratorReportChannel()) {
         OVERVIEW = constants.PERMISSIONS;
-        let tmp11 = constants;
+        let tmp7 = constants;
       } else {
         OVERVIEW = constants.OVERVIEW;
-        tmp11 = constants;
+        tmp7 = constants;
       }
       closure_19 = {};
-      let tmp12 = OVERVIEW;
+      let tmp8 = OVERVIEW;
       if (OVERVIEW == null) {
-        tmp12 = OVERVIEW;
+        tmp8 = OVERVIEW;
       }
-      OVERVIEW = tmp12;
-      let tmp15 = null != channel;
-      if (tmp15) {
-        tmp15 = OVERVIEW === tmp11.INSTANT_INVITES;
+      OVERVIEW = tmp8;
+      let tmp11 = null != channel;
+      if (tmp11) {
+        tmp11 = OVERVIEW === tmp7.INSTANT_INVITES;
       }
-      if (tmp15) {
+      if (tmp11) {
         c21 = true;
         const HTTP = HTTPUtils.HTTP;
         const obj2 = { url: colors.INSTANT_INVITES(channel.id), oldFormErrors: true, rejectWithError: true };

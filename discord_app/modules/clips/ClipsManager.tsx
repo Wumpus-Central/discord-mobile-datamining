@@ -147,8 +147,8 @@ let closure_26 = async function _probeHardware() {
     videoEncoders: closure_131_6,
   };
 };
-const getSystemAnalyticsInfo = fn(5541).getSystemAnalyticsInfo;
-const ClipsConstants = fn(6659);
+const getSystemAnalyticsInfo = fn(5546).getSystemAnalyticsInfo;
+const ClipsConstants = fn(6669);
 ({
   CLIPS_HARDWARE_CLASSIFICATION_VERSION: closure_15,
   CLIPS_DEFAULT_SETTINGS_VERSION: closure_16,
@@ -158,8 +158,8 @@ const ClipsConstants = fn(6659);
 } = ClipsConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, RTCConnectionStates: closure_21 } = Constants);
-const StreamTypes = fn(5904).StreamTypes;
-const Features = fn(5526).Features;
+const StreamTypes = fn(5913).StreamTypes;
+const Features = fn(5531).Features;
 class ClipsManager extends tmp4 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -399,7 +399,7 @@ prototype["applyClipsDefaultSettings"] = function applyClipsDefaultSettings(
         } else {
           const result = closure_129_2.applyNativeClipsSettings();
           if (null != closure_129_1) {
-            const ClipsAllowVoiceRecording = classification(5143).ClipsAllowVoiceRecording;
+            const ClipsAllowVoiceRecording = classification(5155).ClipsAllowVoiceRecording;
             setting = ClipsAllowVoiceRecording.getSetting();
             const clips = settings.settings.clips;
             let allowVoiceRecording;
@@ -479,7 +479,7 @@ prototype["updateAllowVoiceRecordingDefault"] = function updateAllowVoiceRecordi
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const ClipsAllowVoiceRecording = tmp4(5143).ClipsAllowVoiceRecording;
+            const ClipsAllowVoiceRecording = tmp4(5155).ClipsAllowVoiceRecording;
             v1 = 1;
             c2 = 1;
             const obj4 = { value: ClipsAllowVoiceRecording.updateSetting(tmp4), done: false };

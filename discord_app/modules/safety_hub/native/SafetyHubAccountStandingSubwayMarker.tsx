@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   container: {
     width: 56,
@@ -36,7 +36,7 @@ let obj2 = {
 let size = {
   display: "flex",
   borderRadius: nativeDefault.radii.round,
-  backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
+  backgroundColor: nativeDefault.colors.BORDER_STRONG,
   width: "100%",
   height: "100%",
 };

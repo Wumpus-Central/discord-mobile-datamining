@@ -102,14 +102,9 @@ class GenericHeaderTitle {
     tmp9 = null;
     if (null != subtitle) {
       tmp10 = jsx;
-      obj4 = {
-        lineClamp: 1,
-        variant: "body-xs/medium",
-        color: null,
-        style: null,
-        maxFontSizeMultiplier: null,
-        children: null,
-      };
+      obj4 = { lineClamp: 1, variant: null, color: null, style: null, maxFontSizeMultiplier: null, children: null };
+      tmp11 = c9;
+      obj4.variant = c9;
       obj4.color = str;
       obj4.style = tmp5.subtitleText;
       obj4.maxFontSizeMultiplier = maxFontSizeMultiplier;
@@ -166,7 +161,7 @@ class HeaderTextButton {
     tmp3Result = tmp3(tmp4[10]);
     tmp6 = undefined;
     if (tmp3Result.isAndroid()) {
-      tmp6 = closure_11;
+      tmp6 = closure_12;
     }
     obj.hitSlop = tmp6;
     obj.androidRippleConfig = { borderless: false, foreground: true };
@@ -206,10 +201,10 @@ function HeaderChannelActions(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Platform } = get_ActivityIndicator);
-const MIN_HEADER_HEIGHT = fn(9179).MIN_HEADER_HEIGHT;
+const MIN_HEADER_HEIGHT = fn(9195).MIN_HEADER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = {
   headerRightContainer: { marginRight: 16 },
   headerWrapper: {
@@ -267,6 +262,7 @@ let obj5 = {
 };
 obj.titleContainer = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 const React5 = createStyles.createStyles(obj);
+const React6 = "body-xs/medium";
 const rect = {
   top: nativeDefault.space.PX_16,
   right: nativeDefault.space.PX_16,
@@ -368,6 +364,8 @@ const memoResult = noop.memo(
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/HeaderShared.tsx");
 
+export const GENERIC_HEADER_TITLE_MAX_FONT_SIZE_MULTIPLIER = 2;
+export const GENERIC_HEADER_SUBTITLE_VARIANT = "body-xs/medium";
 export { GenericHeaderTitle };
 export { renderGenericTitle };
 export { HeaderTextButton };

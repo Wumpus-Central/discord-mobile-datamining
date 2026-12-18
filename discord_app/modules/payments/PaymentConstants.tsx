@@ -52,6 +52,8 @@ export const OrderSummaryLineType = {
   [3]: "TAX",
   GIFT_CARD_ADJUSTMENT: 4,
   [4]: "GIFT_CARD_ADJUSTMENT",
+  ORBS_ADJUSTMENT: 5,
+  [5]: "ORBS_ADJUSTMENT",
 };
 export const OrderClientErrorCode = {
   SMITE_TOKEN_AUTHORIZATION_REQUIRED: 1003,

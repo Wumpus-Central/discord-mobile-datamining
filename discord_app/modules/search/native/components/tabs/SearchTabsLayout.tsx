@@ -1,6 +1,6 @@
 // discord_app/modules/search/native/components/tabs/SearchTabsLayout.tsx
 import ComponentDispatchUtils from "../../../../../utils/ComponentDispatchUtils.tsx";
-import LegacyBaseButton from "../../../../../../_runtime/07109_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/07119_LegacyBaseButton.js";
 import SearchPlatformUtilsDefault from "../../SearchPlatformUtils.tsx";
 import SearchUtils from "../../../SearchUtils.tsx";
 import TrackingDefault from "../../tracking/Tracking.tsx";
@@ -16,7 +16,7 @@ import SearchTabsLayoutStore from "../../stores/SearchTabsLayoutStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9200);
+const SearchConstants = fn(9216);
 ({
   MESSAGE_SEARCH_RESULT_TABS_SET: closure_8,
   SEARCH_MESSAGE_TAB_SENTINEL: closure_9,
@@ -25,7 +25,7 @@ const SearchConstants = fn(9200);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_15 = createStyles.createStyles({ controls: { flex: 0, minHeight: 32 }, pages: { flex: 1 } });
 const apply = fn(12);
 let closure_16 = apply.debounce((searchContext) => TrackingDefault.trackSearchTabSelected({ searchContext }), 500);
@@ -315,19 +315,19 @@ export default function ConnectedSearchTabsLayout(width) {
   const items2 = [candidateTabs];
   const memo = noop.useMemo(() => new Set(candidateTabs), items2);
   const obj = searchContext(504);
-  const autoSearchGuildChannelTab = searchContext(19867).useAutoSearchGuildChannelTab(
+  const autoSearchGuildChannelTab = searchContext(19952).useAutoSearchGuildChannelTab(
     searchContext,
     !memo.has(constants.GUILD_CHANNELS),
   );
-  const obj3 = searchContext(19867);
-  const autoSearchMembersTab = searchContext(19868).useAutoSearchMembersTab(
+  const obj3 = searchContext(19952);
+  const autoSearchMembersTab = searchContext(19953).useAutoSearchMembersTab(
     searchContext,
     !memo.has(constants.MEMBERS),
   );
-  const obj4 = searchContext(19868);
-  const autoSearchPeopleTab = searchContext(19869).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj5 = searchContext(19869);
-  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19870).useAutoTrackSearchTabCountsViewedAnalytics({
+  const obj4 = searchContext(19953);
+  const autoSearchPeopleTab = searchContext(19954).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
+  const obj5 = searchContext(19954);
+  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19955).useAutoTrackSearchTabCountsViewedAnalytics({
     searchContext,
     contextualProperties,
     visibleTabCounts,

@@ -41,7 +41,7 @@ function PreviewNitroCard() {
   return <UpsellCardLayout ctaText={null} description={null} onPress={null} />;
 }
 function GetNitroCard() {
-  const nitroTrialCtaOverride = analyticsLocations(6138).useNitroTrialCtaOverride();
+  const nitroTrialCtaOverride = analyticsLocations(6147).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   let stringResult = nitroTrialCtaOverride;

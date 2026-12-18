@@ -2,13 +2,15 @@
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2700 from "../../waterwheels/Waterwheels.messages.js";
+import _modDef2708 from "../../waterwheels/Waterwheels.messages.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import CompassIcon from "../../../design/components/Icon/native/redesign/generated/CompassIcon.tsx";
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import WaterwheelsDiscoverNavigation from "../../waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx";
+import CompassIcon from "../../../design/components/Icon/native/redesign/generated/CompassIcon.tsx";
 import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper.tsx";
 import HomeDrawerShared from "../../home_drawer/native/HomeDrawerShared.tsx";
+import trackNavButtonClickedDefault from "../../main_tabs_v2/native/utils/trackNavButtonClicked.tsx";
 import GuildsBarSeparatorDefault from "GuildsBarSeparator.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import SelectedGuildStore from "../../../stores/SelectedGuildStore.tsx";
@@ -20,18 +22,20 @@ function GuildsBarWaterwheelsExpandedChildren() {
   const obj = { title: null, subtitle: null };
   const obj2 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef2700.zFl2A4);
+  obj2.children = intl.string(_modDef2708.zFl2A4);
   obj.title = metroImportDefault(Text_Text.Text, obj2);
   return metroImportDefault(HomeDrawerShared.HomeDrawerSharedItem, obj);
 }
 function handleWaterwheelsPress() {
+  const obj = { location: AnalyticsLocationDefault.GUILDS_LIST, button: "discover" };
+  trackNavButtonClickedDefault(obj);
   const waterwheelsDiscoverFromGuildsBar = WaterwheelsDiscoverNavigation.selectWaterwheelsDiscoverFromGuildsBar();
 }
 const View = fn(17).View;
 const WATERWHEELS = fn(1071).WATERWHEELS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_9 = createStyles.createStyles((marginBottom) => {
   const obj = { stretch: { alignSelf: "stretch", marginBottom: -marginBottom } };
   return obj;
@@ -55,11 +59,11 @@ export default noop.memo(function GuildsBarWaterwheelsButton() {
     overState: "y",
     config: memo,
     label: null,
-    expandedChildren: "guilds-bar-drag-preview",
+    expandedChildren: false,
     children: null,
   };
   const intl = util.intl;
-  obj5.label = intl.string(_modDef2700.zFl2A4);
+  obj5.label = intl.string(_modDef2708.zFl2A4);
   obj5.expandedChildren = metroImportDefault(GuildsBarWaterwheelsExpandedChildren, {});
   colors = nativeDefault.colors;
   obj5.children = metroImportDefault(CompassIcon.CompassIcon, {

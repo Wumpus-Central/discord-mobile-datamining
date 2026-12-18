@@ -11,7 +11,7 @@ require = fn;
 function onClose() {
   ModalActionCreatorsDefault.popWithKey(SHARE_SCREEN_MODAL_KEY);
 }
-const SHARE_SCREEN_MODAL_KEY = fn(15450).SHARE_SCREEN_MODAL_KEY;
+const SHARE_SCREEN_MODAL_KEY = fn(15479).SHARE_SCREEN_MODAL_KEY;
 const jsx = fn(21).jsx;
 let closure_9 = new LoggerDefault("ShareScreenModal");
 const size = fn(2);
@@ -64,7 +64,7 @@ export default function ShareScreenModal(text) {
                   c3 = 1;
                   c4 = 2;
                   v3 = 1;
-                  const obj5 = { value: channelId(shareId[8]).sharedAttachments(tmp20, tmp21), done: false };
+                  const obj5 = { value: channelId(shareId[8]).sharedAttachments(tmp22, tmp23), done: false };
                   return obj5;
                 }
               }
@@ -74,6 +74,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
               closure_128_1 = closure_2;
               logger.error("Error fetching attachments:", closure_128_1);
+              v3([]);
             } else if (arg0 === 1) {
               v3 = 3;
               throw value;
@@ -88,11 +89,11 @@ export default function ShareScreenModal(text) {
             return obj;
           }
           v3 = 3;
-        } catch (tmp24) {
-          closure_2 = tmp24;
+        } catch (tmp26) {
+          closure_2 = tmp26;
           if (tmp4 === c3) {
             v3 = tmp2;
-            throw tmp24;
+            throw tmp26;
           } else {
             c4 = tmp;
           }
@@ -112,8 +113,8 @@ export default function ShareScreenModal(text) {
   }, items);
   const items1 = [stateFromStores];
   stateFromStores = require("initialize").useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
-  const tmp6 = first(noop.useState(null), 2);
-  closure_7 = tmp6[1];
+  const tmp7 = first(noop.useState(null), 2);
+  closure_7 = tmp7[1];
   const items2 = [channelId, stateFromStores];
   const effect1 = noop.useEffect(() => {
     closure_0 = async function _fetchChannel() {
@@ -197,7 +198,7 @@ export default function ShareScreenModal(text) {
   }, items2);
   let first1 = stateFromStores;
   if (stateFromStores == null) {
-    first1 = tmp6[0];
+    first1 = tmp7[0];
   }
   const items3 = [text, first, channelId, first1];
   const memo = noop.useMemo(() => {
@@ -242,5 +243,13 @@ export default function ShareScreenModal(text) {
     }
     return obj;
   }, items3);
-  return first1(channelId(shareId[12]), { sharedContent: memo, onClose });
+  if (null == first) {
+    if (null != shareId) {
+      if (null != attachmentManifest) {
+        let tmp11 = first1(require("SceneLoadingIndicator").SceneLoadingIndicator, {});
+      }
+      return tmp11;
+    }
+  }
+  tmp11 = first1(channelId(tmp5[13]), { sharedContent: memo, onClose });
 }

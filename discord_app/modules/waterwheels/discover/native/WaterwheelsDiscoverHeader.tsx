@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/discover/native/WaterwheelsDiscoverHeader.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef2700 from "../../Waterwheels.messages.js";
+import _modDef2708 from "../../Waterwheels.messages.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import GameControllerIcon from "../../../../design/components/Icon/native/redesign/generated/GameControllerIcon.tsx";
@@ -22,7 +22,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_11 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOWER = arg0;
   const obj = {
@@ -158,10 +158,10 @@ export default function WaterwheelsDiscoverHeader(status) {
   } else if (0 === stateFromStoresArray.length) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1114).intl;
-    obj4.accessibilityLabel = intl2.string(tmp4(2700).SCFT8N);
-    obj4.icon = closure_7(tmp(8012).GameControllerIcon, { size: "sm" });
+    obj4.accessibilityLabel = intl2.string(tmp4(2708).SCFT8N);
+    obj4.icon = closure_7(tmp(8026).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8186).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8201).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = {
@@ -173,11 +173,11 @@ export default function WaterwheelsDiscoverHeader(status) {
       children: null,
     };
     const intl4 = tmp(1114).intl;
-    obj5.accessibilityLabel = intl4.string(tmp4(2700)["788GGP"]);
+    obj5.accessibilityLabel = intl4.string(tmp4(2708)["788GGP"]);
     const obj6 = { text: null };
     const intl5 = tmp(1114).intl;
     const obj7 = { count: stateFromStoresArray.length };
-    let items1 = [intl5.formatToPlainString(tmp4(2700).tQPcpe, obj7)];
+    let items1 = [intl5.formatToPlainString(tmp4(2708).tQPcpe, obj7)];
     HermesBuiltin.arraySpread(
       substr.flatMap((item) => {
         closure_0 = item;
@@ -274,8 +274,8 @@ export default function WaterwheelsDiscoverHeader(status) {
       const obj15 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: null };
       const intl = tmp(1114).intl;
       const obj16 = { count: diff };
-      obj15.children = intl.formatToPlainString(tmp4(2700)["OxfP+s"], obj16);
-      items6[3] = closure_7(tmp(5846).Text, obj15);
+      obj15.children = intl.formatToPlainString(tmp4(2708)["OxfP+s"], obj16);
+      items6[3] = closure_7(tmp(5855).Text, obj15);
       obj11.children = items6;
       items4[1] = closure_8(closure_5, obj11);
       obj9.children = items4;
@@ -297,7 +297,7 @@ export default function WaterwheelsDiscoverHeader(status) {
     children: null,
   };
   const intl3 = tmp(1114).intl;
-  obj18.children = intl3.string(_modDef2700.v010oN);
+  obj18.children = intl3.string(_modDef2708.v010oN);
   const items7 = [tmp8(require("Text/Text").Heading, obj18), tmp13Result];
   obj17.children = items7;
   return closure_8(closure_5, obj17);

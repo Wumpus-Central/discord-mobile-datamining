@@ -67,8 +67,8 @@ const prototype = function NativeOnDemandResourceManager() {
                 if (modeOptions.getModeOptions().autoThreshold) {
                   const Storage = tmp5(510).Storage;
                   const result = Storage.set(constants2.RESTORE_AUTO_THRESHOLD_KEY, true);
-                  tmp2(5677).setMode(modeOptions.getMode(), { autoThreshold: false });
-                  const obj5 = tmp2(5677);
+                  tmp2(5682).setMode(modeOptions.getMode(), { autoThreshold: false });
+                  const obj5 = tmp2(5682);
                 }
                 if (state.getState() === constants.ACTIVE) {
                   applyArgumentsResult.hasFetchedKrisp = true;

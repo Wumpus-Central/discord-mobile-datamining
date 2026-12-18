@@ -50,9 +50,9 @@ export function useConjureGuildMemberUsers(guildId) {
     items1,
   );
 }
-export function conjureMemberUsername(id, stateFromStores1) {
+export function conjureMemberUsername(id, stateFromStores2) {
   let identifiable = "always";
-  if (stateFromStores1) {
+  if (stateFromStores2) {
     identifiable = "never";
   }
   return UserUtils.getUserTag(id, { identifiable });

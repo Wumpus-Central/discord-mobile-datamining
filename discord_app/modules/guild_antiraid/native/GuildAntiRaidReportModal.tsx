@@ -90,7 +90,7 @@ function ReportModal(onSubmit) {
   return closure_11(View, obj);
 }
 const View = fn(17).View;
-const GuildReportRaidModalConstants = fn(15585);
+const GuildReportRaidModalConstants = fn(15706);
 ({
   getReportRaidHelpArticleURL: metroImportDefault,
   getReportRaidTypeLabel: closure_8,
@@ -99,7 +99,7 @@ const GuildReportRaidModalConstants = fn(15585);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const REPORT_RAID = "REPORT_RAID";
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   container: {
     flex: 1,
@@ -167,9 +167,9 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
               dependencyMap = 3;
             } else {
               tmp21.current = true;
-              const result = tmp2(12717).trackReportRaidViewed(guildId, first);
-              const obj2 = tmp2(12717);
-              tmp2(12717).handleReportRaid(guildId);
+              const result = tmp2(12747).trackReportRaidViewed(guildId, first);
+              const obj2 = tmp2(12747);
+              tmp2(12747).handleReportRaid(guildId);
               const intl = tmp2(1114).intl;
               c1 = 1;
               dependencyMap = 1;

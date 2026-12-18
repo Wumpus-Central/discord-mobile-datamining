@@ -7,7 +7,7 @@ const require = fn;
 function useAlwaysShow() {
   return true;
 }
-const ContentDismissActionType = fn(5164).ContentDismissActionType;
+const ContentDismissActionType = fn(5176).ContentDismissActionType;
 const jsx = fn(21).jsx;
 let closure_7 = [];
 const size = fn(2);
@@ -40,9 +40,8 @@ export function createDismissibleBadgePreNavigationAction(CUSTOM_TYPING_INDICATO
     }, items1);
   };
 }
-export function createDismissibleBadgeRouteProps(CUSTOM_APP_ICONS_NEW_BADGE) {
-  const dismissibleContent = CUSTOM_APP_ICONS_NEW_BADGE;
-  closure_129_0 = CUSTOM_APP_ICONS_NEW_BADGE;
+export function createDismissibleBadgeRouteProps(dismissibleContent) {
+  closure_129_0 = dismissibleContent;
   closure_129_1 = useAlwaysShow;
   return {
     useTrailing() {

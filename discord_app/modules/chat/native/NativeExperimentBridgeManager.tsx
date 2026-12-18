@@ -141,7 +141,7 @@ function updateAndroidExperiments() {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let MediaPlaybackExperiment = fn(9041);
+let MediaPlaybackExperiment = fn(9056);
 MediaPlaybackExperiment = MediaPlaybackExperiment.initializeMediaPlaybackExperiment();
 let c9 = false;
 !(function initializeExperiments() {

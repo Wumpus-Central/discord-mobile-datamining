@@ -7,11 +7,11 @@ import UserStore from "../../../stores/UserStore.tsx";
 import AutomaticLifecycleManager from "../../../lib/AutomaticLifecycleManager.tsx";
 
 let require = fn;
-const getIconById = fn(10189).getIconById;
+const getIconById = fn(10207).getIconById;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const HexagonCampaignPerk = fn(5340).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5352).HexagonCampaignPerk;
 let closure_9 = new LoggerDefault("AppIconPremiumManager");
-const DEFAULT = fn(5341).FreemiumAppIconIds.DEFAULT;
+const DEFAULT = fn(5353).FreemiumAppIconIds.DEFAULT;
 let closure_11 = { ORPHANED: "orphaned", PREMIUM_LOST: "premium_lost", CAMPAIGN_EXPIRED: "campaign_expired" };
 class AppIconPremiumManager extends tmp3 {
   constructor() {

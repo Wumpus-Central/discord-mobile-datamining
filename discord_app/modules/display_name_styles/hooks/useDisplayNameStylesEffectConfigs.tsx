@@ -1,19 +1,19 @@
 // discord_app/modules/display_name_styles/hooks/useDisplayNameStylesEffectConfigs.tsx
 import util from "../../../intl/index.native.tsx";
 import DisplayNameFont from "../../../../discord_common/js/shared/shared-constants/DisplayNameFont.tsx";
-import _modDef3448 from "../intl/DisplayNameStyles.messages.js";
+import _modDef3456 from "../intl/DisplayNameStyles.messages.js";
 import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const DISPLAY_NAME_STYLES_EFFECT_NAMES = {};
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.SOLID] = _modDef3448.OpWJ3f;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.GRADIENT] = _modDef3448["i9e/u1"];
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.NEON] = _modDef3448.x68b1F;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.TOON] = _modDef3448.otpeeM;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.POP] = _modDef3448.cjQOKb;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.GUMMY] = _modDef3448.x9Gtie;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.PRISM] = _modDef3448["/M7psm"];
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.SOLID] = _modDef3456.OpWJ3f;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.GRADIENT] = _modDef3456["i9e/u1"];
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.NEON] = _modDef3456.x68b1F;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.TOON] = _modDef3456.otpeeM;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.POP] = _modDef3456.cjQOKb;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.GUMMY] = _modDef3456.x9Gtie;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1402).DisplayNameEffect.PRISM] = _modDef3456["/M7psm"];
 let closure_5 = {
   [fn(1402).DisplayNameEffect.SOLID]: 3,
   [fn(1402).DisplayNameEffect.GRADIENT]: 2.5,
@@ -36,7 +36,7 @@ export function useDisplayNameStylesEffectConfig(effectId) {
     const intl = util.intl;
     let OpWJ3f = obj[effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3448.OpWJ3f;
+      OpWJ3f = _modDef3456.OpWJ3f;
     }
     obj = {
       name: intl.string(OpWJ3f),

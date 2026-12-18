@@ -8,7 +8,7 @@ import QuestUtils from "../../../quests/native/QuestUtils.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestHomeSection = fn(9822).QuestHomeSection;
+const QuestHomeSection = fn(9838).QuestHomeSection;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const PremiumTypes = fn(1393).PremiumTypes;
 const context = noop.createContext({ analyticsPage: AnalyticsLocationDefault.ORB_WALLET });

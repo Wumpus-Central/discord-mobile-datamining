@@ -4,7 +4,7 @@ import util from "../../../../intl/index.native.tsx";
 import _modDef1661 from "../../../../../_runtime/metro/01661__.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import Suspender from "../../../../../_runtime/05797_Suspender.js";
+import Suspender from "../../../../../_runtime/05806_Suspender.js";
 import VoicePanelCardDefault from "VoicePanelCard.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -391,17 +391,17 @@ function CardContentFreezer(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11779);
+const VoicePanelConstants = fn(11800);
 ({
   LAYOUT_PHYSICS: closure_9,
   VoicePanelModes: closure_10,
   UI_SHOW_HIDE_PHYSICS,
   VOICE_PANEL_CHUNK_DIVISOR,
 } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20228).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11782).EDGE_GUTTER;
-const isUserParticipant = fn(5519).isUserParticipant;
+let VoicePanelControlsModes = fn(11798).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20311).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(11803).EDGE_GUTTER;
+const isUserParticipant = fn(5521).isUserParticipant;
 const jsx = fn(21).jsx;
 let obj = {};
 const merged = Object.assign(UI_SHOW_HIDE_PHYSICS);
@@ -501,6 +501,10 @@ export default noop.memo(function VoicePanelCardView(viewableChunks) {
     items5,
   );
   _slicedToArray = noop.useRef(stateFromStoresArray);
+  const tmp5Result3 = require("initialize");
+  const voicePanelGridAlignmentSentry = require("VoicePanelGridAlignmentSentry").useVoicePanelGridAlignmentSentry(
+    chunkedParticipants,
+  );
   const items6 = [stateFromStoresArray, channelId];
   const effect = noop.useEffect(() => {
     if (!obj.isEqual(ref.current, stateFromStoresArray)) {

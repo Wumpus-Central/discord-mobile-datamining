@@ -3,10 +3,10 @@ import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import DurationsDefault from "../../../utils/Durations.tsx";
 import MetaQuestUtils from "../../device/MetaQuestUtils.android.tsx";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
-import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import usePremiumTrialOffer from "../../premium/hooks/usePremiumTrialOffer.android.tsx";
 import useGetOrFetchApplications from "../../applications/useGetOrFetchApplications.tsx";
 import useAuthorizedAppsToken from "../../application_account_linking/hooks/useAuthorizedAppsToken.tsx";
+import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import usePremiumDiscountOffer from "../../premium/hooks/usePremiumDiscountOffer.android.tsx";
 import MarketingSurfaceType from "../../../../discord_common/js/shared/shared-constants/MarketingSurfaceType.tsx";
 import usePromotionMarketingSurface from "../../premium/hooks/usePromotionMarketingSurface.tsx";
@@ -30,7 +30,7 @@ import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.t
 import UserRequiredActionStore from "../../../stores/UserRequiredActionStore.tsx";
 
 require = fn;
-let closure_8 = fn(7756).ApplicationAccountLinkingConstants;
+let closure_8 = fn(7766).ApplicationAccountLinkingConstants;
 const PremiumConstants = fn(1393);
 ({
   SubscriptionTrials: closure_9,
@@ -380,28 +380,26 @@ export function useMainViewTooltipActionSheetMap() {
     obj6[dismissible_content.DismissibleContent.GIFTING_PROMOTION_REMINDER] = obj20;
     const obj22 = { isEligible: isEligibleToShowGiftingBadgeCoachmark, actionSheetProperties: {} };
     obj6[dismissible_content.DismissibleContent.NEW_GIFTING_BADGES_COACHMARK] = obj22;
-    const obj23 = { isEligible: true, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.CUSTOM_APP_ICONS_COACHMARK] = obj23;
-    const obj24 = { isEligible: shouldShowRobloxConnectionCoachmark, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.ROBLOX_CONNECTION_COACHMARK] = obj24;
+    const obj23 = { isEligible: shouldShowRobloxConnectionCoachmark, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.ROBLOX_CONNECTION_COACHMARK] = obj23;
+    const obj24 = { isEligible: true, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK] = obj24;
     const obj25 = { isEligible: true, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK] = obj25;
-    const obj26 = { isEligible: true, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT] = obj26;
-    const obj27 = { isEligible: nitroFileUploadAnnouncementEligible, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT] = obj27;
-    const obj28 = { isEligible: nitroFileUploadUpsellEligible, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL] = obj28;
-    const obj29 = { isEligible: eclairAnnouncementEligible, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.ECLAIR_ANNOUNCEMENT] = obj29;
-    const obj30 = { isEligible: eclairUpsellEligible, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.ECLAIR_UPSELL] = obj30;
-    const obj31 = { isEligible: true, actionSheetProperties: null };
-    const obj32 = { dismissNewPresetsSheet: enabled2 };
-    obj31.actionSheetProperties = obj32;
-    obj6[dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK] = obj31;
-    const obj33 = { isEligible: enabled2, actionSheetProperties: { variant: "new_presets" } };
-    obj6[dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET] = obj33;
+    obj6[dismissible_content.DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT] = obj25;
+    const obj26 = { isEligible: nitroFileUploadAnnouncementEligible, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT] = obj26;
+    const obj27 = { isEligible: nitroFileUploadUpsellEligible, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL] = obj27;
+    const obj28 = { isEligible: eclairAnnouncementEligible, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.ECLAIR_ANNOUNCEMENT] = obj28;
+    const obj29 = { isEligible: eclairUpsellEligible, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.ECLAIR_UPSELL] = obj29;
+    const obj30 = { isEligible: true, actionSheetProperties: null };
+    const obj31 = { dismissNewPresetsSheet: enabled2 };
+    obj30.actionSheetProperties = obj31;
+    obj6[dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK] = obj30;
+    const obj32 = { isEligible: enabled2, actionSheetProperties: { variant: "new_presets" } };
+    obj6[dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET] = obj32;
     let tmp59 = enabled3;
     if (tmp59) {
       let tmp60 = null != tmp31;
@@ -414,13 +412,13 @@ export function useMainViewTooltipActionSheetMap() {
       }
       tmp59 = tmp60;
     }
-    const obj34 = { isEligible: tmp59, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL] = obj34;
-    const obj35 = { isEligible: isExpiredEligible, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET] = obj35;
-    const obj36 = { isEligible: isExpiringSoonEligible, actionSheetProperties: {} };
-    obj6[dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET] = obj36;
-    const obj37 = { isEligible: null != tmp27, cooldownConfig, actionSheetProperties: null };
+    const obj33 = { isEligible: tmp59, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL] = obj33;
+    const obj34 = { isEligible: isExpiredEligible, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET] = obj34;
+    const obj35 = { isEligible: isExpiringSoonEligible, actionSheetProperties: {} };
+    obj6[dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET] = obj35;
+    const obj36 = { isEligible: null != tmp27, cooldownConfig, actionSheetProperties: null };
     let str;
     if (tmp27 != null) {
       str = tmp27.campaignId;
@@ -428,7 +426,7 @@ export function useMainViewTooltipActionSheetMap() {
     if (str == null) {
       str = "";
     }
-    const obj38 = { campaignId: str, applicationId: null, orbCount: null, endAtUnixS: null };
+    const obj37 = { campaignId: str, applicationId: null, orbCount: null, endAtUnixS: null };
     let str2;
     if (tmp27 != null) {
       str2 = tmp27.applicationId;
@@ -436,7 +434,7 @@ export function useMainViewTooltipActionSheetMap() {
     if (str2 == null) {
       str2 = "";
     }
-    obj38.applicationId = str2;
+    obj37.applicationId = str2;
     let num;
     if (tmp27 != null) {
       num = tmp27.orbCount;
@@ -444,7 +442,7 @@ export function useMainViewTooltipActionSheetMap() {
     if (num == null) {
       num = 0;
     }
-    obj38.orbCount = num;
+    obj37.orbCount = num;
     let num2;
     if (tmp27 != null) {
       num2 = tmp27.endAtUnixS;
@@ -452,9 +450,9 @@ export function useMainViewTooltipActionSheetMap() {
     if (num2 == null) {
       num2 = 0;
     }
-    obj38.endAtUnixS = num2;
-    obj37.actionSheetProperties = obj38;
-    obj6[dismissible_content.DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET] = obj37;
+    obj37.endAtUnixS = num2;
+    obj36.actionSheetProperties = obj37;
+    obj6[dismissible_content.DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET] = obj36;
     let tmp33 = obj6;
   } else {
     tmp33 = obj6;

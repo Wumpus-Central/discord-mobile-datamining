@@ -30,20 +30,20 @@ let obj2 = {
       } else {
         substr = hash1;
       }
-      const frameDeepLinkChannelId = socket(6105).getFrameDeepLinkChannelId(frame);
+      const frameDeepLinkChannelId = socket(6114).getFrameDeepLinkChannelId(frame);
       const subscriptions = socket.server.subscriptions;
       let tmp8 = null != frameDeepLinkChannelId;
-      const obj = socket(6105);
+      const obj = socket(6114);
       if (tmp8) {
-        tmp8 = !tmp4(7915).isConjurePreviewSurface(frame.surface);
-        const tmp4Result = tmp4(7915);
+        tmp8 = !tmp4(7928).isConjurePreviewSurface(frame.surface);
+        const tmp4Result = tmp4(7928);
       }
       if (tmp8) {
         tmp8 = someResult;
       }
       if (tmp8) {
-        const result = tmp4(6105).setFrameRelaunchDeepLink(frameDeepLinkChannelId, frame.applicationId, substr);
-        const tmp4Result2 = tmp4(6105);
+        const result = tmp4(6114).setFrameRelaunchDeepLink(frameDeepLinkChannelId, frame.applicationId, substr);
+        const tmp4Result2 = tmp4(6114);
       }
       const obj3 = { hash: substr };
       return obj3;

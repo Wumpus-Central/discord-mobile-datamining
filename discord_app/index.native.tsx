@@ -11,7 +11,7 @@ import SentryUtils from "utils/SentryUtils.native.tsx";
 import size from "../_runtime/metro/00002__.js";
 
 let GenerateInvite = require;
-let f21414 = dependencyMap;
+let f21460 = dependencyMap;
 const polyfillsEnd = TTITracker.default.imports.polyfillsEnd;
 polyfillsEnd.record();
 const sentryEnd = TTITracker.default.imports.sentryEnd;
@@ -20,87 +20,87 @@ if (isTTITest.isTTITest) {
   installSystrace.installSystrace();
 }
 const AppRegistry = _mod17.AppRegistry;
-AppRegistry.registerComponent("Discord", () => GenerateInvite(f21414[9]).default);
+AppRegistry.registerComponent("Discord", () => GenerateInvite(f21460[9]).default);
 const runnable = AppRegistry.getRunnable("Discord");
 AppRegistry.registerRunnable("Discord", () => {
   GenerateInvite = [...arguments];
-  return GenerateInvite(f21414[10]).default("Main", () => {
+  return GenerateInvite(f21460[10]).default("Main", () => {
     closure_2(...closure_0);
   });
 });
-AppRegistry.registerComponent("Share", () => GenerateInvite(f21414[11]).default);
+AppRegistry.registerComponent("Share", () => GenerateInvite(f21460[11]).default);
 const runnable2 = AppRegistry.getRunnable("Share");
 AppRegistry.registerRunnable("Share", () => {
   GenerateInvite = [...arguments];
-  return GenerateInvite(f21414[10]).default("Share", () => closure_3(...closure_0));
+  return GenerateInvite(f21460[10]).default("Share", () => closure_3(...closure_0));
 });
 GenerateInvite = "BackgroundSync";
-f21414 = () => GenerateInvite(f21414[13]);
+f21460 = () => GenerateInvite(f21460[13]);
 AppRegistry.registerHeadlessTask("BackgroundSync", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 if (isTTITest.isTTITest) {
   GenerateInvite = "TTITestAction";
-  f21414 = () => GenerateInvite(f21414[14]);
+  f21460 = () => GenerateInvite(f21460[14]);
   AppRegistry.registerHeadlessTask("TTITestAction", () => {
-    closure_0 = GenerateInvite(f21414[12]).default;
-    return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+    closure_0 = GenerateInvite(f21460[12]).default;
+    return (arg0) => closure_0(GenerateInvite, f21460, arg0);
   });
 }
 GenerateInvite = "Disconnect";
-f21414 = () => GenerateInvite(f21414[15]);
+f21460 = () => GenerateInvite(f21460[15]);
 AppRegistry.registerHeadlessTask("Disconnect", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "MarkAsRead";
-f21414 = () => GenerateInvite(f21414[16]);
+f21460 = () => GenerateInvite(f21460[16]);
 AppRegistry.registerHeadlessTask("MarkAsRead", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "MuteAction";
-f21414 = () => GenerateInvite(f21414[17]);
+f21460 = () => GenerateInvite(f21460[17]);
 AppRegistry.registerHeadlessTask("MuteAction", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "ToggleDeafen";
-f21414 = () => GenerateInvite(f21414[18]);
+f21460 = () => GenerateInvite(f21460[18]);
 AppRegistry.registerHeadlessTask("ToggleDeafen", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "ToggleSelfMute";
-f21414 = () => GenerateInvite(f21414[19]);
+f21460 = () => GenerateInvite(f21460[19]);
 AppRegistry.registerHeadlessTask("ToggleSelfMute", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "DismissCallAction";
-f21414 = () => GenerateInvite(f21414[20]);
+f21460 = () => GenerateInvite(f21460[20]);
 AppRegistry.registerHeadlessTask("DismissCallAction", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "DirectReply";
-f21414 = () => GenerateInvite(f21414[21]);
+f21460 = () => GenerateInvite(f21460[21]);
 AppRegistry.registerHeadlessTask("DirectReply", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "SelectVoiceChannel";
-f21414 = () => GenerateInvite(f21414[22]);
+f21460 = () => GenerateInvite(f21460[22]);
 AppRegistry.registerHeadlessTask("SelectVoiceChannel", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 GenerateInvite = "GenerateInvite";
-f21414 = () => GenerateInvite(f21414[23]);
+f21460 = () => GenerateInvite(f21460[23]);
 AppRegistry.registerHeadlessTask("GenerateInvite", () => {
-  closure_0 = GenerateInvite(f21414[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21414, arg0);
+  closure_0 = GenerateInvite(f21460[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21460, arg0);
 });
 const result = size.fileFinishedImporting("index.native.tsx");
 
@@ -1503,7 +1503,7 @@ function global() {
   };
   closure_131_2 = obj3;
   self.ErrorUtils = obj3;
-  // Metro registry: 21369 module registrations omitted (each __d(factory, id, deps) wires a module rendered above)
+  // Metro registry: 21415 module registrations omitted (each __d(factory, id, deps) wires a module rendered above)
   __r(119);
   return __r(0);
 }
@@ -2817,7 +2817,7 @@ function matchIdentifierAtIndex(arg0, arg1) {
   return closure_1_7.apply(undefined, items);
 }
 
-function f25799() {
+function f25845() {
   class Parser {
     constructor(arg0, arg1) {
       obj = {};
@@ -4357,7 +4357,7 @@ function crc32(arg0, arg1, arg2, arg3) {
   return ~tmp5;
 }
 
-function f66389(str) {
+function f66716(str) {
   let sum4;
   let num = 0;
   let num2 = 0;
@@ -4457,7 +4457,7 @@ function f66389(str) {
   return buf8;
 }
 
-function f66390(subarray) {
+function f66717(subarray) {
   if (subarray.length < 65534) {
     if (!subarray.subarray) {
       if (!subarray.subarray) {
@@ -4481,7 +4481,7 @@ function f66390(subarray) {
   }
 }
 
-function f66391(str) {
+function f66718(str) {
   const buf8 = new closure_1_0(closure_1_1[0]).Buf8(str.length);
   for (let num = 0; num < length; num = num + 1) {
     buf8[num] = str.charCodeAt(num);
@@ -4489,7 +4489,7 @@ function f66391(str) {
   return buf8;
 }
 
-function f66392(arg0, arg1) {
+function f66719(arg0, arg1) {
   let sum2;
   let length = arg1;
   if (!arg1) {
@@ -4599,7 +4599,7 @@ function f66392(arg0, arg1) {
   }
 }
 
-function f66393(arg0, arg1) {
+function f66720(arg0, arg1) {
   let length = arg1;
   if (!arg1) {
     length = arg0.length;
@@ -4844,7 +4844,7 @@ function fetch(arg0, arg1) {
   });
 }
 
-function f81358(message, name) {
+function f81547(message, name) {
   const error = { message, name, stack: Error(message).stack };
 }
 
@@ -4852,7 +4852,7 @@ function get() {
   return closure_1_0.name;
 }
 
-function f83719(arg0, arg1, str) {
+function f83908(arg0, arg1, str) {
   if (typeof str !== "string") {
     ({ length: closure_1_0.minimumSignificantDigits, length: closure_1_0.maximumSignificantDigits } = arg1);
   } else if ("+" === str) {
@@ -4870,7 +4870,7 @@ function f83719(arg0, arg1, str) {
   return "";
 }
 
-function f83721(arg0, arg1) {
+function f83910(arg0, arg1) {
   closure_1_0(closure_1_1[1]);
   closure_1_0(closure_1_1[1]);
   switch (arg1) {
@@ -4919,7 +4919,7 @@ function f83721(arg0, arg1) {
   }
 }
 
-function f83722(arg0, arg1) {
+function f83911(arg0, arg1) {
   closure_1_0(closure_1_1[1]);
   closure_1_0(closure_1_1[1]);
   switch (arg1) {
@@ -4968,7 +4968,7 @@ function f83722(arg0, arg1) {
   }
 }
 
-function f83723(arg0, arg1, arg2, arg3, arg4, arg5) {
+function f83912(arg0, arg1, arg2, arg3, arg4, arg5) {
   if (arg1) {
     closure_1_0.minimumIntegerDigits = arg2.length;
   } else {
@@ -4988,7 +4988,7 @@ function f83723(arg0, arg1, arg2, arg3, arg4, arg5) {
   return "";
 }
 
-function f83724(arg0, arg1, arg2, arg3, arg4, arg5) {
+function f83913(arg0, arg1, arg2, arg3, arg4, arg5) {
   if ("*" === arg2) {
     closure_1_0.minimumFractionDigits = arg1.length;
   } else {
@@ -5008,7 +5008,7 @@ function f83724(arg0, arg1, arg2, arg3, arg4, arg5) {
   return "";
 }
 
-function f83807(arg0, arg1, str) {
+function f83996(arg0, arg1, str) {
   if (typeof str !== "string") {
     ({ length: closure_1_0.minimumSignificantDigits, length: closure_1_0.maximumSignificantDigits } = arg1);
   } else if ("+" === str) {
@@ -5026,7 +5026,7 @@ function f83807(arg0, arg1, str) {
   return "";
 }
 
-function f83809(arg0, arg1) {
+function f83998(arg0, arg1) {
   closure_1_0(closure_1_1[1]);
   closure_1_0(closure_1_1[1]);
   switch (arg1) {
@@ -5075,7 +5075,7 @@ function f83809(arg0, arg1) {
   }
 }
 
-function f83810(arg0, arg1) {
+function f83999(arg0, arg1) {
   closure_1_0(closure_1_1[1]);
   closure_1_0(closure_1_1[1]);
   switch (arg1) {
@@ -5124,7 +5124,7 @@ function f83810(arg0, arg1) {
   }
 }
 
-function f83811(arg0, arg1, arg2, arg3, arg4, arg5) {
+function f84000(arg0, arg1, arg2, arg3, arg4, arg5) {
   if (arg1) {
     closure_1_0.minimumIntegerDigits = arg2.length;
   } else {
@@ -5144,7 +5144,7 @@ function f83811(arg0, arg1, arg2, arg3, arg4, arg5) {
   return "";
 }
 
-function f83812(arg0, arg1, arg2, arg3, arg4, arg5) {
+function f84001(arg0, arg1, arg2, arg3, arg4, arg5) {
   if ("*" === arg2) {
     closure_1_0.minimumFractionDigits = arg1.length;
   } else {
@@ -5164,7 +5164,7 @@ function f83812(arg0, arg1, arg2, arg3, arg4, arg5) {
   return "";
 }
 
-function f84812(key10009) {
+function f85004(key10009) {
   const call = hasOwnProperty.call;
   let tmp2 = typeof call === "unknown" ? hasOwnProperty(key10009) : call(closure_1_0, key10009);
   if (tmp2) {
@@ -5269,7 +5269,7 @@ function encodeLL(arg0, width, height, arg3, arg4, depth, arg6, arg7) {
   return closure_1_5(obj, width, height, arg6, arg7);
 }
 
-function f86459(arg0, arg1) {
+function f86651(arg0, arg1) {
   return arg1[1].lastUsedMs - arg0[1].lastUsedMs;
 }
 
@@ -5356,7 +5356,7 @@ function _loop4() {
   }
 }
 
-function f110235() {
+function f110468() {
   closure_1_0._zod.run = closure_1_0._zod.parse;
 }
 
@@ -5482,7 +5482,7 @@ function runChecks(memo, arg1, arg2) {
 
 function handleCanaryResult(arg0, arg1, arg2) {}
 
-function f110238(value, skipChecks) {
+function f110471(value, skipChecks) {
   closure_0 = value;
   if (skipChecks.skipChecks) {
     const _zod4 = closure_0._zod;
@@ -5620,7 +5620,7 @@ function blobReach(peak, radius, bound) {
   return num;
 }
 
-function f127063() {
+function f127415() {
   return {
     navigate(arg0, arg1) {
       const navigation = closure_1_0.navigation;
@@ -5637,11 +5637,11 @@ function f127063() {
   };
 }
 
-function f127064() {
+function f127416() {
   return { emit: closure_1_0.navigation.emit };
 }
 
-function f127175(offset) {
+function f127527(offset) {
   let tmp2 = closure_1_0;
   if (closure_1_0) {
     const obj2 = { timingFunction: tmp };
@@ -5658,30 +5658,30 @@ function ot(str) {
   return closure_1_38(closure_1_38({}, found[0]), found[1]);
 }
 
-function f135265() {
+function f135634() {
   return closure_1_0;
 }
 
-function f136951(soft_deleted) {
+function f137459(soft_deleted) {
   return !soft_deleted.soft_deleted;
 }
 
-function f136952(soft_deleted) {
+function f137460(soft_deleted) {
   return soft_deleted.soft_deleted;
 }
 
-function f141776(arg0) {
+function f142194(arg0) {
   closure_1_8.setRequestHeader(arg0, closure_1_6[arg0]);
 }
 
-function f142828(arr) {
+function f143249(arr) {
   return arr.every((item) => {
     const ipV6 = regex.regex.ipV6;
     return ipV6.test(item);
   });
 }
 
-function f142829(arg0, tldBlacklist) {
+function f143250(arg0, tldBlacklist) {
   const _Array = Array;
   if (tldBlacklist.tldBlacklist) {
     if (!isArray(tldBlacklist.tldBlacklist)) {
@@ -5707,7 +5707,7 @@ function f142829(arg0, tldBlacklist) {
   }
 }
 
-function f142830(arg0, arg1, arg2) {
+function f143251(arg0, arg1, arg2) {
   let tmp14;
   let obj = arg1;
   let tmp = arg2;
@@ -7319,7 +7319,7 @@ function t(options) {
   this.options = options;
 }
 
-function f143301(lastyear, lastmonth) {
+function f143722(lastyear, lastmonth) {
   let length;
   const self = this;
   const options = this.options;
@@ -7988,12 +7988,12 @@ function get() {
   return this.yearinfo.nmdaymask;
 }
 
-function f143314() {
+function f143735() {
   const items = [closure_1_7(this.yearlen), 0, this.yearlen];
   return items;
 }
 
-function f143315(arg0, arg1) {
+function f143736(arg0, arg1) {
   const yearlen = this.yearlen;
   if (typeof closure_1_8 === "function") {
     const items = [];
@@ -8029,7 +8029,7 @@ function f143315(arg0, arg1) {
   }
 }
 
-function f143316(arg0, arg1, arg2) {
+function f143737(arg0, arg1, arg2) {
   const self = this;
   const sum = this.yearlen + 7;
   if (typeof closure_1_8 === "function") {
@@ -8103,7 +8103,7 @@ function f143316(arg0, arg1, arg2) {
   }
 }
 
-function f143317(arg0, arg1, arg2) {
+function f143738(arg0, arg1, arg2) {
   const yearlen = this.yearlen;
   if (typeof closure_1_8 === "function") {
     const items = [];
@@ -8158,7 +8158,7 @@ function f143317(arg0, arg1, arg2) {
   }
 }
 
-function f143318(arg0, arg1, arg2, arg3) {
+function f143739(arg0, arg1, arg2, arg3) {
   closure_0 = arg0;
   closure_1 = arg2;
   closure_2 = arg3;
@@ -8180,7 +8180,7 @@ function f143318(arg0, arg1, arg2, arg3) {
   obj = closure_4;
 }
 
-function f143319(arg0, arg1, arg2, arg3) {
+function f143740(arg0, arg1, arg2, arg3) {
   closure_0 = arg0;
   closure_1 = arg1;
   closure_2 = arg3;
@@ -8209,7 +8209,7 @@ function f143319(arg0, arg1, arg2, arg3) {
   }
 }
 
-function f143320(hour, minute, arg2, arg3) {
+function f143741(hour, minute, arg2, arg3) {
   if (typeof closure_1_49 === "function") {
     let num = arg3;
     const obj = { hour, minute, second: arg2 };
@@ -8224,7 +8224,7 @@ function f143320(hour, minute, arg2, arg3) {
   }
 }
 
-function f143321(arg0) {
+function f143742(arg0) {
   const self = this;
   if (closure_1_39.YEARLY === arg0) {
     const ydayset = self.ydayset;
@@ -8242,7 +8242,7 @@ function f143321(arg0) {
   }
 }
 
-function f143322(arg0) {
+function f143743(arg0) {
   const self = this;
   if (closure_1_39.HOURLY === arg0) {
     const htimeset = self.htimeset;
@@ -8713,11 +8713,11 @@ function t(arg0, arg1) {
   const tmp4 = closure_1_38({}, closure_1_70);
 }
 
-function f143324(arg0, arg1) {
+function f143745(arg0, arg1) {
   return closure_1_47(arg0, arg1);
 }
 
-function f143325(arg0, arg1) {
+function f143746(arg0, arg1) {
   let tmp = arg1;
   if (undefined === arg1) {
     tmp = closure_1_41;
@@ -8726,17 +8726,17 @@ function f143325(arg0, arg1) {
   return new.target;
 }
 
-function f143326(arg0) {
+function f143747(arg0) {
   const tmp2 = closure_1_0.parseString(arg0) || undefined;
   new closure_1_0(tmp2);
   return Object.create(closure_1_0.prototype);
 }
 
-function f143327(arg0) {
+function f143748(arg0) {
   return closure_1_68(arg0, this.options);
 }
 
-function f143328(arg0, arg1) {
+function f143749(arg0, arg1) {
   let _cacheGetResult = this._cache;
   if (_cacheGetResult) {
     const _cache = tmp._cache;
@@ -8745,14 +8745,14 @@ function f143328(arg0, arg1) {
   return _cacheGetResult;
 }
 
-function f143329(arg0, arg1, arg2) {
+function f143750(arg0, arg1, arg2) {
   if (this._cache) {
     const _cache = tmp._cache;
     return _cache._cacheAdd(arg0, arg1, arg2);
   }
 }
 
-function f143330(iterator) {
+function f143751(iterator) {
   const self = this;
   if (iterator) {
     if (typeof closure_1_40 === "function") {
@@ -8783,7 +8783,7 @@ function f143330(iterator) {
   }
 }
 
-function f143331(getTime, getTime2, arg2, iterator) {
+function f143752(getTime, getTime2, arg2, iterator) {
   let flag = arg2;
   if (undefined === arg2) {
     flag = false;
@@ -8853,7 +8853,7 @@ function f143331(getTime, getTime2, arg2, iterator) {
   }
 }
 
-function f143332(getTime, arg1) {
+function f143753(getTime, arg1) {
   let flag = arg1;
   if (undefined === arg1) {
     flag = false;
@@ -8890,7 +8890,7 @@ function f143332(getTime, arg1) {
   }
 }
 
-function f143333(getTime, arg1) {
+function f143754(getTime, arg1) {
   let flag = arg1;
   if (undefined === arg1) {
     flag = false;
@@ -8927,24 +8927,24 @@ function f143333(getTime, arg1) {
   }
 }
 
-function f143334() {
+function f143755() {
   return this.all().length;
 }
 
-function f143335() {
+function f143756() {
   return closure_1_56(this.origOptions);
 }
 
-function f143336(arg0, arg1, arg2) {
+function f143757(arg0, arg1, arg2) {
   new closure_1_45(this, arg0, arg1, arg2);
   return new.target.toString();
 }
 
-function f143337() {
+function f143758() {
   return closure_1_48(this);
 }
 
-function f143338() {
+function f143759() {
   new closure_1_0(this.origOptions);
   return Object.create(closure_1_0.prototype);
 }
@@ -8974,7 +8974,7 @@ function e(arg0) {
   return callResult;
 }
 
-function f143340(accept) {
+function f143761(accept) {
   ({ _rrule, _exrule, _rdate, _exdate } = this);
   let after = accept;
   let before = _exrule;
@@ -9105,43 +9105,43 @@ function f143340(accept) {
   tzidResult = this.tzid();
 }
 
-function f143341(arg0) {
+function f143762(arg0) {
   closure_1_77(arg0, this._rrule);
 }
 
-function f143342(arg0) {
+function f143763(arg0) {
   closure_1_77(arg0, this._exrule);
 }
 
-function f143343(arg0) {
+function f143764(arg0) {
   closure_1_78(arg0, this._rdate);
 }
 
-function f143344(arg0) {
+function f143765(arg0) {
   closure_1_78(arg0, this._exdate);
 }
 
-function f143345() {
+function f143766() {
   const _rrule = this._rrule;
   return _rrule.map((item) => closure_1_74(item.toString()));
 }
 
-function f143346() {
+function f143767() {
   const _exrule = this._exrule;
   return _exrule.map((item) => closure_1_74(item.toString()));
 }
 
-function f143347() {
+function f143768() {
   const _rdate = this._rdate;
   return _rdate.map((getTime) => new Date(getTime.getTime()));
 }
 
-function f143348() {
+function f143769() {
   const _exdate = this._exdate;
   return _exdate.map((getTime) => new Date(getTime.getTime()));
 }
 
-function f143349() {
+function f143770() {
   const self = this;
   closure_0 = [];
   let _dtstart = !length;
@@ -9267,11 +9267,11 @@ function f143349() {
   }
 }
 
-function f143350() {
+function f143771() {
   return this.valueOf().join("\n");
 }
 
-function f143351() {
+function f143772() {
   const self = this;
   const _cache = this._cache;
   const obj2 = Object.create(closure_1_1.prototype);
@@ -9302,13 +9302,13 @@ function f143351() {
   return callResult;
 }
 
-function f144840() {}
+function f145318() {}
 
-function f144841(gameId) {
+function f145319(gameId) {
   return gameId.gameId;
 }
 
-function f144842(tags) {
+function f145320(tags) {
   tags = tags.tags;
   if (tags == null) {
     tags = [];
@@ -9316,11 +9316,11 @@ function f144842(tags) {
   return tags;
 }
 
-function f144843(arg0) {
+function f145321(arg0) {
   return arg0.toString();
 }
 
-function f144844(arg0, comment) {
+function f145322(arg0, comment) {
   comment = comment.comment;
   let num;
   if (comment != null) {
@@ -9332,7 +9332,7 @@ function f144844(arg0, comment) {
   return arg0 + num;
 }
 
-function f145207(channelId) {
+function f145687(channelId) {
   let result = closure_3_22.canWithPartialContext(closure_3_31.CONNECT, { channelId: channelId.channel_id });
   if (result) {
     const channel_id = channelId.channel_id;
@@ -9364,7 +9364,7 @@ function f145207(channelId) {
   const obj = { channelId: channelId.channel_id };
 }
 
-function f145208(id) {
+function f145688(id) {
   const user = closure_3_26.getUser(id);
   if (null != user) {
     if (user.bot) {
@@ -9390,23 +9390,23 @@ function f145208(id) {
   }
 }
 
-function f145209(userId) {
+function f145689(userId) {
   userId = userId.userId;
   closure_1_10(userId, closure_3_23.getPrimaryActivity(userId, closure_2_1), userId);
 }
 
-function f145210(event) {
+function f145690(event) {
   return closure_1_13.push({ kind: "guild-event", event, isLive: true });
 }
 
-function f145211(event) {
+function f145691(event) {
   return closure_1_13.push({ kind: "guild-event", event, isLive: false });
 }
 
-function f145951(arg0) {
+function f146420(arg0) {
   return closure_2_0.deleteMessage(closure_1_1, closure_1_0, arg0);
 }
 
-function f146970(arg0) {
+function f147426(arg0) {
   return closure_1_0[arg0];
 }

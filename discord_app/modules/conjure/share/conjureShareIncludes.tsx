@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/share/conjureShareIncludes.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import conjurePublishReview from "../publish/conjurePublishReview.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -16,7 +16,7 @@ export default function conjureShareIncludes(supported_surfaces, label) {
   if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL)) {
     const obj = { icon: "app_channel", label, hint: null };
     const intl = util.intl;
-    obj.hint = intl.string(_modDef4454.xI4N6Q);
+    obj.hint = intl.string(_modDef4462.xI4N6Q);
     items.push(obj);
   }
   const result = conjurePublishReview.conjureReviewComponents(supported_surfaces);

@@ -6,8 +6,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const getIsOnboarding = fn(13863).getIsOnboarding;
-const ContactPermissions = fn(13864).ContactPermissions;
+const getIsOnboarding = fn(13886).getIsOnboarding;
+const ContactPermissions = fn(13887).ContactPermissions;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const Steps = {
   INITIALIZED: "Flow Initialized",

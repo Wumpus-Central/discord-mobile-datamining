@@ -2,7 +2,7 @@
 import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import util from "../../../intl/index.native.tsx";
 import PremiumTypeUtils from "../../../utils/PremiumTypeUtils.tsx";
-import _modDef3028 from "../../premium/file_upload/Heron.messages.js";
+import _modDef3036 from "../../premium/file_upload/Heron.messages.js";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import AlertActionCreatorsDefault from "../../../actions/AlertActionCreators.tsx";
 import FileSizeUtils from "../../../utils/FileSizeUtils.tsx";
@@ -13,6 +13,7 @@ import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx"
 import logMessageSendFailure from "../../messages/logMessageSendFailure.tsx";
 import buildFileSizeLimitEventProperties from "../buildFileSizeLimitEventProperties.tsx";
 import getUploaderFileSizeMetrics from "../getUploaderFileSizeMetrics.tsx";
+import FileUploadAlertType2 from "../FileUploadAlertType.tsx";
 import PremiumUpsellUtilsDefault from "../../../utils/native/PremiumUpsellUtils.tsx";
 import PremiumFeatureUtils from "../../../utils/PremiumFeatureUtils.tsx";
 import UnsyncedUserSettingsStore from "../../user_settings/UnsyncedUserSettingsStore.tsx";
@@ -21,10 +22,9 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5320).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5332).FileUploadErrorTypes;
 const PremiumConstants = fn(1393);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
-const constants = { NITRO_UPSELL: "Nitro Upsell", OVER_MAX_SIZE: "Over Max Size" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_uploads/native/showUploadFileSizeError.tsx");
 
@@ -115,8 +115,9 @@ export default function showUploadFileSizeError(arg0) {
     tmp20 = errorReason === FileUploadErrorTypes.ERROR_SOURCE_UNKNOWN;
   }
   const tmp2Result12 = getUploaderFileSizeMetrics;
+  const FileUploadAlertType = FileUploadAlertType2.FileUploadAlertType;
   const obj3 = {
-    alert_type: tmp20 ? constants.OVER_MAX_SIZE : constants.NITRO_UPSELL,
+    alert_type: tmp20 ? FileUploadAlertType.OVER_MAX_SIZE : FileUploadAlertType.NITRO_UPSELL,
     num_attachments: file.attachmentsCount,
     total_attachment_size: file.currentSize,
     has_image: file.hasImage,
@@ -139,7 +140,7 @@ export default function showUploadFileSizeError(arg0) {
       const intl4 = util.intl;
       const stringResult2 = intl4.string(util.t["/tGlcj"]);
       if (tmp2Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
-        let fxEKdS = _modDef3028["pWVgH/"];
+        let fxEKdS = _modDef3036["pWVgH/"];
       } else {
         fxEKdS = util.t.fxEKdS;
       }

@@ -6,17 +6,17 @@ import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import useNavigation from "../../../design/components/Navigator/native/useNavigation.native.tsx";
 import Server from "../../../flow/Server.tsx";
-import _modDef2892 from "../FamilyCenter.messages.js";
+import _modDef2900 from "../FamilyCenter.messages.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
 import NavigatorHeader2 from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _modDef8008 from "../../../../_runtime/metro/08008__.js";
+import _modDef8022 from "../../../../_runtime/metro/08022__.js";
 import ModalScreen from "../../../design/components/Modal/native/ModalScreen.native.tsx";
 import ModalContent from "../../../design/components/Modal/native/ModalContent.native.tsx";
 import FamilyCenterActionCreatorsDefault from "../FamilyCenterActionCreators.tsx";
-import _modDef12111 from "../../../../_runtime/metro/12111__.js";
+import _modDef12141 from "../../../../_runtime/metro/12141__.js";
 import ModalFooter from "../../../design/components/Modal/native/ModalFooter.native.tsx";
 import FamilyCenterModalRequestRouting from "../FamilyCenterModalRequestRouting.tsx";
 import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
@@ -494,7 +494,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(5987)(stateFromStores);
+  const tmp7 = stateFromStores(5996)(stateFromStores);
   dependencyMap = tmp7;
   const items1 = [stateFromStores, tmp7, navigation];
   const effect = noop.useEffect(() => {
@@ -513,17 +513,17 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
     }
   }, items1);
   const obj2 = navigation(563);
-  const syncMessages = navigation(1114).useSyncMessages(navigation(3708).messagesLoader);
+  const syncMessages = navigation(1114).useSyncMessages(navigation(3716).messagesLoader);
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(8120);
+    const obj = stateFromStores(8135);
     const result = obj.showAgeVerificationGetStartedModal({
-      entryPoint: navigation(5983).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
+      entryPoint: navigation(5992).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
     });
   }, []);
   const obj4 = { style: tmp.content, children: null };
   const obj3 = navigation(1114);
   const items2 = [
-    closure_11(View, { style: tmp.art, children: closure_11(navigation(12822).FamilyShieldSpotIllustration, {}) }),
+    closure_11(View, { style: tmp.art, children: closure_11(navigation(12852).FamilyShieldSpotIllustration, {}) }),
     ,
   ];
   const obj6 = {
@@ -548,35 +548,35 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
     str = "";
   }
   const obj7 = { children: null };
-  obj6.children = intl.formatToPlainString(stateFromStores(2892).pQQMJ7, { username: str });
-  items2[1] = closure_11(navigation(5846).Text, obj6);
+  obj6.children = intl.formatToPlainString(stateFromStores(2900).pQQMJ7, { username: str });
+  items2[1] = closure_11(navigation(5855).Text, obj6);
   const obj8 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: null };
   const intl2 = tmp2(1114).intl;
-  obj8.children = intl2.format(stateFromStores(2892)["0o3yg8"], {
+  obj8.children = intl2.format(stateFromStores(2900)["0o3yg8"], {
     link: "https://support.discord.com/hc/articles/14155060633623",
   });
-  items2[2] = closure_11(navigation(5846).Text, obj8);
+  items2[2] = closure_11(navigation(5855).Text, obj8);
   obj4.children = items2;
   const items3 = [closure_12(View, obj4)];
   const obj9 = { children: null };
   const obj10 = { children: null };
   const obj11 = { variant: "primary", text: null, onPress: null };
   const intl3 = tmp2(1114).intl;
-  obj11.text = intl3.string(stateFromStores(3708)["cI+bc/"]);
+  obj11.text = intl3.string(stateFromStores(3716)["cI+bc/"]);
   obj11.onPress = callback;
-  const items4 = [closure_11(navigation(5860).Button, obj11)];
+  const items4 = [closure_11(navigation(5869).Button, obj11)];
   const obj12 = { variant: "tertiary", text: null, onPress: null };
   const intl4 = tmp2(1114).intl;
   obj12.text = intl4.string(navigation(1114).t.oEAioF);
   obj12.onPress = function onPress() {
-    return stateFromStores(5894).pop();
+    return stateFromStores(5903).pop();
   };
-  items4[1] = closure_11(navigation(5860).Button, obj12);
+  items4[1] = closure_11(navigation(5869).Button, obj12);
   obj10.children = items4;
-  obj9.children = closure_12(navigation(6177).ButtonGroup, obj10);
-  items3[1] = closure_11(navigation(12508).ModalFooter, obj9);
+  obj9.children = closure_12(navigation(6187).ButtonGroup, obj10);
+  items3[1] = closure_11(navigation(12538).ModalFooter, obj9);
   obj7.children = items3;
-  return closure_12(navigation(8128).ModalScreen, obj7);
+  return closure_12(navigation(8143).ModalScreen, obj7);
 }
 function FamilyCenterVerifyingScreen() {
   const tmp = closure_20();
@@ -628,9 +628,9 @@ function FamilyCenterVerifyingScreen() {
 function FamilyCenterPrereqInvalidCodeScreen() {
   const obj = { title: null, description: null, primaryButton: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef2892.ewSb6o);
+  obj.title = intl.string(_modDef2900.ewSb6o);
   const intl2 = util.intl;
-  obj.description = intl2.string(_modDef2892.jcUN2F);
+  obj.description = intl2.string(_modDef2900.jcUN2F);
   const obj2 = { text: null, onPress: null };
   const intl3 = util.intl;
   obj2.text = intl3.string(util.t.WAI6xu);
@@ -650,7 +650,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
     }
     return prop;
   });
-  const tmp3 = stateFromStores(5987)(stateFromStores);
+  const tmp3 = stateFromStores(5996)(stateFromStores);
   dependencyMap = tmp3;
   const items1 = [stateFromStores, tmp3, navigation];
   const effect = noop.useEffect(() => {
@@ -670,24 +670,24 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   }, items1);
   const obj3 = { title: null, description: null, primaryButton: null };
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(8120);
+    const obj = stateFromStores(8135);
     const result = obj.showAgeVerificationGetStartedModal({
-      entryPoint: navigation(5983).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
+      entryPoint: navigation(5992).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
     });
   }, []);
   const intl = navigation(1114).intl;
-  obj3.title = intl.string(stateFromStores(2892).BQFHXW);
+  obj3.title = intl.string(stateFromStores(2900).BQFHXW);
   const intl2 = navigation(1114).intl;
-  obj3.description = intl2.format(stateFromStores(2892).WDjaKn, { link: { onClick: callback } });
+  obj3.description = intl2.format(stateFromStores(2900).WDjaKn, { link: { onClick: callback } });
   const obj5 = { text: null, onPress: null };
   const intl3 = navigation(1114).intl;
   obj5.text = intl3.string(navigation(1114).t["NX+WJN"]);
-  obj5.onPress = stateFromStores(5894).pop;
+  obj5.onPress = stateFromStores(5903).pop;
   obj3.primaryButton = obj5;
   return closure_11(FamilyCenterPrereqScreen, obj3);
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8430);
+const FamilyCenterConstants = fn(8445);
 ({
   FAMILY_CENTER_AGE_VERIFICATION_RESUME_TIMEOUT: metroImportDefault,
   FAMILY_CENTER_LINK_REQUEST_ERROR_EXPERIENCES: closure_8,
@@ -696,7 +696,7 @@ const FamilyCenterConstants = fn(8430);
 } = FamilyCenterConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-let createStyles = fn(5315);
+let createStyles = fn(5327);
 let obj2 = {
   headerText: { marginTop: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16 },
   art: { width: 165, height: 119 },
@@ -750,7 +750,7 @@ obj2.consent = {
   paddingHorizontal: nativeDefault.space.PX_16,
 };
 const gesture = createStyles.createStyles(obj2);
-createStyles = fn(5315);
+createStyles = fn(5327);
 let obj9 = { content: null, textWrapper: null, header: null, description: null, illustration: null };
 let obj8 = { marginTop: nativeDefault.space.PX_8, textAlign: "center", paddingHorizontal: nativeDefault.space.PX_16 };
 obj9.content = {
@@ -780,7 +780,7 @@ const rect = {
 };
 obj9.illustration = rect;
 const value = createStyles.createStyles(obj9);
-createStyles = fn(5315);
+createStyles = fn(5327);
 let obj13 = {
   header: { marginBottom: 8, textAlign: "center" },
   description: { textAlign: "center" },
@@ -815,9 +815,9 @@ obj13.positive = { backgroundColor: nativeDefault.colors.STATUS_POSITIVE };
 let obj14 = { backgroundColor: nativeDefault.colors.STATUS_POSITIVE };
 obj13.negative = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL };
 const collapsedCategories = createStyles.createStyles(obj13);
-createStyles = fn(5315);
+createStyles = fn(5327);
 let closure_20 = createStyles.createStyles({ container: { flex: 1, justifyContent: "center", alignItems: "center" } });
-createStyles = fn(5315);
+createStyles = fn(5327);
 let obj17 = {
   content: { flex: 1, flexDirection: "column", alignItems: "center", justifyContent: "center", paddingHorizontal: 32 },
   title: null,
@@ -827,7 +827,7 @@ let obj16 = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRIT
 obj17.title = { textAlign: "center", marginBottom: nativeDefault.space.PX_8 };
 obj17.description = { textAlign: "center" };
 let closure_22 = createStyles.createStyles(obj17);
-createStyles = fn(5315);
+createStyles = fn(5327);
 let obj19 = {
   content: { flex: 1, flexDirection: "column", alignItems: "center", justifyContent: "center", paddingHorizontal: 32 },
   art: null,
@@ -841,7 +841,7 @@ obj19.title = { textAlign: "center", marginBottom: nativeDefault.space.PX_8 };
 obj19.description = { textAlign: "center" };
 let closure_24 = createStyles.createStyles(obj19);
 let obj24 = { headerShown: true, headerLeft: null, headerTitle: null };
-const NavigatorHeader = fn(6970);
+const NavigatorHeader = fn(6980);
 obj24.headerLeft = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
 obj24.headerTitle = function headerTitle() {
   return null;
@@ -927,13 +927,13 @@ export default function FamilyCenterRequestModal(userId) {
     return obj;
   }, items);
   let obj = {
-    initialRouteName: userId(12807).FamilyCenterModalRequestSections.PREREQ_LOADING,
+    initialRouteName: userId(12837).FamilyCenterModalRequestSections.PREREQ_LOADING,
     screens: memo,
     headerBackTitle: null,
   };
   const intl = userId(1114).intl;
   obj.headerBackTitle = intl.string(userId(1114).t["13/7kX"]);
-  return closure_11(userId(12305).Modal, obj);
+  return closure_11(userId(12335).Modal, obj);
 }
 export { FamilyCenterModalRequestConfirm };
 export { FamilyCenterModalRequestSuccess };

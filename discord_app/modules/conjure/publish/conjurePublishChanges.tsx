@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/conjurePublishChanges.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import ConjurePublishTypes from "ConjurePublishTypes.tsx";
@@ -219,39 +219,52 @@ function conjurePublishChanges(removedAppChannels) {
             items11.push(obj12);
             const stringResult1 = intl6.string(tmp16(tmp15[16]).knevPu);
           }
-          if (tmp41) {
-            const intl7 = tmp14(tmp15[15]).intl;
-            const obj13 = { key: null, group: "modified", icon: "icon", label: null, detail: null };
-            const _HermesInternal5 = HermesInternal;
-            obj13.key = "modified:" + "icon";
-            obj13.label = intl7.string(tmp16(tmp15[16]).H14A8i);
-            items11.push(obj13);
-            const stringResult2 = intl7.string(tmp16(tmp15[16]).H14A8i);
+          let icon = previewApplication2.icon;
+          if (icon == null) {
+            icon = null;
           }
-          let str12 = previewApplication2.description;
-          if (str12 == null) {
-            str12 = "";
+          let icon1 = liveApplication2.icon;
+          if (icon1 == null) {
+            icon1 = null;
           }
-          const substr = Array.from(str12.trim()).slice(0, tmp14(tmp15[13]).MAX_APP_DESCRIPTION_LENGTH);
-          const arr3 = Array.from(str12.trim());
-          tmp41 = null != previewApplication2.icon && previewApplication2.icon !== liveApplication2.icon;
-          let str15 = liveApplication2.description;
-          const trimmed = substr.join("").trim();
-          if (str15 == null) {
-            str15 = "";
+          if (icon === icon1) {
+            let str12 = previewApplication2.description;
+            if (str12 == null) {
+              str12 = "";
+            }
+            const substr = Array.from(str12.trim()).slice(0, tmp14(tmp15[13]).MAX_APP_DESCRIPTION_LENGTH);
+            const arr2 = Array.from(str12.trim());
+            let str15 = liveApplication2.description;
+            const trimmed = substr.join("").trim();
+            if (str15 == null) {
+              str15 = "";
+            }
+            let items27 = items11;
+            if (trimmed !== str15) {
+              const intl7 = tmp14(tmp15[15]).intl;
+              const obj13 = { key: null, group: "modified", icon: "description", label: null, detail: null };
+              const _HermesInternal6 = HermesInternal;
+              obj13.key = "modified:" + "description";
+              obj13.label = intl7.string(tmp16(tmp15[16]).ynaGa1);
+              items11.push(obj13);
+              items27 = items11;
+              const stringResult2 = intl7.string(tmp16(tmp15[16]).ynaGa1);
+            }
+            const str14 = substr.join("");
+          } else {
+            const intl10 = tmp14(tmp15[15]).intl;
+            const stringResult3 = intl10.string(tmp16(tmp15[16]).H14A8i);
+            if (null == previewApplication2.icon) {
+              const obj14 = { key: "removed:icon", group: "removed", icon: "icon", label: stringResult3, detail: null };
+              let obj15 = obj14;
+            } else {
+              obj15 = { key: null, group: "modified", icon: "icon", label: null, detail: null };
+              const _HermesInternal5 = HermesInternal;
+              obj15.key = "modified:" + "icon";
+              obj15.label = stringResult3;
+            }
+            items11.push(obj15);
           }
-          let items27 = items11;
-          if (trimmed !== str15) {
-            const intl8 = tmp14(tmp15[15]).intl;
-            const obj14 = { key: null, group: "modified", icon: "description", label: null, detail: null };
-            const _HermesInternal6 = HermesInternal;
-            obj14.key = "modified:" + "description";
-            obj14.label = intl8.string(tmp16(tmp15[16]).ynaGa1);
-            items11.push(obj14);
-            items27 = items11;
-            const stringResult3 = intl8.string(tmp16(tmp15[16]).ynaGa1);
-          }
-          const str14 = substr.join("");
         }
         tmp14Result10 = tmp14(tmp15[13]);
         const arraySpreadResult19 = HermesBuiltin.arraySpread(
@@ -390,9 +403,9 @@ function conjurePublishChanges(removedAppChannels) {
                       deletable = tmp2.deletable;
                     }
                     if (true === deletable) {
-                      let kHmH4q = _modDef4454.KinYZh;
+                      let kHmH4q = _modDef4462.KinYZh;
                     } else {
-                      kHmH4q = _modDef4454.kHmH4q;
+                      kHmH4q = _modDef4462.kHmH4q;
                     }
                     let name;
                     if (tmp2 != null) {
@@ -409,13 +422,13 @@ function conjurePublishChanges(removedAppChannels) {
                 closure_131_0 = items17;
                 closure_131_1 = "removed";
                 if (items17.includes(tmp14(tmp15[13]).ConjureSupportedSurface.APP_CHANNEL)) {
-                  const obj15 = { key: null, group: null, icon: "app_channel", label: null, detail: null };
+                  const obj16 = { key: null, group: null, icon: "app_channel", label: null, detail: null };
                   const _HermesInternal7 = HermesInternal;
-                  obj15.key = "" + "removed" + ":surface:" + tmp14(tmp15[13]).ConjureSupportedSurface.APP_CHANNEL;
-                  obj15.group = "removed";
-                  const intl9 = tmp14(tmp15[15]).intl;
-                  obj15.label = intl9.string(tmp16(tmp15[16]).xI4N6Q);
-                  const items19 = [obj15];
+                  obj16.key = "" + "removed" + ":surface:" + tmp14(tmp15[13]).ConjureSupportedSurface.APP_CHANNEL;
+                  obj16.group = "removed";
+                  const intl8 = tmp14(tmp15[15]).intl;
+                  obj16.label = intl8.string(tmp16(tmp15[16]).xI4N6Q);
+                  const items19 = [obj16];
                   let items20 = items19;
                 } else {
                   items20 = [];
@@ -482,13 +495,13 @@ function conjurePublishChanges(removedAppChannels) {
               closure_133_0 = found4;
               closure_133_1 = "removed";
               if (found4.includes(tmp14(tmp15[13]).ConjureSupportedSurface.APP_CHANNEL)) {
-                const obj16 = { key: null, group: null, icon: "app_channel", label: null, detail: null };
+                const obj17 = { key: null, group: null, icon: "app_channel", label: null, detail: null };
                 const _HermesInternal8 = HermesInternal;
-                obj16.key = "" + "removed" + ":surface:" + tmp14(tmp15[13]).ConjureSupportedSurface.APP_CHANNEL;
-                obj16.group = "removed";
-                const intl10 = tmp14(tmp15[15]).intl;
-                obj16.label = intl10.string(tmp16(tmp15[16]).xI4N6Q);
-                const items24 = [obj16];
+                obj17.key = "" + "removed" + ":surface:" + tmp14(tmp15[13]).ConjureSupportedSurface.APP_CHANNEL;
+                obj17.group = "removed";
+                const intl9 = tmp14(tmp15[15]).intl;
+                obj17.label = intl9.string(tmp16(tmp15[16]).xI4N6Q);
+                const items24 = [obj17];
                 let items25 = items24;
               } else {
                 items25 = [];
@@ -886,18 +899,18 @@ function conjurePublishChangesPlacement(project, status, stateFromStores) {
 }
 const Permissions = fn(1071).Permissions;
 let items = [
-  fn(5496).ConjureSupportedSurface.APP_CHANNEL,
-  fn(5496).ConjureSupportedSurface.VOICE_CHANNEL,
-  fn(5496).ConjureSupportedSurface.ACTIVITY,
+  fn(5482).ConjureSupportedSurface.APP_CHANNEL,
+  fn(5482).ConjureSupportedSurface.VOICE_CHANNEL,
+  fn(5482).ConjureSupportedSurface.ACTIVITY,
 ];
 const set = new Set(items);
 let items1 = [
-  fn(5496).ConjureSupportedSurface.BOT,
-  fn(5496).ConjureSupportedSurface.AUTOMOD,
-  fn(5496).ConjureSupportedSurface.OVERLAY,
+  fn(5482).ConjureSupportedSurface.BOT,
+  fn(5482).ConjureSupportedSurface.AUTOMOD,
+  fn(5482).ConjureSupportedSurface.OVERLAY,
 ];
 const set1 = new Set(items1);
-let items2 = [fn(5496).ConjureSupportedSurface.ACTIVITY, fn(5496).ConjureSupportedSurface.VOICE_CHANNEL];
+let items2 = [fn(5482).ConjureSupportedSurface.ACTIVITY, fn(5482).ConjureSupportedSurface.VOICE_CHANNEL];
 const set2 = new Set(items2);
 const map = new Map();
 let closure_27 = [];
@@ -988,8 +1001,8 @@ export function useConjurePublishChanges(id) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "clearTimeout",
-          removedBotPermissions: null,
+          previewCoverImage: "apply",
+          removedBotPermissions: false,
         };
       }
       return obj;

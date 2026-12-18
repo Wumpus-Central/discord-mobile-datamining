@@ -1,7 +1,7 @@
 // discord_app/modules/checkpoint/useIsCheckpointRelaunchCoachmarkEligible.tsx
 import dismissible_content from "../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
-import DismissibleContentUnsafeUtils from "../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import CheckpointExperiments from "CheckpointExperiments.tsx";
+import DismissibleContentUnsafeUtils from "../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import useIsCheckpointOpen from "useIsCheckpointOpen.native.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";

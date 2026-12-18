@@ -1,20 +1,20 @@
 // discord_app/modules/user_settings/defs/native/ExperimentOverrideActiveSetting.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
-import DevToolsNavigator from "../../../devtools/native/components/DevToolsNavigator.tsx";
 import useIsStaffOrDeveloperSettingPredicate from "../../dev_tools/native/useIsStaffOrDeveloperSettingPredicate.tsx";
+import DevToolsNavigator from "../../../devtools/native/components/DevToolsNavigator.tsx";
 import DevToolsContent from "../../../devtools/native/components/DevToolsContent.tsx";
 import ExperimentStore from "../../../experiments/ExperimentStore.tsx";
 import ApexExperimentStore from "../../../experiments/apex/ApexExperimentStore.tsx";
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11972);
+const SettingBuilders = fn(11993);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "Experiments Overrides Active";
   },
   parent: null,
-  IconComponent: fn(17915).BeakerIcon,
+  IconComponent: fn(18033).BeakerIcon,
   useDescription: function useExperimentOverrideActiveDescription() {
     items = [ExperimentStore];
     const stateFromStores = initialize.useStateFromStores(

@@ -119,7 +119,7 @@ let obj5 = {
   SQUEAKING: 12,
   [12]: "SQUEAKING",
 };
-const obj6 = { BADGE_TYPE_UNSPECIFIED: 0, [0]: "BADGE_TYPE_UNSPECIFIED", APRIL_FOOLS_2026: 1, [1]: "APRIL_FOOLS_2026" };
+let obj6 = { BADGE_TYPE_UNSPECIFIED: 0, [0]: "BADGE_TYPE_UNSPECIFIED", APRIL_FOOLS_2026: 1, [1]: "APRIL_FOOLS_2026" };
 const obj7 = {
   UNSPECIFIED: 0,
   [0]: "UNSPECIFIED",
@@ -174,7 +174,7 @@ const obj9 = {
   TNS_DETERMINATION: 13,
   [13]: "TNS_DETERMINATION",
 };
-let obj10 = {
+const obj10 = {
   UNSPECIFIED: 0,
   [0]: "UNSPECIFIED",
   K_ID: 1,
@@ -214,7 +214,7 @@ const obj11 = {
   AGE_ASSURANCE_GROUP_35_UP: 9,
   [9]: "AGE_ASSURANCE_GROUP_35_UP",
 };
-const obj12 = {
+let obj12 = {
   USER_LINK_TYPE_UNSPECIFIED: 0,
   [0]: "USER_LINK_TYPE_UNSPECIFIED",
   PARENT: 1,
@@ -402,6 +402,8 @@ const obj20 = {
   [37]: "SCHEDULED_MESSAGES",
   INCREASED_GROUP_DM_SIZE_LIMIT: 38,
   [38]: "INCREASED_GROUP_DM_SIZE_LIMIT",
+  CLOUD_CLIPS: 39,
+  [39]: "CLOUD_CLIPS",
 };
 const obj21 = {
   SOURCE_UNSPECIFIED: 0,
@@ -852,7 +854,7 @@ const items1 = [
     },
   },
 ];
-const items39 = new items(
+const items40 = new items(
   "discord_protos.users.v1.User",
   items1,
   tmp6,
@@ -1089,7 +1091,7 @@ const items2 = [
     },
   },
 ];
-const items40 = new items(
+const items41 = new items(
   "discord_protos.users.v1.MediumUser",
   items2,
   tmp6,
@@ -3759,7 +3761,7 @@ class UserData$Type extends MessageType19 {
       name: "perks",
       kind: "message",
       T() {
-        return items331;
+        return items341;
       },
     };
     items[14] = {
@@ -3775,7 +3777,7 @@ class UserData$Type extends MessageType19 {
       name: "country_data",
       kind: "message",
       T() {
-        return items332;
+        return items342;
       },
     };
     items[16] = { no: 17, name: "is_pending_required_action", kind: "scalar", T: 8 };
@@ -4194,10 +4196,10 @@ prototype19["internalBinaryWrite"] = function internalBinaryWrite(linkedUsers, t
   }
   if (linkedUsers.perks) {
     const tagResult19 = tag.tag(14, _mod1199.WireType.LengthDelimited);
-    const joined16 = items331
+    const joined16 = items341
       .internalBinaryWrite(linkedUsers.perks, tag.tag(14, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields)
       .join();
-    const internalBinaryWriteResult13 = items331.internalBinaryWrite(
+    const internalBinaryWriteResult13 = items341.internalBinaryWrite(
       linkedUsers.perks,
       tag.tag(14, _mod1199.WireType.LengthDelimited).fork(),
       writeUnknownFields,
@@ -4220,14 +4222,14 @@ prototype19["internalBinaryWrite"] = function internalBinaryWrite(linkedUsers, t
   }
   if (linkedUsers.countryData) {
     const tagResult21 = tag.tag(16, _mod1199.WireType.LengthDelimited);
-    const joined18 = items332
+    const joined18 = items342
       .internalBinaryWrite(
         linkedUsers.countryData,
         tag.tag(16, _mod1199.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult15 = items332.internalBinaryWrite(
+    const internalBinaryWriteResult15 = items342.internalBinaryWrite(
       linkedUsers.countryData,
       tag.tag(16, _mod1199.WireType.LengthDelimited).fork(),
       writeUnknownFields,
@@ -6029,7 +6031,7 @@ class PerkConfig$Type extends MessageType30 {
         return items;
       },
     };
-    items = [, , , , ,];
+    items = [, , , , , ,];
     items[0] = obj;
     items[1] = {
       no: 2,
@@ -6058,21 +6060,30 @@ class PerkConfig$Type extends MessageType30 {
         return guildShardingConfigType6;
       },
     };
-    obj1 = { no: 5, name: "client_themes", kind: "message", oneof: "kind", T: null };
-    class T {
-      constructor() {
-        return closure_1_47;
-      }
-    }
-    obj1.T = T;
-    items[4] = obj1;
-    items[5] = {
-      no: 6,
-      name: "app_icons",
+    items[4] = {
+      no: 5,
+      name: "client_themes",
       kind: "message",
       oneof: "kind",
       T() {
-        return guildShardingConfigType8;
+        return guildShardingConfigType7;
+      },
+    };
+    obj1 = { no: 6, name: "app_icons", kind: "message", oneof: "kind", T: null };
+    class T {
+      constructor() {
+        return closure_1_48;
+      }
+    }
+    obj1.T = T;
+    items[5] = obj1;
+    items[6] = {
+      no: 7,
+      name: "cloud_clips",
+      kind: "message",
+      oneof: "kind",
+      T() {
+        return guildShardingConfigType9;
       },
     };
     tmp1 = new tmp("discord_protos.users.v1.PerkConfig", items, T);
@@ -6143,21 +6154,30 @@ prototype30["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
         );
         obj2.kind = obj5;
       } else if (5 === tmp5) {
-        obj10 = { oneofKind: "clientThemes", clientThemes: null };
-        obj10.clientThemes = guildShardingConfigType7.internalBinaryRead(
+        let obj6 = { oneofKind: "clientThemes", clientThemes: null };
+        obj6.clientThemes = guildShardingConfigType7.internalBinaryRead(
           pos,
           pos.uint32(),
           readUnknownField,
           obj2.kind.clientThemes,
         );
-        obj2.kind = obj10;
+        obj2.kind = obj6;
       } else if (6 === tmp5) {
-        let kind = { oneofKind: "appIcons", appIcons: null };
-        kind.appIcons = guildShardingConfigType8.internalBinaryRead(
+        obj12 = { oneofKind: "appIcons", appIcons: null };
+        obj12.appIcons = guildShardingConfigType8.internalBinaryRead(
           pos,
           pos.uint32(),
           readUnknownField,
           obj2.kind.appIcons,
+        );
+        obj2.kind = obj12;
+      } else if (7 === tmp5) {
+        let kind = { oneofKind: "cloudClips", cloudClips: null };
+        kind.cloudClips = guildShardingConfigType9.internalBinaryRead(
+          pos,
+          pos.uint32(),
+          readUnknownField,
+          obj2.kind.cloudClips,
         );
         obj2.kind = kind;
       } else {
@@ -6277,6 +6297,21 @@ prototype30["internalBinaryWrite"] = function internalBinaryWrite(source, tag, w
       writeUnknownFields,
     );
   }
+  if ("cloudClips" === source.kind.oneofKind) {
+    const tagResult6 = tag.tag(7, _mod1199.WireType.LengthDelimited);
+    const joined6 = guildShardingConfigType9
+      .internalBinaryWrite(
+        source.kind.cloudClips,
+        tag.tag(7, _mod1199.WireType.LengthDelimited).fork(),
+        writeUnknownFields,
+      )
+      .join();
+    const internalBinaryWriteResult5 = guildShardingConfigType9.internalBinaryWrite(
+      source.kind.cloudClips,
+      tag.tag(7, _mod1199.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    );
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -6341,6 +6376,15 @@ const items28 = [
     oneof: "kind",
     T() {
       return guildShardingConfigType8;
+    },
+  },
+  {
+    no: 7,
+    name: "cloud_clips",
+    kind: "message",
+    oneof: "kind",
+    T() {
+      return guildShardingConfigType9;
     },
   },
 ];
@@ -6993,7 +7037,112 @@ const guildShardingConfigType8 = new GuildShardingConfig$Type(
   obj14,
 );
 const MessageType36 = fn(1199).MessageType;
-class Perks$Type extends MessageType36 {
+class PerkConfigCloudClips$Type extends MessageType36 {
+  constructor() {
+    items = [];
+    items[0] = { no: 1, name: "quota_bytes", kind: "scalar", T: 4 };
+    tmp1 = new tmp("discord_protos.users.v1.PerkConfigCloudClips", items, new.target);
+    return tmp1;
+  }
+}
+const prototype36 = PerkConfigCloudClips$Type.prototype;
+prototype36["create"] = function create(partialSettings) {
+  obj = { quotaBytes: "0" };
+  const _Object = Object;
+  _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
+  if (undefined !== partialSettings) {
+    const result = _mod1199.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1199;
+  }
+  return obj;
+};
+prototype36["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+  const self = this;
+  obj = arg3;
+  if (arg3 == null) {
+    obj = self.create();
+  }
+  const sum = pos.pos + arg1;
+  if (pos.pos < sum) {
+    do {
+      let tmp4 = _slicedToArray(pos.tag(), 2);
+      [tmp5, tmp6] = tmp4;
+      if (1 === tmp5) {
+        let str4 = pos.uint64();
+        obj.quotaBytes = str4.toString();
+      } else {
+        let onRead = readUnknownField.readUnknownField;
+        if ("throw" === onRead) {
+          let tmp15 = globalThis;
+          let _globalThis = globalThis;
+          let _HermesInternal = HermesInternal;
+          let str = ") for ";
+          let str2 = " (wire type ";
+          let str3 = "Unknown field ";
+          let tmp18 = new.target;
+          let tmp19 = new.target;
+          let error = new Error("Unknown field " + tmp5 + " (wire type " + tmp6 + ") for " + self.typeName);
+          throw error;
+        } else {
+          let skipResult = pos.skip(tmp6);
+          if (false !== onRead) {
+            if (true === onRead) {
+              onRead = _mod1199.UnknownFieldHandler.onRead;
+            }
+            let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
+          }
+        }
+      }
+    } while (pos.pos < sum);
+  }
+  return obj;
+};
+prototype36["internalBinaryWrite"] = function internalBinaryWrite(quotaBytes, tag, writeUnknownFields) {
+  if ("0" !== quotaBytes.quotaBytes) {
+    tag.tag(1, _mod1199.WireType.Varint).uint64(quotaBytes.quotaBytes);
+    const tagResult = tag.tag(1, _mod1199.WireType.Varint);
+  }
+  let onWrite = writeUnknownFields.writeUnknownFields;
+  if (false !== onWrite) {
+    if (1 == onWrite) {
+      onWrite = _mod1199.UnknownFieldHandler.onWrite;
+    }
+    const self = this;
+    onWrite(this.typeName, quotaBytes, tag);
+  }
+  return tag;
+};
+const items34 = [{ no: 1, name: "quota_bytes", kind: "scalar", T: 4 }];
+const guildShardingConfigType9 = new GuildShardingConfig$Type(
+  "discord_protos.users.v1.PerkConfigCloudClips",
+  items34,
+  tmp6,
+  tmp5,
+  "create",
+  "internalBinaryRead",
+  tmp4,
+  "internalBinaryWrite",
+  tmp3,
+  undefined,
+  fn,
+  dependencyMap,
+  DayOfWeek,
+  obj2,
+  obj3,
+  obj4,
+  obj5,
+  obj6,
+  obj7,
+  obj8,
+  obj9,
+  obj10,
+  obj11,
+  obj12,
+  obj13,
+  obj14,
+);
+const MessageType37 = fn(1199).MessageType;
+class Perks$Type extends MessageType37 {
   constructor() {
     items = [, , ,];
     items[0] = { no: 1, name: "active_perks_bitmask", kind: "scalar", repeat: 1, T: 4 };
@@ -7020,8 +7169,8 @@ class Perks$Type extends MessageType36 {
     return tmp1;
   }
 }
-const prototype36 = Perks$Type.prototype;
-prototype36["create"] = function create(partialSettings) {
+const prototype37 = Perks$Type.prototype;
+prototype37["create"] = function create(partialSettings) {
   obj = { activePerksBitmask: [], configByPerk: {}, rulesVersion: 0 };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
@@ -7031,7 +7180,7 @@ prototype36["create"] = function create(partialSettings) {
   }
   return obj;
 };
-prototype36["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype37["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   obj = arg3;
   if (arg3 == null) {
@@ -7092,7 +7241,7 @@ prototype36["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype36["binaryReadMap2"] = function binaryReadMap2(arg0, pos, arg2) {
+prototype37["binaryReadMap2"] = function binaryReadMap2(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   obj = undefined;
   let num;
@@ -7126,7 +7275,7 @@ prototype36["binaryReadMap2"] = function binaryReadMap2(arg0, pos, arg2) {
   }
   arg0[num] = obj;
 };
-prototype36["internalBinaryWrite"] = function internalBinaryWrite(activePerksBitmask, tag, writeUnknownFields) {
+prototype37["internalBinaryWrite"] = function internalBinaryWrite(activePerksBitmask, tag, writeUnknownFields) {
   let length;
   if (activePerksBitmask.activePerksBitmask.length) {
     tag.tag(1, _mod1199.WireType.LengthDelimited).fork();
@@ -7189,7 +7338,7 @@ prototype36["internalBinaryWrite"] = function internalBinaryWrite(activePerksBit
   }
   return tag;
 };
-const items34 = [{ no: 1, name: "active_perks_bitmask", kind: "scalar", repeat: 1, T: 4 }, , ,];
+const items35 = [{ no: 1, name: "active_perks_bitmask", kind: "scalar", repeat: 1, T: 4 }, , ,];
 const obj39 = { no: 2, name: "config_by_perk", kind: "map", K: 13, V: null };
 const obj40 = { kind: "message", T: null };
 class T {
@@ -7199,9 +7348,9 @@ class T {
 }
 obj40.T = T;
 obj39.V = obj40;
-items34[1] = obj39;
-items34[2] = { no: 3, name: "rules_version", kind: "scalar", T: 13 };
-items34[3] = {
+items35[1] = obj39;
+items35[2] = { no: 3, name: "rules_version", kind: "scalar", T: 13 };
+items35[3] = {
   no: 4,
   name: "updated_at",
   kind: "message",
@@ -7209,9 +7358,9 @@ items34[3] = {
     return require("timestamp").Timestamp;
   },
 };
-const items331 = new items33(
+const items341 = new items34(
   "discord_protos.users.v1.Perks",
-  items34,
+  items35,
   tmp6,
   tmp5,
   "create",
@@ -7236,8 +7385,8 @@ const items331 = new items33(
   obj12,
   obj13,
 );
-const MessageType37 = fn(1199).MessageType;
-class UserCountryData$Type extends MessageType37 {
+const MessageType38 = fn(1199).MessageType;
+class UserCountryData$Type extends MessageType38 {
   constructor() {
     items = [, , , , , , ,];
     items[0] = { no: 1, name: "calculated_country", kind: "scalar", T: 9 };
@@ -7273,8 +7422,8 @@ class UserCountryData$Type extends MessageType37 {
     return tmp1;
   }
 }
-const prototype37 = UserCountryData$Type.prototype;
-prototype37["create"] = function create(partialSettings) {
+const prototype38 = UserCountryData$Type.prototype;
+prototype38["create"] = function create(partialSettings) {
   obj = {
     calculatedCountry: "",
     countryScores: {},
@@ -7290,7 +7439,7 @@ prototype37["create"] = function create(partialSettings) {
   }
   return obj;
 };
-prototype37["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype38["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   obj = arg3;
   if (arg3 == null) {
@@ -7347,7 +7496,7 @@ prototype37["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype37["binaryReadMap5"] = function binaryReadMap5(countryScores, pos) {
+prototype38["binaryReadMap5"] = function binaryReadMap5(countryScores, pos) {
   const sum = pos.pos + pos.uint32();
   let num;
   let str;
@@ -7381,7 +7530,7 @@ prototype37["binaryReadMap5"] = function binaryReadMap5(countryScores, pos) {
   }
   countryScores[str] = num;
 };
-prototype37["binaryReadMap8"] = function binaryReadMap8(subdivisionScores, pos) {
+prototype38["binaryReadMap8"] = function binaryReadMap8(subdivisionScores, pos) {
   const sum = pos.pos + pos.uint32();
   let num;
   let str;
@@ -7417,7 +7566,7 @@ prototype37["binaryReadMap8"] = function binaryReadMap8(subdivisionScores, pos) 
   }
   subdivisionScores[str] = num;
 };
-prototype37["internalBinaryWrite"] = function internalBinaryWrite(calculatedCountry, tag, writeUnknownFields) {
+prototype38["internalBinaryWrite"] = function internalBinaryWrite(calculatedCountry, tag, writeUnknownFields) {
   if ("" !== calculatedCountry.calculatedCountry) {
     tag.tag(1, _mod1199.WireType.LengthDelimited).string(calculatedCountry.calculatedCountry);
     const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
@@ -7508,7 +7657,7 @@ prototype37["internalBinaryWrite"] = function internalBinaryWrite(calculatedCoun
   }
   return tag;
 };
-const items35 = [
+const items36 = [
   { no: 1, name: "calculated_country", kind: "scalar", T: 9 },
   {
     no: 2,
@@ -7539,10 +7688,10 @@ const items35 = [
   { no: 7, name: "subdivision_override", kind: "scalar", T: 9 },
 ];
 const obj41 = { no: 8, name: "subdivision_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
-items35[7] = obj41;
-const items332 = new items33(
+items36[7] = obj41;
+const items342 = new items34(
   "discord_protos.users.v1.UserCountryData",
-  items35,
+  items36,
   tmp6,
   tmp5,
   "create",
@@ -7576,9 +7725,9 @@ const items332 = new items33(
   obj21,
   tmp8,
   new.target,
-  items39,
-  new.target,
   items40,
+  new.target,
+  items41,
   mediumUserType,
   mediumUserType1,
   mediumUserType2,
@@ -7612,9 +7761,10 @@ const items332 = new items33(
   guildShardingConfigType6,
   guildShardingConfigType7,
   guildShardingConfigType8,
-  items331,
-  items33,
-  items35,
+  guildShardingConfigType9,
+  items341,
+  items34,
+  items36,
   new.target,
   tmp,
   exports,
@@ -7630,8 +7780,8 @@ const items332 = new items33(
   14,
   13,
 );
-const MessageType38 = fn(1199).MessageType;
-class VadColors$Type extends MessageType38 {
+const MessageType39 = fn(1199).MessageType;
+class VadColors$Type extends MessageType39 {
   constructor() {
     items = [];
     items[0] = { no: 1, name: "colors", kind: "scalar", repeat: 1, T: 13 };
@@ -7639,8 +7789,8 @@ class VadColors$Type extends MessageType38 {
     return tmp1;
   }
 }
-const prototype38 = VadColors$Type.prototype;
-prototype38["create"] = function create(partialSettings) {
+const prototype39 = VadColors$Type.prototype;
+prototype39["create"] = function create(partialSettings) {
   obj = { colors: [] };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
@@ -7650,7 +7800,7 @@ prototype38["create"] = function create(partialSettings) {
   }
   return obj;
 };
-prototype38["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype39["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   obj = arg3;
   if (arg3 == null) {
@@ -7702,7 +7852,7 @@ prototype38["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype38["internalBinaryWrite"] = function internalBinaryWrite(colors, tag, writeUnknownFields) {
+prototype39["internalBinaryWrite"] = function internalBinaryWrite(colors, tag, writeUnknownFields) {
   let length;
   if (colors.colors.length) {
     tag.tag(1, _mod1199.WireType.LengthDelimited).fork();
@@ -7727,12 +7877,12 @@ prototype38["internalBinaryWrite"] = function internalBinaryWrite(colors, tag, w
   }
   return tag;
 };
-const items36 = [];
+const items37 = [];
 const obj42 = { no: 1, name: "colors", kind: "scalar", repeat: 1, T: 13 };
-items36[0] = obj42;
+items37[0] = obj42;
 const userCountryDataType = new UserCountryData$Type(
   "discord_protos.users.v1.VadColors",
-  items36,
+  items37,
   tmp6,
   tmp5,
   "create",
@@ -7766,9 +7916,9 @@ const userCountryDataType = new UserCountryData$Type(
   obj21,
   tmp8,
   new.target,
-  items39,
-  new.target,
   items40,
+  new.target,
+  items41,
   mediumUserType,
   mediumUserType1,
   mediumUserType2,
@@ -7802,9 +7952,10 @@ const userCountryDataType = new UserCountryData$Type(
   guildShardingConfigType6,
   guildShardingConfigType7,
   guildShardingConfigType8,
-  items331,
-  items332,
-  items36,
+  guildShardingConfigType9,
+  items341,
+  items342,
+  items37,
   new.target,
   tmp,
   exports,
@@ -7822,8 +7973,8 @@ const userCountryDataType = new UserCountryData$Type(
   12,
   11,
 );
-const MessageType39 = fn(1199).MessageType;
-class AgreementAcceptance$Type extends MessageType39 {
+const MessageType40 = fn(1199).MessageType;
+class AgreementAcceptance$Type extends MessageType40 {
   constructor() {
     obj = {
       no: 1,
@@ -7847,8 +7998,8 @@ class AgreementAcceptance$Type extends MessageType39 {
     return tmp1;
   }
 }
-const prototype39 = AgreementAcceptance$Type.prototype;
-prototype39["create"] = function create(partialSettings) {
+const prototype40 = AgreementAcceptance$Type.prototype;
+prototype40["create"] = function create(partialSettings) {
   obj = {};
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
@@ -7858,7 +8009,7 @@ prototype39["create"] = function create(partialSettings) {
   }
   return obj;
 };
-prototype39["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype40["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   obj = arg3;
   if (arg3 == null) {
@@ -7902,7 +8053,7 @@ prototype39["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype39["internalBinaryWrite"] = function internalBinaryWrite(acceptedAt, tag, writeUnknownFields) {
+prototype40["internalBinaryWrite"] = function internalBinaryWrite(acceptedAt, tag, writeUnknownFields) {
   if (acceptedAt.acceptedAt) {
     const Timestamp = timestamp.Timestamp;
     const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
@@ -7941,7 +8092,7 @@ prototype39["internalBinaryWrite"] = function internalBinaryWrite(acceptedAt, ta
   }
   return tag;
 };
-const items37 = [
+const items38 = [
   {
     no: 1,
     name: "accepted_at",
@@ -7959,17 +8110,17 @@ const obj44 = {
     return require("wrappers").StringValue;
   },
 };
-items37[1] = obj44;
+items38[1] = obj44;
 const vadColorsType = new VadColors$Type(
   "discord_protos.users.v1.AgreementAcceptance",
-  items37,
+  items38,
   tmp6,
   AgreementAcceptance$Type,
   "create",
   "internalBinaryRead",
   VadColors$Type,
   "internalBinaryWrite",
-  items37,
+  items38,
   undefined,
   fn,
   dependencyMap,
@@ -7996,9 +8147,9 @@ const vadColorsType = new VadColors$Type(
   obj21,
   tmp8,
   new.target,
-  items39,
-  new.target,
   items40,
+  new.target,
+  items41,
   mediumUserType,
   mediumUserType1,
   mediumUserType2,
@@ -8032,8 +8183,9 @@ const vadColorsType = new VadColors$Type(
   guildShardingConfigType6,
   guildShardingConfigType7,
   guildShardingConfigType8,
-  items331,
-  items332,
+  guildShardingConfigType9,
+  items341,
+  items342,
   userCountryDataType,
   new.target,
   tmp,
@@ -8055,8 +8207,8 @@ const vadColorsType = new VadColors$Type(
   9,
   8,
 );
-const MessageType40 = fn(1199).MessageType;
-class AgreementsHistory$Type extends MessageType40 {
+const MessageType41 = fn(1199).MessageType;
+class AgreementsHistory$Type extends MessageType41 {
   constructor() {
     obj = {
       no: 1,
@@ -8082,8 +8234,8 @@ class AgreementsHistory$Type extends MessageType40 {
     return tmp1;
   }
 }
-const prototype40 = AgreementsHistory$Type.prototype;
-prototype40["create"] = function create(partialSettings) {
+const prototype41 = AgreementsHistory$Type.prototype;
+prototype41["create"] = function create(partialSettings) {
   obj = { terms: [], privacy: [] };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
@@ -8093,7 +8245,7 @@ prototype40["create"] = function create(partialSettings) {
   }
   return obj;
 };
-prototype40["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype41["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   obj = arg3;
   if (arg3 == null) {
@@ -8137,7 +8289,7 @@ prototype40["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype40["internalBinaryWrite"] = function internalBinaryWrite(terms, tag, writeUnknownFields) {
+prototype41["internalBinaryWrite"] = function internalBinaryWrite(terms, tag, writeUnknownFields) {
   let length;
   let length2;
   let num = 0;
@@ -8178,7 +8330,7 @@ prototype40["internalBinaryWrite"] = function internalBinaryWrite(terms, tag, wr
   }
   return tag;
 };
-const items38 = [
+const items39 = [
   {
     no: 1,
     name: "terms",
@@ -8198,7 +8350,7 @@ const obj46 = {
     return vadColorsType;
   },
 };
-items38[1] = obj46;
+items39[1] = obj46;
 const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/users/v1/user.tsx");
 
@@ -8224,8 +8376,8 @@ export const PremiumSubscriptionGroupRole = obj19;
 export const Perk = obj20;
 export const PerkSource = obj21;
 export const TimeOfDay = tmp8;
-export const User = items39;
-export const MediumUser = items40;
+export const User = items40;
+export const MediumUser = items41;
 export const UserAvatarDecoration = mediumUserType;
 export const UserNameplate = mediumUserType1;
 export const DisplayNameStyles = mediumUserType2;
@@ -8258,20 +8410,21 @@ export const PerkConfigIncreasedGuildLimit = guildShardingConfigType5;
 export const PerkConfigDisplayNameStyles = guildShardingConfigType6;
 export const PerkConfigClientThemes = guildShardingConfigType7;
 export const PerkConfigAppIcons = guildShardingConfigType8;
-export const Perks = items331;
-export const UserCountryData = items332;
+export const PerkConfigCloudClips = guildShardingConfigType9;
+export const Perks = items341;
+export const UserCountryData = items342;
 export const VadColors = userCountryDataType;
 export const AgreementAcceptance = vadColorsType;
 export const AgreementsHistory = new "internalBinaryWrite"(
   "discord_protos.users.v1.AgreementsHistory",
-  items38,
+  items39,
   tmp6,
   AgreementAcceptance$Type,
   "create",
   "internalBinaryRead",
   AgreementsHistory$Type,
   "internalBinaryWrite",
-  items38,
+  items39,
   undefined,
   fn,
   dependencyMap,
@@ -8298,9 +8451,9 @@ export const AgreementsHistory = new "internalBinaryWrite"(
   obj21,
   tmp8,
   new.target,
-  items39,
-  new.target,
   items40,
+  new.target,
+  items41,
   mediumUserType,
   mediumUserType1,
   mediumUserType2,
@@ -8334,8 +8487,9 @@ export const AgreementsHistory = new "internalBinaryWrite"(
   guildShardingConfigType6,
   guildShardingConfigType7,
   guildShardingConfigType8,
-  items331,
-  items332,
+  guildShardingConfigType9,
+  items341,
+  items342,
   userCountryDataType,
   vadColorsType,
   new.target,

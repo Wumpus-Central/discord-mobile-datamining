@@ -8,7 +8,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   preview: { maxWidth: "100%", paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8 },
 };
@@ -23,16 +23,16 @@ export default function _default(disabled) {
   const tmp = closure_8();
   const nativeStackNavigation = guildId(1508).useNativeStackNavigation();
   const obj = guildId(1508);
-  const displayNameAfterSave = guildId(16753).useDisplayNameAfterSave(user, guildId);
-  const obj2 = guildId(16753);
-  const guildMemberOrUserPendingDisplayNameStyles = guildId(8808).useGuildMemberOrUserPendingDisplayNameStyles(
+  const displayNameAfterSave = guildId(16875).useDisplayNameAfterSave(user, guildId);
+  const obj2 = guildId(16875);
+  const guildMemberOrUserPendingDisplayNameStyles = guildId(8823).useGuildMemberOrUserPendingDisplayNameStyles(
     user,
     guildId,
   );
   ({ userDisplayNameStyles, guildDisplayNameStyles, pendingDisplayNameStyles } =
     guildMemberOrUserPendingDisplayNameStyles);
-  const obj3 = guildId(8808);
-  let profilePreviewValue = guildId(8808).getProfilePreviewValue({
+  const obj3 = guildId(8823);
+  let profilePreviewValue = guildId(8823).getProfilePreviewValue({
     userValue: userDisplayNameStyles,
     guildValue: guildDisplayNameStyles,
     pendingValue: pendingDisplayNameStyles,
@@ -51,11 +51,11 @@ export default function _default(disabled) {
     accessibilityValue: null,
     children: null,
   };
-  const obj4 = guildId(8808);
+  const obj4 = guildId(8823);
   const intl = guildId(1114).intl;
   obj5.accessibilityLabel = intl.string(guildId(1114).t.vKBV4A);
-  const tmp10 = nativeStackNavigation(16745);
-  obj5.accessibilityValue = guildId(16746).getDisplayNameStyleAccessibleValue(profilePreviewValue);
+  const tmp10 = nativeStackNavigation(16867);
+  obj5.accessibilityValue = guildId(16868).getDisplayNameStyleAccessibleValue(profilePreviewValue);
   const obj7 = {
     style: tmp.preview,
     accessibilityElementsHidden: true,
@@ -72,13 +72,13 @@ export default function _default(disabled) {
     defaultColor: "text-muted",
     lineClamp: 1,
   };
-  const obj6 = guildId(16746);
+  const obj6 = guildId(16868);
   if (profilePreviewValue == null) {
     profilePreviewValue = null;
   }
   obj8.pendingDisplayNameStyles = profilePreviewValue;
-  obj8.effectDisplayType = guildId(10560).EffectDisplayType.STATIC;
-  obj7.children = jsx(nativeStackNavigation(10559), {
+  obj8.effectDisplayType = guildId(10578).EffectDisplayType.STATIC;
+  obj7.children = jsx(nativeStackNavigation(10577), {
     userId: user.id,
     userName: displayNameAfterSave,
     pendingDisplayNameStyles: null,

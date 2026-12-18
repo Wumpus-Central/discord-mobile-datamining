@@ -1,11 +1,12 @@
 // discord_app/modules/media_uploads/native/ChannelUploadPreviewActionSheet.tsx
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../../actions/UploadAttachmentActionCreators.tsx";
 import AddImageDescriptionModalActionCreators from "../../image_upload/native/AddImageDescriptionModalActionCreators.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../../stores/UploadAttachmentStore.tsx";
 
 require = fn;
-const DraftType = fn(8362).DraftType;
+const DraftType = fn(8377).DraftType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_uploads/native/ChannelUploadPreviewActionSheet.tsx");
@@ -27,8 +28,12 @@ export default function ChannelUploadPreviewActionSheet(channelId) {
   const merged1 = Object.assign(merged);
   obj.upload = upload;
   obj.spoiler = upload.spoiler;
+  obj.analyticsLocation = upload(item[9]).CHANNEL_UPLOAD_PREVIEW;
   obj.onUpdate = function onUpdate(arg0) {
-    return UploadAttachmentActionCreatorsDefault.update(channelId, upload.id, DraftType.ChannelMessage, arg0);
+    const obj2 = {};
+    const merged = Object.assign(arg0);
+    obj2.location = AnalyticsLocationDefault.CHANNEL_UPLOAD_PREVIEW;
+    return UploadAttachmentActionCreatorsDefault.update(channelId, upload.id, DraftType.ChannelMessage, obj2);
   };
   obj.onAddDescription = function onAddDescription() {
     upload = UploadAttachmentStore.getUpload(channelId, upload.id, DraftType.ChannelMessage);
@@ -42,7 +47,8 @@ export default function ChannelUploadPreviewActionSheet(channelId) {
       const obj2 = {};
       const merged = Object.assign(upload.getUpload(channelId, user.id, DraftType.ChannelMessage));
       obj2.description = description;
-      return upload(item[9]).update(channelId, user.id, DraftType.ChannelMessage, obj2);
+      obj2.location = upload(item[9]).CHANNEL_UPLOAD_PREVIEW;
+      return upload(item[10]).update(channelId, user.id, DraftType.ChannelMessage, obj2);
     };
     const result = AddImageDescriptionModalActionCreators.openImageDescriptionModal(obj2);
   };

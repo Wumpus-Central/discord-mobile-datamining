@@ -55,7 +55,7 @@ const CollectiblesShopConstants = fn(1073);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_12 = createStyles.createStyles((paddingTop) => {
   const obj = {
     container: { flex: 1 },

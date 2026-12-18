@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
-import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../../projects/ConjureProjectTypes.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ConjureSharingModeSheet from "../../share/native/ConjureSharingModeSheet.tsx";
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, collaboratorRolesSubLabel: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.collaboratorRolesSubLabel = { gap: nativeDefault.space.PX_8 };
@@ -94,7 +94,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     if (showsManageServerDefault) {
       let obj = { id: "anyone_with_manage_server", label: null };
       const intl = util.intl;
-      obj.label = intl.string(_modDef4454.Ukbq9W);
+      obj.label = intl.string(_modDef4462.Ukbq9W);
       items = [obj];
       let mapped = items;
     } else {
@@ -126,7 +126,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   const callback = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.openLazy(
-      asyncRequireImpl(12589, dependencyMap.paths),
+      asyncRequireImpl(12619, dependencyMap.paths),
       ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY,
       {
         options: sharingOptions,

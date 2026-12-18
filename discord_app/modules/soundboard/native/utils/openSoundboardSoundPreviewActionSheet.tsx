@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/soundboard/native/utils/openS
 
 export default function openSoundboardSoundPreviewActionSheet(channel, sound, analyticsSource) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(19015, dependencyMap.paths),
+    asyncRequireImpl(19093, dependencyMap.paths),
     "SoundboardSoundPreviewActionSheet",
     { channel, sound, analyticsSource },
     "stack",

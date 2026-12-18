@@ -60,6 +60,7 @@ class SubscriptionRecord extends tmp2 {
       eligiblePaymentGateways: tmp6.eligiblePaymentGateways,
       priceChange: tmp6.priceChange,
       giftSubscription: tmp6.giftSubscription,
+      pause: tmp6.pause,
     } = global);
     renewalMutations = tmp6.renewalMutations;
     planId = global.items[0].planId;
@@ -233,6 +234,7 @@ SubscriptionRecord["createFromServer"] = function createFromServer(id) {
     tmp26 = obj9;
   }
   obj.giftSubscription = tmp26;
+  obj.pause = id.pause;
   return new SubscriptionRecord(obj);
 };
 prototype["getCurrentSubscriptionPlanIdForGroup"] = function getCurrentSubscriptionPlanIdForGroup(items) {

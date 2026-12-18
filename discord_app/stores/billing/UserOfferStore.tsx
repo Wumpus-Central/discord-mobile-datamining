@@ -4,6 +4,7 @@ import initializeDefault from "../../../discord_common/js/packages/flux/index.ts
 import DispatcherDefault from "../../Dispatcher.tsx";
 import ApexExperiment from "../../modules/experiments/apex/index.tsx";
 import PremiumUtils from "../../utils/PremiumUtils.tsx";
+import OfferDateUtils from "../../modules/user_offers/OfferDateUtils.tsx";
 import ClearFetchingOfferCacheExperimentDefault from "../../modules/premium/experiments/ClearFetchingOfferCacheExperiment.tsx";
 import PremiumOfferReminderExperiment from "../../modules/premium/experiments/PremiumOfferReminderExperiment.tsx";
 import shouldIncludeGenericTrialOffers from "../../modules/premium/shouldIncludeGenericTrialOffers.android.tsx";
@@ -51,6 +52,8 @@ function rehydrateDiscountOffer(discount) {
         date2 = new Date(discount.expiresAt);
       }
       obj2.expiresAt = date2;
+      obj2.acknowledgedAt = OfferDateUtils.parseOptionalOfferDate(discount.acknowledgedAt);
+      obj2.offerExpiresAt = OfferDateUtils.parseOptionalOfferDate(discount.offerExpiresAt);
       fromServer = new UserDiscountOfferRecord(obj2);
     }
     if (discount == null) {
@@ -131,6 +134,9 @@ prototype["initialize"] = function initialize(userTrialOffers) {
             date = new Date(tmp2.expiresAt);
           }
           obj2.expiresAt = date;
+          obj2.acknowledgedAt = require("OfferDateUtils").parseOptionalOfferDate(tmp2.acknowledgedAt);
+          const obj3 = require("OfferDateUtils");
+          obj2.offerExpiresAt = require("OfferDateUtils").parseOptionalOfferDate(tmp2.offerExpiresAt);
           let date1 = null;
           if (null != tmp2.redeemedAt) {
             const _Date2 = Date;
@@ -138,6 +144,7 @@ prototype["initialize"] = function initialize(userTrialOffers) {
           }
           obj2.redeemedAt = date1;
           fromServer = new UserTrialOfferRecord(obj2);
+          const obj4 = require("OfferDateUtils");
         }
       }),
     );

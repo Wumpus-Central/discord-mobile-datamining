@@ -9,8 +9,8 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(5185).isGuildOwner;
-let closure_9 = fn(5251).MemberSafetyPagePermissions;
+const isGuildOwner = fn(5197).isGuildOwner;
+let closure_9 = fn(5263).MemberSafetyPagePermissions;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Permissions: closure_11 } = Constants);
 const size = fn(2);

@@ -3,9 +3,11 @@ import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import ChatIcon from "../../../design/components/Icon/native/redesign/generated/ChatIcon.tsx";
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "utils/transitionGuildsBarToGuildOrOpenSelectedChannel.tsx";
 import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper.tsx";
 import useGuildsBarBottomRightBadgeDefault from "hooks/useGuildsBarBottomRightBadge.tsx";
+import trackNavButtonClickedDefault from "../../main_tabs_v2/native/utils/trackNavButtonClicked.tsx";
 import HomeDrawerDirectMessagesRowDefault from "../../home_drawer/native/HomeDrawerDirectMessagesRow.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ICYMIStore from "../../icymi/ICYMIStore.tsx";
@@ -18,6 +20,8 @@ const ME = fn(1071).ME;
 const jsx = fn(21).jsx;
 const config = {
   onPress() {
+    const obj = { location: AnalyticsLocationDefault.GUILDS_LIST, button: "dm" };
+    trackNavButtonClickedDefault(obj);
     transitionGuildsBarToGuildOrOpenSelectedChannelDefault(ME);
   },
 };

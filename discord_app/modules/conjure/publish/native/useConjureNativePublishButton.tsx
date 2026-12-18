@@ -3,13 +3,13 @@ import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreator
 import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet.tsx";
 import ConjureSafetyHoldSheetDefault from "ConjureSafetyHoldSheet.tsx";
 import ConjurePublishDestinationSheetDefault from "ConjurePublishDestinationSheet.tsx";
-import useConjurePublishButtonDefault from "../useConjurePublishButton.tsx";
+import noop from "../../../../../_runtime/metro/00019__.js";
 import ConjureProjectStore from "../../projects/ConjureProjectStore.tsx";
 
 const require = globalThis.__r;
 
 const require = fn;
-let obj = {
+const CONJURE_NATIVE_PUBLISH_PLATFORM = {
   showPublishBlocked: ConjurePublishBlockedSheetDefault,
   showSafetyHold: ConjureSafetyHoldSheetDefault,
   promptPublishDestination: ConjurePublishDestinationSheetDefault,
@@ -25,13 +25,29 @@ const result = size.fileFinishedImporting("modules/conjure/publish/native/useCon
 
 export default function useConjureNativePublishButton(arg0, arg1) {
   _require = arg0;
-  obj = require("initialize");
-  items = [ConjureProjectStore];
-  const items1 = [arg0];
-  const stateFromStoresObject = obj.useStateFromStoresObject(
-    items,
+  importDefault = arg1;
+  navigation = require("useNavigation").useNavigation();
+  items = [navigation, arg0, arg1];
+  const memo = noop.useMemo(() => {
+    const obj = {};
+    const merged = Object.assign(obj);
+    obj.openAddToServer = function openAddToServer(entryPoint) {
+      return navigation.navigate(projectId(navigation[7]).ConjureScreenScenes.ADD_TO_SERVER, {
+        projectId,
+        guildId,
+        entryPoint,
+      });
+    };
+    return obj;
+  }, items);
+  let obj = require("useNavigation");
+  const tmp = navigation;
+  const items1 = [ConjureProjectStore];
+  const items2 = [arg0];
+  const stateFromStoresObject = require("initialize").useStateFromStoresObject(
+    items1,
     () => {
-      obj = {
+      const obj = {
         integrationStatusChecked: null != ConjureProjectStore.getIntegrationStatus(closure_0),
         previewAppId: null,
       };
@@ -46,13 +62,15 @@ export default function useConjureNativePublishButton(arg0, arg1) {
       obj.previewAppId = prop;
       return obj;
     },
-    items1,
+    items2,
   );
   ({ integrationStatusChecked, previewAppId } = stateFromStoresObject);
+  const obj2 = require("initialize");
   let isLoading = !integrationStatusChecked;
-  const obj2 = require("ApplicationActionCreators");
+  const obj3 = require("ApplicationActionCreators");
   if (integrationStatusChecked) {
-    isLoading = obj2.useApplication(previewAppId).isLoading;
+    isLoading = obj3.useApplication(previewAppId).isLoading;
   }
-  return useConjurePublishButtonDefault(arg0, arg1, isLoading, obj);
+  return require("useConjurePublishButton")(arg0, arg1, isLoading, memo);
 }
+export { CONJURE_NATIVE_PUBLISH_PLATFORM };

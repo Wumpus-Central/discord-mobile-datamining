@@ -1,9 +1,9 @@
 // discord_app/modules/waterwheels/discover/native/DiscoverFeedSkeleton.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1661 from "../../../../../_runtime/metro/01661__.js";
-import _modDef2700 from "../../Waterwheels.messages.js";
+import _modDef2708 from "../../Waterwheels.messages.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import _modDef7010 from "../../../../../_runtime/metro/07010__.js";
+import _modDef7020 from "../../../../../_runtime/metro/07020__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -14,8 +14,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const diff = nativeDefault.space.PX_192 - fn(18740).DISCOVER_SHORT_WINDOW_ART_DELTA;
-const createStyles = fn(5315);
+const diff = nativeDefault.space.PX_192 - fn(18842).DISCOVER_SHORT_WINDOW_ART_DELTA;
+const createStyles = fn(5327);
 let obj2 = {
   container: {
     flex: 1,
@@ -201,7 +201,7 @@ export default function DiscoverFeedSkeleton() {
   };
   let obj6 = require("../../../../../_runtime/metro/01661__.js");
   const intl = tmp2(1114).intl;
-  obj8.accessibilityLabel = intl.string(_modDef2700["71GnER"]);
+  obj8.accessibilityLabel = intl.string(_modDef2708["71GnER"]);
   obj8.accessibilityState = { busy: true };
   const obj9 = { style: tmp.masked, maskElement: closure_7(closure_5, obj7), children: null };
   let items4 = [tmp.fill];
@@ -238,11 +238,11 @@ export default function DiscoverFeedSkeleton() {
     obj13.start = { x: 0, y: 0 };
     obj13.end = { x: 1, y: 0 };
     obj13.style = tmp.gradient;
-    obj11.children = closure_7(tmp4(5873), obj13);
+    obj11.children = closure_7(tmp4(5882), obj13);
     tmp19Result = closure_7(tmp4(1661).View, obj11);
   }
   obj10.children = tmp19Result;
   obj9.children = closure_7(closure_5, obj10);
-  obj8.children = closure_7(_modDef7010, obj9);
+  obj8.children = closure_7(_modDef7020, obj9);
   return closure_7(closure_5, obj8);
 }

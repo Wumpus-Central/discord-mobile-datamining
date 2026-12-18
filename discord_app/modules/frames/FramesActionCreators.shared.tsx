@@ -166,9 +166,9 @@ let closure_13 = async function _launchFrame(arg0) {
                             closure_2 = tmp5;
                             closure_129_0 = closure_0;
                             closure_129_1 = undefined;
-                            const proxyTicketChannelId = closure_0(5514).getProxyTicketChannelId(tmp2);
-                            if (tmp2.type === closure_0(5508).EmbeddedSurfaceType.DEMO) {
-                              const obj6 = closure_0(7930);
+                            const proxyTicketChannelId = closure_0(5516).getProxyTicketChannelId(tmp2);
+                            if (tmp2.type === closure_0(5510).EmbeddedSurfaceType.DEMO) {
+                              const obj6 = closure_0(7934);
                               c3 = 2;
                               c4 = 1;
                               const obj5 = {
@@ -177,7 +177,7 @@ let closure_13 = async function _launchFrame(arg0) {
                               };
                               return obj5;
                             } else {
-                              const obj4 = closure_0(7930);
+                              const obj4 = closure_0(7934);
                               c3 = 1;
                               c4 = 1;
                               const obj7 = {
@@ -186,7 +186,7 @@ let closure_13 = async function _launchFrame(arg0) {
                               };
                               return obj7;
                             }
-                            const obj10 = closure_0(5514);
+                            const obj10 = closure_0(5516);
                           }
                         } else {
                           if (1 === tmp5) {
@@ -208,7 +208,7 @@ let closure_13 = async function _launchFrame(arg0) {
                           }
                           closure_129_1 = value;
                           if (closure_129_1.prefetched) {
-                            closure_129_0.setStatus(closure_0(7927).StepStatus.PREFETCHED);
+                            closure_129_0.setStatus(closure_0(7933).StepStatus.PREFETCHED);
                           }
                           c4 = 3;
                           const obj9 = { value: closure_129_1.ticket, done: true };
@@ -383,7 +383,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7937);
+    obj2 = obj2(7951);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -598,7 +598,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
     }
   }
 };
-const FramesConstants = fn(5507);
+const FramesConstants = fn(5509);
 ({
   FrameIntent: closure_6,
   FrameLayoutModes: metroImportDefault,
@@ -606,7 +606,7 @@ const FramesConstants = fn(5507);
   isLaunched: closure_9,
   makeFrameId: closure_10,
 } = FramesConstants);
-const ActivityPanelModes = fn(5509).ActivityPanelModes;
+const ActivityPanelModes = fn(5511).ActivityPanelModes;
 let c12 = 0;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/FramesActionCreators.shared.tsx");

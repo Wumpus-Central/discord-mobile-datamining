@@ -16,8 +16,8 @@ export function scaleLineHeight(fontSize) {
   }
   return value;
 }
-export function scaleTextLineHeight(c10, fontScale) {
-  const lineHeight = Text_Text.TextStyleSheet[c10].lineHeight;
+export function scaleTextLineHeight(GENERIC_HEADER_SUBTITLE_VARIANT, fontScale) {
+  const lineHeight = Text_Text.TextStyleSheet[GENERIC_HEADER_SUBTITLE_VARIANT].lineHeight;
   value = map.get(lineHeight);
   if (null == value) {
     const scaledHeightForText = NativeFontModuleDefault.getScaledHeightForText(lineHeight);

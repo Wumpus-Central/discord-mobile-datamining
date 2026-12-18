@@ -1,5 +1,5 @@
 // discord_app/modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx
-import _mod5231 from "../../../../../../_runtime/metro/05231__.js";
+import _mod5243 from "../../../../../../_runtime/metro/05243__.js";
 import PushNotificationDefault from "../../../../../lib/pushnotification/PushNotification.tsx";
 import asyncGeneratorStep from "../../../../../../_runtime/00005_asyncGeneratorStep.js";
 
@@ -126,10 +126,10 @@ let closure_5 = async function _initializeAndroidNotificationSettingsStore() {
 };
 const identity = fn(1261);
 let closure_4 = identity.createWithEqualityFn(() => ({
-  isLightsEnabled: "loadJsonAsset",
-  isVibrationsEnabled: "unicodeVersion",
-  isSoundsEnabled: "header",
-  isNotifyEveryTime: "no",
+  isLightsEnabled: "options",
+  isVibrationsEnabled: "clearTimeout",
+  isSoundsEnabled: "replace",
+  isNotifyEveryTime: "y",
 }));
 const size = fn(2);
 let result = size.fileFinishedImporting(
@@ -147,7 +147,7 @@ export function initializeAndroidNotificationSettingsStore() {
   return applyArgumentsResult;
 }
 export function useAndroidNotificationLightsEnabled() {
-  return closure_4((isLightsEnabled) => isLightsEnabled.isLightsEnabled, _mod5231.shallow);
+  return closure_4((isLightsEnabled) => isLightsEnabled.isLightsEnabled, _mod5243.shallow);
 }
 export function setAndroidNotificationLightsEnabled(isLightsEnabled) {
   _require = isLightsEnabled;
@@ -156,7 +156,7 @@ export function setAndroidNotificationLightsEnabled(isLightsEnabled) {
   PushNotificationDefault.setLightsEnabled(isLightsEnabled);
 }
 export function useAndroidNotificationVibrationsEnabled() {
-  return closure_4((isVibrationsEnabled) => isVibrationsEnabled.isVibrationsEnabled, _mod5231.shallow);
+  return closure_4((isVibrationsEnabled) => isVibrationsEnabled.isVibrationsEnabled, _mod5243.shallow);
 }
 export function setAndroidNotificationVibrationsEnabled(isVibrationsEnabled) {
   _require = isVibrationsEnabled;
@@ -165,7 +165,7 @@ export function setAndroidNotificationVibrationsEnabled(isVibrationsEnabled) {
   PushNotificationDefault.setVibrationsEnabled(isVibrationsEnabled);
 }
 export function useAndroidNotificationSoundsEnabled() {
-  return closure_4((isSoundsEnabled) => isSoundsEnabled.isSoundsEnabled, _mod5231.shallow);
+  return closure_4((isSoundsEnabled) => isSoundsEnabled.isSoundsEnabled, _mod5243.shallow);
 }
 export function setAndroidNotificationSoundsEnabled(isSoundsEnabled) {
   _require = isSoundsEnabled;
@@ -174,7 +174,7 @@ export function setAndroidNotificationSoundsEnabled(isSoundsEnabled) {
   PushNotificationDefault.setSoundsEnabled(isSoundsEnabled);
 }
 export function useAndroidMessageNotificationsEnabled() {
-  return closure_4((isNotifyEveryTime) => isNotifyEveryTime.isNotifyEveryTime, _mod5231.shallow);
+  return closure_4((isNotifyEveryTime) => isNotifyEveryTime.isNotifyEveryTime, _mod5243.shallow);
 }
 export function setAndroidMessageNotificationsEnabled(isNotifyEveryTime) {
   _require = isNotifyEveryTime;

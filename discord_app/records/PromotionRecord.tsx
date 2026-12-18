@@ -259,12 +259,6 @@ PromotionRecord["createFromServer"] = function createFromServer(id) {
   obj.priority = FALLBACK_PROMOTION_PRIORITY;
   return new PromotionRecord(obj);
 };
-Object.defineProperty(prototype, "isBogo", {
-  get: function isBogo() {
-    return this.promotionType === require("constants").PromotionTypes.BOGO;
-  },
-  set: undefined,
-});
 Object.defineProperty(prototype, "isMarketingMoment", {
   get: function isMarketingMoment() {
     return this.promotionType === require("constants").PromotionTypes.MARKETING_MOMENT;

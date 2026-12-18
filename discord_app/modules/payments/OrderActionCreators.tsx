@@ -2,7 +2,7 @@
 import LoggerDefault from "../debug/Logger.tsx";
 import util from "../../intl/index.native.tsx";
 import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef2494 from "../checkout/messages/Checkout.messages.js";
+import _modDef2502 from "../checkout/messages/Checkout.messages.js";
 import OrderSigningErrors from "OrderSigningErrors.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import BillingError_mod from "../../errors/BillingError.tsx";
@@ -621,14 +621,14 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(6117);
+const OrderConstants = fn(6126);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
 let obj = {
-  [SPENDING_LIMIT_REACHED]: fn(6001).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
-  [SPENDING_LIMIT_WILL_EXCEED]: fn(6001).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
+  [SPENDING_LIMIT_REACHED]: fn(6010).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
+  [SPENDING_LIMIT_WILL_EXCEED]: fn(6010).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
 };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
@@ -710,15 +710,15 @@ OrderSigningFailedWithConstraintsError.prototype["getUserFacingMessage"] = funct
     if (null != found) {
       blockingReasonCode = found;
     }
-    return blockingReasonCode(6119).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
+    return blockingReasonCode(6128).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
   } else {
     const prop1 = self.unsatisfiedConstraints;
     const found1 = prop1.find(
       (reason_code) => !blockingReasonCode(dependencyMap[7]).isOrderDriftReasonCode(reason_code.reason_code),
     );
     if (null != found1) {
-      let message = blockingReasonCode(6119).getOrderConstraintMessage(found1, fallbackMessage);
-      const obj2 = blockingReasonCode(6119);
+      let message = blockingReasonCode(6128).getOrderConstraintMessage(found1, fallbackMessage);
+      const obj2 = blockingReasonCode(6128);
     } else {
       message = fallbackMessage;
       if (null != self.order.error) {

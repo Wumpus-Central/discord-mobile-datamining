@@ -10,7 +10,7 @@ import shared from "../../../design/shared.tsx";
 import client_themes_ClientThemesUtils from "ClientThemesUtils.tsx";
 import GuildThemePresets from "../../guild_themes/GuildThemePresets.tsx";
 import useRoutedActiveGuildThemeDefault from "../../guild_themes/native/useRoutedActiveGuildTheme.tsx";
-import LinearGradientDefault from "../../../../_runtime/05873_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05882_LinearGradient.js";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
 import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -357,8 +357,8 @@ function CustomThemesGradient(arg0) {
     items2[3] = absolute;
     items2[4] = componentStyles;
     obj.style = items2;
-    tmp10Result = closure_6(reduced(5873), obj);
-    const tmp2Result = reduced(5873);
+    tmp10Result = closure_6(reduced(5882), obj);
+    const tmp2Result = reduced(5882);
   }
   return tmp10Result;
 }
@@ -398,7 +398,7 @@ function ActiveGuildThemeGradient(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_8 = createStyles.createStyles({
   softenGradient: { flex: 1 },
   linearGradient: { flex: 1 },

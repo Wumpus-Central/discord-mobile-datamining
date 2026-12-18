@@ -1,5 +1,5 @@
 // discord_app/modules/coded_links/codedLinkQueue.tsx
-import _isNativeReflectConstruct from "../../../_runtime/metro/13266__.js";
+import _isNativeReflectConstruct from "../../../_runtime/metro/12014__.js";
 import Logger from "../debug/Logger.tsx";
 
 class RemovableQueue {
@@ -89,15 +89,14 @@ Object.defineProperty(prototype, "size", {
   },
   set: undefined,
 });
-class MessageLinkQueue extends tmp3 {
+class MessageLinkQueue extends tmp4 {
   constructor() {
     obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
     tmp1 = new tmp(obj, new.target);
     return tmp1;
   }
 }
-const prototype2 = MessageLinkQueue.prototype;
-prototype2["fetch"] = function fetch(arg0, signal, arg2) {
+MessageLinkQueue.prototype["fetch"] = function fetch(arg0, signal, arg2) {
   const self = this;
   closure_1 = arg2;
   function cancel() {}
@@ -135,12 +134,14 @@ prototype2["fetch"] = function fetch(arg0, signal, arg2) {
 const importDefaultResult11 = new Logger("codedLinkQueue");
 const importDefaultResult12 = new Logger(
   { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue },
-  tmp,
+  tmp2,
 );
-const prototype21 = new prototype2(
-  { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue },
-  tmp,
-);
+let closure_3 = new tmp({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp2);
+const obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
+let obj2 = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
+const obj3 = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
+const tmp3 = new tmp({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp2);
+let closure_4 = new new.target({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp2);
 importDefaultResult12.on("add", () => {
   if (importDefaultResult12.size > 0) {
     importDefaultResult11.warn("Message link fetch queue backlog:", tmp.size);
@@ -154,5 +155,8 @@ export function queueMessageLinkFetch(arg0, signal) {
   return importDefaultResult12.fetch(arg0, signal);
 }
 export function queueMessageInviteFetch(arg0, signal, arg2) {
-  return prototype21.fetch(arg0, signal, arg2);
+  return closure_3.fetch(arg0, signal, arg2);
+}
+export function queueProfileFrameFetch(arg0, signal) {
+  return closure_4.fetch(arg0, signal);
 }

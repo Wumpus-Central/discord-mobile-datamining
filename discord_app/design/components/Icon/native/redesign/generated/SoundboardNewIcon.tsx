@@ -1,8 +1,8 @@
 // discord_app/design/components/Icon/native/redesign/generated/SoundboardNewIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod19024 from "../../../../../../../_runtime/metro/19024__.js";
-import _mod19025 from "../../../../../../../_runtime/metro/19025__.js";
+import _mod19102 from "../../../../../../../_runtime/metro/19102__.js";
+import _mod19103 from "../../../../../../../_runtime/metro/19103__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -24,8 +24,8 @@ export function SoundboardNewIcon(secondaryColor) {
   const merged = Object.assign(secondaryColor, Object.assign({ style: 0, color: 0, secondaryColor: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod19024, color, style })];
-  const obj3 = { source: _mod19025, color: ICON_BRAND, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod19102, color, style })];
+  const obj3 = { source: _mod19103, color: ICON_BRAND, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

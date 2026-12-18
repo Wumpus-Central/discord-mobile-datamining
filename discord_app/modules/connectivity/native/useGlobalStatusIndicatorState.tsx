@@ -4,9 +4,9 @@ import useVoiceStateForRemoteSessionDefault from "../../game_console/hooks/useVo
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import RTCConnectionStore from "../../../stores/RTCConnectionStore.tsx";
 
-const useMyCurrentStageChannelDefault = tmp4(14527);
+const useMyCurrentStageChannelDefault = tmp4(14558);
 const require = fn;
-const RTC_PANEL_HEIGHT = fn(14525).RTC_PANEL_HEIGHT;
+const RTC_PANEL_HEIGHT = fn(14556).RTC_PANEL_HEIGHT;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connectivity/native/useGlobalStatusIndicatorState.tsx");
@@ -17,9 +17,9 @@ export function useGlobalStatusIndicatorState() {
   }
   let stateFromStores;
   importDefault = undefined;
-  let hasPipParticipant = stateFromStores(10038).useHasPipParticipant({ isActivityViewFocused: false });
+  let hasPipParticipant = stateFromStores(10054).useHasPipParticipant({ isActivityViewFocused: false });
   const tmp5 = useVoiceStateForRemoteSessionDefault();
-  const obj = stateFromStores(10038);
+  const obj = stateFromStores(10054);
   items = [RTCConnectionStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => channelId.getChannelId());
   const tmp7 = useIsInvitedToSpeakDefault();
@@ -43,19 +43,19 @@ export function useGlobalStatusIndicatorState() {
     items2,
   );
   const obj3 = stateFromStores(504);
-  let num = stateFromStores(14522).useGetStageRTCPanelHeight(stateFromStores);
-  stateFromStores(5487);
+  let num = stateFromStores(14553).useGetStageRTCPanelHeight(stateFromStores);
+  stateFromStores(5472);
   let tmp12 = null != tmp5;
   if (tmp12) {
     let channelId = tmp5.channelId;
     if (channelId == null) {
       channelId = EMPTY_STRING_SNOWFLAKE_ID;
     }
-    tmp12 = tmp(9218).getVoiceChannelKey(channelId) !== tmp11;
-    const tmpResult = tmp(9218);
+    tmp12 = tmp(9234).getVoiceChannelKey(channelId) !== tmp11;
+    const tmpResult = tmp(9234);
   }
-  const obj4 = stateFromStores(14522);
-  let isVoicePanelShowing = stateFromStores(11738).useIsVoicePanelShowing();
+  const obj4 = stateFromStores(14553);
+  let isVoicePanelShowing = stateFromStores(11759).useIsVoicePanelShowing();
   const tmp14 = null != useMyCurrentStageChannelDefault();
   if (!isVoicePanelShowing) {
     let tmp15 = !tmp12;

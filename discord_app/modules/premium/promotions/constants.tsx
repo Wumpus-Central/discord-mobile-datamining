@@ -7,10 +7,6 @@ const result = size.fileFinishedImporting("modules/premium/promotions/constants.
 
 export const CountryListMode = { BLOCKLIST: "blocklist", ALLOWLIST: "allowlist" };
 export const PromotionTypes = {
-  THIRD_PARTY: 0,
-  [0]: "THIRD_PARTY",
-  BOGO: 1,
-  [1]: "BOGO",
   THIRD_PARTY_DIRECT_FULFILLMENT: 2,
   [2]: "THIRD_PARTY_DIRECT_FULFILLMENT",
   THIRD_PARTY_INBOUND: 3,
@@ -23,6 +19,10 @@ export const PromotionTypes = {
   [6]: "GIFT_PROMOTION",
   THIRD_PARTY_OUTBOUND_RECURRING: 7,
   [7]: "THIRD_PARTY_OUTBOUND_RECURRING",
+  THIRD_PARTY: 0,
+  [0]: "THIRD_PARTY",
+  BOGO: 1,
+  [1]: "BOGO",
 };
 export const RECURRING_PARTNERS = {
   steelseries: { id: "steelseries", label: "SteelSeries" },

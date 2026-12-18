@@ -468,11 +468,7 @@ prototype2["mergeFromApplicationUpdate"] = function mergeFromApplicationUpdate(i
     name = self.name;
   }
   obj.name = name;
-  let icon = id.icon;
-  if (icon == null) {
-    icon = self.icon;
-  }
-  obj.icon = icon;
+  obj.icon = undefined !== id.icon ? id.icon : self.icon;
   let splash = id.splash;
   if (splash == null) {
     splash = self.splash;

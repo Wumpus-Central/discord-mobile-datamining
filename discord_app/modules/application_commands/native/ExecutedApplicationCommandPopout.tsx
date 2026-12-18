@@ -63,7 +63,7 @@ function getCommandOptionComponents(option) {
             },
             children: null,
           };
-          items = [closure_1_21, channel(5370).getUserTag(user, { decoration: "never" })];
+          items = [closure_1_21, channel(5527).getUserTag(user, { decoration: "never" })];
           obj.children = items;
           return closure_1_23(user(1189).LegacyText, obj, "optionValue-" + user.name);
         }
@@ -86,11 +86,11 @@ function getCommandOptionComponents(option) {
           userComponent = null;
           if (null != channel1) {
             let obj = { style: styles.commandOptionMentionText, children: null };
-            const items1 = [closure_19, tmp6(5943).computeChannelName(channel1, UserStore, RelationshipStore)];
+            const items1 = [closure_19, tmp6(5952).computeChannelName(channel1, UserStore, RelationshipStore)];
             obj.children = items1;
             const _HermesInternal3 = HermesInternal;
             userComponent = closure_23(tmp6(1189).LegacyText, obj, "optionValue-" + iter.name);
-            const tmp6Result = tmp6(5943);
+            const tmp6Result = tmp6(5952);
           }
         } else {
           function getRoleComponent(role) {
@@ -724,11 +724,11 @@ function CommandActionsContainer(channelId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6815).SUB_COMMAND_KEY_SEPARATOR;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6825).SUB_COMMAND_KEY_SEPARATOR;
 const Constants = fn(1071);
 ({ MessageTypes: closure_16, WHITESPACE_RE: closure_17 } = Constants);
 const AppLauncherRouteName = fn(1507).AppLauncherRouteName;
-const ChannelAutocompleteConstants = fn(6816);
+const ChannelAutocompleteConstants = fn(6826);
 ({
   CHANNEL_SENTINEL: closure_19,
   COMMAND_SENTINEL: closure_20,
@@ -736,7 +736,7 @@ const ChannelAutocompleteConstants = fn(6816);
 } = ChannelAutocompleteConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   container: { paddingVertical: 8, paddingHorizontal: 16, gap: 16 },
   activityIndicator: { padding: 16 },
@@ -798,7 +798,7 @@ export default function ExecutedCommandPopout(channelId) {
       const messageInteractionData = InteractionActionCreatorsAll.fetchMessageInteractionData(channelId, messageId);
     }
   }, items1);
-  const obj2 = { value: messageId(7752)(messageId(7779).EXECUTED_COMMAND).analyticsLocations, children: null };
+  const obj2 = { value: messageId(7762)(messageId(7789).EXECUTED_COMMAND).analyticsLocations, children: null };
   const obj3 = { startExpanded: true, bodyStyles: tmp.container, children: null };
   let interactionData1;
   if (stateFromStores != null) {
@@ -828,6 +828,6 @@ export default function ExecutedCommandPopout(channelId) {
     tmp9Result = closure_22(closure_5, obj7);
   }
   obj3.children = tmp9Result;
-  obj2.children = closure_22(channelId(7738).BottomSheet, obj3);
-  return closure_22(channelId(7752).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_22(channelId(7748).BottomSheet, obj3);
+  return closure_22(channelId(7762).AnalyticsLocationProvider, obj2);
 }

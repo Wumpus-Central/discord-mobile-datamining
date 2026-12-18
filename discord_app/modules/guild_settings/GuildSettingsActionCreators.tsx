@@ -276,7 +276,7 @@ let body = {
     obj(572).dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
     const obj5 = obj(572);
-    const obj6 = obj(6699);
+    const obj6 = obj(6709);
     const headersForMd5 = obj6.buildHeadersForMd5({
       [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon,
       [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner,
@@ -447,7 +447,7 @@ let body = {
               c3 = 1;
               const obj6 = {
                 value: HTTP.del(request).then(() => {
-                  const AccessibilityAnnouncer = closure_1_0(5323).AccessibilityAnnouncer;
+                  const AccessibilityAnnouncer = closure_1_0(5335).AccessibilityAnnouncer;
                   const intl = closure_1_0(1114).intl;
                   AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t["7iPyVW"]));
                 }),

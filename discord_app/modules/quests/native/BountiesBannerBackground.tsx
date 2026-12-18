@@ -1,7 +1,8 @@
 // discord_app/modules/quests/native/BountiesBannerBackground.tsx
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
-import LinearGradientDefault from "../../../../_runtime/05873_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05882_LinearGradient.js";
 import common_Video from "../../../components_native/common/Video.tsx";
+import AssetUtils from "../lib/AssetUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
@@ -13,24 +14,36 @@ const jsxProd = fn(21);
 const locations = [0, 0.6];
 const colors = ["rgba(0, 0, 0, 0)", "rgba(0, 0, 0, 0.9)"];
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/quests/native/BountiesBannerBackground.tsx");
+let result = size.fileFinishedImporting("modules/quests/native/BountiesBannerBackground.tsx");
 
-export default noop.memo(function BountiesBannerBackground(arg0) {
-  ({ children, style, uri } = arg0);
+export default noop.memo(function BountiesBannerBackground(uri) {
+  uri = uri.uri;
+  ({ children, style, isInView } = uri);
   items = [AccessibilityStore];
+  let stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { style, children: null };
-  const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
+  const obj3 = {
+    source: { uri },
+    poster: null,
+    posterResizeMode: "cover",
+    style: null,
+    resizeMode: "cover",
+    muted: true,
+    disableFocus: true,
+    preventsDisplaySleepDuringVideoPlayback: false,
+    paused: null,
+    importantForAccessibility: "no-hide-descendants",
+  };
+  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(uri);
+  obj3.poster = result;
+  obj3.style = absoluteFillObject.absoluteFillObject;
+  if (!stateFromStores) {
+    stateFromStores = !isInView;
+  }
+  obj3.paused = stateFromStores;
   const items1 = [
-    timestampProducer(common_Video.VideoComponent, {
-      source: { uri },
-      style: React3.absoluteFillObject,
-      resizeMode: "cover",
-      muted: true,
-      disableFocus: true,
-      paused: stateFromStores,
-      importantForAccessibility: "no-hide-descendants",
-    }),
-    timestampProducer(LinearGradientDefault, { colors, locations, style: React3.absoluteFillObject }),
+    timestampProducer(common_Video.VideoComponent, obj3),
+    timestampProducer(LinearGradientDefault, { colors, locations, style: absoluteFillObject.absoluteFillObject }),
     children,
   ];
   obj2.children = items1;

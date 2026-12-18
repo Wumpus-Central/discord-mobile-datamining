@@ -30,7 +30,7 @@ function ParticipantsSummary(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   ongoingActivityContainer: {
     position: "absolute",
@@ -52,7 +52,7 @@ let obj3 = {
   backgroundColor: null,
   marginBottom: 8,
 };
-const ColorUtils = fn(5312);
+const ColorUtils = fn(5324);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.64);
 obj2.overlayActivityName = obj3;
 obj2.overlayActivityNameText = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };

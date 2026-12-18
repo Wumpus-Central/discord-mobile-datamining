@@ -7,6 +7,7 @@ import UserOfferStore from "../../../stores/billing/UserOfferStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
+const MAX_TIMEOUT_MS = fn(1071).MAX_TIMEOUT_MS;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/hooks/useTrialOffer.tsx");
 
@@ -28,81 +29,78 @@ export function useTrialOffer(React3) {
   const obj = require("initialize");
   const obj3 = noop;
   const items1 = [UserStore];
-  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => React3(stateFromStores[5]).isPremium(currentUser.getCurrentUser()));
+  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => React3(stateFromStores[6]).isPremium(currentUser.getCurrentUser()));
   let result = !stateFromStores1;
   if (stateFromStores1) {
     result = UserOfferStore.canFractionalPremiumUserUseOffer();
   }
   const items2 = [null != React3 && tmp6[0] === React3, stateFromStores];
   const effect = obj3.useEffect(() => {
-    if (null != stateFromStores) {
-      if (stateFromStores.hasAcknowledged) {
-        const timeout = new React3(stateFromStores[6]).Timeout();
-        if (null != stateFromStores) {
-          let num = 0;
-          if (null != stateFromStores.expiresAt) {
-            const expiresAt = stateFromStores.expiresAt;
-            const _Date = Date;
-            const time = expiresAt.getTime();
-            num = time - Date.now();
-          }
-          timeout.start(num, () => {
-            if (!closure_2_3) {
+    if (!closure_3) {
+      if (null != stateFromStores) {
+        if (stateFromStores.hasAcknowledged) {
+          const timeout = new React3(stateFromStores[7]).Timeout();
+          if (null != stateFromStores) {
+            let num = 0;
+            if (null != stateFromStores.expiresAt) {
+              const expiresAt = stateFromStores.expiresAt;
+              const _Date = Date;
+              const time = expiresAt.getTime();
+              num = time - Date.now();
+            }
+            const _Math = Math;
+            timeout.start(Math.min(num, MAX_TIMEOUT_MS), () => {
               if (closure_2_1.hasExpired) {
-                closure_2_2(tmp.trialId);
-              }
-            }
-            if (null != closure_2_1) {
-              let num = 0;
-              if (null != closure_2_1.expiresAt) {
-                let expiresAt = closure_2_1.expiresAt;
-                let _Date = Date;
-                let time = expiresAt.getTime();
-                num = time - Date.now();
-              }
-              if (closure_1_0 != null) {
-                closure_1_0.start(num, () => {
-                  if (!closure_2_3) {
+                closure_2_2(closure_2_1.trialId);
+              } else if (null != closure_2_1) {
+                let num = 0;
+                if (null != closure_2_1.expiresAt) {
+                  let expiresAt = closure_2_1.expiresAt;
+                  let _Date = Date;
+                  let time = expiresAt.getTime();
+                  num = time - Date.now();
+                }
+                if (closure_1_0 != null) {
+                  let _Math = Math;
+                  closure_1_0.start(Math.min(num, closure_3_6), () => {
                     if (closure_2_1.hasExpired) {
-                      closure_2_2(tmp.trialId);
-                    }
-                  }
-                  if (null != closure_2_1) {
-                    let num = 0;
-                    if (null != closure_2_1.expiresAt) {
-                      let expiresAt = closure_2_1.expiresAt;
-                      let _Date = Date;
-                      let time = expiresAt.getTime();
-                      num = time - Date.now();
-                    }
-                    if (closure_1_0 != null) {
-                      closure_1_0.start(num, () => {
-                        if (!closure_2_3) {
+                      closure_2_2(closure_2_1.trialId);
+                    } else if (null != closure_2_1) {
+                      let num = 0;
+                      if (null != closure_2_1.expiresAt) {
+                        let expiresAt = closure_2_1.expiresAt;
+                        let _Date = Date;
+                        let time = expiresAt.getTime();
+                        num = time - Date.now();
+                      }
+                      if (closure_1_0 != null) {
+                        let _Math = Math;
+                        closure_1_0.start(Math.min(num, closure_3_6), () => {
                           if (closure_2_1.hasExpired) {
-                            closure_2_2(tmp.trialId);
+                            closure_2_2(closure_2_1.trialId);
+                          } else if (null != closure_2_1) {
+                            let num = 0;
+                            if (null != closure_2_1.expiresAt) {
+                              let expiresAt = closure_2_1.expiresAt;
+                              let _Date = Date;
+                              let time = expiresAt.getTime();
+                              num = time - Date.now();
+                            }
+                            if (closure_1_0 != null) {
+                              let _Math = Math;
+                              closure_1_0.start(Math.min(num, closure_3_6), /* F142739 */ function() { ... });
+                            }
                           }
-                        }
-                        if (null != closure_2_1) {
-                          let num = 0;
-                          if (null != closure_2_1.expiresAt) {
-                            let expiresAt = closure_2_1.expiresAt;
-                            let _Date = Date;
-                            let time = expiresAt.getTime();
-                            num = time - Date.now();
-                          }
-                          if (closure_1_0 != null) {
-                            closure_1_0.start(num, /* F142318 */ function() { ... });
-                          }
-                        }
-                      });
+                        });
+                      }
                     }
-                  }
-                });
+                  });
+                }
               }
-            }
-          });
+            });
+          }
+          return () => timeout.stop();
         }
-        return () => timeout.stop();
       }
     }
   }, items2);

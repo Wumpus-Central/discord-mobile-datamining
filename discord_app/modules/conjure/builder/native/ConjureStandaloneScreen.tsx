@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/builder/native/ConjureStandaloneScreen.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureActivity from "../../projects/ConjureActivity.tsx";
 import NavigatorHeader from "../../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import ConjureActionCreators from "../../projects/ConjureActionCreators.tsx";
@@ -10,6 +10,7 @@ import ConjureChatSceneDefault from "ConjureChatScene.tsx";
 import conjureStandaloneScenes from "conjureStandaloneScenes.tsx";
 import ConjureHomeLandingDefault from "../../home/native/ConjureHomeLanding.tsx";
 import ConjureProjectListDefault from "../../projects/native/ConjureProjectList.tsx";
+import ConjureAddToServerSceneDefault from "../../publish/native/ConjureAddToServerScene.tsx";
 import ConjureDebugSceneDefault from "../../debug/native/ConjureDebugScene.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -46,7 +47,7 @@ function GlobalChatScene(projectId) {
     },
     items1,
   );
-  return closure_11(fallbackGuildId(19227), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19305), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -86,10 +87,10 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5315);
+let createStyles = fn(5327);
 let obj2 = { serverBack: { marginLeft: -nativeDefault.space.PX_16 } };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5315);
+createStyles = fn(5327);
 let closure_15 = createStyles.createStyles((height) => {
   const obj = { serverHeader: { height }, framedHeaderRight: { marginEnd: 0 } };
   return obj;
@@ -250,7 +251,7 @@ export default function ConjureStandaloneScreen(guildId) {
     if (closure_5) {
       const obj = { title: null };
       const intl = util.intl;
-      obj.title = intl.string(_modDef4454.uk6jhJ);
+      obj.title = intl.string(_modDef4462.uk6jhJ);
       tmp = closure_2_11(NavigatorHeader.NavigatorHeader, obj);
     }
     return tmp;
@@ -272,8 +273,8 @@ export default function ConjureStandaloneScreen(guildId) {
     children[1] = tmp9Result;
     return state(application_id, { children });
   };
-  const obj6 = { value: inline, children: null };
-  const obj7 = {
+  const obj7 = { value: inline, children: null };
+  const obj8 = {
     screens: {
       [guildId(focusRequest[16]).ConjureScreenScenes.PROJECTS]: obj3,
       [guildId(focusRequest[16]).ConjureScreenScenes.CHAT]: {
@@ -296,6 +297,23 @@ export default function ConjureStandaloneScreen(guildId) {
           }
           children[1] = tmp9Result;
           return state(application_id, { children });
+        },
+      },
+      [guildId(focusRequest[16]).ConjureScreenScenes.ADD_TO_SERVER]: {
+        ignoreKeyboard: true,
+        headerShown: false,
+        render(arg0) {
+          let tmp4 = null;
+          if (closure_5) {
+            const obj = { request: memo, sceneProjectId: tmp3, handledKeyRef };
+            tmp4 = closure_2_11(RoutedProjectOpener, obj);
+          }
+          const obj2 = { children: null };
+          items = [tmp4];
+          const merged = Object.assign(arg0);
+          items[1] = closure_2_11(ConjureAddToServerSceneDefault, {});
+          obj2.children = items;
+          return state(application_id, obj2);
         },
       },
       [guildId(focusRequest[16]).ConjureScreenScenes.DEBUG]: {
@@ -351,9 +369,9 @@ export default function ConjureStandaloneScreen(guildId) {
   if (tmp8.hasFrame) {
     framedHeaderRight = tmp9.framedHeaderRight;
   }
-  obj7.headerRightContainerStyle = framedHeaderRight;
+  obj8.headerRightContainerStyle = framedHeaderRight;
   let intl = tmp2(tmp3[24]).intl;
-  obj7.headerBackTitle = intl.string(onBack(focusRequest[25]).uk6jhJ);
-  obj6.children = memo(guildId(focusRequest[30]).Navigator, obj7);
-  return memo(guildId(focusRequest[29]).ConjureBuilderInlineContext.Provider, obj6);
+  obj8.headerBackTitle = intl.string(onBack(focusRequest[25]).uk6jhJ);
+  obj7.children = memo(guildId(focusRequest[31]).Navigator, obj8);
+  return memo(guildId(focusRequest[30]).ConjureBuilderInlineContext.Provider, obj7);
 }

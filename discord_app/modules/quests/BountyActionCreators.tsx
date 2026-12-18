@@ -223,9 +223,9 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
           value: closure_131_13(
             { placement: closure_130_0, sharedAdRefresh: closure_130_1 },
             closure_131_3(async () => {
-              await tmp2(6157).getSession();
+              await tmp2(6167).getSession();
               closure_128_0 = value;
-              const orRefreshAdSession = tmp2(9833).getOrRefreshAdSession();
+              const orRefreshAdSession = tmp2(9849).getOrRefreshAdSession();
               const HTTP = tmp2(1288).HTTP;
               const request = {
                 url: constants.QUESTS_GET_DECISIONS,
@@ -1051,7 +1051,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
     }
   })();
 };
-const QuestConstants = fn(6191);
+const QuestConstants = fn(6201);
 ({ EMPTY_AD_DECISION_DATA: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
 const Endpoints = fn(1071).Endpoints;
 let closure_11 = 15 * DurationsDefault.Millis.SECOND;

@@ -60,7 +60,7 @@ const Constants = fn(1071);
 ({ BITRATE_DEFAULT: hasOwnProperty, ChannelTypes } = Constants);
 const BasicPermissions = Constants.BasicPermissions;
 ({ ChannelTypesSets: closure_8, Permissions } = Constants);
-const ChannelFlags = fn(5173).ChannelFlags;
+const ChannelFlags = fn(5185).ChannelFlags;
 let items = [, , , , , , , , , ,];
 ({
   GUILD_TEXT: arr[0],
@@ -213,6 +213,7 @@ const items16 = [, , , ,];
   GUILD_APP: arr17[4],
 } = ChannelTypes);
 const set8 = new Set(items8);
+const re22 = /^nsfw(-|$)/;
 const items17 = [, , , , , , , , , , , ,];
 ({
   DM: arr18[0],
@@ -331,8 +332,8 @@ const items29 = [...set28];
 const set29 = new Set(items29);
 const items30 = [...set28, ChannelTypes.GUILD_FORUM, ChannelTypes.GUILD_MEDIA];
 const set30 = new Set(items30);
-let closure_26 = BigFlagUtils.combine(Permissions.CONNECT, Permissions.VIEW_CHANNEL);
-let closure_27 = BasicPermissions.CONNECT | BasicPermissions.VIEW_CHANNEL;
+let closure_27 = BigFlagUtils.combine(Permissions.CONNECT, Permissions.VIEW_CHANNEL);
+let closure_28 = BasicPermissions.CONNECT | BasicPermissions.VIEW_CHANNEL;
 class ChannelRecordProperties {
   constructor(arg0) {
     obj = Object.create(new.target.prototype);
@@ -355,14 +356,14 @@ class ChannelRecordProperties {
     return obj;
   }
 }
-let closure_28 = Object.freeze({});
+let closure_29 = Object.freeze({});
 class ChannelRecordBase extends ChannelRecordProperties {}
 const prototype = ChannelRecordBase.prototype;
 Object.defineProperty(prototype, "permissionOverwrites", {
   get: function permissionOverwrites() {
     let permissionOverwrites_ = this.permissionOverwrites_;
     if (permissionOverwrites_ == null) {
-      permissionOverwrites_ = closure_28;
+      permissionOverwrites_ = closure_29;
     }
     return permissionOverwrites_;
   },
@@ -514,7 +515,21 @@ prototype["computeLurkerPermissionsAllowList"] = function computeLurkerPermissio
   }
 };
 prototype["isNSFW"] = function isNSFW() {
-  return this.nsfw;
+  const self = this;
+  let nsfw = this.nsfw;
+  if (!nsfw) {
+    const isThreadResult = self.isThread();
+    let hasItem = !isThreadResult;
+    if (!isThreadResult) {
+      const GUILD_TEXTUAL = constants.GUILD_TEXTUAL;
+      hasItem = GUILD_TEXTUAL.has(self.type);
+    }
+    if (hasItem) {
+      hasItem = re22.test(self.name);
+    }
+    nsfw = hasItem;
+  }
+  return nsfw;
 };
 prototype["isManaged"] = function isManaged() {
   const APPLICATION_MANAGEABLE = constants.APPLICATION_MANAGEABLE;
@@ -743,7 +758,7 @@ Object.defineProperty(prototype, "accessPermissions", {
       hasItem = set7.has(type);
     }
     if (hasItem) {
-      let VIEW_CHANNEL = closure_26;
+      let VIEW_CHANNEL = closure_27;
     } else {
       VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
     }
@@ -1042,7 +1057,7 @@ UnknownChannelRecord["fromServer"] = function fromServer(application_id, arg1) {
       hd_streaming_buyer_id: obj.hdStreamingBuyerId,
       voice_hangout: obj.voiceHangout,
     } = application_id);
-    return obj7(5178).dangerouslyCast(obj, UnknownChannelRecord);
+    return obj7(5190).dangerouslyCast(obj, UnknownChannelRecord);
   } else {
     const available_tags = application_id.available_tags;
     if (null == available_tags) {
@@ -1199,7 +1214,7 @@ GuildVocalChannelRecord["fromServer"] = function fromServer(application_id, arg1
   if (tmp7 == null) {
     tmp7 = UnknownChannelRecord;
   }
-  return obj6(5178).dangerouslyCast(obj, tmp7);
+  return obj6(5190).dangerouslyCast(obj, tmp7);
 };
 class GuildTextualChannelRecord extends ChannelRecordBase {
   constructor(arg0) {
@@ -1331,7 +1346,7 @@ GuildTextualChannelRecord["fromServer"] = function fromServer(application_id, ar
   if (tmp7 == null) {
     tmp7 = UnknownChannelRecord;
   }
-  return obj6(5178).dangerouslyCast(obj, tmp7);
+  return obj6(5190).dangerouslyCast(obj, tmp7);
 };
 class GuildAnnouncementChannelRecord extends GuildTextualChannelRecord {}
 class GuildCategoryChannelRecord extends GuildTextualChannelRecord {}
@@ -1506,7 +1521,7 @@ ForumChannelRecord["fromServer"] = function fromServer(available_tags, arg1) {
     }
     obj.type = GUILD_TEXT;
     obj.version = available_tags.version;
-    return obj8(5178).dangerouslyCast(obj, ForumChannelRecord);
+    return obj8(5190).dangerouslyCast(obj, ForumChannelRecord);
   }
 };
 class IdAsNumberCache {
@@ -1824,7 +1839,7 @@ prototype3["fromServer"] = function fromServer(applied_tags, arg1) {
   } = applied_tags);
   return TypeUtils.dangerouslyCast(obj, prototype3);
 };
-let closure_32 = {
+let closure_33 = {
   [ChannelTypes.DM]: PrivateChannelRecord.fromServer,
   [ChannelTypes.GROUP_DM]: PrivateChannelRecord.fromServer,
   [ChannelTypes.GUILD_TEXT]: GuildTextualChannelRecord.fromServer,
@@ -1954,7 +1969,7 @@ export function getAccessPermissions(arg0) {
     hasItem = set7.has(arg0);
   }
   if (hasItem) {
-    let VIEW_CHANNEL = closure_26;
+    let VIEW_CHANNEL = closure_27;
   } else {
     VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
   }
@@ -1966,7 +1981,7 @@ export function getBasicAccessPermissions(arg0) {
     hasItem = set7.has(arg0);
   }
   if (hasItem) {
-    let VIEW_CHANNEL = closure_27;
+    let VIEW_CHANNEL = closure_28;
   } else {
     VIEW_CHANNEL = BasicPermissions.VIEW_CHANNEL;
   }
@@ -1996,7 +2011,7 @@ export function createChannelRecordFromServer(type, arg1) {
   if (GUILD_TEXT == null) {
     GUILD_TEXT = ChannelTypes.GUILD_TEXT;
   }
-  let fromServer = closure_32[GUILD_TEXT];
+  let fromServer = closure_33[GUILD_TEXT];
   if (fromServer == null) {
     fromServer = UnknownChannelRecord.fromServer;
   }

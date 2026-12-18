@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(18187, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(18299, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -315,10 +315,10 @@ let closure_13 = {
 };
 let closure_14 = {
   "Asset's own": "unicodeVersion",
-  "1/1": -683537838,
-  "16/9": 33555286,
-  "4/3": 1358955149,
-  "9/16": 1359067505,
+  "1/1": -1505621444,
+  "16/9": -1174404264,
+  "4/3": 1895826061,
+  "9/16": 3,
 };
 let items = [
   "Asset default",
@@ -334,13 +334,13 @@ let items = [
 ];
 let obj = {
   "Asset default": "unicodeVersion",
-  Transparent: "count",
-  "Opaque #5865f2": "Symbol",
-  "Translucent #5865f280": "Button",
-  "Translucent red #ff000080": "assign",
+  Transparent: "HermesInternal",
+  "Opaque #5865f2": "Button",
+  "Translucent #5865f280": "assign",
+  "Translucent red #ff000080": "height",
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj3 = {
   container: { padding: nativeDefault.space.PX_16 },
   stage: null,

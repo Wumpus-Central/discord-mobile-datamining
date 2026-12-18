@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/managed_copy/conjureManagedCopyStatusText.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
 import DateUtils from "../../../utils/DateUtils.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -10,11 +10,11 @@ export function conjureCopySourceLine(sourceName, manualPublish) {
   sourceName = sourceName.sourceName;
   if (null == sourceName) {
     const intl2 = util.intl;
-    const tmp8 = _modDef4454;
+    const tmp8 = _modDef4462;
     intl2.string(manualPublish ? tmp8["5wuDGB"] : tmp8.rxvuqx);
   } else {
     const intl = util.intl;
-    const tmp4 = _modDef4454;
+    const tmp4 = _modDef4462;
     const obj = { name: sourceName };
     return intl.formatToPlainString(manualPublish ? tmp4.HHthpS : tmp4.qpGg7d, obj);
   }
@@ -22,7 +22,7 @@ export function conjureCopySourceLine(sourceName, manualPublish) {
 export function conjureCopySyncLine(lastSync, updatesPaused) {
   if (updatesPaused) {
     const intl6 = util.intl;
-    return intl6.string(_modDef4454["uV/luq"]);
+    return intl6.string(_modDef4462["uV/luq"]);
   } else {
     if (null != lastSync) {
       if (null != lastSync.atMs) {
@@ -33,22 +33,22 @@ export function conjureCopySyncLine(lastSync, updatesPaused) {
         if ("updated" === status) {
           const intl4 = util.intl;
           const obj2 = { time: dateFormatResult };
-          return intl4.formatToPlainString(_modDef4454["6rQ8So"], obj2);
+          return intl4.formatToPlainString(_modDef4462["6rQ8So"], obj2);
         } else if ("failed" === status) {
           const intl3 = util.intl;
           const obj3 = { time: dateFormatResult };
-          return intl3.formatToPlainString(_modDef4454.HZnsMq, obj3);
+          return intl3.formatToPlainString(_modDef4462.HZnsMq, obj3);
         } else if ("held" === status) {
           const intl2 = util.intl;
-          return intl2.string(_modDef4454.AwPHix);
+          return intl2.string(_modDef4462.AwPHix);
         } else {
           const intl = util.intl;
           const obj = { time: dateFormatResult };
-          return intl.formatToPlainString(_modDef4454.yc0AaP, obj);
+          return intl.formatToPlainString(_modDef4462.yc0AaP, obj);
         }
       }
     }
     const intl5 = util.intl;
-    return intl5.string(_modDef4454.gHndTq);
+    return intl5.string(_modDef4462.gHndTq);
   }
 }

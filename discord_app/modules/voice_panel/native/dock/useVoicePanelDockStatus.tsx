@@ -13,7 +13,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 import VoiceStateStore from "../../../../stores/VoiceStateStore.tsx";
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(18970);
+const VoicePanelDockStatusStore = fn(19048);
 ({
   releaseDockStatus: closure_12,
   initDockStatus: map1,
@@ -22,8 +22,8 @@ const VoicePanelDockStatusStore = fn(18970);
   showVoiceMoment: closure_16,
   showSelfJoinMoment: closure_17,
 } = VoicePanelDockStatusStore);
-const ParticipantTypes = fn(5519).ParticipantTypes;
-let result = fn(6830).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
+const ParticipantTypes = fn(5521).ParticipantTypes;
+let result = fn(6840).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
 let closure_19 = result + 3 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");

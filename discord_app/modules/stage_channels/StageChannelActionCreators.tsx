@@ -14,9 +14,9 @@ import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
 import VoiceStateStore from "../../stores/VoiceStateStore.tsx";
 
 const HTTPUtils = obj(1288);
-const AppAnalyticsUtils = obj(5706);
-const useStageSpeakingForCurrentUser = obj(6168);
-const StageChannelUtils = obj(8099);
+const AppAnalyticsUtils = obj(5715);
+const useStageSpeakingForCurrentUser = obj(6178);
+const StageChannelUtils = obj(8113);
 require = fn;
 function audienceAckRequestToSpeak(channel, suppress) {
   let flag = arg2;
@@ -241,7 +241,7 @@ let closure_14 = async function _endStage(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, AnalyticEvents: closure_8, Endpoints: closure_9 } = Constants);
-const SafetyToastType = fn(8098).SafetyToastType;
+const SafetyToastType = fn(8112).SafetyToastType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/stage_channels/StageChannelActionCreators.tsx");
 

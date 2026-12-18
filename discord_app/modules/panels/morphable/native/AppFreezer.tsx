@@ -1,5 +1,5 @@
 // discord_app/modules/panels/morphable/native/AppFreezer.tsx
-import Suspender from "../../../../../_runtime/05797_Suspender.js";
+import Suspender from "../../../../../_runtime/05806_Suspender.js";
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AppFreezeStore from "../AppFreezeStore.tsx";

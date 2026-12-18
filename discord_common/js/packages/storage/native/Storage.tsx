@@ -185,8 +185,8 @@ prototype["get"] = function get(key10009, arg1) {
     return arg1;
   }
 };
-prototype["getAfterRefresh"] = function getAfterRefresh(arg0) {
-  closure_0 = arg0;
+prototype["getAfterRefresh"] = function getAfterRefresh(steamContactSyncConnections) {
+  closure_0 = steamContactSyncConnections;
   const self = this;
   return (async () => {
     closure_0 = tmp4;

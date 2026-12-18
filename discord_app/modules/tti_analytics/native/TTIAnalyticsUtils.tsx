@@ -807,8 +807,8 @@ let closure_38 = async function _trackAppLaunchCompletedAsync(arg0) {
   }
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACCEPT_INVITE_MODAL_KEY = fn(9920).ACCEPT_INVITE_MODAL_KEY;
-const StaticChannelRoutes = fn(5173).StaticChannelRoutes;
+const ACCEPT_INVITE_MODAL_KEY = fn(9936).ACCEPT_INVITE_MODAL_KEY;
+const StaticChannelRoutes = fn(5185).StaticChannelRoutes;
 const jsx = fn(21).jsx;
 const v1 = fn(1272);
 const load_id = v1.v4();

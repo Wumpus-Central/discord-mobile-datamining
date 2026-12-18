@@ -230,20 +230,27 @@ obj = {
     const item = subscriptions.forEach((user_id) => {
       if (user_id.user_id === closure_4) {
         const fromServer = SubscriptionRecord.createFromServer(user_id);
-        obj[fromServer.id] = fromServer;
-        if (fromServer.status !== constants.UNPAID) {
-          obj2[fromServer.id] = fromServer;
-          let tmp3 = fromServer.type === constants2.GUILD;
-          if (tmp3) {
-            tmp3 = fromServer.status !== constants.ENDED;
+        let result = fromServer;
+        if (undefined === fromServer.pause) {
+          result = fromServer;
+          if (null != tmp) {
+            result = fromServer.set("pause", tmp.pause);
           }
-          if (tmp3) {
-            items.push(fromServer);
+        }
+        obj[result.id] = result;
+        if (result.status !== constants.UNPAID) {
+          obj2[result.id] = result;
+          let tmp7 = result.type === constants2.GUILD;
+          if (tmp7) {
+            tmp7 = result.status !== constants.ENDED;
           }
-          if (tmp6) {
-            items1.push(fromServer);
+          if (tmp7) {
+            items.push(result);
           }
-          tmp6 = fromServer.type === constants2.APPLICATION && fromServer.status !== constants.ENDED;
+          if (tmp10) {
+            items1.push(result);
+          }
+          tmp10 = result.type === constants2.APPLICATION && result.status !== constants.ENDED;
         }
       }
     });

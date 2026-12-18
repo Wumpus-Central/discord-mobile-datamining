@@ -15,8 +15,10 @@ import ClaimAccountModalActionCreatorsAll from "../modules/claim_account/ClaimAc
 import UserLimitedAccessUtils from "../modules/user_limited_access/UserLimitedAccessUtils.tsx";
 import FriendsUtils from "../utils/FriendsUtils.tsx";
 import getRequestFailureMessageDefault from "../modules/network/getRequestFailureMessage.tsx";
+import getSteamFriendRequestNoteDefault from "../modules/people/getSteamFriendRequestNote.tsx";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
+import ConnectedAccountsStore from "../stores/ConnectedAccountsStore.tsx";
 import RelationshipStore from "../stores/RelationshipStore.tsx";
 import UserStore from "../stores/UserStore.tsx";
 
@@ -52,8 +54,8 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp23 = require;
         tmp24 = obj;
       }
-      obj = tmp23(6751).closeContextMenu();
-      const tmp23Result = tmp23(6751);
+      obj = tmp23(6761).closeContextMenu();
+      const tmp23Result = tmp23(6761);
       AlertActionCreatorsDefault.show(tmp24);
     }
   } else {
@@ -136,10 +138,10 @@ function fireFriendRequestSurveyAction(arg0) {
   }
 }
 const Constants = fn(1071);
-({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const SafetyToastType = fn(8098).SafetyToastType;
+({ Endpoints: closure_9, AbortCodes: closure_10, RelationshipTypes: closure_11 } = Constants);
+const SafetyToastType = fn(8112).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8109).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8123).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -218,7 +220,7 @@ let obj2 = {
             dependencyMap = 1;
             HTTP = closure_0(1288).HTTP;
             const request = {
-              url: closure_1_8.USER_RELATIONSHIPS(),
+              url: closure_1_9.USER_RELATIONSHIPS(),
               body: null,
               context: null,
               oldFormErrors: true,
@@ -251,34 +253,56 @@ let obj2 = {
     })();
   },
   addRelationship(captchaPayload, arg1) {
-    ({ userId, type } = captchaPayload);
-    closure_1 = arg1;
-    let SHOW_ALWAYS = arg2;
-    ({ context, fromFriendSuggestion, confirmStrangerRequest } = captchaPayload);
-    if (arg2 === undefined) {
-      SHOW_ALWAYS = body.SHOW_ALWAYS;
+    ({ userId, context, type } = captchaPayload);
+    importDefault = arg1;
+    let SHOW_ALWAYS = SHOW_ONLY_IF_ACTION_NEEDED;
+    ({ fromFriendSuggestion, confirmStrangerRequest, steamAccountId } = captchaPayload);
+    if (SHOW_ONLY_IF_ACTION_NEEDED === undefined) {
+      SHOW_ALWAYS = obj.SHOW_ALWAYS;
     }
     dependencyMap = UserStore.getUser(userId);
     const relationshipType = RelationshipStore.getRelationshipType(userId);
+    let _location;
+    if (context != null) {
+      _location = context.location;
+    }
+    obj = {
+      location: _location,
+      steamAccountId,
+      relationshipType,
+      type,
+      accounts: ConnectedAccountsStore.getAccounts(),
+    };
+    const tmp4Result = getSteamFriendRequestNoteDefault(obj);
     const HTTP = type(1288).HTTP;
     const request = {
-      url: closure_8.USER_RELATIONSHIP(userId),
+      url: closure_9.USER_RELATIONSHIP(userId),
       body: null,
       context: null,
       oldFormErrors: true,
       rejectWithError: null,
     };
-    body = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
-    const merged = Object.assign(captchaPayload.captchaPayload);
-    request.body = body;
+    if (null == tmp4Result) {
+      let obj3 = {};
+    } else {
+      obj3 = { note: tmp4Result };
+    }
+    const merged = Object.assign(obj3);
+    const merged1 = Object.assign(captchaPayload.captchaPayload);
+    request.body = {
+      type,
+      from_friend_suggestion: fromFriendSuggestion,
+      confirm_stranger_request: confirmStrangerRequest,
+    };
     request.context = context;
+    obj2 = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
     request.rejectWithError = type(1288).rejectWithMigratedError();
-    let obj3 = type(1288);
+    const tmp7Result = type(1288);
     const putResult = HTTP.put(request);
     return HTTP.put(request)
       .then(() => {
         if (type === constants2.BLOCKED) {
-          if (closure_4 !== constants2.BLOCKED) {
+          if (relationshipType !== constants2.BLOCKED) {
             QualtricsActionCreatorsDefault.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.USER_BLOCKED);
           }
           if (closure_1 != null) {
@@ -286,7 +310,7 @@ let obj2 = {
           }
         }
         if (!tmp4) {
-          if (closure_4 === constants2.PENDING_INCOMING) {
+          if (relationshipType === constants2.PENDING_INCOMING) {
             QualtricsActionCreatorsDefault.fireSurveyAction(
               SurveyActionTypes.SurveyActionTypes.FRIEND_REQUEST_ACCEPTED,
             );
@@ -361,7 +385,7 @@ let obj2 = {
     closure_1 = arg3;
     const HTTP = require("HTTPUtils").HTTP;
     obj = {
-      url: closure_8.USER_RELATIONSHIP(userId),
+      url: closure_9.USER_RELATIONSHIP(userId),
       context,
       oldFormErrors: true,
       rejectWithError: require("HTTPUtils").rejectWithMigratedError(),
@@ -386,7 +410,7 @@ let obj2 = {
   updateRelationship(userId, c0) {
     const HTTP = HTTPUtils.HTTP;
     const request = {
-      url: React5.USER_RELATIONSHIP(userId),
+      url: React6.USER_RELATIONSHIP(userId),
       body: null,
       rejectWithError: HTTPUtils.rejectWithMigratedError(),
     };
@@ -396,7 +420,7 @@ let obj2 = {
   },
   fetchRelationships() {
     const HTTP = HTTPUtils.HTTP;
-    value = HTTP.get({ url: React5.USER_RELATIONSHIPS(), oldFormErrors: true, rejectWithError: true });
+    value = HTTP.get({ url: React6.USER_RELATIONSHIPS(), oldFormErrors: true, rejectWithError: true });
     value.then(
       (body) => DispatcherDefault.dispatch({ type: "LOAD_RELATIONSHIPS_SUCCESS", relationships: body.body }),
       () => DispatcherDefault.dispatch({ type: "LOAD_RELATIONSHIPS_FAILURE" }),
@@ -405,7 +429,7 @@ let obj2 = {
   clearPendingRelationships() {
     const HTTP = HTTPUtils.HTTP;
     const request = {
-      url: React5.USER_RELATIONSHIPS(),
+      url: React6.USER_RELATIONSHIPS(),
       query: null,
       rejectWithError: HTTPUtils.rejectWithMigratedError(),
     };
@@ -425,7 +449,7 @@ let obj2 = {
   clearPendingSpamAndIgnored() {
     const HTTP = HTTPUtils.HTTP;
     const request = {
-      url: React5.USER_RELATIONSHIPS(),
+      url: React6.USER_RELATIONSHIPS(),
       query: null,
       body: { filters: items },
       rejectWithError: HTTPUtils.rejectWithMigratedError(),
@@ -448,7 +472,7 @@ let obj2 = {
     const _require = id;
     const HTTP = require("HTTPUtils").HTTP;
     obj = {
-      url: closure_8.IGNORE_USER(id),
+      url: closure_9.IGNORE_USER(id),
       context: { location: IGNORE_CONFIRMATION_ACTION_SHEET },
       rejectWithError: require("HTTPUtils").rejectWithMigratedError(),
     };
@@ -467,8 +491,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8103).showFailedToast();
-        const AccessibilityAnnouncer = userId(5322).AccessibilityAnnouncer;
+        channelId(8117).showFailedToast();
+        const AccessibilityAnnouncer = userId(5334).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });
@@ -477,7 +501,7 @@ let obj2 = {
     const _require = id;
     const HTTP = require("HTTPUtils").HTTP;
     obj = {
-      url: closure_8.IGNORE_USER(id),
+      url: closure_9.IGNORE_USER(id),
       context: { location: UserProfileRemediatedNotice },
       rejectWithError: require("HTTPUtils").rejectWithMigratedError(),
     };
@@ -495,8 +519,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8103).showFailedToast();
-        const AccessibilityAnnouncer = userId(5322).AccessibilityAnnouncer;
+        channelId(8117).showFailedToast();
+        const AccessibilityAnnouncer = userId(5334).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });

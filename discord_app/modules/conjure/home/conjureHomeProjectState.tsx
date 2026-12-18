@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/home/conjureHomeProjectState.tsx
-import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
 import getTimestampString from "../../notification_center/getTimestampString.tsx";
 import conjureUnread from "../chat/conjureUnread.tsx";
 import conjureProjectMute from "../projects/conjureProjectMute.tsx";
@@ -17,7 +17,7 @@ require = fn;
 function getFullFormatterWithWeeks() {
   const obj = {};
   const merged = Object.assign(getTimestampString.getFullFormatter());
-  obj.weeks = _modDef4454["ArVv/D"];
+  obj.weeks = _modDef4462["ArVv/D"];
   return obj;
 }
 function readConjureHomeProjectState(id) {
@@ -192,9 +192,9 @@ export function useConjureProjectItemState(project) {
     num = 0;
   }
   closure_1 = tmp;
-  let result = id(10941).conjureProjectHasBuild(project, null);
+  let result = id(10959).conjureProjectHasBuild(project, null);
   dependencyMap = result;
-  const obj = id(10941);
+  const obj = id(10959);
   items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(
     items,

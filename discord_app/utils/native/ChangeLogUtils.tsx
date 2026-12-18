@@ -77,9 +77,9 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5846).Text;
+    Paragraph = output(5855).Text;
   }
-  const result = output(8669).splitParagraphAtImages(node.content);
+  const result = output(8684).splitParagraphAtImages(node.content);
   if (true !== state.changelogImagesDisabled) {
     if (tmp5Result.hasImageSegment(result)) {
       let obj2 = {
@@ -117,7 +117,7 @@ function ChangeLogParagraph(state) {
     }
     return tmp7;
   }
-  let obj = output(8669);
+  let obj = output(8684);
   tmp7 = <Paragraph key={state.key} variant="body-sm/normal" style={tmp.text}>{output(node.content, state)}</Paragraph>;
   let obj3 = { variant: "body-sm/normal", style: tmp.text, children: output(node.content, state) };
 }
@@ -149,7 +149,7 @@ function ChangeLogBlockQuote(state) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-let createStyles = fn(5315);
+let createStyles = fn(5327);
 let closure_6 = createStyles.createStyles((arg0) => {
   const link = { color: nativeDefault.colors.TEXT_LINK, textDecorationLine: null };
   let str = "none";
@@ -159,9 +159,9 @@ let closure_6 = createStyles.createStyles((arg0) => {
   link.textDecorationLine = str;
   return { link };
 });
-createStyles = fn(5315);
-let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6188).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
-const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6188).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
+createStyles = fn(5327);
+let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6198).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
+const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6198).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
 obj3.text = { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED };
 let closure_7 = createStyles.createStyles(obj3);
 const rules = CustomMarkup.createRules({});

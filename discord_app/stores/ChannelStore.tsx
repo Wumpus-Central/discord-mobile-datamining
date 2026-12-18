@@ -45,7 +45,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               );
             } else {
               [arr, tmp41] = result;
-              tmp4(5216)(arr);
+              tmp4(5228)(arr);
               if (Full !== tmp2.Basic) {
                 closure_34 = closure_34 + 1;
               }
@@ -186,21 +186,21 @@ function setChannel(isPrivate) {
       }
     }
   } else if (isPrivate.isThread()) {
-    let nsfw;
+    let isNSFWResult;
     ({ id: id2, merge } = isPrivate);
     if (dependencyMap2[isPrivate.parent_id] != null) {
-      nsfw = tmp13.nsfw;
+      isNSFWResult = obj3.isNSFW();
     }
-    const obj2 = { nsfw: true === nsfw, parentChannelThreadType: null };
+    const obj2 = { nsfw: true === isNSFWResult, parentChannelThreadType: null };
     let type;
     if (dependencyMap2[isPrivate.parent_id] != null) {
-      type = tmp13.type;
+      type = obj3.type;
     }
     obj2.parentChannelThreadType = type;
     closure_23[id2] = merge(obj2);
     if (isPrivate.isScheduledForDeletion()) {
-      const obj3 = { type: "THREAD_DELETE", channel: isPrivate };
-      DispatcherDefault.dispatch(obj3);
+      const obj4 = { type: "THREAD_DELETE", channel: isPrivate };
+      DispatcherDefault.dispatch(obj4);
     }
   } else if (set.has(isPrivate.type)) {
     ({ id, guild_id } = isPrivate);
@@ -217,11 +217,11 @@ function setChannel(isPrivate) {
     }
     dependencyMap8[guild_id] = num + 1;
     if (null != isPrivate.linkedLobby) {
-      let obj5 = dependencyMap6[guild_id];
-      if (obj5 == null) {
-        obj5 = {};
+      let obj6 = dependencyMap6[guild_id];
+      if (obj6 == null) {
+        obj6 = {};
       }
-      dependencyMap6[guild_id] = obj5;
+      dependencyMap6[guild_id] = obj6;
       dependencyMap6[guild_id][id] = isPrivate;
     } else if (dependencyMap6[guild_id] != null) {
       delete tmp[tmp2];
@@ -241,21 +241,21 @@ function setPrivateChannel(recipients) {
   }
 }
 function setThread(isScheduledForDeletion) {
-  let nsfw;
+  let isNSFWResult;
   ({ id, merge } = isScheduledForDeletion);
   if (dependencyMap2[isScheduledForDeletion.parent_id] != null) {
-    nsfw = tmp.nsfw;
+    isNSFWResult = obj.isNSFW();
   }
-  const obj = { nsfw: true === nsfw, parentChannelThreadType: null };
+  const obj2 = { nsfw: true === isNSFWResult, parentChannelThreadType: null };
   let type;
   if (dependencyMap2[isScheduledForDeletion.parent_id] != null) {
-    type = tmp.type;
+    type = obj.type;
   }
-  obj.parentChannelThreadType = type;
-  closure_23[id] = merge(obj);
+  obj2.parentChannelThreadType = type;
+  closure_23[id] = merge(obj2);
   if (isScheduledForDeletion.isScheduledForDeletion()) {
-    const obj3 = { type: "THREAD_DELETE", channel: isScheduledForDeletion };
-    DispatcherDefault.dispatch(obj3);
+    const obj4 = { type: "THREAD_DELETE", channel: isScheduledForDeletion };
+    DispatcherDefault.dispatch(obj4);
   }
 }
 function setGuildChannel(item10028) {
@@ -470,21 +470,21 @@ function addThreadIfMissing(id) {
   }
   if (hasItem) {
     const obj = timestampProducer(id);
-    let nsfw;
+    let isNSFWResult;
     ({ id, merge } = obj);
     if (dependencyMap2[obj.parent_id] != null) {
-      nsfw = tmp6.nsfw;
+      isNSFWResult = obj2.isNSFW();
     }
-    const obj2 = { nsfw: true === nsfw, parentChannelThreadType: null };
+    const obj3 = { nsfw: true === isNSFWResult, parentChannelThreadType: null };
     let type;
     if (dependencyMap2[obj.parent_id] != null) {
-      type = tmp6.type;
+      type = obj2.type;
     }
-    obj2.parentChannelThreadType = type;
-    closure_23[id] = merge(obj2);
+    obj3.parentChannelThreadType = type;
+    closure_23[id] = merge(obj3);
     if (obj.isScheduledForDeletion()) {
-      const obj4 = { type: "THREAD_DELETE", channel: obj };
-      DispatcherDefault.dispatch(obj4);
+      const obj5 = { type: "THREAD_DELETE", channel: obj };
+      DispatcherDefault.dispatch(obj5);
     }
   }
 }
@@ -512,7 +512,7 @@ function guildChannelCount(id) {
   }
   return length;
 }
-const ChannelRecord = fn(5170);
+const ChannelRecord = fn(5182);
 ({
   createChannelRecordFromServer: closure_6,
   isPrivate: metroImportDefault,
@@ -522,7 +522,7 @@ const ChannelRecord = fn(5170);
   castChannelRecord: closure_11,
 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5173).ChannelFlags;
+const ChannelFlags = fn(5185).ChannelFlags;
 let closure_17 = new LoggerDefault("ChannelStore");
 let closure_18 = {};
 let dependencyMap2 = {};
@@ -572,7 +572,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
       dependencyMap = closure_31;
-      return tmp(5214).tryLoadOrResetCacheGatewayAsync(
+      return tmp(5226).tryLoadOrResetCacheGatewayAsync(
         "loadChannels",
         asyncGeneratorStep(async () => {
           if (c7 === 2) {
@@ -1041,16 +1041,16 @@ const channelStore = new ChannelStore(DispatcherDefault, {
   CHANNEL_UPDATES: function handleUpdateChannels(arg0) {
     ({ channels, channels: channels2 } = arg0);
     const someResult = channels.some((id) => {
-      const tmp = getChannel(id.id);
-      let nsfw;
-      if (tmp != null) {
-        nsfw = tmp.nsfw;
+      const obj = getChannel(id.id);
+      let isNSFWResult1;
+      if (obj != null) {
+        isNSFWResult1 = obj.isNSFW();
       }
-      let tmp3 = id.nsfw !== nsfw;
+      let tmp3 = id.isNSFW() !== isNSFWResult1;
       if (!tmp3) {
         let type;
-        if (tmp != null) {
-          type = tmp.type;
+        if (obj != null) {
+          type = obj.type;
         }
         tmp3 = id.type !== type;
       }

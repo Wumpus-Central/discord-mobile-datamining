@@ -86,7 +86,7 @@ function IllustrationGraphic(size) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const ASPECT_RATIO_MAP = { "21/9": 2.3333333333333335, "16/9": 1.7777777777777777, "6/4": 1.5, "2/1": 2, "1/1": 1 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles({
   container: { width: "100%", justifyContent: "center", alignItems: "center", overflow: "hidden" },
   image: { width: "100%", height: "100%" },
@@ -131,7 +131,7 @@ export function Graphic(aspectRatio) {
     return tmp4;
   }, items);
   if (null == str) {
-    const obj = merged(5375);
+    const obj = merged(5360);
     graphicOwnAspectRatio = obj.getGraphicOwnAspectRatio(merged);
   }
   if (graphicOwnAspectRatio == null) {

@@ -3,8 +3,8 @@ import util from "../../../intl/index.native.tsx";
 import PremiumConstants from "../PremiumConstants.tsx";
 import PremiumUtils from "../../../utils/PremiumUtils.tsx";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
-import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import usePremiumTrialOffer from "../hooks/usePremiumTrialOffer.android.tsx";
+import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let closure_2 = PremiumConstants.PremiumSubscriptionSKUToPremiumType;

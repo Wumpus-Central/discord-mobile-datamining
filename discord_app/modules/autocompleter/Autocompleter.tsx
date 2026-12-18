@@ -3,6 +3,7 @@ import applyDefault from "../../../_runtime/00012_apply.js";
 import URLUtilsDefault from "../../utils/URLUtils.tsx";
 import _modDef2076 from "../../../_runtime/metro/02076__.js";
 import StringUtils from "../../utils/StringUtils.tsx";
+import UserSettingsProtoActionCreators from "../user_settings/UserSettingsProtoActionCreators.tsx";
 import findCodedLinks from "../coded_links/findCodedLinks.tsx";
 import CodedLink from "../coded_links/CodedLink.tsx";
 import AutocompleteUtils from "../../utils/AutocompleteUtils.tsx";
@@ -25,8 +26,8 @@ function getAutocompleterBoosterMap(USER, options) {
   }
   return boosterMap;
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5246).GUILD_VOCAL_CHANNELS_KEY;
-fn(6715).AutocompleterResultTypes;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5258).GUILD_VOCAL_CHANNELS_KEY;
+fn(6725).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");
@@ -60,40 +61,56 @@ class Autocompleter {
     obj._inAppNavigations = [];
     obj._userBlacklist = null;
     obj._refetched = false;
+    obj._searchId = 0;
+    obj._dispatchedSearchId = 0;
+    obj._pendingUserQuery = null;
     obj.parseUserResults = function parseUserResults(results) {
       results = results.results;
       if (obj._include(AutocompleterResultTypes.USER)) {
-        tmp2._userResults = [];
-        const iter = results[Symbol.iterator]();
-        const nextResult = iter.next();
-        while (iter !== undefined) {
-          ({ score, comparator } = nextResult);
-          let user = UserStore.getUser(nextResult.id);
-          if (null != user) {
-            let _userResults = obj._userResults;
-            obj = { type: AutocompleterResultTypes.USER, record: null, score: null, comparator: null };
-            obj.record = tmp11;
-            let obj2 = AutocompleteUtils;
-            obj.score = obj2.calculateScore(score);
-            obj.comparator = comparator;
-            let arr = _userResults.push(obj);
+        if (!obj._isAsyncSearch()) {
+          let tmp4 = results.query === obj._pendingUserQuery;
+          if (tmp4) {
+            const userSearchContext = obj.userSearchContext;
+            let hasQueuedQueryResult;
+            if (userSearchContext != null) {
+              hasQueuedQueryResult = userSearchContext.hasQueuedQuery();
+            }
+            tmp4 = true !== hasQueuedQueryResult;
           }
-          continue;
+          if (tmp4) {
+            obj._pendingUserQuery = null;
+          }
+          obj._userResults = [];
+          const iter = results[Symbol.iterator]();
+          const nextResult = iter.next();
+          while (iter !== undefined) {
+            ({ score, comparator } = nextResult);
+            let user = UserStore.getUser(nextResult.id);
+            if (null != user) {
+              let _userResults = obj._userResults;
+              let obj2 = { type: AutocompleterResultTypes.USER, record: null, score: null, comparator: null };
+              obj2.record = tmp18;
+              let obj3 = AutocompleteUtils;
+              obj2.score = obj3.calculateScore(score);
+              obj2.comparator = comparator;
+              let arr = _userResults.push(obj2);
+            }
+            continue;
+          }
+          const result = obj._willRefetchIfSingleCategoryResults();
+          let tmp30 = !result;
+          if (!result) {
+            tmp30 = obj._userResults.length > obj._limit;
+          }
+          if (tmp30) {
+            obj._userResults.length = obj._limit;
+          }
+          if (result) {
+            const result1 = obj.refetchIfSingleCategoryResults();
+          }
+          obj.updateAllResults();
         }
-        const result = obj._willRefetchIfSingleCategoryResults();
-        let tmp23 = !result;
-        if (!result) {
-          tmp23 = obj3._userResults.length > obj3._limit;
-        }
-        if (tmp23) {
-          obj3._userResults.length = obj3._limit;
-        }
-        if (result) {
-          const result1 = obj3.refetchIfSingleCategoryResults();
-        }
-        obj.updateAllResults();
       }
-      tmp2 = obj;
     };
     obj.updateAllResults = function updateAllResults() {
       clearTimeout(obj._asyncTimeout);
@@ -189,7 +206,10 @@ prototype["setResultTypes"] = function setResultTypes(items) {
   }
   const self = this;
   this.resultTypes = set;
-  self._userResults = this._include(AutocompleterResultTypes.USER) ? self._userResults : [];
+  if (!this._include(AutocompleterResultTypes.USER)) {
+    self._pendingUserQuery = null;
+  }
+  self._userResults = self._include(AutocompleterResultTypes.USER) ? self._userResults : [];
   self._groupDMResults = self._include(AutocompleterResultTypes.GROUP_DM) ? self._groupDMResults : [];
   self._textChannelResults = self._include(AutocompleterResultTypes.TEXT_CHANNEL) ? self._textChannelResults : [];
   self._voiceChannelResults = self._include(AutocompleterResultTypes.VOICE_CHANNEL) ? self._voiceChannelResults : [];
@@ -305,39 +325,55 @@ prototype["refetchIfSingleCategoryResults"] = function refetchIfSingleCategoryRe
     }
   }
 };
+Object.defineProperty(prototype, "isSearching", {
+  get: function isSearching() {
+    let tmp = this._dispatchedSearchId !== this._searchId;
+    if (!tmp) {
+      tmp = null != this._pendingUserQuery;
+    }
+    return tmp;
+  },
+  set: undefined,
+});
 prototype["search"] = function search(query, arg1) {
   const self = this;
   closure_1 = query;
-  _require = arg1;
+  dependencyMap = arg1;
   this.query = query;
   this._refetched = false;
+  const sum = this._searchId + 1;
+  this._searchId = sum;
+  const require = sum;
   if ("" === query.trim()) {
     self.clear();
+    self._dispatchedSearchId = sum;
     self.updateAllResults();
   } else {
     if (self.options.frecencyBoosters) {
-      const FrecencyUserSettingsActionCreators =
-        require("UserSettingsProtoActionCreators").FrecencyUserSettingsActionCreators;
+      const FrecencyUserSettingsActionCreators = UserSettingsProtoActionCreators.FrecencyUserSettingsActionCreators;
       let ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
     } else {
       ifNecessary = Promise.resolve();
     }
     ifNecessary.finally(() => {
-      self.queryUsers(closure_1, closure_0, self._limit);
-      self._groupDMResults = self.queryGroupDMs(closure_1, self._limit);
-      self._textChannelResults = self.queryTextChannels(closure_1, self._limit);
-      self._voiceChannelResults = self.queryVoiceChannels(closure_1, self._limit);
-      self._guildResults = self.queryGuilds(closure_1, self._limit);
-      self._applicationResults = self.queryApplications(closure_1, self._limit);
-      self._gameProfileResults = self.queryGameProfiles(closure_1, self._limit);
-      self._inAppNavigations = self.queryInAppNavigations(closure_1, self._limit);
-      if (self._isAsyncSearch()) {
-        const _clearTimeout = clearTimeout;
-        clearTimeout(self._asyncTimeout);
-        const _setTimeout = setTimeout;
-        self._asyncTimeout = setTimeout(self.updateAllResults, 300);
-      } else if (!self._include(AutocompleterResultTypes.USER)) {
-        self.updateAllResults();
+      if (sum === self._searchId) {
+        self.queryUsers(closure_1, closure_2, self._limit);
+        self._groupDMResults = self.queryGroupDMs(closure_1, self._limit);
+        self._textChannelResults = self.queryTextChannels(closure_1, self._limit);
+        self._voiceChannelResults = self.queryVoiceChannels(closure_1, self._limit);
+        self._guildResults = self.queryGuilds(closure_1, self._limit);
+        self._applicationResults = self.queryApplications(closure_1, self._limit);
+        self._gameProfileResults = self.queryGameProfiles(closure_1, self._limit);
+        self._inAppNavigations = self.queryInAppNavigations(closure_1, self._limit);
+        self._dispatchedSearchId = tmp;
+        if (self._isAsyncSearch()) {
+          const _clearTimeout = clearTimeout;
+          clearTimeout(self._asyncTimeout);
+          const _setTimeout = setTimeout;
+          self._asyncTimeout = setTimeout(self.updateAllResults, 300);
+        } else if (!self._include(AutocompleterResultTypes.USER)) {
+          self.updateAllResults();
+        }
       }
     });
   }
@@ -348,6 +384,7 @@ prototype["clear"] = function clear() {
   if (null != userSearchContext) {
     userSearchContext.clearQuery();
   }
+  self._pendingUserQuery = null;
   self.results = [];
   self._userResults = [];
   self._groupDMResults = [];
@@ -461,53 +498,56 @@ prototype["queryGuilds"] = function queryGuilds(query, limit) {
     return [];
   }
 };
-prototype["queryUsers"] = function queryUsers(query, arg1, limit) {
+prototype["queryUsers"] = function queryUsers(_pendingUserQuery, arg1, limit) {
   const self = this;
   const userSearchContext = this.userSearchContext;
   if (null != userSearchContext) {
     if (self._include(AutocompleterResultTypes.USER)) {
       options = self.options;
       const userFilters = options.userFilters;
-      const tmp2 = getAutocompleterBoosterMap(AutocompleterResultTypes.USER, self.options);
+      const tmp3 = getAutocompleterBoosterMap(AutocompleterResultTypes.USER, self.options);
       let thread;
       if (userFilters != null) {
         thread = userFilters.thread;
       }
       if (null == thread) {
         if (undefined !== arg1) {
-          const members = GuildUtilsDefault.requestMembers(arg1, query, 100);
+          const members = GuildUtilsDefault.requestMembers(arg1, _pendingUserQuery, 100);
         }
         userSearchContext.setLimit(limit);
-        const obj3 = { query, filters: userFilters, blacklist: self._userBlacklist, boosters: tmp2 };
+        self._pendingUserQuery = _pendingUserQuery;
+        const obj3 = { query: _pendingUserQuery, filters: userFilters, blacklist: self._userBlacklist, boosters: tmp3 };
         userSearchContext.setQuery(obj3);
       } else {
+        userSearchContext.clearQuery();
+        self._pendingUserQuery = null;
         const memberListSections = ThreadMemberListStore.getMemberListSections(userFilters.thread);
         items = [];
-        for (const key10017 in memberListSections) {
-          let tmp30 = memberListSections[key10017];
-          let userIds = tmp30.userIds;
-          for (const item10019 of userIds) {
+        for (const key10021 in memberListSections) {
+          let tmp31 = memberListSections[key10021];
+          let userIds = tmp31.userIds;
+          for (const item10023 of userIds) {
             let friends;
             if (userFilters != null) {
               friends = userFilters.friends;
             }
             if (friends) {
-              friends = !RelationshipStore.isFriend(item10019);
+              friends = !RelationshipStore.isFriend(item10023);
             }
             if (!friends) {
               let _userBlacklist = self._userBlacklist;
               let hasItem;
               if (_userBlacklist != null) {
-                hasItem = _userBlacklist.includes(item10019);
+                hasItem = _userBlacklist.includes(item10023);
               }
               friends = hasItem;
             }
             if (!friends) {
-              let obj = { userId: item10019, nick: null };
-              let tmp14 = tmp30.usersById[item10019];
+              let obj = { userId: item10023, nick: null };
+              let tmp15 = tmp31.usersById[item10023];
               let displayName;
-              if (tmp14 != null) {
-                displayName = tmp14.displayName;
+              if (tmp15 != null) {
+                displayName = tmp15.displayName;
               }
               obj.nick = displayName;
               let arr = items.push(obj);
@@ -515,11 +555,18 @@ prototype["queryUsers"] = function queryUsers(query, arg1, limit) {
             continue;
           }
         }
-        const obj5 = { query, users: items, limit, boosters: tmp2, allowSnowflake: options.allowSnowflake };
+        const obj5 = {
+          query: _pendingUserQuery,
+          users: items,
+          limit,
+          boosters: tmp3,
+          allowSnowflake: options.allowSnowflake,
+        };
         self._userResults = AutocompleteUtilsDefault.queryUsers(obj5);
       }
     }
   }
+  self._pendingUserQuery = null;
 };
 prototype["queryGroupDMs"] = function queryGroupDMs(query, limit) {
   const self = this;

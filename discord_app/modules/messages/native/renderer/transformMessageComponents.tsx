@@ -11,10 +11,10 @@ import priv from "../../../../../_runtime/01459_priv.js";
 
 const util = tmp4(1114);
 const FlagUtils = tmp4(1409);
-const AgeVerificationUtils = tmp4(5973);
-const MediaTypes = tmp4(6265);
-const sanitizeMediaDimension = tmp4(8761);
-const ExplicitMediaUtils = tmp4(8782);
+const AgeVerificationUtils = tmp4(5982);
+const MediaTypes = tmp4(6275);
+const sanitizeMediaDimension = tmp4(8776);
+const ExplicitMediaUtils = tmp4(8797);
 require = fn;
 function transformToRowGeneratedComponent(message, accessory) {
   _require = message;
@@ -652,8 +652,8 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
 }
 let closure_3 = ["checkpointData"];
 const processColor = fn(17).processColor;
-const CheckpointVersions = fn(6258).CheckpointVersions;
-let closure_7 = fn(8768).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
+const CheckpointVersions = fn(6268).CheckpointVersions;
+let closure_7 = fn(8783).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 let obj = { max: Infinity, maxAge: null, updateAgeOnGet: true };
 obj.maxAge = 15 * DurationsDefault.Millis.MINUTE;
 const importDefaultResult1 = new priv(obj);
@@ -663,7 +663,7 @@ let result = size.fileFinishedImporting("modules/messages/native/renderer/transf
 export default function transformMessageComponents(message, arr) {
   const obj = {
     type: "textDisplayComponent",
-    parserState: obj3(8678).getInitialParserStateFromMessage(message.message, closure_7),
+    parserState: obj3(8693).getInitialParserStateFromMessage(message.message, closure_7),
   };
   obj3 = {};
   const merged = Object.assign(message);

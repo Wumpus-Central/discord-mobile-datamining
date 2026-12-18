@@ -4,15 +4,15 @@ import UserSettings from "../../UserSettings.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const StickerAnimationSettings = fn(5146).StickerAnimationSettings;
-const SettingBuilders = fn(11972);
+const StickerAnimationSettings = fn(5158).StickerAnimationSettings;
+const SettingBuilders = fn(11993);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.R5nQkS);
   },
-  parent: fn(8571).MobileUserSettings.ACCESSIBILITY,
-  useValue: fn(5143).AnimateStickers.useSetting,
+  parent: fn(8586).MobileUserSettings.ACCESSIBILITY,
+  useValue: fn(5155).AnimateStickers.useSetting,
   onValueChange: function onAnimateStickerSettingValueChange(arg0) {
     const AnimateStickers = UserSettings.AnimateStickers;
     AnimateStickers.updateSetting(Number(arg0));

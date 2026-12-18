@@ -15,8 +15,8 @@ export default {
   startTimeMs: 1797267600000,
   endTimeMs: 1799082000000,
   isDesktopOnly: true,
-  soundpack: fn(11041).Soundpacks.WINTER_HOLIDAY,
+  soundpack: fn(11062).Soundpacks.WINTER_HOLIDAY,
   soundpackLabel: fn(1114).t.Z5OQNp,
-  coachmarkDismissibleContent: fn(5151).DismissibleContent.HOLIDAY_COACHMARK_WINTER_2026,
+  coachmarkDismissibleContent: fn(5163).DismissibleContent.HOLIDAY_COACHMARK_WINTER_2026,
 };
 export const HolidayEmojiAnimationType = { THROW_EMOJI: 0, [0]: "THROW_EMOJI", SNOW: 1, [1]: "SNOW" };

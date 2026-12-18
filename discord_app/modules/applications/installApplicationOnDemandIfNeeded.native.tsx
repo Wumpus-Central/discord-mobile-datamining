@@ -116,9 +116,9 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
         }
         const promise = new Promise((arg0) => {
           const clientId = arg0;
-          closure_1_0(5912).dismissKeyboard();
-          let obj = closure_1_0(5912);
-          closure_1_0(12611).openOAuth2Modal({
+          closure_1_0(5921).dismissKeyboard();
+          let obj = closure_1_0(5921);
+          closure_1_0(12641).openOAuth2Modal({
             clientId,
             integrationType,
             scopes,

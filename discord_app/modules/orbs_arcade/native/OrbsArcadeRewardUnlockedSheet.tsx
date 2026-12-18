@@ -5,11 +5,10 @@ import OrbsArcadeStore from "../OrbsArcadeStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const jsx = fn(21).jsx;
+const createStyles = fn(5327);
 let obj2 = { chain: { marginHorizontal: nativeDefault.space.PX_8 } };
-let closure_8 = createStyles.createStyles(obj2);
+let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeRewardUnlockedSheet.tsx");
 
@@ -17,7 +16,7 @@ export default function OrbsArcadeRewardUnlockedSheet(gameId) {
   gameId = gameId.gameId;
   let stateFromStores1;
   ({ surface, unlockedRewardIds } = gameId);
-  const tmp = closure_8();
+  const tmp = closure_7();
   items = [OrbsArcadeStore];
   const items1 = [gameId];
   const stateFromStores = gameId(stateFromStores1[6]).useStateFromStores(
@@ -72,10 +71,11 @@ export default function OrbsArcadeRewardUnlockedSheet(gameId) {
     }
     const obj4 = {
       gradientColor: "blue",
-      illustration: closure_6(tmp2(tmp3[10]).GameTrophySpotIllustration, { scale: 0.55 }),
+      illustration: jsx(tmp2(tmp3[10]).GameTrophySpotIllustration, { scale: 0.55 }),
       title: null,
       description: null,
       actions: null,
+      children: null,
     };
     const intl = tmp2(tmp3[11]).intl;
     if (memo) {
@@ -90,16 +90,7 @@ export default function OrbsArcadeRewardUnlockedSheet(gameId) {
     const t = tmp2(tmp3[11]).t;
     const obj5 = { gameName: str };
     obj4.description = intl2.formatToPlainString(memo ? t["x+5mCs"] : t.xUeO0j, obj5);
-    const obj6 = { spacing: stateFromStores(tmp3[5]).space.PX_24, children: null };
-    const obj7 = { style: tmp.chain, children: null };
-    const obj8 = {
-      game: stateFromStores,
-      gameState: stateFromStores1,
-      grantAnimatedOnOpenRewardIds: unlockedRewardIds,
-    };
-    obj7.children = closure_6(stateFromStores(tmp3[13]), obj8);
-    const items6 = [closure_6(View, obj7)];
-    const obj9 = {
+    const obj6 = {
       game: stateFromStores,
       sheetKey: "OrbsArcadeRewardUnlockedSheet",
       location: null,
@@ -107,19 +98,44 @@ export default function OrbsArcadeRewardUnlockedSheet(gameId) {
       primaryAction: null,
       secondaryAction: null,
     };
+    const tmp12 = stateFromStores;
     const tmp2Result = tmp2(tmp3[7]);
-    obj9.location = tmp2(tmp3[15]).OrbsArcadeCtaLocation.REWARD_UNLOCKED_SHEET;
-    obj9.surface = surface;
+    obj6.location = tmp2(tmp3[13]).OrbsArcadeCtaLocation.REWARD_UNLOCKED_SHEET;
+    obj6.surface = surface;
     let CLAIM = null;
     if (length > 0) {
-      CLAIM = tmp2(tmp3[14]).OrbsArcadeSheetPrimaryAction.CLAIM;
+      CLAIM = tmp2(tmp3[12]).OrbsArcadeSheetPrimaryAction.CLAIM;
     }
-    obj9.primaryAction = CLAIM;
-    obj9.secondaryAction = tmp2(tmp3[14]).OrbsArcadeSheetSecondaryAction.CLOSE;
-    items6[1] = closure_6(stateFromStores(tmp3[14]), obj9);
-    obj6.children = items6;
-    obj4.actions = closure_7(tmp2(tmp3[12]).Stack, obj6);
-    return closure_6(tmp2(tmp3[9]).PromoSheet, obj4);
+    obj6.primaryAction = CLAIM;
+    obj6.secondaryAction = tmp2(tmp3[12]).OrbsArcadeSheetSecondaryAction.CLOSE;
+    obj4.actions = jsx(stateFromStores(tmp3[12]), {
+      game: stateFromStores,
+      sheetKey: "OrbsArcadeRewardUnlockedSheet",
+      location: null,
+      surface: null,
+      primaryAction: null,
+      secondaryAction: null,
+    });
+    const obj7 = { style: tmp.chain, children: null };
+    const obj8 = {
+      game: stateFromStores,
+      gameState: stateFromStores1,
+      grantAnimatedOnOpenRewardIds: unlockedRewardIds,
+    };
+    obj7.children = jsx(tmp12(tmp3[14]), {
+      game: stateFromStores,
+      gameState: stateFromStores1,
+      grantAnimatedOnOpenRewardIds: unlockedRewardIds,
+    });
+    obj4.children = <View style={tmp.chain}>{null}</View>;
+    return jsx(tmp2(tmp3[9]).PromoSheet, {
+      gradientColor: "blue",
+      illustration: jsx(tmp2(tmp3[10]).GameTrophySpotIllustration, { scale: 0.55 }),
+      title: null,
+      description: null,
+      actions: null,
+      children: null,
+    });
   }
   const obj3 = gameId(stateFromStores1[6]);
 }

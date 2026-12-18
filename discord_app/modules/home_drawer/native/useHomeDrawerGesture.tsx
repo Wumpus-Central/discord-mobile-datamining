@@ -7,7 +7,7 @@ import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtil
 import useChatLayoutDefault from "../../chat/native/useChatLayout.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../_runtime/07109_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07119_LegacyBaseButton.js";
 import useLaunchPadTypeDefault from "../../launchpad/native/useLaunchPadType.tsx";
 import HomeDrawerAnimations from "HomeDrawerAnimations.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -18,9 +18,9 @@ import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let computeMaxX = fn(18462).computeMaxX;
+let computeMaxX = fn(18568).computeMaxX;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const GestureConstants = fn(11804);
+const GestureConstants = fn(11825);
 ({
   FLING_MIN_DISTANCE: closure_9,
   FLING_MIN_VELOCITY: closure_10,
@@ -28,7 +28,7 @@ const GestureConstants = fn(11804);
   PULL_GESTURE_RESISTANCE,
 } = GestureConstants);
 ({ PULL_GESTURE_SNAP_TIMING: map1, PULL_GESTURE_UNSNAP_TIMING: closure_14 } = GestureConstants);
-const LaunchPadTypes = fn(11968).LaunchPadTypes;
+const LaunchPadTypes = fn(11989).LaunchPadTypes;
 let c16 = 144;
 let result = 144 * (1 - 1 / PULL_GESTURE_RESISTANCE);
 let closure_18 = 48 + result;
@@ -102,17 +102,17 @@ let obj = {
   guildsBarDrawerStyle: null,
   guildsBarPullX: null,
 };
-let Gesture = fn(7109).Gesture;
+let Gesture = fn(7119).Gesture;
 obj.gesture = Gesture.Pan();
 obj.panelStyles = {};
-let ReanimatedHelperTypes = fn(7529);
+let ReanimatedHelperTypes = fn(7539);
 obj.gestureState = ReanimatedHelperTypes.createFakeSharedValue({ active: false, initialX: 0, initialY: 0, panelX: 0 });
-ReanimatedHelperTypes = fn(7529);
+ReanimatedHelperTypes = fn(7539);
 obj.panelX = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7529);
+ReanimatedHelperTypes = fn(7539);
 obj.panelTranslateX = ReanimatedHelperTypes.createFakeSharedValue(0);
 obj.guildsBarDrawerStyle = {};
-ReanimatedHelperTypes = fn(7529);
+ReanimatedHelperTypes = fn(7539);
 obj.guildsBarPullX = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext({ homeDrawerState: obj, enableHome: false, landOnHome: false });
 const size = fn(2);
@@ -173,8 +173,8 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx1.__workletHash = 3177392550602;
   useHomeDrawerGestureTsx1.__initData = tmp14;
   derivedValue = require("../../../../_runtime/metro/01661__.js").useDerivedValue(useHomeDrawerGestureTsx1);
-  const IMPACT_MEDIUM = tmp(5757).HapticFeedbackTypes.IMPACT_MEDIUM;
-  const SOFT = tmp(5757).HapticFeedbackTypes.SOFT;
+  const IMPACT_MEDIUM = tmp(5766).HapticFeedbackTypes.IMPACT_MEDIUM;
+  const SOFT = tmp(5766).HapticFeedbackTypes.SOFT;
   const obj12 = require("../../../../_runtime/metro/01661__.js");
   let items2 = [IMPACT_MEDIUM, derivedValue];
   _require = undefined;

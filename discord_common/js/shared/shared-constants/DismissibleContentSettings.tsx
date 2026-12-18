@@ -305,6 +305,7 @@ const obj = {
   925: null,
   926: null,
   927: null,
+  928: null,
 };
 obj[316] = { is_server_arbitrated: false };
 obj[317] = { is_server_arbitrated: false };
@@ -557,6 +558,7 @@ obj[924] = { is_server_arbitrated: false };
 obj[925] = { is_server_arbitrated: true };
 obj[926] = { is_server_arbitrated: false };
 obj[927] = { is_server_arbitrated: false };
+obj[928] = { is_server_arbitrated: false };
 const result = size.fileFinishedImporting(
   "../discord_common/js/shared/shared-constants/DismissibleContentSettings.tsx",
 );

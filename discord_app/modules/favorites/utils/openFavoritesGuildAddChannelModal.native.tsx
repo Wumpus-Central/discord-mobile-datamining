@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/favorites/utils/openFavorites
 export default function openFavoritesGuildAddChannelModal(arg0) {
   ({ parentId, source } = arg0);
   showSearchableDestinationListModalDefault(
-    asyncRequireImpl(14027, dependencyMap.paths),
+    asyncRequireImpl(14050, dependencyMap.paths),
     { parentId, source },
     FavoritesGuildAddChannelModal,
   );

@@ -24,11 +24,12 @@ function conjureChannelAppId(channel) {
   }
   return tmp2;
 }
-let GuildChannelStore = fn(5246);
+let GuildChannelStore = fn(5258);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_9, ChannelTypes } = Constants);
+const NULL_STRING_CHANNEL_ID = Constants.NULL_STRING_CHANNEL_ID;
 let items = [,];
 ({ GUILD_DIRECTORY: arr[0], GUILD_STORE: arr[1] } = ChannelTypes);
 const set = new Set(items);
@@ -56,20 +57,44 @@ export function conjureSettingsGuildId(project, arg1) {
   return tmp;
 }
 export function conjureSettingChannels(channels, channel_filter) {
-  if ("voice" === channel_filter) {
+  if ("category" === channel_filter) {
+    const _Set = Set;
     items = [];
+    HermesBuiltin.arraySpread(channels[closure_4], HermesBuiltin.arraySpread(channels[closure_3], 0));
+    const mapped = items.map((channel) => channel.channel.parent_id);
+    let items1 = channels[ChannelTypes.GUILD_CATEGORY];
+    if (items1 == null) {
+      items1 = [];
+    }
+    const mapped1 = items1.map((channel) => channel.channel);
+    return mapped1.filter((id) => {
+      let tmp = id.id !== NULL_STRING_CHANNEL_ID;
+      if (tmp) {
+        let hasItem = set.has(id.id);
+        if (!hasItem) {
+          hasItem = PermissionStore.can(constants.VIEW_CHANNEL, id);
+        }
+        tmp = hasItem;
+      }
+      return tmp;
+    });
   } else {
-    items = channels[React3];
+    if ("voice" === channel_filter) {
+      let items2 = [];
+    } else {
+      items2 = channels[closure_3];
+    }
+    const items3 = [];
+    const arraySpreadResult3 = HermesBuiltin.arraySpread(items2, 0);
+    if ("text" === channel_filter) {
+      let items4 = [];
+    } else {
+      items4 = channels[closure_4];
+    }
+    HermesBuiltin.arraySpread(items4, arraySpreadResult3);
+    const mapped2 = items3.map((channel) => channel.channel);
+    return mapped2.filter((type) => !set.has(type.type));
   }
-  const items1 = [...items];
-  if ("text" === channel_filter) {
-    let items2 = [];
-  } else {
-    items2 = channels[React4];
-  }
-  HermesBuiltin.arraySpread(items2, tmp2);
-  const mapped = items1.map((channel) => channel.channel);
-  return mapped.filter((type) => !set.has(type.type));
 }
 export function getConjureProjectAccessSettings(arg0) {
   return {

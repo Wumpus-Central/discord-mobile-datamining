@@ -2862,7 +2862,7 @@ export const RPCCommandSchemas = {
       obj.content = string.string().min(0).max(1024);
       return obj;
     },
-    response: "formatToPlainString",
+    response: "Boolean",
   },
   [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj49,
   [discord_common_helpers.RPCCommand.GET_USER]: {
@@ -2956,7 +2956,7 @@ export const RPCCommandSchemas = {
       obj.message = string.string().max(1000).required();
       return obj;
     },
-    response: "formatToPlainString",
+    response: "Boolean",
   },
   [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj62,
   [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj63,
@@ -2977,7 +2977,7 @@ export const RPCCommandSchemas = {
       obj.grid_lock_state = joiEnum(number, "EmbeddedActivityOrientationLockState", { nullable: true }).optional();
       return obj;
     },
-    response: "formatToPlainString",
+    response: "Boolean",
   },
   [discord_common_helpers.RPCCommand.SET_CONFIG]: {
     embeddedAppSDK: true,

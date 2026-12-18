@@ -55,9 +55,9 @@ prototype["isPageLoaded"] = function isPageLoaded(frameId, iframeId) {
   }
   return pageLoaded;
 };
-prototype["getFrame"] = function getFrame(frameId) {
-  if (null != frameId) {
-    return map.get(frameId);
+prototype["getFrame"] = function getFrame(arg0) {
+  if (null != arg0) {
+    return map.get(arg0);
   }
 };
 prototype["isFramePooled"] = function isFramePooled(frameId) {

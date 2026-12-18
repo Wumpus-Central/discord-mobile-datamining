@@ -1,19 +1,18 @@
 // discord_app/stores/UploadAttachmentStore.tsx
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
-import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
+import Constants from "../Constants.tsx";
 import CloudUpload from "../lib/uploader/CloudUpload.tsx";
 import uploader_UploadUtils from "../lib/uploader/UploadUtils.tsx";
 import DraftStore from "DraftStore.tsx";
-import Constants from "../Constants.tsx";
 import size from "../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
 
 const DraftType = DraftStore.DraftType;
-({ AnalyticEvents: closure_4, MAX_UPLOAD_COUNT: hasOwnProperty } = Constants);
+const MAX_UPLOAD_COUNT = Constants.MAX_UPLOAD_COUNT;
 let map = new Map();
-let closure_7 = [];
+let closure_6 = [];
 const Store = initializeDefault.Store;
 class UploadAttachmentStore extends Store {}
 const prototype = UploadAttachmentStore.prototype;
@@ -28,7 +27,7 @@ prototype["getFirstUpload"] = function getFirstUpload(arg0, arg1) {
     value2 = map.get(arg1);
   }
   if (value2 == null) {
-    value2 = closure_7;
+    value2 = closure_6;
   }
   let first = null;
   if (value2.length > 0) {
@@ -47,7 +46,7 @@ prototype["hasAdditionalUploads"] = function hasAdditionalUploads(arg0, arg1) {
     value2 = map.get(arg1);
   }
   if (value2 == null) {
-    value2 = closure_7;
+    value2 = closure_6;
   }
   let num = value2.length;
   if (num == null) {
@@ -66,7 +65,7 @@ prototype["getUploads"] = function getUploads(id, ChannelMessage) {
     value2 = map.get(ChannelMessage);
   }
   if (value2 == null) {
-    value2 = closure_7;
+    value2 = closure_6;
   }
   return value2;
 };
@@ -81,7 +80,7 @@ prototype["getUploadCount"] = function getUploadCount(c0, ChannelMessage) {
     value2 = map.get(ChannelMessage);
   }
   if (value2 == null) {
-    value2 = closure_7;
+    value2 = closure_6;
   }
   let num = value2.length;
   if (num == null) {
@@ -101,7 +100,7 @@ prototype["getUpload"] = function getUpload(channelId, id, ChannelMessage) {
     value2 = map.get(ChannelMessage);
   }
   if (value2 == null) {
-    value2 = closure_7;
+    value2 = closure_6;
   }
   return value2.find((id) => id.id === closure_0);
 };
@@ -116,7 +115,7 @@ prototype["findUpload"] = function findUpload(id, ChannelMessage, arg2) {
     value2 = map.get(ChannelMessage);
   }
   if (value2 == null) {
-    value2 = closure_7;
+    value2 = closure_6;
   }
   return value2.find(arg2);
 };
@@ -134,7 +133,7 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
       value3 = map.get(DraftType.ChannelMessage);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     items = [...value3];
     items.shift();
@@ -160,10 +159,10 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     items = [...value3];
-    if (items.length + files.length > closure_5) {
+    if (items.length + files.length > MAX_UPLOAD_COUNT) {
       if (draftType !== DraftType.SlashCommand) {
         if (draftType !== DraftType.ApplicationLauncherCommand) {
           const obj2 = { title: null, body: null };
@@ -197,7 +196,7 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
       filename: importDefault,
       description: dependencyMap,
       spoiler: DraftType,
-      thumbnail: closure_4,
+      thumbnail: MAX_UPLOAD_COUNT,
       draftType,
     } = arg0);
     map = map.get(channelId);
@@ -210,39 +209,15 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     const mapped = value3.map((id) => {
       if (id.id === require) {
-        let tmp3;
-        if (null != DraftType) {
-          if (DraftType !== id.spoiler) {
-            tmp3 = DraftType;
-          }
-        }
-        const obj = { spoilered: tmp3, has_alt_text: null };
-        let tmp4;
-        if (null != description) {
-          if (description !== id.description) {
-            tmp4 = description.trim().length > 0;
-          }
-        }
-        obj.has_alt_text = tmp4;
-        if (!tmp5) {
-          const obj3 = {};
-          const merged = Object.assign(obj);
-          let mimeType;
-          if ("" !== id.mimeType) {
-            mimeType = id.mimeType;
-          }
-          obj3.mime_type = mimeType;
-          AnalyticsUtilsDefault.track(constants.MEDIA_DRAFT_EDITED, obj3);
-        }
         if (null != filename) {
           id.filename = filename;
         }
-        if (null != DraftType) {
-          id.spoiler = DraftType;
+        if (null != spoiler) {
+          id.spoiler = spoiler;
         }
         if (null != description) {
           id.description = description;
@@ -250,10 +225,8 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
         if (null != isThumbnail) {
           id.isThumbnail = isThumbnail;
         }
-        return id;
-      } else {
-        return id;
       }
+      return id;
     });
     let value4 = obj.get(channelId);
     if (value4 == null) {
@@ -275,7 +248,7 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     items = [...value3];
     const findIndexResult = items.findIndex((item) =>
@@ -306,7 +279,7 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     items = [...value3];
     const item = attachmentIds.forEach((item) => {
@@ -358,7 +331,7 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     items = [...value3];
     const found = items.filter((id) => id.id !== require);

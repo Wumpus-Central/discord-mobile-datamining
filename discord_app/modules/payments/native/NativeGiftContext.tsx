@@ -21,7 +21,7 @@ const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-fn(6126).GPlayBillingResult;
+fn(6135).GPlayBillingResult;
 const PremiumConstants = fn(1393);
 ({ PremiumTypes: closure_12, SubscriptionIntervalTypes: map1, SubscriptionPlanInfo: closure_14 } = PremiumConstants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -282,7 +282,12 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "default", giftInfo: "app" };
+    let obj6 = {
+      orderId: "Array",
+      planId: "formatToPlainString",
+      planSelection: "default",
+      giftInfo: "M4 12H1v1h3v-1Z",
+    };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);
@@ -1081,10 +1086,10 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           obj7.title = intl.string(closure_0(1114).t.R0RpRX);
           const intl2 = closure_0(1114).intl;
           obj7.body = intl2.string(closure_0(1114).t.CKsXk3);
-          tmp3(5754).show(obj7);
+          tmp3(5763).show(obj7);
           closure_129_2();
           c4 = 3;
-          tmp3(5754);
+          tmp3(5763);
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -1232,7 +1237,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                             closure_1 = closure_1_29;
                             c6 = 2;
                             c7 = 1;
-                            return { value: closure_2_0(6121).cancelOrderSigning(closure_2_1), done: false };
+                            return { value: closure_2_0(6130).cancelOrderSigning(closure_2_1), done: false };
                           }
                         }
                       }
@@ -1244,13 +1249,13 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                       closure_130_0 = closure_5;
                       const obj8 = { tags: { source: "NativeGiftContext_cancelOrderSigning" }, extra: null };
                       obj8.extra = { skuId, orderId: closure_131_1 };
-                      const result = closure_2_0(5131).captureBillingException(closure_130_0, obj8);
+                      const result = closure_2_0(5143).captureBillingException(closure_130_0, obj8);
                       logger.error("Failed to cancel order signing", {
                         error: closure_130_0,
                         skuId,
                         orderId: closure_131_1,
                       });
-                      closure_2_0(5131);
+                      closure_2_0(5143);
                     } else if (arg0 === 1) {
                       c7 = 3;
                       throw value;

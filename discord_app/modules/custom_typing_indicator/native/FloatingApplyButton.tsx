@@ -125,7 +125,7 @@ export default function FloatingApplyButton(renderButton) {
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading };
-    renderButtonResult = jsx(tmp(5860).Button, {
+    renderButtonResult = jsx(tmp(5869).Button, {
       variant: "primary",
       size: "lg",
       disabled,

@@ -867,7 +867,7 @@ let closure_23 = async function _removeReaction(arg0) {
                     if (burst != null) {
                       burst = burst.burst;
                     }
-                    const AccessibilityAnnouncer = channelId(5322).AccessibilityAnnouncer;
+                    const AccessibilityAnnouncer = channelId(5334).AccessibilityAnnouncer;
                     intl = channelId(1114).intl;
                     if (!burst) {
                       const obj6 = { name: tmp2.name };

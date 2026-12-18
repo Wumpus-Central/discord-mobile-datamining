@@ -90,12 +90,12 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                     const intl5 = tmp9(1114).intl;
                     obj3.cancelText = intl5.string(closure_0(1114).t.ZGbTcy);
                     obj3.onCancel = function onCancel() {
-                      const SavedMessageSortTypes = displayToast(11697).SavedMessageSortTypes;
-                      return displayToast(11696).showForLaterModal(
+                      const SavedMessageSortTypes = displayToast(11718).SavedMessageSortTypes;
+                      return displayToast(11717).showForLaterModal(
                         closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK,
                       );
                     };
-                    closure_1(5753).show(obj3);
+                    closure_1(5762).show(obj3);
                     return null;
                   } else {
                     let message;
@@ -110,7 +110,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                       message = intl.string(closure_0(1114).t.R0RpRX);
                     }
                     const obj = { text: message, variant: "critical" };
-                    closure_1(6037).open("SAVED_MESSAGE_CREATE_ERROR", obj);
+                    closure_1(6046).open("SAVED_MESSAGE_CREATE_ERROR", obj);
                     return null;
                   }
                 }),
@@ -287,7 +287,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
   }
 };
 const AbortCodes = fn(1071).AbortCodes;
-const SavedMessagesConstants = fn(11708);
+const SavedMessagesConstants = fn(11729);
 ({ SAVED_BOOKMARKS_MAX: closure_6, SAVED_REMINDERS_MAX: metroImportDefault } = SavedMessagesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageHelpers.native.tsx");

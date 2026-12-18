@@ -5,14 +5,13 @@ import size from "../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getEmbeddedAppShellUrl.tsx");
 
-export function getEmbeddedAppShellUrl(assetURL) {
-  const nativeShellOriginForEmbeddedApp =
-    getNativeShellOriginForEmbeddedApp.getNativeShellOriginForEmbeddedApp(assetURL);
+export function getEmbeddedAppShellUrl(url) {
+  const nativeShellOriginForEmbeddedApp = getNativeShellOriginForEmbeddedApp.getNativeShellOriginForEmbeddedApp(url);
   if (null != nativeShellOriginForEmbeddedApp) {
     const _HermesInternal = HermesInternal;
     return "" + nativeShellOriginForEmbeddedApp + "/";
   } else {
-    const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+    const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
     let protocol;
     if (toURLSafeResult != null) {
       protocol = toURLSafeResult.protocol;

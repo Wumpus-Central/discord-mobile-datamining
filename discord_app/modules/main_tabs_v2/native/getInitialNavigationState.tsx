@@ -1,10 +1,10 @@
 // discord_app/modules/main_tabs_v2/native/getInitialNavigationState.tsx
 import LoggerDefault from "../../debug/Logger.tsx";
 import router_utils from "../../routing/router_utils.tsx";
-import matchPathCompat from "../../routing/matchPathCompat.tsx";
-import RouteUtils from "../../routing/RouteUtils.tsx";
 import useChatLayout from "../../chat/native/useChatLayout.tsx";
 import getGuildTransitionRoute from "../../routing/getGuildTransitionRoute.tsx";
+import matchPathCompat from "../../routing/matchPathCompat.tsx";
+import RouteUtils from "../../routing/RouteUtils.tsx";
 import SelectedChannelActionCreatorsDefault from "../../../actions/SelectedChannelActionCreators.tsx";
 import HomeDrawerExperiment from "../../home_drawer/native/HomeDrawerExperiment.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -158,7 +158,7 @@ function computeInitialNavigationStateWithoutLogging() {
 }
 const Constants = fn(1071);
 ({ ME: metroImportDefault, Routes: closure_8 } = Constants);
-const StaticChannelRoute = fn(5173).StaticChannelRoute;
+const StaticChannelRoute = fn(5185).StaticChannelRoute;
 const logger = new LoggerDefault("getInitialNavigationState");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/getInitialNavigationState.tsx");

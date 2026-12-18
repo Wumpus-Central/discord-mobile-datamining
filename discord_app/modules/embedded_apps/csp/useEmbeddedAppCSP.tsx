@@ -85,14 +85,14 @@ const fetchStore = initialize.createFetchStore(EmbeddedAppCSPStore, obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/embedded_apps/csp/useEmbeddedAppCSP.tsx");
 
-export default function useEmbeddedAppCSP(assetURL) {
+export default function useEmbeddedAppCSP(url) {
   const isEmbeddedAppFramePolicyEnabled =
     EmbeddedAppFramePolicyExperiment.useIsEmbeddedAppFramePolicyEnabled("useEmbeddedAppCSP");
   let applicationRouterOrigin = null;
   if (isEmbeddedAppFramePolicyEnabled) {
     applicationRouterOrigin = null;
-    if (null != assetURL) {
-      applicationRouterOrigin = getURLForApplication.getApplicationRouterOrigin(assetURL);
+    if (null != url) {
+      applicationRouterOrigin = getURLForApplication.getApplicationRouterOrigin(url);
       const tmpResult = getURLForApplication;
     }
   }

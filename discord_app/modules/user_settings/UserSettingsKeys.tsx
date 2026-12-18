@@ -178,6 +178,8 @@ export const WebUserSettings = {
   NITRO_PANEL: "nitro_panel",
   NITRO_CATEGORY: "nitro_category",
   NITRO_SETTING: "nitro_setting",
+  DISCORD_LABS_SETTING: "discord_labs_setting",
+  DISCORD_LABS_CATEGORY: "discord_labs_category",
   PREMIUM_GUILD_SUBSCRIPTIONS_SIDEBAR_ITEM: "premium_guild_subscriptions_sidebar_item",
   PREMIUM_GUILD_SUBSCRIPTIONS_PANEL: "premium_guild_subscriptions_panel",
   PREMIUM_GUILD_SUBSCRIPTIONS_CATEGORY: "premium_guild_subscriptions_category",

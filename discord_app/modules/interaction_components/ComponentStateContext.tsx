@@ -140,11 +140,11 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8573);
-  const isThreadModerator = channel(7860).useIsThreadModerator(channel);
-  const tmpResult = channel(7860);
+  const obj5 = channel(8588);
+  const isThreadModerator = channel(7873).useIsThreadModerator(channel);
+  const tmpResult = channel(7873);
   let tmp9 = !stateFromStores;
-  const canUnarchiveThread = channel(7860).useCanUnarchiveThread(channel);
+  const canUnarchiveThread = channel(7873).useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp9 = stateFromStores1;
   }

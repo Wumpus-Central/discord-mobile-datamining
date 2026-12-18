@@ -2,10 +2,10 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import getGameMediaRefURLDefault from "../../games/getGameMediaRefURL.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef7763 from "../../../../_runtime/metro/07763__.js";
-import _modDef7764 from "../../../../_runtime/metro/07764__.js";
-import _modDef7765 from "../../../../_runtime/metro/07765__.js";
-import _modDef7766 from "../../../../_runtime/metro/07766__.js";
+import _modDef7773 from "../../../../_runtime/metro/07773__.js";
+import _modDef7774 from "../../../../_runtime/metro/07774__.js";
+import _modDef7775 from "../../../../_runtime/metro/07775__.js";
+import _modDef7776 from "../../../../_runtime/metro/07776__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 class GameIcon {
@@ -102,7 +102,7 @@ let obj2 = {
   [GameIconSizes.NORMAL]: 48,
   [GameIconSizes.LARGE]: 80,
 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj4 = {
   gameIcon: { justifyContent: "center", alignItems: "center" },
   size24: null,

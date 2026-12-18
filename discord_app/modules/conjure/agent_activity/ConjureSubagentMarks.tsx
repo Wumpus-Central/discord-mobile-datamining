@@ -1,42 +1,42 @@
 // discord_app/modules/conjure/agent_activity/ConjureSubagentMarks.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4454 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const items = ["snail", "goat", "frog", "bunny", "cat", "caterpillar", "butterfly", "dog", "spider", "bee", "bot"];
 const dependencyMap = {
   snail() {
-    return _modDef4454.ABeVsS;
+    return _modDef4462.ABeVsS;
   },
   goat() {
-    return _modDef4454.dhXay8;
+    return _modDef4462.dhXay8;
   },
   frog() {
-    return _modDef4454.SHeweG;
+    return _modDef4462.SHeweG;
   },
   bunny() {
-    return _modDef4454.FytFE1;
+    return _modDef4462.FytFE1;
   },
   cat() {
-    return _modDef4454["5c+sHs"];
+    return _modDef4462["5c+sHs"];
   },
   caterpillar() {
-    return _modDef4454["/FYcne"];
+    return _modDef4462["/FYcne"];
   },
   butterfly() {
-    return _modDef4454["Ib/AxK"];
+    return _modDef4462["Ib/AxK"];
   },
   dog() {
-    return _modDef4454.zDjBR1;
+    return _modDef4462.zDjBR1;
   },
   spider() {
-    return _modDef4454["6sxyrN"];
+    return _modDef4462["6sxyrN"];
   },
   bee() {
-    return _modDef4454.cVtefg;
+    return _modDef4462.cVtefg;
   },
   bot() {
-    return _modDef4454.MjCw0v;
+    return _modDef4462.MjCw0v;
   },
 };
 let result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureSubagentMarks.tsx");

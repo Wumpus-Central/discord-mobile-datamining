@@ -4,7 +4,7 @@ import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05873_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05882_LinearGradient.js";
 import InterestScrollHeader from "InterestScrollHeader.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { backing: null, shadow: null, bar: null, barAndroid: null, fill: null };
 const rect = {
   position: "absolute",

@@ -8,7 +8,7 @@ import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 import FrecencyStore from "../../stores/FrecencyStore.tsx";
 
 require = fn;
-const ALLOWED_TYPES = fn(9133).ALLOWED_TYPES;
+const ALLOWED_TYPES = fn(9149).ALLOWED_TYPES;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/share/useShareSearchResults.tsx");
 
@@ -134,7 +134,7 @@ export function useShareSearchResults(targetDestination) {
     stateFromStores.isConnected(),
   );
   hasQuery = tmp20;
-  const obj5 = { results: null, updateSearchText: callback };
+  const obj5 = { results: null, isSearching: tmp5.isSearching, updateSearchText: callback };
   const items8 = [
     results,
     "" !== query,

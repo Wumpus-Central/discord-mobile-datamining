@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef1661 from "../../../../../../_runtime/metro/01661__.js";
 import AddFriendsScreenUtils from "AddFriendsScreenUtils.tsx";
-import _modDef19071 from "../../../../../../_runtime/metro/19071__.js";
+import _modDef19149 from "../../../../../../_runtime/metro/19149__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ let obj4 = { duration: 250, easing: null };
 const Easing4 = fn(1661).Easing;
 obj4.easing = Easing4.out(fn(1661).Easing.quad);
 let closure_11 = { mass: 1, stiffness: 172, damping: 17.3 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj6 = {
   icon: { position: "absolute", top: 4, zIndex: 2, color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, opacity: 0 },
 };
@@ -387,7 +387,7 @@ export function ContactSuggestionActions(user) {
   const items10 = [tmp.icon, animatedStyle];
   obj8.style = items10;
   const tmp2Result2 = require("../../../../../../_runtime/metro/01661__.js");
-  obj8.children = c5(require("native").Icon, { source: _modDef19071, color: tmp.icon.color });
+  obj8.children = c5(require("native").Icon, { source: _modDef19149, color: tmp.icon.color });
   const items11 = [c5(_modDef1661.View, obj8)];
   const obj10 = { style: animatedStyle1, children: null };
   const obj11 = { variant: "secondary", size: str, grow: false, text: null, onPress: null };

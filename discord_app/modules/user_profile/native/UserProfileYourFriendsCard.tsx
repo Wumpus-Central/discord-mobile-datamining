@@ -14,7 +14,7 @@ const View = fn(17).View;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsx = fn(21).jsx;
 let closure_11 = Object.freeze({ direction: fn(1189).CutoutDirection.RIGHT, inset: -4 });
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_12 = createStyles.createStyles({
   facepile: { flexDirection: "row", alignItems: "center" },
   avatars: { flexDirection: "row" },
@@ -43,7 +43,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
     RelationshipTypes.FRIEND,
   );
   const effect = stateFromStoresArray1.useEffect(() => {
-    const userAffinitiesV2 = closure_0(10702).fetchUserAffinitiesV2();
+    const userAffinitiesV2 = closure_0(10720).fetchUserAffinitiesV2();
   }, []);
   const items2 = [stateFromStoresArray, stateFromStoresArray1, gameRelationshipsByType];
   const effect1 = stateFromStoresArray1.useEffect(() => {
@@ -87,7 +87,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             items = [{ translateX: 4 * (first.length - 1 - index) }];
             obj2.transform = items;
             obj.style = obj2;
-            const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+            const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: "t" };
             let tmp3;
             if (index < first.length - 1) {
               tmp3 = closure_2_11;
@@ -97,7 +97,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
               user,
               guildId: "isArray",
               size: closure_0(1189).AvatarSizes.XSMALL,
-              cutout: null,
+              cutout: "t",
             });
             return (
               <gameRelationshipsByType key={user.id} style={null}>
@@ -117,7 +117,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             items = [{ translateX: 4 * (first.length - 1 - index) }];
             obj2.transform = items;
             obj.style = obj2;
-            const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+            const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: "t" };
             let tmp3;
             if (index < first.length - 1) {
               tmp3 = closure_2_11;
@@ -127,7 +127,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
               user,
               guildId: "isArray",
               size: closure_0(1189).AvatarSizes.XSMALL,
-              cutout: null,
+              cutout: "t",
             });
             return (
               <gameRelationshipsByType key={user.id} style={null}>

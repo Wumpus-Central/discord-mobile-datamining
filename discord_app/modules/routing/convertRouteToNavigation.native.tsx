@@ -1,11 +1,11 @@
 // discord_app/modules/routing/convertRouteToNavigation.native.tsx
 import Constants from "../../Constants.tsx";
 import ChannelConstants from "../channel/ChannelConstants.tsx";
-import matchPathCompat from "matchPathCompat.tsx";
-import RouteUtils from "RouteUtils.tsx";
 import NavigationRouteUtils from "../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import RootNavigationRef from "../main_tabs_v2/RootNavigationRef.native.tsx";
 import useChatLayout from "../chat/native/useChatLayout.tsx";
+import matchPathCompat from "matchPathCompat.tsx";
+import RouteUtils from "RouteUtils.tsx";
 import ConjureGuildExperiment from "../conjure/experiments/ConjureGuildExperiment.tsx";
 import openChannelSecondaryViewChat from "../app_channels/native/openChannelSecondaryViewChat.tsx";
 import openConjureHomeScreenDefault from "../conjure/home/native/openConjureHomeScreen.tsx";
@@ -127,7 +127,7 @@ export function convertRouteToNavigation(pathname) {
                     messageId,
                     subRouteId: tmp15,
                     conjureListFromChannels: null,
-                    replaceChannelAndFixRoot: "apply",
+                    replaceChannelAndFixRoot: "fileFinishedImporting",
                   };
                   let tmp20 = channelId === StaticChannelRoute.CONJURE_PROJECT;
                   if (tmp20) {

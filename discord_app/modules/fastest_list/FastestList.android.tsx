@@ -10,9 +10,9 @@ let module_1661 = module_1661_mod;
 module_1661.createAnimatedComponent(FastestListNativeComponentDefault);
 let module_1661 = module_1661_mod;
 const FastestListNativeComponent = module_1661.createAnimatedComponent(FastestListNativeComponentDefault);
-const BottomSheetModal = fn(7081);
+const BottomSheetModal = fn(7091);
 let closure_8 = BottomSheetModal.createBottomSheetScrollableComponent(
-  fn(7081).SCROLLABLE_TYPE.SCROLLVIEW,
+  fn(7091).SCROLLABLE_TYPE.SCROLLVIEW,
   FastestListNativeComponent,
 );
 let closure_9 = 0;

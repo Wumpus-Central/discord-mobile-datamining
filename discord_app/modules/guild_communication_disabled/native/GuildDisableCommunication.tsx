@@ -17,7 +17,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildDisableCommunicationConstants = fn(5230);
+const GuildDisableCommunicationConstants = fn(5242);
 ({
   DisableCommunicationDuration,
   GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8,
@@ -70,7 +70,7 @@ let items = [
     },
   },
 ];
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   reasonTextArea: null,
@@ -127,7 +127,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           } else {
             timestampProducer(true);
             c3 = 1;
-            const obj7 = tmp3(12730);
+            const obj7 = tmp3(12760);
             dependencyMap = 2;
             c4 = 1;
             const obj5 = {
@@ -146,7 +146,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           const obj6 = { text: null, variant: "critical" };
           const intl = user(1114).intl;
           obj6.text = intl.string(user(1114).t.fEptJP);
-          tmp3(6037).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
+          tmp3(6046).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
           closure_129_6(false);
           c4 = 3;
           const obj8 = { value: undefined, done: true };
@@ -157,8 +157,8 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
         } else if (arg0 !== 2) {
           c3 = 0;
           const intl2 = user(1114).intl;
-          const obj11 = tmp3(6037);
-          const name = tmp3(5942).getName(closure_129_1, null, closure_129_0);
+          const obj11 = tmp3(6046);
+          const name = tmp3(5951).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";
@@ -168,7 +168,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           obj.text = intl2.formatToPlainString(user(1114).t.O9C3Nt, obj9);
           obj11.open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
           closure_129_2();
-          const obj12 = tmp3(5942);
+          const obj12 = tmp3(5951);
         }
         c3 = 0;
         c4 = 3;

@@ -1,6 +1,8 @@
 // discord_app/modules/conjure/preview/conjurePreviewModes.tsx
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces.tsx";
+import applicationWidgetSurfaces from "../../user_profile/applicationWidgetSurfaces.tsx";
+import ApplicationWidgetConfigSurface from "../../../../discord_common/js/shared/shared-constants/ApplicationWidgetConfigSurface.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
@@ -19,7 +21,7 @@ let obj = {
     return true === hasBotDm.hasBotDm;
   },
 };
-const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewModes.tsx");
+let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewModes.tsx");
 
 export function previewCapabilitiesFromSurfaces(previewSupportedSurfaces, arg1) {
   ({ legacy, widgetResolvable, botDmResolvable } = arg1);
@@ -114,15 +116,19 @@ export function showsFramePreview(modes, arg1) {
   }
   return hasItem;
 }
-export function profileSurfaceAvailability(widgetTop) {
-  let tmp = widgetTop.widgetTop && widgetTop.widgetBottom;
-  const miniProfile = widgetTop.miniProfile;
-  obj = { hasMainCard: tmp, hasPopoutCard: miniProfile, hasAny: null };
-  if (!tmp) {
-    tmp = miniProfile;
+export function profileSurfaceAvailability() {
+  obj = surfaces;
+  if (surfaces === undefined) {
+    obj = {};
   }
-  obj.hasAny = tmp;
-  return obj;
+  let result = applicationWidgetSurfaces.hasApplicationWidgetCard(obj);
+  const tmp2 = null != obj[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.MINI_PROFILE];
+  const obj3 = { hasMainCard: result, hasPopoutCard: tmp2, hasAny: null };
+  if (!result) {
+    result = tmp2;
+  }
+  obj3.hasAny = result;
+  return obj3;
 }
 export function requiresPermissionReview(arg0) {
   ({ previewReady, integrationInstalled } = arg0);

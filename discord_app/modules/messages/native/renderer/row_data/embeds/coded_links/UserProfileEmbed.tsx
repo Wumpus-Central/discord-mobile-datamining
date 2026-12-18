@@ -106,7 +106,7 @@ export function createUserProfileEmbed(code, guild_id, theme) {
     } else if ("native_card" === type) {
       ({ title, username, pronouns, viewProfileButtonColor, mutuals } = userProfileEmbedCard);
       const obj7 = {};
-      ({ displayNameStyles, avatarUri, bannerUri, bannerColor } = userProfileEmbedCard);
+      ({ displayNameStyles, avatarUri, bannerUri, bannerColor, frame } = userProfileEmbedCard);
       const merged3 = Object.assign(getEmbedThemeColorsDefault(theme).baseColors);
       obj7.headerText = null;
       obj7.type = null;
@@ -129,6 +129,7 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       const tmpResult5 = RowGeneratorStyleSheet;
       obj7.bannerColor = tmpResult5.processColorOrThrow(utils_ColorUtils.int2hex(bannerColor));
       obj7.mutuals = mutuals;
+      obj7.frame = frame;
       const intl2 = util.intl;
       const obj8 = { name: title };
       items = [intl2.formatToPlainString(util.t["8yRya1"], obj8)];

@@ -398,7 +398,7 @@ function validateSplitURLs(items) {
   }
 }
 let closure_3 = ["rawURL"];
-const HTMLParserConstants = fn(9567);
+const HTMLParserConstants = fn(9583);
 ({
   ALLOWED_MAILTO_HEADERS: hasOwnProperty,
   BIDI_CONTROL_CHARACTERS: closure_6,

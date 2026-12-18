@@ -38,7 +38,7 @@ const Constants = fn(1071);
 const PremiumConstants = fn(1393);
 ({ PremiumTypes: closure_17, PREMIUM_SUBSCRIPTION_APPLICATION: closure_18 } = PremiumConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_20 = createStyles.createStyles({
   root: { flex: 1 },
   container: { paddingVertical: 24, paddingHorizontal: USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING },
@@ -65,7 +65,6 @@ export default function UserSettingsPremium(applicationId) {
     isFullScreenPresentation = false;
   }
   let analyticsLocations;
-  let navigation;
   state = undefined;
   let stateFromStores;
   let ref;
@@ -75,17 +74,28 @@ export default function UserSettingsPremium(applicationId) {
   state2 = undefined;
   const tmp = closure_20();
   useStoreConnectionErrorAlertDefault();
-  if (isFromTextSection) {
-    items = [AnalyticsLocationDefault.TEXT_AND_IMAGES];
-    let items1 = items;
-  } else {
-    items1 = [];
+  const settingNavigationRoute = applicationId(7459).useSettingNavigationRoute();
+  let params = settingNavigationRoute.params;
+  let analyticsLocations1;
+  let obj = applicationId(7459);
+  if (params != null) {
+    analyticsLocations1 = params.analyticsLocations;
   }
-  const items2 = [...items1, AnalyticsLocationDefault.PREMIUM_MARKETING];
-  analyticsLocations = useAnalyticsLocationsDefault(items2).analyticsLocations;
-  navigation = applicationId(7449).useSettingNavigationRoute();
+  if (analyticsLocations1 == null) {
+    analyticsLocations1 = [];
+  }
+  items = [...analyticsLocations1];
+  if (isFromTextSection) {
+    const items1 = [AnalyticsLocationDefault.TEXT_AND_IMAGES];
+    let items2 = items1;
+  } else {
+    items2 = [];
+  }
+  const tmp7 = useAnalyticsLocationsDefault;
+  items[HermesBuiltin.arraySpread(items2, tmp8)] = AnalyticsLocationDefault.PREMIUM_MARKETING;
+  analyticsLocations = tmp7(items).analyticsLocations;
   useMountEffectDefault(() => {
-    const params = navigation.params;
+    const params = settingNavigationRoute.params;
     let analyticsLocation;
     if (params != null) {
       analyticsLocation = params.analyticsLocation;
@@ -109,14 +119,14 @@ export default function UserSettingsPremium(applicationId) {
       guild_id,
     });
   });
-  let obj = applicationId(7449);
+  const arraySpreadResult = HermesBuiltin.arraySpread(items2, tmp8);
   const items3 = [premiumTrialOffer];
-  let obj2 = applicationId(504);
-  [tmp9, tmp10] = applicationId(504).useStateFromStoresArray(items3, () => {
+  const tmp5Result = applicationId(504);
+  [tmp12, tmp13] = applicationId(504).useStateFromStoresArray(items3, () => {
     items = [premiumTrialOffer.getPremiumTypeSubscription(), premiumTrialOffer.hasFetchedSubscriptions()];
     return items;
   });
-  const tmp8 = _slicedToArray(
+  const tmp11 = _slicedToArray(
     applicationId(504).useStateFromStoresArray(items3, () => {
       items = [premiumTrialOffer.getPremiumTypeSubscription(), premiumTrialOffer.hasFetchedSubscriptions()];
       return items;
@@ -124,18 +134,18 @@ export default function UserSettingsPremium(applicationId) {
     2,
   );
   state = applicationId(1508).useNavigation();
-  let obj3 = applicationId(1508);
+  const tmp5Result14 = applicationId(1508);
   const items4 = [state2];
   stateFromStores = applicationId(504).useStateFromStores(items4, () => state2.getState());
-  ref = analyticsLocations.useRef(stateFromStores);
-  const obj4 = applicationId(504);
-  const obj5 = analyticsLocations;
+  ref = settingNavigationRoute.useRef(stateFromStores);
+  const obj5 = settingNavigationRoute;
+  const tmp5Result15 = applicationId(504);
   const items5 = [premiumDiscountOffer];
   const stateFromStores1 = applicationId(504).useStateFromStores(items5, () => {
     items = [closure_1_18];
     return premiumDiscountOffer.hasFetchedForApplicationIds(items);
   });
-  const obj6 = applicationId(504);
+  const tmp5Result16 = applicationId(504);
   const items6 = [premiumDiscountOffer];
   const stateFromStores2 = applicationId(504).useStateFromStores(
     items6,
@@ -148,17 +158,17 @@ export default function UserSettingsPremium(applicationId) {
       return forApplication;
     },
     [],
-    applicationId(5182).areSetsEqual,
+    tmp5(5194).areSetsEqual,
   );
-  const obj7 = applicationId(504);
+  const tmp5Result17 = applicationId(504);
   const items7 = [callback];
   let stateFromStores3 = applicationId(504).useStateFromStores(items7, () => callback.isLoadedForPremiumSKUs());
-  const obj8 = applicationId(504);
+  const tmp5Result18 = applicationId(504);
   const items8 = [IAPStore];
   const stateFromStores4 = applicationId(504).useStateFromStores(items8, () =>
     product.getProduct(applicationId(channel_id[23]).ProductIds.PREMIUM_TIER_2_MONTHLY),
   );
-  const obj9 = applicationId(504);
+  const tmp5Result19 = applicationId(504);
   const items9 = [ref];
   const stateFromStores5 = applicationId(504).useStateFromStores(items9, () => {
     const currentUser = ref.getCurrentUser();
@@ -171,9 +181,9 @@ export default function UserSettingsPremium(applicationId) {
     }
     return flag;
   });
-  const obj10 = applicationId(504);
-  const isPaymentsBlocked = applicationId(10347).useIsPaymentsBlocked();
-  callback = analyticsLocations.useCallback(() => {
+  const tmp5Result20 = applicationId(504);
+  const isPaymentsBlocked = applicationId(10365).useIsPaymentsBlocked();
+  callback = settingNavigationRoute.useCallback(() => {
     activity_session_id(channel_id[25]).init();
     const obj = activity_session_id(channel_id[25]);
     const userEntitlementsForApplication = applicationId(channel_id[26]).fetchUserEntitlementsForApplication(
@@ -184,11 +194,11 @@ export default function UserSettingsPremium(applicationId) {
     applicationId(channel_id[27]).ensureSkusLoaded(items);
   }, []);
   const items10 = [callback];
-  const effect = analyticsLocations.useEffect(() => {
+  const effect = settingNavigationRoute.useEffect(() => {
     callback();
   }, items10);
   const items11 = [stateFromStores];
-  const effect1 = analyticsLocations.useEffect(() => {
+  const effect1 = settingNavigationRoute.useEffect(() => {
     let tmp3 = stateFromStores === constants2.ACTIVE;
     if (tmp3) {
       tmp3 = ref.current === tmp2.BACKGROUND;
@@ -198,14 +208,14 @@ export default function UserSettingsPremium(applicationId) {
     }
     ref.current = stateFromStores;
   }, items11);
-  const obj11 = applicationId(10347);
-  premiumTrialOffer = applicationId(6139).usePremiumTrialOffer();
-  const obj12 = applicationId(6139);
-  premiumDiscountOffer = applicationId(10400).usePremiumDiscountOffer();
-  const obj13 = applicationId(10400);
-  const premiumTrialOfferPremiumType = applicationId(6138).usePremiumTrialOfferPremiumType();
+  const tmp5Result21 = applicationId(10365);
+  premiumTrialOffer = applicationId(6148).usePremiumTrialOffer();
+  const tmp5Result22 = applicationId(6148);
+  premiumDiscountOffer = applicationId(10418).usePremiumDiscountOffer();
+  const tmp5Result23 = applicationId(10418);
+  const premiumTrialOfferPremiumType = applicationId(6147).usePremiumTrialOfferPremiumType();
   const items12 = [premiumTrialOffer, premiumDiscountOffer];
-  const effect2 = analyticsLocations.useEffect(() => {
+  const effect2 = settingNavigationRoute.useEffect(() => {
     if (null != premiumTrialOffer) {
       const result = UserTrialActionCreatorsDefault.acknowledgeUserTrialOffer(tmp);
     }
@@ -213,31 +223,31 @@ export default function UserSettingsPremium(applicationId) {
       UserOfferActionCreators.acknowledgeUserOffer(undefined, tmp5);
     }
   }, items12);
-  let tmp30Result6 = null != tmp9 && stateFromStores3 && tmp10;
-  const obj14 = applicationId(6138);
+  let tmp33Result6 = null != tmp12 && stateFromStores3 && tmp13;
+  const tmp5Result24 = applicationId(6147);
   const hasTier2Premium = applicationId(2182).useHasTier2Premium();
-  let tmp27 = hasTier2Premium;
+  let tmp30 = hasTier2Premium;
   if (hasTier2Premium) {
-    tmp27 = null == premiumFeatureCardOrder;
+    tmp30 = null == premiumFeatureCardOrder;
   }
-  let tmp28 = !tmp27;
-  if (!tmp27) {
-    tmp28 = null == tmp9;
+  let tmp31 = !tmp30;
+  if (!tmp30) {
+    tmp31 = null == tmp12;
   }
-  if (tmp28) {
-    tmp28 = null == stateFromStores4;
+  if (tmp31) {
+    tmp31 = null == stateFromStores4;
   }
-  if (!tmp28) {
-    tmp28 = !stateFromStores3;
+  if (!tmp31) {
+    tmp31 = !stateFromStores3;
   }
-  if (!tmp28) {
-    tmp28 = !tmp10;
+  if (!tmp31) {
+    tmp31 = !tmp13;
   }
-  if (!tmp28) {
-    tmp28 = !stateFromStores1;
+  if (!tmp31) {
+    tmp31 = !stateFromStores1;
   }
-  state2 = tmp28;
-  const items13 = [tmp28];
+  state2 = tmp31;
+  const items13 = [tmp31];
   const effect3 = obj5.useEffect(() => {
     if (closure_12) {
       const _setTimeout = setTimeout;
@@ -246,7 +256,7 @@ export default function UserSettingsPremium(applicationId) {
         const obj2 = { tags: null };
         const obj3 = {
           source: "UserSettingsPremium",
-          iap_product_missing: String(null == product.getProduct(closure_0(10345).ProductIds.PREMIUM_TIER_2_MONTHLY)),
+          iap_product_missing: String(null == product.getProduct(closure_0(10363).ProductIds.PREMIUM_TIER_2_MONTHLY)),
           has_fetched_subscription_plans: String(loadedForPremiumSKUs.isLoadedForPremiumSKUs()),
           has_fetched_subscriptions: String(premiumTrialOffer.hasFetchedSubscriptions()),
           has_fetched_entitlements: null,
@@ -254,48 +264,48 @@ export default function UserSettingsPremium(applicationId) {
         items = [closure_1_18];
         obj3.has_fetched_entitlements = String(premiumDiscountOffer.hasFetchedForApplicationIds(items));
         obj2.tags = obj3;
-        const result = closure_0(5131).captureBillingException(error, obj2);
+        const result = closure_0(5143).captureBillingException(error, obj2);
       }, 10000);
       return () => clearTimeout(closure_0);
     }
   }, items13);
-  if (tmp28) {
-    const obj15 = { style: tmp.loadingSpinnerContainer, children: <navigation animating size="large" /> };
-    let tmp30Result = (
+  if (tmp31) {
+    let obj2 = { style: tmp.loadingSpinnerContainer, children: <analyticsLocations animating size="large" /> };
+    let tmp33Result = (
       <state style={tmp.loadingSpinnerContainer}>
-        <navigation animating size="large" />
+        <analyticsLocations animating size="large" />
       </state>
     );
   } else if (isPaymentsBlocked) {
-    const obj16 = { style: tmp.container, children: jsx(BlockedPaymentsCountryDisplayDefault, {}) };
-    tmp30Result = (
+    let obj3 = { style: tmp.container, children: jsx(BlockedPaymentsCountryDisplayDefault, {}) };
+    tmp33Result = (
       <stateFromStores style={tmp.container}>{jsx(BlockedPaymentsCountryDisplayDefault, {})}</stateFromStores>
     );
   } else {
     const items14 = [tmp.root];
     let num = 0;
-    if (tmp6Result2.isAndroid()) {
+    if (tmp5Result26.isAndroid()) {
       num = useSafeAreaInsetsDefault().bottom;
     }
-    const obj17 = { style: null, children: null };
-    const obj18 = { marginBottom: num };
-    items14[1] = obj18;
-    obj17.style = items14;
-    const obj19 = { value: analyticsLocations, children: null };
+    const obj4 = { style: null, children: null };
+    const obj6 = { marginBottom: num };
+    items14[1] = obj6;
+    obj4.style = items14;
+    const obj7 = { value: analyticsLocations, children: null };
     if (hasTier2Premium) {
       if (null == premiumFeatureCardOrder) {
-        const obj20 = { onClose };
-        let tmp30Result4 = jsx(PremiumNitroHomeDefault, { onClose });
+        const obj8 = { onClose };
+        let tmp33Result4 = jsx(PremiumNitroHomeDefault, { onClose });
       }
-      obj19.children = tmp30Result4;
-      obj17.children = <tmp32 {...obj19} />;
-      tmp30Result = <tmp31 {...obj17} />;
+      obj7.children = tmp33Result4;
+      obj4.children = <tmp35 {...obj7} />;
+      tmp33Result = <tmp34 {...obj4} />;
     }
     let TIER_2_LEADING = premiumFeatureCardOrder;
     if (null != premiumFeatureCardOrder) {
-      const obj21 = {
+      const obj9 = {
         applicationId,
-        userHasSubscription: tmp30Result6,
+        userHasSubscription: tmp33Result6,
         subscriptionDetails: null,
         billingInfo: null,
         accountCredit: null,
@@ -306,8 +316,8 @@ export default function UserSettingsPremium(applicationId) {
         onPaymentDismiss: null,
         isFullScreenPresentation: null,
       };
-      let tmp30Result5 = tmp30Result6;
-      if (tmp30Result6) {
+      let tmp33Result5 = tmp33Result6;
+      if (tmp33Result6) {
         function handleLearnMorePremiumGuild() {
           const routes = state.getState().routes;
           const found = routes.find((name) => name.name === constants.GUILD_BOOSTING);
@@ -320,50 +330,50 @@ export default function UserSettingsPremium(applicationId) {
           }
           const obj3 = { destinationPane: constants3.GUILD_BOOSTING };
         }
-        const obj22 = {
+        const obj10 = {
           style: tmp.subscriptionHeader,
           onClickManagePremiumGuild: handleLearnMorePremiumGuild,
-          subscription: tmp9,
+          subscription: tmp12,
         };
-        tmp30Result5 = jsx(PremiumSubscriptionDetailsDefault, {
+        tmp33Result5 = jsx(PremiumSubscriptionDetailsDefault, {
           style: tmp.subscriptionHeader,
           onClickManagePremiumGuild: handleLearnMorePremiumGuild,
-          subscription: tmp9,
+          subscription: tmp12,
         });
       }
-      obj21.subscriptionDetails = tmp30Result5;
-      if (tmp30Result6) {
-        const obj23 = { style: tmp.billingInfo, subscription: tmp9 };
-        tmp30Result6 = jsx(PremiumBillingInfoDefault, { style: tmp.billingInfo, subscription: tmp9 });
+      obj9.subscriptionDetails = tmp33Result5;
+      if (tmp33Result6) {
+        const obj11 = { style: tmp.billingInfo, subscription: tmp12 };
+        tmp33Result6 = jsx(PremiumBillingInfoDefault, { style: tmp.billingInfo, subscription: tmp12 });
       }
-      obj21.billingInfo = tmp30Result6;
+      obj9.billingInfo = tmp33Result6;
       if (stateFromStores3) {
-        const obj24 = {
+        const obj12 = {
           style: tmp.accountCredit,
-          currentSubscription: tmp9,
+          currentSubscription: tmp12,
           entitlements: stateFromStores2,
           hasPremiumGroup: stateFromStores5,
         };
         stateFromStores3 = jsx(PremiumAccountCreditDefault, {
           style: tmp.accountCredit,
-          currentSubscription: tmp9,
+          currentSubscription: tmp12,
           entitlements: stateFromStores2,
           hasPremiumGroup: stateFromStores5,
         });
       }
-      obj21.accountCredit = stateFromStores3;
-      obj21.onClose = onClose;
+      obj9.accountCredit = stateFromStores3;
+      obj9.onClose = onClose;
       if (TIER_2_LEADING == null) {
-        TIER_2_LEADING = tmp6(10218).PremiumFeatureCardOrder.TIER_2_LEADING;
+        TIER_2_LEADING = tmp5(10236).PremiumFeatureCardOrder.TIER_2_LEADING;
       }
-      obj21.premiumFeatureCardOrder = TIER_2_LEADING;
-      obj21.entitlements = stateFromStores2;
-      obj21.onPaymentSuccess = onPaymentSuccess;
-      obj21.onPaymentDismiss = onPaymentDismiss;
-      obj21.isFullScreenPresentation = isFullScreenPresentation;
-      tmp30Result4 = jsx(PremiumMarketingPageDefault, {
+      obj9.premiumFeatureCardOrder = TIER_2_LEADING;
+      obj9.entitlements = stateFromStores2;
+      obj9.onPaymentSuccess = onPaymentSuccess;
+      obj9.onPaymentDismiss = onPaymentDismiss;
+      obj9.isFullScreenPresentation = isFullScreenPresentation;
+      tmp33Result4 = jsx(PremiumMarketingPageDefault, {
         applicationId,
-        userHasSubscription: tmp30Result6,
+        userHasSubscription: tmp33Result6,
         subscriptionDetails: null,
         billingInfo: null,
         accountCredit: null,
@@ -376,11 +386,11 @@ export default function UserSettingsPremium(applicationId) {
       });
       const tmp2Result = PremiumMarketingPageDefault;
     } else if (premiumTrialOfferPremiumType === TIER_0.TIER_0) {
-      premiumFeatureCardOrder = tmp6(10218).PremiumFeatureCardOrder.TIER_0_LEADING;
-    } else if (premiumTrialOfferPremiumType === tmp33.TIER_2) {
-      premiumFeatureCardOrder = tmp6(10218).PremiumFeatureCardOrder.TIER_2_LEADING;
+      premiumFeatureCardOrder = tmp5(10236).PremiumFeatureCardOrder.TIER_0_LEADING;
+    } else if (premiumTrialOfferPremiumType === tmp36.TIER_2) {
+      premiumFeatureCardOrder = tmp5(10236).PremiumFeatureCardOrder.TIER_2_LEADING;
     }
-    tmp6Result2 = tmp6(1382);
+    tmp5Result26 = tmp5(1382);
   }
-  return tmp30Result;
+  return tmp33Result;
 }

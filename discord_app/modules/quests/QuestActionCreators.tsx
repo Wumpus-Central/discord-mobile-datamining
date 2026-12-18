@@ -341,8 +341,8 @@ let closure_23 = async function _fetchCurrentQuests() {
         } else if (arg0 !== 2) {
           closure_129_1 = value;
           quests2 = closure_129_1.body.quests;
-          const found = quests2.filter((item) => closure_1_0(9800).isQuestWithKnownConfigVersion(item));
-          closure_129_3 = found.map((item) => closure_1_0(9800).questWithUserStatusFromServer(item));
+          const found = quests2.filter((item) => closure_1_0(9816).isQuestWithKnownConfigVersion(item));
+          closure_129_3 = found.map((item) => closure_1_0(9816).questWithUserStatusFromServer(item));
           closure_129_4 = closure_129_1.body.quest_enrollment_blocked_until;
           closure_129_5 = closure_129_1.body.quest_access_suspended_until;
           closure_129_6 = closure_129_3.filter((userStatus) => {
@@ -368,7 +368,7 @@ let closure_23 = async function _fetchCurrentQuests() {
           obj10.data = obj11;
           closure_130_1(closure_130_2[17]).addBreadcrumb(obj10);
           const excluded_quests = closure_129_1.body.excluded_quests;
-          closure_129_13 = excluded_quests.map((item) => closure_1_0(9800).excludedQuestFromServer(item));
+          closure_129_13 = excluded_quests.map((item) => closure_1_0(9816).excludedQuestFromServer(item));
           const obj9 = closure_130_1(closure_130_2[17]);
           const obj13 = { type: "QUESTS_FETCH_CURRENT_QUESTS_SUCCESS", quests: closure_129_6, excludedQuests: closure_129_13, questEnrollmentBlockedUntil: closure_129_4, questAccessSuspendedUntil: closure_129_5 };
           closure_130_1(closure_130_2[13]).dispatch(obj13);
@@ -1749,7 +1749,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (content != null) {
                   value = content.get(item);
                 }
-                return !closure_0(9835).earnedDecisionIsValid(value);
+                return !closure_0(9851).earnedDecisionIsValid(value);
               });
               closure_132_2 = found;
               if (0 !== found.length) {
@@ -1822,7 +1822,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (obj.isQuestWithKnownConfigVersion(tmp)) {
                   tmp2 = tmp;
                 }
-                obj = closure_0(9800);
+                obj = closure_0(9816);
               }
               items[1] = tmp2;
               return items;
@@ -2195,8 +2195,8 @@ let closure_46 = async function _fetchQuestHomeHero() {
         c5 = 0;
         closure_130_9 = closure_4;
         const obj8 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_FAILURE", error: null, placement: null };
-        const tmp91 = new closure_131_1(closure_131_2[14])(closure_130_9);
-        obj8.error = tmp91;
+        const tmp92 = new closure_131_1(closure_131_2[14])(closure_130_9);
+        obj8.error = tmp92;
         obj8.placement = closure_130_0;
         closure_131_1(closure_131_2[13]).dispatch(obj8);
         throw closure_130_9;
@@ -2259,6 +2259,7 @@ let closure_46 = async function _fetchQuestHomeHero() {
         throw value;
       } else if (arg0 !== 2) {
         body = value.body;
+        const batch_ttl_seconds = body.batch_ttl_seconds;
         const decisions = body.decisions;
         let first;
         if (decisions != null) {
@@ -2287,7 +2288,7 @@ let closure_46 = async function _fetchQuestHomeHero() {
           closure_130_8 = closure_131_0(closure_131_2[44]).questHomeHeroFromServer(closure_130_7);
           const obj = closure_131_0(closure_131_2[44]);
         }
-        const obj21 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS", questHomeHero: closure_130_8, adDecisionData: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null, adContext: null, responseTtlSeconds: null, placement: null, fetchedAt: null };
+        const obj21 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS", questHomeHero: closure_130_8, adDecisionData: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null, adContext: null, responseTtlSeconds: null, batchTtlSeconds: null, placement: null, fetchedAt: null };
         let ad_id;
         if (closure_130_6 != null) {
           const ad_identifiers = closure_130_6.ad_identifiers;
@@ -2360,6 +2361,7 @@ let closure_46 = async function _fetchQuestHomeHero() {
           response_ttl_seconds = closure_130_6.response_ttl_seconds;
         }
         obj21.responseTtlSeconds = response_ttl_seconds;
+        obj21.batchTtlSeconds = body.batch_ttl_seconds;
         obj21.placement = closure_130_0;
         obj21.fetchedAt = closure_130_1;
         closure_131_1(closure_131_2[13]).dispatch(obj21);
@@ -2370,11 +2372,11 @@ let closure_46 = async function _fetchQuestHomeHero() {
       c7 = 3;
       const obj23 = { value, done: true };
       return obj23;
-    } catch (tmp107) {
-      closure_4 = tmp107;
+    } catch (tmp108) {
+      closure_4 = tmp108;
       if (tmp4 === c5) {
         c7 = tmp2;
-        throw tmp107;
+        throw tmp108;
       } else {
         c6 = tmp;
       }
@@ -2819,14 +2821,14 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
     }
   })();
 };
-const getVisibleGuildIdsMethod = fn(9828).getVisibleGuildIdsMethod;
-const FetchStatus = fn(9793).FetchStatus;
-const QuestConstants = fn(6191);
+const getVisibleGuildIdsMethod = fn(9844).getVisibleGuildIdsMethod;
+const FetchStatus = fn(9809).FetchStatus;
+const QuestConstants = fn(6201);
 ({ EMPTY_AD_DECISION_DATA: closure_12, ORBS_INTRO_QUEST_ID: map1, QuestsExperimentLocations: closure_14 } = QuestConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, Endpoints: closure_16 } = Constants);
 let closure_17 = new LoggerDefault("QuestActionCreators");
-let items = [fn(6194).QuestContent.QUEST_BAR, fn(6194).QuestContent.QUEST_BAR_V2, fn(6194).QuestContent.QUEST_BAR_MOBILE];
+let items = [fn(6204).QuestContent.QUEST_BAR, fn(6204).QuestContent.QUEST_BAR_V2, fn(6204).QuestContent.QUEST_BAR_MOBILE];
 const set = new Set(items);
 const QuestEnrollmentResultType = { SUCCESS: "success", UNKNOWN_ERROR: "unknown_error", PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request" };
 let map = new Map();
@@ -2997,7 +2999,7 @@ export function fetchQuestToDeliver() {
   }
   return applyArgumentsResult;
 }
-export const clearQuestAdDecision = fn(9961).clearQuestAdDecision;
+export const clearQuestAdDecision = fn(9977).clearQuestAdDecision;
 export function fetchEarnedQuestToDeliver() {
   const self = this;
   const apply = closure_40.apply;

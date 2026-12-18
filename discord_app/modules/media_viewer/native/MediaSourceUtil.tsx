@@ -94,6 +94,7 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
                 channelId: message2.channel_id,
                 videoURI: url,
                 filename: getDisplayFilenameDefault(found),
+                size: found.size,
                 mediaIndex,
                 width: null,
                 height: null,
@@ -139,6 +140,7 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
                 guildId: guildIdFromSearchContext,
                 channelId: message2.channel_id,
                 filename: getDisplayFilenameDefault(found),
+                size: found.size,
                 mediaIndex,
                 width: null,
                 height: null,
@@ -1020,43 +1022,28 @@ export function useSelectedMediaSource(syncer) {
   ];
   return items1;
 }
-export function downloadMediaAsset(mediaUrl, VIDEO) {
-  closure_0 = VIDEO;
-  return NativeMediaManagerModuleDefault.downloadMediaAsset(mediaUrl, VIDEO).then(() => {
-    if (ConstantsIOS.MediaType.IMAGE === closure_0) {
-      ToastUtils.presentImageSaved();
-      const tmp2Result = ToastUtils;
-    } else if (ConstantsIOS.MediaType.GIF === closure_0) {
-      ToastUtils.presentGifSaved();
-      const tmp2Result3 = ToastUtils;
-    } else if (ConstantsIOS.MediaType.VIDEO === closure_0) {
-      ToastUtils.presentVideoSaved();
-      const tmp2Result4 = ToastUtils;
-    }
-    const MediaViewerAnalytics = MediaViewerAnalyticsManager.MediaViewerAnalytics;
-    const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped();
-  }, handleDownloadError);
-}
-export function downloadMediaAssetWithContentType(mediaUrl, VIDEO, contentType) {
-  closure_0 = VIDEO;
+export function downloadMediaAssetWithContentType(uri) {
+  ({ uri, mediaType, contentType } = uri);
   if (null != contentType) {
-    let result = NativeMediaManagerModuleDefault.downloadMediaAssetWithContentType(mediaUrl, VIDEO, contentType);
+    let result = NativeMediaManagerModuleDefault.downloadMediaAssetWithContentType(uri, mediaType, contentType);
   } else {
-    result = NativeMediaManagerModuleDefault.downloadMediaAsset(mediaUrl, VIDEO);
+    result = NativeMediaManagerModuleDefault.downloadMediaAsset(uri, mediaType);
   }
   return result.then(() => {
-    if (ConstantsIOS.MediaType.IMAGE === closure_0) {
+    const mediaType = uri.mediaType;
+    ({ contentType, fileSize } = uri);
+    if (ConstantsIOS.MediaType.IMAGE === mediaType) {
       ToastUtils.presentImageSaved();
-      const tmp2Result = ToastUtils;
-    } else if (ConstantsIOS.MediaType.GIF === closure_0) {
+      const tmpResult = ToastUtils;
+    } else if (ConstantsIOS.MediaType.GIF === mediaType) {
       ToastUtils.presentGifSaved();
-      const tmp2Result3 = ToastUtils;
-    } else if (ConstantsIOS.MediaType.VIDEO === closure_0) {
+      const tmpResult3 = ToastUtils;
+    } else if (ConstantsIOS.MediaType.VIDEO === mediaType) {
       ToastUtils.presentVideoSaved();
-      const tmp2Result4 = ToastUtils;
+      const tmpResult4 = ToastUtils;
     }
     const MediaViewerAnalytics = MediaViewerAnalyticsManager.MediaViewerAnalytics;
-    const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped();
+    const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped({ fileSize, mimeType: contentType });
   }, handleDownloadError);
 }
 export function getYoutubeClipVideoIdFromURI(uri) {

@@ -19,9 +19,9 @@ export default function MessageRequestInAppNotification(notification) {
     return obj;
   }, items);
   const callback = noop.useCallback(() => {
-    numMutualGuilds(11033).clearNotification();
-    const obj = numMutualGuilds(11033);
-    const rootNavigationRef = author(5488).getRootNavigationRef();
+    numMutualGuilds(11054).clearNotification();
+    const obj = numMutualGuilds(11054);
+    const rootNavigationRef = author(5473).getRootNavigationRef();
     if (rootNavigationRef != null) {
       rootNavigationRef.navigate("message-requests");
     }
@@ -36,10 +36,10 @@ export default function MessageRequestInAppNotification(notification) {
   const obj3 = { text: null };
   let intl = author(1114).intl;
   obj3.text = intl.string(author(1114).t["Bx4/Lf"]);
-  obj.children = jsx(author(11049).SystemMessageText, { text: null });
+  obj.children = jsx(author(11070).SystemMessageText, { text: null });
   obj.onPress = callback;
   obj.notification = notification;
-  return jsx(author(11087).NotificationPressable, {
+  return jsx(author(11108).NotificationPressable, {
     icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "t" }),
     header: memo,
     children: null,

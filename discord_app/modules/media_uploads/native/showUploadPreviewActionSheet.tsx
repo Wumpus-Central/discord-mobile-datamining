@@ -14,7 +14,7 @@ export default function showUploadPreviewActionSheet(type) {
     const type2 = type.type;
     const tmp10 = _objectWithoutProperties(type, closure_3);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(11578, dependencyMap.paths),
+      asyncRequireImpl(11599, dependencyMap.paths),
       "UploadPreviewActionSheet",
       tmp10,
     );
@@ -22,7 +22,7 @@ export default function showUploadPreviewActionSheet(type) {
     type = type.type;
     const tmp3 = _objectWithoutProperties(type, closure_4);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(11581, dependencyMap.paths),
+      asyncRequireImpl(11602, dependencyMap.paths),
       "UploadPreviewActionSheet",
       tmp3,
     );

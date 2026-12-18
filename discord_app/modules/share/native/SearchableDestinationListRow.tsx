@@ -20,23 +20,23 @@ export default function SearchableDestinationListRow(result) {
     if (null != onPressDestination) {
       const fn = () => onPressDestination(formatResults.getDestinationIdFromResult(result));
     }
-    if (tmp2(9119).AutocompleterResultTypes.USER === type) {
+    if (tmp2(9135).AutocompleterResultTypes.USER === type) {
       const obj = {};
       const merged1 = Object.assign(merged);
       obj.user = record;
-      const tmp18 = onPressDestination(10713);
-      obj.type = tmp2(9912).getRelationshipType(record.id);
+      const tmp18 = onPressDestination(10731);
+      obj.type = tmp2(9928).getRelationshipType(record.id);
       obj.onPress = fn;
       return <tmp18 />;
-    } else if (tmp2(9119).AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (tmp2(9135).AutocompleterResultTypes.GROUP_DM === type) {
       const obj2 = {};
       const merged2 = Object.assign(merged);
       obj2.channel = record;
       obj2.onPress = fn;
-      return jsx(onPressDestination(10768), {});
+      return jsx(onPressDestination(10786), {});
     } else {
-      if (tmp2(9119).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-        if (tmp2(9119).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+      if (tmp2(9135).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+        if (tmp2(9135).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
           return tmp2(1258).assertNever(type);
         }
       }
@@ -44,7 +44,7 @@ export default function SearchableDestinationListRow(result) {
       const merged3 = Object.assign(merged);
       obj3.channel = record;
       obj3.onPress = fn;
-      return jsx(onPressDestination(10770), {});
+      return jsx(onPressDestination(10788), {});
     }
   }
 }

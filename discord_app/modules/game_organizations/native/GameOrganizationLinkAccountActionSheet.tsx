@@ -4,7 +4,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import getGameMediaRefURL from "../../games/getGameMediaRefURL.tsx";
-import _modDef2696 from "../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2704 from "../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import BottomSheetTitleHeader from "../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import GameIcon from "../../game_detection/native/GameIcon.tsx";
@@ -53,12 +53,12 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   obj3.end = jsx(native.Avatar, { source: avatarSource, size: native.AvatarSizes.XXLARGE });
   obj2.illustration = <tmp5 start={null} end={null} />;
   const intl = util.intl;
-  obj2.title = intl.formatToPlainString(_modDef2696.a1DdcF, { gameName, displayNoun });
+  obj2.title = intl.formatToPlainString(_modDef2704.a1DdcF, { gameName, displayNoun });
   const intl2 = util.intl;
-  obj2.description = intl2.formatToPlainString(_modDef2696["xd+PSv"], { displayNoun });
+  obj2.description = intl2.formatToPlainString(_modDef2704["xd+PSv"], { displayNoun });
   const obj6 = { text: null, icon: null, iconPosition: "start", size: "lg", onPress: null };
   const intl3 = util.intl;
-  obj6.text = intl3.string(_modDef2696.qD9GKX);
+  obj6.text = intl3.string(_modDef2704.qD9GKX);
   const obj5 = { source: avatarSource, size: native.AvatarSizes.XXLARGE };
   obj6.icon = jsx(ExperimentalGameControllerLinkIcon.ExperimentalGameControllerLinkIcon, {
     size: "sm",

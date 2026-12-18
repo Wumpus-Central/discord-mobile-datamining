@@ -1,7 +1,7 @@
 // discord_app/modules/waterwheels/native/GameCover.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import useCoverColor from "useCoverColor.tsx";
 import InterestPickerPerformance from "../interest/native/InterestPickerPerformance.tsx";
+import useCoverColor from "useCoverColor.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -49,7 +49,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(18743)(gameId, iconURL1);
+  const tmp13 = tmp4(15571)(gameId, iconURL1);
   let tmp14 = !compact;
   if (!compact) {
     tmp14 = tmp11;
@@ -79,7 +79,7 @@ function NoCover(arg0) {
     const obj4 = { uri: iconURL };
     obj3.source = obj4;
     obj3.style = tmp6.texture;
-    tmp20 = React5(tmp4(6042), obj3);
+    tmp20 = React5(tmp4(6051), obj3);
   }
   const items2 = [tmp20, , ,];
   let tmp22 = tmp14;
@@ -95,7 +95,7 @@ function NoCover(arg0) {
     obj6.onError = function onError() {
       return closure_2(iconURL);
     };
-    obj5.children = React5(tmp4(6042), obj6);
+    obj5.children = React5(tmp4(6051), obj6);
     tmp22 = React5(timestampProducer, obj5);
   }
   items2[1] = tmp22;
@@ -112,7 +112,7 @@ function NoCover(arg0) {
     obj8.onError = function onError() {
       return closure_2(iconURL);
     };
-    tmp11 = React5(tmp4(6042), obj8);
+    tmp11 = React5(tmp4(6051), obj8);
   }
   items2[2] = tmp11;
   let tmp26Result = !compact;
@@ -135,9 +135,9 @@ function NoCover(arg0) {
       num3 = 2;
     }
     obj11.maxLines = num3;
-    obj10.children = React5(tmp4(18781), obj11);
+    obj10.children = React5(tmp4(15572), obj11);
     tmp26Result = React5(timestampProducer, obj10);
-    const tmp4Result = tmp4(18781);
+    const tmp4Result = tmp4(15572);
   }
   items2[3] = tmp26Result;
   obj2.children = items2;
@@ -284,12 +284,12 @@ function GameCoverImage(gameId) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
-const TILE_ASPECT_RATIO = fn(18745).TILE_ASPECT_RATIO;
+const TILE_ASPECT_RATIO = fn(15554).TILE_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 const PX_8 = nativeDefault.space.PX_8;
-const TextVariantsFlat = fn(5847).TextVariantsFlat;
+const TextVariantsFlat = fn(5856).TextVariantsFlat;
 const found = TextVariantsFlat.find((name) => "body-xs/semibold" === name.name);
 let num;
 if (found != null) {
@@ -299,7 +299,7 @@ if (num == null) {
   num = 16;
 }
 const sum = 2 * num + PX_6 + PX_8;
-let createStyles = fn(5315);
+let createStyles = fn(5327);
 let obj2 = {
   cover: null,
   image: null,
@@ -338,7 +338,7 @@ let obj4 = {
 obj2.icon = { borderRadius: nativeDefault.radii.xs };
 let obj6 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj6.opacity = fn(18743).COVER_TEXTURE_OPACITY;
+obj6.opacity = fn(15571).COVER_TEXTURE_OPACITY;
 obj2.texture = obj6;
 const rect = {
   position: "absolute",
@@ -365,7 +365,7 @@ const rect1 = {
 };
 obj2.banner = rect1;
 let closure_11 = createStyles.createStyles(obj2);
-createStyles = fn(5315);
+createStyles = fn(5327);
 let closure_12 = createStyles.createStyles((height, width, minHeight, backgroundColor) => {
   if (null == backgroundColor) {
     let obj = {};

@@ -1,7 +1,9 @@
 // discord_app/modules/user_offers/records/UserDiscountOfferRecord.tsx
+import OfferDateUtils from "../OfferDateUtils.tsx";
 import Record from "../../../lib/Record.tsx";
 import DiscountRecord from "../../billing/records/DiscountRecord.tsx";
 
+require = fn;
 let UserDiscountOfferRecord;
 class UserDiscountOfferRecord extends tmp2 {
   constructor(arg0) {
@@ -21,11 +23,11 @@ class UserDiscountOfferRecord extends tmp2 {
       expiresAt = null;
     }
     tmp.expiresAt = expiresAt;
-    flag = global.isGeneric;
-    if (flag == null) {
-      flag = false;
+    ({ acknowledgedAt: tmp.acknowledgedAt, offerExpiresAt: tmp.offerExpiresAt, isGeneric } = global);
+    if (isGeneric == null) {
+      isGeneric = false;
     }
-    tmp.isGeneric = flag;
+    tmp.isGeneric = isGeneric;
     return tmp;
   }
 }
@@ -41,24 +43,27 @@ UserDiscountOfferRecord["createFromServer"] = function createFromServer(discount
   }
   let date1 = null;
   if (null != discount.deleted_at) {
-    let _Date2 = Date;
+    const _Date2 = Date;
     date1 = new Date(discount.deleted_at);
   }
   let date2 = null;
   if (null != discount.expires_at) {
-    _Date2 = new.target;
     const _Date3 = Date;
     date2 = new Date(discount.expires_at);
   }
+  const obj = OfferDateUtils;
+  const result = obj.parseOptionalOfferDate(discount.acknowledged_at);
+  const obj2 = OfferDateUtils;
   let flag = discount.is_generic;
+  const result1 = obj2.parseOptionalOfferDate(discount.offer_expires_at);
   if (flag == null) {
     flag = false;
   }
   if (typeof UserDiscountOfferRecord === "function") {
-    const tmp18 = new UserDiscountOfferRecord(
+    const tmp21 = new UserDiscountOfferRecord(
       tmp5,
-      _Date3,
-      _Date2,
+      obj,
+      obj2,
       UserDiscountOfferRecord,
       new.target,
       id,
@@ -67,28 +72,32 @@ UserDiscountOfferRecord["createFromServer"] = function createFromServer(discount
       user_id,
       date,
       date1,
+      date2,
+      result,
     );
-    tmp18.id = id;
-    tmp18.discountId = discount_id;
-    tmp18.discount = fromServer;
-    tmp18.userId = user_id;
+    tmp21.id = id;
+    tmp21.discountId = discount_id;
+    tmp21.discount = fromServer;
+    tmp21.userId = user_id;
     if (date == null) {
       date = null;
     }
-    tmp18.appliedAt = date;
+    tmp21.appliedAt = date;
     if (date1 == null) {
       date1 = null;
     }
-    tmp18.deletedAt = date1;
+    tmp21.deletedAt = date1;
     if (date2 == null) {
       date2 = null;
     }
-    tmp18.expiresAt = date2;
+    tmp21.expiresAt = date2;
+    tmp21.acknowledgedAt = result;
+    tmp21.offerExpiresAt = result1;
     if (flag == null) {
       flag = false;
     }
-    tmp18.isGeneric = flag;
-    return tmp18;
+    tmp21.isGeneric = flag;
+    return tmp21;
   } else {
     throw new TypeError("Trying to call a non-function");
   }
@@ -113,6 +122,6 @@ prototype["hasAcknowledged"] = function hasAcknowledged() {
   return null != this.expiresAt;
 };
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/user_offers/records/UserDiscountOfferRecord.tsx");
+let result = size.fileFinishedImporting("modules/user_offers/records/UserDiscountOfferRecord.tsx");
 
 export default UserDiscountOfferRecord;

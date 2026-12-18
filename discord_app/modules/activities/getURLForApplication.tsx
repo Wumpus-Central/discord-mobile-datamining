@@ -58,8 +58,8 @@ export function getNonTestModeUrlForApplication(arg0) {
     return "https://" + arg0 + "." + ACTIVITY_APPLICATION_HOST;
   }
 }
-export function getApplicationRouterOrigin(assetURL) {
-  const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+export function getApplicationRouterOrigin(url) {
+  const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
   if (null == toURLSafeResult) {
     return null;
   } else {

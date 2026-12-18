@@ -7,8 +7,8 @@ import util from "../intl/index.native.tsx";
 import PremiumTypeUtils from "PremiumTypeUtils.tsx";
 import _modDef2177 from "../../_runtime/metro/02177__.js";
 import PremiumSubscription from "../modules/premium/PremiumSubscription.tsx";
-import _modDef2956 from "../modules/premium/gifting/PremiumGifting.messages.js";
-import _modDef3868 from "../modules/premium/premium_group/PremiumGroup.messages.js";
+import _modDef2964 from "../modules/premium/gifting/PremiumGifting.messages.js";
+import _modDef3876 from "../modules/premium/premium_group/PremiumGroup.messages.js";
 import BillingUtils from "BillingUtils.tsx";
 import DateUtils from "DateUtils.tsx";
 import openURLDefault from "../lib/openURL.tsx";
@@ -319,7 +319,7 @@ function getIntervalString(interval, arg1, arg2) {
       const formatToPlainString = intl9.formatToPlainString;
       if (flag) {
         const obj2 = { intervalCount: num };
-        let formatToPlainStringResult1 = formatToPlainString(_modDef2956.G1Q40N, obj2);
+        let formatToPlainStringResult1 = formatToPlainString(_modDef2964.G1Q40N, obj2);
       } else {
         const obj3 = { intervalCount: num };
         formatToPlainStringResult1 = formatToPlainString(util.t["0UlZnH"], obj3);
@@ -470,7 +470,7 @@ function getDisplayName(planId, arg1, arg2) {
       let stringResult = intl10.string(util.t.SmVbHc);
     } else {
       const obj5 = { premiumGroupProductName: closure_46() };
-      stringResult = intl10.formatToPlainString(_modDef3868["8bPDtb"], obj5);
+      stringResult = intl10.formatToPlainString(_modDef3876["8bPDtb"], obj5);
     }
     return stringResult;
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === planId) {
@@ -1799,7 +1799,7 @@ function getBillingReviewSubheader(arg0, id, arg2) {
   } else if (SubscriptionPlans.PREMIUM_GROUP_MONTH === id) {
     const intl4 = util.intl;
     const obj2 = { premiumGroupProductName: closure_46() };
-    return intl4.formatToPlainString(_modDef3868.LwdrNi, obj2);
+    return intl4.formatToPlainString(_modDef3876.LwdrNi, obj2);
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === id) {
     const intl3 = util.intl;
     const string = intl3.string;
@@ -2316,7 +2316,7 @@ const frozen = Object.freeze({
     return skuId === regex.TIER_0 || skuId === regex.TIER_1 || skuId === regex.TIER_2;
   },
   getIntervalMonths,
-  getUserMaxFileSize: fn(10085).getUserMaxFileSize,
+  getUserMaxFileSize: fn(10103).getUserMaxFileSize,
   getSkuIdForPlan(planId) {
     if (null == dependencyMap2[planId]) {
       const _Error = Error;
@@ -2431,35 +2431,35 @@ const frozen = Object.freeze({
   calculateYearlyPlanMonthlyRateAmount,
   getDaysSincePremium,
   getDaysRemainingUntilSubscriptionCurrentPeriodEnds,
-  canUseAnimatedEmojis: fn(12324).canUseAnimatedEmojis,
-  canUseEmojisEverywhere: fn(12324).canUseEmojisEverywhere,
-  canUseSoundboardEverywhere: fn(12324).canUseSoundboardEverywhere,
-  canUseCustomCallSounds: fn(12324).canUseCustomCallSounds,
-  canUploadLargeFiles: fn(12324).canUploadLargeFiles,
-  canUseBadges: fn(12324).canUseBadges,
-  canUseHighVideoUploadQuality: fn(12324).canUseHighVideoUploadQuality,
-  canEditDiscriminator: fn(12324).canEditDiscriminator,
-  hasBoostDiscount: fn(12324).hasBoostDiscount,
-  canUseAnimatedAvatar: fn(12324).canUseAnimatedAvatar,
-  canInstallPremiumApplications: fn(12324).canInstallPremiumApplications,
-  canUseIncreasedMessageLength: fn(12324).canUseIncreasedMessageLength,
-  canUseIncreasedGuildCap: fn(12324).canUseIncreasedGuildCap,
-  canRedeemPremiumPerks: fn(12324).canRedeemPremiumPerks,
-  canUsePremiumProfileCustomization: fn(12324).canUsePremiumProfileCustomization,
-  canUsePremiumAppIcons: fn(12324).canUsePremiumAppIcons,
-  canUsePremiumGuildMemberProfile: fn(12324).canUsePremiumGuildMemberProfile,
-  canUseClientThemes: fn(12324).canUseClientThemes,
-  canStreamQuality: fn(12324).canStreamQuality,
-  canUseQuestOrbMultiplier: fn(12324).canUseQuestOrbMultiplier,
-  hasFreeBoosts: fn(12324).hasFreeBoosts,
-  canUseCustomStickersEverywhere: fn(12324).canUseCustomStickersEverywhere,
-  canUseCustomBackgrounds: fn(12324).canUseCustomBackgrounds,
-  canUseCollectibles: fn(12324).canUseCollectibles,
-  canUseMonthlyOrbs: fn(12324).canUseMonthlyOrbs,
-  canUseShopDiscounts: fn(12324).canUseShopDiscounts,
-  canUseMoreQuestOrbs: fn(12324).canUseMoreQuestOrbs,
+  canUseAnimatedEmojis: fn(12354).canUseAnimatedEmojis,
+  canUseEmojisEverywhere: fn(12354).canUseEmojisEverywhere,
+  canUseSoundboardEverywhere: fn(12354).canUseSoundboardEverywhere,
+  canUseCustomCallSounds: fn(12354).canUseCustomCallSounds,
+  canUploadLargeFiles: fn(12354).canUploadLargeFiles,
+  canUseBadges: fn(12354).canUseBadges,
+  canUseHighVideoUploadQuality: fn(12354).canUseHighVideoUploadQuality,
+  canEditDiscriminator: fn(12354).canEditDiscriminator,
+  hasBoostDiscount: fn(12354).hasBoostDiscount,
+  canUseAnimatedAvatar: fn(12354).canUseAnimatedAvatar,
+  canInstallPremiumApplications: fn(12354).canInstallPremiumApplications,
+  canUseIncreasedMessageLength: fn(12354).canUseIncreasedMessageLength,
+  canUseIncreasedGuildCap: fn(12354).canUseIncreasedGuildCap,
+  canRedeemPremiumPerks: fn(12354).canRedeemPremiumPerks,
+  canUsePremiumProfileCustomization: fn(12354).canUsePremiumProfileCustomization,
+  canUsePremiumAppIcons: fn(12354).canUsePremiumAppIcons,
+  canUsePremiumGuildMemberProfile: fn(12354).canUsePremiumGuildMemberProfile,
+  canUseClientThemes: fn(12354).canUseClientThemes,
+  canStreamQuality: fn(12354).canStreamQuality,
+  canUseQuestOrbMultiplier: fn(12354).canUseQuestOrbMultiplier,
+  hasFreeBoosts: fn(12354).hasFreeBoosts,
+  canUseCustomStickersEverywhere: fn(12354).canUseCustomStickersEverywhere,
+  canUseCustomBackgrounds: fn(12354).canUseCustomBackgrounds,
+  canUseCollectibles: fn(12354).canUseCollectibles,
+  canUseMonthlyOrbs: fn(12354).canUseMonthlyOrbs,
+  canUseShopDiscounts: fn(12354).canUseShopDiscounts,
+  canUseMoreQuestOrbs: fn(12354).canUseMoreQuestOrbs,
   formatPriceString,
-  StreamQuality: fn(12324).StreamQuality,
+  StreamQuality: fn(12354).StreamQuality,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/PremiumUtils.tsx");
@@ -3462,8 +3462,8 @@ export const isPremiumAtLeast = fn(2116).isPremiumAtLeast;
 export const isPremiumAtMost = fn(2116).isPremiumAtMost;
 export const isPremium = fn(2116).isPremium;
 export const isPremiumExactly = fn(2116).isPremiumExactly;
-export const getMaxFileSizeForPremiumType = fn(12324).getMaxFileSizeForPremiumType;
-export const StreamQuality = fn(12324).StreamQuality;
+export const getMaxFileSizeForPremiumType = fn(12354).getMaxFileSizeForPremiumType;
+export const StreamQuality = fn(12354).StreamQuality;
 export function useHasTier2Premium() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());

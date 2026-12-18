@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/openUserP
 
 export default function openUserProfileAddGameActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(15125, dependencyMap.paths),
+    asyncRequireImpl(15156, dependencyMap.paths),
     UserProfileAddGameActionSheet,
     arg0,
   );

@@ -74,7 +74,7 @@ let closure_13 = null;
 let c14 = false;
 let map2 = new Map();
 let set = new Set();
-let items = [fn(6197).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6197).AdPlacement.MOBILE_HOME_DOCK_AREA];
+let items = [fn(6207).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6207).AdPlacement.MOBILE_HOME_DOCK_AREA];
 const Store = initializeDefault.Store;
 class AdDeliveryStore extends Store {}
 const prototype = AdDeliveryStore.prototype;
@@ -305,13 +305,15 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
     const obj2 = {
       creative: tmp4,
       fetchedAt: fetchedAt.fetchedAt,
-      ttlMillis: AdDecisionUtils.resolveResponseTtl(fetchedAt.responseTtlSeconds),
+      ttlMillis: null,
       adDecisionData: null,
       adContext: null,
       metadataSealed: null,
       trafficMetadataSealed: null,
       provenanceMetadataSealed: null,
     };
+    const responseTtl = AdDecisionUtils.resolveResponseTtl(fetchedAt.responseTtlSeconds);
+    obj2.ttlMillis = Math.min(responseTtl, AdDecisionUtils.resolveResponseTtl(fetchedAt.batchTtlSeconds));
     ({
       adDecisionData: obj4.adDecisionData,
       adContext: obj4.adContext,

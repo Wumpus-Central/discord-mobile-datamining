@@ -1,9 +1,9 @@
 // discord_app/modules/webauthn/native/PasskeyUpsellManager.tsx
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
-import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import WebAuthnActionCreators from "../WebAuthnActionCreators.tsx";
 import MFAUtils from "../../../utils/MFAUtils.tsx";
+import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators.tsx";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";

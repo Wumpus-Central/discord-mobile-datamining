@@ -9,10 +9,10 @@ import WaterwheelsDiscoverExperiment from "../../waterwheels/WaterwheelsDiscover
 import instant_invite_InstantInviteUtils from "../../instant_invite/native/InstantInviteUtils.tsx";
 import NewUserAnalyticsUtils from "NewUserAnalyticsUtils.tsx";
 import nuf_NUFActionCreators from "../NUFActionCreators.tsx";
+import NewUserModalTypes from "components/NewUserModalTypes.tsx";
 import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment.android.tsx";
 import InterestPickerExperiment from "../../waterwheels/interest/InterestPickerExperiment.tsx";
 import WaterwheelsDiscoverNavigation from "../../waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx";
-import NewUserModalTypes from "components/NewUserModalTypes.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import ParentalConsentStore from "../../parent_tools/ParentalConsentStore.tsx";
 import ConnectedAccountsStore from "../../../stores/ConnectedAccountsStore.tsx";
@@ -212,7 +212,7 @@ let closure_23 = async function _getNextOnboardingStep() {
         } else if (value) {
           closure_132_1 = closure_132_2;
           const obj10 = { skip: closure_132_0 };
-          closure_133_0(closure_133_2[22]).trackNUFStep(closure_132_3, key2, obj10);
+          closure_133_0(closure_133_2[23]).trackNUFStep(closure_132_3, key2, obj10);
           if (null != transitionStep2) {
             closure_133_21(key2);
             transitionStep2();
@@ -230,7 +230,7 @@ let closure_23 = async function _getNextOnboardingStep() {
             }
             obj12.continueNavigation = null == transitionStep;
           }
-          const obj3 = closure_133_0(closure_133_2[22]);
+          const obj3 = closure_133_0(closure_133_2[23]);
         } else {
           c6 = 3;
           c7 = 1;
@@ -255,13 +255,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13892).NewUserTypes;
-const NotificationPermissionConstants = fn(13574);
+const NewUserTypes = fn(13915).NewUserTypes;
+const NotificationPermissionConstants = fn(13597);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13864).ContactPermissions;
-let closure_14 = fn(6667).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13887).ContactPermissions;
+let closure_14 = fn(6677).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -504,6 +504,7 @@ let items = [
       return tmp;
     },
   },
+  { key: "steam-contact-sync", shouldShowStep: fn(15516).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -526,14 +527,48 @@ let items = [
       return tmp2;
     },
   },
-  {
-    key: "accept-invite",
-    shouldShowStep: fn(10817).hasDeferredInvite,
-    transitionStep() {
-      DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
-    },
-  },
 ];
+let obj = {
+  key: "choose-avatar",
+  shouldShowStep() {
+    const skipAvatar =
+      MobileOnboardingFrictionExperimentDefault.getMobileOnboardingFrictionConfig(NewUserUtils).skipAvatar;
+    let tmp = !skipAvatar;
+    if (!skipAvatar) {
+      const currentUser = UserStore.getCurrentUser();
+      let avatar;
+      if (currentUser != null) {
+        avatar = currentUser.avatar;
+      }
+      tmp = null == avatar;
+    }
+    return tmp;
+  },
+};
+let obj4 = {
+  key: "interest-picker",
+  shouldShowStep() {
+    const shouldShowGuardianConnect = ParentalConsentStore.getShouldShowGuardianConnect();
+    let tmp2 = !shouldShowGuardianConnect;
+    if (!shouldShowGuardianConnect) {
+      let result = InterestPickerExperiment.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
+      if (!result) {
+        result = WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
+        const tmp3Result = WaterwheelsDiscoverExperiment;
+      }
+      tmp2 = result;
+    }
+    return tmp2;
+  },
+};
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15516).isSteamFriendMatchingEnabled };
+items[7] = {
+  key: "accept-invite",
+  shouldShowStep: fn(10835).hasDeferredInvite,
+  transitionStep() {
+    DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
+  },
+};
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NewUserUtils.tsx");
 

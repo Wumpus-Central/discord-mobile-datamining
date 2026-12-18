@@ -12,7 +12,12 @@ const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const map = new Map();
 let result = size.fileFinishedImporting("modules/conjure/builder/native/conjureStandaloneScenes.tsx");
 
-export const ConjureScreenScenes = { PROJECTS: "PROJECTS", CHAT: "CHAT", DEBUG: "DEBUG" };
+export const ConjureScreenScenes = {
+  PROJECTS: "PROJECTS",
+  CHAT: "CHAT",
+  DEBUG: "DEBUG",
+  ADD_TO_SERVER: "ADD_TO_SERVER",
+};
 export function pushServerProjectScreen(c0, id, project_list) {
   const CHANNELResult = Routes.CHANNEL(c0, StaticChannelRoute.CONJURE_PROJECT, id);
   if (null != project_list) {

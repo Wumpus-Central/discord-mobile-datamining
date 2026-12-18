@@ -7,7 +7,7 @@ import AuthenticationActionCreatorsDefault from "../../../actions/Authentication
 import NativePermissionManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
 import NativeShareManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeShareManagerModule.tsx";
 import TTIAnalyticsUtils from "../../tti_analytics/native/TTIAnalyticsUtils.tsx";
-import ShareScreenDefault from "ShareScreen.tsx";
+import ShareFlowDefault from "ShareFlow.tsx";
 import AccessibilityManagerDefault from "../../a11y/native/AccessibilityManager.tsx";
 import AppContainerDefault from "../../../components_native/AppContainer.tsx";
 import AppToastContainerDefault from "../../toast/native/AppToastContainer.tsx";
@@ -20,10 +20,10 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(6156);
-const ShareStore = fn(16499);
+const AnalyticsTrackingStore = fn(6166);
+const ShareStore = fn(16622);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13578).MultiAccountSwitchLocation;
+let closure_8 = fn(13601).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -60,8 +60,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13581);
-        closure_0(13581)
+        const obj = closure_0(13604);
+        closure_0(13604)
           .switchAccount(targetUserId, false, constants.SHARE_EXTENSION)
           .then(() => {
             closure_1_3(true);
@@ -144,10 +144,10 @@ export default function AppShare(targetUserId) {
     let tmp25 = closure_9;
   } else if (first) {
     const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };
-    tmp23Result = closure_9(ShareScreenDefault, obj6);
+    tmp23Result = closure_9(ShareFlowDefault, obj6);
     tmp25 = closure_9;
   } else {
-    tmp23Result = closure_9(tmp9(7494).SceneLoadingIndicator, {});
+    tmp23Result = closure_9(tmp9(7504).SceneLoadingIndicator, {});
     tmp25 = closure_9;
   }
   const items5 = [

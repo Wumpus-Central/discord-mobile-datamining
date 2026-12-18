@@ -1,11 +1,11 @@
 // discord_app/modules/create_guild/native/CreateGuildIcons.tsx
-import _modDef13511 from "../../../../_runtime/metro/13511__.js";
-import _modDef13512 from "../../../../_runtime/metro/13512__.js";
-import _modDef13513 from "../../../../_runtime/metro/13513__.js";
-import _modDef13514 from "../../../../_runtime/metro/13514__.js";
-import _modDef13515 from "../../../../_runtime/metro/13515__.js";
-import _modDef13516 from "../../../../_runtime/metro/13516__.js";
-import _modDef13517 from "../../../../_runtime/metro/13517__.js";
+import _modDef13534 from "../../../../_runtime/metro/13534__.js";
+import _modDef13535 from "../../../../_runtime/metro/13535__.js";
+import _modDef13536 from "../../../../_runtime/metro/13536__.js";
+import _modDef13537 from "../../../../_runtime/metro/13537__.js";
+import _modDef13538 from "../../../../_runtime/metro/13538__.js";
+import _modDef13539 from "../../../../_runtime/metro/13539__.js";
+import _modDef13540 from "../../../../_runtime/metro/13540__.js";
 import PencilIllocon from "../../../design/components/mana-assets/native/generated/PencilIllocon.native.tsx";
 import ControllerIllocon from "../../../design/components/mana-assets/native/generated/ControllerIllocon.native.tsx";
 import HeartIllocon from "../../../design/components/mana-assets/native/generated/HeartIllocon.native.tsx";
@@ -16,14 +16,14 @@ import LeafIllocon from "../../../design/components/mana-assets/native/generated
 import size from "../../../../_runtime/metro/00002__.js";
 
 const obj = {
-  CREATE: _modDef13511,
-  GAMING: _modDef13515,
-  FRIENDS: _modDef13513,
-  STUDY: _modDef13514,
-  CLUBS: _modDef13516,
-  CREATORS: _modDef13517,
-  LOCAL_COMMUNITY: _modDef13512,
-  SCHOOL_CLUB: _modDef13516,
+  CREATE: _modDef13534,
+  GAMING: _modDef13538,
+  FRIENDS: _modDef13536,
+  STUDY: _modDef13537,
+  CLUBS: _modDef13539,
+  CREATORS: _modDef13540,
+  LOCAL_COMMUNITY: _modDef13535,
+  SCHOOL_CLUB: _modDef13539,
 };
 const result = size.fileFinishedImporting("modules/create_guild/native/CreateGuildIcons.tsx");
 

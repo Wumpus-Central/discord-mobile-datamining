@@ -91,8 +91,8 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
       colorString: null,
       colorStrings: null,
       colorRoleId: "apply",
-      hoistRoleId: "surrogates",
-      iconRoleId: "location",
+      hoistRoleId: "default",
+      iconRoleId: "id",
       highestRoleId: "t",
     };
   } else {

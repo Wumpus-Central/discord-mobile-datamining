@@ -8,9 +8,9 @@ import useThemeDefault from "../../../../../hooks/useTheme.tsx";
 import AppLauncherTypes from "../../../AppLauncherTypes.tsx";
 import AppLauncherNativeUtils from "../../AppLauncherNativeUtils.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
-import "module_13310";
+import "module_13333";
 import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_dark-3x.png.js";
-import "module_13312";
+import "module_13335";
 import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_light-3x.png.js";
 
 require = fn;
@@ -18,16 +18,16 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let metadata = metadata_mod;
-let assetHelpers = fn(7042);
+let assetHelpers = fn(7052);
 let obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
 obj2[3] = { uri: metadata };
 const assetSource = assetHelpers.getAssetSource(obj2);
 let metadata = metadata_mod;
-assetHelpers = fn(7042);
+assetHelpers = fn(7052);
 let obj4 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
 obj4[3] = { uri: metadata };
 const assetSource2 = assetHelpers.getAssetSource(obj4);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const obj6 = {
   container: {
     paddingVertical: 16,

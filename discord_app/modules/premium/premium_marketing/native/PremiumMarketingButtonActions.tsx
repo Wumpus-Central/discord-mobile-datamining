@@ -110,7 +110,7 @@ export function getButtonActionHandler(giftModalDestination) {
         } else if (cta_button.ButtonAction.OPEN_EDIT_PROFILE === buttonAction) {
           return () => require("openProfileSettings").openProfileSettings({ isWYSIWYGEnabled: false });
         } else if (cta_button.ButtonAction.OPEN_SETTINGS_PHOENIX === buttonAction) {
-          return () => require("openUserSettings").openUserSettings();
+          return () => require("openPhoenixSettings").openPhoenixSettings();
         } else {
           const OPEN_MARKETING_PAGE = cta_button.ButtonAction.OPEN_MARKETING_PAGE;
           return () => require("openUserSettings").openUserSettings({ screen: constants2.PREMIUM });

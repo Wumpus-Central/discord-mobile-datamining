@@ -8,8 +8,8 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useCollectiblesShopSearchProducts.tsx");
 
-export function useCollectiblesShopSearchProducts(pageState) {
-  const collectiblesShopProducts = useCollectiblesShopProducts.useCollectiblesShopProducts(pageState, {
+export function useCollectiblesShopSearchProducts(skus) {
+  const collectiblesShopProducts = useCollectiblesShopProducts.useCollectiblesShopProducts(skus, {
     needsCategory: false,
     flattenVariants: true,
   });
@@ -17,7 +17,7 @@ export function useCollectiblesShopSearchProducts(pageState) {
   const badBundleFilter = useBadBundleFilter.useBadBundleFilter();
   const obj4 = {
     products: null,
-    isLoadingProducts: pageState.some((item) => {
+    isLoadingProducts: skus.some((item) => {
       state = undefined;
       if (collectiblesShopProducts[item] != null) {
         state = tmp.state;
@@ -25,9 +25,9 @@ export function useCollectiblesShopSearchProducts(pageState) {
       return "loading" === state;
     }),
   };
-  items = [pageState, collectiblesShopProducts, androidUnsyncedFilter, badBundleFilter];
+  items = [skus, collectiblesShopProducts, androidUnsyncedFilter, badBundleFilter];
   obj4.products = noop.useMemo(() => {
-    const mapped = pageState.map((item) => {
+    const mapped = skus.map((item) => {
       let product;
       if (collectiblesShopProducts[item] != null) {
         product = tmp.product;

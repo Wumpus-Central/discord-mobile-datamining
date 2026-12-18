@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/builder/native/ConjureEditorReplyPreview.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef1661 from "../../../../../_runtime/metro/01661__.js";
-import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
 import shared from "../../../../design/shared.tsx";
 import conjureMentions from "../../chat/conjureMentions.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -13,7 +13,7 @@ function ReplyBubble(onPress) {
   const summary = onPress.summary;
   const tmp = closure_7();
   items = [summary.text];
-  const conjureMentionNames = summary(19415).useConjureMentionNames(summary.text);
+  const conjureMentionNames = summary(19500).useConjureMentionNames(summary.text);
   const effect = noop.useEffect(() => {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(conjureMentions.withConjureMentionNames(summary.text), "polite");
@@ -30,14 +30,14 @@ function ReplyBubble(onPress) {
     children: null,
   };
   const intl = summary(1114).intl;
-  obj3.accessibilityHint = intl.string(_modDef4454.Xgqbtc);
-  obj3.children = jsx(summary(5846).Text, {
+  obj3.accessibilityHint = intl.string(_modDef4462.Xgqbtc);
+  obj3.children = jsx(summary(5855).Text, {
     variant: "body-md/normal",
     color: "text-default",
     lineClamp: 2,
     children: conjureMentionNames,
   });
-  obj2.children = jsx(summary(6944).Card, {
+  obj2.children = jsx(summary(6954).Card, {
     variant: "surface-highest",
     border: "subtle",
     radius: 12,
@@ -55,7 +55,7 @@ function ReplyBubble(onPress) {
   });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { bubble: null, card: null };
 const rect = {
   position: "absolute",

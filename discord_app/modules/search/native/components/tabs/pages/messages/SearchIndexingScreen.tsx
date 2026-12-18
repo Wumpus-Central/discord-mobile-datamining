@@ -16,6 +16,6 @@ export default function SearchIndexingScreen(searchContext) {
   const effect = noop.useEffect(() => {
     TrackingDefault.trackSearchIndexing({ searchContext });
   }, items);
-  const text = searchContext(12049).getIndexingErrorText(searchContext);
+  const text = searchContext(12079).getIndexingErrorText(searchContext);
   return jsx(pages_ErrorScreenDefault, { text });
 }

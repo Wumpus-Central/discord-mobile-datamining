@@ -16,7 +16,7 @@ import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import ConnectedAccountsStore from "../../../../stores/ConnectedAccountsStore.tsx";
 import LocaleStore from "../../LocaleStore.tsx";
 
-const _modDef4870 = tmp2(4870);
+const _modDef4878 = tmp2(4878);
 require = fn;
 function ConnectionsSection(onAdd) {
   onAdd = onAdd.onAdd;
@@ -80,7 +80,7 @@ function ConnectionsSection(onAdd) {
   const items5 = [closure_12(closure_5, obj8)];
   const obj12 = { variant: "body-sm/normal", color: "text-default", children: null };
   const intl4 = tmp4(1114).intl;
-  obj12.children = intl4.string(_modDef4870["0y44+Q"]);
+  obj12.children = intl4.string(_modDef4878["0y44+Q"]);
   items5[1] = closure_11(require("Text/Text").Text, obj12);
   obj7.children = items5;
   const items6 = [closure_12(closure_5, obj7)];
@@ -101,7 +101,7 @@ function ConnectionsSection(onAdd) {
       accounts.map((account) => closure_2_11(ConnectedAccountDefault, { theme, locale, account }, account.id)),
     ];
     obj13.children = items7;
-    let tmp12Result = closure_12(tmp4(5845).Stack, obj13);
+    let tmp12Result = closure_12(tmp4(5854).Stack, obj13);
   } else {
     if (!fetching) {
       if (!tmp7.isLoading) {
@@ -118,8 +118,8 @@ function ConnectionsSection(onAdd) {
               style: tile.tile,
               accessibilityLabel: accessibilityLabel.name,
               onPress() {
-                closure_1(8003)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
-                const result = type(17163).trackEmptyStateCardClicked({ platformType: type });
+                closure_1(8017)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
+                const result = type(17282).trackEmptyStateCardClicked({ platformType: type });
               },
               children: null,
             };
@@ -139,7 +139,7 @@ function ConnectionsSection(onAdd) {
         const intl5 = tmp4(1114).intl;
         obj16.text = intl5.string(tmp4(1114).t["UKOtz+"]);
         obj16.onPress = onAdd;
-        obj15.children = closure_11(tmp4(5860).Button, obj16);
+        obj15.children = closure_11(tmp4(5869).Button, obj16);
         items8[1] = closure_11(closure_5, obj15);
         obj14.children = items8;
         tmp12Result = closure_12(closure_5, obj14);
@@ -156,7 +156,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticsLocations = fn(1071).AnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   container: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 },
   section: null,
@@ -210,9 +210,9 @@ let result = size.fileFinishedImporting("modules/user_settings/connected_apps/na
 
 export default function ConnectedAppsScreen() {
   const tmp = closure_14();
-  const authorizedApps = apps(17164).useAuthorizedApps();
+  const authorizedApps = apps(17283).useAuthorizedApps();
   apps = authorizedApps.apps;
-  let obj = apps(17164);
+  let obj = apps(17283);
   const stackNavigation = apps(1508).useStackNavigation();
   items = [stackNavigation];
   const callback = noop.useCallback(() => {
@@ -239,11 +239,11 @@ export default function ConnectedAppsScreen() {
   const obj5 = { children: null };
   const items2 = [
     closure_11(ConnectionsSection, { onAdd: callback }),
-    closure_11(apps(17164).AuthorizedAppsHeader, {}),
+    closure_11(apps(17283).AuthorizedAppsHeader, {}),
   ];
   obj5.children = items2;
   obj3.ListHeaderComponent = closure_12(closure_13, obj5);
-  obj3.ListEmptyComponent = closure_11(apps(17164).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
+  obj3.ListEmptyComponent = closure_11(apps(17283).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
   obj3.data = apps;
   obj3.renderItem = function renderItem(app) {
     const index = app.index;
@@ -256,5 +256,5 @@ export default function ConnectedAppsScreen() {
   obj3.keyExtractor = function keyExtractor(id) {
     return id.id;
   };
-  return closure_11(apps(7712).FlashList, obj3);
+  return closure_11(apps(7722).FlashList, obj3);
 }

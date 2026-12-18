@@ -10,7 +10,7 @@ import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestDockMode = fn(6191).QuestDockMode;
+const QuestDockMode = fn(6201).QuestDockMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestBottomSheet/QuestBottomSheetHooks.tsx");
 
@@ -129,11 +129,11 @@ export function useMobileActivityPressHandler(questId) {
             return obj5;
           } else {
             const obj7 = {
-              type: tmp4(9931).AdUserActionType.CLICK_INTERNAL,
-              adCreativeType: tmp4(6198).AdCreativeType.QUEST,
+              type: tmp4(9947).AdUserActionType.CLICK_INTERNAL,
+              adCreativeType: tmp4(6208).AdCreativeType.QUEST,
               adCreativeId: closure_128_0,
-              questContentCTA: tmp4(9841).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY,
-              surfaceId: tmp4(6194).QuestContent.QUEST_BOTTOM_SHEET,
+              questContentCTA: tmp4(9857).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY,
+              surfaceId: tmp4(6204).QuestContent.QUEST_BOTTOM_SHEET,
               sourceQuestContent: closure_128_1,
               impressionId: null,
               questContentPosition: null,
@@ -148,7 +148,7 @@ export function useMobileActivityPressHandler(questId) {
               questContentPosition = closure_128_4.getQuestContentPosition();
             }
             obj7.questContentPosition = questContentPosition;
-            tmp4(9829).captureAdUserAction(obj7);
+            tmp4(9845).captureAdUserAction(obj7);
             dependencyMap = 3;
             return { value: "JSON", done: null };
           }

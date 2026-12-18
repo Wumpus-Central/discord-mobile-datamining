@@ -245,8 +245,8 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
     }
   }
 };
-const GUILD_VOCAL_CHANNEL_TYPES = fn(5170).GUILD_VOCAL_CHANNEL_TYPES;
-let Constants = fn(6004);
+const GUILD_VOCAL_CHANNEL_TYPES = fn(5182).GUILD_VOCAL_CHANNEL_TYPES;
+let Constants = fn(6013);
 ({ RPC_LOCAL_SCOPE: map1, TransportTypes: closure_14 } = Constants);
 Constants = fn(1071);
 ({
@@ -489,7 +489,7 @@ export function transformChannel(channel, result, arg2) {
           throw error;
         } else {
           const obj = {
-            nick: closure_1(5942).getName(dependencyMap, id.id, user),
+            nick: closure_1(5951).getName(dependencyMap, id.id, user),
             mute: MediaEngineStore.isLocalMute(user.id),
             volume: MediaEngineStore.getLocalVolume(user.id),
             pan: MediaEngineStore.getLocalPan(user.id),
@@ -498,7 +498,7 @@ export function transformChannel(channel, result, arg2) {
           };
           const obj3 = { mute, deaf, self_mute: selfMute, self_deaf: selfDeaf, suppress };
           obj.voice_state = obj3;
-          obj.user = closure_1(7874)(user);
+          obj.user = closure_1(7887)(user);
           return obj;
         }
       });

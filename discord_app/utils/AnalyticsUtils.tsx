@@ -228,16 +228,17 @@ let obj = {
   [AnalyticEvents.GUILD_TOOLTIP_SHOWN]: obj41,
   [AnalyticEvents.ACK_COMMUNITY_MESSAGES]: obj42,
   [AnalyticEvents.REDESIGN_NAV_BAR_CLICKED]: obj43,
-  [AnalyticEvents.CHANNEL_LIST_END_REACHED]: obj44,
-  [AnalyticEvents.EXPLICIT_MEDIA_REDACTABLE_MESSAGES_LOADED]: obj45,
-  [AnalyticEvents.LIVE_ACTIVITY_SETTINGS_UPDATED]: obj46,
-  [AnalyticEvents.MEDIA_INPUT_VOLUME_CHANGED]: obj47,
-  [AnalyticEvents.MEDIA_OUTPUT_VOLUME_CHANGED]: obj48,
-  [AnalyticEvents.APP_DMS_QUICK_LAUNCHER_IMPRESSION]: obj49,
-  [AnalyticEvents.USER_VOICE_ACTIVITY_VIEWED]: obj50,
-  [AnalyticEvents.PARTY_VOICE_ACTIVITY_VIEWED]: obj51,
-  [AnalyticEvents.MEMBER_LIST_SWIPE_PEEK]: obj52,
-  [AnalyticEvents.REDACTABLE_MESSAGE_LOADED]: obj53,
+  [AnalyticEvents.NAV_BUTTON_CLICKED]: obj44,
+  [AnalyticEvents.CHANNEL_LIST_END_REACHED]: obj45,
+  [AnalyticEvents.EXPLICIT_MEDIA_REDACTABLE_MESSAGES_LOADED]: obj46,
+  [AnalyticEvents.LIVE_ACTIVITY_SETTINGS_UPDATED]: obj47,
+  [AnalyticEvents.MEDIA_INPUT_VOLUME_CHANGED]: obj48,
+  [AnalyticEvents.MEDIA_OUTPUT_VOLUME_CHANGED]: obj49,
+  [AnalyticEvents.APP_DMS_QUICK_LAUNCHER_IMPRESSION]: obj50,
+  [AnalyticEvents.USER_VOICE_ACTIVITY_VIEWED]: obj51,
+  [AnalyticEvents.PARTY_VOICE_ACTIVITY_VIEWED]: obj52,
+  [AnalyticEvents.MEMBER_LIST_SWIPE_PEEK]: obj53,
+  [AnalyticEvents.REDACTABLE_MESSAGE_LOADED]: obj54,
   [AnalyticEvents.OPEN_MODAL]: (type) => {
     let tmp;
     if (type.type === constants2.MEDIA_VIEWER) {
@@ -252,15 +253,15 @@ let obj = {
     }
     return tmp;
   },
-  [AnalyticEvents.MODERATOR_QUEUE_ACTION]: obj54,
-  [AnalyticEvents.NOTIFICATION_PERMISSION_STATUS]: obj55,
-  [AnalyticEvents.SEARCH_BAR_VIEWED]: obj56,
-  [AnalyticEvents.AD_IDENTIFIER_FETCHED]: obj57,
-  [AnalyticEvents.ACTIVITY_PANEL_SDK_LINK_VIEWED]: obj58,
-  [AnalyticEvents.LIBDISCORE_SLOW_TIMERS]: obj59,
-  [AnalyticEvents.VIDEO_STREAM_ZOOM_CHANGED]: obj60,
-  [AnalyticEvents.CACHE_STATS_RECORDED]: obj61,
-  [AnalyticEvents.TYPING_INDICATOR_STYLE_SEEN]: obj62,
+  [AnalyticEvents.MODERATOR_QUEUE_ACTION]: obj55,
+  [AnalyticEvents.NOTIFICATION_PERMISSION_STATUS]: obj56,
+  [AnalyticEvents.SEARCH_BAR_VIEWED]: obj57,
+  [AnalyticEvents.AD_IDENTIFIER_FETCHED]: obj58,
+  [AnalyticEvents.ACTIVITY_PANEL_SDK_LINK_VIEWED]: obj59,
+  [AnalyticEvents.LIBDISCORE_SLOW_TIMERS]: obj60,
+  [AnalyticEvents.VIDEO_STREAM_ZOOM_CHANGED]: obj61,
+  [AnalyticEvents.CACHE_STATS_RECORDED]: obj62,
+  [AnalyticEvents.TYPING_INDICATOR_STYLE_SEEN]: obj63,
 };
 global = function getAccessibilityFeatures() {
   return AccessibilityFeatureFlags.NONE;
@@ -531,12 +532,20 @@ obj43 = {
 };
 obj44 = {
   throttlePeriod: 900000,
+  throttleKeys(arg0) {
+    items = [,];
+    ({ button: arr[0], gesture: arr[1] } = arg0);
+    return items;
+  },
+};
+obj45 = {
+  throttlePeriod: 900000,
   throttleKeys(guild_id) {
     items = [guild_id.guild_id];
     return items;
   },
 };
-obj45 = {
+obj46 = {
   throttlePeriod: 60000,
   throttleKeys(arg0) {
     items = [,];
@@ -544,17 +553,10 @@ obj45 = {
     return items;
   },
 };
-obj46 = {
+obj47 = {
   throttlePeriod: 3600000,
   throttleKeys() {
     return [];
-  },
-};
-obj47 = {
-  throttlePeriod: 300000,
-  throttleKeys(location_stack) {
-    items = [location_stack.location_stack];
-    return items;
   },
 };
 obj48 = {
@@ -565,9 +567,9 @@ obj48 = {
   },
 };
 obj49 = {
-  throttlePeriod: 900000,
-  throttleKeys(channel_id) {
-    items = [channel_id.channel_id];
+  throttlePeriod: 300000,
+  throttleKeys(location_stack) {
+    items = [location_stack.location_stack];
     return items;
   },
 };
@@ -578,6 +580,13 @@ obj5 = {
   },
 };
 obj50 = {
+  throttlePeriod: 900000,
+  throttleKeys(channel_id) {
+    items = [channel_id.channel_id];
+    return items;
+  },
+};
+obj51 = {
   throttlePeriod: 300000,
   throttleKeys(arg0) {
     items = [,];
@@ -586,7 +595,7 @@ obj50 = {
   },
   deduplicate: true,
 };
-obj51 = {
+obj52 = {
   throttlePeriod: 300000,
   throttleKeys(voice_channel_id) {
     items = [voice_channel_id.voice_channel_id];
@@ -594,14 +603,14 @@ obj51 = {
   },
   deduplicate: true,
 };
-obj52 = {
+obj53 = {
   throttlePeriod: 1000,
   throttleKeys(channel_id) {
     items = [channel_id.channel_id];
     return items;
   },
 };
-obj53 = {
+obj54 = {
   throttlePeriod: 900000,
   throttleKeys(arg0) {
     items = [,];
@@ -609,14 +618,14 @@ obj53 = {
     return items;
   },
 };
-obj54 = {
+obj55 = {
   throttlePeriod: 10000,
   throttleKeys(guild_id) {
     items = [guild_id.guild_id];
     return items;
   },
 };
-obj55 = {
+obj56 = {
   throttlePeriod: 43200000,
   throttleKeys(arg0) {
     items = [, , ,];
@@ -629,30 +638,24 @@ obj55 = {
     return items;
   },
 };
-obj56 = {
+obj57 = {
   throttlePeriod: 3600000,
   throttleKeys(search_type) {
     items = [search_type.search_type];
     return items;
   },
 };
-obj57 = {
+obj58 = {
   throttlePeriod: 86400000,
   throttleKeys() {
     return [];
   },
 };
-obj58 = {
+obj59 = {
   throttlePeriod: 86400000,
   throttleKeys(application_id) {
     items = [application_id.application_id];
     return items;
-  },
-};
-obj59 = {
-  throttlePeriod: 3600000,
-  throttleKeys() {
-    return [];
   },
 };
 obj6 = {
@@ -662,24 +665,30 @@ obj6 = {
   },
 };
 obj60 = {
-  throttlePeriod: 1000,
+  throttlePeriod: 3600000,
   throttleKeys() {
     return [];
   },
 };
 obj61 = {
-  throttlePeriod: 900000,
+  throttlePeriod: 1000,
   throttleKeys() {
     return [];
   },
 };
 obj62 = {
+  throttlePeriod: 900000,
+  throttleKeys() {
+    return [];
+  },
+};
+obj63 = {
   throttlePeriod: 86400000,
   throttleKeys() {
     return [];
   },
 };
-const obj63 = { addBreadcrumb, analyticEventConfigs: obj, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" };
+const obj64 = { addBreadcrumb, analyticEventConfigs: obj, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" };
 obj7 = {
   throttlePeriod: 900000,
   throttleKeys(arg0) {
@@ -708,14 +717,14 @@ let closure_26 = AnalyticsUtils.trackMaker({
   dispatcher: DispatcherDefault,
   TRACK_ACTION_NAME: "TRACK",
 });
-const obj66 = {};
+const obj67 = {};
 AnalyticsUtils = Object.assign(AnalyticsUtils);
-obj66.getCampaignParams = fn(1267).getCampaignParams;
-obj66.setSystemAccessibilityFeatures = function setSystemAccessibilityFeatures(getActiveFeatures) {
+obj67.getCampaignParams = fn(1267).getCampaignParams;
+obj67.setSystemAccessibilityFeatures = function setSystemAccessibilityFeatures(getActiveFeatures) {
   global = getActiveFeatures;
 };
-obj66.expandEventProperties = expandEventProperties;
-obj66.track = function track(arg0, arg1) {
+obj67.expandEventProperties = expandEventProperties;
+obj67.track = function track(arg0, arg1) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
@@ -754,7 +763,7 @@ obj66.track = function track(arg0, arg1) {
 const size = fn(2);
 const result1 = size.fileFinishedImporting("utils/AnalyticsUtils.tsx");
 
-export default obj66;
+export default obj67;
 export const AnalyticsContext = context;
 export { launchSignature };
 export function addExtraAnalyticsDecorator(arg0) {

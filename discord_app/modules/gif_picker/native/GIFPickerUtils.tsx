@@ -5,9 +5,9 @@ import AttachmentUrlUtilsAll from "../../messages/AttachmentUrlUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-function transformFavoriteGifUrl(assetURL, arg1) {
-  let combined = assetURL;
-  const str = URLUtilsDefault.toURLSafe(assetURL);
+function transformFavoriteGifUrl(url, arg1) {
+  let combined = url;
+  const str = URLUtilsDefault.toURLSafe(url);
   if (null != str) {
     if (obj6.isExternalProxiedAttachmentUrl(str)) {
       const formatted = str.pathname.toLowerCase();
@@ -58,9 +58,9 @@ let result = size.fileFinishedImporting("modules/gif_picker/native/GIFPickerUtil
 
 export const GIF_HEADER_HEIGHT = 56;
 export function useFavoriteGIFsMobile() {
-  sortedFavoriteGIFs = sortedFavoriteGIFs(11296).useSortedFavoriteGIFs(transformFavoriteGifUrl);
+  sortedFavoriteGIFs = sortedFavoriteGIFs(11317).useSortedFavoriteGIFs(transformFavoriteGifUrl);
   items = [sortedFavoriteGIFs];
-  let obj = sortedFavoriteGIFs(11296);
+  let obj = sortedFavoriteGIFs(11317);
   return {
     favorites: sortedFavoriteGIFs,
     favoritesCategory: noop.useMemo(() => {

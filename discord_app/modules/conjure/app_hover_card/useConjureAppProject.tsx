@@ -7,7 +7,7 @@ import ConjureProjectStore_mod from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let ConjureProjectStore = fn(5495);
+let ConjureProjectStore = fn(5481);
 ({ canRemixProject: closure_4, isProjectOwner: hasOwnProperty } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const size = fn(2);

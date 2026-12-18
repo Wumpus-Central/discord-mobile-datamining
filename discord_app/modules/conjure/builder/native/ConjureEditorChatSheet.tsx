@@ -5,14 +5,14 @@ import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.nati
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import _mod1714 from "../../../../../_runtime/metro/01714__.js";
-import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../../design/animation/reanimated/spring/springPresets.tsx";
 import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
 import useKeyboardIsOpen from "../../../keyboard/native/useKeyboardIsOpen.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07109_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07119_LegacyBaseButton.js";
 import ActionSheetHeaderBar from "../../../../design/components/Sheet/native/ActionSheetHeaderBar.native.tsx";
 import useIsUsingClientThemeDefault from "../../../client_themes/native/useIsUsingClientTheme.tsx";
 import ThemedGradientDefault from "../../../client_themes/native/ThemedGradient.tsx";
@@ -37,7 +37,7 @@ const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let closure_11 = { mass: 0.1, damping: 13, stiffness: 270, overshootClamping: true };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = {
   backdrop: null,
   sheet: null,
@@ -733,7 +733,7 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
       children: null,
     };
     const intl = util.intl;
-    obj16.children = intl.string(_modDef4454.ottGOH);
+    obj16.children = intl.string(_modDef4462.ottGOH);
     const items42 = [React5(Text_Text.Text, obj16), ,];
     const obj17 = { projectId, guildId };
     items42[1] = React5(ConjureActiveUsersFacepileDefault, obj17);

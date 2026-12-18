@@ -64,9 +64,9 @@ export function createEmptyEditInfo() {
     cleanupFuncs: [],
     errorCallbacks: [],
     loaded: false,
-    loading: "unicodeVersion",
-    triggeredMigrations: "handleUnmutePress",
-    offlineEditDataVersion: "backgroundImage",
+    loading: "clearTimeout",
+    triggeredMigrations: false,
+    offlineEditDataVersion: null,
   };
   return obj;
 }

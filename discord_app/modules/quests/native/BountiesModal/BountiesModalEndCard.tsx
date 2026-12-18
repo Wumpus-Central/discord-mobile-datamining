@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/BountiesModal/BountiesModalEndCard.tsx
 import _mod1661 from "../../../../../_runtime/metro/01661__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05873_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05882_LinearGradient.js";
 import timingPresets from "../../../../design/animation/reanimated/timing/timingPresets.tsx";
 import get_ActivityIndicator from "../../../../../_runtime/metro/00017__.js";
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";

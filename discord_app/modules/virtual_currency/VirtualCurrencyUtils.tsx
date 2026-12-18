@@ -3,8 +3,8 @@ import Constants from "../../Constants.tsx";
 import CollectiblesShopConstants from "../collectibles/CollectiblesShopConstants.tsx";
 import PremiumConstants from "../premium/PremiumConstants.tsx";
 import dismissible_content from "../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
-import DismissibleContentUnsafeUtils from "../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import SocialLayerStorefrontConstants from "../slayer_storefront/SocialLayerStorefrontConstants.tsx";
+import DismissibleContentUnsafeUtils from "../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import DismissibleContentConstants from "../dismissible_content/DismissibleContentConstants.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 

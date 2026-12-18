@@ -50,7 +50,7 @@ export function TableRadioGroup(arg0) {
     }),
     items,
   );
-  jsx = obj.useContext(onChange(7032).RedesignCompatContext);
+  jsx = obj.useContext(onChange(7042).RedesignCompatContext);
   const items1 = [undefined !== value, onChange];
   onSelect = obj.useCallback((arg0) => {
     if (!closure_1) {
@@ -79,7 +79,7 @@ export function TableRadioGroup(arg0) {
     }
     tmp4 = type;
   });
-  obj2.children = jsx(onChange(7033).TableRowGroup, {
+  obj2.children = jsx(onChange(7043).TableRowGroup, {
     accessibilityRole: "radiogroup",
     accessibilityLabel,
     title,

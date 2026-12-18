@@ -135,12 +135,11 @@ class BatchInvocationManager {
   }
 }
 const prototype5 = BatchInvocationManager.prototype;
-prototype5["queue"] = function queue(items) {
+prototype5["queue"] = function queue(arg0) {
   const self = this;
-  let tmp = items;
-  if (!Array.isArray(items)) {
-    items = [];
-    items[0] = items;
+  let tmp = arg0;
+  if (!Array.isArray(arg0)) {
+    items = [arg0];
     tmp = items;
   }
   const items1 = [];

@@ -28,7 +28,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   let obj = modalSessionId(1508);
   [tmp5, c2] = callback1(noop.useState({ type: "loading" }), 2);
   const tmp4 = callback1(noop.useState({ type: "loading" }), 2);
-  const watchAgeVerificationStatusChange = modalSessionId(5973).useWatchAgeVerificationStatusChange(
+  const watchAgeVerificationStatusChange = modalSessionId(5982).useWatchAgeVerificationStatusChange(
     modalSessionId.onClose,
   );
   items = [navigation];
@@ -162,20 +162,20 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
     const items3 = [closure_7(ActivityIndicator, { size: "large" })];
     let obj4 = { variant: "body-md/medium", color: "text-strong", children: null };
     const intl = tmp(1114).intl;
-    obj4.children = intl.string(navigation(3676).MN6I4Y);
-    items3[1] = closure_7(tmp(5846).Text, obj4);
+    obj4.children = intl.string(navigation(3684).MN6I4Y);
+    items3[1] = closure_7(tmp(5855).Text, obj4);
     obj3.children = items3;
     let tmp15 = closure_9(closure_8, obj3);
   } else {
     let obj5 = { children: null };
     let obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "alert", children: null };
     const intl2 = tmp(1114).intl;
-    obj6.children = intl2.string(navigation(3676).tBwanH);
-    const items4 = [closure_7(tmp(5846).Text, obj6)];
+    obj6.children = intl2.string(navigation(3684).tBwanH);
+    const items4 = [closure_7(tmp(5855).Text, obj6)];
     const obj7 = { children: null };
     const obj8 = { variant: "primary", size: "lg", text: null, onPress: null };
     const intl3 = tmp(1114).intl;
-    obj8.text = intl3.string(navigation(3676)["Jx33+I"]);
+    obj8.text = intl3.string(navigation(3684)["Jx33+I"]);
     obj8.onPress = function onPress() {
       const result = AgeVerificationAnalyticsUtils.trackAgeVerificationModalClicked(
         modalSessionId,
@@ -184,20 +184,20 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       );
       callback();
     };
-    obj7.children = closure_7(tmp(5860).Button, obj8);
-    items4[1] = closure_7(tmp(6177).ButtonGroup, obj7);
+    obj7.children = closure_7(tmp(5869).Button, obj8);
+    items4[1] = closure_7(tmp(6187).ButtonGroup, obj7);
     obj5.children = items4;
     tmp15 = closure_9(closure_8, obj5);
   }
   const obj9 = { children: null };
-  let obj2 = modalSessionId(5973);
-  obj9.children = closure_7(modalSessionId(8130).ModalContent, {
-    children: closure_7(modalSessionId(5845).Stack, {
+  let obj2 = modalSessionId(5982);
+  obj9.children = closure_7(modalSessionId(8145).ModalContent, {
+    children: closure_7(modalSessionId(5854).Stack, {
       align: "center",
       justify: "center",
       spacing: 16,
       children: tmp15,
     }),
   });
-  return closure_7(modalSessionId(8128).ModalScreen, obj9);
+  return closure_7(modalSessionId(8143).ModalScreen, obj9);
 }

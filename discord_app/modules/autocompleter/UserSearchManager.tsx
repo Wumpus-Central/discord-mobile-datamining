@@ -263,6 +263,9 @@ prototype["clearQuery"] = function clearQuery() {
   }
   tmp = null != this._worker && self._subscribed;
 };
+prototype["hasQueuedQuery"] = function hasQueuedQuery() {
+  return null != this._nextQuery;
+};
 prototype["setQuery"] = function setQuery(query) {
   ({ boosters, boosterFallback } = query);
   const obj = {

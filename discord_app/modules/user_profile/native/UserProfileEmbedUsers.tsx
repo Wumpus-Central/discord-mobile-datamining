@@ -1,16 +1,20 @@
 // discord_app/modules/user_profile/native/UserProfileEmbedUsers.tsx
 import CodedLink from "../../coded_links/CodedLink.tsx";
+import useDisplayProfile from "../hooks/useDisplayProfile.tsx";
 import UserProfileEmbedCard from "UserProfileEmbedCard.tsx";
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
 require = fn;
 const items = [];
 let map = new Map();
+const items1 = [];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEmbedUsers.tsx");
 
 export const NO_USER_PROFILE_EMBED_USER_IDS = items;
 export const NO_USER_PROFILE_EMBED_USERS = map;
+export const NO_USER_PROFILE_EMBED_FRAME_SKU_IDS = items1;
 export function collectUserProfileEmbedUserIds(arr) {
   set = new Set();
   const item = arr.forEach((item) => {
@@ -45,6 +49,43 @@ export function getUserProfileEmbedUsers(arg0, guild_id, id) {
     }
     return map;
   }
+}
+export function getUnloadedUserProfileEmbedFrameSkuIds(arg0, guildId) {
+  set = new Set();
+  const iter = arg0[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp2 = nextResult;
+    let obj2 = UserProfileEmbedCard;
+    if (!obj2.isUserProfileEmbedRestricted(nextResult)) {
+      let tmp3Result = useDisplayProfile;
+      let displayProfile = tmp3Result.getDisplayProfile(tmp2, guildId);
+      let skuId;
+      if (displayProfile != null) {
+        let profileFrame = displayProfile.profileFrame;
+        if (profileFrame != null) {
+          skuId = profileFrame.skuId;
+        }
+      }
+      let tmp8 = skuId;
+      let tmp9 = null != skuId;
+      if (tmp9) {
+        let tmp3Result2 = getUserProfileEmbedProfileFrame;
+        tmp9 = null == tmp3Result2.getUserProfileEmbedProfileFrame(tmp8);
+      }
+      if (tmp9) {
+        let addResult = set.add(tmp8);
+      }
+    }
+    continue;
+  }
+  if (0 === set.size) {
+    let arr = items1;
+  } else {
+    const _Array = Array;
+    arr = Array.from(set);
+  }
+  return arr;
 }
 export function areUserProfileEmbedUsersEqual(size, size2) {
   if (size === size2) {

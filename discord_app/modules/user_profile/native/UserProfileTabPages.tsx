@@ -18,10 +18,10 @@ let closure_8 = {
   code: "(function UserProfileTabPagesTsx2(index){let[destinationIndex,scrollPosition,fillHeight,pagerHeight,pageHeights,scheduleOnRN,scrollUpToFit]=this.__closure;if(index===-1||index===destinationIndex.get())return;const isInitialPage=destinationIndex.get()===-1;destinationIndex.set(index);if(isInitialPage||scrollPosition==null||fillHeight<=0)return;const heightDelta=pagerHeight.get()-Math.max(pageHeights.get()[index],fillHeight);if(heightDelta>0){scheduleOnRN(scrollUpToFit,heightDelta,scrollPosition.get());}})",
 };
 let closure_9 = {
-  code: "(function UserProfileTabPagesTsx3(){let[pageHeights,visiblePageRange,fillHeight,scrollPosition,releaseScrollY]=this.__closure;var _heights$lo,_heights$hi,_scrollPosition$get,_scrollPosition;const heights=pageHeights.get();const[lo,hi]=visiblePageRange.get();const contentHeight=Math.max((_heights$lo=heights[lo])!==null&&_heights$lo!==void 0?_heights$lo:0,(_heights$hi=heights[hi])!==null&&_heights$hi!==void 0?_heights$hi:0);return[Math.max(contentHeight,fillHeight),(_scrollPosition$get=(_scrollPosition=scrollPosition)===null||_scrollPosition===void 0?void 0:_scrollPosition.get())!==null&&_scrollPosition$get!==void 0?_scrollPosition$get:0,releaseScrollY.get()];})",
+  code: "(function UserProfileTabPagesTsx3(){let[pageHeights,visiblePageRange,fillHeight,scrollPosition,releaseScrollY]=this.__closure;var _heights$lo,_heights$hi,_scrollPosition$get,_scrollPosition;const heights=pageHeights.get();const[lo,hi]=visiblePageRange.get();const contentHeight=Math.max((_heights$lo=heights[lo])!==null&&_heights$lo!==void 0?_heights$lo:0,(_heights$hi=heights[hi])!==null&&_heights$hi!==void 0?_heights$hi:0);return{pageIndex:lo===hi?lo:null,targetHeight:Math.max(contentHeight,fillHeight),scrollY:(_scrollPosition$get=(_scrollPosition=scrollPosition)===null||_scrollPosition===void 0?void 0:_scrollPosition.get())!==null&&_scrollPosition$get!==void 0?_scrollPosition$get:0,releaseY:releaseScrollY.get()};})",
 };
 let closure_10 = {
-  code: "(function UserProfileTabPagesTsx4([targetHeight,scrollY,releaseY]){let[pagerHeight,scrollPosition,fillHeight,releaseScrollY]=this.__closure;const currentHeight=pagerHeight.get();let nextHeight=targetHeight;if(targetHeight<currentHeight&&scrollPosition!=null&&fillHeight>0){if(releaseY>=0&&scrollY<=releaseY+1){releaseScrollY.set(-1);}else{nextHeight=Math.max(targetHeight,Math.min(currentHeight,scrollY+fillHeight));}}if(nextHeight!==currentHeight){pagerHeight.set(nextHeight);}})",
+  code: "(function UserProfileTabPagesTsx4({pageIndex:pageIndex,targetHeight:targetHeight,scrollY:scrollY,releaseY:releaseY},previous){let[pagerHeight,scrollPosition,fillHeight,scheduleOnRN,scrollUpToFit,releaseScrollY]=this.__closure;const currentHeight=pagerHeight.get();let nextHeight=targetHeight;if(targetHeight<currentHeight&&scrollPosition!=null&&fillHeight>0){const pageShrank=pageIndex!=null&&(previous===null||previous===void 0?void 0:previous.pageIndex)===pageIndex&&targetHeight<previous.targetHeight;if(pageShrank&&scrollY+fillHeight>targetHeight){scheduleOnRN(scrollUpToFit,currentHeight-targetHeight,scrollY);return;}if(releaseY>=0&&scrollY<=releaseY+1){releaseScrollY.set(-1);}else{nextHeight=Math.max(targetHeight,Math.min(currentHeight,scrollY+fillHeight));}}if(nextHeight!==currentHeight){pagerHeight.set(nextHeight);}})",
 };
 let closure_11 = {
   code: "(function UserProfileTabPagesTsx5(){let[pagerHeight]=this.__closure;const height=pagerHeight.get();return height>0?{height:height}:{};})",
@@ -36,12 +36,12 @@ let result = size.fileFinishedImporting("modules/user_profile/native/UserProfile
 export default noop.memo(function UserProfileTabPages(arg0) {
   ({ state, pageHeights, scrollPosition, scrollViewRef } = arg0);
   _require = scrollPosition;
-  c3 = undefined;
+  _slicedToArray = undefined;
   noop = undefined;
   const height = useWindowDimensionsDefault().height;
   importDefault = height;
   const bottom = useSafeAreaInsetsDefault().bottom;
-  [tmp4, c3] = c3(noop.useState(0), 2);
+  [tmp4, c3] = noop.useState(0);
   const ref = noop.useRef(null);
   noop = ref;
   items = [height, bottom, scrollPosition];
@@ -66,7 +66,7 @@ export default noop.memo(function UserProfileTabPages(arg0) {
     }
   }, items);
   ({ activeIndex, visiblePageRange } = state);
-  const tmp3 = c3(noop.useState(0), 2);
+  const tmp3 = _slicedToArray(noop.useState(0), 2);
   const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
   let obj2 = require("../../../../_runtime/metro/01661__.js");
   const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(-1);
@@ -154,7 +154,7 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  c3 = undefined;
+  _slicedToArray = undefined;
   noop = undefined;
   c5 = undefined;
   jsx = undefined;
@@ -211,83 +211,111 @@ export default noop.memo(function UserProfileTabPages(arg0) {
     constructor() {
       value = closure_0.get();
       tmp2 = closure_3(closure_1.get(), 2);
-      num = value[tmp2[0]];
+      [tmp3, tmp4] = tmp2;
+      num = value[tmp3];
       if (num == null) {
         num = 0;
       }
-      num2 = value[tmp2[1]];
+      num2 = value[tmp4];
       if (num2 == null) {
         num2 = 0;
       }
-      items = [, ,];
-      items[0] = Math.max(Math.max(num, num2), closure_2);
-      obj = closure_3;
+      tmp6 = null;
+      bound = Math.max(num, num2);
+      if (tmp3 === tmp4) {
+        tmp6 = tmp3;
+      }
+      obj = { pageIndex: tmp6, targetHeight: Math.max(bound, closure_2), scrollY: null, releaseY: null };
+      obj2 = closure_3;
       num3 = undefined;
       if (closure_3 != null) {
-        num3 = obj.get();
+        num3 = obj2.get();
       }
       if (num3 == null) {
         num3 = 0;
       }
-      items[1] = num3;
-      items[2] = closure_4.get();
-      return items;
+      obj.scrollY = num3;
+      obj.releaseY = closure_4.get();
+      return obj;
     }
   }
   const items7 = [tmp27, tmp28, tmp29, tmp30, tmp31];
   UserProfileTabPagesTsx3.__closure = items7;
-  UserProfileTabPagesTsx3.__workletHash = 5507427512978;
+  UserProfileTabPagesTsx3.__workletHash = 15864881713307;
   UserProfileTabPagesTsx3.__initData = tmp26;
-  const items8 = [closure_10, sharedValue, scrollPosition, tmp4, sharedValue1];
+  const items8 = [
+    closure_10,
+    sharedValue,
+    scrollPosition,
+    tmp4,
+    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
+    callback1,
+    sharedValue1,
+  ];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  c3 = undefined;
-  [tmp32, tmp33, tmp34, tmp35, tmp36] = items8;
+  _slicedToArray = undefined;
+  noop = undefined;
+  c5 = undefined;
+  [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38] = items8;
   class UserProfileTabPagesTsx4 {
-    constructor(arg0) {
-      [tmp, tmp2, tmp3] = arg0;
+    constructor(arg0, arg1) {
+      ({ pageIndex, targetHeight, scrollY, releaseY } = arg0);
       obj = closure_0;
       value = closure_0.get();
-      tmp5 = tmp < value;
-      if (tmp5) {
-        tmp6 = closure_1;
-        tmp7 = null;
-        tmp5 = null != closure_1;
-      }
-      if (tmp5) {
-        tmp8 = closure_2;
-        num = 0;
-        tmp5 = closure_2 > 0;
-      }
-      if (!tmp5) {
-        if (tmp !== value) {
-          result = obj.set(tmp);
+      bound = targetHeight;
+      if (targetHeight < value) {
+        tmp12 = closure_1;
+        tmp13 = null;
+        bound = targetHeight;
+        if (null != closure_1) {
+          tmp14 = closure_2;
+          num3 = 0;
+          bound = targetHeight;
+          if (closure_2 > 0) {
+            if (null != pageIndex) {
+              tmp3 = arg1;
+              pageIndex1 = undefined;
+              if (arg1 != null) {
+                pageIndex1 = arg1.pageIndex;
+              }
+              if (pageIndex1 === pageIndex) {
+                if (targetHeight < arg1.targetHeight) {
+                  if (scrollY + tmp14 > targetHeight) {
+                    tmp9 = closure_3;
+                    tmp10 = closure_4;
+                    tmp11 = closure_3(closure_4, value - targetHeight, scrollY);
+                    return;
+                  }
+                }
+              }
+            }
+            if (releaseY >= 0) {
+              num = 1;
+              if (scrollY <= releaseY + 1) {
+                tmp6 = closure_5;
+                num2 = -1;
+                result = closure_5.set(-1);
+                bound = targetHeight;
+              }
+            }
+            tmp5 = globalThis;
+            _Math = Math;
+            _Math2 = Math;
+            bound = Math.max(targetHeight, Math.min(value, scrollY + tmp14));
+          }
         }
-        return;
-      } else {
-        num2 = 0;
-        if (tmp3 < 0) {
-          tmp9 = globalThis;
-          _Math = Math;
-          _Math2 = Math;
-          tmp10 = closure_2;
-          bound = Math.max(tmp, Math.min(value, tmp2 + closure_2));
-          tmp14 = bound;
-        } else {
-          num3 = 1;
-        }
-        tmp12 = closure_3;
-        num4 = -1;
-        result1 = closure_3.set(-1);
-        bound = tmp;
+      }
+      if (bound !== value) {
+        result1 = obj.set(bound);
       }
       return;
     }
   }
-  const items9 = [tmp33, tmp34, tmp35, tmp36];
+  const items9 = [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38];
   UserProfileTabPagesTsx4.__closure = items9;
-  UserProfileTabPagesTsx4.__workletHash = 12442150107490;
+  UserProfileTabPagesTsx4.__workletHash = 16427141116659;
   UserProfileTabPagesTsx4.__initData = tmp32;
   const animatedReaction1 = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
     UserProfileTabPagesTsx3,
@@ -296,7 +324,7 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   const tmp7Result = require("../../../../_runtime/metro/01661__.js");
   const items10 = [closure_11, sharedValue];
   _require = undefined;
-  [tmp38, tmp39] = items10;
+  [tmp40, tmp41] = items10;
   class UserProfileTabPagesTsx5 {
     constructor() {
       value = closure_0.get();
@@ -310,38 +338,38 @@ export default noop.memo(function UserProfileTabPages(arg0) {
       return obj;
     }
   }
-  const items11 = [tmp39];
+  const items11 = [tmp41];
   UserProfileTabPagesTsx5.__closure = items11;
   UserProfileTabPagesTsx5.__workletHash = 14364504137498;
-  UserProfileTabPagesTsx5.__initData = tmp38;
+  UserProfileTabPagesTsx5.__initData = tmp40;
   const items12 = [closure_12, sharedValue2];
   _require = undefined;
-  [tmp41, tmp42] = items12;
+  [tmp43, tmp44] = items12;
   class UserProfileTabPagesTsx6 {
     constructor() {
       result = closure_0.set(true);
       return;
     }
   }
-  const items13 = [tmp42];
+  const items13 = [tmp44];
   UserProfileTabPagesTsx6.__closure = items13;
   UserProfileTabPagesTsx6.__workletHash = 5669274193379;
-  UserProfileTabPagesTsx6.__initData = tmp41;
+  UserProfileTabPagesTsx6.__initData = tmp43;
   const items14 = [sharedValue2];
   const animatedStyle = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(UserProfileTabPagesTsx5);
   const items15 = [closure_13, sharedValue2];
   _require = undefined;
-  [tmp44, tmp45] = items15;
+  [tmp46, tmp47] = items15;
   class UserProfileTabPagesTsx7 {
     constructor() {
       result = closure_0.set(false);
       return;
     }
   }
-  const items16 = [tmp45];
+  const items16 = [tmp47];
   UserProfileTabPagesTsx7.__closure = items16;
   UserProfileTabPagesTsx7.__workletHash = 9823673150153;
-  UserProfileTabPagesTsx7.__initData = tmp44;
+  UserProfileTabPagesTsx7.__initData = tmp46;
   const items17 = [sharedValue2];
   const callback2 = obj.useCallback(UserProfileTabPagesTsx6, items14);
   const callback3 = obj.useCallback(UserProfileTabPagesTsx7, items17);

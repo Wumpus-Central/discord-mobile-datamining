@@ -12,7 +12,7 @@ import FavoriteStore from "FavoriteStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const MAX_FAVORITE_CHANNELS = fn(5524).MAX_FAVORITE_CHANNELS;
+const MAX_FAVORITE_CHANNELS = fn(5526).MAX_FAVORITE_CHANNELS;
 const PremiumTypes = fn(1393).PremiumTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/favorites/FavoritesHooks.tsx");

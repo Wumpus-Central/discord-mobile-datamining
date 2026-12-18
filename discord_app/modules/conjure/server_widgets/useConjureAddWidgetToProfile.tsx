@@ -167,7 +167,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                   c2 = 2;
                   c3 = 1;
                   const obj4 = {
-                    value: tmp2(16037).addOwnConjureWidgetToProfile(application_id, showToast.showToast),
+                    value: tmp2(16161).addOwnConjureWidgetToProfile(application_id, showToast.showToast),
                     done: false,
                   };
                   return obj4;
@@ -179,7 +179,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                   return obj6;
                 }
               }
-              obj9 = tmp2(16037);
+              obj9 = tmp2(16161);
             }
           } else {
             if (1 === tmp5) {
@@ -196,9 +196,9 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
               throw value;
             } else if (arg0 !== 2) {
               if (value) {
-                const result = tmp2(10945).setConjureCopyWidgetOffered(closure_128_0, false);
+                const result = tmp2(10963).setConjureCopyWidgetOffered(closure_128_0, false);
                 closure_129_1();
-                const obj = tmp2(10945);
+                const obj = tmp2(10963);
               }
             }
             c3 = 3;

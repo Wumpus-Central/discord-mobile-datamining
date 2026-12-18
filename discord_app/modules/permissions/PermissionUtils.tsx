@@ -2,7 +2,7 @@
 import Constants from "../../../discord_common/js/shared/Constants.tsx";
 import util from "../../intl/index.native.tsx";
 import GlobalUtils from "../../utils/GlobalUtils.tsx";
-import _modDef5062 from "../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
+import _modDef5070 from "../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
 import CopyRefreshV3Split from "../copy_experiments/copy_refresh_v2/CopyRefreshV3Split.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -88,7 +88,7 @@ function getGuildPermissionSpec(permissionOptions) {
   const str63 = Permissions.CREATE_INSTANT_INVITE.toString();
   const intl12 = util.intl;
   const str64 = Permissions.CHANGE_NICKNAME.toString();
-  obj13.title = intl12.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dilOF6, _modDef5062.XAa37W));
+  obj13.title = intl12.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dilOF6, _modDef5070.XAa37W));
   obj13.description = util.t["b8B++j"];
   obj13.flag = Permissions.CHANGE_NICKNAME;
   obj[str64] = obj13;

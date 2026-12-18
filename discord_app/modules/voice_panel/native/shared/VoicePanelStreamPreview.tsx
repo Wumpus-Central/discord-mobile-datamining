@@ -18,9 +18,9 @@ const jsxProd = fn(21);
 let module_1661 = module_1661_mod;
 let closure_11 = module_1661.createAnimatedComponent(Pressable);
 let module_1661 = module_1661_mod;
-let closure_12 = module_1661.createAnimatedComponent(fn(5860).Button);
+let closure_12 = module_1661.createAnimatedComponent(fn(5869).Button);
 let closure_13 = { duration: 200 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { roundedCard: null, streamPreviewImage: null, ownStreamTextContainer: null, ownStreamText: null };
 let size = {
   position: "absolute",
@@ -155,7 +155,7 @@ export function VoicePanelStreamPreview(stream) {
         if (!stateFromStores) {
           const obj5 = {
             style: closure_5.absoluteFill,
-            children: closure_9(tmp12(14695).ExperimentalJoinStreamAbstractUI, {
+            children: closure_9(tmp12(14726).ExperimentalJoinStreamAbstractUI, {
               width: "100%",
               height: "100%",
               resizeMode: "cover",
@@ -178,7 +178,7 @@ export function VoicePanelStreamPreview(stream) {
       obj7.source = obj8;
       obj7.style = closure_5.absoluteFill;
       obj7.onError = callback;
-      obj6.children = closure_9(tmp2(6042), obj7);
+      obj6.children = closure_9(tmp2(6051), obj7);
       tmp26 = closure_9(tmp2(1661).View, obj6);
     } else {
       tmp26 = null;
@@ -197,7 +197,7 @@ export function VoicePanelStreamPreview(stream) {
     };
     const intl2 = tmp12(1114).intl;
     obj12.children = intl2.string(tmp12(1114).t["ro/HN8"]);
-    obj11.children = closure_9(tmp12(5846).Text, obj12);
+    obj11.children = closure_9(tmp12(5855).Text, obj12);
     let tmp29Result = closure_9(closure_6, obj11);
   } else {
     const obj13 = { layout, disabled, text: null, size: "sm", variant: "primary-overlay", onPress: null };

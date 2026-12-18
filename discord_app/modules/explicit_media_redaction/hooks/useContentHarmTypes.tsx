@@ -62,10 +62,10 @@ function useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId) {
     }
   }, items4);
   if (0 === memo.length) {
-    let NONE = tmp(8755).ContentHarmTypeBitMask.NONE;
+    let NONE = tmp(8770).ContentHarmTypeBitMask.NONE;
   } else {
-    NONE = tmp(8752).contentHarmTypesToFlags(memo);
-    const tmpResult = tmp(8752);
+    NONE = tmp(8767).contentHarmTypesToFlags(memo);
+    const tmpResult = tmp(8767);
   }
   return NONE;
 }

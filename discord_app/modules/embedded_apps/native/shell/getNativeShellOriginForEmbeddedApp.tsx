@@ -5,8 +5,8 @@ import size from "../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getNativeShellOriginForEmbeddedApp.tsx");
 
-export function getNativeShellOriginForEmbeddedApp(assetURL) {
-  const applicationRouterOrigin = getURLForApplication.getApplicationRouterOrigin(assetURL);
+export function getNativeShellOriginForEmbeddedApp(url) {
+  const applicationRouterOrigin = getURLForApplication.getApplicationRouterOrigin(url);
   let nativeShellOrigin = null;
   if (null != applicationRouterOrigin) {
     nativeShellOrigin = null;

@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/background_frames/native/conjureAppPictureInPictureFrames.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
 import conjurePreviewSurface from "../../preview/conjurePreviewSurface.tsx";
 import frameRunsInBackgroundDefault from "../../../frames/frameRunsInBackground.tsx";
@@ -68,8 +68,8 @@ function getConjureAppPictureInPictureFrameIds() {
   const found = allFrames.filter(isConjureAppPictureInPictureFrame);
   return found.map((id) => id.id);
 }
-function closeToMakeRoom(frameId) {
-  const frame = FramesStore.getFrame(frameId);
+function closeToMakeRoom(arg0) {
+  const frame = FramesStore.getFrame(arg0);
   let applicationId;
   if (frame != null) {
     applicationId = frame.applicationId;
@@ -83,17 +83,17 @@ function closeToMakeRoom(frameId) {
     }
     tmp3 = name;
   }
-  closeFrameDefault(frameId);
+  closeFrameDefault(arg0);
   if (null != tmp3) {
     const obj = { text: null };
     const intl = util.intl;
     const obj2 = { appName: tmp3 };
-    obj.text = intl.formatToPlainString(_modDef4454.jmMirO, obj2);
+    obj.text = intl.formatToPlainString(_modDef4462.jmMirO, obj2);
     ToastActionCreatorsDefault.open("CONJURE_APP_PIP_CLOSED_TO_MAKE_ROOM", obj);
     const tmp7Result = ToastActionCreatorsDefault;
   }
 }
-const FramesConstants = fn(5507);
+const FramesConstants = fn(5509);
 ({ asLaunched: closure_6, FrameLayoutModes: metroImportDefault } = FramesConstants);
 const items = [
   FramesStore,

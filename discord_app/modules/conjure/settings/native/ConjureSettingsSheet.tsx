@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/settings/native/ConjureSettingsSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
-import _modDef4454 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import openConjureProject from "../../projects/openConjureProject.tsx";
@@ -214,7 +214,7 @@ class ConjureSettingsSheet {
     callback1 = obj.useCallback(() => {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSettingsSheet);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequireImpl(19254, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
+      obj2.openLazy(asyncRequireImpl(19332, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
         projectId,
         initialTab: "database",
       });
@@ -695,23 +695,23 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(5495);
+let ConjureProjectStore = fn(5481);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const ConjureSettingsSheet = "ConjureSettingsSheet";
 let obj = {
-  project: _modDef4454.W0eQfN,
-  app: _modDef4454.lFaJYF,
-  secrets: _modDef4454.vDpCPU,
-  permissions: _modDef4454.mfJiDj,
-  model: _modDef4454.Rs3qc9,
-  linked: _modDef4454.fBEHdq,
-  database: _modDef4454["8sBs86"],
-  experimental: _modDef4454["0Pe9uw"],
+  project: _modDef4462.W0eQfN,
+  app: _modDef4462.lFaJYF,
+  secrets: _modDef4462.vDpCPU,
+  permissions: _modDef4462.mfJiDj,
+  model: _modDef4462.Rs3qc9,
+  linked: _modDef4462.fBEHdq,
+  database: _modDef4462["8sBs86"],
+  experimental: _modDef4462["0Pe9uw"],
 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

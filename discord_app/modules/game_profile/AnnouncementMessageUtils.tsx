@@ -262,11 +262,11 @@ export function getPollExpiryLabel(poll) {
   }
   return result;
 }
-export function getAnnouncementMediaURL(assetURL, arg1, arg2) {
+export function getAnnouncementMediaURL(url, arg1, arg2) {
   const obj = ImageLoaderUtils;
   const str = obj.getBestMediaProxySize(arg2 * ImageLoaderUtils.getDevicePixelRatio());
   const str2 = Math.round(str / arg1);
-  const str3 = URLUtilsDefault.toURLSafe(assetURL);
+  const str3 = URLUtilsDefault.toURLSafe(url);
   let str1 = null;
   if (null != str3) {
     const searchParams = str3.searchParams;
@@ -282,7 +282,7 @@ export function getAnnouncementMediaURL(assetURL, arg1, arg2) {
     str1 = str3.toString();
   }
   if (str1 == null) {
-    str1 = assetURL;
+    str1 = url;
   }
   return str1;
 }

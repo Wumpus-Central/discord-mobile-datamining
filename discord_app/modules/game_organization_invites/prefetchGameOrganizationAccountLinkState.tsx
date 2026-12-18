@@ -95,8 +95,8 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
     }
   }
 };
-const FetchState = fn(7694).FetchState;
-let closure_8 = fn(11677).GameOrganizationInviteStates;
+const FetchState = fn(7704).FetchState;
+let closure_8 = fn(11698).GameOrganizationInviteStates;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/game_organization_invites/prefetchGameOrganizationAccountLinkState.tsx",

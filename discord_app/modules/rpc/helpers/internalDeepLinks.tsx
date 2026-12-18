@@ -9,8 +9,8 @@ const set1 = new Set(["", "-"]);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/helpers/internalDeepLinks.tsx");
 
-export function resolveInternalDeepLink(assetURL) {
-  const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+export function resolveInternalDeepLink(url) {
+  const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
   if (null == toURLSafeResult) {
     return null;
   } else {

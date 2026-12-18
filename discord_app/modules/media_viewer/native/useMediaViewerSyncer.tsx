@@ -6,7 +6,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const Constants = fn(9032);
+const Constants = fn(9047);
 ({
   THUMBNAIL_HEIGHT: closure_4,
   THUMBNAIL_MAX_WIDTH: hasOwnProperty,
@@ -182,14 +182,14 @@ export function useMediaViewerSyncer(sources) {
     dependencyMap = c5;
     function onSelectedIndexChange() {
       if ("thumbnails" === swipeSource.get()) {
-        const MediaViewerAnalytics = c0(9002).MediaViewerAnalytics;
-        MediaViewerAnalytics.markActionPerformed(c0(9002).IncrementableMediaViewerActions.THUMBNAIL_SWIPE);
+        const MediaViewerAnalytics = c0(9017).MediaViewerAnalytics;
+        MediaViewerAnalytics.markActionPerformed(c0(9017).IncrementableMediaViewerActions.THUMBNAIL_SWIPE);
       } else if ("viewer" === swipeSource.get()) {
-        const MediaViewerAnalytics3 = c0(9002).MediaViewerAnalytics;
-        MediaViewerAnalytics3.markActionPerformed(c0(9002).IncrementableMediaViewerActions.VIEWER_SWIPE);
+        const MediaViewerAnalytics3 = c0(9017).MediaViewerAnalytics;
+        MediaViewerAnalytics3.markActionPerformed(c0(9017).IncrementableMediaViewerActions.VIEWER_SWIPE);
       }
-      const MediaViewerAnalytics2 = c0(9002).MediaViewerAnalytics;
-      MediaViewerAnalytics2.markActionPerformed(c0(9002).IncrementableMediaViewerActions.SELECTED_ITEM_CHANGE);
+      const MediaViewerAnalytics2 = c0(9017).MediaViewerAnalytics;
+      MediaViewerAnalytics2.markActionPerformed(c0(9017).IncrementableMediaViewerActions.SELECTED_ITEM_CHANGE);
     }
     function useThumbnailStyle(width, index) {
       const bound = Math.max(Math.min(width.width * (c4 / width.height), c5), c6);
@@ -218,8 +218,8 @@ export function useMediaViewerSyncer(sources) {
         closure_2_19,
         closure_1_8,
         derivedValue,
-        c0(5857).withSpring,
-        c0(5863).Reanimated3DefaultSpringConfig,
+        c0(5866).withSpring,
+        c0(5872).Reanimated3DefaultSpringConfig,
         tmp,
         c0(1661).interpolate,
         closure_1_7,
@@ -275,7 +275,7 @@ export function useMediaViewerSyncer(sources) {
       zoomed,
       getThumbnailRange(arg0) {
         if (closure_2) {
-          const messageThumbnailRange = c0(9033).getMessageThumbnailRange(closure_0, arg0 - start);
+          const messageThumbnailRange = c0(9048).getMessageThumbnailRange(closure_0, arg0 - start);
           const obj3 = { start: messageThumbnailRange.start + start, count: messageThumbnailRange.count };
           return obj3;
         } else {
@@ -287,9 +287,9 @@ export function useMediaViewerSyncer(sources) {
         start = memo.start;
         const animatedRef = c0(1661).useAnimatedRef();
         let obj = c0(1661);
-        const width = c0(9034).useMediaViewerDimensions().width;
+        const width = c0(9049).useMediaViewerDimensions().width;
         const rect = start(1636)();
-        const obj2 = c0(9034);
+        const obj2 = c0(9049);
         items = [closure_2_9, closure_1_5, 2, swipeSource];
         [tmp6, tmp7, tmp8, tmp9] = items;
         const obj4 = { onBeginDrag: null, onEndDrag: null, onScroll: null, onMomentumBegin: null, onMomentumEnd: null };
@@ -475,8 +475,8 @@ export function useMediaViewerSyncer(sources) {
           mapped,
           mapped1,
           closure_1_8,
-          c0(5857).withSpring,
-          c0(5863).Reanimated3DefaultSpringConfig,
+          c0(5866).withSpring,
+          c0(5872).Reanimated3DefaultSpringConfig,
         ];
         c0 = undefined;
         start = undefined;
@@ -533,8 +533,8 @@ export function useMediaViewerSyncer(sources) {
         };
       },
       usePagerProps() {
-        const width = _undefined(9034).useMediaViewerDimensions().width;
-        let obj = _undefined(9034);
+        const width = _undefined(9049).useMediaViewerDimensions().width;
+        let obj = _undefined(9049);
         const sharedValue = _undefined(1661).useSharedValue(selectedIndex.get());
         const obj2 = _undefined(1661);
         items = [closure_1_20, selectedIndex];
@@ -633,7 +633,7 @@ export function useMediaViewerSyncer(sources) {
               closure_2_7,
               _undefined,
               swipeSource,
-              _undefined(9035).resolveSelectedIndex,
+              _undefined(9050).resolveSelectedIndex,
               _undefined2,
               diff,
               c1,

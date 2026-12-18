@@ -238,36 +238,33 @@ export function useConjurePlanWidget(projectId, proposal) {
         if (safeParseResult.success) {
           const data = safeParseResult.data;
           let tmp15 = null;
-          if (null != data[projectId(undefined, widget_config[7]).ApplicationWidgetConfigSurface.WIDGET_TOP]) {
-            tmp15 = null;
-            if (null != data[projectId(undefined, widget_config[7]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM]) {
-              const obj2 = {
-                locale: stateFromStores,
-                surfaceConfigs: data,
-                isLoading: false,
-                hasIdentity: true,
-                resolutionContext: null,
-              };
-              const obj3 = {
-                data: closure_1_12(widget_config, widget_preview, arg2),
-                applicationAssets: null,
-                getApplicationAssetUrl: null,
-                localizedStrings: null,
-              };
-              const _Object = Object;
-              const keys = Object.keys(arg2);
-              obj3.applicationAssets = keys.map(closure_1_13);
-              obj3.getApplicationAssetUrl = function getApplicationAssetUrl(arg0) {
-                let str = closure_0[arg0.key];
-                if (str == null) {
-                  str = "";
-                }
-                return str;
-              };
-              obj3.localizedStrings = localizedStrings;
-              obj2.resolutionContext = obj3;
-              tmp15 = obj2;
-            }
+          if (tmp12Result.hasApplicationWidgetCard(data)) {
+            const obj2 = {
+              locale: stateFromStores,
+              surfaceConfigs: data,
+              isLoading: false,
+              hasIdentity: true,
+              resolutionContext: null,
+            };
+            const obj3 = {
+              data: closure_1_12(widget_config, widget_preview, arg2),
+              applicationAssets: null,
+              getApplicationAssetUrl: null,
+              localizedStrings: null,
+            };
+            const _Object = Object;
+            const keys = Object.keys(arg2);
+            obj3.applicationAssets = keys.map(closure_1_13);
+            obj3.getApplicationAssetUrl = function getApplicationAssetUrl(arg0) {
+              let str = closure_0[arg0.key];
+              if (str == null) {
+                str = "";
+              }
+              return str;
+            };
+            obj3.localizedStrings = localizedStrings;
+            obj2.resolutionContext = obj3;
+            tmp15 = obj2;
           }
           return tmp15;
         } else {

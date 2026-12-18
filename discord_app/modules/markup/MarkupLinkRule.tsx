@@ -7,7 +7,7 @@ import _modDef2076 from "../../../_runtime/metro/02076__.js";
 import MarkupTypes from "MarkupTypes.tsx";
 import findCodedLinks from "../coded_links/findCodedLinks.tsx";
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils.tsx";
-import errorDefault from "../../../_runtime/06818_error.js";
+import errorDefault from "../../../_runtime/06828_error.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 const findCodedLinksDefault = findCodedLinks;
@@ -104,24 +104,24 @@ function getRawText(content) {
   }
   return str;
 }
-function isSuspiciousUrl(assetURL) {
-  if (obj.isSuspiciousCodedLink(assetURL)) {
+function isSuspiciousUrl(url) {
+  if (obj.isSuspiciousCodedLink(url)) {
     return true;
   } else {
-    value = closure_4.get(assetURL);
+    value = closure_4.get(url);
     if (null == value) {
-      const sanitizeWhitespaceResult = UnicodeSanitizationUtils.sanitizeWhitespace(assetURL);
+      const sanitizeWhitespaceResult = UnicodeSanitizationUtils.sanitizeWhitespace(url);
       const obj3 = { whitespaceSanitized: sanitizeWhitespaceResult, fullySanitized: null };
       const tmpResult = UnicodeSanitizationUtils;
       obj3.fullySanitized = UnicodeSanitizationUtils.sanitizeUnicodeConfusables(sanitizeWhitespaceResult);
-      const result = closure_4.set(assetURL, obj3);
+      const result = closure_4.set(url, obj3);
       value = obj3;
       const tmpResult2 = UnicodeSanitizationUtils;
     }
-    if (value.whitespaceSanitized !== assetURL) {
+    if (value.whitespaceSanitized !== url) {
       return true;
     } else {
-      const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+      const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
       if (null == toURLSafeResult) {
         return true;
       } else {
@@ -130,7 +130,7 @@ function isSuspiciousUrl(assetURL) {
             return false;
           }
         }
-        const parts = assetURL.split("/");
+        const parts = url.split("/");
         let tmp7 = parts.length < 3;
         if (!tmp7) {
           let tmp8 = "" !== parts[1];
@@ -146,16 +146,16 @@ function isSuspiciousUrl(assetURL) {
   }
   obj = findCodedLinks;
 }
-function punycodeLink(assetURL) {
+function punycodeLink(url) {
   try {
-    if (isSuspiciousUrl(assetURL)) {
+    if (isSuspiciousUrl(url)) {
       const _Error3 = Error;
       const _JSON = JSON;
-      const error = new Error("Rejected due to suspicious characters in URL: " + JSON.stringify(assetURL));
+      const error = new Error("Rejected due to suspicious characters in URL: " + JSON.stringify(url));
       throw error;
     } else {
       const _URL = URL;
-      const uRL = new URL(assetURL);
+      const uRL = new URL(url);
       let str = uRL.protocol;
       if (str == null) {
         str = "";
@@ -185,34 +185,34 @@ function punycodeLink(assetURL) {
 let closure_4 = new privDefault({ max: 50 });
 let items = ["http:", "https:", "discord:", "tel:", "sms:", "mailto:"];
 let items1 = [
-  fn(5880).AST_KEY.TEXT,
-  fn(5880).AST_KEY.UNDERLINE,
-  fn(5880).AST_KEY.STRONG,
-  fn(5880).AST_KEY.ITALICS,
-  fn(5880).AST_KEY.STRIKETHROUGH,
-  fn(5880).AST_KEY.INLINE_CODE,
-  fn(5880).AST_KEY.SPOILER,
-  fn(5880).AST_KEY.LINE_BREAK,
-  fn(5880).AST_KEY.TIMESTAMP,
+  fn(5889).AST_KEY.TEXT,
+  fn(5889).AST_KEY.UNDERLINE,
+  fn(5889).AST_KEY.STRONG,
+  fn(5889).AST_KEY.ITALICS,
+  fn(5889).AST_KEY.STRIKETHROUGH,
+  fn(5889).AST_KEY.INLINE_CODE,
+  fn(5889).AST_KEY.SPOILER,
+  fn(5889).AST_KEY.LINE_BREAK,
+  fn(5889).AST_KEY.TIMESTAMP,
 ];
-let items2 = [...items1, fn(5880).AST_KEY.EMOJI, fn(5880).AST_KEY.CUSTOM_EMOJI];
-let items3 = [fn(5880).AST_KEY.LIST, fn(5880).AST_KEY.HEADING, fn(5880).AST_KEY.BLOCK_QUOTE, fn(5880).AST_KEY.SUBTEXT];
-const items4 = [fn(5880).AST_KEY.TEXT];
+let items2 = [...items1, fn(5889).AST_KEY.EMOJI, fn(5889).AST_KEY.CUSTOM_EMOJI];
+let items3 = [fn(5889).AST_KEY.LIST, fn(5889).AST_KEY.HEADING, fn(5889).AST_KEY.BLOCK_QUOTE, fn(5889).AST_KEY.SUBTEXT];
+const items4 = [fn(5889).AST_KEY.TEXT];
 const items5 = [
-  fn(5880).AST_KEY.UNDERLINE,
-  fn(5880).AST_KEY.STRONG,
-  fn(5880).AST_KEY.ITALICS,
-  fn(5880).AST_KEY.STRIKETHROUGH,
-  fn(5880).AST_KEY.INLINE_CODE,
-  fn(5880).AST_KEY.SPOILER,
-  fn(5880).AST_KEY.LINE_BREAK,
-  fn(5880).AST_KEY.TIMESTAMP,
-  fn(5880).AST_KEY.EMOJI,
-  fn(5880).AST_KEY.CUSTOM_EMOJI,
-  fn(5880).AST_KEY.LIST,
-  fn(5880).AST_KEY.HEADING,
-  fn(5880).AST_KEY.BLOCK_QUOTE,
-  fn(5880).AST_KEY.SUBTEXT,
+  fn(5889).AST_KEY.UNDERLINE,
+  fn(5889).AST_KEY.STRONG,
+  fn(5889).AST_KEY.ITALICS,
+  fn(5889).AST_KEY.STRIKETHROUGH,
+  fn(5889).AST_KEY.INLINE_CODE,
+  fn(5889).AST_KEY.SPOILER,
+  fn(5889).AST_KEY.LINE_BREAK,
+  fn(5889).AST_KEY.TIMESTAMP,
+  fn(5889).AST_KEY.EMOJI,
+  fn(5889).AST_KEY.CUSTOM_EMOJI,
+  fn(5889).AST_KEY.LIST,
+  fn(5889).AST_KEY.HEADING,
+  fn(5889).AST_KEY.BLOCK_QUOTE,
+  fn(5889).AST_KEY.SUBTEXT,
 ];
 let obj = {};
 let merged = Object.assign(_modDef2076.defaultRules.link);

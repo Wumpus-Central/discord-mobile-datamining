@@ -1,11 +1,11 @@
 // discord_app/modules/voice_panel/native/hooks/useControlsHoverGesture.tsx
 import _mod1714 from "../../../../../_runtime/metro/01714__.js";
-import LegacyBaseButton from "../../../../../_runtime/07109_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07119_LegacyBaseButton.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const VoicePanelModes = fn(11779).VoicePanelModes;
-const VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
+const VoicePanelModes = fn(11800).VoicePanelModes;
+const VoicePanelControlsModes = fn(11798).VoicePanelControlsModes;
 let closure_6 = {
   code: "(function useControlsHoverGestureTsx1(){let[connected,mode,workletVoicePanelModesPanel,controlsSpecs,workletVoicePanelControlsModesHidden,scheduleOnRN,showControls,lastIdleRefreshMillis,IDLE_REFRESH_DEBOUNCE_MILLIS,refreshIdleTimeout]=this.__closure;if(!connected.get())return;if(mode.get()!==workletVoicePanelModesPanel)return;const controlsHidden=controlsSpecs.get().mode===workletVoicePanelControlsModesHidden;if(controlsHidden){scheduleOnRN(showControls);return;}const currentTimeMillis=Date.now();if(currentTimeMillis-lastIdleRefreshMillis.get()<IDLE_REFRESH_DEBOUNCE_MILLIS)return;lastIdleRefreshMillis.set(currentTimeMillis);refreshIdleTimeout();})",
 };

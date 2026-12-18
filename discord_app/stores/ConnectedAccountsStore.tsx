@@ -114,7 +114,7 @@ const connectedAccountsStore = new ConnectedAccountsStore(DispatcherDefault, {
     closure_8[integrationId.integrationId] = integrationId.joining;
   },
   USER_CONNECTION_UPDATE: function handleUserConnectionUpdate(arg0) {
-    ({ platformType: require, id: importDefault, revoked, accessToken, showActivity } = arg0);
+    ({ platformType: require, id: importDefault, revoked, accessToken, showActivity, visibility, friendSync } = arg0);
     const found = closure_6.find((id) => {
       let tmp = id.id === importDefault;
       if (tmp) {
@@ -133,6 +133,12 @@ const connectedAccountsStore = new ConnectedAccountsStore(DispatcherDefault, {
       }
       if (null != showActivity) {
         found.showActivity = showActivity;
+      }
+      if (null != visibility) {
+        found.visibility = visibility;
+      }
+      if (null != friendSync) {
+        found.friendSync = friendSync;
       }
     }
   },

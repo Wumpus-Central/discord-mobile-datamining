@@ -1,5 +1,6 @@
 // discord_app/modules/media_channel/native/useSetMediaPostThumbnail.tsx
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../../actions/UploadAttachmentActionCreators.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../../stores/UploadAttachmentStore.tsx";
@@ -7,7 +8,7 @@ import UploadAttachmentStore from "../../../stores/UploadAttachmentStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const DraftType = fn(8362).DraftType;
+const DraftType = fn(8377).DraftType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/media_channel/native/useSetMediaPostThumbnail.tsx");
 
@@ -67,7 +68,7 @@ export default function useSetMediaPostThumbnail(arg0, arg1) {
       if (user != null) {
         id2 = user.id;
       }
-      const obj3 = { thumbnail: !flag, spoiler: false };
+      const obj3 = { thumbnail: !flag, spoiler: false, location: AnalyticsLocationDefault.CHANNEL_UPLOAD_PREVIEW };
       obj2.update(closure_0, id2, DraftType.ChannelMessage, obj3);
       ActionSheetActionCreatorsDefault.hideActionSheet();
     }

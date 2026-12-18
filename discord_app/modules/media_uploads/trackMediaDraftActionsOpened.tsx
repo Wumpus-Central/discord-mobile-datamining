@@ -11,10 +11,14 @@ export const MediaDraftActionsSource = {
   MEDIA_KEYBOARD: "media_keyboard",
   APPLICATION_COMMAND: "application_command",
 };
-export function trackMediaDraftActionsOpened(upload, source) {
+export function trackMediaDraftActionsOpened(upload, source, analyticsLocation) {
   let mimeType;
   if ("" !== upload.mimeType) {
     mimeType = upload.mimeType;
   }
-  AnalyticsUtilsDefault.track(AnalyticEvents.MEDIA_DRAFT_ACTIONS_OPENED, { mime_type: mimeType, source });
+  AnalyticsUtilsDefault.track(AnalyticEvents.MEDIA_DRAFT_ACTIONS_OPENED, {
+    mime_type: mimeType,
+    source,
+    location: analyticsLocation,
+  });
 }

@@ -7,7 +7,7 @@ import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWi
 require = fn;
 let closure_3 = ["_state", "_version"];
 const Store = fn(506).Store;
-let closure_6 = { _state: "t", _version: "formatToPlainString" };
+let closure_6 = { _state: "resolve", _version: "unicodeVersion" };
 let c7 = null;
 const logger = new fn(4).Logger("PersistedStore");
 let c9 = false;
