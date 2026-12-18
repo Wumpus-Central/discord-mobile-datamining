@@ -1,6 +1,6 @@
-// === Module 15859: OrbChallengeTypes ===
+// === Module 15983: OrbChallengeTypes ===
 
-// Module 15859 (OrbChallengeTypes)
+// Module 15983 (OrbChallengeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/OrbChallengeTypes.tsx");

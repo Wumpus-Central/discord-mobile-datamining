@@ -1,15 +1,15 @@
-// === Module 16568: validateOpenInviteDialog ===
+// === Module 16691: validateOpenInviteDialog ===
 
-// Module 16568 (validateOpenInviteDialog)
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5513 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5514 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7870 */;
-import RPCErrorDefault from "RPCError" /* 7876 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7880 */;
-import canViewInviteModal from "canViewInviteModal" /* 9355 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+// Module 16691 (validateOpenInviteDialog)
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5515 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7883 */;
+import RPCErrorDefault from "RPCError" /* 7889 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7893 */;
+import canViewInviteModal from "canViewInviteModal" /* 9371 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 
 require = fn;
 const RPCErrors = fn(1071).RPCErrors;

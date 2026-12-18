@@ -1,13 +1,12 @@
-// === Module 14223: AppIconUtils ===
+// === Module 14254: AppIconUtils ===
 
-// Module 14223 (AppIconUtils)
+// Module 14254 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import AppIconTypes from "AppIconTypes" /* 5341 */;
-import useMountEffectDefault from "useMountEffect" /* 5855 */;
-import openUserSettings from "openUserSettings" /* 8354 */;
-import NativeAppIconModuleDefault from "NativeAppIconModule" /* 14224 */;
+import AppIconTypes from "AppIconTypes" /* 5353 */;
+import useMountEffectDefault from "useMountEffect" /* 5864 */;
+import NativeAppIconModuleDefault from "NativeAppIconModule" /* 14255 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -17,7 +16,7 @@ const require = globalThis.__r;
 require = fn;
 function fetchCurrentAppIcon() {
   const self = this;
-  const apply = closure_15.apply;
+  const apply = closure_14.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -25,7 +24,7 @@ function fetchCurrentAppIcon() {
   }
   return applyArgumentsResult;
 }
-let closure_15 = async function _fetchCurrentAppIcon() {
+let closure_14 = async function _fetchCurrentAppIcon() {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -62,7 +61,7 @@ let closure_15 = async function _fetchCurrentAppIcon() {
         c3 = 0;
         closure_128_0 = closure_2;
         const _HermesInternal = HermesInternal;
-        closure_129_13.warn("Error fetching current app icon: " + closure_128_0);
+        closure_129_12.warn("Error fetching current app icon: " + closure_128_0);
         c5 = 3;
         const obj6 = { value: closure_129_0(closure_129_2[8]).FreemiumAppIconIds.DEFAULT, done: true };
         return obj6;
@@ -91,7 +90,7 @@ let closure_15 = async function _fetchCurrentAppIcon() {
     }
   }
 };
-let closure_16 = async function _setAppIcon(arg0) {
+let closure_15 = async function _setAppIcon(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -160,7 +159,7 @@ let closure_16 = async function _setAppIcon(arg0) {
           const obj2 = closure_132_1(closure_132_2[12]);
         }
         const _HermesInternal = HermesInternal;
-        closure_132_13.warn("Error changing users app icon: " + closure_131_3);
+        closure_132_12.warn("Error changing users app icon: " + closure_131_3);
         c8 = 3;
         return { value: false, done: true };
       } else if (arg0 === 1) {
@@ -177,7 +176,7 @@ let closure_16 = async function _setAppIcon(arg0) {
         const obj12 = { icon_id: closure_131_0, user_premium_tier: closure_131_1, icon_premium_tier: null };
         let TIER_2 = null;
         if (closure_132_7(closure_131_0).isPremium) {
-          TIER_2 = closure_132_12.TIER_2;
+          TIER_2 = closure_132_11.TIER_2;
         }
         obj12.icon_premium_tier = TIER_2;
         closure_132_1(closure_132_2[11]).track(closure_132_10.APP_ICON_UPDATED, obj12);
@@ -196,12 +195,11 @@ let closure_16 = async function _setAppIcon(arg0) {
     }
   }
 };
-const AppIconConstants = fn(10189);
+const AppIconConstants = fn(10207);
 ({ getDefaultIcon: closure_6, getIconById: metroImportDefault, getLimitedAlternateIcons: closure_8, getOfficialAlternateIcons: closure_9 } = AppIconConstants);
-const Constants = fn(1071);
-({ AnalyticEvents: closure_10, UserSettingsSections: closure_11 } = Constants);
+const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumTypes = fn(1393).PremiumTypes;
-let closure_13 = new LoggerDefault("AppIconUtils");
+let closure_12 = new LoggerDefault("AppIconUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_icons/native/AppIconUtils.tsx");
 
@@ -272,7 +270,7 @@ export function useCurrentAppIcon() {
 }
 export function setAppIcon() {
   const self = this;
-  const apply = closure_16.apply;
+  const apply = closure_15.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -385,9 +383,6 @@ export function useAppIcons() {
     };
   });
   return { officialAppIcons, limitedTimeAppIcons, currentAppIcon: currentAppIcon[0] };
-}
-export function navigateToAppIconSettings() {
-  openUserSettings.openUserSettings({ screen: constants.APP_ICONS });
 }
 export function isAppIconsSupported() {
   return !MetaQuestUtils.isMetaQuest();

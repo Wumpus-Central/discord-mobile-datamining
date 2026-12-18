@@ -1,11 +1,11 @@
-// === Module 18963: SecureFramesCallVerificationBottomSheet ===
+// === Module 19041: SecureFramesCallVerificationBottomSheet ===
 
-// Module 18963 (SecureFramesCallVerificationBottomSheet)
-import showShareActionSheet from "showShareActionSheet" /* 9102 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9441 */;
-import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9453 */;
+// Module 19041 (SecureFramesCallVerificationBottomSheet)
+import showShareActionSheet from "showShareActionSheet" /* 9118 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9457 */;
+import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9469 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
 
 require = fn;
 const AnalyticsSections = fn(1071).AnalyticsSections;
@@ -38,7 +38,7 @@ export default function SecureFramesCallVerificationBottomSheet(channelId) {
   obj2.subtitle = intl2.string(channelId(1114).t["MPp7+C"]);
   const intl3 = channelId(1114).intl;
   const obj3 = { helpArticle: null };
-  obj3.helpArticle = channelId(9438).getSecureFramesHelpdeskArticle();
+  obj3.helpArticle = channelId(9454).getSecureFramesHelpdeskArticle();
   obj2.footer = intl3.format(channelId(1114).t.wKxADe, obj3);
   obj2.epochAuthenticator = stateFromStores;
   obj2.onShareClick = callback;

@@ -1,12 +1,12 @@
-// === Module 14023: GuildIconWithChannelType ===
+// === Module 14046: GuildIconWithChannelType ===
 
-// Module 14023 (GuildIconWithChannelType)
+// Module 14046 (GuildIconWithChannelType)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import GuildIcon from "GuildIcon" /* 6793 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
-import ClipView from "ClipView" /* 8928 */;
-import Pile from "Pile" /* 13805 */;
+import GuildIcon from "GuildIcon" /* 6803 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
+import ClipView from "ClipView" /* 8943 */;
+import Pile from "Pile" /* 13828 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;
@@ -17,10 +17,10 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const GuildIconWithChannelTypeSizes = { SMALL_32: "SMALL_32", LARGE_48: "LARGE_48" };
 let obj2 = {};
-obj2[GuildIconWithChannelTypeSizes.SMALL_32] = { pileSize: 32, guildIconSize: fn(6793).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
-let obj3 = { pileSize: 32, guildIconSize: fn(6793).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
-obj2[GuildIconWithChannelTypeSizes.LARGE_48] = { pileSize: 48, guildIconSize: fn(6793).GuildIconSizes.LARGE, typeIconSize: 12, typeIconPadding: nativeDefault.space.PX_4, gap: nativeDefault.space.PX_4 };
-const createStyles = fn(5315);
+obj2[GuildIconWithChannelTypeSizes.SMALL_32] = { pileSize: 32, guildIconSize: fn(6803).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
+let obj3 = { pileSize: 32, guildIconSize: fn(6803).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
+obj2[GuildIconWithChannelTypeSizes.LARGE_48] = { pileSize: 48, guildIconSize: fn(6803).GuildIconSizes.LARGE, typeIconSize: 12, typeIconPadding: nativeDefault.space.PX_4, gap: nativeDefault.space.PX_4 };
+const createStyles = fn(5327);
 let closure_9 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;
   if (arg0) {

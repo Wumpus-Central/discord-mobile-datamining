@@ -1,15 +1,15 @@
-// === Module 18155: UserSettingsDesignSystemBackdrop ===
+// === Module 18267: UserSettingsDesignSystemBackdrop ===
 
-// Module 18155 (UserSettingsDesignSystemBackdrop)
+// Module 18267 (UserSettingsDesignSystemBackdrop)
 import _mod1661 from "module_1661" /* 1661 */;
-import Dialog from "Dialog" /* 5825 */;
-import Backdrop from "Backdrop" /* 5830 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import springPresets from "springPresets" /* 5863 */;
-import Card from "Card" /* 6944 */;
+import Dialog from "Dialog" /* 5834 */;
+import Backdrop from "Backdrop" /* 5839 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import springPresets from "springPresets" /* 5872 */;
+import Card from "Card" /* 6954 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { padding: 16 }, backdropContent: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

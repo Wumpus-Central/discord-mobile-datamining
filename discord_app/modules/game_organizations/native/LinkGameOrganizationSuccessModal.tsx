@@ -1,23 +1,23 @@
-// === Module 21001: LinkGameOrganizationSuccessModal ===
+// === Module 21047: LinkGameOrganizationSuccessModal ===
 
-// Module 21001 (LinkGameOrganizationSuccessModal)
+// Module 21047 (LinkGameOrganizationSuccessModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2698 from "module_2698" /* 2698 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import GuildIcon from "GuildIcon" /* 6793 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import GameIcon from "GameIcon" /* 7762 */;
-import ModalScreen from "ModalScreen" /* 8128 */;
-import ModalContent from "ModalContent" /* 8130 */;
-import ModalFooter from "ModalFooter" /* 12508 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12542 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20983 */;
+import _modDef2706 from "module_2706" /* 2706 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import GuildIcon from "GuildIcon" /* 6803 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import GameIcon from "GameIcon" /* 7772 */;
+import ModalScreen from "ModalScreen" /* 8143 */;
+import ModalContent from "ModalContent" /* 8145 */;
+import ModalFooter from "ModalFooter" /* 12538 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12572 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21029 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 
 const require = globalThis.__r;
 const GuildIconDefault = GuildIcon;
@@ -52,9 +52,9 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   const items1 = [tmp5Result, ];
   const obj8 = { title: null, subtitle: null };
   const intl = util.intl;
-  obj8.title = intl.formatToPlainString(_modDef2698.LicF4i, { gameOrganizationName });
+  obj8.title = intl.formatToPlainString(_modDef2706.LicF4i, { gameOrganizationName });
   const intl2 = util.intl;
-  obj8.subtitle = intl2.formatToPlainString(_modDef2698.kD0uzP, { displayNoun, gameName: game.name });
+  obj8.subtitle = intl2.formatToPlainString(_modDef2706.kD0uzP, { displayNoun, gameName: game.name });
   items1[1] = closure_5(LinkGameOrganizationStepHeaderDefault, obj8);
   obj2.children = items1;
   obj7.children = closure_6(Stack_Stack.Stack, obj2);
@@ -62,14 +62,14 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   const obj10 = { children: null };
   const obj11 = { text: null, size: "lg", onPress: null };
   const intl3 = util.intl;
-  obj11.text = intl3.string(_modDef2698.jlrwIu);
+  obj11.text = intl3.string(_modDef2706.jlrwIu);
   obj11.onPress = closeLinkGameOrganizationSuccessModal;
   obj10.children = closure_5(components_Button_Button.Button, obj11);
   items2[1] = closure_5(ModalFooter.ModalFooter, obj10);
   obj6.children = items2;
   return closure_6(ModalScreen.ModalScreen, obj6);
 }
-let closure_4 = fn(20978).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
+let closure_4 = fn(21024).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const constants = { SUCCESS: "SUCCESS" };

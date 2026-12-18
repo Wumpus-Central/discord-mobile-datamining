@@ -1,19 +1,19 @@
-// === Module 14885: AppDMOptionsBottomSheet ===
+// === Module 14916: AppDMOptionsBottomSheet ===
 
-// Module 14885 (AppDMOptionsBottomSheet)
+// Module 14916 (AppDMOptionsBottomSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import openUserSettings from "openUserSettings" /* 8354 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import openUserSettings from "openUserSettings" /* 8369 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7694 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7704 */;
 
 require = fn;
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { sheet: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, content: { paddingLeft: 16, paddingRight: 16, paddingBottom: 24 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

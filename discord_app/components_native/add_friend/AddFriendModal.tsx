@@ -1,17 +1,17 @@
-// === Module 15452: AddFriendModal ===
+// === Module 15481: AddFriendModal ===
 
-// Module 15452 (AddFriendModal)
+// Module 15481 (AddFriendModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13866 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13889 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import TextStyles from "TextStyles" /* 5931 */;
+import TextStyles from "TextStyles" /* 5940 */;
 
 const require = globalThis.__r;
 
@@ -109,10 +109,10 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, Fonts } = Constants);
-const ContactPermissions = fn(13864).ContactPermissions;
+const ContactPermissions = fn(13887).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { headerText: null, subheaderText: null, input: null, otherOptionsContainer: null, rowContainer: null };
 let obj3 = {};
 let merged = Object.assign(TextStyles(Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24));

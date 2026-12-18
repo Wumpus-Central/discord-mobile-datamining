@@ -1,12 +1,12 @@
-// === Module 11688: ForumPostDataLoader ===
+// === Module 11709: ForumPostDataLoader ===
 
-// Module 11688 (ForumPostDataLoader)
+// Module 11709 (ForumPostDataLoader)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8364 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11147 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8379 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11168 */;
 
 const require = globalThis.__r;
 
@@ -195,7 +195,7 @@ let closure_15 = async function _loadForumPostDataForChannelId(arg0) {
     }
   }
 };
-const computeThreadIdsSnapshot = fn(9210).computeThreadIdsSnapshot;
+const computeThreadIdsSnapshot = fn(9226).computeThreadIdsSnapshot;
 const Endpoints = fn(1071).Endpoints;
 class DefaultDict {
   constructor(arg0) {

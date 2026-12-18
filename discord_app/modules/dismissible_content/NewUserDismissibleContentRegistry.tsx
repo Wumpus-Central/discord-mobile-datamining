@@ -1,15 +1,15 @@
-// === Module 5368: NewUserDismissibleContentRegistry ===
+// === Module 7859: NewUserDismissibleContentRegistry ===
 
-// Module 5368 (NewUserDismissibleContentRegistry)
+// Module 7859 (NewUserDismissibleContentRegistry)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import DcfNewUserCooldownExperiment from "DcfNewUserCooldownExperiment" /* 5369 */;
+import DcfNewUserCooldownExperiment from "DcfNewUserCooldownExperiment" /* 7860 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5154 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5166 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const dependencyMap = { [fn(5151).DismissibleContent.MJ_NEW_USER_CHAT_BAR]: 0, [fn(5151).DismissibleContent.REFERRAL_PROGRAM_PROGRESS_BAR_TOGGLE]: 0, [fn(5151).DismissibleContent.WHATS_NEW_APP_STYLES_JUNE_2024_FLIP]: 0, [fn(5151).DismissibleContent.WHATS_NEW_REFERRAL_PROGRAM_FLIP]: 0, [fn(5151).DismissibleContent.WHATS_NEW_APP_STYLES_JUNE_2024_NITRO_BADGE]: 0, [fn(5151).DismissibleContent.WHATS_NEW_REFERRAL_PROGRAM_NITRO_BADGE]: 0, [fn(5151).DismissibleContent.WHATS_NEW_SERVER_PROFILE_FLIP]: 0, [fn(5151).DismissibleContent.WHATS_NEW_SERVER_PROFILE_BADGE]: 0, [fn(5151).DismissibleContent.WHATS_NEW_TENURE_BADGE_REWARD]: 0, [fn(5151).DismissibleContent.FRACTIONAL_NITRO_DURATION_LEFT_PILL]: 0, [fn(5151).DismissibleContent.TRIAL_NUX_EMOJI_BUTTON]: 0, [fn(5151).DismissibleContent.TRIAL_NUX_EMOJI_PICKER]: 0, [fn(5151).DismissibleContent.TRIAL_NUX_STREAM_COACH_MARK]: 0, [fn(5151).DismissibleContent.OVERLAY_OOP_SETTINGS_NUX]: 0, [fn(5151).DismissibleContent.OVERLAY_OOP_WELCOME_NUX]: 0, [fn(5151).DismissibleContent.OVERLAY_OOP_WELCOME_BACKGROUND_NUX]: 0, [fn(5151).DismissibleContent.OVERLAY_OOP_WELCOME_SWITCH_FROM_IP_NUX]: 0, [fn(5151).DismissibleContent.OVERLAY_OOP_WELCOME_BACKGROUND_SWITCH_FROM_IP_NUX]: 0, [fn(5151).DismissibleContent.REVERSE_TRIAL_NITRO_TAB_BADGE_V2]: 0, [fn(5151).DismissibleContent.PERMADECOS_NITRO_TAB_NEW_BADGE]: 0, [fn(5151).DismissibleContent.PERMADECOS_NITRO_HOME_CARD_NEW_BADGE]: 0, [fn(5151).DismissibleContent.NITRO_DROP_REWARD]: 0 };
+const dependencyMap = { [fn(5163).DismissibleContent.MJ_NEW_USER_CHAT_BAR]: 0, [fn(5163).DismissibleContent.REFERRAL_PROGRAM_PROGRESS_BAR_TOGGLE]: 0, [fn(5163).DismissibleContent.WHATS_NEW_APP_STYLES_JUNE_2024_FLIP]: 0, [fn(5163).DismissibleContent.WHATS_NEW_REFERRAL_PROGRAM_FLIP]: 0, [fn(5163).DismissibleContent.WHATS_NEW_APP_STYLES_JUNE_2024_NITRO_BADGE]: 0, [fn(5163).DismissibleContent.WHATS_NEW_REFERRAL_PROGRAM_NITRO_BADGE]: 0, [fn(5163).DismissibleContent.WHATS_NEW_SERVER_PROFILE_FLIP]: 0, [fn(5163).DismissibleContent.WHATS_NEW_SERVER_PROFILE_BADGE]: 0, [fn(5163).DismissibleContent.WHATS_NEW_TENURE_BADGE_REWARD]: 0, [fn(5163).DismissibleContent.FRACTIONAL_NITRO_DURATION_LEFT_PILL]: 0, [fn(5163).DismissibleContent.TRIAL_NUX_EMOJI_BUTTON]: 0, [fn(5163).DismissibleContent.TRIAL_NUX_EMOJI_PICKER]: 0, [fn(5163).DismissibleContent.TRIAL_NUX_STREAM_COACH_MARK]: 0, [fn(5163).DismissibleContent.OVERLAY_OOP_SETTINGS_NUX]: 0, [fn(5163).DismissibleContent.OVERLAY_OOP_WELCOME_NUX]: 0, [fn(5163).DismissibleContent.OVERLAY_OOP_WELCOME_BACKGROUND_NUX]: 0, [fn(5163).DismissibleContent.OVERLAY_OOP_WELCOME_SWITCH_FROM_IP_NUX]: 0, [fn(5163).DismissibleContent.OVERLAY_OOP_WELCOME_BACKGROUND_SWITCH_FROM_IP_NUX]: 0, [fn(5163).DismissibleContent.REVERSE_TRIAL_NITRO_TAB_BADGE_V2]: 0, [fn(5163).DismissibleContent.PERMADECOS_NITRO_TAB_NEW_BADGE]: 0, [fn(5163).DismissibleContent.PERMADECOS_NITRO_HOME_CARD_NEW_BADGE]: 0, [fn(5163).DismissibleContent.NITRO_DROP_REWARD]: 0 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/dismissible_content/NewUserDismissibleContentRegistry.tsx");
 

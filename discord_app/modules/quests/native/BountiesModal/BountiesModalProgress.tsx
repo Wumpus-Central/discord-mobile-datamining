@@ -1,10 +1,10 @@
-// === Module 17258: BountiesModalProgress ===
+// === Module 17376: BountiesModalProgress ===
 
-// Module 17258 (BountiesModalProgress)
+// Module 17376 (BountiesModalProgress)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import timingPresets from "timingPresets" /* 6781 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import timingPresets from "timingPresets" /* 6791 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_9 = createStyles.createStyles(() => {
   const obj = { progressContainer: { height: 4 }, progressTrack: null, progressBar: null, progressBarGlowLayer: null };
   const obj2 = {};

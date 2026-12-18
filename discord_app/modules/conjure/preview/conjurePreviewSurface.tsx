@@ -1,22 +1,22 @@
-// === Module 7915: conjurePreviewSurface ===
+// === Module 7928: conjurePreviewSurface ===
 
-// Module 7915 (conjurePreviewSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7916 */;
-import FramesStore from "FramesStore" /* 5506 */;
+// Module 7928 (conjurePreviewSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7929 */;
+import FramesStore from "FramesStore" /* 5508 */;
 
 require = fn;
-const FramesConstants = fn(5507);
+const FramesConstants = fn(5509);
 ({ getFrameHostWindowKey: c3, isLaunched: closure_4, makeFrameId: hasOwnProperty, OVERLAY_SURFACE: closure_6 } = FramesConstants);
 let c7 = "0";
-const CONJURE_PREVIEW_SURFACE = { type: fn(5508).EmbeddedSurfaceType.APP_CHANNEL, channelId: "0" };
+const CONJURE_PREVIEW_SURFACE = { type: fn(5510).EmbeddedSurfaceType.APP_CHANNEL, channelId: "0" };
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewSurface.tsx");
 
 export const CONJURE_UNKNOWN_CHANNEL = "0";
 export { CONJURE_PREVIEW_SURFACE };
-export const CONJURE_PREVIEW_OVERLAY_SURFACE = { type: fn(5508).EmbeddedSurfaceType.OVERLAY, ticketChannelId: "0" };
+export const CONJURE_PREVIEW_OVERLAY_SURFACE = { type: fn(5510).EmbeddedSurfaceType.OVERLAY, ticketChannelId: "0" };
 export function isConjurePreviewSurface(surface) {
   let tmp3 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
   if (!tmp3) {

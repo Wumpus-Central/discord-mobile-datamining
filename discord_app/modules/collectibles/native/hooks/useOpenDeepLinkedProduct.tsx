@@ -1,11 +1,11 @@
-// === Module 18209: useOpenDeepLinkedProduct ===
+// === Module 18321: useOpenDeepLinkedProduct ===
 
-// Module 18209 (useOpenDeepLinkedProduct)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8446 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8818 */;
+// Module 18321 (useOpenDeepLinkedProduct)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8461 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8833 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesShopStore from "CollectiblesShopStore" /* 8478 */;
+import CollectiblesShopStore from "CollectiblesShopStore" /* 8493 */;
 
 require = fn;
 const size = fn(2);

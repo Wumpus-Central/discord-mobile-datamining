@@ -1,20 +1,20 @@
-// === Module 8048: PlayStationLinkSuccess ===
+// === Module 8062: PlayStationLinkSuccess ===
 
-// Module 8048 (PlayStationLinkSuccess)
+// Module 8062 (PlayStationLinkSuccess)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8016 */;
-import _modDef8033 from "module_8033" /* 8033 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8030 */;
+import _modDef8047 from "module_8047" /* 8047 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles({ image: { width: 124, height: 160, marginBottom: 24 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkSuccess.tsx");
@@ -24,7 +24,7 @@ export function PlayStationLinkSuccess(onClose) {
   const twoWayLinkStyles = TwoWayLinkStyles.useTwoWayLinkStyles();
   const obj2 = { style: twoWayLinkStyles.container, children: null };
   const obj3 = { style: twoWayLinkStyles.content, children: null };
-  const memo = noop.useMemo(() => ({ uri: _modDef8033 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef8047 }), []);
   items = [hasOwnProperty(FastImageDefault, { source: memo, style: tmp.image }), , ];
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: null };
   const intl = util.intl;

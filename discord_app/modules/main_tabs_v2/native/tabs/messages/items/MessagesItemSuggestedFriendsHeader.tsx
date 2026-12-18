@@ -1,11 +1,11 @@
-// === Module 18544: MessagesItemSuggestedFriendsHeader ===
+// === Module 18650: MessagesItemSuggestedFriendsHeader ===
 
-// Module 18544 (MessagesItemSuggestedFriendsHeader)
+// Module 18650 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10710 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10728 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,8 +13,8 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const sum = fn(5846).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
-const createStyles = fn(5315);
+const sum = fn(5855).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
+const createStyles = fn(5327);
 let obj = { headerContainer: { height: sum, justifyContent: "center", overflow: "hidden" }, stickyOverlay: null, headerText: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

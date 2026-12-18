@@ -1,21 +1,22 @@
-// === Module 19614: ConjureClarificationEntityPicker ===
+// === Module 19698: ConjureClarificationEntityPicker ===
 
-// Module 19614 (ConjureClarificationEntityPicker)
+// Module 19698 (ConjureClarificationEntityPicker)
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
-import TableRow from "TableRow" /* 6942 */;
-import TableRowGroup from "TableRowGroup" /* 7033 */;
-import ConjureUtils from "ConjureUtils" /* 7822 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10942 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10973 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19350 */;
-import ConjureClarification from "ConjureClarification" /* 19442 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19459 */;
-import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19615 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
+import TableRow from "TableRow" /* 6952 */;
+import TableRowGroup from "TableRowGroup" /* 7043 */;
+import ConjureUtils from "ConjureUtils" /* 7832 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10960 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10994 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19431 */;
+import ConjureClarification from "ConjureClarification" /* 19527 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19544 */;
+import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19699 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 
 require = fn;
 function ServerPicker(onChange) {
@@ -144,14 +145,14 @@ function GuildEntityPicker(value) {
   value = value.value;
   importDefault = value;
   ({ disabled, onChange } = value);
-  closure_6 = undefined;
-  const conjureSettingsGuildId = question(onChange[13]).useConjureSettingsGuildId(projectId, true);
+  jsx = undefined;
+  const conjureSettingsGuildId = question(onChange[14]).useConjureSettingsGuildId(projectId, true);
   require("useConjureSafetyAlertsChannelPick")({ projectId, guildId: conjureSettingsGuildId, question, value, disabled, onChange });
   const input = question.input;
-  let obj = question(onChange[13]);
+  let obj = question(onChange[14]);
   items = [conjureSettingsGuildId];
   const items1 = [conjureSettingsGuildId, input];
-  const stateFromStores = question(onChange[15]).useStateFromStores(items, () => {
+  const stateFromStores = question(onChange[16]).useStateFromStores(items, () => {
     let channels = null;
     if (null != conjureSettingsGuildId) {
       channels = null;
@@ -161,20 +162,36 @@ function GuildEntityPicker(value) {
     }
     return channels;
   }, items1);
+  let obj2 = question(onChange[16]);
+  const items2 = [stateFromStores];
+  const items3 = [conjureSettingsGuildId, input, question.channel_filter];
+  const stateFromStores1 = question(onChange[16]).useStateFromStores(items2, () => {
+    let num = 0;
+    if (null != conjureSettingsGuildId) {
+      num = 0;
+      if ("channel" === input) {
+        num = 0;
+        if ("category" === question.channel_filter) {
+          num = PermissionStore.getGuildVersion(tmp);
+        }
+      }
+    }
+    return num;
+  }, items3);
   if (null != conjureSettingsGuildId) {
     if (null != input) {
       if ("project" !== input) {
         if ("server" !== input) {
-          closure_6 = tmp6;
+          jsx = tmp7;
           if (value.length > 0) {
             const mapped = value.map((name) => name.name);
             let joined = mapped.join(", ");
           } else {
-            joined = tmp(tmp2[7]).clarificationPickerPlaceholder(input, tmp6);
-            const tmpResult = tmp(tmp2[7]);
+            joined = tmp(tmp2[8]).clarificationPickerPlaceholder(input, tmp7, question.channel_filter);
+            const tmpResult = tmp(tmp2[8]);
           }
-          const obj3 = { hasIcons: false, children: null };
-          let obj4 = {
+          let obj4 = { hasIcons: false, children: null };
+          let obj5 = {
             label: joined,
             arrow: true,
             disabled,
@@ -204,16 +221,21 @@ function GuildEntityPicker(value) {
                                     if (found == null) {
                                       found = null;
                                     }
-                                    let obj = { content: null, key: null, stackingBehavior: "stack" };
                                     obj4.selectedChannel = found;
                                     const intl = util.intl;
-                                    obj4.noChannelOptionLabel = intl.string(_modDef4454["jtBVV+"]);
+                                    if ("category" === question.channel_filter) {
+                                      let v6wd6aa = _modDef4462["6wd6aa"];
+                                    } else {
+                                      v6wd6aa = _modDef4462["jtBVV+"];
+                                    }
+                                    let obj = { content: null, key: null, stackingBehavior: "stack" };
+                                    obj4.noChannelOptionLabel = intl.string(v6wd6aa);
                                     obj4.onSelect = function onSelect(stateFromStores1) {
                                       if (null == stateFromStores1) {
                                         items = [];
                                       } else {
-                                        items = question(onChange[7]).clarificationChannelEntities(stateFromStores1, closure_1_1);
-                                        const obj = question(onChange[7]);
+                                        items = question(onChange[8]).clarificationChannelEntities(stateFromStores1, closure_1_1);
+                                        const obj = question(onChange[8]);
                                       }
                                       return closure_1_2(items, conjureSettingsGuildId);
                                     };
@@ -235,7 +257,7 @@ function GuildEntityPicker(value) {
                               obj8.selected = value.map((id) => ({ id: id.id, label: id.name }));
                               obj8.onSubmit = function onSubmit(arr) {
                                 closure_0 = arr;
-                                return closure_1_2(question(onChange[7]).clarificationEntities(input, arr.map((id) => id.id), (arg0) => {
+                                return closure_1_2(question(onChange[8]).clarificationEntities(input, arr.map((id) => id.id), (arg0) => {
                                   closure_0 = arg0;
                                   const found = closure_0.find((id) => id.id === closure_0);
                                   let label;
@@ -254,15 +276,15 @@ function GuildEntityPicker(value) {
                       }
                     }
           };
-          obj3.children = stateFromStores(tmp(tmp2[6]).TableRow, obj4);
-          return stateFromStores(tmp(tmp2[5]).TableRowGroup, obj3);
+          obj4.children = jsx(tmp(tmp2[7]).TableRow, obj5);
+          return jsx(tmp(tmp2[6]).TableRowGroup, obj4);
         }
       }
     }
   }
   return value.fallback;
 }
-const jsx = fn(21).jsx;
+let jsx = fn(21).jsx;
 const ConjureClarificationPickerSheet = "ConjureClarificationPickerSheet";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/clarification/native/ConjureClarificationEntityPicker.tsx");

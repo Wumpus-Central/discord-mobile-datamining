@@ -1,20 +1,20 @@
-// === Module 13902: ControllerIllocon ===
+// === Module 13925: ControllerIllocon ===
 
-// Module 13902 (ControllerIllocon)
-import FastImageDefault from "FastImage" /* 6042 */;
-import assetHelpers from "assetHelpers" /* 7042 */;
-import _modDef13903 from "module_13903" /* 13903 */;
-import _modDef13904 from "module_13904" /* 13904 */;
-import _modDef13905 from "module_13905" /* 13905 */;
+// Module 13925 (ControllerIllocon)
+import FastImageDefault from "FastImage" /* 6051 */;
+import assetHelpers from "assetHelpers" /* 7052 */;
+import _modDef13926 from "module_13926" /* 13926 */;
+import _modDef13927 from "module_13927" /* 13927 */;
+import _modDef13928 from "module_13928" /* 13928 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13903 }, 3: null };
-const obj2 = { uri: _modDef13903 };
-obj[2] = { uri: _modDef13904 };
-const obj3 = { uri: _modDef13904 };
-obj[3] = { uri: _modDef13905 };
+let obj = { 1: null, 2: { uri: _modDef13926 }, 3: null };
+const obj2 = { uri: _modDef13926 };
+obj[2] = { uri: _modDef13927 };
+const obj3 = { uri: _modDef13927 };
+obj[3] = { uri: _modDef13928 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function ControllerIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7042).getAssetSource(obj);
+  obj.source = num(7052).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

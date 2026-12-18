@@ -1,6 +1,6 @@
-// === Module 12364: groupInvitableGameOrganizationsByApplication ===
+// === Module 12394: groupInvitableGameOrganizationsByApplication ===
 
-// Module 12364 (groupInvitableGameOrganizationsByApplication)
+// Module 12394 (groupInvitableGameOrganizationsByApplication)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/game_organization_invites/groupInvitableGameOrganizationsByApplication.tsx");

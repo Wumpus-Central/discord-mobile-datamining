@@ -1,9 +1,9 @@
-// === Module 14278: usePremiumGroupPrimaryName ===
+// === Module 14309: usePremiumGroupPrimaryName ===
 
-// Module 14278 (usePremiumGroupPrimaryName)
-import UserUtils from "UserUtils" /* 5370 */;
-import usePremiumGroupMembershipDefault from "usePremiumGroupMembership" /* 14279 */;
-import usePremiumGroupMembersDefault from "usePremiumGroupMembers" /* 14283 */;
+// Module 14309 (usePremiumGroupPrimaryName)
+import UserUtils from "UserUtils" /* 5527 */;
+import usePremiumGroupMembershipDefault from "usePremiumGroupMembership" /* 14310 */;
+import usePremiumGroupMembersDefault from "usePremiumGroupMembers" /* 14314 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/premium_group/hooks/usePremiumGroupPrimaryName.tsx");

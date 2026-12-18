@@ -1,6 +1,6 @@
-// === Module 6256: InteractionRecord ===
+// === Module 6266: InteractionRecord ===
 
-// Module 6256 (InteractionRecord)
+// Module 6266 (InteractionRecord)
 import Record from "Record" /* 1411 */;
 import UserRecord from "UserRecord" /* 1410 */;
 

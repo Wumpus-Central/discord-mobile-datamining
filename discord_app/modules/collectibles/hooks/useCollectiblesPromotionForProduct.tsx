@@ -1,9 +1,9 @@
-// === Module 8856: useCollectiblesPromotionForProduct ===
+// === Module 8871: useCollectiblesPromotionForProduct ===
 
-// Module 8856 (useCollectiblesPromotionForProduct)
+// Module 8871 (useCollectiblesPromotionForProduct)
 import Constants from "Constants" /* 1071 */;
-import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8858 */;
-import CollectiblesPromotionUtils from "CollectiblesPromotionUtils" /* 8863 */;
+import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8873 */;
+import CollectiblesPromotionUtils from "CollectiblesPromotionUtils" /* 8878 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = Constants.COLLECTIBLES_APPLICATION_ID;

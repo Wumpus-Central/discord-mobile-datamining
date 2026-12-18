@@ -1,6 +1,6 @@
-// === Module 9265: CollapsibleFloatingActionButtonState ===
+// === Module 9281: CollapsibleFloatingActionButtonState ===
 
-// Module 9265 (CollapsibleFloatingActionButtonState)
+// Module 9281 (CollapsibleFloatingActionButtonState)
 import _mod1661 from "module_1661" /* 1661 */;
 import noop from "module_19" /* 19 */;
 

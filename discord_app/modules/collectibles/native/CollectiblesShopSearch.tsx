@@ -1,13 +1,13 @@
-// === Module 18243: CollectiblesShopSearch ===
+// === Module 18355: CollectiblesShopSearch ===
 
-// Module 18243 (CollectiblesShopSearch)
+// Module 18355 (CollectiblesShopSearch)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5839 */;
-import useInitialValueDefault from "useInitialValue" /* 6804 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8836 */;
-import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18247 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5848 */;
+import useInitialValueDefault from "useInitialValue" /* 6814 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8851 */;
+import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18359 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -52,7 +52,7 @@ const CollectiblesShopConstants = fn(1073);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_12 = createStyles.createStyles((paddingTop) => {
   const obj = { container: { flex: 1 }, topRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingTop, paddingBottom: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 }, searchField: { flex: 1 } };
   return obj;

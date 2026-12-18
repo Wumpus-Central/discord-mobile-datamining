@@ -1,8 +1,8 @@
-// === Module 20880: showGuildSettingsModalSoundboardSoundInfoActionSheet ===
+// === Module 20926: showGuildSettingsModalSoundboardSoundInfoActionSheet ===
 
-// Module 20880 (showGuildSettingsModalSoundboardSoundInfoActionSheet)
+// Module 20926 (showGuildSettingsModalSoundboardSoundInfoActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "GuildSettingsModalSoundboardSoundInfoActionSheet";
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/server_monetiz
 
 export function showGuildSettingsModalSoundboardSoundInfoActionSheet(arg0) {
   ({ guildId, soundId } = arg0);
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20881, dependencyMap.paths), c3, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20927, dependencyMap.paths), c3, {
     guildId,
     soundId,
     hideActionSheet() {

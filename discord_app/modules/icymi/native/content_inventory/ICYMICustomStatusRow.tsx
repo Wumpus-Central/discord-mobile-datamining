@@ -1,25 +1,25 @@
-// === Module 19140: ICYMICustomStatusRow ===
+// === Module 19218: ICYMICustomStatusRow ===
 
-// Module 19140 (ICYMICustomStatusRow)
+// Module 19218 (ICYMICustomStatusRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import TrashIcon from "TrashIcon" /* 6062 */;
-import Pressables from "Pressables" /* 6951 */;
-import ReactionIcon from "ReactionIcon" /* 9617 */;
-import PencilIcon from "PencilIcon" /* 10140 */;
-import _modDef11621 from "module_11621" /* 11621 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12275 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import TrashIcon from "TrashIcon" /* 6071 */;
+import Pressables from "Pressables" /* 6961 */;
+import ReactionIcon from "ReactionIcon" /* 9633 */;
+import PencilIcon from "PencilIcon" /* 10158 */;
+import _modDef11642 from "module_11642" /* 11642 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12305 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import ICYMIStore from "ICYMIStore" /* 9072 */;
+import ICYMIStore from "ICYMIStore" /* 9087 */;
 
 require = fn;
 function UploadPlaceholder() {
   const obj = { style: closure_13(false).uploadContainer, children: null };
-  items = [React5(native.Icon, { source: _modDef11621, size: native.IconSizes.SMALL }), ];
+  items = [React5(native.Icon, { source: _modDef11642, size: native.IconSizes.SMALL }), ];
   const obj3 = { variant: "body-md/normal", color: "text-strong", children: null };
   const intl = util.intl;
   obj3.children = intl.string(util.t["3UB9ad"]);
@@ -31,12 +31,12 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_12 = createStyles.createStyles((backgroundColor) => {
   const obj = { background: { backgroundColor, overflow: "hidden" } };
   return obj;
 });
-const createICYMIStyles = fn(19083);
+const createICYMIStyles = fn(19161);
 let closure_13 = createICYMIStyles.createICYMIStyles((gap, arg1) => {
   let num = 56;
   if (!arg1) {

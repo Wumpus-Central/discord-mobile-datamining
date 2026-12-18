@@ -1,6 +1,6 @@
-// === Module 10223: GPlayAnalyticsStore ===
+// === Module 10241: GPlayAnalyticsStore ===
 
-// Module 10223 (GPlayAnalyticsStore)
+// Module 10241 (GPlayAnalyticsStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

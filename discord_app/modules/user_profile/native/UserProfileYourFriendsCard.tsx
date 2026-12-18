@@ -1,12 +1,12 @@
-// === Module 19957: UserProfileYourFriendsCard ===
+// === Module 20042: UserProfileYourFriendsCard ===
 
-// Module 19957 (UserProfileYourFriendsCard)
+// Module 20042 (UserProfileYourFriendsCard)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsx = fn(21).jsx;
 let closure_11 = Object.freeze({ direction: fn(1189).CutoutDirection.RIGHT, inset: -4 });
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_12 = createStyles.createStyles({ facepile: { flexDirection: "row", alignItems: "center" }, avatars: { flexDirection: "row" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileYourFriendsCard.tsx");
@@ -40,7 +40,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
   let obj2 = require("initialize");
   const gameRelationshipsByType = require("GameRelationshipStoreHooks").useGameRelationshipsByType(RelationshipTypes.FRIEND);
   const effect = stateFromStoresArray1.useEffect(() => {
-    const userAffinitiesV2 = closure_0(10702).fetchUserAffinitiesV2();
+    const userAffinitiesV2 = closure_0(10720).fetchUserAffinitiesV2();
   }, []);
   const items2 = [stateFromStoresArray, stateFromStoresArray1, gameRelationshipsByType];
   const effect1 = stateFromStoresArray1.useEffect(() => {
@@ -79,13 +79,13 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
         items = [{ translateX: 4 * (first.length - 1 - index) }];
         obj2.transform = items;
         obj.style = obj2;
-        const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+        const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: "t" };
         let tmp3;
         if (index < first.length - 1) {
           tmp3 = closure_2_11;
         }
         obj4.cutout = tmp3;
-        obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null });
+        obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: "t" });
         return <gameRelationshipsByType key={user.id} style={null}>{null}</gameRelationshipsByType>;
       })}</View>
     };
@@ -95,13 +95,13 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
       items = [{ translateX: 4 * (first.length - 1 - index) }];
       obj2.transform = items;
       obj.style = obj2;
-      const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+      const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: "t" };
       let tmp3;
       if (index < first.length - 1) {
         tmp3 = closure_2_11;
       }
       obj4.cutout = tmp3;
-      obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null });
+      obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: "t" });
       return <gameRelationshipsByType key={user.id} style={null}>{null}</gameRelationshipsByType>;
     })}</View></View>;
   }, items3);

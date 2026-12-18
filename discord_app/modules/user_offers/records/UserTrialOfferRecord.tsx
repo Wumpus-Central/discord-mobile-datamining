@@ -1,10 +1,12 @@
-// === Module 6146: UserTrialOfferRecord ===
+// === Module 6155: UserTrialOfferRecord ===
 
-// Module 6146 (UserTrialOfferRecord)
+// Module 6155 (UserTrialOfferRecord)
+import OfferDateUtils from "OfferDateUtils" /* 6157 */;
 import Record from "Record" /* 1411 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6147 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6156 */;
 
-let closure_1 = fn(1393).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+require = fn;
+let closure_3 = fn(1393).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 let UserTrialOfferRecord;
 class UserTrialOfferRecord extends tmp2 {
   constructor(arg0) {
@@ -14,7 +16,7 @@ class UserTrialOfferRecord extends tmp2 {
       expiresAt = null;
     }
     tmp.expiresAt = expiresAt;
-    referrerId = global.referrerId;
+    ({ acknowledgedAt: tmp.acknowledgedAt, offerExpiresAt: tmp.offerExpiresAt, referrerId } = global);
     if (referrerId == null) {
       referrerId = null;
     }
@@ -43,69 +45,43 @@ class UserTrialOfferRecord extends tmp2 {
   }
 }
 const prototype = UserTrialOfferRecord.prototype;
-UserTrialOfferRecord["createFromServer"] = function createFromServer(expires_at) {
-  ({ id, user_id, trial_id } = expires_at);
+UserTrialOfferRecord["createFromServer"] = function createFromServer(id) {
+  const obj = { id: id.id, userId: id.user_id, trialId: id.trial_id, expiresAt: null, acknowledgedAt: null, offerExpiresAt: null, referrerId: null, referrer: null, subscriptionTrial: null, redeemedAt: null, isGeneric: null };
   let date = null;
-  if (null != expires_at.expires_at) {
+  if (null != id.expires_at) {
     const _Date = Date;
-    date = new Date(expires_at.expires_at);
+    date = new Date(id.expires_at);
   }
-  let referrer_id = expires_at.referrer_id;
+  obj.expiresAt = date;
+  obj.acknowledgedAt = OfferDateUtils.parseOptionalOfferDate(id.acknowledged_at);
+  obj.offerExpiresAt = OfferDateUtils.parseOptionalOfferDate(id.offer_expires_at);
+  let referrer_id = id.referrer_id;
   if (referrer_id == null) {
     referrer_id = null;
   }
-  let referrer = expires_at.referrer;
+  obj.referrerId = referrer_id;
+  let referrer = id.referrer;
   if (referrer == null) {
     referrer = null;
   }
+  obj.referrer = referrer;
   let fromServer = null;
-  if (null != expires_at.subscription_trial) {
-    let tmp10 = SubscriptionTrialRecord;
-    fromServer = SubscriptionTrialRecord.createFromServer(expires_at.subscription_trial);
+  if (null != id.subscription_trial) {
+    fromServer = SubscriptionTrialRecord.createFromServer(id.subscription_trial);
   }
+  obj.subscriptionTrial = fromServer;
   let date1 = null;
-  if (null != expires_at.redeemed_at) {
-    tmp10 = new.target;
+  if (null != id.redeemed_at) {
     const _Date2 = Date;
-    date1 = new Date(expires_at.redeemed_at);
+    date1 = new Date(id.redeemed_at);
   }
-  let flag = expires_at.is_generic;
+  obj.redeemedAt = date1;
+  let flag = id.is_generic;
   if (flag == null) {
     flag = false;
   }
-  if (typeof UserTrialOfferRecord === "function") {
-    const tmp17 = new UserTrialOfferRecord(tmp4, _Date2, tmp10, UserTrialOfferRecord, new.target, id, user_id, trial_id, date, referrer_id, referrer, fromServer);
-    tmp17.id = id;
-    tmp17.userId = user_id;
-    tmp17.trialId = trial_id;
-    if (date == null) {
-      date = null;
-    }
-    tmp17.expiresAt = date;
-    if (referrer_id == null) {
-      referrer_id = null;
-    }
-    tmp17.referrerId = referrer_id;
-    if (referrer == null) {
-      referrer = null;
-    }
-    tmp17.referrer = referrer;
-    if (fromServer == null) {
-      fromServer = null;
-    }
-    tmp17.subscriptionTrial = fromServer;
-    if (date1 == null) {
-      date1 = null;
-    }
-    tmp17.redeemedAt = date1;
-    if (flag == null) {
-      flag = false;
-    }
-    tmp17.isGeneric = flag;
-    return tmp17;
-  } else {
-    throw new TypeError("Trying to call a non-function");
-  }
+  obj.isGeneric = flag;
+  return new UserTrialOfferRecord(obj);
 };
 Object.defineProperty(prototype, "hasExpired", {
   get: function hasExpired() {
@@ -134,7 +110,7 @@ Object.defineProperty(prototype, "hasAcknowledged", {
 });
 Object.defineProperty(prototype, "isReferralTrial", {
   get: function isReferralTrial() {
-    let tmp = this.trialId === closure_1;
+    let tmp = this.trialId === closure_3;
     if (!tmp) {
       tmp = null != this.referrerId;
     }

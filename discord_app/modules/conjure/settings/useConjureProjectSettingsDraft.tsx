@@ -1,12 +1,12 @@
-// === Module 19313: useConjureProjectSettingsDraft ===
+// === Module 19394: useConjureProjectSettingsDraft ===
 
-// Module 19313 (useConjureProjectSettingsDraft)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
-import useConjureSharingMode from "useConjureSharingMode" /* 12579 */;
+// Module 19394 (useConjureProjectSettingsDraft)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
+import useConjureSharingMode from "useConjureSharingMode" /* 12609 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
 
 const require = globalThis.__r;
 
@@ -658,7 +658,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                     obj4.collaborator_role_ids = items.sort();
                   }
                   if (tmp25) {
-                    tmp25 = tmp19 & closure_1_31 & closure_2_0(5496).ConjureProjectFlags.GUILD_COLLABORATION;
+                    tmp25 = tmp19 & closure_1_31 & closure_2_0(5482).ConjureProjectFlags.GUILD_COLLABORATION;
                   }
                   if (closure_0 != null) {
                     guild_id = tmp13.guild_id;
@@ -676,7 +676,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                   if (tmp37) {
                     obj4.guild_id = guild_id;
                   }
-                  yield closure_2_0(7899).updateProjectSettings(closure_0, obj4);
+                  yield closure_2_0(7912).updateProjectSettings(closure_0, obj4);
                   const obj = { savedFlags: closure_130_0, savedShareLinks: null };
                   if (closure_1_36) {
                     const tmp11 = share_links_enabled;

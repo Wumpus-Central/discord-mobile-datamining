@@ -1,15 +1,15 @@
-// === Module 20581: GuildOnboardingManager ===
+// === Module 20665: GuildOnboardingManager ===
 
-// Module 20581 (GuildOnboardingManager)
-import doGuildOnboardingDefault from "doGuildOnboarding" /* 7550 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+// Module 20665 (GuildOnboardingManager)
+import doGuildOnboardingDefault from "doGuildOnboarding" /* 7560 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 let require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildMemberFlags = fn(5234).GuildMemberFlags;
+const GuildMemberFlags = fn(5246).GuildMemberFlags;
 let guildId = null;
 const channelId = null;
 const prototype = function GuildOnboardingManager() {
@@ -56,7 +56,7 @@ const prototype = function GuildOnboardingManager() {
     }
   };
   applyArgumentsResult.handleGuildDelete = function handleGuildDelete(guild) {
-    const result = applyArgumentsResult(7550).discardOnboardingPromise(guild.guild.id);
+    const result = applyArgumentsResult(7560).discardOnboardingPromise(guild.guild.id);
   };
   applyArgumentsResult._openOnboardingIfIncomplete = function _openOnboardingIfIncomplete(guildId) {
     guild = guild.getGuild(guildId);

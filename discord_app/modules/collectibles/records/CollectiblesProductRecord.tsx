@@ -1,13 +1,13 @@
-// === Module 8437: CollectiblesProductRecord ===
+// === Module 8452: CollectiblesProductRecord ===
 
-// Module 8437 (CollectiblesProductRecord)
+// Module 8452 (CollectiblesProductRecord)
 import getPricesFromServerDefault from "getPricesFromServer" /* 2178 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8438 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8444 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8453 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8459 */;
 
 const require = fn;
-const CollectiblesItemRecord = fn(8439);
+const CollectiblesItemRecord = fn(8454);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } = CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const Constants = fn(1071);
@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "apply", items: 156303363, categorySkuId: 1133021017, categoryWillUnpublishAt: 1082948360, isCategoryReward: 1262553472, prices: 1329417472, previewAssets: 1394907557, googleSkuIds: 1753057415, eligibleOffers: -833550269, variants: 1392910765, bundledProducts: 138643591, isFirstParty: 89238031 };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "clearTimeout", items: "t", categorySkuId: "clearTimeout", categoryWillUnpublishAt: "globalThis", isCategoryReward: "useSharedValue", prices: "fileFinishedImporting", previewAssets: "Button", googleSkuIds: "AnalyticEvents", eligibleOffers: "AnalyticEvents", variants: "AnalyticEvents", bundledProducts: "_oneway", isFirstParty: "Button" };
               let str;
               if (first != null) {
                 str = first.optionValue;
@@ -186,7 +186,12 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
                 str2 = "";
               }
               obj3.variantValue = str2;
-              ({ id: obj2.storeListingId, id: obj2.skuId, name: obj2.name, summary: obj2.summary } = tenantMetadata);
+              ({ id: obj2.storeListingId, id: obj2.skuId, name: obj2.name } = tenantMetadata);
+              let trimmed;
+              if (skus.summary != null) {
+                trimmed = str3.trim();
+              }
+              obj3.summary = trimmed;
               ({ type: obj2.type, premiumType } = collectibles);
               let items1 = React5;
               let premiumType1 = null;
@@ -200,14 +205,14 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
                 items = items1.filter(item);
               }
               obj3.items = items;
-              let str3 = tmp6.primaryCollectionId;
-              if (str3 == null) {
-                str3 = collectibles.categorySkuId;
+              let str4 = tmp6.primaryCollectionId;
+              if (str4 == null) {
+                str4 = collectibles.categorySkuId;
               }
-              if (str3 == null) {
-                str3 = "";
+              if (str4 == null) {
+                str4 = "";
               }
-              obj3.categorySkuId = str3;
+              obj3.categorySkuId = str4;
               obj3.categoryWillUnpublishAt = skus.primaryCollectionWillUnpublishAt;
               obj3.isCategoryReward = closure_7.some((rewardSkuId) => rewardSkuId.rewardSkuId === tenantMetadata.id);
               ({ prices: obj2.prices, previewAssetPaths } = tenantMetadata);
@@ -224,9 +229,9 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               obj3.eligibleOffers = tenantMetadata.eligibleOffers;
               obj3.isFirstParty = collectibles.isFirstParty;
               if (typeof prototype === "function") {
-                const tmp16 = new prototype(obj3, tmp, premiumType, items1, premiumType1, item);
-                ({ baseVariantName: tmp16.baseVariantName, baseVariantSkuId: tmp16.baseVariantSkuId, variantLabel: tmp16.variantLabel, variantValue: tmp16.variantValue } = obj3);
-                return tmp16;
+                const tmp17 = new prototype(obj3, tmp, premiumType, items1, premiumType1, item);
+                ({ baseVariantName: tmp17.baseVariantName, baseVariantSkuId: tmp17.baseVariantSkuId, variantLabel: tmp17.variantLabel, variantValue: tmp17.variantValue } = obj3);
+                return tmp17;
               } else {
                 throw new TypeError("Trying to call a non-function");
               }

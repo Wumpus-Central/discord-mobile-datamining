@@ -1,14 +1,14 @@
-// === Module 11800: ChatViewWrapperAnimatedKeyboard ===
+// === Module 11821: ChatViewWrapperAnimatedKeyboard ===
 
-// Module 11800 (ChatViewWrapperAnimatedKeyboard)
+// Module 11821 (ChatViewWrapperAnimatedKeyboard)
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6789 */;
-import LayerScope from "LayerScope" /* 7746 */;
-import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 11801 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11816 */;
-import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11818 */;
-import StickyWrapper from "StickyWrapper" /* 11819 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6799 */;
+import LayerScope from "LayerScope" /* 7756 */;
+import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 11822 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11837 */;
+import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11839 */;
+import StickyWrapper from "StickyWrapper" /* 11840 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;
@@ -18,7 +18,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const Easing = fn(1661).Easing;
-let obj = { duration: fn(6781).timingStandardDuration, easing: Easing.bezier(0.2, 0, 0, 1) };
+let obj = { duration: fn(6791).timingStandardDuration, easing: Easing.bezier(0.2, 0, 0, 1) };
 let closure_8 = { code: "(function ChatViewWrapperAnimatedKeyboardTsx1(){let[animatedHeight]=this.__closure;return animatedHeight.get();})" };
 let closure_9 = { code: "(function ChatViewWrapperAnimatedKeyboardTsx2(height,heightPrev){let[animatedAdjustedMargin,animatedAdjustedMarginPending]=this.__closure;if(heightPrev==null){return;}if(height<heightPrev){animatedAdjustedMargin.set(height);animatedAdjustedMarginPending.set(-1);}else{animatedAdjustedMarginPending.set(height);}})" };
 let closure_10 = { code: "(function ChatViewWrapperAnimatedKeyboardTsx3(finished){let[animatedAdjustedMarginPending,animatedAdjustedMargin]=this.__closure;if(!finished){return;}if(animatedAdjustedMarginPending.get()!==-1){animatedAdjustedMargin.set(animatedAdjustedMarginPending.get());animatedAdjustedMarginPending.set(-1);}})" };

@@ -1,6 +1,6 @@
-// === Module 12375: NavigationSpanTypes ===
+// === Module 12405: NavigationSpanTypes ===
 
-// Module 12375 (NavigationSpanTypes)
+// Module 12405 (NavigationSpanTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/tti_analytics/native/navigation/NavigationSpanTypes.tsx");

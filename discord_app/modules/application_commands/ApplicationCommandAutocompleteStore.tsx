@@ -1,11 +1,11 @@
-// === Module 8389: ApplicationCommandAutocompleteStore ===
+// === Module 8404: ApplicationCommandAutocompleteStore ===
 
-// Module 8389 (ApplicationCommandAutocompleteStore)
+// Module 8404 (ApplicationCommandAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2125 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8390 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8405 */;
 
 require = fn;
 function getOrCreateChannelState(id) {
@@ -15,7 +15,7 @@ function getOrCreateChannelState(id) {
     if (activeCommand != null) {
       id = activeCommand.id;
     }
-    const obj3 = { commandId: id, optionName: ApplicationCommandStore.getActiveOptionName(id), optionNameToAutocompleteQueries: null, optionNameToLastResults: null, optionNameToNonce: null, optionNameToLastQuery: null, optionNameToContextKey: null, optionNameToFailedQuery: null, lastErrored: false, lastResponseNonce: "Array" };
+    const obj3 = { commandId: id, optionName: ApplicationCommandStore.getActiveOptionName(id), optionNameToAutocompleteQueries: null, optionNameToLastResults: null, optionNameToNonce: null, optionNameToLastQuery: null, optionNameToContextKey: null, optionNameToFailedQuery: null, lastErrored: false, lastResponseNonce: "unicodeVersion" };
     const _Map = Map;
     map = new Map();
     obj3.optionNameToAutocompleteQueries = map;

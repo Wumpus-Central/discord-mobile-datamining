@@ -1,19 +1,19 @@
-// === Module 21140: MarketStallSpotIllustration ===
+// === Module 21186: MarketStallSpotIllustration ===
 
-// Module 21140 (MarketStallSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7042 */;
-import _modDef21141 from "module_21141" /* 21141 */;
-import _modDef21142 from "module_21142" /* 21142 */;
-import _modDef21143 from "module_21143" /* 21143 */;
+// Module 21186 (MarketStallSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7052 */;
+import _modDef21187 from "module_21187" /* 21187 */;
+import _modDef21188 from "module_21188" /* 21188 */;
+import _modDef21189 from "module_21189" /* 21189 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21141 }, 3: null };
-let obj2 = { uri: _modDef21141 };
-obj[2] = { uri: _modDef21142 };
-const obj3 = { uri: _modDef21142 };
-obj[3] = { uri: _modDef21143 };
+let obj = { 1: null, 2: { uri: _modDef21187 }, 3: null };
+let obj2 = { uri: _modDef21187 };
+obj[2] = { uri: _modDef21188 };
+const obj3 = { uri: _modDef21188 };
+obj[3] = { uri: _modDef21189 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MarketStallSpotIllustration.native.tsx");
 

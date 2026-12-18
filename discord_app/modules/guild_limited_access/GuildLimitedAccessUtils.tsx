@@ -1,6 +1,6 @@
-// === Module 20476: GuildLimitedAccessUtils ===
+// === Module 20560: GuildLimitedAccessUtils ===
 
-// Module 20476 (GuildLimitedAccessUtils)
+// Module 20560 (GuildLimitedAccessUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

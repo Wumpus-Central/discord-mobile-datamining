@@ -1,34 +1,34 @@
-// === Module 16644: EmbeddedActivitiesManager ===
+// === Module 16767: EmbeddedActivitiesManager ===
 
-// Module 16644 (EmbeddedActivitiesManager)
+// Module 16767 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5237 */;
-import getURLForApplication from "getURLForApplication" /* 5510 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5739 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10002 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10065 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11925 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12431 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12448 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13341 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14396 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16551 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
+import getURLForApplication from "getURLForApplication" /* 5512 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5748 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5899 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10018 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10081 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11946 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12461 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12478 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13364 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14427 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16552 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16675 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 
 require = fn;
@@ -346,7 +346,7 @@ function handleOpenEmbeddedActivity(applicationId) {
   }
   obj3 = tryLaunchAsFrame;
 }
-const GUILD_VOCAL_CHANNEL_TYPES = fn(5170).GUILD_VOCAL_CHANNEL_TYPES;
+const GUILD_VOCAL_CHANNEL_TYPES = fn(5182).GUILD_VOCAL_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, RPCCloseCodes: closure_15, Endpoints: closure_16, RTCConnectionStates: closure_17, ComponentActions: closure_18 } = Constants);
 let closure_19 = {};
@@ -365,7 +365,7 @@ class EmbeddedActivitiesManager extends tmp3 {
       const iter = values[Symbol.iterator]();
       while (iter !== undefined) {
         ({ location: _location, applicationId } = nextResult);
-        let obj2 = applyArgumentsResult(5237);
+        let obj2 = applyArgumentsResult(5249);
         let embeddedActivityLocationChannelId = obj2.getEmbeddedActivityLocationChannelId(_location);
         let tmp8 = embeddedActivityLocationChannelId;
         let tmp9 = null != embeddedActivityLocationChannelId;
@@ -408,11 +408,11 @@ class EmbeddedActivitiesManager extends tmp3 {
     applyArgumentsResult.handleActivityLaunchSuccess = function handleActivityLaunchSuccess(arg0) {
       ({ applicationId: closure_0, nonce: closure_1 } = arg0);
       const timerId = setTimeout(() => {
-        const tmp6 = applyArgumentsResult(16551).awaitingAnalyticsContext[closure_0];
+        const tmp6 = applyArgumentsResult(16674).awaitingAnalyticsContext[closure_0];
         let tmp7;
         if (null != tmp6) {
           if (tmp6.nonce === nonce) {
-            const awaitingAnalyticsContext = applyArgumentsResult(16551).awaitingAnalyticsContext;
+            const awaitingAnalyticsContext = applyArgumentsResult(16674).awaitingAnalyticsContext;
             delete tmp[tmp2];
             tmp7 = tmp6;
           }
@@ -479,10 +479,10 @@ class EmbeddedActivitiesManager extends tmp3 {
     };
     applyArgumentsResult.handleActivityLaunchCancel = function handleActivityLaunchCancel(arg0) {
       ({ nonce, applicationId } = arg0);
-      const tmp5 = applyArgumentsResult(16551).awaitingAnalyticsContext[applicationId];
+      const tmp5 = applyArgumentsResult(16674).awaitingAnalyticsContext[applicationId];
       if (null != tmp5) {
         if (tmp5.nonce === nonce) {
-          const awaitingAnalyticsContext = applyArgumentsResult(16551).awaitingAnalyticsContext;
+          const awaitingAnalyticsContext = applyArgumentsResult(16674).awaitingAnalyticsContext;
           delete tmp[tmp2];
         }
       }
@@ -608,7 +608,7 @@ class EmbeddedActivitiesManager extends tmp3 {
                     if (getChannel !== closure_131_1) {
                       c5 = 2;
                       set = 1;
-                      const obj6 = { value: getChannel(7753).fetchApplication(closure_131_1), done: false };
+                      const obj6 = { value: getChannel(7763).fetchApplication(closure_131_1), done: false };
                       return obj6;
                     }
                   } else {
@@ -629,10 +629,10 @@ class EmbeddedActivitiesManager extends tmp3 {
                 closure_131_7 = value;
                 if (!obj26.getIsActivitiesEnabledForCurrentPlatform()) {
                   const intl = applyArgumentsResult(1114).intl;
-                  getChannel(10012)(intl.string(applyArgumentsResult(1114).t.UXoQTp));
-                  const tmp48 = getChannel(10012);
+                  getChannel(10028)(intl.string(applyArgumentsResult(1114).t.UXoQTp));
+                  const tmp48 = getChannel(10028);
                 }
-                obj26 = applyArgumentsResult(10050);
+                obj26 = applyArgumentsResult(10066);
               }
             } else {
               if (3 === getChannel) {
@@ -648,11 +648,11 @@ class EmbeddedActivitiesManager extends tmp3 {
                   activityConfigs = closure_131_9.activityConfigs;
                   applications = closure_131_9.applications;
                   const obj10 = { applicationId: closure_131_1, activityConfigs, applications };
-                  if (null == getChannel(12431)(obj10)) {
+                  if (null == getChannel(12461)(obj10)) {
                     const obj12 = { guildId: closure_131_8, force: true };
                     c5 = 4;
                     set = 1;
-                    const obj13 = { value: applyArgumentsResult(10052).fetchShelf(obj12), done: false };
+                    const obj13 = { value: applyArgumentsResult(10068).fetchShelf(obj12), done: false };
                     return obj13;
                   }
                 }
@@ -667,7 +667,7 @@ class EmbeddedActivitiesManager extends tmp3 {
                 } else {
                   closure_131_12 = value;
                   const obj17 = { applicationId: closure_131_1, activityConfigs: closure_131_12.activityConfigs, applications: closure_131_12.applications };
-                  getChannel(12431)(obj17);
+                  getChannel(12461)(obj17);
                 }
               } else if (5 === getChannel) {
                 if (arg0 === 1) {
@@ -707,13 +707,13 @@ class EmbeddedActivitiesManager extends tmp3 {
                 obj19.inviterUserId = closure_131_4;
                 c5 = 6;
                 set = 1;
-                const obj21 = { value: applyArgumentsResult(14462).maybeJoinEmbeddedActivity(obj19), done: false };
+                const obj21 = { value: applyArgumentsResult(14493).maybeJoinEmbeddedActivity(obj19), done: false };
                 return obj21;
               } else {
                 const obj22 = { applicationId: closure_131_1, channelId: closure_131_0, analyticsLocations: closure_131_2, commandOrigin: closure_131_3, inviterUserId: closure_131_4 };
                 c5 = 5;
                 set = 1;
-                const obj23 = { value: getChannel(12422).launch(obj22), done: false };
+                const obj23 = { value: getChannel(12452).launch(obj22), done: false };
                 return obj23;
               }
             }
@@ -734,14 +734,14 @@ class EmbeddedActivitiesManager extends tmp3 {
               const obj24 = { guildId: closure_131_8 };
               c5 = 3;
               set = 1;
-              const obj25 = { value: applyArgumentsResult(10052).fetchShelf(obj24), done: false };
+              const obj25 = { value: applyArgumentsResult(10068).fetchShelf(obj24), done: false };
               return obj25;
             } else {
               const intl2 = applyArgumentsResult(1114).intl;
-              getChannel(10012)(intl2.string(applyArgumentsResult(1114).t.uGDCcw));
-              const tmp64 = getChannel(10012);
+              getChannel(10028)(intl2.string(applyArgumentsResult(1114).t.uGDCcw));
+              const tmp64 = getChannel(10028);
             }
-            tmp58 = getChannel(14460);
+            tmp58 = getChannel(14491);
           }
         } catch (tmp93) {
           set = tmp;
@@ -781,14 +781,14 @@ class EmbeddedActivitiesManager extends tmp3 {
     };
     applyArgumentsResult.handleInteractionQueue = function handleInteractionQueue(arg0) {
       ({ nonce, data } = arg0);
-      if (null == applyArgumentsResult(16551).awaitingAnalyticsContext[data.applicationId]) {
-        if (data.interactionType === applyArgumentsResult(6262).InteractionTypes.APPLICATION_COMMAND) {
+      if (null == applyArgumentsResult(16674).awaitingAnalyticsContext[data.applicationId]) {
+        if (data.interactionType === applyArgumentsResult(6272).InteractionTypes.APPLICATION_COMMAND) {
           items = [AnalyticsLocationDefault.INTERACTION_APPLICATION_COMMAND];
           let tmp3 = items;
-        } else if (data.interactionType === applyArgumentsResult(6262).InteractionTypes.MESSAGE_COMPONENT) {
+        } else if (data.interactionType === applyArgumentsResult(6272).InteractionTypes.MESSAGE_COMPONENT) {
           const items1 = [AnalyticsLocationDefault.INTERACTION_MESSAGE_COMPONENT];
           tmp3 = items1;
-        } else if (data.interactionType === applyArgumentsResult(6262).InteractionTypes.MODAL_SUBMIT) {
+        } else if (data.interactionType === applyArgumentsResult(6272).InteractionTypes.MODAL_SUBMIT) {
           const items2 = [AnalyticsLocationDefault.INTERACTION_MODAL_SUBMIT];
           tmp3 = items2;
         }
@@ -801,7 +801,7 @@ class EmbeddedActivitiesManager extends tmp3 {
         }
         if (flag) {
           const obj2 = { nonce: nonce2, locations, source };
-          applyArgumentsResult(16551).awaitingAnalyticsContext[applicationId] = obj2;
+          applyArgumentsResult(16674).awaitingAnalyticsContext[applicationId] = obj2;
           flag = true;
         }
         if (flag) {
@@ -813,7 +813,7 @@ class EmbeddedActivitiesManager extends tmp3 {
       nonce = nonce.nonce;
       if (null != nonce) {
         if (null != dependencyMap2[nonce]) {
-          const tmp6 = applyArgumentsResult(16551).awaitingAnalyticsContext[tmp3];
+          const tmp6 = applyArgumentsResult(16674).awaitingAnalyticsContext[tmp3];
           if (null != tmp6) {
             tmp6.interactionId = tmp;
           }
@@ -828,11 +828,11 @@ class EmbeddedActivitiesManager extends tmp3 {
           closure_0 = tmp4;
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => {
-            const tmp6 = applyArgumentsResult(16551).awaitingAnalyticsContext[closure_0];
+            const tmp6 = applyArgumentsResult(16674).awaitingAnalyticsContext[closure_0];
             let tmp7;
             if (null != tmp6) {
               if (tmp6.nonce === nonce) {
-                const awaitingAnalyticsContext = applyArgumentsResult(16551).awaitingAnalyticsContext;
+                const awaitingAnalyticsContext = applyArgumentsResult(16674).awaitingAnalyticsContext;
                 delete tmp[tmp2];
                 tmp7 = tmp6;
               }
@@ -847,10 +847,10 @@ class EmbeddedActivitiesManager extends tmp3 {
       if (null != nonce) {
         if (null != dependencyMap2[nonce]) {
           delete tmp3[tmp4];
-          const tmp9 = applyArgumentsResult(16551).awaitingAnalyticsContext[tmp6];
+          const tmp9 = applyArgumentsResult(16674).awaitingAnalyticsContext[tmp6];
           if (null != tmp9) {
             if (tmp9.nonce === nonce) {
-              const awaitingAnalyticsContext = applyArgumentsResult(16551).awaitingAnalyticsContext;
+              const awaitingAnalyticsContext = applyArgumentsResult(16674).awaitingAnalyticsContext;
               delete tmp[tmp2];
             }
           }

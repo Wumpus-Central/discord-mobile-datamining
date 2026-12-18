@@ -1,26 +1,26 @@
-// === Module 8332: StageSettingsActionSheet ===
+// === Module 8347: StageSettingsActionSheet ===
 
-// Module 8332 (StageSettingsActionSheet)
+// Module 8347 (StageSettingsActionSheet)
 import nativeDefault from "native" /* 575 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5174 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8092 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8357 */;
-import ReportModals from "ReportModals" /* 8405 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5186 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8106 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8372 */;
+import ReportModals from "ReportModals" /* 8420 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import StageInstanceStore from "StageInstanceStore" /* 5171 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import StageInstanceStore from "StageInstanceStore" /* 5183 */;
 
 require = fn;
 const View = fn(17).View;
-const STAGE_SETTINGS_SHEET_KEY = fn(6162).STAGE_SETTINGS_SHEET_KEY;
+const STAGE_SETTINGS_SHEET_KEY = fn(6172).STAGE_SETTINGS_SHEET_KEY;
 const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_10, UserSettingsSections: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { marginTop: 8 }, icon: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT }, warning: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 obj2.warning = { color: nativeDefault.unsafe_rawColors.RED_400 };

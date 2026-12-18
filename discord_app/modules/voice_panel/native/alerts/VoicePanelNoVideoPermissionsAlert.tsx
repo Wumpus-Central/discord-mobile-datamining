@@ -1,8 +1,8 @@
-// === Module 18953: VoicePanelNoVideoPermissionsAlert ===
+// === Module 19031: VoicePanelNoVideoPermissionsAlert ===
 
-// Module 18953 (VoicePanelNoVideoPermissionsAlert)
+// Module 19031 (VoicePanelNoVideoPermissionsAlert)
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5772 */;
+import AlertModal from "AlertModal" /* 5781 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 18177: values ===
+// === Module 18289: values ===
 
-// Module 18177 (values)
+// Module 18289 (values)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

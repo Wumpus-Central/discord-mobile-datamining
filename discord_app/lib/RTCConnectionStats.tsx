@@ -1,10 +1,10 @@
-// === Module 5628: RTCConnectionStats ===
+// === Module 5633: RTCConnectionStats ===
 
-// Module 5628 (RTCConnectionStats)
+// Module 5633 (RTCConnectionStats)
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import TimeUtils from "TimeUtils" /* 5530 */;
-import zipWithNextDefault from "zipWithNext" /* 5629 */;
+import TimeUtils from "TimeUtils" /* 5535 */;
+import zipWithNextDefault from "zipWithNext" /* 5634 */;
 import size from "module_2" /* 2 */;
 
 const RTCConnectionStates = Constants.RTCConnectionStates;

@@ -1,11 +1,11 @@
-// === Module 12398: UserActivitySpotify ===
+// === Module 12428: UserActivitySpotify ===
 
-// Module 12398 (UserActivitySpotify)
+// Module 12428 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1381 */;
-import _modDef8795 from "module_8795" /* 8795 */;
-import SpotifyUtils from "SpotifyUtils" /* 12399 */;
+import _modDef8810 from "module_8810" /* 8810 */;
+import SpotifyUtils from "SpotifyUtils" /* 12429 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -239,7 +239,7 @@ let closure_20 = async function _openAlbum(arg0) {
 };
 get_ActivityIndicator = fn(17);
 ({ Linking: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SpotifyConstants = fn(7864);
+const SpotifyConstants = fn(7877);
 ({ SpotifyEndpoints: metroImportDefault, SpotifyResourceTypes: closure_8 } = SpotifyConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -403,7 +403,7 @@ export function SpotifyPlayButton(activity) {
     }
   };
   let obj = { style: activity.style, children: null };
-  let obj2 = { icon: closure_9(activity(5860).Button.Icon, { source: _modDef8795 }), text: null, size: "sm", onPress: null, grow: true };
+  let obj2 = { icon: closure_9(activity(5869).Button.Icon, { source: _modDef8810 }), text: null, size: "sm", onPress: null, grow: true };
   const intl = activity(1114).intl;
   obj2.text = intl.formatToPlainString(activity(1114).t.LEgD7t, { platform: activity.name });
   obj2.onPress = function handlePress() {
@@ -416,7 +416,7 @@ export function SpotifyPlayButton(activity) {
     }
     return applyArgumentsResult;
   };
-  obj.children = closure_9(activity(5860).Button, obj2);
+  obj.children = closure_9(activity(5869).Button, obj2);
   return closure_9(closure_6, obj);
 }
 export { SpotifyTrack };

@@ -1,16 +1,16 @@
-// === Module 12889: CheckpointCharacterStageLayer ===
+// === Module 12919: CheckpointCharacterStageLayer ===
 
-// Module 12889 (CheckpointCharacterStageLayer)
-import usePrevious from "usePrevious" /* 5987 */;
-import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12890 */;
-import CheckpointCharacterStageDefault from "CheckpointCharacterStage" /* 12892 */;
+// Module 12919 (CheckpointCharacterStageLayer)
+import usePrevious from "usePrevious" /* 5996 */;
+import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12920 */;
+import CheckpointCharacterStageDefault from "CheckpointCharacterStage" /* 12922 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CheckpointTransitionConstants = fn(12849);
+const CheckpointTransitionConstants = fn(12879);
 ({ CHECKPOINT_CHARACTER_STAGE_FADE: metroImportDefault, CHECKPOINT_CHARACTER_STAGE_HIDE: closure_8, CHECKPOINT_INSTANT: closure_9, CheckpointCharacterStageHiddenBy: closure_10 } = CheckpointTransitionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

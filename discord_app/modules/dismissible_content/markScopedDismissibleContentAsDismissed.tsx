@@ -1,8 +1,8 @@
-// === Module 9814: markScopedDismissibleContentAsDismissed ===
+// === Module 9830: markScopedDismissibleContentAsDismissed ===
 
-// Module 9814 (markScopedDismissibleContentAsDismissed)
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5152 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+// Module 9830 (markScopedDismissibleContentAsDismissed)
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5164 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dismissible_content/markScopedDismissibleContentAsDismissed.tsx");

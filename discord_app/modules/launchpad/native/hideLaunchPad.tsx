@@ -1,6 +1,6 @@
-// === Module 14015: hideLaunchPad ===
+// === Module 14038: hideLaunchPad ===
 
-// Module 14015 (hideLaunchPad)
+// Module 14038 (hideLaunchPad)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import size from "module_2" /* 2 */;

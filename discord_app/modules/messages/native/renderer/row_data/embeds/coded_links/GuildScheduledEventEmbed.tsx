@@ -1,33 +1,33 @@
-// === Module 15067: GuildScheduledEventEmbed ===
+// === Module 15098: GuildScheduledEventEmbed ===
 
-// Module 15067 (GuildScheduledEventEmbed)
+// Module 15098 (GuildScheduledEventEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
-import useChannelName from "useChannelName" /* 5943 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8505 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8531 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
-import _modDef8536 from "module_8536" /* 8536 */;
-import ScheduleUtils from "ScheduleUtils" /* 9235 */;
-import useEventSchedule from "useEventSchedule" /* 9238 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9247 */;
-import EntityUtils from "EntityUtils" /* 9249 */;
-import GuildEventUtils from "GuildEventUtils" /* 9350 */;
-import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9354 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9363 */;
-import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9364 */;
-import icons_ShareDefault from "icons/Share" /* 10843 */;
-import _modDef15068 from "module_15068" /* 15068 */;
-import _modDef15069 from "module_15069" /* 15069 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
+import useChannelName from "useChannelName" /* 5952 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8520 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8546 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
+import _modDef8551 from "module_8551" /* 8551 */;
+import ScheduleUtils from "ScheduleUtils" /* 9251 */;
+import useEventSchedule from "useEventSchedule" /* 9254 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9263 */;
+import EntityUtils from "EntityUtils" /* 9265 */;
+import GuildEventUtils from "GuildEventUtils" /* 9366 */;
+import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9370 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9379 */;
+import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9380 */;
+import icons_ShareDefault from "icons/Share" /* 10861 */;
+import _modDef15099 from "module_15099" /* 15099 */;
+import _modDef15100 from "module_15100" /* 15100 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5957 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5966 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
-import MarkupUtils from "MarkupUtils" /* 6809 */;
+import MarkupUtils from "MarkupUtils" /* 6819 */;
 
 require = fn;
 function createGuildScheduledEventEmbed(type) {
@@ -63,7 +63,7 @@ function createGuildScheduledEventEmbed(type) {
   const stringResult = intl.string(util.t.DlcqlU);
   const obj5 = { titleColor: colors.titleColor, borderColor: colors.borderColor, backgroundColor: colors.backgroundColor, thumbnailCornerRadius: 15, embedCanBeTapped: null != guild };
   const tmp7Result = GuildScheduledEventHeaderUtils;
-  const assetUriForEmbed1 = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8536);
+  const assetUriForEmbed1 = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8551);
   const tmp7Result12 = renderer_EmbedUtils;
   const assetUriForEmbed2 = renderer_EmbedUtils.getAssetUriForEmbed(icons_ShareDefault);
   if (null != guild) {
@@ -79,7 +79,7 @@ function createGuildScheduledEventEmbed(type) {
       const acceptLabelActiveBackgroundColor2 = colors.acceptLabelActiveBackgroundColor;
     } else if (result1) {
       acceptLabelActiveBackgroundColor = colors.backgroundColor;
-      let assetUriForEmbed3 = renderer_EmbedUtils.getAssetUriForEmbed(_modDef15068);
+      let assetUriForEmbed3 = renderer_EmbedUtils.getAssetUriForEmbed(_modDef15099);
       acceptLabelGreenColor = colors.acceptLabelDisabledTextColor;
       let tmp21 = assetUriForEmbed2;
       let stringResult2 = stringResult;
@@ -153,7 +153,7 @@ function createGuildScheduledEventEmbed(type) {
   }
   obj8.badgeCount = toLocaleStringResult;
   const tmpResult4 = GuildScheduledEventManagerDefault;
-  obj8.badgeIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef15069);
+  obj8.badgeIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef15100);
   let assetUriForEmbed4;
   if (null != eventLocationIconSource) {
     assetUriForEmbed4 = renderer_EmbedUtils.getAssetUriForEmbed(eventLocationIconSource);
@@ -202,13 +202,13 @@ function createGuildScheduledEventEmbed(type) {
   return obj8;
 }
 const processColor = fn(17).processColor;
-let GuildScheduledEventStore = fn(5957);
+let GuildScheduledEventStore = fn(5966);
 ({ isGuildEventEnded: closure_6, isGuildScheduledEventActive: metroImportDefault } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-const getGuildIconSource = fn(5185).getGuildIconSource;
-const CodedLinkExtendedType = fn(13159).CodedLinkExtendedType;
-const constants = fn(5172).GuildScheduledEventEntityTypes;
-const InviteTypes = fn(5958).InviteTypes;
+const getGuildIconSource = fn(5197).getGuildIconSource;
+const CodedLinkExtendedType = fn(13189).CodedLinkExtendedType;
+const constants = fn(5184).GuildScheduledEventEntityTypes;
+const InviteTypes = fn(5967).InviteTypes;
 let closure_17 = MarkupUtils.astParserFor(MarkupUtils.guildEventLocationRules);
 const map = new Map();
 const size = fn(2);
@@ -272,8 +272,8 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
   let nextRecurrenceIdInEvent = tmp[2];
   const guildScheduledEvent = GuildScheduledEventStore.getGuildScheduledEvent(tmp3);
   if (nextRecurrenceIdInEvent == null) {
-    nextRecurrenceIdInEvent = first(9235).getNextRecurrenceIdInEvent(guildScheduledEvent);
-    let obj2 = first(9235);
+    nextRecurrenceIdInEvent = first(9251).getNextRecurrenceIdInEvent(guildScheduledEvent);
+    let obj2 = first(9251);
   }
   if (null != guildScheduledEvent) {
     if (!closure_6(guildScheduledEvent)) {
@@ -293,8 +293,8 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
       return createGuildScheduledEventEmbed(obj4);
     }
   }
-  let obj5 = first(9250);
-  first(9250).guardGuildEventFetch(first, tmp[1], asyncGeneratorStep(async () => {
+  let obj5 = first(9266);
+  first(9266).guardGuildEventFetch(first, tmp[1], asyncGeneratorStep(async () => {
     if (c3 === 2) {
       c3 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -323,13 +323,13 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
             let guildScheduledEvent2;
             value = map.get(first);
             if (null == value) {
-              const result = tmp5(9251).scheduleGuildEventEmbedFetch(() => closure_1(c2[30]).fetchGuildEventsForGuild(closure_1_0));
+              const result = tmp5(9267).scheduleGuildEventEmbedFetch(() => closure_1(c2[30]).fetchGuildEventsForGuild(closure_1_0));
               const cleanupPromise = result.finally(() => {
                 map.delete(closure_1_0);
               });
               const result1 = map.set(first, cleanupPromise);
               value = cleanupPromise;
-              const obj3 = tmp5(9251);
+              const obj3 = tmp5(9267);
             }
             dependencyMap = 1;
             c3 = 1;
@@ -352,7 +352,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
               return obj;
             }
           }
-          const guildEventUnavailableError = new tmp5(9250).GuildEventUnavailableError("guild event not found");
+          const guildEventUnavailableError = new tmp5(9266).GuildEventUnavailableError("guild event not found");
           throw guildEventUnavailableError;
         }
       } catch (tmp23) {

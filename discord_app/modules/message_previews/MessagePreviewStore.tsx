@@ -1,14 +1,14 @@
-// === Module 15835: message_previews/MessagePreviewStore ===
+// === Module 15959: message_previews/MessagePreviewStore ===
 
-// Module 15835 (message_previews/MessagePreviewStore)
+// Module 15959 (message_previews/MessagePreviewStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import requireSortedDescending from "requireSortedDescending" /* 6645 */;
-import PreviewData from "PreviewData" /* 15836 */;
+import requireSortedDescending from "requireSortedDescending" /* 6655 */;
+import PreviewData from "PreviewData" /* 15960 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import MessageStore from "MessageStore" /* 6253 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import MessageStore from "MessageStore" /* 6263 */;
 
 require = fn;
 let c6 = -Infinity;

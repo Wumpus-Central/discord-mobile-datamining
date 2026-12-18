@@ -1,11 +1,11 @@
-// === Module 15269: InAppReportsDeleteMessageElement ===
+// === Module 15298: InAppReportsDeleteMessageElement ===
 
-// Module 15269 (InAppReportsDeleteMessageElement)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+// Module 15298 (InAppReportsDeleteMessageElement)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MessageStore from "MessageStore" /* 6253 */;
+import MessageStore from "MessageStore" /* 6263 */;
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -43,6 +43,6 @@ export default function DeleteMessageElement(message) {
   obj2.description = intl3.string(message(1114).t.dK8S0w);
   obj2.disabled = tmp[0];
   obj2.onPress = callback;
-  obj2.icon = jsx(message(6062).TrashIcon, { color: "text-feedback-critical" });
-  return jsx(reportId(15264), { title: null, disabledTitle: null, description: null, disabled: null, variant: "danger", onPress: null, icon: null });
+  obj2.icon = jsx(message(6071).TrashIcon, { color: "text-feedback-critical" });
+  return jsx(reportId(15293), { title: null, disabledTitle: null, description: null, disabled: null, variant: "danger", onPress: null, icon: null });
 };

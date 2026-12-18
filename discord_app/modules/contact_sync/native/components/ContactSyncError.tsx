@@ -1,16 +1,16 @@
-// === Module 13881: ContactSyncError ===
+// === Module 13904: ContactSyncError ===
 
-// Module 13881 (ContactSyncError)
+// Module 13904 (ContactSyncError)
 import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_4 = createStyles.createStyles({ container: { justifyContent: "center" }, error: { paddingHorizontal: 16, textAlign: "center" } });
 let closure_5 = { code: "(function ContactSyncErrorTsx1(){let[withTiming,hasError,ERROR_HEIGHT]=this.__closure;return{height:withTiming(hasError?ERROR_HEIGHT:0)};})" };
 const size = fn(2);

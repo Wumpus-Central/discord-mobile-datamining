@@ -1,16 +1,16 @@
-// === Module 13447: PortalKeyboardPlaceholder ===
+// === Module 13470: PortalKeyboardPlaceholder ===
 
-// Module 13447 (PortalKeyboardPlaceholder)
+// Module 13470 (PortalKeyboardPlaceholder)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2029 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5914 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6789 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7411 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9194 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5923 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6799 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7421 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9210 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function PortalKeyboardPlaceholderInner(keyboardType) {
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet: closure_4 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_6 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   let absoluteFillObject = null;
   if (obj.isIOS()) {

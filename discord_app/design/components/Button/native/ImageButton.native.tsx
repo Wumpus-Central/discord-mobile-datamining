@@ -1,16 +1,16 @@
-// === Module 10877: ImageButton ===
+// === Module 10895: ImageButton ===
 
-// Module 10877 (ImageButton)
+// Module 10895 (ImageButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import springPresets from "springPresets" /* 5863 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import ButtonHooks from "ButtonHooks" /* 5866 */;
-import Button_BaseButton from "Button/BaseButton" /* 5868 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import BaseIconButton from "BaseIconButton" /* 6947 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import springPresets from "springPresets" /* 5872 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import ButtonHooks from "ButtonHooks" /* 5875 */;
+import Button_BaseButton from "Button/BaseButton" /* 5877 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import BaseIconButton from "BaseIconButton" /* 6957 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles((arg0, arg1, arg2) => {
   let MEDIUM_BUTTON_PADDING = ButtonConstants.LARGE_BUTTON_PADDING;
   if ("sm" === arg0) {

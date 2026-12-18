@@ -1,11 +1,11 @@
-// === Module 20308: useStableParticipant ===
+// === Module 20391: useStableParticipant ===
 
-// Module 20308 (useStableParticipant)
+// Module 20391 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import NicknameUtils from "NicknameUtils" /* 5942 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10028 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11784 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
+import NicknameUtils from "NicknameUtils" /* 5951 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10044 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11805 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -24,7 +24,7 @@ function areStableParticipantsEqual(arg0, arg1) {
   }
   return tmp;
 }
-const ParticipantTypes = fn(5519).ParticipantTypes;
+const ParticipantTypes = fn(5521).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/useStableParticipant.tsx");
 

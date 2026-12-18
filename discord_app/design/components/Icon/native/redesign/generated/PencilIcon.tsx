@@ -1,9 +1,9 @@
-// === Module 10140: PencilIcon ===
+// === Module 10158: PencilIcon ===
 
-// Module 10140 (PencilIcon)
+// Module 10158 (PencilIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod8563 from "module_8563" /* 8563 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod8578 from "module_8578" /* 8578 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PencilIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8563, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8578, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

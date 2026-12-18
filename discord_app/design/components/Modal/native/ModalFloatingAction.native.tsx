@@ -1,12 +1,12 @@
-// === Module 14040: ModalFloatingAction ===
+// === Module 14063: ModalFloatingAction ===
 
-// Module 14040 (ModalFloatingAction)
+// Module 14063 (ModalFloatingAction)
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import springPresets from "springPresets" /* 5863 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import springPresets from "springPresets" /* 5872 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_8 = createStyles.createStyles({ floating: { position: "absolute", bottom: 0, width: "100%", paddingHorizontal: 16 }, spacer: { height: 96 } });
 let closure_9 = { code: "(function ModalFloatingActionNativeTsx1(){let[interpolate,sharedValue,floatingBackgroundColor,useReducedMotion]=this.__closure;return{opacity:interpolate(sharedValue.get(),[0,1],[0,1]),borderBottomColor:floatingBackgroundColor,borderBottomWidth:16,transform:[{translateY:interpolate(sharedValue.get(),[useReducedMotion?0.999999:0,1],[32,0])}]};})" };
 const size = fn(2);

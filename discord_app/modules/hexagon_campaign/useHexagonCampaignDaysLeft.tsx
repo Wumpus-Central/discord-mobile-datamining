@@ -1,8 +1,8 @@
-// === Module 16847: useHexagonCampaignDaysLeft ===
+// === Module 16969: useHexagonCampaignDaysLeft ===
 
-// Module 16847 (useHexagonCampaignDaysLeft)
+// Module 16969 (useHexagonCampaignDaysLeft)
 import DurationsDefault from "Durations" /* 1088 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5343 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5355 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 require = fn;
 let closure_5 = 60 * DurationsDefault.Millis.SECOND;
-let closure_6 = Object.values(fn(5340).HexagonCampaignPerk);
+let closure_6 = Object.values(fn(5352).HexagonCampaignPerk);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/useHexagonCampaignDaysLeft.tsx");
 
@@ -38,7 +38,7 @@ export function useHexagonCampaignDaysLeft(perk) {
     }
     return hexagonCampaignPerkCutoffMs;
   }, items1);
-  const tmp3 = stateFromStores(6136)(memo, closure_5);
+  const tmp3 = stateFromStores(6145)(memo, closure_5);
   let num = 0;
   if (tmp3.hours > 0) {
     num = 1;

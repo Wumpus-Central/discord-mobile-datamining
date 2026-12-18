@@ -1,17 +1,17 @@
-// === Module 16684: ErrorBoundary ===
+// === Module 16807: ErrorBoundary ===
 
-// Module 16684 (ErrorBoundary)
+// Module 16807 (ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import AppCrash from "AppCrash" /* 10833 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import AppCrash from "AppCrash" /* 10851 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11928 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11949 */;
 
 require = fn;
 function MaybeClearBuildOverride() {
@@ -59,7 +59,7 @@ function MaybeClearBuildOverride() {
       }
       return applyArgumentsResult;
     };
-    return closure_9(tmp2(5860).Button, obj2);
+    return closure_9(tmp2(5869).Button, obj2);
   }
   obj = require("initialize");
 }
@@ -67,7 +67,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_11 = createStyles.createLegacyClassComponentStyles({ buttons: { position: "absolute", right: 32, bottom: 32, left: 32, gap: 12 }, debugLogsContainer: { position: "absolute", right: 32, top: 64, display: "flex", flexDirection: "row", alignItems: "center", gap: 12 }, error: { marginTop: 24, textAlign: "center" }, text: { textAlign: "center" } });
 const PureComponent = noop.PureComponent;
 class ErrorBoundary extends PureComponent {
@@ -158,7 +158,7 @@ prototype["render"] = function render() {
   }
   return children;
 };
-ErrorBoundary.contextType = fn(5375).ThemeContext;
+ErrorBoundary.contextType = fn(5360).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/ErrorBoundary.tsx");
 

@@ -1,11 +1,11 @@
-// === Module 15506: ShareAttachments ===
+// === Module 15624: ShareAttachments ===
 
-// Module 15506 (ShareAttachments)
+// Module 15624 (ShareAttachments)
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5312 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6666 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11125 */;
+import ColorUtils from "ColorUtils" /* 5324 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6676 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11146 */;
 import noop from "module_19" /* 19 */;
 import module_1661 from "module_1661" /* 1661 */;
 
@@ -17,7 +17,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const LinearGradient = module_1661.createAnimatedComponent(LinearGradientDefault);
 let obj = { duration: 300, easing: fn(1189).STANDARD_EASING };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { containerRevamp: { marginHorizontal: -nativeDefault.space.PX_16 }, attachmentPreviewContentContainer: null, attachmentPreviewContentContainerRevamp: null, attachmentPreview: null, leftGradient: null, rightGradient: null, gradient: null };
 let obj4 = { marginHorizontal: -nativeDefault.space.PX_16 };
 obj2.attachmentPreviewContentContainer = { flexDirection: "row", gap: nativeDefault.space.PX_8 };

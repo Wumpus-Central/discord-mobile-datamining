@@ -4,9 +4,9 @@
 import shims from "shims" /* 574 */;
 import size from "module_2" /* 2 */;
 
-const obj = { NONE: "", DCF: "DCF", EXPERIMENTS: "Experiments", EVENTS: "Events", PREMIUM: "Premium", QUESTS: "Quests", BILLING: "Billing", SHOP: "Shop", STOREFRONT: "Storefront", USERS: "Users", GUILDS: "Guilds", UI: "UI", GAMES: "Games", AUDIO_VIDEO: "Audio / Video", DEVELOPMENT: "Development", BOOSTING: "Boosting" };
-const items = [, , , , , , , , , , , , , , ];
-({ EXPERIMENTS: arr[0], DCF: arr[1], EVENTS: arr[2], PREMIUM: arr[3], QUESTS: arr[4], BILLING: arr[5], SHOP: arr[6], STOREFRONT: arr[7], USERS: arr[8], GUILDS: arr[9], UI: arr[10], GAMES: arr[11], BOOSTING: arr[12], AUDIO_VIDEO: arr[13], DEVELOPMENT: arr[14] } = obj);
+const obj = { NONE: "", DCF: "DCF", EXPERIMENTS: "Experiments", EVENTS: "Events", PREMIUM: "Premium", CAMPAIGNS: "Campaigns", QUESTS: "Quests", BILLING: "Billing", SHOP: "Shop", STOREFRONT: "Storefront", USERS: "Users", GUILDS: "Guilds", UI: "UI", GAMES: "Games", AUDIO_VIDEO: "Audio / Video", DEVELOPMENT: "Development", BOOSTING: "Boosting" };
+const items = [, , , , , , , , , , , , , , , ];
+({ EXPERIMENTS: arr[0], DCF: arr[1], EVENTS: arr[2], PREMIUM: arr[3], CAMPAIGNS: arr[4], QUESTS: arr[5], BILLING: arr[6], SHOP: arr[7], STOREFRONT: arr[8], USERS: arr[9], GUILDS: arr[10], UI: arr[11], GAMES: arr[12], BOOSTING: arr[13], AUDIO_VIDEO: arr[14], DEVELOPMENT: arr[15] } = obj);
 const result = 2 * shims.getRadii().xl;
 const result1 = size.fileFinishedImporting("modules/devtools/Constants.tsx");
 

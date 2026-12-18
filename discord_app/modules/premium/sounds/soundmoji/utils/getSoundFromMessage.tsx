@@ -1,9 +1,9 @@
-// === Module 6831: getSoundFromMessage ===
+// === Module 6841: getSoundFromMessage ===
 
-// Module 6831 (getSoundFromMessage)
+// Module 6841 (getSoundFromMessage)
 import MessageReferenceTypes from "MessageReferenceTypes" /* 1094 */;
-import SoundboardTypes from "SoundboardTypes" /* 6832 */;
-import MessageStore from "MessageStore" /* 6253 */;
+import SoundboardTypes from "SoundboardTypes" /* 6842 */;
+import MessageStore from "MessageStore" /* 6263 */;
 
 require = fn;
 function getSoundFromSounds(arr, arg1) {
@@ -14,7 +14,7 @@ function getSoundFromSounds(arr, arg1) {
   }
   return found;
 }
-const DEFAULT_SOUND_GUILD_ID = fn(6830).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6840).DEFAULT_SOUND_GUILD_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/sounds/soundmoji/utils/getSoundFromMessage.tsx");
 

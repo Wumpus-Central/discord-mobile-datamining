@@ -1,6 +1,6 @@
-// === Module 8942: FileManagerUtils ===
+// === Module 8957: FileManagerUtils ===
 
-// Module 8942 (FileManagerUtils)
+// Module 8957 (FileManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1150 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

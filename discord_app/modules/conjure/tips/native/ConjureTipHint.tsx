@@ -1,12 +1,12 @@
-// === Module 19484: ConjureTipHint ===
+// === Module 19569: ConjureTipHint ===
 
-// Module 19484 (ConjureTipHint)
+// Module 19569 (ConjureTipHint)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import XSmallIcon from "XSmallIcon" /* 7026 */;
-import IconButton from "IconButton" /* 8186 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19485 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import XSmallIcon from "XSmallIcon" /* 7036 */;
+import IconButton from "IconButton" /* 8201 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19570 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,10 +14,10 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let c6 = "body-sm/normal";
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { line: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4 }, text: { flexShrink: 1 }, dismiss: null };
 let obj3 = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4 };
-obj2.dismiss = { height: fn(5846).TextStyleSheet["body-sm/normal"].lineHeight, justifyContent: "center" };
+obj2.dismiss = { height: fn(5855).TextStyleSheet["body-sm/normal"].lineHeight, justifyContent: "center" };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/tips/native/ConjureTipHint.tsx");

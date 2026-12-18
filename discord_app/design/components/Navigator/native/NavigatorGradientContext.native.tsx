@@ -1,7 +1,7 @@
-// === Module 7496: NavigatorGradientContext ===
+// === Module 7506: NavigatorGradientContext ===
 
-// Module 7496 (NavigatorGradientContext)
-import _mod6977 from "module_6977" /* 6977 */;
+// Module 7506 (NavigatorGradientContext)
+import _mod6987 from "module_6987" /* 6987 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("design/components/Navigator/native/Na
 export const NavigatorGradientContext = context;
 export function NavigatorGradientProvider(children) {
   const color = children.color;
-  const headerHeight = _mod6977.useHeaderHeight();
+  const headerHeight = _mod6987.useHeaderHeight();
   items = [color, headerHeight];
   return <context.Provider value={noop.useMemo(() => ({ color, headerHeight }), items)}>{children.children}</context.Provider>;
 }

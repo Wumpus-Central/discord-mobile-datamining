@@ -1,19 +1,19 @@
-// === Module 20578: CallTransferManager ===
+// === Module 20662: CallTransferManager ===
 
-// Module 20578 (CallTransferManager)
+// Module 20662 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5908 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 11807 */;
-import CallTransferSession from "CallTransferSession" /* 11808 */;
-import StreamActionCreators from "StreamActionCreators" /* 12167 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18989 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
+import CallTransferExperiment2 from "CallTransferExperiment" /* 11828 */;
+import CallTransferSession from "CallTransferSession" /* 11829 */;
+import StreamActionCreators from "StreamActionCreators" /* 12197 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19067 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 require = fn;
 function isRemoteControlsEnabled() {
@@ -22,7 +22,7 @@ function isRemoteControlsEnabled() {
 }
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_9, RTCConnectionStates: closure_10 } = Constants);
-const MediaEngineContextTypes = fn(5526).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5531).MediaEngineContextTypes;
 const CallTransferManager = "CallTransferManager";
 let closure_13 = new LoggerDefault("CallTransferManager");
 class CallTransferManager extends tmp4 {
@@ -272,11 +272,11 @@ class CallTransferManager extends tmp4 {
                     return null;
                   } else {
                     const selectedParticipantId2 = selectedParticipantId.getSelectedParticipantId(found[0].channelId);
-                    let found1 = found.find((item) => closure_2_0(5908).encodeStreamKey(item) === closure_1);
+                    let found1 = found.find((item) => closure_2_0(5917).encodeStreamKey(item) === closure_1);
                     if (found1 == null) {
                       found1 = found[0];
                     }
-                    return id2(5908).encodeStreamKey(found1);
+                    return id2(5917).encodeStreamKey(found1);
                   }
                 })());
                 c7 = 3;
@@ -306,15 +306,15 @@ class CallTransferManager extends tmp4 {
                             let tmp = closure_1;
                             if (closure_1 !== selfDeaf.isSelfDeaf()) {
                               const obj3 = { syncRemote: false, location: _location };
-                              closure_2_1(5677).toggleSelfDeaf(obj3);
-                              const obj2 = closure_2_1(5677);
+                              closure_2_1(5682).toggleSelfDeaf(obj3);
+                              const obj2 = closure_2_1(5682);
                             }
                             if (!tmp) {
                               tmp = closure_0 === selfDeaf.getSettings().mute;
                             }
                             if (!tmp) {
-                              closure_2_1(5677).setSelfMute(constants2.DEFAULT, closure_0);
-                              const obj4 = closure_2_1(5677);
+                              closure_2_1(5682).setSelfMute(constants2.DEFAULT, closure_0);
+                              const obj4 = closure_2_1(5682);
                             }
                           });
                         })(self_mute, self_deaf);

@@ -1,22 +1,22 @@
-// === Module 20508: background_sync/BackgroundSync ===
+// === Module 20592: background_sync/BackgroundSync ===
 
-// Module 20508 (background_sync/BackgroundSync)
+// Module 20592 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
-import modules_Messages from "modules/Messages" /* 9850 */;
-import GuildVersionsDefault from "GuildVersions" /* 9906 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9907 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9909 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5206 */;
+import modules_Messages from "modules/Messages" /* 9866 */;
+import GuildVersionsDefault from "GuildVersions" /* 9922 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9923 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9925 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import "ChannelStore";
-import ReadStateStore from "ReadStateStore" /* 5504 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
-import FileSystemStore from "FileSystemStore" /* 9852 */;
+import FileSystemStore from "FileSystemStore" /* 9868 */;
 
 require = fn;
 let closure_17 = async function _backgroundSync(arg0) {
@@ -1040,14 +1040,14 @@ function writeMessageChanges(transaction, arg1, arg2, arg3, arg4) {
     }
   }, "Background Sync");
 }
-const ChannelRecord = fn(5170);
+const ChannelRecord = fn(5182);
 ({ isPrivate: hasOwnProperty, isThread: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12, MAX_MESSAGES_PER_CHANNEL: map1 } = Constants);
-const StickersStore = fn(6244);
-const ChannelStore = fn(5167);
-const EmojiStore = fn(6203);
-const GuildStore = fn(5179);
+const StickersStore = fn(6254);
+const ChannelStore = fn(5179);
+const EmojiStore = fn(6213);
+const GuildStore = fn(5191);
 let closure_14 = new LoggerDefault("BackgroundSync");
 let closure_15 = 4 * DurationsDefault.Millis.HOUR;
 const lastSyncTime = "lastSyncTime";

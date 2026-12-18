@@ -1,13 +1,13 @@
-// === Module 17616: SettingsAppearanceGradientBackground ===
+// === Module 17734: SettingsAppearanceGradientBackground ===
 
-// Module 17616 (SettingsAppearanceGradientBackground)
+// Module 17734 (SettingsAppearanceGradientBackground)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import timingPresets from "timingPresets" /* 6781 */;
-import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17617 */;
-import getGradientStartPontDefault from "getGradientStartPont" /* 17618 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import timingPresets from "timingPresets" /* 6791 */;
+import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17735 */;
+import getGradientStartPontDefault from "getGradientStartPont" /* 17736 */;
 import noop from "module_19" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17586 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17704 */;
 import module_1661_mod from "module_1661" /* 1661 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ if (num == null) {
   num = 0;
 }
 let module_1661 = module_1661_mod;
-let closure_7 = module_1661.createAnimatedComponent(fn(5873).LinearGradientNativeComponent);
+let closure_7 = module_1661.createAnimatedComponent(fn(5882).LinearGradientNativeComponent);
 let obj = { colors: null, locations: [], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 0 } };
 let items = [num, num];
 obj.colors = items;

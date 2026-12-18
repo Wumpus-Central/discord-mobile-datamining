@@ -1,6 +1,6 @@
-// === Module 15787: ConnectionIndicatorExperiment ===
+// === Module 15908: ConnectionIndicatorExperiment ===
 
-// Module 15787 (ConnectionIndicatorExperiment)
+// Module 15908 (ConnectionIndicatorExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// === Module 6958: Badge ===
+// === Module 6968: Badge ===
 
-// Module 6958 (Badge)
+// Module 6968 (Badge)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useToken from "useToken" /* 5837 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
-import BadgeShared from "BadgeShared" /* 6959 */;
+import useToken from "useToken" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
+import BadgeShared from "BadgeShared" /* 6969 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 function getBadgeColors(variant) {

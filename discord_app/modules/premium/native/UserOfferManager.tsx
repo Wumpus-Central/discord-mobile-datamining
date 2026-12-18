@@ -1,9 +1,9 @@
-// === Module 20731: UserOfferManager ===
+// === Module 20777: UserOfferManager ===
 
-// Module 20731 (UserOfferManager)
+// Module 20777 (UserOfferManager)
 import UserStore from "UserStore" /* 1391 */;
-import UserOfferStore from "UserOfferStore" /* 6142 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import UserOfferStore from "UserOfferStore" /* 6151 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 let require = fn;
 const prototype = function UserOfferManager() {
@@ -25,8 +25,8 @@ const prototype = function UserOfferManager() {
       isPremiumResult = fetchingOffer.isFetchingOffer();
     }
     if (!isPremiumResult) {
-      const userOffer = applyArgumentsResult(8715).fetchUserOffer("MobilePremiumOfferManager");
-      const obj2 = applyArgumentsResult(8715);
+      const userOffer = applyArgumentsResult(8730).fetchUserOffer("MobilePremiumOfferManager");
+      const obj2 = applyArgumentsResult(8730);
     }
   };
   return applyArgumentsResult;

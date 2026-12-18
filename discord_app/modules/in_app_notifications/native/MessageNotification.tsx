@@ -1,21 +1,21 @@
-// === Module 11048: MessageNotification ===
+// === Module 11069: MessageNotification ===
 
-// Module 11048 (MessageNotification)
+// Module 11069 (MessageNotification)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
-import transitionToChannel from "transitionToChannel" /* 5886 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import MessageParserDefault from "MessageParser" /* 8735 */;
-import MessagePreviewTextDefault from "MessagePreviewText" /* 11049 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
+import transitionToChannel from "transitionToChannel" /* 5895 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import MessageParserDefault from "MessageParser" /* 8750 */;
+import MessagePreviewTextDefault from "MessagePreviewText" /* 11070 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 
 require = fn;
-const InAppNotificationConstants = fn(11032);
+const InAppNotificationConstants = fn(11053);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: hasOwnProperty, NOTIFICATION_PREVIEW_LINE_CLAMP: closure_6 } = InAppNotificationConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_8 = createStyles.createStyles({ newContainerRoleDot: { paddingRight: 4, paddingTop: 0 } });
 let closure_9 = noop.memo(function MessagePreview(message) {
   return jsx(MessagePreviewTextDefault, { message: message.message, lineClamp, maxHeight });
@@ -93,7 +93,7 @@ export default noop.memo(function MessageNotification(notification) {
     transitionToChannel.transitionToMessage(channel.id, message.id, { navigationReplace: true });
   }, items2);
   const items4 = [channel, parentChannel, guild, nullableMessageAuthor, handleDismissNotification];
-  const callback1 = guild.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11078, dependencyMap.paths), { channelId: channel.id }, "in-app-notification-settings-modal"), items3);
+  const callback1 = guild.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11099, dependencyMap.paths), { channelId: channel.id }, "in-app-notification-settings-modal"), items3);
   const memo = guild.useMemo(() => ({ type: "message", channel, parentChannel, guild, author: nullableMessageAuthor, onDismiss: handleDismissNotification }), items4);
   const obj6 = { user: message.author, guildId: null, size: null };
   const guild2 = notification.guild;

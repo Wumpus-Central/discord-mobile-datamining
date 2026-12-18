@@ -1,6 +1,6 @@
-// === Module 17467: QuestDockVisibilityContext ===
+// === Module 17585: QuestDockVisibilityContext ===
 
-// Module 17467 (QuestDockVisibilityContext)
+// Module 17585 (QuestDockVisibilityContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext({ isRendered: false, isVisibleToUser: false });

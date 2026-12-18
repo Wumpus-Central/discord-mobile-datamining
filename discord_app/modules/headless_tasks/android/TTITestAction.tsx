@@ -1,16 +1,16 @@
-// === Module 21358: TTITestAction ===
+// === Module 21404: TTITestAction ===
 
-// Module 21358 (TTITestAction)
+// Module 21404 (TTITestAction)
 import LoggerDefault from "Logger" /* 3 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9921 */;
-import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20611 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9937 */;
+import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20695 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5351 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5475 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const require = globalThis.__r;
@@ -192,7 +192,7 @@ let closure_20 = async function _captureNavigationTTI(arg0) {
   }
 };
 function resetNavigationToDMs() {
-  return closure_0(5487).navigateToRootTab({ screen: "guilds", guildId, resetRoot: true, forceNavigate: true, drawerOpen: false });
+  return closure_0(5472).navigateToRootTab({ screen: "guilds", guildId, resetRoot: true, forceNavigate: true, drawerOpen: false });
 }
 let closure_22 = async function _navigateToDMs() {
   await new Promise((arg0) => closure_1_6(arg0));
@@ -866,13 +866,13 @@ let closure_27 = async function _apiLogin(arg0) {
         items = ["LOGIN_FAILURE", "PASSWORDLESS_FAILURE", "LOGIN_ACCOUNT_SCHEDULED_FOR_DELETION", "LOGIN_ACCOUNT_DISABLED", "LOGIN_PHONE_IP_AUTHORIZATION_REQUIRED"];
         function _loop(iter) {
           obj = password(572);
-          const f148416 = () => {
+          const f148912 = () => {
             const error = new Error("Unable to login " + login + ". Login failed with action '" + obj + "'");
             iter(error);
           };
           function handler(arg0) {
             obj.unsubscribe(closure_1, handler);
-            return f148416(arg0);
+            return f148912(arg0);
           }
           const subscription = obj.subscribe(iter, handler);
         }
@@ -882,7 +882,7 @@ let closure_27 = async function _apiLogin(arg0) {
           continue;
         }
         closure_1_28(password(572), "LOGIN_SUCCESS", (token) => closure_0(token.token));
-        password(5995).login({ login, password });
+        password(6004).login({ login, password });
       });
       c6 = 1;
       c7 = 1;
@@ -900,12 +900,12 @@ function subscribeOnce(subscribe, arg1, arg2) {
   closure_2 = arg2;
   function handler(arg0) {
     obj.unsubscribe(closure_1, handler);
-    return f148416(arg0);
+    return f148912(arg0);
   }
   return subscribe.subscribe("LOGIN_SUCCESS", handler);
 }
-const applicationReady = fn(20453).applicationReady;
-fn(5899).addPostConnectionCallback;
+const applicationReady = fn(20537).applicationReady;
+fn(5908).addPostConnectionCallback;
 const Constants = fn(1071);
 ({ ME: closure_11, Routes: closure_12 } = Constants);
 const logger = new LoggerDefault("TTITestAction");
@@ -967,34 +967,34 @@ let obj = {
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(11109).resetComponentProfiler();
+    const result = closure_0(11130).resetComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "reset-component-profiler" });
-    obj = closure_0(11109);
+    obj = closure_0(11130);
     const obj2 = { type: "response", status: "success", message: "reset-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(11109).pauseComponentProfiler();
+    const result = closure_0(11130).pauseComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "pause-component-profiler" });
-    obj = closure_0(11109);
+    obj = closure_0(11130);
     const obj2 = { type: "response", status: "success", message: "pause-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(11109).resumeComponentProfiler();
+    const result = closure_0(11130).resumeComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "resume-component-profiler" });
-    obj = closure_0(11109);
+    obj = closure_0(11130);
     const obj2 = { type: "response", status: "success", message: "resume-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    obj = { stats: closure_0(11109).dumpStats() };
+    obj = { stats: closure_0(11130).dumpStats() };
     const merged = Object.assign(obj);
     const json = JSON.stringify({ type: "response", status: "success", message: "dump-component-profiler-stats" });
-    const obj2 = closure_0(11109);
+    const obj2 = closure_0(11130);
     const obj3 = { type: "response", status: "success", message: "dump-component-profiler-stats" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
@@ -1077,7 +1077,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
           const obj4 = { ClientInfoUtils: null, ComponentProfiler: null, Dispatcher: null, ExperimentStore: null, NativeJankStats: null, ProcessUtils: null, AnalyticsUtils: null, TTITestAction: null };
           const obj5 = { getConstants: closure_0(1381).getConstants };
           obj4.ClientInfoUtils = obj5;
-          const obj6 = { resetComponentProfiler: closure_0(11109).resetComponentProfiler, resumeComponentProfiler: closure_0(11109).resumeComponentProfiler, pauseComponentProfiler: closure_0(11109).pauseComponentProfiler, dumpStats: closure_0(11109).dumpStats };
+          const obj6 = { resetComponentProfiler: closure_0(11130).resetComponentProfiler, resumeComponentProfiler: closure_0(11130).resumeComponentProfiler, pauseComponentProfiler: closure_0(11130).pauseComponentProfiler, dumpStats: closure_0(11130).dumpStats };
           obj4.ComponentProfiler = obj6;
           obj4.Dispatcher = Dispatcher;
           obj4.ExperimentStore = ExperimentStore;

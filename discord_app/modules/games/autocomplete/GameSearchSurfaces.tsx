@@ -1,6 +1,6 @@
-// === Module 9708: GameSearchSurfaces ===
+// === Module 9724: GameSearchSurfaces ===
 
-// Module 9708 (GameSearchSurfaces)
+// Module 9724 (GameSearchSurfaces)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/autocomplete/GameSearchSurfaces.tsx");

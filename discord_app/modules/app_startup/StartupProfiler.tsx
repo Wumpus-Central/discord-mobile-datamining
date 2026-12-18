@@ -1,6 +1,6 @@
-// === Module 12019: StartupProfiler ===
+// === Module 12049: StartupProfiler ===
 
-// Module 12019 (StartupProfiler)
+// Module 12049 (StartupProfiler)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import noop from "module_19" /* 19 */;
 

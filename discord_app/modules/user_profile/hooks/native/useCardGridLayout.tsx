@@ -1,8 +1,8 @@
-// === Module 15918: useCardGridLayout ===
+// === Module 16042: useCardGridLayout ===
 
-// Module 15918 (useCardGridLayout)
+// Module 16042 (useCardGridLayout)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import Constants from "Constants" /* 7804 */;
+import Constants from "Constants" /* 7814 */;
 import size from "module_2" /* 2 */;
 
 const PROFILE_SIDE_PADDING = Constants.PROFILE_SIDE_PADDING;

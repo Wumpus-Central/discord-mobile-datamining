@@ -1,12 +1,12 @@
-// === Module 9909: NonGuildVersions ===
+// === Module 9925: NonGuildVersions ===
 
-// Module 9909 (NonGuildVersions)
+// Module 9925 (NonGuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5206 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 
 const require = fn;
 let closure_5 = new LoggerDefault("NonGuildVersions");
@@ -39,17 +39,17 @@ class NonGuildVersions {
                 const _isNaN = isNaN;
                 const _Number = Number;
                 if (!isNaN(Number(guildId))) {
-                  const result = closure_1_1(5194).nonGuildVersionsTransaction(database);
+                  const result = closure_1_1(5206).nonGuildVersionsTransaction(database);
                   obj3 = { id: "initial_guild_id", versionString: guildId };
                   result.put(obj3);
-                  const obj2 = closure_1_1(5194);
+                  const obj2 = closure_1_1(5206);
                 }
               }
-              obj = closure_1_0(5365);
+              obj = closure_1_0(5499);
             }
-            const result1 = closure_1_1(5194).nonGuildVersionsTransaction(database);
+            const result1 = closure_1_1(5206).nonGuildVersionsTransaction(database);
             result1.delete("initial_guild_id");
-            const obj5 = closure_1_1(5194);
+            const obj5 = closure_1_1(5206);
           });
         }
       }, 10 * closure_1(tmp2[7]).Millis.SECOND));
@@ -162,7 +162,7 @@ obj.actions = {
     return obj3.handleConnectionOpen(arg0, arg1);
   }
 };
-const isCacheEnabled = fn(9902);
+const isCacheEnabled = fn(9918);
 if (isCacheEnabled.isCacheEnabled()) {
   SelectedGuildStore.addChangeListener(applyDefault.throttle(() => {
     const databaseResult = DatabaseDaosDefault.database();
@@ -174,17 +174,17 @@ if (isCacheEnabled.isCacheEnabled()) {
             const _isNaN = isNaN;
             const _Number = Number;
             if (!isNaN(Number(guildId))) {
-              const result = closure_1_1(5194).nonGuildVersionsTransaction(database);
+              const result = closure_1_1(5206).nonGuildVersionsTransaction(database);
               obj3 = { id: "initial_guild_id", versionString: guildId };
               result.put(obj3);
-              const obj2 = closure_1_1(5194);
+              const obj2 = closure_1_1(5206);
             }
           }
-          obj = closure_1_0(5365);
+          obj = closure_1_0(5499);
         }
-        const result1 = closure_1_1(5194).nonGuildVersionsTransaction(database);
+        const result1 = closure_1_1(5206).nonGuildVersionsTransaction(database);
         result1.delete("initial_guild_id");
-        const obj5 = closure_1_1(5194);
+        const obj5 = closure_1_1(5206);
       });
     }
   }, 10 * DurationsDefault.Millis.SECOND));

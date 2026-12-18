@@ -1,6 +1,6 @@
-// === Module 9396: NativeAudioManagerModule ===
+// === Module 9412: NativeAudioManagerModule ===
 
-// Module 9396 (NativeAudioManagerModule)
+// Module 9412 (NativeAudioManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

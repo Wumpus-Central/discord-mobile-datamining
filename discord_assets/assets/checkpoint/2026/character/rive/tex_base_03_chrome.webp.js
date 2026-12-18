@@ -1,6 +1,6 @@
-// === Module 12911: ? ===
+// === Module 12941: ? ===
 
-// Module 12911
+// Module 12941
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_base_03_chrome.webp.js");

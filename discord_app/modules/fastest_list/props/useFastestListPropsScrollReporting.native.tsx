@@ -1,6 +1,6 @@
-// === Module 7522: useFastestListPropsScrollReporting ===
+// === Module 7532: useFastestListPropsScrollReporting ===
 
-// Module 7522 (useFastestListPropsScrollReporting)
+// Module 7532 (useFastestListPropsScrollReporting)
 import _mod1661 from "module_1661" /* 1661 */;
 import size from "module_2" /* 2 */;
 

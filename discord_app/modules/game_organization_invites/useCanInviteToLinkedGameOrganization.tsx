@@ -1,9 +1,9 @@
-// === Module 12313: useCanInviteToLinkedGameOrganization ===
+// === Module 12343: useCanInviteToLinkedGameOrganization ===
 
-// Module 12313 (useCanInviteToLinkedGameOrganization)
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+// Module 12343 (useCanInviteToLinkedGameOrganization)
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 
 const require = globalThis.__r;
 

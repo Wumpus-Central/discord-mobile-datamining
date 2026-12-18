@@ -1,10 +1,10 @@
-// === Module 15809: GlobalDiscoveryServersSearchResultsStore ===
+// === Module 15933: GlobalDiscoveryServersSearchResultsStore ===
 
-// Module 15809 (GlobalDiscoveryServersSearchResultsStore)
+// Module 15933 (GlobalDiscoveryServersSearchResultsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5999 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9342 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6008 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9358 */;
 import size from "module_2" /* 2 */;
 
 ({ SEARCH_RESULTS_QUERY_PREFIX: c2, SEARCH_RESULTS_CATEGORY_PREFIX: c3, SEARCH_RESULTS_LANGUAGE_CODE_PREFIX: closure_4 } = GlobalDiscoveryServersConstants);

@@ -1,19 +1,19 @@
-// === Module 12686: ForumPostContainer ===
+// === Module 12716: ForumPostContainer ===
 
-// Module 12686 (ForumPostContainer)
+// Module 12716 (ForumPostContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import Card from "Card" /* 6944 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11146 */;
+import Card from "Card" /* 6954 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11167 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { childContainer: { position: "relative", minHeight: 110, padding: 12 }, card: { marginBottom: 12 }, disabledContainer: { marginBottom: 12, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.md, overflow: "hidden" } };
 let closure_6 = createStyles.createStyles(obj);
-const ReanimatedHelperTypes = fn(7529);
+const ReanimatedHelperTypes = fn(7539);
 const redux = noop.createContext(ReanimatedHelperTypes.createFakeSharedValue(false));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/ForumPostContainer.tsx");

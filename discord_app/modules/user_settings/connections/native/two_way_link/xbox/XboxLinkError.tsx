@@ -1,14 +1,14 @@
-// === Module 8034: XboxLinkError ===
+// === Module 8048: XboxLinkError ===
 
-// Module 8034 (XboxLinkError)
+// Module 8048 (XboxLinkError)
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
-import useConnectRetry from "useConnectRetry" /* 8035 */;
-import TwoWayLinkError from "TwoWayLinkError" /* 8036 */;
+import useConnectRetry from "useConnectRetry" /* 8049 */;
+import TwoWayLinkError from "TwoWayLinkError" /* 8050 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const XboxLinkModalScenes = fn(8006).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(8020).XboxLinkModalScenes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/xbox/XboxLinkError.tsx");

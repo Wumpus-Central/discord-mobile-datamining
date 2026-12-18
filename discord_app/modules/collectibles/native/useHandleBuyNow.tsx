@@ -1,6 +1,6 @@
-// === Module 15015: useHandleBuyNow ===
+// === Module 15046: useHandleBuyNow ===
 
-// Module 15015 (useHandleBuyNow)
+// Module 15046 (useHandleBuyNow)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -42,7 +42,7 @@ function useHandleBuyNow(product) {
           } else {
             v1 = 1;
             dependencyMap = 1;
-            const obj6 = { value: tmp4(8434).fetchCollectiblesPurchases(), done: false };
+            const obj6 = { value: tmp4(8449).fetchCollectiblesPurchases(), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -54,10 +54,10 @@ function useHandleBuyNow(product) {
           return obj7;
         } else {
           closure_128_4(false);
-          v1(5755).hideAllActionSheets();
-          const obj = v1(5755);
+          v1(5764).hideAllActionSheets();
+          const obj = v1(5764);
           const obj8 = { product: closure_128_0, useCategoryImage: true, stageCollectibleChangeForEditProfile: closure_128_2 };
-          v1(10519).open(obj8);
+          v1(10537).open(obj8);
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }
@@ -69,7 +69,7 @@ function useHandleBuyNow(product) {
   };
   ({ analyticsLocations, orderId } = product);
   [isBuying, _slicedToArray] = noop.useState(false);
-  const tmp3 = onBuySettled(14077)({
+  const tmp3 = onBuySettled(14100)({
     product,
     analyticsLocations,
     onPurchaseComplete() {

@@ -1,21 +1,21 @@
-// === Module 8600: GuildBoostingUtils ===
+// === Module 8615: GuildBoostingUtils ===
 
-// Module 8600 (GuildBoostingUtils)
+// Module 8615 (GuildBoostingUtils)
 import util from "util" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import PremiumUtilsAll from "PremiumUtils" /* 2182 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef3868 from "module_3868" /* 3868 */;
-import FileSizeUtils from "FileSizeUtils" /* 6005 */;
-import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8602 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8603 */;
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8606 */;
+import _modDef3876 from "module_3876" /* 3876 */;
+import FileSizeUtils from "FileSizeUtils" /* 6014 */;
+import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8617 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8618 */;
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8621 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import UserStore from "UserStore" /* 1391 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8601 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8616 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 import apply from "apply" /* 12 */;
 
@@ -501,7 +501,7 @@ export function generateBlockGuildSubscriptionPurchasesNode(fractionalState) {
   if (isPremiumGroupMemberResult) {
     const intl7 = util.intl;
     const obj = { premiumGroupProductName: closure_27() };
-    return intl7.formatToPlainString(_modDef3868["5xN/C1"], obj);
+    return intl7.formatToPlainString(_modDef3876["5xN/C1"], obj);
   } else {
     const _Object = Object;
     const values2 = Object.values(GuildBoostSlotStore.boostSlots);
@@ -794,7 +794,7 @@ export function getNextPremiumTierForSubscriberCount(arg0) {
 }
 export const TierMarkerPositions = obj3;
 export function getGuildBoostingProgressBarFillFactor(c0) {
-  totalAvailableBoostsCount = totalAvailableBoostsCount(8614).getGuildPowerupBoostLevelProgress(_require.id);
+  totalAvailableBoostsCount = totalAvailableBoostsCount(8629).getGuildPowerupBoostLevelProgress(_require.id);
   let NONE = reversed.find((item) => totalAvailableBoostsCount >= AppliedGuildBoostsRequiredForBoostedGuildTier[item]);
   if (NONE == null) {
     NONE = BoostedGuildTiers.NONE;

@@ -1,18 +1,18 @@
-// === Module 17206: useOrbBalanceEntrypoint ===
+// === Module 17325: useOrbBalanceEntrypoint ===
 
-// Module 17206 (useOrbBalanceEntrypoint)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6073 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17208 */;
-import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17227 */;
+// Module 17325 (useOrbBalanceEntrypoint)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6082 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17327 */;
+import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17345 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(17207).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_5 = fn(17326).ORB_WALLET_ACTION_SHEET_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/virtual_currency/native/useOrbBalanceEntrypoint.tsx");
 
@@ -168,10 +168,10 @@ export function useOrbBalanceEntrypoint(location) {
   const tmp3 = require("OrbchievementsExperiment").useIsOrbchievementsMobileEnabled({ location: location.location }) && obj.useVirtualCurrencyMobileEnabled().enabled;
   _require = tmp3;
   let obj2 = require("OrbchievementsExperiment");
-  const orbChallengeUnreadState = tmp(17211).useOrbChallengeUnreadState({ enabled: tmp3 });
+  const orbChallengeUnreadState = tmp(17330).useOrbChallengeUnreadState({ enabled: tmp3 });
   items = [tmp3];
   ({ hasUnreadUpdate, notificationType } = orbChallengeUnreadState);
-  const tmpResult = tmp(17211);
+  const tmpResult = tmp(17330);
   return {
     isOrbchievementsEnabled: tmp3,
     hasUnreadUpdate,

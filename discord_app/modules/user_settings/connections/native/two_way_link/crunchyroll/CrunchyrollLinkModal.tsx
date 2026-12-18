@@ -1,18 +1,18 @@
-// === Module 8051: CrunchyrollLinkModal ===
+// === Module 8065: CrunchyrollLinkModal ===
 
-// Module 8051 (CrunchyrollLinkModal)
+// Module 8065 (CrunchyrollLinkModal)
 import util from "util" /* 1114 */;
-import HeaderActionButton from "HeaderActionButton" /* 8007 */;
-import _modDef8008 from "module_8008" /* 8008 */;
-import CrunchyrollLinkModalActionCreatorsDefault from "CrunchyrollLinkModalActionCreators" /* 8050 */;
-import CrunchyrollLinkSuccessDefault from "CrunchyrollLinkSuccess" /* 8061 */;
-import CrunchyrollLinkErrorDefault from "CrunchyrollLinkError" /* 8063 */;
+import HeaderActionButton from "HeaderActionButton" /* 8021 */;
+import _modDef8022 from "module_8022" /* 8022 */;
+import CrunchyrollLinkModalActionCreatorsDefault from "CrunchyrollLinkModalActionCreators" /* 8064 */;
+import CrunchyrollLinkSuccessDefault from "CrunchyrollLinkSuccess" /* 8075 */;
+import CrunchyrollLinkErrorDefault from "CrunchyrollLinkError" /* 8077 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function CloseButton() {
   const obj = {
-    source: _modDef8008,
+    source: _modDef8022,
     onPress: function onClose() {
       return CrunchyrollLinkModalActionCreatorsDefault.hideModal();
     },
@@ -21,14 +21,14 @@ function CloseButton() {
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
   return jsx(HeaderActionButton.HeaderActionButton, {
-    source: _modDef8008,
+    source: _modDef8022,
     onPress: function onClose() {
       return CrunchyrollLinkModalActionCreatorsDefault.hideModal();
     },
     accessibilityLabel: null
   });
 }
-const constants = fn(8052).CrunchyrollLinkModalScenes;
+const constants = fn(8066).CrunchyrollLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -36,11 +36,11 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 
 export default function CrunchyrollLinkModal(locationStack) {
   let twoWayLinkStyles;
-  twoWayLinkStyles = twoWayLinkStyles(8016).useTwoWayLinkStyles();
+  twoWayLinkStyles = twoWayLinkStyles(8030).useTwoWayLinkStyles();
   items = [twoWayLinkStyles];
   const memo = noop.useMemo(() => {
     function onClose() {
-      return closure_1_1(8050).hideModal();
+      return closure_1_1(8064).hideModal();
     }
     function blank() {
       return null;
@@ -52,7 +52,7 @@ export default function CrunchyrollLinkModal(locationStack) {
         headerTitle: blank,
         headerStyle: twoWayLinkStyles.navHeader,
         render() {
-          return closure_1_6(closure_1_1(8053), {});
+          return closure_1_6(closure_1_1(8067), {});
         }
       },
       [closure_2_4.PRE_CONNECT]: {
@@ -60,10 +60,10 @@ export default function CrunchyrollLinkModal(locationStack) {
         headerRight: CloseButton,
         headerStyle: twoWayLinkStyles.navHeader,
         headerTitle() {
-          return closure_1_6(onClose(8017).TwoWayLinkStepHeader, { idx: 1, total: 2 });
+          return closure_1_6(onClose(8031).TwoWayLinkStepHeader, { idx: 1, total: 2 });
         },
         render() {
-          return closure_1_6(closure_1_1(8057), {});
+          return closure_1_6(closure_1_1(8071), {});
         }
       },
       [closure_2_4.DISCORD_CONSENT]: {
@@ -71,11 +71,11 @@ export default function CrunchyrollLinkModal(locationStack) {
         headerRight: CloseButton,
         headerStyle: twoWayLinkStyles.navHeader,
         headerTitle() {
-          return closure_1_6(onClose(8017).TwoWayLinkStepHeader, { idx: 2, total: 2 });
+          return closure_1_6(onClose(8031).TwoWayLinkStepHeader, { idx: 2, total: 2 });
         },
         render(arg0) {
           ({ callbackCode, callbackState } = arg0);
-          return closure_1_6(closure_1_1(8060), { callbackCode, callbackState });
+          return closure_1_6(closure_1_1(8074), { callbackCode, callbackState });
         }
       },
       [closure_2_4.SUCCESS]: {
@@ -98,10 +98,10 @@ export default function CrunchyrollLinkModal(locationStack) {
       }
     };
   }, items);
-  const obj = twoWayLinkStyles(8016);
-  const accountLinkStepTracking = twoWayLinkStyles(8038).useAccountLinkStepTracking(PlatformTypes.CRUNCHYROLL, locationStack.locationStack);
+  const obj = twoWayLinkStyles(8030);
+  const accountLinkStepTracking = twoWayLinkStyles(8052).useAccountLinkStepTracking(PlatformTypes.CRUNCHYROLL, locationStack.locationStack);
   const obj3 = { onStateChange: accountLinkStepTracking, screens: memo, initialRouteName: constants.LANDING, headerBackTitle: null };
   const intl = twoWayLinkStyles(1114).intl;
   obj3.headerBackTitle = intl.string(twoWayLinkStyles(1114).t["13/7kX"]);
-  return jsx(twoWayLinkStyles(7454).Navigator, { onStateChange: accountLinkStepTracking, screens: memo, initialRouteName: constants.LANDING, headerBackTitle: null });
+  return jsx(twoWayLinkStyles(7464).Navigator, { onStateChange: accountLinkStepTracking, screens: memo, initialRouteName: constants.LANDING, headerBackTitle: null });
 };

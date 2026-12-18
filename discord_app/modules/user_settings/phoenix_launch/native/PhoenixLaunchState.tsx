@@ -1,9 +1,9 @@
-// === Module 18088: PhoenixLaunchState ===
+// === Module 14192: PhoenixLaunchState ===
 
-// Module 18088 (PhoenixLaunchState)
+// Module 14192 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 18089 */;
-import LaunchClient2 from "LaunchClient" /* 18090 */;
+import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 14193 */;
+import LaunchClient2 from "LaunchClient" /* 14194 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -125,9 +125,31 @@ let closure_15 = async function _readPhoenixLaunchState() {
   }
   return value;
 };
+function loadPhoenixLaunchState() {
+  if (closure_7 == null) {
+    closure_7 = (function readPhoenixLaunchState() {
+      const self = this;
+      const apply = closure_1_15.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    })();
+  }
+  return closure_7;
+}
+let closure_17 = async function _getPhoenixInstallState() {
+  closure_1 = tmp2;
+  closure_0 = tmp3;
+  await loadPhoenixLaunchState();
+  state = closure_129_6.getState();
+  return { isInstalled: state.hasPhoenix, isRolloutForced: state.isRolloutForced };
+};
 function storeLaunchClient() {
   const self = this;
-  const apply = closure_17.apply;
+  const apply = closure_19.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -135,7 +157,7 @@ function storeLaunchClient() {
   }
   return applyArgumentsResult;
 }
-let closure_17 = async function _storeLaunchClient() {
+let closure_19 = async function _storeLaunchClient() {
   closure_2 = tmp2;
   closure_1 = tmp3;
   closure_129_0 = closure_0;
@@ -155,7 +177,7 @@ let closure_17 = async function _storeLaunchClient() {
   }
   return closure_129_2;
 };
-let closure_18 = async function _storePhoenixRollout(arg0) {
+let closure_20 = async function _storePhoenixRollout(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -276,7 +298,7 @@ let closure_18 = async function _storePhoenixRollout(arg0) {
     }
   }
 };
-let closure_19 = async function _resetPhoenixRollout() {
+let closure_21 = async function _resetPhoenixRollout() {
   closure_2 = tmp2;
   closure_1 = tmp3;
   if (null == NativePhoenixLaunchModuleDefault) {
@@ -295,7 +317,7 @@ let closure_19 = async function _resetPhoenixRollout() {
   }
   return closure_129_1;
 };
-let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
+let closure_22 = async function _setShouldLaunchPhoenix(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -365,13 +387,23 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
 let closure_5 = new LoggerDefault("PhoenixLaunchState");
 const identity = fn(1261);
 let closure_6 = identity.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false, isRolloutForced: false }));
-let c7 = null;
+let closure_7 = null;
 const dependencyMap = { launch: 0, rollout: 0 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixLaunchState.tsx");
 
 export { getPhoenixLaunchNativeState };
 export { refreshPhoenixLaunchState };
+export function getPhoenixInstallState() {
+  const self = this;
+  const apply = closure_17.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
 export function useIsPhoenixInstalled() {
   const effect = noop.useEffect(() => {
     if (closure_7 == null) {
@@ -412,7 +444,7 @@ export function useIsPhoenixRolloutForced() {
 export { storeLaunchClient };
 export function storePhoenixRollout() {
   const self = this;
-  const apply = closure_18.apply;
+  const apply = closure_20.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -422,7 +454,7 @@ export function storePhoenixRollout() {
 }
 export function resetPhoenixRollout() {
   const self = this;
-  const apply = closure_19.apply;
+  const apply = closure_21.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -432,7 +464,7 @@ export function resetPhoenixRollout() {
 }
 export function setShouldLaunchPhoenix() {
   const self = this;
-  const apply = closure_20.apply;
+  const apply = closure_22.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

@@ -1,18 +1,18 @@
-// === Module 9095: ForumPostMediaUtils ===
+// === Module 9111: ForumPostMediaUtils ===
 
-// Module 9095 (ForumPostMediaUtils)
+// Module 9111 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5939 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6257 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5948 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6267 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8368 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import MessageStore from "MessageStore" /* 6253 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8383 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import MessageStore from "MessageStore" /* 6263 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;

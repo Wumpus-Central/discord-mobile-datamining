@@ -1,8 +1,8 @@
-// === Module 8678: renderMessageMarkup ===
+// === Module 8693: renderMessageMarkup ===
 
-// Module 8678 (renderMessageMarkup)
-import MarkupUtilsDefault from "MarkupUtils" /* 6809 */;
-import MarkupPostProcessors from "MarkupPostProcessors" /* 8679 */;
+// Module 8693 (renderMessageMarkup)
+import MarkupUtilsDefault from "MarkupUtils" /* 6819 */;
+import MarkupPostProcessors from "MarkupPostProcessors" /* 8694 */;
 import size from "module_2" /* 2 */;
 
 function getInitialParserState(channelId) {

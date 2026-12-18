@@ -1,8 +1,8 @@
-// === Module 7517: useFastestListPropsPlaceholder ===
+// === Module 7527: useFastestListPropsPlaceholder ===
 
-// Module 7517 (useFastestListPropsPlaceholder)
-import ColorUtils from "ColorUtils" /* 5312 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7518 */;
+// Module 7527 (useFastestListPropsPlaceholder)
+import ColorUtils from "ColorUtils" /* 5324 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7528 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  const size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "flags", borderBottomLeftRadius: "JSON", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "LengthDelimited", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "d", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "Map", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "Math", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "clearTimeout", placeholderType: NONE, width: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011261177025778467, height: -3145746325598149500000, verticalAlignment: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001127747395345745, horizontalAlignment: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011288338571909146 };
+  const size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "flags", borderBottomLeftRadius: "JSON", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "LengthDelimited", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "d", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "Map", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "Math", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "clearTimeout", placeholderType: NONE, width: null, height: null, verticalAlignment: null, horizontalAlignment: null };
   if (null == listFooter) {
     return size;
   } else {
@@ -133,7 +133,7 @@ function createNativePlaceholderConfig(listFooter) {
   }
 }
 const processColor = fn(17).processColor;
-const obj = { sectionItem: { type: fn(7518).FastestListPropsPlaceholderType.NONE } };
+const obj = { sectionItem: { type: fn(7528).FastestListPropsPlaceholderType.NONE } };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx");
 

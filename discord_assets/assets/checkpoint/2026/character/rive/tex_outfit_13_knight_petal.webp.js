@@ -1,6 +1,6 @@
-// === Module 13021: ? ===
+// === Module 13051: ? ===
 
-// Module 13021
+// Module 13051
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_13_knight_petal.webp.js");

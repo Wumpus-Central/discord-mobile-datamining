@@ -1,15 +1,15 @@
-// === Module 14780: conjureRailActivity ===
+// === Module 14811: conjureRailActivity ===
 
-// Module 14780 (conjureRailActivity)
-import conjureUnread from "conjureUnread" /* 7905 */;
-import conjureProjectMute from "conjureProjectMute" /* 7906 */;
+// Module 14811 (conjureRailActivity)
+import conjureUnread from "conjureUnread" /* 7918 */;
+import conjureProjectMute from "conjureProjectMute" /* 7919 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ReadStateStore from "ReadStateStore" /* 5504 */;
-import ConjureChatStore from "ConjureChatStore" /* 7892 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
+import ConjureChatStore from "ConjureChatStore" /* 7905 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 
 const require = globalThis.__r;
 

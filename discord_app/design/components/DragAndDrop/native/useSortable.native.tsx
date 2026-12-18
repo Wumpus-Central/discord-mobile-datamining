@@ -1,8 +1,8 @@
-// === Module 15158: useSortable ===
+// === Module 15189: useSortable ===
 
-// Module 15158 (useSortable)
+// Module 15189 (useSortable)
 import util from "util" /* 1114 */;
-import _modDef2267 from "module_2267" /* 2267 */;
+import _modDef2275 from "module_2275" /* 2275 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -245,7 +245,7 @@ export function useSortable(id, accessibilityLabel) {
     const size = { width: layout.width, height: layout.height };
     callback3(size);
   }, items6);
-  const items7 = [c8, gestureState, isScrolling, sharedValue1, id, tmp(5857).withSpring, c4];
+  const items7 = [c8, gestureState, isScrolling, sharedValue1, id, tmp(5866).withSpring, c4];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -306,14 +306,14 @@ export function useSortable(id, accessibilityLabel) {
       if (!c7) {
         let obj = { accessibilityHint: null, accessibilityActions: null, onAccessibilityAction: null };
         const intl = util.intl;
-        obj.accessibilityHint = intl.string(_modDef2267.IdLbJn);
+        obj.accessibilityHint = intl.string(_modDef2275.IdLbJn);
         const obj2 = { name: "move-up", label: null };
         const intl2 = util.intl;
-        obj2.label = intl2.string(_modDef2267.mRmvIb);
+        obj2.label = intl2.string(_modDef2275.mRmvIb);
         items = [obj2, ];
         const obj3 = { name: "move-down", label: null };
         const intl3 = util.intl;
-        obj3.label = intl3.string(_modDef2267.xjVHBb);
+        obj3.label = intl3.string(_modDef2275.xjVHBb);
         items[1] = obj3;
         obj.accessibilityActions = items;
         obj.onAccessibilityAction = function onAccessibilityAction(nativeEvent) {
@@ -327,7 +327,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = { accessibilityHint: "displayName", accessibilityActions: "unicodeVersion", onAccessibilityAction: "name" };
+    obj = { accessibilityHint: "t", accessibilityActions: "clearTimeout", onAccessibilityAction: "mode" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

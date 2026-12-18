@@ -1,6 +1,6 @@
-// === Module 5331: ThemeUtils ===
+// === Module 5343: ThemeUtils ===
 
-// Module 5331 (ThemeUtils)
+// Module 5343 (ThemeUtils)
 import ThemeTypes from "ThemeTypes" /* 576 */;
 import size from "module_2" /* 2 */;
 

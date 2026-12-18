@@ -1,7 +1,7 @@
-// === Module 20332: computeCardBorderRadius ===
+// === Module 20415: computeCardBorderRadius ===
 
-// Module 20332 (computeCardBorderRadius)
-import VoicePanelConstants from "VoicePanelConstants" /* 11779 */;
+// Module 20415 (computeCardBorderRadius)
+import VoicePanelConstants from "VoicePanelConstants" /* 11800 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;

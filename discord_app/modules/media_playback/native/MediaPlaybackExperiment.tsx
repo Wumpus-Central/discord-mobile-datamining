@@ -1,7 +1,7 @@
-// === Module 9041: MediaPlaybackExperiment ===
+// === Module 9056: MediaPlaybackExperiment ===
 
-// Module 9041 (MediaPlaybackExperiment)
-import NativeMediaPlaybackModuleDefault from "NativeMediaPlaybackModule" /* 9042 */;
+// Module 9056 (MediaPlaybackExperiment)
+import NativeMediaPlaybackModuleDefault from "NativeMediaPlaybackModule" /* 9057 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// === Module 15538: GuildBadgeCrosshairs ===
+// === Module 15659: GuildBadgeCrosshairs ===
 
-// Module 15538 (GuildBadgeCrosshairs)
-import inlineStyles from "inlineStyles" /* 8189 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15527 */;
+// Module 15659 (GuildBadgeCrosshairs)
+import inlineStyles from "inlineStyles" /* 8204 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15648 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

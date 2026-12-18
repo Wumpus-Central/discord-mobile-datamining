@@ -1,18 +1,18 @@
-// === Module 17641: FavoritesGuildToggleSetting ===
+// === Module 17759: FavoritesGuildToggleSetting ===
 
-// Module 17641 (FavoritesGuildToggleSetting)
+// Module 17759 (FavoritesGuildToggleSetting)
 import util from "util" /* 1114 */;
-import _modDef4034 from "module_4034" /* 4034 */;
-import SettingsConstants from "SettingsConstants" /* 8571 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10892 */;
-import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17642 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import _modDef4042 from "module_4042" /* 4042 */;
+import SettingsConstants from "SettingsConstants" /* 8586 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10910 */;
+import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17760 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4034.OT1NK5);
+    return intl.string(_modDef4042.OT1NK5);
   },
   parent: SettingsConstants.MobileUserSettings.APPEARANCE,
   useValue() {

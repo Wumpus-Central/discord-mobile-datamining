@@ -1,6 +1,6 @@
-// === Module 6271: ? ===
+// === Module 6281: ? ===
 
-// Module 6271
+// Module 6281
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-donut.png.js");

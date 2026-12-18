@@ -1,9 +1,9 @@
-// === Module 19609: ConjureImageOptions ===
+// === Module 19694: ConjureImageOptions ===
 
-// Module 19609 (ConjureImageOptions)
+// Module 19694 (ConjureImageOptions)
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 8071 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 8085 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -81,7 +81,7 @@ export function imageOptionViewerSize(value) {
 export function ownImageOption(image) {
   const obj = { id: "own:" + image.attachment.id, label: null, image: null };
   const intl = util.intl;
-  obj.label = intl.string(_modDef4454.SUdqCQ);
+  obj.label = intl.string(_modDef4462.SUdqCQ);
   obj.image = { attachment_id: image.attachment.id };
   return obj;
 }
@@ -165,7 +165,7 @@ export function imageOptionCaption(option) {
 export function ownImageUploadText(question) {
   const intl = util.intl;
   const isMatch = /\bicons?\b/i.test(question.question);
-  const tmp2 = _modDef4454;
+  const tmp2 = _modDef4462;
   return intl.string(isMatch ? tmp2.qU4WN6 : tmp2.cbMDDB);
 }
 export function uploadHint(upload) {
@@ -173,13 +173,13 @@ export function uploadHint(upload) {
     return null;
   } else if (0 === upload.options.length) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4454.ZZ641e);
+    let stringResult = intl2.string(_modDef4462.ZZ641e);
   } else {
     const intl = util.intl;
     if (1 === upload.options.length) {
-      let dkzChE = _modDef4454["2g3gk9"];
+      let dkzChE = _modDef4462["2g3gk9"];
     } else {
-      dkzChE = _modDef4454.dkzChE;
+      dkzChE = _modDef4462.dkzChE;
     }
     stringResult = intl.string(dkzChE);
   }
@@ -187,6 +187,6 @@ export function uploadHint(upload) {
 export function noImageAnswer() {
   const obj = { kind: "custom", text: null };
   const intl = util.intl;
-  obj.text = intl.string(_modDef4454.zxSq2q);
+  obj.text = intl.string(_modDef4462.zxSq2q);
   return obj;
 }

@@ -1,9 +1,9 @@
-// === Module 19247: useConjurePublishButton ===
+// === Module 19325: useConjurePublishButton ===
 
-// Module 19247 (useConjurePublishButton)
+// Module 19325 (useConjurePublishButton)
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10958 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10979 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   obj.variant = str3;
   if (tmp5) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4454.kAfbEN);
+    let stringResult = intl2.string(_modDef4462.kAfbEN);
   } else {
     stringResult = undefined;
     if (tmp4 != null) {
@@ -41,7 +41,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     }
     if (stringResult == null) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4454["120EFN"]);
+      stringResult = intl.string(_modDef4462["120EFN"]);
     }
   }
   obj.text = stringResult;
@@ -53,7 +53,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     let stringResult1 = null;
     if ("auto_synced" === str) {
       const intl3 = util.intl;
-      stringResult1 = intl3.string(_modDef4454.W4LzCY);
+      stringResult1 = intl3.string(_modDef4462.W4LzCY);
     }
     failure = stringResult1;
   }

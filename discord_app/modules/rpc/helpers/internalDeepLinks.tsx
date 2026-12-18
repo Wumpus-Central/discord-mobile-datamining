@@ -1,8 +1,8 @@
-// === Module 16571: internalDeepLinks ===
+// === Module 16694: internalDeepLinks ===
 
-// Module 16571 (internalDeepLinks)
+// Module 16694 (internalDeepLinks)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import openURL from "openURL" /* 6030 */;
+import openURL from "openURL" /* 6039 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -11,8 +11,8 @@ const set1 = new Set(["", "-"]);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/helpers/internalDeepLinks.tsx");
 
-export function resolveInternalDeepLink(assetURL) {
-  const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+export function resolveInternalDeepLink(url) {
+  const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
   if (null == toURLSafeResult) {
     return null;
   } else {

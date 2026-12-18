@@ -1,12 +1,12 @@
-// === Module 7561: ConnectedAccountsStore ===
+// === Module 7571: ConnectedAccountsStore ===
 
-// Module 7561 (ConnectedAccountsStore)
+// Module 7571 (ConnectedAccountsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PlatformsDefault from "Platforms" /* 7563 */;
-import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7692 */;
-import postConnectionCallback from "postConnectionCallback" /* 7693 */;
-import ConnectedAccountRecord from "ConnectedAccountRecord" /* 7562 */;
+import PlatformsDefault from "Platforms" /* 7573 */;
+import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7702 */;
+import postConnectionCallback from "postConnectionCallback" /* 7703 */;
+import ConnectedAccountRecord from "ConnectedAccountRecord" /* 7572 */;
 
 require = fn;
 const items = [fn(1071).PlatformTypes.CONTACTS];
@@ -117,7 +117,7 @@ const connectedAccountsStore = new ConnectedAccountsStore(DispatcherDefault, {
     closure_8[integrationId.integrationId] = integrationId.joining;
   },
   USER_CONNECTION_UPDATE: function handleUserConnectionUpdate(arg0) {
-    ({ platformType: require, id: importDefault, revoked, accessToken, showActivity } = arg0);
+    ({ platformType: require, id: importDefault, revoked, accessToken, showActivity, visibility, friendSync } = arg0);
     const found = closure_6.find((id) => {
       let tmp = id.id === importDefault;
       if (tmp) {
@@ -136,6 +136,12 @@ const connectedAccountsStore = new ConnectedAccountsStore(DispatcherDefault, {
       }
       if (null != showActivity) {
         found.showActivity = showActivity;
+      }
+      if (null != visibility) {
+        found.visibility = visibility;
+      }
+      if (null != friendSync) {
+        found.friendSync = friendSync;
       }
     }
   },

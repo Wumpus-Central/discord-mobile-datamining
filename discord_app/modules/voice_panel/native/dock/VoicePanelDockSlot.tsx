@@ -1,17 +1,17 @@
-// === Module 18944: VoicePanelDockSlot ===
+// === Module 19022: VoicePanelDockSlot ===
 
-// Module 18944 (VoicePanelDockSlot)
+// Module 19022 (VoicePanelDockSlot)
 import _mod1661 from "module_1661" /* 1661 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5492 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9008 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11809 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11815 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 18945 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19031 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5478 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9023 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11799 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11830 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11836 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19023 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19109 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17366 */;
+import QuestDockStore from "QuestDockStore" /* 17484 */;
 
 const _modDef1661 = _mod1661;
 
@@ -86,7 +86,7 @@ function VoicePanelDockSlotDock(micLive) {
     VoicePanelDockSlotTsx3.__workletHash = 4300785804393;
     VoicePanelDockSlotTsx3.__initData = tmp23;
     const animatedReaction = _mod1661.useAnimatedReaction(VoicePanelDockSlotTsx2, VoicePanelDockSlotTsx3);
-    const tmp26 = tmp(9008)(sharedValue);
+    const tmp26 = tmp(9023)(sharedValue);
     importDefault = tmp26;
     const items4 = [isDockSlotEmpty, tmp26];
     const effect = noop.useEffect(() => {
@@ -142,7 +142,7 @@ function VoicePanelDockSlotDock(micLive) {
       const items12 = [StyleSheet.absoluteFill, animatedStyle];
       obj5.style = items12;
       obj5.onLayout = callback;
-      obj5.children = React5(tmp(18947), { isInSlot: true });
+      obj5.children = React5(tmp(19025), { isInSlot: true });
       items11[1] = React5(tmp(1661).View, obj5);
       const obj6 = { style: null, pointerEvents: "none", children: null };
       const items13 = [StyleSheet.absoluteFill, ];
@@ -316,11 +316,11 @@ function VoicePanelDockSlotContent(width) {
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
-const useVoicePanelDockState = fn(13604).useVoicePanelDockState;
+const useVoicePanelDockState = fn(13627).useVoicePanelDockState;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const slot = StyleSheet.create({ slot: { position: "absolute", left: 0, bottom: 0 } });
-let items = [{ code: "(function getSlotDockShouldMount_VoicePanelDockSlotTsx1(progress,isTouched,{gestureActive:gestureActive}){let[SLOT_DOCK_MOUNT_PROGRESS,SHEET_MORPH_PHYSICS]=this.__closure;if(isTouched||progress>=SLOT_DOCK_MOUNT_PROGRESS)return true;if(!gestureActive&&progress<=SHEET_MORPH_PHYSICS.restDisplacementThreshold)return false;return null;})" }, 0.5, fn(11815).SHEET_MORPH_PHYSICS];
+let items = [{ code: "(function getSlotDockShouldMount_VoicePanelDockSlotTsx1(progress,isTouched,{gestureActive:gestureActive}){let[SLOT_DOCK_MOUNT_PROGRESS,SHEET_MORPH_PHYSICS]=this.__closure;if(isTouched||progress>=SLOT_DOCK_MOUNT_PROGRESS)return true;if(!gestureActive&&progress<=SHEET_MORPH_PHYSICS.restDisplacementThreshold)return false;return null;})" }, 0.5, fn(11836).SHEET_MORPH_PHYSICS];
 let closure_129_0;
 let closure_129_1;
 [tmp4, tmp5, tmp6] = items;
@@ -361,10 +361,10 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePa
 
 export default noop.memo(function VoicePanelDockSlot(placement) {
   placement = placement.placement;
-  const isMobileRTCV2Enabled = placement(11806).useIsMobileRTCV2Enabled("VoicePanelDockSlot");
+  const isMobileRTCV2Enabled = placement(11827).useIsMobileRTCV2Enabled("VoicePanelDockSlot");
   const tmp2 = useVoicePanelDockState();
-  const obj = placement(11806);
-  const drawerWidth = placement(12001).useDrawerWidth({ whileSliding: "wider" });
+  const obj = placement(11827);
+  const drawerWidth = placement(12031).useDrawerWidth({ whileSliding: "wider" });
   let width = useBaseAppContainerDimensionsDefault().width;
   placement(504);
   [][0] = placement;

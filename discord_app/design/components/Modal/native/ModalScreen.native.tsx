@@ -1,11 +1,11 @@
-// === Module 8128: ModalScreen ===
+// === Module 8143: ModalScreen ===
 
-// Module 8128 (ModalScreen)
+// Module 8143 (ModalScreen)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7438 */;
-import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7456 */;
-import NavigatorGradientContext from "NavigatorGradientContext" /* 7496 */;
-import ExpressiveGradient from "ExpressiveGradient" /* 8129 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7448 */;
+import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7466 */;
+import NavigatorGradientContext from "NavigatorGradientContext" /* 7506 */;
+import ExpressiveGradient from "ExpressiveGradient" /* 8144 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = { navigator: nativeDefault.colors.BACKGROUND_BASE_LOW, modal: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj3 = { container: { flex: 1, flexDirection: "column" }, navigator: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, modal: null };
 const obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj3.modal = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };

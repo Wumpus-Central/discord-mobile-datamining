@@ -1,8 +1,8 @@
-// === Module 6022: VideoStreamStats ===
+// === Module 6031: VideoStreamStats ===
 
-// Module 6022 (VideoStreamStats)
-import TimeUtils from "TimeUtils" /* 5530 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5725 */;
+// Module 6031 (VideoStreamStats)
+import TimeUtils from "TimeUtils" /* 5535 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5734 */;
 
 require = fn;
 const StreamLayouts = fn(1071).StreamLayouts;

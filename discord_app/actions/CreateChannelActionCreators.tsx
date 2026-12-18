@@ -1,14 +1,14 @@
-// === Module 9293: CreateChannelActionCreators ===
+// === Module 9309: CreateChannelActionCreators ===
 
-// Module 9293 (CreateChannelActionCreators)
+// Module 9309 (CreateChannelActionCreators)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TypeUtils from "TypeUtils" /* 5178 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7701 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7706 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8116 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import TypeUtils from "TypeUtils" /* 5190 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7711 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7716 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8131 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -78,7 +78,7 @@ export default {
     }
     let obj = permissionOverwrites(572);
     const request = { url: closure_6.GUILD_CHANNELS(guildId), body: obj2, oldFormErrors: true, trackedActionData: null, rejectWithError: null };
-    const tmpResult = permissionOverwrites(5693);
+    const tmpResult = permissionOverwrites(5702);
     request.trackedActionData = {
       event: guildId(1267).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {

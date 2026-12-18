@@ -1,14 +1,14 @@
-// === Module 17490: useQuestDockAcceptQuest ===
+// === Module 17608: useQuestDockAcceptQuest ===
 
-// Module 17490 (useQuestDockAcceptQuest)
+// Module 17608 (useQuestDockAcceptQuest)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9791 */;
+import QuestStore from "QuestStore" /* 9807 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const QuestDockMode = fn(6191).QuestDockMode;
+const QuestDockMode = fn(6201).QuestDockMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/useQuestDockAcceptQuest.tsx");
 

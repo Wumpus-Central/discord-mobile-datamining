@@ -1,20 +1,20 @@
-// === Module 20205: LaunchPadMembers ===
+// === Module 20288: LaunchPadMembers ===
 
-// Module 20205 (LaunchPadMembers)
+// Module 20288 (LaunchPadMembers)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import GuildChannelUserListDefault from "GuildChannelUserList" /* 12307 */;
-import PrivateChannelUserListDefault from "PrivateChannelUserList" /* 13392 */;
-import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19834 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import GuildChannelUserListDefault from "GuildChannelUserList" /* 12337 */;
+import PrivateChannelUserListDefault from "PrivateChannelUserList" /* 13415 */;
+import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19919 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles({ wrapper: { minHeight: 16 }, listStyle: { flex: 0 }, emptyWrapper: { padding: 20 }, emptyText: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/LaunchPadMembers.tsx");
@@ -42,7 +42,7 @@ export default noop.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "clearTimeout", type: "loadJsonAsset" };
+    return { channelId: "clearTimeout", type: -1353645150 };
   });
   if ("private" === stateFromStoresObject.type) {
     let obj2 = { style: tmp.wrapper, children: null };

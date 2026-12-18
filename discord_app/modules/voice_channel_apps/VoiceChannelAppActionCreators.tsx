@@ -1,10 +1,10 @@
-// === Module 14022: VoiceChannelAppActionCreators ===
+// === Module 14045: VoiceChannelAppActionCreators ===
 
-// Module 14022 (VoiceChannelAppActionCreators)
+// Module 14045 (VoiceChannelAppActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import leaveFrame from "leaveFrame" /* 7937 */;
-import voiceChannelAppSession from "voiceChannelAppSession" /* 12447 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import leaveFrame from "leaveFrame" /* 7951 */;
+import voiceChannelAppSession from "voiceChannelAppSession" /* 12477 */;
+import FramesStore from "FramesStore" /* 5508 */;
 
 require = fn;
 const size = fn(2);

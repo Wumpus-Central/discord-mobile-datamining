@@ -1,21 +1,21 @@
-// === Module 8359: ThreadActionCreators ===
+// === Module 8374: ThreadActionCreators ===
 
-// Module 8359 (ThreadActionCreators)
+// Module 8374 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8387 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8388 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8402 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8403 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8360 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8386 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8375 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5261 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8401 */;
 
 const require = globalThis.__r;
 
@@ -44,11 +44,11 @@ function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
   obj.dispatch({ type: "THREAD_MEMBER_LOCAL_UPDATE", id: id.id, guildId: id.getGuildId(), userId: AuthenticationStore.getId(), isJoining });
 }
-let closure_4 = fn(5170).createChannelRecordFromServer;
-const PAGE_SIZE = fn(8360).PAGE_SIZE;
+let closure_4 = fn(5182).createChannelRecordFromServer;
+const PAGE_SIZE = fn(8375).PAGE_SIZE;
 const Constants = fn(1071);
 ({ Endpoints: closure_12, AbortCodes: map1, AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-const ChannelFlags = fn(5173).ChannelFlags;
+const ChannelFlags = fn(5185).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadActionCreators.tsx");
 

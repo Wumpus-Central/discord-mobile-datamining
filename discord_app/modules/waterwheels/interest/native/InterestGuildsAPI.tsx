@@ -1,6 +1,6 @@
-// === Module 20657: InterestGuildsAPI ===
+// === Module 15552: InterestGuildsAPI ===
 
-// Module 20657 (InterestGuildsAPI)
+// Module 15552 (InterestGuildsAPI)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

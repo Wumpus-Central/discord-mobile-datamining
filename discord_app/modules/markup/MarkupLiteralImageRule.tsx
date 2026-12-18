@@ -1,8 +1,8 @@
-// === Module 15232: MarkupLiteralImageRule ===
+// === Module 15261: MarkupLiteralImageRule ===
 
-// Module 15232 (MarkupLiteralImageRule)
+// Module 15261 (MarkupLiteralImageRule)
 import _modDef2076 from "module_2076" /* 2076 */;
-import MarkupTypes from "MarkupTypes" /* 5880 */;
+import MarkupTypes from "MarkupTypes" /* 5889 */;
 
 require = fn;
 const obj = {};

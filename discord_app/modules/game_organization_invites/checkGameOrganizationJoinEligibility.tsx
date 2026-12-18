@@ -1,12 +1,12 @@
-// === Module 12494: checkGameOrganizationJoinEligibility ===
+// === Module 12524: checkGameOrganizationJoinEligibility ===
 
-// Module 12494 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12495 */;
+// Module 12524 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12525 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11680 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12318 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11676 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11701 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12348 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11697 */;
 
 const require = fn;
 let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
@@ -93,7 +93,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
     }
   }
 };
-const GameOrganizationInviteConstants = fn(11677);
+const GameOrganizationInviteConstants = fn(11698);
 ({ GameOrganizationCharacterMode: closure_8, GameOrganizationCantJoinReasons: closure_9, GameOrganizationInviteStates: closure_10 } = GameOrganizationInviteConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/checkGameOrganizationJoinEligibility.tsx");

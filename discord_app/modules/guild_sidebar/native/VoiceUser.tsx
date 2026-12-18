@@ -1,13 +1,13 @@
-// === Module 18568: VoiceUser ===
+// === Module 18674: VoiceUser ===
 
-// Module 18568 (VoiceUser)
+// Module 18674 (VoiceUser)
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import SessionsStore from "SessionsStore" /* 5516 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import SessionsStore from "SessionsStore" /* 5518 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

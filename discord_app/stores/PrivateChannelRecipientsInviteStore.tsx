@@ -1,19 +1,19 @@
-// === Module 15875: PrivateChannelRecipientsInviteStore ===
+// === Module 15999: PrivateChannelRecipientsInviteStore ===
 
-// Module 15875 (PrivateChannelRecipientsInviteStore)
+// Module 15999 (PrivateChannelRecipientsInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9122 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import ConsentStore from "ConsentStore" /* 5997 */;
-import FrecencyStore from "FrecencyStore" /* 6252 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9138 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import ConsentStore from "ConsentStore" /* 6006 */;
+import FrecencyStore from "FrecencyStore" /* 6262 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -219,7 +219,7 @@ function handleActionSheetDismiss(key) {
 function performQueryOnAffinityChange() {
   return false;
 }
-const PrivateChannelRecord = fn(5170).PrivateChannelRecord;
+const PrivateChannelRecord = fn(5182).PrivateChannelRecord;
 const Constants = fn(1071);
 ({ NEW_GROUP_DM_POPOUT_ID: closure_14, Consents } = Constants);
 let c15 = false;

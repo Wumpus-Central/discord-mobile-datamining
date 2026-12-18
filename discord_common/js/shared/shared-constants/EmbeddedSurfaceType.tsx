@@ -1,6 +1,6 @@
-// === Module 5508: EmbeddedSurfaceType ===
+// === Module 5510: EmbeddedSurfaceType ===
 
-// Module 5508 (EmbeddedSurfaceType)
+// Module 5510 (EmbeddedSurfaceType)
 import size from "module_2" /* 2 */;
 
 const obj = { SETTABLE: new Set([0, 1, 2]) };

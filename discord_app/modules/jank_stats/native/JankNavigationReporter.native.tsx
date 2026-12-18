@@ -1,11 +1,11 @@
-// === Module 20607: JankNavigationReporter ===
+// === Module 20691: JankNavigationReporter ===
 
-// Module 20607 (JankNavigationReporter)
-import RootNavigationRef from "RootNavigationRef" /* 5488 */;
-import useChatLayout from "useChatLayout" /* 5490 */;
-import getJankScreenName from "getJankScreenName" /* 18450 */;
-import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18454 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18455 */;
+// Module 20691 (JankNavigationReporter)
+import RootNavigationRef from "RootNavigationRef" /* 5473 */;
+import useChatLayout from "useChatLayout" /* 5476 */;
+import getJankScreenName from "getJankScreenName" /* 18556 */;
+import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18560 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18561 */;
 import size from "module_2" /* 2 */;
 
 const getJankScreenNameDefault = getJankScreenName;

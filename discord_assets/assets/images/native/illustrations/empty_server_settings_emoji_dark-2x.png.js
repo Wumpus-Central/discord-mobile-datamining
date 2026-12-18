@@ -1,6 +1,6 @@
-// === Module 20848: ? ===
+// === Module 20894: ? ===
 
-// Module 20848
+// Module 20894
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/empty_server_settings_emoji_dark-2x.png.js");

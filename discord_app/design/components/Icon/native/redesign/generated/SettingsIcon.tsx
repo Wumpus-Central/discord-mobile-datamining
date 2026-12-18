@@ -1,9 +1,9 @@
-// === Module 10839: SettingsIcon ===
+// === Module 10857: SettingsIcon ===
 
-// Module 10839 (SettingsIcon)
+// Module 10857 (SettingsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod10840 from "module_10840" /* 10840 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod10858 from "module_10858" /* 10858 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SettingsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10840, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10858, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

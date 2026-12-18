@@ -1,15 +1,15 @@
-// === Module 18439: MainTabs ===
+// === Module 18545: MainTabs ===
 
-// Module 18439 (MainTabs)
+// Module 18545 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5375 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5483 */;
-import useToken from "useToken" /* 5837 */;
-import useActiveTheme from "useActiveTheme" /* 9196 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10710 */;
-import useAppFrameDefault from "useAppFrame" /* 12141 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18440 */;
-import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19886 */;
+import native from "native" /* 5360 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5468 */;
+import useToken from "useToken" /* 5846 */;
+import useActiveTheme from "useActiveTheme" /* 9212 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10728 */;
+import useAppFrameDefault from "useAppFrame" /* 12171 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18546 */;
+import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19971 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles((paddingLeft, paddingRight, top) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight }, content: { flex: 1 }, frameBorderClip: null, frameBorderOffset: null };
   const obj3 = {};

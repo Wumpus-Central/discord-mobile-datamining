@@ -1,6 +1,6 @@
-// === Module 15574: GameOrganizationActionCreators ===
+// === Module 15695: GameOrganizationActionCreators ===
 
-// Module 15574 (GameOrganizationActionCreators)
+// Module 15695 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -357,8 +357,8 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationApplicationConfigStore = fn(11680);
-const GameOrganizationGameStore = fn(11930);
+const GameOrganizationApplicationConfigStore = fn(11701);
+const GameOrganizationGameStore = fn(11951);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationActionCreators.tsx");
 

@@ -1,9 +1,9 @@
-// === Module 15278: StageLurkingManager ===
+// === Module 15307: StageLurkingManager ===
 
-// Module 15278 (StageLurkingManager)
+// Module 15307 (StageLurkingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 
 let require = fn;
@@ -29,7 +29,7 @@ class StageLurkingManager extends tmp2 {
     applyArgumentsResult.handleDisconnectFromStageChannel = function handleDisconnectFromStageChannel(guildId) {
       guildId = guildId.getGuildId();
       items = [guildId, guildId];
-      applyArgumentsResult(15277).stopLurkingAll(items.filter(applyArgumentsResult(1258).isNotNullish));
+      applyArgumentsResult(15306).stopLurkingAll(items.filter(applyArgumentsResult(1258).isNotNullish));
     };
     applyArgumentsResult.handleLogout = function handleLogout() {
       applyArgumentsResult.terminate();

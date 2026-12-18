@@ -1,10 +1,10 @@
-// === Module 5510: getURLForApplication ===
+// === Module 5512: getURLForApplication ===
 
-// Module 5510 (getURLForApplication)
+// Module 5512 (getURLForApplication)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import _slicedToArray from "module_32" /* 32 */;
-import TestModeStore from "TestModeStore" /* 5511 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5512 */;
+import TestModeStore from "TestModeStore" /* 5513 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5514 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/getURLForApplication.tsx");
@@ -60,8 +60,8 @@ export function getNonTestModeUrlForApplication(arg0) {
     return "https://" + arg0 + "." + ACTIVITY_APPLICATION_HOST;
   }
 }
-export function getApplicationRouterOrigin(assetURL) {
-  const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+export function getApplicationRouterOrigin(url) {
+  const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
   if (null == toURLSafeResult) {
     return null;
   } else {

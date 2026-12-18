@@ -1,12 +1,12 @@
-// === Module 5871: ButtonShine ===
+// === Module 5880: ButtonShine ===
 
-// Module 5871 (ButtonShine)
+// Module 5880 (ButtonShine)
 import _modDef671 from "module_671" /* 671 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import createStyles from "createStyles" /* 5315 */;
-import shared from "shared" /* 5322 */;
-import ButtonHooks from "ButtonHooks" /* 5866 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import createStyles from "createStyles" /* 5327 */;
+import shared from "shared" /* 5334 */;
+import ButtonHooks from "ButtonHooks" /* 5875 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

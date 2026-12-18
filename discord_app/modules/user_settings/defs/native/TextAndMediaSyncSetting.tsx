@@ -1,19 +1,19 @@
-// === Module 17793: TextAndMediaSyncSetting ===
+// === Module 17911: TextAndMediaSyncSetting ===
 
-// Module 17793 (TextAndMediaSyncSetting)
+// Module 17911 (TextAndMediaSyncSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5714 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5723 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 
 require = fn;
-const SettingBuilders = fn(11972);
+const SettingBuilders = fn(11993);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["3340dY"]);
   },
-  parent: fn(8571).MobileUserSettings.CHAT,
+  parent: fn(8586).MobileUserSettings.CHAT,
   useValue: function useTextAndMediaSyncSettingValue() {
     items = [SelectivelySyncedUserSettingsStore];
     return initialize.useStateFromStores(items, () => SelectivelySyncedUserSettingsStore.shouldSync("text"));

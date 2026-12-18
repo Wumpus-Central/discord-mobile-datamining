@@ -1,11 +1,11 @@
-// === Module 18871: GuildsBarSeparator ===
+// === Module 18949: GuildsBarSeparator ===
 
-// Module 18871 (GuildsBarSeparator)
+// Module 18949 (GuildsBarSeparator)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useToken from "useToken" /* 5837 */;
-import NativeViewDefault from "NativeView" /* 6796 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18468 */;
+import useToken from "useToken" /* 5846 */;
+import NativeViewDefault from "NativeView" /* 6806 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18574 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;
@@ -42,7 +42,7 @@ function GuildsBarHomeDrawerSeparator(guildItemSize) {
   return jsx(_modDef1661.View, { style: null });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_4 = createStyles.createStyles((width) => {
   const obj = { separator: null };
   const size = { height: 1, width, marginTop: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, marginBottom: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, marginLeft: 12, marginRight: 12, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, transformOrigin: "0% 50%" };

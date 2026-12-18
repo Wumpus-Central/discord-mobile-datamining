@@ -1,6 +1,6 @@
-// === Module 7076: InputTypes ===
+// === Module 7086: InputTypes ===
 
-// Module 7076 (InputTypes)
+// Module 7086 (InputTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Input/native/InputTypes.native.tsx");

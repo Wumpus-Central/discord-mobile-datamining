@@ -1,15 +1,15 @@
-// === Module 13675: GuildDismissibleContentUtils ===
+// === Module 13698: GuildDismissibleContentUtils ===
 
-// Module 13675 (GuildDismissibleContentUtils)
+// Module 13698 (GuildDismissibleContentUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5150 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5162 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5164).ContentDismissActionType;
+const ContentDismissActionType = fn(5176).ContentDismissActionType;
 const UserSettingsDelay = fn(1081).UserSettingsDelay;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_dismissible_content/GuildDismissibleContentUtils.tsx");
@@ -53,7 +53,7 @@ export function markContentAsDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHM
   }, UserSettingsDelay.INFREQUENT_USER_ACTION);
   if (arg2) {
     let UNKNOWN = AUTO_DISMISS;
-    const obj3 = { type: tmp(5151).DismissibleGuildContent[GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK], guild_id: guildId, action: null };
+    const obj3 = { type: tmp(5163).DismissibleGuildContent[GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK], guild_id: guildId, action: null };
     if (AUTO_DISMISS == null) {
       UNKNOWN = ContentDismissActionType.UNKNOWN;
     }

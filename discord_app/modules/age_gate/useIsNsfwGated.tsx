@@ -1,7 +1,7 @@
-// === Module 9208: useIsNsfwGated ===
+// === Module 9224: useIsNsfwGated ===
 
-// Module 9208 (useIsNsfwGated)
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5990 */;
+// Module 9224 (useIsNsfwGated)
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5999 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;

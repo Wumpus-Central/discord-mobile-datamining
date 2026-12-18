@@ -1,6 +1,6 @@
-// === Module 9780: PremiumSource ===
+// === Module 9796: PremiumSource ===
 
-// Module 9780 (PremiumSource)
+// Module 9796 (PremiumSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PremiumSource.tsx");

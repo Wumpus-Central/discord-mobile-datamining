@@ -1,26 +1,26 @@
-// === Module 14385: PremiumTierCard ===
+// === Module 14416: PremiumTierCard ===
 
-// Module 14385 (PremiumTierCard)
+// Module 14416 (PremiumTierCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import Card from "Card" /* 6944 */;
-import _modDef8719 from "module_8719" /* 8719 */;
-import PremiumImages from "PremiumImages" /* 10245 */;
-import PremiumImage from "PremiumImage" /* 10246 */;
-import _modDef14386 from "module_14386" /* 14386 */;
-import _modDef14387 from "module_14387" /* 14387 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import Card from "Card" /* 6954 */;
+import _modDef8734 from "module_8734" /* 8734 */;
+import PremiumImages from "PremiumImages" /* 10263 */;
+import PremiumImage from "PremiumImage" /* 10264 */;
+import _modDef14417 from "module_14417" /* 14417 */;
+import _modDef14418 from "module_14418" /* 14418 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const PremiumTypes = fn(1393).PremiumTypes;
-const getPremiumGradientColor = fn(6128).getPremiumGradientColor;
+const getPremiumGradientColor = fn(6137).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { header: { marginTop: 24, padding: 16 }, textLogoTier0: { width: 158, height: 32 }, textLogoTier1: { width: 185, height: 32 }, textLogoTier2: { width: 80, height: 32 }, wumpusLogo: { position: "absolute", top: 0, right: 24, zIndex: 1 }, wumpusLogoTier0: { width: 83, height: 100 }, wumpusLogoTier1: { width: 86, height: 100 }, wumpusLogoTier2: { width: 133, height: 100 }, body: { padding: 16, borderBottomRightRadius: nativeDefault.radii.xs, borderBottomLeftRadius: nativeDefault.radii.xs } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -44,11 +44,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14386;
+    let tmp5Result = _modDef14417;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14387;
+    tmp5Result = _modDef14418;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8719;
+    tmp5Result = _modDef8734;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);

@@ -1,7 +1,7 @@
-// === Module 19503: useConjureTurnTraceId ===
+// === Module 19588: useConjureTurnTraceId ===
 
-// Module 19503 (useConjureTurnTraceId)
-import ConjureDebugStore from "ConjureDebugStore" /* 7951 */;
+// Module 19588 (useConjureTurnTraceId)
+import ConjureDebugStore from "ConjureDebugStore" /* 7965 */;
 
 const require = globalThis.__r;
 

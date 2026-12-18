@@ -1,26 +1,26 @@
-// === Module 13119: CheckpointGamesStatsScreen ===
+// === Module 13149: CheckpointGamesStatsScreen ===
 
-// Module 13119 (CheckpointGamesStatsScreen)
+// Module 13149 (CheckpointGamesStatsScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef3672 from "module_3672" /* 3672 */;
-import CheckpointScreen from "CheckpointScreen" /* 13071 */;
-import CheckpointTextDefault from "CheckpointText" /* 13073 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13075 */;
-import _modDef13076 from "module_13076" /* 13076 */;
-import _modDef13077 from "module_13077" /* 13077 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13081 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13101 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13102 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13108 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 13110 */;
-import CheckpointGameCard from "CheckpointGameCard" /* 13120 */;
+import _modDef3680 from "module_3680" /* 3680 */;
+import CheckpointScreen from "CheckpointScreen" /* 13101 */;
+import CheckpointTextDefault from "CheckpointText" /* 13103 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13105 */;
+import _modDef13106 from "module_13106" /* 13106 */;
+import _modDef13107 from "module_13107" /* 13107 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13111 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13131 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13132 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13138 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 13140 */;
+import CheckpointGameCard from "CheckpointGameCard" /* 13150 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 12838 */;
-import CheckpointConstants from "CheckpointConstants" /* 6258 */;
+import CheckpointStore from "CheckpointStore" /* 12868 */;
+import CheckpointConstants from "CheckpointConstants" /* 6268 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,14 +57,14 @@ function UserGames(gameStats) {
   if (null != checkpointTopPercent) {
     const intl2 = tmp5(1114).intl;
     const obj2 = { percent: checkpointTopPercent };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3672).VjXwW9, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3680).VjXwW9, obj2);
   }
   let obj3 = { containerStyle: tmp.container, header: null, children: null };
   const obj4 = { style: tmp.title, children: null };
   items = [closure_8(require("GameControllerIcon").GameControllerIcon, { size: "refresh_sm", color }), ];
   const obj6 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
   let obj5 = { size: "refresh_sm", color };
-  const stringResult = intl.string(_modDef3672.HM2fjf);
+  const stringResult = intl.string(_modDef3680.HM2fjf);
   obj6.children = stringResult.toLocaleUpperCase();
   items[1] = closure_8(CheckpointTextDefault, obj6);
   obj4.children = items;
@@ -85,11 +85,11 @@ function UserGames(gameStats) {
           return closure_1_8(closure_1(dependencyMap[14]), { children }, arg1);
         }
     };
-    let formatResult = intl4.format(tmp2(3672)["hc0/yJ"], obj9);
+    let formatResult = intl4.format(tmp2(3680)["hc0/yJ"], obj9);
   } else {
     const intl3 = tmp5(1114).intl;
     const obj10 = { numGames: rounded };
-    formatResult = intl3.format(tmp2(3672).aJMJ6b, obj10);
+    formatResult = intl3.format(tmp2(3680).aJMJ6b, obj10);
   }
   const obj11 = { children: null };
   obj8.children = formatResult;
@@ -102,7 +102,7 @@ function UserGames(gameStats) {
     const rounded = Math.round(game.numSessions);
     const obj = { accessible: true, accessibilityLabel: null, style: null, children: null };
     const intl = util.intl;
-    obj.accessibilityLabel = intl.formatToPlainString(_modDef3672.mqdLhl, { gameName: game.name, rank: sum, numSessions: rounded });
+    obj.accessibilityLabel = intl.formatToPlainString(_modDef3680.mqdLhl, { gameName: game.name, rank: sum, numSessions: rounded });
     items = [game.game, ];
     let wideCover = closure_1;
     let wideGame = closure_1;
@@ -138,19 +138,19 @@ function GlobalGames(gameStats) {
   obj.containerStyle = items;
   let obj2 = { style: tmp.header, children: null };
   let obj3 = { style: tmp.globalHeading, children: null };
-  let obj4 = { animatedUri: _modDef13076, staticUri: _modDef13077, style: tmp.globe };
+  let obj4 = { animatedUri: _modDef13106, staticUri: _modDef13107, style: tmp.globe };
   let items1 = [closure_8(CheckpointApngPlayerDefault, obj4), ];
   const obj5 = { isStepHeading: true, children: null };
   let intl = gameStats(1114).intl;
   const tmp3 = CheckpointDisplayTextDefault;
-  obj5.children = intl.string(_modDef3672.qbCgI7).toLocaleUpperCase();
+  obj5.children = intl.string(_modDef3680.qbCgI7).toLocaleUpperCase();
   items1[1] = closure_8(tmp3, obj5);
   obj3.children = items1;
   let items2 = [closure_9(closure_4, obj3), ];
   const obj6 = { variant: "heading-lg/medium", children: null };
-  let stringResult = intl.string(_modDef3672.qbCgI7);
+  let stringResult = intl.string(_modDef3680.qbCgI7);
   const intl2 = gameStats(1114).intl;
-  obj6.children = intl2.string(_modDef3672["0oDeiM"]);
+  obj6.children = intl2.string(_modDef3680["0oDeiM"]);
   items2[1] = closure_8(CheckpointTextDefault, obj6);
   obj2.children = items2;
   obj.header = closure_9(closure_4, obj2);

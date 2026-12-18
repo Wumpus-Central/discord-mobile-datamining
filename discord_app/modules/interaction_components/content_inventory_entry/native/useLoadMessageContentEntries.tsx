@@ -1,10 +1,10 @@
-// === Module 12003: useLoadMessageContentEntries ===
+// === Module 12033: useLoadMessageContentEntries ===
 
-// Module 12003 (useLoadMessageContentEntries)
+// Module 12033 (useLoadMessageContentEntries)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2125 */;
-import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8786 */;
-import useAvatarColor from "useAvatarColor" /* 8788 */;
+import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8801 */;
+import useAvatarColor from "useAvatarColor" /* 8803 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -688,9 +688,9 @@ function isMessageRenderable(message) {
   return true;
 }
 const ImageSizes = fn(2152).ImageSizes;
-const promiseDeduper = new fn(5434).PromiseDeduper();
-const promiseDeduper3 = new fn(5434).PromiseDeduper();
-const promiseDeduper4 = new fn(5434).PromiseDeduper();
+const promiseDeduper = new fn(5419).PromiseDeduper();
+const promiseDeduper3 = new fn(5419).PromiseDeduper();
+const promiseDeduper4 = new fn(5419).PromiseDeduper();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/content_inventory_entry/native/useLoadMessageContentEntries.tsx");
 

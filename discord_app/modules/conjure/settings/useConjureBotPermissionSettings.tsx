@@ -1,20 +1,20 @@
-// === Module 19353: useConjureBotPermissionSettings ===
+// === Module 19434: useConjureBotPermissionSettings ===
 
-// Module 19353 (useConjureBotPermissionSettings)
+// Module 19434 (useConjureBotPermissionSettings)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import conjureAppInServer from "conjureAppInServer" /* 7938 */;
+import conjureAppInServer from "conjureAppInServer" /* 7952 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const getGuildEveryoneRoleId = fn(5185).getGuildEveryoneRoleId;
+const getGuildEveryoneRoleId = fn(5197).getGuildEveryoneRoleId;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureBotPermissionSettings.tsx");

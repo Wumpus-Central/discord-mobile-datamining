@@ -1,9 +1,9 @@
-// === Module 10454: useIsUserEligibleForThirdPartyPerks ===
+// === Module 10472: useIsUserEligibleForThirdPartyPerks ===
 
-// Module 10454 (useIsUserEligibleForThirdPartyPerks)
+// Module 10472 (useIsUserEligibleForThirdPartyPerks)
 import initialize from "initialize" /* 504 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
-import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10455 */;
+import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10473 */;
 import UserStore from "UserStore" /* 1391 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 

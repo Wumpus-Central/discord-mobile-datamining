@@ -1,20 +1,20 @@
-// === Module 12649: FileUploadActionComponent ===
+// === Module 12679: FileUploadActionComponent ===
 
-// Module 12649 (FileUploadActionComponent)
+// Module 12679 (FileUploadActionComponent)
 import util from "util" /* 1114 */;
-import FileSizeUtils from "FileSizeUtils" /* 6005 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6257 */;
-import TableRow from "TableRow" /* 6942 */;
-import XSmallIcon from "XSmallIcon" /* 7026 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7768 */;
-import IconButton from "IconButton" /* 8186 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
-import AttachmentPreview from "AttachmentPreview" /* 11125 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11583 */;
-import FileUpIcon from "FileUpIcon" /* 12650 */;
+import FileSizeUtils from "FileSizeUtils" /* 6014 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6267 */;
+import TableRow from "TableRow" /* 6952 */;
+import XSmallIcon from "XSmallIcon" /* 7036 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7778 */;
+import IconButton from "IconButton" /* 8201 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
+import AttachmentPreview from "AttachmentPreview" /* 11146 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11604 */;
+import FileUpIcon from "FileUpIcon" /* 12680 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 
 const require = globalThis.__r;
 const AttachmentPreviewDefault = AttachmentPreview;
@@ -71,11 +71,11 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8362).DraftType;
+const DraftType = fn(8377).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_11 = createStyles.createStyles({ defaultAttachmentIconWrapper: { width: 32, alignItems: "center" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/native/actions/FileUploadActionComponent.tsx");
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11584).hideMediaKeyboardActionSheet();
+        return InteractionModal(11605).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -291,7 +291,7 @@ export default function FileUploadActionComponent(maxValues) {
             item = item.item;
             const result = InteractionModal(customId[29]).hideMediaKeyboardActionSheet();
             if (item.isIncluded) {
-              const found = currentUploads.find((item) => InteractionModal(6664).doesImageMatchUpload(item.node.image, item));
+              const found = currentUploads.find((item) => InteractionModal(6674).doesImageMatchUpload(item.node.image, item));
               if (null != found) {
                 callback1(found.id);
               }
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11583);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11584).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11604);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11605).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

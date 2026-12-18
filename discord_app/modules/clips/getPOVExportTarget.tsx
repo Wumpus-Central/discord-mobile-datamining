@@ -1,6 +1,6 @@
-// === Module 16157: getPOVExportTarget ===
+// === Module 16280: getPOVExportTarget ===
 
-// Module 16157 (getPOVExportTarget)
+// Module 16280 (getPOVExportTarget)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/clips/getPOVExportTarget.tsx");

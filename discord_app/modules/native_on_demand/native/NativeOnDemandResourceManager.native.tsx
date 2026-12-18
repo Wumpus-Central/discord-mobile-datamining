@@ -1,11 +1,11 @@
-// === Module 20629: NativeOnDemandResourceManager ===
+// === Module 20713: NativeOnDemandResourceManager ===
 
-// Module 20629 (NativeOnDemandResourceManager)
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5677 */;
+// Module 20713 (NativeOnDemandResourceManager)
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5682 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 let require = fn;
 const AppStates = fn(1071).AppStates;
@@ -69,8 +69,8 @@ const prototype = function NativeOnDemandResourceManager() {
                 if (modeOptions.getModeOptions().autoThreshold) {
                   const Storage = tmp5(510).Storage;
                   const result = Storage.set(constants2.RESTORE_AUTO_THRESHOLD_KEY, true);
-                  tmp2(5677).setMode(modeOptions.getMode(), { autoThreshold: false });
-                  const obj5 = tmp2(5677);
+                  tmp2(5682).setMode(modeOptions.getMode(), { autoThreshold: false });
+                  const obj5 = tmp2(5682);
                 }
                 if (state.getState() === constants.ACTIVE) {
                   applyArgumentsResult.hasFetchedKrisp = true;

@@ -1,11 +1,11 @@
-// === Module 13609: EmojiSuggestionBarSmall ===
+// === Module 13632: EmojiSuggestionBarSmall ===
 
-// Module 13609 (EmojiSuggestionBarSmall)
+// Module 13632 (EmojiSuggestionBarSmall)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11226 */;
-import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11248 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13590 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11247 */;
+import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11269 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13613 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -74,10 +74,10 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
   });
 }
 const jsx = fn(21).jsx;
-const sum = fn(11208).IMAGE_SIZE + 2 * nativeDefault.space.PX_8 + 2;
+const sum = fn(11229).IMAGE_SIZE + 2 * nativeDefault.space.PX_8 + 2;
 const hasOwnProperty = sum;
 let closure_6 = sum + nativeDefault.space.PX_8;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { containerSmall: null };
   const rect = { position: "absolute", top: null, right: nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING, height: sum, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_8, borderWidth: 1, borderColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BORDER, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND };

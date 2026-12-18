@@ -1,9 +1,9 @@
-// === Module 11310: AnalyticsIcon ===
+// === Module 11331: AnalyticsIcon ===
 
-// Module 11310 (AnalyticsIcon)
+// Module 11331 (AnalyticsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod11311 from "module_11311" /* 11311 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod11332 from "module_11332" /* 11332 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AnalyticsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11311, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11332, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

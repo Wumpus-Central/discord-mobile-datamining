@@ -1,7 +1,7 @@
-// === Module 11824: useIsSpamMessageRequest ===
+// === Module 11845: useIsSpamMessageRequest ===
 
-// Module 11824 (useIsSpamMessageRequest)
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5503 */;
+// Module 11845 (useIsSpamMessageRequest)
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5505 */;
 
 const require = globalThis.__r;
 

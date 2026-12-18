@@ -1,6 +1,6 @@
-// === Module 6821: MarkupTextRule ===
+// === Module 6831: MarkupTextRule ===
 
-// Module 6821 (MarkupTextRule)
+// Module 6831 (MarkupTextRule)
 import _modDef2076 from "module_2076" /* 2076 */;
 
 const tmp2 = /^[\s\S]+?(?=[^0-9A-Za-z\s\u00c0-\uffff]|\n\n| {2,}\n|\w+:\S|[0-9]+\.|$)/;

@@ -1,12 +1,12 @@
-// === Module 6740: GuildJoinRequestActionCreators ===
+// === Module 6750: GuildJoinRequestActionCreators ===
 
-// Module 6740 (GuildJoinRequestActionCreators)
+// Module 6750 (GuildJoinRequestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5350 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6741 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5700 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6751 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6150 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6160 */;
 
 require = fn;
 let closure_9 = async function _fetchGuildJoinRequests(arg0) {
@@ -333,8 +333,8 @@ let closure_13 = async function _updateGuildJoinRequest() {
       obj2.title = intl.string(closure_1_0(1114).t.DxJj4e);
       const intl2 = closure_1_0(1114).intl;
       obj2.body = intl2.string(closure_1_0(1114).t.rSAOk9);
-      closure_1_1(5753).show(obj2);
-      const obj = closure_1_1(5753);
+      closure_1_1(5762).show(obj2);
+      const obj = closure_1_1(5762);
     }
     return Promise.reject(error);
   });
@@ -569,8 +569,8 @@ let closure_17 = async function _createOrEnterJoinRequestInterview(arg0) {
     }
   }
 };
-let closure_4 = fn(5170).createChannelRecordFromServer;
-const joinRequestFromServer = fn(5348).joinRequestFromServer;
+let closure_4 = fn(5182).createChannelRecordFromServer;
+const joinRequestFromServer = fn(5698).joinRequestFromServer;
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);

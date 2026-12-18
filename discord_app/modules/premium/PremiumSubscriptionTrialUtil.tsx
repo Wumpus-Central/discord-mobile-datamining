@@ -1,10 +1,10 @@
-// === Module 8712: PremiumSubscriptionTrialUtil ===
+// === Module 8727: PremiumSubscriptionTrialUtil ===
 
-// Module 8712 (PremiumSubscriptionTrialUtil)
+// Module 8727 (PremiumSubscriptionTrialUtil)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1391 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import UserOfferStore from "UserOfferStore" /* 6142 */;
+import UserOfferStore from "UserOfferStore" /* 6151 */;
 
 require = fn;
 const PremiumConstants = fn(1393);

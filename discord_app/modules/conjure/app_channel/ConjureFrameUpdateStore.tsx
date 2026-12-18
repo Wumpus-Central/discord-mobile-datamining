@@ -1,14 +1,14 @@
-// === Module 19730: ConjureFrameUpdateStore ===
+// === Module 19815: ConjureFrameUpdateStore ===
 
-// Module 19730 (ConjureFrameUpdateStore)
+// Module 19815 (ConjureFrameUpdateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import FramesStore from "FramesStore" /* 5508 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const FramesConstants = fn(5507);
+const FramesConstants = fn(5509);
 ({ FRAME_HOST_STATE_MAX_AGE_MS: c3, isLaunched: closure_4 } = FramesConstants);
 const map = new Map();
 const set = new Set();

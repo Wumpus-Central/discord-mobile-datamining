@@ -1,6 +1,6 @@
-// === Module 12959: ? ===
+// === Module 12989: ? ===
 
-// Module 12959
+// Module 12989
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_01_baddie_monochrome.webp.js");

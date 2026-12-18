@@ -1,8 +1,8 @@
-// === Module 15566: GuildBadgeCaterpillar ===
+// === Module 15687: GuildBadgeCaterpillar ===
 
-// Module 15566 (GuildBadgeCaterpillar)
-import inlineStyles from "inlineStyles" /* 8189 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15527 */;
+// Module 15687 (GuildBadgeCaterpillar)
+import inlineStyles from "inlineStyles" /* 8204 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15648 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 17003: BlockedUserRowV2 ===
+// === Module 17125: BlockedUserRowV2 ===
 
-// Module 17003 (BlockedUserRowV2)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
+// Module 17125 (BlockedUserRowV2)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8122 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -10,7 +10,7 @@ const require = fn;
 function BlockedUserRow(userRecord) {
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7752)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7762)().analyticsLocations;
   const intl = userRecord(1114).intl;
   let username = userRecord.globalName;
   if (username == null) {
@@ -38,7 +38,7 @@ function BlockedUserRow(userRecord) {
   };
   items = [{ name: "activate" }, { name: "unblock", label: formatToPlainStringResult }];
   obj3.accessibilityActions = items;
-  obj.label = jsx(userRecord(17004).RestrictedUserRowLabel, {
+  obj.label = jsx(userRecord(17126).RestrictedUserRowLabel, {
     userRecord,
     accessibilityActions: null,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {
@@ -59,8 +59,8 @@ function BlockedUserRow(userRecord) {
   obj4.onPress = function onPress() {
     RelationshipActionCreatorsDefault.unblockUser(userRecord.id, { location: "blocked-users-list-mobile-v2" });
   };
-  obj.trailing = jsx(userRecord(5860).Button, { size: "sm", variant: "secondary", text: null, accessibilityLabel: null, onPress: null });
-  return jsx(userRecord(6942).TableRow, { accessible: false, icon: null, label: null, onPress: null, trailing: null });
+  obj.trailing = jsx(userRecord(5869).Button, { size: "sm", variant: "secondary", text: null, accessibilityLabel: null, onPress: null });
+  return jsx(userRecord(6952).TableRow, { accessible: false, icon: null, label: null, onPress: null, trailing: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

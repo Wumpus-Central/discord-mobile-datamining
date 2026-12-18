@@ -1,12 +1,12 @@
-// === Module 19235: conjureStandaloneScenes ===
+// === Module 19313: conjureStandaloneScenes ===
 
-// Module 19235 (conjureStandaloneScenes)
+// Module 19313 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import RootNavigationRef from "RootNavigationRef" /* 5488 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10953 */;
-import openConjureProject from "openConjureProject" /* 12600 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import RootNavigationRef from "RootNavigationRef" /* 5473 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10971 */;
+import openConjureProject from "openConjureProject" /* 12630 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -14,7 +14,7 @@ const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const map = new Map();
 let result = size.fileFinishedImporting("modules/conjure/builder/native/conjureStandaloneScenes.tsx");
 
-export const ConjureScreenScenes = { PROJECTS: "PROJECTS", CHAT: "CHAT", DEBUG: "DEBUG" };
+export const ConjureScreenScenes = { PROJECTS: "PROJECTS", CHAT: "CHAT", DEBUG: "DEBUG", ADD_TO_SERVER: "ADD_TO_SERVER" };
 export function pushServerProjectScreen(c0, id, project_list) {
   const CHANNELResult = Routes.CHANNEL(c0, StaticChannelRoute.CONJURE_PROJECT, id);
   if (null != project_list) {

@@ -1,12 +1,12 @@
-// === Module 20661: RedesignDiscoverabilityModal ===
+// === Module 15581: RedesignDiscoverabilityModal ===
 
-// Module 20661 (RedesignDiscoverabilityModal)
+// Module 15581 (RedesignDiscoverabilityModal)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13870 */;
-import SkipHeaderButtonDefault from "SkipHeaderButton" /* 13883 */;
-import NUFActionCreators from "NUFActionCreators" /* 13891 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13893 */;
+import SkipHeaderButtonDefault from "SkipHeaderButton" /* 13906 */;
+import NUFActionCreators from "NUFActionCreators" /* 13914 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -76,7 +76,7 @@ function DiscoverabilityNameScene(onComplete) {
     name = "";
   }
   obj2.initialName = name;
-  obj.children = jsx(allowPhone(13884), { onNext: callback, loading: false, initialName: null });
+  obj.children = jsx(allowPhone(13907), { onNext: callback, loading: false, initialName: null });
   return <View style={tmp.container}>{null}</View>;
 }
 class RedesignDiscoverabilityModal {
@@ -156,12 +156,12 @@ class RedesignDiscoverabilityModal {
   }
 }
 const View = fn(17).View;
-const useContactSyncModalStore = fn(13863).useContactSyncModalStore;
+const useContactSyncModalStore = fn(13886).useContactSyncModalStore;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { header: { borderBottomWidth: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" }, container: null };
 const obj3 = { borderBottomWidth: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" };
-obj2.container = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingBottom: 44, paddingTop: fn(7028).NAV_BAR_HEIGHT + 32 };
+obj2.container = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingBottom: 44, paddingTop: fn(7038).NAV_BAR_HEIGHT + 32 };
 const React5 = createStyles.createStyles(obj2);
 RedesignDiscoverabilityModal.modalConfig = { animation: fn(1071).ModalAnimation.SLIDE_IN_OUT };
 const size = fn(2);

@@ -1,9 +1,9 @@
-// === Module 10597: usePremiumProductPricingString ===
+// === Module 10615: usePremiumProductPricingString ===
 
-// Module 10597 (usePremiumProductPricingString)
+// Module 10615 (usePremiumProductPricingString)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 10220 */;
+import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 10238 */;
 import size from "module_2" /* 2 */;
 
 const PRICE_PLACEHOLDER = PremiumConstants.PRICE_PLACEHOLDER;

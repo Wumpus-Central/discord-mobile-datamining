@@ -1,13 +1,32 @@
-// === Module 19380: openConjurePublishReview ===
+// === Module 19461: openConjurePublishReview ===
 
-// Module 19380 (openConjurePublishReview)
-import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19381 */;
-import size from "module_2" /* 2 */;
+// Module 19461 (openConjurePublishReview)
+import conjurePublishReview from "conjurePublishReview" /* 12599 */;
+import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19462 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 
+require = fn;
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/openConjurePublishReview.native.tsx");
 
-export function openConjurePublishReview(arg0) {
-  showConjurePublishSheetDefault(arg0);
+export function openConjurePublishReview(projectId) {
+  ({ publishOptions, entryPoint } = projectId);
+  const project = ConjureProjectStore.getProject(projectId.projectId);
+  const openAddToServer = publishOptions.platform.openAddToServer;
+  if (null != openAddToServer) {
+    let install_scope;
+    if (project != null) {
+      install_scope = project.install_scope;
+    }
+    if ("guild" === install_scope) {
+      if ("first_publish" === obj.conjurePublishReviewReason(project, tmp2, null)) {
+        openAddToServer(entryPoint);
+      }
+      obj = conjurePublishReview;
+    }
+  }
+  showConjurePublishSheetDefault(projectId);
 }
 export function openConjurePublishChanges(arg0) {
   return showConjurePublishSheetDefault(arg0, "changes");

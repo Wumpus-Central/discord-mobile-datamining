@@ -1,8 +1,8 @@
-// === Module 8039: PlayStationLinkModalActionCreators ===
+// === Module 8053: PlayStationLinkModalActionCreators ===
 
-// Module 8039 (PlayStationLinkModalActionCreators)
+// Module 8053 (PlayStationLinkModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "USER_SETTINGS_CONNECTIONS_PS_LINK_MODAL_KEY";
@@ -18,7 +18,7 @@ export default {
     if (flag === undefined) {
       flag = false;
     }
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(8040, dependencyMap.paths), { locationStack, platformType, startAtSignIn: flag }, c3);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(8054, dependencyMap.paths), { locationStack, platformType, startAtSignIn: flag }, c3);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(c3);

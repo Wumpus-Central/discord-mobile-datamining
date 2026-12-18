@@ -1,18 +1,18 @@
-// === Module 18062: CollectiblesTool ===
+// === Module 18180: CollectiblesTool ===
 
-// Module 18062 (CollectiblesTool)
+// Module 18180 (CollectiblesTool)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import BaseTextButton from "BaseTextButton" /* 5861 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9624 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10519 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11940 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import BaseTextButton from "BaseTextButton" /* 5870 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9640 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10537 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11961 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10571 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10589 */;
 import UserStore from "UserStore" /* 1391 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8435 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8451 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8450 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8466 */;
 
 const require = globalThis.__r;
 
@@ -119,12 +119,12 @@ function FramePreviewOverrideSection() {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_11 = fn(8940).useFramePreviewOverrideStore;
+let closure_11 = fn(8955).useFramePreviewOverrideStore;
 const application_id = fn(1071).COLLECTIBLES_APPLICATION_ID;
 const PremiumGiftStyles = fn(1393).PremiumGiftStyles;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, scrollContainer: null, contentContainer: null, section: null, sectionHeader: null, sectionTitle: null, inputContainer: null, inputWrapper: null, inputLabel: null, statusText: null, statusSuccess: null, statusError: null, statusLoading: null, previewContainer: null, previewButton: null, secondaryButton: null, description: null, placeholder: null, placeholderText: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.scrollContainer = { padding: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_32 };

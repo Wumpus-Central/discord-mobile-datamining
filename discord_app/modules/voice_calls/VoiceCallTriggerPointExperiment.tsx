@@ -1,8 +1,8 @@
-// === Module 20525: VoiceCallTriggerPointExperiment ===
+// === Module 20609: VoiceCallTriggerPointExperiment ===
 
-// Module 20525 (VoiceCallTriggerPointExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5745 */;
-import createExperiment from "module_5742" /* 5742 */;
+// Module 20609 (VoiceCallTriggerPointExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5754 */;
+import createExperiment from "module_5751" /* 5751 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2026-04_voice_call_trigger_point", label: "Voice Call Trigger Point Experiment", commonTriggerPoint: ExperimentConstants.CommonTriggerPoints.VOICE_CALL, defaultConfig: { enabled: false }, treatments: null };

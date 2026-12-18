@@ -1,15 +1,15 @@
-// === Module 12542: GameOrganizationLinkGraphic ===
+// === Module 12572: GameOrganizationLinkGraphic ===
 
-// Module 12542 (GameOrganizationLinkGraphic)
+// Module 12572 (GameOrganizationLinkGraphic)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { linkDots: { flexDirection: "row", gap: nativeDefault.space.PX_8 }, linkDot: null };
 let size = { width: 7, height: 7, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.ICON_MUTED };
 obj2.linkDot = size;

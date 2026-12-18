@@ -1,33 +1,33 @@
-// === Module 9071: MediaShareActions ===
+// === Module 9086: MediaShareActions ===
 
-// Module 9071 (MediaShareActions)
+// Module 9086 (MediaShareActions)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import useChatLayout from "useChatLayout" /* 5490 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import transitionToChannel from "transitionToChannel" /* 5886 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5939 */;
-import ToastUtils from "ToastUtils" /* 6036 */;
-import LinkIcon from "LinkIcon" /* 6051 */;
-import DownloadIcon from "DownloadIcon" /* 6057 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6891 */;
-import ClipboardUtils from "ClipboardUtils" /* 7786 */;
-import ActionSheet from "ActionSheet" /* 7794 */;
-import ActionSheetRow from "ActionSheetRow" /* 7796 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8068 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9002 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9006 */;
-import showShareActionSheet from "showShareActionSheet" /* 9102 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9111 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9174 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11717 */;
-import ShareIcon from "ShareIcon" /* 12596 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 14887 */;
+import useChatLayout from "useChatLayout" /* 5476 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import transitionToChannel from "transitionToChannel" /* 5895 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5948 */;
+import ToastUtils from "ToastUtils" /* 6045 */;
+import LinkIcon from "LinkIcon" /* 6060 */;
+import DownloadIcon from "DownloadIcon" /* 6066 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6901 */;
+import ClipboardUtils from "ClipboardUtils" /* 7796 */;
+import ActionSheet from "ActionSheet" /* 7804 */;
+import ActionSheetRow from "ActionSheetRow" /* 7806 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8082 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9017 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9021 */;
+import showShareActionSheet from "showShareActionSheet" /* 9118 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9127 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9190 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11738 */;
+import ShareIcon from "ShareIcon" /* 12626 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 14918 */;
 import noop from "module_19" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9072 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import MessageStore from "MessageStore" /* 6253 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9101 */;
+import ICYMIStore from "ICYMIStore" /* 9087 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import MessageStore from "MessageStore" /* 6263 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9117 */;
 
 require = fn;
 function useMediaShareActions(source) {
@@ -73,10 +73,14 @@ function useMediaShareActions(source) {
   action = channelId.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     if (null != source.videoURI) {
-      const result = MediaSourceUtil.downloadMediaAssetWithContentType(source.videoURI, constants2.VIDEO, source.contentType);
+      const obj8 = { uri: source.videoURI, mediaType: constants2.VIDEO, contentType: null, fileSize: null };
+      ({ contentType: obj3.contentType, size: obj3.fileSize } = source);
+      const result = MediaSourceUtil.downloadMediaAssetWithContentType(obj8);
     } else if (null != source.sourceURI) {
       const result1 = MediaFormatTesters.urlMatchesFileExtension(source.sourceURI, React6);
-      const result2 = MediaSourceUtil.downloadMediaAssetWithContentType(source.sourceURI, result1 ? constants2.GIF : constants2.IMAGE, source.contentType);
+      const obj9 = { uri: source.sourceURI, mediaType: result1 ? constants2.GIF : constants2.IMAGE, contentType: null, fileSize: null };
+      ({ contentType: obj6.contentType, size: obj6.fileSize } = source);
+      const result2 = MediaSourceUtil.downloadMediaAssetWithContentType(obj9);
     }
   }, items2);
   const items3 = [source];
@@ -84,7 +88,7 @@ function useMediaShareActions(source) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     showShareActionSheet.showShareActionSheet({ source }, constants.MEDIA_VIEWER);
     const MediaViewerAnalytics = MediaViewerAnalyticsManager.MediaViewerAnalytics;
-    const result = MediaViewerAnalytics.trackMediaViewerShareButtonTapped();
+    const result = MediaViewerAnalytics.trackMediaViewerShareButtonTapped({ fileSize: source.size, mimeType: source.contentType });
   }, items3);
   let uri = source.shareURI;
   if (uri == null) {
@@ -124,7 +128,7 @@ function useMediaShareActions(source) {
       if ("embed" !== source.accessoryType) {
         const attachmentId = source.attachmentId;
         if (null != attachmentId) {
-          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "(function SuggestedSearchSkeletonTsx1(){let[opacity]=this.__closure;return{opacity:opacity.get()};})" };
+          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "DEV_TOOLS_SETTINGS_UPDATE" };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
           obj4.onlyAttachmentIds = items;
@@ -132,7 +136,7 @@ function useMediaShareActions(source) {
           ForwardModalUtils.openForwardModal(obj3);
         }
       } else {
-        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "(function SuggestedSearchSkeletonTsx1(){let[opacity]=this.__closure;return{opacity:opacity.get()};})" };
+        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "DEV_TOOLS_SETTINGS_UPDATE" };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];
         obj7.onlyEmbedIndices = items1;
@@ -162,7 +166,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12249, dependencyMap.paths), closure_11, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12279, dependencyMap.paths), closure_11, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;
@@ -247,7 +251,7 @@ function useMediaShareActions(source) {
 }
 const Constants = fn(1071);
 ({ AnalyticsSections: closure_8, GIF_RE_IOS: closure_9, MediaType: closure_10 } = Constants);
-let closure_11 = fn(6648).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
+let closure_11 = fn(6658).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/MediaShareActions.tsx");

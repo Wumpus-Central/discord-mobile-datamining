@@ -1,10 +1,10 @@
-// === Module 7784: useRoleIconProps ===
+// === Module 7794: useRoleIconProps ===
 
-// Module 7784 (useRoleIconProps)
-import RoleIconUtils from "RoleIconUtils" /* 7785 */;
+// Module 7794 (useRoleIconProps)
+import RoleIconUtils from "RoleIconUtils" /* 7795 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
 
 const require = globalThis.__r;
 

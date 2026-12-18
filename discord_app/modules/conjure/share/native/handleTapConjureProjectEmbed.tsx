@@ -1,14 +1,14 @@
-// === Module 12545: handleTapConjureProjectEmbed ===
+// === Module 12575: handleTapConjureProjectEmbed ===
 
-// Module 12545 (handleTapConjureProjectEmbed)
+// Module 12575 (handleTapConjureProjectEmbed)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9819 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12018 */;
-import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 12546 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12598 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9835 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12048 */;
+import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 12576 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12628 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12041 */;
 
 require = fn;
 let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
@@ -61,7 +61,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
                     }
                     c6 = 1;
                     c7 = 1;
-                    const obj6 = { value: asyncRequireImpl(12597, dependencyMap.paths), done: false };
+                    const obj6 = { value: asyncRequireImpl(12627, dependencyMap.paths), done: false };
                     return obj6;
                   } else {
                     openConjureMakeYourOwnDefault(dependencyMap.guildId);
@@ -92,7 +92,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
     }
   }
 };
-const canRemixProject = fn(5495).canRemixProject;
+const canRemixProject = fn(5481).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

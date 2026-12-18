@@ -1,6 +1,6 @@
-// === Module 18425: NativeAuthenticationModule ===
+// === Module 18538: NativeAuthenticationModule ===
 
-// Module 18425 (NativeAuthenticationModule)
+// Module 18538 (NativeAuthenticationModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

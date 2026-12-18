@@ -1,19 +1,19 @@
-// === Module 13442: GiftIconTrinketsAnimation ===
+// === Module 13465: GiftIconTrinketsAnimation ===
 
-// Module 13442 (GiftIconTrinketsAnimation)
+// Module 13465 (GiftIconTrinketsAnimation)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import useToken from "useToken" /* 5837 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import DynamicRive from "DynamicRive" /* 13443 */;
+import useToken from "useToken" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import DynamicRive from "DynamicRive" /* 13466 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_6 = createStyles.createStyles((width) => ({ containerRefresh: { position: "absolute", top: 0, left: 0, width, height: width, overflow: "visible", marginLeft: 0, zIndex: 0 }, trinketsRefresh: { zIndex: 4, position: "absolute", pointerEvents: "none", width: "175%", height: "175%", top: "-37.5%", left: "-37.5%" } }));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat_input/native/GiftIconTrinketsAnimation.tsx");

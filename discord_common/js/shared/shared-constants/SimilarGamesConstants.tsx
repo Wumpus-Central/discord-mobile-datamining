@@ -1,6 +1,6 @@
-// === Module 9621: SimilarGamesConstants ===
+// === Module 9637: SimilarGamesConstants ===
 
-// Module 9621 (SimilarGamesConstants)
+// Module 9637 (SimilarGamesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SimilarGamesConstants.tsx");

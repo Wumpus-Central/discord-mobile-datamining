@@ -1,9 +1,9 @@
-// === Module 18779: InterestReviewGamesSheet ===
+// === Module 15569: InterestReviewGamesSheet ===
 
-// Module 18779 (InterestReviewGamesSheet)
+// Module 15569 (InterestReviewGamesSheet)
 import nativeDefault from "native" /* 575 */;
-import _modDef2700 from "module_2700" /* 2700 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9548 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9564 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { header: { alignItems: "center", gap: nativeDefault.space.PX_4 }, content: null, carousel: null, cards: null, card: null, art: null, remove: null };
 let obj3 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.content = { gap: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16 };
@@ -37,17 +37,17 @@ export default function InterestReviewGamesSheet(onRemove) {
   [arr, c2] = noop.useState(initialGames);
   let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: null, children: null };
   let intl = onRemove(1114).intl;
-  obj.dismissAccessibilityLabel = intl.string(_modDef2700.e2w2u2);
+  obj.dismissAccessibilityLabel = intl.string(_modDef2708.e2w2u2);
   let obj2 = { style: tmp.content, children: null };
   const obj3 = { style: tmp.header, children: null };
   let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: null };
   const intl2 = onRemove(1114).intl;
-  obj4.children = intl2.string(_modDef2700.FMkmoG);
-  items = [closure_6(onRemove(5846).Heading, obj4), ];
+  obj4.children = intl2.string(_modDef2708.FMkmoG);
+  items = [closure_6(onRemove(5855).Heading, obj4), ];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl3 = onRemove(1114).intl;
   obj5.children = intl3.format(onRemove(1114).t.DbUmqv, { num: arr.length });
-  items[1] = closure_6(onRemove(5846).Text, obj5);
+  items[1] = closure_6(onRemove(5855).Text, obj5);
   obj3.children = items;
   const items1 = [closure_7(View, obj3), ];
   const obj7 = { style: tmp.carousel, contentContainerStyle: tmp.cards, showsHorizontalScrollIndicator: false, children: null };
@@ -74,5 +74,5 @@ export default function InterestReviewGamesSheet(onRemove) {
   items1[1] = closure_6(GameProfileHorizontalScrollViewDefault, obj7);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
-  return closure_6(onRemove(7794).ActionSheet, obj);
+  return closure_6(onRemove(7804).ActionSheet, obj);
 };

@@ -1,15 +1,16 @@
-// === Module 11580: useSetMediaPostThumbnail ===
+// === Module 11601: useSetMediaPostThumbnail ===
 
-// Module 11580 (useSetMediaPostThumbnail)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
+// Module 11601 (useSetMediaPostThumbnail)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const DraftType = fn(8362).DraftType;
+const DraftType = fn(8377).DraftType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/media_channel/native/useSetMediaPostThumbnail.tsx");
 
@@ -69,7 +70,7 @@ export default function useSetMediaPostThumbnail(arg0, arg1) {
       if (user != null) {
         id2 = user.id;
       }
-      const obj3 = { thumbnail: !flag, spoiler: false };
+      const obj3 = { thumbnail: !flag, spoiler: false, location: AnalyticsLocationDefault.CHANNEL_UPLOAD_PREVIEW };
       obj2.update(closure_0, id2, DraftType.ChannelMessage, obj3);
       ActionSheetActionCreatorsDefault.hideActionSheet();
     }

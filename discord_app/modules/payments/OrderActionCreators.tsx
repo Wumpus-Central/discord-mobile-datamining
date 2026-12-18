@@ -1,13 +1,13 @@
-// === Module 6122: payments/OrderActionCreators ===
+// === Module 6131: payments/OrderActionCreators ===
 
-// Module 6122 (payments/OrderActionCreators)
+// Module 6131 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef2494 from "module_2494" /* 2494 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 6123 */;
+import _modDef2502 from "module_2502" /* 2502 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 6132 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BillingError_mod from "BillingError" /* 6001 */;
+import BillingError_mod from "BillingError" /* 6010 */;
 
 require = fn;
 function getConflictingOrder(status) {
@@ -599,12 +599,12 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(6117);
+const OrderConstants = fn(6126);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
-let obj = { [SPENDING_LIMIT_REACHED]: fn(6001).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED, [SPENDING_LIMIT_WILL_EXCEED]: fn(6001).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED };
+let obj = { [SPENDING_LIMIT_REACHED]: fn(6010).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED, [SPENDING_LIMIT_WILL_EXCEED]: fn(6010).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
 class OrderSigningFailedWithConstraintsError extends tmp4 {
@@ -677,13 +677,13 @@ OrderSigningFailedWithConstraintsError.prototype["getUserFacingMessage"] = funct
     if (null != found) {
       blockingReasonCode = found;
     }
-    return blockingReasonCode(6119).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
+    return blockingReasonCode(6128).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
   } else {
     const prop1 = self.unsatisfiedConstraints;
     const found1 = prop1.find((reason_code) => !blockingReasonCode(dependencyMap[7]).isOrderDriftReasonCode(reason_code.reason_code));
     if (null != found1) {
-      let message = blockingReasonCode(6119).getOrderConstraintMessage(found1, fallbackMessage);
-      const obj2 = blockingReasonCode(6119);
+      let message = blockingReasonCode(6128).getOrderConstraintMessage(found1, fallbackMessage);
+      const obj2 = blockingReasonCode(6128);
     } else {
       message = fallbackMessage;
       if (null != self.order.error) {

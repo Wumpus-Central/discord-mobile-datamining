@@ -1,26 +1,26 @@
-// === Module 18997: CallTransferRemoteControls ===
+// === Module 19075: CallTransferRemoteControls ===
 
-// Module 18997 (CallTransferRemoteControls)
+// Module 19075 (CallTransferRemoteControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import HapticUtils from "HapticUtils" /* 5757 */;
-import UserPlusIcon from "UserPlusIcon" /* 6045 */;
-import ChatIcon from "ChatIcon" /* 6881 */;
-import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9206 */;
-import CallsUtils from "CallsUtils" /* 9394 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9411 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10142 */;
-import SoundboardIcon from "SoundboardIcon" /* 13705 */;
-import HeadphonesIcon2 from "HeadphonesIcon" /* 13707 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14577 */;
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14611 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 15981 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18989 */;
+import HapticUtils from "HapticUtils" /* 5766 */;
+import UserPlusIcon from "UserPlusIcon" /* 6054 */;
+import ChatIcon from "ChatIcon" /* 6891 */;
+import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9222 */;
+import CallsUtils from "CallsUtils" /* 9410 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9427 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10160 */;
+import SoundboardIcon from "SoundboardIcon" /* 13728 */;
+import HeadphonesIcon2 from "HeadphonesIcon" /* 13730 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14608 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14642 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16105 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19067 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
-import CallTransferStore from "CallTransferStore" /* 15773 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import CallTransferStore from "CallTransferStore" /* 15894 */;
 
 require = fn;
 function CallTransferRemoteMuteButton(arg0) {
@@ -84,20 +84,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(18983).useTransferDevice(sessionId).name;
+  name = sessionId(19061).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(18983);
-  const canInviteMembers = sessionId(18949).useCanInviteMembers(id);
+  const tmp4Result = sessionId(19061);
+  const canInviteMembers = sessionId(19027).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(18949);
-  const inviteMembersCallback = sessionId(18950).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(19027);
+  const inviteMembersCallback = sessionId(19028).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {
@@ -182,7 +182,7 @@ function CallTransferRemoteMuteButton(arg0) {
     items2[2] = items3;
     return items2.filter((item) => item.length > 0);
   }, items2);
-  return jsx(sessionId(10141).ContextMenu, {
+  return jsx(sessionId(10159).ContextMenu, {
     items: memo,
     triggerOnLongPress: true,
     disableGesture: true,
@@ -203,7 +203,7 @@ function CallTransferRemoteMuteButton(arg0) {
       }
       const obj3 = { accessibilityLabel: stringResult, accessibilityHint: null, accessibilityRole: "togglebutton", accessibilityState: null, accessibilityActions: null, onAccessibilityAction: null, variant: "secondary", size: "sm", icon: null, onPress: null, onLongPress: null };
       const intl2 = sessionId(button[15]).intl;
-      obj3.accessibilityHint = intl2.formatToPlainString(require("module_3608").KFXuiR, { deviceName: name });
+      obj3.accessibilityHint = intl2.formatToPlainString(require("module_3616").KFXuiR, { deviceName: name });
       obj3.accessibilityState = { checked: serverMute };
       obj3.accessibilityActions = accessibilityActions;
       obj3.onAccessibilityAction = onAccessibilityAction;
@@ -214,7 +214,7 @@ function CallTransferRemoteMuteButton(arg0) {
         const obj6 = { size: "sm", color: require("native").colors.ICON_VOICE_MUTED };
         tmp7Result = jsx(sessionId(button[36]).MicrophoneSlashIcon, { size: "sm", color: require("native").colors.ICON_VOICE_MUTED });
       } else {
-        tmp7Result = require("module_12864");
+        tmp7Result = require("module_12894");
       }
       obj3.icon = tmp7Result;
       obj3.onPress = handlePress;
@@ -233,7 +233,7 @@ function CallTransferRemoteMuteButton(arg0) {
 const View = fn(17).View;
 const ComponentActions = fn(1071).ComponentActions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -244,8 +244,8 @@ export function CallTransferRemoteControls(channelId) {
   const sessionId = channelId.sessionId;
   closure_129_0 = sessionId;
   ({ onExpand, onContextMenuOpen } = channelId);
-  const CallTransferExperiment = channelId(11807).CallTransferExperiment;
-  let remoteControls = CallTransferExperiment.useConfig({ location: "CallTransferRemoteControls" }, channelId(11807).NO_EXPOSURE).remoteControls;
+  const CallTransferExperiment = channelId(11828).CallTransferExperiment;
+  let remoteControls = CallTransferExperiment.useConfig({ location: "CallTransferRemoteControls" }, channelId(11828).NO_EXPOSURE).remoteControls;
   items = [CallTransferStore];
   const items1 = [sessionId];
   if (remoteControls) {

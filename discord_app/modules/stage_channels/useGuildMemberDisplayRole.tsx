@@ -1,9 +1,9 @@
-// === Module 6173: useGuildMemberDisplayRole ===
+// === Module 6183: useGuildMemberDisplayRole ===
 
-// Module 6173 (useGuildMemberDisplayRole)
-import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
+// Module 6183 (useGuildMemberDisplayRole)
+import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
 
 const require = globalThis.__r;
 

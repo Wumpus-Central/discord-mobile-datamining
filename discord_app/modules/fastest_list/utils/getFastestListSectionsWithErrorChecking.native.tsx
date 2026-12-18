@@ -1,7 +1,7 @@
-// === Module 7521: getFastestListSectionsWithErrorChecking ===
+// === Module 7531: getFastestListSectionsWithErrorChecking ===
 
-// Module 7521 (getFastestListSectionsWithErrorChecking)
-import FastestListLogger from "FastestListLogger" /* 7515 */;
+// Module 7531 (getFastestListSectionsWithErrorChecking)
+import FastestListLogger from "FastestListLogger" /* 7525 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/utils/getFastestListSectionsWithErrorChecking.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 5228: GuildMemberStore ===
+// === Module 5240: GuildMemberStore ===
 
-// Module 5228 (GuildMemberStore)
+// Module 5240 (GuildMemberStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -11,17 +11,17 @@ import FlagUtils from "FlagUtils" /* 1409 */;
 import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2112 */;
 import mappers from "mappers" /* 2113 */;
 import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2124 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5226 */;
-import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 5229 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5234 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5235 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5236 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5237 */;
-import ImpersonateStore from "ImpersonateStore" /* 5221 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5238 */;
+import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 5241 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5246 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5247 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5248 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
+import ImpersonateStore from "ImpersonateStore" /* 5233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 function trackCommunicationDisabled(guildId, tmp10Result) {
@@ -89,7 +89,7 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
   let tmp3;
   let tmp4;
   if (0 === roles.length) {
-    return { colorString: null, colorStrings: null, colorRoleId: "apply", hoistRoleId: "surrogates", iconRoleId: "location", highestRoleId: "t" };
+    return { colorString: null, colorStrings: null, colorRoleId: "apply", hoistRoleId: "default", iconRoleId: "id", highestRoleId: "t" };
   } else {
     const iter = roles[Symbol.iterator]();
     while (iter !== undefined) {

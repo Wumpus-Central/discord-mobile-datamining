@@ -1,6 +1,6 @@
-// === Module 9464: hasFlag ===
+// === Module 9480: hasFlag ===
 
-// Module 9464 (hasFlag)
+// Module 9480 (hasFlag)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import size from "module_2" /* 2 */;

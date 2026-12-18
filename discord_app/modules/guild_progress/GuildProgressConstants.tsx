@@ -1,6 +1,6 @@
-// === Module 13646: GuildProgressConstants ===
+// === Module 13669: GuildProgressConstants ===
 
-// Module 13646 (GuildProgressConstants)
+// Module 13669 (GuildProgressConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_progress/GuildProgressConstants.tsx");

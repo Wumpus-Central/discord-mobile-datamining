@@ -1,6 +1,6 @@
-// === Module 16064: ContentInventoryHttpApi ===
+// === Module 16187: ContentInventoryHttpApi ===
 
-// Module 16064 (ContentInventoryHttpApi)
+// Module 16187 (ContentInventoryHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -307,7 +307,7 @@ let closure_9 = async function _postTrackToContentInventory() {
     }
   })();
 };
-const ContentInventoryFeedKey = fn(9080).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(9095).ContentInventoryFeedKey;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryHttpApi.tsx");

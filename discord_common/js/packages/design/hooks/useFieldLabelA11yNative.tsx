@@ -1,7 +1,7 @@
-// === Module 5377: useFieldLabelA11yNative ===
+// === Module 5362: useFieldLabelA11yNative ===
 
-// Module 5377 (useFieldLabelA11yNative)
-import getNodeText from "getNodeText" /* 5378 */;
+// Module 5362 (useFieldLabelA11yNative)
+import getNodeText from "getNodeText" /* 5363 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

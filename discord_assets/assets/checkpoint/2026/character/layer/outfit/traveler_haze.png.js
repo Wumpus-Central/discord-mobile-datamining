@@ -1,6 +1,6 @@
-// === Module 6403: ? ===
+// === Module 6413: ? ===
 
-// Module 6403
+// Module 6413
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/traveler_haze.png.js");

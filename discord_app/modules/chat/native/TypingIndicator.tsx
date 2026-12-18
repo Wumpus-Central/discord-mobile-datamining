@@ -1,20 +1,20 @@
-// === Module 13186: TypingIndicator ===
+// === Module 13216: TypingIndicator ===
 
-// Module 13186 (TypingIndicator)
+// Module 13216 (TypingIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import native from "native" /* 5375 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7752 */;
-import useTypingTextDefault from "useTypingText" /* 12685 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13187 */;
-import getViewedTypingIndicatorStyleAnalyticsDefault from "getViewedTypingIndicatorStyleAnalytics" /* 13188 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13190 */;
+import native from "native" /* 5360 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5951 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7762 */;
+import useTypingTextDefault from "useTypingText" /* 12715 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13217 */;
+import getViewedTypingIndicatorStyleAnalyticsDefault from "getViewedTypingIndicatorStyleAnalytics" /* 13218 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13220 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5849 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6204 */;
-import TypingStore from "TypingStore" /* 12682 */;
+import DevSettingsStore from "DevSettingsStore" /* 5858 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6214 */;
+import TypingStore from "TypingStore" /* 12712 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -98,7 +98,7 @@ function TypingIndicatorInner(channel) {
     }
   }, items3);
   const tmpResult = require("initialize");
-  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7779).CHAT_TYPING_INDICATOR).analyticsLocations;
+  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7789).CHAT_TYPING_INDICATOR).analyticsLocations;
   const items4 = [stateFromStoresObject, first, channel, analyticsLocations];
   const callback = noop.useCallback(() => {
     const config = stateFromStoresObject.config;
@@ -220,7 +220,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(13200), obj6);
+    let tmp32Result = closure_12(tmp4(13230), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -229,7 +229,7 @@ function TypingIndicatorInner(channel) {
     const obj7 = { children: null };
     const items14 = [tmp31Result3, ];
     const obj8 = { style: tmp15.text, lineClamp: 1, maxFontSizeMultiplier: 2, variant: "body-xs/medium", color: "interactive-text-default", includeFontPadding: true, ellipsizeMode: "tail", children: tmp5Result };
-    items14[1] = closure_12(tmp(5846).Text, obj8);
+    items14[1] = closure_12(tmp(5855).Text, obj8);
     obj7.children = items14;
     tmp32Result = closure_14(closure_13, obj7);
   }
@@ -238,7 +238,7 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: analyticsLocations.SendMessage };
-    tmp31Result4 = closure_12(tmp4(13204), obj9);
+    tmp31Result4 = closure_12(tmp4(13234), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;
@@ -253,12 +253,12 @@ function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   return application_id(TypingIndicatorInner, obj, arg0);
 }
 const View = fn(17).View;
-let closure_5 = fn(10033).useChatShowingAutoComplete;
-const SlowmodeType = fn(10075).SlowmodeType;
+let closure_5 = fn(10049).useChatShowingAutoComplete;
+const SlowmodeType = fn(10091).SlowmodeType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_15 = createStyles.createStyles((arg0) => {
   const obj = { typingWrapper: { paddingTop: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_PADDING_TOP, paddingBottom: 4, paddingHorizontal: 16, alignSelf: "stretch", backgroundColor: "transparent", paddingRight: nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING, paddingLeft: 2 * arg0 }, wrapperHoriz: { justifyContent: "space-between", flexDirection: "row", alignItems: "center" }, horiz: null, text: null };
   const obj2 = { paddingTop: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_PADDING_TOP, paddingBottom: 4, paddingHorizontal: 16, alignSelf: "stretch", backgroundColor: "transparent", paddingRight: nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING, paddingLeft: 2 * arg0 };

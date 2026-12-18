@@ -1,14 +1,14 @@
-// === Module 19892: usePostableChannelCount ===
+// === Module 19977: usePostableChannelCount ===
 
-// Module 19892 (usePostableChannelCount)
+// Module 19977 (usePostableChannelCount)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(5246).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_4 = fn(5258).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild/usePostableChannelCount.tsx");

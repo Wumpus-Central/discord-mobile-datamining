@@ -1,7 +1,7 @@
-// === Module 9481: GuildTraits ===
+// === Module 9497: GuildTraits ===
 
-// Module 9481 (GuildTraits)
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
+// Module 9497 (GuildTraits)
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

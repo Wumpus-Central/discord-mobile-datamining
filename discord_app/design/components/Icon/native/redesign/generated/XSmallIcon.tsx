@@ -1,9 +1,9 @@
-// === Module 7026: XSmallIcon ===
+// === Module 7036: XSmallIcon ===
 
-// Module 7026 (XSmallIcon)
+// Module 7036 (XSmallIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod7027 from "module_7027" /* 7027 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod7037 from "module_7037" /* 7037 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function XSmallIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7027, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7037, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

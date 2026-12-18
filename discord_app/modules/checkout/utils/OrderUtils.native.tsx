@@ -1,6 +1,6 @@
-// === Module 10653: OrderUtils ===
+// === Module 10671: OrderUtils ===
 
-// Module 10653 (OrderUtils)
+// Module 10671 (OrderUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -89,7 +89,7 @@ let closure_4 = async function _discardDraftOrder(arg0) {
     }
   }
 };
-const OrderStatus = fn(6072).OrderStatus;
+const OrderStatus = fn(6081).OrderStatus;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkout/utils/OrderUtils.native.tsx");
 

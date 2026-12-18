@@ -1,14 +1,14 @@
-// === Module 16734: BackIconWithBadge ===
+// === Module 16856: BackIconWithBadge ===
 
-// Module 16734 (BackIconWithBadge)
+// Module 16856 (BackIconWithBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6974 */;
-import XSmallIcon from "XSmallIcon" /* 7026 */;
-import ClipView from "ClipView" /* 8928 */;
-import XLargeIcon from "XLargeIcon" /* 10742 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6984 */;
+import XSmallIcon from "XSmallIcon" /* 7036 */;
+import ClipView from "ClipView" /* 8943 */;
+import XLargeIcon from "XLargeIcon" /* 10760 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9181 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9197 */;
 
 require = fn;
 function IconWithBadge(includeNotificationsCount) {
@@ -92,7 +92,7 @@ function IconWithBadge(includeNotificationsCount) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { badgeWrapper: { position: "absolute", top: 16, left: 12 }, backIcon: { height: 24, width: 24 }, iconWithBadge: { display: "flex", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, borderRadius: nativeDefault.modules.button.BORDER_RADIUS, padding: 7, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT } };
 let closure_8 = createStyles.createStyles(obj2);
 let size = fn(2);

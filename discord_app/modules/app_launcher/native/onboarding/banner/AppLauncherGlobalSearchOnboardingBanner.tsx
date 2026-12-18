@@ -1,16 +1,16 @@
-// === Module 13314: AppLauncherGlobalSearchOnboardingBanner ===
+// === Module 13337: AppLauncherGlobalSearchOnboardingBanner ===
 
-// Module 13314 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13337 (AppLauncherGlobalSearchOnboardingBanner)
 import nativeDefault from "native" /* 575 */;
-import AppsIcon from "AppsIcon" /* 6916 */;
+import AppsIcon from "AppsIcon" /* 6926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const DEFAULT_CONTENT_PADDING = fn(1507).DEFAULT_CONTENT_PADDING;
-const ContentDismissActionType = fn(5164).ContentDismissActionType;
+const ContentDismissActionType = fn(5176).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const obj2 = { appsIcon: null, appsIconImage: null };
 let size = { height: 40, width: 40, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center" };
 obj2.appsIcon = size;
@@ -58,7 +58,7 @@ export default function GlobalSearchCoachmark(markAsDismissed) {
     obj.targetMeasurements = size;
     const size1 = { x: -140, y: -40, width: diff, height: windowDimensions.height };
     obj.surfaceMeasurements = size1;
-    tmp3 = jsx(markAsDismissed(11649).Coachmark, {
+    tmp3 = jsx(markAsDismissed(11670).Coachmark, {
       renderImgComponent: function appsIcon() {
           const obj = { style: closure_2.appsIcon, children: jsx(AppsIcon.AppsIcon, { style: closure_2.appsIconImage, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE }) };
           return <View style={closure_2.appsIcon}>{jsx(AppsIcon.AppsIcon, { style: closure_2.appsIconImage, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE })}</View>;

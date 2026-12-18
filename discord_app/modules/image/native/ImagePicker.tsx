@@ -1,12 +1,12 @@
-// === Module 6668: ImagePicker ===
+// === Module 6678: ImagePicker ===
 
-// Module 6668 (ImagePicker)
+// Module 6678 (ImagePicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ImagePickerUtils from "ImagePickerUtils" /* 6669 */;
-import launchCameraAll from "launchCamera" /* 6670 */;
-import openPickerDefault from "openPicker" /* 6672 */;
+import ImagePickerUtils from "ImagePickerUtils" /* 6679 */;
+import launchCameraAll from "launchCamera" /* 6680 */;
+import openPickerDefault from "openPicker" /* 6682 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;

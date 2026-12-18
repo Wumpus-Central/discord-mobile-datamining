@@ -1,69 +1,9 @@
-// === Module 5274: getBurstAnimation ===
+// === Module 5286: getBurstAnimation ===
 
-// Module 5274 (getBurstAnimation)
+// Module 5286 (getBurstAnimation)
 import asyncGeneratorStepDefault from "asyncGeneratorStep" /* 5 */;
 
 const items = [
-  {
-    load() {
-      return closure_0(5275);
-    }
-  },
-  {
-    load() {
-      return closure_0(5276);
-    }
-  },
-  {
-    load() {
-      return closure_0(5277);
-    }
-  },
-  {
-    load() {
-      return closure_0(5278);
-    }
-  },
-  {
-    load() {
-      return closure_0(5279);
-    }
-  },
-  {
-    load() {
-      return closure_0(5280);
-    }
-  },
-  {
-    load() {
-      return closure_0(5281);
-    }
-  },
-  {
-    load() {
-      return closure_0(5282);
-    }
-  },
-  {
-    load() {
-      return closure_0(5283);
-    }
-  },
-  {
-    load() {
-      return closure_0(5284);
-    }
-  },
-  {
-    load() {
-      return closure_0(5285);
-    }
-  },
-  {
-    load() {
-      return closure_0(5286);
-    }
-  },
   {
     load() {
       return closure_0(5287);
@@ -93,9 +33,7 @@ const items = [
     load() {
       return closure_0(5292);
     }
-  }
-];
-const items1 = [
+  },
   {
     load() {
       return closure_0(5293);
@@ -155,7 +93,9 @@ const items1 = [
     load() {
       return closure_0(5304);
     }
-  },
+  }
+];
+const items1 = [
   {
     load() {
       return closure_0(5305);
@@ -184,6 +124,66 @@ const items1 = [
   {
     load() {
       return closure_0(5310);
+    }
+  },
+  {
+    load() {
+      return closure_0(5311);
+    }
+  },
+  {
+    load() {
+      return closure_0(5312);
+    }
+  },
+  {
+    load() {
+      return closure_0(5313);
+    }
+  },
+  {
+    load() {
+      return closure_0(5314);
+    }
+  },
+  {
+    load() {
+      return closure_0(5315);
+    }
+  },
+  {
+    load() {
+      return closure_0(5316);
+    }
+  },
+  {
+    load() {
+      return closure_0(5317);
+    }
+  },
+  {
+    load() {
+      return closure_0(5318);
+    }
+  },
+  {
+    load() {
+      return closure_0(5319);
+    }
+  },
+  {
+    load() {
+      return closure_0(5320);
+    }
+  },
+  {
+    load() {
+      return closure_0(5321);
+    }
+  },
+  {
+    load() {
+      return closure_0(5322);
     }
   }
 ];
@@ -244,7 +244,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
           return obj4;
         } else {
           const _HermesInternal = HermesInternal;
-          burstAnimationHash = closure_0(5311).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
+          burstAnimationHash = closure_0(5323).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
           let loadResult = closure_5;
           if (closure_132_3) {
             let tmp6 = closure_2;
@@ -252,7 +252,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
             tmp6 = length;
           }
           closure_132_5 = tmp6[burstAnimationHash % length.length];
-          const obj5 = closure_0(5311);
+          const obj5 = closure_0(5323);
           loadResult = closure_132_5.load();
           const lottieJson = closure_0(1118).loadLottieJson(loadResult);
           c7 = 3;

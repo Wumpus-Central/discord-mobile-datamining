@@ -1,20 +1,20 @@
-// === Module 15487: ActivateDeviceSuccess ===
+// === Module 15604: ActivateDeviceSuccess ===
 
-// Module 15487 (ActivateDeviceSuccess)
+// Module 15604 (ActivateDeviceSuccess)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import scopes2 from "scopes" /* 5962 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15486 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import scopes2 from "scopes" /* 5971 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15603 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles({ image: { width: 300, height: 200, alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activate_device/native/ActivateDeviceSuccess.tsx");

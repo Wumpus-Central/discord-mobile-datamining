@@ -1,6 +1,6 @@
-// === Module 10373: GeneratedPaymentCurrencies ===
+// === Module 10391: GeneratedPaymentCurrencies ===
 
-// Module 10373 (GeneratedPaymentCurrencies)
+// Module 10391 (GeneratedPaymentCurrencies)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GeneratedPaymentCurrencies.tsx");

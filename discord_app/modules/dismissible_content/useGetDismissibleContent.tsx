@@ -1,18 +1,18 @@
-// === Module 9810: useGetDismissibleContent ===
+// === Module 9826: useGetDismissibleContent ===
 
-// Module 9810 (useGetDismissibleContent)
+// Module 9826 (useGetDismissibleContent)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5150 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5152 */;
-import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9813 */;
-import markScopedDismissibleContentAsDismissed from "markScopedDismissibleContentAsDismissed" /* 9814 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5162 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5164 */;
+import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9829 */;
+import markScopedDismissibleContentAsDismissed from "markScopedDismissibleContentAsDismissed" /* 9830 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5154 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5159 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5166 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5171 */;
 
 const require = globalThis.__r;
 
@@ -116,8 +116,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     found2 = null;
   }
   if (null != found2) {
-    let dismissibleContentShowing = tmp(9812).getDismissibleContentShowing(found2);
-    const tmpResult = tmp(9812);
+    let dismissibleContentShowing = tmp(9828).getDismissibleContentShowing(found2);
+    const tmpResult = tmp(9828);
   } else {
     dismissibleContentShowing = closure_12;
   }
@@ -138,7 +138,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     if (tmpResult7.isGuildScopedDismissibleContent(found2)) {
       guildId = found2.scope.guildId;
     }
-    tmpResult7 = tmp(9812);
+    tmpResult7 = tmp(9828);
   }
   let content;
   if (found2 != null) {
@@ -167,8 +167,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
   closure_130_7 = tmp13;
   let result = null != content;
   if (result) {
-    result = tmp(5152).isDismissibleContentBlockedByOverlay(content, first, tmp13);
-    const tmpResult9 = tmp(5152);
+    result = tmp(5164).isDismissibleContentBlockedByOverlay(content, first, tmp13);
+    const tmpResult9 = tmp(5164);
   }
   const tmpResult8 = require("OverlayTrackingUtils");
   const items5 = [DismissibleContentFrameworkStore];
@@ -240,7 +240,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     }, items7)
   };
 }
-const removeCandidateContent = fn(5159).removeCandidateContent;
+const removeCandidateContent = fn(5171).removeCandidateContent;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 let closure_12 = {};

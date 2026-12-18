@@ -1,6 +1,6 @@
-// === Module 13181: DiceRollStore ===
+// === Module 13211: DiceRollStore ===
 
-// Module 13181 (DiceRollStore)
+// Module 13211 (DiceRollStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
-// === Module 8828: StorefrontCollectiblesTypes ===
+// === Module 8843: StorefrontCollectiblesTypes ===
 
-// Module 8828 (StorefrontCollectiblesTypes)
-import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 8829 */;
+// Module 8843 (StorefrontCollectiblesTypes)
+import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 8844 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/storefront/collectibles/StorefrontCollectiblesTypes.tsx");

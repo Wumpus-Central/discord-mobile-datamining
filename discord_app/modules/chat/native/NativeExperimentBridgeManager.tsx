@@ -1,19 +1,19 @@
-// === Module 21241: NativeExperimentBridgeManager ===
+// === Module 21287: NativeExperimentBridgeManager ===
 
-// Module 21241 (NativeExperimentBridgeManager)
+// Module 21287 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9926 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9927 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11743 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21242 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9942 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9943 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11764 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 require = fn;
 function syncYYTextReplacementExperiment() {
@@ -128,7 +128,7 @@ function updateAndroidExperiments() {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let MediaPlaybackExperiment = fn(9041);
+let MediaPlaybackExperiment = fn(9056);
 MediaPlaybackExperiment = MediaPlaybackExperiment.initializeMediaPlaybackExperiment();
 let c9 = false;
 !(function initializeExperiments() {

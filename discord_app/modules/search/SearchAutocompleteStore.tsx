@@ -1,23 +1,23 @@
-// === Module 19872: SearchAutocompleteStore ===
+// === Module 19957: SearchAutocompleteStore ===
 
-// Module 19872 (SearchAutocompleteStore)
+// Module 19957 (SearchAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1414 from "module_1414" /* 1414 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6189 */;
-import GuildUtilsDefault from "GuildUtils" /* 6719 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9122 */;
-import SearchUtils from "SearchUtils" /* 12049 */;
-import SearchTokens from "SearchTokens" /* 12050 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12053 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6199 */;
+import GuildUtilsDefault from "GuildUtils" /* 6729 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9138 */;
+import SearchUtils from "SearchUtils" /* 12079 */;
+import SearchTokens from "SearchTokens" /* 12080 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12083 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import StreamerModeStore from "StreamerModeStore" /* 5528 */;
 import UserStore from "UserStore" /* 1391 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12052 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12082 */;
 
 const SearchTokensDefault = SearchTokens;
 
@@ -221,7 +221,7 @@ function rebuildAutocompleteResults(c14) {
 const Constants = fn(1071);
 ({ SearchPopoutModes: closure_10, SearchTokenTypes } = Constants);
 const ME = Constants.ME;
-fn(6715).AutocompleterResultTypes;
+fn(6725).AutocompleterResultTypes;
 let c14 = null;
 let closure_15 = [];
 const map = new Map();

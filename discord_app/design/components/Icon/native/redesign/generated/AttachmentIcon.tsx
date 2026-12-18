@@ -1,9 +1,9 @@
-// === Module 10153: AttachmentIcon ===
+// === Module 10171: AttachmentIcon ===
 
-// Module 10153 (AttachmentIcon)
+// Module 10171 (AttachmentIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod10154 from "module_10154" /* 10154 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod10172 from "module_10172" /* 10172 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AttachmentIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10154, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10172, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

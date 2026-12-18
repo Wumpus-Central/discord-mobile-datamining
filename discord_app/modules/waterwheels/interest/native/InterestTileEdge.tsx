@@ -1,13 +1,13 @@
-// === Module 18784: InterestTileEdge ===
+// === Module 15574: InterestTileEdge ===
 
-// Module 18784 (InterestTileEdge)
+// Module 15574 (InterestTileEdge)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import noop from "module_19" /* 19 */;
 
-const GRID_COVER_HAIRLINE_WIDTH = fn(18745).GRID_COVER_HAIRLINE_WIDTH;
+const GRID_COVER_HAIRLINE_WIDTH = fn(15554).GRID_COVER_HAIRLINE_WIDTH;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_4 = createStyles.createStyles((borderRadius) => {
   const obj = { edge: { position: "absolute", inset: 0, borderWidth: GRID_COVER_HAIRLINE_WIDTH, borderRadius, borderColor: nativeDefault.colors.BORDER_MUTED } };
   return obj;

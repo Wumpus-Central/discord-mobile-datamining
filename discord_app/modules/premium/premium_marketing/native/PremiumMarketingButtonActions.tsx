@@ -1,16 +1,16 @@
-// === Module 10514: PremiumMarketingButtonActions ===
+// === Module 10532: PremiumMarketingButtonActions ===
 
-// Module 10514 (PremiumMarketingButtonActions)
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6108 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import openUserSettings from "openUserSettings" /* 8354 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8434 */;
-import ProductIds from "ProductIds" /* 8706 */;
-import cta_button from "cta_button" /* 9732 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10515 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10518 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10567 */;
-import PromotionsStore from "PromotionsStore" /* 9723 */;
+// Module 10532 (PremiumMarketingButtonActions)
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6117 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import openUserSettings from "openUserSettings" /* 8369 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
+import ProductIds from "ProductIds" /* 8721 */;
+import cta_button from "cta_button" /* 9748 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10533 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10536 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10585 */;
+import PromotionsStore from "PromotionsStore" /* 9739 */;
 
 const require = globalThis.__r;
 
@@ -74,7 +74,7 @@ export function getButtonActionHandler(giftModalDestination) {
         } else if (cta_button.ButtonAction.OPEN_EDIT_PROFILE === buttonAction) {
           return () => require("openProfileSettings").openProfileSettings({ isWYSIWYGEnabled: false });
         } else if (cta_button.ButtonAction.OPEN_SETTINGS_PHOENIX === buttonAction) {
-          return () => require("openUserSettings").openUserSettings();
+          return () => require("openPhoenixSettings").openPhoenixSettings();
         } else {
           const OPEN_MARKETING_PAGE = cta_button.ButtonAction.OPEN_MARKETING_PAGE;
           return () => require("openUserSettings").openUserSettings({ screen: constants2.PREMIUM });

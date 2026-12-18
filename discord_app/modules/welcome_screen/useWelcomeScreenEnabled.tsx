@@ -1,11 +1,11 @@
-// === Module 13847: useWelcomeScreenEnabled ===
+// === Module 13870: useWelcomeScreenEnabled ===
 
-// Module 13847 (useWelcomeScreenEnabled)
+// Module 13870 (useWelcomeScreenEnabled)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

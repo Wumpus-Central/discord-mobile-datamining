@@ -1,11 +1,11 @@
-// === Module 17634: useMessagePreviews ===
+// === Module 17752: useMessagePreviews ===
 
-// Module 17634 (useMessagePreviews)
-import UserSettings from "UserSettings" /* 5143 */;
-import useIsNsfwGatedDefault from "useIsNsfwGated" /* 9208 */;
-import useLatestChannelMessageDefault from "useLatestChannelMessage" /* 17635 */;
+// Module 17752 (useMessagePreviews)
+import UserSettings from "UserSettings" /* 5155 */;
+import useIsNsfwGatedDefault from "useIsNsfwGated" /* 9224 */;
+import useLatestChannelMessageDefault from "useLatestChannelMessage" /* 17753 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ReadStateStore from "ReadStateStore" /* 5504 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
 
 const require = globalThis.__r;
 
@@ -56,10 +56,10 @@ export default function useMessagePreview(guild_id, arg1) {
     disabled = useIsNsfwGatedDefault(guild_id);
   }
   if (!disabled) {
-    disabled = stateFromStores === tmp(9201).MessagePreviewTypes.NONE;
+    disabled = stateFromStores === tmp(9217).MessagePreviewTypes.NONE;
   }
   if (!disabled) {
-    let tmp6 = stateFromStores === tmp(9201).MessagePreviewTypes.UNREADS;
+    let tmp6 = stateFromStores === tmp(9217).MessagePreviewTypes.UNREADS;
     if (tmp6) {
       if (unread == null) {
         unread = stateFromStores1;

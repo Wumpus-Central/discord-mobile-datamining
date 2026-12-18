@@ -1,6 +1,6 @@
-// === Module 5456: ? ===
+// === Module 5441: ? ===
 
-// Module 5456
+// Module 5441
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/CheckpointKnickKnacks.riv.js");

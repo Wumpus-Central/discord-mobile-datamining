@@ -1,6 +1,6 @@
-// === Module 11345: StickerPickerPremiumSearchUpsell ===
+// === Module 11366: StickerPickerPremiumSearchUpsell ===
 
-// Module 11345 (StickerPickerPremiumSearchUpsell)
+// Module 11366 (StickerPickerPremiumSearchUpsell)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
@@ -14,7 +14,7 @@ const Constants = fn(1071);
 const PremiumConstants = fn(1393);
 ({ PremiumSubscriptionSKUs: metroImportDefault, PremiumUpsellTypes: closure_8 } = PremiumConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { nitroIcon: { marginRight: nativeDefault.space.PX_8, alignSelf: "center" } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

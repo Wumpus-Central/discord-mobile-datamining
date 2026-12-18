@@ -1,18 +1,18 @@
-// === Module 6839: PlatformMarkupRules ===
+// === Module 6849: PlatformMarkupRules ===
 
-// Module 6839 (PlatformMarkupRules)
+// Module 6849 (PlatformMarkupRules)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import _modDef2076 from "module_2076" /* 2076 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6821 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6822 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6825 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
-import useGameMentionData from "useGameMentionData" /* 6917 */;
-import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 6934 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5273 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6831 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6832 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6835 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
+import useGameMentionData from "useGameMentionData" /* 6927 */;
+import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 6944 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;

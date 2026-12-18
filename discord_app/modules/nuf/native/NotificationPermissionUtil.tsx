@@ -1,15 +1,15 @@
-// === Module 13575: NotificationPermissionUtil ===
+// === Module 13598: NotificationPermissionUtil ===
 
-// Module 13575 (NotificationPermissionUtil)
+// Module 13598 (NotificationPermissionUtil)
 import initialize from "initialize" /* 504 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6681 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13576 */;
-import RegionalTeenUtils from "RegionalTeenUtils" /* 13583 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6691 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13599 */;
+import RegionalTeenUtils from "RegionalTeenUtils" /* 13606 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13569 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13592 */;
 
 require = fn;
 let closure_13 = async function _requestAndroidNotificationPermission() {
@@ -253,9 +253,9 @@ let closure_15 = async function _enableProvisionalPushNotification() {
 };
 get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_6, Platform: metroImportDefault } = get_ActivityIndicator);
-const EventActionType = fn(13574).EventActionType;
+const EventActionType = fn(13597).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_12 = fn(6667).NotificationAuthorizationStatus;
+let closure_12 = fn(6677).NotificationAuthorizationStatus;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NotificationPermissionUtil.tsx");
 

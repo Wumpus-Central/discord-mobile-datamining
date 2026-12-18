@@ -1,9 +1,9 @@
-// === Module 18132: UserSettingsDesignSystemAlertModal ===
+// === Module 18244: UserSettingsDesignSystemAlertModal ===
 
-// Module 18132 (UserSettingsDesignSystemAlertModal)
-import useAlertStore from "useAlertStore" /* 5768 */;
-import AlertModal from "AlertModal" /* 5772 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
+// Module 18244 (UserSettingsDesignSystemAlertModal)
+import useAlertStore from "useAlertStore" /* 5777 */;
+import AlertModal from "AlertModal" /* 5781 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -68,7 +68,7 @@ function openDemoModal() {
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_9 = createStyles.createStyles({ container: { padding: 16, flex: 1, alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/UserSettingsDesignSystemAlertModal.tsx");

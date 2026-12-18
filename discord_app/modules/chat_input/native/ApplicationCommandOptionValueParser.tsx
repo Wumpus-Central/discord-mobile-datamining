@@ -1,18 +1,18 @@
-// === Module 12658: ApplicationCommandOptionValueParser ===
+// === Module 12688: ApplicationCommandOptionValueParser ===
 
-// Module 12658 (ApplicationCommandOptionValueParser)
+// Module 12688 (ApplicationCommandOptionValueParser)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2125 */;
-import useChannelName from "useChannelName" /* 5943 */;
-import MessageParser from "MessageParser" /* 8735 */;
+import useChannelName from "useChannelName" /* 5952 */;
+import MessageParser from "MessageParser" /* 8750 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6249 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6259 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const MessageParserDefault = MessageParser;
@@ -43,7 +43,7 @@ function getChannels(getGuildId, arr) {
     }
     tmp2 = null == arr || arr.includes(getGuildId.type);
     return guildId(12)(items).map((id) => {
-      const obj = { id: id.id, text: closure_0(5943).computeChannelName(id, UserStore, RelationshipStore) };
+      const obj = { id: id.id, text: closure_0(5952).computeChannelName(id, UserStore, RelationshipStore) };
       return obj;
     });
   } else {
@@ -77,8 +77,8 @@ function getChannels(getGuildId, arr) {
     });
   }
 }
-let closure_6 = fn(5170).isGuildSelectableChannelType;
-const ChannelAutocompleteConstants = fn(6816);
+let closure_6 = fn(5182).isGuildSelectableChannelType;
+const ChannelAutocompleteConstants = fn(6826);
 ({ MENTION_SENTINEL: closure_12, CHANNEL_SENTINEL: map1 } = ChannelAutocompleteConstants);
 function matchPrefix(arg0, arg1, arg2) {
 

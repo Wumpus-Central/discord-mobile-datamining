@@ -1,10 +1,10 @@
-// === Module 15014: HeadlessCollectiblesPurchaseRunner ===
+// === Module 15045: HeadlessCollectiblesPurchaseRunner ===
 
-// Module 15014 (HeadlessCollectiblesPurchaseRunner)
-import useHandleBuyNowDefault from "useHandleBuyNow" /* 15015 */;
+// Module 15045 (HeadlessCollectiblesPurchaseRunner)
+import useHandleBuyNowDefault from "useHandleBuyNow" /* 15046 */;
 import noop from "module_19" /* 19 */;
 
-const useNativeCheckoutStore = fn(6110).useNativeCheckoutStore;
+const useNativeCheckoutStore = fn(6119).useNativeCheckoutStore;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/headless_components/HeadlessCollectiblesPurchaseRunner.tsx");
 

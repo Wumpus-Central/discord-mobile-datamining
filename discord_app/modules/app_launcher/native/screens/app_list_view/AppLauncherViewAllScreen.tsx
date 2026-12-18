@@ -1,16 +1,16 @@
-// === Module 13399: AppLauncherViewAllScreen ===
+// === Module 13422: AppLauncherViewAllScreen ===
 
-// Module 13399 (AppLauncherViewAllScreen)
+// Module 13422 (AppLauncherViewAllScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import Pressables from "Pressables" /* 6951 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6974 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
-import AppLauncherContext from "AppLauncherContext" /* 12383 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13238 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 13329 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import Pressables from "Pressables" /* 6961 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6984 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8413 */;
+import AppLauncherContext from "AppLauncherContext" /* 12413 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13268 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13352 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,13 +21,13 @@ let closure_6 = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILIT
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { bottom: 4 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, flex: 1, flexDirection: "column", paddingBottom: 12 }, header: null, list: null, backButton: null };
 let obj3 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, flex: 1, flexDirection: "column", paddingBottom: 12 };
 obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", height: 24, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingHorizontal: DEFAULT_CONTENT_PADDING, marginBottom: 12 };
 let obj4 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", height: 24, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingHorizontal: DEFAULT_CONTENT_PADDING, marginBottom: 12 };
 obj2.list = { paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: nativeDefault.space.PX_4 };
-let size = { width: fn(13329).BACK_BUTTON_SIZE, height: fn(13329).BACK_BUTTON_SIZE, alignItems: "center", justifyContent: "center" };
+let size = { width: fn(13352).BACK_BUTTON_SIZE, height: fn(13352).BACK_BUTTON_SIZE, alignItems: "center", justifyContent: "center" };
 obj2.backButton = size;
 let closure_10 = createStyles.createStyles(obj2);
 size = fn(2);

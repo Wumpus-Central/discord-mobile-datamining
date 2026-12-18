@@ -1,8 +1,10 @@
-// === Module 10956: conjurePreviewModes ===
+// === Module 10974: conjurePreviewModes ===
 
-// Module 10956 (conjurePreviewModes)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7916 */;
+// Module 10974 (conjurePreviewModes)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7929 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 10976 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10978 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +23,7 @@ let obj = {
     return true === hasBotDm.hasBotDm;
   }
 };
-const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewModes.tsx");
+let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewModes.tsx");
 
 export function previewCapabilitiesFromSurfaces(previewSupportedSurfaces, arg1) {
   ({ legacy, widgetResolvable, botDmResolvable } = arg1);
@@ -110,15 +112,19 @@ export function showsFramePreview(modes, arg1) {
   }
   return hasItem;
 }
-export function profileSurfaceAvailability(widgetTop) {
-  let tmp = widgetTop.widgetTop && widgetTop.widgetBottom;
-  const miniProfile = widgetTop.miniProfile;
-  obj = { hasMainCard: tmp, hasPopoutCard: miniProfile, hasAny: null };
-  if (!tmp) {
-    tmp = miniProfile;
+export function profileSurfaceAvailability() {
+  obj = surfaces;
+  if (surfaces === undefined) {
+    obj = {};
   }
-  obj.hasAny = tmp;
-  return obj;
+  let result = applicationWidgetSurfaces.hasApplicationWidgetCard(obj);
+  const tmp2 = null != obj[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.MINI_PROFILE];
+  const obj3 = { hasMainCard: result, hasPopoutCard: tmp2, hasAny: null };
+  if (!result) {
+    result = tmp2;
+  }
+  obj3.hasAny = result;
+  return obj3;
 }
 export function requiresPermissionReview(arg0) {
   ({ previewReady, integrationInstalled } = arg0);

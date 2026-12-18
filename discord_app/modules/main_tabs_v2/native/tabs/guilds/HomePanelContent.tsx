@@ -1,17 +1,17 @@
-// === Module 18810: HomePanelContent ===
+// === Module 18887: HomePanelContent ===
 
-// Module 18810 (HomePanelContent)
+// Module 18887 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5839 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10710 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13280 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18468 */;
-import GuildsBarDefault from "GuildsBar" /* 18812 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5848 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10728 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13303 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18574 */;
+import GuildsBarDefault from "GuildsBar" /* 18889 */;
 import noop from "module_19" /* 19 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18462 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18568 */;
 
 const _modDef1661 = _mod1661;
 
@@ -177,7 +177,7 @@ function HomeDrawerPanelContent() {
   items7[1] = closure_9(_modDef1661.View, obj11);
   let tmp34Result2 = null;
   if (doesLandOnHomeDrawer) {
-    tmp34Result2 = closure_9(tmp11(18890), {});
+    tmp34Result2 = closure_9(tmp11(18968), {});
   }
   items7[2] = tmp34Result2;
   obj10.children = items7;
@@ -187,10 +187,10 @@ function HomeDrawerPanelContent() {
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const DM_WIDTH = fn(1071).DM_WIDTH;
-const GUILD_LIST_WIDTH = fn(18811).GUILD_LIST_WIDTH;
+const GUILD_LIST_WIDTH = fn(18888).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_11 = createStyles.createStyles((width) => {
   const obj = { container: { flex: 1 }, guildsListContainerGestured: { flex: 1 }, guildLisetContainerDefault: { flex: 1, width }, contentMask: { position: "absolute", top: 0, bottom: 0, right: 0, overflow: "hidden" } };
   return obj;

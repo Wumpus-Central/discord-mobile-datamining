@@ -1,8 +1,8 @@
-// === Module 17076: useShowParentAgeLockout ===
+// === Module 17198: useShowParentAgeLockout ===
 
-// Module 17076 (useShowParentAgeLockout)
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12812 */;
-import ParentAgeAssuranceExperimentDefault from "ParentAgeAssuranceExperiment" /* 17074 */;
+// Module 17198 (useShowParentAgeLockout)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12842 */;
+import ParentAgeAssuranceExperimentDefault from "ParentAgeAssuranceExperiment" /* 17196 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useShowParentAgeLockout.tsx");

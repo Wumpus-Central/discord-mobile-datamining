@@ -1,17 +1,17 @@
-// === Module 14871: HomeChannelHeader ===
+// === Module 14902: HomeChannelHeader ===
 
-// Module 14871 (HomeChannelHeader)
+// Module 14902 (HomeChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import HomeIcon from "HomeIcon" /* 14872 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import HomeIcon from "HomeIcon" /* 14903 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { container: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 } };
 let closure_5 = createStyles.createStyles(obj);
 const obj3 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

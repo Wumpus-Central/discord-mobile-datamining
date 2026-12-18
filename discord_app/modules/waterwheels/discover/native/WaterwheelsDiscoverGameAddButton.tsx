@@ -1,19 +1,19 @@
-// === Module 18744: WaterwheelsDiscoverGameAddButton ===
+// === Module 18845: WaterwheelsDiscoverGameAddButton ===
 
-// Module 18744 (WaterwheelsDiscoverGameAddButton)
+// Module 18845 (WaterwheelsDiscoverGameAddButton)
 import util from "util" /* 1114 */;
-import _modDef2700 from "module_2700" /* 2700 */;
-import AccessibilityAnnouncer3 from "AccessibilityAnnouncer" /* 5324 */;
-import HapticUtils from "HapticUtils" /* 5757 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import InterestPickerGameAvailability from "InterestPickerGameAvailability" /* 18746 */;
-import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18747 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import AccessibilityAnnouncer3 from "AccessibilityAnnouncer" /* 5336 */;
+import HapticUtils from "HapticUtils" /* 5766 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import InterestPickerActionCreators from "InterestPickerActionCreators" /* 15522 */;
+import InterestPickerGameAvailability from "InterestPickerGameAvailability" /* 15567 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2148 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9085 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9100 */;
 
 require = fn;
-const MAX_SELECTIONS = fn(18745).MAX_SELECTIONS;
+const MAX_SELECTIONS = fn(15554).MAX_SELECTIONS;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverGameAddButton.tsx");
@@ -68,7 +68,7 @@ export default function WaterwheelsDiscoverGameAddButton(gameId) {
       if (picks.length >= MAX_SELECTIONS) {
         const intl = util.intl;
         const obj = { max: tmp2 };
-        const formatToPlainStringResult = intl.formatToPlainString(_modDef2700.EKVE9x, obj);
+        const formatToPlainStringResult = intl.formatToPlainString(_modDef2708.EKVE9x, obj);
         const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
         const obj4 = { text: formatToPlainStringResult };
         ToastActionCreatorsDefault.open("WATERWHEELS_DISCOVER_GAME_LIMIT", obj4);
@@ -82,7 +82,7 @@ export default function WaterwheelsDiscoverGameAddButton(gameId) {
         const AccessibilityAnnouncer2 = AccessibilityAnnouncer3.AccessibilityAnnouncer;
         const intl2 = util.intl;
         const obj6 = { game: gameName };
-        AccessibilityAnnouncer2.announce(intl2.formatToPlainString(_modDef2700["4N+QTM"], obj6));
+        AccessibilityAnnouncer2.announce(intl2.formatToPlainString(_modDef2708["4N+QTM"], obj6));
       }
     }
   }

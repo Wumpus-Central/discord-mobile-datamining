@@ -1,10 +1,10 @@
-// === Module 7962: ConjureLastPublishStatusStore ===
+// === Module 7976: ConjureLastPublishStatusStore ===
 
-// Module 7962 (ConjureLastPublishStatusStore)
+// Module 7976 (ConjureLastPublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7913 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7926 */;
 
 require = fn;
 let obj = { statuses: [] };

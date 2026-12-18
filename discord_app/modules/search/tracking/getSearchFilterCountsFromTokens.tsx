@@ -1,6 +1,6 @@
-// === Module 12070: getSearchFilterCountsFromTokens ===
+// === Module 12100: getSearchFilterCountsFromTokens ===
 
-// Module 12070 (getSearchFilterCountsFromTokens)
+// Module 12100 (getSearchFilterCountsFromTokens)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

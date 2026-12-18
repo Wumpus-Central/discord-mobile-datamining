@@ -1,28 +1,28 @@
-// === Module 20192: LaunchPadSearchResults ===
+// === Module 20275: LaunchPadSearchResults ===
 
-// Module 20192 (LaunchPadSearchResults)
+// Module 20275 (LaunchPadSearchResults)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import GuildIconDefault from "GuildIcon" /* 6793 */;
-import transitionToGuild from "transitionToGuild" /* 9100 */;
-import sortByMatchScore from "sortByMatchScore" /* 9119 */;
-import RedesignCategory from "RedesignCategory" /* 18552 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19786 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19787 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19788 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19789 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20193 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20194 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20195 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 20196 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 20201 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20202 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20204 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import GuildIconDefault from "GuildIcon" /* 6803 */;
+import transitionToGuild from "transitionToGuild" /* 9116 */;
+import sortByMatchScore from "sortByMatchScore" /* 9135 */;
+import RedesignCategory from "RedesignCategory" /* 18658 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19871 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19872 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19873 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19874 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20276 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20277 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20278 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 20279 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 20284 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20285 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20287 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9181 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9197 */;
+import GuildStore from "GuildStore" /* 5191 */;
 
 require = fn;
 function renderItemJSX(result) {
@@ -62,11 +62,11 @@ function renderSearchResultsSection() {
   return React6(closure_16, obj);
 }
 const View = fn(17).View;
-const UnreadSetting = fn(6186).UnreadSetting;
+const UnreadSetting = fn(6196).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 const scrollIndicatorInsets = { bottom: 24 };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { listContainer: { minHeight: 16 }, list: { flex: -1, marginTop: 8 }, guildIcon: { borderRadius: nativeDefault.radii.sm }, categoryWrapper: null, pressable: null, pressableUnderlayColor: null };
 let obj3 = { borderRadius: nativeDefault.radii.sm };
 obj.categoryWrapper = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -86,8 +86,8 @@ let closure_14 = noop.memo(function Guild(guild) {
   const stateFromStoresObject = guild(504).useStateFromStoresObject(items1, () => ({ unread: GuildReadStateStore.hasUnread(guild.id), mentionCount: GuildReadStateStore.getMentionCount(guild.id), isMentionLowImportance: GuildReadStateStore.getIsMentionLowImportance(guild.id) }));
   ({ unread, mentionCount, isMentionLowImportance } = stateFromStoresObject);
   const obj = guild(504);
-  const fontScale = guild(5867).useFontScale();
-  const obj2 = guild(5867);
+  const fontScale = guild(5876).useFontScale();
+  const obj2 = guild(5876);
   const items2 = [LocaleStore];
   const stateFromStores = guild(504).useStateFromStores(items2, () => locale.locale);
   const obj3 = guild(504);
@@ -108,7 +108,7 @@ let closure_14 = noop.memo(function Guild(guild) {
   items4[2] = renderChannelContentDefault(obj8);
   obj5.children = items4;
   obj4.children = tmp8(closure_11(closure_10, obj5), { fontScale });
-  return tmp7(closure_9(guild(6951).PressableHighlight, obj4));
+  return tmp7(closure_9(guild(6961).PressableHighlight, obj4));
 });
 let closure_16 = noop.memo(function CategoryItemInner(arg0) {
   ({ name, onPress, note } = arg0);

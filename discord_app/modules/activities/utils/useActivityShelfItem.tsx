@@ -1,21 +1,21 @@
-// === Module 13244: useActivityShelfItem ===
+// === Module 13274: useActivityShelfItem ===
 
-// Module 13244 (useActivityShelfItem)
+// Module 13274 (useActivityShelfItem)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import Server from "Server" /* 2125 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5237 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7752 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7758 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7994 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10006 */;
-import getPlatformDefault from "getPlatform" /* 12415 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13245 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13246 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13247 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13248 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13249 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7762 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7768 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8008 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10022 */;
+import getPlatformDefault from "getPlatform" /* 12445 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13275 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13276 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13277 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13278 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13279 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
 
 require = fn;
 function useActivityAction(applicationId) {

@@ -1,23 +1,23 @@
-// === Module 14693: CallTile ===
+// === Module 14724: CallTile ===
 
-// Module 14693 (CallTile)
+// Module 14724 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import _modDef8029 from "module_8029" /* 8029 */;
-import RevealProvider from "RevealProvider" /* 10022 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14694 */;
-import _modDef14703 from "module_14703" /* 14703 */;
-import _modDef14704 from "module_14704" /* 14704 */;
-import _modDef14705 from "module_14705" /* 14705 */;
-import _modDef14706 from "module_14706" /* 14706 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 14707 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5899 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import _modDef8043 from "module_8043" /* 8043 */;
+import RevealProvider from "RevealProvider" /* 10038 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14725 */;
+import _modDef14734 from "module_14734" /* 14734 */;
+import _modDef14735 from "module_14735" /* 14735 */;
+import _modDef14736 from "module_14736" /* 14736 */;
+import _modDef14737 from "module_14737" /* 14737 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 14738 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -45,17 +45,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14703;
+    let tmp3 = _modDef14734;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14704;
+      tmp3 = _modDef14735;
     } else if (constants2.XBOX === voicePlatform) {
-      tmp3 = _modDef8029;
+      tmp3 = _modDef8043;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14705;
+      tmp3 = _modDef14736;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14706;
+      tmp3 = _modDef14737;
     }
   }
   let tmp14 = null;
@@ -157,16 +157,16 @@ class TileOverlay {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(10014);
+const ChannelCallStore = fn(10030);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
-const CallConstants = fn(5519);
+const CallConstants = fn(5521);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { liveContainer: { position: "absolute", top: 8, right: 8 }, titleIcon: { marginRight: 6 }, usernameContainer: null, usernamePosition: null, streamPreview: null, screenshareContainer: null, stageStreamContainer: null };
 let obj3 = { flexDirection: "row", alignItems: "center", alignSelf: "flex-start", backgroundColor: null, borderRadius: null, paddingHorizontal: 8, paddingVertical: 4 };
-const ColorUtils = fn(5312);
+const ColorUtils = fn(5324);
 obj3.backgroundColor = ColorUtils.hexOpacityToRgba(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.usernameContainer = obj3;

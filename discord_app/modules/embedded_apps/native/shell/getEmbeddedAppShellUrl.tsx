@@ -1,19 +1,19 @@
-// === Module 14500: getEmbeddedAppShellUrl ===
+// === Module 14531: getEmbeddedAppShellUrl ===
 
-// Module 14500 (getEmbeddedAppShellUrl)
+// Module 14531 (getEmbeddedAppShellUrl)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14501 */;
+import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14532 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getEmbeddedAppShellUrl.tsx");
 
-export function getEmbeddedAppShellUrl(assetURL) {
-  const nativeShellOriginForEmbeddedApp = getNativeShellOriginForEmbeddedApp.getNativeShellOriginForEmbeddedApp(assetURL);
+export function getEmbeddedAppShellUrl(url) {
+  const nativeShellOriginForEmbeddedApp = getNativeShellOriginForEmbeddedApp.getNativeShellOriginForEmbeddedApp(url);
   if (null != nativeShellOriginForEmbeddedApp) {
     const _HermesInternal = HermesInternal;
     return "" + nativeShellOriginForEmbeddedApp + "/";
   } else {
-    const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+    const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
     let protocol;
     if (toURLSafeResult != null) {
       protocol = toURLSafeResult.protocol;

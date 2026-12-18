@@ -1,6 +1,6 @@
-// === Module 16163: GoLiveHdrExperiment ===
+// === Module 16286: GoLiveHdrExperiment ===
 
-// Module 16163 (GoLiveHdrExperiment)
+// Module 16286 (GoLiveHdrExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

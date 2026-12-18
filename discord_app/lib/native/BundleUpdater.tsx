@@ -1,12 +1,12 @@
-// === Module 11112: BundleUpdater ===
+// === Module 11133: BundleUpdater ===
 
-// Module 11112 (BundleUpdater)
+// Module 11133 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6082 */;
-import _mod6099 from "module_6099" /* 6099 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6091 */;
+import _mod6108 from "module_6108" /* 6108 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -125,7 +125,7 @@ prototype["setupOTAAssetFallback"] = function setupOTAAssetFallback() {
   })();
 };
 prototype["emitOtaMetric"] = function emitOtaMetric(item10010) {
-  const match = _mod6099.match(item10010);
+  const match = _mod6108.match(item10010);
   const withResult = match.with({ type: "OtaCheckAttempt" }, (result) => {
     closure_1_5.verbose("OTA check attempt", result);
     AnalyticsUtilsDefault.track(constants.MOBILE_OTA_CHECK_ATTEMPT, { result: result.result, duration_seconds: result.durationSeconds, bytes_received: result.bytesReceived, error: result.error, used_streaming: result.usedStreaming });

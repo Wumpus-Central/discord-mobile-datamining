@@ -1,20 +1,20 @@
-// === Module 16953: TwoFASetupLanding ===
+// === Module 17075: TwoFASetupLanding ===
 
-// Module 16953 (TwoFASetupLanding)
+// Module 17075 (TwoFASetupLanding)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16950 */;
-import TwoFASetupStyles from "TwoFASetupStyles" /* 16954 */;
-import _modDef16955 from "module_16955" /* 16955 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 17072 */;
+import TwoFASetupStyles from "TwoFASetupStyles" /* 17076 */;
+import _modDef17077 from "module_17077" /* 17077 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_6 = createStyles.createStyles({ container: { flex: 1, alignItems: "center", justifyContent: "center" }, authIcon: { width: 120, height: 120, marginBottom: 32 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/account/native/mfa_modal_flow/TwoFASetupLanding.tsx");
@@ -26,7 +26,7 @@ export default function TwoFASetupLanding() {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { bottom: true, style: tmp.container, children: null };
   const obj5 = { source: null, style: null };
-  obj5.source = _modDef16955;
+  obj5.source = _modDef17077;
   obj5.style = tmp.authIcon;
   items = [React4(FastImageDefault, obj5), , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };

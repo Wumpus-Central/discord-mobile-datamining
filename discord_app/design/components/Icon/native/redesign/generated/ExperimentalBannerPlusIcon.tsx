@@ -1,9 +1,9 @@
-// === Module 12346: ExperimentalBannerPlusIcon ===
+// === Module 12376: ExperimentalBannerPlusIcon ===
 
-// Module 12346 (ExperimentalBannerPlusIcon)
+// Module 12376 (ExperimentalBannerPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod12347 from "module_12347" /* 12347 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod12377 from "module_12377" /* 12377 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalBannerPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12347, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12377, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

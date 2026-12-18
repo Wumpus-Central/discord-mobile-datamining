@@ -1,17 +1,17 @@
-// === Module 18248: CollectiblesShopSearchFilterSheet ===
+// === Module 18360: CollectiblesShopSearchFilterSheet ===
 
-// Module 18248 (CollectiblesShopSearchFilterSheet)
+// Module 18360 (CollectiblesShopSearchFilterSheet)
 import nativeDefault from "native" /* 575 */;
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import util from "util" /* 1114 */;
-import _modDef2596 from "module_2596" /* 2596 */;
-import shared from "shared" /* 5322 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import ButtonGroup from "ButtonGroup" /* 6177 */;
-import useFilterState2 from "useFilterState" /* 18244 */;
-import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18246 */;
+import _modDef2604 from "module_2604" /* 2604 */;
+import shared from "shared" /* 5334 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import ButtonGroup from "ButtonGroup" /* 6187 */;
+import useFilterState2 from "useFilterState" /* 18356 */;
+import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18358 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -47,7 +47,7 @@ obj3[fn(1075).CollectibleSearchItemType.PROFILE_EFFECT] = fn(1114).t["1cNjtx"];
 obj3[fn(1075).CollectibleSearchItemType.NAMEPLATE] = fn(1114).t.V68Fqz;
 obj3[fn(1075).CollectibleSearchItemType.PROFILE_FRAME] = fn(1114).t.ecTJkR;
 obj3[fn(1075).CollectibleSearchItemType.BUNDLE] = fn(1114).t.FYFpps;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_14 = createStyles.createStyles((paddingBottom, paddingBottom2) => {
   obj = { scrollContent: { paddingBottom }, footer: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: paddingBottom2, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, inlineFooter: { paddingBottom: paddingBottom2 } };
   return obj;
@@ -56,7 +56,7 @@ function SortSection(analyticsContext) {
   analyticsContext = analyticsContext.analyticsContext;
   onSetSort = undefined;
   let POPULARITY;
-  obj = analyticsContext(18244);
+  obj = analyticsContext(18356);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();
@@ -125,7 +125,7 @@ function SortSection(analyticsContext) {
     obj.value = value;
     return closure_1_8(analyticsContext(_undefined[14]).TableRadioRow, obj, value);
   });
-  return closure_8(analyticsContext(7031).TableRadioGroup, obj2);
+  return closure_8(analyticsContext(7041).TableRadioGroup, obj2);
 }
 function ItemTypeRow(itemType) {
   itemType = itemType.itemType;
@@ -203,7 +203,7 @@ export default function _default(analyticsContext) {
     filterState(useFilterState.getState().searchQuery);
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     const intl = util.intl;
-    AccessibilityAnnouncer.announce(intl.string(_modDef2596.x4qjXg));
+    AccessibilityAnnouncer.announce(intl.string(_modDef2604.x4qjXg));
   }, items1);
   let intl = tmp(tmp2[5]).intl;
   const stringResult = intl.string(analyticsContext(filterState[5]).t.UdhTtk);

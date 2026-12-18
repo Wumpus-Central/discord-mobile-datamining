@@ -1,9 +1,9 @@
-// === Module 19949: useOwnsAnyBadge ===
+// === Module 20034: useOwnsAnyBadge ===
 
-// Module 19949 (useOwnsAnyBadge)
-import useBadgesDefault from "useBadges" /* 8976 */;
+// Module 20034 (useOwnsAnyBadge)
+import useBadgesDefault from "useBadges" /* 8991 */;
 import UserStore from "UserStore" /* 1391 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8992 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9007 */;
 
 const require = fn;
 const size = fn(2);

@@ -1,12 +1,12 @@
-// === Module 19608: useConjureClarificationLinks ===
+// === Module 19693: useConjureClarificationLinks ===
 
-// Module 19608 (useConjureClarificationLinks)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19360 */;
+// Module 19693 (useConjureClarificationLinks)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19441 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
 
 const require = globalThis.__r;
 

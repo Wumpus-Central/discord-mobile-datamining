@@ -1,10 +1,10 @@
-// === Module 13497: GuildDirectoryStore ===
+// === Module 13520: GuildDirectoryStore ===
 
-// Module 13497 (GuildDirectoryStore)
+// Module 13520 (GuildDirectoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13489 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13490 */;
+import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13512 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13513 */;
 import size from "module_2" /* 2 */;
 
 const DirectoryEntryCategories = GuildDirectoryConstants.DirectoryEntryCategories;

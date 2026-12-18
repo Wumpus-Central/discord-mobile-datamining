@@ -1,39 +1,39 @@
-// === Module 19901: NewMessageScreen ===
+// === Module 19986: NewMessageScreen ===
 
-// Module 19901 (NewMessageScreen)
+// Module 19986 (NewMessageScreen)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useMountEffectDefault from "useMountEffect" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import UserPlusIcon from "UserPlusIcon" /* 6045 */;
-import _modDef6046 from "module_6046" /* 6046 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7438 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7752 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8545 */;
-import HeaderShared from "HeaderShared" /* 9178 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10986 */;
-import _modDef10987 from "module_10987" /* 10987 */;
-import ChatViewDefault from "ChatView" /* 11767 */;
-import NewMessageUserListDefault from "NewMessageUserList" /* 12077 */;
-import NoResultsDefault from "NoResults" /* 12078 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12322 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12326 */;
-import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 19836 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 19902 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19903 */;
+import useMountEffectDefault from "useMountEffect" /* 5864 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import UserPlusIcon from "UserPlusIcon" /* 6054 */;
+import _modDef6055 from "module_6055" /* 6055 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7448 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7762 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8560 */;
+import HeaderShared from "HeaderShared" /* 9194 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11007 */;
+import _modDef11008 from "module_11008" /* 11008 */;
+import ChatViewDefault from "ChatView" /* 11788 */;
+import NewMessageUserListDefault from "NewMessageUserList" /* 12107 */;
+import NoResultsDefault from "NoResults" /* 12108 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12352 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12356 */;
+import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 19921 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 19987 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19988 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5501 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5503 */;
 
 const require = globalThis.__r;
 const module_1661 = _mod1661;
@@ -243,20 +243,20 @@ function ChatPreview(channelId) {
   const obj4 = { portal: null };
   const obj3 = { guildId, channelId, chatInputRef: noop.useRef(null), HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: channelId.tagListInputRef };
   obj4.portal = channelId(1382).isAndroid();
-  items2[1] = closure_17(channelId(19405).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(19490).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
 }
 const View = fn(17).View;
-const PrivateChannelRecord = fn(5170).PrivateChannelRecord;
-const UserRowModes = fn(9116).UserRowModes;
+const PrivateChannelRecord = fn(5182).PrivateChannelRecord;
+const UserRowModes = fn(9132).UserRowModes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1, ChannelTypes: closure_14, ME: closure_15, Routes: closure_16 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-let closure_19 = module_1661.createAnimatedComponent(fn(5846).Text);
-const createStyles = fn(5315);
+let closure_19 = module_1661.createAnimatedComponent(fn(5855).Text);
+const createStyles = fn(5327);
 let obj = { container: { flex: 1 }, background: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, header: null, emptyContainer: null, emptyKeyboardView: null, addFriendsButtonContainer: null };
 const PlatformUtils = fn(1382);
 let str = "center";
@@ -316,7 +316,7 @@ export default function NewMessageScreen(navigation) {
   const effect = obj.useEffect(() => {
     function handleChannelCreate(channel) {
       channel = channel.channel;
-      if (channel.id !== handleChannelCreate(8545).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+      if (channel.id !== handleChannelCreate(8560).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
         if (channel.isPrivate()) {
           if (isPrivateChannelMatch(handleChannelCreate, channel)) {
             dependencyMap(findLocalMatchingPrivateChannelId(handleChannelCreate));
@@ -328,7 +328,7 @@ export default function NewMessageScreen(navigation) {
       const channel = arg0;
       dependencyMap((arg0) => {
         let tmp = arg0;
-        if (arg0 !== handleChannelCreate(8545).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+        if (arg0 !== handleChannelCreate(8560).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
           let tmp3 = null;
           if (arg0 !== channel.channel.id) {
             tmp3 = arg0;
@@ -463,7 +463,7 @@ export default function NewMessageScreen(navigation) {
         return () => {
           const obj2 = { type: "CHANNEL_DELETE", channel: null };
           const obj = source_page(572);
-          obj2.channel = { id: navigation(8545).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "push" };
+          obj2.channel = { id: navigation(8560).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "AnalyticEvents" };
           obj.dispatch(obj2);
         };
       }
@@ -491,8 +491,8 @@ export default function NewMessageScreen(navigation) {
   require("GroupDMNitroUpsellModel");
   enabled = config.enabled;
   if (enabled) {
-    enabled = tmp13(12321).isGroupDMNitroUpsellAudience(tmp23);
-    const tmp13Result = tmp13(12321);
+    enabled = tmp13(12351).isGroupDMNitroUpsellAudience(tmp23);
+    const tmp13Result = tmp13(12351);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -629,7 +629,7 @@ export default function NewMessageScreen(navigation) {
     if (!tmp10) {
       if (selectedUserIds.length > 0) {
         if (null == FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
-          FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID = tmp13(8545).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID;
+          FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID = tmp13(8560).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID;
         }
         let obj3 = { channelId: FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, navigateToChannel, tagListInputRef: ref };
         tmp31Result = closure_17(ChatPreview, obj3, tmp29);
@@ -646,7 +646,7 @@ export default function NewMessageScreen(navigation) {
     items = [];
     if (constants) {
       if (stateFromStores1) {
-        const obj = { icon: _modDef10987, IconComponent: GroupPlusIcon.GroupPlusIcon, label: null, iconVariant: "default", onPress: null };
+        const obj = { icon: _modDef11008, IconComponent: GroupPlusIcon.GroupPlusIcon, label: null, iconVariant: "default", onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t["3hF1W4"]);
         obj.onPress = function onPress() {
@@ -654,7 +654,7 @@ export default function NewMessageScreen(navigation) {
         };
         items.push(obj);
       }
-      const obj2 = { icon: _modDef6046, IconComponent: UserPlusIcon.UserPlusIcon, label: null, iconVariant: "default", onPress: null };
+      const obj2 = { icon: _modDef6055, IconComponent: UserPlusIcon.UserPlusIcon, label: null, iconVariant: "default", onPress: null };
       const intl2 = util.intl;
       obj2.label = intl2.string(util.t["9nbDJx"]);
       obj2.onPress = function onPress() {
@@ -666,7 +666,7 @@ export default function NewMessageScreen(navigation) {
   }, items11);
   const items13 = [navigation, tmp, insets.bottom];
   const memo1 = obj.useMemo(() => {
-    const obj = { icon: _modDef6046, IconComponent: UserPlusIcon.UserPlusIcon, label: null, iconVariant: "default", onPress: null };
+    const obj = { icon: _modDef6055, IconComponent: UserPlusIcon.UserPlusIcon, label: null, iconVariant: "default", onPress: null };
     const intl = util.intl;
     obj.label = intl.string(util.t["9nbDJx"]);
     obj.onPress = function onPress() {

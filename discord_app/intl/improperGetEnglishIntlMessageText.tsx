@@ -1,6 +1,6 @@
-// === Module 20572: improperGetEnglishIntlMessageText ===
+// === Module 20656: improperGetEnglishIntlMessageText ===
 
-// Module 20572 (improperGetEnglishIntlMessageText)
+// Module 20656 (improperGetEnglishIntlMessageText)
 import util from "util" /* 1114 */;
 import _mod1154 from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;

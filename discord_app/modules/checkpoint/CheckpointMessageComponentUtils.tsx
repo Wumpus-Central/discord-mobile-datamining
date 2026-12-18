@@ -1,18 +1,18 @@
-// === Module 6280: checkpoint/CheckpointMessageComponentUtils ===
+// === Module 6290: checkpoint/CheckpointMessageComponentUtils ===
 
-// Module 6280 (checkpoint/CheckpointMessageComponentUtils)
+// Module 6290 (checkpoint/CheckpointMessageComponentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import Server from "Server" /* 2125 */;
-import _modDef3640 from "module_3640" /* 3640 */;
-import _modDef3672 from "module_3672" /* 3672 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
-import TimeUtils from "TimeUtils" /* 5530 */;
-import CheckpointUtils from "CheckpointUtils" /* 6268 */;
-import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6281 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6283 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6303 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6629 */;
+import _modDef3648 from "module_3648" /* 3648 */;
+import _modDef3680 from "module_3680" /* 3680 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5273 */;
+import TimeUtils from "TimeUtils" /* 5535 */;
+import CheckpointUtils from "CheckpointUtils" /* 6278 */;
+import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6291 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6293 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6313 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6639 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 const require = globalThis.__r;
@@ -34,20 +34,20 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
     if (timeAndUnit.unit === TimeUtils.TimeUnits.HOURS) {
       const intl3 = util.intl;
       const obj2 = { hours: rounded1 };
-      let formatToPlainStringResult = intl3.formatToPlainString(_modDef3672.CQfBsB, obj2);
+      let formatToPlainStringResult = intl3.formatToPlainString(_modDef3680.CQfBsB, obj2);
     } else {
       const intl2 = util.intl;
       const obj3 = { minutes: rounded1 };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef3672.yRfTht, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef3680.yRfTht, obj3);
     }
     const tmpResult = TimeUtils;
   } else {
     const intl = util.intl;
     const obj4 = { minutes: rounded };
-    const obj5 = { text: intl.formatToPlainString(_modDef3672.x7PkHm, obj4), accessibilityLabel: null };
+    const obj5 = { text: intl.formatToPlainString(_modDef3680.x7PkHm, obj4), accessibilityLabel: null };
     const intl4 = util.intl;
     const obj6 = { duration: CheckpointUtils.getAccessibleVoiceDurationString(rounded) };
-    obj5.accessibilityLabel = intl4.formatToPlainString(_modDef3672.lw35aH, obj6);
+    obj5.accessibilityLabel = intl4.formatToPlainString(_modDef3680.lw35aH, obj6);
     obj.voice = obj5;
     if (stats.numMessagesSent > 0) {
       const numMessagesSent = stats.numMessagesSent;
@@ -55,26 +55,26 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
     } else {
       const intl5 = util.intl;
       const obj7 = { count: stats.numMessagesSent };
-      toLocaleStringResult = intl5.formatToPlainString(_modDef3672.foKBCN, obj7);
+      toLocaleStringResult = intl5.formatToPlainString(_modDef3680.foKBCN, obj7);
     }
     const obj8 = { text: toLocaleStringResult, accessibilityLabel: null };
     const intl6 = util.intl;
     const obj9 = { count: stats.numMessagesSent };
-    obj8.accessibilityLabel = intl6.formatToPlainString(_modDef3672.IdRUAC, obj9);
+    obj8.accessibilityLabel = intl6.formatToPlainString(_modDef3680.IdRUAC, obj9);
     obj.messages = obj8;
     if (null == stats.topGuild) {
       const intl7 = util.intl;
-      const stringResult = intl7.string(_modDef3672.GultYJ);
+      const stringResult = intl7.string(_modDef3680.GultYJ);
       const obj10 = { text: stringResult, accessibilityLabel: stringResult };
       let obj11 = obj10;
     } else {
       obj11 = { text: null, accessibilityLabel: null };
       const intl16 = util.intl;
       const obj12 = { days: stats.topGuildNumDaysInteracted };
-      obj11.text = intl16.formatToPlainString(_modDef3672.cQXIkj, obj12);
+      obj11.text = intl16.formatToPlainString(_modDef3680.cQXIkj, obj12);
       const intl17 = util.intl;
       const obj13 = { days: stats.topGuildNumDaysInteracted };
-      obj11.accessibilityLabel = intl17.formatToPlainString(_modDef3672.MpSH8v, obj13);
+      obj11.accessibilityLabel = intl17.formatToPlainString(_modDef3680.MpSH8v, obj13);
     }
     obj.topGuildDaysInteracted = obj11;
     let tmp18;
@@ -82,7 +82,7 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
       const obj14 = { text: stats.topGuild.guildName, accessibilityLabel: null };
       const intl8 = util.intl;
       const obj15 = { guildName: stats.topGuild.guildName };
-      obj14.accessibilityLabel = intl8.formatToPlainString(_modDef3672["9UTJ+t"], obj15);
+      obj14.accessibilityLabel = intl8.formatToPlainString(_modDef3680["9UTJ+t"], obj15);
       tmp18 = obj14;
     }
     obj.topGuildName = tmp18;
@@ -92,12 +92,12 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
     } else {
       const intl9 = util.intl;
       const obj16 = { count: stats.numEmojisSent };
-      toLocaleStringResult1 = intl9.formatToPlainString(_modDef3672.RHYx1k, obj16);
+      toLocaleStringResult1 = intl9.formatToPlainString(_modDef3680.RHYx1k, obj16);
     }
     const obj17 = { text: toLocaleStringResult1, accessibilityLabel: null };
     const intl10 = util.intl;
     const obj18 = { count: stats.numEmojisSent };
-    obj17.accessibilityLabel = intl10.formatToPlainString(_modDef3672["36qpUG"], obj18);
+    obj17.accessibilityLabel = intl10.formatToPlainString(_modDef3680["36qpUG"], obj18);
     obj.reactions = obj17;
     if (stats.numEmojisSent > 0) {
       if (null != stats.topEmoji) {
@@ -111,22 +111,22 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
         const obj19 = { text: result, accessibilityLabel: null };
         const intl11 = util.intl;
         const obj20 = { emojiName: stats.topEmoji.emojiName };
-        obj19.accessibilityLabel = intl11.formatToPlainString(_modDef3672.CcBo8C, obj20);
+        obj19.accessibilityLabel = intl11.formatToPlainString(_modDef3680.CcBo8C, obj20);
       }
     }
     obj.topEmojiName = undefined;
     if (stats.totalDaysPlayed > 0) {
       const intl13 = util.intl;
       const obj21 = { days: stats.totalDaysPlayed };
-      let formatToPlainStringResult1 = intl13.formatToPlainString(_modDef3672.cQXIkj, obj21);
+      let formatToPlainStringResult1 = intl13.formatToPlainString(_modDef3680.cQXIkj, obj21);
     } else {
       const intl12 = util.intl;
-      formatToPlainStringResult1 = intl12.string(_modDef3672.mg1NPe);
+      formatToPlainStringResult1 = intl12.string(_modDef3680.mg1NPe);
     }
     const obj22 = { text: formatToPlainStringResult1, accessibilityLabel: null };
     const intl14 = util.intl;
     const obj23 = { days: stats.totalDaysPlayed };
-    obj22.accessibilityLabel = intl14.formatToPlainString(_modDef3672.LYcKX7, obj23);
+    obj22.accessibilityLabel = intl14.formatToPlainString(_modDef3680.LYcKX7, obj23);
     obj.daysPlayed = obj22;
     let tmp24;
     if (stats.totalDaysPlayed > 0) {
@@ -134,7 +134,7 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
         const obj24 = { text: stats.topGame.applicationName, accessibilityLabel: null };
         const intl15 = util.intl;
         const obj25 = { gameName: stats.topGame.applicationName };
-        obj24.accessibilityLabel = intl15.formatToPlainString(_modDef3672.kLqpNC, obj25);
+        obj24.accessibilityLabel = intl15.formatToPlainString(_modDef3680.kLqpNC, obj25);
         tmp24 = obj24;
       }
     }
@@ -151,12 +151,12 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
   }
 }
 let closure_3 = ["powerLevel", "powerLevelUnits"];
-const CheckpointConstants = fn(6258);
+const CheckpointConstants = fn(6268);
 ({ CHECKPOINT_2026_POWER_BAR_MAX_FILLED_UNITS: hasOwnProperty, CHECKPOINT_2026_POWER_BAR_MIN_FILLED_UNITS: closure_6, CHECKPOINT_2026_POWER_BAR_UNITS: metroImportDefault, NATIVE_CHARACTER_LAYER_SIZE: closure_8, CheckpointVersions: closure_9 } = CheckpointConstants);
-let items = [fn(5530).TimeUnits.HOURS, fn(5530).TimeUnits.MINUTES];
-const items1 = [fn(6282).CheckpointCardTypes.DEFAULT, fn(6282).CheckpointCardTypes.CHARACTER_ONLY];
+let items = [fn(5535).TimeUnits.HOURS, fn(5535).TimeUnits.MINUTES];
+const items1 = [fn(6292).CheckpointCardTypes.DEFAULT, fn(6292).CheckpointCardTypes.CHARACTER_ONLY];
 const set = new Set(items1);
-const items2 = [fn(6282).CheckpointCardTypes.DEFAULT, fn(6282).CheckpointCardTypes.STATS_ONLY];
+const items2 = [fn(6292).CheckpointCardTypes.DEFAULT, fn(6292).CheckpointCardTypes.STATS_ONLY];
 const set1 = new Set(items2);
 const items3 = [128, 256, 512, 768, 1024];
 const items4 = [...items3];
@@ -462,10 +462,10 @@ export function getCheckpointLabel(checkpointDataFromMessage) {
   const version = checkpointDataFromMessage.version;
   if (React6.V2025 === version) {
     const intl2 = util.intl;
-    return intl2.string(_modDef3640.goiR2u);
+    return intl2.string(_modDef3648.goiR2u);
   } else if (tmp.V2026 === version) {
     const intl = util.intl;
-    return intl.string(_modDef3672.M4C8At);
+    return intl.string(_modDef3680.M4C8At);
   } else {
     return null;
   }

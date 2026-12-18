@@ -1,6 +1,6 @@
-// === Module 7877: shared/RPCError ===
+// === Module 7890: shared/RPCError ===
 
-// Module 7877 (shared/RPCError)
+// Module 7890 (shared/RPCError)
 import size from "module_2" /* 2 */;
 
 const prototype = function RPCError(arg0, message) {

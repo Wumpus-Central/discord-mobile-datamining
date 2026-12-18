@@ -1,9 +1,9 @@
-// === Module 20307: useVoicePanelNavArrowPressed ===
+// === Module 20390: useVoicePanelNavArrowPressed ===
 
-// Module 20307 (useVoicePanelNavArrowPressed)
+// Module 20390 (useVoicePanelNavArrowPressed)
 import noop from "module_19" /* 19 */;
 
-const VoicePanelControlsModes = fn(11777).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11798).VoicePanelControlsModes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useVoicePanelNavArrowPressed.tsx");
 

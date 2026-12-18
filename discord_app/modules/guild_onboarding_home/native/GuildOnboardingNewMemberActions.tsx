@@ -1,17 +1,17 @@
-// === Module 19201: GuildOnboardingNewMemberActions ===
+// === Module 19279: GuildOnboardingNewMemberActions ===
 
-// Module 19201 (GuildOnboardingNewMemberActions)
+// Module 19279 (GuildOnboardingNewMemberActions)
 import nativeDefault from "native" /* 575 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13471 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13494 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6203 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7850 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8381 */;
+import EmojiStore from "EmojiStore" /* 6213 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7863 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8396 */;
 
 require = fn;
 function MemberActionRow(icon) {
@@ -122,10 +122,10 @@ function MemberActionRow(icon) {
 const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const EMOJI_URL_BASE_SIZE = fn(1394).EMOJI_URL_BASE_SIZE;
-const GuildMemberFlags = fn(5234).GuildMemberFlags;
+const GuildMemberFlags = fn(5246).GuildMemberFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { actionsContainer: { paddingHorizontal: 12 }, actionsHeader: { display: "flex", marginBottom: 16 }, actionContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginBottom: 8, padding: 12, borderRadius: nativeDefault.radii.sm, display: "flex", flexDirection: "row", alignItems: "center" }, channelNameContainer: { flex: 1, marginHorizontal: 8 }, icon: null, emoji: null, textEmoji: null, emojiPlaceholder: null };
 let size = { width: 40, height: 40, borderRadius: nativeDefault.radii.xs };
 obj2.icon = size;

@@ -1,15 +1,15 @@
-// === Module 19397: ConjureNativeControlOverlay ===
+// === Module 19482: ConjureNativeControlOverlay ===
 
-// Module 19397 (ConjureNativeControlOverlay)
+// Module 19482 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import springPresets from "springPresets" /* 5863 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import useConjureControlBar from "useConjureControlBar" /* 19398 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import springPresets from "springPresets" /* 5872 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import useConjureControlBar from "useConjureControlBar" /* 19483 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 
 const require = globalThis.__r;
 
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { root: { flex: 1 }, content: { flex: 1 }, block: null, border: null, glow: null, barArea: null, bar: null, title: null, actions: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.block = {};
@@ -171,7 +171,7 @@ export default function ConjureNativeControlOverlay(arg0) {
   ConjureNativeControlOverlayTsx3.__initData = tmp22;
   const animatedStyle2 = require("module_1661").useAnimatedStyle(ConjureNativeControlOverlayTsx3);
   const intl = tmp2(1114).intl;
-  const tmp26 = _modDef4454;
+  const tmp26 = _modDef4462;
   if (tmp8) {
     if (conjureControlTuning) {
       let prop = tmp26["VJW/5P"];
@@ -195,10 +195,10 @@ export default function ConjureNativeControlOverlay(arg0) {
           return sharedValue.set(nativeEvent.nativeEvent.layout.height);
         };
         if (tmp8) {
-          let tmp46Result = closure_6(tmp2(15617).AILoader, { size: 12, color: "text-overlay-light" });
+          let tmp46Result = closure_6(tmp2(15738).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
           const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(18160).SparklesIcon, obj8);
+          tmp46Result = closure_6(tmp2(18272).SparklesIcon, obj8);
         }
         const items11 = [tmp46Result, , ];
         const obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: null, children: null };
@@ -206,11 +206,11 @@ export default function ConjureNativeControlOverlay(arg0) {
         if (tmp8) {
           const intl2 = tmp2(1114).intl;
           const _HermesInternal = HermesInternal;
-          combined = "" + stringResult + ". " + intl2.string(tmp25(4454).fg1sor);
+          combined = "" + stringResult + ". " + intl2.string(tmp25(4462).fg1sor);
         }
         obj9.accessibilityLabel = combined;
         obj9.children = stringResult;
-        items11[1] = closure_6(tmp2(5846).Text, obj9);
+        items11[1] = closure_6(tmp2(5855).Text, obj9);
         let tmp46Result3 = null;
         if (tmp8) {
           tmp46Result3 = null;
@@ -218,10 +218,10 @@ export default function ConjureNativeControlOverlay(arg0) {
             const obj10 = { style: tmp.actions, children: null };
             const obj11 = { variant: "primary-overlay", size: "sm", text: null, loading: null, onPress: null };
             const intl3 = tmp2(1114).intl;
-            obj11.text = intl3.string(tmp25(4454).oU59sU);
+            obj11.text = intl3.string(tmp25(4462).oU59sU);
             obj11.loading = stopping;
             obj11.onPress = stop;
-            obj10.children = closure_6(tmp2(5860).Button, obj11);
+            obj10.children = closure_6(tmp2(5869).Button, obj11);
             tmp46Result3 = closure_6(tmp34, obj10);
           }
         }

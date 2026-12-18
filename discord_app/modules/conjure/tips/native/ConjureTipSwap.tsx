@@ -1,8 +1,8 @@
-// === Module 19491: ConjureTipSwap ===
+// === Module 19576: ConjureTipSwap ===
 
-// Module 19491 (ConjureTipSwap)
+// Module 19576 (ConjureTipSwap)
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

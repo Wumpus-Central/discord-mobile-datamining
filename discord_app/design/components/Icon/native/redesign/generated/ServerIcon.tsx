@@ -1,9 +1,9 @@
-// === Module 10889: ServerIcon ===
+// === Module 10907: ServerIcon ===
 
-// Module 10889 (ServerIcon)
+// Module 10907 (ServerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod10890 from "module_10890" /* 10890 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod10908 from "module_10908" /* 10908 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ServerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10890, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10908, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

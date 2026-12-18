@@ -1,7 +1,7 @@
-// === Module 6748: GuildProfileTypes ===
+// === Module 6758: GuildProfileTypes ===
 
-// Module 6748 (GuildProfileTypes)
-import GuildProfileVisibility from "GuildProfileVisibility" /* 6749 */;
+// Module 6758 (GuildProfileTypes)
+import GuildProfileVisibility from "GuildProfileVisibility" /* 6759 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_profile/GuildProfileTypes.tsx");

@@ -1,15 +1,15 @@
-// === Module 21003: GameOrganizationGenericErrorActionSheet ===
+// === Module 21049: GameOrganizationGenericErrorActionSheet ===
 
-// Module 21003 (GameOrganizationGenericErrorActionSheet)
+// Module 21049 (GameOrganizationGenericErrorActionSheet)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
-import _modDef2698 from "module_2698" /* 2698 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7737 */;
-import PromoSheet from "PromoSheet" /* 10898 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20978 */;
-import getGameOrganizationServerErrorMessageDefault from "getGameOrganizationServerErrorMessage" /* 21004 */;
+import _modDef2706 from "module_2706" /* 2706 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7747 */;
+import PromoSheet from "PromoSheet" /* 10916 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21024 */;
+import getGameOrganizationServerErrorMessageDefault from "getGameOrganizationServerErrorMessage" /* 21050 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationsConstants.GAME_ORGANIZATION_GENERIC_ERROR_ACTION_SHEET_KEY;
@@ -19,7 +19,7 @@ const result = size.fileFinishedImporting("modules/game_organizations/native/Gam
 export default function GameOrganizationGenericErrorActionSheet(error) {
   const obj = { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), title: null, description: null, actions: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef2698["qt/+EX"]);
+  obj.title = intl.string(_modDef2706["qt/+EX"]);
   let stringResult = getGameOrganizationServerErrorMessageDefault(error.error);
   if (stringResult == null) {
     const intl2 = util.intl;

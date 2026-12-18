@@ -1,13 +1,13 @@
-// === Module 19626: ConjureRestoreProposalCard ===
+// === Module 19710: ConjureRestoreProposalCard ===
 
-// Module 19626 (ConjureRestoreProposalCard)
+// Module 19710 (ConjureRestoreProposalCard)
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 19251 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19332 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 19329 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19413 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ export default function ConjureRestoreProposalCard(arg0) {
   const relative = ConjureHistoryFormat.formatAuthoredAt(proposal.authored_at).relative;
   const obj2 = { variant: "body-sm/semibold", color: "text-muted", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef4454["t+b0rz"]);
+  obj2.children = intl.string(_modDef4462["t+b0rz"]);
   items = [React3(Text_Text.Text, obj2), , ];
   const items1 = [React3(Text_Text.Text, { variant: "body-md/medium", color: "text-default", children: proposal.subject }), ];
   let tmp3Result = null;
@@ -35,7 +35,7 @@ export default function ConjureRestoreProposalCard(arg0) {
   if (null != onRestore) {
     const obj5 = { text: null, variant: "secondary", onPress: null };
     const intl2 = util.intl;
-    obj5.text = intl2.string(_modDef4454.H8Jfhu);
+    obj5.text = intl2.string(_modDef4462.H8Jfhu);
     obj5.onPress = onRestore;
     tmp3Result2 = React3(components_Button_Button.Button, obj5);
   }

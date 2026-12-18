@@ -1,21 +1,21 @@
-// === Module 15185: UserProfileApplicationWidgetTopHeroLayout ===
+// === Module 15215: UserProfileApplicationWidgetTopHeroLayout ===
 
-// Module 15185 (UserProfileApplicationWidgetTopHeroLayout)
+// Module 15215 (UserProfileApplicationWidgetTopHeroLayout)
 import nativeDefault from "native" /* 575 */;
-import UserProfileSharedStyles from "UserProfileSharedStyles" /* 8971 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15186 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15229 */;
-import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15230 */;
-import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15233 */;
+import UserProfileSharedStyles from "UserProfileSharedStyles" /* 8986 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15216 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15258 */;
+import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15259 */;
+import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15262 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const CARD_PADDING = fn(7804).CARD_PADDING;
+const CARD_PADDING = fn(7814).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { root: { position: "relative" }, contentRow: { flexDirection: "row", gap: nativeDefault.space.PX_12, minHeight: 140 }, compactContentRow: { minHeight: 108 }, heroText: null, heroImageColumn: null, heroImageSkeleton: null, heroImagePositioner: null, compactHeroImageSkeleton: null, compactHeroImagePositioner: null };
 let obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12, minHeight: 140 };
 obj2.heroText = { flex: 1, minWidth: 120, gap: nativeDefault.space.PX_4, justifyContent: "center" };
@@ -30,7 +30,7 @@ size = fn(2);
 const result = size.fileFinishedImporting("modules/application_widget/native/UserProfileApplicationWidgetTopHeroLayout.tsx");
 
 export default function UserProfileApplicationWidgetTopHeroLayout(disableInteraction) {
-  ({ topConfig, resolveFieldValue, numberFormat, compact } = disableInteraction);
+  ({ header, topConfig, resolveFieldValue, numberFormat, compact } = disableInteraction);
   if (compact === undefined) {
     compact = false;
   }
@@ -66,7 +66,7 @@ export default function UserProfileApplicationWidgetTopHeroLayout(disableInterac
   items = [resolvedValuesFromUserApplicationIdentityProfile.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
   const obj5 = { style: tmp.root, children: null };
-  const items1 = [disableInteraction.header, , ];
+  const items1 = [header, , ];
   const items2 = [tmp.contentRow, ];
   let compactContentRow = compact;
   const userProfileCardRadius = UserProfileSharedStyles.useUserProfileCardRadius();
@@ -102,18 +102,22 @@ export default function UserProfileApplicationWidgetTopHeroLayout(disableInterac
     if (compact) {
       compact = tmp.compactHeroImagePositioner;
     }
-    const obj10 = { style: null, pointerEvents: "none", onLayout: null, children: null };
     items6[1] = compact;
-    const obj11 = { borderTopRightRadius: userProfileCardRadius };
-    items6[2] = obj11;
-    obj10.style = items6;
-    obj10.onLayout = callback;
+    let tmp22 = null != header;
+    if (tmp22) {
+      const obj10 = { borderTopRightRadius: userProfileCardRadius };
+      tmp22 = obj10;
+    }
+    const obj11 = { style: null, pointerEvents: "none", onLayout: null, children: null };
+    items6[2] = tmp22;
+    obj11.style = items6;
+    obj11.onLayout = callback;
     if (tmp19Result3) {
       const size = { media: fieldValue.media, width: tmp3, height: tmp5 };
       tmp19Result3 = timestampProducer(UserProfileApplicationWidgetHeroImageDefault, size);
     }
-    obj10.children = tmp19Result3;
-    tmp19Result4 = timestampProducer(View, obj10);
+    obj11.children = tmp19Result3;
+    tmp19Result4 = timestampProducer(View, obj11);
   }
   items1[2] = tmp19Result4;
   obj5.children = items1;

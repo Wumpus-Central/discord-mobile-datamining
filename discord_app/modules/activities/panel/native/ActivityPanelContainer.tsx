@@ -1,8 +1,8 @@
-// === Module 20238: ActivityPanelContainer ===
+// === Module 20321: ActivityPanelContainer ===
 
-// Module 20238 (ActivityPanelContainer)
-import ActivityPanelControllerDefault from "ActivityPanelController" /* 20240 */;
-import ActivityPanelUIDefault from "ActivityPanelUI" /* 20245 */;
+// Module 20321 (ActivityPanelContainer)
+import ActivityPanelControllerDefault from "ActivityPanelController" /* 20323 */;
+import ActivityPanelUIDefault from "ActivityPanelUI" /* 20328 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

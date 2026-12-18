@@ -1,8 +1,8 @@
-// === Module 16991: WebAuthnEditStep ===
+// === Module 17113: WebAuthnEditStep ===
 
-// Module 16991 (WebAuthnEditStep)
+// Module 17113 (WebAuthnEditStep)
 import nativeDefault from "native" /* 575 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6009 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6018 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { inputField: { marginBottom: nativeDefault.space.PX_16 }, form: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_16 };
 obj2.form = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -19,9 +19,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/webauthn/native/nav_steps/WebAuthnEditStep.tsx");
 
 export default function WebAuthnEditStep() {
-  credential = credential(7449).useSettingNavigationRoute().params.credential;
+  credential = credential(7459).useSettingNavigationRoute().params.credential;
   const tmp3 = closure_8();
-  let obj = credential(7449);
+  let obj = credential(7459);
   closure_1 = credential(1508).useNavigation();
   let obj2 = credential(1508);
   [tmp5, dependencyMap] = value(noop.useState(false), 2);
@@ -36,7 +36,7 @@ export default function WebAuthnEditStep() {
   obj4.placeholder = credential.name;
   obj4.disabled = tmp5;
   obj4.clearButtonVisibility = credential(1189).ClearButtonVisibility.WITH_CONTENT;
-  items = [closure_6(credential(8333).FormInput, obj4), closure_6(credential(8333).FormDivider, {}), ];
+  items = [closure_6(credential(8348).FormInput, obj4), closure_6(credential(8348).FormDivider, {}), ];
   const obj5 = {
     onPress() {
       dependencyMap(true);
@@ -46,14 +46,14 @@ export default function WebAuthnEditStep() {
         const obj2 = { text: null, variant: "success" };
         const intl = credential(1114).intl;
         obj2.text = intl.string(credential(1114).t.IV13mH);
-        closure_1(6037).open("WEBAUTHN_CREDENTIAL_EDIT_SUCCESS_TOAST_KEY", obj2);
+        closure_1(6046).open("WEBAUTHN_CREDENTIAL_EDIT_SUCCESS_TOAST_KEY", obj2);
         closure_1_1.popTo(constants.WEBAUTHN_VIEW);
       });
       result.then(() => {
         const obj2 = { text: null, variant: "success" };
         const intl = credential(1114).intl;
         obj2.text = intl.string(credential(1114).t.IV13mH);
-        closure_1(6037).open("WEBAUTHN_CREDENTIAL_EDIT_SUCCESS_TOAST_KEY", obj2);
+        closure_1(6046).open("WEBAUTHN_CREDENTIAL_EDIT_SUCCESS_TOAST_KEY", obj2);
         closure_1_1.popTo(constants.WEBAUTHN_VIEW);
       }).catch((error) => {
         closure_1_4(error.body.message);
@@ -75,7 +75,7 @@ export default function WebAuthnEditStep() {
   obj5.loading = tmp5;
   const intl2 = tmp(1114).intl;
   obj5.text = intl2.string(credential(1114).t["7asiR3"]);
-  items[2] = closure_6(credential(5860).Button, obj5);
+  items[2] = closure_6(credential(5869).Button, obj5);
   obj3.children = items;
-  return closure_7(credential(8333).Form, obj3);
+  return closure_7(credential(8348).Form, obj3);
 };

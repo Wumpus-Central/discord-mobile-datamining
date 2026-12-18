@@ -1,9 +1,9 @@
-// === Module 14235: useYouBarSettingsSafeArea ===
+// === Module 14266: useYouBarSettingsSafeArea ===
 
-// Module 14235 (useYouBarSettingsSafeArea)
+// Module 14266 (useYouBarSettingsSafeArea)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7411 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7421 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useYouBarSettingsSafeArea.tsx");

@@ -1,22 +1,22 @@
-// === Module 8391: ChannelSectionStore ===
+// === Module 8406: ChannelSectionStore ===
 
-// Module 8391 (ChannelSectionStore)
+// Module 8406 (ChannelSectionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8393 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8394 */;
-import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8395 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8408 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8409 */;
+import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8410 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import SearchMessageStore from "SearchMessageStore" /* 8392 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import SearchMessageStore from "SearchMessageStore" /* 8407 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -136,7 +136,7 @@ function handlePermissionsChange() {
 }
 const Constants = fn(1071);
 ({ ChannelSections: closure_12, ComponentActions: map1 } = Constants);
-const ChannelConstants = fn(5173);
+const ChannelConstants = fn(5185);
 ({ isStaticChannelRoute: closure_14, buildGuildStaticChannelId: closure_15 } = ChannelConstants);
 const Permissions = fn(1082).Permissions;
 let c17 = false;

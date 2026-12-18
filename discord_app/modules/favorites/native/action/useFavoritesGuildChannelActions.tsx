@@ -1,11 +1,11 @@
-// === Module 11689: useFavoritesGuildChannelActions ===
+// === Module 11710: useFavoritesGuildChannelActions ===
 
-// Module 11689 (useFavoritesGuildChannelActions)
+// Module 11710 (useFavoritesGuildChannelActions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import FavoriteStore from "FavoriteStore" /* 5523 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import FavoriteStore from "FavoriteStore" /* 5525 */;
 
 const require = globalThis.__r;
 
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/favorites/native/action/useFa
 
 export default function useFavoritesGuildChannelActions(channelId) {
   _require = channelId;
-  const context = noop.useContext(waitForClose(7741));
+  const context = noop.useContext(waitForClose(7751));
   waitForClose = undefined;
   if (context != null) {
     waitForClose = context.waitForClose;

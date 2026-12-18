@@ -1,8 +1,8 @@
-// === Module 13499: GuildDirectoryEditDescriptionModalActionCreators ===
+// === Module 13522: GuildDirectoryEditDescriptionModalActionCreators ===
 
-// Module 13499 (GuildDirectoryEditDescriptionModalActionCreators)
+// Module 13522 (GuildDirectoryEditDescriptionModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "GUILD_DIRECTORY_EDIT_DESCRIPTION_MODAL_KEY";
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/directory_channels/native/com
 
 export default {
   open(merged) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13500, dependencyMap.paths), merged, c3);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13523, dependencyMap.paths), merged, c3);
   },
   close() {
     ModalActionCreatorsDefault.popWithKey(c3);

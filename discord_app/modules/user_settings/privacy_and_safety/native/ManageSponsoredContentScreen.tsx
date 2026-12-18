@@ -1,25 +1,25 @@
-// === Module 18285: ManageSponsoredContentScreen ===
+// === Module 18399: ManageSponsoredContentScreen ===
 
-// Module 18285 (ManageSponsoredContentScreen)
+// Module 18399 (ManageSponsoredContentScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef2331 from "module_2331" /* 2331 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import TableRowGroup from "TableRowGroup" /* 7033 */;
+import _modDef2339 from "module_2339" /* 2339 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import TableRowGroup from "TableRowGroup" /* 7043 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function AdTopicRow(adTopic) {
   adTopic = adTopic.adTopic;
-  let AdTopicOptOuts = adTopic(5143).AdTopicOptOuts;
+  let AdTopicOptOuts = adTopic(5155).AdTopicOptOuts;
   const setting = AdTopicOptOuts.useSetting();
   const hasItem = setting.includes(adTopic);
   obj = { label: null, subLabel: null, value: null, onValueChange: null };
   const intl = adTopic(1114).intl;
   obj.label = intl.string(obj[adTopic]);
   const intl2 = adTopic(1114).intl;
-  const tmp3 = _modDef2331;
+  const tmp3 = _modDef2339;
   obj.subLabel = intl2.string(hasItem ? tmp3.B9PPxE : tmp3.Y9ZOp8);
   obj.value = !hasItem;
   obj.onValueChange = function onValueChange(arg0) {
@@ -34,17 +34,17 @@ function AdTopicRow(adTopic) {
     items = [...set];
     AdTopicOptOuts2.updateSetting(items);
   };
-  return closure_5(adTopic(7797).TableSwitchRow, obj);
+  return closure_5(adTopic(7807).TableSwitchRow, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {};
-obj[fn(1198).AdTopic.REAL_MONEY_GAMING] = _modDef2331.pmIitA;
+obj[fn(1198).AdTopic.REAL_MONEY_GAMING] = _modDef2339.pmIitA;
 const keys = Object.keys(obj);
 let closure_8 = keys.map(Number);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj3 = { content: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -55,11 +55,11 @@ export default function ManageSponsoredContentScreen() {
   const obj2 = { hasIcons: false, description: null };
   const intl = util.intl;
   const obj3 = { helpdeskArticle: HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.MANAGE_SPONSORED_CONTENT) };
-  obj2.description = intl.format(_modDef2331["z/MfaY"], obj3);
+  obj2.description = intl.format(_modDef2339["z/MfaY"], obj3);
   items = [hasOwnProperty(TableRowGroup.TableRowGroup, obj2), ];
   const obj5 = { hasIcons: false, title: null, children: null };
   const intl2 = util.intl;
-  obj5.title = intl2.string(_modDef2331.OkmBx0);
+  obj5.title = intl2.string(_modDef2339.OkmBx0);
   obj5.children = closure_8.map((adTopic) => closure_1_5(AdTopicRow, { adTopic }, adTopic));
   items[1] = hasOwnProperty(TableRowGroup.TableRowGroup, obj5);
   obj.children = items;

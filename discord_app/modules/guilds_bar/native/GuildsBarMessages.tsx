@@ -1,17 +1,19 @@
-// === Module 18837: GuildsBarMessages ===
+// === Module 18914: GuildsBarMessages ===
 
-// Module 18837 (GuildsBarMessages)
+// Module 18914 (GuildsBarMessages)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ChatIcon from "ChatIcon" /* 6881 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18772 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18823 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18826 */;
-import HomeDrawerDirectMessagesRowDefault from "HomeDrawerDirectMessagesRow" /* 18838 */;
+import ChatIcon from "ChatIcon" /* 6891 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 15518 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18900 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18903 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18915 */;
+import HomeDrawerDirectMessagesRowDefault from "HomeDrawerDirectMessagesRow" /* 18916 */;
 import noop from "module_19" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9072 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import ICYMIStore from "ICYMIStore" /* 9087 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -20,6 +22,8 @@ const ME = fn(1071).ME;
 const jsx = fn(21).jsx;
 const config = {
   onPress() {
+    const obj = { location: AnalyticsLocationDefault.GUILDS_LIST, button: "dm" };
+    trackNavButtonClickedDefault(obj);
     transitionGuildsBarToGuildOrOpenSelectedChannelDefault(ME);
   }
 };

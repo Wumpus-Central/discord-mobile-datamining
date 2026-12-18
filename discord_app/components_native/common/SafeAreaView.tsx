@@ -1,9 +1,9 @@
-// === Module 7710: common/SafeAreaView ===
+// === Module 7720: common/SafeAreaView ===
 
-// Module 7710 (common/SafeAreaView)
+// Module 7720 (common/SafeAreaView)
 import _modDef1347 from "module_1347" /* 1347 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useRefValueDefault from "useRefValue" /* 6795 */;
+import useRefValueDefault from "useRefValue" /* 6805 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

@@ -1,10 +1,10 @@
-// === Module 20244: ActivityPanelStateContext ===
+// === Module 20327: ActivityPanelStateContext ===
 
-// Module 20244 (ActivityPanelStateContext)
+// Module 20327 (ActivityPanelStateContext)
 import noop from "module_19" /* 19 */;
 
 const obj = {
-  mode: fn(5509).ActivityPanelModes.PANEL,
+  mode: fn(5511).ActivityPanelModes.PANEL,
   setMode() {
     const error = new Error("ActivityPanelStateContextType.Provider.setMode: not called within a context provider");
     throw error;
@@ -15,11 +15,11 @@ const obj = {
   wrapperOffset: null,
   useActivityWebViewLock: null
 };
-let ReanimatedHelperTypes = fn(7529);
+let ReanimatedHelperTypes = fn(7539);
 obj.pipState = ReanimatedHelperTypes.createFakeSharedValue({ x: -1, y: -1 });
-ReanimatedHelperTypes = fn(7529);
+ReanimatedHelperTypes = fn(7539);
 obj.pipAvoidanceSpecs = ReanimatedHelperTypes.createFakeSharedValue({ top: 0, bottom: 0 });
-ReanimatedHelperTypes = fn(7529);
+ReanimatedHelperTypes = fn(7539);
 obj.wrapperOffset = ReanimatedHelperTypes.createFakeSharedValue({ x: 0, y: 0, gestureActive: false });
 obj.useActivityWebViewLock = function useActivityWebViewLock() {
   return true;

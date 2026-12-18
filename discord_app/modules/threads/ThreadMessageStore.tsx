@@ -1,18 +1,18 @@
-// === Module 8368: ThreadMessageStore ===
+// === Module 8383: ThreadMessageStore ===
 
-// Module 8368 (ThreadMessageStore)
+// Module 8383 (ThreadMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import MessageRecord from "MessageRecord" /* 5258 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import MessageRecord from "MessageRecord" /* 5270 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import MessageStore from "MessageStore" /* 6253 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import MessageStore from "MessageStore" /* 6263 */;
 import size from "module_2" /* 2 */;
 
 function updateState(type, fn) {

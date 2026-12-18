@@ -1,6 +1,6 @@
-// === Module 11989: UserProfileEmbedRenderingMobileExperiment ===
+// === Module 12011: UserProfileEmbedRenderingMobileExperiment ===
 
-// Module 11989 (UserProfileEmbedRenderingMobileExperiment)
+// Module 12011 (UserProfileEmbedRenderingMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
@@ -11,6 +11,6 @@ obj.variations = obj2;
 const config = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/user_profile/experiments/UserProfileEmbedRenderingMobileExperiment.tsx");
 
-export function getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager) {
-  return config.getConfig({ location: MessageCodedLinkManager }).enabled;
+export function getIsUserProfileEmbedRenderingMobileEnabled(Messages) {
+  return config.getConfig({ location: Messages }).enabled;
 }

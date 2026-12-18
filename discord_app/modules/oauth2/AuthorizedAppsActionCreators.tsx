@@ -1,9 +1,9 @@
-// === Module 7760: AuthorizedAppsActionCreators ===
+// === Module 7770: AuthorizedAppsActionCreators ===
 
-// Module 7760 (AuthorizedAppsActionCreators)
+// Module 7770 (AuthorizedAppsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7694 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7704 */;
 
 const require = globalThis.__r;
 
@@ -120,9 +120,9 @@ let closure_10 = async function _fetchAuthorizedApps() {
     }
   })();
 };
-const FetchState = fn(7694).FetchState;
+const FetchState = fn(7704).FetchState;
 const Endpoints = fn(1071).Endpoints;
-const batchInvocationManager = new fn(5162).BatchInvocationManager(fetchAuthorizedApps, {
+const batchInvocationManager = new fn(5174).BatchInvocationManager(fetchAuthorizedApps, {
   predicate(arg0) {
     return AuthorizedAppsStore.getFetchStateForApplication(arg0) !== FetchState.FETCHING;
   },
@@ -138,15 +138,15 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/oauth2/AuthorizedAppsActionCreators.tsx");
 
 export default {
-  fetch(items) {
+  fetch(arg0) {
     if (AuthorizedAppsStore.getFetchState() !== FetchState.FETCHING) {
-      if (null != items) {
-        batchInvocationManager.queue(items).catch((error) => {
+      if (null != arg0) {
+        batchInvocationManager.queue(arg0).catch((error) => {
           if (!(error instanceof require("Timers").BatchInvocationManagerResetError)) {
             throw error;
           }
         });
-        const queueResult = batchInvocationManager.queue(items);
+        const queueResult = batchInvocationManager.queue(arg0);
       } else {
         batchInvocationManager.reset();
         const obj2 = { type: "USER_AUTHORIZED_APPS_REQUEST", request: { type: "full" } };

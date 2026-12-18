@@ -1,18 +1,22 @@
-// === Module 11982: UserProfileEmbedUsers ===
+// === Module 12003: UserProfileEmbedUsers ===
 
-// Module 11982 (UserProfileEmbedUsers)
-import CodedLink from "CodedLink" /* 5948 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11983 */;
+// Module 12003 (UserProfileEmbedUsers)
+import CodedLink from "CodedLink" /* 5957 */;
+import useDisplayProfile from "useDisplayProfile" /* 8910 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12004 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12010 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
 const items = [];
 let map = new Map();
+const items1 = [];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEmbedUsers.tsx");
 
 export const NO_USER_PROFILE_EMBED_USER_IDS = items;
 export const NO_USER_PROFILE_EMBED_USERS = map;
+export const NO_USER_PROFILE_EMBED_FRAME_SKU_IDS = items1;
 export function collectUserProfileEmbedUserIds(arr) {
   set = new Set();
   const item = arr.forEach((item) => {
@@ -47,6 +51,43 @@ export function getUserProfileEmbedUsers(arg0, guild_id, id) {
     }
     return map;
   }
+}
+export function getUnloadedUserProfileEmbedFrameSkuIds(arg0, guildId) {
+  set = new Set();
+  const iter = arg0[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp2 = nextResult;
+    let obj2 = UserProfileEmbedCard;
+    if (!obj2.isUserProfileEmbedRestricted(nextResult)) {
+      let tmp3Result = useDisplayProfile;
+      let displayProfile = tmp3Result.getDisplayProfile(tmp2, guildId);
+      let skuId;
+      if (displayProfile != null) {
+        let profileFrame = displayProfile.profileFrame;
+        if (profileFrame != null) {
+          skuId = profileFrame.skuId;
+        }
+      }
+      let tmp8 = skuId;
+      let tmp9 = null != skuId;
+      if (tmp9) {
+        let tmp3Result2 = getUserProfileEmbedProfileFrame;
+        tmp9 = null == tmp3Result2.getUserProfileEmbedProfileFrame(tmp8);
+      }
+      if (tmp9) {
+        let addResult = set.add(tmp8);
+      }
+    }
+    continue;
+  }
+  if (0 === set.size) {
+    let arr = items1;
+  } else {
+    const _Array = Array;
+    arr = Array.from(set);
+  }
+  return arr;
 }
 export function areUserProfileEmbedUsersEqual(size, size2) {
   if (size === size2) {

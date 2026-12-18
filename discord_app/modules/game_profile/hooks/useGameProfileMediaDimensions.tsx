@@ -1,6 +1,6 @@
-// === Module 9547: useGameProfileMediaDimensions ===
+// === Module 9563: useGameProfileMediaDimensions ===
 
-// Module 9547 (useGameProfileMediaDimensions)
+// Module 9563 (useGameProfileMediaDimensions)
 import privDefault from "priv" /* 1459 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,8 +1,8 @@
-// === Module 9922: AppStartInfo ===
+// === Module 9938: AppStartInfo ===
 
-// Module 9922 (AppStartInfo)
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9921 */;
-import NativeTTIModuleDefault from "NativeTTIModule" /* 9923 */;
+// Module 9938 (AppStartInfo)
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9937 */;
+import NativeTTIModuleDefault from "NativeTTIModule" /* 9939 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

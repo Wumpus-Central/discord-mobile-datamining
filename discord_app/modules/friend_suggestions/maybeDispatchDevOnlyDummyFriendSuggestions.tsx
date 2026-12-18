@@ -1,6 +1,6 @@
-// === Module 9915: maybeDispatchDevOnlyDummyFriendSuggestions ===
+// === Module 9931: maybeDispatchDevOnlyDummyFriendSuggestions ===
 
-// Module 9915 (maybeDispatchDevOnlyDummyFriendSuggestions)
+// Module 9931 (maybeDispatchDevOnlyDummyFriendSuggestions)
 import UserStore from "UserStore" /* 1391 */;
 
 const size = fn(2);

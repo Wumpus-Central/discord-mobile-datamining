@@ -1,6 +1,6 @@
-// === Module 12177: GuildRoomBackgrounds ===
+// === Module 12207: GuildRoomBackgrounds ===
 
-// Module 12177 (GuildRoomBackgrounds)
+// Module 12207 (GuildRoomBackgrounds)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildRoomBackgrounds.tsx");

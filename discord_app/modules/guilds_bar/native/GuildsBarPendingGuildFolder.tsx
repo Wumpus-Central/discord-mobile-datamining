@@ -1,11 +1,11 @@
-// === Module 18836: GuildsBarPendingGuildFolder ===
+// === Module 18913: GuildsBarPendingGuildFolder ===
 
-// Module 18836 (GuildsBarPendingGuildFolder)
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12544 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18816 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18823 */;
+// Module 18913 (GuildsBarPendingGuildFolder)
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12574 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18893 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18900 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 
 require = fn;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
@@ -16,9 +16,9 @@ let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPend
 export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18823);
+  let obj = id(18900);
   importDefault = usePendingFolderGuildIdsDefault();
-  const guildsBarAnimatedWrapperStyles = id(18823).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: false });
+  const guildsBarAnimatedWrapperStyles = id(18900).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: false });
   items = [SelectedGuildStore];
   const items1 = [id];
   const stateFromStores = id(504).useStateFromStores(items, () => {
@@ -50,9 +50,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   const sharedValue = id(1661).useSharedValue("" + id);
   const memo1 = noop.useMemo(() => ({
     onPress() {
-      const result = id(5757).triggerHapticFeedback(id(5757).HapticFeedbackTypes.IMPACT_LIGHT);
-      const obj = id(5757);
-      const result1 = closure_1(6720).toggleGuildFolderExpand(closure_1_0);
+      const result = id(5766).triggerHapticFeedback(id(5766).HapticFeedbackTypes.IMPACT_LIGHT);
+      const obj = id(5766);
+      const result1 = closure_1(6730).toggleGuildFolderExpand(closure_1_0);
     }
   }), items2);
   const obj4 = { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" };
@@ -69,9 +69,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   let tmp8Result = null;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = jsx(tmp(18822).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
+    tmp8Result = jsx(tmp(18899).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
   }
   obj4.externalChildren = tmp8Result;
-  obj4.children = jsx(id(15247).HourglassIcon, {});
+  obj4.children = jsx(id(15276).HourglassIcon, {});
   return jsx(GuildsBarAnimatedItemWrapperDefault, { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" });
 });

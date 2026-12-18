@@ -1,6 +1,6 @@
-// === Module 5647: WebScreenShareAudioExperiment ===
+// === Module 5652: WebScreenShareAudioExperiment ===
 
-// Module 5647 (WebScreenShareAudioExperiment)
+// Module 5652 (WebScreenShareAudioExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

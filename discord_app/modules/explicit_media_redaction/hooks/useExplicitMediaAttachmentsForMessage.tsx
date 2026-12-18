@@ -1,9 +1,9 @@
-// === Module 12250: useExplicitMediaAttachmentsForMessage ===
+// === Module 12280: useExplicitMediaAttachmentsForMessage ===
 
-// Module 12250 (useExplicitMediaAttachmentsForMessage)
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8752 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8757 */;
-import MessageStore from "MessageStore" /* 6253 */;
+// Module 12280 (useExplicitMediaAttachmentsForMessage)
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8767 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8772 */;
+import MessageStore from "MessageStore" /* 6263 */;
 
 const require = globalThis.__r;
 
@@ -77,7 +77,7 @@ export function useRedactableComponentMediaForMessage(arg0, arg1, arg2) {
       const obj = ObscuredMediaUtils;
       return obj.isMediaObscuredForHarmTypes({ type: ExplicitMediaRedactionModels.ObscuredMediaTypes.GenericMedia, media }, closure_3);
     });
-    const result = tmp(8752).findMessageComponentMedia(stateFromStores);
+    const result = tmp(8767).findMessageComponentMedia(stateFromStores);
     return result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -150,7 +150,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
       const obj = ObscuredMediaUtils;
       return obj.isMediaObscuredForHarmTypes({ type: ExplicitMediaRedactionModels.ObscuredMediaTypes.GenericMedia, media }, closure_3);
     };
-    const result = tmp(8752).findMessageComponentMedia(stateFromStores2);
+    const result = tmp(8767).findMessageComponentMedia(stateFromStores2);
     items5 = result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -158,7 +158,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
       }
       return tmp;
     });
-    const tmpResult8 = tmp(8752);
+    const tmpResult8 = tmp(8767);
   }
   return items1.length > 0 || items3.length > 0 || items5.length > 0;
 }

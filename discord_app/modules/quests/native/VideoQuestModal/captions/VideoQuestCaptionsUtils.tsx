@@ -1,6 +1,6 @@
-// === Module 17426: VideoQuestCaptionsUtils ===
+// === Module 17544: VideoQuestCaptionsUtils ===
 
-// Module 17426 (VideoQuestCaptionsUtils)
+// Module 17544 (VideoQuestCaptionsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/captions/VideoQuestCaptionsUtils.tsx");

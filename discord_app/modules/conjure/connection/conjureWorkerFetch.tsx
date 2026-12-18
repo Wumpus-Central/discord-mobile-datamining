@@ -1,6 +1,6 @@
-// === Module 15327: conjureWorkerFetch ===
+// === Module 15356: conjureWorkerFetch ===
 
-// Module 15327 (conjureWorkerFetch)
+// Module 15356 (conjureWorkerFetch)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

@@ -1,28 +1,28 @@
-// === Module 12307: GuildChannelUserList ===
+// === Module 12337: GuildChannelUserList ===
 
-// Module 12307 (GuildChannelUserList)
+// Module 12337 (GuildChannelUserList)
 import throttleDefault from "throttle" /* 550 */;
 import util from "util" /* 1114 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
-import GuildUtilsDefault from "GuildUtils" /* 6719 */;
-import sortByMatchScore from "sortByMatchScore" /* 9119 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5951 */;
+import GuildUtilsDefault from "GuildUtils" /* 6729 */;
+import sortByMatchScore from "sortByMatchScore" /* 9135 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7886 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7899 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 
 require = fn;
 const View = fn(17).View;
-let ChannelMemberStore = fn(7886);
+let ChannelMemberStore = fn(7899);
 ({ EVERYONE_CHANNEL_ID: metroImportDefault, MemberListRowTypes: closure_8 } = ChannelMemberStore);
 let ChannelMemberStore = ChannelMemberStore_mod;
 const Constants = fn(1071);

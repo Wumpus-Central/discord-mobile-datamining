@@ -1,8 +1,8 @@
-// === Module 5561: VideoQualityManager ===
+// === Module 5566: VideoQualityManager ===
 
-// Module 5561 (VideoQualityManager)
-import MediaSinkWantsLadder from "MediaSinkWantsLadder" /* 5562 */;
-import Constants from "Constants" /* 5526 */;
+// Module 5566 (VideoQualityManager)
+import MediaSinkWantsLadder from "MediaSinkWantsLadder" /* 5567 */;
+import Constants from "Constants" /* 5531 */;
 import size from "module_2" /* 2 */;
 
 ({ defaultVideoQualityOptions: c2, MediaEngineContextTypes: c3, VideoQualityMode, VIDEO_QUALITY_FRAMERATE: closure_4, BIT_FLOOR_PER_PIXEL: hasOwnProperty } = Constants);

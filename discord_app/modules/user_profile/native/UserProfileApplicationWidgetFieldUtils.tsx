@@ -1,16 +1,16 @@
-// === Module 15229: UserProfileApplicationWidgetFieldUtils ===
+// === Module 15258: UserProfileApplicationWidgetFieldUtils ===
 
-// Module 15229 (UserProfileApplicationWidgetFieldUtils)
+// Module 15258 (UserProfileApplicationWidgetFieldUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import useFontScale from "useFontScale" /* 5867 */;
-import FastImageDefault from "FastImage" /* 6042 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import useFontScale from "useFontScale" /* 5876 */;
+import FastImageDefault from "FastImage" /* 6051 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileApplicationWidgetSkeletons = TextSkeleton(15230);
-const ApplicationWidgetMarkupUtils = TextSkeleton(15231);
+const UserProfileApplicationWidgetSkeletons = TextSkeleton(15259);
+const ApplicationWidgetMarkupUtils = TextSkeleton(15260);
 require = fn;
 function getPlainText(content) {
   if (Array.isArray(content)) {
@@ -37,10 +37,10 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let createStyles = fn(5315);
+let createStyles = fn(5327);
 let obj2 = { fieldTextRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, fieldIcon: { width: 16, height: 16 } };
 let closure_7 = createStyles.createStyles(obj2);
-createStyles = fn(5315);
+createStyles = fn(5327);
 let closure_8 = createStyles.createStyles((paddingTop) => ({ text: { paddingTop, marginTop: -paddingTop } }));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileApplicationWidgetFieldUtils.tsx");

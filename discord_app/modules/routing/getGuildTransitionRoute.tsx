@@ -1,22 +1,22 @@
-// === Module 5493: getGuildTransitionRoute ===
+// === Module 5479: getGuildTransitionRoute ===
 
-// Module 5493 (getGuildTransitionRoute)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
-import ConjureUtils from "ConjureUtils" /* 7822 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7836 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7849 */;
-import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5494 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5500 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5501 */;
+// Module 5479 (getGuildTransitionRoute)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
+import ConjureUtils from "ConjureUtils" /* 7832 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7846 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7862 */;
+import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5480 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5502 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5503 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ME: closure_9, WATERWHEELS: closure_10 } = Constants);
-const StaticChannelRoute = fn(5173).StaticChannelRoute;
+const StaticChannelRoute = fn(5185).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");

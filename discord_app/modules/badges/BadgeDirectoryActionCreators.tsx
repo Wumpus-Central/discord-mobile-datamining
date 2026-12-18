@@ -1,6 +1,6 @@
-// === Module 8997: BadgeDirectoryActionCreators ===
+// === Module 9012: BadgeDirectoryActionCreators ===
 
-// Module 8997 (BadgeDirectoryActionCreators)
+// Module 9012 (BadgeDirectoryActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;

@@ -1,6 +1,6 @@
-// === Module 14112: useGiftingPromotionConfig ===
+// === Module 14135: useGiftingPromotionConfig ===
 
-// Module 14112 (useGiftingPromotionConfig)
+// Module 14135 (useGiftingPromotionConfig)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/hooks/useGiftingPromotionConfig.tsx");

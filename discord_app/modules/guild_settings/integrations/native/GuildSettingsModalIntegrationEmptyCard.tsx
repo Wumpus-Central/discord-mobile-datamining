@@ -1,13 +1,13 @@
-// === Module 20835: GuildSettingsModalIntegrationEmptyCard ===
+// === Module 20881: GuildSettingsModalIntegrationEmptyCard ===
 
-// Module 20835 (GuildSettingsModalIntegrationEmptyCard)
-import Text_Text from "Text/Text" /* 5846 */;
-import Card from "Card" /* 6944 */;
+// Module 20881 (GuildSettingsModalIntegrationEmptyCard)
+import Text_Text from "Text/Text" /* 5855 */;
+import Card from "Card" /* 6954 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_3 = createStyles.createStyles({ text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/GuildSettingsModalIntegrationEmptyCard.tsx");

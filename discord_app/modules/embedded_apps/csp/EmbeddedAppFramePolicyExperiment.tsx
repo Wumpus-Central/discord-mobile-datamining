@@ -1,6 +1,6 @@
-// === Module 7920: EmbeddedAppFramePolicyExperiment ===
+// === Module 7942: EmbeddedAppFramePolicyExperiment ===
 
-// Module 7920 (EmbeddedAppFramePolicyExperiment)
+// Module 7942 (EmbeddedAppFramePolicyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

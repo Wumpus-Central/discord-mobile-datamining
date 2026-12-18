@@ -1,19 +1,19 @@
-// === Module 18795: CheersSpotIllustration ===
+// === Module 18872: CheersSpotIllustration ===
 
-// Module 18795 (CheersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7042 */;
-import _modDef18796 from "module_18796" /* 18796 */;
-import _modDef18797 from "module_18797" /* 18797 */;
-import _modDef18798 from "module_18798" /* 18798 */;
+// Module 18872 (CheersSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7052 */;
+import _modDef18873 from "module_18873" /* 18873 */;
+import _modDef18874 from "module_18874" /* 18874 */;
+import _modDef18875 from "module_18875" /* 18875 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18796 }, 3: null };
-let obj2 = { uri: _modDef18796 };
-obj[2] = { uri: _modDef18797 };
-const obj3 = { uri: _modDef18797 };
-obj[3] = { uri: _modDef18798 };
+let obj = { 1: null, 2: { uri: _modDef18873 }, 3: null };
+let obj2 = { uri: _modDef18873 };
+obj[2] = { uri: _modDef18874 };
+const obj3 = { uri: _modDef18874 };
+obj[3] = { uri: _modDef18875 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CheersSpotIllustration.native.tsx");
 

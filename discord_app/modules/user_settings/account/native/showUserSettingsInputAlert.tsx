@@ -1,10 +1,10 @@
-// === Module 16966: showUserSettingsInputAlert ===
+// === Module 17088: showUserSettingsInputAlert ===
 
-// Module 16966 (showUserSettingsInputAlert)
+// Module 17088 (showUserSettingsInputAlert)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import common_AlertDefault from "common/Alert" /* 5878 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import common_AlertDefault from "common/Alert" /* 5887 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,9 +15,9 @@ const result = size.fileFinishedImporting("modules/user_settings/account/native/
 export default function showUserSettingsInputAlert(arg0) {
   ({ onSubmit: require, onSuccess: importDefault, onError: dependencyMap } = arg0);
   closure_3 = Object.assign(arg0, Object.assign({ onSubmit: 0, onSuccess: 0, onError: 0 }));
-  actions_AlertActionCreatorsDefault.openLazy({
+  return actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(16967, dependencyMap.paths).then((result) => {
+      return asyncRequireImpl(17089, dependencyMap.paths).then((result) => {
         closure_0 = result.default;
         return (arg0) => {
           const obj = {};

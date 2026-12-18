@@ -1,21 +1,21 @@
-// === Module 18680: VoiceChannel ===
+// === Module 18786: VoiceChannel ===
 
-// Module 18680 (VoiceChannel)
+// Module 18786 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9351 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10771 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13247 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9367 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13277 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9885 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import ReadStateStore from "ReadStateStore" /* 5504 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5522 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9901 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5524 */;
 
 require = fn;
-let closure_17 = async function _handleVoiceChannelPress(arg0) {
+let closure_19 = async function _handleVoiceChannelPress(arg0) {
   let guildId = arg0;
   c2 = 0;
   c3 = 0;
@@ -38,16 +38,17 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
   })();
 };
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5522).NO_VOICE_STATES;
-const RedesignChannelListConstants = fn(5883);
+const NO_VOICE_STATES = fn(5524).NO_VOICE_STATES;
+const RedesignChannelListConstants = fn(5892);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: closure_12, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Permissions: closure_14 } = Constants);
-const jsx = fn(21).jsx;
+const jsxProd = fn(21);
+({ Fragment: closure_15, jsxs: closure_16, jsx: closure_17 } = jsxProd);
 let obj = { channelInfo: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, maxHeight: 1 }, voiceStates: { marginLeft: 36, marginTop: -4, marginBottom: 2 }, voiceStatesCollapsed: { marginLeft: 16 }, container: null };
 let obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, maxHeight: 1 };
 obj.container = { marginVertical: CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
-let closure_18 = noop.memo(function VoiceChannel(channel) {
+let closure_20 = noop.memo(function VoiceChannel(channel) {
   channel = channel.channel;
   ({ selected, collapsed, subtitle, embeddedActivitiesCount: importDefault } = channel);
   let ensureSyncedChannelVoiceStates;
@@ -82,17 +83,24 @@ let closure_18 = noop.memo(function VoiceChannel(channel) {
   }
   const obj6 = channel(ensureSyncedChannelVoiceStates[21]);
   gameMentionsAsPlainText = channel(ensureSyncedChannelVoiceStates[22]).useGameMentionsAsPlainText(text);
-  let result = null;
-  if (null != gameMentionsAsPlainText) {
-    const obj7 = { channelId: channel.id, linkVariant: textVariant, textVariant };
-    result = require("MarkupUtils").parseVoiceChannelStatus(gameMentionsAsPlainText, true, obj7);
-    const obj8 = require("MarkupUtils");
-  }
   const tmpResult = channel(ensureSyncedChannelVoiceStates[22]);
-  const items2 = [, , ];
-  ({ id: arr4[0], guild_id: arr4[1] } = channel);
-  items2[2] = gameMentionsAsPlainText;
-  const accessibilityLabelOrCheapFallbackUnsafe = channel(ensureSyncedChannelVoiceStates[24]).getAccessibilityLabelOrCheapFallbackUnsafe({
+  const inlineCustomEmojiLayout = channel(ensureSyncedChannelVoiceStates[23]).useInlineCustomEmojiLayout(textVariant);
+  let tmp13 = null;
+  if (null != gameMentionsAsPlainText) {
+    const obj7 = { children: null };
+    const items2 = [tmp(tmp2[23]).INLINE_CUSTOM_EMOJI_LINE_ANCHOR, ];
+    const obj8 = { channelId: channel.id, linkVariant: textVariant, textVariant };
+    const merged = Object.assign(inlineCustomEmojiLayout);
+    items2[1] = require("MarkupUtils").parseVoiceChannelStatus(gameMentionsAsPlainText, true, obj8);
+    obj7.children = items2;
+    tmp13 = closure_16(closure_15, obj7);
+    const obj10 = require("MarkupUtils");
+  }
+  const tmpResult4 = channel(ensureSyncedChannelVoiceStates[23]);
+  const items3 = [, , ];
+  ({ id: arr5[0], guild_id: arr5[1] } = channel);
+  items3[2] = gameMentionsAsPlainText;
+  const accessibilityLabelOrCheapFallbackUnsafe = channel(ensureSyncedChannelVoiceStates[25]).getAccessibilityLabelOrCheapFallbackUnsafe({
     expensive() {
       return getChannelA11yLabelDefault({ channel, unread: hasUnread, mentionCount, voiceStates: ensureSyncedChannelVoiceStates, embeddedActivitiesCount });
     },
@@ -104,13 +112,13 @@ let closure_18 = noop.memo(function VoiceChannel(channel) {
       AnalyticsUtilsDefault.track(constants.VOICE_CHANNEL_TOPIC_VIEWED, { guild_id: null, channel_id: null });
       const obj3 = { guild_id: null, channel_id: null };
     }
-  }, items2);
-  if (result == null) {
+  }, items3);
+  if (tmp13 == null) {
     let subtitle1;
     if (channelSubtitleData != null) {
       subtitle1 = channelSubtitleData.subtitle;
     }
-    result = subtitle1;
+    tmp13 = subtitle1;
   }
   const obj9 = {
     expensive() {
@@ -118,12 +126,12 @@ let closure_18 = noop.memo(function VoiceChannel(channel) {
     },
     cheap: channel.name
   };
-  const tmpResult3 = channel(ensureSyncedChannelVoiceStates[24]);
-  const obj10 = {
+  const tmpResult5 = channel(ensureSyncedChannelVoiceStates[25]);
+  const obj11 = {
     onPress() {
       return (function handleVoiceChannelPress() {
         const self = this;
-        const apply = closure_1_17.apply;
+        const apply = closure_1_19.apply;
         if (typeof apply === "unknown") {
           let applyArgumentsResult = HermesBuiltin.applyArguments(self);
         } else {
@@ -150,74 +158,44 @@ let closure_18 = noop.memo(function VoiceChannel(channel) {
     channelInfo: null,
     children: null
   };
-  const tmp19 = jsx(require("ChannelInfo"), { channel, isChannelSelected: selected, isChannelCollapsed: collapsed, voiceStates: ensureSyncedChannelVoiceStates, enableConnectedUserLimit: true, enableActivities: true });
-  const intl = tmp(tmp2[30]).intl;
-  obj10.accessibilityHint = intl.string(channel(ensureSyncedChannelVoiceStates[30]).t["9C444m"]);
-  obj10.channel = channel;
-  obj10.selected = selected;
-  obj10.locked = locked;
+  const tmp25 = closure_17(require("ChannelInfo"), { channel, isChannelSelected: selected, isChannelCollapsed: collapsed, voiceStates: ensureSyncedChannelVoiceStates, enableConnectedUserLimit: true, enableActivities: true });
+  const intl = tmp(tmp2[31]).intl;
+  obj11.accessibilityHint = intl.string(channel(ensureSyncedChannelVoiceStates[31]).t["9C444m"]);
+  obj11.channel = channel;
+  obj11.selected = selected;
+  obj11.locked = locked;
   if (hasUnread) {
     hasUnread = isConnectedToVoiceChannel;
   }
-  obj10.unread = hasUnread;
-  obj10.resolvedUnreadSetting = resolvedUnreadSetting;
-  obj10.subtitle = result;
-  obj10.isChannelLive = null != activeEvent || null != startTime;
-  obj10.channelInfo = tmp19;
-  let tmp17Result = null;
+  obj11.unread = hasUnread;
+  obj11.resolvedUnreadSetting = resolvedUnreadSetting;
+  obj11.subtitle = tmp13;
+  obj11.isChannelLive = null != activeEvent || null != startTime;
+  obj11.channelInfo = tmp25;
+  let tmp23Result = null;
   if (0 !== ensureSyncedChannelVoiceStates.length) {
     if (collapsed) {
-      const obj11 = { channels: null, selectedChannelId: null, selectedVoiceChannelId: null, voiceStates: null };
-      const items3 = [channel];
-      obj11.channels = items3;
-      const obj12 = {};
-      obj12[channel.id] = ensureSyncedChannelVoiceStates;
-      obj11.voiceStates = obj12;
-      const obj13 = { style: tmp21.voiceStatesCollapsed, children: null };
-      const summarizedVoiceUsers = tmp(tmp2[31]).computeSummarizedVoiceUsers(obj11);
-      const obj14 = { users: summarizedVoiceUsers, max: 8, guildId: channel.guild_id, renderIcon: false };
-      obj13.children = jsx(require("VoiceUserSummary"), { users: summarizedVoiceUsers, max: 8, guildId: channel.guild_id, renderIcon: false });
-      tmp17Result = <gameMentionsAsPlainText style={tmp21.voiceStatesCollapsed}>{null}</gameMentionsAsPlainText>;
-      const tmpResult4 = tmp(tmp2[31]);
+      const obj12 = { channels: null, selectedChannelId: null, selectedVoiceChannelId: null, voiceStates: null };
+      const items4 = [channel];
+      obj12.channels = items4;
+      const obj13 = {};
+      obj13[channel.id] = ensureSyncedChannelVoiceStates;
+      obj12.voiceStates = obj13;
+      const obj14 = { style: tmp27.voiceStatesCollapsed, children: null };
+      const summarizedVoiceUsers = tmp(tmp2[32]).computeSummarizedVoiceUsers(obj12);
+      const obj15 = { users: summarizedVoiceUsers, max: 8, guildId: channel.guild_id, renderIcon: false };
+      obj14.children = closure_17(require("VoiceUserSummary"), obj15);
+      tmp23Result = closure_17(gameMentionsAsPlainText, obj14);
+      const tmpResult6 = tmp(tmp2[32]);
     } else {
-      const obj15 = { style: tmp21.voiceStates, children: null };
-      const obj16 = { channel, collapsed, voiceStates: ensureSyncedChannelVoiceStates };
-      obj15.children = jsx(require("VoiceUsers"), { channel, collapsed, voiceStates: ensureSyncedChannelVoiceStates });
-      tmp17Result = <gameMentionsAsPlainText style={tmp21.voiceStates}>{null}</gameMentionsAsPlainText>;
+      const obj16 = { style: tmp27.voiceStates, children: null };
+      const obj17 = { channel, collapsed, voiceStates: ensureSyncedChannelVoiceStates };
+      obj16.children = closure_17(require("VoiceUsers"), obj17);
+      tmp23Result = closure_17(gameMentionsAsPlainText, obj16);
     }
   }
-  obj10.children = tmp17Result;
-  return jsx(require("ChannelItem"), {
-    onPress() {
-      return (function handleVoiceChannelPress() {
-        const self = this;
-        const apply = closure_1_17.apply;
-        if (typeof apply === "unknown") {
-          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-        } else {
-          applyArgumentsResult = apply(self, arguments);
-        }
-        return applyArgumentsResult;
-      })(channel);
-    },
-    onLongPress() {
-      const result = openChannelLongPressActionSheet.openChannelLongPressActionSheet(channel.id);
-    },
-    style: obj.container,
-    accessible: true,
-    accessibilityRole: "button",
-    accessibilityLabel: accessibilityLabelOrCheapFallbackUnsafe,
-    accessibilityHint: null,
-    channel: null,
-    selected: null,
-    locked: null,
-    unread: null,
-    resolvedUnreadSetting: null,
-    subtitle: null,
-    isChannelLive: null,
-    channelInfo: null,
-    children: null
-  });
+  obj11.children = tmp23Result;
+  return closure_17(require("ChannelItem"), obj11);
 });
 let obj3 = { marginVertical: CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
 const size = fn(2);
@@ -253,7 +231,7 @@ export default noop.memo(function ConnectedVoiceChannel(channel) {
   obj3.locked = locked;
   obj3.bypassLimit = bypassLimit;
   obj3.subtitle = subtitle;
-  return <closure_18 channel={channel} embeddedActivitiesCount={null} collapsed={null} voiceStates={null} selected={null} locked={null} bypassLimit={null} subtitle={null} />;
+  return closure_17(closure_20, obj3);
 });
 export const VOICE_USERS_MARGIN_TOP = -4;
 export const VOICE_USERS_MARGIN_BOTTOM = 2;

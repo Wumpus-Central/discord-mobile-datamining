@@ -1,15 +1,15 @@
-// === Module 13414: MessageBlock ===
+// === Module 13437: MessageBlock ===
 
-// Module 13414 (MessageBlock)
+// Module 13437 (MessageBlock)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const MessageBlockColors = { RED: 0, [0]: "RED", YELLOW: 1, [1]: "YELLOW" };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_6 = createStyles.createStyles((arg0) => {
   if (obj.RED === arg0) {
     obj = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL, borderColor: nativeDefault.colors.BORDER_FEEDBACK_CRITICAL };

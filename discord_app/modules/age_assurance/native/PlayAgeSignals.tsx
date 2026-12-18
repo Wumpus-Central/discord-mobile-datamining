@@ -1,7 +1,7 @@
-// === Module 8309: PlayAgeSignals ===
+// === Module 8324: PlayAgeSignals ===
 
-// Module 8309 (PlayAgeSignals)
-import NativePlayAgeSignalsModuleDefault from "NativePlayAgeSignalsModule" /* 8310 */;
+// Module 8324 (PlayAgeSignals)
+import NativePlayAgeSignalsModuleDefault from "NativePlayAgeSignalsModule" /* 8325 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

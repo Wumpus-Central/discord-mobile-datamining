@@ -1,9 +1,9 @@
-// === Module 12381: SlashBoxIcon ===
+// === Module 12411: SlashBoxIcon ===
 
-// Module 12381 (SlashBoxIcon)
+// Module 12411 (SlashBoxIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod12382 from "module_12382" /* 12382 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod12412 from "module_12412" /* 12412 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SlashBoxIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12382, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12412, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

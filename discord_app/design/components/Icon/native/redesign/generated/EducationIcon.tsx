@@ -1,9 +1,9 @@
-// === Module 11881: EducationIcon ===
+// === Module 11902: EducationIcon ===
 
-// Module 11881 (EducationIcon)
+// Module 11902 (EducationIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod11880 from "module_11880" /* 11880 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod11901 from "module_11901" /* 11901 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EducationIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11880, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11901, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

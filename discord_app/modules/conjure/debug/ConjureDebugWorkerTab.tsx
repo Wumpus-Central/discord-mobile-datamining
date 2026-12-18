@@ -1,12 +1,12 @@
-// === Module 19712: ConjureDebugWorkerTab ===
+// === Module 19797: ConjureDebugWorkerTab ===
 
-// Module 19712 (ConjureDebugWorkerTab)
+// Module 19797 (ConjureDebugWorkerTab)
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19708 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19709 */;
-import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19713 */;
-import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19714 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19793 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19794 */;
+import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19798 */;
+import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19799 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ function EnvSection(title) {
   if (items.length <= 0) {
     const obj4 = { children: null };
     const intl = util.intl;
-    obj4.children = intl.string(_modDef4454.umcjif);
+    obj4.children = intl.string(_modDef4462.umcjif);
     items = React4(debug_ConjureDebugPrimitives.DebugNote, obj4);
   }
   obj3.children = items;
@@ -37,7 +37,7 @@ function BotEnvBlock(arg0) {
     const obj3 = { label: null, value: null, critical: null, hint: null };
     const intl2 = util.intl;
     const obj4 = { env: ConjureDebugLabels.debugEnvLabel(env) };
-    obj3.label = intl2.formatToPlainString(_modDef4454["01ZMS4"], obj4);
+    obj3.label = intl2.formatToPlainString(_modDef4462["01ZMS4"], obj4);
     obj3.value = ConjureDebugLabels.debugYesNo(bot.connected);
     const connected = bot.connected;
     let tmp12 = !connected;
@@ -58,7 +58,7 @@ function BotEnvBlock(arg0) {
     items = [React4(debug_ConjureDebugPrimitives.DebugStatRow, obj3), , , , ];
     const obj7 = { label: null, value: null, hint: null };
     const intl3 = util.intl;
-    obj7.label = intl3.string(_modDef4454["z1dh+F"]);
+    obj7.label = intl3.string(_modDef4462["z1dh+F"]);
     obj7.value = ConjureDebugFormat.formatCount(bot.events_received);
     let combined;
     if (null != bot.last_event_type) {
@@ -72,13 +72,13 @@ function BotEnvBlock(arg0) {
     items[1] = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj7);
     const obj8 = { label: null, value: null };
     const intl4 = util.intl;
-    obj8.label = intl4.string(_modDef4454.Iz5GnJ);
+    obj8.label = intl4.string(_modDef4462.Iz5GnJ);
     const tmp9Result = ConjureDebugFormat;
     obj8.value = ConjureDebugFormat.formatCount(bot.guild_count);
     items[2] = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj8);
     const obj9 = { label: null, value: null, hint: null };
     const intl5 = util.intl;
-    obj9.label = intl5.string(_modDef4454["7UqtNv"]);
+    obj9.label = intl5.string(_modDef4462["7UqtNv"]);
     const tmp9Result7 = ConjureDebugFormat;
     obj9.value = ConjureDebugFormat.formatCount(bot.reconnects);
     let formatToPlainStringResult;
@@ -86,7 +86,7 @@ function BotEnvBlock(arg0) {
       if (null != bot.last_close_at) {
         const intl6 = util.intl;
         const obj10 = { code: bot.last_close_code, time: ConjureDebugFormat.formatObservedAt(bot.last_close_at) };
-        formatToPlainStringResult = intl6.formatToPlainString(_modDef4454.MasSly, obj10);
+        formatToPlainStringResult = intl6.formatToPlainString(_modDef4462.MasSly, obj10);
         const tmp9Result9 = ConjureDebugFormat;
       }
     }
@@ -96,7 +96,7 @@ function BotEnvBlock(arg0) {
     if (bot.dispatch_errors > 0) {
       const obj11 = { label: null, value: null, critical: true };
       const intl7 = util.intl;
-      obj11.label = intl7.string(_modDef4454["x3+JXJ"]);
+      obj11.label = intl7.string(_modDef4462["x3+JXJ"]);
       obj11.value = ConjureDebugFormat.formatCount(bot.dispatch_errors);
       tmp8Result = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj11);
       const tmp9Result10 = ConjureDebugFormat;
@@ -109,7 +109,7 @@ function BotEnvBlock(arg0) {
   } else {
     const obj = { label: ConjureDebugLabels.debugEnvLabel(env), value: null };
     const intl = util.intl;
-    obj.value = intl.string(_modDef4454.lTHQss);
+    obj.value = intl.string(_modDef4462.lTHQss);
     tmp6Result = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj);
   }
   return tmp6Result;
@@ -122,7 +122,7 @@ function OutboundEnvBlock(metrics) {
   const obj3 = { requests: null, failures: null };
   obj3.requests = ConjureDebugFormat.formatCount(metrics.requests);
   obj3.failures = ConjureDebugFormat.formatCount(sum + metrics.errors);
-  obj.value = intl.formatToPlainString(_modDef4454["Xq+wHT"], obj3);
+  obj.value = intl.formatToPlainString(_modDef4462["Xq+wHT"], obj3);
   obj.critical = metrics.errors + metrics.status_5xx > 0;
   if (null != metrics.last_failure) {
     const intl3 = util.intl;
@@ -133,12 +133,12 @@ function OutboundEnvBlock(metrics) {
     }
     obj6.status = str;
     obj6.time = ConjureDebugFormat.formatObservedAt(metrics.last_failure.at);
-    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4454["o/ZBm4"], obj6);
+    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4462["o/ZBm4"], obj6);
     const tmp3Result = ConjureDebugFormat;
   } else {
     const intl2 = util.intl;
     const obj7 = { time: ConjureDebugFormat.formatObservedAt(metrics.since) };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4454["7KlGT6"], obj7);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4462["7KlGT6"], obj7);
     const tmp3Result2 = ConjureDebugFormat;
   }
   obj.hint = formatToPlainStringResult;
@@ -150,16 +150,16 @@ function RuntimeEnvBlock(env) {
   let obj = { children: null };
   const obj2 = { label: null, value: null };
   let intl = env(1114).intl;
-  let obj3 = { env: env(19708).debugEnvLabel(env) };
-  obj2.label = intl.formatToPlainString(_modDef4454["92gVTm"], obj3);
-  let obj4 = env(19708);
-  obj2.value = env(19709).formatCount(runtime.connections);
-  items = [closure_4(env(19713).DebugStatRow, obj2), ];
+  let obj3 = { env: env(19793).debugEnvLabel(env) };
+  obj2.label = intl.formatToPlainString(_modDef4462["92gVTm"], obj3);
+  let obj4 = env(19793);
+  obj2.value = env(19794).formatCount(runtime.connections);
+  items = [closure_4(env(19798).DebugStatRow, obj2), ];
   const schedules = runtime.schedules;
   items[1] = schedules.map((id) => {
     const obj = { label: null, value: null, hint: null };
     const intl = util.intl;
-    obj.label = intl.formatToPlainString(_modDef4454.Dafaco, { id: id.id });
+    obj.label = intl.formatToPlainString(_modDef4462.Dafaco, { id: id.id });
     obj.value = id.trigger;
     if (null != id.pending_state) {
       const intl3 = util.intl;
@@ -169,11 +169,11 @@ function RuntimeEnvBlock(env) {
         pending_attempt = 1;
       }
       obj3.attempt = pending_attempt;
-      let formatToPlainStringResult = intl3.formatToPlainString(_modDef4454.ologm6, obj3);
+      let formatToPlainStringResult = intl3.formatToPlainString(_modDef4462.ologm6, obj3);
     } else if (null != id.next_run_at) {
       const intl2 = util.intl;
       const obj4 = { time: ConjureDebugFormat.formatObservedAt(id.next_run_at) };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4454.wxAWNv, obj4);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4462.wxAWNv, obj4);
       const tmp2Result = ConjureDebugFormat;
     }
     obj.hint = formatToPlainStringResult;
@@ -189,7 +189,7 @@ function AiEnvBlock(metrics) {
   const obj3 = { calls: null, errors: null };
   obj3.calls = ConjureDebugFormat.formatCount(metrics.calls);
   obj3.errors = ConjureDebugFormat.formatCount(metrics.errors);
-  obj.value = intl.formatToPlainString(_modDef4454.suAOj9, obj3);
+  obj.value = intl.formatToPlainString(_modDef4462.suAOj9, obj3);
   obj.critical = metrics.errors > 0;
   obj.hint = metrics.last_model;
   return React4(debug_ConjureDebugPrimitives.DebugStatRow, obj);
@@ -201,16 +201,16 @@ function EnvMetricsSection(arg0) {
       const obj2 = { title, children: null };
       const obj3 = { label: null, value: null, hint: null };
       const intl13 = util.intl;
-      obj3.label = intl13.string(_modDef4454.xtD4Zp);
+      obj3.label = intl13.string(_modDef4462.xtD4Zp);
       obj3.value = ConjureDebugFormat.formatCount(metrics.requests);
       const intl14 = util.intl;
       const obj4 = { time: null };
       obj4.time = ConjureDebugFormat.formatObservedAt(metrics.since);
-      obj3.hint = intl14.formatToPlainString(_modDef4454["7KlGT6"], obj4);
+      obj3.hint = intl14.formatToPlainString(_modDef4462["7KlGT6"], obj4);
       items = [React4(debug_ConjureDebugPrimitives.DebugStatRow, obj3), , , , , , ];
       const obj5 = { label: null, value: null, critical: null };
       const intl15 = util.intl;
-      obj5.label = intl15.string(_modDef4454.gfRhR3);
+      obj5.label = intl15.string(_modDef4462.gfRhR3);
       obj5.value = ConjureDebugFormat.formatCount(metrics.errors);
       obj5.critical = metrics.errors > 0;
       items[1] = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj5);
@@ -218,14 +218,14 @@ function EnvMetricsSection(arg0) {
         const obj6 = { children: null };
         const obj7 = { label: null, used: null, max: null, formatValue: null };
         const intl4 = util.intl;
-        obj7.label = intl4.string(_modDef4454.LEJ5r3);
+        obj7.label = intl4.string(_modDef4462.LEJ5r3);
         obj7.used = metrics.cpu_ms_max;
         obj7.max = limits.cpu_ms_per_request;
         obj7.formatValue = ConjureDebugFormat.formatMs;
         const items1 = [React4(debug_ConjureDebugPrimitives.DebugMeter, obj7), ];
         const obj8 = { label: null, value: null, hint: null };
         const intl5 = util.intl;
-        obj8.label = intl5.string(_modDef4454.mSKImM);
+        obj8.label = intl5.string(_modDef4462.mSKImM);
         obj8.value = ConjureDebugFormat.formatMs(metrics.cpu_ms_total / metrics.requests);
         const intl6 = util.intl;
         const obj9 = { total: null, wall: null };
@@ -233,7 +233,7 @@ function EnvMetricsSection(arg0) {
         obj9.total = ConjureDebugFormat.formatMs(metrics.cpu_ms_total);
         const tmp9Result7 = ConjureDebugFormat;
         obj9.wall = ConjureDebugFormat.formatMs(metrics.wall_ms_total);
-        obj8.hint = intl6.formatToPlainString(_modDef4454.JqMU05, obj9);
+        obj8.hint = intl6.formatToPlainString(_modDef4462.JqMU05, obj9);
         items1[1] = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj8);
         obj6.children = items1;
         let tmp = timestampProducer(hasOwnProperty, obj6);
@@ -241,11 +241,11 @@ function EnvMetricsSection(arg0) {
       } else {
         const obj = { label: null, value: null, hint: null };
         const intl = util.intl;
-        obj.label = intl.string(_modDef4454.LEJ5r3);
+        obj.label = intl.string(_modDef4462.LEJ5r3);
         const intl2 = util.intl;
-        obj.value = intl2.string(_modDef4454["2Ekb2b"]);
+        obj.value = intl2.string(_modDef4462["2Ekb2b"]);
         const intl3 = util.intl;
-        obj.hint = intl3.string(_modDef4454.G0aq7i);
+        obj.hint = intl3.string(_modDef4462.G0aq7i);
         tmp = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj);
       }
       items[2] = tmp;
@@ -255,7 +255,7 @@ function EnvMetricsSection(arg0) {
         if (metrics.wall_ms_total > 0) {
           const obj10 = { label: null, value: null };
           const intl7 = util.intl;
-          obj10.label = intl7.string(_modDef4454.xvmL1D);
+          obj10.label = intl7.string(_modDef4462.xvmL1D);
           obj10.value = ConjureDebugFormat.formatMs(metrics.wall_ms_total);
           tmp11Result = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj10);
           const tmp9Result9 = ConjureDebugFormat;
@@ -266,7 +266,7 @@ function EnvMetricsSection(arg0) {
       if (metrics.exceeded_cpu > 0) {
         const obj11 = { label: null, value: null, critical: true };
         const intl8 = util.intl;
-        obj11.label = intl8.string(_modDef4454["4sQYwH"]);
+        obj11.label = intl8.string(_modDef4462["4sQYwH"]);
         obj11.value = ConjureDebugFormat.formatCount(metrics.exceeded_cpu);
         tmp11Result3 = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj11);
         const tmp9Result10 = ConjureDebugFormat;
@@ -274,20 +274,20 @@ function EnvMetricsSection(arg0) {
       items[4] = tmp11Result3;
       const obj12 = { label: null, value: null, critical: null, hint: null };
       const intl9 = util.intl;
-      obj12.label = intl9.string(_modDef4454.bQenOy);
+      obj12.label = intl9.string(_modDef4462.bQenOy);
       obj12.value = ConjureDebugFormat.formatCount(metrics.exceeded_memory);
       obj12.critical = metrics.exceeded_memory > 0;
       const intl10 = util.intl;
       const obj13 = { limit: null };
       const _HermesInternal = HermesInternal;
       obj13.limit = "" + limits.memory_mb + " MB";
-      obj12.hint = intl10.formatToPlainString(_modDef4454["5jIZwv"], obj13);
+      obj12.hint = intl10.formatToPlainString(_modDef4462["5jIZwv"], obj13);
       items[5] = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj12);
       let tmp11Result4 = null;
       if (null != metrics.build) {
         const obj14 = { label: null, value: null };
         const intl11 = util.intl;
-        obj14.label = intl11.string(_modDef4454.xgpn4Y);
+        obj14.label = intl11.string(_modDef4462.xgpn4Y);
         obj14.value = ConjureDebugFormat.shortBuildLabel(metrics.build);
         tmp11Result4 = React4(debug_ConjureDebugPrimitives.DebugStatRow, obj14);
         const tmp9Result12 = ConjureDebugFormat;
@@ -300,7 +300,7 @@ function EnvMetricsSection(arg0) {
   const obj15 = { title, children: null };
   const obj16 = { children: null };
   const intl12 = util.intl;
-  obj16.children = intl12.string(_modDef4454["Noami/"]);
+  obj16.children = intl12.string(_modDef4462["Noami/"]);
   obj15.children = React4(debug_ConjureDebugPrimitives.DebugNote, obj16);
   return React4(debug_ConjureDebugPrimitives.DebugSection, obj15);
 }
@@ -312,25 +312,25 @@ function StorageSection(status) {
   if (storage.shared_data) {
     let obj3 = { key: "shared", label: null, metrics: null };
     let intl = limits(1114).intl;
-    obj3.label = intl.string(_modDef4454.V5kbaH);
+    obj3.label = intl.string(_modDef4462.V5kbaH);
     obj3.metrics = stable;
     items = [obj3];
     let tmp4 = limits;
     let items1 = items;
   } else {
-    let obj = { key: "preview", label: limits(19708).debugEnvLabel("preview"), metrics: tmp };
+    let obj = { key: "preview", label: limits(19793).debugEnvLabel("preview"), metrics: tmp };
     items1 = [obj, ];
     let obj5 = { key: "stable", label: null, metrics: null };
-    let obj2 = limits(19708);
-    obj5.label = limits(19708).debugEnvLabel("stable");
+    let obj2 = limits(19793);
+    obj5.label = limits(19793).debugEnvLabel("stable");
     obj5.metrics = stable;
     items1[1] = obj5;
     tmp4 = limits;
-    let obj4 = limits(19708);
+    let obj4 = limits(19793);
   }
   let obj6 = { title: null, children: null };
   let intl2 = tmp4(1114).intl;
-  obj6.title = intl2.string(_modDef4454.mRt7MW);
+  obj6.title = intl2.string(_modDef4462.mRt7MW);
   obj6.children = items1.map((item) => {
     ({ key, label, metrics } = item);
     if (null == metrics) {
@@ -340,10 +340,10 @@ function StorageSection(status) {
       const obj4 = { label: null, value: null, hint: null };
       const intl2 = util.intl;
       const obj5 = { env: label };
-      obj4.label = intl2.formatToPlainString(_modDef4454.u7kJJ4, obj5);
+      obj4.label = intl2.formatToPlainString(_modDef4462.u7kJJ4, obj5);
       obj4.value = ConjureDebugFormat.formatBytes(metrics.r2_bytes);
       const intl3 = util.intl;
-      const tmp32 = _modDef4454;
+      const tmp32 = _modDef4462;
       const obj = { count: null };
       const tmp = metrics.r2_truncated ? tmp32.lH0oQw : tmp32.m9h02S;
       obj.count = ConjureDebugFormat.formatCount(metrics.r2_objects);
@@ -354,7 +354,7 @@ function StorageSection(status) {
         const obj6 = { label: null, used: null, max: null, formatValue: null };
         const intl = util.intl;
         const obj7 = { env: label };
-        obj6.label = intl.formatToPlainString(_modDef4454.mnbPqt, obj7);
+        obj6.label = intl.formatToPlainString(_modDef4462.mnbPqt, obj7);
         obj6.used = metrics.db_bytes;
         obj6.max = limits.db_bytes;
         obj6.formatValue = ConjureDebugFormat.formatBytes;
@@ -367,7 +367,7 @@ function StorageSection(status) {
     }
     return tmp18Result;
   });
-  return closure_4(tmp4(19713).DebugSection, obj6);
+  return closure_4(tmp4(19798).DebugSection, obj6);
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
@@ -389,13 +389,13 @@ export default function ConjureDebugWorkerTab(status) {
   if (null != status) {
     const obj = { title: null, metrics: null, limits: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef4454.o5xzvl);
+    obj.title = intl.string(_modDef4462.o5xzvl);
     obj.metrics = status.worker.preview;
     obj.limits = status.worker.limits;
     const items1 = [React4(EnvMetricsSection, obj), , , , , , , , ];
     const obj2 = { title: null, metrics: null, limits: null };
     const intl2 = util.intl;
-    obj2.title = intl2.string(_modDef4454.n2X3ZK);
+    obj2.title = intl2.string(_modDef4462.n2X3ZK);
     obj2.metrics = status.worker.stable;
     obj2.limits = status.worker.limits;
     items1[1] = React4(EnvMetricsSection, obj2);
@@ -405,7 +405,7 @@ export default function ConjureDebugWorkerTab(status) {
     if (null != status.bot) {
       const obj4 = { title: null, preview: null, stable: null, renderEnv: null };
       const intl3 = util.intl;
-      obj4.title = intl3.string(_modDef4454["7mahem"]);
+      obj4.title = intl3.string(_modDef4462["7mahem"]);
       obj4.preview = status.bot.preview;
       obj4.stable = status.bot.stable;
       obj4.renderEnv = function renderEnv(env, bot) {
@@ -418,7 +418,7 @@ export default function ConjureDebugWorkerTab(status) {
     if (null != status.outbound) {
       const obj5 = { title: null, preview: null, stable: null, renderEnv: null };
       const intl4 = util.intl;
-      obj5.title = intl4.string(_modDef4454.THneIO);
+      obj5.title = intl4.string(_modDef4462.THneIO);
       obj5.preview = status.outbound.preview;
       obj5.stable = status.outbound.stable;
       obj5.renderEnv = function renderEnv(env, metrics) {
@@ -431,7 +431,7 @@ export default function ConjureDebugWorkerTab(status) {
     if (null != status.runtime) {
       const obj6 = { title: null, preview: null, stable: null, renderEnv: null };
       const intl5 = util.intl;
-      obj6.title = intl5.string(_modDef4454.vboq04);
+      obj6.title = intl5.string(_modDef4462.vboq04);
       obj6.preview = status.runtime.preview;
       obj6.stable = status.runtime.stable;
       obj6.renderEnv = function renderEnv(env, runtime) {
@@ -444,7 +444,7 @@ export default function ConjureDebugWorkerTab(status) {
     if (null != status.ai) {
       const obj7 = { title: null, preview: null, stable: null, renderEnv: null };
       const intl6 = util.intl;
-      obj7.title = intl6.string(_modDef4454.UzhuEq);
+      obj7.title = intl6.string(_modDef4462.UzhuEq);
       obj7.preview = status.ai.preview;
       obj7.stable = status.ai.stable;
       obj7.renderEnv = function renderEnv(env, metrics) {
@@ -461,7 +461,7 @@ export default function ConjureDebugWorkerTab(status) {
     items1[7] = tmp4Result8;
     const obj9 = { title: null, children: null };
     const intl7 = util.intl;
-    obj9.title = intl7.string(_modDef4454.fQMpFp);
+    obj9.title = intl7.string(_modDef4462.fQMpFp);
     const obj10 = { label: ConjureDebugLabels.debugEnvLabel("preview"), value: null };
     let str2 = "\u2014";
     let str3 = "\u2014";

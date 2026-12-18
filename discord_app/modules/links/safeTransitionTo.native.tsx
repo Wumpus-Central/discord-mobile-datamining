@@ -1,12 +1,12 @@
-// === Module 7819: safeTransitionTo ===
+// === Module 7829: safeTransitionTo ===
 
-// Module 7819 (safeTransitionTo)
+// Module 7829 (safeTransitionTo)
 import router_utils from "router_utils" /* 1100 */;
-import LinkUtils from "LinkUtils" /* 5891 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7820 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7821 */;
+import LinkUtils from "LinkUtils" /* 5900 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7830 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7831 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 
 require = fn;
 function safeTransitionTo() {

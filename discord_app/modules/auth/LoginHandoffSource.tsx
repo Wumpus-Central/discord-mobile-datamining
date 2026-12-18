@@ -1,10 +1,10 @@
-// === Module 9705: LoginHandoffSource ===
+// === Module 9721: LoginHandoffSource ===
 
-// Module 9705 (LoginHandoffSource)
+// Module 9721 (LoginHandoffSource)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import LinkUtils from "LinkUtils" /* 5891 */;
-import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6201 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import LinkUtils from "LinkUtils" /* 5900 */;
+import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6211 */;
 import size from "module_2" /* 2 */;
 
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;

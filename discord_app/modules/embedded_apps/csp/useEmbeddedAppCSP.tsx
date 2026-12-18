@@ -1,11 +1,11 @@
-// === Module 14493: useEmbeddedAppCSP ===
+// === Module 14524: useEmbeddedAppCSP ===
 
-// Module 14493 (useEmbeddedAppCSP)
-import getURLForApplication from "getURLForApplication" /* 5510 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7920 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7921 */;
+// Module 14524 (useEmbeddedAppCSP)
+import getURLForApplication from "getURLForApplication" /* 5512 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7942 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7943 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7919 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7941 */;
 
 require = fn;
 const initialize = fn(504);
@@ -87,13 +87,13 @@ const fetchStore = initialize.createFetchStore(EmbeddedAppCSPStore, obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/embedded_apps/csp/useEmbeddedAppCSP.tsx");
 
-export default function useEmbeddedAppCSP(assetURL) {
+export default function useEmbeddedAppCSP(url) {
   const isEmbeddedAppFramePolicyEnabled = EmbeddedAppFramePolicyExperiment.useIsEmbeddedAppFramePolicyEnabled("useEmbeddedAppCSP");
   let applicationRouterOrigin = null;
   if (isEmbeddedAppFramePolicyEnabled) {
     applicationRouterOrigin = null;
-    if (null != assetURL) {
-      applicationRouterOrigin = getURLForApplication.getApplicationRouterOrigin(assetURL);
+    if (null != url) {
+      applicationRouterOrigin = getURLForApplication.getApplicationRouterOrigin(url);
       const tmpResult = getURLForApplication;
     }
   }

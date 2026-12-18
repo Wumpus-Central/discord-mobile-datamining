@@ -1,6 +1,6 @@
-// === Module 7695: ConnectedAppsStore ===
+// === Module 7705: ConnectedAppsStore ===
 
-// Module 7695 (ConnectedAppsStore)
+// Module 7705 (ConnectedAppsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

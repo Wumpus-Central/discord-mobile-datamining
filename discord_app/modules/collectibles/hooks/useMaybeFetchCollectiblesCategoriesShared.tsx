@@ -1,11 +1,11 @@
-// === Module 10527: useMaybeFetchCollectiblesCategoriesShared ===
+// === Module 10545: useMaybeFetchCollectiblesCategoriesShared ===
 
-// Module 10527 (useMaybeFetchCollectiblesCategoriesShared)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8434 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8481 */;
+// Module 10545 (useMaybeFetchCollectiblesCategoriesShared)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8496 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8435 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8450 */;
 
 const require = globalThis.__r;
 

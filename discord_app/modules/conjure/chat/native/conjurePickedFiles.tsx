@@ -1,11 +1,11 @@
-// === Module 19613: conjurePickedFiles ===
+// === Module 19697: conjurePickedFiles ===
 
-// Module 19613 (conjurePickedFiles)
-import UploadDefault from "Upload" /* 6654 */;
-import UploadPlatform from "UploadPlatform" /* 6655 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6666 */;
-import ImagePickerDefault from "ImagePicker" /* 6668 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19453 */;
+// Module 19697 (conjurePickedFiles)
+import UploadDefault from "Upload" /* 6664 */;
+import UploadPlatform from "UploadPlatform" /* 6665 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6676 */;
+import ImagePickerDefault from "ImagePicker" /* 6678 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19538 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 19410: MediaKeyboardAccessoriesContainer ===
+// === Module 19495: MediaKeyboardAccessoriesContainer ===
 
-// Module 19410 (MediaKeyboardAccessoriesContainer)
+// Module 19495 (MediaKeyboardAccessoriesContainer)
 import _modDef1661 from "module_1661" /* 1661 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11047 */;
+import NativeMenuStore from "NativeMenuStore" /* 11068 */;
 
 const require = globalThis.__r;
 
@@ -11,7 +11,7 @@ const require = fn;
 let jsx = fn(21).jsx;
 const PlatformUtils = fn(1382);
 let closure_6 = PlatformUtils.isAndroid();
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj3 = { androidContainer: { flex: 1 }, iosContainer: null };
 let merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 obj3.iosContainer = {};

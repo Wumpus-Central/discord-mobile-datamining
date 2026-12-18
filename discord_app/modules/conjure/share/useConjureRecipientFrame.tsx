@@ -1,15 +1,15 @@
-// === Module 12556: useConjureRecipientFrame ===
+// === Module 12586: useConjureRecipientFrame ===
 
-// Module 12556 (useConjureRecipientFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
-import leaveFrame from "leaveFrame" /* 7937 */;
+// Module 12586 (useConjureRecipientFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+import leaveFrame from "leaveFrame" /* 7951 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import FramesStore from "FramesStore" /* 5508 */;
 
 require = fn;
-const FramesConstants = fn(5507);
+const FramesConstants = fn(5509);
 ({ asLaunched: closure_6, makeFrameId: metroImportDefault } = FramesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureRecipientFrame.tsx");
@@ -117,7 +117,7 @@ export default function useConjureRecipientFrame(channelId) {
               const shareTicket = tmp3;
               closure_1 = tmp7;
               c4 = 1;
-              let launchFrame = guildId(10004).launchFrame;
+              let launchFrame = guildId(10020).launchFrame;
               const obj4 = { applicationId, surface, showErrorModal: false };
               if (closure_1_14) {
                 const obj5 = { shareTicket };
@@ -135,7 +135,7 @@ export default function useConjureRecipientFrame(channelId) {
               launchFrame = launchFrame(obj4);
               c5 = 2;
               applicationId = 1;
-              const tmp50 = guildId(10004);
+              const tmp50 = guildId(10020);
             }
           } else {
             if (1 === tmp7) {

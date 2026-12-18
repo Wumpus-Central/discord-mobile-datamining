@@ -1,28 +1,28 @@
-// === Module 12049: SearchUtils ===
+// === Module 12079: SearchUtils ===
 
-// Module 12049 (SearchUtils)
+// Module 12079 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import useChannelName from "useChannelName" /* 5943 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 12047 */;
-import SearchTokens from "SearchTokens" /* 12050 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import useChannelName from "useChannelName" /* 5952 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 12077 */;
+import SearchTokens from "SearchTokens" /* 12080 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5990 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5999 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(9200).SearchTabs;
+const SearchTabs = fn(9216).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({ SearchPopoutModes: map1, IS_SEARCH_ANSWER_TOKEN: closure_14, IS_SEARCH_FILTER_TOKEN: closure_15, SearchModes: closure_16, ME, GuildFeatures: closure_17 } = Constants);

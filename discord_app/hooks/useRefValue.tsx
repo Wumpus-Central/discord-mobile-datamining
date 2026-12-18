@@ -1,6 +1,6 @@
-// === Module 6795: useRefValue ===
+// === Module 6805: useRefValue ===
 
-// Module 6795 (useRefValue)
+// Module 6805 (useRefValue)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("hooks/useRefValue.tsx");

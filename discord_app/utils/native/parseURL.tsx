@@ -1,6 +1,6 @@
-// === Module 6070: parseURL ===
+// === Module 6079: parseURL ===
 
-// Module 6070 (parseURL)
+// Module 6079 (parseURL)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import FingerprintUtils from "FingerprintUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -10,17 +10,17 @@ import UrlDefault from "Url" /* 1385 */;
 import _modDef1495 from "module_1495" /* 1495 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import _modDef2076 from "module_2076" /* 2076 */;
-import LinkUtils from "LinkUtils" /* 5891 */;
-import findCodedLinks from "findCodedLinks" /* 5944 */;
-import CodedLink from "CodedLink" /* 5948 */;
-import Authorize from "Authorize" /* 5961 */;
-import conjureProjectLink from "conjureProjectLink" /* 5969 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6073 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6074 */;
-import QRLoginUtils from "QRLoginUtils" /* 6101 */;
-import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 6102 */;
-import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 6103 */;
-import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 6104 */;
+import LinkUtils from "LinkUtils" /* 5900 */;
+import findCodedLinks from "findCodedLinks" /* 5953 */;
+import CodedLink from "CodedLink" /* 5957 */;
+import Authorize from "Authorize" /* 5970 */;
+import conjureProjectLink from "conjureProjectLink" /* 5978 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6082 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6083 */;
+import QRLoginUtils from "QRLoginUtils" /* 6110 */;
+import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 6111 */;
+import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 6112 */;
+import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 6113 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -47,9 +47,9 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, GuildSettingsSections: hasOwnProperty, GuildSettingsSubsections: closure_6, LinkingTypes: metroImportDefault } = Constants);
 const CollectiblesShopConstants = fn(1073);
 ({ CollectibleShopTab: closure_8, CollectiblesMobileShopScreen: closure_9 } = CollectiblesShopConstants);
-const CONVERSATION_QUERY_PARAM = fn(5892).CONVERSATION_QUERY_PARAM;
-const UPDATE_CONFIG = fn(6071).UPDATE_CONFIG;
-const PaymentConstants = fn(6072);
+const CONVERSATION_QUERY_PARAM = fn(5901).CONVERSATION_QUERY_PARAM;
+const UPDATE_CONFIG = fn(6080).UPDATE_CONFIG;
+const PaymentConstants = fn(6081);
 ({ MobileWebRedirectCheckoutDeepLinkActions: closure_12, MobileWebRedirectCheckoutDeepLinkQueryKeys: map1 } = PaymentConstants);
 const re14 = /feature\/([\w-]+)/;
 const re15 = /feature\/boost\/([0-9]+)/;
@@ -88,9 +88,9 @@ export default function parseURL(ctaLink) {
     if (query == null) {
       str = "";
     }
-    const tmp146Result = parseQuery(str);
-    ({ fingerprint, attemptId, installationId, referrer_id, sort, filter } = tmp146Result);
-    ({ username, didRegister, custom_id, link_id, channel_id } = tmp146Result);
+    const tmp147Result = parseQuery(str);
+    ({ fingerprint, attemptId, installationId, referrer_id, sort, filter } = tmp147Result);
+    ({ username, didRegister, custom_id, link_id, channel_id } = tmp147Result);
     const tmpResult = UrlDefault;
     const findCodedLinkResult = findCodedLinks.findCodedLink(sanitizeUrlResult);
     if (null != findCodedLinkResult) {
@@ -253,12 +253,12 @@ export default function parseURL(ctaLink) {
               if (query == null) {
                 query = "";
               }
-              const tmp146Result8 = parseQuery(query);
+              const tmp147Result8 = parseQuery(query);
               let castResult = null;
-              if (null != tmp146Result8[CONVERSATION_QUERY_PARAM]) {
+              if (null != tmp147Result8[CONVERSATION_QUERY_PARAM]) {
                 castResult = null;
-                if (tmpResult11.isProbablyAValidSnowflake(tmp133)) {
-                  castResult = SnowflakeUtilsDefault.cast(tmp133);
+                if (tmpResult11.isProbablyAValidSnowflake(tmp134)) {
+                  castResult = SnowflakeUtilsDefault.cast(tmp134);
                   const tmpResult12 = SnowflakeUtilsDefault;
                 }
                 tmpResult11 = SnowflakeUtilsDefault;
@@ -271,7 +271,7 @@ export default function parseURL(ctaLink) {
               }
               const obj35 = { type: CHANNEL, guildId: null, channelId: null, messageId: null, summaryId: null, conversationId: null };
               ({ guildId: obj100.guildId, channelId: obj100.channelId, messageId: obj100.messageId } = tryParseChannelPathResult);
-              obj35.summaryId = tmp146Result8.summaryId;
+              obj35.summaryId = tmp147Result8.summaryId;
               obj35.conversationId = castResult;
               obj34.payload = obj35;
               return obj34;
@@ -314,11 +314,11 @@ export default function parseURL(ctaLink) {
                 const tmpResult13 = _modDef1495;
               }
               if (null != pathname.match(re27)) {
-                let str27 = query;
+                let str29 = query;
                 if (query == null) {
-                  str27 = "";
+                  str29 = "";
                 }
-                let ad_creative_ids1 = _modDef1495.parse(str27).ad_creative_ids;
+                let ad_creative_ids1 = _modDef1495.parse(str29).ad_creative_ids;
                 if (ad_creative_ids1 == null) {
                   ad_creative_ids1 = [];
                 }
@@ -369,11 +369,11 @@ export default function parseURL(ctaLink) {
                   const tmp5Result16 = Authorize;
                 }
                 if (null != pathname.match(re18)) {
-                  let str26 = query;
+                  let str28 = query;
                   if (query == null) {
-                    str26 = "";
+                    str28 = "";
                   }
-                  let token = parseQuery(str26).token;
+                  let token = parseQuery(str28).token;
                   const obj55 = { fingerprint, attemptId, installationId, payload: null };
                   const obj56 = { type: metroImportDefault.ONE_TIME_LOGIN, token: null };
                   if (token == null) {
@@ -439,7 +439,7 @@ export default function parseURL(ctaLink) {
                           const obj67 = { type: metroImportDefault.VOICE_CHANNEL, guildId: null, channelId: null, userId: null, via: null, action: null };
                           ({ guild_id: obj42.guildId, channel_id: obj42.channelId, user_id: obj42.userId, via: obj42.via, action: obj42.action } = parseQuery(str17));
                           tmp29 = obj67;
-                          const tmp146Result9 = parseQuery(str17);
+                          const tmp147Result9 = parseQuery(str17);
                         break;
                         case "sessionManagement":
                           const obj69 = { type: metroImportDefault.SESSION_MANAGEMENT };
@@ -457,7 +457,7 @@ export default function parseURL(ctaLink) {
                           const obj71 = { type: metroImportDefault.GUILD_HOME, guildId: null, highlightChannelId: null, highlightMessageId: null };
                           ({ guild_id: obj39.guildId, highlight_channel_id: obj39.highlightChannelId, highlight_message_id: obj39.highlightMessageId } = parseQuery(str16));
                           tmp29 = obj71;
-                          const tmp146Result10 = parseQuery(str16);
+                          const tmp147Result10 = parseQuery(str16);
                         break;
                         case "icymi":
                           const obj72 = { type: metroImportDefault.ICYMI };
@@ -513,7 +513,7 @@ export default function parseURL(ctaLink) {
                             obj78.guildId = tmp52;
                             tmp29 = obj78;
                           }
-                          const tmp146Result11 = parseQuery(str13);
+                          const tmp147Result11 = parseQuery(str13);
                         break;
                         case "open-shop":
                           const obj79 = { type: metroImportDefault.SHOP };
@@ -552,7 +552,7 @@ export default function parseURL(ctaLink) {
                             const items4 = [];
                             items2 = items3;
                             items3[Symbol.iterator]();
-                            const tmp146Result12 = parseQuery(str12);
+                            const tmp147Result12 = parseQuery(str12);
                           }
                           tmp5Result19 = PlatformUtils;
                         break;
@@ -574,7 +574,7 @@ export default function parseURL(ctaLink) {
                               tmp5Result20 = SecureFramesDeeplinkExperiment;
                             }
                           }
-                          const tmp146Result13 = parseQuery(str11);
+                          const tmp147Result13 = parseQuery(str11);
                         break;
                         case "agekey-return":
                           let str10 = query;
@@ -584,7 +584,7 @@ export default function parseURL(ctaLink) {
                           const obj82 = { type: metroImportDefault.AGE_VERIFICATION_AGEKEY_RETURN, result: null, ageKeySaved: null, verificationId: null };
                           ({ result: obj26.result, ageKeySaved: obj26.ageKeySaved, verificationId: obj26.verificationId } = parseQuery(str10));
                           tmp29 = obj82;
-                          const tmp146Result14 = parseQuery(str10);
+                          const tmp147Result14 = parseQuery(str10);
                         break;
                         case "gift":
                           const obj83 = { type: metroImportDefault.GIFT };
@@ -664,7 +664,7 @@ export default function parseURL(ctaLink) {
                         return obj93;
                       }
                     }
-                    const tmp106 = parseQuery(decodeURIComponent(query));
+                    const tmp107 = parseQuery(decodeURIComponent(query));
                     const obj95 = { reason: "invalid_query_params", fingerprint: null };
                     const obj68 = AnalyticsUtilsDefault;
                     obj95.fingerprint = FingerprintUtils.maybeExtractId(fingerprint3);
@@ -676,26 +676,34 @@ export default function parseURL(ctaLink) {
                   } else {
                     const match5 = pathname.match(re20);
                     if (null != match5) {
-                      let str23 = query;
+                      let str25 = query;
                       if (query == null) {
-                        str23 = "";
+                        str25 = "";
                       }
                       const obj97 = { fingerprint, attemptId, installationId, payload: null };
                       const obj98 = { type: metroImportDefault.USER_CONNECTIONS_LINK_CALLBACK, provider: match5[1], callbackCode: null, callbackState: null };
-                      ({ code: obj65.callbackCode, state: obj65.callbackState } = parseQuery(decodeURIComponent(str23)));
+                      ({ code: obj65.callbackCode, state: obj65.callbackState } = parseQuery(decodeURIComponent(str25)));
                       obj97.payload = obj98;
                       return obj97;
                     } else {
                       const match6 = pathname.match(re21);
                       if (null != match6) {
-                        const tmp95 = _slicedToArray(match6, 2);
-                        const first1 = tmp95[0];
-                        let str22 = query;
-                        if (query == null) {
-                          str22 = "";
+                        [r10415, tmp96] = match6;
+                        if ("steam" === tmp96) {
+                          let str24 = query;
+                          if (query == null) {
+                            str24 = "";
+                          }
+                          let decodeURIComponentResult = str24;
+                        } else {
+                          let str23 = query;
+                          if (query == null) {
+                            str23 = "";
+                          }
+                          decodeURIComponentResult = decodeURIComponent(str23);
                         }
                         const obj99 = { fingerprint, attemptId, installationId, payload: null };
-                        const obj101 = { type: metroImportDefault.USER_CONNECTIONS_CALLBACK, provider: tmp95[1], searchParams: parseQuery(decodeURIComponent(str22)) };
+                        const obj101 = { type: metroImportDefault.USER_CONNECTIONS_CALLBACK, provider: tmp96, searchParams: parseQuery(decodeURIComponentResult) };
                         obj99.payload = obj101;
                         return obj99;
                       } else {

@@ -1,6 +1,6 @@
-// === Module 8821: ACOMExperiments ===
+// === Module 8836: ACOMExperiments ===
 
-// Module 8821 (ACOMExperiments)
+// Module 8836 (ACOMExperiments)
 import ApexExperiment_mod from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

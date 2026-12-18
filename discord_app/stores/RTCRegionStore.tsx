@@ -1,6 +1,6 @@
-// === Module 5620: RTCRegionStore ===
+// === Module 5625: RTCRegionStore ===
 
-// Module 5620 (RTCRegionStore)
+// Module 5625 (RTCRegionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

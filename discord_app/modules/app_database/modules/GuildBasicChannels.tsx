@@ -1,23 +1,23 @@
-// === Module 9901: GuildBasicChannels ===
+// === Module 9917: GuildBasicChannels ===
 
-// Module 9901 (GuildBasicChannels)
+// Module 9917 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5235 */;
-import PermissionUtils from "PermissionUtils" /* 5252 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5256 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5206 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5247 */;
+import PermissionUtils from "PermissionUtils" /* 5264 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5268 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5168 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5180 */;
 
 require = fn;
 function hasBasicChannelChanged(basicChannel, nextResult) {
@@ -253,8 +253,8 @@ function isCurrentSyncStatus(version) {
   }
   return false;
 }
-let closure_7 = fn(5170).createChannelRecordFromServer;
-const ChannelLoader = fn(5167).ChannelLoader;
+let closure_7 = fn(5182).createChannelRecordFromServer;
+const ChannelLoader = fn(5179).ChannelLoader;
 let closure_16 = new LoggerDefault("GuildBasicChannels");
 const re17 = /^\d+$/;
 class GuildBasicChannels {
@@ -314,9 +314,9 @@ prototype["getAsync"] = function getAsync(arg0) {
     closure_0 = tmp2;
     const _performance2 = performance;
     closure_128_0 = performance.now();
-    items = [tmp3(5194).basicChannels(closure_0).getKvEntries(), ];
-    tmp3(5194).basicChannels(closure_0);
-    items[1] = tmp3(5194).syncedBasicChannels(closure_0).getKvEntries();
+    items = [tmp3(5206).basicChannels(closure_0).getKvEntries(), ];
+    tmp3(5206).basicChannels(closure_0);
+    items[1] = tmp3(5206).syncedBasicChannels(closure_0).getKvEntries();
     await Promise.all(items);
     closure_128_1 = value;
     closure_128_2 = _slicedToArray(closure_128_1, 2);

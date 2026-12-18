@@ -1,25 +1,25 @@
-// === Module 21307: AppStoreParentalRevocationScreen ===
+// === Module 21353: AppStoreParentalRevocationScreen ===
 
-// Module 21307 (AppStoreParentalRevocationScreen)
+// Module 21353 (AppStoreParentalRevocationScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef3320 from "module_3320" /* 3320 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import LinkingDefault from "Linking" /* 6034 */;
-import ModalScreen from "ModalScreen" /* 8128 */;
-import ModalContent from "ModalContent" /* 8130 */;
-import ModalFooter from "ModalFooter" /* 12508 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12703 */;
-import ModalActionButton from "ModalActionButton" /* 14041 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21292 */;
+import _modDef3328 from "module_3328" /* 3328 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import LinkingDefault from "Linking" /* 6043 */;
+import ModalScreen from "ModalScreen" /* 8143 */;
+import ModalContent from "ModalContent" /* 8145 */;
+import ModalFooter from "ModalFooter" /* 12538 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12733 */;
+import ModalActionButton from "ModalActionButton" /* 14064 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21338 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { content: { flexGrow: 1, width: "100%" }, upperHalf: { flex: 1, justifyContent: "flex-end", alignItems: "center" }, lowerHalf: { flex: 1 }, text: { textAlign: "center" }, body: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -37,16 +37,16 @@ export default function AppStoreParentalRevocationScreen() {
   const obj5 = { align: "center", spacing: nativeDefault.space.PX_16, children: null };
   const obj6 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: null };
   const intl = util.intl;
-  obj6.children = intl.string(_modDef3320.Z87TFb);
+  obj6.children = intl.string(_modDef3328.Z87TFb);
   items = [hasOwnProperty(Text_Text.Text, obj6), ];
   const obj7 = { align: "center", spacing: nativeDefault.space.PX_16, style: tmp.body, children: null };
   const obj8 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: null };
   const intl2 = util.intl;
-  obj8.children = intl2.string(_modDef3320.VS98dM);
+  obj8.children = intl2.string(_modDef3328.VS98dM);
   const items1 = [hasOwnProperty(Text_Text.Text, obj8), ];
   const obj9 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: null };
   const intl3 = util.intl;
-  obj9.children = intl3.string(_modDef3320.BaI6L4);
+  obj9.children = intl3.string(_modDef3328.BaI6L4);
   items1[1] = hasOwnProperty(Text_Text.Text, obj9);
   obj7.children = items1;
   items[1] = timestampProducer(Stack_Stack.Stack, obj7);
@@ -60,7 +60,7 @@ export default function AppStoreParentalRevocationScreen() {
   const items4 = [hasOwnProperty(LogOutDisclaimerDefault, {}), ];
   const obj12 = { variant: "primary", text: null, icon: null, iconPosition: "end", onPress: null };
   const intl4 = util.intl;
-  obj12.text = intl4.string(_modDef3320["6FXIU6"]);
+  obj12.text = intl4.string(_modDef3328["6FXIU6"]);
   obj12.icon = hasOwnProperty(LinkExternalSmallIcon.LinkExternalSmallIcon, { color: nativeDefault.colors.WHITE });
   obj12.onPress = callback;
   items4[1] = hasOwnProperty(ModalActionButton.ModalActionButton, obj12);

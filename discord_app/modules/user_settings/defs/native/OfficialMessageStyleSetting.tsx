@@ -1,11 +1,11 @@
-// === Module 17649: OfficialMessageStyleSetting ===
+// === Module 17767: OfficialMessageStyleSetting ===
 
-// Module 17649 (OfficialMessageStyleSetting)
+// Module 17767 (OfficialMessageStyleSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16508 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16631 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 
 require = fn;
 function useOfficialMessageStyleSettingValue() {
@@ -36,13 +36,13 @@ function useOfficialMessageStyleSettingOptions() {
     return items;
   }, []);
 }
-const SettingBuilders = fn(11972);
+const SettingBuilders = fn(11993);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.nC2XBl);
   },
-  parent: fn(8571).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8586).MobileUserSettings.ACCESSIBILITY,
   useValue: useOfficialMessageStyleSettingValue,
   onValueChange: onOfficialMessageStyleSettingValueChange,
   useOptions: useOfficialMessageStyleSettingOptions

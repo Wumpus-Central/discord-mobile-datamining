@@ -1,8 +1,8 @@
-// === Module 18928: useICYMITabBadge ===
+// === Module 19006: useICYMITabBadge ===
 
-// Module 18928 (useICYMITabBadge)
+// Module 19006 (useICYMITabBadge)
 import initialize from "initialize" /* 504 */;
-import ICYMIStore from "ICYMIStore" /* 9072 */;
+import ICYMIStore from "ICYMIStore" /* 9087 */;
 
 require = fn;
 const size = fn(2);

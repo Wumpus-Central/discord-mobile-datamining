@@ -1,8 +1,8 @@
-// === Module 10147: GroupDMAvatar ===
+// === Module 10165: GroupDMAvatar ===
 
-// Module 10147 (GroupDMAvatar)
+// Module 10165 (GroupDMAvatar)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ClipView from "ClipView" /* 8928 */;
+import ClipView from "ClipView" /* 8943 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -70,7 +70,7 @@ class FacepileGroupDMAvatar {
     merged = Object.assign(obj11);
     items3 = [, ];
     items3[0] = tmp11(tmp2(tmp3[4]).Avatar, obj9);
-    obj12 = { status, statusSizeOverride: tmp2(tmp3[4]).StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate: 6946202 };
+    obj12 = { status, statusSizeOverride: tmp2(tmp3[4]).StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate: "solid" };
     obj12.animate = animate;
     if (null == users) {
       obj13 = { source: null };
@@ -98,7 +98,7 @@ obj[fn(1189).AvatarSizes.REFRESH_MEDIUM_32] = fn(1189).AvatarSizes.XSMALL_20;
 obj[fn(1189).AvatarSizes.XSMALL] = fn(1189).AvatarSizes.SIZE_16;
 obj[fn(1189).AvatarSizes.SIZE_16] = fn(1189).AvatarSizes.XXSMALL_10;
 obj[fn(1189).AvatarSizes.NORMAL] = fn(1189).AvatarSizes.XSMALL;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const React5 = createStyles.createStyles({ firstFace: { position: "absolute", top: 0, left: 0 }, secondFace: { position: "absolute", bottom: 0, right: 0 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/group_dm/native/GroupDMAvatar.tsx");

@@ -1,6 +1,6 @@
-// === Module 13572: NativeNotificationManagerModule ===
+// === Module 13595: NativeNotificationManagerModule ===
 
-// Module 13572 (NativeNotificationManagerModule)
+// Module 13595 (NativeNotificationManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

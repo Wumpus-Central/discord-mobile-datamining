@@ -1,7 +1,7 @@
-// === Module 20898: useGuildSettingsAppIntegration ===
+// === Module 20944: useGuildSettingsAppIntegration ===
 
-// Module 20898 (useGuildSettingsAppIntegration)
-import GuildSettingsStore from "GuildSettingsStore" /* 9341 */;
+// Module 20944 (useGuildSettingsAppIntegration)
+import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
 
 const require = globalThis.__r;
 

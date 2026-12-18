@@ -1,12 +1,12 @@
-// === Module 20721: SubscriptionManager ===
+// === Module 20767: SubscriptionManager ===
 
-// Module 20721 (SubscriptionManager)
+// Module 20767 (SubscriptionManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
 import BillingInfoStore from "BillingInfoStore" /* 2183 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import EntitlementStore from "EntitlementStore" /* 8483 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import EntitlementStore from "EntitlementStore" /* 8498 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 let require = fn;
 const PremiumConstants = fn(1393);
@@ -57,7 +57,7 @@ const prototype = function SubscriptionManager() {
               if (!isSubscriptionFetching) {
                 c2 = 1;
                 currentUser = 1;
-                const obj6 = { value: tmp2(6077).fetchSubscriptions(), done: false };
+                const obj6 = { value: tmp2(6086).fetchSubscriptions(), done: false };
                 return obj6;
               }
             }
@@ -94,7 +94,7 @@ const prototype = function SubscriptionManager() {
         if (!hasItem) {
           c2 = 2;
           currentUser = 1;
-          const obj8 = { value: tmp2(8486).fetchUserEntitlementsForApplication(closure_1_7), done: false };
+          const obj8 = { value: tmp2(8501).fetchUserEntitlementsForApplication(closure_1_7), done: false };
           return obj8;
         }
       } catch (tmp22) {
@@ -213,7 +213,7 @@ const prototype = function SubscriptionManager() {
             applyArgumentsResult = tmp4;
             dependencyMap = 1;
             c2 = 1;
-            const obj6 = { value: applyArgumentsResult(6077).fetchIpCountryCode(), done: false };
+            const obj6 = { value: applyArgumentsResult(6086).fetchIpCountryCode(), done: false };
             return obj6;
           }
         } else {
@@ -228,7 +228,7 @@ const prototype = function SubscriptionManager() {
             } else if (null != ipCountryCode.ipCountryCode) {
               dependencyMap = 2;
               c2 = 1;
-              const obj8 = { value: applyArgumentsResult(6077).fetchPaymentSources(), done: false };
+              const obj8 = { value: applyArgumentsResult(6086).fetchPaymentSources(), done: false };
               return obj8;
             }
           } else if (arg0 === 1) {

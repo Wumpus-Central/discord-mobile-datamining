@@ -1,6 +1,6 @@
-// === Module 7754: ApplicationDirectoryApplicationsStore ===
+// === Module 7764: ApplicationDirectoryApplicationsStore ===
 
-// Module 7754 (ApplicationDirectoryApplicationsStore)
+// Module 7764 (ApplicationDirectoryApplicationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;

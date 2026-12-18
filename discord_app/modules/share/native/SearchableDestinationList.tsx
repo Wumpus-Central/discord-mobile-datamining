@@ -1,13 +1,14 @@
-// === Module 14030: SearchableDestinationList ===
+// === Module 14053: SearchableDestinationList ===
 
-// Module 14030 (SearchableDestinationList)
+// Module 14053 (SearchableDestinationList)
+import debounceDefault from "debounce" /* 551 */;
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7493 */;
-import formatResults from "formatResults" /* 9117 */;
-import sortByMatchScore from "sortByMatchScore" /* 9119 */;
-import UserSearchUtils from "UserSearchUtils" /* 9912 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13280 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7503 */;
+import formatResults from "formatResults" /* 9133 */;
+import sortByMatchScore from "sortByMatchScore" /* 9135 */;
+import UserSearchUtils from "UserSearchUtils" /* 9928 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13303 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,10 +16,10 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Keyboard: closure_6 } = get_ActivityIndicator);
 const NOOP = fn(1071).NOOP;
-const UserRowModes = fn(9116).UserRowModes;
+const UserRowModes = fn(9132).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { searchBarContainer: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, noResults: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj2.noResults = { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
@@ -57,10 +58,11 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
   selectedDestinations = undefined;
   closure_9 = undefined;
   let results;
-  let updateSearchText;
+  updateSearchText = undefined;
   let ref;
-  c13 = undefined;
+  let str;
   closure_14 = undefined;
+  closure_16 = undefined;
   let onChange;
   let memo1;
   let memo2;
@@ -68,8 +70,10 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
   let callback3;
   let callback4;
   let ref1;
-  closure_22 = undefined;
+  closure_24 = undefined;
   let scaledTextLineHeight;
+  closure_26 = undefined;
+  closure_27 = undefined;
   let tmp6 = ref();
   ref = NONE.useRef(null);
   if (initialSelectedDestinations == null) {
@@ -80,11 +84,13 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
   closure_9 = tmp8[1];
   const shareSearchResults = disabledDestinations(onSelectedDestinationChange[8]).useShareSearchResults({ selectedDestinations, originDestination, channelFilter, includeMissingDMs: true });
   results = shareSearchResults.results;
-  updateSearchText = shareSearchResults.updateSearchText;
+  ({ isSearching, updateSearchText } = shareSearchResults);
   ref = obj.useRef("");
-  let obj2 = disabledDestinations(onSelectedDestinationChange[8]);
-  [tmp14, c13] = onSearchTextChange(NONE.useState(false), 2);
-  closure_14 = obj.useRef(null);
+  const tmp13 = onSearchTextChange(NONE.useState(""), 2);
+  str = tmp13[0];
+  closure_14 = tmp13[1];
+  NONE.useRef(null);
+  closure_16 = obj.useRef(null);
   const effect = obj.useEffect(() => () => {
     const current = ref.current;
     if (current != null) {
@@ -109,8 +115,9 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
       if (onSearchTextChange != null) {
         onSearchTextChange(current);
       }
-      _undefined(current.trim().length > 0);
-      closure_14.current = RunAfterInteractionsUtils.runAfterInteractions(() => {
+      closure_14(current);
+      closure_15.current = null;
+      closure_16.current = RunAfterInteractionsUtils.runAfterInteractions(() => {
         const current = ref.current;
         if (current != null) {
           current.scrollToTop(false);
@@ -265,11 +272,11 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
     }
   }, items8);
   ref1 = obj.useRef(null);
-  const tmp27 = getRowIsUnavailable(onSelectedDestinationChange[14])();
-  closure_22 = tmp27;
-  const tmp13 = onSearchTextChange(NONE.useState(false), 2);
+  const tmp26 = getRowIsUnavailable(onSelectedDestinationChange[14])();
+  closure_24 = tmp26;
+  let obj2 = disabledDestinations(onSelectedDestinationChange[8]);
   scaledTextLineHeight = disabledDestinations(onSelectedDestinationChange[15]).useScaledTextLineHeight("body-xs/medium");
-  const items9 = [results, getRowIsUnavailable, tmp27, scaledTextLineHeight];
+  const items9 = [results, getRowIsUnavailable, tmp26, scaledTextLineHeight];
   const callback6 = obj.useCallback((arg0, arg1) => {
     ({ type, record } = results[arg1]);
     let tmp2;
@@ -285,54 +292,79 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
     }
     if (null != tmp2) {
       if (tmp2 > 1) {
-        let tmp6 = roundToNearestPixelDefault(closure_22 + (tmp2 - 1) * scaledTextLineHeight);
+        let tmp6 = roundToNearestPixelDefault(closure_24 + (tmp2 - 1) * scaledTextLineHeight);
       }
       return tmp6;
     }
-    tmp6 = closure_22;
+    tmp6 = closure_24;
   }, items9);
   const someResult = memo.some((item) => item > 0);
+  const tmp30 = str.trim().length > 0;
+  const tmp31 = getRowIsUnavailable(onSelectedDestinationChange[17])(() => debounceDefault((current) => {
+    ref2.current = current;
+    const AccessibilityAnnouncer = disabledDestinations(onSelectedDestinationChange[19]).AccessibilityAnnouncer;
+    const intl = disabledDestinations(onSelectedDestinationChange[20]).intl;
+    AccessibilityAnnouncer.announce(intl.string(disabledDestinations(onSelectedDestinationChange[20]).t.V6nAfF), "polite");
+  }, 1000));
+  closure_26 = tmp31;
+  let tmp32 = !isSearching;
+  if (!isSearching) {
+    tmp32 = tmp30;
+  }
+  if (tmp32) {
+    tmp32 = !someResult;
+  }
+  closure_27 = tmp32;
+  const items10 = [tmp31, tmp32, str];
+  const effect2 = obj.useEffect(() => {
+    if (closure_27) {
+      if (ref2.current !== str) {
+        closure_26(tmp2);
+        return () => closure_1_26.cancel();
+      }
+    }
+  }, items10);
   if (someResult) {
     let obj3 = { ref: ref1, sections: memo, getItemProps: callback5, getSectionProps: callback1, getItemSize: null, insetStart: null, insetEnd: null, disableStickySections: null };
-    let tmp36;
+    let tmp39;
     if (null != getRowIsUnavailable) {
-      tmp36 = callback6;
+      tmp39 = callback6;
     }
-    obj3.getItemSize = tmp36;
+    obj3.getItemSize = tmp39;
     obj3.insetStart = PX_8;
     obj3.insetEnd = PX_12;
     obj3.disableStickySections = getRowIsUnavailable.disableStickySections;
-    let tmp31Result = tmp31(tmp10(tmp11[17]).UsersFastList, obj3);
-    let tmp35 = tmp31;
+    let tmp34Result = tmp34(tmp10(tmp11[21]).UsersFastList, obj3);
+    let tmp38 = tmp34;
   } else {
-    if (!tmp14) {
+    if (!tmp30) {
       if (null != defaultNoResultsFound) {
         let obj5 = { style: tmp6.noResults, children: defaultNoResultsFound };
       }
-      tmp31Result = tmp31(tmp32, obj5);
-      tmp35 = tmp31;
+      tmp34Result = tmp34(tmp35, obj5);
+      tmp38 = tmp34;
     }
     const obj6 = { style: tmp6.noResults, children: null };
     const obj7 = { title: null };
-    const intl = tmp10(tmp11[19]).intl;
-    obj7.title = intl.string(tmp10(tmp11[19]).t.V6nAfF);
-    obj6.children = tmp31(tmp26(tmp11[18]), obj7);
+    let intl = tmp10(tmp11[20]).intl;
+    obj7.title = intl.string(tmp10(tmp11[20]).t.V6nAfF);
+    obj6.children = tmp34(tmp25(tmp11[22]), obj7);
     obj5 = obj6;
-    const tmp26Result = tmp26(tmp11[18]);
+    const tmp25Result = tmp25(tmp11[22]);
   }
-  let tmp35Result = !disableGradient;
+  let tmp38Result = !disableGradient;
   if (!disableGradient) {
-    tmp35Result = tmp35(tmp26(tmp11[20]), { absolute: true });
+    tmp38Result = tmp38(tmp25(tmp11[23]), { absolute: true });
   }
-  const items10 = [tmp35Result, , ];
+  const items11 = [tmp38Result, , ];
   if (flag2) {
     if (!someResult) {
-      let tmp35Result2 = null;
+      let tmp38Result2 = null;
     }
     const obj8 = { children: null };
-    items10[1] = tmp35Result2;
-    items10[2] = tmp31Result;
-    obj8.children = items10;
+    items11[1] = tmp38Result2;
+    items11[2] = tmp34Result;
+    obj8.children = items11;
     return updateSearchText(results, obj8);
   }
   const obj9 = { style: tmp6.searchBarContainer, children: null };
@@ -341,8 +373,8 @@ export default function SearchableDestinationList(getRowIsUnavailable) {
     flag = someResult;
   }
   obj10.autoFocus = flag;
-  const intl2 = tmp10(tmp11[19]).intl;
-  obj10.accessibilityLabel = intl2.string(disabledDestinations(onSelectedDestinationChange[19]).t.CaEER6);
-  obj9.children = tmp35(disabledDestinations(onSelectedDestinationChange[21]).SearchBar, obj10);
-  tmp35Result2 = tmp35(disableSelection, obj9);
+  const intl2 = tmp10(tmp11[20]).intl;
+  obj10.accessibilityLabel = intl2.string(disabledDestinations(onSelectedDestinationChange[20]).t.CaEER6);
+  obj9.children = tmp38(disabledDestinations(onSelectedDestinationChange[24]).SearchBar, obj10);
+  tmp38Result2 = tmp38(disableSelection, obj9);
 };

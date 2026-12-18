@@ -1,10 +1,10 @@
-// === Module 13479: VocalChannelJoinButton ===
+// === Module 13502: VocalChannelJoinButton ===
 
-// Module 13479 (VocalChannelJoinButton)
+// Module 13502 (VocalChannelJoinButton)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 const Constants = fn(1071);
 ({ NOOP: closure_8, Permissions: closure_9 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_11 = createStyles.createStyles((arg0, arg1) => {
   const obj = { borderRadius: nativeDefault.radii.xxl, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, marginVertical: -nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT, minHeight: 28, justifyContent: "center", elevation: null, shadowRadius: 4, shadowOffset: null, shadowColor: null, shadowOpacity: null, borderColor: null, borderWidth: 1 };
   let num = 1;
@@ -57,20 +57,20 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     small = false;
   }
   let VJlc0S = dependencyMap;
-  const tmp = voiceStates(9195)();
-  const tmp2 = voiceStates(6135)();
-  let joinButtonText = closure_11(tmp, channel(5322).isThemeLight(tmp2));
-  const obj = channel(5322);
-  const isConnectedToVoiceChannel = channel(10018).useIsConnectedToVoiceChannel(channel);
-  const obj2 = channel(10018);
+  const tmp = voiceStates(9211)();
+  const tmp2 = voiceStates(6144)();
+  let joinButtonText = closure_11(tmp, channel(5334).isThemeLight(tmp2));
+  const obj = channel(5334);
+  const isConnectedToVoiceChannel = channel(10034).useIsConnectedToVoiceChannel(channel);
+  const obj2 = channel(10034);
   items = [PermissionStore];
   const stateFromStores = channel(563).useStateFromStores(items, () => !PermissionStore.can(constants.CONNECT, channel));
   const obj3 = channel(563);
-  const stageParticipantsCount = channel(6175).useStageParticipantsCount(channel.id, channel(6169).StageChannelParticipantNamedIndex.AUDIENCE);
+  const stageParticipantsCount = channel(6185).useStageParticipantsCount(channel.id, channel(6179).StageChannelParticipantNamedIndex.AUDIENCE);
   const isGuildStageVoiceResult = channel.isGuildStageVoice();
-  const obj4 = channel(6175);
-  const obj5 = channel(6164);
-  const tmp8 = channel(6164).useStageHasMedia(channel.id) && isGuildStageVoiceResult;
+  const obj4 = channel(6185);
+  const obj5 = channel(6174);
+  const tmp8 = channel(6174).useStageHasMedia(channel.id) && isGuildStageVoiceResult;
   const items1 = [VoiceStateStore];
   const stateFromStores1 = channel(563).useStateFromStores(items1, () => VoiceStateStore.hasVideo(channel.id));
   const sum = stageParticipantsCount + voiceStates.length;
@@ -87,9 +87,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13480).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13480);
-  let connectedUserLimitFormatted = channel(13480).useConnectedUserLimitFormatted({ channel, video: tmp12, userCount: sum });
+  const connectedUserLimit = channel(13503).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13503);
+  let connectedUserLimitFormatted = channel(13503).useConnectedUserLimitFormatted({ channel, video: tmp12, userCount: sum });
   let tmp15 = !stateFromStores;
   if (!stateFromStores) {
     tmp15 = !isConnectedToVoiceChannel;
@@ -117,7 +117,7 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       connectedUserLimitFormatted = intl2.string(VJlc0S);
     }
     obj8.children = connectedUserLimitFormatted;
-    obj7.children = jsx(tmp3(5846).Text, { style: null, color: "interactive-text-default", variant: "body-xs/semibold", lineClamp: 1, children: null });
+    obj7.children = jsx(tmp3(5855).Text, { style: null, color: "interactive-text-default", variant: "body-xs/semibold", lineClamp: 1, children: null });
     obj6.children = <closure_4 style={joinButtonText.joinButtonContent}>{null}</closure_4>;
     let tmp17Result = <closure_5 accessibilityRole="none" pointerEvents="none" onPress={onPress} accessible={false} accessibilityElementsHidden importantForAccessibility="no" style={joinButtonText.joinButton}>{null}</closure_5>;
   } else if (tmp15) {
@@ -129,9 +129,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
         }
         const items3 = [joinButtonIconActive, { marginRight: 3, marginLeft: -1 }];
         if (isGuildStageVoiceResult) {
-          let VoiceNormalIcon = tmp3(6907).StageIcon;
+          let VoiceNormalIcon = tmp3(6917).StageIcon;
         } else {
-          VoiceNormalIcon = tmp3(6911).VoiceNormalIcon;
+          VoiceNormalIcon = tmp3(6921).VoiceNormalIcon;
         }
         const obj10 = { size: "xs", style: items3 };
         <VoiceNormalIcon size="xs" style={items3} />;
@@ -158,5 +158,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13480);
+  const tmp3Result4 = channel(13503);
 });

@@ -1,14 +1,14 @@
-// === Module 18793: DiscoverFeedSkeleton ===
+// === Module 18870: DiscoverFeedSkeleton ===
 
-// Module 18793 (DiscoverFeedSkeleton)
+// Module 18870 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import _modDef2700 from "module_2700" /* 2700 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import _modDef7010 from "module_7010" /* 7010 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import _modDef7020 from "module_7020" /* 7020 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 
 const require = globalThis.__r;
 
@@ -16,8 +16,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const diff = nativeDefault.space.PX_192 - fn(18740).DISCOVER_SHORT_WINDOW_ART_DELTA;
-const createStyles = fn(5315);
+const diff = nativeDefault.space.PX_192 - fn(18842).DISCOVER_SHORT_WINDOW_ART_DELTA;
+const createStyles = fn(5327);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, art: null, shortArt: null, masked: null, fill: null, staticFill: null, band: null, gradient: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" };
 obj2.group = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_24 };
@@ -155,7 +155,7 @@ export default function DiscoverFeedSkeleton() {
   };
   let obj6 = require("module_1661");
   const intl = tmp2(1114).intl;
-  obj8.accessibilityLabel = intl.string(_modDef2700["71GnER"]);
+  obj8.accessibilityLabel = intl.string(_modDef2708["71GnER"]);
   obj8.accessibilityState = { busy: true };
   const obj9 = { style: tmp.masked, maskElement: closure_7(closure_5, obj7), children: null };
   let items4 = [tmp.fill, ];
@@ -192,11 +192,11 @@ export default function DiscoverFeedSkeleton() {
     obj13.start = { x: 0, y: 0 };
     obj13.end = { x: 1, y: 0 };
     obj13.style = tmp.gradient;
-    obj11.children = closure_7(tmp4(5873), obj13);
+    obj11.children = closure_7(tmp4(5882), obj13);
     tmp19Result = closure_7(tmp4(1661).View, obj11);
   }
   obj10.children = tmp19Result;
   obj9.children = closure_7(closure_5, obj10);
-  obj8.children = closure_7(_modDef7010, obj9);
+  obj8.children = closure_7(_modDef7020, obj9);
   return closure_7(closure_5, obj8);
 };

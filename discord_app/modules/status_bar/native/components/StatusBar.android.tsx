@@ -1,8 +1,8 @@
-// === Module 10029: StatusBar ===
+// === Module 10045: StatusBar ===
 
-// Module 10029 (StatusBar)
+// Module 10045 (StatusBar)
 import _mod17 from "module_17" /* 17 */;
-import StatusBarManagerDefault from "StatusBarManager" /* 10030 */;
+import StatusBarManagerDefault from "StatusBarManager" /* 10046 */;
 import size from "module_2" /* 2 */;
 
 const StatusBar = _mod17.StatusBar;

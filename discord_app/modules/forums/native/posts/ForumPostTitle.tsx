@@ -1,12 +1,12 @@
-// === Module 12679: ForumPostTitle ===
+// === Module 12709: ForumPostTitle ===
 
-// Module 12679 (ForumPostTitle)
-import Text_Text from "Text/Text" /* 5846 */;
+// Module 12709 (ForumPostTitle)
+import Text_Text from "Text/Text" /* 5855 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const PlatformUtils = fn(1362);
 let obj3 = null;
 if (PlatformUtils.isIOS()) {

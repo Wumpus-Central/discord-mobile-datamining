@@ -1,9 +1,9 @@
-// === Module 9295: ChannelSettingsPermissionsActionCreators ===
+// === Module 9311: ChannelSettingsPermissionsActionCreators ===
 
-// Module 9295 (ChannelSettingsPermissionsActionCreators)
+// Module 9311 (ChannelSettingsPermissionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
-import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 9296 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 9312 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

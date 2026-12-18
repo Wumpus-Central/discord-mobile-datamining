@@ -1,8 +1,8 @@
-// === Module 15003: useVirtualCurrencyBalance ===
+// === Module 15034: useVirtualCurrencyBalance ===
 
-// Module 15003 (useVirtualCurrencyBalance)
+// Module 15034 (useVirtualCurrencyBalance)
 import initialize from "initialize" /* 504 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9647 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9663 */;
 
 const require = globalThis.__r;
 

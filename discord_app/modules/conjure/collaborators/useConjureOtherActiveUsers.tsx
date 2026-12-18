@@ -1,10 +1,10 @@
-// === Module 19420: useConjureOtherActiveUsers ===
+// === Module 19505: useConjureOtherActiveUsers ===
 
-// Module 19420 (useConjureOtherActiveUsers)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12017 */;
+// Module 19505 (useConjureOtherActiveUsers)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12047 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 7955 */;
+import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 7969 */;
 
 const require = globalThis.__r;
 

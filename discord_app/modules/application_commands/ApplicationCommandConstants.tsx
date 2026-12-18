@@ -1,6 +1,6 @@
-// === Module 6815: ApplicationCommandConstants ===
+// === Module 6825: ApplicationCommandConstants ===
 
-// Module 6815 (ApplicationCommandConstants)
+// Module 6825 (ApplicationCommandConstants)
 import util from "util" /* 1114 */;
 import Server from "Server" /* 2125 */;
 import size from "module_2" /* 2 */;

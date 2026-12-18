@@ -1,6 +1,6 @@
-// === Module 13195: ? ===
+// === Module 13225: ? ===
 
-// Module 13195
+// Module 13225
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiDuckSweatExample-1x.png.js");

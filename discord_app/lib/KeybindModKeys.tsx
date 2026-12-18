@@ -1,6 +1,6 @@
-// === Module 16225: KeybindModKeys ===
+// === Module 16348: KeybindModKeys ===
 
-// Module 16225 (KeybindModKeys)
+// Module 16348 (KeybindModKeys)
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

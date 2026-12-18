@@ -1,22 +1,41 @@
-// === Module 9772: shop_gift_icon ===
+// === Module 9788: shop_gift_icon ===
 
-// Module 9772 (shop_gift_icon)
+// Module 9788 (shop_gift_icon)
 import _mod1199 from "module_1199" /* 1199 */;
+import localized_string from "localized_string" /* 9746 */;
+import gradient from "gradient" /* 9756 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
 const MessageType = fn(1199).MessageType;
 class ShopGiftIcon$Type extends MessageType {
   constructor() {
-    items = [];
+    items = [, , , ];
     items[0] = { no: 1, name: "trinket_animation", kind: "scalar", T: 9 };
-    tmp1 = new tmp("discord_protos.premium_marketing.v1.ShopGiftIcon", items, new.target);
+    obj = { no: 2, name: "gradient", kind: "message", T: null };
+    class T {
+      constructor() {
+        return closure_1_0(closure_1_1[2]).Gradient;
+      }
+    }
+    obj.T = T;
+    items[1] = obj;
+    items[2] = { no: 3, name: "tooltip_text", kind: "scalar", T: 9 };
+    items[3] = {
+      no: 4,
+      name: "tooltip_text_localized",
+      kind: "message",
+      T() {
+            return require("localized_string").LocalizedString;
+          }
+    };
+    tmp1 = new tmp("discord_protos.premium_marketing.v1.ShopGiftIcon", items, T);
     return tmp1;
   }
 }
 const prototype = ShopGiftIcon$Type.prototype;
 prototype["create"] = function create(partialSettings) {
-  const obj = { trinketAnimation: "" };
+  const obj = { trinketAnimation: "", tooltipText: "" };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -38,6 +57,14 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
       [tmp5, tmp6] = tmp4;
       if (1 === tmp5) {
         obj.trinketAnimation = pos.string();
+      } else if (2 === tmp5) {
+        let Gradient = gradient.Gradient;
+        obj.gradient = Gradient.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.gradient);
+      } else if (3 === tmp5) {
+        obj.tooltipText = pos.string();
+      } else if (4 === tmp5) {
+        let LocalizedString = localized_string.LocalizedString;
+        obj.tooltipTextLocalized = LocalizedString.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.tooltipTextLocalized);
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -70,6 +97,22 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(trinketAnimation
     tag.tag(1, _mod1199.WireType.LengthDelimited).string(trinketAnimation.trinketAnimation);
     const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
   }
+  if (trinketAnimation.gradient) {
+    const Gradient = gradient.Gradient;
+    const tagResult1 = tag.tag(2, _mod1199.WireType.LengthDelimited);
+    const joined = Gradient.internalBinaryWrite(trinketAnimation.gradient, tag.tag(2, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult = Gradient.internalBinaryWrite(trinketAnimation.gradient, tag.tag(2, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields);
+  }
+  if ("" !== trinketAnimation.tooltipText) {
+    tag.tag(3, _mod1199.WireType.LengthDelimited).string(trinketAnimation.tooltipText);
+    const tagResult2 = tag.tag(3, _mod1199.WireType.LengthDelimited);
+  }
+  if (trinketAnimation.tooltipTextLocalized) {
+    const LocalizedString = localized_string.LocalizedString;
+    const tagResult3 = tag.tag(4, _mod1199.WireType.LengthDelimited);
+    const joined1 = LocalizedString.internalBinaryWrite(trinketAnimation.tooltipTextLocalized, tag.tag(4, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult1 = LocalizedString.internalBinaryWrite(trinketAnimation.tooltipTextLocalized, tag.tag(4, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -80,8 +123,25 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(trinketAnimation
   }
   return tag;
 };
-let items = [{ no: 1, name: "trinket_animation", kind: "scalar", T: 9 }];
-const prototype1 = new prototype("discord_protos.premium_marketing.v1.ShopGiftIcon", items, tmp, ShopGiftIcon$Type, prototype, items, fn);
+let items = [{ no: 1, name: "trinket_animation", kind: "scalar", T: 9 }, , , ];
+let obj = { no: 2, name: "gradient", kind: "message", T: null };
+class T {
+  constructor() {
+    return closure_1_0(closure_1_1[2]).Gradient;
+  }
+}
+obj.T = T;
+items[1] = obj;
+items[2] = { no: 3, name: "tooltip_text", kind: "scalar", T: 9 };
+items[3] = {
+  no: 4,
+  name: "tooltip_text_localized",
+  kind: "message",
+  T() {
+    return require("localized_string").LocalizedString;
+  }
+};
+const prototype1 = new prototype("discord_protos.premium_marketing.v1.ShopGiftIcon", items, tmp, T, ShopGiftIcon$Type, prototype, items);
 const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/premium_marketing/v1/shop_gift_icon.tsx");
 

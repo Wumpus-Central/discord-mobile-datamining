@@ -1,6 +1,6 @@
-// === Module 15332: conjureSettingValues ===
+// === Module 15361: conjureSettingValues ===
 
-// Module 15332 (conjureSettingValues)
+// Module 15361 (conjureSettingValues)
 import _slicedToArray from "module_32" /* 32 */;
 
 function conjureSettingSubmitValue(found, num) {

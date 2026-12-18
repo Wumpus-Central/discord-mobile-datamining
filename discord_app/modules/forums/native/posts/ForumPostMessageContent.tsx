@@ -1,13 +1,13 @@
-// === Module 12691: ForumPostMessageContent ===
+// === Module 12721: ForumPostMessageContent ===
 
-// Module 12691 (ForumPostMessageContent)
-import Text_Text from "Text/Text" /* 5846 */;
-import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 12692 */;
+// Module 12721 (ForumPostMessageContent)
+import Text_Text from "Text/Text" /* 5855 */;
+import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 12722 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_4 = createStyles.createStyles({ text: { alignSelf: "flex-start" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/ForumPostMessageContent.tsx");

@@ -1,19 +1,19 @@
-// === Module 10427: WhatYouLoseBoostImage ===
+// === Module 10445: WhatYouLoseBoostImage ===
 
-// Module 10427 (WhatYouLoseBoostImage)
-import FastImageDefault from "FastImage" /* 6042 */;
-import assetHelpers from "assetHelpers" /* 7042 */;
-import _modDef10428 from "module_10428" /* 10428 */;
-import _modDef10429 from "module_10429" /* 10429 */;
+// Module 10445 (WhatYouLoseBoostImage)
+import FastImageDefault from "FastImage" /* 6051 */;
+import assetHelpers from "assetHelpers" /* 7052 */;
+import _modDef10446 from "module_10446" /* 10446 */;
+import _modDef10447 from "module_10447" /* 10447 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10428 }, 3: null };
-const obj2 = { uri: _modDef10428 };
-obj[2] = { uri: _modDef10428 };
-const obj3 = { uri: _modDef10428 };
-obj[3] = { uri: _modDef10429 };
+let obj = { 1: null, 2: { uri: _modDef10446 }, 3: null };
+const obj2 = { uri: _modDef10446 };
+obj[2] = { uri: _modDef10446 };
+const obj3 = { uri: _modDef10446 };
+obj[3] = { uri: _modDef10447 };
 let closure_5 = { width: 180, height: 101.5 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseBoostImage.tsx");

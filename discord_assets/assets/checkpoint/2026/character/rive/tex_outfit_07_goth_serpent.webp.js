@@ -1,6 +1,6 @@
-// === Module 12990: ? ===
+// === Module 13020: ? ===
 
-// Module 12990
+// Module 13020
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_07_goth_serpent.webp.js");

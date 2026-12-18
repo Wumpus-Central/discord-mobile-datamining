@@ -1,6 +1,6 @@
-// === Module 6691: UploadLimits ===
+// === Module 6701: UploadLimits ===
 
-// Module 6691 (UploadLimits)
+// Module 6701 (UploadLimits)
 import size from "module_2" /* 2 */;
 
 let c0 = 20971520;

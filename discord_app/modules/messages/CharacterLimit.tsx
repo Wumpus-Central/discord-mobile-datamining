@@ -1,7 +1,7 @@
-// === Module 12660: CharacterLimit ===
+// === Module 12690: CharacterLimit ===
 
-// Module 12660 (CharacterLimit)
-import rawDefault from "raw" /* 10565 */;
+// Module 12690 (CharacterLimit)
+import rawDefault from "raw" /* 10583 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/CharacterLimit.tsx");

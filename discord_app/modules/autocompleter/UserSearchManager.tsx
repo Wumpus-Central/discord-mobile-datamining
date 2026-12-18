@@ -1,21 +1,21 @@
-// === Module 9122: UserSearchManager ===
+// === Module 9138: UserSearchManager ===
 
-// Module 9122 (UserSearchManager)
+// Module 9138 (UserSearchManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import UserSearchWorkerManager from "UserSearchWorkerManager" /* 9123 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import UserSearchWorkerManager from "UserSearchWorkerManager" /* 9139 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 function getTransformedUser(user) {
@@ -257,6 +257,9 @@ prototype["clearQuery"] = function clearQuery() {
     _worker.postMessage(obj);
   }
   tmp = null != this._worker && self._subscribed;
+};
+prototype["hasQueuedQuery"] = function hasQueuedQuery() {
+  return null != this._nextQuery;
 };
 prototype["setQuery"] = function setQuery(query) {
   ({ boosters, boosterFallback } = query);

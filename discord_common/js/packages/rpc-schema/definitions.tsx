@@ -1,22 +1,22 @@
-// === Module 16542: definitions ===
+// === Module 16665: definitions ===
 
-// Module 16542 (definitions)
+// Module 16665 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2153 */;
 import EntitlementTypes from "EntitlementTypes" /* 2181 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
-import ActivityTypes from "ActivityTypes" /* 5708 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5959 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5963 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8024 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10734 */;
-import ActivityPlatform from "ActivityPlatform" /* 14480 */;
-import ThermalStates from "ThermalStates" /* 16539 */;
-import SKUTypes from "SKUTypes" /* 16543 */;
-import discord_common_helpers from "discord_common/helpers" /* 16544 */;
-import contextMenuIcons from "contextMenuIcons" /* 16545 */;
-import Constants from "Constants" /* 12423 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+import ActivityTypes from "ActivityTypes" /* 5717 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5968 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5972 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8038 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10752 */;
+import ActivityPlatform from "ActivityPlatform" /* 14511 */;
+import ThermalStates from "ThermalStates" /* 16662 */;
+import SKUTypes from "SKUTypes" /* 16666 */;
+import discord_common_helpers from "discord_common/helpers" /* 16667 */;
+import contextMenuIcons from "contextMenuIcons" /* 16668 */;
+import Constants from "Constants" /* 12453 */;
 import size from "module_2" /* 2 */;
 
 function joiEnum(number, EmbeddedActivityOrientationLockState, arg2) {
@@ -2477,7 +2477,7 @@ export const RPCCommandSchemas = {
       obj.content = string.string().min(0).max(1024);
       return obj;
     },
-    response: "formatToPlainString"
+    response: "Boolean"
   },
   [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj49,
   [discord_common_helpers.RPCCommand.GET_USER]: {
@@ -2568,7 +2568,7 @@ export const RPCCommandSchemas = {
       obj.message = string.string().max(1000).required();
       return obj;
     },
-    response: "formatToPlainString"
+    response: "Boolean"
   },
   [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj62,
   [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj63,
@@ -2583,7 +2583,7 @@ export const RPCCommandSchemas = {
       obj.grid_lock_state = joiEnum(number, "EmbeddedActivityOrientationLockState", { nullable: true }).optional();
       return obj;
     },
-    response: "formatToPlainString"
+    response: "Boolean"
   },
   [discord_common_helpers.RPCCommand.SET_CONFIG]: {
     embeddedAppSDK: true,

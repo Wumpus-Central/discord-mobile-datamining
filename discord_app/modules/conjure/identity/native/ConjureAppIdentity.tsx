@@ -1,21 +1,21 @@
-// === Module 19326: ConjureAppIdentity ===
+// === Module 19407: ConjureAppIdentity ===
 
-// Module 19326 (ConjureAppIdentity)
+// Module 19407 (ConjureAppIdentity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import ImagePickerDefault from "ImagePicker" /* 6668 */;
-import Card from "Card" /* 6944 */;
-import UploadIcon from "UploadIcon" /* 10229 */;
-import MagicWandIcon from "MagicWandIcon" /* 10981 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 19327 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import ImagePickerDefault from "ImagePicker" /* 6678 */;
+import Card from "Card" /* 6954 */;
+import UploadIcon from "UploadIcon" /* 10247 */;
+import MagicWandIcon from "MagicWandIcon" /* 11002 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 19408 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_12 = async function _pickConjureAppIcon() {
+let closure_12 = async function _pickConjureAppImage() {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -78,7 +78,7 @@ let closure_12 = async function _pickConjureAppIcon() {
           c4 = 3;
           return { value: null, done: true };
         } else {
-          closure_129_2 = (function pickedIconType(arg0) {
+          closure_129_2 = (function pickedImageType(arg0) {
             items = [, , ];
             ({ mimeType: arr[0], fileType: arr[1], type: arr[2] } = arg0);
             const str = items.find((arr) => {
@@ -127,7 +127,7 @@ let closure_12 = async function _pickConjureAppIcon() {
             const intl2 = closure_130_0(closure_130_2[10]).intl;
             obj9.error = intl2.string(closure_130_1(closure_130_2[11]).ZTAAMc);
           } else {
-            { icon: null }[0] = closure_129_3;
+            { image: null }[0] = closure_129_3;
           }
           c4 = 3;
           dataUriFileSizeResult = closure_130_0(closure_130_2[12]).dataUriFileSize(closure_129_3);
@@ -149,15 +149,23 @@ class ConjureAppIconTile {
     }
     c2 = num;
     disabled = global.disabled;
-    onChange = global.onChange;
-    onError = global.onError;
-    onConjure = global.onConjure;
-    closure_7 = undefined;
+    ({ onChange, onError, onConjure } = global);
     tmp = closure_11();
+    closure_129_3 = undefined;
+    closure_129_0 = onChange;
+    closure_129_1 = onError;
+    closure_129_2 = onConjure;
+    tmp3 = c2;
+    tmp2 = iconURL;
+    intl = iconURL(c2[10]).intl;
+    tmp4 = size;
+    stringResult = intl.string(size(c2[11]).vrKnie);
+    closure_129_3 = stringResult;
+    closure_129_4 = undefined;
     items = [, ];
     items[0] = onChange;
     items[1] = onError;
-    callback = onError.useCallback(onChange(function*() {
+    callback = closure_5.useCallback(closure_4(async () => {
       if (c4 === 2) {
         c4 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -189,7 +197,7 @@ class ConjureAppIconTile {
               c3 = 2;
               c4 = 1;
               const obj4 = {
-                value: (function pickConjureAppIcon() {
+                value: (function pickConjureAppImage() {
                           const self = this;
                           const apply = closure_1_12.apply;
                           if (typeof apply === "unknown") {
@@ -221,10 +229,10 @@ class ConjureAppIconTile {
             if (null == closure_128_0) {
               c4 = 3;
             } else {
-              let tmp14 = closure_129_5;
+              let tmp14 = closure_129_1;
               if (!("error" in closure_128_0)) {
                 tmp14(null);
-                closure_129_4(closure_128_0.icon);
+                closure_129_0(closure_128_0.image);
               }
             }
             tmp14(closure_128_0.error);
@@ -240,71 +248,64 @@ class ConjureAppIconTile {
         }
       }
     }), items);
-    closure_7 = callback;
-    items1 = [, ];
-    items1[0] = onConjure;
-    items1[1] = callback;
-    memo = onError.useMemo(() => {
-      let tmp2 = null;
-      if (null != onConjure) {
+    closure_129_4 = callback;
+    items1 = [, , ];
+    items1[0] = stringResult;
+    items1[1] = onConjure;
+    items1[2] = callback;
+    memo = closure_5.useMemo(() => {
+      if (null == num) {
+        items = [];
+      } else {
         const obj = { label: null, IconComponent: null, action: null };
         const intl = util.intl;
         obj.label = intl.string(util.t["MsUY/S"]);
         obj.IconComponent = UploadIcon.UploadIcon;
         obj.action = action;
         items = [obj, ];
-        const obj2 = { label: null, IconComponent: null, action: null };
-        const intl2 = util.intl;
-        obj2.label = intl2.string(_modDef4454.vrKnie);
-        obj2.IconComponent = MagicWandIcon.MagicWandIcon;
-        obj2.action = tmp;
+        const obj2 = { label: disabled, IconComponent: MagicWandIcon.MagicWandIcon, action: tmp };
         items[1] = obj2;
-        tmp2 = items;
       }
-      return tmp2;
+      return items;
     }, items1);
     obj = { style: tmp.tileFrame, children: null };
-    tmp4 = jsxs;
-    tmp5 = onConjure;
-    if (null == memo) {
-      tmp10 = closure_7;
-      tmp11 = IconTileCard;
+    tmp7 = jsxs;
+    tmp8 = View;
+    if (0 === memo.length) {
+      tmp11 = jsx;
+      tmp12 = IconTileCard;
       obj1 = { iconURL: null, size: null, radius: null, disabled: null, onPress: null };
       obj1.iconURL = iconURL;
       obj1.size = size;
       obj1.radius = num;
       obj1.disabled = disabled;
       obj1.onPress = callback;
-      tmp9 = closure_7(IconTileCard, obj1);
-      tmp6 = closure_7;
+      tmp10 = jsx(IconTileCard, obj1);
+      tmp9 = jsx;
     } else {
-      tmp6 = closure_7;
-      tmp7 = iconURL;
-      tmp8 = c2;
+      tmp9 = jsx;
       obj5 = { items: null, align: "below", children: null };
       obj5.items = memo;
       obj5.children = function children(ref) {
         const obj = { ref: ref.ref, accessibilityActions: ref.accessibilityActions, onAccessibilityAction: ref.onAccessibilityAction, children: metroImportDefault(IconTileCard, { iconURL, size, radius: num, disabled, onPress: ref.onPress }) };
         return metroImportDefault(View, obj);
       };
-      tmp9 = closure_7(iconURL(c2[16]).ContextMenu, obj5);
+      tmp10 = jsx(tmp2(tmp3[16]).ContextMenu, obj5);
     }
     items2 = [, ];
-    items2[0] = tmp9;
-    tmp6Result = null;
+    items2[0] = tmp10;
+    tmp9Result = null;
     if (null != iconURL) {
-      tmp6Result = null;
+      tmp9Result = null;
       if (!disabled) {
-        tmp13 = size;
-        tmp14 = c2;
         obj6 = { style: null };
         obj6.style = tmp.editIcon;
-        tmp6Result = tmp6(size(c2[17]), obj6);
+        tmp9Result = tmp9(tmp4(tmp3[17]), obj6);
       }
     }
-    items2[1] = tmp6Result;
+    items2[1] = tmp9Result;
     obj.children = items2;
-    return tmp4(tmp5, obj);
+    return tmp7(tmp8, obj);
   }
 }
 function IconTileCard(arg0) {
@@ -345,7 +346,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { nameRow: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_16 }, tileFrame: { alignSelf: "flex-start" }, tile: { padding: 0, alignItems: "center", justifyContent: "center", overflow: "hidden" }, tileEmpty: { borderStyle: "dashed" }, tileImage: { width: "100%", height: "100%" }, editIcon: null, nameField: null };
 const rect = { position: "absolute", top: -nativeDefault.space.PX_4, right: -nativeDefault.space.PX_4, pointerEvents: "none" };
 obj2.editIcon = rect;
@@ -354,6 +355,121 @@ let closure_11 = createStyles.createStyles(obj2);
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/identity/native/ConjureAppIdentity.tsx");
 
+export function useConjureAppImagePicker(onChange) {
+  onChange = onChange.onChange;
+  const onError = onChange.onError;
+  const onConjure = onChange.onConjure;
+  let stringResult = arg1;
+  if (arg1 === undefined) {
+    const intl = onChange(onConjure[10]).intl;
+    stringResult = intl.string(onError(onConjure[11]).vrKnie);
+  }
+  _slicedToArray = stringResult;
+  let pick;
+  items = [onChange, onError];
+  pick = noop.useCallback(pick(async () => {
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp6 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_1 = tmp3;
+            closure_0 = tmp7;
+            closure_128_0 = undefined;
+            c2 = 1;
+            c3 = 2;
+            c4 = 1;
+            const obj4 = {
+              value: (function pickConjureAppImage() {
+                        const self = this;
+                        const apply = closure_1_12.apply;
+                        if (typeof apply === "unknown") {
+                          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                        } else {
+                          applyArgumentsResult = apply(self, arguments);
+                        }
+                        return applyArgumentsResult;
+                      })(),
+              done: false
+            };
+            return obj4;
+          }
+        } else if (1 === tmp7) {
+          c2 = 0;
+          c4 = 3;
+          return { value: "JSON", done: null };
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 0;
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          closure_128_0 = value;
+          c2 = 0;
+          if (null == closure_128_0) {
+            c4 = 3;
+          } else {
+            let tmp14 = closure_129_1;
+            if (!("error" in closure_128_0)) {
+              tmp14(null);
+              closure_129_0(closure_128_0.image);
+            }
+          }
+          tmp14(closure_128_0.error);
+        }
+      } catch (tmp21) {
+        tmp14 = c2;
+        if (tmp4 === c2) {
+          c4 = tmp2;
+          throw tmp21;
+        } else {
+          c3 = tmp;
+        }
+      }
+    }
+  }), items);
+  const items1 = [stringResult, onConjure, pick];
+  return {
+    pick,
+    menuItems: noop.useMemo(() => {
+      if (null == num) {
+        items = [];
+      } else {
+        const obj = { label: null, IconComponent: null, action: null };
+        const intl = util.intl;
+        obj.label = intl.string(util.t["MsUY/S"]);
+        obj.IconComponent = UploadIcon.UploadIcon;
+        obj.action = action;
+        items = [obj, ];
+        const obj2 = { label: disabled, IconComponent: MagicWandIcon.MagicWandIcon, action: tmp };
+        items[1] = obj2;
+      }
+      return items;
+    }, items1)
+  };
+}
 export { ConjureAppIconTile };
 export function ConjureAppIdentitySection(nameError) {
   nameError = nameError.nameError;
@@ -380,13 +496,13 @@ export function ConjureAppIdentitySection(nameError) {
   const obj3 = { style: tmp.nameField, onLayout: callback, children: null };
   const obj4 = { label: null, value: null, onChange: null, maxLength: null, disabled: null, errorMessage: null };
   const intl = nameError(1114).intl;
-  obj4.label = intl.string(_modDef4454.GWBCF9);
+  obj4.label = intl.string(_modDef4462.GWBCF9);
   obj4.value = name;
   obj4.onChange = onNameChange;
-  obj4.maxLength = nameError(5496).MAX_PROJECT_NAME_LENGTH;
+  obj4.maxLength = nameError(5482).MAX_PROJECT_NAME_LENGTH;
   obj4.disabled = flag;
   obj4.errorMessage = nameError;
-  obj3.children = closure_7(nameError(7055).TextInput, obj4);
+  obj3.children = closure_7(nameError(7065).TextInput, obj4);
   items1[1] = closure_7(View, obj3);
   obj2.children = items1;
   const items2 = [closure_8(View, obj2), ];
@@ -394,23 +510,23 @@ export function ConjureAppIdentitySection(nameError) {
   if (null != first) {
     const obj5 = { accessibilityLiveRegion: "polite", children: null };
     const obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", children: first };
-    obj5.children = closure_7(tmp8(5846).Text, obj6);
+    obj5.children = closure_7(tmp8(5855).Text, obj6);
     tmp12Result = closure_7(View, obj5);
   }
   const obj7 = { children: null };
   items2[1] = tmp12Result;
   obj.children = items2;
-  const items3 = [closure_8(nameError(5845).Stack, obj), ];
+  const items3 = [closure_8(nameError(5854).Stack, obj), ];
   const obj8 = { label: null, placeholder: null, value: null, onChange: null, maxLength: null, disabled: null };
   const intl2 = tmp8(1114).intl;
-  obj8.label = intl2.string(_modDef4454.ynaGa1);
+  obj8.label = intl2.string(_modDef4462.ynaGa1);
   const intl3 = tmp8(1114).intl;
-  obj8.placeholder = intl3.string(_modDef4454["I+3UTL"]);
+  obj8.placeholder = intl3.string(_modDef4462["I+3UTL"]);
   obj8.value = description;
   obj8.onChange = onDescriptionChange;
-  obj8.maxLength = nameError(5496).MAX_APP_DESCRIPTION_LENGTH;
+  obj8.maxLength = nameError(5482).MAX_APP_DESCRIPTION_LENGTH;
   obj8.disabled = flag;
-  items3[1] = closure_7(nameError(7540).TextArea, obj8);
+  items3[1] = closure_7(nameError(7550).TextArea, obj8);
   obj7.children = items3;
   return closure_8(closure_9, obj7);
 }

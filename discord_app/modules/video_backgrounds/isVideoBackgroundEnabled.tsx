@@ -1,9 +1,9 @@
-// === Module 5721: isVideoBackgroundEnabled ===
+// === Module 5730: isVideoBackgroundEnabled ===
 
-// Module 5721 (isVideoBackgroundEnabled)
+// Module 5730 (isVideoBackgroundEnabled)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5722 */;
-import VirtualBackgroundsIosExperimentDefault from "VirtualBackgroundsIosExperiment" /* 5723 */;
+import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5731 */;
+import VirtualBackgroundsIosExperimentDefault from "VirtualBackgroundsIosExperiment" /* 5732 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_backgrounds/isVideoBackgroundEnabled.tsx");

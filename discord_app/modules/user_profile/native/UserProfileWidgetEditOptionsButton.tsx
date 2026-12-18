@@ -1,7 +1,7 @@
-// === Module 15140: UserProfileWidgetEditOptionsButton ===
+// === Module 15171: UserProfileWidgetEditOptionsButton ===
 
-// Module 15140 (UserProfileWidgetEditOptionsButton)
-import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15141 */;
+// Module 15171 (UserProfileWidgetEditOptionsButton)
+import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15172 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -12,11 +12,11 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 export default function UserProfileWidgetEditOptionsButton(widget) {
   widget = widget.widget;
   const ref = noop.useRef(null);
-  const obj = { ref, size: "sm", variant: "secondary", icon: jsx(widget(8001).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null };
+  const obj = { ref, size: "sm", variant: "secondary", icon: jsx(widget(8015).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null };
   const intl = widget(1114).intl;
   obj.accessibilityLabel = intl.string(widget(1114).t.xpSHSk);
   obj.onPress = function onPress() {
     return openUserProfileWidgetEditOptionsActionSheetDefault({ widget, returnFocusRef: ref });
   };
-  return jsx(widget(8186).IconButton, { ref, size: "sm", variant: "secondary", icon: jsx(widget(8001).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null });
+  return jsx(widget(8201).IconButton, { ref, size: "sm", variant: "secondary", icon: jsx(widget(8015).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null });
 };

@@ -1,15 +1,15 @@
-// === Module 20147: IncentivizedAccountLinkConfirmationBottomSheet ===
+// === Module 20230: IncentivizedAccountLinkConfirmationBottomSheet ===
 
-// Module 20147 (IncentivizedAccountLinkConfirmationBottomSheet)
+// Module 20230 (IncentivizedAccountLinkConfirmationBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef3934 from "module_3934" /* 3934 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import LinkingDefault from "Linking" /* 6034 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 14887 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 20148 */;
+import _modDef3942 from "module_3942" /* 3942 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import LinkingDefault from "Linking" /* 6043 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 14918 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 20231 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,9 +21,9 @@ const result = size.fileFinishedImporting("modules/application_account_linking/n
 export default function IncentivizedAccountLinkConfirmationBottomSheet(orbCount) {
   let obj = { title: null, description: null, actions: null };
   const intl = util.intl;
-  obj.title = intl.formatToPlainString(_modDef3934.g56Cg0, { orbCount: orbCount.orbCount });
+  obj.title = intl.formatToPlainString(_modDef3942.g56Cg0, { orbCount: orbCount.orbCount });
   const intl2 = util.intl;
-  obj.description = intl2.string(_modDef3934["Mh/Ooc"]);
+  obj.description = intl2.string(_modDef3942["Mh/Ooc"]);
   let obj2 = { text: null, icon: null, iconPosition: "end", size: "lg", onPress: null };
   const intl3 = util.intl;
   obj2.text = intl3.string(util.t.aRIFWD);

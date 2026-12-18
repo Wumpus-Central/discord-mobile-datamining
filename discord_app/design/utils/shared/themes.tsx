@@ -1,14 +1,14 @@
-// === Module 5337: themes ===
+// === Module 5349: themes ===
 
-// Module 5337 (themes)
+// Module 5349 (themes)
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
 const ThemeTypes = Constants.ThemeTypes;
 const result = size.fileFinishedImporting("design/utils/shared/themes.tsx");
 
-export function isThemeLight(arg0) {
-  return arg0 === ThemeTypes.LIGHT;
+export function isThemeLight(theme) {
+  return theme === ThemeTypes.LIGHT;
 }
 export function isThemeDark(theme) {
   if (ThemeTypes.ASH !== theme) {

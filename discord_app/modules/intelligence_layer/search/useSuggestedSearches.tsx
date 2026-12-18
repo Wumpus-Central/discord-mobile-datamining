@@ -1,13 +1,13 @@
-// === Module 19767: search/useSuggestedSearches ===
+// === Module 19852: search/useSuggestedSearches ===
 
-// Module 19767 (search/useSuggestedSearches)
-import SuggestedSearchStore from "SuggestedSearchStore" /* 12042 */;
+// Module 19852 (search/useSuggestedSearches)
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12072 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const EMPTY_SUGGESTED_SEARCHES = fn(12042).EMPTY_SUGGESTED_SEARCHES;
-let closure_4 = fn(12043).SUGGESTED_SEARCHES_WINDOW_SIZE;
+const EMPTY_SUGGESTED_SEARCHES = fn(12072).EMPTY_SUGGESTED_SEARCHES;
+let closure_4 = fn(12073).SUGGESTED_SEARCHES_WINDOW_SIZE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/useSuggestedSearches.tsx");
 

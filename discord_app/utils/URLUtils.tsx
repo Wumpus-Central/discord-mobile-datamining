@@ -67,12 +67,12 @@ function isDiscordDirectAssetUrl(shareURI) {
     return tmp18;
   }
 }
-function isDiscordProxiedAssetUrl(assetURL, arg1, arg2) {
+function isDiscordProxiedAssetUrl(url, arg1, arg2) {
   if (tmp) {
-    if (null == assetURL) {
+    if (null == url) {
       return false;
     } else {
-      const url = URLUtilsDefault.toURLSafe(assetURL);
+      url = URLUtilsDefault.toURLSafe(url);
       let tmp15 = null != url;
       if (tmp15) {
         const result = GlobalUtils.isDiscordBackendDevelopment();
@@ -235,11 +235,11 @@ export default {
   },
   isDiscordDirectAssetUrl,
   isDiscordProxiedAssetUrl,
-  isAllowedGifProviderUrl(assetURL) {
-    if (null == assetURL) {
+  isAllowedGifProviderUrl(url) {
+    if (null == url) {
       return false;
     } else {
-      const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+      const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
       let hasItem = null != toURLSafeResult;
       if (hasItem) {
         hasItem = set.has(toURLSafeResult.hostname);
@@ -247,14 +247,14 @@ export default {
       return hasItem;
     }
   },
-  isDiscordAssetUrl(assetURL, arg1, arg2) {
-    let tmp = isDiscordDirectAssetUrl(assetURL);
+  isDiscordAssetUrl(url, arg1, arg2) {
+    let tmp = isDiscordDirectAssetUrl(url);
     if (!tmp) {
-      let tmp5 = isDiscordProxiedAssetUrl(assetURL, arg1, arg2);
+      let tmp5 = isDiscordProxiedAssetUrl(url, arg1, arg2);
       if (!tmp5) {
         let flag = false;
-        if (null != assetURL) {
-          const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+        if (null != url) {
+          const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
           let hasItem = null != toURLSafeResult;
           if (hasItem) {
             hasItem = set.has(toURLSafeResult.hostname);
@@ -267,10 +267,10 @@ export default {
     }
     return tmp;
   },
-  isDiscordUrlOrUri(assetURL) {
+  isDiscordUrlOrUri(url) {
     let flag = false;
-    if (null != assetURL) {
-      const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+    if (null != url) {
+      const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
       let hostname;
       if (toURLSafeResult != null) {
         hostname = toURLSafeResult.hostname;
@@ -289,9 +289,9 @@ export default {
       }
     }
     if (!flag) {
-      let tmp8 = null != assetURL;
+      let tmp8 = null != url;
       if (tmp8) {
-        const protocol = UrlAll.parse(assetURL).protocol;
+        const protocol = UrlAll.parse(url).protocol;
         let tmp11 = null != protocol;
         if (tmp11) {
           tmp11 = "discord:" === protocol;
@@ -332,19 +332,19 @@ export default {
       return null;
     }
   },
-  toURLSafe(assetURL, arg1) {
+  toURLSafe(url, arg1) {
     try {
       const _URL = URL;
-      const uRL = new URL(assetURL, arg1);
+      const uRL = new URL(url, arg1);
       return uRL;
     } catch (err) {
       return null;
     }
   },
-  toOriginSafe(assetURL) {
+  toOriginSafe(url) {
     let tmp = null;
-    if (null != assetURL) {
-      const toURLSafeResult = URLUtilsDefault.toURLSafe(assetURL);
+    if (null != url) {
+      const toURLSafeResult = URLUtilsDefault.toURLSafe(url);
       let origin;
       if (toURLSafeResult != null) {
         origin = toURLSafeResult.origin;

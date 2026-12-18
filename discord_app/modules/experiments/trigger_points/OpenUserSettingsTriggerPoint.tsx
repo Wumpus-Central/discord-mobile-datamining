@@ -1,8 +1,8 @@
-// === Module 20071: OpenUserSettingsTriggerPoint ===
+// === Module 20156: OpenUserSettingsTriggerPoint ===
 
-// Module 20071 (OpenUserSettingsTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5745 */;
-import Helpers from "Helpers" /* 10397 */;
+// Module 20156 (OpenUserSettingsTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5754 */;
+import Helpers from "Helpers" /* 10415 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.OPEN_USER_SETTINGS, { location: "open user settings" });

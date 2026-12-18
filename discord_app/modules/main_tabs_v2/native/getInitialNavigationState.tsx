@@ -1,18 +1,18 @@
-// === Module 5489: getInitialNavigationState ===
+// === Module 5474: getInitialNavigationState ===
 
-// Module 5489 (getInitialNavigationState)
+// Module 5474 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
 import router_utils from "router_utils" /* 1100 */;
-import matchPathCompat from "matchPathCompat" /* 5352 */;
-import RouteUtils from "RouteUtils" /* 5365 */;
-import useChatLayout from "useChatLayout" /* 5490 */;
-import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5493 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16138 */;
+import useChatLayout from "useChatLayout" /* 5476 */;
+import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5479 */;
+import matchPathCompat from "matchPathCompat" /* 5486 */;
+import RouteUtils from "RouteUtils" /* 5499 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6169 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16261 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5351 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5475 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 
 require = fn;
 function getInitialGuildState(guildId, channelId, flag) {
@@ -160,7 +160,7 @@ function computeInitialNavigationStateWithoutLogging() {
 }
 const Constants = fn(1071);
 ({ ME: metroImportDefault, Routes: closure_8 } = Constants);
-const StaticChannelRoute = fn(5173).StaticChannelRoute;
+const StaticChannelRoute = fn(5185).StaticChannelRoute;
 const logger = new LoggerDefault("getInitialNavigationState");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/getInitialNavigationState.tsx");

@@ -1,14 +1,14 @@
-// === Module 20918: useIntegrationPermissionMemberSearch ===
+// === Module 20964: useIntegrationPermissionMemberSearch ===
 
-// Module 20918 (useIntegrationPermissionMemberSearch)
-import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
-import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20917 */;
+// Module 20964 (useIntegrationPermissionMemberSearch)
+import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
+import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20963 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ function roleTerms(id) {
   obj.names = items;
   return obj;
 }
-const GuildRoleRecord = fn(5223);
+const GuildRoleRecord = fn(5235);
 ({ hasPermission: closure_6, isEveryoneRole: metroImportDefault } = GuildRoleRecord);
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

@@ -1,18 +1,18 @@
-// === Module 9264: FloatingActionButton ===
+// === Module 9280: FloatingActionButton ===
 
-// Module 9264 (FloatingActionButton)
+// Module 9280 (FloatingActionButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import BaseIconButton from "BaseIconButton" /* 6947 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import BaseIconButton from "BaseIconButton" /* 6957 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const styles = createStyles.createStyles(() => {
   const obj = { button: null, iconButtonPill: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);

@@ -1,18 +1,18 @@
-// === Module 19403: ConjureProfileWidgetActionButton ===
+// === Module 19488: ConjureProfileWidgetActionButton ===
 
-// Module 19403 (ConjureProfileWidgetActionButton)
+// Module 19488 (ConjureProfileWidgetActionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import toastUtils from "toastUtils" /* 6038 */;
-import openConjureDestination from "openConjureDestination" /* 10920 */;
-import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16036 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16041 */;
-import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19404 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import toastUtils from "toastUtils" /* 6047 */;
+import openConjureDestination from "openConjureDestination" /* 10938 */;
+import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16160 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16164 */;
+import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19489 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
 
 require = fn;
 function ProfileWidgetAction(project) {
@@ -22,14 +22,14 @@ function ProfileWidgetAction(project) {
   const tmp5 = useConjureAddWidgetToProfileDefault;
   const obj = { showToast: toastUtils.showToast, turnOnServerWidget: turnOnConjureServerWidgetDefault };
   const intl = util.intl;
-  const stringResult = intl.string(_modDef4454.B6hJQC);
+  const stringResult = intl.string(_modDef4462.B6hJQC);
   if ("publish_first" === tmp4) {
     const obj2 = { style: tmp.container, children: null };
     const obj3 = { variant: "primary", size: "sm", text: stringResult, disabled: true, onPress: NOOP };
     items = [timestampProducer(components_Button_Button.Button, obj3), ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.hint, children: null };
     const intl3 = util.intl;
-    obj4.children = intl3.string(_modDef4454.kDnsfQ);
+    obj4.children = intl3.string(_modDef4462.kDnsfQ);
     items[1] = timestampProducer(Text_Text.Text, obj4);
     obj2.children = items;
     return metroImportDefault(View, obj2);
@@ -43,7 +43,7 @@ function ProfileWidgetAction(project) {
     const obj8 = { style: tmp.container, children: null };
     const obj15 = { variant: "secondary", size: "sm", text: null, onPress: null };
     const intl2 = util.intl;
-    obj15.text = intl2.string(_modDef4454["+W6q0F"]);
+    obj15.text = intl2.string(_modDef4462["+W6q0F"]);
     obj15.onPress = function onPress() {
       return openConjureDestination.openOwnProfileWidgets();
     };
@@ -58,7 +58,7 @@ const View = fn(17).View;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { marginTop: nativeDefault.space.PX_16, alignItems: "center", gap: nativeDefault.space.PX_8 }, hint: { textAlign: "center" } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

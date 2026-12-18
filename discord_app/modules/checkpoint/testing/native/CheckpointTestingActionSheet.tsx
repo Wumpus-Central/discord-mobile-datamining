@@ -1,15 +1,15 @@
-// === Module 16088: CheckpointTestingActionSheet ===
+// === Module 16211: CheckpointTestingActionSheet ===
 
-// Module 16088 (CheckpointTestingActionSheet)
+// Module 16211 (CheckpointTestingActionSheet)
 import util from "util" /* 1114 */;
-import _modDef3674 from "module_3674" /* 3674 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import TableRowGroup from "TableRowGroup" /* 7033 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7737 */;
-import ActionSheet from "ActionSheet" /* 7794 */;
-import TableSwitchRow from "TableSwitchRow" /* 7797 */;
-import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 16089 */;
-import CheckpointTestingOptions from "CheckpointTestingOptions" /* 16091 */;
+import _modDef3682 from "module_3682" /* 3682 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import TableRowGroup from "TableRowGroup" /* 7043 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7747 */;
+import ActionSheet from "ActionSheet" /* 7804 */;
+import TableSwitchRow from "TableSwitchRow" /* 7807 */;
+import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 16212 */;
+import CheckpointTestingOptions from "CheckpointTestingOptions" /* 16214 */;
 import jsxProd from "jsxProd" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -24,14 +24,14 @@ function CheckpointMitigationOverrides() {
   const intl = util.intl;
   const tmp2 = closure_3((isCompactAssets) => isCompactAssets.isCompactAssets);
   const intl2 = util.intl;
-  const stringResult = intl.string(_modDef3674.kXGgZf);
+  const stringResult = intl.string(_modDef3682.kXGgZf);
   const intl3 = util.intl;
-  const stringResult1 = intl2.string(_modDef3674.FbmMyu);
+  const stringResult1 = intl2.string(_modDef3682.FbmMyu);
   const obj = { title: stringResult, hasIcons: false, children: null };
   items = [React4(TableSwitchRow.TableSwitchRow, { label: stringResult1, value: tmp, onValueChange: handleNoCharacterChange }), ];
   const obj2 = { label: stringResult1, value: tmp, onValueChange: handleNoCharacterChange };
-  const stringResult2 = intl3.string(_modDef3674.j5X4PU);
-  items[1] = React4(TableSwitchRow.TableSwitchRow, { label: intl3.string(_modDef3674.j5X4PU), value: tmp2, onValueChange: handleCompactAssetsChange });
+  const stringResult2 = intl3.string(_modDef3682.j5X4PU);
+  items[1] = React4(TableSwitchRow.TableSwitchRow, { label: intl3.string(_modDef3682.j5X4PU), value: tmp2, onValueChange: handleCompactAssetsChange });
   obj.children = items;
   return hasOwnProperty(TableRowGroup.TableRowGroup, obj);
 }
@@ -46,16 +46,16 @@ export default function CheckpointTestingActionSheet(mode) {
   const obj2 = { header: null, children: null };
   const obj3 = { title: null };
   let intl2 = util.intl;
-  obj3.title = intl2.string(_modDef3674["9dS734"]);
+  obj3.title = intl2.string(_modDef3682["9dS734"]);
   obj2.header = React4(BottomSheetTitleHeader.BottomSheetTitleHeader, obj3);
   let tmp5Result = "all" === mode;
   if (tmp5Result) {
     tmp5Result = React4(CheckpointMitigationOverrides, {});
   }
   items = [tmp5Result, ];
-  let stringResult = intl.string(_modDef3674.r0B3ck);
+  let stringResult = intl.string(_modDef3682.r0B3ck);
   items[1] = React4(TableRowGroup.TableRowGroup, {
-    title: intl.string(_modDef3674.r0B3ck),
+    title: intl.string(_modDef3682.r0B3ck),
     hasIcons: false,
     children: checkpointTestingOptions.map((label) => {
       const obj = { label: null, subLabel: null, onPress: null };
@@ -71,7 +71,7 @@ export default function CheckpointTestingActionSheet(mode) {
         ActionSheetActionCreatorsDefault.hideActionSheet();
         label.action();
       };
-      return closure_4(label(6942).TableRow, obj, label.id);
+      return closure_4(label(6952).TableRow, obj, label.id);
     })
   });
   obj2.children = items;

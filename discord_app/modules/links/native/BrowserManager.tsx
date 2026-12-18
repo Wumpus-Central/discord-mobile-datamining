@@ -1,12 +1,12 @@
-// === Module 6066: BrowserManager ===
+// === Module 6075: BrowserManager ===
 
-// Module 6066 (BrowserManager)
+// Module 6075 (BrowserManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
-import LinkingDefault from "Linking" /* 6034 */;
-import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 6067 */;
-import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 6068 */;
+import LinkingDefault from "Linking" /* 6043 */;
+import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 6076 */;
+import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 6077 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const NativeBrowserManagerModuleDefault = NativeBrowserManagerModule;
@@ -104,16 +104,16 @@ export function subscribeToIsInAppBrowserOpen(arg0) {
     }
   });
 }
-export function browserManagerOpenUrl(href) {
-  let selectedBrowser = EXTERNAL;
-  if (EXTERNAL === undefined) {
+export function browserManagerOpenUrl(url) {
+  let selectedBrowser = IN_APP;
+  if (IN_APP === undefined) {
     selectedBrowser = state.getState().selectedBrowser;
   }
   let openExternalURL = dependencyMap;
   if (selectedBrowser !== ConstantsIOS.WebBrowserType.EXTERNAL) {
     PlatformUtils2;
     if (selectedBrowser === ConstantsIOS.WebBrowserType.IN_APP) {
-      let nextPromise = importDefaultResult.openInAppURL(href).then((result) => {
+      let nextPromise = importDefaultResult.openInAppURL(url).then((result) => {
         if (false !== result) {
           state.setState({ isInAppBrowserOpen: true });
           if (_null != null) {
@@ -151,7 +151,7 @@ export function browserManagerOpenUrl(href) {
           obj4 = _null;
         }
       });
-      const openInAppURLResult = importDefaultResult.openInAppURL(href);
+      const openInAppURLResult = importDefaultResult.openInAppURL(url);
     } else {
       nextPromise = GlobalUtils.assertNever(selectedBrowser);
       const tmp2Result3 = GlobalUtils;
@@ -159,12 +159,12 @@ export function browserManagerOpenUrl(href) {
     return nextPromise;
   }
   if (!tmp2Result4.isAndroid()) {
-    LinkingDefault.performURLNavigation(href);
+    LinkingDefault.performURLNavigation(url);
     let resolved = Promise.resolve();
   }
   tmp2Result4 = PlatformUtils2;
   openExternalURL = NativeBrowserManagerModuleDefault.openExternalURL;
-  resolved = openExternalURL(href);
+  resolved = openExternalURL(url);
 }
 export function browserManagerSelectBrowser(selectedBrowser) {
   if (obj.isAndroid()) {

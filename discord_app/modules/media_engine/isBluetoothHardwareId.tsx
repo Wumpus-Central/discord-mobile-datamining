@@ -1,6 +1,6 @@
-// === Module 5731: isBluetoothHardwareId ===
+// === Module 5740: isBluetoothHardwareId ===
 
-// Module 5731 (isBluetoothHardwareId)
+// Module 5740 (isBluetoothHardwareId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/isBluetoothHardwareId.tsx");

@@ -1,13 +1,13 @@
-// === Module 19635: ConjureDiscordAccessCard ===
+// === Module 19719: ConjureDiscordAccessCard ===
 
-// Module 19635 (ConjureDiscordAccessCard)
+// Module 19719 (ConjureDiscordAccessCard)
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19332 */;
-import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19636 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19413 */;
+import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19720 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,21 +22,21 @@ export default function ConjureDiscordAccessCard(arg0) {
   ({ answer, actions, error } = useConjureDiscordAccessCardDefault(projectId, request, current, onReply));
   if ("allowed" === answer) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4454["3uwqln"]);
+    let stringResult = intl3.string(_modDef4462["3uwqln"]);
   } else if ("declined" === answer) {
     const intl2 = util.intl;
-    stringResult = intl2.string(_modDef4454["7xEld5"]);
+    stringResult = intl2.string(_modDef4462["7xEld5"]);
   } else {
     stringResult = null;
     if (tmp4) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4454.h9mXYY);
+      stringResult = intl.string(_modDef4462.h9mXYY);
     }
   }
   const tmp3 = useConjureDiscordAccessCardDefault(projectId, request, current, onReply);
   const obj = { variant: "body-sm/semibold", color: "text-muted", children: null };
   const intl4 = util.intl;
-  obj.children = intl4.string(_modDef4454["6dsBR+"]);
+  obj.children = intl4.string(_modDef4462["6dsBR+"]);
   items = [React3(Text_Text.Text, obj), , , , , , ];
   let tmp9Result = null;
   if (null != request.note) {
@@ -49,23 +49,23 @@ export default function ConjureDiscordAccessCard(arg0) {
   items[1] = tmp9Result;
   const obj3 = { variant: "body-sm/normal", color: "text-default", children: null };
   const intl5 = util.intl;
-  obj3.children = intl5.string(_modDef4454.VKVKOD);
+  obj3.children = intl5.string(_modDef4462.VKVKOD);
   items[2] = React3(Text_Text.Text, obj3);
   const obj4 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl6 = util.intl;
-  obj4.children = intl6.string(_modDef4454["/dd3Tc"]);
+  obj4.children = intl6.string(_modDef4462["/dd3Tc"]);
   items[3] = React3(Text_Text.Text, obj4);
   let tmp11Result = null;
   if (null != actions) {
     const obj5 = { direction: "vertical", spacing: 8, children: null };
     const obj8 = { text: null, variant: "primary", loading: null, disabled: null, onPress: null };
     const intl7 = util.intl;
-    obj8.text = intl7.string(_modDef4454.O3neW5);
+    obj8.text = intl7.string(_modDef4462.O3neW5);
     ({ pending: obj6.loading, pending: obj6.disabled, allow: obj6.onPress } = actions);
     const items1 = [React3(components_Button_Button.Button, obj8), ];
     const obj9 = { text: null, variant: "secondary", disabled: null, onPress: null };
     const intl8 = util.intl;
-    obj9.text = intl8.string(_modDef4454["2z/MBc"]);
+    obj9.text = intl8.string(_modDef4462["2z/MBc"]);
     ({ pending: obj7.disabled, decline: obj7.onPress } = actions);
     items1[1] = React3(components_Button_Button.Button, obj9);
     obj5.children = items1;

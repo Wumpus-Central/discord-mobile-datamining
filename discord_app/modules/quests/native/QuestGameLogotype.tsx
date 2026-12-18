@@ -1,9 +1,9 @@
-// === Module 17429: QuestGameLogotype ===
+// === Module 17547: QuestGameLogotype ===
 
-// Module 17429 (QuestGameLogotype)
+// Module 17547 (QuestGameLogotype)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import FastImageDefault from "FastImage" /* 6042 */;
+import FastImageDefault from "FastImage" /* 6051 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,9 +14,9 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(5863).springSlow);
+const merged = Object.assign(fn(5872).springSlow);
 obj.overshootClamping = true;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const obj2 = { logo: { marginBottom: nativeDefault.space.PX_4 } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = { code: "(function QuestGameLogotypeTsx1(){let[withSpring,logoDimensionStyles,SPRING_CONFIG]=this.__closure;return{opacity:withSpring(logoDimensionStyles==null?0:1,SPRING_CONFIG,'animate-always')};})" };
@@ -36,7 +36,7 @@ export default noop.memo(function QuestGameLogotype(assetUrl) {
   const maxHeight = assetUrl.maxHeight;
   const onError = assetUrl.onError;
   let tmp = closure_9();
-  obj = require("module_7712");
+  obj = require("module_7722");
   items = [assetUrl];
   const tmp4 = maxWidth(obj.useRecyclingState(null, items), 2);
   const first = tmp4[0];

@@ -1,19 +1,19 @@
-// === Module 12355: GuildFallbackAbstractUI ===
+// === Module 12385: GuildFallbackAbstractUI ===
 
-// Module 12355 (GuildFallbackAbstractUI)
-import assetHelpers from "assetHelpers" /* 7042 */;
-import _modDef12356 from "module_12356" /* 12356 */;
-import _modDef12357 from "module_12357" /* 12357 */;
-import _modDef12358 from "module_12358" /* 12358 */;
+// Module 12385 (GuildFallbackAbstractUI)
+import assetHelpers from "assetHelpers" /* 7052 */;
+import _modDef12386 from "module_12386" /* 12386 */;
+import _modDef12387 from "module_12387" /* 12387 */;
+import _modDef12388 from "module_12388" /* 12388 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12356 }, 3: null };
-let obj2 = { uri: _modDef12356 };
-obj[2] = { uri: _modDef12357 };
-const obj3 = { uri: _modDef12357 };
-obj[3] = { uri: _modDef12358 };
+let obj = { 1: null, 2: { uri: _modDef12386 }, 3: null };
+let obj2 = { uri: _modDef12386 };
+obj[2] = { uri: _modDef12387 };
+const obj3 = { uri: _modDef12387 };
+obj[3] = { uri: _modDef12388 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildFallbackAbstractUI.native.tsx");
 

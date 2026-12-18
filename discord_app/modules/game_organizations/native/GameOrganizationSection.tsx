@@ -1,17 +1,17 @@
-// === Module 21006: GameOrganizationSection ===
+// === Module 21052: GameOrganizationSection ===
 
-// Module 21006 (GameOrganizationSection)
+// Module 21052 (GameOrganizationSection)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import IconButton from "IconButton" /* 8186 */;
-import _modDef12081 from "module_12081" /* 12081 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import IconButton from "IconButton" /* 8201 */;
+import _modDef12111 from "module_12111" /* 12111 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_5 = createStyles.createStyles({ headerText: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationSection.tsx");
@@ -27,7 +27,7 @@ export default function GameOrganizationSection(arg0) {
   const items1 = [React4(Stack_Stack.Stack, obj3), ];
   let tmp6Result = null;
   if (null != onPress) {
-    const obj4 = { icon: _modDef12081, accessibilityLabel: title, variant: "tertiary", size: "sm", onPress };
+    const obj4 = { icon: _modDef12111, accessibilityLabel: title, variant: "tertiary", size: "sm", onPress };
     tmp6Result = React3(IconButton.IconButton, obj4);
   }
   items1[1] = tmp6Result;

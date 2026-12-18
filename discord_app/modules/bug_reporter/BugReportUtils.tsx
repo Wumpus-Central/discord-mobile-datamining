@@ -1,12 +1,12 @@
-// === Module 11102: bug_reporter/BugReportUtils ===
+// === Module 11123: bug_reporter/BugReportUtils ===
 
-// Module 11102 (bug_reporter/BugReportUtils)
+// Module 11123 (bug_reporter/BugReportUtils)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
-import DebugUploadManager from "DebugUploadManager" /* 11103 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
+import DebugUploadManager from "DebugUploadManager" /* 11124 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 

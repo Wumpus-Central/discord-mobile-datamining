@@ -1,9 +1,9 @@
-// === Module 12011: ConjureSharedProjectStore ===
+// === Module 12041: ConjureSharedProjectStore ===
 
-// Module 12011 (ConjureSharedProjectStore)
+// Module 12041 (ConjureSharedProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectLink from "conjureProjectLink" /* 5969 */;
+import conjureProjectLink from "conjureProjectLink" /* 5978 */;
 
 require = fn;
 const map = new Map();

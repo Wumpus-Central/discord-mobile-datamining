@@ -1,15 +1,15 @@
-// === Module 9184: NotificationCenterItemsStore ===
+// === Module 9200: NotificationCenterItemsStore ===
 
-// Module 9184 (NotificationCenterItemsStore)
+// Module 9200 (NotificationCenterItemsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9185 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9186 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import MessageRecord from "MessageRecord" /* 5258 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9201 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9202 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import MessageRecord from "MessageRecord" /* 5270 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -195,9 +195,9 @@ function handleRelationshipAddOrUpdate(relationship) {
   }
   tmp14 = type === RelationshipTypes.BLOCKED || userIgnored;
 }
-const isGuildEventEnded = fn(5957).isGuildEventEnded;
+const isGuildEventEnded = fn(5966).isGuildEventEnded;
 const RelationshipTypes = fn(1071).RelationshipTypes;
-let obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: [], paginationHasMore: true, paginationCursor: "String", notifCenterActive: "hyacinth", notifCenterTabFocused: "hibiscus" };
+let obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: [], paginationHasMore: true, paginationCursor: "String", notifCenterActive: "bowling", notifCenterTabFocused: "<string:2120383341>" };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {
 }
@@ -369,7 +369,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
     if (flag === undefined) {
       flag = false;
     }
-    obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: null, paginationHasMore: true, paginationCursor: "String", notifCenterActive: "hyacinth", notifCenterTabFocused: "hibiscus" };
+    obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: null, paginationHasMore: true, paginationCursor: "String", notifCenterActive: "bowling", notifCenterTabFocused: "<string:2120383341>" };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
     } else {
@@ -495,7 +495,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
     if (flag === undefined) {
       flag = false;
     }
-    obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: null, paginationHasMore: true, paginationCursor: "String", notifCenterActive: "hyacinth", notifCenterTabFocused: "hibiscus" };
+    obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: null, paginationHasMore: true, paginationCursor: "String", notifCenterActive: "bowling", notifCenterTabFocused: "<string:2120383341>" };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
     } else {
@@ -551,7 +551,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9186);
+        obj = id(9202);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(user, since, applicationId);
         obj.notifCenterLocalItems = items;
         const arraySpreadResult = HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0);
@@ -645,7 +645,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
     if (flag === undefined) {
       flag = false;
     }
-    obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: null, paginationHasMore: true, paginationCursor: "String", notifCenterActive: "hyacinth", notifCenterTabFocused: "hibiscus" };
+    obj = { loading: false, initialized: false, errored: false, isDataStale: false, notifCenterItems: [], staleNotifCenterItems: [], notifCenterIds: new Set(), notifCenterLocalItems: null, paginationHasMore: true, paginationCursor: "String", notifCenterActive: "bowling", notifCenterTabFocused: "<string:2120383341>" };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
     } else {

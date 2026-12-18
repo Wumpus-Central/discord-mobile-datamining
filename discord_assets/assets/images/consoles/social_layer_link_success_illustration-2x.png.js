@@ -1,6 +1,6 @@
-// === Module 15482: ? ===
+// === Module 15599: ? ===
 
-// Module 15482
+// Module 15599
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/consoles/social_layer_link_success_illustration-2x.png.js");

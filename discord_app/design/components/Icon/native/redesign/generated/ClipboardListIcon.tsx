@@ -1,9 +1,9 @@
-// === Module 6737: ClipboardListIcon ===
+// === Module 6747: ClipboardListIcon ===
 
-// Module 6737 (ClipboardListIcon)
+// Module 6747 (ClipboardListIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod6738 from "module_6738" /* 6738 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod6748 from "module_6748" /* 6748 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClipboardListIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6738, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6748, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 12698: RadioGroupActionComponent ===
+// === Module 12728: RadioGroupActionComponent ===
 
-// Module 12698 (RadioGroupActionComponent)
+// Module 12728 (RadioGroupActionComponent)
 import _modDef1661 from "module_1661" /* 1661 */;
 import noop from "module_19" /* 19 */;
 
@@ -124,8 +124,8 @@ export default noop.memo(function RadioGroupActionComponent(type) {
     }
     obj5.importantForAccessibility = str2;
     const obj6 = { icon: null, label: null, onPress: null, start: true, end: true };
-    const obj7 = { IconComponent: tmp3(7026).XSmallIcon };
-    obj6.icon = tmp16(tmp3(6942).TableRow.Icon, obj7);
+    const obj7 = { IconComponent: tmp3(7036).XSmallIcon };
+    obj6.icon = tmp16(tmp3(6952).TableRow.Icon, obj7);
     const intl = tmp3(1114).intl;
     obj6.label = intl.string(tmp3(1114).t["5uAtZN"]);
     obj6.onPress = function onPress() {
@@ -135,7 +135,7 @@ export default noop.memo(function RadioGroupActionComponent(type) {
         current.setValue("");
       }
     };
-    obj5.children = tmp16(tmp3(6942).TableRow, obj6);
+    obj5.children = tmp16(tmp3(6952).TableRow, obj6);
     tmp16Result = tmp16(_modDef1661.View, obj5);
   }
   children[1] = tmp16Result;

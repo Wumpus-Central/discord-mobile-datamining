@@ -1,10 +1,10 @@
-// === Module 14009: useIsViewingPremiumMemberships ===
+// === Module 14032: useIsViewingPremiumMemberships ===
 
-// Module 14009 (useIsViewingPremiumMemberships)
+// Module 14032 (useIsViewingPremiumMemberships)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import _mod5358 from "module_5358" /* 5358 */;
-import RouteUtils from "RouteUtils" /* 5365 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import _mod5492 from "module_5492" /* 5492 */;
+import RouteUtils from "RouteUtils" /* 5499 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -13,5 +13,5 @@ const result = size.fileFinishedImporting("modules/guild_role_subscriptions/useI
 
 export default function useIsViewingPremiumMemberships() {
   const RouteParam = RouteUtils.RouteParam;
-  return null != _mod5358.useRouteMatch(Routes.CHANNEL(RouteParam.guildId(), StaticChannelRoute.ROLE_SUBSCRIPTIONS));
+  return null != _mod5492.useRouteMatch(Routes.CHANNEL(RouteParam.guildId(), StaticChannelRoute.ROLE_SUBSCRIPTIONS));
 };

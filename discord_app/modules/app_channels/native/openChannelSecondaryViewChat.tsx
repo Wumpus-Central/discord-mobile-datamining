@@ -1,9 +1,9 @@
-// === Module 9203: openChannelSecondaryViewChat ===
+// === Module 9219: openChannelSecondaryViewChat ===
 
-// Module 9203 (openChannelSecondaryViewChat)
+// Module 9219 (openChannelSecondaryViewChat)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RootNavigationRef from "RootNavigationRef" /* 5488 */;
-import MessageManagerDefault from "MessageManager" /* 9139 */;
+import RootNavigationRef from "RootNavigationRef" /* 5473 */;
+import MessageManagerDefault from "MessageManager" /* 9155 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -68,11 +68,11 @@ export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
   const effect = noop.useEffect(() => {
     function handleFrameDeepLinkQueued(channelId) {
       if (channelId.channelId === handleFrameDeepLinkQueued) {
-        const rootNavigationRef = handleFrameDeepLinkQueued(5488).getRootNavigationRef();
+        const rootNavigationRef = handleFrameDeepLinkQueued(5473).getRootNavigationRef();
         handleFrameDeepLinkQueued = tmp;
-        const obj2 = handleFrameDeepLinkQueued(5488);
+        const obj2 = handleFrameDeepLinkQueued(5473);
         const tmp6 = handleFrameDeepLinkQueued;
-        const rootNavigationRef1 = handleFrameDeepLinkQueued(5488).getRootNavigationRef();
+        const rootNavigationRef1 = handleFrameDeepLinkQueued(5473).getRootNavigationRef();
         let num = -1;
         if (null != rootNavigationRef1) {
           num = -1;
@@ -98,7 +98,7 @@ export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
             rootNavigationRef.dispatch(obj);
           }
         }
-        const obj4 = handleFrameDeepLinkQueued(5488);
+        const obj4 = handleFrameDeepLinkQueued(5473);
       }
     }
     if (null != handleFrameDeepLinkQueued) {

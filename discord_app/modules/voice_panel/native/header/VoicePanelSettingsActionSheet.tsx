@@ -1,15 +1,15 @@
-// === Module 18960: VoicePanelSettingsActionSheet ===
+// === Module 19038: VoicePanelSettingsActionSheet ===
 
-// Module 18960 (VoicePanelSettingsActionSheet)
-import BottomSheetModal from "BottomSheetModal" /* 7081 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
-import VoicePanelSettingsOverviewDefault from "VoicePanelSettingsOverview" /* 18961 */;
+// Module 19038 (VoicePanelSettingsActionSheet)
+import BottomSheetModal from "BottomSheetModal" /* 7091 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
+import VoicePanelSettingsOverviewDefault from "VoicePanelSettingsOverview" /* 19039 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_4 = createStyles.createStyles({ wrapper: { gap: 24 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/header/VoicePanelSettingsActionSheet.tsx");

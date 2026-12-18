@@ -1,21 +1,21 @@
-// === Module 14884: ConjureAppChannelSheet ===
+// === Module 14915: ConjureAppChannelSheet ===
 
-// Module 14884 (ConjureAppChannelSheet)
+// Module 14915 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import useChannelNameDefault from "useChannelName" /* 5943 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7823 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8357 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10817 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10912 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10953 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14882 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import useChannelNameDefault from "useChannelName" /* 5952 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7833 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8372 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10835 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10930 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10971 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14913 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14881 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14912 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
 
@@ -320,7 +320,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: metroImportDefault, InstantInviteSources: closure_8, Permissions: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { content: { paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 }, centered: { textAlign: "center" } };
 let closure_13 = createStyles.createStyles(obj);
 let obj3 = { paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
@@ -347,10 +347,10 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj5 = { spacing: stateFromStores(575).space.PX_24, children: null };
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_10(ConjureAppChannelSheetContent, obj6);
-    obj4.children = closure_10(tmp2(5845).Stack, obj5);
-    obj3.children = closure_10(tmp2(7710).SafeAreaPaddingView, obj4);
-    obj2.children = closure_10(tmp2(7081).BottomSheetScrollView, obj3);
-    tmp6 = closure_10(tmp2(7738).BottomSheet, obj2);
+    obj4.children = closure_10(tmp2(5854).Stack, obj5);
+    obj3.children = closure_10(tmp2(7720).SafeAreaPaddingView, obj4);
+    obj2.children = closure_10(tmp2(7091).BottomSheetScrollView, obj3);
+    tmp6 = closure_10(tmp2(7748).BottomSheet, obj2);
   }
   return tmp6;
 });

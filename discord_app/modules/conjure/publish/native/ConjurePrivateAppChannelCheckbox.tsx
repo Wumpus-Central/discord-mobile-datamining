@@ -1,19 +1,19 @@
-// === Module 19389: ConjurePrivateAppChannelCheckbox ===
+// === Module 19475: ConjurePrivateAppChannelCheckbox ===
 
-// Module 19389 (ConjurePrivateAppChannelCheckbox)
+// Module 19475 (ConjurePrivateAppChannelCheckbox)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5376 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import Pressables from "Pressables" /* 6951 */;
-import FormCheckbox from "FormCheckbox" /* 6961 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5361 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import Pressables from "Pressables" /* 6961 */;
+import FormCheckbox from "FormCheckbox" /* 6971 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { checkbox: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -30,7 +30,7 @@ export default function ConjurePrivateAppChannelCheckbox(channel) {
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
   const obj2 = { style: tmp.checkbox, accessibilityRole, accessibilityState, accessibilityLabel: null, disabled: null, onPress: null, children: null };
   const intl = util.intl;
-  obj2.accessibilityLabel = intl.formatToPlainString(_modDef4454["/qaFpv"], { channel: channel.channelLabel });
+  obj2.accessibilityLabel = intl.formatToPlainString(_modDef4462["/qaFpv"], { channel: channel.channelLabel });
   obj2.disabled = disabled;
   obj2.onPress = function onPress() {
     return importDefault(!checked);
@@ -38,7 +38,7 @@ export default function ConjurePrivateAppChannelCheckbox(channel) {
   items = [React3(FormCheckbox.FormCheckbox, { checked }), ];
   const obj3 = { variant: "body-sm/medium", color: "text-muted", children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.string(_modDef4454.RSyIc9);
+  obj3.children = intl2.string(_modDef4462.RSyIc9);
   items[1] = React3(Text_Text.Text, obj3);
   obj2.children = items;
   return React4(Pressables.PressableOpacity, obj2);

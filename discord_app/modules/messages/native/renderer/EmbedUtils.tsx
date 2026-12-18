@@ -1,6 +1,6 @@
-// === Module 8533: renderer/EmbedUtils ===
+// === Module 8548: renderer/EmbedUtils ===
 
-// Module 8533 (renderer/EmbedUtils)
+// Module 8548 (renderer/EmbedUtils)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

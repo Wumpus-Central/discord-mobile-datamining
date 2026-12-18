@@ -1,19 +1,19 @@
-// === Module 18172: UserSettingsDesignSystemFormPrimitives ===
+// === Module 18284: UserSettingsDesignSystemFormPrimitives ===
 
-// Module 18172 (UserSettingsDesignSystemFormPrimitives)
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6911 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6941 */;
-import TableRow from "TableRow" /* 6942 */;
-import TableRadioGroup from "TableRadioGroup" /* 7031 */;
-import TableRowGroup from "TableRowGroup" /* 7033 */;
-import TableRadioRow from "TableRadioRow" /* 7034 */;
-import TableSwitchRow from "TableSwitchRow" /* 7797 */;
-import Checkbox from "Checkbox" /* 12701 */;
-import VoiceXIcon from "VoiceXIcon" /* 13135 */;
-import Slider from "Slider" /* 14600 */;
-import TableSliderRow from "TableSliderRow" /* 15660 */;
+// Module 18284 (UserSettingsDesignSystemFormPrimitives)
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6921 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6951 */;
+import TableRow from "TableRow" /* 6952 */;
+import TableRadioGroup from "TableRadioGroup" /* 7041 */;
+import TableRowGroup from "TableRowGroup" /* 7043 */;
+import TableRadioRow from "TableRadioRow" /* 7044 */;
+import TableSwitchRow from "TableSwitchRow" /* 7807 */;
+import Checkbox from "Checkbox" /* 12731 */;
+import VoiceXIcon from "VoiceXIcon" /* 13165 */;
+import Slider from "Slider" /* 14631 */;
+import TableSliderRow from "TableSliderRow" /* 15781 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -143,7 +143,7 @@ const ScrollView = fn(17).ScrollView;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_9 = createStyles.createStyles({ container: { padding: 16, paddingBottom: 32 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/UserSettingsDesignSystemFormPrimitives.tsx");

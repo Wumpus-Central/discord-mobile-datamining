@@ -1,13 +1,13 @@
-// === Module 16814: useTryItOutProfileTheme ===
+// === Module 16936: useTryItOutProfileTheme ===
 
-// Module 16814 (useTryItOutProfileTheme)
+// Module 16936 (useTryItOutProfileTheme)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useAvatarColor from "useAvatarColor" /* 8788 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8811 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8895 */;
-import useProfileThemeDefault from "useProfileTheme" /* 8969 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
+import useAvatarColor from "useAvatarColor" /* 8803 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8826 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8910 */;
+import useProfileThemeDefault from "useProfileTheme" /* 8984 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
 
 require = fn;
 const size = fn(2);

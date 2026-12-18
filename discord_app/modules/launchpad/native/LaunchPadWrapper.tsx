@@ -1,23 +1,23 @@
-// === Module 20179: LaunchPadWrapper ===
+// === Module 20262: LaunchPadWrapper ===
 
-// Module 20179 (LaunchPadWrapper)
+// Module 20262 (LaunchPadWrapper)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HapticUtils from "HapticUtils" /* 5757 */;
-import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20181 */;
+import HapticUtils from "HapticUtils" /* 5766 */;
+import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20264 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6, TouchableOpacity: metroImportDefault, StyleSheet: closure_8 } = get_ActivityIndicator);
-const LaunchPadTypes = fn(11968).LaunchPadTypes;
+const LaunchPadTypes = fn(11989).LaunchPadTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, ComponentActions: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { modalWrapper: null, a11yDismiss: null };
 let size = { height: "100%", width: "100%", paddingTop: nativeDefault.space.PX_8 };
 obj2.modalWrapper = size;

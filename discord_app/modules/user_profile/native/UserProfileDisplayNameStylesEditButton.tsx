@@ -1,15 +1,15 @@
-// === Module 16832: UserProfileDisplayNameStylesEditButton ===
+// === Module 16954: UserProfileDisplayNameStylesEditButton ===
 
-// Module 16832 (UserProfileDisplayNameStylesEditButton)
+// Module 16954 (UserProfileDisplayNameStylesEditButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef3448 from "module_3448" /* 3448 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10559 */;
-import _modDef15025 from "module_15025" /* 15025 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16747 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16836 */;
+import _modDef3456 from "module_3456" /* 3456 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10577 */;
+import _modDef15056 from "module_15056" /* 15056 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16869 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16958 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -18,9 +18,9 @@ const noop = fn(19);
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
-const ContentDismissActionType = fn(5164).ContentDismissActionType;
+const ContentDismissActionType = fn(5176).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { ggContainer: null, noneIcon: null };
 let size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, alignItems: "center", justifyContent: "center", paddingBottom: 4 };
 obj2.ggContainer = size;
@@ -88,13 +88,13 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   }, items1);
   const tmp16 = nativeStackNavigation(() => {
     if (null == closure_6) {
-      const obj = { source: _modDef15025, style: closure_3.noneIcon };
-      let tmp8 = jsx(native.Icon, { source: _modDef15025, style: closure_3.noneIcon });
+      const obj = { source: _modDef15056, style: closure_3.noneIcon };
+      let tmp8 = jsx(native.Icon, { source: _modDef15056, style: closure_3.noneIcon });
     } else {
       const obj2 = { style: closure_3.ggContainer, children: null };
       const obj3 = { userId: user.id, guildId, userName: null, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, variant: "heading-xl/semibold" };
       const intl = util.intl;
-      obj3.userName = intl.string(_modDef3448["0VKwr0"]);
+      obj3.userName = intl.string(_modDef3456["0VKwr0"]);
       obj3.pendingDisplayNameStyles = tmp;
       obj2.children = jsx(UsernameWithEffectsDefault, { userId: user.id, guildId, userName: null, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, variant: "heading-xl/semibold" });
       tmp8 = <View style={closure_3.ggContainer}>{null}</View>;

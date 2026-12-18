@@ -1,6 +1,6 @@
-// === Module 8768: InteractionComponentConstants ===
+// === Module 8783: InteractionComponentConstants ===
 
-// Module 8768 (InteractionComponentConstants)
+// Module 8783 (InteractionComponentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/InteractionComponentConstants.tsx");

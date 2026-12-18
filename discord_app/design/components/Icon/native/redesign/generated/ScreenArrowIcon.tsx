@@ -1,9 +1,9 @@
-// === Module 13709: ScreenArrowIcon ===
+// === Module 13732: ScreenArrowIcon ===
 
-// Module 13709 (ScreenArrowIcon)
+// Module 13732 (ScreenArrowIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod12469 from "module_12469" /* 12469 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod12499 from "module_12499" /* 12499 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ScreenArrowIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12469, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12499, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

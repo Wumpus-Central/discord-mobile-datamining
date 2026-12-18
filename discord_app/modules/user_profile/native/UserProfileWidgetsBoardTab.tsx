@@ -1,15 +1,17 @@
-// === Module 16027: UserProfileWidgetsBoardTab ===
+// === Module 16151: UserProfileWidgetsBoardTab ===
 
-// Module 16027 (UserProfileWidgetsBoardTab)
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8971 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15118 */;
-import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 15171 */;
-import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 15249 */;
-import ConjureServerWidgetUpsellDefault from "ConjureServerWidgetUpsell" /* 16028 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16042 */;
-import UserProfileWidgetsBoardEditNoticeDefault from "UserProfileWidgetsBoardEditNotice" /* 16059 */;
-import ConjureCustomWidgetAddOptionDefault from "ConjureCustomWidgetAddOption" /* 16060 */;
+// Module 16151 (UserProfileWidgetsBoardTab)
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8986 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15149 */;
+import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 15202 */;
+import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 15278 */;
+import ConjureServerWidgetUpsell from "ConjureServerWidgetUpsell" /* 16152 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16165 */;
+import UserProfileWidgetsBoardEditNoticeDefault from "UserProfileWidgetsBoardEditNotice" /* 16182 */;
+import ConjureCustomWidgetAddOptionDefault from "ConjureCustomWidgetAddOption" /* 16183 */;
 import noop from "module_19" /* 19 */;
+
+const ConjureServerWidgetUpsellDefault = ConjureServerWidgetUpsell;
 
 require = fn;
 const View = fn(17).View;
@@ -23,37 +25,47 @@ export default function UserProfileWidgetsBoardTab(isVisible) {
   const tmp3 = UserProfileSharedStylesDefault();
   const isMobileWidgetEditingEnabled = MobileWidgetEditingExperiment.useIsMobileWidgetEditingEnabled("UserProfileWidgetsBoardTab");
   const obj3 = { style: tmp3.profileContent, children: null };
-  let tmp8 = isCurrentUser;
+  let tmp9 = isCurrentUser;
   if (isCurrentUser) {
-    const obj4 = { cardStyle };
-    tmp8 = React4(ConjureServerWidgetUpsellDefault, obj4);
+    const obj4 = { userId, cardStyle };
+    tmp9 = React4(ConjureServerWidgetUpsell.ConjureCopyWidgetUpsell, obj4, userId);
   }
-  items = [tmp8, ];
+  items = [tmp9, , ];
   if (isCurrentUser) {
     if (isMobileWidgetEditingEnabled) {
-      if (!tmp5) {
-        let tmp6Result = React4(UserProfileWidgetsEmptyStateDefault, {});
+      if (!tmp6) {
+        let tmp11 = React4;
+        let tmp7Result = React4(UserProfileWidgetsEmptyStateDefault, {});
       }
-      items[1] = tmp6Result;
+      items[1] = tmp7Result;
+      if (isCurrentUser) {
+        const obj5 = { userId, cardStyle };
+        const _HermesInternal = HermesInternal;
+        isCurrentUser = tmp11(ConjureServerWidgetUpsellDefault, obj5, "server-" + userId);
+        const tmpResult = ConjureServerWidgetUpsellDefault;
+      }
+      items[2] = isCurrentUser;
       obj3.children = items;
       return timestampProducer(View, obj3);
     }
   }
-  let tmp13 = isCurrentUser;
+  let tmp14 = isCurrentUser;
   if (isCurrentUser) {
-    tmp13 = !isMobileWidgetEditingEnabled;
+    tmp14 = !isMobileWidgetEditingEnabled;
   }
-  if (tmp13) {
-    tmp13 = React4(UserProfileWidgetsBoardEditNoticeDefault, {});
+  if (tmp14) {
+    tmp14 = React4(UserProfileWidgetsBoardEditNoticeDefault, {});
   }
-  const items1 = [tmp13, , ];
+  const items1 = [tmp14, , ];
+  let tmp16 = isCurrentUser;
   if (isCurrentUser) {
-    isCurrentUser = React4(ConjureCustomWidgetAddOptionDefault, {});
+    tmp16 = React4(ConjureCustomWidgetAddOptionDefault, {});
   }
-  const obj5 = { children: null };
-  items1[1] = isCurrentUser;
+  const obj6 = { children: null };
+  items1[1] = tmp16;
   items1[2] = React4(UserProfileWidgetsBoardDefault, { userId, isVisible: isVisible.isVisible, cardStyle });
-  obj5.children = items1;
-  tmp6Result = timestampProducer(hasOwnProperty, obj5);
-  tmp5 = useDisplayableBoardWidgets.useDisplayableBoardWidgets(userId).length > 0;
+  obj6.children = items1;
+  tmp7Result = timestampProducer(hasOwnProperty, obj6);
+  tmp11 = React4;
+  tmp6 = useDisplayableBoardWidgets.useDisplayableBoardWidgets(userId).length > 0;
 };

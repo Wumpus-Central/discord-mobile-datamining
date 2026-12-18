@@ -1,6 +1,6 @@
-// === Module 12825: ? ===
+// === Module 12855: ? ===
 
-// Module 12825
+// Module 12855
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-3x.png.js");

@@ -1,15 +1,15 @@
-// === Module 8499: InAppReportsTextElement ===
+// === Module 8514: InAppReportsTextElement ===
 
-// Module 8499 (InAppReportsTextElement)
-import Text_Text from "Text/Text" /* 5846 */;
-import CustomMarkupAll from "CustomMarkup" /* 5879 */;
+// Module 8514 (InAppReportsTextElement)
+import Text_Text from "Text/Text" /* 5855 */;
+import CustomMarkupAll from "CustomMarkup" /* 5888 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_7 = createStyles.createStyles({ container: { marginBottom: 16, paddingHorizontal: 16 }, header: { marginBottom: 8 }, body: { marginBottom: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/in_app_reports/native/components/InAppReportsTextElement.tsx");

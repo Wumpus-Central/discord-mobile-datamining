@@ -1,8 +1,8 @@
-// === Module 11617: ImageDescriptionEditor ===
+// === Module 11638: ImageDescriptionEditor ===
 
-// Module 11617 (ImageDescriptionEditor)
+// Module 11638 (ImageDescriptionEditor)
 import nativeDefault from "native" /* 575 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10782 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10800 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -65,7 +65,7 @@ class ImageDescriptionEditor {
       navigation.setOptions({
         headerRight(arg0) {
           const intl = onSave(1114).intl;
-          const renderHeaderTextButton = onSave(9178).getRenderHeaderTextButton(intl.string(onSave(1114).t["R3BPH+"]), () => {
+          const renderHeaderTextButton = onSave(9194).getRenderHeaderTextButton(intl.string(onSave(1114).t["R3BPH+"]), () => {
             closure_1_0(ref.current);
           });
           const merged = Object.assign(arg0);
@@ -103,10 +103,10 @@ class ImageDescriptionEditor {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const React5 = fn(11618).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+const React5 = fn(11639).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { contentContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, imageContainer: null, image: null, placeholderText: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.imageContainer = { alignItems: "center", borderRadius: nativeDefault.radii.sm };

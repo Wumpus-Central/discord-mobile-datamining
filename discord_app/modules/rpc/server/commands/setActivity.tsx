@@ -1,6 +1,6 @@
-// === Module 16582: setActivity ===
+// === Module 16705: setActivity ===
 
-// Module 16582 (setActivity)
+// Module 16705 (setActivity)
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -8,7 +8,7 @@ import ApplicationStore from "ApplicationStore" /* 2173 */;
 
 const require = fn;
 let closure_3 = ["buttons"];
-let Constants = fn(6004);
+let Constants = fn(6013);
 const RPC_LOCAL_SCOPE = Constants.RPC_LOCAL_SCOPE;
 const TransportTypes = Constants.TransportTypes;
 ({ RPC_SCOPE_CONFIG, RPC_EMBEDDED_APP_SCOPE } = Constants);
@@ -18,10 +18,10 @@ let closure_13 = ["1402418171662569542"];
 let items = [, , ];
 ({ IPC: arr[0], WEBSOCKET: arr[1], POST_MESSAGE: arr[2] } = TransportTypes);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16541);
+const CONTEXT_MENU_ICON_NAMES = fn(16664);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
-let items1 = [fn(5963).OAuth2Scopes.RPC, fn(5963).OAuth2Scopes.RPC_ACTIVITIES_WRITE, RPC_LOCAL_SCOPE, RPC_EMBEDDED_APP_SCOPE];
+let items1 = [fn(5972).OAuth2Scopes.RPC, fn(5972).OAuth2Scopes.RPC_ACTIVITIES_WRITE, RPC_LOCAL_SCOPE, RPC_EMBEDDED_APP_SCOPE];
 obj4[RPC_SCOPE_CONFIG.ANY] = items1;
 obj3.scope = obj4;
 obj3.handler = function handler(isSocketConnected) {

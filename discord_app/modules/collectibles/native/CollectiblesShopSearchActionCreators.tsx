@@ -1,7 +1,7 @@
-// === Module 18241: CollectiblesShopSearchActionCreators ===
+// === Module 18353: CollectiblesShopSearchActionCreators ===
 
-// Module 18241 (CollectiblesShopSearchActionCreators)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+// Module 18353 (CollectiblesShopSearchActionCreators)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

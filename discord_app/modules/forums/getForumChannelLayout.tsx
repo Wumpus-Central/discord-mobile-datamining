@@ -1,8 +1,8 @@
-// === Module 8372: getForumChannelLayout ===
+// === Module 8387: getForumChannelLayout ===
 
-// Module 8372 (getForumChannelLayout)
-import ForumLayout2 from "ForumLayout" /* 5176 */;
-import GameInvitesListViewExperiment from "GameInvitesListViewExperiment" /* 8373 */;
+// Module 8387 (getForumChannelLayout)
+import ForumLayout2 from "ForumLayout" /* 5188 */;
+import GameInvitesListViewExperiment from "GameInvitesListViewExperiment" /* 8388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/getForumChannelLayout.tsx");

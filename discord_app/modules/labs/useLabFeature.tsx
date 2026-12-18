@@ -1,7 +1,7 @@
-// === Module 8657: useLabFeature ===
+// === Module 8672: useLabFeature ===
 
-// Module 8657 (useLabFeature)
-import LabFeatureStore from "LabFeatureStore" /* 8655 */;
+// Module 8672 (useLabFeature)
+import LabFeatureStore from "LabFeatureStore" /* 8670 */;
 
 const require = globalThis.__r;
 

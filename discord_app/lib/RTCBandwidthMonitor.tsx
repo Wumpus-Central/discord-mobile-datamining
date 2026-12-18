@@ -1,6 +1,6 @@
-// === Module 5733: RTCBandwidthMonitor ===
+// === Module 5742: RTCBandwidthMonitor ===
 
-// Module 5733 (RTCBandwidthMonitor)
+// Module 5742 (RTCBandwidthMonitor)
 import applyDefault from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

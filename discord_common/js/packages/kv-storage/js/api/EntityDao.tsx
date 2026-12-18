@@ -1,8 +1,8 @@
-// === Module 5205: EntityDao ===
+// === Module 5217: EntityDao ===
 
-// Module 5205 (EntityDao)
-import Table from "Table" /* 5199 */;
-import TableId from "TableId" /* 5201 */;
+// Module 5217 (EntityDao)
+import Table from "Table" /* 5211 */;
+import TableId from "TableId" /* 5213 */;
 import size from "module_2" /* 2 */;
 
 let EntityDao;

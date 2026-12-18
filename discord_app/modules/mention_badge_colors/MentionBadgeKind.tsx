@@ -1,6 +1,6 @@
-// === Module 15832: MentionBadgeKind ===
+// === Module 15956: MentionBadgeKind ===
 
-// Module 15832 (MentionBadgeKind)
+// Module 15956 (MentionBadgeKind)
 import size from "module_2" /* 2 */;
 
 function getMentionBadgeKind(arg0) {

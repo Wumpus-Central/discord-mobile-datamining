@@ -1,8 +1,8 @@
-// === Module 9969: AppStoreOverlayContent ===
+// === Module 9985: AppStoreOverlayContent ===
 
-// Module 9969 (AppStoreOverlayContent)
-import openURL from "openURL" /* 6030 */;
-import LinkingDefault from "Linking" /* 6034 */;
+// Module 9985 (AppStoreOverlayContent)
+import openURL from "openURL" /* 6039 */;
+import LinkingDefault from "Linking" /* 6043 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -89,8 +89,8 @@ let closure_4 = async function _getAppStoreOverlayContent(arg0) {
               if (null != rating.category_id) {
                 appStoreOverlayCategoryLabel = null;
                 if ("" !== rating.category_id) {
-                  appStoreOverlayCategoryLabel = closure_1_0(9970).getAppStoreOverlayCategoryLabel(os.os, rating.category_id);
-                  const obj3 = closure_1_0(9970);
+                  appStoreOverlayCategoryLabel = closure_1_0(9986).getAppStoreOverlayCategoryLabel(os.os, rating.category_id);
+                  const obj3 = closure_1_0(9986);
                 }
               }
               const obj4 = { type: "chart", label: null, rank: null, category: null };

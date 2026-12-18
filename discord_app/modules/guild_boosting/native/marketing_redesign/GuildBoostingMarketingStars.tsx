@@ -1,7 +1,7 @@
-// === Module 15362: GuildBoostingMarketingStars ===
+// === Module 15391: GuildBoostingMarketingStars ===
 
-// Module 15362 (GuildBoostingMarketingStars)
-import inlineStyles from "inlineStyles" /* 8189 */;
+// Module 15391 (GuildBoostingMarketingStars)
+import inlineStyles from "inlineStyles" /* 8204 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

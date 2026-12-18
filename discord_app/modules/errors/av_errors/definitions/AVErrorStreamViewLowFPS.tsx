@@ -1,15 +1,15 @@
-// === Module 21258: AVErrorStreamViewLowFPS ===
+// === Module 21304: AVErrorStreamViewLowFPS ===
 
-// Module 21258 (AVErrorStreamViewLowFPS)
-import StreamQualityUtils from "StreamQualityUtils" /* 5724 */;
-import AVError from "AVError" /* 5732 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5908 */;
-import AVErrorContext from "AVErrorContext" /* 21256 */;
-import AVErrorUtils from "AVErrorUtils" /* 21259 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+// Module 21304 (AVErrorStreamViewLowFPS)
+import StreamQualityUtils from "StreamQualityUtils" /* 5733 */;
+import AVError from "AVError" /* 5741 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
+import AVErrorContext from "AVErrorContext" /* 21302 */;
+import AVErrorUtils from "AVErrorUtils" /* 21305 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5903 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5912 */;
 
 require = fn;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;

@@ -1,31 +1,31 @@
-// === Module 21314: QuestProgressManager ===
+// === Module 21360: QuestProgressManager ===
 
-// Module 21314 (QuestProgressManager)
+// Module 21360 (QuestProgressManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6024 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6025 */;
-import RobloxSubgameTypes from "RobloxSubgameTypes" /* 6026 */;
-import QuestVariants from "QuestVariants" /* 6192 */;
-import QuestTypes from "QuestTypes" /* 6194 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6199 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9798 */;
-import QuestActionCreators from "QuestActionCreators" /* 9827 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9836 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9838 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9841 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9998 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6033 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6034 */;
+import RobloxSubgameTypes from "RobloxSubgameTypes" /* 6035 */;
+import QuestVariants from "QuestVariants" /* 6202 */;
+import QuestTypes from "QuestTypes" /* 6204 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6209 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9814 */;
+import QuestActionCreators from "QuestActionCreators" /* 9843 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9852 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9854 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 10014 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import FramesStore from "FramesStore" /* 5508 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
 import DetectableGameStore from "DetectableGameStore" /* 2167 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5522 */;
-import QuestStore from "QuestStore" /* 9791 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20260 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5524 */;
+import QuestStore from "QuestStore" /* 9807 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20343 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 require = fn;
 function isQuestProgressable(nextResult) {
@@ -69,12 +69,12 @@ function isQuestRobloxRelated(desktopApplicationIds, distributor) {
   }
   return tmp;
 }
-const QuestConstants = fn(6191);
+const QuestConstants = fn(6201);
 ({ DISCORD_APPLICATION_ID: closure_12, QuestsExperimentLocations } = QuestConstants);
-const isLaunched = fn(5507).isLaunched;
+const isLaunched = fn(5509).isLaunched;
 const MINUTE = DurationsDefault.Millis.MINUTE;
 const SECOND = DurationsDefault.Millis.SECOND;
-const getQuestLogger = fn(9799);
+const getQuestLogger = fn(9815);
 const logger = getQuestLogger.getQuestLogger({ location: QuestsExperimentLocations.QUESTS_MANAGER });
 class QuestProgressManager extends tmp4 {
   constructor() {
@@ -94,7 +94,7 @@ class QuestProgressManager extends tmp4 {
       if (null != value) {
         if (null != value.config) {
           if (null != value.userStatus) {
-            const questTaskDetails = applyArgumentsResult(9838).getQuestTaskDetails(value, applyArgumentsResult(6199).FirstPartyQuestTaskTypesSets.DESKTOP);
+            const questTaskDetails = applyArgumentsResult(9854).getQuestTaskDetails(value, applyArgumentsResult(6209).FirstPartyQuestTaskTypesSets.DESKTOP);
             const _Math = Math;
             const diff = questTaskDetails.targetSeconds - questTaskDetails.progressSeconds;
             const bound = Math.max(0, diff * DurationsDefault.Millis.SECOND);
@@ -154,19 +154,19 @@ class QuestProgressManager extends tmp4 {
                 applyArgumentsResult.terminateHeartbeat(questId, closure_1);
               } else {
                 const _HermesInternal4 = HermesInternal;
-                const timerIdResult = timerId(5908);
+                const timerIdResult = timerId(5917);
                 logger.log("~ initiateHeartbeat -> Sending heartbeat for questId: " + questId);
-                const encodeStreamKeyResult = timerId(5908).encodeStreamKey(currentUserActiveStream);
+                const encodeStreamKeyResult = timerId(5917).encodeStreamKey(currentUserActiveStream);
                 const obj2 = { questId, streamKey: encodeStreamKeyResult, applicationId, executablePath, executableFingerprint: prop };
-                timerId(9827).sendHeartbeat(obj2);
-                const timerIdResult1 = timerId(9827);
+                timerId(9843).sendHeartbeat(obj2);
+                const timerIdResult1 = timerId(9843);
               }
             } else {
               const _HermesInternal2 = HermesInternal;
               logger.log("~ initiateHeartbeat -> Sending heartbeat for questId: " + questId);
               const obj3 = { questId, applicationId, executablePath, executableFingerprint: prop };
-              timerId(9827).sendHeartbeat(obj3);
-              const timerIdResult2 = timerId(9827);
+              timerId(9843).sendHeartbeat(obj3);
+              const timerIdResult2 = timerId(9843);
             }
             prop = applyArgumentsResult.calculateHeartbeatDurationMs(questId);
             const _window = window;
@@ -370,7 +370,7 @@ class QuestProgressManager extends tmp4 {
           let hasItem = null != id;
           if (hasItem) {
             const features = id.config.features;
-            hasItem = features.includes(applyArgumentsResult(6192).QuestVariants.MANUAL_HEARTBEAT_INITIALIZATION);
+            hasItem = features.includes(applyArgumentsResult(6202).QuestVariants.MANUAL_HEARTBEAT_INITIALIZATION);
           }
           tmp = hasItem;
         }

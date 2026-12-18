@@ -1,17 +1,17 @@
-// === Module 16894: SettingSearchBar ===
+// === Module 17016: SettingSearchBar ===
 
-// Module 16894 (SettingSearchBar)
+// Module 17016 (SettingSearchBar)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import Search_SearchBar from "Search/SearchBar" /* 7506 */;
-import Tracking from "Tracking" /* 16888 */;
+import Search_SearchBar from "Search/SearchBar" /* 7516 */;
+import Tracking from "Tracking" /* 17010 */;
 import noop from "module_19" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16882 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17004 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const obj2 = { container: { marginTop: nativeDefault.modules.mobile.SETTINGS_PADDING_TOP } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

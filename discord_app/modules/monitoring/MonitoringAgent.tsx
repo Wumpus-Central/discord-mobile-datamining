@@ -1,14 +1,14 @@
-// === Module 6082: MonitoringAgent ===
+// === Module 6091: MonitoringAgent ===
 
-// Module 6082 (MonitoringAgent)
+// Module 6091 (MonitoringAgent)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6083 */;
-import ReleaseChannels from "ReleaseChannels" /* 6084 */;
-import NativeMetricMonitorModule from "NativeMetricMonitorModule" /* 6085 */;
-import MonitoringAgentUtils from "MonitoringAgentUtils" /* 6086 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6092 */;
+import ReleaseChannels from "ReleaseChannels" /* 6093 */;
+import NativeMetricMonitorModule from "NativeMetricMonitorModule" /* 6094 */;
+import MonitoringAgentUtils from "MonitoringAgentUtils" /* 6095 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;
@@ -110,7 +110,7 @@ prototype["_flush"] = function _flush() {
     HermesBuiltin.arraySpread(self._metrics, 0);
     const HTTP = HTTPUtils.HTTP;
     const request = { url: Endpoints.METRICS_V2, body: null, retries: 1, rejectWithError: true };
-    const body = { metrics: items, client_info: { built_at: "1797522287265", build_number: "36020500000000" } };
+    const body = { metrics: items, client_info: { built_at: "1797607372649", build_number: "36020700000000" } };
     request.body = body;
     HTTP.post(request).catch(() => {
       if (self._metrics.length + items.length < 100) {

@@ -1,20 +1,20 @@
-// === Module 19541: CatIllocon ===
+// === Module 19626: CatIllocon ===
 
-// Module 19541 (CatIllocon)
-import FastImageDefault from "FastImage" /* 6042 */;
-import assetHelpers from "assetHelpers" /* 7042 */;
-import _modDef19542 from "module_19542" /* 19542 */;
-import _modDef19543 from "module_19543" /* 19543 */;
-import _modDef19544 from "module_19544" /* 19544 */;
+// Module 19626 (CatIllocon)
+import FastImageDefault from "FastImage" /* 6051 */;
+import assetHelpers from "assetHelpers" /* 7052 */;
+import _modDef19627 from "module_19627" /* 19627 */;
+import _modDef19628 from "module_19628" /* 19628 */;
+import _modDef19629 from "module_19629" /* 19629 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19542 }, 3: null };
-const obj2 = { uri: _modDef19542 };
-obj[2] = { uri: _modDef19543 };
-const obj3 = { uri: _modDef19543 };
-obj[3] = { uri: _modDef19544 };
+let obj = { 1: null, 2: { uri: _modDef19627 }, 3: null };
+const obj2 = { uri: _modDef19627 };
+obj[2] = { uri: _modDef19628 };
+const obj3 = { uri: _modDef19628 };
+obj[3] = { uri: _modDef19629 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CatIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function CatIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7042).getAssetSource(obj);
+  obj.source = num(7052).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

@@ -1,11 +1,11 @@
-// === Module 7918: loadEmbeddedAppCSPForLaunch ===
+// === Module 7940: loadEmbeddedAppCSPForLaunch ===
 
-// Module 7918 (loadEmbeddedAppCSPForLaunch)
-import getURLForApplication from "getURLForApplication" /* 5510 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7920 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7921 */;
+// Module 7940 (loadEmbeddedAppCSPForLaunch)
+import getURLForApplication from "getURLForApplication" /* 5512 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7942 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7943 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7919 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7941 */;
 
 const getURLForApplicationDefault = getURLForApplication;
 
@@ -82,8 +82,8 @@ let closure_9 = async function _readForHover(arg0) {
   }
 };
 let closure_10 = async function _loadEmbeddedAppCSPForLaunch(arg0) {
-  if (c6 === 2) {
-    c6 = 3;
+  if (c7 === 2) {
+    c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp7 === 3) {
     if (arg0 === 1) {
@@ -96,112 +96,112 @@ let closure_10 = async function _loadEmbeddedAppCSPForLaunch(arg0) {
     }
   } else {
     try {
-      c6 = 2;
-      if (0 === c5) {
+      c7 = 2;
+      if (0 === c6) {
         if (arg0 === 1) {
-          c6 = 3;
+          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
+          c7 = 3;
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          closure_2 = tmp3;
-          closure_1 = tmp5;
-          closure_129_0 = undefined;
-          closure_129_1 = undefined;
-          closure_129_2 = undefined;
-          closure_129_3 = undefined;
-          closure_129_4 = undefined;
-          if (obj11.getIsEmbeddedAppFramePolicyEnabled("loadEmbeddedAppCSPForLaunch")) {
+          closure_3 = tmp3;
+          closure_2 = tmp5;
+          closure_130_0 = undefined;
+          closure_130_1 = undefined;
+          closure_130_2 = undefined;
+          closure_130_3 = undefined;
+          closure_130_4 = undefined;
+          if (obj11.getIsEmbeddedAppFramePolicyEnabled("loadEmbeddedAppCSPForLaunch", closure_1)) {
             const tmp33 = getLaunchRouterOrigin(closure_0);
-            closure_129_0 = tmp33;
+            closure_130_0 = tmp33;
             if (null == tmp33) {
-              c6 = 3;
+              c7 = 3;
               const obj5 = { value: constants.SKIPPED, done: true };
               return obj5;
             } else {
               const deleteResult = set.delete(tmp33);
-              closure_129_1 = deleteResult;
+              closure_130_1 = deleteResult;
               if (null != policy.getPolicy(tmp33)) {
                 if (deleteResult) {
                   const HOVER_PREFETCHED = constants.HOVER_PREFETCHED;
                 } else {
                   const CACHED = constants.CACHED;
                 }
-                c6 = 3;
+                c7 = 3;
               } else {
-                closure_129_2 = EmbeddedAppCSPActionCreators.isEmbeddedAppCSPReadInFlight(tmp33);
-                closure_129_3 = set2.has(tmp33);
-                c4 = 1;
-                c5 = 2;
-                c6 = 1;
+                closure_130_2 = EmbeddedAppCSPActionCreators.isEmbeddedAppCSPReadInFlight(tmp33);
+                closure_130_3 = set2.has(tmp33);
+                c5 = 1;
+                c6 = 2;
+                c7 = 1;
                 const obj7 = { value: readPolicyForLaunch(tmp33), done: false };
                 return obj7;
               }
             }
           } else {
-            c6 = 3;
+            c7 = 3;
             const obj8 = { value: constants.SKIPPED, done: true };
             return obj8;
           }
           obj11 = EmbeddedAppFramePolicyExperiment;
         }
       } else if (1 === tmp8) {
-        c4 = 0;
-        closure_129_5 = closure_3;
-        if (closure_129_3) {
-          closure_129_4 = closure_130_0(closure_130_2[3]).isEmbeddedAppCSPReadInFlight(closure_129_0);
-          c5 = 3;
-          c6 = 1;
-          const obj9 = { value: closure_130_11(closure_129_0), done: false };
+        c5 = 0;
+        closure_130_5 = closure_4;
+        if (closure_130_3) {
+          closure_130_4 = closure_131_0(closure_131_2[3]).isEmbeddedAppCSPReadInFlight(closure_130_0);
+          c6 = 3;
+          c7 = 1;
+          const obj9 = { value: closure_131_11(closure_130_0), done: false };
           return obj9;
         } else {
           throw tmp22;
         }
       } else if (2 === tmp8) {
         if (arg0 === 1) {
-          c6 = 3;
+          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
+          c5 = 0;
+          c7 = 3;
           const obj10 = { value, done: true };
           return obj10;
         } else {
-          c4 = 0;
-          if (!closure_129_2) {
-            const FETCHED2 = closure_130_5.FETCHED;
-            c6 = 3;
+          c5 = 0;
+          if (!closure_130_2) {
+            const FETCHED2 = closure_131_5.FETCHED;
+            c7 = 3;
           }
-          if (closure_129_1) {
-            let IN_FLIGHT2 = closure_130_5.HOVER_IN_FLIGHT;
+          if (closure_130_1) {
+            let IN_FLIGHT2 = closure_131_5.HOVER_IN_FLIGHT;
           } else {
-            IN_FLIGHT2 = closure_130_5.IN_FLIGHT;
+            IN_FLIGHT2 = closure_131_5.IN_FLIGHT;
           }
         }
       } else if (arg0 === 1) {
-        c6 = 3;
+        c7 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c6 = 3;
+        c7 = 3;
         const obj = { value, done: true };
         return obj;
       } else {
-        if (closure_129_4) {
-          const IN_FLIGHT = closure_130_5.IN_FLIGHT;
+        if (closure_130_4) {
+          const IN_FLIGHT = closure_131_5.IN_FLIGHT;
         } else {
-          const FETCHED = closure_130_5.FETCHED;
+          const FETCHED = closure_131_5.FETCHED;
         }
-        c6 = 3;
+        c7 = 3;
       }
     } catch (tmp40) {
-      closure_3 = tmp40;
-      if (tmp4 === c4) {
-        c6 = tmp2;
+      closure_4 = tmp40;
+      if (tmp4 === c5) {
+        c7 = tmp2;
         throw tmp40;
       } else {
-        c5 = tmp;
+        c6 = tmp;
       }
     }
   }

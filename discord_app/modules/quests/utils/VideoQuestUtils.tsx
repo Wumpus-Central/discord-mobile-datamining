@@ -1,15 +1,15 @@
-// === Module 9995: VideoQuestUtils ===
+// === Module 10011: VideoQuestUtils ===
 
-// Module 9995 (VideoQuestUtils)
+// Module 10011 (VideoQuestUtils)
 import util from "util" /* 1114 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9798 */;
-import QuestActionCreators from "QuestActionCreators" /* 9827 */;
-import AnalyticsActions from "AnalyticsActions" /* 9830 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9838 */;
-import NetworkStore from "NetworkStore" /* 5663 */;
-import QuestStore from "QuestStore" /* 9791 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9793 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9814 */;
+import QuestActionCreators from "QuestActionCreators" /* 9843 */;
+import AnalyticsActions from "AnalyticsActions" /* 9846 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9854 */;
+import NetworkStore from "NetworkStore" /* 5668 */;
+import QuestStore from "QuestStore" /* 9807 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9809 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -17,7 +17,7 @@ const portrait = "portrait";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/VideoQuestUtils.tsx");
 
-export const getVideoQuestWatchCtaText = fn(9996).getVideoQuestWatchCtaText;
+export const getVideoQuestWatchCtaText = fn(10012).getVideoQuestWatchCtaText;
 export function sendVideoProgress(quest, currentTime) {
   let isQuestExpiredResult = QuestExpirationUtils.isQuestExpired(quest);
   if (!isQuestExpiredResult) {

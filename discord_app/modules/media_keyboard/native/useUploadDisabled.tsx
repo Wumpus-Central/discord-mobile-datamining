@@ -1,10 +1,10 @@
-// === Module 13427: useUploadDisabled ===
+// === Module 13450: useUploadDisabled ===
 
-// Module 13427 (useUploadDisabled)
-import DraftStore from "DraftStore" /* 8362 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8545 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
+// Module 13450 (useUploadDisabled)
+import DraftStore from "DraftStore" /* 8377 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8560 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 8376: ForumConstants ===
+// === Module 8391: ForumConstants ===
 
-// Module 8376 (ForumConstants)
+// Module 8391 (ForumConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/ForumConstants.tsx");

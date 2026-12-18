@@ -1,29 +1,29 @@
-// === Module 12232: LongPressMessageActionSheet ===
+// === Module 12262: LongPressMessageActionSheet ===
 
-// Module 12232 (LongPressMessageActionSheet)
+// Module 12262 (LongPressMessageActionSheet)
 import FlagUtils from "FlagUtils" /* 1409 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7752 */;
-import ActionSheet from "ActionSheet" /* 7794 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12231 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 12270 */;
-import EmojiRowDefault from "EmojiRow" /* 12271 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7762 */;
+import ActionSheet from "ActionSheet" /* 7804 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12261 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12300 */;
+import EmojiRowDefault from "EmojiRow" /* 12301 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8507 */;
-import ReportToModStore from "ReportToModStore" /* 12233 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11701 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8522 */;
+import ReportToModStore from "ReportToModStore" /* 12263 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11722 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(5258).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5320).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(5270).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5332).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, AnalyticsPages: closure_15, ChannelTypes: closure_16, GuildFeatures: closure_17, LOCAL_BOT_ID: closure_18, MessageAttachmentFlags: closure_19, MessageFlags: closure_20, MessageStates: closure_21, MessageTypes: closure_22, MessageTypesSets: closure_23, Permissions: closure_24 } = Constants);
 const jsx = fn(21).jsx;

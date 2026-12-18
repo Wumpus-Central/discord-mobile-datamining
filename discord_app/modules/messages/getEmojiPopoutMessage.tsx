@@ -1,11 +1,11 @@
-// === Module 11260: getEmojiPopoutMessage ===
+// === Module 11281: getEmojiPopoutMessage ===
 
-// Module 11260 (getEmojiPopoutMessage)
+// Module 11281 (getEmojiPopoutMessage)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef4710 from "module_4710" /* 4710 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6794 */;
+import _modDef4718 from "module_4718" /* 4718 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6804 */;
 import size from "module_2" /* 2 */;
 
 const EmojiSourceDataTypes = ExpressionSourceRecord.EmojiSourceDataTypes;
@@ -20,7 +20,7 @@ export function getEmojiPopoutData(sourceType) {
     const obj2 = { type: obj.UNAVAILABLE, text: null, description: null, emojiDescription: null, analyticsType: null };
     const intl11 = util.intl;
     const obj3 = { helpdeskArticle: HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.NITRO_EMOJI_PACKS) };
-    obj2.emojiDescription = intl11.format(_modDef4710["/jdd/7"], obj3);
+    obj2.emojiDescription = intl11.format(_modDef4718["/jdd/7"], obj3);
     obj2.analyticsType = constants.NITRO_EMOJI_PACK;
     return obj2;
   } else {

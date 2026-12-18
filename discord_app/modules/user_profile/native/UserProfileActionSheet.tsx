@@ -1,25 +1,25 @@
-// === Module 15889: UserProfileActionSheet ===
+// === Module 16013: UserProfileActionSheet ===
 
-// Module 15889 (UserProfileActionSheet)
+// Module 16013 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5217 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import BottomSheetModal from "BottomSheetModal" /* 7081 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import UserActionCreators from "UserActionCreators" /* 7949 */;
-import openUserSettings from "openUserSettings" /* 8354 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8892 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8938 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8939 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8944 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15893 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5229 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import BottomSheetModal from "BottomSheetModal" /* 7091 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import UserActionCreators from "UserActionCreators" /* 7963 */;
+import openUserSettings from "openUserSettings" /* 8369 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8907 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8953 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8954 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8959 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16017 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
 
 const require = globalThis.__r;
 const _modDef1661 = _mod1661;
@@ -86,13 +86,13 @@ function ActionSheetAlignedView(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7804).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7814).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, EMPTY_STRING_SNOWFLAKE_ID: map1, UserSettingsSections: closure_14 } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(7739).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7749).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_18 = createStyles.createStyles({ container: { flex: 1 }, profileContainer: { position: "relative" }, noPadding: { paddingHorizontal: 0 }, profileEffect: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 1 } });
 let closure_19 = { code: "(function UserProfileActionSheetTsx1(){let[value]=this.__closure;return value.get();})" };
 let closure_20 = { code: "(function UserProfileActionSheetTsx2(prepared){let[animatedPosition]=this.__closure;return animatedPosition.set(prepared);})" };

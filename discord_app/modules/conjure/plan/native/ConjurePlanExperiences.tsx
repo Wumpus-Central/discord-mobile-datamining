@@ -1,15 +1,15 @@
-// === Module 19593: ConjurePlanExperiences ===
+// === Module 19678: ConjurePlanExperiences ===
 
-// Module 19593 (ConjurePlanExperiences)
+// Module 19678 (ConjurePlanExperiences)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import AppsIcon2 from "AppsIcon" /* 6916 */;
-import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19577 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19585 */;
-import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19594 */;
-import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19600 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import AppsIcon2 from "AppsIcon" /* 6926 */;
+import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19662 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19670 */;
+import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19679 */;
+import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19685 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -94,7 +94,7 @@ function ExperienceBlocks(arg0) {
         const obj2 = { channels: true, caption: null, children: null };
         const intl2 = util.intl;
         const obj4 = { count: result.channels.length };
-        obj2.caption = intl2.formatToPlainString(_modDef4454.w8F5sy, obj4);
+        obj2.caption = intl2.formatToPlainString(_modDef4462.w8F5sy, obj4);
         const obj5 = { style: tmp.infoRows, children: null };
         const channels = result.channels;
         obj5.children = channels.map((description) => {
@@ -109,7 +109,7 @@ function ExperienceBlocks(arg0) {
       if (result1.length > 0) {
         const obj6 = { caption: null, children: null };
         const intl3 = util.intl;
-        obj6.caption = intl3.string(_modDef4454.MY6UGJ);
+        obj6.caption = intl3.string(_modDef4462.MY6UGJ);
         const obj7 = { labels: result1 };
         obj6.children = hasOwnProperty(Chips, obj7);
         items1.push(hasOwnProperty(InfoBlock, obj6, "features"));
@@ -227,8 +227,8 @@ function ComponentSection(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { frame: fn(8012).GameControllerIcon, overlay_widget: fn(12553).WindowTopIcon, user_widget: fn(10775).UserCircleIcon, bot: fn(12285).RobotIcon, commands: fn(12285).RobotIcon, automod: fn(10984).ShieldIcon };
-const createStyles = fn(5315);
+let obj = { frame: fn(8026).GameControllerIcon, overlay_widget: fn(12583).WindowTopIcon, user_widget: fn(10793).UserCircleIcon, bot: fn(12315).RobotIcon, commands: fn(12315).RobotIcon, automod: fn(11005).ShieldIcon };
+const createStyles = fn(5327);
 let obj3 = { intro: { gap: nativeDefault.space.PX_8 }, divider: null, component: null, componentHeader: null, iconBox: null, preview: null, listItem: null, bullet: null, listText: null, infoBlocks: null, infoBlock: null, channelsBlock: null, infoRows: null, infoRow: null, infoText: null, chips: null, chip: null };
 let obj4 = { gap: nativeDefault.space.PX_8 };
 obj3.divider = { marginVertical: nativeDefault.space.PX_24, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };

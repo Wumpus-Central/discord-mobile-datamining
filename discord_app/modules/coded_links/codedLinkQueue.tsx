@@ -1,7 +1,7 @@
-// === Module 13265: codedLinkQueue ===
+// === Module 12013: codedLinkQueue ===
 
-// Module 13265 (codedLinkQueue)
-import _isNativeReflectConstruct from "module_13266" /* 13266 */;
+// Module 12013 (codedLinkQueue)
+import _isNativeReflectConstruct from "module_12014" /* 12014 */;
 import Logger from "Logger" /* 3 */;
 
 class RemovableQueue {
@@ -91,15 +91,14 @@ Object.defineProperty(prototype, "size", {
   },
   set: undefined
 });
-class MessageLinkQueue extends tmp3 {
+class MessageLinkQueue extends tmp4 {
   constructor() {
     obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
     tmp1 = new tmp(obj, new.target);
     return tmp1;
   }
 }
-const prototype2 = MessageLinkQueue.prototype;
-prototype2["fetch"] = function fetch(arg0, signal, arg2) {
+MessageLinkQueue.prototype["fetch"] = function fetch(arg0, signal, arg2) {
   const self = this;
   closure_1 = arg2;
   function cancel() {
@@ -137,8 +136,13 @@ prototype2["fetch"] = function fetch(arg0, signal, arg2) {
   return Promise.race(items);
 };
 const importDefaultResult11 = new Logger("codedLinkQueue");
-const importDefaultResult12 = new Logger({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp);
-const prototype21 = new prototype2({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp);
+const importDefaultResult12 = new Logger({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp2);
+let closure_3 = new tmp({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp2);
+const obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
+let obj2 = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
+const obj3 = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
+const tmp3 = new tmp({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp2);
+let closure_4 = new new.target({ concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue }, tmp2);
 importDefaultResult12.on("add", () => {
   if (importDefaultResult12.size > 0) {
     importDefaultResult11.warn("Message link fetch queue backlog:", tmp.size);
@@ -152,5 +156,8 @@ export function queueMessageLinkFetch(arg0, signal) {
   return importDefaultResult12.fetch(arg0, signal);
 }
 export function queueMessageInviteFetch(arg0, signal, arg2) {
-  return prototype21.fetch(arg0, signal, arg2);
+  return closure_3.fetch(arg0, signal, arg2);
+}
+export function queueProfileFrameFetch(arg0, signal) {
+  return closure_4.fetch(arg0, signal);
 }

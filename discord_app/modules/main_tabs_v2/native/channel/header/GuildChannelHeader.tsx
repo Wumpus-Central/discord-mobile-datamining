@@ -1,22 +1,22 @@
-// === Module 14880: GuildChannelHeader ===
+// === Module 14911: GuildChannelHeader ===
 
-// Module 14880 (GuildChannelHeader)
+// Module 14911 (GuildChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import useChannelName from "useChannelName" /* 5943 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
-import ChannelHeader from "ChannelHeader" /* 14869 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14882 */;
+import useChannelName from "useChannelName" /* 5952 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
+import ChannelHeader from "ChannelHeader" /* 14900 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14913 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14881 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7886 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14912 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7899 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5696 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -26,8 +26,8 @@ function GuildChannelMemberCount(channel) {
   if (flag === undefined) {
     flag = false;
   }
-  const token = channel(5837).useToken(nativeDefault.modules.mobile.CHANNEL_HEADER_ICON_SIZE);
-  let obj = channel(5837);
+  const token = channel(5846).useToken(nativeDefault.modules.mobile.CHANNEL_HEADER_ICON_SIZE);
+  let obj = channel(5846);
   items = [ChannelMemberStore, ChannelMemberCountStore];
   const stateFromStoresObject = channel(504).useStateFromStoresObject(items, () => {
     let flag = false;
@@ -69,8 +69,8 @@ function GuildChannelMemberCount(channel) {
     const count = ChannelMemberCountStore.requestCount(channel.guild_id, channel.id);
   }, items1);
   if (null == total) {
-    const tmpResult = tmp(11906);
-    return tmpResult.renderMemberCountText(online, total, flag, tmp(7074).ICON_SIZE[token]);
+    const tmpResult = tmp(11927);
+    return tmpResult.renderMemberCountText(online, total, flag, tmp(7084).ICON_SIZE[token]);
   }
   const obj2 = channel(504);
 }
@@ -103,10 +103,10 @@ function ChannelLinkedLobbyCoachmark(guild) {
   guild = guild.guild;
   const channel = guild.channel;
   _slicedToArray = undefined;
-  items = [guild(5151).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
-  const tmp = _slicedToArray(guild(9809).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
+  items = [guild(5163).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
+  const tmp = _slicedToArray(guild(9825).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   dependencyMap = tmp2;
-  const tmp3 = tmp[0] === guild(5151).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP;
+  const tmp3 = tmp[0] === guild(5163).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP;
   _slicedToArray = tmp3;
   const items1 = [channel, guild, tmp[1], tmp3];
   const memo = noop.useMemo(() => {
@@ -132,15 +132,15 @@ function ChannelLinkedLobbyCoachmark(guild) {
     obj.imgSource = channelIconWithGuild;
     return obj;
   }, items1);
-  let obj = guild(9809);
-  const coachmark = guild(11647).useCoachmark(guild.iconRef, memo);
+  let obj = guild(9825);
+  const coachmark = guild(11668).useCoachmark(guild.iconRef, memo);
   return null;
 }
 const View = fn(17).View;
-const THREAD_CHANNEL_TYPES = fn(5170).THREAD_CHANNEL_TYPES;
+const THREAD_CHANNEL_TYPES = fn(5182).THREAD_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_15, HelpdeskArticles: closure_16, StatusTypes: closure_17 } = Constants);
-const ContentDismissActionType = fn(5164).ContentDismissActionType;
+const ContentDismissActionType = fn(5176).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const size = fn(2);

@@ -1,7 +1,7 @@
-// === Module 6686: DiscordMd5 ===
+// === Module 6696: DiscordMd5 ===
 
-// Module 6686 (DiscordMd5)
-import _modDef6687 from "module_6687" /* 6687 */;
+// Module 6696 (DiscordMd5)
+import _modDef6697 from "module_6697" /* 6697 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const prototype = function DiscordMd5() {
@@ -15,7 +15,7 @@ prototype["fromBlob"] = function fromBlob(arg0) {
   })();
 };
 prototype["fromArrayBuffer"] = function fromArrayBuffer(value) {
-  const _ArrayBuffer = _modDef6687.ArrayBuffer;
+  const _ArrayBuffer = _modDef6697.ArrayBuffer;
   return _ArrayBuffer.hash(value);
 };
 prototype["fromDataURI"] = function fromDataURI(arg0) {
@@ -43,7 +43,7 @@ prototype["fromDataURI"] = function fromDataURI(arg0) {
           length = atobResult.length;
         } while (num < length);
       }
-      const _ArrayBuffer = _modDef6687.ArrayBuffer;
+      const _ArrayBuffer = _modDef6697.ArrayBuffer;
       return _ArrayBuffer.hash(arrayBuffer);
     }
     const obj = /^data:[^;]*;base64,(.*)$/;

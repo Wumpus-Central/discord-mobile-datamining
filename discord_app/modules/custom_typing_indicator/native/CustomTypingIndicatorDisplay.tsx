@@ -1,19 +1,19 @@
-// === Module 13200: CustomTypingIndicatorDisplay ===
+// === Module 13230: CustomTypingIndicatorDisplay ===
 
-// Module 13200 (CustomTypingIndicatorDisplay)
+// Module 13230 (CustomTypingIndicatorDisplay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13187 */;
-import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13201 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13217 */;
+import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13231 */;
 import noop from "module_19" /* 19 */;
 
-const Stack_Stack = tmp3(5845);
-const Text_Text = tmp3(5846);
-const Pressables = tmp3(6951);
+const Stack_Stack = tmp3(5854);
+const Text_Text = tmp3(5855);
+const Pressables = tmp3(6961);
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_5 = createStyles.createStyles(() => ({ text: { flexShrink: 1 }, pressable: { flex: 1 } }));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/native/CustomTypingIndicatorDisplay.tsx");

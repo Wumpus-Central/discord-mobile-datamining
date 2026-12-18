@@ -1,12 +1,12 @@
-// === Module 18764: DiscoverAnnouncementCard ===
+// === Module 18862: DiscoverAnnouncementCard ===
 
-// Module 18764 (DiscoverAnnouncementCard)
+// Module 18862 (DiscoverAnnouncementCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2700 from "module_2700" /* 2700 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import useRelativeTimestamp from "useRelativeTimestamp" /* 18482 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import useRelativeTimestamp from "useRelativeTimestamp" /* 18588 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -49,7 +49,7 @@ function AnnouncementBody(arg0) {
     const intl2 = util.intl;
     const t = { accessibilityRole: "button", accessibilityLabel: null, accessibilityState: null, onPress: null, children: null };
     obj4.action = intl2.string(expanded ? t["6MwJo/"] : t.lBeKY2);
-    t.accessibilityLabel = intl.formatToPlainString(_modDef2700.P3IwIo, obj4);
+    t.accessibilityLabel = intl.formatToPlainString(_modDef2708.P3IwIo, obj4);
     obj4 = { expanded };
     t.accessibilityState = obj4;
     t.onPress = function handlePress() {
@@ -79,7 +79,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const diff = nativeDefault.radii.md - nativeDefault.space.PX_4 / 2;
 let result = nativeDefault.space.PX_4 / 2;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { row: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE }, header: null, identity: null, icon: null, copy: null, title: null, name: null, badgeContainer: null, badge: null, subtitle: null, body: null, measurement: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
@@ -153,14 +153,14 @@ export default function DiscoverAnnouncementCard(announcement) {
     });
     obj3.accessibilityLabel = found.join(", ");
     const intl3 = announcement(1114).intl;
-    obj3.accessibilityHint = intl3.string(title(2700).nkweXX);
+    obj3.accessibilityHint = intl3.string(title(2708).nkweXX);
     obj3.onPress = onProfileOpen;
     if (null != announcement.iconUrl) {
       const obj5 = { accessible: false, source: null, style: null };
       const obj6 = { uri: announcement.iconUrl };
       obj5.source = obj6;
       obj5.style = tmp.icon;
-      let tmp20 = closure_8(tmp18(6042), obj5);
+      let tmp20 = closure_8(tmp18(6051), obj5);
       let tmp19 = closure_8;
     } else {
       tmp19 = closure_8;
@@ -171,26 +171,26 @@ export default function DiscoverAnnouncementCard(announcement) {
     const obj8 = { style: tmp.copy, children: null };
     const obj9 = { style: tmp.title, children: null };
     const obj10 = { variant: "heading-sm/semibold", color: "text-strong", lineClamp: 1, style: tmp.name, children: title };
-    const items3 = [tmp19(announcement(5846).Heading, obj10), , ];
+    const items3 = [tmp19(announcement(5855).Heading, obj10), , ];
     let tmp19Result = null;
     if (null != memo) {
       const obj11 = { accessible: false, style: tmp.badgeContainer, children: null };
       const obj12 = { guild: memo, style: tmp.badge };
-      obj11.children = tmp19(tmp18(9483), obj12);
+      obj11.children = tmp19(tmp18(9499), obj12);
       tmp19Result = tmp19(closure_6, obj11);
     }
     items3[1] = tmp19Result;
     const obj13 = { size: "xxs", color: title(575).colors.ICON_SUBTLE, accessible: false };
-    items3[2] = tmp19(announcement(7805).ChevronSmallRightIcon, obj13);
+    items3[2] = tmp19(announcement(7815).ChevronSmallRightIcon, obj13);
     obj9.children = items3;
     const items4 = [closure_9(closure_6, obj9), ];
     let tmp3Result = null;
     if (null != channelName) {
       const obj14 = { style: tmp.subtitle, children: null };
       const obj15 = { size: "xxs", color: tmp18(575).colors.ICON_MUTED, accessible: false };
-      const items5 = [tmp19(tmp16(6904).AnnouncementsIcon, obj15), , ];
+      const items5 = [tmp19(tmp16(6914).AnnouncementsIcon, obj15), , ];
       const obj16 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, style: tmp.name, children: channelName };
-      items5[1] = tmp19(tmp16(5846).Text, obj16);
+      items5[1] = tmp19(tmp16(5855).Text, obj16);
       let tmp19Result2 = null;
       if (null != timestamp) {
         const obj17 = { timestamp };

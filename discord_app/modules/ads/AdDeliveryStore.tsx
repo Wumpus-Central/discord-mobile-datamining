@@ -1,14 +1,14 @@
-// === Module 9825: AdDeliveryStore ===
+// === Module 9841: AdDeliveryStore ===
 
-// Module 9825 (AdDeliveryStore)
+// Module 9841 (AdDeliveryStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6197 */;
-import AdCreativeType from "AdCreativeType" /* 6198 */;
-import QuestServerUtils from "QuestServerUtils" /* 9800 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9808 */;
+import AdPlacement from "AdPlacement" /* 6207 */;
+import AdCreativeType from "AdCreativeType" /* 6208 */;
+import QuestServerUtils from "QuestServerUtils" /* 9816 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9824 */;
 import _toArray from "_toArray" /* 717 */;
 
 require = fn;
@@ -76,7 +76,7 @@ let closure_13 = null;
 let c14 = false;
 let map2 = new Map();
 let set = new Set();
-let items = [fn(6197).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6197).AdPlacement.MOBILE_HOME_DOCK_AREA];
+let items = [fn(6207).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6207).AdPlacement.MOBILE_HOME_DOCK_AREA];
 const Store = initializeDefault.Store;
 class AdDeliveryStore extends Store {
 }
@@ -279,7 +279,9 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
       const obj = { type: AdCreativeType.AdCreativeType.QUEST_HOME_HERO, questHomeHero: fetchedAt.questHomeHero };
       tmp4 = obj;
     }
-    const obj2 = { creative: tmp4, fetchedAt: fetchedAt.fetchedAt, ttlMillis: AdDecisionUtils.resolveResponseTtl(fetchedAt.responseTtlSeconds), adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
+    const obj2 = { creative: tmp4, fetchedAt: fetchedAt.fetchedAt, ttlMillis: null, adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
+    const responseTtl = AdDecisionUtils.resolveResponseTtl(fetchedAt.responseTtlSeconds);
+    obj2.ttlMillis = Math.min(responseTtl, AdDecisionUtils.resolveResponseTtl(fetchedAt.batchTtlSeconds));
     ({ adDecisionData: obj4.adDecisionData, adContext: obj4.adContext, metadataSealed: obj4.metadataSealed, trafficMetadataSealed: obj4.trafficMetadataSealed, provenanceMetadataSealed: obj4.provenanceMetadataSealed } = fetchedAt);
     map1 = new Map(map1);
     items = [obj2];

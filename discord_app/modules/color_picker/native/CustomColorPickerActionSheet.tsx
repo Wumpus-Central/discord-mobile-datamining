@@ -1,13 +1,13 @@
-// === Module 12707: CustomColorPickerActionSheet ===
+// === Module 12737: CustomColorPickerActionSheet ===
 
-// Module 12707 (CustomColorPickerActionSheet)
+// Module 12737 (CustomColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import ColorUtils from "ColorUtils" /* 5312 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12709 */;
+import ColorUtils from "ColorUtils" /* 5324 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12739 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,7 +45,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let c8 = "#000000";
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 }, suggestedColor: null, suggestedColorsContainer: null };
 const obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
 obj2.suggestedColor = { minWidth: 32, height: 32, borderRadius: nativeDefault.radii.xs };
@@ -127,8 +127,8 @@ export default function CustomColorPickerActionSheet(arg0) {
   const intl2 = onSelect(1114).intl;
   obj9.text = intl2.string(onSelect(1114).t.XqMe3N);
   obj9.onPress = callback1;
-  obj7.trailing = sharedValue2(onSelect(5860).Button, obj9);
-  obj5.header = sharedValue2(onSelect(7737).BottomSheetTitleHeader, obj7);
+  obj7.trailing = sharedValue2(onSelect(5869).Button, obj9);
+  obj5.header = sharedValue2(onSelect(7747).BottomSheetTitleHeader, obj7);
   const obj10 = { style: tmp.container, children: null };
   const obj11 = { accessibilityLabel: null, value: null, onChange: null, maxLength: 7 };
   const intl3 = onSelect(1114).intl;
@@ -151,7 +151,7 @@ export default function CustomColorPickerActionSheet(arg0) {
       const result2 = sharedValue2.set(hex2rgb2hsvResult.v / 100);
     }
   };
-  const items3 = [sharedValue2(onSelect(7055).TextInput, obj11), , ];
+  const items3 = [sharedValue2(onSelect(7065).TextInput, obj11), , ];
   const obj12 = { suggestedColors: null, onSelect: null, color: null };
   const obj8 = onSelect(1661);
   const tmp13 = updateInputHexValueFromHsv;
@@ -174,7 +174,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   }
   obj12.color = memo;
   items3[1] = sharedValue2(SuggestedColors, obj12);
-  items3[2] = sharedValue2(tmp16(12710), {
+  items3[2] = sharedValue2(tmp16(12740), {
     hue: sharedValue,
     saturation: sharedValue1,
     value: sharedValue2,
@@ -185,5 +185,5 @@ export default function CustomColorPickerActionSheet(arg0) {
   });
   obj10.children = items3;
   obj5.children = tmp13(tmp14, obj10);
-  return sharedValue2(onSelect(7738).BottomSheet, obj5);
+  return sharedValue2(onSelect(7748).BottomSheet, obj5);
 };

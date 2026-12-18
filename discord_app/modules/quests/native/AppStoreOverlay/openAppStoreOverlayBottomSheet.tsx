@@ -1,9 +1,9 @@
-// === Module 9972: openAppStoreOverlayBottomSheet ===
+// === Module 9988: openAppStoreOverlayBottomSheet ===
 
-// Module 9972 (openAppStoreOverlayBottomSheet)
+// Module 9988 (openAppStoreOverlayBottomSheet)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import AnalyticsActions from "AnalyticsActions" /* 9830 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9968 */;
+import AnalyticsActions from "AnalyticsActions" /* 9846 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9984 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

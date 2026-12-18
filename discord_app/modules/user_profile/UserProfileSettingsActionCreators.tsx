@@ -1,12 +1,12 @@
-// === Module 8806: UserProfileSettingsActionCreators ===
+// === Module 8821: UserProfileSettingsActionCreators ===
 
-// Module 8806 (UserProfileSettingsActionCreators)
+// Module 8821 (UserProfileSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1414 from "module_1414" /* 1414 */;
-import GuildTagUtils from "GuildTagUtils" /* 8807 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildTagUtils from "GuildTagUtils" /* 8822 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserProfileStore from "UserProfileStore" /* 7953 */;
 
 require = fn;
 const size = fn(2);

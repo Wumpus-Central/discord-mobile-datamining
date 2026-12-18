@@ -1,7 +1,6 @@
-// === Module 14039: useAutocompleter ===
+// === Module 14062: useAutocompleter ===
 
-// Module 14039 (useAutocompleter)
-import sortByMatchScoreDefault from "sortByMatchScore" /* 9119 */;
+// Module 14062 (useAutocompleter)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,10 +10,11 @@ const result = size.fileFinishedImporting("modules/share/useAutocompleter.tsx");
 export default function useAutocompleter(searchOptions) {
   searchOptions = searchOptions.searchOptions;
   dependencyMap = undefined;
-  [tmp2, c1] = noop.useState({ results: [], query: "" });
-  const tmp3 = searchOptions(6804)(() => {
-    const obj = new sortByMatchScoreDefault((results, query) => {
-      closure_1_1({ results, query });
+  [tmp2, c1] = noop.useState({ results: [], query: "", isSearching: false });
+  const tmp3 = searchOptions(6814)(() => {
+    let obj = new searchOptions(_undefined[3])((results, query) => {
+      obj = { results, query, isSearching: obj.isSearching };
+      c1(obj);
     });
     obj.setLimit(20);
     obj.search("");
@@ -41,7 +41,7 @@ export default function useAutocompleter(searchOptions) {
     if (tmp) {
       const resultTypes2 = options.resultTypes;
       tmp = resultTypes.length === resultTypes2.size && resultTypes.every((item) => resultTypes2.has(item));
-      const tmp2 = resultTypes.length === resultTypes2.size && resultTypes.every((item) => resultTypes2.has(item));
+      let tmp2 = resultTypes.length === resultTypes2.size && resultTypes.every((item) => resultTypes2.has(item));
     }
     if (!tmp) {
       options.setResultTypes(resultTypes);
@@ -56,7 +56,17 @@ export default function useAutocompleter(searchOptions) {
       str = query;
     }
     options.search(str);
+    _undefined((isSearching) => {
+      let tmp2 = isSearching;
+      if (isSearching.isSearching !== isSearching.isSearching) {
+        const obj = {};
+        const merged = Object.assign(isSearching);
+        obj.isSearching = tmp.isSearching;
+        tmp2 = obj;
+      }
+      return tmp2;
+    });
   }, items2);
-  const merged = Object.assign(tmp2);
+  let merged = Object.assign(tmp2);
   return obj;
 };

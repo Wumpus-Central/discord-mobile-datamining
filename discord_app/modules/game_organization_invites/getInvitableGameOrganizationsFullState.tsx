@@ -1,13 +1,13 @@
-// === Module 12319: getInvitableGameOrganizationsFullState ===
+// === Module 12349: getInvitableGameOrganizationsFullState ===
 
-// Module 12319 (getInvitableGameOrganizationsFullState)
+// Module 12349 (getInvitableGameOrganizationsFullState)
 import util from "util" /* 1114 */;
-import _modDef2696 from "module_2696" /* 2696 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11685 */;
+import _modDef2704 from "module_2704" /* 2704 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11706 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const constants = fn(11677).GameOrganizationDisplayNouns;
+const constants = fn(11698).GameOrganizationDisplayNouns;
 let closure_5 = { kind: "available" };
 let closure_6 = { kind: "all_full" };
 const size = fn(2);
@@ -34,7 +34,7 @@ export function getGameOrganizationFullSubLabel(data, arg1) {
     displayNoun = constants.GUILD;
   }
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef2696.xuM052, { orgName: data.name, displayNoun });
+  return intl.formatToPlainString(_modDef2704.xuM052, { orgName: data.name, displayNoun });
 }
 export function getInvitableGameOrganizationsFullSubLabel(kind, stateFromStores) {
   kind = kind.kind;
@@ -50,10 +50,10 @@ export function getInvitableGameOrganizationsFullSubLabel(kind, stateFromStores)
       }
       const intl2 = util.intl;
       const obj = { orgName: kind.organization.name, displayNoun };
-      return intl2.formatToPlainString(_modDef2696.xuM052, obj);
+      return intl2.formatToPlainString(_modDef2704.xuM052, obj);
     } else if ("all_full" === kind) {
       const intl = util.intl;
-      return intl.string(_modDef2696.bY80Jh);
+      return intl.string(_modDef2704.bY80Jh);
     }
   }
 }

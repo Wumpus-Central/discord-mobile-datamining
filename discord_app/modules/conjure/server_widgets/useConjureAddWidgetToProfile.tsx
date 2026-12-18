@@ -1,12 +1,12 @@
-// === Module 16036: useConjureAddWidgetToProfile ===
+// === Module 16160: useConjureAddWidgetToProfile ===
 
-// Module 16036 (useConjureAddWidgetToProfile)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
-import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 16037 */;
+// Module 16160 (useConjureAddWidgetToProfile)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
+import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 16161 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserProfileStore from "UserProfileStore" /* 7953 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -161,7 +161,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
               if ("guild" !== tmp2.install_scope) {
                 c2 = 2;
                 c3 = 1;
-                const obj4 = { value: tmp2(16037).addOwnConjureWidgetToProfile(application_id, showToast.showToast), done: false };
+                const obj4 = { value: tmp2(16161).addOwnConjureWidgetToProfile(application_id, showToast.showToast), done: false };
                 return obj4;
               } else {
                 const promise = new Promise((arg0) => c2.turnOnServerWidget(closure_1_0, closure_1, id.id, arg0));
@@ -171,7 +171,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                 return obj6;
               }
             }
-            obj9 = tmp2(16037);
+            obj9 = tmp2(16161);
           }
         } else {
           if (1 === tmp5) {
@@ -188,9 +188,9 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
             throw value;
           } else if (arg0 !== 2) {
             if (value) {
-              const result = tmp2(10945).setConjureCopyWidgetOffered(closure_128_0, false);
+              const result = tmp2(10963).setConjureCopyWidgetOffered(closure_128_0, false);
               closure_129_1();
-              const obj = tmp2(10945);
+              const obj = tmp2(10963);
             }
           }
           c3 = 3;

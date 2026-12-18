@@ -1,6 +1,6 @@
-// === Module 6630: CheckpointExperiments ===
+// === Module 6640: CheckpointExperiments ===
 
-// Module 6630 (CheckpointExperiments)
+// Module 6640 (CheckpointExperiments)
 import ApexExperiment_mod from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

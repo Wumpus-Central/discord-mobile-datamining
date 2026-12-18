@@ -1,16 +1,16 @@
-// === Module 18244: useFilterState ===
+// === Module 18356: useFilterState ===
 
-// Module 18244 (useFilterState)
+// Module 18356 (useFilterState)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-function fromFilterStateToRequestBody(itemTypeFilters, arg1) {
-  ({ thirdPartyOnly, sort, searchQuery } = itemTypeFilters);
-  const obj = { item_types: Array.from(itemTypeFilters.itemTypeFilters), colors: Array.from(colorFilters), themes: Array.from(themeFilters), orbs_eligible: orbEligible || undefined, is_first_party: !thirdPartyOnly, promotion_filter: offerEligible || undefined, offset: queryPageOffset, limit: queryPageSize, sort_type: null, sort_direction: null, search: null, include_unpublished: null, published_collections_only: true };
-  ({ colorFilters, themeFilters, orbEligible, offerEligible, queryPageSize, queryPageOffset } = itemTypeFilters);
+function fromFilterStateToRequestBody(state, arg1) {
+  ({ thirdPartyOnly, sort, searchQuery } = state);
+  const obj = { item_types: Array.from(state.itemTypeFilters), colors: Array.from(colorFilters), themes: Array.from(themeFilters), orbs_eligible: orbEligible || undefined, is_first_party: !thirdPartyOnly, promotion_filter: offerEligible || undefined, offset: queryPageOffset, limit: queryPageSize, sort_type: null, sort_direction: null, search: null, include_unpublished: null, published_collections_only: true };
+  ({ colorFilters, themeFilters, orbEligible, offerEligible, queryPageSize, queryPageOffset } = state);
   ({ sortType: obj.sort_type, sortDirection: obj.sort_direction } = sort);
   let substr;
   if ("" !== searchQuery) {
@@ -32,8 +32,8 @@ let set1 = new Set();
 obj4.themeFilters = new Set();
 obj4.sort = sort;
 const module_560 = fn(560);
-const module_5917 = fn(5917);
-const obj11 = module_560.create(module_5917.subscribeWithSelector((arg0, arg1) => {
+const module_5926 = fn(5926);
+const obj11 = module_560.create(module_5926.subscribeWithSelector((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
   let obj = {};

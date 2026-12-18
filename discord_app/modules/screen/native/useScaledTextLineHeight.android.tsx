@@ -1,9 +1,9 @@
-// === Module 5884: useScaledTextLineHeight ===
+// === Module 5893: useScaledTextLineHeight ===
 
-// Module 5884 (useScaledTextLineHeight)
-import Text_Text from "Text/Text" /* 5846 */;
-import useFontScale from "useFontScale" /* 5867 */;
-import NativeFontModuleDefault from "NativeFontModule" /* 5885 */;
+// Module 5893 (useScaledTextLineHeight)
+import Text_Text from "Text/Text" /* 5855 */;
+import useFontScale from "useFontScale" /* 5876 */;
+import NativeFontModuleDefault from "NativeFontModule" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();
@@ -18,8 +18,8 @@ export function scaleLineHeight(fontSize) {
   }
   return value;
 }
-export function scaleTextLineHeight(c10, fontScale) {
-  const lineHeight = Text_Text.TextStyleSheet[c10].lineHeight;
+export function scaleTextLineHeight(GENERIC_HEADER_SUBTITLE_VARIANT, fontScale) {
+  const lineHeight = Text_Text.TextStyleSheet[GENERIC_HEADER_SUBTITLE_VARIANT].lineHeight;
   value = map.get(lineHeight);
   if (null == value) {
     const scaledHeightForText = NativeFontModuleDefault.getScaledHeightForText(lineHeight);

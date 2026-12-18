@@ -1,9 +1,9 @@
-// === Module 7937: leaveFrame ===
+// === Module 7951: leaveFrame ===
 
-// Module 7937 (leaveFrame)
+// Module 7951 (leaveFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import FramesStore from "FramesStore" /* 5508 */;
 
 require = fn;
 const size = fn(2);

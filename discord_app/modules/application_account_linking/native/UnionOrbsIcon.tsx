@@ -1,17 +1,17 @@
-// === Module 20155: UnionOrbsIcon ===
+// === Module 20238: UnionOrbsIcon ===
 
-// Module 20155 (UnionOrbsIcon)
+// Module 20238 (UnionOrbsIcon)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import _modDef18234 from "module_18234" /* 18234 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import _modDef18346 from "module_18346" /* 18346 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 const obj2 = { container: { width: "auto" }, dot: null, orb: null };
 let size = { width: 5, height: 5, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 obj2.dot = size;
@@ -26,7 +26,7 @@ export function UnionOrbsIcon() {
   const obj = { direction: "horizontal", align: "center", spacing: 4, style: tmp.container, children: null };
   items = [React4(View, { style: tmp.dot }), , ];
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef18234 };
+  const obj4 = { uri: _modDef18346 };
   obj3.source = obj4;
   obj3.style = tmp.orb;
   items[1] = React4(FastImageDefault, obj3);

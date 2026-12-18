@@ -1,9 +1,9 @@
-// === Module 20373: VoiceLowIcon ===
+// === Module 20457: VoiceLowIcon ===
 
-// Module 20373 (VoiceLowIcon)
+// Module 20457 (VoiceLowIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod20374 from "module_20374" /* 20374 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod20458 from "module_20458" /* 20458 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VoiceLowIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20374, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20458, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

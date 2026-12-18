@@ -1,9 +1,9 @@
-// === Module 11979: ChannelInfoActionCreators ===
+// === Module 12000: ChannelInfoActionCreators ===
 
-// Module 11979 (ChannelInfoActionCreators)
+// Module 12000 (ChannelInfoActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
-import ChannelStatusStore from "ChannelStatusStore" /* 9887 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
+import ChannelStatusStore from "ChannelStatusStore" /* 9903 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/ChannelInfoActionCreators.tsx");

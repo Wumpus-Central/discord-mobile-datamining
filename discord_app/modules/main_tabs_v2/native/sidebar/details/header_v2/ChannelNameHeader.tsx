@@ -1,20 +1,20 @@
-// === Module 19878: ChannelNameHeader ===
+// === Module 19963: ChannelNameHeader ===
 
-// Module 19878 (ChannelNameHeader)
+// Module 19963 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import _modDef4390 from "module_4390" /* 4390 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import transitionToChannel from "transitionToChannel" /* 5886 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import ChannelUtils from "ChannelUtils" /* 5934 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10147 */;
+import _modDef4398 from "module_4398" /* 4398 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import transitionToChannel from "transitionToChannel" /* 5895 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import ChannelUtils from "ChannelUtils" /* 5943 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10165 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import PresenceStore from "PresenceStore" /* 5707 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import PresenceStore from "PresenceStore" /* 5716 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -105,16 +105,16 @@ function ChannelSubtitle(channel) {
       tmp8 = null;
       if ("" !== stateFromStores) {
         const obj2 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: stateFromStores };
-        tmp8 = closure_12(tmp(5846).Text, obj2);
+        tmp8 = closure_12(tmp(5855).Text, obj2);
       }
     }
     return tmp8;
   } else if (channel.isGameInvitesChannel()) {
     const intl = tmp(1114).intl;
-    let stringResult = intl.string(_modDef4390["D+2/QP"]);
+    let stringResult = intl.string(_modDef4398["D+2/QP"]);
   } else {
-    stringResult = tmp(5934).channelTypeString(channel);
-    const tmpResult = tmp(5934);
+    stringResult = tmp(5943).channelTypeString(channel);
+    const tmpResult = tmp(5943);
   }
   let obj = channel(504);
 }
@@ -218,7 +218,7 @@ function ChannelNameHeaderContent(channel) {
 function DMChannelNameHeader(channel) {
   channel = channel.channel;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7752)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7762)().analyticsLocations;
   items = [channel, analyticsLocations];
   const callback = noop.useCallback(() => {
     const recipientId = channel.getRecipientId();
@@ -230,7 +230,7 @@ function DMChannelNameHeader(channel) {
   let obj = { style: null, onPress: callback, children: closure_12(ChannelNameHeaderContent, { channel }) };
   const items1 = [closure_15().container, channel.containerStyle];
   obj.style = items1;
-  return closure_12(channel(6951).PressableOpacity, obj);
+  return closure_12(channel(6961).PressableOpacity, obj);
 }
 function DefaultChannelNameHeader(arg0) {
   ({ channel, containerStyle } = arg0);
@@ -245,7 +245,7 @@ const Constants = fn(1071);
 ({ Permissions: closure_10, StatusTypes: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { container: { flexDirection: "row", gap: nativeDefault.space.PX_12, alignItems: "center" }, channelIcon: { height: 40, width: 40, justifyContent: "center", alignItems: "center" }, channelTypeBox: null, channelData: null, statusStyle: null };
 let obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12, alignItems: "center" };
 obj.channelTypeBox = { borderRadius: nativeDefault.modules.mobile.CHANNEL_NAME_CHANNEL_ICON_RADIUS, borderWidth: nativeDefault.modules.mobile.CHANNEL_NAME_CHANNEL_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };

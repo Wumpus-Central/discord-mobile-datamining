@@ -1,17 +1,17 @@
-// === Module 14479: buildEmbeddedContext ===
+// === Module 14510: buildEmbeddedContext ===
 
-// Module 14479 (buildEmbeddedContext)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5237 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5513 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import FramesStore from "FramesStore" /* 5506 */;
-import InteractionStore from "InteractionStore" /* 8521 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+// Module 14510 (buildEmbeddedContext)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5515 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import FramesStore from "FramesStore" /* 5508 */;
+import InteractionStore from "InteractionStore" /* 8536 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 
 require = fn;
-const asLaunched = fn(5507).asLaunched;
-const MOBILE = fn(14480).ActivityPlatform.MOBILE;
+const asLaunched = fn(5509).asLaunched;
+const MOBILE = fn(14511).ActivityPlatform.MOBILE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/buildEmbeddedContext.tsx");
 

@@ -1,8 +1,8 @@
-// === Module 15098: getCoverImageFromActivity ===
+// === Module 15129: getCoverImageFromActivity ===
 
-// Module 15098 (getCoverImageFromActivity)
+// Module 15129 (getCoverImageFromActivity)
 import Constants from "Constants" /* 2152 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7884 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.ACTIVITY_INVITE_COVER_IMAGE_SIZE;

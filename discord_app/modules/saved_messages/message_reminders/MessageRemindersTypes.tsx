@@ -1,6 +1,6 @@
-// === Module 11715: MessageRemindersTypes ===
+// === Module 11736: MessageRemindersTypes ===
 
-// Module 11715 (MessageRemindersTypes)
+// Module 11736 (MessageRemindersTypes)
 import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;

@@ -1,8 +1,8 @@
-// === Module 12137: ConversationsAnalytics ===
+// === Module 12167: ConversationsAnalytics ===
 
-// Module 12137 (ConversationsAnalytics)
+// Module 12167 (ConversationsAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

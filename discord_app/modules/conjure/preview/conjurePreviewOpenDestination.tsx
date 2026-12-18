@@ -1,13 +1,13 @@
-// === Module 19372: conjurePreviewOpenDestination ===
+// === Module 19453: conjurePreviewOpenDestination ===
 
-// Module 19372 (conjurePreviewOpenDestination)
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19373 */;
+// Module 19453 (conjurePreviewOpenDestination)
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19454 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 
 const require = globalThis.__r;
 
@@ -104,9 +104,9 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo2) {
                 const found1 = sorted.find((item) => dependencyMap.some((id) => {
                   let tmp3 = item.id === id.id;
                   if (!tmp3) {
-                    const channelName = item(5943).computeChannelName(tmp2, stateFromStores, appChannel);
-                    tmp3 = channelName === closure_1(19373)(tmp);
-                    const obj = item(5943);
+                    const channelName = item(5952).computeChannelName(tmp2, stateFromStores, appChannel);
+                    tmp3 = channelName === closure_1(19454)(tmp);
+                    const obj = item(5952);
                   }
                   return tmp3;
                 }));

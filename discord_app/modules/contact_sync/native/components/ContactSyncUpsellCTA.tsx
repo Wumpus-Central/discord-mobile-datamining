@@ -1,18 +1,18 @@
-// === Module 15455: ContactSyncUpsellCTA ===
+// === Module 15484: ContactSyncUpsellCTA ===
 
-// Module 15455 (ContactSyncUpsellCTA)
+// Module 15484 (ContactSyncUpsellCTA)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13862 */;
-import _modDef15456 from "module_15456" /* 15456 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13885 */;
+import _modDef15485 from "module_15485" /* 15485 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const dismissUpsellCTA = fn(13865).dismissUpsellCTA;
+const dismissUpsellCTA = fn(13888).dismissUpsellCTA;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { container: { padding: 12, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_7 = createStyles.createStyles(obj);
 let obj3 = { padding: 12, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -46,10 +46,10 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       };
       items = [obj3];
       obj2.options = items;
-      const result = location(7791).showSimpleActionSheet(obj2);
+      const result = location(7801).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15456,
+    iconSource: _modDef15485,
     title: null,
     subtitle: null
   };
@@ -59,7 +59,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
   obj.title = intl.string(location(1114).t.T6Rfd9);
   const intl2 = location(1114).intl;
   obj.subtitle = intl2.string(location(1114).t.c6KIpg);
-  return jsx(location(8333).FormCTA, {
+  return jsx(location(8348).FormCTA, {
     onPress: function handleOpen() {
       const obj2 = { type: constants2.CONTACT_SYNC_MODAL, location: null };
       let str = location;
@@ -84,10 +84,10 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       };
       items = [obj3];
       obj2.options = items;
-      const result = location(7791).showSimpleActionSheet(obj2);
+      const result = location(7801).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15456,
+    iconSource: _modDef15485,
     title: null,
     subtitle: null
   });

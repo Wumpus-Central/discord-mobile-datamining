@@ -1,10 +1,10 @@
-// === Module 5312: ColorUtils ===
+// === Module 5324: ColorUtils ===
 
-// Module 5312 (ColorUtils)
+// Module 5324 (ColorUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
-import utils_ColorDefault from "utils/Color" /* 5313 */;
+import utils_ColorDefault from "utils/Color" /* 5325 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

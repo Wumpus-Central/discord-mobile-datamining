@@ -1,18 +1,18 @@
-// === Module 14164: BadgeProgressSection ===
+// === Module 14187: BadgeProgressSection ===
 
-// Module 14164 (BadgeProgressSection)
+// Module 14187 (BadgeProgressSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14135 */;
-import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14144 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14158 */;
+import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14167 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { section: { gap: nativeDefault.space.PX_12 }, row: null, content: null, track: null, fill: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.row = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_16 };

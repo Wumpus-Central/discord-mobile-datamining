@@ -1,31 +1,31 @@
-// === Module 21196: GuildSettingsRoleSubscriptionTierEdit ===
+// === Module 21242: GuildSettingsRoleSubscriptionTierEdit ===
 
-// Module 21196 (GuildSettingsRoleSubscriptionTierEdit)
+// Module 21242 (GuildSettingsRoleSubscriptionTierEdit)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import ToastUtils from "ToastUtils" /* 6036 */;
-import TrashIcon from "TrashIcon" /* 6062 */;
-import TableRowGroup from "TableRowGroup" /* 7033 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7827 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11570 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13413 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17521 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21150 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21161 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 21165 */;
-import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 21168 */;
-import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 21190 */;
-import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 21192 */;
-import ActionableNoticeDefault from "ActionableNotice" /* 21197 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import ToastUtils from "ToastUtils" /* 6045 */;
+import TrashIcon from "TrashIcon" /* 6071 */;
+import TableRowGroup from "TableRowGroup" /* 7043 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7837 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11591 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13436 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17639 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21196 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21207 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 21211 */;
+import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 21214 */;
+import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 21236 */;
+import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 21238 */;
+import ActionableNoticeDefault from "ActionableNotice" /* 21243 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5241 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21154 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5253 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21200 */;
 
 require = fn;
 function ArchiveOrDeleteTierSection() {
@@ -136,13 +136,13 @@ function DraftPublishPrompt(ref) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const FetchState = fn(5241).FetchState;
-const GuildRoleSubscriptionsTierScenes = fn(17514).GuildRoleSubscriptionsTierScenes;
+const FetchState = fn(5253).FetchState;
+const GuildRoleSubscriptionsTierScenes = fn(17632).GuildRoleSubscriptionsTierScenes;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const ContentDismissActionType = fn(5164).ContentDismissActionType;
+const ContentDismissActionType = fn(5176).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { flex: 1 }, tabsContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_16 }, tabsContainerWithDraft: { paddingBottom: 0 }, tabContent: null, publishError: null, actionSection: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_16 };
 obj2.tabContent = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };

@@ -1,14 +1,14 @@
-// === Module 11288: GIFPicker ===
+// === Module 11309: GIFPicker ===
 
-// Module 11288 (GIFPicker)
+// Module 11309 (GIFPicker)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import GIFPickerActionCreatorsAll from "GIFPickerActionCreators" /* 11290 */;
-import GifPickerUtils from "GifPickerUtils" /* 11294 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11295 */;
-import GIFPickerSearchSuggestionsDefault from "GIFPickerSearchSuggestions" /* 11299 */;
+import GIFPickerActionCreatorsAll from "GIFPickerActionCreators" /* 11311 */;
+import GifPickerUtils from "GifPickerUtils" /* 11315 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11316 */;
+import GIFPickerSearchSuggestionsDefault from "GIFPickerSearchSuggestions" /* 11320 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11289 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11310 */;
 
 require = fn;
 const View = fn(17).View;
@@ -16,7 +16,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, ChatInputComponentViewedTypes: closure_9, GIF_FETCH_LIMIT_IOS: closure_10, GIFPickerResultTypes: closure_11, TooltipNames: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_15 = createStyles.createStyles({ container: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/gif_picker/native/GIFPicker.tsx");

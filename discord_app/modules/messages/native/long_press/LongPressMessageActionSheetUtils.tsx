@@ -1,36 +1,36 @@
-// === Module 12240: LongPressMessageActionSheetUtils ===
+// === Module 12270: LongPressMessageActionSheetUtils ===
 
-// Module 12240 (LongPressMessageActionSheetUtils)
+// Module 12270 (LongPressMessageActionSheetUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ChannelUtils from "ChannelUtils" /* 5934 */;
-import ToastUtils from "ToastUtils" /* 6036 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import ClipboardUtils from "ClipboardUtils" /* 7786 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8359 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9006 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11152 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11707 */;
-import SavedMessageSources from "SavedMessageSources" /* 11716 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12231 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12241 */;
-import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12246 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ChannelUtils from "ChannelUtils" /* 5943 */;
+import ToastUtils from "ToastUtils" /* 6045 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import ClipboardUtils from "ClipboardUtils" /* 7796 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8374 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9021 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11173 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11728 */;
+import SavedMessageSources from "SavedMessageSources" /* 11737 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12261 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12271 */;
+import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12276 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import PendingReplyStore from "PendingReplyStore" /* 11935 */;
-import EditMessageStore from "EditMessageStore" /* 11936 */;
-import UploadStore from "UploadStore" /* 8528 */;
+import PendingReplyStore from "PendingReplyStore" /* 11956 */;
+import EditMessageStore from "EditMessageStore" /* 11957 */;
+import UploadStore from "UploadStore" /* 8543 */;
 import UserStore from "UserStore" /* 1391 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11355 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11376 */;
 
 require = fn;
 function handleEdit(id, isForumPost, current, source) {
@@ -112,7 +112,7 @@ function handleCopyMessageLink(channel, id2, announceAsyncCompletion) {
     let stringResult = intl.string(util.t["+5kSoW"]);
     if (null != announceAsyncCompletion) {
       stringResult = announceAsyncCompletion(stringResult, "assertive");
-      const nextPromise = stringResult.then(() => id(5755).hideActionSheet(channel(12231).ACTION_SHEET_KEY));
+      const nextPromise = stringResult.then(() => id(fileSize[12]).hideActionSheet(channel(fileSize[13]).ACTION_SHEET_KEY));
     } else {
       tmp9();
     }
@@ -144,13 +144,13 @@ let closure_25 = async function _handleSendDM() {
     return value;
   })();
 };
-const isMessageComponentsV2 = fn(5258).isMessageComponentsV2;
+const isMessageComponentsV2 = fn(5270).isMessageComponentsV2;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, AnalyticsObjects: closure_12, AnalyticsPages: map1, AnalyticsSections: closure_14, ComponentActions: closure_15, GIF_RE_IOS: closure_16, MediaType: closure_17, MessageStates: closure_18, MessageTypes: closure_19 } = Constants);
-const isStaticChannelRoute = fn(5173).isStaticChannelRoute;
-let closure_21 = fn(6648).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
+const isStaticChannelRoute = fn(5185).isStaticChannelRoute;
+let closure_21 = fn(6658).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
-const size = fn(2);
+let size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/long_press/LongPressMessageActionSheetUtils.tsx");
 
 export function getContextBarCancelReason(edit, cancel) {
@@ -199,7 +199,7 @@ export function handleCopyId(id, fn) {
   const intl = util.intl;
   if (null != fn) {
     const promise = fn(stringResult, "assertive");
-    const nextPromise = fn(stringResult, "assertive").then(() => id(5755).hideActionSheet(channel(12231).ACTION_SHEET_KEY));
+    const nextPromise = fn(stringResult, "assertive").then(() => id(fileSize[12]).hideActionSheet(channel(fileSize[13]).ACTION_SHEET_KEY));
   } else {
     tmp3();
   }
@@ -232,7 +232,7 @@ export function longPressMessageOptionHandler(arg0) {
           }
         }
       }
-      tmpResult = channel(5829);
+      tmpResult = channel(5838);
     }
     const intl4 = channel(1114).intl;
     let tmp4 = label !== intl4.string(channel(1114).t.PHjkRE);
@@ -240,20 +240,20 @@ export function longPressMessageOptionHandler(arg0) {
       tmp4 = null == announceAsyncCompletion;
     }
     if (tmp4) {
-      id(5755).hideActionSheet();
-      let obj3 = id(5755);
+      id(5764).hideActionSheet();
+      let obj3 = id(5764);
     }
     const intl5 = channel(1114).intl;
     if (intl5.string(channel(1114).t["+78Pfm"]) !== label) {
       const intl34 = channel(1114).intl;
       if (intl34.string(channel(1114).t.n5EBAJ) !== label) {
         const intl35 = channel(1114).intl;
-        if (intl35.string(id(3158)["1D+vqy"]) === label) {
+        if (intl35.string(id(3166)["1D+vqy"]) === label) {
           if (tmpResult29.canReportMessageToMods(message)) {
-            let result = channel(8405).showReportToModMessageModal(message);
-            const tmpResult30 = channel(8405);
+            let result = channel(8420).showReportToModMessageModal(message);
+            const tmpResult30 = channel(8420);
           }
-          tmpResult29 = channel(11158);
+          tmpResult29 = channel(11179);
         } else {
           const intl36 = channel(1114).intl;
           if (intl36.string(channel(1114).t.k5WiPf) === label) {
@@ -261,7 +261,7 @@ export function longPressMessageOptionHandler(arg0) {
               if (null != message.messageReference) {
                 const guild_id2 = message.messageReference.guild_id;
                 if (null != guild_id2) {
-                  channel(1100).transitionToGuild(guild_id2, tmp144, tmp143);
+                  channel(1100).transitionToGuild(guild_id2, tmp146, tmp145);
                   const tmpResult31 = channel(1100);
                 }
               }
@@ -269,19 +269,19 @@ export function longPressMessageOptionHandler(arg0) {
           } else {
             const intl37 = channel(1114).intl;
             if (intl37.string(channel(1114).t["+TSRGD"]) === label) {
-              channel(5886).transitionToMessage(id, id2, { navigationReplace: true });
-              const tmpResult32 = channel(5886);
+              channel(5895).transitionToMessage(id, id2, { navigationReplace: true });
+              const tmpResult32 = channel(5895);
             } else {
               const intl38 = channel(1114).intl;
               if (intl38.string(channel(1114).t.zBoHlf) === label) {
-                channel(7786).copy(id2);
+                channel(7796).copy(id2);
                 const intl31 = channel(1114).intl;
-                const tmpResult33 = channel(7786);
+                const tmpResult33 = channel(7796);
                 if (null != announceAsyncCompletion) {
                   const tmp3Result = announceAsyncCompletion(stringResult, "assertive");
-                  const nextPromise = announceAsyncCompletion(stringResult, "assertive").then(() => id(5755).hideActionSheet(channel(12231).ACTION_SHEET_KEY));
+                  const nextPromise = announceAsyncCompletion(stringResult, "assertive").then(() => id(fileSize[12]).hideActionSheet(channel(fileSize[13]).ACTION_SHEET_KEY));
                 } else {
-                  tmp137();
+                  tmp139();
                 }
                 let tmp9 = nextPromise;
                 stringResult = intl31.string(channel(1114).t.svRBmK);
@@ -294,8 +294,8 @@ export function longPressMessageOptionHandler(arg0) {
                       const current7 = chatInputRef.current;
                       if (current7 != null) {
                         const _HermesInternal = HermesInternal;
-                        current7.insertText("@" + tmp150(5370).getUserTag(user, { decoration: "never" }), null, true);
-                        const tmp150Result = tmp150(5370);
+                        current7.insertText("@" + tmp152(5527).getUserTag(user, { decoration: "never" }), null, true);
+                        const tmp152Result = tmp152(5527);
                       }
                     }
                     if (chatInputRef != null) {
@@ -315,7 +315,7 @@ export function longPressMessageOptionHandler(arg0) {
                   const intl40 = channel(1114).intl;
                   if (intl40.string(channel(1114).t.cduTBL) === label) {
                     let obj2 = { userId: message.author.id, channelId: id, messageId: message.id, sourceAnalyticsLocations: analyticsLocations };
-                    tmp150(5898)(obj2);
+                    tmp152(5907)(obj2);
                   } else {
                     const intl41 = channel(1114).intl;
                     if (intl41.string(channel(1114).t.fsBWmS) === label) {
@@ -329,8 +329,8 @@ export function longPressMessageOptionHandler(arg0) {
                         }
                         if ("attachment" === sourceType) {
                           let obj4 = { message, attachment: selectedMedia.source };
-                          tmp150(5755).openLazy(channel(2127)(12254, dependencyMap.paths), "EditAttachmentActionSheet", obj4);
-                          const tmp150Result29 = tmp150(5755);
+                          tmp152(5764).openLazy(channel(2127)(12284, dependencyMap.paths), "EditAttachmentActionSheet", obj4);
+                          const tmp152Result29 = tmp152(5764);
                         }
                       } else {
                         const intl43 = channel(1114).intl;
@@ -347,7 +347,7 @@ export function longPressMessageOptionHandler(arg0) {
                           const intl28 = channel(1114).intl;
                           obj5.title = intl28.string(channel(1114).t.aIz1oV);
                           const obj6 = { channelId: id };
-                          obj5.children = jsx(tmp150(12242), { channelId: id });
+                          obj5.children = jsx(tmp152(12272), { channelId: id });
                           const intl29 = channel(1114).intl;
                           obj5.cancelText = intl29.string(channel(1114).t["ETE/oC"]);
                           const intl30 = channel(1114).intl;
@@ -355,8 +355,8 @@ export function longPressMessageOptionHandler(arg0) {
                           obj5.onConfirm = function onConfirm() {
                             return MessageActionCreatorsDefault.crosspostMessage(channel, id);
                           };
-                          tmp150(5753).show(obj5);
-                          const tmp150Result30 = tmp150(5753);
+                          tmp152(5762).show(obj5);
+                          const tmp152Result30 = tmp152(5762);
                         } else {
                           const intl44 = channel(1114).intl;
                           if (intl44.string(channel(1114).t.CvQ18w) === label) {
@@ -374,7 +374,7 @@ export function longPressMessageOptionHandler(arg0) {
                             const intl25 = channel(1114).intl;
                             obj7.body = intl25.string(channel(1114).t.WG5dyo);
                             const obj8 = { message };
-                            obj7.children = jsx(tmp150(12245), { message });
+                            obj7.children = jsx(tmp152(12275), { message });
                             const intl26 = channel(1114).intl;
                             obj7.cancelText = intl26.string(channel(1114).t.gm1Vej);
                             const intl27 = channel(1114).intl;
@@ -385,8 +385,8 @@ export function longPressMessageOptionHandler(arg0) {
                               const intl = util.intl;
                               AccessibilityAnnouncer.announce(intl.string(util.t.sCfDDl));
                             };
-                            tmp150(5753).show(obj7);
-                            const tmp150Result31 = tmp150(5753);
+                            tmp152(5762).show(obj7);
+                            const tmp152Result31 = tmp152(5762);
                           } else {
                             const intl45 = channel(1114).intl;
                             if (intl45.string(channel(1114).t["Bse+F/"]) === label) {
@@ -404,7 +404,7 @@ export function longPressMessageOptionHandler(arg0) {
                               const intl21 = channel(1114).intl;
                               obj9.body = intl21.string(channel(1114).t.NjEPp7);
                               const obj10 = { message };
-                              obj9.children = jsx(tmp150(12245), { message });
+                              obj9.children = jsx(tmp152(12275), { message });
                               const intl22 = channel(1114).intl;
                               obj9.cancelText = intl22.string(channel(1114).t.gm1Vej);
                               const intl23 = channel(1114).intl;
@@ -412,29 +412,29 @@ export function longPressMessageOptionHandler(arg0) {
                               obj9.onConfirm = function onConfirm() {
                                 return ChannelPinActionCreatorsDefault.unpinMessage(channel, id.id);
                               };
-                              tmp150(5753).show(obj9);
-                              const tmp150Result32 = tmp150(5753);
+                              tmp152(5762).show(obj9);
+                              const tmp152Result32 = tmp152(5762);
                             } else {
                               const intl46 = channel(1114).intl;
                               if (intl46.string(channel(1114).t["lE/PG3"]) === label) {
-                                const result1 = tmp150(6148).patchMessageGuildOfficial(id, id2, true);
-                                const tmp150Result33 = tmp150(6148);
+                                const result1 = tmp152(6158).patchMessageGuildOfficial(id, id2, true);
+                                const tmp152Result33 = tmp152(6158);
                               } else {
                                 const intl47 = channel(1114).intl;
                                 if (intl47.string(channel(1114).t["2km5Gf"]) === label) {
-                                  const result2 = tmp150(6148).patchMessageGuildOfficial(id, id2, false);
-                                  const tmp150Result34 = tmp150(6148);
+                                  const result2 = tmp152(6158).patchMessageGuildOfficial(id, id2, false);
+                                  const tmp152Result34 = tmp152(6158);
                                 } else {
                                   const intl48 = channel(1114).intl;
                                   if (intl48.string(channel(1114).t.xwMqD7) === label) {
                                     if (message.state === constants7.SENDING) {
-                                      tmp150(6650).cancelRequest(id2);
-                                      const tmp150Result35 = tmp150(6650);
-                                      tmp150(6148).deleteMessage(id, id2, true);
-                                      const tmp150Result36 = tmp150(6148);
-                                    } else if (message.state === tmp97.SEND_FAILED) {
-                                      tmp150(6148).deleteMessage(id, id2, true);
-                                      const tmp150Result37 = tmp150(6148);
+                                      tmp152(6660).cancelRequest(id2);
+                                      const tmp152Result35 = tmp152(6660);
+                                      tmp152(6158).deleteMessage(id, id2, true);
+                                      const tmp152Result36 = tmp152(6158);
+                                    } else if (message.state === tmp99.SEND_FAILED) {
+                                      tmp152(6158).deleteMessage(id, id2, true);
+                                      const tmp152Result37 = tmp152(6158);
                                     } else {
                                       closure_132_0 = id;
                                       closure_132_1 = message;
@@ -450,7 +450,7 @@ export function longPressMessageOptionHandler(arg0) {
                                       const intl17 = channel(1114).intl;
                                       obj12.body = intl17.string(channel(1114).t.AMvpS4);
                                       const obj13 = { message };
-                                      obj12.children = jsx(tmp150(12245), { message });
+                                      obj12.children = jsx(tmp152(12275), { message });
                                       const intl18 = channel(1114).intl;
                                       obj12.cancelText = intl18.string(channel(1114).t.gm1Vej);
                                       const intl19 = channel(1114).intl;
@@ -458,12 +458,12 @@ export function longPressMessageOptionHandler(arg0) {
                                       obj12.onConfirm = function onConfirm() {
                                         MessageActionCreatorsDefault.deleteMessage(channel, id.id, false);
                                       };
-                                      tmp150(5753).show(obj12);
-                                      const tmp150Result38 = tmp150(5753);
+                                      tmp152(5762).show(obj12);
+                                      const tmp152Result38 = tmp152(5762);
                                     }
                                     const obj15 = { channel_id: id, guild_id, action_sheet_option: "delete", message_state: message.state };
-                                    tmp150(5706).trackWithMetadata(constants.MESSAGE_ACTION_SHEET_OPTION_PRESSED, obj15);
-                                    const tmp150Result39 = tmp150(5706);
+                                    tmp152(5715).trackWithMetadata(constants.MESSAGE_ACTION_SHEET_OPTION_PRESSED, obj15);
+                                    const tmp152Result39 = tmp152(5715);
                                   } else {
                                     const intl49 = channel(1114).intl;
                                     if (intl49.string(channel(1114).t["5911Lb"]) === label) {
@@ -472,58 +472,58 @@ export function longPressMessageOptionHandler(arg0) {
                                       if (uploaderFileForMessageId != null) {
                                         items = uploaderFileForMessageId.items;
                                       }
-                                      tmp150(12248)(channel, message, items, SendMessageOptionsStore.getOptions(message.id));
-                                      const tmp150Result40 = tmp150(12248);
+                                      tmp152(12278)(channel, message, items, SendMessageOptionsStore.getOptions(message.id));
+                                      const tmp152Result40 = tmp152(12278);
                                       const obj17 = { channel_id: id, guild_id, action_sheet_option: "retry", message_state: message.state };
-                                      tmp150(5706).trackWithMetadata(constants.MESSAGE_ACTION_SHEET_OPTION_PRESSED, obj17);
-                                      const tmp150Result41 = tmp150(5706);
+                                      tmp152(5715).trackWithMetadata(constants.MESSAGE_ACTION_SHEET_OPTION_PRESSED, obj17);
+                                      const tmp152Result41 = tmp152(5715);
                                     } else {
                                       const intl50 = channel(1114).intl;
                                       if (intl50.string(channel(1114).t.JrGD7E) === label) {
                                         const contentMessage = message.getContentMessage();
                                         if (isMessageComponentsV2(contentMessage)) {
-                                          const allTextDisplayContent = channel(6257).getAllTextDisplayContent(contentMessage.components);
+                                          const allTextDisplayContent = channel(6267).getAllTextDisplayContent(contentMessage.components);
                                           if (null != allTextDisplayContent) {
-                                            channel(7786).copy(allTextDisplayContent);
-                                            const tmpResult35 = channel(7786);
+                                            channel(7796).copy(allTextDisplayContent);
+                                            const tmpResult35 = channel(7796);
                                           }
-                                          const tmpResult34 = channel(6257);
+                                          const tmpResult34 = channel(6267);
                                         } else {
-                                          channel(7786).copy(contentMessage.content);
-                                          const tmpResult36 = channel(7786);
+                                          channel(7796).copy(contentMessage.content);
+                                          const tmpResult36 = channel(7796);
                                         }
                                         const intl15 = channel(1114).intl;
                                         if (null != announceAsyncCompletion) {
                                           const tmp3Result3 = announceAsyncCompletion(stringResult1, "assertive");
-                                          const nextPromise1 = announceAsyncCompletion(stringResult1, "assertive").then(() => id(5755).hideActionSheet(channel(12231).ACTION_SHEET_KEY));
+                                          const nextPromise1 = announceAsyncCompletion(stringResult1, "assertive").then(() => id(fileSize[12]).hideActionSheet(channel(fileSize[13]).ACTION_SHEET_KEY));
                                         } else {
-                                          tmp81();
+                                          tmp83();
                                         }
                                         tmp9 = nextPromise1;
                                         stringResult1 = intl15.string(channel(1114).t.R3o53R);
                                       } else {
                                         const intl51 = channel(1114).intl;
                                         if (intl51.string(channel(1114).t.lfIHs4) === label) {
-                                          const result3 = channel(11629).handleAddNewReactions(channel, id2);
-                                          const tmpResult37 = channel(11629);
+                                          const result3 = channel(11650).handleAddNewReactions(channel, id2);
+                                          const tmpResult37 = channel(11650);
                                         } else {
                                           const intl52 = channel(1114).intl;
                                           if (intl52.string(channel(1114).t.gHp0C4) === label) {
                                             if ("Preview" === actionSheetSource) {
-                                              const result4 = channel(11629).handleViewPreviewReactions(id2, id);
-                                              const tmpResult38 = channel(11629);
+                                              const result4 = channel(11650).handleViewPreviewReactions(id2, id);
+                                              const tmpResult38 = channel(11650);
                                             } else {
                                               const obj19 = { messageId: id2, channelId: id, location: null };
                                               const obj20 = { object: constants2.MESSAGE_ACTION_SHEET };
                                               obj19.location = obj20;
-                                              channel(11629).handleViewReactions(obj19);
-                                              const tmpResult39 = channel(11629);
+                                              channel(11650).handleViewReactions(obj19);
+                                              const tmpResult39 = channel(11650);
                                             }
                                           } else {
                                             const intl53 = channel(1114).intl;
                                             if (intl53.string(channel(1114).t.ZbtGBm) === label) {
-                                              const result5 = channel(11629).handleRemoveAllReactions(id, id2);
-                                              const tmpResult40 = channel(11629);
+                                              const result5 = channel(11650).handleRemoveAllReactions(id, id2);
+                                              const tmpResult40 = channel(11650);
                                             } else {
                                               const intl54 = channel(1114).intl;
                                               if (intl54.string(channel(1114).t["g33r/P"]) === label) {
@@ -544,7 +544,7 @@ export function longPressMessageOptionHandler(arg0) {
                                                 } else {
                                                   const intl56 = channel(1114).intl;
                                                   if (intl56.string(channel(1114).t.RpE9k7) === label) {
-                                                    tmp150(11000)(id, id2);
+                                                    tmp152(11021)(id, id2);
                                                   } else {
                                                     const intl57 = channel(1114).intl;
                                                     if (intl57.string(channel(1114).t["S/xNKV"]) === label) {
@@ -555,17 +555,25 @@ export function longPressMessageOptionHandler(arg0) {
                                                         mediaUrl = selectedMedia.mediaUrl;
                                                       }
                                                       if (null != mediaUrl) {
-                                                        closure_131_2 = channel(5939).urlMatchesFileExtension(selectedMedia.mediaUrl, closure_16);
-                                                        const tmpResult41 = channel(5939);
-                                                        const toURLSafeResult = tmp150(1383).toURLSafe(selectedMedia.mediaUrl);
+                                                        closure_131_2 = channel(5948).urlMatchesFileExtension(selectedMedia.mediaUrl, closure_16);
+                                                        let size;
+                                                        if ("attachment" === selectedMedia.sourceType) {
+                                                          size = selectedMedia.source.size;
+                                                        }
+                                                        closure_131_3 = size;
+                                                        const tmpResult41 = channel(5948);
+                                                        const toURLSafeResult = tmp152(1383).toURLSafe(selectedMedia.mediaUrl);
                                                         if (null != toURLSafeResult) {
-                                                          if (obj44.isRefreshableAttachmentUrl(toURLSafeResult)) {
-                                                            let result6 = tmp63(9170).maybeRefreshAttachmentUrl(selectedMedia.mediaUrl);
-                                                            const tmp63Result = tmp63(9170);
+                                                          if (obj45.isRefreshableAttachmentUrl(toURLSafeResult)) {
+                                                            let result6 = tmp65(9186).maybeRefreshAttachmentUrl(selectedMedia.mediaUrl);
+                                                            const tmp65Result = tmp65(9186);
                                                           }
-                                                          obj44 = id2(9170);
-                                                          tmp63 = id2;
-                                                          result6.then((result) => MediaSourceUtil.downloadMediaAssetWithContentType(result, id2 ? constants6.GIF : constants6.IMAGE, channel.contentType)).then(() => {
+                                                          obj45 = id2(9186);
+                                                          tmp65 = id2;
+                                                          result6.then((uri) => {
+                                                            const obj2 = { uri, mediaType: id2 ? constants6.GIF : constants6.IMAGE, contentType: channel.contentType, fileSize };
+                                                            return MediaSourceUtil.downloadMediaAssetWithContentType(obj2);
+                                                          }).then(() => {
                                                             const obj = ToastUtils;
                                                             if (id2) {
                                                               obj.presentGifSaved();
@@ -608,10 +616,13 @@ export function longPressMessageOptionHandler(arg0) {
                                                             AnalyticsUtilsDefault.track(constants.CONTEXT_MENU_IMAGE_SAVE_FAILED, {});
                                                             const obj5 = {};
                                                           });
-                                                          const nextPromise2 = result6.then((result) => MediaSourceUtil.downloadMediaAssetWithContentType(result, id2 ? constants6.GIF : constants6.IMAGE, channel.contentType));
+                                                          const nextPromise2 = result6.then((uri) => {
+                                                            const obj2 = { uri, mediaType: id2 ? constants6.GIF : constants6.IMAGE, contentType: channel.contentType, fileSize };
+                                                            return MediaSourceUtil.downloadMediaAssetWithContentType(obj2);
+                                                          });
                                                         }
                                                         result6 = Promise.resolve(selectedMedia.mediaUrl);
-                                                        const tmp150Result42 = tmp150(1383);
+                                                        const tmp152Result42 = tmp152(1383);
                                                       }
                                                     } else {
                                                       const intl58 = channel(1114).intl;
@@ -621,18 +632,23 @@ export function longPressMessageOptionHandler(arg0) {
                                                           mediaUrl1 = selectedMedia.mediaUrl;
                                                         }
                                                         if (null != mediaUrl1) {
-                                                          const result7 = channel(9006).downloadMediaAssetWithContentType(selectedMedia.mediaUrl, constants6.VIDEO, selectedMedia.contentType);
+                                                          let size1;
+                                                          if ("attachment" === selectedMedia.sourceType) {
+                                                            size1 = selectedMedia.source.size;
+                                                          }
+                                                          const obj21 = { uri: selectedMedia.mediaUrl, mediaType: constants6.VIDEO, contentType: selectedMedia.contentType, fileSize: size1 };
+                                                          const result7 = channel(9021).downloadMediaAssetWithContentType(obj21);
                                                           result7.then(() => {
-                                                            channel(6036).presentVideoSaved();
+                                                            channel(fileSize[34]).presentVideoSaved();
                                                           }, () => {
                                                             const obj2 = { title: null, body: null, isDismissable: true };
-                                                            const intl = channel(1114).intl;
-                                                            obj2.title = intl.string(channel(1114).t.cV3alD);
-                                                            const intl2 = channel(1114).intl;
-                                                            obj2.body = intl2.string(channel(1114).t.r4Zjzv);
-                                                            id(5753).show(obj2);
+                                                            const intl = channel(fileSize[22]).intl;
+                                                            obj2.title = intl.string(channel(fileSize[22]).t.cV3alD);
+                                                            const intl2 = channel(fileSize[22]).intl;
+                                                            obj2.body = intl2.string(channel(fileSize[22]).t.r4Zjzv);
+                                                            id(fileSize[21]).show(obj2);
                                                           });
-                                                          const tmpResult42 = channel(9006);
+                                                          const tmpResult42 = channel(9021);
                                                         }
                                                       } else {
                                                         const intl59 = channel(1114).intl;
@@ -642,9 +658,9 @@ export function longPressMessageOptionHandler(arg0) {
                                                             mediaUrl2 = selectedMedia.mediaUrl;
                                                           }
                                                           if (null != mediaUrl2) {
-                                                            const obj21 = { href: mediaUrl2 };
-                                                            channel(8068).handleClick(obj21);
-                                                            const tmpResult43 = channel(8068);
+                                                            const obj22 = { href: mediaUrl2 };
+                                                            channel(8082).handleClick(obj22);
+                                                            const tmpResult43 = channel(8082);
                                                           }
                                                         } else {
                                                           const intl60 = channel(1114).intl;
@@ -653,23 +669,23 @@ export function longPressMessageOptionHandler(arg0) {
                                                             if (intl61.string(channel(1114).t["8xHmxo"]) !== label) {
                                                               const intl62 = channel(1114).intl;
                                                               if (intl62.string(channel(1114).t["5IEsGx"]) === label) {
-                                                                const obj22 = { message, channel, chatInputRef, actionSource: "action_sheet" };
-                                                                tmp150(12255)(obj22);
+                                                                const obj23 = { message, channel, chatInputRef, actionSource: "action_sheet" };
+                                                                tmp152(12285)(obj23);
                                                                 if ("Preview" === actionSheetSource) {
-                                                                  channel(5886).transitionToMessage(channel.id, message.id);
+                                                                  channel(5895).transitionToMessage(channel.id, message.id);
                                                                   const _setTimeout = setTimeout;
                                                                   const timerId = setTimeout(() => {
                                                                     const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
                                                                     return ComponentDispatch.dispatch(constants5.TEXTAREA_FOCUS, { channelId: channel.id });
                                                                   }, 500);
-                                                                  const tmpResult44 = channel(5886);
+                                                                  const tmpResult44 = channel(5895);
                                                                 }
                                                               } else {
                                                                 const intl63 = channel(1114).intl;
                                                                 if (intl63.string(channel(1114).t.I3ltXO) === label) {
-                                                                  const obj23 = { message, source: "long-press-sheet" };
-                                                                  channel(9111).openForwardModal(obj23);
-                                                                  const tmpResult45 = channel(9111);
+                                                                  const obj24 = { message, source: "long-press-sheet" };
+                                                                  channel(9127).openForwardModal(obj24);
+                                                                  const tmpResult45 = channel(9127);
                                                                 } else {
                                                                   const intl64 = channel(1114).intl;
                                                                   if (intl64.string(channel(1114).t.rBIGBL) === label) {
@@ -677,49 +693,49 @@ export function longPressMessageOptionHandler(arg0) {
                                                                     if (message != null) {
                                                                       id1 = message.id;
                                                                     }
-                                                                    const result8 = tmp150(8359).openThreadCreationForMobile(channel, id1, "Message");
+                                                                    const result8 = tmp152(8374).openThreadCreationForMobile(channel, id1, "Message");
                                                                     let result9 = null == message;
                                                                     if (!result9) {
-                                                                      const tmpResult46 = channel(5487);
-                                                                      result9 = tmpResult46.navigateToCreateThread(channel.guild_id, tmp150(11).castMessageIdAsChannelId(message.id));
-                                                                      const tmp150Result44 = tmp150(11);
+                                                                      const tmpResult46 = channel(5472);
+                                                                      result9 = tmpResult46.navigateToCreateThread(channel.guild_id, tmp152(11).castMessageIdAsChannelId(message.id));
+                                                                      const tmp152Result44 = tmp152(11);
                                                                     }
                                                                     if (!result9) {
                                                                       const tmpResult47 = channel(1100);
-                                                                      tmpResult47.transitionToGuild(channel.guild_id, tmp150(11).castMessageIdAsChannelId(message.id));
-                                                                      const tmp150Result45 = tmp150(11);
+                                                                      tmpResult47.transitionToGuild(channel.guild_id, tmp152(11).castMessageIdAsChannelId(message.id));
+                                                                      const tmp152Result45 = tmp152(11);
                                                                     }
-                                                                    const tmp150Result43 = tmp150(8359);
+                                                                    const tmp152Result43 = tmp152(8374);
                                                                   } else {
                                                                     const intl65 = channel(1114).intl;
                                                                     if (intl65.string(channel(1114).t["39d0Wj"]) === label) {
                                                                       const tmpResult48 = channel(1100);
-                                                                      tmpResult48.transitionToGuild(channel.guild_id, tmp150(11).castMessageIdAsChannelId(message.id));
-                                                                      const tmp150Result46 = tmp150(11);
+                                                                      tmpResult48.transitionToGuild(channel.guild_id, tmp152(11).castMessageIdAsChannelId(message.id));
+                                                                      const tmp152Result46 = tmp152(11);
                                                                     } else {
                                                                       const intl66 = channel(1114).intl;
                                                                       if (intl66.string(channel(1114).t.PHjkRE) === label) {
-                                                                        tmp150(5755).hideActionSheet();
-                                                                        const tmp150Result47 = tmp150(5755);
-                                                                        const obj24 = { channel, commandType: channel(2125).ApplicationCommandType.MESSAGE, commandTargetId: message.id };
-                                                                        const result10 = channel(5487).navigateToContextMenuCommands(obj24);
-                                                                        const tmpResult49 = channel(5487);
+                                                                        tmp152(5764).hideActionSheet();
+                                                                        const tmp152Result47 = tmp152(5764);
+                                                                        const obj25 = { channel, commandType: channel(2125).ApplicationCommandType.MESSAGE, commandTargetId: message.id };
+                                                                        const result10 = channel(5472).navigateToContextMenuCommands(obj25);
+                                                                        const tmpResult49 = channel(5472);
                                                                       } else {
                                                                         const intl67 = channel(1114).intl;
                                                                         if (intl67.string(channel(1114).t.tpxJto) === label) {
-                                                                          const obj25 = { channelId: id, messageId: id2, displayToast: true, source: channel(11716).SavedMessageSources.LONG_PRESS_ACTION_SHEET };
-                                                                          const result11 = channel(11707).addOrUpdateSavedMessage(obj25);
-                                                                          const tmpResult50 = channel(11707);
+                                                                          const obj26 = { channelId: id, messageId: id2, displayToast: true, source: channel(11737).SavedMessageSources.LONG_PRESS_ACTION_SHEET };
+                                                                          const result11 = channel(11728).addOrUpdateSavedMessage(obj26);
+                                                                          const tmpResult50 = channel(11728);
                                                                         } else {
                                                                           const intl68 = channel(1114).intl;
                                                                           if (intl68.string(channel(1114).t.SvXS1Z) === label) {
-                                                                            const obj26 = { channelId: id, messageId: id2, displayToast: true };
-                                                                            channel(11707).removeSavedMessage(obj26);
-                                                                            const tmpResult51 = channel(11707);
+                                                                            const obj27 = { channelId: id, messageId: id2, displayToast: true };
+                                                                            channel(11728).removeSavedMessage(obj27);
+                                                                            const tmpResult51 = channel(11728);
                                                                           } else {
                                                                             const intl69 = channel(1114).intl;
                                                                             if (intl69.string(channel(1114).t.mJ3P0N) === label) {
-                                                                              const obj27 = {
+                                                                              const obj28 = {
                                                                                 createReminder(dueAt) {
                                                                                                                                                               const obj = SavedMessageHelpers;
                                                                                                                                                               return obj.addOrUpdateSavedMessage({ channelId: id, messageId: id2, dueAt, displayToast: true, source: SavedMessageSources.SavedMessageSources.LONG_PRESS_ACTION_SHEET });
@@ -729,13 +745,13 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                 onBack: null
                                                                               };
                                                                               ({ channel_id: obj18.channelId, id: obj18.messageId } = message);
-                                                                              obj27.onBack = onBack;
-                                                                              tmp150(5755).openLazy(channel(2127)(11714, dependencyMap.paths), "MessageReminderDurationActionSheet", obj27);
-                                                                              const tmp150Result48 = tmp150(5755);
+                                                                              obj28.onBack = onBack;
+                                                                              tmp152(5764).openLazy(channel(2127)(11735, dependencyMap.paths), "MessageReminderDurationActionSheet", obj28);
+                                                                              const tmp152Result48 = tmp152(5764);
                                                                             } else {
                                                                               const intl70 = channel(1114).intl;
                                                                               if (intl70.string(channel(1114).t.vrbqs1) === label) {
-                                                                                const obj28 = {
+                                                                                const obj29 = {
                                                                                   createReminder(dueAt) {
                                                                                                                                                                   const obj = SavedMessageHelpers;
                                                                                                                                                                   return obj.addOrUpdateSavedMessage({ channelId: id, messageId: id2, dueAt, displayToast: true, source: SavedMessageSources.SavedMessageSources.LONG_PRESS_ACTION_SHEET });
@@ -748,9 +764,9 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                   onBack: null
                                                                                 };
                                                                                 ({ channel_id: obj16.channelId, id: obj16.messageId } = message);
-                                                                                obj28.onBack = onBack;
-                                                                                tmp150(5755).openLazy(channel(2127)(11714, dependencyMap.paths), "MessageReminderDurationActionSheet", obj28);
-                                                                                const tmp150Result49 = tmp150(5755);
+                                                                                obj29.onBack = onBack;
+                                                                                tmp152(5764).openLazy(channel(2127)(11735, dependencyMap.paths), "MessageReminderDurationActionSheet", obj29);
+                                                                                const tmp152Result49 = tmp152(5764);
                                                                               } else {
                                                                                 const intl71 = channel(1114).intl;
                                                                                 if (intl71.string(channel(1114).t.ZH7P2h) === label) {
@@ -765,31 +781,31 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                     }
                                                                                     let result12 = undefined !== id3 || undefined !== id4;
                                                                                     if (!result12) {
-                                                                                      result12 = channel(8752).messageHasObscurableMedia(message);
-                                                                                      const tmpResult52 = channel(8752);
+                                                                                      result12 = channel(8767).messageHasObscurableMedia(message);
+                                                                                      const tmpResult52 = channel(8767);
                                                                                     }
                                                                                     if (result12) {
-                                                                                      const obj29 = { channelId: null, messageId: null, attachmentId: null, embedId: null };
+                                                                                      const obj30 = { channelId: null, messageId: null, attachmentId: null, embedId: null };
                                                                                       ({ channel_id: obj14.channelId, id: obj14.messageId } = message);
-                                                                                      obj29.attachmentId = id4;
-                                                                                      obj29.embedId = id3;
-                                                                                      tmp150(5755).openLazy(channel(2127)(12249, dependencyMap.paths), closure_21, obj29);
-                                                                                      const tmp150Result50 = tmp150(5755);
+                                                                                      obj30.attachmentId = id4;
+                                                                                      obj30.embedId = id3;
+                                                                                      tmp152(5764).openLazy(channel(2127)(12279, dependencyMap.paths), closure_21, obj30);
+                                                                                      const tmp152Result50 = tmp152(5764);
                                                                                     }
                                                                                   }
                                                                                 } else {
                                                                                   const intl72 = channel(1114).intl;
                                                                                   if (intl72.string(channel(1114).t.grdwwt) === label) {
                                                                                     ({ channel_id: obj11.channelId, id: obj11.messageId } = message);
-                                                                                    tmp150(12256).endPollEarly({ channelId: null, messageId: null });
-                                                                                    const obj30 = { channelId: null, messageId: null };
-                                                                                    const tmp150Result51 = tmp150(12256);
+                                                                                    tmp152(12286).endPollEarly({ channelId: null, messageId: null });
+                                                                                    const obj31 = { channelId: null, messageId: null };
+                                                                                    const tmp152Result51 = tmp152(12286);
                                                                                   } else {
                                                                                     const intl73 = channel(1114).intl;
                                                                                     if (intl73.string(channel(1114).t.Rjezbz) === label) {
-                                                                                      const obj31 = { message, guildId: guild_id, onBack };
-                                                                                      tmp150(5755).openLazy(channel(2127)(12269, dependencyMap.paths), "AppInteractionInfoActionSheet", obj31);
-                                                                                      const tmp150Result52 = tmp150(5755);
+                                                                                      const obj32 = { message, guildId: guild_id, onBack };
+                                                                                      tmp152(5764).openLazy(channel(2127)(12299, dependencyMap.paths), "AppInteractionInfoActionSheet", obj32);
+                                                                                      const tmp152Result52 = tmp152(5764);
                                                                                     } else {
                                                                                       const intl74 = channel(1114).intl;
                                                                                       if (intl74.string(channel(1114).t["4sxKOb"]) !== label) {
@@ -811,23 +827,23 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                                   current.dismissKeyboard();
                                                                                                 }
                                                                                               }
-                                                                                              const obj32 = { title: null, body: null, cancelText: null, confirmText: null, onConfirm: null };
+                                                                                              const obj33 = { title: null, body: null, cancelText: null, confirmText: null, onConfirm: null };
                                                                                               const intl6 = channel(1114).intl;
-                                                                                              obj32.title = intl6.string(channel(1114).t.CbTIEo);
+                                                                                              obj33.title = intl6.string(channel(1114).t.CbTIEo);
                                                                                               const intl7 = channel(1114).intl;
-                                                                                              obj32.body = intl7.string(channel(1114).t.faHmO3);
+                                                                                              obj33.body = intl7.string(channel(1114).t.faHmO3);
                                                                                               const intl8 = channel(1114).intl;
-                                                                                              obj32.cancelText = intl8.string(channel(1114).t["ETE/oC"]);
+                                                                                              obj33.cancelText = intl8.string(channel(1114).t["ETE/oC"]);
                                                                                               const intl9 = channel(1114).intl;
-                                                                                              obj32.confirmText = intl9.string(channel(1114).t.kFwAsa);
-                                                                                              obj32.onConfirm = function onConfirm() {
+                                                                                              obj33.confirmText = intl9.string(channel(1114).t.kFwAsa);
+                                                                                              obj33.onConfirm = function onConfirm() {
                                                                                                 id = id2.source.id;
                                                                                                 const attachments = id.attachments;
                                                                                                 const found = attachments.filter((id) => id.id !== id);
                                                                                                 const result = MessageActionCreatorsDefault.patchMessageAttachments(channel, id.id, found);
                                                                                               };
-                                                                                              tmp150(5753).show(obj32);
-                                                                                              const tmp150Result53 = tmp150(5753);
+                                                                                              tmp152(5762).show(obj33);
+                                                                                              const tmp152Result53 = tmp152(5762);
                                                                                             }
                                                                                           }
                                                                                         }
@@ -840,20 +856,20 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                           current2.dismissKeyboard();
                                                                                         }
                                                                                       }
-                                                                                      const obj33 = { title: null, body: null, cancelText: null, confirmText: null, onConfirm: null };
+                                                                                      const obj34 = { title: null, body: null, cancelText: null, confirmText: null, onConfirm: null };
                                                                                       const intl10 = channel(1114).intl;
-                                                                                      obj33.title = intl10.string(channel(1114).t.VL1KOk);
+                                                                                      obj34.title = intl10.string(channel(1114).t.VL1KOk);
                                                                                       const intl11 = channel(1114).intl;
-                                                                                      obj33.body = intl11.string(channel(1114).t["vXZ+Fo"]);
+                                                                                      obj34.body = intl11.string(channel(1114).t["vXZ+Fo"]);
                                                                                       const intl12 = channel(1114).intl;
-                                                                                      obj33.cancelText = intl12.string(channel(1114).t["ETE/oC"]);
+                                                                                      obj34.cancelText = intl12.string(channel(1114).t["ETE/oC"]);
                                                                                       const intl13 = channel(1114).intl;
-                                                                                      obj33.confirmText = intl13.string(channel(1114).t.YEHppG);
-                                                                                      obj33.onConfirm = function onConfirm() {
+                                                                                      obj34.confirmText = intl13.string(channel(1114).t.YEHppG);
+                                                                                      obj34.onConfirm = function onConfirm() {
                                                                                         MessageActionCreatorsDefault.suppressEmbeds(channel, id);
                                                                                       };
-                                                                                      tmp150(5753).show(obj33);
-                                                                                      const tmp150Result54 = tmp150(5753);
+                                                                                      tmp152(5762).show(obj34);
+                                                                                      const tmp152Result54 = tmp152(5762);
                                                                                     }
                                                                                   }
                                                                                 }
@@ -873,42 +889,42 @@ export function longPressMessageOptionHandler(arg0) {
                                                             mediaUrl3 = selectedMedia.mediaUrl;
                                                           }
                                                           if (null != mediaUrl3) {
-                                                            channel(7786).copy(mediaUrl3);
+                                                            channel(7796).copy(mediaUrl3);
                                                             const intl14 = channel(1114).intl;
                                                             let then = intl14.string(channel(1114).t["+5kSoW"]);
                                                             if (null != announceAsyncCompletion) {
                                                               then = announceAsyncCompletion(then, "assertive").then;
                                                               const tmp3Result4 = announceAsyncCompletion(then, "assertive");
-                                                              const nextPromise5 = then(() => id(5755).hideActionSheet(channel(12231).ACTION_SHEET_KEY));
+                                                              const nextPromise5 = then(() => id(fileSize[12]).hideActionSheet(channel(fileSize[13]).ACTION_SHEET_KEY));
                                                             } else {
                                                               tmp42();
                                                             }
-                                                            const tmpResult53 = channel(7786);
+                                                            const tmpResult53 = channel(7796);
                                                           } else {
                                                             if (null != announceAsyncCompletion) {
-                                                              tmp150(5755).hideActionSheet(channel(12231).ACTION_SHEET_KEY);
-                                                              const tmp150Result55 = tmp150(5755);
+                                                              tmp152(5764).hideActionSheet(channel(12261).ACTION_SHEET_KEY);
+                                                              const tmp152Result55 = tmp152(5764);
                                                             }
                                                             tmp9 = tmp39;
                                                             if (null != mediaUrl3) {
-                                                              const obj34 = { hostname: null };
-                                                              const tmp150Result56 = tmp150(1259);
-                                                              obj34.hostname = channel(8071).getHostname(mediaUrl3);
-                                                              const tmp157 = isStaticChannelRoute(id);
+                                                              const obj35 = { hostname: null };
+                                                              const tmp152Result56 = tmp152(1259);
+                                                              obj35.hostname = channel(8085).getHostname(mediaUrl3);
+                                                              const tmp159 = isStaticChannelRoute(id);
                                                               let tmp46;
-                                                              if (!tmp157) {
+                                                              if (!tmp159) {
                                                                 tmp46 = id;
                                                               }
-                                                              const obj35 = { channel_id: tmp46, channel_static_route: null };
+                                                              const obj36 = { channel_id: tmp46, channel_static_route: null };
                                                               let tmp47;
-                                                              if (tmp157) {
+                                                              if (tmp159) {
                                                                 tmp47 = id;
                                                               }
-                                                              obj35.channel_static_route = tmp47;
-                                                              let merged = Object.assign(obj35);
-                                                              tmp150Result56.track(constants.CONTEXT_MENU_MEDIA_LINK_COPIED, obj34);
+                                                              obj36.channel_static_route = tmp47;
+                                                              let merged = Object.assign(obj36);
+                                                              tmp152Result56.track(constants.CONTEXT_MENU_MEDIA_LINK_COPIED, obj35);
                                                               tmp9 = tmp39;
-                                                              const tmpResult54 = channel(8071);
+                                                              const tmpResult54 = channel(8085);
                                                             }
                                                           }
                                                         }
@@ -944,9 +960,9 @@ export function longPressMessageOptionHandler(arg0) {
     }
     obj = channel(1382);
     if (tmpResult55.canReportMessage(message)) {
-      const result13 = channel(8405).showReportModalForMessage(message, "mobile_message_action_sheet");
-      const tmpResult56 = channel(8405);
+      const result13 = channel(8420).showReportModalForMessage(message, "mobile_message_action_sheet");
+      const tmpResult56 = channel(8420);
     }
-    tmpResult55 = channel(11160);
+    tmpResult55 = channel(11181);
   }
 }

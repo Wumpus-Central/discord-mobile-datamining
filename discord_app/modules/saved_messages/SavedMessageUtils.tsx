@@ -1,13 +1,13 @@
-// === Module 11711: SavedMessageUtils ===
+// === Module 11732: SavedMessageUtils ===
 
-// Module 11711 (SavedMessageUtils)
+// Module 11732 (SavedMessageUtils)
 import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 
 const require = globalThis.__r;
 
@@ -122,7 +122,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
     }
   })();
 };
-const ChannelRecord = fn(5170);
+const ChannelRecord = fn(5182);
 ({ PrivateChannelRecord: hasOwnProperty, UnknownChannelRecord: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Routes: closure_10 } = Constants);

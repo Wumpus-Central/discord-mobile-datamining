@@ -1,6 +1,6 @@
-// === Module 16141: getDeviceSpecificString ===
+// === Module 16264: getDeviceSpecificString ===
 
-// Module 16141 (getDeviceSpecificString)
+// Module 16264 (getDeviceSpecificString)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

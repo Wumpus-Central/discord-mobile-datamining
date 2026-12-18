@@ -1,12 +1,12 @@
-// === Module 8853: LimitedTimeBadge ===
+// === Module 8868: LimitedTimeBadge ===
 
-// Module 8853 (LimitedTimeBadge)
+// Module 8868 (LimitedTimeBadge)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import shared from "shared" /* 5322 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import useCountdownDefault from "useCountdown" /* 6136 */;
+import shared from "shared" /* 5334 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import useCountdownDefault from "useCountdown" /* 6145 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -14,7 +14,7 @@ import ThemeStore from "ThemeStore" /* 1194 */;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { root: { borderRadius: nativeDefault.radii.md, paddingHorizontal: 8, paddingVertical: 2 }, backgroundDarkMode: null, backgroundLightMode: null };
 let obj3 = { borderRadius: nativeDefault.radii.md, paddingHorizontal: 8, paddingVertical: 2 };
 obj2.backgroundDarkMode = { backgroundColor: nativeDefault.colors.WHITE };

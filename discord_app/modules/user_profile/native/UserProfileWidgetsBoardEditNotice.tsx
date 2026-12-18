@@ -1,25 +1,25 @@
-// === Module 16059: UserProfileWidgetsBoardEditNotice ===
+// === Module 16182: UserProfileWidgetsBoardEditNotice ===
 
-// Module 16059 (UserProfileWidgetsBoardEditNotice)
+// Module 16182 (UserProfileWidgetsBoardEditNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
-import Pressables from "Pressables" /* 6951 */;
-import XSmallIcon from "XSmallIcon" /* 7026 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8971 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11569 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6068 */;
+import Pressables from "Pressables" /* 6961 */;
+import XSmallIcon from "XSmallIcon" /* 7036 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8986 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11590 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5164).ContentDismissActionType;
+const ContentDismissActionType = fn(5176).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_16 }, icon: { flexShrink: 0, marginTop: 2 }, text: { flex: 1 }, closeButton: { flexShrink: 0 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

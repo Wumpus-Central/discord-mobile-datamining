@@ -1,9 +1,9 @@
-// === Module 14887: WindowLaunchIcon ===
+// === Module 14918: WindowLaunchIcon ===
 
-// Module 14887 (WindowLaunchIcon)
+// Module 14918 (WindowLaunchIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod14888 from "module_14888" /* 14888 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod14919 from "module_14919" /* 14919 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WindowLaunchIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14888, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14919, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

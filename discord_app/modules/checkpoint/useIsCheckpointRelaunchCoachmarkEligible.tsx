@@ -1,10 +1,10 @@
-// === Module 18896: useIsCheckpointRelaunchCoachmarkEligible ===
+// === Module 18974: useIsCheckpointRelaunchCoachmarkEligible ===
 
-// Module 18896 (useIsCheckpointRelaunchCoachmarkEligible)
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6630 */;
-import useIsCheckpointOpen from "useIsCheckpointOpen" /* 18897 */;
+// Module 18974 (useIsCheckpointRelaunchCoachmarkEligible)
+import dismissible_content from "dismissible_content" /* 5163 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6640 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
+import useIsCheckpointOpen from "useIsCheckpointOpen" /* 18975 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

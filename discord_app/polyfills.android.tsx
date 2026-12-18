@@ -1,8 +1,8 @@
-// === Module 16299: polyfills ===
+// === Module 16422: polyfills ===
 
-// Module 16299 (polyfills)
-import module_16300 from "module_16300" /* 16300 */;
-import polyfillsNative from "polyfillsNative" /* 16396 */;
+// Module 16422 (polyfills)
+import module_16423 from "module_16423" /* 16423 */;
+import polyfillsNative from "polyfillsNative" /* 16519 */;
 import size from "module_2" /* 2 */;
 
 String.prototype.toLocaleLowerCase = function toLocaleLowerCase() {

@@ -1,30 +1,30 @@
-// === Module 11575: ImageCarousel ===
+// === Module 11596: ImageCarousel ===
 
-// Module 11575 (ImageCarousel)
+// Module 11596 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useWindowDimensions from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import Upload from "Upload" /* 6654 */;
-import UploadPlatform from "UploadPlatform" /* 6655 */;
-import Pressables from "Pressables" /* 6951 */;
-import EyeIcon from "EyeIcon" /* 7071 */;
-import _modDef7406 from "module_7406" /* 7406 */;
-import PlayIcon from "PlayIcon" /* 8054 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10866 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11125 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11577 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11582 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11583 */;
-import _modDef11621 from "module_11621" /* 11621 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import Upload from "Upload" /* 6664 */;
+import UploadPlatform from "UploadPlatform" /* 6665 */;
+import Pressables from "Pressables" /* 6961 */;
+import EyeIcon from "EyeIcon" /* 7081 */;
+import _modDef7416 from "module_7416" /* 7416 */;
+import PlayIcon from "PlayIcon" /* 8068 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10884 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11146 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11598 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11603 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11604 */;
+import _modDef11642 from "module_11642" /* 11642 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
@@ -226,43 +226,61 @@ class ImageCarouselTile {
     ({ onPress, onRemove } = global);
     ({ accessibilityLabel, accessibilityHint, removeAccessibilityLabel, children } = global);
     tmp = closure_13();
-    tmp2 = isImage;
+    tmp3 = null != onRemove;
+    tmp4 = isImage;
+    tmp2 = null != onPress;
     if (!isImage) {
-      tmp2 = isVideo;
+      tmp4 = isVideo;
     }
-    tmp3 = closure_10;
+    tmp5 = closure_10;
     if (isHighlighted) {
       num = 4;
-      diff = tmp3 - 4;
-      tmp4 = tmp3;
+      diff = tmp5 - 4;
+      tmp6 = tmp5;
     } else {
-      tmp4 = tmp3;
-      diff = tmp3;
+      tmp6 = tmp5;
+      diff = tmp5;
     }
-    tmp6 = undefined;
-    if (tmp2) {
-      tmp6 = tmp4;
+    tmp8 = undefined;
+    if (tmp4) {
+      tmp8 = tmp6;
     }
     num2 = 192;
     items = [];
     items[0] = onRemove;
     callback = closure_3.useCallback((nativeEvent) => {
       if ("remove" === nativeEvent.nativeEvent.actionName) {
-        onRemove();
+        if (onRemove != null) {
+          tmp();
+        }
       }
     }, items);
-    tmp8 = useTileEntranceAnimatedStyle(itemKey);
+    tmp10 = useTileEntranceAnimatedStyle(itemKey);
     obj = { name: "remove", label: null };
-    tmp9 = closure_0;
-    tmp10 = closure_2;
+    tmp11 = closure_0;
+    tmp12 = closure_2;
     intl = closure_0(closure_2[17]).intl;
     obj.label = intl.string(closure_0(closure_2[17]).t.kFwAsa);
     items1 = [];
     items1[0] = obj;
-    tmp11 = jsxs;
-    tmp13 = jsx;
-    tmp12 = View;
-    obj1 = { accessibilityRole: "button", accessibilityLabel, accessibilityHint, accessibilityActions: items1, onAccessibilityAction: callback, disabled: null == onPress, onPress, style: null, children: null };
+    tmp13 = jsxs;
+    tmp15 = jsx;
+    tmp14 = View;
+    obj1 = { accessibilityRole: "button", accessibilityLabel, accessibilityHint, accessibilityActions: null, onAccessibilityAction: null, disabled: null, accessibilityState: null, onPress: null, style: null, children: null };
+    tmp16 = undefined;
+    if (tmp3) {
+      tmp16 = items1;
+    }
+    obj1.accessibilityActions = tmp16;
+    tmp17 = undefined;
+    if (tmp3) {
+      tmp17 = callback;
+    }
+    obj1.onAccessibilityAction = tmp17;
+    tmp18 = !tmp2;
+    obj1.disabled = tmp18;
+    obj1.accessibilityState = { disabled: tmp18 };
+    obj1.onPress = onPress;
     items2 = [, ];
     items2[0] = tmp.pressableContainer;
     if (isHighlighted) {
@@ -274,31 +292,34 @@ class ImageCarouselTile {
     obj10 = { style: null, children: null };
     items3 = [, , ];
     items3[0] = tmp.tileContainer;
-    items3[1] = { width: tmp6, height: diff };
-    items3[2] = tmp8;
+    items3[1] = { width: tmp8, height: diff };
+    items3[2] = tmp10;
     obj10.style = items3;
-    size = { uri, isImage, isVideo, width: tmp6, height: diff, maxFileWidth: num2, fileName, borderRadius: null };
-    tmp14 = closure_1(tmp10[24]);
-    size.borderRadius = closure_1(tmp10[7]).radii.md;
+    size = { uri, isImage, isVideo, width: tmp8, height: diff, maxFileWidth: num2, fileName, borderRadius: null };
+    tmp19 = closure_1(tmp12[24]);
+    size.borderRadius = closure_1(tmp12[7]).radii.md;
     items4 = [, ];
-    items4[0] = tmp13(tmp14, size);
+    items4[0] = tmp15(tmp19, size);
     items4[1] = children;
     obj10.children = items4;
-    obj1.children = tmp11(closure_1(tmp10[8]).View, obj10);
+    obj1.children = tmp13(closure_1(tmp12[8]).View, obj10);
     items5 = [, ];
-    items5[0] = tmp13(closure_0(closure_2[23]).PressableOpacity, obj1);
-    obj11 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: null };
+    items5[0] = tmp15(closure_0(closure_2[23]).PressableOpacity, obj1);
+    obj11 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, disabled: null, accessibilityState: null, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: null };
+    tmp20 = !tmp3;
+    obj11.disabled = tmp20;
+    obj11.accessibilityState = { disabled: tmp20 };
     obj12 = { style: null, children: null };
     items6 = [, ];
     items6[0] = tmp.closeContainer;
-    items6[1] = tmp8;
+    items6[1] = tmp10;
     obj12.style = items6;
-    obj13 = { source: closure_1(tmp10[25]), size: tmp9(tmp10[10]).Icon.Sizes.MEDIUM, color: closure_1(tmp10[7]).unsafe_rawColors.PRIMARY_500, style: tmp.closeButtonIcon };
-    obj12.children = tmp13(tmp9(tmp10[10]).Icon, obj13);
-    obj11.children = tmp13(closure_1(tmp10[8]).View, obj12);
-    items5[1] = tmp13(tmp9(tmp10[23]).PressableOpacity, obj11);
+    obj13 = { source: closure_1(tmp12[25]), size: tmp11(tmp12[10]).Icon.Sizes.MEDIUM, color: closure_1(tmp12[7]).unsafe_rawColors.PRIMARY_500, style: tmp.closeButtonIcon };
+    obj12.children = tmp15(tmp11(tmp12[10]).Icon, obj13);
+    obj11.children = tmp15(closure_1(tmp12[8]).View, obj12);
+    items5[1] = tmp15(tmp11(tmp12[23]).PressableOpacity, obj11);
     obj9.children = items5;
-    return tmp11(tmp12, obj9);
+    return tmp13(tmp14, obj9);
   }
 }
 function CustomScrollView(scrollToEndOnAdd) {
@@ -387,14 +408,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8362).DraftType;
-const ImageCarouselConstants = fn(11576);
+const DraftType = fn(8377).DraftType;
+const ImageCarouselConstants = fn(11597);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { container: { width: "100%" }, pressableContainer: { marginHorizontal: 4 }, tileContainer: { position: "relative", minWidth: 60, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden", borderRadius: nativeDefault.radii.md - 1 }, decorationsContainer: null, highlightedTileContainer: null, closeButton: null, scrollview: null, closeContainer: null, closeButtonIcon: null, altTagText: null, iconContainer: null, spoilerOverlay: null, footerRightContainer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

@@ -1,15 +1,15 @@
-// === Module 13382: AppLauncherSelectOptionFormRow ===
+// === Module 13405: AppLauncherSelectOptionFormRow ===
 
-// Module 13382 (AppLauncherSelectOptionFormRow)
+// Module 13405 (AppLauncherSelectOptionFormRow)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { formRow: { flexDirection: "row", backgroundColor: nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.lg, alignItems: "center", flex: 1 } };
 let closure_3 = createStyles.createStyles(obj2);
 const size = fn(2);

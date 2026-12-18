@@ -1,6 +1,6 @@
-// === Module 6128: ColorConstants ===
+// === Module 6137: ColorConstants ===
 
-// Module 6128 (ColorConstants)
+// Module 6137 (ColorConstants)
 import nativeDefault from "native" /* 575 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;

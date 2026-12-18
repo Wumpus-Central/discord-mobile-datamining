@@ -1,10 +1,10 @@
-// === Module 19131: ContentInventoryEntryRow ===
+// === Module 19209: ContentInventoryEntryRow ===
 
-// Module 19131 (ContentInventoryEntryRow)
-import GamingLikeEntryRowDefault from "GamingLikeEntryRow" /* 19132 */;
-import CustomStatusEntryRowDefault from "CustomStatusEntryRow" /* 19139 */;
+// Module 19209 (ContentInventoryEntryRow)
+import GamingLikeEntryRowDefault from "GamingLikeEntryRow" /* 19210 */;
+import CustomStatusEntryRowDefault from "CustomStatusEntryRow" /* 19217 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -23,9 +23,9 @@ export default function ContentInventoryEntryRow(content) {
     return null;
   } else {
     const content_type = content.content_type;
-    if (tmp(8787).ContentInventoryEntryType.TOP_GAME !== content_type) {
-      if (tmp(8787).ContentInventoryEntryType.PLAYED_GAME !== content_type) {
-        if (tmp(8787).ContentInventoryEntryType.CUSTOM_STATUS === content_type) {
+    if (tmp(8802).ContentInventoryEntryType.TOP_GAME !== content_type) {
+      if (tmp(8802).ContentInventoryEntryType.PLAYED_GAME !== content_type) {
+        if (tmp(8802).ContentInventoryEntryType.CUSTOM_STATUS === content_type) {
           const obj2 = { content, renderForScreenshot: flag, visible: null };
           if (flag2 == null) {
             flag2 = false;

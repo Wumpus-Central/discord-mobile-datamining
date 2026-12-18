@@ -1,14 +1,14 @@
-// === Module 12427: _tryJoinAsFrame ===
+// === Module 12457: _tryJoinAsFrame ===
 
-// Module 12427 (_tryJoinAsFrame)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12412 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12424 */;
+// Module 12457 (_tryJoinAsFrame)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12442 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12454 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PresenceStore from "PresenceStore" /* 5707 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PresenceStore from "PresenceStore" /* 5716 */;
 
 require = fn;
 let closure_10 = async function _tryJoinAsFrame(arg0) {
@@ -469,7 +469,7 @@ let closure_13 = async function _startActivity(arg0, arg1) {
   })();
 };
 const ActivityFlags = fn(1071).ActivityFlags;
-const MAIN_SURFACE = fn(5507).MAIN_SURFACE;
+const MAIN_SURFACE = fn(5509).MAIN_SURFACE;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GamesActionCreators.shared.tsx");
 

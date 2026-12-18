@@ -1,6 +1,6 @@
-// === Module 9006: MediaSourceUtil ===
+// === Module 9021: MediaSourceUtil ===
 
-// Module 9006 (MediaSourceUtil)
+// Module 9021 (MediaSourceUtil)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
@@ -9,25 +9,25 @@ import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1447 *
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1501 */;
 import Server from "Server" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5939 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6017 */;
-import ToastUtils from "ToastUtils" /* 6036 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6257 */;
-import MediaTypes from "MediaTypes" /* 6265 */;
-import EmbedUtils from "EmbedUtils" /* 6638 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8678 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8752 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8757 */;
-import transformMessageComponents from "transformMessageComponents" /* 8767 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8783 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9002 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 9007 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9008 */;
-import MediaModalPortal from "MediaModalPortal" /* 9009 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5948 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6026 */;
+import ToastUtils from "ToastUtils" /* 6045 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6267 */;
+import MediaTypes from "MediaTypes" /* 6275 */;
+import EmbedUtils from "EmbedUtils" /* 6648 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8693 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8767 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8772 */;
+import transformMessageComponents from "transformMessageComponents" /* 8782 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8798 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9017 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 9022 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9023 */;
+import MediaModalPortal from "MediaModalPortal" /* 9024 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 
 const require = globalThis.__r;
 
@@ -89,7 +89,7 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
             const obj4 = { animated: !isVideoFileResult, srcIsAnimated: hasFlagResult };
             const mobileOptimizedSrc = obj.getMobileOptimizedSrc(url, width, height, str2, obj4);
             if (isVideoFileResult) {
-              const size = { uri: mobileOptimizedSrc, messageId: message2.id, guildId: guildIdFromSearchContext, channelId: message2.channel_id, videoURI: url, filename: getDisplayFilenameDefault(found), mediaIndex, width: null, height: null, sourceURI: null, contentType: null, description: null, accessoryType: "attachment", spoiler: null, flags: null, obscure: null, placeholder: null, contentScanVersion: null, mediaViewIndex: null, attachmentId: null, shareURI: null };
+              const size = { uri: mobileOptimizedSrc, messageId: message2.id, guildId: guildIdFromSearchContext, channelId: message2.channel_id, videoURI: url, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: null, contentType: null, description: null, accessoryType: "attachment", spoiler: null, flags: null, obscure: null, placeholder: null, contentScanVersion: null, mediaViewIndex: null, attachmentId: null, shareURI: null };
               ({ width: obj8.width, height: obj8.height } = found);
               size.sourceURI = url;
               ({ content_type: obj8.contentType, description: obj8.description } = found);
@@ -111,7 +111,7 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
               size.shareURI = url;
               return size;
             } else {
-              const size1 = { uri: mobileOptimizedSrc, messageId: message2.id, guildId: guildIdFromSearchContext, channelId: message2.channel_id, filename: getDisplayFilenameDefault(found), mediaIndex, width: null, height: null, sourceURI: null, contentType: null, description: null, accessoryType: "attachment", spoiler: null, flags: null, obscure: null, placeholder: null, contentScanVersion: null, mediaViewIndex: null, attachmentId: null, shareURI: null };
+              const size1 = { uri: mobileOptimizedSrc, messageId: message2.id, guildId: guildIdFromSearchContext, channelId: message2.channel_id, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: null, contentType: null, description: null, accessoryType: "attachment", spoiler: null, flags: null, obscure: null, placeholder: null, contentScanVersion: null, mediaViewIndex: null, attachmentId: null, shareURI: null };
               ({ width: obj3.width, height: obj3.height, url: obj3.sourceURI, content_type: obj3.contentType, description: obj3.description } = found);
               let num2 = found.flags;
               if (num2 == null) {
@@ -780,43 +780,28 @@ export function useSelectedMediaSource(syncer) {
   ];
   return items1;
 }
-export function downloadMediaAsset(mediaUrl, VIDEO) {
-  closure_0 = VIDEO;
-  return NativeMediaManagerModuleDefault.downloadMediaAsset(mediaUrl, VIDEO).then(() => {
-    if (ConstantsIOS.MediaType.IMAGE === closure_0) {
-      ToastUtils.presentImageSaved();
-      const tmp2Result = ToastUtils;
-    } else if (ConstantsIOS.MediaType.GIF === closure_0) {
-      ToastUtils.presentGifSaved();
-      const tmp2Result3 = ToastUtils;
-    } else if (ConstantsIOS.MediaType.VIDEO === closure_0) {
-      ToastUtils.presentVideoSaved();
-      const tmp2Result4 = ToastUtils;
-    }
-    const MediaViewerAnalytics = MediaViewerAnalyticsManager.MediaViewerAnalytics;
-    const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped();
-  }, handleDownloadError);
-}
-export function downloadMediaAssetWithContentType(mediaUrl, VIDEO, contentType) {
-  closure_0 = VIDEO;
+export function downloadMediaAssetWithContentType(uri) {
+  ({ uri, mediaType, contentType } = uri);
   if (null != contentType) {
-    let result = NativeMediaManagerModuleDefault.downloadMediaAssetWithContentType(mediaUrl, VIDEO, contentType);
+    let result = NativeMediaManagerModuleDefault.downloadMediaAssetWithContentType(uri, mediaType, contentType);
   } else {
-    result = NativeMediaManagerModuleDefault.downloadMediaAsset(mediaUrl, VIDEO);
+    result = NativeMediaManagerModuleDefault.downloadMediaAsset(uri, mediaType);
   }
   return result.then(() => {
-    if (ConstantsIOS.MediaType.IMAGE === closure_0) {
+    const mediaType = uri.mediaType;
+    ({ contentType, fileSize } = uri);
+    if (ConstantsIOS.MediaType.IMAGE === mediaType) {
       ToastUtils.presentImageSaved();
-      const tmp2Result = ToastUtils;
-    } else if (ConstantsIOS.MediaType.GIF === closure_0) {
+      const tmpResult = ToastUtils;
+    } else if (ConstantsIOS.MediaType.GIF === mediaType) {
       ToastUtils.presentGifSaved();
-      const tmp2Result3 = ToastUtils;
-    } else if (ConstantsIOS.MediaType.VIDEO === closure_0) {
+      const tmpResult3 = ToastUtils;
+    } else if (ConstantsIOS.MediaType.VIDEO === mediaType) {
       ToastUtils.presentVideoSaved();
-      const tmp2Result4 = ToastUtils;
+      const tmpResult4 = ToastUtils;
     }
     const MediaViewerAnalytics = MediaViewerAnalyticsManager.MediaViewerAnalytics;
-    const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped();
+    const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped({ fileSize, mimeType: contentType });
   }, handleDownloadError);
 }
 export function getYoutubeClipVideoIdFromURI(uri) {

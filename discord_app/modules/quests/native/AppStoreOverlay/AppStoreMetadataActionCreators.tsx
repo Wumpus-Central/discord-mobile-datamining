@@ -1,6 +1,6 @@
-// === Module 9971: AppStoreMetadataActionCreators ===
+// === Module 9987: AppStoreMetadataActionCreators ===
 
-// Module 9971 (AppStoreMetadataActionCreators)
+// Module 9987 (AppStoreMetadataActionCreators)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2198 */;

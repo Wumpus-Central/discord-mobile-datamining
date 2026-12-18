@@ -1,19 +1,15 @@
-// === Module 17853: AppIconsSetting ===
+// === Module 17971: AppIconsSetting ===
 
-// Module 17853 (AppIconsSetting)
+// Module 17971 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import AppIconUtils from "AppIconUtils" /* 14223 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17854 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16917 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import AppIconUtils from "AppIconUtils" /* 14254 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17972 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-const dismissibleBadgeRouteProps = DismissibleBadgeUtils.createDismissibleBadgeRouteProps(dismissible_content.DismissibleContent.CUSTOM_APP_ICONS_NEW_BADGE);
-({ useTrailing, usePreNavigationAction } = dismissibleBadgeRouteProps);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
@@ -21,8 +17,6 @@ const route = SettingBuilders.createRoute({
   },
   parent: null,
   IconComponent: SettingsItemAppIconDefault,
-  useTrailing,
-  usePreNavigationAction,
   usePredicate() {
     return AppIconUtils.isAppIconsSupported();
   },

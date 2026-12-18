@@ -1,9 +1,9 @@
-// === Module 14116: ChevronSmallUpIcon ===
+// === Module 14139: ChevronSmallUpIcon ===
 
-// Module 14116 (ChevronSmallUpIcon)
+// Module 14139 (ChevronSmallUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod13836 from "module_13836" /* 13836 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod13859 from "module_13859" /* 13859 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChevronSmallUpIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13836, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13859, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

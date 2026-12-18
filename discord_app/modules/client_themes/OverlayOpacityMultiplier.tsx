@@ -1,6 +1,6 @@
-// === Module 5482: OverlayOpacityMultiplier ===
+// === Module 5467: OverlayOpacityMultiplier ===
 
-// Module 5482 (OverlayOpacityMultiplier)
+// Module 5467 (OverlayOpacityMultiplier)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/client_themes/OverlayOpacityMultiplier.tsx");

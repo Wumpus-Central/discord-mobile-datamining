@@ -1,40 +1,74 @@
-// === Module 11981: useUserProfileEmbedUsers ===
+// === Module 12002: useUserProfileEmbedUsers ===
 
-// Module 11981 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11982 */;
+// Module 12002 (useUserProfileEmbedUsers)
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8780 */;
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12003 */;
+import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12012 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8450 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8466 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
-import SortedGuildStore from "SortedGuildStore" /* 6182 */;
-import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
+import SortedGuildStore from "SortedGuildStore" /* 6192 */;
+import StreamerModeStore from "StreamerModeStore" /* 5528 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserProfileStore from "UserProfileStore" /* 7953 */;
 
 const require = globalThis.__r;
 
 require = fn;
+const Messages = "Messages";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/useUserProfileEmbedUsers.tsx");
 
 export default function useUserProfileEmbedUsers(arg0, arg1, arg2) {
   _require = arg0;
-  dependencyMap = arg1;
-  noop = arg2;
+  closure_1 = arg1;
+  dependencyMap = arg2;
   items = [arg0];
-  const memo = noop.useMemo(() => UserProfileEmbedUsers.collectUserProfileEmbedUserIds(closure_0), items);
-  const items1 = [require("ApexExperiment").ApexExperimentStore, UserStore, UserProfileStore, GuildMemberStore, ChannelStore, RelationshipStore, UserSettingsProtoStore, memo, StreamerModeStore, UserAffinitiesV2Store, SortedGuildStore];
-  const items2 = [memo, arg1, arg2];
-  return require("initialize").useStateFromStores(items1, () => {
+  memo = memo.useMemo(() => UserProfileEmbedUsers.collectUserProfileEmbedUserIds(closure_0), items);
+  const items1 = [require("ApexExperiment").ApexExperimentStore, UserStore, UserProfileStore, RelationshipStore, UserSettingsProtoStore, ref, CollectiblesPurchaseStore];
+  const items2 = [memo, arg1];
+  const stateFromStoresArray = require("initialize").useStateFromStoresArray(items1, () => {
     if (memo.length > 0) {
-      if (obj.getIsUserProfileEmbedRenderingMobileEnabled("Messages")) {
+      if (obj.nativeChatSupportsUserProfileEmbed()) {
+        if (obj2.getIsUserProfileEmbedRenderingMobileEnabled(Messages)) {
+          let NO_USER_PROFILE_EMBED_FRAME_SKU_IDS = UserProfileEmbedUsers.getUnloadedUserProfileEmbedFrameSkuIds(tmp, closure_1);
+        }
+        return NO_USER_PROFILE_EMBED_FRAME_SKU_IDS;
+      }
+      obj = NativeChatCapabilities;
+    }
+    NO_USER_PROFILE_EMBED_FRAME_SKU_IDS = UserProfileEmbedUsers.NO_USER_PROFILE_EMBED_FRAME_SKU_IDS;
+  }, items2);
+  ref = memo.useRef(null);
+  const effect = memo.useEffect(() => {
+    const tmp = new UserProfileEmbedFrameFetchesDefault();
+    closure_0 = tmp;
+    closure_5.current = tmp;
+    return () => closure_0.cancel();
+  }, []);
+  const items3 = [stateFromStoresArray];
+  const effect1 = memo.useEffect(() => {
+    const current = ref.current;
+    if (current != null) {
+      current.queue(stateFromStoresArray);
+    }
+  }, items3);
+  let obj = require("initialize");
+  const items4 = [require("ApexExperiment").ApexExperimentStore, UserStore, UserProfileStore, GuildMemberStore, ChannelStore, RelationshipStore, UserSettingsProtoStore, stateFromStoresArray, StreamerModeStore, UserAffinitiesV2Store, SortedGuildStore, ref, CollectiblesPurchaseStore];
+  const items5 = [memo, arg1, arg2];
+  return require("initialize").useStateFromStores(items4, () => {
+    if (memo.length > 0) {
+      if (obj.getIsUserProfileEmbedRenderingMobileEnabled(Messages)) {
         let NO_USER_PROFILE_EMBED_USERS = UserProfileEmbedUsers.getUserProfileEmbedUsers(tmp, closure_1, closure_2);
       }
       return NO_USER_PROFILE_EMBED_USERS;
     }
     NO_USER_PROFILE_EMBED_USERS = UserProfileEmbedUsers.NO_USER_PROFILE_EMBED_USERS;
-  }, items2, require("UserProfileEmbedUsers").areUserProfileEmbedUsersEqual);
+  }, items5, require("UserProfileEmbedUsers").areUserProfileEmbedUsersEqual);
 };

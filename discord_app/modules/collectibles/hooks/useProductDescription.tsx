@@ -1,6 +1,6 @@
-// === Module 14987: useProductDescription ===
+// === Module 15018: useProductDescription ===
 
-// Module 14987 (useProductDescription)
+// Module 15018 (useProductDescription)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;

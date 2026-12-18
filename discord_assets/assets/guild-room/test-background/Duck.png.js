@@ -1,6 +1,6 @@
-// === Module 12185: ? ===
+// === Module 12215: ? ===
 
-// Module 12185
+// Module 12215
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/test-background/Duck.png.js");

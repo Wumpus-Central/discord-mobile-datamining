@@ -1,9 +1,9 @@
-// === Module 17555: PremiumRestorationAlert ===
+// === Module 17673: PremiumRestorationAlert ===
 
-// Module 17555 (PremiumRestorationAlert)
-import UntouchableAlertDefault from "UntouchableAlert" /* 17556 */;
+// Module 17673 (PremiumRestorationAlert)
+import UntouchableAlertDefault from "UntouchableAlert" /* 17674 */;
 import noop from "module_19" /* 19 */;
-import IAPStore from "IAPStore" /* 6125 */;
+import IAPStore from "IAPStore" /* 6134 */;
 import initialize from "initialize" /* 504 */;
 
 const jsx = fn(21).jsx;

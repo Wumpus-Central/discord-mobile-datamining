@@ -1,12 +1,12 @@
-// === Module 11781: VoicePanelCardLayoutManager ===
+// === Module 11802: VoicePanelCardLayoutManager ===
 
-// Module 11781 (VoicePanelCardLayoutManager)
+// Module 11802 (VoicePanelCardLayoutManager)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11783 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11804 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
 
 const require = globalThis.__r;
 
@@ -21,12 +21,12 @@ function getTargetCardSize(windowWidth) {
   return Math.max(React5, (windowWidth - safeAreaLeft - safeAreaRight - gutter * (num - 1)) / num);
 }
 const PixelRatio = fn(17).PixelRatio;
-const VoicePanelConstants = fn(11779);
+const VoicePanelConstants = fn(11800);
 const VoicePanelCardItemType = VoicePanelConstants.VoicePanelCardItemType;
 ({ BASE_TARGET_CARD_SIZE: closure_8, VoicePanelCTACardDimensionKeys: closure_9, VoicePanelCTACardDimensions: closure_10, VOICE_PANEL_CHUNK_DIVISOR: closure_11 } = VoicePanelConstants);
-const VoicePanelCardConstants = fn(11782);
+const VoicePanelCardConstants = fn(11803);
 ({ EDGE_GUTTER: closure_12, CALL_TILE_GUTTER: map1 } = VoicePanelCardConstants);
-const ParticipantTypes = fn(5519).ParticipantTypes;
+const ParticipantTypes = fn(5521).ParticipantTypes;
 let closure_15 = { id: "invalid", type: VoicePanelCardItemType.PARTICIPANT, x: 0, y: 0, width: 0, height: 0, zIndex: 0 };
 let set = new Set();
 let closure_17 = { enlargeSquare: false, fillAspectRatio: false };
@@ -82,22 +82,25 @@ prototype["handleLayoutEffect"] = function handleLayoutEffect() {
 prototype["cleanUp"] = function cleanUp() {
   this.mounted = false;
 };
-prototype["updateItems"] = function updateItems(c2) {
+prototype["updateItems"] = function updateItems(items) {
   const self = this;
   items = this.items;
-  let tmp = dependencyMap.length === items.length;
+  let tmp = items.length === items.length;
   if (tmp) {
-    tmp = !dependencyMap.some((item, index) => items[index] !== item);
+    tmp = !items.some((item, index) => items[index] !== item);
   }
   this.setDirty(!tmp);
-  self.items = dependencyMap;
+  self.items = items;
 };
-prototype["updateProps"] = function updateProps(windowHeight) {
+prototype["updateProps"] = function updateProps(arg0) {
   const self = this;
-  windowHeight = windowHeight.windowHeight;
-  const obj = { windowHeight, windowWidth: windowHeight.windowWidth, chunkSize: windowHeight / closure_1_11, safeAreaLeft: Math.max(windowHeight.safeAreaLeft, application_id), safeAreaRight: Math.max(safeAreaRight, application_id), safeAreaBottom: Math.max(safeAreaBottom, application_id), safeAreaTop, gutter, controlBarSize };
-  ({ safeAreaRight, safeAreaTop, safeAreaBottom, controlBarSize } = windowHeight);
-  if (!discord_common_shallowEqualDefault(obj, this.props)) {
+  ({ items, windowHeight } = arg0);
+  ({ windowWidth, safeAreaLeft, safeAreaRight, safeAreaTop, safeAreaBottom, controlBarSize } = arg0);
+  if (null != items) {
+    self.updateItems(items);
+  }
+  const obj = { windowHeight, windowWidth, chunkSize: windowHeight / closure_1_11, safeAreaLeft: Math.max(safeAreaLeft, application_id), safeAreaRight: Math.max(safeAreaRight, application_id), safeAreaBottom: Math.max(safeAreaBottom, application_id), safeAreaTop, gutter, controlBarSize };
+  if (!discord_common_shallowEqualDefault(obj, self.props)) {
     self.props = obj;
     self.setDirty(true);
   }
@@ -800,9 +803,8 @@ export function useTargetDimensionsSubscription(participantId, layoutManager) {
   }, items);
   return sharedValue;
 }
-export function useManagerSubscription(first5) {
-  closure_0 = first5;
-  [tmp2, importDefault] = noop.useState(first5.getLayoutKey());
-  const layoutEffect = noop.useLayoutEffect(() => layoutKey.subscribeToManager(() => closure_1_1(layoutKey.getLayoutKey())));
+export function useManagerSubscription(layoutManager) {
+  [tmp2, importDefault] = noop.useState(layoutManager.getLayoutKey());
+  const layoutEffect = noop.useLayoutEffect(() => layoutManager.subscribeToManager(() => closure_1_1(layoutKey.getLayoutKey())));
   return tmp2;
 }

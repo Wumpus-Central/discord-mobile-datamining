@@ -1,7 +1,7 @@
-// === Module 9482: BadgeCategory ===
+// === Module 9498: BadgeCategory ===
 
-// Module 9482 (BadgeCategory)
-import GuildTraits from "GuildTraits" /* 9481 */;
+// Module 9498 (BadgeCategory)
+import GuildTraits from "GuildTraits" /* 9497 */;
 import size from "module_2" /* 2 */;
 
 const BadgeCategory = { PARTNERED: 0, [0]: "PARTNERED", VERIFIED: 1, [1]: "VERIFIED", VERIFIED_AND_PARTNERED: 2, [2]: "VERIFIED_AND_PARTNERED", COMMUNITY: 3, [3]: "COMMUNITY", DISCOVERABLE: 4, [4]: "DISCOVERABLE", STAFF: 5, [5]: "STAFF", NONE: 6, [6]: "NONE" };

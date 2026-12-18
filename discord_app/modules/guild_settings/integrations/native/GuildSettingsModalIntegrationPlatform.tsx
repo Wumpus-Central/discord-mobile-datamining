@@ -1,23 +1,23 @@
-// === Module 20896: GuildSettingsModalIntegrationPlatform ===
+// === Module 20942: GuildSettingsModalIntegrationPlatform ===
 
-// Module 20896 (GuildSettingsModalIntegrationPlatform)
+// Module 20942 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
-import shared from "shared" /* 5322 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import common_AlertDefault from "common/Alert" /* 5878 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import TableRow from "TableRow" /* 6942 */;
-import TableRowGroup from "TableRowGroup" /* 7033 */;
-import PlatformsDefault from "Platforms" /* 7563 */;
-import TableSwitchRow from "TableSwitchRow" /* 7797 */;
-import openUserSettings from "openUserSettings" /* 8354 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9340 */;
-import IntegrationTypes from "IntegrationTypes" /* 20797 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20825 */;
+import shared from "shared" /* 5334 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import common_AlertDefault from "common/Alert" /* 5887 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import TableRow from "TableRow" /* 6952 */;
+import TableRowGroup from "TableRowGroup" /* 7043 */;
+import PlatformsDefault from "Platforms" /* 7573 */;
+import TableSwitchRow from "TableSwitchRow" /* 7807 */;
+import openUserSettings from "openUserSettings" /* 8369 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
+import IntegrationTypes from "IntegrationTypes" /* 20843 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20871 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9341 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -26,7 +26,7 @@ const Constants = fn(1071);
 ({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: closure_8, PlatformTypes: closure_9, UserSettingsSections: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { form: { paddingTop: nativeDefault.space.PX_16 }, trailingWrapper: { flexDirection: "row", alignItems: "center" }, platformIcon: { width: 24, height: 24 } };
 let closure_14 = createStyles.createStyles(obj2);
 const Component = noop.Component;
@@ -172,15 +172,15 @@ const result = size.fileFinishedImporting("modules/guild_settings/integrations/n
 export default function GuildSettingsModalIntegrationPlatform(platformType) {
   platformType = platformType.platformType;
   const closeGuildSettings = platformType.closeGuildSettings;
-  const token = platformType(5837).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
+  const token = platformType(5846).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
   const tmp5 = closure_14();
   dependencyMap = tmp5;
-  let obj = platformType(5837);
+  let obj = platformType(5846);
   const navigation = platformType(1508).useNavigation();
   const obj2 = platformType(1508);
   items = [GuildSettingsStore];
   const stateFromStores = platformType(504).useStateFromStores(items, () => GuildSettingsStore.getGuild(), []);
-  const theme = closeGuildSettings(6135)();
+  const theme = closeGuildSettings(6144)();
   const obj3 = platformType(504);
   const items1 = [GuildSettingsStore];
   const stateFromStores1 = platformType(504).useStateFromStores(items1, () => GuildSettingsStore.getProps().integrations);
@@ -234,10 +234,10 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     const obj10 = { children: null };
     const items3 = [mapped, ];
     const obj11 = { variant: "body-sm/medium", color: "text-muted", children: formatResult };
-    items3[1] = closure_11(tmp(5846).Text, obj11);
+    items3[1] = closure_11(tmp(5855).Text, obj11);
     obj8.children = items3;
-    obj7.children = closure_12(tmp(5845).Stack, obj8);
-    const items4 = [closure_11(tmp(8333).Form, obj7), closure_11(tmp(7495).NavScrim, {})];
+    obj7.children = closure_12(tmp(5854).Stack, obj8);
+    const items4 = [closure_11(tmp(8348).Form, obj7), closure_11(tmp(7505).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

@@ -27,7 +27,7 @@ class SubscriptionRecord extends tmp2 {
       activeDiscount = null;
     }
     tmp6.activeDiscount = activeDiscount;
-    ({ latestInvoice: tmp6.latestInvoice, useStorekitResubscribe: tmp6.useStorekitResubscribe, price: tmp6.price, userId: tmp6.userId, streakStartedAt: tmp6.streakStartedAt, eligiblePaymentGateways: tmp6.eligiblePaymentGateways, priceChange: tmp6.priceChange, giftSubscription: tmp6.giftSubscription } = global);
+    ({ latestInvoice: tmp6.latestInvoice, useStorekitResubscribe: tmp6.useStorekitResubscribe, price: tmp6.price, userId: tmp6.userId, streakStartedAt: tmp6.streakStartedAt, eligiblePaymentGateways: tmp6.eligiblePaymentGateways, priceChange: tmp6.priceChange, giftSubscription: tmp6.giftSubscription, pause: tmp6.pause } = global);
     renewalMutations = tmp6.renewalMutations;
     planId = global.items[0].planId;
     closure_0 = planId;
@@ -156,6 +156,7 @@ SubscriptionRecord["createFromServer"] = function createFromServer(id) {
     tmp26 = obj9;
   }
   obj.giftSubscription = tmp26;
+  obj.pause = id.pause;
   return new SubscriptionRecord(obj);
 };
 prototype["getCurrentSubscriptionPlanIdForGroup"] = function getCurrentSubscriptionPlanIdForGroup(items) {

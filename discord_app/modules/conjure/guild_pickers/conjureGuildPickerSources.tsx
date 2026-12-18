@@ -1,13 +1,13 @@
-// === Module 19323: conjureGuildPickerSources ===
+// === Module 19404: conjureGuildPickerSources ===
 
-// Module 19323 (conjureGuildPickerSources)
+// Module 19404 (conjureGuildPickerSources)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import UserUtils from "UserUtils" /* 5370 */;
-import GuildUtilsDefault from "GuildUtils" /* 6719 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
+import UserUtils from "UserUtils" /* 5527 */;
+import GuildUtilsDefault from "GuildUtils" /* 6729 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
@@ -44,9 +44,9 @@ export function useConjureGuildMemberUsers(guildId) {
     return found;
   }, items1);
 }
-export function conjureMemberUsername(id, stateFromStores1) {
+export function conjureMemberUsername(id, stateFromStores2) {
   let identifiable = "always";
-  if (stateFromStores1) {
+  if (stateFromStores2) {
     identifiable = "never";
   }
   return UserUtils.getUserTag(id, { identifiable });

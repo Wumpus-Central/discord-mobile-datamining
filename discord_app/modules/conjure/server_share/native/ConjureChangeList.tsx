@@ -1,10 +1,10 @@
-// === Module 19633: ConjureChangeList ===
+// === Module 19717: ConjureChangeList ===
 
-// Module 19633 (ConjureChangeList)
+// Module 19717 (ConjureChangeList)
 import nativeDefault from "native" /* 575 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -13,8 +13,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { bots: fn(12285).RobotIcon, channels: fn(6916).AppsIcon, test_app: fn(17915).BeakerIcon, profile_widget: fn(8165).IdCardIcon, overlay: fn(8012).GameControllerIcon, automod: fn(10984).ShieldIcon, collaboration: fn(6899).GroupIcon, only_you: fn(12632).UserIcon, location: fn(10981).MagicWandIcon, server: fn(10889).ServerIcon, settings: fn(10839).SettingsIcon };
-const createStyles = fn(5315);
+let obj = { bots: fn(12315).RobotIcon, channels: fn(6926).AppsIcon, test_app: fn(18033).BeakerIcon, profile_widget: fn(8180).IdCardIcon, overlay: fn(8026).GameControllerIcon, automod: fn(11005).ShieldIcon, collaboration: fn(6909).GroupIcon, only_you: fn(12662).UserIcon, location: fn(11002).MagicWandIcon, server: fn(10907).ServerIcon, settings: fn(10857).SettingsIcon };
+const createStyles = fn(5327);
 let obj3 = { box: { padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, rowText: { flex: 1 } };
 let closure_7 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -27,7 +27,7 @@ export default function ConjureChangeList(rows) {
   obj = { spacing: 8, children: null };
   const obj2 = { variant: "body-md/semibold", color: "text-strong", children: null };
   const intl = require("util").intl;
-  obj2.children = intl.string(_modDef4454["kG/2e8"]);
+  obj2.children = intl.string(_modDef4462["kG/2e8"]);
   items = [closure_4(require("Text/Text").Text, obj2), ];
   const obj3 = {
     style: tmp.box,

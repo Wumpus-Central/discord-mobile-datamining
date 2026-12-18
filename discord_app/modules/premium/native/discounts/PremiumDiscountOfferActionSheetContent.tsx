@@ -1,18 +1,18 @@
-// === Module 20117: PremiumDiscountOfferActionSheetContent ===
+// === Module 20200: PremiumDiscountOfferActionSheetContent ===
 
-// Module 20117 (PremiumDiscountOfferActionSheetContent)
+// Module 20200 (PremiumDiscountOfferActionSheetContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6657 */;
-import FolderIcon from "FolderIcon" /* 6884 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8850 */;
-import UserIcon from "UserIcon" /* 12632 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15304 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18029 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 18033 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6667 */;
+import FolderIcon from "FolderIcon" /* 6894 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8865 */;
+import UserIcon from "UserIcon" /* 12662 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15333 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18147 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 18151 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ const View = fn(17).View;
 const PremiumTypes = fn(1393).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { contentContainer: { paddingHorizontal: 36, paddingTop: 18, paddingBottom: 36, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, alignItems: "flex-start", display: "flex", flexDirection: "column", gap: 0 }, buttonContainer: { marginVertical: 6, width: "100%", height: 48 }, title: { width: "100%", textAlign: "center" }, heroIllustrationContainer: { alignItems: "center", justifyContent: "center", height: 188, width: "100%" } };
 let closure_7 = createStyles.createStyles(obj);
 let obj3 = { paddingHorizontal: 36, paddingTop: 18, paddingBottom: 36, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, alignItems: "flex-start", display: "flex", flexDirection: "column", gap: 0 };

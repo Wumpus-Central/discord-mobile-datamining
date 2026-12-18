@@ -1,6 +1,6 @@
-// === Module 8310: NativePlayAgeSignalsModule ===
+// === Module 8325: NativePlayAgeSignalsModule ===
 
-// Module 8310 (NativePlayAgeSignalsModule)
+// Module 8325 (NativePlayAgeSignalsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// === Module 7038: TrafficConeSpotIllustration ===
+// === Module 7048: TrafficConeSpotIllustration ===
 
-// Module 7038 (TrafficConeSpotIllustration)
-import _modDef7039 from "module_7039" /* 7039 */;
-import _modDef7040 from "module_7040" /* 7040 */;
-import _modDef7041 from "module_7041" /* 7041 */;
-import assetHelpers from "assetHelpers" /* 7042 */;
+// Module 7048 (TrafficConeSpotIllustration)
+import _modDef7049 from "module_7049" /* 7049 */;
+import _modDef7050 from "module_7050" /* 7050 */;
+import _modDef7051 from "module_7051" /* 7051 */;
+import assetHelpers from "assetHelpers" /* 7052 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef7039 }, 3: null };
-let obj2 = { uri: _modDef7039 };
-obj[2] = { uri: _modDef7040 };
-const obj3 = { uri: _modDef7040 };
-obj[3] = { uri: _modDef7041 };
+let obj = { 1: null, 2: { uri: _modDef7049 }, 3: null };
+let obj2 = { uri: _modDef7049 };
+obj[2] = { uri: _modDef7050 };
+const obj3 = { uri: _modDef7050 };
+obj[3] = { uri: _modDef7051 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/TrafficConeSpotIllustration.native.tsx");
 

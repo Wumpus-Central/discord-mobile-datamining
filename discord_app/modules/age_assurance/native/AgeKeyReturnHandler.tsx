@@ -1,10 +1,10 @@
-// === Module 15604: AgeKeyReturnHandler ===
+// === Module 15725: AgeKeyReturnHandler ===
 
-// Module 15604 (AgeKeyReturnHandler)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8145 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5982 */;
+// Module 15725 (AgeKeyReturnHandler)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8160 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5991 */;
 import size from "module_2" /* 2 */;
 
 ({ AGE_VERIFICATION_GET_STARTED_MODAL_KEY: c3, AGE_VERIFICATION_MODAL_KEY: closure_4 } = AgeVerificationConstants);

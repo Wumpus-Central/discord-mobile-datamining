@@ -1,22 +1,22 @@
-// === Module 14036: ChannelTabsActionCreators ===
+// === Module 14059: ChannelTabsActionCreators ===
 
-// Module 14036 (ChannelTabsActionCreators)
+// Module 14059 (ChannelTabsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import FavoritesUtils from "FavoritesUtils" /* 5525 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import transitionToChannel from "transitionToChannel" /* 5886 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 14034 */;
-import TabsExperiment from "TabsExperiment" /* 14035 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import ReadStateStore from "ReadStateStore" /* 5504 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import TypingStore from "TypingStore" /* 12682 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import FavoritesUtils from "FavoritesUtils" /* 5530 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import transitionToChannel from "transitionToChannel" /* 5895 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5899 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 14057 */;
+import TabsExperiment from "TabsExperiment" /* 14058 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import TypingStore from "TypingStore" /* 12712 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
 import UserStore from "UserStore" /* 1391 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 14033 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 14056 */;
 
 const require = globalThis.__r;
 
@@ -550,14 +550,14 @@ export function navigateActiveTabHistory(arg0) {
               const uRL = new URL(tmp11);
               ({ pathname, search, hash } = uRL);
               const _HermesInternal = HermesInternal;
-              const tabLocationForPath = tmp(14034).getTabLocationForPath("" + pathname + search + hash);
+              const tabLocationForPath = tmp(14057).getTabLocationForPath("" + pathname + search + hash);
               let isSameTabLocationResult = null != tabLocationForPath;
               if (isSameTabLocationResult) {
-                isSameTabLocationResult = tmp(14034).isSameTabLocation(tabLocationForPath, tmp30);
-                const tmpResult2 = tmp(14034);
+                isSameTabLocationResult = tmp(14057).isSameTabLocation(tabLocationForPath, tmp30);
+                const tmpResult2 = tmp(14057);
               }
               flag = isSameTabLocationResult;
-              const tmpResult = tmp(14034);
+              const tmpResult = tmp(14057);
             }
           }
           if (!flag) {

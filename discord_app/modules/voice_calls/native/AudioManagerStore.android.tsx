@@ -1,14 +1,14 @@
-// === Module 9395: AudioManagerStore ===
+// === Module 9411: AudioManagerStore ===
 
-// Module 9395 (AudioManagerStore)
+// Module 9411 (AudioManagerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import NativeAudioManagerModule2 from "NativeAudioManagerModule" /* 9396 */;
+import NativeAudioManagerModule2 from "NativeAudioManagerModule" /* 9412 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 
 const NativeAudioManagerModuleDefault = NativeAudioManagerModule2;
 
@@ -147,13 +147,13 @@ let closure_17 = async function _setActiveAudioDevice() {
   })();
 };
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
-const MediaEngineContextTypes = fn(5526).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5531).MediaEngineContextTypes;
 const nativeEventEmitter = new fn(17).NativeEventEmitter(NativeAudioManagerModuleDefault);
 let closure_8 = new LoggerDefault("AudioManagerStore");
 let global = [];
-let NativeAudioManagerModule = fn(9396);
+let NativeAudioManagerModule = fn(9412);
 global = NativeAudioManagerModule.getInvalidAndroidDevice();
-NativeAudioManagerModule = fn(9396);
+NativeAudioManagerModule = fn(9412);
 let device = NativeAudioManagerModule.getInvalidAndroidDevice();
 let c12 = false;
 const Store = initializeDefault.Store;

@@ -1,6 +1,6 @@
-// === Module 6278: ? ===
+// === Module 6288: ? ===
 
-// Module 6278
+// Module 6288
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-cat.png.js");

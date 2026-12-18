@@ -1,18 +1,18 @@
-// === Module 8561: createCommonMessage ===
+// === Module 8576: createCommonMessage ===
 
-// Module 8561 (createCommonMessage)
+// Module 8576 (createCommonMessage)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5140 */;
-import ColorUtils from "ColorUtils" /* 5312 */;
-import shared from "shared" /* 5322 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
-import _modDef8562 from "module_8562" /* 8562 */;
-import _modDef8563 from "module_8563" /* 8563 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8564 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import DateUtils from "DateUtils" /* 5152 */;
+import ColorUtils from "ColorUtils" /* 5324 */;
+import shared from "shared" /* 5334 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
+import _modDef8577 from "module_8577" /* 8577 */;
+import _modDef8578 from "module_8578" /* 8578 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8579 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 
 require = fn;
-let createStyles = fn(5315);
+let createStyles = fn(5327);
 const result = createStyles.experimental_createToken((theme) => {
   let str = "rgba(201,210,240,0.6)";
   if (obj.isThemeDark(theme.theme)) {
@@ -21,7 +21,7 @@ const result = createStyles.experimental_createToken((theme) => {
   }
   return str;
 });
-createStyles = fn(5315);
+createStyles = fn(5327);
 let closure_4 = createStyles.createNativeStyleProperties({ timestampColor: nativeDefault.colors.TEXT_MUTED, highlightColor: result });
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/createCommonMessage.tsx");
@@ -36,8 +36,8 @@ export default function createCommonMessage(reactions) {
   obj.dark = shared.isThemeDark(theme);
   obj.highlightColor = tmp.highlightColor;
   obj.reactions = reactions.reactions;
-  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8562);
-  obj.swipeToEditIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8563);
+  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8577);
+  obj.swipeToEditIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8578);
   obj.accessibilityActions = MessageAccessibilityActions.createMessageAccessibilityActions(message, channel);
   return obj;
 };

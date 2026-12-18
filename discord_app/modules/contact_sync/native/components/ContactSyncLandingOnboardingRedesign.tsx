@@ -1,22 +1,22 @@
-// === Module 13879: ContactSyncLandingOnboardingRedesign ===
+// === Module 13902: ContactSyncLandingOnboardingRedesign ===
 
-// Module 13879 (ContactSyncLandingOnboardingRedesign)
+// Module 13902 (ContactSyncLandingOnboardingRedesign)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13872 */;
-import _modDef13880 from "module_13880" /* 13880 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13881 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13895 */;
+import _modDef13903 from "module_13903" /* 13903 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13904 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const NativePermissionTypes = fn(6667).NativePermissionTypes;
+const NativePermissionTypes = fn(6677).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { content: null, headerImage: null, title: null, subtitle: null, buttonContainer: null, trailing: null };
-let obj3 = { flex: 1, justifyContent: "center", alignItems: "center", textAlign: "center", marginTop: -nativeDefault.space.PX_32 - fn(7028).NAV_BAR_HEIGHT };
+let obj3 = { flex: 1, justifyContent: "center", alignItems: "center", textAlign: "center", marginTop: -nativeDefault.space.PX_32 - fn(7038).NAV_BAR_HEIGHT };
 obj2.content = obj3;
 let size = { height: 135, width: 216, marginBottom: nativeDefault.space.PX_24 };
 obj2.headerImage = size;
@@ -90,23 +90,23 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
       }
     }
   }), items);
-  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13880 };
+  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13903 };
   const items1 = [closure_7(FastImageDefault, obj3), , , , ];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = onNext(1114).intl;
   obj4.children = intl.string(onNext(1114).t["/G+nci"]);
-  items1[1] = closure_7(onNext(5846).Text, obj4);
+  items1[1] = closure_7(onNext(5855).Text, obj4);
   let obj5 = { style: tmp.subtitle, variant: "body-sm/medium", children: null };
   const intl2 = onNext(1114).intl;
   obj5.children = intl2.string(onNext(1114).t.G8zcHt);
-  items1[2] = closure_7(onNext(5846).Text, obj5);
+  items1[2] = closure_7(onNext(5855).Text, obj5);
   const obj6 = { style: tmp.buttonContainer, children: null };
   const obj7 = { variant: "primary", size: "lg", text: null, onPress: null, loading: null };
   const intl3 = onNext(1114).intl;
   obj7.text = intl3.string(onNext(1114).t.LhlgY9);
   obj7.onPress = callback;
   obj7.loading = loading;
-  obj6.children = closure_7(onNext(5860).Button, obj7);
+  obj6.children = closure_7(onNext(5869).Button, obj7);
   items1[3] = closure_7(View, obj6);
   items1[4] = closure_7(ContactSyncErrorDefault, { error });
   obj2.children = items1;

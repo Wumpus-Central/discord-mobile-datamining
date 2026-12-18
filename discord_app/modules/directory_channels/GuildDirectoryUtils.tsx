@@ -1,9 +1,9 @@
-// === Module 13489: GuildDirectoryUtils ===
+// === Module 13512: GuildDirectoryUtils ===
 
-// Module 13489 (GuildDirectoryUtils)
+// Module 13512 (GuildDirectoryUtils)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13490 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13513 */;
 import size from "module_2" /* 2 */;
 
 const DirectoryEntryTypes = GuildDirectoryConstants.DirectoryEntryTypes;

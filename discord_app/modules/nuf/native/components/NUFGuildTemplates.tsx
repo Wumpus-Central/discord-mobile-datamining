@@ -1,14 +1,14 @@
-// === Module 13893: NUFGuildTemplates ===
+// === Module 13916: NUFGuildTemplates ===
 
-// Module 13893 (NUFGuildTemplates)
+// Module 13916 (NUFGuildTemplates)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import Navigator from "Navigator" /* 7454 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import Navigator from "Navigator" /* 7464 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5351 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5475 */;
 
 require = fn;
 function onCreateGuild() {
@@ -138,8 +138,8 @@ let closure_17 = async function _onCreateServer(arg0) {
 const Keyboard = fn(17).Keyboard;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsSections: closure_8, NOOP: closure_9 } = Constants);
-const GuildTemplateId = fn(13894).GuildTemplateId;
-const CreateGuildConstants = fn(7437);
+const GuildTemplateId = fn(13917).GuildTemplateId;
+const CreateGuildConstants = fn(7447);
 ({ CreateGuildModalStates: closure_11, GuildTemplateTriggers: closure_12, NUXGuildTemplatesAnalytics: map1 } = CreateGuildConstants);
 const jsx = fn(21).jsx;
 let obj = { impression_group: fn(1267).ImpressionGroups.GUILD_ADD_FLOW };
@@ -158,14 +158,14 @@ export default function NUFGuildTemplates() {
           return null;
         },
         headerLeft: NavigatorHeader.getHeaderCloseButton(() => {
-          closure_1_0(13869).trackNUFStep(constants2.STEP_GUILD_TEMPLATE, constants2.STEP_FRIEND_LIST, { skip: true });
-          obj = closure_1_0(13869);
+          closure_1_0(13892).trackNUFStep(constants2.STEP_GUILD_TEMPLATE, constants2.STEP_FRIEND_LIST, { skip: true });
+          obj = closure_1_0(13892);
           closure_1_0(1100).transitionTo(fallbackRoute.fallbackRoute);
           const obj2 = closure_1_0(1100);
-          const result = closure_1_1(13895).closeCreateGuildOnboardingModal();
+          const result = closure_1_1(13918).closeCreateGuildOnboardingModal();
         }),
         render() {
-          return closure_1_14(closure_1_1(13897), { trigger: constants.NUF });
+          return closure_1_14(closure_1_1(13920), { trigger: constants.NUF });
         }
       };
       obj[constants.GUILD_TEMPLATES] = obj2;
@@ -177,7 +177,7 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(guildTemplate) {
-          return closure_1_14(closure_1_1(13926), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
+          return closure_1_14(closure_1_1(13949), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
         }
       };
       const obj4 = {
@@ -188,7 +188,7 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(guildTemplate) {
-          return closure_1_14(closure_1_1(13926), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
+          return closure_1_14(closure_1_1(13949), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
         }
       };
       obj[constants.CREATE_SERVER] = {
@@ -217,7 +217,7 @@ export default function NUFGuildTemplates() {
           };
           const intl = guildTemplate(1114).intl;
           obj.customTitle = intl.string(guildTemplate(1114).t["5HZu07"]);
-          return closure_14(closure_1(13518), obj);
+          return closure_14(closure_1(13541), obj);
         }
       };
       const obj5 = {
@@ -246,7 +246,7 @@ export default function NUFGuildTemplates() {
           };
           const intl = guildTemplate(1114).intl;
           obj.customTitle = intl.string(guildTemplate(1114).t["5HZu07"]);
-          return closure_14(closure_1(13518), obj);
+          return closure_14(closure_1(13541), obj);
         }
       };
       obj[constants.JOIN_SERVER] = {
@@ -257,8 +257,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render() {
-          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13940), obj);
+          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13963), obj);
         }
       };
       const obj6 = {
@@ -269,8 +269,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render() {
-          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13940), obj);
+          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13963), obj);
         }
       };
       obj[constants.ACCEPT_INVITE] = {
@@ -284,8 +284,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(code) {
-          obj = { code: code.code, onPressClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13941), obj);
+          obj = { code: code.code, onPressClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13964), obj);
         }
       };
       const obj7 = {
@@ -299,8 +299,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(code) {
-          obj = { code: code.code, onPressClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13941), obj);
+          obj = { code: code.code, onPressClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13964), obj);
         }
       };
       obj[constants.CHANNEL_PROMPT] = {
@@ -324,7 +324,7 @@ export default function NUFGuildTemplates() {
           };
           const intl = guildId(1114).intl;
           obj.buttonText = intl.string(guildId(1114).t["uHXB+F"]);
-          return closure_14(closure_1(13978), obj);
+          return closure_14(closure_1(14001), obj);
         }
       };
       const obj9 = {
@@ -339,7 +339,7 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render() {
-          return closure_1_14(closure_1_1(13956), { isNestedNavigator: true });
+          return closure_1_14(closure_1_1(13979), { isNestedNavigator: true });
         }
       };
       obj[constants.JOIN_STUDENT_HUB] = obj9;
@@ -363,14 +363,14 @@ export default function NUFGuildTemplates() {
           return null;
         },
         headerLeft: NavigatorHeader.getHeaderCloseButton(() => {
-          closure_1_0(13869).trackNUFStep(constants2.STEP_GUILD_TEMPLATE, constants2.STEP_FRIEND_LIST, { skip: true });
-          obj = closure_1_0(13869);
+          closure_1_0(13892).trackNUFStep(constants2.STEP_GUILD_TEMPLATE, constants2.STEP_FRIEND_LIST, { skip: true });
+          obj = closure_1_0(13892);
           closure_1_0(1100).transitionTo(fallbackRoute.fallbackRoute);
           const obj2 = closure_1_0(1100);
-          const result = closure_1_1(13895).closeCreateGuildOnboardingModal();
+          const result = closure_1_1(13918).closeCreateGuildOnboardingModal();
         }),
         render() {
-          return closure_1_14(closure_1_1(13897), { trigger: constants.NUF });
+          return closure_1_14(closure_1_1(13920), { trigger: constants.NUF });
         }
       };
       obj[constants.GUILD_TEMPLATES] = obj2;
@@ -382,7 +382,7 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(guildTemplate) {
-          return closure_1_14(closure_1_1(13926), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
+          return closure_1_14(closure_1_1(13949), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
         }
       };
       const obj4 = {
@@ -393,7 +393,7 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(guildTemplate) {
-          return closure_1_14(closure_1_1(13926), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
+          return closure_1_14(closure_1_1(13949), { guildTemplate: guildTemplate.guildTemplate, trigger: constants.NUF });
         }
       };
       obj[constants.CREATE_SERVER] = {
@@ -422,7 +422,7 @@ export default function NUFGuildTemplates() {
           };
           const intl = guildTemplate(1114).intl;
           obj.customTitle = intl.string(guildTemplate(1114).t["5HZu07"]);
-          return closure_14(closure_1(13518), obj);
+          return closure_14(closure_1(13541), obj);
         }
       };
       const obj5 = {
@@ -451,7 +451,7 @@ export default function NUFGuildTemplates() {
           };
           const intl = guildTemplate(1114).intl;
           obj.customTitle = intl.string(guildTemplate(1114).t["5HZu07"]);
-          return closure_14(closure_1(13518), obj);
+          return closure_14(closure_1(13541), obj);
         }
       };
       obj[constants.JOIN_SERVER] = {
@@ -462,8 +462,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render() {
-          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13940), obj);
+          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13963), obj);
         }
       };
       const obj6 = {
@@ -474,8 +474,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render() {
-          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13940), obj);
+          obj = { location: "Onboarding Join Guild Modal", onClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13963), obj);
         }
       };
       obj[constants.ACCEPT_INVITE] = {
@@ -489,8 +489,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(code) {
-          obj = { code: code.code, onPressClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13941), obj);
+          obj = { code: code.code, onPressClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13964), obj);
         }
       };
       const obj7 = {
@@ -504,8 +504,8 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render(code) {
-          obj = { code: code.code, onPressClose: closure_1_1(13895).closeCreateGuildModal };
-          return closure_1_14(closure_1_1(13941), obj);
+          obj = { code: code.code, onPressClose: closure_1_1(13918).closeCreateGuildModal };
+          return closure_1_14(closure_1_1(13964), obj);
         }
       };
       obj[constants.CHANNEL_PROMPT] = {
@@ -529,7 +529,7 @@ export default function NUFGuildTemplates() {
           };
           const intl = guildId(1114).intl;
           obj.buttonText = intl.string(guildId(1114).t["uHXB+F"]);
-          return closure_14(closure_1(13978), obj);
+          return closure_14(closure_1(14001), obj);
         }
       };
       const obj9 = {
@@ -544,7 +544,7 @@ export default function NUFGuildTemplates() {
           return null;
         },
         render() {
-          return closure_1_14(closure_1_1(13956), { isNestedNavigator: true });
+          return closure_1_14(closure_1_1(13979), { isNestedNavigator: true });
         }
       };
       obj[constants.JOIN_STUDENT_HUB] = obj9;

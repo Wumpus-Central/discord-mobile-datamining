@@ -1,11 +1,11 @@
-// === Module 12680: ForumPostGridFooter ===
+// === Module 12710: ForumPostGridFooter ===
 
-// Module 12680 (ForumPostGridFooter)
+// Module 12710 (ForumPostGridFooter)
 import nativeDefault from "native" /* 575 */;
-import ForumPostReactions from "ForumPostReactions" /* 11915 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12681 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12683 */;
-import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12684 */;
+import ForumPostReactions from "ForumPostReactions" /* 11936 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 12711 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12713 */;
+import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12714 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const View = fn(17).View;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { footer: { display: "flex", alignItems: "center", flexDirection: "row", justifyContent: "flex-start", marginTop: 12 }, dot: null };
 let size = { height: 4, width: 4, borderRadius: 2, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginHorizontal: 8 };
 obj2.dot = size;

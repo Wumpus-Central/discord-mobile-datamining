@@ -1,17 +1,17 @@
-// === Module 15664: Tag ===
+// === Module 15785: Tag ===
 
-// Module 15664 (Tag)
+// Module 15785 (Tag)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import TagGroupTypes from "TagGroupTypes" /* 15662 */;
-import TagGraphic from "TagGraphic" /* 15665 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import TagGroupTypes from "TagGroupTypes" /* 15783 */;
+import TagGraphic from "TagGraphic" /* 15786 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_6 = createStyles.createStyles((arg0, arg1) => {
   const obj = { tag: null, inline: null, label: null };
   const obj2 = { flexDirection: "row", alignItems: "center", gap: TagGroupTypes.getTagGap(arg0), minHeight: null, paddingVertical: null, paddingHorizontal: null, borderWidth: null, borderRadius: null, borderColor: null, backgroundColor: null };

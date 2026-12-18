@@ -1,57 +1,57 @@
-// === Module 18630: renderRedesignChannelListItem ===
+// === Module 18736: renderRedesignChannelListItem ===
 
-// Module 18630 (renderRedesignChannelListItem)
+// Module 18736 (renderRedesignChannelListItem)
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import util from "util" /* 1114 */;
-import FavoritesUtils from "FavoritesUtils" /* 5525 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6169 */;
-import FastList from "FastList" /* 7528 */;
-import ChannelListState from "ChannelListState" /* 9886 */;
-import Divider from "Divider" /* 13481 */;
-import CategoryChannel from "CategoryChannel" /* 18551 */;
-import ThreadChannelDefault from "ThreadChannel" /* 18559 */;
-import VoiceUsers from "VoiceUsers" /* 18567 */;
-import VoiceUserItem from "VoiceUserItem" /* 18569 */;
-import VoiceUserSummary from "VoiceUserSummary" /* 18573 */;
-import channel_list_v2_ChannelListUtils from "channel_list_v2/ChannelListUtils" /* 18624 */;
-import GameClaimCoachmark from "GameClaimCoachmark" /* 18631 */;
-import AccountLinkBanner from "AccountLinkBanner" /* 18635 */;
-import ShowAllVoiceChannelsButtonDefault from "ShowAllVoiceChannelsButton" /* 18636 */;
-import GuildProgressButton from "GuildProgressButton" /* 18638 */;
-import GuildMFAWarning from "GuildMFAWarning" /* 18640 */;
-import GuildPowerupsProgressBar from "GuildPowerupsProgressBar" /* 18663 */;
-import VoiceChannel from "VoiceChannel" /* 18680 */;
-import SectionFooterHelpers from "SectionFooterHelpers" /* 18687 */;
+import FavoritesUtils from "FavoritesUtils" /* 5530 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6179 */;
+import FastList from "FastList" /* 7538 */;
+import ChannelListState from "ChannelListState" /* 9902 */;
+import Divider from "Divider" /* 13504 */;
+import CategoryChannel from "CategoryChannel" /* 18657 */;
+import ThreadChannelDefault from "ThreadChannel" /* 18665 */;
+import VoiceUsers from "VoiceUsers" /* 18673 */;
+import VoiceUserItem from "VoiceUserItem" /* 18675 */;
+import VoiceUserSummary from "VoiceUserSummary" /* 18679 */;
+import channel_list_v2_ChannelListUtils from "channel_list_v2/ChannelListUtils" /* 18730 */;
+import GameClaimCoachmark from "GameClaimCoachmark" /* 18737 */;
+import AccountLinkBanner from "AccountLinkBanner" /* 18741 */;
+import ShowAllVoiceChannelsButtonDefault from "ShowAllVoiceChannelsButton" /* 18742 */;
+import GuildProgressButton from "GuildProgressButton" /* 18744 */;
+import GuildMFAWarning from "GuildMFAWarning" /* 18746 */;
+import GuildPowerupsProgressBar from "GuildPowerupsProgressBar" /* 18769 */;
+import VoiceChannel from "VoiceChannel" /* 18786 */;
+import SectionFooterHelpers from "SectionFooterHelpers" /* 18794 */;
 import noop from "module_19" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6165 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5522 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6175 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5524 */;
 
 const DividerDefault = Divider;
 
 require = fn;
 const View = fn(17).View;
-const ChannelRecord = fn(5170);
+const ChannelRecord = fn(5182);
 ({ THREADED_CHANNEL_TYPES: hasOwnProperty, THREAD_CHANNEL_TYPES: closure_6 } = ChannelRecord);
-const RedesignChannelListConstants = fn(5883);
+const RedesignChannelListConstants = fn(5892);
 ({ CATEGORY_MARGIN_TOP: closure_10, getScaledCategoryRowHeight: closure_11, getScaledChannelRowHeight: closure_12, getScaledChannelSubtitleHeight: map1, STICKY_HEADER_MARGIN_BOTTOM: closure_14 } = RedesignChannelListConstants);
-const StaticChannelRoute = fn(5173).StaticChannelRoute;
-const GuildSidebarConstants = fn(9892);
+const StaticChannelRoute = fn(5185).StaticChannelRoute;
+const GuildSidebarConstants = fn(9908);
 ({ ChannelListChannelNoticeRow: closure_16, ChannelListGuildActionRow } = GuildSidebarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
 let items = [, , , , , , , , , ];
 ({ GUILD_ROLE_SUBSCRIPTIONS: arr[0], GUILD_HOME: arr[1], CHANNELS_AND_ROLES: arr[2], GUILD_DIRECTORY: arr[3], GUILD_NEW_MEMBER_ACTIONS_PROGRESS_BAR: arr[4], GUILD_HUB_HEADER_OPTIONS: arr[5], GUILD_MOD_DASH_MEMBER_SAFETY: arr[6], GUILD_CONJURE: arr[7], GUILD_BOOSTS: arr[8], GUILD_PREMIUM_PROGRESS_BAR: arr[9] } = ChannelListGuildActionRow);
 const set = new Set(items);
-let obj = { nonChannelContainer: { marginHorizontal: 16 }, liveChannelNotice: { marginTop: fn(18629).LIVE_CHANNEL_NOTICE_MARGIN_TOP, marginBottom: fn(18629).LIVE_CHANNEL_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 }, gameClaimNotice: null, applicationAccountLinkNotice: null, showAllVoiceChannelsButtonLastShownChannelActive: null, showAllVoiceChannelsButtonLastShownChannelInactive: null };
-let obj2 = { marginTop: fn(18629).LIVE_CHANNEL_NOTICE_MARGIN_TOP, marginBottom: fn(18629).LIVE_CHANNEL_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 };
-obj.gameClaimNotice = { marginTop: fn(18631).GAME_CLAIM_NOTICE_MARGIN_TOP, marginBottom: fn(18631).GAME_CLAIM_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 };
-let obj3 = { marginTop: fn(18631).GAME_CLAIM_NOTICE_MARGIN_TOP, marginBottom: fn(18631).GAME_CLAIM_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 };
-obj.applicationAccountLinkNotice = { marginTop: fn(18635).ACCOUNT_LINK_BANNER_MARGIN_TOP, marginBottom: fn(18635).ACCOUNT_LINK_BANNER_MARGIN_BOTTOM, marginHorizontal: 16 };
-let obj4 = { marginTop: fn(18635).ACCOUNT_LINK_BANNER_MARGIN_TOP, marginBottom: fn(18635).ACCOUNT_LINK_BANNER_MARGIN_BOTTOM, marginHorizontal: 16 };
+let obj = { nonChannelContainer: { marginHorizontal: 16 }, liveChannelNotice: { marginTop: fn(18735).LIVE_CHANNEL_NOTICE_MARGIN_TOP, marginBottom: fn(18735).LIVE_CHANNEL_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 }, gameClaimNotice: null, applicationAccountLinkNotice: null, showAllVoiceChannelsButtonLastShownChannelActive: null, showAllVoiceChannelsButtonLastShownChannelInactive: null };
+let obj2 = { marginTop: fn(18735).LIVE_CHANNEL_NOTICE_MARGIN_TOP, marginBottom: fn(18735).LIVE_CHANNEL_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 };
+obj.gameClaimNotice = { marginTop: fn(18737).GAME_CLAIM_NOTICE_MARGIN_TOP, marginBottom: fn(18737).GAME_CLAIM_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 };
+let obj3 = { marginTop: fn(18737).GAME_CLAIM_NOTICE_MARGIN_TOP, marginBottom: fn(18737).GAME_CLAIM_NOTICE_MARGIN_BOTTOM, marginHorizontal: 16 };
+obj.applicationAccountLinkNotice = { marginTop: fn(18741).ACCOUNT_LINK_BANNER_MARGIN_TOP, marginBottom: fn(18741).ACCOUNT_LINK_BANNER_MARGIN_BOTTOM, marginHorizontal: 16 };
+let obj4 = { marginTop: fn(18741).ACCOUNT_LINK_BANNER_MARGIN_TOP, marginBottom: fn(18741).ACCOUNT_LINK_BANNER_MARGIN_BOTTOM, marginHorizontal: 16 };
 obj.showAllVoiceChannelsButtonLastShownChannelActive = { marginHorizontal: 16, marginTop: nativeDefault.space.PX_16 };
 let obj5 = { marginHorizontal: 16, marginTop: nativeDefault.space.PX_16 };
 obj.showAllVoiceChannelsButtonLastShownChannelInactive = { marginHorizontal: 16, marginTop: nativeDefault.space.PX_8 };
@@ -321,7 +321,7 @@ export function getChannelListSectionFooterSize(guildChannels, section, result) 
 }
 export function renderChannelListItem(arg0) {
   ({ guildChannels, section, row, selectedChannelId, guild, gameClaimMarkAsDismissed, applicationAccountLinkMarkAsDismissed, startApplicationAccountLinkAuthorization, accountLinkApplication } = arg0);
-  if (channel(9886).SECTION_INDEX_CHANNEL_NOTICES === section) {
+  if (channel(9902).SECTION_INDEX_CHANNEL_NOTICES === section) {
     const channelNoticeSection = guildChannels.getChannelNoticeSection();
     const row1 = channelNoticeSection.getRow(row);
     let tmp63 = null;
@@ -334,20 +334,20 @@ export function renderChannelListItem(arg0) {
       } else if (constants.GUILD_PROGRESS === row1) {
         const obj4 = { style: obj.nonChannelContainer, children: null };
         const obj5 = { guild };
-        obj4.children = closure_18(selectedChannelId(18638), obj5);
+        obj4.children = closure_18(selectedChannelId(18744), obj5);
         tmp63 = closure_18(View, obj4);
       } else if (constants.MFA_WARNING === row1) {
-        const obj6 = { style: obj.nonChannelContainer, children: closure_18(selectedChannelId(18640), {}) };
+        const obj6 = { style: obj.nonChannelContainer, children: closure_18(selectedChannelId(18746), {}) };
         tmp63 = closure_18(View, obj6);
       } else if (constants.LIVE_CHANNEL_NOTICE === row1) {
         const obj7 = { style: obj.liveChannelNotice, guild };
-        tmp63 = closure_18(selectedChannelId(18629), obj7);
+        tmp63 = closure_18(selectedChannelId(18735), obj7);
       } else if (constants.GAME_CLAIM === row1) {
         let tmp70 = null;
         if (null != gameClaimMarkAsDismissed) {
           const obj9 = { style: obj.gameClaimNotice, children: null };
           const obj10 = { guild, markAsDismissed: gameClaimMarkAsDismissed };
-          obj9.children = closure_18(selectedChannelId(18631), obj10);
+          obj9.children = closure_18(selectedChannelId(18737), obj10);
           tmp70 = closure_18(View, obj9);
         }
         tmp63 = tmp70;
@@ -360,7 +360,7 @@ export function renderChannelListItem(arg0) {
             if (null != accountLinkApplication) {
               const obj11 = { style: obj.applicationAccountLinkNotice, children: null };
               const obj12 = { markAsDismissed: applicationAccountLinkMarkAsDismissed, startAuthorization: startApplicationAccountLinkAuthorization, application: accountLinkApplication };
-              obj11.children = closure_18(selectedChannelId(18635), obj12);
+              obj11.children = closure_18(selectedChannelId(18741), obj12);
               tmp65 = closure_18(View, obj11);
             }
           }
@@ -369,22 +369,22 @@ export function renderChannelListItem(arg0) {
       } else {
         tmp63 = null;
         if (constants.FAVORITES_SUGGESTIONS === row1) {
-          tmp63 = closure_18(selectedChannelId(18642), {});
+          tmp63 = closure_18(selectedChannelId(18748), {});
         }
       }
     }
     return tmp63;
-  } else if (tmp(9886).SECTION_INDEX_GUILD_ACTIONS === section) {
+  } else if (tmp(9902).SECTION_INDEX_GUILD_ACTIONS === section) {
     const guildActionSection = guildChannels.getGuildActionSection();
     const row2 = guildActionSection.getRow(row);
     let tmp44Result = null;
     if (null != row2) {
       if (ChannelListGuildActionRow.GUILD_ROLE_SUBSCRIPTIONS === row2) {
         const obj13 = { guild, selected: selectedChannelId === StaticChannelRoute.ROLE_SUBSCRIPTIONS };
-        tmp44Result = closure_18(selectedChannelId(18646), obj13);
+        tmp44Result = closure_18(selectedChannelId(18752), obj13);
       } else if (ChannelListGuildActionRow.GUILD_HOME === row2) {
         const obj14 = { guild, selected: selectedChannelId === StaticChannelRoute.GUILD_HOME };
-        tmp44Result = closure_18(selectedChannelId(18648), obj14);
+        tmp44Result = closure_18(selectedChannelId(18754), obj14);
       } else if (ChannelListGuildActionRow.CHANNELS_AND_ROLES === row2) {
         const obj15 = { guild, selected: null };
         let tmp54 = selectedChannelId === StaticChannelRoute.CHANNEL_BROWSER;
@@ -392,19 +392,19 @@ export function renderChannelListItem(arg0) {
           tmp54 = selectedChannelId === StaticChannelRoute.CUSTOMIZE_COMMUNITY;
         }
         obj15.selected = tmp54;
-        tmp44Result = closure_18(tmp(18649).GuildRolesAndChannelsRow, obj15);
+        tmp44Result = closure_18(tmp(18755).GuildRolesAndChannelsRow, obj15);
       } else if (ChannelListGuildActionRow.GUILD_DIRECTORY === row2) {
         const obj16 = { guildId: guild.id, selected: selectedChannelId === GuildChannelStore.getDirectoryChannelIds(guild.id)[0] };
-        tmp44Result = closure_18(selectedChannelId(18650), obj16);
+        tmp44Result = closure_18(selectedChannelId(18756), obj16);
       } else if (ChannelListGuildActionRow.GUILD_NEW_MEMBER_ACTIONS_PROGRESS_BAR === row2) {
         const obj17 = { style: obj.nonChannelContainer, children: null };
         const obj18 = { guildId: guild.id };
-        obj17.children = closure_18(tmp(18651).NewMemberActionsProgress, obj18);
+        obj17.children = closure_18(tmp(18757).NewMemberActionsProgress, obj18);
         items = [closure_18(View, obj17), ];
         const guildActionSection1 = guildChannels.getGuildActionSection();
         let tmp46Result = null;
         if (row < guildActionSection1.getRows().length - 1) {
-          tmp46Result = closure_18(selectedChannelId(13481), {});
+          tmp46Result = closure_18(selectedChannelId(13504), {});
         }
         const obj19 = { children: null };
         items[1] = tmp46Result;
@@ -412,23 +412,23 @@ export function renderChannelListItem(arg0) {
         tmp44Result = closure_19(View, obj19);
       } else if (ChannelListGuildActionRow.GUILD_HUB_HEADER_OPTIONS === row2) {
         const obj20 = { guild };
-        tmp44Result = closure_18(selectedChannelId(18652), obj20);
+        tmp44Result = closure_18(selectedChannelId(18758), obj20);
       } else if (ChannelListGuildActionRow.GUILD_MOD_DASH_MEMBER_SAFETY === row2) {
         const obj21 = { guild, selected: selectedChannelId === StaticChannelRoute.MEMBER_SAFETY };
-        tmp44Result = closure_18(selectedChannelId(18655), obj21);
+        tmp44Result = closure_18(selectedChannelId(18761), obj21);
       } else if (ChannelListGuildActionRow.GUILD_CONJURE === row2) {
         const obj22 = { guild, selected: selectedChannelId === StaticChannelRoute.CONJURE_PROJECT };
-        tmp44Result = closure_18(selectedChannelId(18657), obj22);
+        tmp44Result = closure_18(selectedChannelId(18763), obj22);
       } else if (ChannelListGuildActionRow.GUILD_BOOSTS === row2) {
         const obj23 = { guildId: guild.id };
-        tmp44Result = closure_18(selectedChannelId(18660), obj23);
+        tmp44Result = closure_18(selectedChannelId(18766), obj23);
       } else if (ChannelListGuildActionRow.GUILD_PREMIUM_PROGRESS_BAR === row2) {
         const obj24 = { guildId: guild.id };
-        const items1 = [closure_18(selectedChannelId(18663), obj24), ];
+        const items1 = [closure_18(selectedChannelId(18769), obj24), ];
         const guildActionSection2 = guildChannels.getGuildActionSection();
         let tmp31Result = null;
         if (row < guildActionSection2.getRows().length - 1) {
-          tmp31Result = closure_18(selectedChannelId(13481), {});
+          tmp31Result = closure_18(selectedChannelId(13504), {});
         }
         const obj25 = { children: null };
         items1[1] = tmp31Result;
@@ -469,7 +469,7 @@ export function renderChannelListItem(arg0) {
         obj26.isRulesChannel = guild.rulesChannelId === record.id;
         obj26.isSuggestedSection = section === guildChannels.recentsSectionNumber;
         const obj27 = { children: null };
-        const items2 = [closure_18(selectedChannelId(18667), obj26), ];
+        const items2 = [closure_18(selectedChannelId(18773), obj26), ];
         const threadIds = channel.threadIds;
         items2[1] = threadIds.map((threadId, threadIndex) => {
           let tmp = null;
@@ -486,17 +486,17 @@ export function renderChannelListItem(arg0) {
         const tmp20 = section === guildChannels.recentsSectionNumber;
       } else if (tmp(1092).ChannelTypes.GUILD_VOICE === type) {
         const obj28 = { channel: record, selected: tmp5, subtitle: channel.subtitle };
-        tmp13 = closure_18(selectedChannelId(18680), obj28);
+        tmp13 = closure_18(selectedChannelId(18786), obj28);
       } else if (tmp(1092).ChannelTypes.GUILD_STAGE_VOICE === type) {
         const obj29 = { channel: record, selected: tmp5 };
-        tmp13 = closure_18(selectedChannelId(18683), obj29);
+        tmp13 = closure_18(selectedChannelId(18790), obj29);
       } else {
         if (tmp(1092).ChannelTypes.DM !== type) {
           if (tmp(1092).ChannelTypes.GROUP_DM !== type) {
             if (section === guildChannels.voiceChannelsSectionNumber) {
               if (record.isCategory()) {
                 const obj30 = { channel: record, withMarginTop: true };
-                let tmp9 = closure_18(tmp(18551).CategoryChannel, obj30);
+                let tmp9 = closure_18(tmp(18657).CategoryChannel, obj30);
               }
               tmp13 = tmp9;
             }
@@ -504,16 +504,16 @@ export function renderChannelListItem(arg0) {
               if (set2.has(record.type)) {
                 const obj31 = { channel: record, selected: tmp5, muted: null, subtitle: null, isRulesChannel: false };
                 ({ isMuted: obj3.muted, subtitle: obj3.subtitle } = channel);
-                tmp9 = closure_18(selectedChannelId(18667), obj31);
+                tmp9 = closure_18(selectedChannelId(18773), obj31);
               }
             }
             const obj32 = { channel: record, selected: tmp5 };
-            tmp9 = closure_18(selectedChannelId(18686), obj32);
-            tmpResult = tmp(5525);
+            tmp9 = closure_18(selectedChannelId(18793), obj32);
+            tmpResult = tmp(5530);
           }
         }
         const obj33 = { channel: record, selected: tmp5 };
-        tmp13 = closure_18(selectedChannelId(18685), obj33);
+        tmp13 = closure_18(selectedChannelId(18792), obj33);
       }
     }
     return tmp13;

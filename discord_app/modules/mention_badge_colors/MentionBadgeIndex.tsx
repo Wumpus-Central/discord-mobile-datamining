@@ -1,7 +1,7 @@
-// === Module 15831: MentionBadgeIndex ===
+// === Module 15955: MentionBadgeIndex ===
 
-// Module 15831 (MentionBadgeIndex)
-import MentionBadgeKind from "MentionBadgeKind" /* 15832 */;
+// Module 15955 (MentionBadgeIndex)
+import MentionBadgeKind from "MentionBadgeKind" /* 15956 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/mention_badge_colors/MentionBadgeIndex.tsx");

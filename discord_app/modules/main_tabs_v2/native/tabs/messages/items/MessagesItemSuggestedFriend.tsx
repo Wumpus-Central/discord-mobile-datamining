@@ -1,19 +1,19 @@
-// === Module 18487: MessagesItemSuggestedFriend ===
+// === Module 18593: MessagesItemSuggestedFriend ===
 
-// Module 18487 (MessagesItemSuggestedFriend)
+// Module 18593 (MessagesItemSuggestedFriend)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5884 */;
-import _mod7712 from "module_7712" /* 7712 */;
-import _mod14065 from "module_14065" /* 14065 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18488 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18489 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5893 */;
+import _mod7722 from "module_7722" /* 7722 */;
+import _mod14088 from "module_14088" /* 14088 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18594 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18595 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 
 require = fn;
 const View = fn(17).View;
@@ -21,7 +21,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, RelationshipTypes: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { container: { paddingHorizontal: nativeDefault.space.PX_8 }, pressable: null, textContainer: null, avatar: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_8 };
 obj.pressable = { borderRadius: nativeDefault.radii.md, flexDirection: "row", alignItems: "center", padding: nativeDefault.space.PX_8 };
@@ -46,7 +46,7 @@ let closure_12 = noop.memo(function MessagesItemSuggestedFriendView(height) {
     return items;
   }, items);
   const callback = noop.useCallback(() => {
-    asyncRequireImpl(5898, dependencyMap.paths).then((result) => result.default({ userId: suggestedFriend.user.id, localUser: suggestedFriend.user, location: "Messages Tab User Profile" }));
+    asyncRequireImpl(5907, dependencyMap.paths).then((result) => result.default({ userId: suggestedFriend.user.id, localUser: suggestedFriend.user, location: "Messages Tab User Profile" }));
   }, items1);
   const items2 = [RelationshipStore];
   if (!addedPressed) {
@@ -132,7 +132,7 @@ const memoResult = noop.memo(function MessagesItemSuggestedFriendFast(arg0) {
 const memoResult1 = noop.memo(function MessagesItemSuggestedFriendFlash(suggestedFriend) {
   items = [suggestedFriend.suggestedFriend.user.id];
   const obj2 = {};
-  [tmp2, tmp3] = _mod7712.useRecyclingState(false, items);
+  [tmp2, tmp3] = _mod7722.useRecyclingState(false, items);
   const merged = Object.assign(suggestedFriend);
   obj2.addedPressed = tmp2;
   obj2.setAddedPressed = tmp3;
@@ -150,7 +150,7 @@ export const MessagesItemSuggestedFriendFast = memoResult;
 export const MessagesItemSuggestedFriendFlash = memoResult1;
 export const MessagesItemSuggestedFriendLegend = noop.memo(function MessagesItemSuggestedFriendLegend(arg0) {
   const obj2 = {};
-  [tmp2, tmp3] = _mod14065.useRecyclingState(false);
+  [tmp2, tmp3] = _mod14088.useRecyclingState(false);
   const merged = Object.assign(arg0);
   obj2.addedPressed = tmp2;
   obj2.setAddedPressed = tmp3;

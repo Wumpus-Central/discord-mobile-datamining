@@ -1,9 +1,9 @@
-// === Module 12344: AppChannelPermissionUtils ===
+// === Module 12374: AppChannelPermissionUtils ===
 
-// Module 12344 (AppChannelPermissionUtils)
+// Module 12374 (AppChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AppChannelPermissions from "AppChannelPermissions" /* 5254 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7823 */;
+import AppChannelPermissions from "AppChannelPermissions" /* 5266 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7833 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 
 require = fn;

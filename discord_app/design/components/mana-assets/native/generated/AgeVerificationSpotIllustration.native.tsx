@@ -1,19 +1,19 @@
-// === Module 8179: AgeVerificationSpotIllustration ===
+// === Module 8194: AgeVerificationSpotIllustration ===
 
-// Module 8179 (AgeVerificationSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7042 */;
-import _modDef8180 from "module_8180" /* 8180 */;
-import _modDef8181 from "module_8181" /* 8181 */;
-import _modDef8182 from "module_8182" /* 8182 */;
+// Module 8194 (AgeVerificationSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7052 */;
+import _modDef8195 from "module_8195" /* 8195 */;
+import _modDef8196 from "module_8196" /* 8196 */;
+import _modDef8197 from "module_8197" /* 8197 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef8180 }, 3: null };
-let obj2 = { uri: _modDef8180 };
-obj[2] = { uri: _modDef8181 };
-const obj3 = { uri: _modDef8181 };
-obj[3] = { uri: _modDef8182 };
+let obj = { 1: null, 2: { uri: _modDef8195 }, 3: null };
+let obj2 = { uri: _modDef8195 };
+obj[2] = { uri: _modDef8196 };
+const obj3 = { uri: _modDef8196 };
+obj[3] = { uri: _modDef8197 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AgeVerificationSpotIllustration.native.tsx");
 

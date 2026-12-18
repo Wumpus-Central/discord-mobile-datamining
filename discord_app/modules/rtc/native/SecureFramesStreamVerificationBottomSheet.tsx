@@ -1,10 +1,10 @@
-// === Module 9452: SecureFramesStreamVerificationBottomSheet ===
+// === Module 9468: SecureFramesStreamVerificationBottomSheet ===
 
-// Module 9452 (SecureFramesStreamVerificationBottomSheet)
-import showShareActionSheet from "showShareActionSheet" /* 9102 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9441 */;
+// Module 9468 (SecureFramesStreamVerificationBottomSheet)
+import showShareActionSheet from "showShareActionSheet" /* 9118 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9457 */;
 import noop from "module_19" /* 19 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5903 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5912 */;
 
 require = fn;
 const AnalyticsSections = fn(1071).AnalyticsSections;
@@ -38,8 +38,8 @@ export default function SecureFramesStreamVerificationBottomSheet(channelId) {
   obj2.subtitle = intl2.string(channelId(1114).t.qODBkW);
   const intl3 = channelId(1114).intl;
   const obj3 = { helpArticle: null };
-  const tmp3 = streamKey(9453);
-  obj3.helpArticle = channelId(9438).getSecureFramesHelpdeskArticle();
+  const tmp3 = streamKey(9469);
+  obj3.helpArticle = channelId(9454).getSecureFramesHelpdeskArticle();
   obj2.footer = intl3.format(channelId(1114).t["H3+ktv"], obj3);
   obj2.epochAuthenticator = stateFromStores;
   obj2.onShareClick = callback;

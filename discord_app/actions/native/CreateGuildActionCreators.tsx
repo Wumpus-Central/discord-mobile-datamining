@@ -1,7 +1,7 @@
-// === Module 13977: CreateGuildActionCreators ===
+// === Module 14000: CreateGuildActionCreators ===
 
-// Module 13977 (CreateGuildActionCreators)
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+// Module 14000 (CreateGuildActionCreators)
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
 
 const require = fn;
 const InstantInviteSources = fn(1071).InstantInviteSources;

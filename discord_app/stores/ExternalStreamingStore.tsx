@@ -1,15 +1,15 @@
-// === Module 15342: ExternalStreamingStore ===
+// === Module 15371: ExternalStreamingStore ===
 
-// Module 15342 (ExternalStreamingStore)
+// Module 15371 (ExternalStreamingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _modDef1347 from "module_1347" /* 1347 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7775 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7785 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
-import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
+import StreamerModeStore from "StreamerModeStore" /* 5528 */;
 
 require = fn;
 function makeTwitchRequest(arg0, query, arg2) {

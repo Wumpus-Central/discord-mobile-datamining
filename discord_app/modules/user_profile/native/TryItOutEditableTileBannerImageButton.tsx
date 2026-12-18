@@ -1,11 +1,11 @@
-// === Module 16818: TryItOutEditableTileBannerImageButton ===
+// === Module 16940: TryItOutEditableTileBannerImageButton ===
 
-// Module 16818 (TryItOutEditableTileBannerImageButton)
-import useDisplayProfileDefault from "useDisplayProfile" /* 8895 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16756 */;
+// Module 16940 (TryItOutEditableTileBannerImageButton)
+import useDisplayProfileDefault from "useDisplayProfile" /* 8910 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16878 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
-import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
+import UserProfileStore from "UserProfileStore" /* 7953 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -31,15 +31,15 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   ({ tryItOutBanner, tryItOutAvatar, tryItOutThemeColors, pendingAccentColor, currentProfileBanner } = stateFromStoresObject);
   let obj = user(504);
   const obj3 = { user, displayProfile: tmp, pendingAvatarSrc: null, pendingAccentColor: null, pendingThemeColors: null };
-  const obj2 = user(8978);
-  obj3.pendingAvatarSrc = user(8811).getPendingAvatarSrc({ userId: user.id, image: tryItOutAvatar });
+  const obj2 = user(8993);
+  obj3.pendingAvatarSrc = user(8826).getPendingAvatarSrc({ userId: user.id, image: tryItOutAvatar });
   obj3.pendingAccentColor = pendingAccentColor;
   obj3.pendingThemeColors = tryItOutThemeColors;
   const userProfileBannerColor = obj2.useUserProfileBannerColor(obj3);
   const obj6 = { displayProfile: tmp, bannerChange: tryItOutBanner, bannerColor: userProfileBannerColor, accessibilityValue: null, onPress: null };
-  const obj4 = user(8811);
+  const obj4 = user(8826);
   const obj5 = { userId: user.id, image: tryItOutAvatar };
-  obj6.accessibilityValue = user(16746).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
+  obj6.accessibilityValue = user(16868).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
   obj6.onPress = user.onPress;
   return <tmp4 displayProfile={tmp} bannerChange={tryItOutBanner} bannerColor={userProfileBannerColor} accessibilityValue={null} onPress={null} />;
 };

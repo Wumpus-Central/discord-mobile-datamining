@@ -1,14 +1,14 @@
-// === Module 13145: useTraitPicker ===
+// === Module 13175: useTraitPicker ===
 
-// Module 13145 (useTraitPicker)
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12846 */;
-import useTraitPickerSelection from "useTraitPickerSelection" /* 13146 */;
-import useTraitPickerOptions from "useTraitPickerOptions" /* 13147 */;
-import useAutoSelectTraitOption from "useAutoSelectTraitOption" /* 13148 */;
+// Module 13175 (useTraitPicker)
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12876 */;
+import useTraitPickerSelection from "useTraitPickerSelection" /* 13176 */;
+import useTraitPickerOptions from "useTraitPickerOptions" /* 13177 */;
+import useAutoSelectTraitOption from "useAutoSelectTraitOption" /* 13178 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const rarityOrder = fn(6258).CHECKPOINT_RARITY_ORDER_MOBILE;
+const rarityOrder = fn(6268).CHECKPOINT_RARITY_ORDER_MOBILE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/customization/useTraitPicker.tsx");
 

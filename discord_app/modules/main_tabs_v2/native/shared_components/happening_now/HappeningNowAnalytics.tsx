@@ -1,6 +1,6 @@
-// === Module 18507: HappeningNowAnalytics ===
+// === Module 18613: HappeningNowAnalytics ===
 
-// Module 18507 (HappeningNowAnalytics)
+// Module 18613 (HappeningNowAnalytics)
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

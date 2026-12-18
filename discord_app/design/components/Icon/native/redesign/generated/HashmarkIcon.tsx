@@ -1,9 +1,9 @@
-// === Module 18096: HashmarkIcon ===
+// === Module 18208: HashmarkIcon ===
 
-// Module 18096 (HashmarkIcon)
+// Module 18208 (HashmarkIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod18097 from "module_18097" /* 18097 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod18209 from "module_18209" /* 18209 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HashmarkIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18097, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18209, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

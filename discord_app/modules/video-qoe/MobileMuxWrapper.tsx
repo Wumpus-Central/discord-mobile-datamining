@@ -1,8 +1,8 @@
-// === Module 17420: MobileMuxWrapper ===
+// === Module 17538: MobileMuxWrapper ===
 
-// Module 17420 (MobileMuxWrapper)
+// Module 17538 (MobileMuxWrapper)
 import logger_Logger from "logger/Logger" /* 4 */;
-import MobileCustomMuxIntegration from "MobileCustomMuxIntegration" /* 17421 */;
+import MobileCustomMuxIntegration from "MobileCustomMuxIntegration" /* 17539 */;
 import size from "module_2" /* 2 */;
 
 const logger = new logger_Logger.Logger("MobileMuxWrapper");

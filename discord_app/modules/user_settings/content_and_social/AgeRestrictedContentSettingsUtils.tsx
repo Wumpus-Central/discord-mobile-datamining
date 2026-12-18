@@ -1,11 +1,11 @@
-// === Module 7816: AgeRestrictedContentSettingsUtils ===
+// === Module 7826: AgeRestrictedContentSettingsUtils ===
 
-// Module 7816 (AgeRestrictedContentSettingsUtils)
-import UserSettings from "UserSettings" /* 5143 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5985 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5986 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7817 */;
+// Module 7826 (AgeRestrictedContentSettingsUtils)
+import UserSettings from "UserSettings" /* 5155 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5994 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5995 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7827 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;

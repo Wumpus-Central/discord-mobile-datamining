@@ -1,7 +1,7 @@
-// === Module 20990: getLinkGameOrganizationSteps ===
+// === Module 21036: getLinkGameOrganizationSteps ===
 
-// Module 20990 (getLinkGameOrganizationSteps)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20978 */;
+// Module 21036 (getLinkGameOrganizationSteps)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21024 */;
 import size from "module_2" /* 2 */;
 
 const LinkGameOrganizationStep = GameOrganizationsConstants.LinkGameOrganizationStep;

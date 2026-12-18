@@ -1,9 +1,9 @@
-// === Module 15371: ServerGridIcon ===
+// === Module 15400: ServerGridIcon ===
 
-// Module 15371 (ServerGridIcon)
+// Module 15400 (ServerGridIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod15372 from "module_15372" /* 15372 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod15401 from "module_15401" /* 15401 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ServerGridIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15372, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15401, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

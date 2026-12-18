@@ -1,9 +1,9 @@
-// === Module 7990: disclosures ===
+// === Module 8004: disclosures ===
 
-// Module 7990 (disclosures)
+// Module 8004 (disclosures)
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import applications from "applications" /* 7991 */;
+import applications from "applications" /* 8005 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -77,7 +77,7 @@ const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/applications/disclosures.tsx");
 
-export const ApplicationDisclosure = fn(7991).ApplicationDisclosureType;
+export const ApplicationDisclosure = fn(8005).ApplicationDisclosureType;
 export function getDisclosures() {
   const self = this;
   const apply = closure_4.apply;

@@ -1,6 +1,6 @@
-// === Module 12987: ? ===
+// === Module 13017: ? ===
 
-// Module 12987
+// Module 13017
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_06_cowpoke_steel.webp.js");

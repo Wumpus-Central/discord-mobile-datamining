@@ -1,6 +1,6 @@
-// === Module 18676: MentionsBadge ===
+// === Module 18782: MentionsBadge ===
 
-// Module 18676 (MentionsBadge)
+// Module 18782 (MentionsBadge)
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;
 

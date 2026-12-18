@@ -1,9 +1,9 @@
-// === Module 18551: CategoryChannel ===
+// === Module 18657: CategoryChannel ===
 
-// Module 18551 (CategoryChannel)
-import RedesignCategory from "RedesignCategory" /* 18552 */;
-import ThreadChannelDefault from "ThreadChannel" /* 18559 */;
-import RedesignVoiceUserSummaryDefault from "RedesignVoiceUserSummary" /* 18574 */;
+// Module 18657 (CategoryChannel)
+import RedesignCategory from "RedesignCategory" /* 18658 */;
+import ThreadChannelDefault from "ThreadChannel" /* 18665 */;
+import RedesignVoiceUserSummaryDefault from "RedesignVoiceUserSummary" /* 18680 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/items/index.tsx");

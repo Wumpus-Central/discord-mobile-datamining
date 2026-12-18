@@ -1,16 +1,16 @@
-// === Module 14580: StageActionBar ===
+// === Module 14611: StageActionBar ===
 
-// Module 14580 (StageActionBar)
-import StageActionBarButtons from "StageActionBarButtons" /* 14540 */;
-import ChannelCallActionBar from "ChannelCallActionBar" /* 14581 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14629 */;
+// Module 14611 (StageActionBar)
+import StageActionBarButtons from "StageActionBarButtons" /* 14571 */;
+import ChannelCallActionBar from "ChannelCallActionBar" /* 14612 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14660 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_8 = createStyles.createStyles({ container: { paddingHorizontal: 12, justifyContent: "center", alignItems: "center", flexDirection: "row", position: "relative" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/StageActionBar.tsx");

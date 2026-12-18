@@ -1,6 +1,6 @@
-// === Module 9999: getApplicationIdsForGame ===
+// === Module 10015: getApplicationIdsForGame ===
 
-// Module 9999 (getApplicationIdsForGame)
+// Module 10015 (getApplicationIdsForGame)
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import GameStore from "GameStore" /* 2148 */;
 

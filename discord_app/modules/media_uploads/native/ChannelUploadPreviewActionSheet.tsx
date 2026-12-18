@@ -1,13 +1,14 @@
-// === Module 11578: ChannelUploadPreviewActionSheet ===
+// === Module 11599: ChannelUploadPreviewActionSheet ===
 
-// Module 11578 (ChannelUploadPreviewActionSheet)
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
-import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11616 */;
+// Module 11599 (ChannelUploadPreviewActionSheet)
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
+import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11637 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
 
 require = fn;
-const DraftType = fn(8362).DraftType;
+const DraftType = fn(8377).DraftType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_uploads/native/ChannelUploadPreviewActionSheet.tsx");
@@ -26,8 +27,12 @@ export default function ChannelUploadPreviewActionSheet(channelId) {
   const merged1 = Object.assign(merged);
   obj.upload = upload;
   obj.spoiler = upload.spoiler;
+  obj.analyticsLocation = upload(item[9]).CHANNEL_UPLOAD_PREVIEW;
   obj.onUpdate = function onUpdate(arg0) {
-    return UploadAttachmentActionCreatorsDefault.update(channelId, upload.id, DraftType.ChannelMessage, arg0);
+    const obj2 = {};
+    const merged = Object.assign(arg0);
+    obj2.location = AnalyticsLocationDefault.CHANNEL_UPLOAD_PREVIEW;
+    return UploadAttachmentActionCreatorsDefault.update(channelId, upload.id, DraftType.ChannelMessage, obj2);
   };
   obj.onAddDescription = function onAddDescription() {
     upload = UploadAttachmentStore.getUpload(channelId, upload.id, DraftType.ChannelMessage);
@@ -41,7 +46,8 @@ export default function ChannelUploadPreviewActionSheet(channelId) {
       const obj2 = {};
       const merged = Object.assign(upload.getUpload(channelId, user.id, DraftType.ChannelMessage));
       obj2.description = description;
-      return upload(item[9]).update(channelId, user.id, DraftType.ChannelMessage, obj2);
+      obj2.location = upload(item[9]).CHANNEL_UPLOAD_PREVIEW;
+      return upload(item[10]).update(channelId, user.id, DraftType.ChannelMessage, obj2);
     };
     const result = AddImageDescriptionModalActionCreators.openImageDescriptionModal(obj2);
   };

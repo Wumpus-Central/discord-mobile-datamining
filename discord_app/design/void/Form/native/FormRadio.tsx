@@ -1,11 +1,11 @@
-// === Module 7731: Form/FormRadio ===
+// === Module 7741: Form/FormRadio ===
 
-// Module 7731 (Form/FormRadio)
-import FastImageDefault from "FastImage" /* 6042 */;
+// Module 7741 (Form/FormRadio)
+import FastImageDefault from "FastImage" /* 6051 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let closure_3 = createStyles.createStyles({ radio: { width: 22, height: 22 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/Form/native/FormRadio.tsx");
@@ -13,6 +13,6 @@ const result = size.fileFinishedImporting("design/void/Form/native/FormRadio.tsx
 export default function FormRadio(selected) {
   const obj = { style: closure_3().radio, source: null };
   const tmp = closure_3();
-  obj.source = importDefault(selected.selected ? 7732 : 7733);
+  obj.source = importDefault(selected.selected ? 7742 : 7743);
   return jsx(FastImageDefault, { style: closure_3().radio, source: null });
 };

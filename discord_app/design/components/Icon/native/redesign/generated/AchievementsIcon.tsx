@@ -1,9 +1,9 @@
-// === Module 17921: AchievementsIcon ===
+// === Module 18039: AchievementsIcon ===
 
-// Module 17921 (AchievementsIcon)
+// Module 18039 (AchievementsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod17922 from "module_17922" /* 17922 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod18040 from "module_18040" /* 18040 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AchievementsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17922, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18040, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,7 +1,7 @@
-// === Module 14612: getSoundboardSectionKind ===
+// === Module 14643: getSoundboardSectionKind ===
 
-// Module 14612 (getSoundboardSectionKind)
-import SoundboardTypes from "SoundboardTypes" /* 6832 */;
+// Module 14643 (getSoundboardSectionKind)
+import SoundboardTypes from "SoundboardTypes" /* 6842 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/getSoundboardSectionKind.tsx");

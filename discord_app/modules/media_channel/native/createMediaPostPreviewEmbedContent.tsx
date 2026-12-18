@@ -1,23 +1,23 @@
-// === Module 15107: createMediaPostPreviewEmbedContent ===
+// === Module 15138: createMediaPostPreviewEmbedContent ===
 
-// Module 15107 (createMediaPostPreviewEmbedContent)
+// Module 15138 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import LinkUtils from "LinkUtils" /* 5891 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5937 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5938 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5939 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5941 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8758 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11931 */;
+import LinkUtils from "LinkUtils" /* 5900 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5946 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5947 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5948 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5950 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8572 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8574 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8773 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11952 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5849 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import DevSettingsStore from "DevSettingsStore" /* 5858 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -92,7 +92,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
             if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
               const obj5 = {};
               const merged = Object.assign(mediaPostEmbedCommonData);
-              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15108)).uri;
+              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15139)).uri;
               obj5.footer = formatToPartsResult;
               obj5.ctaButtonColor = tmp11;
               return obj5;

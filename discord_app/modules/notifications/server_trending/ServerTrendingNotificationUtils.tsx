@@ -1,10 +1,10 @@
-// === Module 17846: ServerTrendingNotificationUtils ===
+// === Module 17964: ServerTrendingNotificationUtils ===
 
-// Module 17846 (ServerTrendingNotificationUtils)
+// Module 17964 (ServerTrendingNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import NotificationConstants from "NotificationConstants" /* 5260 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import NotificationConstants from "NotificationConstants" /* 5272 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

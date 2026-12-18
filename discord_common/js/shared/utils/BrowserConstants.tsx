@@ -1,6 +1,6 @@
-// === Module 5622: BrowserConstants ===
+// === Module 5627: BrowserConstants ===
 
-// Module 5622 (BrowserConstants)
+// Module 5627 (BrowserConstants)
 import formatDefault from "format" /* 1358 */;
 
 let str = formatDefault.version;

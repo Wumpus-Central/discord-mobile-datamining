@@ -1,12 +1,12 @@
-// === Module 8789: useHeroColors ===
+// === Module 8804: useHeroColors ===
 
-// Module 8789 (useHeroColors)
+// Module 8804 (useHeroColors)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import tinycolorDefault from "tinycolor" /* 8445 */;
+import tinycolorDefault from "tinycolor" /* 8460 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
@@ -21,9 +21,9 @@ export default function useHeroColors(pendingAvatarSrc) {
   const items1 = [ThemeStore];
   const stateFromStores1 = first(504).useStateFromStores(items1, () => theme.theme);
   let obj2 = first(504);
-  const fallbackHeroColor = first(8790).getFallbackHeroColor(stateFromStores1, stateFromStores);
-  let obj3 = first(8790);
-  let tmp4 = _slicedToArray(first(8788).useAvatarColors(pendingAvatarSrc, fallbackHeroColor), 2);
+  const fallbackHeroColor = first(8805).getFallbackHeroColor(stateFromStores1, stateFromStores);
+  let obj3 = first(8805);
+  let tmp4 = _slicedToArray(first(8803).useAvatarColors(pendingAvatarSrc, fallbackHeroColor), 2);
   first = tmp4[0];
   closure_1 = tmp6;
   const items2 = [first, tmp4[1]];
@@ -77,12 +77,12 @@ export default function useHeroColors(pendingAvatarSrc) {
   }, items2);
 };
 export function getHeroColors(game_name) {
-  const fallbackHeroColor = num(8790).getFallbackHeroColor(ThemeStore.theme, AccessibilityStore.saturation);
+  const fallbackHeroColor = num(8805).getFallbackHeroColor(ThemeStore.theme, AccessibilityStore.saturation);
   num = 1;
   if (AccessibilityStore.desaturateUserColors) {
     num = AccessibilityStore.saturation;
   }
-  const useColorStore = tmp2(8788).useColorStore;
+  const useColorStore = tmp2(8803).useColorStore;
   const arr = useColorStore.getState().palette[game_name];
   let mapped;
   if (arr != null) {
@@ -99,7 +99,7 @@ export function getHeroColors(game_name) {
     items = [fallbackHeroColor, fallbackHeroColor];
     mapped = items;
   }
-  let obj = num(8790);
+  let obj = num(8805);
   [tmp7, tmp8] = mapped;
   const tmp6 = _slicedToArray(mapped, 2);
   const hex2intResult = num(1089).hex2int(tmp7);

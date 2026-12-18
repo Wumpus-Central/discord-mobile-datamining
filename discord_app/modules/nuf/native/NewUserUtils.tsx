@@ -1,25 +1,25 @@
-// === Module 20649: NewUserUtils ===
+// === Module 15511: NewUserUtils ===
 
-// Module 20649 (NewUserUtils)
+// Module 15511 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import Link from "Link" /* 1509 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6681 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9082 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10817 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13869 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13979 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18436 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18769 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18771 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20648 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6691 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9097 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10835 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13892 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14002 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15510 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15513 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15515 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15517 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18388 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15512 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
 import UserStore from "UserStore" /* 1391 */;
-import NewUserStore from "NewUserStore" /* 5900 */;
+import NewUserStore from "NewUserStore" /* 5909 */;
 
 const require = globalThis.__r;
 
@@ -210,7 +210,7 @@ let closure_23 = async function _getNextOnboardingStep() {
         } else if (value) {
           closure_132_1 = closure_132_2;
           const obj10 = { skip: closure_132_0 };
-          closure_133_0(closure_133_2[22]).trackNUFStep(closure_132_3, key2, obj10);
+          closure_133_0(closure_133_2[23]).trackNUFStep(closure_132_3, key2, obj10);
           if (null != transitionStep2) {
             closure_133_21(key2);
             transitionStep2();
@@ -224,7 +224,7 @@ let closure_23 = async function _getNextOnboardingStep() {
             }
             obj12.continueNavigation = null == transitionStep;
           }
-          const obj3 = closure_133_0(closure_133_2[22]);
+          const obj3 = closure_133_0(closure_133_2[23]);
         } else {
           c6 = 3;
           c7 = 1;
@@ -249,13 +249,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13892).NewUserTypes;
-const NotificationPermissionConstants = fn(13574);
+const NewUserTypes = fn(13915).NewUserTypes;
+const NotificationPermissionConstants = fn(13597);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13864).ContactPermissions;
-let closure_14 = fn(6667).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13887).ContactPermissions;
+let closure_14 = fn(6677).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -489,6 +489,7 @@ let items = [
       return tmp;
     }
   },
+  { key: "steam-contact-sync", shouldShowStep: fn(15516).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -511,14 +512,48 @@ let items = [
       return tmp2;
     }
   },
-  {
-    key: "accept-invite",
-    shouldShowStep: fn(10817).hasDeferredInvite,
-    transitionStep() {
-      DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
-    }
-  }
+
 ];
+let obj = {
+  key: "choose-avatar",
+  shouldShowStep() {
+    const skipAvatar = MobileOnboardingFrictionExperimentDefault.getMobileOnboardingFrictionConfig(NewUserUtils).skipAvatar;
+    let tmp = !skipAvatar;
+    if (!skipAvatar) {
+      const currentUser = UserStore.getCurrentUser();
+      let avatar;
+      if (currentUser != null) {
+        avatar = currentUser.avatar;
+      }
+      tmp = null == avatar;
+    }
+    return tmp;
+  }
+};
+let obj4 = {
+  key: "interest-picker",
+  shouldShowStep() {
+    const shouldShowGuardianConnect = ParentalConsentStore.getShouldShowGuardianConnect();
+    let tmp2 = !shouldShowGuardianConnect;
+    if (!shouldShowGuardianConnect) {
+      let result = InterestPickerExperiment.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
+      if (!result) {
+        result = WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
+        const tmp3Result = WaterwheelsDiscoverExperiment;
+      }
+      tmp2 = result;
+    }
+    return tmp2;
+  }
+};
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15516).isSteamFriendMatchingEnabled };
+items[7] = {
+  key: "accept-invite",
+  shouldShowStep: fn(10835).hasDeferredInvite,
+  transitionStep() {
+    DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
+  }
+};
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NewUserUtils.tsx");
 

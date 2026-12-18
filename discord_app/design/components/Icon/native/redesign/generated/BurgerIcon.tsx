@@ -1,9 +1,9 @@
-// === Module 17935: BurgerIcon ===
+// === Module 18053: BurgerIcon ===
 
-// Module 17935 (BurgerIcon)
+// Module 18053 (BurgerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6041 */;
-import _mod17936 from "module_17936" /* 17936 */;
+import BaseIconImage from "BaseIconImage" /* 6050 */;
+import _mod18054 from "module_18054" /* 18054 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BurgerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17936, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18054, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

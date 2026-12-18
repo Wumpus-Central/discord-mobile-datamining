@@ -1,8 +1,8 @@
-// === Module 21131: useHighlightedCreatorGuildDetails ===
+// === Module 21177: useHighlightedCreatorGuildDetails ===
 
-// Module 21131 (useHighlightedCreatorGuildDetails)
+// Module 21177 (useHighlightedCreatorGuildDetails)
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import useFetchHighlightedCreatorGuildDetailsDefault from "useFetchHighlightedCreatorGuildDetails" /* 21132 */;
+import useFetchHighlightedCreatorGuildDetailsDefault from "useFetchHighlightedCreatorGuildDetails" /* 21178 */;
 import noop from "module_19" /* 19 */;
 
 const MarketingURLs = fn(1071).MarketingURLs;

@@ -1,6 +1,6 @@
-// === Module 8816: ShopStandalonePdpMobileExperiment ===
+// === Module 8831: ShopStandalonePdpMobileExperiment ===
 
-// Module 8816 (ShopStandalonePdpMobileExperiment)
+// Module 8831 (ShopStandalonePdpMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

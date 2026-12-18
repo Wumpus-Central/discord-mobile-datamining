@@ -1,7 +1,7 @@
-// === Module 21225: classifyClipsHardware ===
+// === Module 21271: classifyClipsHardware ===
 
-// Module 21225 (classifyClipsHardware)
-import ClipsConstants from "ClipsConstants" /* 6659 */;
+// Module 21271 (classifyClipsHardware)
+import ClipsConstants from "ClipsConstants" /* 6669 */;
 import size from "module_2" /* 2 */;
 
 function isHardwareH264Encoder(arr) {

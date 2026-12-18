@@ -1,10 +1,10 @@
-// === Module 19571: ConjureNativeStepImages ===
+// === Module 19656: ConjureNativeStepImages ===
 
-// Module 19571 (ConjureNativeStepImages)
+// Module 19656 (ConjureNativeStepImages)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19279 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 19280 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19358 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 19359 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,7 +40,7 @@ function StepImage(image) {
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, Pressable: hasOwnProperty, ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { strip: { gap: nativeDefault.space.PX_8, paddingTop: nativeDefault.space.PX_4 }, thumb: null, placeholder: null };
 let obj3 = { gap: nativeDefault.space.PX_8, paddingTop: nativeDefault.space.PX_4 };
 obj2.thumb = { height: 96, aspectRatio: 1.6, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };

@@ -1,7 +1,7 @@
-// === Module 13225: useActivityApplications ===
+// === Module 13255: useActivityApplications ===
 
-// Module 13225 (useActivityApplications)
-import fetchShelf from "fetchShelf" /* 10052 */;
+// Module 13255 (useActivityApplications)
+import fetchShelf from "fetchShelf" /* 10068 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ export function useActivityApplications(guildId) {
   guildId = guildId.guildId;
   const fetchesShelf = guildId.fetchesShelf;
   items = [fetchesShelf, guildId];
-  const mapped = fetchesShelf(13226)({ guildId }).map((application) => application.application);
+  const mapped = fetchesShelf(13256)({ guildId }).map((application) => application.application);
   const effect = noop.useEffect(() => {
     if (fetchesShelf) {
       const obj2 = { guildId };

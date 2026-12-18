@@ -1,6 +1,6 @@
-// === Module 18379: Welcome ===
+// === Module 18493: Welcome ===
 
-// Module 18379 (Welcome)
+// Module 18493 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -8,22 +8,22 @@ import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Link from "Link" /* 1509 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7411 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9848 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13851 */;
-import _modDef15074 from "module_15074" /* 15074 */;
-import _mod15460 from "module_15460" /* 15460 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18376 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7421 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9864 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13874 */;
+import _modDef15105 from "module_15105" /* 15105 */;
+import _mod15489 from "module_15489" /* 15489 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18490 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 18380 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6151 */;
+import AgeGateStore from "AgeGateStore" /* 18494 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6161 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import InviteStore from "InviteStore" /* 5945 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9608 */;
+import InviteStore from "InviteStore" /* 5954 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9624 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ function InviteCard(invite) {
       let tmp18 = closure_1_19;
     } else if (null != tmp2) {
       _modDef38(null != inviter, "Null inviter");
-      const obj = { user: null, guildId: "isArray" };
+      const obj = { user: null, guildId: "JSON" };
       const tmp12 = new UserRecord(inviter);
       obj.user = tmp12;
       tmp14 = closure_1_19(native.Avatar, obj);
@@ -57,7 +57,7 @@ function InviteCard(invite) {
     } else if (null == inviter) {
       return null;
     } else {
-      const obj4 = { user: null, guildId: "isArray" };
+      const obj4 = { user: null, guildId: "JSON" };
       const tmp33 = new UserRecord(inviter);
       obj4.user = tmp33;
       const intl3 = util.intl;
@@ -74,9 +74,9 @@ function InviteCard(invite) {
     const items1 = [tmp14, ];
     const obj6 = { style: tmp.text, children: null };
     const obj7 = { variant: "body-sm/medium", color: "text-subtle", children: stringResult };
-    const items2 = [tmp18(tmp17(5846).Text, obj7), ];
+    const items2 = [tmp18(tmp17(5855).Text, obj7), ];
     const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: name };
-    items2[1] = tmp18(tmp17(5846).Text, obj8);
+    items2[1] = tmp18(tmp17(5855).Text, obj8);
     obj6.children = items2;
     items1[1] = nativeID(React4, obj6);
     obj5.children = items1;
@@ -89,7 +89,7 @@ function GuildTemplateCard(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.container, style];
   obj.style = items;
-  const obj2 = { source: _modDef15074 };
+  const obj2 = { source: _modDef15105 };
   const items1 = [closure_1_19(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.text, children: null };
   const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: null };
@@ -111,7 +111,7 @@ function Centerpiece(inlineButtons) {
   }
   const obj = { style: tmp4.centerpieceContainer, children: null };
   const obj2 = { alwaysBounceVertical: false, contentContainerStyle: tmp4.scrollViewContainer, children: null };
-  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15460 }), , ];
+  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15489 }), , ];
   const obj4 = { style: tmp4.header, lineClamp: null, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: null };
   let num = 2;
   if (tmp3) {
@@ -154,11 +154,11 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, StorageKeys: map1, AuthStates: closure_14, InviteStates: closure_15, ThemeTypes: closure_16 } = Constants);
-const GuildTemplateStates = fn(6152).GuildTemplateStates;
-const InviteTypes = fn(5958).InviteTypes;
+const GuildTemplateStates = fn(6162).GuildTemplateStates;
+const InviteTypes = fn(5967).InviteTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
-let createStyles = fn(5315);
+let createStyles = fn(5327);
 let closure_21 = createStyles.createStyles((arg0) => {
   const obj = { container: { height: "100%", flex: 1, padding: 16 }, logo: { flex: 0, width: 93, height: 70, tintColor: "white", alignSelf: "center", marginBottom: 24 }, scrollViewContainer: { flexShrink: 0, flexGrow: 1, justifyContent: "center" }, header: { textAlign: "center", marginBottom: 8 }, subHeader: null, subHeaderWithInvite: null, centerpieceContainer: null, buttonContainer: null };
   let num = 300;
@@ -171,7 +171,7 @@ let closure_21 = createStyles.createStyles((arg0) => {
   obj.buttonContainer = { paddingHorizontal: 28, maxWidth: 480, alignSelf: "center", width: "100%" };
   return obj;
 });
-createStyles = fn(5315);
+createStyles = fn(5327);
 let obj3 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, padding: 16, flexDirection: "row", borderRadius: nativeDefault.radii.sm }, text: { marginLeft: 16 } };
 let closure_22 = createStyles.createStyles(obj3);
 const size = fn(2);

@@ -1,13 +1,13 @@
-// === Module 19642: ConjureQueuedSheet ===
+// === Module 19726: ConjureQueuedSheet ===
 
-// Module 19642 (ConjureQueuedSheet)
+// Module 19726 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19440 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19525 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -35,7 +35,7 @@ function ConjureQueuedRow(arg0) {
     let stringResult = content;
     if ("" === content) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4454["07XimM"]);
+      stringResult = intl.string(_modDef4462["07XimM"]);
     }
     const obj = { message: stringResult, steerable, onAction };
     tmp9Result = React5(ConjureQueuedRowActions, obj);
@@ -44,7 +44,7 @@ function ConjureQueuedRow(arg0) {
     const obj2 = { style: tmp7, children: null };
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl3 = util.intl;
-    obj3.children = intl3.string(_modDef4454["07XimM"]);
+    obj3.children = intl3.string(_modDef4462["07XimM"]);
     const items1 = [React5(Text_Text.Text, obj3), tmp9Result];
     obj2.children = items1;
     let obj4 = obj2;
@@ -77,16 +77,16 @@ function ConjureQueuedRow(arg0) {
 function ConjureQueuedRowActions(steerable) {
   ({ message, onAction: require } = steerable);
   const intl = util.intl;
-  const stringResult = intl.string(_modDef4454.CXtLD2);
+  const stringResult = intl.string(_modDef4462.CXtLD2);
   const intl2 = util.intl;
-  const stringResult1 = intl2.string(_modDef4454.urZwpN);
+  const stringResult1 = intl2.string(_modDef4462.urZwpN);
   const obj = { style: closure_11().actions, children: null };
   let tmp9 = null;
   if (steerable.steerable) {
     const obj2 = { variant: "secondary", size: "sm", text: stringResult, accessibilityLabel: null, onPress: null };
     const intl3 = util.intl;
     const obj3 = { action: stringResult, message };
-    obj2.accessibilityLabel = intl3.formatToPlainString(_modDef4454["/te74h"], obj3);
+    obj2.accessibilityLabel = intl3.formatToPlainString(_modDef4462["/te74h"], obj3);
     obj2.onPress = function onPress() {
       return require("steer");
     };
@@ -95,7 +95,7 @@ function ConjureQueuedRowActions(steerable) {
   items = [tmp9, ];
   const obj4 = { variant: "tertiary", size: "sm", text: stringResult1, accessibilityLabel: null, onPress: null };
   const intl4 = util.intl;
-  obj4.accessibilityLabel = intl4.formatToPlainString(_modDef4454["/te74h"], { action: stringResult1, message });
+  obj4.accessibilityLabel = intl4.formatToPlainString(_modDef4462["/te74h"], { action: stringResult1, message });
   obj4.onPress = function onPress() {
     return require("cancel");
   };
@@ -108,7 +108,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureQueuedSheet = "ConjureQueuedSheet";
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { scroller: { maxHeight: 360 }, item: { alignItems: "flex-start", gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_8 }, divider: null, content: null, actions: null, measure: null };
 let obj3 = { alignItems: "flex-start", gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_8 };
 obj2.divider = { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -123,8 +123,8 @@ const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureQu
 export default function ConjureQueuedSheet(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_11();
-  const conjureQueuedMessages = projectId(19440).useConjureQueuedMessages(projectId);
-  let obj = projectId(19440);
+  const conjureQueuedMessages = projectId(19525).useConjureQueuedMessages(projectId);
+  let obj = projectId(19525);
   items = [UserStore];
   importDefault = projectId(504).useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
@@ -135,7 +135,7 @@ export default function ConjureQueuedSheet(projectId) {
     return id;
   });
   const obj2 = projectId(504);
-  dependencyMap = projectId(19440).useConjureQueuedSteerable(projectId);
+  dependencyMap = projectId(19525).useConjureQueuedSteerable(projectId);
   closure_3 = tmp4;
   const items1 = [0 === conjureQueuedMessages.length];
   const effect = noop.useEffect(() => {
@@ -148,8 +148,8 @@ export default function ConjureQueuedSheet(projectId) {
     const obj4 = { header: null, children: null };
     const obj5 = { title: null };
     const intl = tmp2(1114).intl;
-    obj5.title = intl.string(_modDef4454.hzgPbZ);
-    obj4.header = closure_8(tmp2(7737).BottomSheetTitleHeader, obj5);
+    obj5.title = intl.string(_modDef4462.hzgPbZ);
+    obj4.header = closure_8(tmp2(7747).BottomSheetTitleHeader, obj5);
     const obj6 = {
       style: tmp.scroller,
       nestedScrollEnabled: true,
@@ -159,7 +159,7 @@ export default function ConjureQueuedSheet(projectId) {
         })
     };
     obj4.children = closure_8(closure_5, obj6);
-    tmp6 = closure_8(tmp2(7794).ActionSheet, obj4);
+    tmp6 = closure_8(tmp2(7804).ActionSheet, obj4);
   }
   return tmp6;
 };

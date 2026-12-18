@@ -1,16 +1,16 @@
-// === Module 16750: EditableTileAvatarButton ===
+// === Module 16872: EditableTileAvatarButton ===
 
-// Module 16750 (EditableTileAvatarButton)
+// Module 16872 (EditableTileAvatarButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8811 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16715 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16745 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8826 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16837 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16867 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 
 require = fn;
 const jsx = fn(21).jsx;

@@ -1,8 +1,8 @@
-// === Module 15557: GuildBadgeMoneyBag ===
+// === Module 15678: GuildBadgeMoneyBag ===
 
-// Module 15557 (GuildBadgeMoneyBag)
-import inlineStyles from "inlineStyles" /* 8189 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15527 */;
+// Module 15678 (GuildBadgeMoneyBag)
+import inlineStyles from "inlineStyles" /* 8204 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15648 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

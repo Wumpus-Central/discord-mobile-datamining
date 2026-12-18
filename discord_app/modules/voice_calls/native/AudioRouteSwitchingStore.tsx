@@ -1,13 +1,13 @@
-// === Module 20315: AudioRouteSwitchingStore ===
+// === Module 20398: AudioRouteSwitchingStore ===
 
-// Module 20315 (AudioRouteSwitchingStore)
+// Module 20398 (AudioRouteSwitchingStore)
 import _mod17 from "module_17" /* 17 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import VoiceCallTypes from "VoiceCallTypes" /* 5543 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import AudioRouteStore from "AudioRouteStore" /* 5542 */;
+import VoiceCallTypes from "VoiceCallTypes" /* 5548 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import AudioRouteStore from "AudioRouteStore" /* 5547 */;
 import size from "module_2" /* 2 */;
 
 function handleAudioRouteChanged() {

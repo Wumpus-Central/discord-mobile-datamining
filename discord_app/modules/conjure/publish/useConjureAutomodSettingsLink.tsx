@@ -1,14 +1,14 @@
-// === Module 19520: useConjureAutomodSettingsLink ===
+// === Module 19605: useConjureAutomodSettingsLink ===
 
-// Module 19520 (useConjureAutomodSettingsLink)
-import _modDef4454 from "module_4454" /* 4454 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
-import openConjureDestination from "openConjureDestination" /* 10920 */;
+// Module 19605 (useConjureAutomodSettingsLink)
+import _modDef4462 from "module_4462" /* 4462 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
+import openConjureDestination from "openConjureDestination" /* 10938 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 
 const require = globalThis.__r;
 
@@ -65,7 +65,7 @@ export default function useConjureAutomodSettingsLink(arg0) {
 export function ConjureAutomodSettingsLink(guildId) {
   guildId = guildId.guildId;
   const intl = guildId(1114).intl;
-  const tmp3 = _modDef4454;
+  const tmp3 = _modDef4462;
   const obj = { children: null };
   items = [
     " ",

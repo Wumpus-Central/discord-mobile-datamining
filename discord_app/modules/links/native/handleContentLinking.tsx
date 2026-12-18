@@ -1,6 +1,6 @@
-// === Module 12230: handleContentLinking ===
+// === Module 12260: handleContentLinking ===
 
-// Module 12230 (handleContentLinking)
+// Module 12260 (handleContentLinking)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -154,7 +154,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
     }
   }
 };
-fn(5899).addPostConnectionCallback;
+fn(5908).addPostConnectionCallback;
 const Routes = fn(1071).Routes;
 let c6 = null;
 const size = fn(2);

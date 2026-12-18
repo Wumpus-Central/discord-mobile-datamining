@@ -1,6 +1,6 @@
-// === Module 5238: PremiumRoleUtils ===
+// === Module 5250: PremiumRoleUtils ===
 
-// Module 5238 (PremiumRoleUtils)
+// Module 5250 (PremiumRoleUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/PremiumRoleUtils.tsx");

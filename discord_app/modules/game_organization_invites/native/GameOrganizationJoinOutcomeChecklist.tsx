@@ -1,13 +1,13 @@
-// === Module 12517: GameOrganizationJoinOutcomeChecklist ===
+// === Module 12547: GameOrganizationJoinOutcomeChecklist ===
 
-// Module 12517 (GameOrganizationJoinOutcomeChecklist)
+// Module 12547 (GameOrganizationJoinOutcomeChecklist)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import ClockIcon from "ClockIcon" /* 6064 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7059 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7768 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12512 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import ClockIcon from "ClockIcon" /* 6073 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7069 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7778 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12542 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function RowIcon(status) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { card: { padding: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, content: { flex: 1 }, divider: null };
 let obj3 = { padding: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.divider = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -39,7 +39,7 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
   rows = rows.rows;
   const tmp = closure_6();
   importDefault = tmp;
-  return closure_4(rows(5845).Stack, {
+  return closure_4(rows(5854).Stack, {
     spacing: nativeDefault.space.PX_16,
     style: tmp.card,
     children: rows.map((subtitle, index) => {

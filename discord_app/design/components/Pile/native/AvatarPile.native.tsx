@@ -1,11 +1,11 @@
-// === Module 15682: AvatarPile ===
+// === Module 15803: AvatarPile ===
 
-// Module 15682 (AvatarPile)
-import ClipView from "ClipView" /* 8928 */;
-import Pile from "Pile" /* 13805 */;
-import PileOverflow from "PileOverflow" /* 13806 */;
-import ListUtils from "ListUtils" /* 13807 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15683 */;
+// Module 15803 (AvatarPile)
+import ClipView from "ClipView" /* 8943 */;
+import Pile from "Pile" /* 13828 */;
+import PileOverflow from "PileOverflow" /* 13829 */;
+import ListUtils from "ListUtils" /* 13830 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15804 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

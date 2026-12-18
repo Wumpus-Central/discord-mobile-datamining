@@ -1,10 +1,10 @@
-// === Module 18814: GuildsBarDnDStore ===
+// === Module 18891: GuildsBarDnDStore ===
 
-// Module 18814 (GuildsBarDnDStore)
+// Module 18891 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import _mod5231 from "module_5231" /* 5231 */;
-import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import _mod5243 from "module_5243" /* 5243 */;
+import SortedGuildStore from "SortedGuildStore" /* 6192 */;
 import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "synagogue", scrollPosition: true, windowSize: true, setStateShallow: -0.0000000000000025885992829836128, dropStart: 3107507542181229400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, dropComplete: 0.0000000000000000000000000000000000000000000000000000000000000000000000018400749688808226 };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "apple", scrollPosition: "red_apple", windowSize: false, setStateShallow: false, dropStart: false, dropComplete: false };
   let obj2 = require("module_1661");
   obj.gestureState = require("module_1661").makeMutable(obj);
   let obj3 = require("module_1661");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "push" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5231.shallow);
+  }, _mod5243.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

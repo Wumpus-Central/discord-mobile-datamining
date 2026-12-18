@@ -1,16 +1,16 @@
-// === Module 14031: useShareSearchResults ===
+// === Module 14054: useShareSearchResults ===
 
-// Module 14031 (useShareSearchResults)
-import formatResultsDefault from "formatResults" /* 9117 */;
-import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14032 */;
+// Module 14054 (useShareSearchResults)
+import formatResultsDefault from "formatResults" /* 9133 */;
+import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14055 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FrecencyStore from "FrecencyStore" /* 6252 */;
+import FrecencyStore from "FrecencyStore" /* 6262 */;
 
 require = fn;
-const ALLOWED_TYPES = fn(9133).ALLOWED_TYPES;
+const ALLOWED_TYPES = fn(9149).ALLOWED_TYPES;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/share/useShareSearchResults.tsx");
 
@@ -129,7 +129,7 @@ export function useShareSearchResults(targetDestination) {
   const items7 = [stateFromStores];
   stateFromStores2 = targetDestination(originDestination[7]).useStateFromStores(items7, () => stateFromStores.isConnected());
   hasQuery = tmp20;
-  const obj5 = { results: null, updateSearchText: callback };
+  const obj5 = { results: null, isSearching: tmp5.isSearching, updateSearchText: callback };
   const items8 = [results, "" !== query, queryMode2, targetDestination, stateFromStores1, selectedDestinations, current, originDestination, channelFilter, flag, stateFromStores2];
   obj5.results = flag.useMemo(() => formatResultsDefault({ results, hasQuery, queryMode: queryMode2, targetDestination, frequentChannels: stateFromStores1, selectedDestinations, pinnedDestinations: current, originDestination, channelFilter, includeMissingDMs: flag, isConnected: stateFromStores2 }), items8);
   return obj5;

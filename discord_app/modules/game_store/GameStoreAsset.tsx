@@ -1,6 +1,6 @@
-// === Module 16590: GameStoreAsset ===
+// === Module 16713: GameStoreAsset ===
 
-// Module 16590 (GameStoreAsset)
+// Module 16713 (GameStoreAsset)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_store/GameStoreAsset.tsx");

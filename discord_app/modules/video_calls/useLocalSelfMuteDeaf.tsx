@@ -1,6 +1,6 @@
-// === Module 9407: useLocalSelfMuteDeaf ===
+// === Module 9423: useLocalSelfMuteDeaf ===
 
-// Module 9407 (useLocalSelfMuteDeaf)
+// Module 9423 (useLocalSelfMuteDeaf)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;

@@ -1,15 +1,15 @@
-// === Module 9620: GameProfileHttpUtils ===
+// === Module 9636: GameProfileHttpUtils ===
 
-// Module 9620 (GameProfileHttpUtils)
+// Module 9636 (GameProfileHttpUtils)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import StoreUtils from "StoreUtils" /* 6076 */;
+import StoreUtils from "StoreUtils" /* 6085 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8455 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8470 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import GameProfileStore from "GameProfileStore" /* 9499 */;
+import GameProfileStore from "GameProfileStore" /* 9515 */;
 
 require = fn;
 let closure_9 = async function _getShopCollection() {
@@ -163,7 +163,7 @@ let closure_12 = async function _getGameAnnouncements() {
   })();
 };
 const Endpoints = fn(1071).Endpoints;
-let closure_8 = fn(9621).SIMILAR_GAMES_BLOCKED_GAME_IDS;
+let closure_8 = fn(9637).SIMILAR_GAMES_BLOCKED_GAME_IDS;
 const initialize = fn(504);
 let obj2 = {
   getQueryId(arg0, arg1) {

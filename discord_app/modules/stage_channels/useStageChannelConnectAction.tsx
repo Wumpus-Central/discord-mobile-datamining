@@ -1,8 +1,8 @@
-// === Module 14520: useStageChannelConnectAction ===
+// === Module 14551: useStageChannelConnectAction ===
 
-// Module 14520 (useStageChannelConnectAction)
-import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 8095 */;
-import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14519 */;
+// Module 14551 (useStageChannelConnectAction)
+import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 8109 */;
+import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14550 */;
 import size from "module_2" /* 2 */;
 
 const ChannelConnectAction = { NORMAL: 0, [0]: "NORMAL", START_EVENT: 1, [1]: "START_EVENT" };

@@ -1,6 +1,6 @@
-// === Module 6796: NativeView ===
+// === Module 6806: NativeView ===
 
-// Module 6796 (NativeView)
+// Module 6806 (NativeView)
 import CommandsDefault from "Commands" /* 112 */;
 import size from "module_2" /* 2 */;
 

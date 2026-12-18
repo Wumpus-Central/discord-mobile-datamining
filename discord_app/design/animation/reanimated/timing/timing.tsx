@@ -1,9 +1,9 @@
-// === Module 5872: timing/timing ===
+// === Module 5881: timing/timing ===
 
-// Module 5872 (timing/timing)
+// Module 5881 (timing/timing)
 import _mod1661 from "module_1661" /* 1661 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5858 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5859 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5867 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5868 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function withTiming_timingTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE_TIMING,REDUCE_MOTION_NEVER,REAwithTiming]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE_TIMING:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:REDUCE_MOTION_NEVER}:config;return REAwithTiming(toValue,configForRea,callback);})" }, reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue, ReanimatedConstants.CONFIG_NEVER_ANIMATE_TIMING, _mod1661.ReduceMotion.Never, _mod1661.withTiming];

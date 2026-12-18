@@ -1,7 +1,7 @@
-// === Module 5769: setAccessibilityFocusPrevious ===
+// === Module 5778: setAccessibilityFocusPrevious ===
 
-// Module 5769 (setAccessibilityFocusPrevious)
-import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5770 */;
+// Module 5778 (setAccessibilityFocusPrevious)
+import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5779 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/a11y/native/setAccessibilityFocusPrevious.tsx");

@@ -1,8 +1,8 @@
-// === Module 5447: CheckpointCardRive ===
+// === Module 5432: CheckpointCardRive ===
 
-// Module 5447 (CheckpointCardRive)
-import BaseRive from "BaseRive" /* 5383 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5436 */;
+// Module 5432 (CheckpointCardRive)
+import BaseRive from "BaseRive" /* 5368 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5421 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

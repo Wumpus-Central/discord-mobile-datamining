@@ -1,10 +1,10 @@
-// === Module 15752: StreamDrawingExperiment ===
+// === Module 15873: StreamDrawingExperiment ===
 
-// Module 15752 (StreamDrawingExperiment)
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15750 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+// Module 15873 (StreamDrawingExperiment)
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15871 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
 
 const require = globalThis.__r;
 

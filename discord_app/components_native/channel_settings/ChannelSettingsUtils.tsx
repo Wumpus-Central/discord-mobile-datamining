@@ -1,6 +1,6 @@
-// === Module 19967: ChannelSettingsUtils ===
+// === Module 20052: ChannelSettingsUtils ===
 
-// Module 19967 (ChannelSettingsUtils)
+// Module 20052 (ChannelSettingsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsUtils.tsx");

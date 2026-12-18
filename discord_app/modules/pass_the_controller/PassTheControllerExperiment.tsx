@@ -1,6 +1,6 @@
-// === Module 15708: PassTheControllerExperiment ===
+// === Module 15829: PassTheControllerExperiment ===
 
-// Module 15708 (PassTheControllerExperiment)
+// Module 15829 (PassTheControllerExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

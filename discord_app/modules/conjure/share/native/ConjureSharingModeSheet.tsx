@@ -1,16 +1,16 @@
-// === Module 12589: ConjureSharingModeSheet ===
+// === Module 12619: ConjureSharingModeSheet ===
 
-// Module 12589 (ConjureSharingModeSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import TableRadioGroup from "TableRadioGroup" /* 7031 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7737 */;
-import ActionSheet from "ActionSheet" /* 7794 */;
+// Module 12619 (ConjureSharingModeSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import TableRadioGroup from "TableRadioGroup" /* 7041 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7747 */;
+import ActionSheet from "ActionSheet" /* 7804 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 const ConjureSharingModeSheet = "ConjureSharingModeSheet";
-let obj = { collaborators: fn(6905).LockIcon, link: fn(6051).LinkIcon, public: fn(9314).GlobeEarthIcon };
+let obj = { collaborators: fn(6915).LockIcon, link: fn(6060).LinkIcon, public: fn(9330).GlobeEarthIcon };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureSharingModeSheet.tsx");
 
@@ -28,7 +28,7 @@ export default function ConjureSharingModeSheet(onChange) {
   }, items);
   if (title == null) {
     const intl = tmp3(1114).intl;
-    title = intl.string(onChange(4454).SOmT0e);
+    title = intl.string(onChange(4462).SOmT0e);
   }
   obj = {
     header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title }),
@@ -37,9 +37,9 @@ export default function ConjureSharingModeSheet(onChange) {
       onChange: callback,
       hasIcons: true,
       children: options.map((value) => {
-        obj = { value: value.value, icon: jsx(value(6954).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
+        obj = { value: value.value, icon: jsx(value(6964).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
         ({ label: obj.label, description: obj.subLabel } = value);
-        return jsx(value(7034).TableRadioRow, { value: value.value, icon: jsx(value(6954).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
+        return jsx(value(7044).TableRadioRow, { value: value.value, icon: jsx(value(6964).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
       })
     })
   };
@@ -50,9 +50,9 @@ export default function ConjureSharingModeSheet(onChange) {
       onChange: callback,
       hasIcons: true,
       children: options.map((value) => {
-        obj = { value: value.value, icon: jsx(value(6954).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
+        obj = { value: value.value, icon: jsx(value(6964).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
         ({ label: obj.label, description: obj.subLabel } = value);
-        return jsx(value(7034).TableRadioRow, { value: value.value, icon: jsx(value(6954).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
+        return jsx(value(7044).TableRadioRow, { value: value.value, icon: jsx(value(6964).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
       })
     })
   });

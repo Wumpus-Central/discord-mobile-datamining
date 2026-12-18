@@ -1,14 +1,14 @@
-// === Module 18273: updatePersistentCodesEnabled ===
+// === Module 18387: updatePersistentCodesEnabled ===
 
-// Module 18273 (updatePersistentCodesEnabled)
+// Module 18387 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9438 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9442 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9454 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9458 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
 
 require = fn;
 function savePersistentCodesEnabled() {
@@ -216,9 +216,9 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                       c0 = 1;
                       const obj4 = {
                         value: closure_1_9(closure_0, () => {
-                                  c1(6159).disconnect();
-                                  const obj = c1(6159);
-                                  const voiceChannel = c1(6159).selectVoiceChannel(dependencyMap);
+                                  c1(6169).disconnect();
+                                  const obj = c1(6169);
+                                  const voiceChannel = c1(6169).selectVoiceChannel(dependencyMap);
                                 }),
                         done: false
                       };
@@ -276,7 +276,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
     }
   }
 };
-let closure_7 = fn(9439).SECURE_FRAMES_PUBLIC_KEY_VERSION;
+let closure_7 = fn(9455).SECURE_FRAMES_PUBLIC_KEY_VERSION;
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/updatePersistentCodesEnabled.tsx");

@@ -1,7 +1,7 @@
-// === Module 6103: SecureFramesDeeplinkExperiment ===
+// === Module 6112: SecureFramesDeeplinkExperiment ===
 
-// Module 6103 (SecureFramesDeeplinkExperiment)
-import createExperimentDefault from "createExperiment" /* 5743 */;
+// Module 6112 (SecureFramesDeeplinkExperiment)
+import createExperimentDefault from "createExperiment" /* 5752 */;
 
 const obj = { kind: "user", id: "2024-09_secure_frames_deeplink", label: "Secure Frames Deeplinks", defaultConfig: { enabled: false }, treatments: null };
 const items = [{ id: 1, label: "Enabled.", config: { enabled: true } }];

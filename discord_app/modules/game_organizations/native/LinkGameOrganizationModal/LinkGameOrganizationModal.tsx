@@ -1,9 +1,9 @@
-// === Module 20980: LinkGameOrganizationModal ===
+// === Module 21026: LinkGameOrganizationModal ===
 
-// Module 20980 (LinkGameOrganizationModal)
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 20982 */;
-import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 20985 */;
+// Module 21026 (LinkGameOrganizationModal)
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21028 */;
+import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21031 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ require = fn;
 function NoLinkableGameOrganizationsModal(game) {
   game = game.game;
   items = [game];
-  const navigatorScreens = game(7454).useNavigatorScreens(() => {
+  const navigatorScreens = game(7464).useNavigatorScreens(() => {
     const obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(metroImportDefault),
@@ -25,55 +25,54 @@ function NoLinkableGameOrganizationsModal(game) {
     obj[constants.NO_ORGANIZATIONS] = obj2;
     return obj;
   }, items);
-  return jsx(game(12305).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
+  return jsx(game(12335).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   game = game.game;
   const guildId = game.guildId;
   const gameOrganizations = game.gameOrganizations;
-  const error = game.error;
+  first = undefined;
+  LinkGameOrganizationStep = undefined;
+  first1 = undefined;
+  closure_7 = undefined;
   let callback;
   let callback1;
   const tmp3 = guildId(gameOrganizations[9])(guildId);
-  noop = tmp3;
-  const tmp4 = error(noop.useState(null), 2);
-  const first = tmp4[0];
-  closure_6 = tmp4[1];
-  const tmp6 = error(noop.useState({}), 2);
-  const first1 = tmp6[0];
-  jsx = tmp6[1];
+  _slicedToArray = tmp3;
+  [first, LinkGameOrganizationStep] = first.useState(null);
+  [first1, closure_7] = first.useState({});
   let id;
   if (first != null) {
     id = first.id;
   }
   items = [id, tmp3];
-  callback = noop.useCallback((id) => {
+  callback = first.useCallback((id) => {
     id = undefined;
     if (first != null) {
       id = first.id;
     }
     if (id.id !== id) {
-      closure_8(getInitialChannelLinkChoicesDefault(id.channels, closure_4));
+      closure_7(getInitialChannelLinkChoicesDefault(id.channels, closure_3));
     }
-    closure_6(id);
+    closure_5(id);
   }, items);
-  callback1 = noop.useCallback((arg0, arg1) => {
+  callback1 = first.useCallback((arg0, arg1) => {
     closure_0 = arg0;
     closure_1 = arg1;
-    closure_8((arg0) => {
+    closure_7((arg0) => {
       const obj = {};
       const merged = Object.assign(arg0);
       obj[closure_0] = closure_1;
       return obj;
     });
   }, []);
-  const items1 = [game, guildId, gameOrganizations, error, first, tmp3, first1, callback, callback1];
+  const items1 = [game, guildId, gameOrganizations, first, tmp3, first1, callback, callback1];
   const navigatorScreens = game(gameOrganizations[5]).useNavigatorScreens(() => {
     let obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(metroImportDefault),
       render() {
-        return closure_8(game(gameOrganizations[11]).SelectOrganizationStep, { game, gameOrganizations, error, selectedGameOrganization, onSelectGameOrganization });
+        return callback(game(gameOrganizations[11]).SelectOrganizationStep, { game, gameOrganizations, selectedGameOrganization, onSelectGameOrganization });
       }
     };
     obj[LinkGameOrganizationStep.SELECT_ORGANIZATION] = obj2;
@@ -83,7 +82,7 @@ function LinkGameOrganizationStepModal(game) {
       let tmp2 = null;
       if (null != selectedGameOrganization) {
         const obj = { game, guildId, gameOrganization: tmp, linkableChannels, channelLinkChoices, onChannelLinkChoiceChange };
-        tmp2 = closure_8(game(gameOrganizations[12]).SelectChannelsStep, obj);
+        tmp2 = callback(game(gameOrganizations[12]).SelectChannelsStep, obj);
       }
       return tmp2;
     };
@@ -94,33 +93,33 @@ function LinkGameOrganizationStepModal(game) {
       let tmp2 = null;
       if (null != selectedGameOrganization) {
         const obj = { game, guildId, gameOrganization: tmp, channelLinkChoices };
-        tmp2 = closure_8(game(gameOrganizations[13]).ReviewStep, obj);
+        tmp2 = callback(game(gameOrganizations[13]).ReviewStep, obj);
       }
       return tmp2;
     };
     obj[LinkGameOrganizationStep.REVIEW] = obj6;
     return obj;
   }, items1);
-  let obj3 = { screens: navigatorScreens, initialRouteName: first.SELECT_ORGANIZATION, steps: guildId(gameOrganizations[15])(first), headerBackTitle: null };
+  let obj3 = { screens: navigatorScreens, initialRouteName: LinkGameOrganizationStep.SELECT_ORGANIZATION, steps: guildId(gameOrganizations[15])(first), headerBackTitle: null };
   const intl = game(tmp2[16]).intl;
   obj3.headerBackTitle = intl.string(game(gameOrganizations[16]).t["13/7kX"]);
-  return jsx(game(gameOrganizations[14]).StepModal, { screens: navigatorScreens, initialRouteName: first.SELECT_ORGANIZATION, steps: guildId(gameOrganizations[15])(first), headerBackTitle: null });
+  return callback(game(gameOrganizations[14]).StepModal, obj3);
 }
-const LinkGameOrganizationStep = fn(20978).LinkGameOrganizationStep;
-const LinkGameOrganizationModalConstants = fn(20981);
+const LinkGameOrganizationStep = fn(21024).LinkGameOrganizationStep;
+const LinkGameOrganizationModalConstants = fn(21027);
 ({ LinkGameOrganizationScenes: closure_6, closeLinkGameOrganizationModal: metroImportDefault } = LinkGameOrganizationModalConstants);
-let jsx = fn(21).jsx;
+const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/LinkGameOrganizationModal/LinkGameOrganizationModal.tsx");
 
-export default function LinkGameOrganizationModal(guildId) {
-  ({ game, gameOrganizations, error } = guildId);
-  if (null == error) {
-    if (0 === gameOrganizations.length) {
-      const obj = { game };
-      let tmp = <NoLinkableGameOrganizationsModal game={game} />;
-    }
-    return tmp;
+export default function LinkGameOrganizationModal(arg0) {
+  ({ game, gameOrganizations } = arg0);
+  if (0 === gameOrganizations.length) {
+    const obj2 = { game };
+    let tmp4 = <NoLinkableGameOrganizationsModal game={game} />;
+  } else {
+    const obj = { game, guildId: tmp, gameOrganizations };
+    tmp4 = <LinkGameOrganizationStepModal game={game} guildId={tmp} gameOrganizations={gameOrganizations} />;
   }
-  tmp = <LinkGameOrganizationStepModal game={game} guildId={guildId.guildId} gameOrganizations={gameOrganizations} error={error} />;
+  return tmp4;
 };

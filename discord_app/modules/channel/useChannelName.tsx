@@ -1,12 +1,12 @@
-// === Module 5943: useChannelName ===
+// === Module 5952: useChannelName ===
 
-// Module 5943 (useChannelName)
+// Module 5952 (useChannelName)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;

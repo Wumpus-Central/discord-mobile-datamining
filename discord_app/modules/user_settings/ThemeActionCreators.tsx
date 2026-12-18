@@ -1,6 +1,6 @@
-// === Module 5374: ThemeActionCreators ===
+// === Module 5359: ThemeActionCreators ===
 
-// Module 5374 (ThemeActionCreators)
+// Module 5359 (ThemeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getSystemThemeDefault from "getSystemTheme" /* 1233 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

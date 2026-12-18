@@ -1,11 +1,11 @@
-// === Module 9091: DiscoverAnnouncement ===
+// === Module 9106: DiscoverAnnouncement ===
 
-// Module 9091 (DiscoverAnnouncement)
+// Module 9106 (DiscoverAnnouncement)
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9086 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9087 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9088 */;
+import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9101 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9102 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9103 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/waterwheels/discover/DiscoverAnnouncement.tsx");

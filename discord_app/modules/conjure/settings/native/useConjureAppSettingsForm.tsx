@@ -1,23 +1,24 @@
-// === Module 19334: useConjureAppSettingsForm ===
+// === Module 19415: useConjureAppSettingsForm ===
 
-// Module 19334 (useConjureAppSettingsForm)
+// Module 19415 (useConjureAppSettingsForm)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10942 */;
-import conjureSettingValues from "conjureSettingValues" /* 15332 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 19335 */;
-import conjureSetupForm from "conjureSetupForm" /* 19338 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19350 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10960 */;
+import conjureSettingValues from "conjureSettingValues" /* 15361 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 19416 */;
+import conjureSetupForm from "conjureSetupForm" /* 19419 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19431 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7964 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7978 */;
 
 require = fn;
 function ConjureChannelSettingRow(def) {
@@ -27,9 +28,10 @@ function ConjureChannelSettingRow(def) {
   dependencyMap = value;
   const onChange = def.onChange;
   c4 = undefined;
+  noop = undefined;
   let found;
   ({ shortLinks, disabled, fallback } = def);
-  const tmp = closure_16();
+  const tmp = closure_17();
   items = [GuildChannelStore];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => {
@@ -39,48 +41,64 @@ function ConjureChannelSettingRow(def) {
     }
     return channels;
   }, items1);
-  const items2 = [value];
-  const memo = found.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items2);
-  guildId(19335);
+  let obj = guildId(504);
+  const items2 = [PermissionStore];
+  const items3 = [def.channel_filter, guildId];
+  const stateFromStores1 = guildId(504).useStateFromStores(items2, () => {
+    let num = 0;
+    if (null != guildId) {
+      num = 0;
+      if ("category" === def.channel_filter) {
+        num = PermissionStore.getGuildVersion(tmp);
+      }
+    }
+    return num;
+  }, items3);
+  const items4 = [value];
+  const memo = noop.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items4);
+  guildId(19416);
   if (null != guildId) {
     if (null != stateFromStores) {
-      const result = guildId(7822).conjureSettingChannels(stateFromStores, def.channel_filter);
+      const result = guildId(7832).conjureSettingChannels(stateFromStores, def.channel_filter);
       c4 = result;
+      noop = tmp23;
       found = result.find((id) => id.id === value);
       if (found == null) {
         found = null;
       }
-      let obj2 = { style: tmp.linkedField, children: null };
-      let obj3 = { label: def.label, subLabel: null, arrow: true, disabled: null, trailing: null, onPress: null };
-      let tmp11Result;
+      let obj3 = { style: tmp.linkedField, children: null };
+      let obj4 = { label: def.label, subLabel: null, arrow: true, disabled: null, trailing: null, onPress: null };
+      let tmp12Result;
       if (null != hint) {
-        let obj4 = { variant: "body-xs/medium", color: "text-subtle", children: guildId(19340).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
-        tmp11Result = closure_12(guildId(5846).Text, obj4);
-        const tmp2Result3 = guildId(19340);
+        const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: guildId(19421).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
+        tmp12Result = closure_13(guildId(5855).Text, obj5);
+        const tmp2Result3 = guildId(19421);
       }
-      obj3.subLabel = tmp11Result;
-      obj3.disabled = disabled;
+      obj4.subLabel = tmp12Result;
+      obj4.disabled = disabled;
       if (null != found) {
-        const tmp2Result4 = guildId(5943);
+        const tmp2Result4 = guildId(5952);
         let channelName = tmp2Result4.computeChannelName(found, UserStore, RelationshipStore, true);
       } else {
         let intl = guildId(1114).intl;
-        channelName = intl.string(def(4454).iZIF9m);
+        const tmp15 = def(4462);
+        channelName = intl.string(tmp23 ? tmp15.ZrW1En : tmp15.iZIF9m);
       }
-      const obj5 = { hasIcons: false, children: null };
-      const obj6 = { text: channelName };
-      obj3.trailing = closure_12(guildId(6957).TableRowTrailingText, obj6);
-      obj3.onPress = function onPress() {
-        const obj2 = { content: null, key: "ConjureSettingsChannelSheet", stackingBehavior: "stack" };
-        const obj3 = { header: { title: def.label }, guild: null, channels: null, selectedChannel: null, noChannelOptionLabel: null, onSelect: null };
+      const obj6 = { hasIcons: false, children: null };
+      const obj7 = { text: channelName };
+      obj4.trailing = closure_13(guildId(6967).TableRowTrailingText, obj7);
+      obj4.onPress = function onPress() {
+        const obj2 = { header: { title: def.label }, guild: null, channels: null, selectedChannel: null, noChannelOptionLabel: null, onSelect: null };
         const obj = ActionSheetActionCreators;
-        const obj4 = { title: def.label };
-        obj3.guild = GuildStore.getGuild(guildId);
-        obj3.channels = channels;
-        obj3.selectedChannel = found;
+        const obj3 = { title: def.label };
+        obj2.guild = GuildStore.getGuild(guildId);
+        obj2.channels = channels;
+        obj2.selectedChannel = found;
         const intl = util.intl;
-        obj3.noChannelOptionLabel = intl.string(_modDef4454["jtBVV+"]);
-        obj3.onSelect = function onSelect(id) {
+        const tmp3 = _modDef4462;
+        const obj4 = { content: null, key: "ConjureSettingsChannelSheet", stackingBehavior: "stack" };
+        obj2.noChannelOptionLabel = intl.string(closure_5 ? tmp3["6wd6aa"] : tmp3["jtBVV+"]);
+        obj2.onSelect = function onSelect(id) {
           let str;
           if (id != null) {
             str = id.id;
@@ -90,21 +108,21 @@ function ConjureChannelSettingRow(def) {
           }
           return onChange(str);
         };
-        obj2.content = application_id(ChannelPickerActionSheetDefault, obj3);
-        obj.showActionSheet(obj2);
+        obj4.content = state(ChannelPickerActionSheetDefault, obj2);
+        obj.showActionSheet(obj4);
       };
-      obj5.children = closure_12(guildId(6942).TableRow, obj3);
-      const items3 = [closure_12(guildId(7033).TableRowGroup, obj5), ];
-      let tmp11Result2 = null;
-      if (tmp7) {
-        const obj7 = { variant: "body-xs/normal", color: "text-feedback-warning", children: null };
+      obj6.children = closure_13(guildId(6952).TableRow, obj4);
+      const items5 = [closure_13(guildId(7043).TableRowGroup, obj6), ];
+      let tmp12Result2 = null;
+      if (tmp8) {
+        const obj8 = { variant: "body-xs/normal", color: "text-feedback-warning", children: null };
         const intl2 = guildId(1114).intl;
-        obj7.children = intl2.string(def(4454).BudgU2);
-        tmp11Result2 = closure_12(guildId(5846).Text, obj7);
+        obj8.children = intl2.string(def(4462).BudgU2);
+        tmp12Result2 = closure_13(guildId(5855).Text, obj8);
       }
-      items3[1] = tmp11Result2;
-      obj2.children = items3;
-      return closure_13(View, obj2);
+      items5[1] = tmp12Result2;
+      obj3.children = items5;
+      return closure_14(found, obj3);
     }
   }
   return fallback;
@@ -118,34 +136,34 @@ function ConjurePickerSettingRow(def) {
   noop = undefined;
   closure_6 = undefined;
   ({ shortLinks, disabled, fallback } = def);
-  let tmp4 = def(19335)(guildId, def);
+  let tmp4 = def(19416)(guildId, def);
   items = [value];
   const memo = noop.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items);
-  const tmp = closure_16();
+  const tmp = closure_17();
   let tmp6 = null;
   if ("channel" === def.type) {
     tmp6 = guildId;
   }
   let tmp7 = memo;
   if ("channel" !== def.type) {
-    tmp7 = closure_15;
+    tmp7 = closure_16;
   }
-  const conjureChannelBotAccessWarning = guildId(19335).useConjureChannelBotAccessWarning(projectId, tmp6, isPreview, tmp7);
-  let obj = guildId(19335);
+  const conjureChannelBotAccessWarning = guildId(19416).useConjureChannelBotAccessWarning(projectId, tmp6, isPreview, tmp7);
+  let obj = guildId(19416);
   let tmp9 = null;
   if ("user" === def.type) {
     tmp9 = guildId;
   }
-  const conjureMemberRequests = guildId(19323).useConjureMemberRequests(tmp9, memo);
+  const conjureMemberRequests = guildId(19404).useConjureMemberRequests(tmp9, memo);
   if (null != guildId) {
     if (null != tmp4) {
-      const withSavedPicksResult = guildId(19335).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
+      const withSavedPicksResult = guildId(19416).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
       noop = withSavedPicksResult;
       closure_6 = tmp18;
       if (true === def.multiple) {
         const intl2 = guildId(1114).intl;
         let obj2 = { count: memo.length };
-        let formatToPlainStringResult = intl2.formatToPlainString(tmp2(4454)["LPs/Pv"], obj2);
+        let formatToPlainStringResult = intl2.formatToPlainString(tmp2(4462)["LPs/Pv"], obj2);
       } else {
         const found = withSavedPicksResult.find((id) => id.id === memo[0]);
         formatToPlainStringResult = undefined;
@@ -154,22 +172,22 @@ function ConjurePickerSettingRow(def) {
         }
         if (formatToPlainStringResult == null) {
           const intl = guildId(1114).intl;
-          formatToPlainStringResult = intl.string(tmp2(4454).rn7w7I);
+          formatToPlainStringResult = intl.string(tmp2(4462).rn7w7I);
         }
       }
       let obj3 = { style: tmp.linkedField, children: null };
       const obj4 = { label: def.label, subLabel: null, arrow: true, disabled: null, trailing: null, onPress: null };
       let tmp15Result;
       if (null != hint) {
-        const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: guildId(19340).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
-        tmp15Result = closure_12(guildId(5846).Text, obj5);
-        const tmp5Result4 = guildId(19340);
+        const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: guildId(19421).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
+        tmp15Result = closure_13(guildId(5855).Text, obj5);
+        const tmp5Result4 = guildId(19421);
       }
       const obj6 = { hasIcons: false, children: null };
       obj4.subLabel = tmp15Result;
       obj4.disabled = disabled;
       const obj7 = { text: formatToPlainStringResult };
-      obj4.trailing = closure_12(guildId(6957).TableRowTrailingText, obj7);
+      obj4.trailing = closure_13(guildId(6967).TableRowTrailingText, obj7);
       obj4.onPress = function onPress() {
         const obj2 = { guildId, type: def.type, channelFilter: def.channel_filter, title: def.label, maxPicks: null, selected: null, onSubmit: null };
         let num = 1;
@@ -192,30 +210,30 @@ function ConjurePickerSettingRow(def) {
           }
           onChange(tmp3);
         };
-        obj3.content = application_id(ConjureGuildPickerSheetDefault, obj2);
+        obj3.content = state(ConjureGuildPickerSheetDefault, obj2);
         obj.showActionSheet(obj3);
       };
-      obj6.children = closure_12(guildId(6942).TableRow, obj4);
-      const items1 = [closure_12(guildId(7033).TableRowGroup, obj6), ];
+      obj6.children = closure_13(guildId(6952).TableRow, obj4);
+      const items1 = [closure_13(guildId(7043).TableRowGroup, obj6), ];
       let tmp15Result2 = null;
       if (conjureChannelBotAccessWarning) {
         const obj8 = { variant: "body-xs/normal", color: "text-feedback-warning", children: null };
         const intl3 = guildId(1114).intl;
-        obj8.children = intl3.string(tmp2(4454).BudgU2);
-        tmp15Result2 = closure_12(guildId(5846).Text, obj8);
+        obj8.children = intl3.string(tmp2(4462).BudgU2);
+        tmp15Result2 = closure_13(guildId(5855).Text, obj8);
       }
       items1[1] = tmp15Result2;
       obj3.children = items1;
-      return closure_13(closure_6, obj3);
+      return closure_14(closure_6, obj3);
     }
   }
   return fallback;
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
-({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-let closure_15 = [];
-const createStyles = fn(5315);
+({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
+let closure_16 = [];
+const createStyles = fn(5327);
 let obj2 = { linkedField: { gap: nativeDefault.space.PX_4 }, setupField: null, section: null, setupForm: null, sectionHeader: null, secretRow: null, secretRowInfo: null };
 let obj3 = { gap: nativeDefault.space.PX_4 };
 obj2.setupField = { gap: nativeDefault.space.PX_8 };
@@ -229,7 +247,7 @@ let obj7 = { gap: nativeDefault.space.PX_4 };
 obj2.secretRow = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 };
 let obj8 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 };
 obj2.secretRowInfo = { flex: 1, gap: nativeDefault.space.PX_4 };
-let closure_16 = createStyles.createStyles(obj2);
+let closure_17 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/native/useConjureAppSettingsForm.tsx");
 
@@ -245,10 +263,9 @@ export default function useConjureAppSettingsForm(projectId) {
     flag = false;
   }
   const onInputFocusChange = projectId.onInputFocusChange;
-  let first1;
+  closure_12 = undefined;
   c13 = undefined;
   c14 = undefined;
-  closure_16 = undefined;
   c17 = undefined;
   c18 = undefined;
   c19 = undefined;
@@ -274,14 +291,14 @@ export default function useConjureAppSettingsForm(projectId) {
       if ("min" === result.kind) {
         const intl3 = util.intl;
         const obj2 = { min: result.min };
-        let formatToPlainStringResult = intl3.formatToPlainString(_modDef4454.kDApFd, obj2);
+        let formatToPlainStringResult = intl3.formatToPlainString(_modDef4462.kDApFd, obj2);
       } else if ("max" === result.kind) {
         const intl2 = util.intl;
         const obj3 = { max: result.max };
-        formatToPlainStringResult = intl2.formatToPlainString(_modDef4454["5ft/Ii"], obj3);
+        formatToPlainStringResult = intl2.formatToPlainString(_modDef4462["5ft/Ii"], obj3);
       } else {
         const intl = util.intl;
-        formatToPlainStringResult = intl.string(_modDef4454["0A2STI"]);
+        formatToPlainStringResult = intl.string(_modDef4462["0A2STI"]);
       }
       return formatToPlainStringResult;
     }
@@ -304,8 +321,8 @@ export default function useConjureAppSettingsForm(projectId) {
     }
     let stringResult;
     if (true === requires_rebuild) {
-      const intl = projectId(onSaved[16]).intl;
-      stringResult = intl.string(notifyAgent(onSaved[17])["4kCM6H"]);
+      const intl = projectId(onSaved[17]).intl;
+      stringResult = intl.string(notifyAgent(onSaved[18])["4kCM6H"]);
     }
     items[1] = stringResult;
     let type;
@@ -316,11 +333,11 @@ export default function useConjureAppSettingsForm(projectId) {
     if ("secret" === type) {
       if (null != def.hosts) {
         if (def.hosts.length > 0) {
-          const intl2 = projectId(onSaved[16]).intl;
+          const intl2 = projectId(onSaved[17]).intl;
           const obj = { hosts: null };
           const hosts = def.hosts;
           obj.hosts = hosts.join(", ");
-          formatToPlainStringResult = intl2.formatToPlainString(notifyAgent(onSaved[17]).Ww9HFO, obj);
+          formatToPlainStringResult = intl2.formatToPlainString(notifyAgent(onSaved[18]).Ww9HFO, obj);
         }
       }
     }
@@ -352,15 +369,15 @@ export default function useConjureAppSettingsForm(projectId) {
         const obj2 = { title: found.label, description: null, hasIcons: false, children: null };
         let conjureLinkedNodesResult;
         if (null != tmp) {
-          conjureLinkedNodesResult = projectId(onSaved[24]).conjureLinkedNodes(tmp, "body-sm/normal", shortLinks);
-          const tmp64Result = projectId(onSaved[24]);
+          conjureLinkedNodesResult = projectId(onSaved[25]).conjureLinkedNodes(tmp, "body-sm/normal", shortLinks);
+          const tmp64Result = projectId(onSaved[25]);
         }
         obj2.description = conjureLinkedNodesResult;
         let options1 = found.options;
         if (options1 == null) {
           options1 = [];
         }
-        obj2.children = options1.map((label) => closure_12(projectId(onSaved[25]).TableCheckboxRow, {
+        obj2.children = options1.map((label) => c13(projectId(onSaved[26]).TableCheckboxRow, {
           label: label.label,
           checked: items.includes(label.value),
           disabled,
@@ -388,7 +405,7 @@ export default function useConjureAppSettingsForm(projectId) {
             });
           }
         }, label.value));
-        return closure_12(projectId(onSaved[23]).TableRowGroup, obj2, key);
+        return _undefined(projectId(onSaved[24]).TableRowGroup, obj2, key);
       }
     }
     if ("select" === found.type) {
@@ -431,24 +448,24 @@ export default function useConjureAppSettingsForm(projectId) {
       };
       let conjureLinkedNodesResult1;
       if (null != tmp) {
-        conjureLinkedNodesResult1 = projectId(onSaved[24]).conjureLinkedNodes(tmp, "body-sm/normal", shortLinks);
-        const tmp54Result = projectId(onSaved[24]);
+        conjureLinkedNodesResult1 = projectId(onSaved[25]).conjureLinkedNodes(tmp, "body-sm/normal", shortLinks);
+        const tmp54Result = projectId(onSaved[25]);
       }
       obj3.description = conjureLinkedNodesResult1;
       ({ label: obj8.accessibilityLabel, options } = found);
       if (options == null) {
         options = [];
       }
-      obj3.children = options.map((label) => closure_1_12(closure_0(onSaved[27]).TableRadioRow, { label: label.label, value: label.value }, label.value));
-      return closure_12(projectId(onSaved[26]).TableRadioGroup, obj3, key);
+      obj3.children = options.map((label) => _undefined(closure_0(onSaved[28]).TableRadioRow, { label: label.label, value: label.value }, label.value));
+      return _undefined(projectId(onSaved[27]).TableRadioGroup, obj3, key);
     } else {
       if ("checkbox" === found.type) {
         const obj4 = { label: found.label, subLabel: null, checked: null, disabled: null, onPress: null };
         let tmp39Result;
         if (null != tmp) {
-          const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: tmp40(onSaved[24]).conjureLinkedNodes(tmp, "body-xs/medium", tmp42) };
-          tmp39Result = closure_12(tmp40(onSaved[33]).Text, obj5);
-          const tmp40Result = tmp40(onSaved[24]);
+          const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: tmp40(onSaved[25]).conjureLinkedNodes(tmp, "body-xs/medium", tmp42) };
+          tmp39Result = _undefined(tmp40(onSaved[34]).Text, obj5);
+          const tmp40Result = tmp40(onSaved[25]);
         }
         obj4.subLabel = tmp39Result;
         let tmp46 = first[found.key];
@@ -479,8 +496,8 @@ export default function useConjureAppSettingsForm(projectId) {
             return obj;
           });
         };
-        obj6.children = closure_12(projectId(onSaved[25]).TableCheckboxRow, obj4);
-        let tmp39Result1 = closure_12(projectId(onSaved[23]).TableRowGroup, obj6, key);
+        obj6.children = _undefined(projectId(onSaved[26]).TableCheckboxRow, obj4);
+        let tmp39Result1 = _undefined(projectId(onSaved[24]).TableRowGroup, obj6, key);
       } else if ("game" === found.type) {
         const obj7 = { def: found, hint: tmp, shortLinks, value: null, pickingEmpty: null, disabled: null, onChange: null, onPickingEmptyChange: null };
         let tmp34 = first[found.key];
@@ -514,8 +531,8 @@ export default function useConjureAppSettingsForm(projectId) {
         obj7.onPickingEmptyChange = function onPickingEmptyChange(arg0) {
           return closure_26(closure_0.key, arg0);
         };
-        tmp39Result1 = closure_12(notifyAgent(onSaved[28]), obj7, found.key);
-        const tmp31 = notifyAgent(onSaved[28]);
+        tmp39Result1 = _undefined(notifyAgent(onSaved[29]), obj7, found.key);
+        const tmp31 = notifyAgent(onSaved[29]);
       } else {
         if ("role" !== found.type) {
           if ("user" !== found.type) {
@@ -549,7 +566,7 @@ export default function useConjureAppSettingsForm(projectId) {
                 });
               };
               obj.fallback = renderTextSetting(found, tmp);
-              tmp39Result1 = closure_12(c17, obj, key);
+              tmp39Result1 = _undefined(c18, obj, key);
             } else {
               tmp39Result1 = renderTextSetting(found, tmp);
             }
@@ -584,7 +601,7 @@ export default function useConjureAppSettingsForm(projectId) {
           });
         };
         obj9.fallback = renderTextSetting(found, tmp);
-        tmp39Result1 = closure_12(c18, obj9, key);
+        tmp39Result1 = _undefined(c19, obj9, key);
       }
       return tmp39Result1;
     }
@@ -600,11 +617,11 @@ export default function useConjureAppSettingsForm(projectId) {
       obj = tmp;
     }
     if (closure_32) {
-      const obj2 = { accessibilityLabel: projectId(onSaved[29]).conjureFieldAccessibilityLabel(key.label, true !== key.required), accessibilityHint: key.hint, required: true === key.required, description: null, onChange: null, onFocus: null, onBlur: null, disabled: null };
+      const obj2 = { accessibilityLabel: projectId(onSaved[30]).conjureFieldAccessibilityLabel(key.label, true !== key.required), accessibilityHint: key.hint, required: true === key.required, description: null, onChange: null, onFocus: null, onBlur: null, disabled: null };
       let stringResult;
       if (true === key.requires_rebuild) {
-        const intl3 = projectId(onSaved[16]).intl;
-        stringResult = intl3.string(notifyAgent(onSaved[17])["4kCM6H"]);
+        const intl3 = projectId(onSaved[17]).intl;
+        stringResult = intl3.string(notifyAgent(onSaved[18])["4kCM6H"]);
       }
       obj2.description = stringResult;
       obj2.onChange = function onChange(arg0) {
@@ -632,7 +649,7 @@ export default function useConjureAppSettingsForm(projectId) {
       const obj4 = { label: null, help: null, optional: null };
       ({ label: obj7.label, hint: obj7.help } = key);
       obj4.optional = true !== key.required;
-      items = [closure_12(notifyAgent(onSaved[29]), obj4), ];
+      items = [_undefined(notifyAgent(onSaved[30]), obj4), ];
       if (true === key.multiline) {
         const obj6 = {};
         const merged = Object.assign(obj2);
@@ -641,7 +658,7 @@ export default function useConjureAppSettingsForm(projectId) {
           str12 = obj;
         }
         obj6.value = str12;
-        let tmp73Result = closure_12(projectId(onSaved[30]).TextArea, obj6);
+        let tmp73Result = _undefined(projectId(onSaved[31]).TextArea, obj6);
       } else {
         const obj8 = {};
         const merged1 = Object.assign(obj2);
@@ -682,19 +699,19 @@ export default function useConjureAppSettingsForm(projectId) {
           }
         }
         obj8.value = str10;
-        tmp73Result = closure_12(projectId(onSaved[31]).TextInput, obj8);
+        tmp73Result = _undefined(projectId(onSaved[32]).TextInput, obj8);
       }
       items[1] = tmp73Result;
       obj3.children = items;
-      return _undefined(onFocus, obj3, key);
+      return _undefined2(onFocus, obj3, key);
     } else {
       if (true === key.multiline) {
         const obj9 = { label: key.label, description, errorMessage: null, value: null, onChange: null, onFocus: null, onBlur: null, disabled: null };
         let stringResult1;
         if (c18) {
           if (closure_33.includes(key3)) {
-            const intl2 = projectId(onSaved[16]).intl;
-            stringResult1 = intl2.string(notifyAgent(onSaved[17])["PW1+MY"]);
+            const intl2 = projectId(onSaved[17]).intl;
+            stringResult1 = intl2.string(notifyAgent(onSaved[18])["PW1+MY"]);
           }
         }
         obj9.errorMessage = stringResult1;
@@ -724,7 +741,7 @@ export default function useConjureAppSettingsForm(projectId) {
         obj9.onFocus = onFocus;
         obj9.onBlur = onBlur;
         obj9.disabled = first2;
-        let tmp67Result = closure_12(projectId(onSaved[30]).TextArea, obj9, key);
+        let tmp67Result = _undefined(projectId(onSaved[31]).TextArea, obj9, key);
         key3 = key.key;
       } else {
         const obj10 = { style: closure_5.linkedField, children: null };
@@ -750,8 +767,8 @@ export default function useConjureAppSettingsForm(projectId) {
         let stringResult2;
         if (c18) {
           if (closure_33.includes(key2)) {
-            const intl = projectId(onSaved[16]).intl;
-            stringResult2 = intl.string(notifyAgent(onSaved[17])["PW1+MY"]);
+            const intl = projectId(onSaved[17]).intl;
+            stringResult2 = intl.string(notifyAgent(onSaved[18])["PW1+MY"]);
           }
         }
         obj11.errorMessage = stringResult2;
@@ -787,15 +804,15 @@ export default function useConjureAppSettingsForm(projectId) {
         obj11.onFocus = onFocus;
         obj11.onBlur = onBlur;
         obj11.disabled = first2;
-        const items1 = [closure_12(projectId(onSaved[31]).TextInput, obj11), ];
+        const items1 = [_undefined(projectId(onSaved[32]).TextInput, obj11), ];
         let tmp17 = null;
         if (null != description) {
           const obj20 = { text: description, variant: "body-xs/normal", color: "text-muted" };
-          tmp17 = closure_12(notifyAgent(onSaved[24]), obj20);
+          tmp17 = _undefined(notifyAgent(onSaved[25]), obj20);
         }
         items1[1] = tmp17;
         obj10.children = items1;
-        tmp67Result = _undefined(onFocus, obj10, key);
+        tmp67Result = _undefined2(onFocus, obj10, key);
         key2 = key.key;
       }
       return tmp67Result;
@@ -859,7 +876,7 @@ export default function useConjureAppSettingsForm(projectId) {
       obj2.onFocus = onFocus;
       obj2.onBlur = onBlur;
       obj2.disabled = first2;
-      return closure_12(notifyAgent(onSaved[32]), obj2, value.name);
+      return _undefined(notifyAgent(onSaved[33]), obj2, value.name);
     } else {
       const tmp3 = hintFor(value.def);
       if (value.set) {
@@ -867,21 +884,21 @@ export default function useConjureAppSettingsForm(projectId) {
           const obj3 = { style: closure_5.secretRow, children: null };
           const obj4 = { style: closure_5.secretRowInfo, children: null };
           const obj5 = { variant: "body-sm/medium", color: "text-default", children: label };
-          items = [closure_12(projectId(onSaved[33]).Text, obj5), closure_12(projectId(onSaved[33]).Text, { variant: "body-sm/normal", color: "text-muted", children: "\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022" }), ];
+          items = [_undefined(projectId(onSaved[34]).Text, obj5), _undefined(projectId(onSaved[34]).Text, { variant: "body-sm/normal", color: "text-muted", children: "\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022" }), ];
           let tmp35 = null;
           if (null != tmp3) {
             const obj6 = { text: tmp3, variant: "body-xs/normal", color: "text-muted" };
-            tmp35 = closure_12(notifyAgent(onSaved[24]), obj6);
+            tmp35 = _undefined(notifyAgent(onSaved[25]), obj6);
           }
           items[2] = tmp35;
           obj4.children = items;
-          const items1 = [_undefined(onFocus, obj4), ];
+          const items1 = [_undefined2(onFocus, obj4), ];
           const obj7 = { variant: "secondary", size: "sm", text: null, accessibilityLabel: null, disabled: null, onPress: null };
-          const intl2 = projectId(onSaved[16]).intl;
-          obj7.text = intl2.string(notifyAgent(onSaved[17]).RsvBGf);
-          const intl3 = projectId(onSaved[16]).intl;
+          const intl2 = projectId(onSaved[17]).intl;
+          obj7.text = intl2.string(notifyAgent(onSaved[18]).RsvBGf);
+          const intl3 = projectId(onSaved[17]).intl;
           const obj8 = { label };
-          obj7.accessibilityLabel = intl3.formatToPlainString(notifyAgent(onSaved[17]).WjoM7z, obj8);
+          obj7.accessibilityLabel = intl3.formatToPlainString(notifyAgent(onSaved[18]).WjoM7z, obj8);
           obj7.disabled = first2;
           obj7.onPress = function onPress() {
             return c14((arg0) => {
@@ -891,9 +908,9 @@ export default function useConjureAppSettingsForm(projectId) {
               return obj;
             });
           };
-          items1[1] = closure_12(projectId(onSaved[34]).Button, obj7);
+          items1[1] = _undefined(projectId(onSaved[35]).Button, obj7);
           obj3.children = items1;
-          let tmp5Result = _undefined(onFocus, obj3, value.name);
+          let tmp5Result = _undefined2(onFocus, obj3, value.name);
         }
         return tmp5Result;
       }
@@ -913,8 +930,8 @@ export default function useConjureAppSettingsForm(projectId) {
       let stringResult;
       if (c18) {
         if (closure_33.includes(name)) {
-          const intl = projectId(onSaved[16]).intl;
-          stringResult = intl.string(notifyAgent(onSaved[17])["PW1+MY"]);
+          const intl = projectId(onSaved[17]).intl;
+          stringResult = intl.string(notifyAgent(onSaved[18])["PW1+MY"]);
         }
       }
       obj9.errorMessage = stringResult;
@@ -931,18 +948,18 @@ export default function useConjureAppSettingsForm(projectId) {
       obj9.onFocus = onFocus;
       obj9.onBlur = onBlur;
       obj9.disabled = first2;
-      const items2 = [closure_12(projectId(onSaved[31]).TextInput, obj9), ];
+      const items2 = [_undefined(projectId(onSaved[32]).TextInput, obj9), ];
       let tmp22 = null;
       if (null != tmp3) {
         const obj10 = { text: tmp3, variant: "body-xs/normal", color: "text-muted" };
-        tmp22 = closure_12(notifyAgent(onSaved[24]), obj10);
+        tmp22 = _undefined(notifyAgent(onSaved[25]), obj10);
       }
       items2[1] = tmp22;
       obj.children = items2;
-      tmp5Result = _undefined(onFocus, obj, value.name);
+      tmp5Result = _undefined2(onFocus, obj, value.name);
     }
   }
-  let tmp = closure_16();
+  let tmp = c17();
   noop = tmp;
   items = [onInputFocusChange];
   const onFocus = noop.useCallback(() => {
@@ -960,15 +977,15 @@ export default function useConjureAppSettingsForm(projectId) {
     }
     return tmpResult;
   }, items1);
-  let items2 = [first1];
-  const stateFromStores = projectId(onSaved[12]).useStateFromStores(items2, () => ConjureSettingsStore.getSettings(projectId));
+  let items2 = [closure_12];
+  const stateFromStores = projectId(onSaved[13]).useStateFromStores(items2, () => ConjureSettingsStore.getSettings(projectId));
   let tmp5 = onInputFocusChange(noop.useState({}), 2);
   const values = tmp5[0];
   closure_10 = tmp5[1];
   const tmp7 = onInputFocusChange(noop.useState({}), 2);
-  first1 = tmp7[0];
+  const first1 = tmp7[0];
   closure_12 = tmp7[1];
-  let obj2 = projectId(onSaved[12]);
+  let obj2 = projectId(onSaved[13]);
   [c13, c14] = onInputFocusChange(noop.useState({}), 2);
   const tmp10 = onInputFocusChange(noop.useState(false), 2);
   const first2 = tmp10[0];
@@ -1009,7 +1026,7 @@ export default function useConjureAppSettingsForm(projectId) {
     return schema;
   }, items3);
   let tmp17 = onInputFocusChange(noop.useState({}), 2);
-  const guildId = projectId(onSaved[13]).useConjureSettingsGuildId(projectId, flag);
+  const guildId = projectId(onSaved[14]).useConjureSettingsGuildId(projectId, flag);
   const items4 = [memo, stateFromStores];
   const memo1 = noop.useMemo(() => {
     let secrets;
@@ -1037,8 +1054,8 @@ export default function useConjureAppSettingsForm(projectId) {
     items = [name.name, name];
     return items;
   }));
-  let obj3 = projectId(onSaved[13]);
-  let result = projectId(onSaved[14]).conjureSettingsRequestNamedKeys(projectId.scopeKeys);
+  let obj3 = projectId(onSaved[14]);
+  let result = projectId(onSaved[15]).conjureSettingsRequestNamedKeys(projectId.scopeKeys);
   const found1 = result.filter((item) => {
     closure_0 = item;
     let someResult = found.some((key) => key.key === closure_0);
@@ -1050,15 +1067,15 @@ export default function useConjureAppSettingsForm(projectId) {
   const shortLinks = tmp19;
   let result1 = null;
   if (null != stateFromStores) {
-    result1 = tmp2(tmp3[14]).conjureSettingsRequestSections(found1, stateFromStores);
-    const tmp2Result = tmp2(tmp3[14]);
+    result1 = tmp2(tmp3[15]).conjureSettingsRequestSections(found1, stateFromStores);
+    const tmp2Result = tmp2(tmp3[15]);
   }
   let found2 = found;
   if (found1.length > 0) {
     found2 = found.filter((key) => found1.includes(key.key));
   }
-  let obj4 = projectId(onSaved[14]);
-  closure_33 = projectId(onSaved[15]).conjureMissingRequiredSettings(found2.map((def) => {
+  let obj4 = projectId(onSaved[15]);
+  closure_33 = projectId(onSaved[16]).conjureMissingRequiredSettings(found2.map((def) => {
     const obj = { def, value: null };
     let tmp = first[def.key];
     if (tmp == null) {
@@ -1071,12 +1088,12 @@ export default function useConjureAppSettingsForm(projectId) {
     obj.value = tmp;
     return obj;
   }));
-  const tmp2Result7 = projectId(onSaved[15]);
+  const tmp2Result7 = projectId(onSaved[16]);
   let found3 = memo1;
   if (found1.length > 0) {
     found3 = memo1.filter((name) => found1.includes(name.name));
   }
-  closure_34 = projectId(onSaved[15]).conjureMissingRequiredSettings(found3.flatMap((def) => {
+  closure_34 = projectId(onSaved[16]).conjureMissingRequiredSettings(found3.flatMap((def) => {
     if (null == def.def) {
       items = [];
     } else {
@@ -1108,17 +1125,17 @@ export default function useConjureAppSettingsForm(projectId) {
     conjureSetupItemsResult = null;
     if (null != stateFromStores) {
       let obj5 = { values, secrets: first1 };
-      conjureSetupItemsResult = tmp2(tmp3[19]).conjureSetupItems(found1, stateFromStores, obj5);
-      const tmp2Result9 = tmp2(tmp3[19]);
+      conjureSetupItemsResult = tmp2(tmp3[20]).conjureSetupItems(found1, stateFromStores, obj5);
+      const tmp2Result9 = tmp2(tmp3[20]);
     }
   }
-  const tmp2Result8 = projectId(onSaved[15]);
+  const tmp2Result8 = projectId(onSaved[16]);
   let items6 = conjureSetupItemsResult;
   if (conjureSetupItemsResult == null) {
     items6 = [];
   }
   const found4 = items6.filter((needed) => needed.needed);
-  result2 = projectId(onSaved[19]).conjureSetupNeededText(found4.map((label) => label.label));
+  result2 = projectId(onSaved[20]).conjureSetupNeededText(found4.map((label) => label.label));
   let items13;
   if (result1 != null) {
     items13 = result1.valueKeys;
@@ -1201,7 +1218,7 @@ export default function useConjureAppSettingsForm(projectId) {
                   c3 = 2;
                   c4 = 3;
                   c5 = 1;
-                  const obj4 = { value: projectId(tmp48[20]).submitProjectSettings(projectId, memo2), done: false };
+                  const obj4 = { value: projectId(tmp48[21]).submitProjectSettings(projectId, memo2), done: false };
                   return obj4;
                 }
               }
@@ -1233,7 +1250,7 @@ export default function useConjureAppSettingsForm(projectId) {
           rebuildRequired = value.rebuildRequired;
           closure_128_1 = "" !== closure_129_36;
           const obj7 = { rebuildRequired, notifyAgent: closure_129_1, incomplete: closure_128_1 };
-          const result = projectId(tmp48[21]).settleProjectSettingsSave(closure_129_0, obj7);
+          const result = projectId(tmp48[22]).settleProjectSettingsSave(closure_129_0, obj7);
           closure_129_10({});
           closure_129_12({});
           closure_129_14({});
@@ -1241,18 +1258,18 @@ export default function useConjureAppSettingsForm(projectId) {
           closure_129_21(false);
           if (closure_128_1) {
             const obj8 = { text: null, variant: "success" };
-            const intl = projectId(tmp48[16]).intl;
+            const intl = projectId(tmp48[17]).intl;
             const obj10 = { items: closure_129_36 };
-            obj8.text = intl.formatToPlainString(tmp4(tmp48[17])["xfz7+k"], obj10);
-            projectId(tmp48[22]).showToast(obj8);
-            const obj = projectId(tmp48[22]);
+            obj8.text = intl.formatToPlainString(tmp4(tmp48[18])["xfz7+k"], obj10);
+            projectId(tmp48[23]).showToast(obj8);
+            const obj = projectId(tmp48[23]);
           } else if (closure_129_2 != null) {
             closure_129_2();
           }
           c3 = 0;
           closure_129_16(false);
           c5 = 3;
-          const obj9 = projectId(tmp48[21]);
+          const obj9 = projectId(tmp48[22]);
         }
       } catch (tmp48) {
         if (tmp5 === c3) {
@@ -1268,9 +1285,9 @@ export default function useConjureAppSettingsForm(projectId) {
   }), items7);
   if (tmp13) {
     let obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", children: null };
-    let intl = tmp2(tmp3[16]).intl;
-    obj6.children = intl.string(notifyAgent(tmp3[17])["A5TC+K"]);
-    tmp31 = closure_12(tmp2(tmp3[33]).Text, obj6);
+    let intl = tmp2(tmp3[17]).intl;
+    obj6.children = intl.string(notifyAgent(tmp3[18])["A5TC+K"]);
+    tmp31 = c13(tmp2(tmp3[34]).Text, obj6);
   }
   let obj7 = { style: found1.length > 0 ? tmp.setupForm : tmp.section, children: null };
   let tmp36 = null;
@@ -1278,7 +1295,7 @@ export default function useConjureAppSettingsForm(projectId) {
     tmp36 = null;
     if ("" !== note) {
       let obj8 = { text: note, variant: "body-sm/normal", color: "text-default", shortLinks: tmp19 };
-      tmp36 = closure_12(notifyAgent(tmp3[24]), obj8);
+      tmp36 = c13(notifyAgent(tmp3[25]), obj8);
     }
   }
   const items8 = [tmp36, , , ];
@@ -1289,9 +1306,9 @@ export default function useConjureAppSettingsForm(projectId) {
       tmp39 = null;
       if (0 === memo1.length) {
         let obj9 = { variant: "body-sm/normal", color: "text-muted", children: null };
-        let intl2 = tmp2(tmp3[16]).intl;
-        obj9.children = intl2.string(notifyAgent(tmp3[17]).lJJayk);
-        tmp39 = closure_12(tmp2(tmp3[33]).Text, obj9);
+        let intl2 = tmp2(tmp3[17]).intl;
+        obj9.children = intl2.string(notifyAgent(tmp3[18]).lJJayk);
+        tmp39 = c13(tmp2(tmp3[34]).Text, obj9);
       }
     }
   }
@@ -1315,12 +1332,12 @@ export default function useConjureAppSettingsForm(projectId) {
       let tmp44 = null;
       if (result1.secretKeys.length > 0) {
         let obj10 = { title: null, children: null };
-        let intl3 = tmp2(tmp3[16]).intl;
-        obj10.title = intl3.string(notifyAgent(tmp3[17])["xEfQj/"]);
+        let intl3 = tmp2(tmp3[17]).intl;
+        obj10.title = intl3.string(notifyAgent(tmp3[18])["xEfQj/"]);
         const secretKeys = result1.secretKeys;
         obj10.children = secretKeys.map(renderScoped);
-        tmp44 = closure_12(notifyAgent(tmp3[35]), obj10);
-        let tmp47 = notifyAgent(tmp3[35]);
+        tmp44 = c13(notifyAgent(tmp3[36]), obj10);
+        let tmp47 = notifyAgent(tmp3[36]);
       }
       const items9 = [tmp44, ];
       let tmp34Result3 = null;
@@ -1330,13 +1347,13 @@ export default function useConjureAppSettingsForm(projectId) {
         if (result1.sectioned) {
           const obj12 = { style: tmp.sectionHeader, children: null };
           const obj13 = { variant: "heading-sm/semibold", children: null };
-          const intl4 = tmp2(tmp3[16]).intl;
-          obj13.children = intl4.string(notifyAgent(tmp3[17])["I+6HlE"]);
-          const items10 = [closure_12(tmp2(tmp3[33]).Heading, obj13), ];
+          const intl4 = tmp2(tmp3[17]).intl;
+          obj13.children = intl4.string(notifyAgent(tmp3[18])["I+6HlE"]);
+          const items10 = [c13(tmp2(tmp3[34]).Heading, obj13), ];
           const obj14 = { variant: "body-xs/normal", color: "text-muted", children: null };
-          const intl5 = tmp2(tmp3[16]).intl;
-          obj14.children = intl5.string(notifyAgent(tmp3[17]).ZyFI3A);
-          items10[1] = closure_12(tmp2(tmp3[33]).Text, obj14);
+          const intl5 = tmp2(tmp3[17]).intl;
+          obj14.children = intl5.string(notifyAgent(tmp3[18]).ZyFI3A);
+          items10[1] = c13(tmp2(tmp3[34]).Text, obj14);
           obj12.children = items10;
           tmp34Result = tmp34(tmp35, obj12);
         }
@@ -1349,7 +1366,7 @@ export default function useConjureAppSettingsForm(projectId) {
       const obj15 = { children: null };
       items9[1] = tmp34Result3;
       obj15.children = items9;
-      let tmp34Result4 = tmp34(c14, obj15);
+      let tmp34Result4 = tmp34(first2, obj15);
     }
     const obj16 = { fields: null, secretFields: null, loaded: null, valueCount: null, secretCount: null, isScoped: null, progress: null, status: null, statusIsError: null, canSave: null, saving: null, submit: null, validate: null };
     items8[2] = tmp34Result4;
@@ -1358,9 +1375,9 @@ export default function useConjureAppSettingsForm(projectId) {
     obj16.fields = tmp34(tmp35, obj7);
     const obj17 = { style: tmp.section, children: null };
     const obj18 = { variant: "body-xs/normal", color: "text-muted", children: null };
-    const intl6 = tmp2(tmp3[16]).intl;
-    obj18.children = intl6.string(notifyAgent(tmp3[17]).jgDBJZ);
-    const items12 = [closure_12(tmp2(tmp3[33]).Text, obj18), memo1.map(renderSecret), tmp31];
+    const intl6 = tmp2(tmp3[17]).intl;
+    obj18.children = intl6.string(notifyAgent(tmp3[18]).jgDBJZ);
+    const items12 = [c13(tmp2(tmp3[34]).Text, obj18), memo1.map(renderSecret), tmp31];
     obj17.children = items12;
     obj16.secretFields = tmp34(tmp35, obj17);
     obj16.loaded = null != stateFromStores;
@@ -1375,8 +1392,8 @@ export default function useConjureAppSettingsForm(projectId) {
     obj16.progress = tmp54;
     if (null != found6) {
       if (null != draftErrorOfResult) {
-        let result3 = tmp2(tmp3[19]).conjureSetupFieldErrorText(found6.label, draftErrorOfResult);
-        const tmp2Result11 = tmp2(tmp3[19]);
+        let result3 = tmp2(tmp3[20]).conjureSetupFieldErrorText(found6.label, draftErrorOfResult);
+        const tmp2Result11 = tmp2(tmp3[20]);
       }
       obj16.status = result3;
       obj16.statusIsError = null != draftErrorOfResult;
@@ -1401,8 +1418,8 @@ export default function useConjureAppSettingsForm(projectId) {
     }
     result3 = null;
     if (null != conjureSetupItemsResult) {
-      result3 = tmp2(tmp3[19]).conjureSetupStatusText(conjureSetupItemsResult);
-      const tmp2Result12 = tmp2(tmp3[19]);
+      result3 = tmp2(tmp3[20]).conjureSetupStatusText(conjureSetupItemsResult);
+      const tmp2Result12 = tmp2(tmp3[20]);
     }
   }
   tmp34Result4 = found.map(renderValueSetting);

@@ -1,6 +1,6 @@
-// === Module 8065: DomainVerifyUtils ===
+// === Module 8079: DomainVerifyUtils ===
 
-// Module 8065 (DomainVerifyUtils)
+// Module 8079 (DomainVerifyUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connections/DomainVerifyUtils.tsx");

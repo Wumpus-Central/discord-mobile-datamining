@@ -1,6 +1,6 @@
-// === Module 13300: useAnimatedScrollLock ===
+// === Module 13323: useAnimatedScrollLock ===
 
-// Module 13300 (useAnimatedScrollLock)
+// Module 13323 (useAnimatedScrollLock)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import noop from "module_19" /* 19 */;

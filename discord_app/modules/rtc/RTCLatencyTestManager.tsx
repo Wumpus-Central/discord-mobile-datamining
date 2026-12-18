@@ -1,16 +1,16 @@
-// === Module 20700: RTCLatencyTestManager ===
+// === Module 20746: RTCLatencyTestManager ===
 
-// Module 20700 (RTCLatencyTestManager)
+// Module 20746 (RTCLatencyTestManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20701 */;
+import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20747 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCRegionStore from "RTCRegionStore" /* 5620 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import RTCRegionStore from "RTCRegionStore" /* 5625 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 
 require = fn;
-const Features = fn(5526).Features;
+const Features = fn(5531).Features;
 const SECOND = DurationsDefault.Millis.SECOND;
 let closure_7 = 30 * DurationsDefault.Millis.SECOND;
 let obj = new LoggerDefault("RTCLatencyTestManager");

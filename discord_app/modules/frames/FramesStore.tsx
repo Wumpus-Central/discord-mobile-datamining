@@ -1,15 +1,15 @@
-// === Module 5506: FramesStore ===
+// === Module 5508: FramesStore ===
 
-// Module 5506 (FramesStore)
+// Module 5508 (FramesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5510 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5513 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5514 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5512 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5515 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
 import size from "module_2" /* 2 */;
 
 function computeMuted(poolVisibility, userMuted) {
@@ -50,9 +50,9 @@ prototype["isPageLoaded"] = function isPageLoaded(frameId, iframeId) {
   }
   return pageLoaded;
 };
-prototype["getFrame"] = function getFrame(frameId) {
-  if (null != frameId) {
-    return map.get(frameId);
+prototype["getFrame"] = function getFrame(arg0) {
+  if (null != arg0) {
+    return map.get(arg0);
   }
 };
 prototype["isFramePooled"] = function isFramePooled(frameId) {

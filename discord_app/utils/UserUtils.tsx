@@ -1,9 +1,9 @@
-// === Module 5370: UserUtils ===
+// === Module 5527: UserUtils ===
 
-// Module 5370 (UserUtils)
+// Module 5527 (UserUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import StreamerModeStore from "StreamerModeStore" /* 5528 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;

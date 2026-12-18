@@ -1,8 +1,8 @@
-// === Module 15189: resolvedValues ===
+// === Module 15219: resolvedValues ===
 
-// Module 15189 (resolvedValues)
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15190 */;
-import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 15191 */;
+// Module 15219 (resolvedValues)
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15220 */;
+import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 15221 */;
 import size from "module_2" /* 2 */;
 
 function resolveFieldValue(image, items, applicationAssets) {

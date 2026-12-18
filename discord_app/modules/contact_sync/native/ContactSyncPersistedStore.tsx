@@ -1,6 +1,6 @@
-// === Module 13865: ContactSyncPersistedStore ===
+// === Module 13888: ContactSyncPersistedStore ===
 
-// Module 13865 (ContactSyncPersistedStore)
+// Module 13888 (ContactSyncPersistedStore)
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;

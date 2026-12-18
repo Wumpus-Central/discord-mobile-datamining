@@ -1,12 +1,12 @@
-// === Module 12705: ColorPickerActionComponent ===
+// === Module 12735: ColorPickerActionComponent ===
 
-// Module 12705 (ColorPickerActionComponent)
+// Module 12735 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12706 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12736 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ obj.easing = Easing.inOut(fn(1661).Easing.ease);
 let obj2 = { duration: 250, easing: null };
 const Easing2 = fn(1661).Easing;
 obj2.easing = Easing2.inOut(fn(1661).Easing.ease);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj3 = { field: { flexDirection: "row", alignItems: "center", minHeight: nativeDefault.space.PX_40, paddingEnd: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT }, fieldError: null, swatch: null, emptySwatch: null, emptySwatchSlash: null, trigger: null, value: null };
 let obj5 = { flexDirection: "row", alignItems: "center", minHeight: nativeDefault.space.PX_40, paddingEnd: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj3.fieldError = { borderColor: nativeDefault.colors.INPUT_BORDER_ERROR_DEFAULT };
@@ -175,7 +175,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
   if (!type.required) {
     tmp27 = null;
     if (null != formatted) {
-      const obj10 = { size: "sm", variant: "tertiary", icon: closure_5(tmp(7026).XSmallIcon, { size: "sm" }), accessibilityLabel: null, onPress: null };
+      const obj10 = { size: "sm", variant: "tertiary", icon: closure_5(tmp(7036).XSmallIcon, { size: "sm" }), accessibilityLabel: null, onPress: null };
       if (null != label) {
         const intl4 = tmp(1114).intl;
         const obj11 = { label: null };
@@ -190,7 +190,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       obj10.onPress = function onPress() {
         return importDefault({ type, value: null });
       };
-      closure_5(tmp(8186).IconButton, obj10);
+      closure_5(tmp(8201).IconButton, obj10);
     }
   }
   items5[1] = tmp27;

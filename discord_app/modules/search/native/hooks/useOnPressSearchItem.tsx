@@ -1,20 +1,20 @@
-// === Module 19763: useOnPressSearchItem ===
+// === Module 19848: useOnPressSearchItem ===
 
-// Module 19763 (useOnPressSearchItem)
+// Module 19848 (useOnPressSearchItem)
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import LinkingDefault from "Linking" /* 6034 */;
-import ToastUtils from "ToastUtils" /* 6036 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8068 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12041 */;
-import TrackingDefault from "Tracking" /* 12063 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12072 */;
+import LinkingDefault from "Linking" /* 6043 */;
+import ToastUtils from "ToastUtils" /* 6045 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8082 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12071 */;
+import TrackingDefault from "Tracking" /* 12093 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12102 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8525 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import SearchQueryStore from "SearchQueryStore" /* 12056 */;
+import ConversationStore from "ConversationStore" /* 8540 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import SearchQueryStore from "SearchQueryStore" /* 12086 */;
 
 const require = globalThis.__r;
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -93,13 +93,13 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
     }
   }
 };
-const SearchConstants = fn(9200);
+const SearchConstants = fn(9216);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(19764).SearchNavigatorScreens;
-const SearchFilterAddLocations = fn(9199).SearchFilterAddLocations;
+const SearchNavigatorScreens = fn(19849).SearchNavigatorScreens;
+const SearchFilterAddLocations = fn(9215).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
-const StaticChannelRoute = fn(5173).StaticChannelRoute;
+const StaticChannelRoute = fn(5185).StaticChannelRoute;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useOnPressSearchItem.tsx");
 
@@ -536,11 +536,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(12041).delayUntilNavigationComplete(() => {
+      const result = searchContext(12071).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(12041);
+      let obj2 = searchContext(12071);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

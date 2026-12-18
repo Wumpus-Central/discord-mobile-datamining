@@ -1,7 +1,7 @@
-// === Module 13064: useCheckpointCharacterTextureManager ===
+// === Module 13094: useCheckpointCharacterTextureManager ===
 
-// Module 13064 (useCheckpointCharacterTextureManager)
-import DataBindByName from "DataBindByName" /* 5384 */;
+// Module 13094 (useCheckpointCharacterTextureManager)
+import DataBindByName from "DataBindByName" /* 5369 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

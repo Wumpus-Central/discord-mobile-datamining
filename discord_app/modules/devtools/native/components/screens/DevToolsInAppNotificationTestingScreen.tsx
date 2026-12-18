@@ -1,21 +1,21 @@
-// === Module 18074: DevToolsInAppNotificationTestingScreen ===
+// === Module 18192: DevToolsInAppNotificationTestingScreen ===
 
-// Module 18074 (DevToolsInAppNotificationTestingScreen)
+// Module 18192 (DevToolsInAppNotificationTestingScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import StickersTypes from "StickersTypes" /* 6246 */;
-import TableRowGroup from "TableRowGroup" /* 7033 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11031 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11033 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import StickersTypes from "StickersTypes" /* 6256 */;
+import TableRowGroup from "TableRowGroup" /* 7043 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11052 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11054 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6244 */;
-import MessageRecord from "MessageRecord" /* 5258 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import StickersStore from "StickersStore" /* 6254 */;
+import MessageRecord from "MessageRecord" /* 5270 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
@@ -178,12 +178,12 @@ function buildReactionNotification(arg0) {
   }
 }
 const ScrollView = fn(17).ScrollView;
-const createChannelRecord = fn(5170).createChannelRecord;
+const createChannelRecord = fn(5182).createChannelRecord;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, InAppNotificationTypes } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { padding: nativeDefault.space.PX_16 };
@@ -495,14 +495,14 @@ export default function DevToolsInAppNotificationTestingScreen() {
       const options = title.options;
       obj2.children = options.map((label) => {
         closure_0 = label;
-        return closure_1_14(closure_1_0(6942).TableRow, {
+        return closure_1_14(closure_1_0(6952).TableRow, {
           label: label.label,
           subLabel: label.subLabel,
-          icon: closure_1_14(closure_1_0(17915).BeakerIcon, {}),
+          icon: closure_1_14(closure_1_0(18033).BeakerIcon, {}),
           onPress() {
             return closure_2_0(closure_0);
           },
-          trailing: closure_1_14(closure_1_0(6955).TableRowArrow, {})
+          trailing: closure_1_14(closure_1_0(6965).TableRowArrow, {})
         }, label.label);
       });
       items = [gesture(TableRowGroup.TableRowGroup, obj2), gesture(native.Spacer, { size: nativeDefault.space.PX_16 })];
@@ -515,14 +515,14 @@ export default function DevToolsInAppNotificationTestingScreen() {
   items1[2] = closure_14(require("TableRowGroup").TableRowGroup, {
     title: "Other Notification Types",
     hasIcons: true,
-    children: items3.map((label) => closure_1_14(label(6942).TableRow, {
+    children: items3.map((label) => closure_1_14(label(6952).TableRow, {
       label: label.label,
       subLabel: label.subLabel,
-      icon: closure_1_14(label(17915).BeakerIcon, {}),
+      icon: closure_1_14(label(18033).BeakerIcon, {}),
       onPress() {
         return label(label);
       },
-      trailing: closure_1_14(label(6955).TableRowArrow, {})
+      trailing: closure_1_14(label(6965).TableRowArrow, {})
     }, label.label))
   });
   obj.children = items1;

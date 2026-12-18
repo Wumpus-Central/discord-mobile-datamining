@@ -1,15 +1,15 @@
-// === Module 20037: MessageRequestsScreenWithTabs ===
+// === Module 20122: MessageRequestsScreenWithTabs ===
 
-// Module 20037 (MessageRequestsScreenWithTabs)
+// Module 20122 (MessageRequestsScreenWithTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8963 */;
-import SegmentedControlState from "SegmentedControlState" /* 9375 */;
-import SegmentedControl from "SegmentedControl" /* 9376 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12377 */;
-import SegmentedControlPages from "SegmentedControlPages" /* 13802 */;
-import MessageRequestListDefault from "MessageRequestList" /* 20038 */;
-import SpamMessageListDefault from "SpamMessageList" /* 20057 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8978 */;
+import SegmentedControlState from "SegmentedControlState" /* 9391 */;
+import SegmentedControl from "SegmentedControl" /* 9392 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12407 */;
+import SegmentedControlPages from "SegmentedControlPages" /* 13825 */;
+import MessageRequestListDefault from "MessageRequestList" /* 20123 */;
+import SpamMessageListDefault from "SpamMessageList" /* 20142 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const constants = { REQUEST: "REQUEST", SPAM: "SPAM" };
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, messageRequestContent: { flex: 1 }, tabContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.tabContainer = { minHeight: 32, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_4 };

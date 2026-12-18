@@ -1,11 +1,11 @@
-// === Module 16920: handleOpenUnconfirmedAgeGroupSupportArticle ===
+// === Module 17042: handleOpenUnconfirmedAgeGroupSupportArticle ===
 
-// Module 16920 (handleOpenUnconfirmedAgeGroupSupportArticle)
+// Module 17042 (handleOpenUnconfirmedAgeGroupSupportArticle)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8120 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10008 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8135 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 10024 */;
 
-const AgeNoticeConstants = fn(5992);
+const AgeNoticeConstants = fn(6001);
 ({ AGE_NOTICE_AGE_GROUP_SUPPORT_ARTICLE_IDS_BY_COUNTRY: c3, AGE_NOTICE_DEFAULT_ARTICLE_ID: closure_4 } = AgeNoticeConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/handleOpenUnconfirmedAgeGroupSupportArticle.tsx");

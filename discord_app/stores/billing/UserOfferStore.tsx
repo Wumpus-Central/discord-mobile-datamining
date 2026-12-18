@@ -1,20 +1,21 @@
-// === Module 6142: UserOfferStore ===
+// === Module 6151: UserOfferStore ===
 
-// Module 6142 (UserOfferStore)
+// Module 6151 (UserOfferStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15440 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15441 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15442 */;
-import DiscountRecord from "DiscountRecord" /* 6143 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6144 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8716 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6146 */;
+import OfferDateUtils from "OfferDateUtils" /* 6157 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15469 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15470 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15471 */;
+import DiscountRecord from "DiscountRecord" /* 6152 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6153 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8731 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6155 */;
 import UserStore from "UserStore" /* 1391 */;
-import EntitlementStore from "EntitlementStore" /* 8483 */;
+import EntitlementStore from "EntitlementStore" /* 8498 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 
 require = fn;
@@ -53,6 +54,8 @@ function rehydrateDiscountOffer(discount) {
         date2 = new Date(discount.expiresAt);
       }
       obj2.expiresAt = date2;
+      obj2.acknowledgedAt = OfferDateUtils.parseOptionalOfferDate(discount.acknowledgedAt);
+      obj2.offerExpiresAt = OfferDateUtils.parseOptionalOfferDate(discount.offerExpiresAt);
       fromServer = new UserDiscountOfferRecord(obj2);
     }
     if (discount == null) {
@@ -111,6 +114,9 @@ prototype["initialize"] = function initialize(userTrialOffers) {
           date = new Date(tmp2.expiresAt);
         }
         obj2.expiresAt = date;
+        obj2.acknowledgedAt = require("OfferDateUtils").parseOptionalOfferDate(tmp2.acknowledgedAt);
+        const obj3 = require("OfferDateUtils");
+        obj2.offerExpiresAt = require("OfferDateUtils").parseOptionalOfferDate(tmp2.offerExpiresAt);
         let date1 = null;
         if (null != tmp2.redeemedAt) {
           const _Date2 = Date;
@@ -118,6 +124,7 @@ prototype["initialize"] = function initialize(userTrialOffers) {
         }
         obj2.redeemedAt = date1;
         fromServer = new UserTrialOfferRecord(obj2);
+        const obj4 = require("OfferDateUtils");
       }
     }));
     let userDiscountOffers = userTrialOffers.userDiscountOffers;

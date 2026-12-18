@@ -1,13 +1,13 @@
-// === Module 9235: ScheduleUtils ===
+// === Module 9251: ScheduleUtils ===
 
-// Module 9235 (ScheduleUtils)
+// Module 9251 (ScheduleUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import apply from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import DateUtils from "DateUtils" /* 5140 */;
-import m from "m" /* 9237 */;
+import DateUtils from "DateUtils" /* 5152 */;
+import m from "m" /* 9253 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -90,16 +90,16 @@ function getValidWeekends(toDate) {
   }
   return tmp5;
 }
-const RecurrenceOptions = fn(9236).RecurrenceOptions;
-const GuildScheduledEventsConstants = fn(5172);
+const RecurrenceOptions = fn(9252).RecurrenceOptions;
+const GuildScheduledEventsConstants = fn(5184);
 ({ GuildScheduledEventEntityTypes: hasOwnProperty, GuildScheduledEventStatus: closure_6 } = GuildScheduledEventsConstants);
-let items = [fn(9237).RRule.MO.weekday, fn(9237).RRule.TU.weekday, fn(9237).RRule.WE.weekday, fn(9237).RRule.TH.weekday, fn(9237).RRule.FR.weekday];
-let items1 = [fn(9237).RRule.SU.weekday, fn(9237).RRule.MO.weekday, fn(9237).RRule.TU.weekday, fn(9237).RRule.WE.weekday, fn(9237).RRule.TH.weekday];
-let items2 = [fn(9237).RRule.TU.weekday, fn(9237).RRule.WE.weekday, fn(9237).RRule.TH.weekday, fn(9237).RRule.FR.weekday, fn(9237).RRule.SA.weekday];
-let items3 = [fn(9237).RRule.SA.weekday, fn(9237).RRule.SU.weekday];
-const items4 = [fn(9237).RRule.FR.weekday, fn(9237).RRule.SA.weekday];
-const items5 = [fn(9237).RRule.SU.weekday, fn(9237).RRule.MO.weekday];
-const items6 = [fn(9237).RRule.SU.weekday, fn(9237).RRule.MO.weekday, fn(9237).RRule.TU.weekday, fn(9237).RRule.WE.weekday, fn(9237).RRule.TH.weekday, fn(9237).RRule.FR.weekday, fn(9237).RRule.SA.weekday];
+let items = [fn(9253).RRule.MO.weekday, fn(9253).RRule.TU.weekday, fn(9253).RRule.WE.weekday, fn(9253).RRule.TH.weekday, fn(9253).RRule.FR.weekday];
+let items1 = [fn(9253).RRule.SU.weekday, fn(9253).RRule.MO.weekday, fn(9253).RRule.TU.weekday, fn(9253).RRule.WE.weekday, fn(9253).RRule.TH.weekday];
+let items2 = [fn(9253).RRule.TU.weekday, fn(9253).RRule.WE.weekday, fn(9253).RRule.TH.weekday, fn(9253).RRule.FR.weekday, fn(9253).RRule.SA.weekday];
+let items3 = [fn(9253).RRule.SA.weekday, fn(9253).RRule.SU.weekday];
+const items4 = [fn(9253).RRule.FR.weekday, fn(9253).RRule.SA.weekday];
+const items5 = [fn(9253).RRule.SU.weekday, fn(9253).RRule.MO.weekday];
+const items6 = [fn(9253).RRule.SU.weekday, fn(9253).RRule.MO.weekday, fn(9253).RRule.TU.weekday, fn(9253).RRule.WE.weekday, fn(9253).RRule.TH.weekday, fn(9253).RRule.FR.weekday, fn(9253).RRule.SA.weekday];
 const set = new Set([0, 6]);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/ScheduleUtils.tsx");
@@ -249,7 +249,7 @@ export function getBaseScheduleForRecurrence(nextRecurrenceIdInEvent, guildEvent
   ({ scheduled_start_time, scheduled_end_time } = guildEvent);
   let tmp;
   if (null != scheduled_start_time) {
-    const obj = { startDate: _modDef2177(scheduled_start_time), endDate: "isArray" };
+    const obj = { startDate: _modDef2177(scheduled_start_time), endDate: "JSON" };
     tmp = obj;
     if (null != scheduled_end_time) {
       obj.endDate = _modDef2177(scheduled_end_time);
@@ -296,7 +296,7 @@ export function getScheduleFromEventData(arg0) {
   ({ scheduledStartTime, scheduledEndTime } = arg0);
   let tmp;
   if (null != scheduledStartTime) {
-    const obj = { startDate: _modDef2177(scheduledStartTime), endDate: "isArray" };
+    const obj = { startDate: _modDef2177(scheduledStartTime), endDate: "JSON" };
     tmp = obj;
     if (null != scheduledEndTime) {
       obj.endDate = _modDef2177(scheduledEndTime);
@@ -309,7 +309,7 @@ export function getScheduleFromEvent(arg0) {
   ({ scheduled_start_time, scheduled_end_time } = arg0);
   let tmp;
   if (null != scheduled_start_time) {
-    const obj = { startDate: _modDef2177(scheduled_start_time), endDate: "isArray" };
+    const obj = { startDate: _modDef2177(scheduled_start_time), endDate: "JSON" };
     tmp = obj;
     if (null != scheduled_end_time) {
       obj.endDate = _modDef2177(scheduled_end_time);

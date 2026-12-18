@@ -1,21 +1,21 @@
-// === Module 12063: Tracking ===
+// === Module 12093: Tracking ===
 
-// Module 12063 (Tracking)
+// Module 12093 (Tracking)
 import v1 from "v1" /* 1272 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import FavoritesUtils from "FavoritesUtils" /* 5525 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import SearchUtils from "SearchUtils" /* 12049 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12064 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12069 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12070 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12071 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
-import SearchQueryStore from "SearchQueryStore" /* 12056 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import FavoritesUtils from "FavoritesUtils" /* 5530 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import SearchUtils from "SearchUtils" /* 12079 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12094 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12099 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12100 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12101 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import SearchQueryStore from "SearchQueryStore" /* 12086 */;
 
 require = fn;
-let closure_6 = fn(9199).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
+let closure_6 = fn(9215).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 const Constants = fn(1071);
 ({ SearchTokenTypes: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
 const size = fn(2);

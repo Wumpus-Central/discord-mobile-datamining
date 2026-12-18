@@ -1,6 +1,6 @@
-// === Module 9891: ChannelListVoiceCategoryStore ===
+// === Module 9907: ChannelListVoiceCategoryStore ===
 
-// Module 9891 (ChannelListVoiceCategoryStore)
+// Module 9907 (ChannelListVoiceCategoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

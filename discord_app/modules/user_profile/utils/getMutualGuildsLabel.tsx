@@ -1,6 +1,6 @@
-// === Module 11988: getMutualGuildsLabel ===
+// === Module 12009: getMutualGuildsLabel ===
 
-// Module 11988 (getMutualGuildsLabel)
+// Module 12009 (getMutualGuildsLabel)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

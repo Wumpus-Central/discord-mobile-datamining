@@ -1,8 +1,8 @@
-// === Module 7970: conjureBrowserSessionsConnection ===
+// === Module 7984: conjureBrowserSessionsConnection ===
 
-// Module 7970 (conjureBrowserSessionsConnection)
+// Module 7984 (conjureBrowserSessionsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7908 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7921 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/browser_streams/conjureBrowserSessionsConnection.tsx");

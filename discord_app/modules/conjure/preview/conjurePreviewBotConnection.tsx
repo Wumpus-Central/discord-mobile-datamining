@@ -1,8 +1,8 @@
-// === Module 15336: conjurePreviewBotConnection ===
+// === Module 15365: conjurePreviewBotConnection ===
 
-// Module 15336 (conjurePreviewBotConnection)
-import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7908 */;
+// Module 15365 (conjurePreviewBotConnection)
+import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7921 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 8470: FeaturedSubblockType ===
+// === Module 8485: FeaturedSubblockType ===
 
-// Module 8470 (FeaturedSubblockType)
+// Module 8485 (FeaturedSubblockType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx");

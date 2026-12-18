@@ -1,6 +1,6 @@
-// === Module 18488: FriendSuggestionUtils ===
+// === Module 18594: FriendSuggestionUtils ===
 
-// Module 18488 (FriendSuggestionUtils)
+// Module 18594 (FriendSuggestionUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/friend_suggestions/FriendSuggestionUtils.tsx");

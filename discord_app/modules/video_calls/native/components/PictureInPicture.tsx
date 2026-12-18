@@ -1,16 +1,16 @@
-// === Module 10036: PictureInPicture ===
+// === Module 10052: PictureInPicture ===
 
-// Module 10036 (PictureInPicture)
+// Module 10052 (PictureInPicture)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7438 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10037 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 10040 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 10041 */;
-import useDraggablePip from "useDraggablePip" /* 10042 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7448 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10053 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 10056 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 10057 */;
+import useDraggablePip from "useDraggablePip" /* 10058 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,10 +19,10 @@ const _modDef1661 = _mod1661;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const toggleFocus = fn(10014).toggleFocus;
+const toggleFocus = fn(10030).toggleFocus;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5315);
+const createStyles = fn(5327);
 let obj = { pipOuterContainer: null, pipInnerContainer: null, elevationShadow: null };
 const obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

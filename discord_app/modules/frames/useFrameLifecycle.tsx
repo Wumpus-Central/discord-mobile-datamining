@@ -1,12 +1,12 @@
-// === Module 19731: useFrameLifecycle ===
+// === Module 19816: useFrameLifecycle ===
 
-// Module 19731 (useFrameLifecycle)
+// Module 19816 (useFrameLifecycle)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const FramesConstants = fn(5507);
+const FramesConstants = fn(5509);
 ({ isLaunched: closure_6, makeFrameId: metroImportDefault } = FramesConstants);
 const FrameLifecycleState = { Loading: "loading", AwaitingLaunch: "awaiting-launch", Launched: "launched", RenderingElsewhere: "rendering-elsewhere", NoApplication: "no-application", DoesNotSupportSurface: "does-not-support-surface", Error: "error" };
 const size = fn(2);
@@ -54,7 +54,7 @@ export default function useFrameLifecycle(applicationId) {
         const obj7 = { state: noop.Loading, frame: tmp3 };
         obj10 = obj7;
       } else if (isLoading) {
-        const obj8 = { state: noop.Loading, frame: "isArray" };
+        const obj8 = { state: noop.Loading, frame: "JSON" };
         obj10 = obj8;
       } else {
         if (null != data) {

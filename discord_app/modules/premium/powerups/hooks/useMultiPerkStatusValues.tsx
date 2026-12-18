@@ -1,10 +1,10 @@
-// === Module 13753: useMultiPerkStatusValues ===
+// === Module 13776: useMultiPerkStatusValues ===
 
-// Module 13753 (useMultiPerkStatusValues)
+// Module 13776 (useMultiPerkStatusValues)
 import util from "util" /* 1114 */;
-import _modDef2924 from "module_2924" /* 2924 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8611 */;
-import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13694 */;
+import _modDef2932 from "module_2932" /* 2932 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8626 */;
+import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13717 */;
 import size from "module_2" /* 2 */;
 
 const PowerupActiveStatusType = GuildPowerupsConstants.PowerupActiveStatusType;
@@ -40,7 +40,7 @@ export default function useMultiPerkStatusValues(powerups) {
     } else if (someResult) {
       const obj3 = { type: "active", statusText: null };
       const intl = util.intl;
-      obj3.statusText = intl.string(_modDef2924.FFLkmx);
+      obj3.statusText = intl.string(_modDef2932.FFLkmx);
       tmp4 = obj3;
     }
     const reduced1 = powerupsActiveStatuses.reduce((acc, type) => {

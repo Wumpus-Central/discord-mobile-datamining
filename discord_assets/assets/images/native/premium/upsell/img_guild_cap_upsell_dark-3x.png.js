@@ -1,6 +1,6 @@
-// === Module 10100: ? ===
+// === Module 10118: ? ===
 
-// Module 10100
+// Module 10118
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_guild_cap_upsell_dark-3x.png.js");

@@ -1,6 +1,6 @@
-// === Module 6302: CheckpointTraitConfig ===
+// === Module 6312: CheckpointTraitConfig ===
 
-// Module 6302 (CheckpointTraitConfig)
+// Module 6312 (CheckpointTraitConfig)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointTraitConfig.tsx");

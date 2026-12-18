@@ -1,6 +1,6 @@
-// === Module 18760: useWaterwheelsDiscoverGameMetadata ===
+// === Module 18858: useWaterwheelsDiscoverGameMetadata ===
 
-// Module 18760 (useWaterwheelsDiscoverGameMetadata)
+// Module 18858 (useWaterwheelsDiscoverGameMetadata)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
