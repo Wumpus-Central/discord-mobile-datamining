@@ -1,43 +1,38 @@
 // === Module 5787: ? ===
 
 // Module 5787
-import RNSLog2 from "RNSLog" /* 5788 */;
-import _mod5792 from "module_5792" /* 5792 */;
-import _modDef5793 from "module_5793" /* 5793 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import noop from "module_19" /* 19 */;
+import _mod26 from "module_26" /* 26 */;
+import renderElement from "renderElement" /* 114 */;
+import get_ActivityIndicator from "module_17" /* 17 */;
+import weakSet from "weakSet" /* 106 */;
+import module_65 from "module_65" /* 65 */;
 
-require = fn;
-let closure_3 = ["android", "ios"];
-let closure_4 = ["children", "direction", "nativeContainerStyle", "onTabSelected", "navStateRequest"];
-const StyleSheet = fn(17).StyleSheet;
-const jsx = fn(21).jsx;
-const fillParent = StyleSheet.create({ fillParent: { flex: 1, width: "100%", height: "100%" } });
+({ codegenNativeCommands, codegenNativeComponent } = get_ActivityIndicator);
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSSearchBar", directEventTypes: { topSearchFocus: { registrationName: "onSearchFocus" }, topSearchBlur: { registrationName: "onSearchBlur" }, topSearchButtonPress: { registrationName: "onSearchButtonPress" }, topCancelButtonPress: { registrationName: "onCancelButtonPress" }, topChangeText: { registrationName: "onChangeText" }, topClose: { registrationName: "onClose" }, topOpen: { registrationName: "onOpen" } }, validAttributes: null };
+const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onSearchFocus: true, onSearchBlur: true, onSearchButtonPress: true, onCancelButtonPress: true, onChangeText: true, onClose: true, onOpen: true }));
+__INTERNAL_VIEW_CONFIG.validAttributes = { hideWhenScrolling: true, autoCapitalize: true, placeholder: true, placement: true, allowToolbarIntegration: true, obscureBackground: true, hideNavigationBar: true, cancelButtonText: true, barTintColor: _mod26.colorAttribute, tintColor: _mod26.colorAttribute, textColor: _mod26.colorAttribute, autoFocus: true, disableBackButtonOverride: true, inputType: true, hintTextColor: _mod26.colorAttribute, headerIconColor: _mod26.colorAttribute, shouldShowHintSearchIcon: true };
 
-export default function TabsHost(arg0) {
-  const RNSLog = RNSLog2.RNSLog;
-  RNSLog.log("TabsHost render");
-  ({ android, ios } = arg0);
-  const tmp2 = _objectWithoutProperties(arg0, closure_3);
-  const nativeContainerStyle = tmp2.nativeContainerStyle;
-  ({ children, direction, onTabSelected, navStateRequest } = tmp2);
-  const ref = noop.useRef(null);
-  const tmp3 = _objectWithoutProperties(tmp2, closure_4);
-  const obj2 = { style: null, navStateRequest, onTabSelected: _mod5792.useTabsHost({ componentNodeRef: ref, onTabSelected }).onTabSelected, nativeContainerBackgroundColor: null, ref: null };
-  items = [fillParent.fillParent, { direction }];
-  obj2.style = items;
-  let backgroundColor;
-  if (nativeContainerStyle != null) {
-    backgroundColor = nativeContainerStyle.backgroundColor;
+export default module_65.get("RNSSearchBar", () => obj);
+export { __INTERNAL_VIEW_CONFIG };
+export const Commands = {
+  blur(nodeFromPublicInstance) {
+    renderElement.dispatchCommand(nodeFromPublicInstance, "blur", []);
+  },
+  focus(nodeFromPublicInstance) {
+    renderElement.dispatchCommand(nodeFromPublicInstance, "focus", []);
+  },
+  clearText(nodeFromPublicInstance) {
+    renderElement.dispatchCommand(nodeFromPublicInstance, "clearText", []);
+  },
+  toggleCancelButton(nodeFromPublicInstance, arg1) {
+    items = [arg1];
+    renderElement.dispatchCommand(nodeFromPublicInstance, "toggleCancelButton", items);
+  },
+  setText(nodeFromPublicInstance, arg1) {
+    items = [arg1];
+    renderElement.dispatchCommand(nodeFromPublicInstance, "setText", items);
+  },
+  cancelSearch(nodeFromPublicInstance) {
+    renderElement.dispatchCommand(nodeFromPublicInstance, "cancelSearch", []);
   }
-  obj2.nativeContainerBackgroundColor = backgroundColor;
-  obj2.ref = ref;
-  const merged = Object.assign(tmp3);
-  let prop;
-  if (android != null) {
-    prop = android.tabBarRespectsIMEInsets;
-  }
-  obj2.tabBarRespectsIMEInsets = prop;
-  obj2.children = children;
-  return jsx(_modDef5793, { style: null, navStateRequest, onTabSelected: _mod5792.useTabsHost({ componentNodeRef: ref, onTabSelected }).onTabSelected, nativeContainerBackgroundColor: null, ref: null });
 };

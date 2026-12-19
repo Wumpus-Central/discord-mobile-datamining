@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHkvdm9pY2Vtb2Q=", scales: [1], hash: "befd3d8aa35e460a35d6a44c485deb52", name: "da.messages.befd3d8aa35e460a35d6a44c485deb52.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/promotions/third_party/voicemod", scales: [1], hash: "a09aec46e1a79cf3b34167c089366870", name: "Voicemod.compiled.messages", type: "jsona" });

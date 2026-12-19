@@ -2,7 +2,7 @@
 
 // Module 8234
 import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8228 from "module_8228" /* 8228 */;
+import _modDef8217 from "module_8217" /* 8217 */;
 import _modDef8235 from "module_8235" /* 8235 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
@@ -10,7 +10,7 @@ import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const Circle = fn;
+const FeMerge = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -32,12 +32,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class Circle {
+class FeMerge {
   constructor() {
     self = this;
-    tmp = closure_3(this, Circle);
+    tmp = closure_3(this, FeMerge);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(Circle);
+    obj = hasOwnProperty(FeMerge);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -52,35 +52,28 @@ class Circle {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Circle, _modDef8228);
+_inherits(FeMerge, _modDef8217);
 const entry = {
   key: "render",
   value: function render() {
     const self = this;
-    const props = this.props;
-    const obj = {};
-    ({ cx, cy, r } = props);
-    const merged = Object.assign(Circle(8219).extract(this, props));
-    obj.cx = cx;
-    obj.cy = cy;
-    obj.r = r;
-    const obj2 = Circle(8219);
-    const obj3 = {
+    const obj = {
       ref(arg0) {
         return self.refMethod(arg0);
       }
     };
-    const merged1 = Object.assign(obj);
-    return jsx(_modDef8235, {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      }
-    });
+    const merged = Object.assign(FeMerge(8216).extractFilter(this.props));
+    const obj2 = FeMerge(8216);
+    const merged1 = Object.assign(FeMerge(8216).extractFeMerge(this.props, this));
+    return <tmp ref={function ref(arg0) {
+      return self.refMethod(arg0);
+    }} />;
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Circle, items);
-importDefaultResultResult.displayName = "Circle";
-importDefaultResultResult.defaultProps = { cx: 0, cy: 0, r: 0 };
+const importDefaultResultResult = _createClass(FeMerge, items);
+importDefaultResultResult.displayName = "FeMerge";
+let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
+importDefaultResultResult.defaultProps = {};
 
 export default importDefaultResultResult;

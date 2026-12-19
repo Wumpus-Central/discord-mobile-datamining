@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/logitech_3pp", scales: [1], hash: "39de3f05cda017bedcf1869b9aca904b", name: "Logitech3PP.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3lvdXR1YmVfM3Bw", scales: [1], hash: "e21bd3263c75414c70d1161eaed41617", name: "zh-CN.messages.e21bd3263c75414c70d1161eaed41617.compiled.messages", type: "jsona" });

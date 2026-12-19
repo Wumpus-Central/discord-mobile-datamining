@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2dpZnRpbmc=", scales: [1], hash: "e965a28c9f34ae6dfb7e11b046e9a2a6", name: "fi.messages.e965a28c9f34ae6dfb7e11b046e9a2a6.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/gifting", scales: [1], hash: "befebfaae7d30a496edb57f3f3b802ba", name: "GiftingPostPurchase.compiled.messages", type: "jsona" });

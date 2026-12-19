@@ -5,8 +5,8 @@ import _mod19 from "module_19" /* 19 */;
 import _mod453 from "module_453" /* 453 */;
 
 const useSyncExternalStore = _mod19.useSyncExternalStore;
-function subscribe(onChange) {
-  closure_0 = _mod453.addChangeListener(onChange);
+function subscribe(check) {
+  closure_0 = _mod453.addChangeListener(check);
   return () => closure_0.remove();
 }
 

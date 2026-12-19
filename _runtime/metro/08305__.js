@@ -1,19 +1,14 @@
 // === Module 8305: ? ===
 
 // Module 8305
-import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import appendTransformPropsDefault from "appendTransformProps" /* 8212 */;
-import extractPropsDefault from "extractProps" /* 8219 */;
-import extractFontDefault from "extractFont" /* 8226 */;
-import _modDef8228 from "module_8228" /* 8228 */;
-import pointDefault from "point" /* 8306 */;
+import _asyncLoop from "_asyncLoop" /* 8301 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
-import noop from "module_19" /* 19 */;
 
-const TSpan = fn;
+const HashMD = require;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -33,70 +28,186 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-_possibleConstructorReturnDefault;
-const jsx = fn(21).jsx;
-class TSpan {
-  constructor() {
+class HashMD {
+  constructor(arg0, arg1, arg2, arg3) {
     self = this;
-    items = [...arguments];
-    closure_0 = undefined;
-    tmp = closure_3(this, TSpan);
-    items1 = [...items];
-    tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(TSpan);
-    tmp3 = closure_4;
-    if (metroImportDefault()) {
+    tmp = c2(this, HashMD);
+    tmp2 = closure_4;
+    obj = closure_4(HashMD);
+    tmp3 = closure_3;
+    if (hasOwnProperty()) {
       tmp5 = globalThis;
       _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
     } else {
-      constructResult = obj.apply(self, items1);
+      constructResult = obj.apply(self, undefined);
     }
     tmp3Result = tmp3(self, constructResult);
-    closure_0 = tmp3Result;
-    tmp3Result.setNativeProps = (matrix) => {
-      matrix = matrix.matrix;
-      let tmp = !matrix;
-      if (!matrix) {
-        tmp = appendTransformPropsDefault(matrix);
-      }
-      if (tmp) {
-        matrix.matrix = tmp;
-      }
-      const propsAndStylesResult = TSpan(8219).propsAndStyles(matrix);
-      const obj = TSpan(8219);
-      const merged = Object.assign(propsAndStylesResult, TSpan(8220).pickNotNil(extractFontDefault(propsAndStylesResult, false)));
-      if (closure_0.root) {
-        const root = closure_0.root;
-        root.setNativeProps(propsAndStylesResult);
-      }
-      const obj2 = TSpan(8220);
-    };
+    tmp3Result.blockLen = global;
+    tmp3Result.outputLen = require;
+    tmp3Result.padOffset = importDefault;
+    tmp3Result.isLE = importAll;
+    tmp3Result.finished = false;
+    tmp3Result.length = 0;
+    tmp3Result.pos = 0;
+    tmp3Result.destroyed = false;
+    uint8Array = new Uint8Array(global);
+    tmp3Result.buffer = uint8Array;
+    tmp3Result.view = closure_0(closure_1[5]).createView(tmp3Result.buffer);
     return tmp3Result;
   }
 }
-_inherits(TSpan, _modDef8228);
+_inherits(HashMD, _asyncLoop.Hash);
 const entry = {
-  key: "render",
-  value: function render() {
-    const propsAndStylesResult = TSpan(8219).propsAndStyles(this.props);
-    const obj2 = {};
-    const obj = TSpan(8219);
-    const merged = Object.assign(propsAndStylesResult);
-    obj2.x = null;
-    obj2.y = null;
-    const tmp2Result = extractPropsDefault(obj2, this);
-    const merged1 = Object.assign(tmp2Result, extractFontDefault(propsAndStylesResult, false));
-    tmp2Result.ref = this.refMethod;
-    const obj3 = {};
-    const merged2 = Object.assign(tmp2Result);
-    return jsx(pointDefault, {});
+  key: "update",
+  value: function update(arg0) {
+    let tmp8;
+    const self = this;
+    HashMD(8302).exists(this);
+    ({ buffer, blockLen, view } = this);
+    const toBytesResult = HashMD(8301).toBytes(arg0);
+    let num = 0;
+    if (0 < toBytesResult.length) {
+      do {
+        let _Math = Math;
+        let bound = Math.min(blockLen - self.pos, length - num);
+        if (bound !== blockLen) {
+          let result = buffer.set(toBytesResult.subarray(num, num + bound), self.pos);
+          self.pos = self.pos + bound;
+          let sum = num + bound;
+          tmp8 = sum;
+          if (self.pos === blockLen) {
+            let processResult = self.process(view, 0);
+            self.pos = 0;
+            tmp8 = sum;
+          }
+        } else {
+          let tmp7 = num;
+          tmp8 = num;
+          if (blockLen <= length - num) {
+            do {
+              let processResult1 = self.process(tmp6, tmp7);
+              let sum1 = tmp7 + blockLen;
+              tmp7 = sum1;
+              tmp8 = sum1;
+              diff = length - sum1;
+            } while (blockLen <= diff);
+          }
+        }
+        num = tmp8;
+      } while (tmp8 < length);
+    }
+    self.length = self.length + toBytesResult.length;
+    self.roundClean();
+    return self;
   }
 };
-let items = [entry];
-const importDefaultResultResult = _createClass(TSpan, items);
-importDefaultResultResult.displayName = "TSpan";
-const extractFont = fn(8226);
-extractFont.setTSpan(importDefaultResultResult);
+let items = [
+  entry,
+  {
+    key: "digestInto",
+    value: function digestInto(arg0) {
+      const self = this;
+      HashMD(8302).exists(this);
+      HashMD(8302).output(arg0, this);
+      this.finished = true;
+      ({ buffer, view, blockLen, isLE } = this);
+      let num = tmp3 + 1;
+      buffer[+this.pos] = 128;
+      const buffer2 = this.buffer;
+      buffer2.subarray(num).fill(0);
+      if (this.padOffset > blockLen - num) {
+        self.process(view, 0);
+        num = 0;
+      }
+      if (num < blockLen) {
+        do {
+          buffer[num] = 0;
+          num = num + 1;
+        } while (num < blockLen);
+      }
+      const diff = blockLen - 8;
+      const BigIntResult = BigInt(8 * self.length);
+      if (typeof view.setBigUint64 === "function") {
+        view.setBigUint64(diff, BigIntResult, isLE);
+      } else {
+        const _BigInt = BigInt;
+        const _BigInt2 = BigInt;
+        const BigIntResult2 = BigInt(4294967295);
+        const _Number = Number;
+        const _Number2 = Number;
+        const BigIntResult1 = BigInt(32);
+        let num2 = 0;
+        const NumberResult = Number(BigIntResult >> BigInt(32) & BigIntResult2);
+        if (isLE) {
+          num2 = 4;
+        }
+        let num3 = 4;
+        if (isLE) {
+          num3 = 0;
+        }
+        view.setUint32(diff + num2, NumberResult, isLE);
+        view.setUint32(diff + num3, Number(BigIntResult & BigIntResult2), isLE);
+        const NumberResult1 = Number(BigIntResult & BigIntResult2);
+      }
+      self.process(view, 0);
+      const view1 = HashMD(8301).createView(arg0);
+      const outputLen = self.outputLen;
+      if (outputLen % 4) {
+        const _Error2 = Error;
+        const error = new Error("_sha2: outputLen should be aligned to 32bit");
+        throw error;
+      } else {
+        const result = outputLen / 4;
+        value = self.get();
+        if (result > value.length) {
+          const _Error = Error;
+          const error1 = new Error("_sha2: outputLen bigger than state");
+          throw error1;
+        } else {
+          let num5 = 0;
+          if (0 < result) {
+            do {
+              let setUint32Result2 = view1.setUint32(4 * num5, value[num5], isLE);
+              num5 = num5 + 1;
+            } while (num5 < result);
+          }
+        }
+      }
+      const subarrayResult = buffer2.subarray(num);
+    }
+  },
+  {
+    key: "digest",
+    value: function digest() {
+      ({ buffer, outputLen } = this);
+      this.digestInto(buffer);
+      const substr = buffer.slice(0, outputLen);
+      this.destroy();
+      return substr;
+    }
+  },
+  {
+    key: "_cloneInto",
+    value: function _cloneInto(arg0) {
+      const self = this;
+      let constructor = arg0;
+      if (!arg0) {
+        constructor = new self.constructor();
+      }
+      items = [...self.get()];
+      constructor.set.apply(items);
+      constructor.length = self.length;
+      ({ pos: tmp.pos, finished: tmp.finished, destroyed: tmp.destroyed } = self);
+      if (self.length % self.blockLen) {
+        const buffer = constructor.buffer;
+        const result = buffer.set(tmp5);
+      }
+      return constructor;
+    }
+  }
+];
 
-export default importDefaultResultResult;
+export (arg0, arg1, arg2) => arg0 & arg1 ^ ~arg0 & arg2
+export (arg0, arg1, arg2) => arg0 & arg1 ^ arg0 & arg2 ^ arg1 & arg2
+export const HashMD = _createClass(HashMD, items);

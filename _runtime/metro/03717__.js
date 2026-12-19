@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hZ2VfYXNzdXJhbmNlL2FnZV9ub3RpY2U=", scales: [1], hash: "fcfe18fb9d8cbaae5f0bffc7b55fd33c", name: "bg.messages.fcfe18fb9d8cbaae5f0bffc7b55fd33c.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/age_assurance/age_notice/intl", scales: [1], hash: "137d791340560be7b4b0c9b1b311aa43", name: "AgeNotice.compiled.messages", type: "jsona" });

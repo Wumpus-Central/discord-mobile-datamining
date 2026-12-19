@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2Fubm91bmNlbWVudA==", scales: [1], hash: "881c09518db633cc1e7c16872f573f88", name: "hi.messages.881c09518db633cc1e7c16872f573f88.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/people/web", scales: [1], hash: "32af0bb9b844a8fed4374318be109bf4", name: "SteamFriendMatching.compiled.messages", type: "jsona" });

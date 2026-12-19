@@ -71,7 +71,7 @@ export function setColorScheme(arg0) {
     obj.appearance = obj4;
   }
 }
-export function addChangeListener(onChange) {
+export function addChangeListener(check) {
   if (null == appearance) {
     const tmp10 = new EventEmitterDefault();
     closure_0 = tmp10;
@@ -90,5 +90,5 @@ export function addChangeListener(onChange) {
     }
   }
   const eventEmitter = appearance.eventEmitter;
-  return eventEmitter.addListener("change", onChange);
+  return eventEmitter.addListener("change", check);
 }

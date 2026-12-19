@@ -1,16 +1,17 @@
 // === Module 5575: ? ===
 
 // Module 5575
-import _mod545 from "module_545" /* 545 */;
-import object from "object" /* 5576 */;
-import _mod5577 from "module_5577" /* 5577 */;
+import identity from "identity" /* 549 */;
+import _mod668 from "module_668" /* 668 */;
+import constant from "constant" /* 5576 */;
 
+if (_mod668) {
+  let fn = (arg0, arg1) => {
+    const obj = { configurable: true, enumerable: false, value: constant(arg1), writable: true };
+    return _mod668(arg0, "toString", obj);
+  };
+} else {
+  fn = identity;
+}
 
-export default function initCloneObject(arg0) {
-  if (typeof arg0.constructor === "function") {
-    if (!_mod545(arg0)) {
-      object(_mod5577(arg0));
-    }
-    return {};
-  }
-};
+export default fn;

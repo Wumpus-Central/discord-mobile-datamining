@@ -1,27 +1,22 @@
 // === Module 16482: ? ===
 
 // Module 16482
-import e from "e" /* 1161 */;
+const weakMap = new WeakMap();
 
-e.__extends(function MissingLocaleDataError() {
-  const self = this;
-  let tmp2 = null !== Error;
-  if (!tmp2) {
-    if (!tmp2) {
-      tmp2 = self;
-    }
-    tmp2.type = "MISSING_LOCALE_DATA";
-    return tmp2;
-  } else {
-    const apply = Error.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      applyArgumentsResult = apply(self, arguments);
-    }
+export default function getInternalSlots(arg0, arg1) {
+  items = arg1;
+  if (undefined === arg1) {
+    items = [];
   }
-}, Error);
-
-export function isMissingLocaleDataError(type) {
-  return "MISSING_LOCALE_DATA" === type.type;
-}
+  value = weakMap.get(arg0);
+  if (!value) {
+    const _Object = Object;
+    const obj2 = Object.create(null, items.reduce((acc, item) => {
+      acc[item] = { enumerable: false, writable: true, configurable: true };
+      return acc;
+    }, {}));
+    const result = weakMap.set(arg0, obj2);
+    value = obj2;
+  }
+  return value;
+};

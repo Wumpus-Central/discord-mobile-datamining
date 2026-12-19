@@ -1,7 +1,7 @@
 // === Module 10852: ? ===
 
 // Module 10852
-import registerAsset from "module_1120" /* 1120 */;
+import _mod10853 from "module_10853" /* 10853 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/empties", width: 251, height: 147, scales: [2, 3], hash: "7e87039ca280115f9b6a52cb6bc7dc5e", name: "img_app_crash_dark", type: "png" });
+export default _mod10853();

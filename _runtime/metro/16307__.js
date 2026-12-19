@@ -1,7 +1,7 @@
 // === Module 16307: ? ===
 
 // Module 16307
-import _mod16297 from "module_16297" /* 16297 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default (arg0, arg1) => new _mod16297(arg0, arg1).major;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "b3429e38ab32663de7a271eafbda6e13", name: "ChannelListMagnifyingGlassIcon", type: "png" });

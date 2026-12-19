@@ -1,30 +1,7 @@
 // === Module 5403: ? ===
 
 // Module 5403
-import c from "c" /* 5391 */;
-import _mod5404 from "module_5404" /* 5404 */;
-import _slicedToArray from "module_32" /* 32 */;
+import registerAsset from "module_1120" /* 1120 */;
 
-require = arg1;
-function getNumberProperty(numberProperty, arg1) {
-  return numberProperty.numberProperty(arg1);
-}
 
-export function useRiveNumber(chapterID, instance) {
-  const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5404.useRiveProperty(instance, chapterID, getNumberProperty);
-  if (cResult[0] === tmp5) {
-    if (cResult[1] === tmp4) {
-      if (cResult[2] === tmp3) {
-        let tmp6 = cResult[3];
-      }
-      return tmp6;
-    }
-  }
-  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
-  cResult[0] = tmp5;
-  cResult[1] = tmp4;
-  cResult[2] = tmp3;
-  cResult[3] = obj3;
-  tmp6 = obj3;
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/packages/design/components/Rive/native/generated/rives", scales: [1], hash: "b7f6ea6e4538fcb1c7c5c3ea2e842351", name: "Camera", type: "riv" });

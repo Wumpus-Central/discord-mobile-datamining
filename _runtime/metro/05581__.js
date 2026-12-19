@@ -1,26 +1,26 @@
 // === Module 5581: ? ===
 
 // Module 5581
-import arrayPush from "arrayPush" /* 657 */;
-import stubArray from "stubArray" /* 658 */;
-import _mod659 from "module_659" /* 659 */;
-import _mod5577 from "module_5577" /* 5577 */;
+import _mod514 from "module_514" /* 514 */;
+import _mod523 from "module_523" /* 523 */;
+import baseIsArguments from "baseIsArguments" /* 533 */;
 
-if (Object.getOwnPropertySymbols) {
-  let fn = (arg0) => {
-    let tmp = arg0;
-    items = [];
-    if (arg0) {
-      do {
-        let tmp4 = arrayPush;
-        let tmp4Result = tmp4(items, stubArray(tmp));
-        tmp = _mod5577(tmp);
-      } while (tmp);
-    }
-    return items;
-  };
-} else {
-  fn = _mod659;
+let isConcatSpreadable;
+if (_mod523) {
+  isConcatSpreadable = _mod523.isConcatSpreadable;
 }
 
-export default fn;
+export default function isFlattenable(arg0) {
+  let tmp3 = _mod514(arg0) || baseIsArguments(arg0);
+  if (!tmp3) {
+    let tmp5 = isConcatSpreadable;
+    if (isConcatSpreadable) {
+      tmp5 = arg0;
+    }
+    if (tmp5) {
+      tmp5 = arg0[isConcatSpreadable];
+    }
+    tmp3 = tmp5;
+  }
+  return tmp3;
+};

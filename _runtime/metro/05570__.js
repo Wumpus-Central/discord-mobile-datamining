@@ -1,9 +1,12 @@
 // === Module 5570: ? ===
 
 // Module 5570
-import baseClone from "baseClone" /* 5571 */;
+import baseGetAllKeys from "baseGetAllKeys" /* 656 */;
+import _mod5553 from "module_5553" /* 5553 */;
+import keysIn from "keysIn" /* 5555 */;
 
 
-export default function cloneDeep(arg0) {
-  return baseClone(arg0, 5);
+export default function getAllKeysIn(arg0) {
+  const tmp = baseGetAllKeys;
+  return tmp(arg0, keysIn, _mod5553);
 };

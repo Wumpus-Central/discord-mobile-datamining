@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/ZGVzaWdu", scales: [1], hash: "4b38ccc5383b21281e11e6dfe2966185", name: "bg.messages.4b38ccc5383b21281e11e6dfe2966185.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/cap_capture", scales: [1], hash: "2ffac8aa9923b5db427cd6bf15697857", name: "CapCapture.compiled.messages", type: "jsona" });

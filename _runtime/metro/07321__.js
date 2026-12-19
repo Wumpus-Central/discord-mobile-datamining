@@ -1,8 +1,12 @@
 // === Module 7321: ? ===
 
 // Module 7321
-import _mod17 from "module_17" /* 17 */;
+import PlatformConfig2 from "PlatformConfig" /* 7319 */;
 
-const StyleSheet = _mod17.StyleSheet;
+require = arg1;
+const dependencyMap = arg6;
 
-export const styles = StyleSheet.create({ container: { flex: 1, overflow: "visible" } });
+export function getInvertedTransformStyle(horizontal) {
+  const PlatformConfig = PlatformConfig2.PlatformConfig;
+  return horizontal ? PlatformConfig.invertedTransformStyleHorizontal : PlatformConfig.invertedTransformStyle;
+}

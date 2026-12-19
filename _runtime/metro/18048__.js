@@ -1,7 +1,13 @@
 // === Module 18048: ? ===
 
 // Module 18048
-import registerAsset from "module_1120" /* 1120 */;
+import _mod18053 from "module_18053" /* 18053 */;
+import module_9006 from "module_9006" /* 9006 */;
+
+const require = globalThis.__r;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "0b857719cad21b09b5bc6a1b36ef90c4", name: "TrainIcon", type: "png" });
+export const getYoutubeMeta = require("module_18049").getYoutubeMeta;
+export const PLAYER_STATES = require("PLAY_MODE").PLAYER_STATES_NAMES;
+export const PLAYER_ERRORS = require("PLAY_MODE").PLAYER_ERROR_NAMES;
+export default module_9006(_mod18053).default;

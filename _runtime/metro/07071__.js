@@ -1,7 +1,17 @@
 // === Module 7071: ? ===
 
 // Module 7071
-import registerAsset from "module_1120" /* 1120 */;
+import _mod19 from "module_19" /* 19 */;
+import _mod7072 from "module_7072" /* 7072 */;
 
+const useContext = _mod19.useContext;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "db11ea9da81d79144310eac53428fbe9", name: "CircleErrorIcon-primary", type: "png" });
+export function useBottomSheetInternal(arg0) {
+  const tmp = useContext(_mod7072.BottomSheetInternalContext);
+  if (true !== arg0) {
+    if (null === tmp) {
+      throw "'useBottomSheetInternal' cannot be used out of the BottomSheet!";
+    }
+  }
+  return tmp;
+}

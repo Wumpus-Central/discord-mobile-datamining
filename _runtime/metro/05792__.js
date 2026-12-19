@@ -1,39 +1,11 @@
 // === Module 5792: ? ===
 
 // Module 5792
-import RNSLog2 from "RNSLog" /* 5788 */;
 import noop from "module_19" /* 19 */;
 
-require = fn;
-const findNodeHandle = fn(17).findNodeHandle;
+const jsxProd = fn(21);
+({ Fragment: closure_0, jsx: closure_1 } = jsxProd);
+const context = noop.createContext((children) => duration(React, { children: children.children }));
 
-export function useTabsHost(arg0) {
-  ({ componentNodeRef: require, onTabSelected } = arg0);
-  noop = undefined;
-  noop = noop.useRef(-1);
-  const effect = noop.useEffect(() => {
-    if (null != ref.current) {
-      let num2 = findNodeHandle(tmp.current);
-      if (num2 == null) {
-        num2 = -1;
-      }
-      closure_2.current = num2;
-    } else {
-      closure_2.current = -1;
-    }
-  }, []);
-  const obj = { onTabSelected: null };
-  items = [onTabSelected];
-  obj.onTabSelected = noop.useCallback((nativeEvent) => {
-    const RNSLog = RNSLog2.RNSLog;
-    let num = ref2.current;
-    if (num == null) {
-      num = -1;
-    }
-    RNSLog.log("TabsHost [" + num + "] onTabSelected: " + JSON.stringify(nativeEvent.nativeEvent));
-    if (onTabSelected != null) {
-      onTabSelected(nativeEvent);
-    }
-  }, items);
-  return obj;
-}
+export const GHContext = context;
+export const RNSScreensRefContext = noop.createContext(null);

@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_settings/server_monetization/tags/web", scales: [1], hash: "a1092db896a8db213c173a97fc5ed874", name: "GuildSettingsTags.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zZXR0aW5ncy9kaXNjb3Zlcnkvd2Vi", scales: [1], hash: "7f8c996cdbc837e901ca3ce53a7b5b0c", name: "zh-CN.messages.7f8c996cdbc837e901ca3ce53a7b5b0c.compiled.messages", type: "jsona" });

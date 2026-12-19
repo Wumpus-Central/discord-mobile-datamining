@@ -2,15 +2,18 @@
 
 // Module 8277
 import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8228 from "module_8228" /* 8228 */;
-import _modDef8278 from "module_8278" /* 8278 */;
+import appendTransformPropsDefault from "appendTransformProps" /* 8184 */;
+import extractPropsDefault from "extractProps" /* 8191 */;
+import extractFontDefault from "extractFont" /* 8198 */;
+import _modDef8200 from "module_8200" /* 8200 */;
+import pointDefault from "point" /* 8278 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const SvgImage = fn;
+const TSpan = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -31,76 +34,69 @@ function _isNativeReflectConstruct() {
   }
 }
 _possibleConstructorReturnDefault;
-const Image = fn(17).Image;
 const jsx = fn(21).jsx;
-const re9 = /\s+/;
-class SvgImage {
+class TSpan {
   constructor() {
     self = this;
-    tmp = closure_3(this, SvgImage);
+    items = [...arguments];
+    closure_0 = undefined;
+    tmp = closure_3(this, TSpan);
+    items1 = [...items];
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(SvgImage);
+    obj = hasOwnProperty(TSpan);
     tmp3 = closure_4;
-    if (closure_8()) {
-      tmp7 = globalThis;
+    if (metroImportDefault()) {
+      tmp5 = globalThis;
       _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
     } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
+      constructResult = obj.apply(self, items1);
     }
-    return tmp3(self, constructResult);
+    tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.setNativeProps = (matrix) => {
+      matrix = matrix.matrix;
+      let tmp = !matrix;
+      if (!matrix) {
+        tmp = appendTransformPropsDefault(matrix);
+      }
+      if (tmp) {
+        matrix.matrix = tmp;
+      }
+      const propsAndStylesResult = TSpan(8191).propsAndStyles(matrix);
+      const obj = TSpan(8191);
+      const merged = Object.assign(propsAndStylesResult, TSpan(8192).pickNotNil(extractFontDefault(propsAndStylesResult, false)));
+      if (closure_0.root) {
+        const root = closure_0.root;
+        root.setNativeProps(propsAndStylesResult);
+      }
+      const obj2 = TSpan(8192);
+    };
+    return tmp3Result;
   }
 }
-_inherits(SvgImage, _modDef8228);
+_inherits(TSpan, _modDef8200);
 const entry = {
   key: "render",
   value: function render() {
-    const self = this;
-    const props = this.props;
-    ({ preserveAspectRatio, href } = props);
-    ({ x, y, width, height } = props);
-    if (undefined === href) {
-      href = props.xlinkHref;
-    }
-    if (preserveAspectRatio) {
-      let parts = preserveAspectRatio.trim().split(re9);
-      const str = preserveAspectRatio.trim();
-    } else {
-      parts = [];
-    }
-    const size = { x, y, width, height, onLoad: props.onLoad, meetOrSlice: SvgImage(8217).meetOrSliceTypes[tmp3] || 0, align: null, src: null };
-    [tmp2, tmp3] = parts;
-    const tmp6 = SvgImage(8217).meetOrSliceTypes[tmp3] || 0;
-    size.align = SvgImage(8217).alignEnum[tmp2] || "xMidYMid";
-    let assetSource = null;
-    if (href) {
-      let tmp10 = href;
-      if (typeof href === "string") {
-        const obj = { uri: href };
-        tmp10 = obj;
-      }
-      assetSource = Image.resolveAssetSource(tmp10);
-    }
-    size.src = assetSource;
-    const obj2 = {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      }
-    };
-    const tmp7 = SvgImage(8217).alignEnum[tmp2] || "xMidYMid";
-    const merged = Object.assign(SvgImage(8219).withoutXY(this, props));
-    const merged1 = Object.assign(size);
-    return <tmp11 ref={function ref(arg0) {
-      return self.refMethod(arg0);
-    }} />;
+    const propsAndStylesResult = TSpan(8191).propsAndStyles(this.props);
+    const obj2 = {};
+    const obj = TSpan(8191);
+    const merged = Object.assign(propsAndStylesResult);
+    obj2.x = null;
+    obj2.y = null;
+    const tmp2Result = extractPropsDefault(obj2, this);
+    const merged1 = Object.assign(tmp2Result, extractFontDefault(propsAndStylesResult, false));
+    tmp2Result.ref = this.refMethod;
+    const obj3 = {};
+    const merged2 = Object.assign(tmp2Result);
+    return jsx(pointDefault, {});
   }
 };
-const items = [entry];
-const importDefaultResultResult = _createClass(SvgImage, items);
-importDefaultResultResult.displayName = "Image";
-importDefaultResultResult.defaultProps = { x: 0, y: 0, width: 0, height: 0, preserveAspectRatio: "xMidYMid meet" };
+let items = [entry];
+const importDefaultResultResult = _createClass(TSpan, items);
+importDefaultResultResult.displayName = "TSpan";
+const extractFont = fn(8198);
+extractFont.setTSpan(importDefaultResultResult);
 
 export default importDefaultResultResult;

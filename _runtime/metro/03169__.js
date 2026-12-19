@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "7e34214cdee83bc9f53e4f1e18ce31c2", name: "bg.messages.7e34214cdee83bc9f53e4f1e18ce31c2.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/overlay/web/v3", scales: [1], hash: "945678e07dfe0fffe1c755478f85c68b", name: "OverlayWidgets.compiled.messages", type: "jsona" });

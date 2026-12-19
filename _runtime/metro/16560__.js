@@ -2,4 +2,6 @@
 
 // Module 16560
 
-export default (arg0, value) => ({ enumerable: !(1 & arg0), configurable: !(2 & arg0), writable: !(4 & arg0), value });
+export function shouldPolyfill() {
+  return !("supportedValuesOf" in Intl);
+}

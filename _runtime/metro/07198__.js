@@ -3,9 +3,9 @@
 // Module 7198
 import noop from "module_19" /* 19 */;
 
-({ useEffect, useRef } = noop);
-new Map();
+const jsx = fn(21).jsx;
 
-export function useDetectorAttachmentGuard(tmp8Result5) {
-
-}
+export default function _default(simultaneousWith) {
+  const merged = Object.assign(simultaneousWith);
+  return jsx(importDefault(null != simultaneousWith.simultaneousWith || null != simultaneousWith.requireToFail || null != simultaneousWith.block ? 7199 : 7210), {});
+};
