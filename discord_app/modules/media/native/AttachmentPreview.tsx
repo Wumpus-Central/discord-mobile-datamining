@@ -6,20 +6,20 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import FileUtils from "../../../utils/FileUtils.tsx";
 import common_Video from "../../../components_native/common/Video.tsx";
-import _modDef11147 from "../../../../_runtime/metro/11147__.js";
-import _modDef11148 from "../../../../_runtime/metro/11148__.js";
-import _modDef11149 from "../../../../_runtime/metro/11149__.js";
-import _modDef11150 from "../../../../_runtime/metro/11150__.js";
-import _modDef11151 from "../../../../_runtime/metro/11151__.js";
-import _modDef11152 from "../../../../_runtime/metro/11152__.js";
-import _modDef11153 from "../../../../_runtime/metro/11153__.js";
-import _modDef11154 from "../../../../_runtime/metro/11154__.js";
-import _modDef11155 from "../../../../_runtime/metro/11155__.js";
-import _modDef11156 from "../../../../_runtime/metro/11156__.js";
-import _modDef11157 from "../../../../_runtime/metro/11157__.js";
-import _modDef11158 from "../../../../_runtime/metro/11158__.js";
-import _modDef11159 from "../../../../_runtime/metro/11159__.js";
-import _modDef11160 from "../../../../_runtime/metro/11160__.js";
+import _modDef11313 from "../../../../_runtime/metro/11313__.js";
+import _modDef11314 from "../../../../_runtime/metro/11314__.js";
+import _modDef11315 from "../../../../_runtime/metro/11315__.js";
+import _modDef11316 from "../../../../_runtime/metro/11316__.js";
+import _modDef11317 from "../../../../_runtime/metro/11317__.js";
+import _modDef11318 from "../../../../_runtime/metro/11318__.js";
+import _modDef11319 from "../../../../_runtime/metro/11319__.js";
+import _modDef11320 from "../../../../_runtime/metro/11320__.js";
+import _modDef11321 from "../../../../_runtime/metro/11321__.js";
+import _modDef11322 from "../../../../_runtime/metro/11322__.js";
+import _modDef11323 from "../../../../_runtime/metro/11323__.js";
+import _modDef11324 from "../../../../_runtime/metro/11324__.js";
+import _modDef11325 from "../../../../_runtime/metro/11325__.js";
+import _modDef11326 from "../../../../_runtime/metro/11326__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,7 +37,7 @@ class AttachmentIcon {
       }
       let tmp2 = obj4[obj.classifyFileName(obj, str)];
       if (tmp2 == null) {
-        tmp2 = _modDef11158;
+        tmp2 = _modDef11324;
       }
       return tmp2;
     }, items);
@@ -102,7 +102,7 @@ function DefaultAttachmentPreview(fileName) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = {
   fileInfoAttachmentPreviewFile: {
     flexDirection: "row",
@@ -128,20 +128,20 @@ let obj = {
 };
 const metroImportDefault = createStyles.createStyles(obj);
 let obj4 = {
-  archive: _modDef11147,
-  acrobat: _modDef11148,
-  ae: _modDef11149,
-  ai: _modDef11150,
-  audio: _modDef11151,
-  code: _modDef11152,
-  document: _modDef11153,
-  image: _modDef11154,
-  photoshop: _modDef11155,
-  sketch: _modDef11156,
-  spreadsheet: _modDef11157,
-  unknown: _modDef11158,
-  video: _modDef11159,
-  webcode: _modDef11160,
+  archive: _modDef11313,
+  acrobat: _modDef11314,
+  ae: _modDef11315,
+  ai: _modDef11316,
+  audio: _modDef11317,
+  code: _modDef11318,
+  document: _modDef11319,
+  image: _modDef11320,
+  photoshop: _modDef11321,
+  sketch: _modDef11322,
+  spreadsheet: _modDef11323,
+  unknown: _modDef11324,
+  video: _modDef11325,
+  webcode: _modDef11326,
 };
 let closure_12 = noop.memo(function ImageThumbnail(borderRadius) {
   ({ uri, width, height, style, fileName } = borderRadius);
@@ -263,7 +263,7 @@ export default function AttachmentPreview(height) {
       const obj8 = { style: null, children: null };
       videoIcon = videoIcon.videoIcon;
       obj8.style = videoIcon;
-      CirclePlayIcon = CirclePlayIcon(9560).CirclePlayIcon;
+      CirclePlayIcon = CirclePlayIcon(9532).CirclePlayIcon;
       tmp6 = hasOwnProperty(CirclePlayIcon, { size: "md", color: "white", secondaryColor: "black" });
       obj8.children = tmp6;
       items[1] = hasOwnProperty(View, obj8);

@@ -193,6 +193,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
             activityPanelMode: null,
             proxyTicket: null,
             proxyTicketRefreshing: false,
+            proxyTicketRequestId: null,
             proxyTicketForRefresh: null,
             orientationLock: null,
             pipOrientationLock: null,
@@ -403,22 +404,29 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
-      if (tmp5) {
-        let flag2 = tmp2(value.data);
-        if (flag2) {
-          const obj2 = {};
+      let tmp6 = React5(value);
+      if (tmp6) {
+        const tmp3Result = tmp3(value.data);
+        if (!tmp3Result) {
+          tmp6 = tmp3Result;
+        } else {
+          let obj2 = {};
           const merged = Object.assign(value);
           const obj3 = {};
           const merged1 = Object.assign(value.data);
-          obj3.proxyTicketRefreshing = tmp;
-          obj2.data = obj3;
-          const result = map.set(frameId, obj2);
-          flag2 = true;
+          if (tmp) {
+            obj3.proxyTicketRefreshing = true;
+            obj3.proxyTicketRequestId = tmp2;
+            let tmp13 = obj3;
+          } else {
+            obj3.proxyTicketRefreshing = false;
+            tmp13 = obj3;
+          }
+          obj2.data = tmp13;
+          obj2 = map.set(frameId, obj2);
         }
-        tmp5 = flag2;
       }
-      flag = tmp5;
+      flag = tmp6;
     }
     return flag;
   },

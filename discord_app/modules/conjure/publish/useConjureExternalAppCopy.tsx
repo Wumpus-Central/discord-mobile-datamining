@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/useConjureExternalAppCopy.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
@@ -65,14 +65,14 @@ export default function useConjureExternalAppCopy(arg0) {
       let stringResult = externalAppTitle;
       if (externalAppTitle == null) {
         const intl = util.intl;
-        stringResult = intl.string(_modDef4462.sU2td9);
+        stringResult = intl.string(_modDef4434.sU2td9);
       }
       const obj = { title: stringResult, body: null, disabled: null };
       let formatResult = externalAppBody;
       if (externalAppBody == null) {
         const intl2 = util.intl;
         const obj2 = { app: tmp };
-        formatResult = intl2.format(_modDef4462.BaALfi, obj2);
+        formatResult = intl2.format(_modDef4434.BaALfi, obj2);
       }
       obj.body = formatResult;
       obj.disabled = externalAppDisabled;

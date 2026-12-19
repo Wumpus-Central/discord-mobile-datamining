@@ -2,8 +2,8 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import TableRowIcon from "../../../../design/components/TableRow/native/TableRowIcon.native.tsx";
-import ConjureServerPickerSheetDefault from "../../shared/native/ConjureServerPickerSheet.tsx";
 import UserIcon from "../../../../design/components/Icon/native/redesign/generated/UserIcon.tsx";
+import ConjureServerPickerSheetDefault from "../../shared/native/ConjureServerPickerSheet.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -28,7 +28,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -59,16 +59,16 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         } else {
           closure_128_0 = value;
           if (null != closure_128_0) {
-            tmp5(5764).hideActionSheet(title);
-            const obj = tmp5(5764);
+            tmp5(5736).hideActionSheet(title);
+            const obj = tmp5(5736);
             const obj7 = { text: closure_128_0.message, variant: "success" };
-            tmp5(6046).open(title, obj7);
+            tmp5(6018).open(title, obj7);
             const _setTimeout = setTimeout;
             const timerId = setTimeout(() => closure_1_0.open(), 300);
-            const obj2 = tmp5(6046);
+            const obj2 = tmp5(6018);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp17) {
         c3 = tmp;
@@ -254,7 +254,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 ConjureMoveProjectSheet = "ConjureMoveProjectSheet";
 const ConjureMoveProjectDestinationSheet = "ConjureMoveProjectDestinationSheet";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, progress: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.progress = { paddingBottom: nativeDefault.space.PX_16 };

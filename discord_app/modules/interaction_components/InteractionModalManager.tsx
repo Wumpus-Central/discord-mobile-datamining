@@ -19,7 +19,7 @@ let closure_7 = async function _handleInteractionModalCreate(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -53,7 +53,7 @@ let closure_7 = async function _handleInteractionModalCreate(arg0) {
         const obj6 = { type: "interaction_modal", application_id: closure_129_0.application.id };
         closure_130_1(closure_130_2[5]).track(closure_130_5.OPEN_MODAL, obj6);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp20) {
       c4 = tmp;

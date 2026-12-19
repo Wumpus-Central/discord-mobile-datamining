@@ -19,7 +19,7 @@ if (num == null) {
   num = 0;
 }
 let module_1661 = module_1661_mod;
-let closure_7 = module_1661.createAnimatedComponent(fn(5882).LinearGradientNativeComponent);
+let closure_7 = module_1661.createAnimatedComponent(fn(5854).LinearGradientNativeComponent);
 let obj = { colors: null, locations: [], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 0 } };
 let items = [num, num];
 obj.colors = items;

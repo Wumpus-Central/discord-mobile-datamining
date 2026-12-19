@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/WaveformSlashIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod18777 from "../../../../../../../_runtime/metro/18777__.js";
+import _mod18834 from "../../../../../../../_runtime/metro/18834__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,5 +16,5 @@ export function WaveformSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18777, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18834, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,8 +1,5 @@
 // discord_app/modules/quests/native/QuestAccessSuspendedBottomSheet.tsx
-import util from "../../../intl/index.native.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
-import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
-import PromoSheet from "../../../design/components/Sheet/native/PromoSheet.native.tsx";
 import openAccountStanding from "../../user_settings/privacy_and_safety/native/openAccountStanding.tsx";
 import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -12,26 +9,40 @@ const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestAccessSuspendedBottomSheet.tsx");
 
-export default function QuestAccessSuspendedBottomSheet() {
+export default function QuestAccessSuspendedBottomSheet(onClose) {
+  onClose = onClose.onClose;
+  const onNavigateAway = onClose.onNavigateAway;
+  dependencyMap = noop.useRef(false);
+  items = [onClose];
+  const effect = noop.useEffect(
+    () => () => {
+      if (!ref.current) {
+        if (onClose != null) {
+          tmp();
+        }
+      }
+    },
+    items,
+  );
+  const items1 = [onNavigateAway];
   const callback = noop.useCallback(() => {
+    closure_2.current = true;
     ActionSheetActionCreatorsDefault.hideActionSheet(openQuestAccessSuspendedBottomSheet.ACTION_SHEET_KEY);
+    if (onNavigateAway != null) {
+      onNavigateAway();
+    }
     openAccountStanding.openAccountStanding();
-  }, []);
+    const tmp2Result = openAccountStanding;
+  }, items1);
   let obj = { title: null, description: null, actions: null };
-  const intl = util.intl;
-  obj.title = intl.string(util.t.WfwodX);
-  const intl2 = util.intl;
-  obj.description = intl2.string(util.t.I27WXW);
+  const intl = onClose(1114).intl;
+  obj.title = intl.string(onClose(1114).t.WfwodX);
+  const intl2 = onClose(1114).intl;
+  obj.description = intl2.string(onClose(1114).t.I27WXW);
   const obj2 = { grow: true, size: "lg", variant: "primary", text: null, onPress: null };
-  const intl3 = util.intl;
-  obj2.text = intl3.string(util.t.hvVgAZ);
+  const intl3 = onClose(1114).intl;
+  obj2.text = intl3.string(onClose(1114).t.hvVgAZ);
   obj2.onPress = callback;
-  obj.actions = jsx(components_Button_Button.Button, {
-    grow: true,
-    size: "lg",
-    variant: "primary",
-    text: null,
-    onPress: null,
-  });
-  return jsx(PromoSheet.PromoSheet, { title: null, description: null, actions: null });
+  obj.actions = jsx(onClose(5841).Button, { grow: true, size: "lg", variant: "primary", text: null, onPress: null });
+  return jsx(onClose(10889).PromoSheet, { title: null, description: null, actions: null });
 }

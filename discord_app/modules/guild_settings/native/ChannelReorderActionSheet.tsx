@@ -1,7 +1,7 @@
 // discord_app/modules/guild_settings/native/ChannelReorderActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef5072 from "ChannelReorder.messages.js";
+import _modDef5044 from "ChannelReorder.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useIsScreenReaderEnabled from "../../a11y/native/useIsScreenReaderEnabled.native.tsx";
 import setAccessibilityFocus from "../../a11y/native/setAccessibilityFocus.android.tsx";
@@ -16,7 +16,7 @@ import ActionSheetStore from "../../action_sheet/native/ActionSheetStore.tsx";
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { heading: { textAlign: "center", paddingVertical: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -42,7 +42,7 @@ export default function ChannelReorderActionSheet(arg0) {
   });
   let obj2 = { dismissAccessibilityLabel: null, children: null };
   const intl = util.intl;
-  obj2.dismissAccessibilityLabel = intl.formatToPlainString(_modDef5072.E7pYdc, { name });
+  obj2.dismissAccessibilityLabel = intl.formatToPlainString(_modDef5044.E7pYdc, { name });
   let obj3 = { variant: "heading-lg/semibold", style: tmp.heading, children: null };
   if (title == null) {
     title = name;

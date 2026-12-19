@@ -7,9 +7,9 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const RowType = fn(8114).RowType;
+const RowType = fn(8086).RowType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -31,20 +31,20 @@ export default function AddModeratorsActionSheet(channel) {
         row = row.row;
         if (row.rowType === constants.ROLE) {
           closure_1 = closure_1 + 1;
-          let moderatorOverwrite = channel(6173).createModeratorOverwrite(
+          let moderatorOverwrite = channel(6145).createModeratorOverwrite(
             row.id,
             channel(2125).PermissionOverwriteType.ROLE,
             closure_0,
           );
-          const obj2 = channel(6173);
+          const obj2 = channel(6145);
         } else {
           closure_0 = closure_0 + 1;
-          moderatorOverwrite = channel(6173).createModeratorOverwrite(
+          moderatorOverwrite = channel(6145).createModeratorOverwrite(
             row.id,
             channel(2125).PermissionOverwriteType.MEMBER,
             closure_0,
           );
-          const obj = channel(6173);
+          const obj = channel(6145);
         }
         return moderatorOverwrite;
       });
@@ -84,7 +84,7 @@ export default function AddModeratorsActionSheet(channel) {
     }
     return GuildStore.getGuild(guildId);
   });
-  let str = pendingAdditions(5952)(channel, true);
+  let str = pendingAdditions(5924)(channel, true);
   if (str == null) {
     str = "";
   }
@@ -109,26 +109,26 @@ export default function AddModeratorsActionSheet(channel) {
       }
       const obj4 = { scrollable: true, header: null, startExpanded: true, children: null };
       obj2.trailing = <tmp13 {...obj7} />;
-      obj4.header = jsx(tmp4(7747).BottomSheetTitleHeader, obj2);
+      obj4.header = jsx(tmp4(7719).BottomSheetTitleHeader, obj2);
       const obj5 = { style: tmp.container, children: null };
       const obj6 = {
         inActionSheet: true,
         channel,
         guild: stateFromStores,
-        permission: tmp4(5186).MODERATE_STAGE_CHANNEL_PERMISSIONS,
+        permission: tmp4(5158).MODERATE_STAGE_CHANNEL_PERMISSIONS,
         pendingAdditions,
         setPendingAdditions: tmp2[1],
       };
-      obj5.children = jsx(tmp7(9353), {
+      obj5.children = jsx(tmp7(9325), {
         inActionSheet: true,
         channel,
         guild: stateFromStores,
-        permission: tmp4(5186).MODERATE_STAGE_CHANNEL_PERMISSIONS,
+        permission: tmp4(5158).MODERATE_STAGE_CHANNEL_PERMISSIONS,
         pendingAdditions,
         setPendingAdditions: tmp2[1],
       });
       obj4.children = <View style={tmp.container}>{null}</View>;
-      return jsx(tmp4(7748).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
+      return jsx(tmp4(7720).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
     }
     obj7 = { size: "sm", disabled: tmp11, text: null, onPress: null };
     const intl = tmp4(1114).intl;

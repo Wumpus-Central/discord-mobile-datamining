@@ -5,12 +5,12 @@ import LinkIcon from "../../../../../../design/components/Icon/native/redesign/g
 import ImageIcon from "../../../../../../design/components/Icon/native/redesign/generated/ImageIcon.tsx";
 import ForwardingIconDefault from "../../../../../forwarding/native/ForwardingIcon.tsx";
 import AttachmentIcon from "../../../../../../design/components/Icon/native/redesign/generated/AttachmentIcon.tsx";
+import UserIcon from "../../../../../../design/components/Icon/native/redesign/generated/UserIcon.tsx";
 import VideoIcon from "../../../../../../design/components/Icon/native/redesign/generated/VideoIcon.tsx";
 import StickerIcon from "../../../../../../design/components/Icon/native/redesign/generated/StickerIcon.tsx";
 import PollsIcon from "../../../../../../design/components/Icon/native/redesign/generated/PollsIcon.tsx";
 import SearchUtils from "../../../../SearchUtils.tsx";
 import RobotIcon from "../../../../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
-import UserIcon from "../../../../../../design/components/Icon/native/redesign/generated/UserIcon.tsx";
 import SoundboardIcon from "../../../../../../design/components/Icon/native/redesign/generated/SoundboardIcon.tsx";
 import EmbedIcon from "../../../../../../design/components/Icon/native/redesign/generated/EmbedIcon.tsx";
 import WebhookIcon from "../../../../../../design/components/Icon/native/redesign/generated/WebhookIcon.tsx";
@@ -20,7 +20,7 @@ import UserStore from "../../../../../../stores/UserStore.tsx";
 import SearchQueryStore from "../../../stores/SearchQueryStore.tsx";
 
 require = fn;
-const SearchListItemTypes = fn(9216).SearchListItemTypes;
+const SearchListItemTypes = fn(9188).SearchListItemTypes;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting(

@@ -1,9 +1,9 @@
 // discord_app/modules/conversations/native/createConversationHeader.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4334 from "../Conversations.messages.js";
+import _modDef4306 from "../Conversations.messages.js";
 import renderer_EmbedUtils from "../../messages/native/renderer/EmbedUtils.tsx";
+import _modDef11130 from "../../../../_runtime/metro/11130__.js";
 import computeScrollData from "../../chat/native/computeScrollData.tsx";
-import _modDef13206 from "../../../../_runtime/metro/13206__.js";
 import RowGeneratorConstants from "../../messages/native/renderer/RowGeneratorConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -16,11 +16,11 @@ export default function createConversationHeader(conversationId) {
     channelId: conversationId.channelId,
     startMessageId: conversationId.startMessageId,
     title: conversationId.title,
-    expandIconUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef13206),
+    expandIconUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef11130),
     expandAccessibilityLabel: null,
   };
   const intl = util.intl;
-  obj.expandAccessibilityLabel = intl.string(_modDef4334.pU5Dut);
+  obj.expandAccessibilityLabel = intl.string(_modDef4306.pU5Dut);
   return obj;
 }
 export function findConversationHeaderRowIndex(previousRows, startMessageId) {

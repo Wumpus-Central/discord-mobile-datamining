@@ -26,7 +26,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp25) {
         c3 = tmp;
@@ -93,16 +93,16 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
     }
   })();
 };
-const ContactSyncModalStore = fn(13886);
+const ContactSyncModalStore = fn(13954);
 ({
   setAllowEmail: closure_4,
   setAllowSync: hasOwnProperty,
   setName: closure_6,
   useContactSyncModalStore: metroImportDefault,
 } = ContactSyncModalStore);
-let closure_10 = fn(13915).NUF_DISCOVERABILITY_MODAL_KEY;
+let closure_10 = fn(13983).NUF_DISCOVERABILITY_MODAL_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
-let closure_12 = fn(7447).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
+let closure_12 = fn(7419).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NUFActionCreators.tsx");
 

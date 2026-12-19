@@ -1,7 +1,7 @@
 // discord_app/modules/game_organizations/native/GuildSettingsLinkedGameOrganization.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2706 from "../GameOrganizations.messages.js";
+import _modDef2708 from "../GameOrganizations.messages.js";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import useGameOrganizationApplicationConfigDefault from "../useGameOrganizationApplicationConfig.tsx";
@@ -48,7 +48,7 @@ function LinkableGameCard(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -213,7 +213,7 @@ function LinkGameOrganizationOptions(displayNoun) {
   const obj2 = { spacing: nativeDefault.space.PX_12, children: null };
   const obj3 = { variant: "heading-md/semibold", color: "text-strong", children: null };
   const intl = util.intl;
-  obj3.children = intl.string(_modDef2706.FzPkj2);
+  obj3.children = intl.string(_modDef2708.FzPkj2);
   items = [
     closure_14(Text_Text.Heading, obj3),
     gameIdsToSelect.map((gameId) => gesture(LinkableGameCard, { gameId, guildId }, gameId)),
@@ -226,7 +226,7 @@ function LinkGameOrganizationOptions(displayNoun) {
   const obj6 = { spacing: nativeDefault.space.PX_24, children: null };
   const obj7 = { variant: "heading-md/semibold", color: "text-strong", children: null };
   const intl2 = util.intl;
-  obj7.children = intl2.string(_modDef2706.Tt5YbA);
+  obj7.children = intl2.string(_modDef2708.Tt5YbA);
   const items2 = [closure_14(Text_Text.Heading, obj7)];
   const obj8 = { displayNoun: displayNoun.displayNoun, backgroundColor: null };
   const obj4 = { style: closure_17().divider };
@@ -236,7 +236,7 @@ function LinkGameOrganizationOptions(displayNoun) {
   const items3 = [closure_15(Stack_Stack.Stack, obj6)];
   const obj9 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl3 = util.intl;
-  obj9.children = intl3.string(_modDef2706["xUI+dP"]);
+  obj9.children = intl3.string(_modDef2708["xUI+dP"]);
   items3[1] = closure_14(Text_Text.Text, obj9);
   obj5.children = items3;
   items1[2] = closure_15(closure_7, obj5);
@@ -245,7 +245,7 @@ function LinkGameOrganizationOptions(displayNoun) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const GameOrganizationsConstants = fn(21024);
+const GameOrganizationsConstants = fn(20983);
 ({
   GAME_IDS_FOR_SETTINGS_PAGE: closure_11,
   GAME_ORGANIZATION_LINK_ACCOUNT_ACTION_SHEET_KEY: closure_12,
@@ -253,7 +253,7 @@ const GameOrganizationsConstants = fn(21024);
 } = GameOrganizationsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   content: { padding: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 },
   gameName: { flex: 1 },
@@ -325,7 +325,7 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
   const obj4 = { spacing: nativeDefault.space.PX_24, children: null };
   const obj5 = { variant: "body-md/normal", color: "text-subtle", children: null };
   const intl = tmp2(1114).intl;
-  obj5.children = intl.formatToPlainString(_modDef2706.gR14cL, { displayNoun });
+  obj5.children = intl.formatToPlainString(_modDef2708.gR14cL, { displayNoun });
   const items5 = [closure_14(require("Text/Text").Text, obj5)];
   if (!stateFromStores1) {
     if (!linkedGameOrganization1.isLoading) {
@@ -343,12 +343,12 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
     }
     items5[1] = tmp18Result;
     obj4.children = items5;
-    obj3.children = closure_15(tmp2(5854).Stack, obj4);
+    obj3.children = closure_15(tmp2(5826).Stack, obj4);
     return closure_14(closure_6, obj3);
   }
   const obj8 = { accessibilityLabel: null };
   const intl2 = tmp2(1114).intl;
   obj8.accessibilityLabel = intl2.string(require("util").t.ZTNur7);
-  tmp18Result = closure_14(tmp2(6797).ActivityIndicator, obj8);
+  tmp18Result = closure_14(tmp2(6769).ActivityIndicator, obj8);
   const tmp2Result2 = require("useLinkedGameOrganization");
 }

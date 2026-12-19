@@ -152,17 +152,17 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
         code = body.code;
       }
       if (code === closure_135_14.TOO_MANY_THREADS) {
-        const intl9 = closure_135_0(closure_135_2[15]).intl;
-        const string2 = intl9.string;
-        const t2 = closure_135_0(closure_135_2[15]).t;
-        if (closure_134_4) {
-          let string2Result = string2(t2.vWNFkx);
-        } else {
-          string2Result = string2(t2["1KEdvB"]);
-        }
-        let obj7 = { title: string2Result, body: null };
         const intl10 = closure_135_0(closure_135_2[15]).intl;
-        const string3 = intl10.string;
+        const string2 = intl10.string;
+        const t3 = closure_135_0(closure_135_2[15]).t;
+        if (closure_134_4) {
+          let string2Result = string2(t3.vWNFkx);
+        } else {
+          string2Result = string2(t3["1KEdvB"]);
+        }
+        let obj9 = { title: string2Result, body: null };
+        const intl11 = closure_135_0(closure_135_2[15]).intl;
+        const string3 = intl11.string;
         let KGaiEK = closure_135_0(closure_135_2[15]).t;
         if (closure_134_4) {
           KGaiEK = KGaiEK.KGaiEK;
@@ -170,9 +170,9 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
         } else {
           string3Result = string3(KGaiEK.P0wT5S);
         }
-        obj7.body = string3Result;
-        obj7 = closure_135_1(closure_135_2[28]).show(obj7);
-        closure_135_1(closure_135_2[28]);
+        obj9.body = string3Result;
+        obj9 = closure_135_1(closure_135_2[30]).show(obj9);
+        closure_135_1(closure_135_2[30]);
       } else {
         const body7 = closure_134_8.body;
         let code1;
@@ -180,13 +180,13 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
           code1 = body7.code;
         }
         if (code1 === closure_135_14.TOO_MANY_ANNOUNCEMENT_THREADS) {
-          const obj8 = { title: null, body: null };
-          const intl7 = closure_135_0(closure_135_2[15]).intl;
-          obj8.title = intl7.string(closure_135_0(closure_135_2[15]).t["1KEdvB"]);
+          const obj10 = { title: null, body: null };
           const intl8 = closure_135_0(closure_135_2[15]).intl;
-          obj8.body = intl8.string(closure_135_0(closure_135_2[15]).t.jDMxz2);
-          closure_135_1(closure_135_2[28]).show(obj8);
-          closure_135_1(closure_135_2[28]);
+          obj10.title = intl8.string(closure_135_0(closure_135_2[15]).t["1KEdvB"]);
+          const intl9 = closure_135_0(closure_135_2[15]).intl;
+          obj10.body = intl9.string(closure_135_0(closure_135_2[15]).t.jDMxz2);
+          closure_135_1(closure_135_2[30]).show(obj10);
+          closure_135_1(closure_135_2[30]);
         } else {
           const body8 = closure_134_8.body;
           let code2;
@@ -201,24 +201,24 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
             }
             closure_134_5 = c4;
             if (closure_134_5 > 0) {
-              closure_135_1(closure_135_2[29]).dispatch({ type: "SLOWMODE_SET_COOLDOWN", channelId: closure_134_0.id, slowmodeType: closure_135_11.CreateThread, cooldownMs: closure_134_5 * closure_135_1(closure_135_2[31]).Millis.SECOND });
-              closure_135_1(closure_135_2[29]);
-              { type: "SLOWMODE_SET_COOLDOWN", channelId: closure_134_0.id, slowmodeType: closure_135_11.CreateThread, cooldownMs: closure_134_5 * closure_135_1(closure_135_2[31]).Millis.SECOND };
+              closure_135_1(closure_135_2[31]).dispatch({ type: "SLOWMODE_SET_COOLDOWN", channelId: closure_134_0.id, slowmodeType: closure_135_11.CreateThread, cooldownMs: closure_134_5 * closure_135_1(closure_135_2[33]).Millis.SECOND });
+              closure_135_1(closure_135_2[31]);
+              { type: "SLOWMODE_SET_COOLDOWN", channelId: closure_134_0.id, slowmodeType: closure_135_11.CreateThread, cooldownMs: closure_134_5 * closure_135_1(closure_135_2[33]).Millis.SECOND };
             }
           } else if (429 === closure_134_8.status) {
-            const intl5 = closure_135_0(closure_135_2[15]).intl;
-            const string = intl5.string;
-            const t = closure_135_0(closure_135_2[15]).t;
+            const intl6 = closure_135_0(closure_135_2[15]).intl;
+            const string = intl6.string;
+            const t2 = closure_135_0(closure_135_2[15]).t;
             if (closure_134_4) {
-              let stringResult = string(t.vWNFkx);
+              let stringResult = string(t2.vWNFkx);
             } else {
-              stringResult = string(t["1KEdvB"]);
+              stringResult = string(t2["1KEdvB"]);
             }
             const obj13 = { title: stringResult, body: null };
-            const intl6 = closure_135_0(closure_135_2[15]).intl;
-            obj13.body = intl6.string(closure_135_0(closure_135_2[15]).t.Whhv4w);
-            closure_135_1(closure_135_2[28]).show(obj13);
-            closure_135_1(closure_135_2[28]);
+            const intl7 = closure_135_0(closure_135_2[15]).intl;
+            obj13.body = intl7.string(closure_135_0(closure_135_2[15]).t.Whhv4w);
+            closure_135_1(closure_135_2[30]).show(obj13);
+            closure_135_1(closure_135_2[30]);
           } else {
             const body9 = closure_134_8.body;
             let code3;
@@ -226,9 +226,9 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
               code3 = body9.code;
             }
             if (closure_135_12.has(code3)) {
-              throw tmp47;
+              throw tmp70;
             } else {
-              const body2 = tmp47.body;
+              const body2 = tmp70.body;
               let code4;
               if (body2 != null) {
                 code4 = body2.code;
@@ -288,47 +288,47 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
                       code7 = body11.code;
                     }
                     if (code7 !== closure_135_14.EXPLICIT_CONTENT) {
-                      const obj15 = { file: closure_134_2, guildId: closure_134_0.getGuildId(), analyticsLocations: null, code: null, reason: null };
+                      const obj16 = { file: closure_134_2, guildId: closure_134_0.getGuildId(), analyticsLocations: null, code: null, reason: null };
                       analyticsLocations = closure_134_1;
                       if (closure_134_1 == null) {
                         analyticsLocations = [];
                       }
-                      obj15.analyticsLocations = analyticsLocations;
+                      obj16.analyticsLocations = analyticsLocations;
                       const body5 = closure_134_8.body;
                       let code8;
                       if (body5 != null) {
                         code8 = body5.code;
                       }
-                      obj15.code = code8;
+                      obj16.code = code8;
                       const body6 = closure_134_8.body;
                       let reason;
                       if (body6 != null) {
                         reason = body6.reason;
                       }
-                      obj15.reason = reason;
-                      let result = closure_135_0(closure_135_2[24]).handleUploadMessageAttachmentsErrors(obj15);
-                      closure_135_0(closure_135_2[24]);
+                      obj16.reason = reason;
+                      let result = closure_135_0(closure_135_2[26]).handleUploadMessageAttachmentsErrors(obj16);
+                      closure_135_0(closure_135_2[26]);
                     }
                   }
-                  closure_134_6 = closure_135_0(closure_135_2[32]).createNonce();
-                  let tmp90 = null != closure_134_8.body.attachments;
-                  if (tmp90) {
-                    tmp90 = closure_134_8.body.attachments.length > 0;
+                  closure_134_6 = closure_135_0(closure_135_2[34]).createNonce();
+                  let tmp113 = null != closure_134_8.body.attachments;
+                  if (tmp113) {
+                    tmp113 = closure_134_8.body.attachments.length > 0;
                   }
-                  if (tmp90) {
-                    closure_135_1(closure_135_2[29]).dispatch({ type: "MESSAGE_EXPLICIT_CONTENT_FP_CREATE", messageId: closure_134_6, channelId: closure_134_0.id, attachments: closure_134_8.body.attachments });
-                    closure_135_1(closure_135_2[33])(closure_134_0.id, closure_134_6);
-                    closure_135_1(closure_135_2[29]);
+                  if (tmp113) {
+                    closure_135_1(closure_135_2[31]).dispatch({ type: "MESSAGE_EXPLICIT_CONTENT_FP_CREATE", messageId: closure_134_6, channelId: closure_134_0.id, attachments: closure_134_8.body.attachments });
+                    closure_135_1(closure_135_2[35])(closure_134_0.id, closure_134_6);
+                    closure_135_1(closure_135_2[31]);
                   }
-                  closure_135_0(closure_135_2[32]);
+                  closure_135_0(closure_135_2[34]);
                 } else {
-                  const obj19 = { title: null, body: null };
-                  const intl3 = closure_135_0(closure_135_2[15]).intl;
-                  obj19.title = intl3.string(closure_135_0(closure_135_2[15]).t.j2d6Km);
+                  const obj20 = { title: null, body: null };
                   const intl4 = closure_135_0(closure_135_2[15]).intl;
-                  obj19.body = intl4.string(closure_135_0(closure_135_2[15]).t.fEptJP);
-                  closure_135_1(closure_135_2[28]).show(obj19);
-                  closure_135_1(closure_135_2[28]);
+                  obj20.title = intl4.string(closure_135_0(closure_135_2[15]).t.j2d6Km);
+                  const intl5 = closure_135_0(closure_135_2[15]).intl;
+                  obj20.body = intl5.string(closure_135_0(closure_135_2[15]).t.fEptJP);
+                  closure_135_1(closure_135_2[30]).show(obj20);
+                  closure_135_1(closure_135_2[30]);
                 }
               }
             }
@@ -362,7 +362,7 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
         c9 = 2;
         c10 = 5;
         c11 = 1;
-        return { value: closure_135_1(closure_135_2[27]).fetchMessages({ channelId: closure_134_7.id, limit: closure_135_19 }), done: false };
+        return { value: closure_135_1(closure_135_2[29]).fetchMessages({ channelId: closure_134_7.id, limit: closure_135_19 }), done: false };
       }
     } else if (3 === tmp9) {
       if (arg0 === 1) {
@@ -371,27 +371,35 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
       } else if (arg0 !== 2) {
         closure_134_3 = value;
         if (null == value.body) {
-          const obj24 = { title: null, body: null };
-          const intl = closure_135_0(closure_135_2[15]).intl;
-          obj24.title = intl.string(closure_135_0(closure_135_2[15]).t.j2d6Km);
+          const obj25 = { title: null, body: null };
           const intl2 = closure_135_0(closure_135_2[15]).intl;
-          obj24.body = intl2.string(closure_135_0(closure_135_2[15]).t.fEptJP);
-          closure_135_1(closure_135_2[28]).show(obj24);
-          closure_135_1(closure_135_2[28]);
+          obj25.title = intl2.string(closure_135_0(closure_135_2[15]).t.j2d6Km);
+          const intl3 = closure_135_0(closure_135_2[15]).intl;
+          obj25.body = intl3.string(closure_135_0(closure_135_2[15]).t.fEptJP);
+          closure_135_1(closure_135_2[30]).show(obj25);
+          closure_135_1(closure_135_2[30]);
         } else {
-          closure_135_1(closure_135_2[29]).dispatch({ type: "SLOWMODE_RESET_COOLDOWN", slowmodeType: closure_135_11.CreateThread, channelId: closure_134_0.id });
-          closure_135_1(closure_135_2[29]);
-          closure_135_1(closure_135_2[29]).dispatch({ type: "THREAD_CREATE_LOCAL", channelId: closure_134_3.body.id });
-          const AccessibilityAnnouncer = closure_135_0(closure_135_2[30]).AccessibilityAnnouncer;
-          const intl11 = closure_135_0(closure_135_2[15]).intl;
-          const t3 = closure_135_0(closure_135_2[15]).t;
+          closure_135_1(closure_135_2[31]).dispatch({ type: "SLOWMODE_RESET_COOLDOWN", slowmodeType: closure_135_11.CreateThread, channelId: closure_134_0.id });
+          let tmp15 = closure_134_4;
           if (closure_134_4) {
-            let XkUoBb = t3.zDAG2N;
-          } else {
-            XkUoBb = t3.XkUoBb;
+            tmp15 = null != closure_134_3.body.message;
           }
-          AccessibilityAnnouncer.announce(intl11.string(XkUoBb));
-          closure_135_1(closure_135_2[29]);
+          if (tmp15) {
+            closure_135_0(closure_135_2[20]).fireSurveyAction(closure_135_0(closure_135_2[21]).SurveyActionTypes.FORUM_POST_CREATED);
+            closure_135_0(closure_135_2[20]);
+          }
+          closure_135_1(closure_135_2[31]);
+          closure_135_1(closure_135_2[31]).dispatch({ type: "THREAD_CREATE_LOCAL", channelId: closure_134_3.body.id });
+          const AccessibilityAnnouncer = closure_135_0(closure_135_2[32]).AccessibilityAnnouncer;
+          const intl = closure_135_0(closure_135_2[15]).intl;
+          const t = closure_135_0(closure_135_2[15]).t;
+          if (closure_134_4) {
+            let XkUoBb = t.zDAG2N;
+          } else {
+            XkUoBb = t.XkUoBb;
+          }
+          AccessibilityAnnouncer.announce(intl.string(XkUoBb));
+          closure_135_1(closure_135_2[31]);
         }
         c9 = 0;
       }
@@ -412,13 +420,13 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
     return value;
   })();
 };
-const DraftType = fn(8377).DraftType;
-const SlowmodeType = fn(10091).SlowmodeType;
+const DraftType = fn(8349).DraftType;
+const SlowmodeType = fn(10063).SlowmodeType;
 const ThreadConstants = fn(1113);
 ({ FORUM_POST_CREATION_AUTOMOD_ERRORS: closure_12, FORUM_POST_CREATION_UPLOAD_ERRORS: map1 } = ThreadConstants);
 const Constants = fn(1071);
 ({ AbortCodes: closure_14, AnalyticEvents: closure_15, ChannelTypes: closure_16, Endpoints: closure_17, LoggingInviteTypes: closure_18, MAX_MESSAGES_PER_CHANNEL: closure_19, MessageFlags: closure_20 } = Constants);
-const MessageSendLocation = fn(5332).MessageSendLocation;
+const MessageSendLocation = fn(5304).MessageSendLocation;
 const PrivateThreadMode = { Disabled: 1, [1]: "Disabled", Enabled: 2, [2]: "Enabled", PrivateOnly: 3, [3]: "PrivateOnly" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadCreationHooks.tsx");
@@ -438,7 +446,7 @@ export function useCreateThreadCommon(parentChannel) {
   const parentMessageId = parentChannel.parentMessageId;
   const threadSettings = parentChannel.threadSettings;
   const privateThreadMode = parentChannel.privateThreadMode;
-  const _location = parentChannel.location;
+  let _location = parentChannel.location;
   const onThreadCreated = parentChannel.onThreadCreated;
   const useDefaultThreadName = parentChannel.useDefaultThreadName;
   const uploadHandler = parentChannel.uploadHandler;
@@ -456,10 +464,10 @@ export function useCreateThreadCommon(parentChannel) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          let obj2 = { value, done: true };
-          return obj2;
+          let obj3 = { value, done: true };
+          return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -470,26 +478,32 @@ export function useCreateThreadCommon(parentChannel) {
               throw value;
             } else if (arg0 === 2) {
               c7 = 3;
-              let obj5 = { value, done: true };
-              return obj5;
+              let obj6 = { value, done: true };
+              return obj6;
             } else {
-              const auto_archive_duration = tmp3;
-              closure_4 = tmp2;
+              name = tmp3;
+              _location = tmp2;
               closure_132_0 = closure_0;
               closure_132_1 = closure_1;
               closure_132_2 = name;
               closure_132_3 = undefined;
               closure_132_4 = undefined;
+              closure_132_5 = undefined;
               let autoArchiveDuration;
               let channel2;
-              closure_132_7 = undefined;
-              closure_132_3 = getIsPrivate(name, c3);
+              closure_132_8 = undefined;
+              let flag = null == closure_1;
+              if (!flag) {
+                flag = true;
+              }
+              closure_132_3 = flag;
+              closure_132_4 = getIsPrivate(name, c3);
               name = name.name;
               c3 = name;
               if (name == null) {
                 c3 = "";
               }
-              closure_132_4 = c3;
+              closure_132_5 = c3;
               if ("" === c3) {
                 if (c6) {
                   let stringResult = getDefaultThreadName(closure_0, closure_1);
@@ -497,15 +511,15 @@ export function useCreateThreadCommon(parentChannel) {
                     const intl = closure_0(threadSettings[15]).intl;
                     stringResult = intl.string(closure_0(threadSettings[15]).t["7Xm5QI"]);
                   }
-                  closure_132_4 = stringResult;
+                  closure_132_5 = stringResult;
                 }
               }
               autoArchiveDuration = closure_0(threadSettings[16]).getAutoArchiveDuration(closure_0);
-              let obj3 = closure_0(threadSettings[16]);
+              let obj4 = closure_0(threadSettings[16]);
               channel2 = channel.getChannel(parentMessageId(threadSettings[17]).castMessageIdAsChannelId(closure_1));
               c6 = 1;
               c7 = 1;
-              let obj6 = {
+              const obj7 = {
                 value: createThread_(closure_0, [], undefined, () => {
                           if (null != closure_1) {
                             let result = closure_3_17.CHANNEL_MESSAGE_THREADS(closure_0.id, tmp);
@@ -517,70 +531,78 @@ export function useCreateThreadCommon(parentChannel) {
                           const HTTP = closure_0(threadSettings[18]).HTTP;
                           const request = { url: result, body: null, rejectWithError: null };
                           const body = { name, type: null, auto_archive_duration: null, location: null };
-                          if (closure_1_3) {
+                          if (closure_1_4) {
                             let PRIVATE_THREAD = constants.PRIVATE_THREAD;
                           } else {
                             PRIVATE_THREAD = tmp3.type === constants.GUILD_ANNOUNCEMENT ? constants.ANNOUNCEMENT_THREAD : constants.PUBLIC_THREAD;
                           }
                           body.type = PRIVATE_THREAD;
                           body.auto_archive_duration = auto_archive_duration;
-                          body.location = location;
+                          body.location = _location;
                           request.body = body;
                           request.rejectWithError = closure_0(threadSettings[18]).rejectWithMigratedError();
                           return HTTP.post(request);
                         }),
                 done: false
               };
-              return obj6;
+              return obj7;
             }
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj7 = { value, done: true };
-            return obj7;
+            const obj8 = { value, done: true };
+            return obj8;
           } else {
-            closure_132_7 = value;
-            if (closure_132_7 !== channel2) {
+            closure_132_8 = value;
+            let id;
+            if (channel2 != null) {
+              id = channel2.id;
+            }
+            if (closure_132_8.id !== id) {
               parentMessageId(threadSettings[19]).clearDraft(closure_0.id, DraftType.ThreadSettings);
-              const obj8 = parentMessageId(threadSettings[19]);
+              const obj9 = parentMessageId(threadSettings[19]);
               parentMessageId(threadSettings[19]).clearDraft(closure_0.id, DraftType.FirstThreadMessage);
-              if (auto_archive_duration != null) {
-                tmp61(closure_132_7);
+              if (name != null) {
+                tmp70(closure_132_8);
               }
-              (function sendMessage(id, arg1, items1, arg3, c7) {
-                if (null != c7) {
-                  if (null != arg3) {
-                    if (arg3.length > 0) {
-                      c7(id, arg3, arg1, items1);
+              if (closure_132_3) {
+                !(function sendMessage(id, arg1, items1, arg3, c7) {
+                  if (null != c7) {
+                    if (null != arg3) {
+                      if (arg3.length > 0) {
+                        c7(id, arg3, arg1, items1);
+                      }
                     }
                   }
-                }
-                if (null != items1) {
-                  if (items1.length > 0) {
-                    const obj4 = closure_1_1(6158);
-                    id = id.id;
-                    const obj3 = { location: constants.THREAD_CREATION };
-                    let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8750).parse(id, arg1), obj3);
-                    const obj5 = closure_1_1(8750);
+                  if (null != items1) {
+                    if (items1.length > 0) {
+                      const obj4 = closure_1_1(6130);
+                      id = id.id;
+                      const obj3 = { location: constants.THREAD_CREATION };
+                      let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8722).parse(id, arg1), obj3);
+                      const obj5 = closure_1_1(8722);
+                    }
+                    return sendStickersResult;
                   }
-                  return sendStickersResult;
-                }
-                obj = closure_1_1(6158);
-                sendStickersResult = obj.sendMessage(id.id, closure_1_1(8750).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
-                const obj2 = closure_1_1(8750);
-                const obj6 = { location: constants.THREAD_CREATION };
-              })(closure_132_7, closure_132_0, closure_132_1, closure_132_2, c7);
-              const obj9 = parentMessageId(threadSettings[19]);
+                  obj = closure_1_1(6130);
+                  sendStickersResult = obj.sendMessage(id.id, closure_1_1(8722).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
+                  const obj2 = closure_1_1(8722);
+                  const obj6 = { location: constants.THREAD_CREATION };
+                })(closure_132_8, closure_132_0, closure_132_1, closure_132_2, c7);
+                closure_0(threadSettings[20]).fireSurveyAction(closure_0(threadSettings[21]).SurveyActionTypes.THREAD_CREATED);
+                obj = closure_0(threadSettings[20]);
+              }
+              const obj10 = parentMessageId(threadSettings[19]);
             }
-            parentMessageId(threadSettings[20]).clearAll(closure_0.id, DraftType.FirstThreadMessage);
+            parentMessageId(threadSettings[22]).clearAll(closure_0.id, DraftType.FirstThreadMessage);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
-        } catch (tmp42) {
+        } catch (tmp51) {
           c7 = tmp;
-          throw tmp42;
+          throw tmp51;
         }
       }
     })();
@@ -633,7 +655,7 @@ export function useCreateForumPostCommon(parentChannel) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -668,11 +690,11 @@ export function useCreateForumPostCommon(parentChannel) {
               };
               let num10 = 0;
               if (tmp127[0]) {
-                num10 = closure_0(appliedTags[22]).addFlag(0, constants4.SUPPRESS_NOTIFICATIONS);
+                num10 = closure_0(appliedTags[24]).addFlag(0, constants4.SUPPRESS_NOTIFICATIONS);
                 tmp83 = tmp128;
-                const obj13 = closure_0(appliedTags[22]);
+                const obj13 = closure_0(appliedTags[24]);
               }
-              tmp127 = analyticsLocations(name(appliedTags[21])(closure_0), 2);
+              tmp127 = analyticsLocations(name(appliedTags[23])(closure_0), 2);
               const autoArchiveDuration = closure_0(appliedTags[16]).getAutoArchiveDuration(closure_0, null);
               closure_132_2 = closure_2_17.CHANNEL_THREADS(closure_0.id) + "?use_nested_fields=true";
               const obj8 = { name, auto_archive_duration: autoArchiveDuration, applied_tags, message: null };
@@ -755,7 +777,7 @@ export function useCreateForumPostCommon(parentChannel) {
             obj12.analyticsLocations = analyticsLocations;
             obj12.code = code2;
             obj12.reason = reason;
-            const result = closure_0(appliedTags[24]).handleUploadMessageAttachmentsErrors(obj12);
+            const result = closure_0(appliedTags[26]).handleUploadMessageAttachmentsErrors(obj12);
             throw closure_132_11;
           } else if (2 === tmp12) {
             applicationId = 0;
@@ -788,7 +810,7 @@ export function useCreateForumPostCommon(parentChannel) {
               closure_132_5 = value;
               uploaderFile = closure_132_5.uploaderFile;
               const files = closure_132_5.files;
-              closure_132_3.message.attachments = files.map((item, index) => closure_1_0(applied_tags[23]).getAttachmentPayload(item, index));
+              closure_132_3.message.attachments = files.map((item, index) => closure_1_0(applied_tags[25]).getAttachmentPayload(item, index));
               applicationId = 0;
             }
           } else {
@@ -819,14 +841,14 @@ export function useCreateForumPostCommon(parentChannel) {
             const obj2 = name(appliedTags[19]);
             name(appliedTags[19]).clearDraft(closure_0.id, DraftType.FirstThreadMessage);
             const obj3 = name(appliedTags[19]);
-            name(appliedTags[20]).clearAll(closure_0.id, DraftType.FirstThreadMessage);
-            const obj4 = name(appliedTags[20]);
+            name(appliedTags[22]).clearAll(closure_0.id, DraftType.FirstThreadMessage);
+            const obj4 = name(appliedTags[22]);
             const obj17 = { guildId: closure_0.guild_id, channelId: closure_0.id, postId: closure_132_1.id, applicationId, voiceChatEnabled };
-            const result1 = closure_0(appliedTags[25]).trackForumPostCreated(obj17);
+            const result1 = closure_0(appliedTags[27]).trackForumPostCreated(obj17);
             if (null != closure_132_3.message.application_id) {
               const obj18 = { location: constants5.THREAD_CREATION, invite_type: constants3.APPLICATION, application_id: closure_132_3.message.application_id, guild_id: closure_0.getGuildId(), channel_id: closure_132_1.id, message_id: closure_132_1.id };
-              name(appliedTags[26]).trackWithMetadata(constants2.INVITE_SENT, obj18);
-              const obj20 = name(appliedTags[26]);
+              name(appliedTags[28]).trackWithMetadata(constants2.INVITE_SENT, obj18);
+              const obj20 = name(appliedTags[28]);
             }
             if (closure_4 != null) {
               tmp38(closure_132_1);

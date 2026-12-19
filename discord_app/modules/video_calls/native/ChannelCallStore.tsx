@@ -13,10 +13,10 @@ import apply from "../../../../_runtime/00012_apply.js";
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(10031);
+const ChannelCallConstants = fn(10003);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5521).ParticipantTypes;
-const timeout = new fn(5174).Timeout();
+const ParticipantTypes = fn(5493).ParticipantTypes;
+const timeout = new fn(5146).Timeout();
 let obj = {
   focus: true,
   pipFocus: false,
@@ -30,7 +30,7 @@ let size = {
   y: "Symbol",
   width: "y",
   height: "JSON",
-  screenOrientation: fn(9084).OrientationType.PORTRAIT,
+  screenOrientation: fn(9056).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,
   isVisible: null,
@@ -41,7 +41,7 @@ const size1 = {
   y: "Symbol",
   width: "y",
   height: "JSON",
-  screenOrientation: fn(9084).OrientationType.PORTRAIT,
+  screenOrientation: fn(9056).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,
   isVisible: null,

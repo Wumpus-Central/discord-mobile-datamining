@@ -76,14 +76,14 @@ export function QuestEmbedPreview(questId) {
     const intl = tmp2(1114).intl;
     obj2.title = intl.string(tmp2(1114).t["habP/M"]);
     let obj3 = { rowGenerator: memo, message: memo1, horizontalOffset: 0, pointerEvents: "none" };
-    obj2.children = jsx(stateFromStores(10167), {
+    obj2.children = jsx(stateFromStores(10139), {
       rowGenerator: memo,
       message: memo1,
       horizontalOffset: 0,
       pointerEvents: "none",
     });
-    tmp6 = jsx(stateFromStores(17576), { title: null, children: null });
-    const tmp9 = stateFromStores(17576);
+    tmp6 = jsx(stateFromStores(17633), { title: null, children: null });
+    const tmp9 = stateFromStores(17633);
   }
   return tmp6;
 }

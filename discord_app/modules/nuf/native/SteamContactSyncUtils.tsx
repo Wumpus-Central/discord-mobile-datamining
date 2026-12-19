@@ -6,13 +6,47 @@ import size from "../../../../_runtime/metro/00002__.js";
 const RelationshipTypes = Constants.RelationshipTypes;
 const result = size.fileFinishedImporting("modules/nuf/native/SteamContactSyncUtils.tsx");
 
-export function countSteamContactSyncAddableFriends(first3, first2, fn) {
+export function shouldShowSteamContactSyncHeaderSkip(status, arg1) {
+  let tmp = arg1;
+  if (!arg1) {
+    let tmp3 = "ok" !== status;
+    if (tmp3) {
+      tmp3 = "synced" !== status;
+    }
+    tmp = tmp3;
+  }
+  return tmp;
+}
+export function getSteamContactSyncSecondaryCompletionReason(status, size) {
+  if ("intro" !== status) {
+    if ("not_connected" !== status) {
+      if ("linking" !== status) {
+        if ("private" !== status) {
+          if ("failed" !== status) {
+            if ("settings_failed" !== status) {
+              if ("synced" !== status) {
+                let str7 = "continue_without_adding";
+                if (size > 0) {
+                  str7 = "continue";
+                }
+                return str7;
+              }
+            }
+          }
+        }
+        return "continue_from_error";
+      }
+    }
+  }
+  return "skip";
+}
+export function countSteamContactSyncAddableFriends(first3, sent, fn) {
   let num = 0;
   const iter = first3[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
     let tmp2 = nextResult;
-    let hasItem = first2.has(nextResult);
+    let hasItem = sent.has(nextResult);
     if (!hasItem) {
       hasItem = fn(tmp2) !== RelationshipTypes.NONE;
     }
@@ -217,11 +251,11 @@ export function getSteamContactSyncFocusRef(status, ref1, ref2) {
   }
   return tmp;
 }
-export function shouldAnnounceSteamContactSyncStatus(status, hasItem, size) {
+export function shouldAnnounceSteamContactSyncStatus(status, arg1, size) {
   let tmp = "intro" !== status;
   if (tmp) {
-    let tmp2 = hasItem;
-    if (hasItem) {
+    let tmp2 = arg1;
+    if (arg1) {
       let tmp3 = "sending" === status;
       if (!tmp3) {
         let tmp4 = "ok" === status;

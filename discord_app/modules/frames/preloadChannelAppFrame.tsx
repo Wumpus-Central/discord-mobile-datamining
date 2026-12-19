@@ -1,8 +1,8 @@
 // discord_app/modules/frames/preloadChannelAppFrame.tsx
 import frameLaunchSteps from "timing/frameLaunchSteps.tsx";
 import FrameLaunchTimingManager from "timing/FrameLaunchTimingManager.native.tsx";
-import FrameLaunchTimingTypes from "timing/FrameLaunchTimingTypes.tsx";
 import loadEmbeddedAppCSPForLaunch from "../embedded_apps/csp/loadEmbeddedAppCSPForLaunch.tsx";
+import FrameLaunchTimingTypes from "timing/FrameLaunchTimingTypes.tsx";
 import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget.tsx";
 import FramesStore from "FramesStore.tsx";
 

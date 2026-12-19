@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting(
 
 export default function UserProfileEditableTileAvatarButton(disabled) {
   ({ user, guildId } = disabled);
-  const tmp = guildId(7762);
+  const tmp = guildId(7734);
   items = [UserProfileSettingsStore, GuildMemberStore];
   const items1 = [guildId, user];
   const stateFromStoresObject = user(504).useStateFromStoresObject(
@@ -39,12 +39,12 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
   );
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
   let obj = user(504);
-  const accessibilityValue = user(16868).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(16871)({
+  const accessibilityValue = user(16924).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
+  const onPress = guildId(16927)({
     user,
     guildId,
-    analyticsLocations: tmp(guildId(7789).EDIT_AVATAR).analyticsLocations,
+    analyticsLocations: tmp(guildId(7761).EDIT_AVATAR).analyticsLocations,
     isTryItOut: false,
   });
-  return jsx(guildId(16872), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
+  return jsx(guildId(16928), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
 }

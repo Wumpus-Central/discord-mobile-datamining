@@ -2,7 +2,7 @@
 import CollectiblesCategoryStore from "../../collectibles/CollectiblesCategoryStore.tsx";
 import CollectiblesPurchaseStore from "../../collectibles/CollectiblesPurchaseStore.tsx";
 
-const isProfileFrameRecord = fn(8457).isProfileFrameRecord;
+const isProfileFrameRecord = fn(8429).isProfileFrameRecord;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/getUserProfileEmbedProfileFrame.tsx");
 

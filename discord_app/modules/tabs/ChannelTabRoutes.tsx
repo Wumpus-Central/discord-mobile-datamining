@@ -2,10 +2,11 @@
 import RouteConstants from "../routing/RouteConstants.tsx";
 import _mod1101 from "../../../_runtime/metro/01101__.js";
 import util from "../../intl/index.native.tsx";
-import _modDef2900 from "../parent_tools/FamilyCenter.messages.js";
-import _modDef2932 from "../premium/powerups/GuildPowerups.messages.js";
-import _modDef3520 from "../game_server/GameServer.messages.js";
-import _modDef4462 from "../conjure/intl/ConjureUntranslated.messages.js";
+import _modDef2870 from "../parent_tools/FamilyCenter.messages.js";
+import _modDef2902 from "../premium/powerups/GuildPowerups.messages.js";
+import _modDef3490 from "../game_server/GameServer.messages.js";
+import _modDef4434 from "../conjure/intl/ConjureUntranslated.messages.js";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import matchPathCompat from "../routing/matchPathCompat.tsx";
 import RouteUtils from "../routing/RouteUtils.tsx";
 import Constants from "../../Constants.tsx";
@@ -36,28 +37,44 @@ function getRouteTabForLocation(location) {
       if (null != matchPathResult) {
         if (isStaticChannelRoute(matchPathResult.params.page)) {
           obj3 = { page: matchPathResult.params.page, guildId: matchPathResult.params.guildId };
-          let obj6 = obj3;
+          let obj8 = obj3;
         }
-        const page = obj6.page;
-        if ("other" !== page) {
-          const obj4 = { kind: "route", routePath: combined, routeLabel: null };
-          let stringResult;
-          if (obj3[page] != null) {
-            stringResult = tmp13();
+        const page = obj8.page;
+        if ("other" === page) {
+          const obj4 = { path: path2 };
+          if (null != tmp3Result4.matchPath(pathname, obj4)) {
+            const obj5 = { path: path2, exact: true };
+            const matchPathResult1 = matchPathCompat.matchPath(pathname, obj5);
+            let pseudoGuild;
+            if (null != matchPathResult1) {
+              pseudoGuild = PseudoGuildLookup.getPseudoGuild(matchPathResult1.params.guildId);
+              const tmp3Result6 = PseudoGuildLookup;
+            }
+            let tmp16 = null;
+            if (null != pseudoGuild) {
+              tmp16 = null;
+              if (!pseudoGuild.navigation.remembersSelection) {
+                const obj6 = { kind: "route", routePath: combined, routeLabel: null };
+                const identity = pseudoGuild.identity;
+                obj6.routeLabel = identity.getDisplayName();
+                tmp16 = obj6;
+              }
+            }
+            return tmp16;
           }
-          if (stringResult == null) {
-            const intl = util.intl;
-            stringResult = intl.string(util.t["/7xJCF"]);
-          }
-          obj4.routeLabel = stringResult;
-          let tmp12 = obj4;
-        } else {
-          matchPathCompat;
-          { path: null }.path = path2;
-          tmp12 = null;
-          const obj5 = { path: null };
+          tmp3Result4 = matchPathCompat;
         }
-        return tmp12;
+        const obj7 = { kind: "route", routePath: combined, routeLabel: null };
+        let stringResult;
+        if (obj3[page] != null) {
+          stringResult = tmp12();
+        }
+        if (stringResult == null) {
+          const intl = util.intl;
+          stringResult = intl.string(util.t["/7xJCF"]);
+        }
+        obj7.routeLabel = stringResult;
+        return obj7;
       }
       const found = items.find((path) => {
         path = path.path;
@@ -80,7 +97,7 @@ function getRouteTabForLocation(location) {
       if (str3 == null) {
         str3 = "other";
       }
-      obj6 = { page: str3, guildId: null };
+      obj8 = { page: str3, guildId: null };
       const tmp3Result = matchPathCompat;
     }
   }
@@ -96,7 +113,19 @@ const RouteParam3 = RouteUtils.RouteParam;
 const path2 = Routes.CHANNEL(RouteParam3.guildId());
 const RouteParam4 = RouteUtils.RouteParam;
 const path3 = Routes.CHANNEL(RouteParam4.guildId(), ":page");
-const items = [{ page: "friends", path: Routes.FRIENDS, exact: true }, { page: "collectibles_shop", path: Routes.COLLECTIBLES_SHOP }, { page: "quests", path: Routes.QUEST_HOME }, { page: "nitro", path: Routes.APPLICATION_STORE }, { page: "discover", path: Routes.GLOBAL_DISCOVERY }, { page: "discover", path: Routes.GUILD_DISCOVERY }, { page: "message_requests", path: Routes.MESSAGE_REQUESTS }, { page: "icymi", path: Routes.ICYMI }, { page: "library", path: Routes.APPLICATION_LIBRARY }, { page: "family_center", path: Routes.FAMILY_CENTER }, { page: "my_projects", path: Routes.CONJURE }, ];
+const items = [
+  { page: "friends", path: Routes.FRIENDS, exact: true },
+  { page: "collectibles_shop", path: Routes.COLLECTIBLES_SHOP },
+  { page: "quests", path: Routes.QUEST_HOME },
+  { page: "nitro", path: Routes.APPLICATION_STORE },
+  { page: "discover", path: Routes.GLOBAL_DISCOVERY },
+  { page: "discover", path: Routes.GUILD_DISCOVERY },
+  { page: "message_requests", path: Routes.MESSAGE_REQUESTS },
+  { page: "icymi", path: Routes.ICYMI },
+  { page: "library", path: Routes.APPLICATION_LIBRARY },
+  { page: "family_center", path: Routes.FAMILY_CENTER },
+  { page: "my_projects", path: Routes.CONJURE },
+];
 const guildIdResult = RouteParam.guildId();
 let obj = { page: "friends", path: Routes.FRIENDS, exact: true };
 items[11] = { page: "notifications", path: Routes.CHANNEL(RouteConstants.NOTIFICATIONS_INBOX), exact: true };
@@ -135,24 +164,24 @@ let obj3 = {
   },
   family_center() {
     const intl = util.intl;
-    return intl.string(_modDef2900.RZqaJn);
+    return intl.string(_modDef2870.RZqaJn);
   },
   my_projects() {
     const intl = util.intl;
-    return intl.string(_modDef4462.uk6jhJ);
+    return intl.string(_modDef4434.uk6jhJ);
   },
   notifications() {
     const intl = util.intl;
     return intl.string(util.t.HcoRu0);
-  }
+  },
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4462.uk6jhJ);
+  return intl.string(_modDef4434.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4462.uk6jhJ);
+  return intl.string(_modDef4434.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = util.intl;
@@ -188,11 +217,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef2932.yv3DJJ);
+  return intl.string(_modDef2902.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef3520.vCzwM7);
+  return intl.string(_modDef3490.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = util.intl;

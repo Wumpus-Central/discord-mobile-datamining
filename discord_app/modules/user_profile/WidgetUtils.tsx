@@ -6,9 +6,9 @@ import utils from "../content_classification/utils.tsx";
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes.tsx";
 import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes.tsx";
 import useGame2 from "../games/hooks/useGame.tsx";
-import WidgetGameTag from "../../../discord_common/js/shared/shared-constants/WidgetGameTag.tsx";
 import UserWidgetLimits from "../../../discord_common/js/shared/shared-constants/UserWidgetLimits.tsx";
 import WidgetActionCreatorsDefault from "WidgetActionCreators.tsx";
+import WidgetGameTag from "../../../discord_common/js/shared/shared-constants/WidgetGameTag.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import UserStore from "../../stores/UserStore.tsx";
 import UserProfileStore from "UserProfileStore.tsx";
@@ -161,8 +161,8 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7956).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(15163).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7928).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(10915).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 

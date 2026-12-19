@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const ConjurePublishNotesSheetDefault = ConjurePublishNotesSheet;
 const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 
-const _modDef4462 = items(4462);
+const _modDef4434 = items(4434);
 require = fn;
 function PatchNotesLink(projectId) {
   projectId = projectId.projectId;
@@ -44,7 +44,7 @@ function PatchNotesLink(projectId) {
           );
         },
       };
-      let formatResult = intl2.format(_modDef4462["35VEu5"], obj2);
+      let formatResult = intl2.format(_modDef4434["35VEu5"], obj2);
     } else {
       const intl = projectId(1114).intl;
       let obj3 = {
@@ -61,7 +61,7 @@ function PatchNotesLink(projectId) {
           }
         },
       };
-      formatResult = intl.format(_modDef4462["6/zJpD"], obj3);
+      formatResult = intl.format(_modDef4434["6/zJpD"], obj3);
     }
     obj = { children: null };
     items = [" ", formatResult];
@@ -108,7 +108,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [intl.format(require("conjurePublishCard").publishNoticeMessage(notice, name, tmp4.automod), obj2)];
   if (null != tmp4.guildId) {
     const obj3 = { guildId: tmp4.guildId, update: notice.update };
-    let tmp9 = closure_3(tmp6(19605).ConjureAutomodSettingsLink, obj3);
+    let tmp9 = closure_3(tmp6(19562).ConjureAutomodSettingsLink, obj3);
   } else {
     tmp9 = null;
     if (!tmp4.automod) {

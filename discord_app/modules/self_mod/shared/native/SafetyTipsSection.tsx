@@ -7,7 +7,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   image: { alignSelf: "center", justifySelf: "center" },
   tips: {
@@ -26,20 +26,20 @@ export default function SafetyTipsContainer(children) {
   let showHeader = children.showHeader;
   const tmp = closure_6();
   items = [
-    closure_4(View, { style: tmp.image, children: closure_4(safetyTips(11863).SafetyBookletSpotIllustration, {}) }),
+    closure_4(View, { style: tmp.image, children: closure_4(safetyTips(12017).SafetyBookletSpotIllustration, {}) }),
     ,
   ];
   if (showHeader) {
     const obj2 = { style: tmp.text, variant: "heading-xl/semibold", children: null };
     const intl = tmp3(1114).intl;
     obj2.children = intl.string(tmp3(1114).t.eAbVfS);
-    showHeader = closure_4(tmp3(5855).Text, obj2);
+    showHeader = closure_4(tmp3(5827).Text, obj2);
   }
   const obj3 = { spacing: 16, children: null };
   const obj4 = { spacing: 8, align: "center", justify: "center", children: null };
   const items1 = [
     showHeader,
-    closure_4(safetyTips(5855).Text, {
+    closure_4(safetyTips(5827).Text, {
       style: tmp.text,
       accessibilityRole: "header",
       variant: "body-md/medium",
@@ -48,8 +48,8 @@ export default function SafetyTipsContainer(children) {
     }),
   ];
   obj4.children = items1;
-  items[1] = closure_5(safetyTips(5854).Stack, obj4);
-  const obj = { style: tmp.image, children: closure_4(safetyTips(11863).SafetyBookletSpotIllustration, {}) };
+  items[1] = closure_5(safetyTips(5826).Stack, obj4);
+  const obj = { style: tmp.image, children: closure_4(safetyTips(12017).SafetyBookletSpotIllustration, {}) };
   const obj5 = {
     style: tmp.text,
     accessibilityRole: "header",
@@ -64,5 +64,5 @@ export default function SafetyTipsContainer(children) {
     ),
   });
   obj3.children = items;
-  return closure_5(safetyTips(5854).Stack, obj3);
+  return closure_5(safetyTips(5826).Stack, obj3);
 }

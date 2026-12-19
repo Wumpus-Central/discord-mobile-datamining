@@ -12,7 +12,7 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const getGuildEveryoneRoleId = fn(5197).getGuildEveryoneRoleId;
+const getGuildEveryoneRoleId = fn(5169).getGuildEveryoneRoleId;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureBotPermissionSettings.tsx");
@@ -208,7 +208,7 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

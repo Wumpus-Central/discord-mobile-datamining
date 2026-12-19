@@ -53,9 +53,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(10049).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5240).getUserCommunicationDisabledVersion;
-const Changeset = fn(8517).Changeset;
+let closure_6 = fn(10021).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5212).getUserCommunicationDisabledVersion;
+const Changeset = fn(8489).Changeset;
 const Constants = fn(1071);
 ({
   ActivityActionTypes: closure_11,
@@ -177,7 +177,7 @@ class MessagesRenderer {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -210,7 +210,7 @@ class MessagesRenderer {
                     const tmp26 = findMessageIndex(tmp11(tmp12[22]).castChannelIdAsMessageId(channel.id));
                     if (null == tmp26) {
                       previousMessages = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "+95" };
                     } else {
                       const obj8 = { animated: !useReducedMotion };
                       tmp11(tmp12[17]).scrollTo(ref.current, tmp26, obj8);

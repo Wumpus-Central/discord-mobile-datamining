@@ -94,8 +94,8 @@ export function reset() {
       initiatedPurchaseFromNewFlow: false,
       isPaymentSuccess: false,
       mobileWebRedirectCheckoutStatus: str,
-      onPaymentSuccess: "apply",
-      onPaymentDismiss: "useRef",
+      onPaymentSuccess: "isArray",
+      onPaymentDismiss: "unicodeVersion",
     });
   });
 }

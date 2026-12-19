@@ -15,7 +15,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -116,9 +116,9 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
         }
         const promise = new Promise((arg0) => {
           const clientId = arg0;
-          closure_1_0(5921).dismissKeyboard();
-          let obj = closure_1_0(5921);
-          closure_1_0(12641).openOAuth2Modal({
+          closure_1_0(5893).dismissKeyboard();
+          let obj = closure_1_0(5893);
+          closure_1_0(12719).openOAuth2Modal({
             clientId,
             integrationType,
             scopes,

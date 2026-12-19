@@ -1,7 +1,7 @@
 // discord_app/modules/notifications/settings/native/SystemNotifPermissionLayout.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import _modDef3360 from "../../NotificationSettings.messages.js";
+import _modDef3330 from "../../NotificationSettings.messages.js";
 import openNotificationSettingsDefault from "../../../native_permissions/mobile/openNotificationSettings.native.tsx";
 import NotificationPermissionUtil from "../../../nuf/native/NotificationPermissionUtil.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -127,8 +127,8 @@ function SystemNotifPermissionHeader() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, NOOP: closure_9 } = Constants);
-let closure_10 = fn(6677).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13597);
+let closure_10 = fn(6649).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13668);
 ({
   EventActionLocation: closure_11,
   EventActionType: closure_12,
@@ -138,19 +138,19 @@ const NotificationPermissionConstants = fn(13597);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
 let obj = {
-  "111_realtime": _modDef3360.dF4FmA,
-  "222_social": _modDef3360.tgF0IR,
-  "333_server": _modDef3360.rwJXCw,
-  "444_other": _modDef3360["8gfmjs"],
+  "111_realtime": _modDef3330.dF4FmA,
+  "222_social": _modDef3330.tgF0IR,
+  "333_server": _modDef3330.rwJXCw,
+  "444_other": _modDef3330["8gfmjs"],
 };
 let obj2 = {
-  "111_realtime": _modDef3360.CPpRtR,
-  "222_social": _modDef3360.UbGSlJ,
-  "333_server": _modDef3360.Jweb0a,
-  "444_other": _modDef3360.XJ1gEw,
+  "111_realtime": _modDef3330.CPpRtR,
+  "222_social": _modDef3330.UbGSlJ,
+  "333_server": _modDef3330.Jweb0a,
+  "444_other": _modDef3330.XJ1gEw,
 };
 const redux = noop.createContext(undefined);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj3 = {
   container: { paddingTop: nativeDefault.space.PX_16 },
   card: null,
@@ -186,7 +186,7 @@ export default function SystemNotifPermissionLayout(node) {
   const effect = noop.useEffect(() => {
     closure_1 = async function _loadPermissionStatus() {
       closure_1 = tmp3;
-      await closure_2_1(6691).getNotificationAuthorizationStatus();
+      await closure_2_1(6663).getNotificationAuthorizationStatus();
       if (1 === tmp7) {
         c2 = 0;
         if (closure_129_0) {
@@ -200,15 +200,15 @@ export default function SystemNotifPermissionLayout(node) {
         closure_128_0 = value;
         if (closure_129_0) {
           if (null != closure_128_0) {
-            const result = node(13599).updateNotificationAuthorizationStatus(closure_128_0);
-            node(13599);
+            const result = node(13670).updateNotificationAuthorizationStatus(closure_128_0);
+            node(13670);
           }
           v2(true);
           c2 = 0;
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       }
       return value;

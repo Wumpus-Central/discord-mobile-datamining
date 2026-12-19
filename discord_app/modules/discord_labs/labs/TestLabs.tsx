@@ -1,6 +1,6 @@
 // discord_app/modules/discord_labs/labs/TestLabs.tsx
 import _modDef2205 from "TestLabs.messages.js";
-import _modDef15915 from "../../../../_runtime/metro/15915__.js";
+import _modDef15969 from "../../../../_runtime/metro/15969__.js";
 import createLab_mod from "../createLab.tsx";
 
 const obj = {};
@@ -19,7 +19,7 @@ const merged = Object.assign(createLab(obj2));
 const obj6 = {
   name: _modDef2205.xRffm6,
   description: _modDef2205.VRqob5,
-  visual: { type: "image", src: _modDef15915, alt: _modDef2205.ipB042, caption: _modDef2205["k2/+lR"] },
+  visual: { type: "image", src: _modDef15969, alt: _modDef2205.ipB042, caption: _modDef2205["k2/+lR"] },
   changes: _modDef2205.zmk81A,
   learnMoreUrl: "https://support.discord.com",
   details: _modDef2205["z8EBS/"],
@@ -45,7 +45,7 @@ obj9.isTreatment = function isTreatment(enabled) {
   return enabled.enabled;
 };
 const merged1 = Object.assign(createLab(obj9));
-const obj7 = { type: "image", src: _modDef15915, alt: _modDef2205.ipB042, caption: _modDef2205["k2/+lR"] };
+const obj7 = { type: "image", src: _modDef15969, alt: _modDef2205.ipB042, caption: _modDef2205["k2/+lR"] };
 obj8.content = {
   name: _modDef2205.DJFf84,
   description: _modDef2205.lWLqMp,

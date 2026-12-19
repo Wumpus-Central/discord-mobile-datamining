@@ -380,7 +380,7 @@ class BaseActivityPanelPIPView {
   }
 }
 const View = fn(17).View;
-const ActivityPanelConstants = fn(5511);
+const ActivityPanelConstants = fn(5483);
 const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
 ({
   ActivityPanelModes: closure_10,
@@ -388,15 +388,15 @@ const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
   ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_12,
   LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: map1,
 } = ActivityPanelConstants);
-let closure_14 = fn(20172).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_14 = fn(20129).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 let ThemeTypes = fn(1071).ThemeTypes;
-const PIP_WINDOW_OFFSET = fn(11801).PIP_WINDOW_OFFSET;
-const ActivityLayoutMode = fn(12453).ActivityLayoutMode;
+const PIP_WINDOW_OFFSET = fn(11955).PIP_WINDOW_OFFSET;
+const ActivityLayoutMode = fn(11035).ActivityLayoutMode;
 let jsx = fn(21).jsx;
 let closure_19 = { duration: 300 };
 const native = fn(1189);
 const boxShadowStyle = native.generateBoxShadowStyle(fn(1189).EXPERIMENTAL_HIGH_ELEVATION_SHADOW_PARAMS);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { wrapper: null, mask: null };
 let merged = Object.assign(ACTIVITY_PIP_SIZE);
 const merged1 = Object.assign(boxShadowStyle);

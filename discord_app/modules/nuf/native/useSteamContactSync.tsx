@@ -30,7 +30,7 @@ let result = size.fileFinishedImporting("modules/nuf/native/useSteamContactSync.
 export default function useSteamContactSync(current) {
   function sendFriendRequests() {
     const self = this;
-    const apply = closure_32.apply;
+    const apply = closure_31.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
@@ -38,7 +38,7 @@ export default function useSteamContactSync(current) {
     }
     return applyArgumentsResult;
   }
-  closure_32 = async function _sendFriendRequests(arg0) {
+  closure_31 = async function _sendFriendRequests(arg0) {
     dependencyMap = arg0;
     c13 = 0;
     c14 = 0;
@@ -54,7 +54,7 @@ export default function useSteamContactSync(current) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         while (true) {
@@ -105,7 +105,7 @@ export default function useSteamContactSync(current) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "+95" };
                         }
                       } else {
                         try {
@@ -133,12 +133,12 @@ export default function useSteamContactSync(current) {
                                     obj4.steamAccountId = dependencyMap.resultSteamAccountId;
                                     v2 = 2;
                                     c5 = 1;
-                                    const obj6 = { value: closure_2_1(8122).addRelationship(obj4, undefined, dependencyMap(8122).RelationshipErrorUXConfig.SHOW_ONLY_IF_ACTION_NEEDED), done: false };
+                                    const obj6 = { value: closure_2_1(8094).addRelationship(obj4, undefined, dependencyMap(8094).RelationshipErrorUXConfig.SHOW_ONLY_IF_ACTION_NEEDED), done: false };
                                     return obj6;
                                   }
                                 }
                                 set.delete(userId);
-                                v2(/* F149034 */ function() { ... });
+                                v2(/* F148946 */ function() { ... });
                                 c5 = 3;
                                 return { value: 0, done: true };
                               } else {
@@ -170,7 +170,7 @@ export default function useSteamContactSync(current) {
                                 const _Set = Set;
                                 set = new Set(closure_130_0.sentIds);
                                 closure_1_6(set);
-                                v2(/* F149035 */ function() { ... });
+                                v2(/* F148947 */ function() { ... });
                                 c3 = 0;
                               } else {
                                 c3 = 0;
@@ -235,7 +235,7 @@ export default function useSteamContactSync(current) {
                 }
               }
               c14 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else if (1 === tmp5) {
             constants = 0;
@@ -453,7 +453,7 @@ export default function useSteamContactSync(current) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             try {
@@ -487,7 +487,7 @@ export default function useSteamContactSync(current) {
                   } else {
                     c3 = 0;
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 }
               } else {
@@ -520,9 +520,16 @@ export default function useSteamContactSync(current) {
     }
   }, []);
   const items4 = [callback3, callback4];
+  const items5 = [callback2, callback1, callback];
   const callback5 = obj.useCallback(() => {
+    let str = arg0;
+    if (arg0 === undefined) {
+      str = "unspecified";
+    }
     const current = closure_16.current;
     if (current.active) {
+      const obj = { reason: str, operation: current.operation };
+      logger.info("Completing Steam step", obj);
       callback4();
       current.active = false;
       current.busy = false;
@@ -537,11 +544,10 @@ export default function useSteamContactSync(current) {
       const current2 = ref.current;
       if (current2 != null) {
         current2(current.userId !== AuthenticationStore.getId() || !current.sentFriendRequest);
-        const tmp10 = current.userId !== AuthenticationStore.getId() || !current.sentFriendRequest;
+        const tmp12 = current.userId !== AuthenticationStore.getId() || !current.sentFriendRequest;
       }
     }
   }, items4);
-  const items5 = [callback2, callback1, callback];
   const callback6 = obj.useCallback((arg0, arg1, arg2) => {
     closure_0 = arg0;
     closure_1 = arg2;
@@ -579,7 +585,7 @@ export default function useSteamContactSync(current) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -611,7 +617,7 @@ export default function useSteamContactSync(current) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "+95" };
                           }
                         } else {
                           try {
@@ -625,7 +631,7 @@ export default function useSteamContactSync(current) {
                               return obj;
                             } else {
                               c0 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "JSON", done: "+95" };
                             }
                           } catch (tmp4) {
                             c0 = tmp;
@@ -668,7 +674,7 @@ export default function useSteamContactSync(current) {
             return obj;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp23) {
         c5 = tmp;
@@ -718,8 +724,8 @@ export default function useSteamContactSync(current) {
     return applyArgumentsResult;
   };
   _require = first1(function*() {
-    if (c5 === 2) {
-      c5 = 3;
+    if (c8 === 2) {
+      c8 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp8 === 3) {
       if (arg0 === 1) {
@@ -728,111 +734,136 @@ export default function useSteamContactSync(current) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
-        c5 = 2;
-        if (0 === v6) {
+        c8 = 2;
+        if (0 === c7) {
           if (arg0 === 1) {
-            c5 = 3;
+            c8 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 3;
+            c8 = 3;
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            closure_128_0 = undefined;
-            closure_128_1 = undefined;
+            closure_3 = tmp6;
+            closure_131_0 = undefined;
+            closure_131_1 = undefined;
             let steamContactSyncLinkEpoch;
-            closure_128_3 = undefined;
-            closure_128_4 = undefined;
+            closure_131_3 = undefined;
+            closure_131_4 = undefined;
+            closure_131_5 = undefined;
             let body;
-            closure_128_6 = undefined;
-            closure_128_7 = undefined;
-            let status;
+            closure_131_7 = undefined;
+            closure_131_8 = undefined;
+            let status4;
             const current = ref.current;
-            closure_128_0 = current;
+            closure_131_0 = current;
             if (callback(current.operation)) {
               if (!current.busy) {
                 callback3();
                 current.busy = true;
                 const sum = current.operation + 1;
                 current.operation = sum;
-                closure_128_1 = sum;
-                steamContactSyncLinkEpoch = tmp6(tmp195[12]).getSteamContactSyncLinkEpoch();
+                closure_131_1 = sum;
+                steamContactSyncLinkEpoch = status(status3[12]).getSteamContactSyncLinkEpoch();
                 current.resultSteamAccountId = undefined;
                 const _AbortController = AbortController;
                 const abortController = new AbortController();
                 current.controller = abortController;
-                tmp4("searching");
+                status2("searching");
                 closure_1_14(false);
-                c3 = 2;
-                const tmp184 = ref();
+                c6 = 2;
+                const tmp210 = ref();
                 const accounts = closure_8.getAccounts();
                 const found = accounts.filter((type) => type.type === constants.STEAM && !type.revoked);
                 let id;
                 if (1 === found.length) {
                   id = found[0].id;
                 }
-                closure_128_3 = id;
-                if (null != tmp184) {
-                  if (!tmp184.friendSync) {
-                    v6 = 4;
-                    c5 = 1;
-                    const obj5 = { value: findFriends(tmp195[14]).setFriendSync(constants.STEAM, tmp184.id, true), done: false };
+                closure_131_3 = id;
+                if (null != tmp210) {
+                  if (!tmp210.friendSync) {
+                    c6 = 3;
+                    c7 = 5;
+                    c8 = 1;
+                    const obj5 = { value: findFriends(status3[14]).setFriendSync(constants.STEAM, tmp210.id, true), done: false };
                     return obj5;
                   }
                 }
-                const HTTP = tmp6(tmp195[15]).HTTP;
-                const obj6 = { url: "/users/@me/connections/steam/friend-matches", oldFormErrors: true, rejectWithError: true, retries: 0, timeout: 20000, signal: closure_128_0.controller.signal };
-                v6 = 3;
-                c5 = 1;
-                const obj8 = { value: HTTP.post(obj6), done: false };
-                return obj8;
+                const HTTP = status(status3[15]).HTTP;
+                const obj6 = { url: "/users/@me/connections/steam/friend-matches", oldFormErrors: true, rejectWithError: true, retries: 0, timeout: 20000, signal: closure_131_0.controller.signal };
+                c7 = 4;
+                c8 = 1;
+                const obj7 = { value: HTTP.post(obj6), done: false };
+                return obj7;
               }
             }
-            c5 = 3;
+            c8 = 3;
           }
         } else if (1 !== tmp9) {
           if (2 === tmp9) {
-            c3 = 1;
-            closure_128_9 = tmp195;
-            if (callback(closure_128_1)) {
-              status = closure_128_9.status;
-              if (404 === status) {
-                ref.info("Steam friend matching is unavailable; continuing onboarding");
-                callback5();
-              } else {
-                let str2 = "failed";
-                if (429 === status) {
-                  str2 = "rate_limited";
-                }
-                tmp4(str2);
+            c6 = 1;
+            status4 = tmp221.status;
+            status = status4;
+            if (status4 == null) {
+              status = null;
+            }
+            const obj9 = { status, operation: closure_131_1 };
+            ref.info("Match search POST failed", obj9);
+            if (callback(closure_131_1)) {
+              let str2 = "failed";
+              if (429 === status4) {
+                str2 = "rate_limited";
               }
+              status2(str2);
             }
           } else if (3 === tmp9) {
+            c6 = 2;
+            closure_131_10 = tmp221;
+            status = closure_131_10.status;
+            status2 = status;
+            if (status == null) {
+              status2 = null;
+            }
+            const obj11 = { status: status2, operation: closure_131_1 };
+            ref.info("Friend-sync PATCH failed", obj11);
+            if (callback(closure_131_1)) {
+              status2("settings_failed");
+            }
+            c6 = 0;
+            if (callback(closure_131_1)) {
+              closure_131_0.busy = false;
+            }
+            c8 = 3;
+            const obj12 = { value: undefined, done: true };
+            return obj12;
+          } else if (4 === tmp9) {
             if (arg0 === 1) {
-              c5 = 3;
+              c8 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c3 = 0;
-              if (callback(closure_128_1)) {
-                closure_128_0.busy = false;
+              c6 = 0;
+              if (callback(closure_131_1)) {
+                closure_131_0.busy = false;
               }
-              c5 = 3;
-              const obj10 = { value, done: true };
-              return obj10;
+              c8 = 3;
+              const obj13 = { value, done: true };
+              return obj13;
             } else {
-              closure_128_4 = value;
-              if (callback(closure_128_1)) {
-                body = closure_128_4.body;
+              closure_131_5 = value;
+              const obj14 = { status: closure_131_5.status, operation: closure_131_1 };
+              ref.info("Match search POST completed", obj14);
+              if (callback(closure_131_1)) {
+                body = closure_131_5.body;
                 if ("not_connected" === body.status) {
-                  if (steamContactSyncLinkEpoch !== obj19.getSteamContactSyncLinkEpoch()) {
-                    v6 = 5;
-                    c5 = 1;
-                    const obj11 = {
-                      value: tmp6(tmp195[13]).queueSteamContactSyncSave(first1(function*() {
+                  if (steamContactSyncLinkEpoch !== obj24.getSteamContactSyncLinkEpoch()) {
+                    c7 = 6;
+                    c8 = 1;
+                    const obj15 = {
+                      value: status(status3[13]).queueSteamContactSyncSave(first1(function*() {
                                         if (c0 === 2) {
                                           c0 = 3;
                                           throw new TypeError("Generator functions may not be called on executing generators");
@@ -843,7 +874,7 @@ export default function useSteamContactSync(current) {
                                             const obj2 = { value, done: true };
                                             return obj2;
                                           } else {
-                                            return { value: "JSON", done: null };
+                                            return { value: "JSON", done: "+95" };
                                           }
                                         } else {
                                           try {
@@ -857,7 +888,7 @@ export default function useSteamContactSync(current) {
                                               return obj;
                                             } else {
                                               c0 = 3;
-                                              return { value: "JSON", done: null };
+                                              return { value: "JSON", done: "+95" };
                                             }
                                           } catch (tmp4) {
                                             c0 = tmp;
@@ -867,164 +898,180 @@ export default function useSteamContactSync(current) {
                                       })),
                       done: false
                     };
-                    return obj11;
+                    return obj15;
                   } else {
-                    closure_128_0.linkStatus = "not_connected";
-                    if (null != closure_128_0.userId) {
-                      const result = tmp6(tmp195[12]).setSteamContactSyncConnectionLinked(closure_128_0.userId, false);
-                      const obj7 = tmp6(tmp195[12]);
+                    closure_131_0.linkStatus = "not_connected";
+                    if (null != closure_131_0.userId) {
+                      const result = status(status3[12]).setSteamContactSyncConnectionLinked(closure_131_0.userId, false);
+                      const obj8 = status(status3[12]);
                     }
                   }
-                  obj19 = tmp6(tmp195[12]);
+                  obj24 = status(status3[12]);
                 }
                 if ("ok" === body.status) {
                   const accounts1 = closure_8.getAccounts();
-                  closure_128_6 = accounts1.filter((type) => type.type === constants.STEAM && !type.revoked);
-                  let tmp96;
-                  if (1 === closure_128_6.length) {
-                    if (closure_128_6[0].id === closure_128_3) {
-                      tmp96 = closure_128_3;
+                  closure_131_7 = accounts1.filter((type) => type.type === constants.STEAM && !type.revoked);
+                  let tmp101;
+                  if (1 === closure_131_7.length) {
+                    if (closure_131_7[0].id === closure_131_3) {
+                      tmp101 = closure_131_3;
                     }
                   }
-                  closure_128_0.resultSteamAccountId = tmp96;
-                  const backoff = closure_128_0.backoff;
+                  closure_131_0.resultSteamAccountId = tmp101;
+                  const backoff = closure_131_0.backoff;
                   backoff.succeed();
                   const friend_suggestions = body.friend_suggestions;
-                  closure_128_7 = friend_suggestions.filter((suggested_user) => relationshipType.getRelationshipType(suggested_user.suggested_user.id) === constants2.NONE);
-                  const obj14 = {};
+                  closure_131_8 = friend_suggestions.filter((suggested_user) => relationshipType.getRelationshipType(suggested_user.suggested_user.id) === constants2.NONE);
+                  const obj18 = {};
                   const merged = Object.assign(body);
-                  obj14.friend_suggestions = closure_128_7;
-                  let tmp112 = body.friend_suggestions.length > 0;
-                  if (tmp112) {
-                    tmp112 = 0 === closure_128_7.length;
+                  obj18.friend_suggestions = closure_131_8;
+                  let tmp117 = body.friend_suggestions.length > 0;
+                  if (tmp117) {
+                    tmp117 = 0 === closure_131_8.length;
                   }
-                  obj14.allMatchesFiltered = tmp112;
-                  tmp195(obj14);
+                  obj18.allMatchesFiltered = tmp117;
+                  status3(obj18);
                   const _Set = Set;
-                  const found1 = closure_128_7.filter((suggested_user) => {
+                  const found1 = closure_131_8.filter((suggested_user) => {
                     sentIds = sentIds.sentIds;
                     return !sentIds.has(suggested_user.suggested_user.id);
                   });
                   set = new Set(found1.map((suggested_user) => suggested_user.suggested_user.id));
-                  v6(set);
-                  tmp4("ok");
+                  tmp4(set);
+                  status2("ok");
                 } else {
                   if ("private" !== body.status) {
                     if ("rate_limited" !== body.status) {
                       let str = "failed";
                     }
-                    tmp82(str);
+                    tmp87(str);
                   }
                   str = body.status;
                 }
-                c3 = 1;
+                c6 = 1;
               } else {
-                c3 = 0;
-                if (callback(closure_128_1)) {
-                  closure_128_0.busy = false;
+                c6 = 0;
+                if (callback(closure_131_1)) {
+                  closure_131_0.busy = false;
                 }
-                c5 = 3;
-                return { value: "JSON", done: null };
+                c8 = 3;
+                return { value: "JSON", done: "+95" };
               }
             }
-          } else if (4 === tmp9) {
+          } else if (5 === tmp9) {
             if (arg0 === 1) {
-              c5 = 3;
+              c8 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c3 = 0;
-              if (callback(closure_128_1)) {
-                closure_128_0.busy = false;
+              c6 = 0;
+              if (callback(closure_131_1)) {
+                closure_131_0.busy = false;
               }
-              c5 = 3;
-              const obj15 = { value, done: true };
-              return obj15;
-            } else if (!callback(closure_128_1)) {
-              c3 = 0;
-              if (callback(closure_128_1)) {
-                closure_128_0.busy = false;
+              c8 = 3;
+              const obj19 = { value, done: true };
+              return obj19;
+            } else {
+              closure_131_4 = value;
+              let status1;
+              if (closure_131_4 != null) {
+                status1 = closure_131_4.status;
               }
-              c5 = 3;
-              return { value: "JSON", done: null };
+              status3 = status1;
+              if (status1 == null) {
+                status3 = null;
+              }
+              const obj20 = { status: status3, operation: closure_131_1 };
+              ref.info("Friend-sync PATCH completed", obj20);
+              c6 = 2;
+              if (!callback(closure_131_1)) {
+                c6 = 0;
+                if (callback(closure_131_1)) {
+                  closure_131_0.busy = false;
+                }
+                c8 = 3;
+                return { value: "JSON", done: "+95" };
+              }
             }
           } else {
-            if (5 === tmp9) {
+            if (6 === tmp9) {
               if (arg0 === 1) {
-                c5 = 3;
+                c8 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c3 = 0;
-                if (callback(closure_128_1)) {
-                  closure_128_0.busy = false;
+                c6 = 0;
+                if (callback(closure_131_1)) {
+                  closure_131_0.busy = false;
                 }
-                c5 = 3;
-                const obj16 = { value, done: true };
-                return obj16;
-              } else if (callback(closure_128_1)) {
-                closure_128_0.busy = false;
-                if ("active" === closure_128_0.appState) {
+                c8 = 3;
+                const obj21 = { value, done: true };
+                return obj21;
+              } else if (callback(closure_131_1)) {
+                closure_131_0.busy = false;
+                if ("active" === closure_131_0.appState) {
                   if (!obj2.getIsInAppBrowserOpen()) {
-                    if (null == closure_128_0.browserOpeningOperation) {
-                      v6 = 6;
-                      c5 = 1;
-                      const obj17 = { value: closure_129_1(), done: false };
-                      return obj17;
+                    if (null == closure_131_0.browserOpeningOperation) {
+                      c7 = 7;
+                      c8 = 1;
+                      const obj22 = { value: closure_132_1(), done: false };
+                      return obj22;
                     }
                   }
-                  obj2 = tmp6(tmp195[16]);
+                  obj2 = status(status3[16]);
                 }
-                callback8(closure_128_1, closure_129_1);
+                callback8(closure_131_1, closure_132_1);
               } else {
-                c3 = 0;
-                if (callback(closure_128_1)) {
-                  closure_128_0.busy = false;
+                c6 = 0;
+                if (callback(closure_131_1)) {
+                  closure_131_0.busy = false;
                 }
-                c5 = 3;
-                return { value: "JSON", done: null };
+                c8 = 3;
+                return { value: "JSON", done: "+95" };
               }
             } else if (arg0 === 1) {
-              c5 = 3;
+              c8 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c3 = 0;
-              if (callback(closure_128_1)) {
-                closure_128_0.busy = false;
+              c6 = 0;
+              if (callback(closure_131_1)) {
+                closure_131_0.busy = false;
               }
-              c5 = 3;
+              c8 = 3;
               let obj = { value, done: true };
               return obj;
             }
-            c3 = 0;
-            if (callback(closure_128_1)) {
-              closure_128_0.busy = false;
+            c6 = 0;
+            if (callback(closure_131_1)) {
+              closure_131_0.busy = false;
             }
-            c5 = 3;
-            const obj18 = { value: undefined, done: true };
-            return obj18;
+            c8 = 3;
+            const obj23 = { value: undefined, done: true };
+            return obj23;
           }
-          c3 = 0;
-          if (callback(closure_128_1)) {
-            closure_128_0.busy = false;
+          c6 = 0;
+          if (callback(closure_131_1)) {
+            closure_131_0.busy = false;
           }
         }
-        c3 = 0;
-        if (callback(closure_128_1)) {
-          closure_128_0.busy = false;
+        c6 = 0;
+        if (callback(closure_131_1)) {
+          closure_131_0.busy = false;
         }
-        throw tmp195;
-      } catch (tmp195) {
-        if (tmp5 === c3) {
-          c5 = tmp3;
-          throw tmp195;
-        } else if (tmp2 === tmp197) {
-          v6 = tmp2;
+        throw tmp221;
+      } catch (tmp221) {
+        if (tmp5 === c6) {
+          c8 = tmp3;
+          throw tmp221;
+        } else if (tmp2 === tmp223) {
+          c7 = tmp2;
+        } else if (tmp === tmp223) {
+          c7 = tmp;
         } else {
-          v6 = tmp;
+          c7 = tmp3;
         }
       }
     }
   });
-  const items8 = [callback3, callback5, callback, callback8];
+  const items8 = [callback3, callback, callback8];
   const callback9 = obj.useCallback(findFriends, items8);
   const items9 = [callback2, callback1, callback9, callback];
   const callback10 = obj.useCallback(() => {
@@ -1068,7 +1115,7 @@ export default function useSteamContactSync(current) {
               callback9();
             }
           }
-          obj = closure_0(6075);
+          obj = closure_0(6047);
         }
         callback1();
       }
@@ -1087,7 +1134,7 @@ export default function useSteamContactSync(current) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1217,8 +1264,8 @@ export default function useSteamContactSync(current) {
           current.linking = true;
           current.linkSucceeded = true;
           closure_132_1("linking");
-          closure_132_25(closure_131_4, closure_132_26);
-          closure_132_27();
+          closure_132_24(closure_131_4, closure_132_25);
+          closure_132_26();
         }
       } catch (tmp72) {
         closure_5 = tmp72;
@@ -1275,8 +1322,8 @@ export default function useSteamContactSync(current) {
           }
           let isInAppBrowserOpen = "active" !== current.appState;
           if (!isInAppBrowserOpen) {
-            isInAppBrowserOpen = closure_0(6075).getIsInAppBrowserOpen();
-            let obj = closure_0(6075);
+            isInAppBrowserOpen = closure_0(6047).getIsInAppBrowserOpen();
+            let obj = closure_0(6047);
           }
           if (!isInAppBrowserOpen) {
             isInAppBrowserOpen = null != current.browserOpeningOperation;
@@ -1295,7 +1342,7 @@ export default function useSteamContactSync(current) {
                   let obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -1368,7 +1415,7 @@ export default function useSteamContactSync(current) {
                                                   const obj3 = { value, done: true };
                                                   return obj3;
                                                 } else {
-                                                  return { value: "JSON", done: null };
+                                                  return { value: "JSON", done: "+95" };
                                                 }
                                               } else {
                                                 try {
@@ -1393,7 +1440,7 @@ export default function useSteamContactSync(current) {
                                                           if (null != userId) {
                                                             tmp4.linkStatus = "linked";
                                                             tmp4.needsLinkSettingsSave = true;
-                                                            const result = tmp4(15504).setSteamContactSyncConnectionLinked(userId, true);
+                                                            const result = tmp4(15564).setSteamContactSyncConnectionLinked(userId, true);
                                                             logger.info("Steam connection confirmed after browser return");
                                                             const browserConnectionState = tmp4.browserConnectionState;
                                                             c0 = browserConnectionState;
@@ -1403,7 +1450,7 @@ export default function useSteamContactSync(current) {
                                                             closure_129_1 = c0;
                                                             c3 = 1;
                                                             c4 = 1;
-                                                            const obj6 = { value: closure_1_28(true, c0), done: false };
+                                                            const obj6 = { value: closure_1_27(true, c0), done: false };
                                                             return obj6;
                                                           }
                                                         }
@@ -1420,7 +1467,7 @@ export default function useSteamContactSync(current) {
                                                     } else if (!value) {
                                                       c3 = 2;
                                                       c4 = 1;
-                                                      const obj8 = { value: tmp4(15505).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
+                                                      const obj8 = { value: tmp4(15565).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
                                                       return obj8;
                                                     }
                                                   } else if (arg0 === 1) {
@@ -1432,7 +1479,7 @@ export default function useSteamContactSync(current) {
                                                     return obj;
                                                   }
                                                   c4 = 3;
-                                                  return { value: "JSON", done: null };
+                                                  return { value: "JSON", done: "+95" };
                                                 } catch (tmp21) {
                                                   c4 = tmp;
                                                   throw tmp21;
@@ -1448,7 +1495,7 @@ export default function useSteamContactSync(current) {
                         closure_129_0.browserConnectionChecking = false;
                         scheduleBrowserConnectionCheck();
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                     } else if (arg0 === 1) {
                       c5 = 3;
@@ -1503,7 +1550,7 @@ export default function useSteamContactSync(current) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1645,7 +1692,7 @@ export default function useSteamContactSync(current) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "+95" };
                           }
                         } else {
                           try {
@@ -1683,7 +1730,7 @@ export default function useSteamContactSync(current) {
                                 active.needsLinkSettingsSave = true;
                                 active.linkStatus = "linked";
                                 c1 = num3;
-                                const obj4 = { value: closure_2_28(true, closure_1_6), done: false };
+                                const obj4 = { value: closure_2_27(true, closure_1_6), done: false };
                                 return obj4;
                               }
                             } else {
@@ -1734,7 +1781,7 @@ export default function useSteamContactSync(current) {
               } else {
                 c5 = 0;
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             }
           } else if (3 === tmp9) {
@@ -1757,8 +1804,8 @@ export default function useSteamContactSync(current) {
             if (closure_130_0.browserOpeningOperation === closure_130_1) {
               closure_130_0.browserOpeningOperation = null;
             }
-            closure_131_27();
-            closure_131_29();
+            closure_131_26();
+            closure_131_28();
             throw closure_4;
           } else if (arg0 === 1) {
             c7 = 3;
@@ -1768,16 +1815,16 @@ export default function useSteamContactSync(current) {
             if (closure_130_0.browserOpeningOperation === closure_130_1) {
               closure_130_0.browserOpeningOperation = null;
             }
-            closure_131_27();
-            closure_131_29();
+            closure_131_26();
+            closure_131_28();
             c5 = 0;
           }
           c5 = 1;
           if (closure_130_0.browserOpeningOperation === closure_130_1) {
             closure_130_0.browserOpeningOperation = null;
           }
-          closure_131_27();
-          closure_131_29();
+          closure_131_26();
+          closure_131_28();
           c5 = 0;
           c7 = 3;
           let obj = { value, done: true };
@@ -1801,7 +1848,7 @@ export default function useSteamContactSync(current) {
   const effect = obj.useEffect(() => {
     const current = closure_16.current;
     current.active = true;
-    closure_1 = closure_0(6075).subscribeToIsInAppBrowserOpen(() => {
+    closure_1 = closure_0(6047).subscribeToIsInAppBrowserOpen(() => {
       callback10();
       callback12();
     });
@@ -1821,6 +1868,11 @@ export default function useSteamContactSync(current) {
       callback12();
     });
     return () => {
+      let str = "completed";
+      if (current.active) {
+        str = "external_navigation";
+      }
+      logger.info("Steam step unmounted", { reason: str, operation: current.operation });
       callback4();
       current.active = false;
       current.busy = false;
@@ -1834,6 +1886,7 @@ export default function useSteamContactSync(current) {
       backoff.cancel();
       closure_1();
       closure_2.remove();
+      const obj = { reason: str, operation: current.operation };
     };
   }, items13);
   if ("send_failed" !== first) {
@@ -1841,7 +1894,7 @@ export default function useSteamContactSync(current) {
   } else {
     str2 = "ok";
   }
-  let obj4 = { status: str2, result: tmp3[0], selected: first1, sent: first2, canRetry: null, connect: null, retry: null, addFriend: null, addFriends: null, continueOnboarding: null };
+  let obj4 = { status: str2, result: tmp3[0], selected: first1, sent: first2, canRetry: null, connect: null, retry: null, selectFriends: null, addFriend: null, addFriends: null, continueOnboarding: null };
   if ("failed" === first && first6) {
     obj4.canRetry = tmp43;
     obj4.connect = callback13;
@@ -1897,6 +1950,29 @@ export default function useSteamContactSync(current) {
           }
         }
       }
+    };
+    obj4.selectFriends = function selectFriends(items, arg1) {
+      closure_0 = items;
+      closure_1 = arg1;
+      if (tmp) {
+        closure_4((items) => {
+          set = new Set(items);
+          for (const item10013 of closure_0) {
+            if (closure_1) {
+              let sentIds = ref.current.sentIds;
+              if (!sentIds.has(item10013)) {
+                if (RelationshipStore.getRelationshipType(item10013) === constants.NONE) {
+                  let addResult = set.add(item10013);
+                }
+                continue;
+              }
+            }
+            let deleteResult = set.delete(item10013);
+          }
+          return set;
+        });
+      }
+      tmp = ref.current.active && !ref.current.busy;
     };
     obj4.addFriend = function addFriend(arg0) {
       items = [arg0];

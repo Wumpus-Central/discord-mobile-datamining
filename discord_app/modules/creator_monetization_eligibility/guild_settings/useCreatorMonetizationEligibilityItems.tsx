@@ -39,7 +39,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
             tmp13();
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp16) {
           c2 = tmp;
           throw tmp16;
@@ -156,7 +156,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
       let handleContactSupportClick;
       if (!noRecentViolations) {
         handleContactSupportClick = function handleContactSupportClick() {
-          const tmp = onEligibilityBecameStale(6039);
+          const tmp = onEligibilityBecameStale(6011);
           return tmp(onEligibilityBecameStale(2197).getSubmitRequestURL());
         };
       }

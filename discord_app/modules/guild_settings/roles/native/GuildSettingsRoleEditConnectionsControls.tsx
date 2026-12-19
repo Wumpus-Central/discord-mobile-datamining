@@ -241,20 +241,20 @@ function AddConnectionButton(locked) {
     obj2.onCompleteIdentityApplication = function onCompleteIdentityApplication(arg0) {
       return closure_1_0(closure_2_9, arg0);
     };
-    obj.openLazy(asyncRequireImpl(21015, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequireImpl(20974, dependencyMap.paths), combined, obj2);
   };
   return closure_10(components_Button_Button.Button, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const Constants = fn(7787);
+const Constants = fn(7759);
 ({
   GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_8,
   GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_9,
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_13 = createStyles.createStyles({
   formContent: { paddingTop: 16, paddingBottom: 0 },
   headerTitleContainer: { display: "flex", flexDirection: "row", justifyContent: "space-between" },
@@ -427,8 +427,8 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
         connectionType,
         connectionMetadataField: "t",
         applicationId,
-        operator: "useState",
-        value: 1480327170,
+        operator: "apply",
+        value: "<string:1358955056>",
       };
       items.push(obj);
       if (AND === ConnectionsUtils.ConnectionConfigurationRuleOperator.AND) {

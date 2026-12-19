@@ -245,7 +245,7 @@ get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let closure_10 = createStyles.createStyles((paddingTop, arg1, arg2) => {
   const obj = {
     page: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },
@@ -295,7 +295,7 @@ let closure_10 = createStyles.createStyles((paddingTop, arg1, arg2) => {
   };
   return obj;
 });
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_11 = createStyles.createStyles((marginBottom) => {
   const obj = { scroll: { marginBottom } };
   return obj;
@@ -317,8 +317,8 @@ export default function ConjureAddToServerScene(projectId) {
   );
   const obj3 = { guildId, platform: null };
   const obj2 = projectId(504);
-  obj3.platform = projectId(19320).CONJURE_NATIVE_PUBLISH_PLATFORM;
-  const tmp3Result = navigation(10979)(projectId, obj3);
+  obj3.platform = projectId(19377).CONJURE_NATIVE_PUBLISH_PLATFORM;
+  const tmp3Result = navigation(10955)(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];
   const effect = noop.useEffect(() => {

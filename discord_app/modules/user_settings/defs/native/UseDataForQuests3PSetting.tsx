@@ -13,17 +13,17 @@ function useDataToSupportQuests3PSettingValue() {
   return !Quests3PDataOptedOut.useSetting();
 }
 function useDataToSupportQuests3PSettingIsDisabled() {
-  let adPersonalizationTogglesDisabled = useAdPersonalizationTogglesDisabled.useAdPersonalizationTogglesDisabled();
+  let adPersonalizationThirdPartyLocked = useAdPersonalizationTogglesDisabled.useAdPersonalizationThirdPartyLocked();
   const DropsOptedOut = UserSettings.DropsOptedOut;
   const setting = DropsOptedOut.useSetting();
   const isParentallyControlled = useParentalControlSettings.useIsParentallyControlled();
-  if (!adPersonalizationTogglesDisabled) {
-    adPersonalizationTogglesDisabled = setting;
+  if (!adPersonalizationThirdPartyLocked) {
+    adPersonalizationThirdPartyLocked = setting;
   }
-  if (!adPersonalizationTogglesDisabled) {
-    adPersonalizationTogglesDisabled = isParentallyControlled;
+  if (!adPersonalizationThirdPartyLocked) {
+    adPersonalizationThirdPartyLocked = isParentallyControlled;
   }
-  return adPersonalizationTogglesDisabled;
+  return adPersonalizationThirdPartyLocked;
 }
 function onDataToSupportQuests3PSettingValueChange(arg0) {
   const Quests3PDataOptedOut = UserSettings.Quests3PDataOptedOut;

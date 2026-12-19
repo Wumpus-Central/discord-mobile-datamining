@@ -10,7 +10,6 @@ import ChannelUtils from "../utils/ChannelUtils.tsx";
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators.tsx";
 import ChannelActionCreatorsDefault from "ChannelActionCreators.tsx";
 import CallActionCreatorsDefault from "CallActionCreators.tsx";
-import GuildRoomActionCreators from "../modules/guild_rooms/GuildRoomActionCreators.native.tsx";
 import transitionToStreamDefault from "../modules/go_live/utils/transitionToStream.native.tsx";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import GameConsoleStore from "../modules/game_console/GameConsoleStore.tsx";
@@ -29,8 +28,8 @@ const require = globalThis.__r;
 require = fn;
 function watchStream(streamForUser, forceMultiple) {
   if (null == GameConsoleStore.getRemoteSessionId()) {
-    ({ guildId, channelId } = streamForUser);
-    if (null == guildId) {
+    const channelId = streamForUser.channelId;
+    if (null == streamForUser.guildId) {
       const encodeStreamKeyResult = StreamKeyUtils.encodeStreamKey(streamForUser);
       forceMultiple = undefined;
       if (forceMultiple != null) {
@@ -53,16 +52,12 @@ function watchStream(streamForUser, forceMultiple) {
       }
       obj4.analyticsLocations = analyticsLocations;
       DispatcherDefault.dispatch(obj4);
-      if (null != guildId) {
-        const result = GuildRoomActionCreators.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
-        const tmp12Result = GuildRoomActionCreators;
-      }
       let forceFocus;
       if (forceMultiple != null) {
         forceFocus = forceMultiple.forceFocus;
       }
-      let tmp23 = true !== forceFocus;
-      if (tmp23) {
+      let tmp22 = true !== forceFocus;
+      if (tmp22) {
         if (!forceMultiple) {
           let noFocus;
           if (forceMultiple != null) {
@@ -70,9 +65,9 @@ function watchStream(streamForUser, forceMultiple) {
           }
           forceMultiple = noFocus;
         }
-        tmp23 = forceMultiple;
+        tmp22 = forceMultiple;
       }
-      if (!tmp23) {
+      if (!tmp22) {
         const participant = ChannelRTCActionCreatorsDefault.selectParticipant(
           streamForUser.channelId,
           encodeStreamKeyResult,
@@ -106,7 +101,7 @@ let closure_20 = async function _fetchStreamPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -165,7 +160,7 @@ let closure_20 = async function _fetchStreamPreview() {
             c6 = 0;
             closure_131_3 = closure_5;
             if (429 === closure_131_3.status) {
-              closure_131_2 = closure_131_3.body.retry_after * closure_132_1(closure_132_2[21]).Millis.SECOND;
+              closure_131_2 = closure_131_3.body.retry_after * closure_132_1(closure_132_2[20]).Millis.SECOND;
             }
             const obj10 = { type: "STREAM_PREVIEW_FETCH_FAIL", streamKey: closure_131_0, retryAfter: closure_131_2 };
             closure_132_1(closure_132_2[13]).dispatch(obj10);
@@ -222,7 +217,7 @@ let closure_21 = async function _notifyStreamStart(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_14, AppContext: closure_15, PopoutWindowKeys: closure_16 } = Constants);
-const StreamTypes = fn(5913).StreamTypes;
+const StreamTypes = fn(5885).StreamTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/StreamActionCreators.tsx");
 
@@ -395,15 +390,15 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(12226)(closure_1_1);
+          closure_1(12353)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);
         closure_1(38)(null != channel, "Cannot join a null voice channel");
         const isInChannelResult = inChannel.isInChannel(channelId);
         if (!isInChannelResult) {
-          closure_0(5943).isChannelFull(channel, inChannel, GuildStore);
-          const obj = closure_0(5943);
+          closure_0(5915).isChannelFull(channel, inChannel, GuildStore);
+          const obj = closure_0(5915);
         }
       }
     };

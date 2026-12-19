@@ -23,9 +23,9 @@ function isStreamRequestActivity(platform) {
   return tmp;
 }
 let items = [
-  fn(8038).ActivityGamePlatforms.XBOX,
-  fn(8038).ActivityGamePlatforms.PLAYSTATION_4,
-  fn(8038).ActivityGamePlatforms.PLAYSTATION_5,
+  fn(8010).ActivityGamePlatforms.XBOX,
+  fn(8010).ActivityGamePlatforms.PLAYSTATION_4,
+  fn(8010).ActivityGamePlatforms.PLAYSTATION_5,
 ];
 const set = new Set(items);
 const size = fn(2);

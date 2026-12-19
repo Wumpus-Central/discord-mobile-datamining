@@ -46,7 +46,7 @@ let closure_10 = async function _withRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -133,7 +133,7 @@ export function startBridgeTo(arg0) {
     num = 0;
   }
   let result = map.set(combined, num + 1);
-  combined(11189).requestSafeIdleCallback(
+  combined(11355).requestSafeIdleCallback(
     () => {
       if (map.has(combined)) {
         const obj3 = { bridge_token: combined, cleared_after: null };
@@ -155,7 +155,7 @@ export function startBridgeTo(arg0) {
     },
     { timeout: 5000 },
   );
-  let obj2 = combined(11189);
+  let obj2 = combined(11355);
 }
 export { stopRequest };
 export function withRequest() {

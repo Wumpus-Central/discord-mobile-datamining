@@ -18,7 +18,7 @@ let closure_5 = async function _hydrateNextPage() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -56,7 +56,7 @@ let closure_5 = async function _hydrateNextPage() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp5) {
       c0 = tmp;

@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const StreamSettingsConstants = fn(5626);
+const StreamSettingsConstants = fn(5598);
 ({
   ApplicationStreamFPS: closure_10,
   ApplicationStreamResolutions: closure_11,
@@ -22,7 +22,7 @@ const StreamSettingsConstants = fn(5626);
   getApplicationResolution: closure_14,
 } = StreamSettingsConstants);
 let closure_15 = fn(1393).StreamQualitiesToPremiumType;
-const ResolutionTypes = fn(5531).ResolutionTypes;
+const ResolutionTypes = fn(5503).ResolutionTypes;
 let size = fn(2);
 const result = size.fileFinishedImporting("utils/StreamQualityUtils.tsx");
 

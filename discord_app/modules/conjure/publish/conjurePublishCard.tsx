@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/publish/conjurePublishCard.tsx
-import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const weakMap = new WeakMap();
@@ -7,7 +7,11 @@ let result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishC
 
 export function isPublishCardLive(reason, arg1) {
   let newUiUnpublished = arg1;
-  if (null == arg1) {
+  let tmp = null != arg1;
+  if (tmp) {
+    tmp = true !== newUiUnpublished.safetyHold;
+  }
+  if (!tmp) {
     return tmp;
   } else if ("new_ui" === reason.reason) {
     newUiUnpublished = newUiUnpublished.newUiUnpublished;
@@ -31,7 +35,11 @@ export function isConjurePublishCtaVisible(publish, cta) {
   }
   if (tmp2) {
     let newUiUnpublished = publish.status;
-    if (null == newUiUnpublished) {
+    let tmp4 = null != newUiUnpublished;
+    if (tmp4) {
+      tmp4 = true !== newUiUnpublished.safetyHold;
+    }
+    if (!tmp4) {
       tmp2 = tmp4;
     } else if ("new_ui" === cta.reason) {
       newUiUnpublished = newUiUnpublished.newUiUnpublished;
@@ -50,7 +58,11 @@ export function livePublishCardMessageId(arg0, arg1) {
       diff = diff - 1;
     }
     let newUiUnpublished = arg1;
-    if (null == arg1) {
+    let tmp3 = null != arg1;
+    if (tmp3) {
+      tmp3 = true !== newUiUnpublished.safetyHold;
+    }
+    if (!tmp3) {
       let id = null;
       if (tmp3) {
         id = arg0[diff].id;
@@ -69,7 +81,7 @@ export function publishNoticeMessage(notice, name, automod) {
   if (true === notice.commands_failed) {
   } else if (true === notice.channel_skipped) {
   } else {
-    const tmp4 = _modDef4462;
+    const tmp4 = _modDef4434;
     if (!notice.update) {
       if (automod) {
         let KORRGl = tmp4.KORRGl;
@@ -90,7 +102,11 @@ export function withLivePublishCard(stateFromStores1, stateFromStores2) {
       tmp2 = null;
     }
     let newUiUnpublished = stateFromStores2;
-    if (null == stateFromStores2) {
+    let tmp4 = null != stateFromStores2;
+    if (tmp4) {
+      tmp4 = true !== newUiUnpublished.safetyHold;
+    }
+    if (!tmp4) {
       let id = null;
       if (tmp4) {
         id = stateFromStores1[diff].id;

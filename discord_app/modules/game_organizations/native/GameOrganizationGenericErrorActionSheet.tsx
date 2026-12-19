@@ -1,7 +1,7 @@
 // discord_app/modules/game_organizations/native/GameOrganizationGenericErrorActionSheet.tsx
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
 import util from "../../../intl/index.native.tsx";
-import _modDef2706 from "../GameOrganizations.messages.js";
+import _modDef2708 from "../GameOrganizations.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import BottomSheetTitleHeader from "../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
@@ -24,7 +24,7 @@ export default function GameOrganizationGenericErrorActionSheet(error) {
     actions: null,
   };
   const intl = util.intl;
-  obj.title = intl.string(_modDef2706["qt/+EX"]);
+  obj.title = intl.string(_modDef2708["qt/+EX"]);
   let stringResult = getGameOrganizationServerErrorMessageDefault(error.error);
   if (stringResult == null) {
     const intl2 = util.intl;

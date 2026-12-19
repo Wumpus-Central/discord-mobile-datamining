@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   connectButton: {
     backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360,
@@ -29,7 +29,7 @@ export default function ConnectButton(props) {
   _slicedToArray = undefined;
   const tmp = closure_8();
   _require = tmp;
-  channelId = noop.useContext(channelId(11799)).channelId;
+  channelId = noop.useContext(channelId(11953)).channelId;
   items = [ChannelStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj2 = require("initialize");
@@ -41,9 +41,9 @@ export default function ConnectButton(props) {
   if (!isHeldElsewhere) {
     if (tmp7) {
       _slicedToArray = stringResult;
-      const tmp2Result = tmp2(19065);
+      const tmp2Result = tmp2(19122);
       const element = {
-        onPress: tmp2(19065)(
+        onPress: tmp2(19122)(
           channelId,
           noop.useCallback(() => _undefined(true), []),
         ),
@@ -53,7 +53,7 @@ export default function ConnectButton(props) {
         children: null,
       };
       const items2 = [stringResult, tmp.connectText];
-      const tmp2ResultResult = tmp2(19065)(
+      const tmp2ResultResult = tmp2(19122)(
         channelId,
         noop.useCallback(() => _undefined(true), []),
       );
@@ -67,8 +67,8 @@ export default function ConnectButton(props) {
           }),
         items2,
       );
-      return jsx(tmp2(20487), {
-        onPress: tmp2(19065)(
+      return jsx(tmp2(20444), {
+        onPress: tmp2(19122)(
           channelId,
           noop.useCallback(() => _undefined(true), []),
         ),
@@ -87,6 +87,6 @@ export default function ConnectButton(props) {
     stringResult = intl.string(isGuildStageVoiceResult ? t["7vb2cc"] : t["96ANUN"]);
   }
   const intl2 = tmp4(1114).intl;
-  stringResult = intl2.string(tmp2(3616)["4nIedb"]);
+  stringResult = intl2.string(tmp2(3586)["4nIedb"]);
   const tmp6 = _slicedToArray(noop.useState(false), 2);
 }

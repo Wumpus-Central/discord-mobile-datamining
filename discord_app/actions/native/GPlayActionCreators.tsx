@@ -46,7 +46,7 @@ let closure_25 = async function _fetchDesktopSubscriptionSkus(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     while (true) {
@@ -365,7 +365,7 @@ let closure_43 = async function _resumeInAppSkuRetry() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -563,7 +563,7 @@ let closure_47 = async function _loadUserCountry() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -597,7 +597,7 @@ let closure_47 = async function _loadUserCountry() {
         const obj6 = { type: "GPLAY_SET_USER_COUNTRY", countryCode: closure_128_0 };
         closure_129_1(closure_129_2[14]).dispatch(obj6);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp13) {
       c3 = tmp;
@@ -659,10 +659,10 @@ let closure_49 = async function _verifyPurchase(arg0) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -673,8 +673,8 @@ let closure_49 = async function _verifyPurchase(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c8 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             closure_4 = tmp3;
             closure_3 = tmp5;
@@ -684,74 +684,74 @@ let closure_49 = async function _verifyPurchase(arg0) {
             closure_131_3 = undefined;
             closure_131_4 = undefined;
             closure_131_5 = undefined;
-            const tmp75 = state.getState().analyticsByProductId[closure_0.productId];
-            closure_131_1 = tmp75;
+            const tmp90 = state.getState().analyticsByProductId[closure_0.productId];
+            closure_131_1 = tmp90;
             id = id.getId();
-            const SubscriptionProductIds = closure_2_0(8721).SubscriptionProductIds;
+            const SubscriptionProductIds = closure_2_0(8693).SubscriptionProductIds;
             const hasItem = SubscriptionProductIds.includes(closure_0.productId);
-            let tmp53 = !hasItem;
-            closure_131_2 = tmp53;
+            let tmp66 = !hasItem;
+            closure_131_2 = tmp66;
             const productId = closure_0.productId;
             if (hasItem) {
-              let tmp51 = null;
-              let tmp52 = productId;
+              let tmp64 = null;
+              let tmp65 = productId;
             } else {
-              tmp51 = productId;
-              tmp52 = null;
+              tmp64 = productId;
+              tmp65 = null;
             }
             if (!hasItem) {
-              tmp53 = null != gift_info_options;
+              tmp66 = null != gift_info_options;
             }
-            if (tmp53) {
-              tmp53 = null == gift_info_options.gift_style;
+            if (tmp66) {
+              tmp66 = null == gift_info_options.gift_style;
             }
-            if (tmp53) {
-              const obj4 = { source: "verifyPurchase", sku_id: closure_0.productId };
-              _true(1259).track(constants.GIFT_INFO_OPTIONS_MISSING, obj4);
-              const obj8 = _true(1259);
+            if (tmp66) {
+              const obj5 = { source: "verifyPurchase", sku_id: closure_0.productId };
+              _true(1259).track(constants.GIFT_INFO_OPTIONS_MISSING, obj5);
+              const obj9 = _true(1259);
             }
             c6 = 1;
             const HTTP = closure_2_0(1288).HTTP;
             const request = { url: constants2.VERIFY_PURCHASE, body: null, rejectWithError: false };
-            const obj5 = {
+            const obj6 = {
               purchase_token: closure_0.purchaseToken,
               user_id: id,
               package_name: closure_0.packageName,
-              subscription_sku_id: tmp52,
-              one_time_purchase_sku_id: tmp51,
+              subscription_sku_id: tmp65,
+              one_time_purchase_sku_id: tmp64,
               gift_info_options,
               one_time_purchase_options: { consume_on_validate: true },
               load_id: null,
             };
             load_id = undefined;
-            if (tmp75 != null) {
-              load_id = tmp75.load_id;
+            if (tmp90 != null) {
+              load_id = tmp90.load_id;
             }
             if (load_id == null) {
               load_id = null;
             }
-            obj5.load_id = load_id;
-            request.body = obj5;
+            obj6.load_id = load_id;
+            request.body = obj6;
             c7 = 2;
             c8 = 1;
-            const obj7 = { value: HTTP.post(request), done: false };
-            return obj7;
+            const obj8 = { value: HTTP.post(request), done: false };
+            return obj8;
           }
         } else if (1 === tmp8) {
           c6 = 0;
           closure_131_6 = closure_5;
-          const obj9 = { tags: null };
-          const obj10 = { productId: closure_131_0.productId };
-          obj9.tags = obj10;
-          closure_132_53(closure_131_6, obj9);
+          const obj10 = { tags: null };
+          const obj11 = { productId: closure_131_0.productId };
+          obj10.tags = obj11;
+          closure_132_53(closure_131_6, obj10);
           if (null != closure_131_1) {
             const succeededOnlyFields2 = closure_131_1.succeededOnlyFields;
             closure_131_5 = closure_132_7(closure_131_1, closure_132_6);
-            const obj11 = {};
+            const obj12 = {};
             const merged = Object.assign(closure_131_5);
-            obj11.payment_gateway = closure_132_20.GOOGLE;
-            closure_132_1(closure_132_2[19]).track(closure_132_13.PAYMENT_FLOW_FAILED, obj11);
-            const obj6 = closure_132_1(closure_132_2[19]);
+            obj12.payment_gateway = closure_132_20.GOOGLE;
+            closure_132_1(closure_132_2[19]).track(closure_132_13.PAYMENT_FLOW_FAILED, obj12);
+            const obj7 = closure_132_1(closure_132_2[19]);
           }
           throw closure_131_6;
         } else if (arg0 === 1) {
@@ -760,29 +760,48 @@ let closure_49 = async function _verifyPurchase(arg0) {
         } else if (arg0 === 2) {
           c6 = 0;
           c8 = 3;
-          const obj12 = { value, done: true };
-          return obj12;
+          const obj13 = { value, done: true };
+          return obj13;
         } else {
           closure_131_3 = value;
+          let isActive = null != closure_131_1;
+          if (isActive) {
+            isActive = closure_131_0.isActive;
+          }
+          if (isActive) {
+            const body = closure_131_3.body;
+            let verified_sku_id;
+            if (body != null) {
+              verified_sku_id = body.verified_sku_id;
+            }
+            isActive = null != verified_sku_id;
+          }
+          if (isActive) {
+            const _HermesInternal = HermesInternal;
+            const result = closure_132_0(closure_132_2[23]).fireCheckoutSucceededSurvey(
+              "google:" + closure_131_0.purchaseToken,
+            );
+            const obj = closure_132_0(closure_132_2[23]);
+          }
           if (null != closure_131_1) {
             if (!closure_131_2) {
               const succeededOnlyFields = closure_131_1.succeededOnlyFields;
               closure_131_4 = closure_132_7(closure_131_1, closure_132_5);
               closure_132_1(closure_132_2[19]).track(closure_132_13.PAYMENT_FLOW_COMPLETED, closure_131_4);
               closure_132_9(closure_131_0.productId);
-              const obj = closure_132_1(closure_132_2[19]);
+              const obj2 = closure_132_1(closure_132_2[19]);
             }
           }
           c6 = 0;
           c8 = 3;
-          const obj13 = { value: closure_131_3.body, done: true };
-          return obj13;
+          const obj14 = { value: closure_131_3.body, done: true };
+          return obj14;
         }
-      } catch (tmp62) {
-        closure_5 = tmp62;
+      } catch (tmp76) {
+        closure_5 = tmp76;
         if (tmp4 === c6) {
           c8 = tmp2;
-          throw tmp62;
+          throw tmp76;
         } else {
           c7 = tmp;
         }
@@ -853,8 +872,8 @@ function captureGPlayBillingException(arg0, arg1) {
         let obj6 = { error: obj, options: userInfo };
         if (!hasItem1) {
           if (true !== hasItem2) {
-            const result = closure_0(getUserCountry[23]).captureBillingException(obj6.error, obj6.options);
-            const obj7 = closure_0(getUserCountry[23]);
+            const result = closure_0(getUserCountry[24]).captureBillingException(obj6.error, obj6.options);
+            const obj7 = closure_0(getUserCountry[24]);
           }
         }
         const _Math = Math;
@@ -873,7 +892,7 @@ function captureGPlayBillingException(arg0, arg1) {
               fingerprint = options.fingerprint;
             }
           }
-          obj = closure_0(getUserCountry[23]);
+          obj = closure_0(getUserCountry[24]);
           error = obj6.error;
           const obj8 = {};
           obj6 = Object.assign(obj6.options);
@@ -888,11 +907,11 @@ let closure_3 = ["succeededOnlyFields"];
 let closure_4 = ["succeededOnlyFields"];
 let closure_5 = ["succeededOnlyFields"];
 let closure_6 = ["succeededOnlyFields"];
-const GPlayAnalyticsStore = fn(10241);
+const GPlayAnalyticsStore = fn(10213);
 ({ deleteGPlayAnalytics: closure_9, useGPlayAnalyticsStore: closure_10 } = GPlayAnalyticsStore);
 let Constants = fn(1071);
 ({ AnalyticEvents: map1, Endpoints: closure_14, PriceSetAssignmentPurchaseTypes: closure_15 } = Constants);
-Constants = fn(6135);
+Constants = fn(6107);
 const GPlayBillingResult = Constants.GPlayBillingResult;
 const GPlaySkusType = Constants.GPlaySkusType;
 const PremiumConstants = fn(1393);
@@ -911,7 +930,7 @@ asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1035,7 +1054,7 @@ const importDefaultResultResult = asyncGeneratorStep(async () => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1098,7 +1117,7 @@ const importDefaultResultResult = asyncGeneratorStep(async () => {
             throw closure_129_2;
           } else {
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -1139,7 +1158,7 @@ asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1284,7 +1303,7 @@ const importDefaultResultResult1 = asyncGeneratorStep(async () => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1347,7 +1366,7 @@ const importDefaultResultResult1 = asyncGeneratorStep(async () => {
             throw closure_129_2;
           } else {
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -1388,7 +1407,7 @@ asyncGeneratorStep(async () => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1417,7 +1436,7 @@ asyncGeneratorStep(async () => {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp8) {
       c0 = tmp;
@@ -1442,7 +1461,7 @@ const importDefaultResultResult2 = asyncGeneratorStep(async () => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1505,7 +1524,7 @@ const importDefaultResultResult2 = asyncGeneratorStep(async () => {
             throw closure_129_2;
           } else {
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -1567,7 +1586,7 @@ asyncGeneratorStep(async (arg0, arg1, arg2) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1628,7 +1647,7 @@ asyncGeneratorStep(async (arg0, arg1, arg2) => {
       } else {
         v0 = 0;
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp36) {
       closure_6 = tmp36;
@@ -1652,7 +1671,7 @@ let closure_0 = asyncGeneratorStep(async () => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1707,8 +1726,8 @@ let closure_0 = asyncGeneratorStep(async () => {
             }
             if (true !== hasItem1) {
               const obj6 = { tags: { source: "getUserCountry" } };
-              const result = closure_129_0(closure_129_2[23]).captureBillingException(closure_128_0, obj6);
-              const obj3 = closure_129_0(closure_129_2[23]);
+              const result = closure_129_0(closure_129_2[24]).captureBillingException(closure_128_0, obj6);
+              const obj3 = closure_129_0(closure_129_2[24]);
             }
             c5 = 3;
           }
@@ -1762,7 +1781,7 @@ const importDefaultResultResult3 = asyncGeneratorStep(async () => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1825,7 +1844,7 @@ const importDefaultResultResult3 = asyncGeneratorStep(async () => {
             throw closure_129_2;
           } else {
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -1900,7 +1919,7 @@ export function ensureSkusLoaded(items) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -2130,7 +2149,7 @@ export function retainInAppSkus(c0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -2190,7 +2209,7 @@ export function retainInAppSkus(c0) {
             }
           });
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp10) {
         c3 = tmp;
@@ -2274,7 +2293,7 @@ export function updatePendingDowngrade(arg0, arg1, c7, subscriptionId) {
         if (null != tmp) {
           if (null != tmp2.billingPeriod) {
             if (null != tmp.billingPeriod) {
-              closure_0(getUserCountry[23]);
+              closure_0(getUserCountry[24]);
             }
           }
         }

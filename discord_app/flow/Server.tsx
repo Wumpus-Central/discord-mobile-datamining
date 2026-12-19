@@ -36,6 +36,7 @@ export const ApplicationDirectoryEntryCarouselItemType = {
   [2]: "YOUTUBE",
 };
 export const CheckoutContextPaymentNoticeSubjectType = { PAYMENT_SOURCE: "payment_source", GENERAL: "general" };
+export const SubscriptionPauseIneligibleReason = { LIMIT_REACHED: "LIMIT_REACHED" };
 export const InteractionContextType = {
   GUILD: 0,
   [0]: "GUILD",

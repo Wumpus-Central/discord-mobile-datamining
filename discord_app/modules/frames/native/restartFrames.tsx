@@ -9,7 +9,7 @@ function restartFrame(frame, arg1) {
   }
   tmp = isLaunched(frame) && !frame.data.proxyTicketRefreshing;
 }
-const isLaunched = fn(5509).isLaunched;
+const isLaunched = fn(5481).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/restartFrames.tsx");
 

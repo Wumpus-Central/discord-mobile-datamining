@@ -1,44 +1,51 @@
 // discord_app/design/components/mana-assets/native/generated/BookmarksSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef11749 from "../../../../../../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-1x.png.js";
-import _modDef11750 from "../../../../../../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-2x.png.js";
-import _modDef11751 from "../../../../../../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-3x.png.js";
+import _modDef11903 from "../../../../../../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-1x.png.js";
+import _modDef11904 from "../../../../../../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-2x.png.js";
+import _modDef11905 from "../../../../../../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
+class BookmarksSpotIllustration {
+  constructor(arg0) {
+    width = global.width;
+    height = global.height;
+    num = global.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 1;
+    }
+    c2 = num;
+    items = [, ,];
+    items[0] = width;
+    items[1] = height;
+    items[2] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = height(c2[6]);
+    obj2 = width(c2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj3 = width(c2[5]);
+    obj.resizeMode = obj3.getAssetResizeMode(resizeMode);
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef11749 }, 3: null };
-let obj2 = { uri: _modDef11749 };
-obj[2] = { uri: _modDef11750 };
-const obj3 = { uri: _modDef11750 };
-obj[3] = { uri: _modDef11751 };
+let obj = { 1: null, 2: { uri: _modDef11903 }, 3: null };
+let obj2 = { uri: _modDef11903 };
+obj[2] = { uri: _modDef11904 };
+const obj3 = { uri: _modDef11904 };
+obj[3] = { uri: _modDef11905 };
+BookmarksSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting(
   "design/components/mana-assets/native/generated/BookmarksSpotIllustration.native.tsx",
 );
 
-export function BookmarksSpotIllustration(width) {
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  items = [width, height, num];
-  const memo = noop.useMemo(() => {
-    const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  const tmp2 = height(num[6]);
-  obj.source = width(num[5]).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  const obj2 = width(num[5]);
-  obj.resizeMode = width(num[5]).getAssetResizeMode(resizeMode);
-  return (
-    <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />
-  );
-}
+export { BookmarksSpotIllustration };

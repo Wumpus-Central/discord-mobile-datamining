@@ -101,7 +101,7 @@ let c11 = false;
 let c12 = false;
 let c13 = null;
 let locale = null;
-const dependencyMap = createEmptyPromotionsByType();
+let dependencyMap = createEmptyPromotionsByType();
 let closure_16 = null;
 let map = new Map();
 let c18 = null;
@@ -111,8 +111,11 @@ let closure_20 = FunctionUtils.cachedFunction((components, arg1, arg2, arg3) =>
   CampaignDevToolsUtils.resolveCampaignComponents(components.components, arg1, arg2, components.endDate, arg3),
 );
 let closure_22 = null;
-let closure_23 = [];
-let c24 = false;
+let c23 = null;
+let c24 = null;
+let closure_25 = [];
+let c26 = false;
+let c27 = false;
 const PersistedStore = initializeDefault.PersistedStore;
 class PromotionsStore extends PersistedStore {}
 const prototype = PromotionsStore.prototype;
@@ -485,15 +488,33 @@ prototype["getActiveBogoRewardPromotion"] = function getActiveBogoRewardPromotio
 prototype["hasActiveBogoRewardPromotion"] = function hasActiveBogoRewardPromotion() {
   return null !== this.getActiveBogoRewardPromotion();
 };
+Object.defineProperty(prototype, "lastSuccessfulRecurringOutboundPromotions", {
+  get: function lastSuccessfulRecurringOutboundPromotions() {
+    return c23;
+  },
+  set: undefined,
+});
+Object.defineProperty(prototype, "lastSuccessfulClaimedOutboundPromotionCodes", {
+  get: function lastSuccessfulClaimedOutboundPromotionCodes() {
+    return c24;
+  },
+  set: undefined,
+});
 Object.defineProperty(prototype, "claimedOutboundPromotionCodes", {
   get: function claimedOutboundPromotionCodes() {
-    return closure_23;
+    return closure_25;
+  },
+  set: undefined,
+});
+Object.defineProperty(prototype, "claimedOutboundPromotionCodesFetchFailed", {
+  get: function claimedOutboundPromotionCodesFetchFailed() {
+    return c27;
   },
   set: undefined,
 });
 Object.defineProperty(prototype, "claimedOutboundPromotionCodesLoaded", {
   get: function claimedOutboundPromotionCodesLoaded() {
-    return c24;
+    return c26;
   },
   set: undefined,
 });
@@ -541,7 +562,7 @@ const promotionsStore = new PromotionsStore(DispatcherDefault, {
   },
   ACTIVE_PROMOTIONS_FETCH_SUCCESS: function handleActivePromotionsFetchSuccess(promotions) {
     promotions = promotions.promotions;
-    closure_15 = createEmptyPromotionsByType();
+    dependencyMap = createEmptyPromotionsByType();
     new Map();
     closure_22 = null;
     let item = promotions.forEach((id) => {
@@ -563,6 +584,7 @@ const promotionsStore = new PromotionsStore(DispatcherDefault, {
         });
       }
     });
+    c23 = dependencyMap[require("constants").PromotionTypes.THIRD_PARTY_OUTBOUND_RECURRING];
     c13 = Date.now();
     c11 = false;
     c12 = false;
@@ -583,6 +605,7 @@ const promotionsStore = new PromotionsStore(DispatcherDefault, {
     c12 = true;
   },
   ACTIVE_PROMOTIONS_CLEAR: function handleActivePromotionsClear() {
+    c23 = null;
     closure_15 = createEmptyPromotionsByType();
     map = new Map();
     closure_22 = null;
@@ -614,24 +637,40 @@ const promotionsStore = new PromotionsStore(DispatcherDefault, {
   CLAIMED_OUTBOUND_PROMOTION_CODES_FETCH_SUCCESS: function handleClaimedOutboundPromotionCodesFetchSuccess(
     claimedOutboundPromotionCodes,
   ) {
-    closure_23 = claimedOutboundPromotionCodes.claimedOutboundPromotionCodes;
-    c24 = true;
+    claimedOutboundPromotionCodes = claimedOutboundPromotionCodes.claimedOutboundPromotionCodes;
+    closure_25 = claimedOutboundPromotionCodes;
+    c24 = claimedOutboundPromotionCodes;
+    c27 = false;
+    c26 = true;
   },
   CLAIMED_OUTBOUND_PROMOTION_CODES_FETCH_FAIL: function handleClaimedOutboundPromotionCodesFetchFail() {
-    closure_23 = [];
-    c24 = true;
+    c27 = true;
+    closure_25 = [];
+    c26 = true;
   },
   CLAIMED_OUTBOUND_PROMOTION_CODE_ADD: function handleClaimedOutboundPromotionCodeAdd(claimedOutboundPromotionCode) {
     claimedOutboundPromotionCode = claimedOutboundPromotionCode.claimedOutboundPromotionCode;
-    if (closure_23.some((promotion) => promotion.promotion.id === claimedOutboundPromotionCode.promotion.id)) {
+    if (closure_25.some((promotion) => promotion.promotion.id === claimedOutboundPromotionCode.promotion.id)) {
       return false;
     } else {
       items = [];
-      items[HermesBuiltin.arraySpread(closure_23, 0)] = claimedOutboundPromotionCode;
-      closure_23 = items;
+      items[HermesBuiltin.arraySpread(closure_25, 0)] = claimedOutboundPromotionCode;
+      closure_25 = items;
+      if (null != _null2) {
+        const items1 = [];
+        items1[
+          HermesBuiltin.arraySpread(
+            _null2.filter((promotion) => promotion.promotion.id !== claimedOutboundPromotionCode.promotion.id),
+            0,
+          )
+        ] = claimedOutboundPromotionCode;
+        _null2 = items1;
+      }
     }
   },
   LOGOUT: function handleLogout() {
+    c23 = null;
+    c24 = null;
     c18 = null;
     closure_19 = [];
     closure_9 = {
@@ -645,8 +684,9 @@ const promotionsStore = new PromotionsStore(DispatcherDefault, {
     closure_15 = createEmptyPromotionsByType();
     map.clear();
     closure_22 = null;
-    closure_23 = [];
-    c24 = false;
+    closure_25 = [];
+    c26 = false;
+    c27 = false;
   },
   PREMIUM_MARKETING_PREVIEW: function handlePremiumMarketingPreview(data) {
     data = data.data;

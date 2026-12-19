@@ -1,7 +1,6 @@
 // discord_app/modules/request_to_stream/RequestToStreamManager.tsx
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import StreamActionCreatorsAll from "../../actions/StreamActionCreators.tsx";
-import MobileRequestToStreamExperiment2 from "MobileRequestToStreamExperiment.tsx";
 import useStreamRequestActivities from "useStreamRequestActivities.tsx";
 import ApplicationStreamingStore from "../../stores/ApplicationStreamingStore.tsx";
 import MessageStore from "../../stores/MessageStore.tsx";
@@ -9,7 +8,7 @@ import RequestToStreamStore from "RequestToStreamStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-let closure_7 = fn(16093).STREAM_REQUEST_AUTO_WATCH_MAX_AGE;
+let closure_7 = fn(16150).STREAM_REQUEST_AUTO_WATCH_MAX_AGE;
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
 class RequestToStreamManager extends tmp2 {
   constructor() {
@@ -27,13 +26,6 @@ RequestToStreamManager.prototype["handleVoiceStateUpdates"] = function handleVoi
         if (null == pendingRequestForUser) {
           return 0;
         } else {
-          if (null != channelId.guildId) {
-            const MobileRequestToStreamExperiment = MobileRequestToStreamExperiment2.MobileRequestToStreamExperiment;
-            const obj = { guildId: channelId.guildId, location: "RequestToStreamManager" };
-            if (!MobileRequestToStreamExperiment.getConfig(obj, { autoTrackExposure: false }).enabled) {
-              return 0;
-            }
-          }
           const message = MessageStore.getMessage(channelId.channelId, pendingRequestForUser);
           let type;
           if (message != null) {

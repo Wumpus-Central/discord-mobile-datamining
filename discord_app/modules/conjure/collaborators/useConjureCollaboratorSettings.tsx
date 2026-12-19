@@ -33,7 +33,7 @@ let closure_10 = async function _saveRoleChange(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -237,7 +237,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -282,7 +282,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             set.delete(closure_0);
             callback(false);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp35) {
           closure_2 = tmp35;
@@ -339,7 +339,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -359,13 +359,13 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
                 if (closure_0) {
                   c2 = 3;
                   c5 = 1;
-                  const obj5 = { value: closure_2_0(10957).queueConjureProjectSave(closure_0, () => (function saveRoleChange() { ... })(closure_0, closure_1, closure_1_1)), done: false };
+                  const obj5 = { value: closure_2_0(10937).queueConjureProjectSave(closure_0, () => (function saveRoleChange() { ... })(closure_0, closure_1, closure_1_1)), done: false };
                   return obj5;
                 } else {
                   if (tmp9) {
                     const intl2 = closure_2_0(1114).intl;
-                    const obj6 = { max: closure_2_0(5482).MAX_PROJECT_COLLABORATOR_ROLES };
-                    closure_1_20(intl2.formatToPlainString(obj4(4462)["dH7+/Z"], obj6));
+                    const obj6 = { max: closure_2_0(5454).MAX_PROJECT_COLLABORATOR_ROLES };
+                    closure_1_20(intl2.formatToPlainString(obj4(4434)["dH7+/Z"], obj6));
                   }
                   c4 = 1;
                   c4 = 0;
@@ -378,7 +378,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
               if (2 === tmp8) {
                 c4 = 1;
                 const intl = closure_2_0(1114).intl;
-                closure_1_20(intl.string(obj4(4462)["9JPr8h"]));
+                closure_1_20(intl.string(obj4(4434)["9JPr8h"]));
               } else if (arg0 === 1) {
                 c5 = 3;
                 throw value;

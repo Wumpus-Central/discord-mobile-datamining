@@ -6,14 +6,14 @@ import shared from "../../../../design/shared.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import GuildBoostingUtils from "../../../../utils/GuildBoostingUtils.tsx";
-import _modDef15424 from "../../../../../_runtime/metro/15424__.js";
-import _modDef15425 from "../../../../../_runtime/metro/15425__.js";
-import _modDef15426 from "../../../../../_runtime/metro/15426__.js";
-import _modDef15427 from "../../../../../_runtime/metro/15427__.js";
-import _modDef15428 from "../../../../../_runtime/metro/15428__.js";
-import _modDef15429 from "../../../../../_runtime/metro/15429__.js";
-import _modDef15430 from "../../../../../_runtime/metro/15430__.js";
-import _modDef15431 from "../../../../../_runtime/metro/15431__.js";
+import _modDef15483 from "../../../../../_runtime/metro/15483__.js";
+import _modDef15484 from "../../../../../_runtime/metro/15484__.js";
+import _modDef15485 from "../../../../../_runtime/metro/15485__.js";
+import _modDef15486 from "../../../../../_runtime/metro/15486__.js";
+import _modDef15487 from "../../../../../_runtime/metro/15487__.js";
+import _modDef15488 from "../../../../../_runtime/metro/15488__.js";
+import _modDef15489 from "../../../../../_runtime/metro/15489__.js";
+import _modDef15490 from "../../../../../_runtime/metro/15490__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../../user_settings/ThemeStore.tsx";
 
@@ -26,32 +26,32 @@ function PremiumGuildTierPill(arg0) {
   const obj = { style: tmp.tierPill, children: null };
   const obj2 = { style: tmp.tierPillImage, source: null };
   if (BoostedGuildTiers.NONE === tier) {
-    let tmp5Result8 = _modDef15425;
-    const tmp5Result = _modDef15424;
+    let tmp5Result8 = _modDef15484;
+    const tmp5Result = _modDef15483;
     if (obj5.isThemeDark(theme)) {
       tmp5Result8 = tmp5Result;
     }
     let tmp9 = tmp5Result8;
     obj5 = shared;
   } else if (BoostedGuildTiers.TIER_1 === tier) {
-    let tmp5Result10 = _modDef15427;
-    const tmp5Result9 = _modDef15426;
+    let tmp5Result10 = _modDef15486;
+    const tmp5Result9 = _modDef15485;
     if (obj4.isThemeDark(theme)) {
       tmp5Result10 = tmp5Result9;
     }
     tmp9 = tmp5Result10;
     obj4 = shared;
   } else if (BoostedGuildTiers.TIER_2 === tier) {
-    let tmp5Result12 = _modDef15429;
-    const tmp5Result11 = _modDef15428;
+    let tmp5Result12 = _modDef15488;
+    const tmp5Result11 = _modDef15487;
     if (obj3.isThemeDark(theme)) {
       tmp5Result12 = tmp5Result11;
     }
     tmp9 = tmp5Result12;
     obj3 = shared;
   } else if (BoostedGuildTiers.TIER_3 === tier) {
-    let tmp5Result14 = _modDef15431;
-    const tmp5Result13 = _modDef15430;
+    let tmp5Result14 = _modDef15490;
+    const tmp5Result13 = _modDef15489;
     if (obj8.isThemeDark(theme)) {
       tmp5Result14 = tmp5Result13;
     }
@@ -70,7 +70,7 @@ const View = fn(17).View;
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   guild: {
     padding: 16,
@@ -90,8 +90,8 @@ let obj3 = {
   flexDirection: "row",
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
-obj2.guildName = { fontSize: 16, lineHeight: 20, color: fn(6198).DARK_WHITE_500_LIGHT_BLACK_500 };
-let obj4 = { fontSize: 16, lineHeight: 20, color: fn(6198).DARK_WHITE_500_LIGHT_BLACK_500 };
+obj2.guildName = { fontSize: 16, lineHeight: 20, color: fn(6170).DARK_WHITE_500_LIGHT_BLACK_500 };
+let obj4 = { fontSize: 16, lineHeight: 20, color: fn(6170).DARK_WHITE_500_LIGHT_BLACK_500 };
 obj2.tierPill = {
   marginTop: 8,
   padding: 4,
@@ -111,7 +111,7 @@ let obj5 = {
   borderRadius: 11,
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
-obj2.tierPillText = { fontSize: 12, lineHeight: 16, marginLeft: 4, color: fn(6198).DARK_WHITE_500_LIGHT_PRIMARY_660 };
+obj2.tierPillText = { fontSize: 12, lineHeight: 16, marginLeft: 4, color: fn(6170).DARK_WHITE_500_LIGHT_PRIMARY_660 };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting(

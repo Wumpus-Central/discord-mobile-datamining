@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/app_channel/native/getConjureAppSoundButton.tsx
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import FramesActionCreatorsDefault from "../../../frames/FramesActionCreators.native.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -11,12 +11,12 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   _require = arg0;
   importDefault = arg1;
   const intl = require("util").intl;
-  const tmp3 = _modDef4462;
+  const tmp3 = _modDef4434;
   const obj = { label: intl.string(arg1 ? tmp3.bd0Ufh : tmp3.dxBzpe), IconComponent: null, onPress: null };
   if (arg1) {
-    let VoiceXIcon = tmp(6921).VoiceNormalIcon;
+    let VoiceXIcon = tmp(6893).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(13165).VoiceXIcon;
+    VoiceXIcon = tmp(13237).VoiceXIcon;
   }
   obj.IconComponent = VoiceXIcon;
   obj.onPress = function onPress() {

@@ -39,13 +39,7 @@ export default function useLinkedGameOrganizationManagement(id, id2) {
     items2,
     () => {
       const sortedRoles = GuildRoleStore.getSortedRoles(id);
-      return sortedRoles.filter((tags) => {
-        let tmp = tags.tags.game_organization_id === id2;
-        if (tmp) {
-          tmp = tags.tags.game_organization_application_id === applicationId;
-        }
-        return tmp;
-      });
+      return sortedRoles.filter((item) => closure_0(id2[12]).isRoleFromGameOrganization(item, { id, applicationId }));
     },
     items3,
   );
@@ -87,7 +81,7 @@ export default function useLinkedGameOrganizationManagement(id, id2) {
       stateFromStoresArray1.map((id) => {
         const obj = {
           id: id.id,
-          channelName: id(id2[12]).computeChannelName(id, closure_1_8, closure_1_7),
+          channelName: id(id2[13]).computeChannelName(id, closure_1_8, closure_1_7),
           chatName: null,
         };
         const linkedLobby = id.linkedLobby;

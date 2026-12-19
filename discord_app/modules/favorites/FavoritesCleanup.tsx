@@ -46,7 +46,7 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -77,7 +77,7 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -85,8 +85,8 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
     }
   }
 };
-const THREAD_CHANNEL_TYPES = fn(5182).THREAD_CHANNEL_TYPES;
-const FavoritesConstants = fn(5526);
+const THREAD_CHANNEL_TYPES = fn(5154).THREAD_CHANNEL_TYPES;
+const FavoritesConstants = fn(5498);
 ({
   FAVORITES_AUTO_ADD_THREADS_PER_GUILD: closure_10,
   FAVORITES_AUTO_ADDED_THREADS_CATEGORY_NAME: closure_11,

@@ -4,7 +4,7 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isProjectOwner = fn(5481).isProjectOwner;
+const isProjectOwner = fn(5453).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/collaborators/useConjureInviteGuildId.tsx");
 

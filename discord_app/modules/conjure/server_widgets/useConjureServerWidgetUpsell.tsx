@@ -57,7 +57,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -121,7 +121,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else if (arg0 === 1) {
         c4 = 3;
@@ -159,7 +159,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
     }
   }
 };
-const FetchState = fn(7913).FetchState;
+const FetchState = fn(7885).FetchState;
 const conjureServerWidgetUpsellDismissals = "conjureServerWidgetUpsellDismissals";
 let closure_14 = [];
 const size = fn(2);
@@ -260,7 +260,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -293,7 +293,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 } else {
                   closure_1_6(getLegacyDismissedGuildIds(stateFromStores1));
                   c2 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp14) {
                 c2 = tmp;
@@ -391,7 +391,7 @@ export function useConjureCopyWidgetUpsellOffers() {
     if (!closure_1) {
       if (0 !== set.length) {
         const _Set = Set;
-        const found = dependencyMap.filter((item) => item instanceof set(7957).ApplicationWidget);
+        const found = dependencyMap.filter((item) => item instanceof set(7929).ApplicationWidget);
         set = new Set(found.map((applicationId) => applicationId.applicationId));
         const found1 = arr.filter((item) => {
           const hasItem = set.has(item);
@@ -402,7 +402,7 @@ export function useConjureCopyWidgetUpsellOffers() {
           return result;
         });
         return found1.map((applicationId) => {
-          const applicationWidget = new set(7957).ApplicationWidget({ applicationId });
+          const applicationWidget = new set(7929).ApplicationWidget({ applicationId });
           return applicationWidget;
         });
       }
@@ -443,7 +443,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -474,7 +474,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
               closure_128_2();
             }
             dismiss = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp12) {
           dismiss = tmp;
@@ -528,8 +528,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(12047).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15267)(userId, applicationId);
+  const messageAuthorUser = tmp(12199).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15330)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

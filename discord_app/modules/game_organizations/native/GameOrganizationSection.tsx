@@ -3,13 +3,13 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
-import _modDef12111 from "../../../../_runtime/metro/12111__.js";
+import _modDef12264 from "../../../../_runtime/metro/12264__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_5 = createStyles.createStyles({ headerText: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationSection.tsx");
@@ -33,7 +33,7 @@ export default function GameOrganizationSection(arg0) {
   const items1 = [React4(Stack_Stack.Stack, obj3)];
   let tmp6Result = null;
   if (null != onPress) {
-    const obj4 = { icon: _modDef12111, accessibilityLabel: title, variant: "tertiary", size: "sm", onPress };
+    const obj4 = { icon: _modDef12264, accessibilityLabel: title, variant: "tertiary", size: "sm", onPress };
     tmp6Result = React3(IconButton.IconButton, obj4);
   }
   items1[1] = tmp6Result;

@@ -2,12 +2,9 @@
 import BackoffDefault from "../../../../discord_common/js/packages/backoff/Backoff.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import BigFlagUtilsAll from "../../../../discord_common/js/shared/utils/BigFlagUtils.tsx";
-import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import conjureProjectSockets from "../connection/conjureProjectSockets.tsx";
 import ConjureWorkerTickets from "../connection/ConjureWorkerTickets.tsx";
 import prefetchConjurePreviewFrame from "../preview/prefetchConjurePreviewFrame.tsx";
-import conjurePreviewSurface from "../preview/conjurePreviewSurface.tsx";
-import createProxyTicket from "../../activities/createProxyTicket.tsx";
 import releaseConjurePreviewFrameDefault from "../preview/releaseConjurePreviewFrame.tsx";
 import conjureAppInServer from "conjureAppInServer.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
@@ -41,7 +38,7 @@ let closure_20 = async function _listMyProjects() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -135,7 +132,7 @@ let closure_21 = async function _listGuildProjects(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -227,7 +224,7 @@ let closure_23 = async function _forgetMissingProjects() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     while (true) {
@@ -276,7 +273,7 @@ let closure_23 = async function _forgetMissingProjects() {
             }
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else if (1 === tmp5) {
         c5 = 0;
@@ -305,7 +302,7 @@ let closure_23 = async function _forgetMissingProjects() {
           c5 = 0;
           _require.return();
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         if (3 === tmp5) {
@@ -342,7 +339,7 @@ let closure_23 = async function _forgetMissingProjects() {
           c5 = 0;
           _require.return();
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       }
       c5 = 0;
@@ -433,7 +430,7 @@ let closure_36 = async function _fetchMissingProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -525,7 +522,7 @@ let closure_37 = async function _fetchMissingConjureProjectNow() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -602,7 +599,7 @@ let closure_39 = async function _drainMissingProjects() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     while (true) {
@@ -690,7 +687,7 @@ let closure_41 = async function _requestProjectLimit(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -749,7 +746,7 @@ let closure_41 = async function _requestProjectLimit(arg0) {
           const obj2 = closure_130_1(closure_130_3[12]);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp29) {
       if (tmp4 === c3) {
@@ -787,7 +784,7 @@ let closure_44 = async function _getProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1003,7 +1000,7 @@ let closure_52 = async function _postProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1120,7 +1117,7 @@ let closure_55 = async function _fetchConjureApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1157,7 +1154,7 @@ let closure_55 = async function _fetchConjureApplication(arg0) {
           obj = closure_130_1(closure_130_3[12]);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp18) {
       c4 = tmp;
@@ -1186,7 +1183,7 @@ let closure_57 = async function _refreshPreviewWidgetBranding(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1233,7 +1230,7 @@ let closure_57 = async function _refreshPreviewWidgetBranding(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp16) {
       c2 = tmp;
       throw tmp16;
@@ -1251,7 +1248,7 @@ let closure_58 = async function _refreshPreviewApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1287,7 +1284,7 @@ let closure_58 = async function _refreshPreviewApplication(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;
@@ -1323,14 +1320,14 @@ let closure_60 = async function _updateProjectSettings() {
   closure_130_3 = value;
   let isProjectPublicResult = null != closure_130_1.flags;
   if (isProjectPublicResult) {
-    isProjectPublicResult = closure_131_0(closure_131_3[24]).isProjectPublic(closure_130_3.body);
-    closure_131_0(closure_131_3[24]);
+    isProjectPublicResult = closure_131_0(closure_131_3[21]).isProjectPublic(closure_130_3.body);
+    closure_131_0(closure_131_3[21]);
   }
   if (isProjectPublicResult) {
     let tmp15 = null == project2;
     if (!tmp15) {
-      tmp15 = !closure_131_0(closure_131_3[24]).isProjectPublic(project2);
-      closure_131_0(closure_131_3[24]);
+      tmp15 = !closure_131_0(closure_131_3[21]).isProjectPublic(project2);
+      closure_131_0(closure_131_3[21]);
     }
     isProjectPublicResult = tmp15;
   }
@@ -1344,8 +1341,8 @@ let closure_60 = async function _updateProjectSettings() {
     ok = tmp24;
   }
   if (ok) {
-    closure_131_0(closure_131_3[28]).prepareShareDemo(closure_130_0);
-    closure_131_0(closure_131_3[28]);
+    closure_131_0(closure_131_3[25]).prepareShareDemo(closure_130_0);
+    closure_131_0(closure_131_3[25]);
   }
   closure_130_5 = closure_130_3.body.preview_application_id;
   closure_131_66(project2, closure_130_3.body);
@@ -1370,14 +1367,14 @@ let closure_60 = async function _updateProjectSettings() {
       tmp56 = null == closure_130_1.icon;
     }
     if (!tmp56) {
-      closure_131_0(closure_131_3[29]).ignoreErrors(closure_131_56(closure_130_5));
-      closure_131_0(closure_131_3[29]);
+      closure_131_0(closure_131_3[26]).ignoreErrors(closure_131_56(closure_130_5));
+      closure_131_0(closure_131_3[26]);
     }
     closure_131_54(closure_130_5);
   }
   if ("cover_image" in closure_130_1) {
-    closure_131_0(closure_131_3[29]).ignoreErrors(closure_131_43(closure_130_0, undefined, closure_131_24()));
-    closure_131_0(closure_131_3[29]);
+    closure_131_0(closure_131_3[26]).ignoreErrors(closure_131_43(closure_130_0, undefined, closure_131_24()));
+    closure_131_0(closure_131_3[26]);
   }
   return closure_130_3;
 };
@@ -1392,7 +1389,7 @@ let closure_61 = async function _setConjureProjectServer(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1430,7 +1427,7 @@ let closure_61 = async function _setConjureProjectServer(arg0) {
         }
         closure_131_71(closure_130_0);
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp26) {
       c5 = tmp;
@@ -1449,7 +1446,7 @@ let closure_62 = async function _fetchApplicationChannels(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1525,7 +1522,7 @@ let closure_64 = async function _deleteProject() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1605,7 +1602,7 @@ let closure_65 = async function _makeConjureProjectPersonal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1640,7 +1637,7 @@ let closure_65 = async function _makeConjureProjectPersonal(arg0) {
       } else {
         importAll(closure_1, value.body);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp8) {
       c4 = tmp;
@@ -1680,7 +1677,7 @@ let closure_67 = async function _grantConjureDiscordAccess(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1715,7 +1712,7 @@ let closure_67 = async function _grantConjureDiscordAccess(arg0) {
       } else {
         importAll(closure_1, value.body);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp8) {
       c4 = tmp;
@@ -1734,7 +1731,7 @@ let closure_68 = async function _installConjureProjectForCollaborator(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1769,7 +1766,7 @@ let closure_68 = async function _installConjureProjectForCollaborator(arg0) {
       } else {
         importAll(closure_1, value.body);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp8) {
       c4 = tmp;
@@ -1848,11 +1845,11 @@ function refreshConjureInstallState(id) {
 }
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-const ConjureTurnedOffBotPermissionsStore = fn(7914);
+const ConjureTurnedOffBotPermissionsStore = fn(7886);
 ({ clearConjureTurnedOffBotPermissions: closure_12, recordConjureBotPermissionsChange: map1 } =
   ConjureTurnedOffBotPermissionsStore);
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6196).ReadStateTypes;
+const ReadStateTypes = fn(6168).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_27 = new BackoffDefault(30000, 300000);
 const set = new Set();
@@ -2143,18 +2140,8 @@ export function applyRemixPreview(id, remix_preview) {
     application: remix_preview.application,
     isHydrated: true,
   });
-  if (null != remix_preview.proxy_ticket) {
-    const obj3 = createProxyTicket;
-    const proxy_ticket = remix_preview.proxy_ticket;
-    obj3.rememberProxyTicket(
-      proxy_ticket,
-      remix_preview.application.id,
-      conjurePreviewSurface.CONJURE_UNKNOWN_CHANNEL,
-      EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL,
-    );
-  }
   const obj2 = { type: "APPLICATION_FETCH_SUCCESS", application: remix_preview.application, isHydrated: true };
-  const obj4 = {
+  const obj3 = {
     preview_ready: true,
     has_activity: remix_preview.has_activity,
     preview_app_channels: remix_preview.preview_app_channels,
@@ -2165,17 +2152,16 @@ export function applyRemixPreview(id, remix_preview) {
   DispatcherDefault.dispatch({
     type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
     projectId: id,
-    integrationStatus: obj4,
+    integrationStatus: obj3,
     staleBotPermissions: "clearTimeout",
   });
   const obj5 = {
     type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
     projectId: id,
-    integrationStatus: obj4,
+    integrationStatus: obj3,
     staleBotPermissions: "clearTimeout",
   };
-  const tmpResult = DispatcherDefault;
-  const obj6 = {
+  const obj7 = {
     type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE",
     projectId: id,
     publishState: "not_live",
@@ -2186,10 +2172,9 @@ export function applyRemixPreview(id, remix_preview) {
   if (remix_preview.has_activity) {
     str = "activity";
   }
-  obj6.surface = str;
-  obj6.previewAppChannels = remix_preview.preview_app_channels;
-  DispatcherDefault.dispatch(obj6);
-  const tmpResult2 = DispatcherDefault;
+  obj7.surface = str;
+  obj7.previewAppChannels = remix_preview.preview_app_channels;
+  DispatcherDefault.dispatch(obj7);
 }
 export { fetchConjureApplication };
 export function refreshPreviewApplication() {

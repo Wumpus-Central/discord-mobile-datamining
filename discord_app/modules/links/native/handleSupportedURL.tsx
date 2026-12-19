@@ -42,8 +42,8 @@ const require = globalThis.__r;
 
 require = fn;
 let closure_4 = ["code", "state"];
-fn(5908).addPostConnectionCallback;
-let closure_10 = fn(6116).handleMobileWebCheckoutStatus;
+fn(5880).addPostConnectionCallback;
+let closure_10 = fn(6088).handleMobileWebCheckoutStatus;
 const Constants = fn(1071);
 ({
   AnalyticEvents: map1,
@@ -53,14 +53,14 @@ const Constants = fn(1071);
   PlatformTypes: closure_17,
   ME: closure_18,
 } = Constants);
-const StaticChannelRoute = fn(5185).StaticChannelRoute;
-const StreamTypes = fn(5913).StreamTypes;
-const NativePermissionTypes = fn(6677).NativePermissionTypes;
-let closure_22 = fn(12591).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_23 = fn(8445).FAMILY_CENTER_LINK_REQUEST_REGEX;
-let closure_24 = fn(6081).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15479).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8586).MobileUserSettings;
+const StaticChannelRoute = fn(5157).StaticChannelRoute;
+const StreamTypes = fn(5885).StreamTypes;
+const NativePermissionTypes = fn(6649).NativePermissionTypes;
+let closure_22 = fn(12675).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_23 = fn(8417).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_24 = fn(6053).MobileWebRedirectCheckoutDeepLinkActions;
+const SHARE_SCREEN_MODAL_KEY = fn(15539).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8558).MobileUserSettings;
 let closure_27 = new LoggerDefault("SteamContactSync");
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
@@ -258,7 +258,7 @@ export default function handleSupportedURL(payload) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -275,19 +275,19 @@ export default function handleSupportedURL(payload) {
                 closure_128_0 = undefined;
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
-                tmp2(5903).popAll();
-                const tmp42 = tmp3(10662);
+                tmp2(5875).popAll();
+                const tmp42 = tmp3(10635);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
                 if (null != tmp3.skuId) {
-                  closure_128_2 = tmp3(6724).default;
+                  closure_128_2 = tmp3(6696).default;
                   ({ guildId, skuId } = tmp3);
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(10534).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10535).default()),
+                    value: tmp3(10507).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10508).default()),
                     done: false,
                   };
                   return obj4;
@@ -295,7 +295,7 @@ export default function handleSupportedURL(payload) {
                   const result = openSocialLayerStorefrontUnsupportedOnMobileAlert();
                   dependencyMap = 3;
                 }
-                const obj7 = tmp2(5903);
+                const obj7 = tmp2(5875);
               }
             } else if (arg0 === 1) {
               dependencyMap = 3;
@@ -307,7 +307,7 @@ export default function handleSupportedURL(payload) {
             } else if (null != closure_128_2.get(closure_129_0.skuId)) {
               if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-                items = [tmp2(7789).URI_SCHEME];
+                items = [tmp2(7761).URI_SCHEME];
                 obj.analyticsLocations = items;
                 closure_128_1(obj);
               }
@@ -407,7 +407,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15490, dependencyMap.paths),
+                    asyncRequireImpl(15550, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -479,7 +479,7 @@ export default function handleSupportedURL(payload) {
                   const obj4 = { value, done: true };
                   return obj4;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -548,7 +548,7 @@ export default function handleSupportedURL(payload) {
                       const obj3 = closure_0(paths[56]);
                     }
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } catch (tmp35) {
                   c4 = tmp;
@@ -582,7 +582,7 @@ export default function handleSupportedURL(payload) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -641,7 +641,7 @@ export default function handleSupportedURL(payload) {
                     const obj4 = tmp4(paths[59]);
                   }
                   c2 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 } catch (tmp37) {
                   c2 = tmp;
                   throw tmp37;
@@ -719,7 +719,7 @@ export default function handleSupportedURL(payload) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -834,7 +834,7 @@ export default function handleSupportedURL(payload) {
                           return obj11;
                         } else if (closure_134_0.userId !== gameId.getId()) {
                           c10 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "+95" };
                         } else {
                           closure_134_7.friend_sync = true;
                           c8 = 1;
@@ -903,7 +903,7 @@ export default function handleSupportedURL(payload) {
                     } else if (closure_134_0.userId !== gameId.getId()) {
                       c8 = 0;
                       c10 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "+95" };
                     } else {
                       c8 = 0;
                       const result = userId(inviteCode[65]).setSteamContactSyncConnectionLinked(
@@ -1059,7 +1059,7 @@ export default function handleSupportedURL(payload) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } else {
                   try {
@@ -1231,7 +1231,7 @@ export default function handleSupportedURL(payload) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                     } else {
                       try {

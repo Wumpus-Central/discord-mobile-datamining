@@ -74,7 +74,7 @@ function markPageLoaded(pauseReasons) {
   }
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FramesConstants = fn(5509);
+const FramesConstants = fn(5481);
 ({ asLaunched: closure_10, makeFrameId: closure_11, MAIN_SURFACE: closure_12 } = FramesConstants);
 let c13 = 30000;
 let c3 = null;

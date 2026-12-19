@@ -6,7 +6,7 @@ import openConjureDestinationShared from "openConjureDestinationShared.tsx";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
-const UserProfileSections = fn(8891).UserProfileSections;
+const UserProfileSections = fn(8863).UserProfileSections;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 
@@ -32,8 +32,16 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10943, dependencyMap.paths),
+    asyncRequireImpl(10923, dependencyMap.paths),
     "ConjurePublishNotesSheet",
     editorProps,
   );
+}
+export function openConjureAppSettings(projectId, guildId) {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10942, dependencyMap.paths), "ConjureSettingsSheet", {
+    projectId,
+    guildId,
+    initialTab: "app",
+    isPreview: true,
+  });
 }

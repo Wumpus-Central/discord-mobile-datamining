@@ -1,33 +1,21 @@
 // discord_app/modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import Sheet_showSimpleActionSheet from "../../../../design/components/Sheet/native/showSimpleActionSheet.native.tsx";
-import conjurePreviewSurface from "../../preview/conjurePreviewSurface.tsx";
-import openConjureProjectInBuilderDefault from "../../projects/openConjureProjectInBuilder.native.tsx";
 import getConjureAppSoundButtonDefault from "../../app_channel/native/getConjureAppSoundButton.tsx";
 import closeFrameDefault from "../../../frames/closeFrame.tsx";
 import EmbeddedAppShimExperiment from "../../../activities/experiments/EmbeddedAppShimExperiment.tsx";
 import conjureBackgroundFrames from "../conjureBackgroundFrames.tsx";
 import FramesStore from "../../../frames/FramesStore.tsx";
-import ConjureProjectStore from "../../projects/ConjureProjectStore.tsx";
 
 require = fn;
 function getConjureAppPictureInPictureActions(id, c8, c9) {
   _require = id;
-  let obj = { label: null, IconComponent: null, onPress: null };
+  const obj = { label: null, IconComponent: null, onPress: null };
   const intl = require("util").intl;
-  obj.label = intl.formatToPlainString(_modDef4462.dPf03z, { appName });
+  obj.label = intl.formatToPlainString(_modDef4434.dPf03z, { appName });
   obj.IconComponent = require("WindowLaunchIcon").WindowLaunchIcon;
   obj.onPress = function onPress() {
-    if (obj.isConjurePreviewSurface(id.surface)) {
-      const result = ConjureProjectStore.findProjectByApplicationId(id.applicationId);
-      if (null != result) {
-        openConjureProjectInBuilderDefault(result);
-      }
-    } else {
-      const result1 = conjureBackgroundFrames.returnToConjureFrameSurface(id);
-      const tmp2Result = conjureBackgroundFrames;
-    }
-    obj = conjurePreviewSurface;
+    return conjureBackgroundFrames.returnToConjureFrameSurface(closure_0);
   };
   items = [obj];
   if (c9) {
@@ -43,7 +31,7 @@ function getConjureAppPictureInPictureActions(id, c8, c9) {
   items.push(obj3);
   return items;
 }
-const asLaunched = fn(5509).asLaunched;
+const asLaunched = fn(5481).asLaunched;
 const ConjureAppPictureInPicture = "ConjureAppPictureInPicture";
 const size = fn(2);
 let result = size.fileFinishedImporting(
@@ -51,18 +39,6 @@ let result = size.fileFinishedImporting(
 );
 
 export const CONJURE_APP_PICTURE_IN_PICTURE_LOCATION = "ConjureAppPictureInPicture";
-export function openConjureAppPictureInPictureFrame(surface) {
-  if (obj.isConjurePreviewSurface(surface.surface)) {
-    const result = ConjureProjectStore.findProjectByApplicationId(surface.applicationId);
-    if (null != result) {
-      openConjureProjectInBuilderDefault(result);
-    }
-  } else {
-    const result1 = conjureBackgroundFrames.returnToConjureFrameSurface(surface);
-    const tmpResult = conjureBackgroundFrames;
-  }
-  obj = conjurePreviewSurface;
-}
 export { getConjureAppPictureInPictureActions };
 export function showConjureAppPictureInPictureActions(c0, c8) {
   const tmp = asLaunched(FramesStore.getFrame(c0));

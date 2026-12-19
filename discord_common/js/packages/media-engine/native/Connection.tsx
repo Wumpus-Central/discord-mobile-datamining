@@ -4,17 +4,17 @@ import inject from "inject.tsx";
 import RosterUpdate from "RosterUpdate.tsx";
 import VideoQualityManager from "../VideoQualityManager.tsx";
 import discord_common_BaseConnectionEvent from "../BaseConnectionEvent.tsx";
-import _modDef5570 from "../../../../../_runtime/metro/05570__.js";
+import _modDef5542 from "../../../../../_runtime/metro/05542__.js";
 import VideoCodecUtils from "../utils/VideoCodecUtils.tsx";
 import discord_common_VoiceEngine from "VoiceEngine.tsx";
-import reduceDefault from "../../../../../_runtime/05618_reduce.js";
-import _modDef5621 from "../../../../../_runtime/metro/05621__.js";
+import reduceDefault from "../../../../../_runtime/05590_reduce.js";
+import _modDef5593 from "../../../../../_runtime/metro/05593__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import BaseConnection from "../BaseConnection.tsx";
 
 require = fn;
-let Constants = fn(5531);
+let Constants = fn(5503);
 ({
   StatsFilter: hasOwnProperty,
   ExperimentFlags: closure_6,
@@ -24,7 +24,7 @@ let Constants = fn(5531);
   MediaTypes: closure_10,
   SIMULCAST_HQ_QUALITY: closure_11,
 } = Constants);
-Constants = fn(5554);
+Constants = fn(5526);
 ({
   NATIVE_MODE_VALUES: closure_12,
   InputModes: map1,
@@ -252,7 +252,7 @@ class Connection extends tmp4 {
       closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.VideoCodecError, arg0);
     };
     tmp1.handleVideo = function handleVideo(arg0, ssrc, arg2, arr) {
-      const tmp2 = _modDef5570(closure_0.videoStreamParameters);
+      const tmp2 = _modDef5542(closure_0.videoStreamParameters);
       closure_0 = tmp2;
       if (arg0 === closure_0.userId) {
         if (null != arr) {
@@ -422,9 +422,9 @@ class Connection extends tmp4 {
               if (diff1 >= 0) {
                 closure_0.emit(
                   discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate,
-                  100 * _modDef5621(diff1 / (diff + diff1), 0, 1),
+                  100 * _modDef5593(diff1 / (diff + diff1), 0, 1),
                 );
-                const tmp6 = _modDef5621(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = _modDef5593(diff1 / (diff + diff1), 0, 1);
               }
             }
             const outbound = rtp.rtp.outbound;
@@ -1024,7 +1024,7 @@ prototype["getStats"] = function getStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

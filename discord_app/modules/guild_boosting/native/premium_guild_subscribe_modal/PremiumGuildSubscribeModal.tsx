@@ -10,7 +10,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../../user_settings/ThemeStore.tsx";
 
 require = fn;
-let closure_6 = fn(6190).PremiumGuildSubscribeModalScenes;
+let closure_6 = fn(6162).PremiumGuildSubscribeModalScenes;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -38,7 +38,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
           headerShown: false,
           render(arg0) {
             const merged = Object.assign(arg0);
-            return closure_1_8(guildBoostSlots(6191), {});
+            return closure_1_8(guildBoostSlots(6163), {});
           },
         };
         obj5[constants.GUILD_SELECT] = obj6;
@@ -46,13 +46,13 @@ export default function PremiumGuildSubscribeModal(arg0) {
           headerLeft: NavigatorHeader.getHeaderCloseButton(BoostingActionCreators.closeApplyBoostModal),
           headerRight: function renderSettingsButton() {
             if (obj.isThemeDark(theme.theme)) {
-              let tmp4Result = guildBoostSlots(15383);
+              let tmp4Result = guildBoostSlots(15442);
             } else {
-              tmp4Result = guildBoostSlots(15384);
+              tmp4Result = guildBoostSlots(15443);
             }
             let obj2 = {
               source: tmp4Result,
-              IconComponent: guildId(10857).SettingsIcon,
+              IconComponent: guildId(10830).SettingsIcon,
               accessibilityLabel: null,
               accessibilityHint: null,
               onPress: null,
@@ -62,16 +62,16 @@ export default function PremiumGuildSubscribeModal(arg0) {
             const intl2 = guildId(1114).intl;
             obj2.accessibilityHint = intl2.string(guildId(1114).t["+CbP2v"]);
             obj2.onPress = function onPress() {
-              const result = closure_1_0(7460).trackUserSettingsPaneViewed({
+              const result = closure_1_0(7432).trackUserSettingsPaneViewed({
                 destinationPane: constants.GUILD_BOOSTING,
               });
-              const obj = closure_1_0(7460);
+              const obj = closure_1_0(7432);
               const obj2 = { destinationPane: constants.GUILD_BOOSTING };
-              closure_1_0(6188).closeApplyBoostModal();
-              const obj3 = closure_1_0(6188);
-              closure_1_0(8369).openUserSettings({ screen: constants.GUILD_BOOSTING });
+              closure_1_0(6160).closeApplyBoostModal();
+              const obj3 = closure_1_0(6160);
+              closure_1_0(8341).openUserSettings({ screen: constants.GUILD_BOOSTING });
             };
-            return closure_1_8(guildId(8021).HeaderActionButton, obj2);
+            return closure_1_8(guildId(7993).HeaderActionButton, obj2);
           },
           headerTitle(children) {
             children = children.children;
@@ -84,11 +84,11 @@ export default function PremiumGuildSubscribeModal(arg0) {
               tmpResult = closure_1_8(guildId(1189).LegacyText, obj2);
             }
             obj.subtitle = tmpResult;
-            return closure_1_8(guildId(6980).NavigatorHeader, obj);
+            return closure_1_8(guildId(6952).NavigatorHeader, obj);
           },
           render(arg0) {
             const merged = Object.assign(arg0);
-            return closure_1_8(guildBoostSlots(15385), {});
+            return closure_1_8(guildBoostSlots(15444), {});
           },
         };
         obj5[constants.OVERVIEW] = obj7;
@@ -98,7 +98,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
         obj8.headerTitle = intl.string(util.t.VJEVbu);
         obj8.render = function render(arg0) {
           const merged = Object.assign(arg0);
-          return closure_1_8(guildBoostSlots(15420), {});
+          return closure_1_8(guildBoostSlots(15479), {});
         };
         obj5[constants.CONFIRMATION] = obj8;
         obj4.screens = obj5;

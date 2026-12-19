@@ -60,7 +60,7 @@ let closure_25 = async function _handleCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -195,7 +195,7 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(9132).UserRowModes;
+const UserRowModes = fn(9104).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);
@@ -214,7 +214,7 @@ let closure_20 = {
   IGNORE_SUGGESTION: "ignore-suggestion",
   TOGGLE: "toggle",
 };
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let closure_21 = createStyles.createStyles({
   avatar: { flexShrink: 0, flexGrow: 0 },
   actions: { flexDirection: "row" },
@@ -225,7 +225,7 @@ let closure_21 = createStyles.createStyles({
   usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 },
   usernameLabel: { display: "flex", flexShrink: 1 },
 });
-createStyles = fn(5327);
+createStyles = fn(5299);
 let obj3 = { activityText: { color: nativeDefault.colors.TEXT_SUBTLE }, gameContainer: null, gameIcon: null };
 let obj6 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj3.gameContainer = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
@@ -366,7 +366,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag3.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "JSON" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {
@@ -427,11 +427,11 @@ export default noop.memo(function UserRow(type) {
             location: status,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(6045).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(6045);
+                const result = type(6017).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(6017);
               } else {
-                const result1 = type(6045).presentFriendRequestAcceptedToast();
-                obj = type(6045);
+                const result1 = type(6017).presentFriendRequestAcceptedToast();
+                obj = type(6017);
               }
             },
           });
@@ -589,11 +589,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
           if (null != closure_0) {
-            const result = type(6045).presentGameFriendRequestAcceptedToast();
-            const obj2 = type(6045);
+            const result = type(6017).presentGameFriendRequestAcceptedToast();
+            const obj2 = type(6017);
           } else {
-            const result1 = type(6045).presentFriendRequestAcceptedToast();
-            obj = type(6045);
+            const result1 = type(6017).presentFriendRequestAcceptedToast();
+            obj = type(6017);
           }
         },
       };
@@ -625,10 +625,10 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag3.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5907, dependencyMap.paths).then((result) =>
+      asyncRequireImpl(5879, dependencyMap.paths).then((result) =>
         result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }),
       );
-      const promise = asyncRequireImpl(5907, dependencyMap.paths);
+      const promise = asyncRequireImpl(5879, dependencyMap.paths);
     } else {
       tmp(user);
     }

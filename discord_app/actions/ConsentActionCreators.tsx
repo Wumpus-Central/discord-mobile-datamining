@@ -1,20 +1,10 @@
 // discord_app/actions/ConsentActionCreators.tsx
 import DispatcherDefault from "../Dispatcher.tsx";
-import Constants from "../Constants.tsx";
 import util from "../intl/index.native.tsx";
-import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import size from "../../_runtime/metro/00002__.js";
+import ConsentStore from "../stores/ConsentStore.tsx";
+import UserStore from "../stores/UserStore.tsx";
 
-function handleRequestSuccess(body) {
-  if (tmp) {
-    const obj2 = { type: "UPDATE_CONSENTS", consents: null };
-    const obj3 = {};
-    const merged = Object.assign(body.body);
-    obj2.consents = obj3;
-    DispatcherDefault.dispatch(obj2);
-  }
-  return body.body;
-}
+require = fn;
 function handleRequestFailure(status) {
   if (status.status >= 500) {
     if (status.status <= 599) {
@@ -35,30 +25,94 @@ function handleRequestFailure(status) {
   const intl = util.intl;
   message = intl.string(util.t.cvJdtg);
 }
-const Endpoints = Constants.Endpoints;
+const Endpoints = fn(1071).Endpoints;
+const size = fn(2);
 const result = size.fileFinishedImporting("actions/ConsentActionCreators.tsx");
 
 export function fetchConsents() {
-  const HTTP = HTTPUtils.HTTP;
+  const currentUser = UserStore.getCurrentUser();
+  let id;
+  if (currentUser != null) {
+    id = currentUser.id;
+  }
+  const sessionVersion = ConsentStore.sessionVersion;
+  const HTTP = id(1288).HTTP;
   const obj = {
     url: Endpoints.SETTINGS_CONSENT,
     oldFormErrors: true,
-    rejectWithError: HTTPUtils.rejectWithMigratedError(),
+    rejectWithError: id(1288).rejectWithMigratedError(),
   };
   value = HTTP.get(obj);
-  return value.then(handleRequestSuccess, (body) => {
-    const error = new Error(body.body.message);
-    return Promise.reject(error);
-  });
+  return value.then(
+    (body) => {
+      let tmp = null != body && null != body.body;
+      if (tmp) {
+        tmp = null != id;
+      }
+      if (tmp) {
+        const currentUser = UserStore.getCurrentUser();
+        id = undefined;
+        if (currentUser != null) {
+          id = currentUser.id;
+        }
+        tmp = id === id;
+      }
+      if (tmp) {
+        tmp = sessionVersion === ConsentStore.sessionVersion;
+      }
+      if (tmp) {
+        const obj2 = { type: "UPDATE_CONSENTS", userId: id, consents: null };
+        const obj3 = {};
+        const merged = Object.assign(body.body);
+        obj2.consents = obj3;
+        DispatcherDefault.dispatch(obj2);
+      }
+      return body.body;
+    },
+    (body) => {
+      const error = new Error(body.body.message);
+      return Promise.reject(error);
+    },
+  );
 }
 export function setConsents(items, items2) {
-  const HTTP = HTTPUtils.HTTP;
+  let currentUser = UserStore.getCurrentUser();
+  let id;
+  if (currentUser != null) {
+    id = currentUser.id;
+  }
+  const sessionVersion = ConsentStore.sessionVersion;
+  const HTTP = id(1288).HTTP;
   const request = {
     url: Endpoints.SETTINGS_CONSENT,
     body: { grant: items, revoke: items2 },
     oldFormErrors: true,
-    rejectWithError: HTTPUtils.rejectWithMigratedError(),
+    rejectWithError: id(1288).rejectWithMigratedError(),
   };
-  const obj = { grant: items, revoke: items2 };
-  return HTTP.post(request).then(handleRequestSuccess, handleRequestFailure);
+  let obj2 = id(1288);
+  return HTTP.post(request).then((body) => {
+    let tmp = null != body && null != body.body;
+    if (tmp) {
+      tmp = null != id;
+    }
+    if (tmp) {
+      const currentUser = UserStore.getCurrentUser();
+      id = undefined;
+      if (currentUser != null) {
+        id = currentUser.id;
+      }
+      tmp = id === id;
+    }
+    if (tmp) {
+      tmp = sessionVersion === ConsentStore.sessionVersion;
+    }
+    if (tmp) {
+      const obj2 = { type: "UPDATE_CONSENTS", userId: id, consents: null };
+      const obj3 = {};
+      const merged = Object.assign(body.body);
+      obj2.consents = obj3;
+      DispatcherDefault.dispatch(obj2);
+    }
+    return body.body;
+  }, handleRequestFailure);
 }

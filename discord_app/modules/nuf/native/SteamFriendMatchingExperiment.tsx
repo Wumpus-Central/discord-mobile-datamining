@@ -6,8 +6,12 @@ import size from "../../../../_runtime/metro/00002__.js";
 const apexExperiment = ApexExperiment.createApexExperiment({
   name: "2026-12-steam-friend-matching",
   kind: "user",
-  defaultConfig: { enabled: false },
-  variations: { 0: { enabled: false }, 1: { enabled: true } },
+  defaultConfig: { enabled: false, selectionStyle: "individual" },
+  variations: {
+    0: { enabled: false, selectionStyle: "individual" },
+    1: { enabled: true, selectionStyle: "individual" },
+    2: { enabled: true, selectionStyle: "batch" },
+  },
 });
 const result = size.fileFinishedImporting("modules/nuf/native/SteamFriendMatchingExperiment.tsx");
 

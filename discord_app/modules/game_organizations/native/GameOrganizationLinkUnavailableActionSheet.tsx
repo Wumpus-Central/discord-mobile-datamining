@@ -1,7 +1,7 @@
 // discord_app/modules/game_organizations/native/GameOrganizationLinkUnavailableActionSheet.tsx
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
 import util from "../../../intl/index.native.tsx";
-import _modDef2704 from "../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2706 from "../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
 import BottomSheetTitleHeader from "../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import PromoSheet from "../../../design/components/Sheet/native/PromoSheet.native.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -24,7 +24,7 @@ export default function GameOrganizationLinkUnavailableActionSheet(arg0) {
   if ("link_unavailable" === status) {
     const intl2 = util.intl;
     const obj2 = { gameName };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef2704.yoPvEj, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef2706.yoPvEj, obj2);
   }
   obj.description = formatToPlainStringResult;
   return jsx(PromoSheet.PromoSheet, {

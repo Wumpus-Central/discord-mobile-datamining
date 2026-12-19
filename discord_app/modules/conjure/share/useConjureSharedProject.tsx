@@ -10,7 +10,7 @@ import ConjureSharedProjectStore from "ConjureSharedProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const canRemixProject = fn(5481).canRemixProject;
+const canRemixProject = fn(5453).canRemixProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharedProject.tsx");
 

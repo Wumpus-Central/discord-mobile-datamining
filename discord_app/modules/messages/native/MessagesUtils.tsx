@@ -126,7 +126,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -163,7 +163,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
                 );
                 if (null == findMessageIndexResult) {
                   c3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 } else {
                   const obj8 = { animated: !useReducedMotion };
                   NativeChatUtilsDefault.scrollTo(chatRef.current, findMessageIndexResult, obj8);
@@ -217,8 +217,8 @@ function parseVoiceStateChannelIdSummary(prop) {
   }
   return map;
 }
-let closure_5 = fn(10049).updateShouldShowJumpToPresentButton;
-const RowGeneratorConstants = fn(8517);
+let closure_5 = fn(10021).updateShouldShowJumpToPresentButton;
+const RowGeneratorConstants = fn(8489);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);
 ({
@@ -611,7 +611,7 @@ export function handleMediaPlayFinishedAnalytics(mediaSource) {
     mediaSource.mediaSource,
     mediaSource.fileDurationSec,
   );
-  ({ fileSize, fileDurationSec } = reportedMediaFacts);
+  ({ fileSize, fileDurationSec, attachmentId, attachmentFlags } = reportedMediaFacts);
   const obj3 = {
     play_time_sec: mediaSource.playWallTimeMs / 1000,
     play_wall_time_ms: mediaSource.playWallTimeMs,
@@ -624,6 +624,8 @@ export function handleMediaPlayFinishedAnalytics(mediaSource) {
     mime_type: null,
     file_size: null,
     file_duration_sec: null,
+    attachment_id: null,
+    attachment_flags: null,
     error_code: null,
     error_message: null,
     connection_type: null,
@@ -640,6 +642,8 @@ export function handleMediaPlayFinishedAnalytics(mediaSource) {
   obj3.mime_type = mimeType;
   obj3.file_size = fileSize;
   obj3.file_duration_sec = fileDurationSec;
+  obj3.attachment_id = attachmentId;
+  obj3.attachment_flags = attachmentFlags;
   let errorCode = mediaSource.errorCode;
   if (errorCode == null) {
     errorCode = null;

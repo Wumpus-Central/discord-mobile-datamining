@@ -90,7 +90,7 @@ function getEffectDetailAnalyticsName(lastUsedVideoBackgroundOption) {
   }
   return str;
 }
-const VideoBackgroundConstants = fn(5710);
+const VideoBackgroundConstants = fn(5682);
 ({
   DefaultVideoBackground: hasOwnProperty,
   VideoFilterType: closure_6,

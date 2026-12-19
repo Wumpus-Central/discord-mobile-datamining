@@ -6,9 +6,9 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 require = fn;
 const View = fn(17).View;
 const DEFAULT_CONTENT_PADDING = fn(1507).DEFAULT_CONTENT_PADDING;
-const ContentDismissActionType = fn(5176).ContentDismissActionType;
+const ContentDismissActionType = fn(5148).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = { appsIcon: null, appsIconImage: null };
 let size = {
   height: 40,
@@ -81,7 +81,7 @@ export default function GlobalSearchCoachmark(markAsDismissed) {
     obj.targetMeasurements = size;
     const size1 = { x: -140, y: -40, width: diff, height: windowDimensions.height };
     obj.surfaceMeasurements = size1;
-    tmp3 = jsx(markAsDismissed(11670).Coachmark, {
+    tmp3 = jsx(markAsDismissed(11824).Coachmark, {
       renderImgComponent: function appsIcon() {
         const obj = {
           style: closure_2.appsIcon,

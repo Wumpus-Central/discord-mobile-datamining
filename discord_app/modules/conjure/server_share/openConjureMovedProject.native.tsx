@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/server_share/openConjureMovedProject.native.tsx
 import KeyboardManagerUtils from "../../../utils/native/KeyboardManagerUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
-import openConjureHomeScreenDefault from "../home/native/openConjureHomeScreen.tsx";
 import openConjureProject from "../projects/openConjureProject.tsx";
+import openConjureHomeScreenDefault from "../home/native/openConjureHomeScreen.tsx";
 import conjureProjectLeaveRequests from "../builder/conjureProjectLeaveRequests.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 

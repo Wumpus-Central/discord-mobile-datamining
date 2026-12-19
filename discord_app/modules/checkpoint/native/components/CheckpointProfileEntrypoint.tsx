@@ -7,7 +7,7 @@ import size from "../../../../../_runtime/metro/00002__.js";
 
 function CheckpointProfileEntrypointRow(source) {
   source = source.source;
-  const checkpointQAMode = source(6640).useCheckpointQAMode("CheckpointProfileEntrypoint");
+  const checkpointQAMode = source(6612).useCheckpointQAMode("CheckpointProfileEntrypoint");
   const obj2 = {
     label: null,
     subLabel: null,
@@ -19,11 +19,11 @@ function CheckpointProfileEntrypointRow(source) {
     end: true,
   };
   const intl = source(1114).intl;
-  obj2.label = intl.string(checkpointQAMode(3680)["8hclXY"]);
+  obj2.label = intl.string(checkpointQAMode(3650)["8hclXY"]);
   const intl2 = source(1114).intl;
-  obj2.subLabel = intl2.string(checkpointQAMode(3680).BFc4lY);
-  const obj = source(6640);
-  obj2.icon = jsx(source(6952).TableRow.Icon, { IconComponent: source(14933).ExperimentalCheckpointIcon });
+  obj2.subLabel = intl2.string(checkpointQAMode(3650).BFc4lY);
+  const obj = source(6612);
+  obj2.icon = jsx(source(6924).TableRow.Icon, { IconComponent: source(15002).ExperimentalCheckpointIcon });
   obj2.onPress = function onPress() {
     return openCheckpoint.openCheckpoint(source);
   };
@@ -31,14 +31,14 @@ function CheckpointProfileEntrypointRow(source) {
   if ("off" !== checkpointQAMode) {
     fn = () => {
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(16211, dependencyMap.paths),
+        asyncRequireImpl(16268, dependencyMap.paths),
         "CheckpointTestingActionSheet",
         { mode: checkpointQAMode },
       );
     };
   }
   obj2.onLongPress = fn;
-  return jsx(source(6952).TableRow, {
+  return jsx(source(6924).TableRow, {
     label: null,
     subLabel: null,
     icon: null,

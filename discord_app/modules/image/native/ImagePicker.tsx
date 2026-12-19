@@ -3,8 +3,8 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import ImagePickerUtils from "ImagePickerUtils.tsx";
-import launchCameraAll from "../../../../_runtime/06680_launchCamera.js";
-import openPickerDefault from "../../../../_runtime/06682_openPicker.js";
+import launchCameraAll from "../../../../_runtime/06652_launchCamera.js";
+import openPickerDefault from "../../../../_runtime/06654_openPicker.js";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
 
 require = fn;

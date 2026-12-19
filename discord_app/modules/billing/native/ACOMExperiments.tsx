@@ -25,15 +25,8 @@ const obj6 = { 1: null };
 obj6[1] = { enabled: true };
 obj5.variations = obj6;
 const apexExperiment2 = ApexExperiment.createApexExperiment(obj5);
-let ApexExperiment = ApexExperiment_mod;
-const obj7 = { name: "2026-10-nitro-gift-acom", kind: "user", defaultConfig: { enabled: false }, variations: null };
-const obj8 = { 1: null };
-obj8[1] = { enabled: true };
-obj7.variations = obj8;
-const apexExperiment3 = ApexExperiment.createApexExperiment(obj7);
 const result = size.fileFinishedImporting("modules/billing/native/ACOMExperiments.tsx");
 
 export const OTPACOMOrderExperiment = apexExperiment;
 export const GiftACOMOrderExperiment = apexExperiment1;
 export const IAPTransactionApplyExperiment = apexExperiment2;
-export const NitroGiftACOMExperiment = apexExperiment3;

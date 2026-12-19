@@ -9,7 +9,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = {
   screen: {
     flex: 1,
@@ -81,7 +81,7 @@ export default function NewMemberActionsCompleted(arg0) {
   );
   const effect1 = noop.useEffect(() => {
     const timerId = setTimeout(
-      () => _undefined2(5903).popWithKey(_undefined(7864).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY),
+      () => _undefined2(5875).popWithKey(_undefined(7836).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY),
       2500,
     );
   }, []);

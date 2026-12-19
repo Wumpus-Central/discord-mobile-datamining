@@ -28,7 +28,7 @@ export default function VoicePanelMaxCapacityAlert(channelId) {
     items1,
   );
   const obj = channelId(563);
-  const obj2 = channelId(5781);
+  const obj2 = channelId(5753);
   const obj3 = { header: jsx(VoicePanelLockedIconDefault, {}), title: null, content: null, actions: null };
   const intl = channelId(1114).intl;
   obj3.title = intl.string(channelId(1114).t.hHbsQj);
@@ -37,9 +37,9 @@ export default function VoicePanelMaxCapacityAlert(channelId) {
   const obj4 = { variant: "secondary", text: null, onPress: null };
   const intl3 = channelId(1114).intl;
   obj4.text = intl3.string(channelId(1114).t["NX+WJN"]);
-  obj4.onPress = channelId(5781).useDismissModalCallback();
-  obj3.actions = jsx(channelId(5781).AlertActionButton, { variant: "secondary", text: null, onPress: null });
-  return jsx(channelId(5781).AlertModal, {
+  obj4.onPress = channelId(5753).useDismissModalCallback();
+  obj3.actions = jsx(channelId(5753).AlertActionButton, { variant: "secondary", text: null, onPress: null });
+  return jsx(channelId(5753).AlertModal, {
     header: jsx(VoicePanelLockedIconDefault, {}),
     title: null,
     content: null,

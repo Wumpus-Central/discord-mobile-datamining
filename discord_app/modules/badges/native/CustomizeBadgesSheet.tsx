@@ -14,7 +14,7 @@ import timingPresets from "../../../design/animation/reanimated/timing/timingPre
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import EyeSlashIcon2 from "../../../design/components/Icon/native/redesign/generated/EyeSlashIcon.tsx";
 import EyeIcon from "../../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
-import LegacyBaseButton from "../../../../_runtime/07119_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07091_LegacyBaseButton.js";
 import useStableCallbackDefault from "../../../hooks/useStableCallback.tsx";
 import UserProfileAnalyticsUtils from "../../user_profile/UserProfileAnalyticsUtils.tsx";
 import BadgeDirectoryActionCreators from "../BadgeDirectoryActionCreators.tsx";
@@ -128,11 +128,11 @@ const Constants = fn(1071);
   AnalyticsPages: closure_10,
   AnalyticsSections: closure_11,
 } = Constants);
-let closure_12 = fn(7749).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_12 = fn(7721).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let obj = {
   gridInset: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 },
   grid: null,
@@ -164,7 +164,7 @@ obj.message = {
 };
 obj.messageText = { textAlign: "center" };
 let closure_16 = createStyles.createStyles(obj);
-createStyles = fn(5327);
+createStyles = fn(5299);
 let obj10 = {
   position: { position: "absolute" },
   fill: { flex: 1 },
@@ -206,8 +206,8 @@ let items = [
   {
     code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})",
   },
-  fn(16897).BADGE_GRID_COLUMNS,
-  fn(16897).BADGE_GRID_GAP,
+  fn(16953).BADGE_GRID_COLUMNS,
+  fn(16953).BADGE_GRID_GAP,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -424,8 +424,8 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
       closure_23,
       sharedValue,
       sharedValue2,
-      tmp2(5881).withTiming,
-      tmp2(6791).timingStandard,
+      tmp2(5853).withTiming,
+      tmp2(6763).timingStandard,
       sharedValue3,
     ];
     _require = undefined;
@@ -472,21 +472,21 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__workletHash = 7747025592280;
     CustomizeBadgesSheetTsx3.__initData = tmp23;
     const animatedReaction = tmp2(1661).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
-    const DRAG_AND_DROP_MOVE = tmp2(5766).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
+    const DRAG_AND_DROP_MOVE = tmp2(5738).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
     let items4 = [
       items15,
       orderShared,
       tileSize,
-      tmp2(16897).BADGE_GRID_GAP,
+      tmp2(16953).BADGE_GRID_GAP,
       tmp2(1661).clamp,
       sharedValue2,
-      tmp2(16897).BADGE_GRID_COLUMNS,
+      tmp2(16953).BADGE_GRID_COLUMNS,
       sharedValue3,
       slotOffset,
-      tmp2(16197).moveBadgeInDisplayOrder,
+      tmp2(16254).moveBadgeInDisplayOrder,
       badge_id,
       tmp2(1714).scheduleOnRN,
-      tmp2(5766).triggerHapticFeedback,
+      tmp2(5738).triggerHapticFeedback,
       DRAG_AND_DROP_MOVE,
     ];
     _require = undefined;

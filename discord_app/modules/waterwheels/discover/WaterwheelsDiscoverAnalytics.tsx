@@ -17,18 +17,8 @@ export function getDiscoverActionParameters(type, arg1) {
     str = "item_header";
   }
   type = type.type;
-  if ("expand_announcement" === type) {
+  if ("add_game" === type) {
     const obj2 = {
-      actionType: "expand_announcement",
-      gestureType: "press",
-      targetElement: str,
-      intentType: "open",
-      destinationType: "none",
-      guildId: type.guildId,
-    };
-    return obj2;
-  } else if ("add_game" === type) {
-    const obj3 = {
       actionType: "add_game",
       gestureType: "press",
       targetElement: str,
@@ -37,9 +27,9 @@ export function getDiscoverActionParameters(type, arg1) {
       guildId: null,
       gameId: type.gameId,
     };
-    return obj3;
+    return obj2;
   } else if ("guild_profile" === type) {
-    const obj4 = {
+    const obj3 = {
       actionType: "press_guild_profile",
       gestureType: "press",
       targetElement: str,
@@ -47,9 +37,9 @@ export function getDiscoverActionParameters(type, arg1) {
       destinationType: "guild_profile",
       guildId: type.guildId,
     };
-    return obj4;
+    return obj3;
   } else if ("connection_settings" === type) {
-    const obj5 = {
+    const obj4 = {
       actionType: "press_connect_account",
       gestureType: "press",
       targetElement: str,
@@ -58,9 +48,9 @@ export function getDiscoverActionParameters(type, arg1) {
       guildId: null,
       connectionProvider: type.provider,
     };
-    return obj5;
+    return obj4;
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
-    const obj6 = {
+    const obj5 = {
       actionType: "press_join_guild",
       gestureType: "press",
       targetElement: str,
@@ -68,13 +58,13 @@ export function getDiscoverActionParameters(type, arg1) {
       destinationType: "guild",
       guildId: type.value.guild_id,
     };
-    return obj6;
+    return obj5;
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD === type) {
     let str3 = "press";
     if (tmp) {
       str3 = "press_header";
     }
-    const obj7 = {
+    const obj6 = {
       actionType: str3,
       gestureType: "press",
       targetElement: str,
@@ -82,9 +72,9 @@ export function getDiscoverActionParameters(type, arg1) {
       destinationType: "guild",
       guildId: type.value.guild_id,
     };
-    return obj7;
+    return obj6;
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_NUDGE === type) {
-    const obj8 = {
+    const obj7 = {
       actionType: "press",
       gestureType: "press",
       targetElement: str,
@@ -92,7 +82,7 @@ export function getDiscoverActionParameters(type, arg1) {
       destinationType: "none",
       guildId: null,
     };
-    return obj8;
+    return obj7;
   } else {
     let str2 = "press";
     if (type.type === WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME) {

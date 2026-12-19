@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/server_widgets/native/ConjureServerWidgetUpsell.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import toastUtils from "../../../../design/mana/components/Toast/toastUtils.native.tsx";
@@ -36,7 +36,7 @@ function PreviewHeader(title) {
     onPress: null,
   };
   const intl = util.intl;
-  obj3.accessibilityLabel = intl.formatToPlainString(_modDef4462.HQDNpU, { applicationName: title });
+  obj3.accessibilityLabel = intl.formatToPlainString(_modDef4434.HQDNpU, { applicationName: title });
   obj3.onPress = title.onDismiss;
   items[1] = React4(IconButton.IconButton, obj3);
   obj.children = items;
@@ -68,7 +68,7 @@ function CopyWidgetUpsellCard(cardStyle) {
     const tmp8 = UserProfileApplicationWidgetCardDefault;
     const obj6 = { variant: "heading-xs/medium", color: "text-default", children: null };
     const intl = util.intl;
-    obj6.children = intl.string(_modDef4462["7VC+3O"]);
+    obj6.children = intl.string(_modDef4434["7VC+3O"]);
     const items1 = [React4(Text_Text.Heading, obj6)];
     const obj11 = {
       variant: "body-xs/normal",
@@ -87,7 +87,7 @@ function ServerWidgetUpsellCard(arg0) {
   ({ userId, widget } = arg0);
   let onDismiss;
   ({ guildId, cardStyle } = arg0);
-  const conjureServerWidgetUpsellDetails = widget(16153).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
+  const conjureServerWidgetUpsellDetails = widget(16210).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
   } else {
@@ -105,19 +105,19 @@ function ServerWidgetUpsellCard(arg0) {
       },
       children: null,
     };
-    const tmp6 = onDismiss(15214);
+    const tmp6 = onDismiss(15277);
     const obj5 = { guild, creator };
-    obj4.children = closure_4(widget(16163).ServerWidgetAttribution, obj5);
-    obj2.footer = closure_4(onDismiss(16163), obj4);
+    obj4.children = closure_4(widget(16220).ServerWidgetAttribution, obj5);
+    obj2.footer = closure_4(onDismiss(16220), obj4);
     return closure_4(tmp6, obj2);
   }
-  const obj = widget(16153);
+  const obj = widget(16210);
 }
 const View = fn(17).View;
-const CARD_PADDING = fn(7814).CARD_PADDING;
+const CARD_PADDING = fn(7786).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   available: {
     marginTop: nativeDefault.space.PX_24,
@@ -186,11 +186,11 @@ export default function ConjureServerWidgetUpsell(arg0) {
     const obj3 = { style: tmp.sectionHeader, children: null };
     const obj4 = { variant: "body-md/medium", color: "text-default", style: tmp.title, children: null };
     const intl = util.intl;
-    obj4.children = intl.string(_modDef4462.oHPXDU);
+    obj4.children = intl.string(_modDef4434.oHPXDU);
     items = [closure_4(Text_Text.Heading, obj4)];
     const obj5 = { variant: "secondary", size: "sm", text: null, onPress: null };
     const intl2 = util.intl;
-    obj5.text = intl2.string(_modDef4462["6qX6RH"]);
+    obj5.text = intl2.string(_modDef4434["6qX6RH"]);
     obj5.onPress = function dismissAll() {
       for (const item10005 of found) {
         let obj = useConjureServerWidgetUpsell;

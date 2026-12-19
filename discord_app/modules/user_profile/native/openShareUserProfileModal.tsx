@@ -11,7 +11,7 @@ export const SHARE_USER_PROFILE_MODAL_KEY = "share-user-profile-modal";
 export function openShareUserProfileModal(arg0) {
   ({ userId, initialSelectedDestinations } = arg0);
   showSearchableDestinationListModalDefault(
-    asyncRequireImpl(16045, dependencyMap.paths),
+    asyncRequireImpl(16103, dependencyMap.paths),
     { userId, initialSelectedDestinations },
     c3,
   );

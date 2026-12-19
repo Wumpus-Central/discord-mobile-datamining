@@ -3,8 +3,8 @@ import Constants from "../../../../Constants.tsx";
 import ChannelConstants from "../../../channel/ChannelConstants.tsx";
 import NavigationRouteUtils from "../../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
-import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import openConjureProject from "../../projects/openConjureProject.tsx";
+import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const Routes = Constants.Routes;

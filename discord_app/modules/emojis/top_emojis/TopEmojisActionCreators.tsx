@@ -10,25 +10,30 @@ const result = size.fileFinishedImporting("modules/emojis/top_emojis/TopEmojisAc
 
 export function fetchTopEmojis(guildId) {
   _require = guildId;
-  if (!obj.isPseudoGuildId(guildId)) {
+  if (obj.isPseudoGuildId(guildId)) {
+    let resolved = Promise.resolve(false);
+  } else {
     const obj3 = { type: "TOP_EMOJIS_FETCH", guildId };
     DispatcherDefault.dispatch(obj3);
-    const HTTP = tmp(1288).HTTP;
+    const HTTP = require("HTTPUtils").HTTP;
     const obj4 = { url: Endpoints.TOP_EMOJIS_FOR_GUILD(guildId), oldFormErrors: true, rejectWithError: true };
     value = HTTP.get(obj4);
-    value.then(
+    resolved = value.then(
       (body) => {
         const obj2 = { type: "TOP_EMOJIS_FETCH_SUCCESS", guildId, topEmojisMetadata: null };
         items = body.body.items;
         const mapped = items.map((emojiId) => ({ emojiId: emojiId.emoji_id, rank: emojiId.emoji_rank }));
         obj2.topEmojisMetadata = mapped.sort((rank, rank2) => rank.rank - rank2.rank);
-        return DispatcherDefault.dispatch(obj2);
+        DispatcherDefault.dispatch(obj2);
+        return true;
       },
-      () => DispatcherDefault.dispatch({ type: "TOP_EMOJIS_FETCH_FAILURE", guildId }),
+      () => {
+        DispatcherDefault.dispatch({ type: "TOP_EMOJIS_FETCH_FAILURE", guildId });
+        return false;
+      },
     );
   }
-  obj = require("RouteUtils");
-  tmp = _require;
+  return resolved;
 }
 export function updateNewlyAddedLastSeen(guildId, id) {
   DispatcherDefault.dispatch({ type: "NEWLY_ADDED_EMOJI_SEEN_UPDATED" });

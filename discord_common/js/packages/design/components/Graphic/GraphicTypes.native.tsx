@@ -1,5 +1,5 @@
 // discord_common/js/packages/design/components/Graphic/GraphicTypes.native.tsx
-import _mod5459 from "GraphicTypes.shared.tsx";
+import _mod5431 from "GraphicTypes.shared.tsx";
 import size from "../../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting(
@@ -20,9 +20,9 @@ export function isIllustration(graphic) {
 }
 export function getGraphicOwnAspectRatio(graphic) {
   if ("animated-asset" === graphic.type) {
-    let animatedAssetAspectRatio = _mod5459.getAnimatedAssetAspectRatio(graphic.animation);
+    let animatedAssetAspectRatio = _mod5431.getAnimatedAssetAspectRatio(graphic.animation);
   } else if ("illustration" === graphic.type) {
-    animatedAssetAspectRatio = _mod5459.getIllustrationAspectRatio(graphic.illustration);
+    animatedAssetAspectRatio = _mod5431.getIllustrationAspectRatio(graphic.illustration);
   }
   return animatedAssetAspectRatio;
 }

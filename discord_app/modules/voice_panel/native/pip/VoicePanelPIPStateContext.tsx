@@ -6,11 +6,11 @@ let size = {
   mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: "yes",
-  showSecondaryPIP: null,
-  scale: "\u{1F9D8}\u{1F3FE}\u200D\u2640\uFE0F",
+  containerHeight: "body-xs/medium",
+  showSecondaryPIP: "text-default",
+  scale: null,
 };
-const ReanimatedHelperTypes = fn(7539);
+const ReanimatedHelperTypes = fn(7511);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);
 const context = noop.createContext(size);
 size = fn(2);

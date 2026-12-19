@@ -23,7 +23,7 @@ import size from "../../../../../_runtime/metro/00002__.js";
 function ViewDebugLogsActionSheetRow(icon) {
   const title = icon.title;
   ({ screenKey: importDefault, render: dependencyMap } = icon);
-  return closure_5(title(7806).ActionSheetRow, {
+  return closure_5(title(7778).ActionSheetRow, {
     icon: icon.icon,
     label: title,
     onPress() {

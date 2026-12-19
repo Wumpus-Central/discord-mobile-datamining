@@ -4,7 +4,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
 import PremiumGroupConstants from "../PremiumGroupConstants.tsx";
-import _modDef3876 from "../PremiumGroup.messages.js";
+import _modDef3846 from "../PremiumGroup.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import get_ActivityIndicator from "../../../../../_runtime/metro/00017__.js";
@@ -15,8 +15,8 @@ function handlePress() {
   const obj2 = { aboutText: null };
   const obj = ActionSheetActionCreatorsDefault;
   const intl = util.intl;
-  const tmp = asyncRequireImpl(14342, dependencyMap.paths);
-  obj2.aboutText = intl.formatToPlainString(_modDef3876["5xN/C1"], { premiumGroupProductName: closure_5() });
+  const tmp = asyncRequireImpl(14411, dependencyMap.paths);
+  obj2.aboutText = intl.formatToPlainString(_modDef3846["5xN/C1"], { premiumGroupProductName: closure_5() });
   obj.openLazy(tmp, "PremiumGroupEducationActionSheet", obj2);
 }
 ({ TouchableOpacity: c3, View: closure_4 } = get_ActivityIndicator);

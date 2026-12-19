@@ -1,13 +1,13 @@
 // discord_app/modules/people/SteamFriendRequestNote.messages.js
 import AssetJsonUtils from "../asset_json/native/AssetJsonUtils.tsx";
-import _mod5075 from "../../../_runtime/metro/05075__.js";
+import _mod5047 from "../../../_runtime/metro/05047__.js";
 import module_1154_mod from "../../../_runtime/metro/01154__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 let module_1154 = module_1154_mod;
 const loader = module_1154.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod5075);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod5047);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

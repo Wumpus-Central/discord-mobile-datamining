@@ -48,10 +48,10 @@ export function isUserScopedConjureApplication(applicationId) {
     return result1;
   }
 }
-export function isVoiceChannelInFrameGuild(frame, channelId) {
+export function isVoiceChannelInFrameGuild(surface, channelId) {
   let guildId;
-  if (frame.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY) {
-    guildId = frame.surface.guildId;
+  if (surface.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY) {
+    guildId = surface.surface.guildId;
   }
   const channel = ChannelStore.getChannel(channelId);
   return null != guildId && null != channel && channel.isGuildVocal() && channel.getGuildId() === guildId;

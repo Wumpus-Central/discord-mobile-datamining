@@ -99,8 +99,8 @@ function findWordSpan(text, selectionStart, selectionEnd) {
     return obj3;
   }
 }
-const LoadState = fn(6213).LoadState;
-const EnglishEmojiSuggestionsConstants = fn(13615);
+const LoadState = fn(6185).LoadState;
+const EnglishEmojiSuggestionsConstants = fn(13686);
 ({ QUERY_DENYLIST: metroImportDefault, SHORT_QUERY_ALLOWLIST: closure_8 } = EnglishEmojiSuggestionsConstants);
 const EmojiIntention = fn(1394).EmojiIntention;
 const re10 = /(\S+)\s$/;

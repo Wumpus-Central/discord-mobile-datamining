@@ -22,11 +22,11 @@ export function getRunningGameAnalytics(streamApplication) {
     return {
       gameName: "t",
       gameId: "clearTimeout",
-      exe: "scales",
-      distributor: "window",
-      sku: "JSON",
-      gameMetadata: "fileFinishedImporting",
-      rawExePath: "Error",
+      exe: "flex",
+      distributor: "warn",
+      sku: "fileFinishedImporting",
+      gameMetadata: "T",
+      rawExePath: "AnalyticEvents",
     };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;

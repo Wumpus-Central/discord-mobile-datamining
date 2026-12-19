@@ -6,7 +6,6 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 import PromotionsStore from "PromotionsStore.tsx";
 
-const require = globalThis.__r;
 const PromotionsActionCreatorsDefault = PromotionsActionCreators;
 
 require = fn;
@@ -73,66 +72,81 @@ let result = size.fileFinishedImporting("modules/premium/promotions/PromotionsHo
 
 export { useEligibleActiveOutboundPromotions };
 export function useOutboundPromotions() {
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.retainSuccessfulCodes;
+  if (flag === undefined) {
+    flag = false;
+  }
+  dependencyMap = undefined;
+  let stateFromStores2;
+  let activeOutboundPromotions;
   items = [PromotionsStore];
-  stateFromStores = stateFromStores(stateFromStores2[4]).useStateFromStores(
-    items,
-    () => PromotionsStore.lastFetchedActivePromotions,
-  );
-  let obj = stateFromStores(stateFromStores2[4]);
-  const items1 = [UserStore];
-  const stateFromStores1 = stateFromStores(stateFromStores2[4]).useStateFromStores(items1, () =>
-    currentUser.getCurrentUser(),
-  );
-  let obj2 = stateFromStores(stateFromStores2[4]);
-  let obj3 = require("PremiumUtils");
-  const isPremiumExactlyResult = require("PremiumUtils").isPremiumExactly(stateFromStores1, PremiumTypes.TIER_2);
-  const isPremiumResult = require("PremiumUtils").isPremium(stateFromStores1);
+  const stateFromStores = flag(504).useStateFromStores(items, () => PromotionsStore.lastFetchedActivePromotions);
+  let obj2 = flag(504);
+  const items1 = [activeOutboundPromotions];
+  const stateFromStores1 = flag(504).useStateFromStores(items1, () => activeOutboundPromotions.getCurrentUser());
+  let obj3 = flag(504);
+  let obj4 = stateFromStores(2182);
+  const isPremiumExactlyResult = stateFromStores(2182).isPremiumExactly(stateFromStores1, PremiumTypes.TIER_2);
+  const isPremiumResult = stateFromStores(2182).isPremium(stateFromStores1);
   let tmp8 = !isPremiumResult;
   if (isPremiumResult) {
     tmp8 = isPremiumExactlyResult;
   }
-  importDefault = tmp8;
-  let obj4 = require("PremiumUtils");
+  dependencyMap = tmp8;
+  const obj5 = stateFromStores(2182);
   const items2 = [PromotionsStore];
-  stateFromStores2 = stateFromStores(stateFromStores2[4]).useStateFromStores(
+  const items3 = [flag];
+  stateFromStores2 = flag(504).useStateFromStores(
     items2,
-    () => PromotionsStore.claimedOutboundPromotionCodes,
-  );
-  const tmpResult = stateFromStores(stateFromStores2[4]);
-  const items3 = [PromotionsStore];
-  let promotionsLoaded = stateFromStores(stateFromStores2[4]).useStateFromStores(
+    () => {
+      let prop = null;
+      if (flag) {
+        prop = PromotionsStore.lastSuccessfulClaimedOutboundPromotionCodes;
+      }
+      if (prop == null) {
+        prop = PromotionsStore.claimedOutboundPromotionCodes;
+      }
+      return prop;
+    },
     items3,
+  );
+  const tmpResult = flag(504);
+  const items4 = [PromotionsStore];
+  let promotionsLoaded = flag(504).useStateFromStores(
+    items4,
     () => PromotionsStore.claimedOutboundPromotionCodesLoaded,
   );
-  const items4 = [stateFromStores];
-  const effect = activeOutboundPromotions.useEffect(() => {
+  const items5 = [stateFromStores];
+  const effect = stateFromStores2.useEffect(() => {
     if (null != stateFromStores) {
       const result = PromotionsActionCreatorsDefault.markOutboundPromotionsSeen();
     }
-  }, items4);
-  const items5 = [stateFromStores, tmp8];
-  const effect1 = activeOutboundPromotions.useEffect(() => {
-    let tmp = isPremiumExactlyResult;
-    if (isPremiumExactlyResult) {
+  }, items5);
+  const items6 = [stateFromStores, tmp8];
+  const effect1 = stateFromStores2.useEffect(() => {
+    let tmp = c2;
+    if (c2) {
       tmp = null == stateFromStores;
     }
     if (tmp) {
       const activePromotions = PromotionsActionCreatorsDefault.fetchActivePromotions();
     }
-  }, items5);
-  const effect2 = activeOutboundPromotions.useEffect(() => {
-    const claimedOutboundPromotionCodes = isPremiumExactlyResult(
-      stateFromStores2[7],
-    ).fetchClaimedOutboundPromotionCodes();
+  }, items6);
+  const effect2 = stateFromStores2.useEffect(() => {
+    const claimedOutboundPromotionCodes = stateFromStores(_undefined[7]).fetchClaimedOutboundPromotionCodes();
   }, []);
-  const items6 = [stateFromStores2];
-  const claimedOutboundPromotionCodeMap = activeOutboundPromotions.useMemo(
+  const items7 = [stateFromStores2];
+  const claimedOutboundPromotionCodeMap = stateFromStores2.useMemo(
     () => PromotionUtils.getClaimedOutboundPromotionCodeMap(stateFromStores2),
-    items6,
+    items7,
   );
   activeOutboundPromotions = useEligibleActiveOutboundPromotions({ includeClaimedPromotions: true });
-  const items7 = [activeOutboundPromotions, stateFromStores2];
-  const claimedEndedOutboundPromotions = activeOutboundPromotions.useMemo(() => {
+  const items8 = [activeOutboundPromotions, stateFromStores2];
+  const claimedEndedOutboundPromotions = stateFromStores2.useMemo(() => {
     set = new Set(activeOutboundPromotions.map((id) => id.id));
     return stateFromStores2.filter((promotion) => {
       promotion = promotion.promotion;
@@ -140,20 +154,20 @@ export function useOutboundPromotions() {
       let result = !hasItem;
       if (!hasItem) {
         const obj2 = { promotionType: promotion.promotionType };
-        result = false === stateFromStores(stateFromStores2[5]).isRecurringPromotion(obj2);
-        const obj = stateFromStores(stateFromStores2[5]);
+        result = false === flag(9774).isRecurringPromotion(obj2);
+        const obj = flag(9774);
       }
       if (result) {
-        result = !stateFromStores(stateFromStores2[5]).isDedicatedSurfacePromotion(promotion);
-        const obj3 = stateFromStores(stateFromStores2[5]);
+        result = !flag(9774).isDedicatedSurfacePromotion(promotion);
+        const obj3 = flag(9774);
       }
       if (result) {
-        result = stateFromStores(stateFromStores2[5]).shouldShowOutboundPromotionOnPlatform(promotion);
-        const obj4 = stateFromStores(stateFromStores2[5]);
+        result = flag(9774).shouldShowOutboundPromotionOnPlatform(promotion);
+        const obj4 = flag(9774);
       }
       return result;
     });
-  }, items7);
+  }, items8);
   if (promotionsLoaded) {
     let tmp17 = !tmp8;
     if (tmp8) {

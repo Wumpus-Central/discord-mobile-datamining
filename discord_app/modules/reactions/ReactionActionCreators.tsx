@@ -115,7 +115,7 @@ let closure_15 = async function _getReactors(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -239,7 +239,7 @@ let closure_17 = async function _addReaction(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -268,7 +268,9 @@ let closure_17 = async function _addReaction(arg0) {
           closure_133_4 = id;
           closure_133_5 = undefined;
           closure_133_6 = undefined;
-          closure_133_7 = undefined;
+          let message;
+          closure_133_8 = undefined;
+          closure_133_9 = undefined;
           c7 = 1;
           c8 = 1;
           return { value: "formatToPlainString", done: true };
@@ -282,12 +284,13 @@ let closure_17 = async function _addReaction(arg0) {
           let obj4 = { value, done: true };
           return obj4;
         } else {
+          let tmp62 = null;
           burst = null != closure_133_4;
           if (burst) {
             burst = closure_133_4.burst;
           }
           closure_133_5 = burst;
-          isRetry = null != closure_133_4;
+          isRetry = tmp62 != closure_133_4;
           if (isRetry) {
             isRetry = closure_133_4.isRetry;
           }
@@ -303,13 +306,30 @@ let closure_17 = async function _addReaction(arg0) {
               obj5.confirmText = intl3.string(closure_134_0(closure_134_2[7]).t["NX+WJN"]);
               closure_134_1(closure_134_2[6]).show(obj5);
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           }
+          message = closure_134_6.getMessage(closure_133_0, closure_133_1);
+          if (closure_133_6) {
+            let isNewReaction;
+            if (closure_133_4 != tmp62) {
+              isNewReaction = closure_133_4.isNewReaction;
+            }
+            let tmp51 = true === isNewReaction;
+          } else {
+            tmp51 = tmp62 != message;
+            if (tmp51) {
+              let obj7 = {};
+              let merged = Object.assign(closure_133_2);
+              obj7.animated = false;
+              tmp51 = tmp62 == message.getReaction(obj7);
+            }
+          }
+          closure_133_8 = tmp51;
+          tmp62 = closure_133_5;
+          closure_134_24(closure_133_2, closure_133_5);
           c7 = 2;
           c8 = 1;
-          let obj7 = { value: closure_134_24(closure_133_2, closure_133_5), done: false };
-          return obj7;
         }
       } else if (2 === tmp6) {
         if (arg0 === 1) {
@@ -320,12 +340,12 @@ let closure_17 = async function _addReaction(arg0) {
           let obj8 = { value, done: true };
           return obj8;
         } else {
-          closure_133_7 = value;
-          let obj9 = { burst: closure_133_5, colors: closure_133_7 };
+          closure_133_9 = value;
+          let obj9 = { burst: closure_133_5, colors: closure_133_9 };
           closure_134_13("MESSAGE_REACTION_ADD", closure_133_0, closure_133_1, closure_133_2, obj9);
           c7 = 3;
           c8 = 1;
-          const obj10 = {
+          let obj10 = {
             value: closure_134_1(closure_134_2[12]).unarchiveThreadIfNecessary(closure_133_0),
             done: false,
           };
@@ -357,9 +377,13 @@ let closure_17 = async function _addReaction(arg0) {
         request.rejectWithError = query.rejectWithMigratedError();
         HTTP = put(request);
         put = HTTP.then(() => {
+          if (closure_1_8) {
+            closure_0(user[13]).fireSurveyAction(closure_0(user[14]).SurveyActionTypes.REACTION_ADDED);
+            obj = closure_0(user[13]);
+          }
           if ("Message Shortcut" === closure_1_3) {
             const channel = burst.getChannel(channelId);
-            const obj3 = {
+            const obj4 = {
               channel_id: channelId,
               guild_id: null,
               original_message_id: null,
@@ -370,49 +394,49 @@ let closure_17 = async function _addReaction(arg0) {
             if (channel != null) {
               guild_id = channel.guild_id;
             }
-            obj3.guild_id = guild_id;
-            obj3.original_message_id = messageId;
+            obj4.guild_id = guild_id;
+            obj4.original_message_id = messageId;
             let name = user.id;
             if (name == null) {
               name = user.name;
             }
-            obj3.emoji_id = name;
-            const obj8 = closure_1(user[13]);
+            obj4.emoji_id = name;
+            const obj9 = closure_1(user[15]);
             let guild_id1;
             if (channel != null) {
               guild_id1 = channel.guild_id;
             }
-            const merged = Object.assign(closure_0(user[14]).collectGuildAnalyticsMetadata(guild_id1));
-            obj = closure_0(user[14]);
-            const merged1 = Object.assign(closure_0(user[14]).collectChannelAnalyticsMetadata(channel));
-            obj8.track(constants.MESSAGE_SHORTCUT_ACTION_SENT, obj3);
-            const obj2 = closure_0(user[14]);
+            const merged = Object.assign(closure_0(user[16]).collectGuildAnalyticsMetadata(guild_id1));
+            const obj2 = closure_0(user[16]);
+            const merged1 = Object.assign(closure_0(user[16]).collectChannelAnalyticsMetadata(channel));
+            obj9.track(constants.MESSAGE_SHORTCUT_ACTION_SENT, obj4);
+            const obj3 = closure_0(user[16]);
           }
-          const AccessibilityAnnouncer = closure_0(user[15]).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = closure_0(user[17]).AccessibilityAnnouncer;
           const announce = AccessibilityAnnouncer.announce;
           const intl = closure_0(user[7]).intl;
           const formatToPlainString = intl.formatToPlainString;
           const t = closure_0(user[7]).t;
           if (closure_1_5) {
-            const obj4 = { name: user.name };
-            announce(formatToPlainString(t["RJlG+R"], obj4));
-            const obj6 = { channelId, messageId, emoji: null };
-            const obj7 = {};
+            const obj5 = { name: user.name };
+            announce(formatToPlainString(t["RJlG+R"], obj5));
+            const obj7 = { channelId, messageId, emoji: null };
+            const obj8 = {};
             const merged2 = Object.assign(user);
-            obj7.animated = false;
-            obj6.emoji = obj7;
-            const result = closure_1(user[16]).triggerFullscreenAnimation(obj6);
-            const obj5 = closure_1(user[16]);
+            obj8.animated = false;
+            obj7.emoji = obj8;
+            const result = closure_1(user[18]).triggerFullscreenAnimation(obj7);
+            const obj6 = closure_1(user[18]);
           } else {
-            const obj9 = { name: user.name };
-            announce(formatToPlainString(t.ol4acF, obj9));
+            const obj10 = { name: user.name };
+            announce(formatToPlainString(t.ol4acF, obj10));
           }
         });
         fn = (arg0) => {
           if (
             closure_2_12(
               arg0,
-              () => closure_2_16(closure_1_0, closure_1_1, user, closure_1_3, { burst, isRetry: true }),
+              () => closure_2_16(closure_1_0, closure_1_1, user, closure_1_3, { burst, isRetry: true, isNewReaction }),
               obj,
             )
           ) {
@@ -448,7 +472,7 @@ let closure_17 = async function _addReaction(arg0) {
             }
             obj4.reactionType = NORMAL;
             closure_1(user[9]).dispatch(obj4);
-            const AccessibilityAnnouncer = tmp10(user[15]).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = tmp10(user[17]).AccessibilityAnnouncer;
             const announce = AccessibilityAnnouncer.announce;
             const intl = tmp10(user[7]).intl;
             const formatToPlainString = intl.formatToPlainString;
@@ -467,9 +491,9 @@ let closure_17 = async function _addReaction(arg0) {
         request = put.catch(fn);
         c8 = 3;
       }
-    } catch (tmp53) {
+    } catch (tmp66) {
       c8 = tmp;
-      throw tmp53;
+      throw tmp66;
     }
   }
 };
@@ -500,7 +524,7 @@ let closure_19 = async function _removeAllReactions(arg0, arg1, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -548,7 +572,7 @@ let closure_19 = async function _removeAllReactions(arg0, arg1, arg2) {
             closure_2_12(error, () => closure_2_18(closure_1_0, closure_1_1, { isRetry: true }), { isRetry });
           });
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp9) {
         c6 = tmp;
@@ -585,7 +609,7 @@ let closure_21 = async function _removeEmojiReactions(arg0, arg1, arg2, arg3) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -674,7 +698,7 @@ let closure_23 = async function _removeReaction(arg0) {
       obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -784,7 +808,7 @@ let closure_23 = async function _removeReaction(arg0) {
           if (burst != null) {
             burst = burst.burst;
           }
-          const AccessibilityAnnouncer = closure_0(user[15]).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = closure_0(user[17]).AccessibilityAnnouncer;
           const announce = AccessibilityAnnouncer.announce;
           const intl = closure_0(user[7]).intl;
           const formatToPlainString = intl.formatToPlainString;
@@ -810,7 +834,7 @@ let closure_23 = async function _removeReaction(arg0) {
                   obj = { value, done: true };
                   return obj;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -867,7 +891,7 @@ let closure_23 = async function _removeReaction(arg0) {
                     if (burst != null) {
                       burst = burst.burst;
                     }
-                    const AccessibilityAnnouncer = channelId(5334).AccessibilityAnnouncer;
+                    const AccessibilityAnnouncer = channelId(5306).AccessibilityAnnouncer;
                     intl = channelId(1114).intl;
                     if (!burst) {
                       const obj6 = { name: tmp2.name };
@@ -923,7 +947,7 @@ let closure_25 = async function _getOptimisticEmojiColors(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

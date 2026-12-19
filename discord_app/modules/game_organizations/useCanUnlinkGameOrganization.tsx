@@ -1,4 +1,5 @@
 // discord_app/modules/game_organizations/useCanUnlinkGameOrganization.tsx
+import isGameOrganizationRole from "isGameOrganizationRole.tsx";
 import GuildMemberStore from "../../stores/GuildMemberStore.tsx";
 import GuildRoleStore from "../../stores/GuildRoleStore.tsx";
 import PermissionStore from "../../stores/PermissionStore.tsx";
@@ -6,10 +7,10 @@ import UserStore from "../../stores/UserStore.tsx";
 
 const require = globalThis.__r;
 
-const require = fn;
+require = fn;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/game_organizations/useCanUnlinkGameOrganization.tsx");
+let result = size.fileFinishedImporting("modules/game_organizations/useCanUnlinkGameOrganization.tsx");
 
 export default function useCanUnlinkGameOrganization(arg0, id) {
   _require = arg0;
@@ -35,22 +36,16 @@ export default function useCanUnlinkGameOrganization(arg0, id) {
           const roles = selfMember.roles;
           flag2 = roles.some((item) => {
             const role = GuildRoleStore.getRole(id, item);
-            let tags;
-            if (role != null) {
-              tags = role.tags;
-            }
             let prop;
-            if (tags != null) {
-              prop = tags.game_organization_can_link;
+            if (role != null) {
+              prop = role.tags.game_organization_can_link;
             }
-            let tmp4 = null === prop;
-            if (tmp4) {
-              tmp4 = tags.game_organization_id === id;
+            let result = null === prop;
+            if (result) {
+              const obj2 = { id, applicationId };
+              result = isGameOrganizationRole.isRoleFromGameOrganization(role, obj2);
             }
-            if (tmp4) {
-              tmp4 = tags.game_organization_application_id === applicationId;
-            }
-            return tmp4;
+            return result;
           });
         }
         if (flag2 == null) {

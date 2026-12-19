@@ -1,39 +1,45 @@
 // discord_app/design/components/mana-assets/native/generated/AppleIllocon.native.tsx
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef13934 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AppleIllocon-1x.png.js";
-import _modDef13935 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AppleIllocon-2x.png.js";
-import _modDef13936 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AppleIllocon-3x.png.js";
+import _modDef14002 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AppleIllocon-1x.png.js";
+import _modDef14003 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AppleIllocon-2x.png.js";
+import _modDef14004 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AppleIllocon-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
+class AppleIllocon {
+  constructor(arg0) {
+    num = global.size;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 64;
+    }
+    c0 = num;
+    items = [];
+    items[0] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = closure_1(closure_2[6]);
+    obj2 = c0(closure_2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj.resizeMode = resizeMode;
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13934 }, 3: null };
-const obj2 = { uri: _modDef13934 };
-obj[2] = { uri: _modDef13935 };
-const obj3 = { uri: _modDef13935 };
-obj[3] = { uri: _modDef13936 };
+let obj = { 1: null, 2: { uri: _modDef14002 }, 3: null };
+const obj2 = { uri: _modDef14002 };
+obj[2] = { uri: _modDef14003 };
+const obj3 = { uri: _modDef14003 };
+obj[3] = { uri: _modDef14004 };
+AppleIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppleIllocon.native.tsx");
 
-export function AppleIllocon(size) {
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  items = [num];
-  const memo = noop.useMemo(() => {
-    const size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7052).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  obj.resizeMode = resizeMode;
-  return (
-    <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />
-  );
-}
+export { AppleIllocon };

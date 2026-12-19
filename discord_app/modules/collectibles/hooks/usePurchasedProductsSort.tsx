@@ -107,7 +107,7 @@ export function usePurchasedSkuIdsSort(arg0, arg1) {
               ? constants.PURCHASED
               : constants.NOT_PURCHASED;
           }
-          tmp4Result = tmp4(8461);
+          tmp4Result = tmp4(8433);
         } else {
           items = product.items;
         }

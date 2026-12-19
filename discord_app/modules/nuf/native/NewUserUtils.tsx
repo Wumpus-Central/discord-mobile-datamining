@@ -36,7 +36,7 @@ let closure_17 = async function _shouldSkipContactSyncStep() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -125,7 +125,7 @@ let closure_23 = async function _getNextOnboardingStep() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -255,13 +255,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13915).NewUserTypes;
-const NotificationPermissionConstants = fn(13597);
+const NewUserTypes = fn(13983).NewUserTypes;
+const NotificationPermissionConstants = fn(13668);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13887).ContactPermissions;
-let closure_14 = fn(6677).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13955).ContactPermissions;
+let closure_14 = fn(6649).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -275,7 +275,7 @@ let closure_18 = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -363,7 +363,7 @@ let closure_18 = asyncGeneratorStep(async () => {
             } else {
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           }
         } else if (arg0 === 1) {
@@ -412,7 +412,7 @@ let closure_19 = asyncGeneratorStep(async () => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -504,7 +504,7 @@ let items = [
       return tmp;
     },
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15516).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15576).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -561,10 +561,10 @@ let obj4 = {
     return tmp2;
   },
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15516).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15576).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
-  shouldShowStep: fn(10835).hasDeferredInvite,
+  shouldShowStep: fn(10808).hasDeferredInvite,
   transitionStep() {
     DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
   },
@@ -572,9 +572,9 @@ items[7] = {
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NewUserUtils.tsx");
 
-export function getKeyForOnboardingStep(onboardingStepIndex) {
+export function getKeyForOnboardingStep(lastShownStepIndex) {
   let key;
-  if (items[onboardingStepIndex] != null) {
+  if (items[lastShownStepIndex] != null) {
     key = tmp.key;
   }
   return key;

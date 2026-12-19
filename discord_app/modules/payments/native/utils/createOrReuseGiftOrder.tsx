@@ -4,7 +4,7 @@ import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const ItemPurchaseType = fn(6081).ItemPurchaseType;
+const ItemPurchaseType = fn(6053).ItemPurchaseType;
 const SubscriptionPlanInfo = fn(1393).SubscriptionPlanInfo;
 const PaymentGateways = fn(1082).PaymentGateways;
 let closure_8 = new LoggerDefault("createOrReuseGiftOrder");
@@ -12,7 +12,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/payments/native/utils/createOrReuseGiftOrder.tsx");
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
-  mobileStoreFront = mobileStoreFront(10239).useMobileStoreFront();
+  mobileStoreFront = mobileStoreFront(10211).useMobileStoreFront();
   closure_0 = asyncGeneratorStep(async (_location) => {
     if (c6 === 2) {
       c6 = 3;
@@ -24,7 +24,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -72,18 +72,12 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
               skuId = closure_129_3.skuId;
               closure_129_5 = (function getGiftPaymentGateway() {
                 if (obj.isAndroid()) {
-                  let APPLE = constants.GOOGLE;
+                  let GOOGLE = constants.GOOGLE;
                 } else {
-                  if (tmpResult.isIOS()) {
-                    const NitroGiftACOMExperiment = _location(dependencyMap[7]).NitroGiftACOMExperiment;
-                    if (NitroGiftACOMExperiment.getConfig({ location: "useCreateOrReuseGiftOrder" }).enabled) {
-                      APPLE = constants.APPLE_ADVANCED_COMMERCE;
-                    }
-                  }
-                  APPLE = constants.APPLE;
-                  tmpResult = _location(dependencyMap[6]);
+                  GOOGLE = _location(dependencyMap[6]).isIOS() ? constants.APPLE_ADVANCED_COMMERCE : constants.APPLE;
+                  const tmpResult = _location(dependencyMap[6]);
                 }
-                return APPLE;
+                return GOOGLE;
               })();
               let tmp25;
               if (closure_129_5 !== constants2.APPLE_ADVANCED_COMMERCE) {
@@ -118,12 +112,12 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
                 externalGatewayFacet: null,
                 countryCode: null,
               };
-              const obj9 = _location(6130);
+              const obj9 = _location(6102);
               const obj11 = mobileStoreFront(2177)();
               const utcResult = mobileStoreFront(2177)().utc();
               obj8.createdAfter = mobileStoreFront(2177)()
                 .utc()
-                .subtract(_location(6130).DRAFT_ORDER_LOOKBACK_DAYS, "days")
+                .subtract(_location(6102).DRAFT_ORDER_LOOKBACK_DAYS, "days")
                 .toISOString();
               obj8.subscriptionPlanId = closure_129_0;
               obj8.externalGatewayFacet = closure_129_6;
@@ -144,7 +138,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
           const _HermesInternal = HermesInternal;
           obj14.source = "" + _location + "_createOrder";
           obj13.tags = obj14;
-          const result = _location(5143).captureBillingException(closure_129_8, obj13);
+          const result = _location(5115).captureBillingException(closure_129_8, obj13);
           throw closure_129_8;
         } else if (_location === 1) {
           c6 = 3;

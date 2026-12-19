@@ -54,8 +54,8 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp23 = require;
         tmp24 = obj;
       }
-      obj = tmp23(6761).closeContextMenu();
-      const tmp23Result = tmp23(6761);
+      obj = tmp23(6733).closeContextMenu();
+      const tmp23Result = tmp23(6733);
       AlertActionCreatorsDefault.show(tmp24);
     }
   } else {
@@ -139,9 +139,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_9, AbortCodes: closure_10, RelationshipTypes: closure_11 } = Constants);
-const SafetyToastType = fn(8112).SafetyToastType;
+const SafetyToastType = fn(8084).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8123).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8095).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -171,7 +171,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -491,8 +491,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8117).showFailedToast();
-        const AccessibilityAnnouncer = userId(5334).AccessibilityAnnouncer;
+        channelId(8089).showFailedToast();
+        const AccessibilityAnnouncer = userId(5306).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });
@@ -519,8 +519,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8117).showFailedToast();
-        const AccessibilityAnnouncer = userId(5334).AccessibilityAnnouncer;
+        channelId(8089).showFailedToast();
+        const AccessibilityAnnouncer = userId(5306).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });

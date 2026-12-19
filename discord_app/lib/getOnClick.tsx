@@ -14,8 +14,8 @@ import safeTransitionTo from "../modules/links/safeTransitionTo.native.tsx";
 import InstantInviteActionCreatorsDefault from "../actions/InstantInviteActionCreators.tsx";
 import QuestUtils from "../modules/quests/native/QuestUtils.native.tsx";
 import SocialLayerStorefrontNativeActionCreators from "../modules/slayer_storefront/native/SocialLayerStorefrontNativeActionCreators.tsx";
-import SuspiciousDownloadModalActionCreatorsDefault from "../modules/suspicious_downloads/SuspiciousDownloadModalActionCreators.native.tsx";
 import GamesActionCreatorsDefault from "../actions/GamesActionCreators.native.tsx";
+import SuspiciousDownloadModalActionCreatorsDefault from "../modules/suspicious_downloads/SuspiciousDownloadModalActionCreators.native.tsx";
 import activityBookmarkUtils from "../modules/applications/message_embed/utils/activityBookmarkUtils.tsx";
 import openConjureProjectLinkSheet from "../modules/conjure/app_hover_card/native/openConjureProjectLinkSheet.tsx";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
@@ -59,7 +59,7 @@ let closure_20 = async function _openInviteModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -77,7 +77,7 @@ let closure_20 = async function _openInviteModal() {
               type: "DISPLAYED_INVITE_SHOW",
               code,
               username: "t",
-              deeplinkAttemptId: "apply",
+              deeplinkAttemptId: "JSON",
               invite_instance_id,
             };
             c3 = 1;
@@ -94,7 +94,7 @@ let closure_20 = async function _openInviteModal() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp9) {
         c2 = tmp;
@@ -119,7 +119,7 @@ let closure_21 = async function _handleInviteCodedLink(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -261,7 +261,7 @@ let closure_21 = async function _handleInviteCodedLink(arg0, arg1) {
           return obj;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp72) {
         c7 = tmp;
         throw tmp72;
@@ -280,7 +280,7 @@ const Constants = fn(1071);
 } = Constants);
 const CollectiblesShopConstants = fn(1073);
 ({ CollectibleShopTab: closure_16, CollectiblesMobileShopScreen: closure_17 } = CollectiblesShopConstants);
-const isGameShopPath = fn(7849).isGameShopPath;
+const isGameShopPath = fn(7821).isGameShopPath;
 let obj = { skipExtensionCheck: "t", analyticsLocations: [] };
 const size = fn(2);
 let result = size.fileFinishedImporting("lib/getOnClick.tsx");
@@ -325,7 +325,7 @@ export default function getOnClick(url) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "resolve", skuId: "unicodeVersion" };
+            result = { applicationId: "t", skuId: "formatToPlainString" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -343,11 +343,11 @@ export default function getOnClick(url) {
         openURLDefault(closure_0);
         return true;
       }
-      result = { applicationId: code, skuId: "JSON" };
+      result = { applicationId: code, skuId: "isArray" };
     };
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.ACTIVITY_BOOKMARK) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.ACTIVITY_BOOKMARK) {
       return (preventDefault) => {
         if (preventDefault != null) {
           preventDefault.preventDefault();
@@ -358,7 +358,7 @@ export default function getOnClick(url) {
         const searchParams = uRL.searchParams;
         value = searchParams.get("referrer_id");
         closure_2 = value;
-        const playInContext = url(paths[29]).getPlayInContext(code);
+        const playInContext = url(paths[30]).getPlayInContext(code);
         ({ currentChannelId: c3, isCurrentlyInInstance, canLaunchInChannel } = playInContext);
         if (!isCurrentlyInInstance) {
           let tmp8 = !canLaunchInChannel;
@@ -370,8 +370,8 @@ export default function getOnClick(url) {
             tmp8 = null == bot;
           }
           if (tmp8) {
-            tmp8 = !url(paths[30]).canOpenFrame(application);
-            const tmp5Result = url(paths[30]);
+            tmp8 = !url(paths[31]).canOpenFrame(application);
+            const tmp5Result = url(paths[31]);
           }
           isCurrentlyInInstance = tmp8;
         }
@@ -380,12 +380,12 @@ export default function getOnClick(url) {
           const searchParams2 = uRL.searchParams;
           const searchParams3 = uRL.searchParams;
           const value2 = searchParams2.get("link_id");
-          const customActivityLinkParams = url(paths[31]).getCustomActivityLinkParams(
+          const customActivityLinkParams = url(paths[32]).getCustomActivityLinkParams(
             code,
             value2,
             searchParams3.get("custom_id"),
           );
-          const tmp5Result2 = url(paths[31]);
+          const tmp5Result2 = url(paths[32]);
           customActivityLinkParams
             .then((customId) => {
               obj2 = {
@@ -439,14 +439,14 @@ export default function getOnClick(url) {
     }
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.GUILD_PRODUCT) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.GUILD_PRODUCT) {
       return (preventDefault) => {
         if (preventDefault != null) {
           preventDefault.preventDefault();
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15320, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15385, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(url, analyticsLocations);
         });
         return true;
@@ -454,7 +454,7 @@ export default function getOnClick(url) {
     }
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.SOCIAL_LAYER_STOREFRONT) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.SOCIAL_LAYER_STOREFRONT) {
       return (preventDefault) => {
         const result = storefrontCodedLink.parseStorefrontCodedLink(_undefined.code);
         if (null == result) {
@@ -477,7 +477,7 @@ export default function getOnClick(url) {
     }
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
       return (preventDefault) => {
         const result = storefrontCodedLink.parseStorefrontCodedLink(_undefined.code);
         if (null == result) {
@@ -500,7 +500,7 @@ export default function getOnClick(url) {
     }
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.QUESTS_EMBED) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.QUESTS_EMBED) {
       if (tmp2Result.getIsEligibleForQuests()) {
         return (preventDefault) => {
           if (preventDefault != null) {
@@ -535,11 +535,11 @@ export default function getOnClick(url) {
           return true;
         };
       }
-      tmp2Result = tmp2(9832);
+      tmp2Result = tmp2(9804);
     }
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.CONJURE_PROJECT) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.CONJURE_PROJECT) {
       const _Object = Object;
       if (tmp2Result4.hasConjureGuild(Object.values(GuildStore.getGuilds()), "getOnClick")) {
         return (preventDefault) => {
@@ -553,18 +553,18 @@ export default function getOnClick(url) {
           return true;
         };
       }
-      tmp2Result4 = tmp2(5720);
+      tmp2Result4 = tmp2(5692);
     }
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.COLLECTIBLES_SHOP) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.COLLECTIBLES_SHOP) {
       return (preventDefault) => {
         if (preventDefault != null) {
           preventDefault.preventDefault();
         }
-        const enabled = url(paths[44]).isVirtualCurrencyEnabled().enabled;
-        obj = url(paths[44]);
-        url(paths[20])(paths[45], paths.paths).then((openCollectiblesShopMobile) => {
+        const enabled = url(paths[45]).isVirtualCurrencyEnabled().enabled;
+        obj = url(paths[45]);
+        url(paths[20])(paths[46], paths.paths).then((openCollectiblesShopMobile) => {
           const tmp3 = _slicedToArray(code.code.split("-"), 2)[1];
           if (enabled) {
             if (tmp2 === constants.ORBS) {
@@ -618,7 +618,7 @@ export default function getOnClick(url) {
           if (preventDefault != null) {
             preventDefault.preventDefault();
           }
-          const result = url(paths[36]).openSocialLayerStorefrontUnsupportedOnMobileAlert();
+          const result = url(paths[37]).openSocialLayerStorefrontUnsupportedOnMobileAlert();
           return true;
         };
       }
@@ -646,7 +646,7 @@ export default function getOnClick(url) {
     }
   }
   if (null != findCodedLinkResult) {
-    if (findCodedLinkResult.type === tmp2(5957).CodedLinkType.APP_OAUTH2_LINK) {
+    if (findCodedLinkResult.type === tmp2(5929).CodedLinkType.APP_OAUTH2_LINK) {
       let fn = (preventDefault) => {
         if (preventDefault != null) {
           preventDefault.preventDefault();
@@ -673,7 +673,7 @@ export default function getOnClick(url) {
         return true;
       };
     }
-    tmp2Result6 = tmp2(8799);
+    tmp2Result6 = tmp2(8771);
   }
   const tmp2Result5 = require("LinkUtils");
 }

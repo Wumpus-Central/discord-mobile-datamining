@@ -4,8 +4,8 @@ import RootNavigationRef from "../../main_tabs_v2/RootNavigationRef.native.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 
 require = fn;
-const ACCEPT_INVITE_MODAL_KEY = fn(9936).ACCEPT_INVITE_MODAL_KEY;
-const isStaticChannelRoute = fn(5185).isStaticChannelRoute;
+const ACCEPT_INVITE_MODAL_KEY = fn(9908).ACCEPT_INVITE_MODAL_KEY;
+const isStaticChannelRoute = fn(5157).isStaticChannelRoute;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/tti_analytics/native/getScreenAnalyticsName.tsx");
 

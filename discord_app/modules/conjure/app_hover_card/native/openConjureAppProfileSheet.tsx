@@ -7,7 +7,7 @@ const ConjureAppProfileSheet = "ConjureAppProfileSheet";
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/openConjureAppProfileSheet.tsx");
 
 export default function openConjureAppProfileSheet(applicationId, guildId, ticket, channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12577, dependencyMap.paths), ConjureAppProfileSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12662, dependencyMap.paths), ConjureAppProfileSheet, {
     applicationId,
     guildId,
     channelId,

@@ -2,7 +2,7 @@
 import Constants from "../../../../../Constants.tsx";
 import Constants2 from "../../../Constants.tsx";
 import toastUtils from "../../../../../design/mana/components/Toast/toastUtils.native.tsx";
-import validateEmbeddedAppFrameDefault from "../../../helpers/validateEmbeddedAppFrame.tsx";
+import validateEmbeddedAppFrame from "../../../helpers/validateEmbeddedAppFrame.tsx";
 import socketFrameVisibility from "../../../helpers/socketFrameVisibility.tsx";
 import frameToast from "../../../helpers/frameToast.tsx";
 import CONTEXT_MENU_ICON_NAMES from "../../../../../../discord_common/js/packages/rpc-schema/rpc-schema.tsx";
@@ -14,19 +14,19 @@ obj[RPCCommands.SHOW_TOAST] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCComman
   scope: Constants2.RPC_EMBEDDED_APP_SCOPE,
   handler(args) {
     ({ message, type } = args.args);
-    ({ frame, iframeId } = validateEmbeddedAppFrameDefault(args.socket));
-    const tmp2 = validateEmbeddedAppFrameDefault(args.socket);
-    if (obj.isEmbeddedAppFrameVisible(frame)) {
-      if (tmp3Result.canShowFrameToast(iframeId)) {
-        const obj2 = { text: message, variant: frameToast.FRAME_TOAST_VARIANTS[type] };
-        toastUtils.showToast(obj2);
-        const tmp3Result2 = toastUtils;
+    const result = validateEmbeddedAppFrame.validateEmbeddedAppFeedbackFrame(args.socket);
+    ({ frame, iframeId } = result);
+    if (obj2.isEmbeddedAppFrameVisible(frame)) {
+      if (tmpResult.canShowFrameToast(iframeId)) {
+        const obj3 = { text: message, variant: frameToast.FRAME_TOAST_VARIANTS[type] };
+        toastUtils.showToast(obj3);
+        const tmpResult2 = toastUtils;
       }
       return { shown: false };
     }
-    obj = socketFrameVisibility;
+    obj2 = socketFrameVisibility;
   },
 });
-const result = size.fileFinishedImporting("modules/rpc/native/server/commands/toast.tsx");
+let result = size.fileFinishedImporting("modules/rpc/native/server/commands/toast.tsx");
 
 export default obj;

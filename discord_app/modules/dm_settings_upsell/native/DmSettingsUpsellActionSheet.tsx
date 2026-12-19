@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   container: { paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 },
   headerImage: { alignSelf: "center", width: 73, height: 86 },
@@ -63,8 +63,8 @@ export default function DmSettingsUpsellActionSheet(guildId) {
   if (null != stateFromStores) {
     let obj2 = { startExpanded: true, children: null };
     let obj3 = { style: tmp.container, children: null };
-    const obj4 = { source: stateFromStores(11860), style: tmp.headerImage };
-    const items2 = [closure_6(stateFromStores(6051), obj4), , , , , ,];
+    const obj4 = { source: stateFromStores(12014), style: tmp.headerImage };
+    const items2 = [closure_6(stateFromStores(6023), obj4), , , , , ,];
     const obj5 = {
       variant: "heading-lg/semibold",
       color: "mobile-text-heading-primary",
@@ -73,24 +73,24 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     };
     let intl = tmp2(1114).intl;
     obj5.children = intl.string(tmp2(1114).t.w2BvnL);
-    items2[1] = closure_6(tmp2(5855).Text, obj5);
+    items2[1] = closure_6(tmp2(5827).Text, obj5);
     const obj6 = { variant: "body-md/normal", color: "text-default", style: tmp.body, children: null };
     const intl2 = tmp2(1114).intl;
     const obj7 = { guild_name: stateFromStores.name };
     obj6.children = intl2.format(tmp2(1114).t.Depjkv, obj7);
-    items2[2] = closure_6(tmp2(5855).Text, obj6);
+    items2[2] = closure_6(tmp2(5827).Text, obj6);
     const obj8 = { style: tmp.guildContainer, children: null };
     const obj9 = { variant: "body-sm/medium", color: "text-default", children: null };
     const intl3 = tmp2(1114).intl;
     obj9.children = intl3.string(tmp2(1114).t.KPB2iw);
-    const items3 = [closure_6(tmp2(5855).Text, obj9)];
+    const items3 = [closure_6(tmp2(5827).Text, obj9)];
     const obj10 = { style: tmp.guildInfo, children: null };
     const obj11 = { guild: stateFromStores, size: null };
-    const tmp11 = stateFromStores(6051);
-    obj11.size = tmp2(6803).GuildIconSizes.SMALL_32;
-    const items4 = [closure_6(stateFromStores(6803), obj11)];
+    const tmp11 = stateFromStores(6023);
+    obj11.size = tmp2(6775).GuildIconSizes.SMALL_32;
+    const items4 = [closure_6(stateFromStores(6775), obj11)];
     const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stateFromStores.name };
-    items4[1] = closure_6(tmp2(5855).Text, obj12);
+    items4[1] = closure_6(tmp2(5827).Text, obj12);
     obj10.children = items4;
     items3[1] = closure_7(View, obj10);
     obj8.children = items3;
@@ -105,7 +105,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
           const obj2 = { text: null, variant: "success" };
           const intl = guildId(1114).intl;
           obj2.text = intl.string(guildId(1114).t.rlYD1W);
-          stateFromStores(6046).open("DM_SETTINGS_UPSELL_SUCCESS_TOAST", obj2);
+          stateFromStores(6018).open("DM_SETTINGS_UPSELL_SUCCESS_TOAST", obj2);
         });
         const updateSettingResult = RestrictedGuildIds.updateSetting(Array.from(sanitizedRestrictedGuilds));
         ActionSheetActionCreatorsDefault.hideActionSheet();
@@ -115,7 +115,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     };
     const intl4 = tmp2(1114).intl;
     obj13.text = intl4.string(tmp2(1114).t.TD7iUx);
-    items2[4] = closure_6(tmp2(5869).Button, obj13);
+    items2[4] = closure_6(tmp2(5841).Button, obj13);
     const obj14 = {
       size: "lg",
       variant: "secondary",
@@ -127,7 +127,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     };
     const intl5 = tmp2(1114).intl;
     obj14.text = intl5.string(tmp2(1114).t.PsWbcp);
-    items2[5] = closure_6(tmp2(5869).Button, obj14);
+    items2[5] = closure_6(tmp2(5841).Button, obj14);
     const obj15 = { variant: "body-xs/normal", style: tmp.footer, children: null };
     const intl6 = tmp2(1114).intl;
     const obj16 = {
@@ -143,11 +143,11 @@ export default function DmSettingsUpsellActionSheet(guildId) {
       },
     };
     obj15.children = intl6.format(tmp2(1114).t.IzZxXW, obj16);
-    items2[6] = closure_6(tmp2(5855).Text, obj15);
+    items2[6] = closure_6(tmp2(5827).Text, obj15);
     obj3.children = items2;
     obj2.children = closure_7(View, obj3);
-    tmp6 = closure_6(tmp2(7804).ActionSheet, obj2);
-    const tmp12 = stateFromStores(6803);
+    tmp6 = closure_6(tmp2(7776).ActionSheet, obj2);
+    const tmp12 = stateFromStores(6775);
   }
   return tmp6;
 }

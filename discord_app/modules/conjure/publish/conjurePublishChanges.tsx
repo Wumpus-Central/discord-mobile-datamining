@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/conjurePublishChanges.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import ConjurePublishTypes from "ConjurePublishTypes.tsx";
@@ -403,9 +403,9 @@ function conjurePublishChanges(removedAppChannels) {
                       deletable = tmp2.deletable;
                     }
                     if (true === deletable) {
-                      let kHmH4q = _modDef4462.KinYZh;
+                      let kHmH4q = _modDef4434.KinYZh;
                     } else {
-                      kHmH4q = _modDef4462.kHmH4q;
+                      kHmH4q = _modDef4434.kHmH4q;
                     }
                     let name;
                     if (tmp2 != null) {
@@ -592,7 +592,7 @@ let closure_21 = async function _loadApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -695,7 +695,7 @@ let closure_24 = async function _hydrateConjurePublishApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -732,7 +732,7 @@ let closure_24 = async function _hydrateConjurePublishApplications(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp10) {
       c1 = tmp;
       throw tmp10;
@@ -899,18 +899,18 @@ function conjurePublishChangesPlacement(project, status, stateFromStores) {
 }
 const Permissions = fn(1071).Permissions;
 let items = [
-  fn(5482).ConjureSupportedSurface.APP_CHANNEL,
-  fn(5482).ConjureSupportedSurface.VOICE_CHANNEL,
-  fn(5482).ConjureSupportedSurface.ACTIVITY,
+  fn(5454).ConjureSupportedSurface.APP_CHANNEL,
+  fn(5454).ConjureSupportedSurface.VOICE_CHANNEL,
+  fn(5454).ConjureSupportedSurface.ACTIVITY,
 ];
 const set = new Set(items);
 let items1 = [
-  fn(5482).ConjureSupportedSurface.BOT,
-  fn(5482).ConjureSupportedSurface.AUTOMOD,
-  fn(5482).ConjureSupportedSurface.OVERLAY,
+  fn(5454).ConjureSupportedSurface.BOT,
+  fn(5454).ConjureSupportedSurface.AUTOMOD,
+  fn(5454).ConjureSupportedSurface.OVERLAY,
 ];
 const set1 = new Set(items1);
-let items2 = [fn(5482).ConjureSupportedSurface.ACTIVITY, fn(5482).ConjureSupportedSurface.VOICE_CHANNEL];
+let items2 = [fn(5454).ConjureSupportedSurface.ACTIVITY, fn(5454).ConjureSupportedSurface.VOICE_CHANNEL];
 const set2 = new Set(items2);
 const map = new Map();
 let closure_27 = [];
@@ -1001,8 +1001,8 @@ export function useConjurePublishChanges(id) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "apply",
-          removedBotPermissions: false,
+          previewCoverImage: "AnalyticEvents",
+          removedBotPermissions: "BG",
         };
       }
       return obj;

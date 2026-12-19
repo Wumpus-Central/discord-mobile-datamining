@@ -14,7 +14,7 @@ import PrivateChannelSortStore from "../../stores/views/PrivateChannelSortStore.
 require = fn;
 const Constants = fn(1071);
 ({ ME: closure_9, WATERWHEELS: closure_10 } = Constants);
-const StaticChannelRoute = fn(5185).StaticChannelRoute;
+const StaticChannelRoute = fn(5157).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");

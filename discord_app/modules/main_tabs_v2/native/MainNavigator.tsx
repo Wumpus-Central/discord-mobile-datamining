@@ -84,19 +84,19 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(18486).StackNavigationAnimationSettings;
+let closure_7 = fn(18543).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const mainNavigator = "mainNavigator";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_14 = createStyles.createStyles({ flex: { flex: 1 } });
 let PlatformUtils = fn(1382);
 PlatformUtils = PlatformUtils.isIOS();
 if (PlatformUtils) {
-  PlatformUtils = fn(5284).getSystemVersionMajor() <= 15;
-  let obj4 = fn(5284);
+  PlatformUtils = fn(5256).getSystemVersionMajor() <= 15;
+  let obj4 = fn(5256);
 }
 function getChannelScreen() {
   let animation = arg0;
@@ -123,20 +123,20 @@ function getChannelScreen() {
             type = action.type;
           }
         }
-        obj = animation(5921);
+        obj = animation(5893);
         if ("GO_BACK" === type) {
           let SWIPE = constants2.BACK_BUTTON;
         } else {
           SWIPE = constants2.SWIPE;
         }
-        closure_1_1(5715).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-        const obj4 = closure_1_1(5715);
+        closure_1_1(5687).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+        const obj4 = closure_1_1(5687);
       },
     },
     options(arg0) {
-      const obj = { headerShown: true, header: styles(9194).renderHeader };
+      const obj = { headerShown: true, header: styles(9166).renderHeader };
       ({ navigation, route } = arg0);
-      const merged = Object.assign(styles(9194).getDefaultChannelStackHeaderProps(navigation, route));
+      const merged = Object.assign(styles(9166).getDefaultChannelStackHeaderProps(navigation, route));
       const merged1 = Object.assign(animation2);
       obj.animation = animation;
       return obj;
@@ -213,7 +213,7 @@ export default noop.memo(function StackNavigator() {
               if (closure_1_15) {
                 str = "default";
               }
-              const merged = Object.assign(animation(9194).getDefaultStackHeaderProps(navigation.navigation));
+              const merged = Object.assign(animation(9166).getDefaultStackHeaderProps(navigation.navigation));
               const merged1 = Object.assign(animation2);
               return { orientation: str, headerShown: false };
             },
@@ -251,20 +251,20 @@ export default noop.memo(function StackNavigator() {
                     type = action.type;
                   }
                 }
-                obj = animation(5921);
+                obj = animation(5893);
                 if ("GO_BACK" === type) {
                   let SWIPE = constants2.BACK_BUTTON;
                 } else {
                   SWIPE = constants2.SWIPE;
                 }
-                closure_1_1(5715).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-                const obj4 = closure_1_1(5715);
+                closure_1_1(5687).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+                const obj4 = closure_1_1(5687);
               },
             },
             options(arg0) {
-              const obj = { headerShown: true, header: styles(9194).renderHeader };
+              const obj = { headerShown: true, header: styles(9166).renderHeader };
               ({ navigation, route } = arg0);
-              const merged = Object.assign(styles(9194).getDefaultChannelStackHeaderProps(navigation, route));
+              const merged = Object.assign(styles(9166).getDefaultChannelStackHeaderProps(navigation, route));
               const merged1 = Object.assign(animation2);
               obj.animation = animation;
               return obj;
@@ -285,7 +285,7 @@ export default noop.memo(function StackNavigator() {
         name: "conversations",
         getComponent: getConversationsComponent,
         options() {
-          return stateFromStores(10811)();
+          return stateFromStores(10784)();
         },
       }),
       ,
@@ -305,7 +305,7 @@ export default noop.memo(function StackNavigator() {
       name: "channel-secondary-view-chat",
       getComponent: getChannelSecondaryViewChatComponent,
       options() {
-        return stateFromStores(10811)();
+        return stateFromStores(10784)();
       },
       listeners: { beforeRemove: resetChatKeyboard },
     };
@@ -384,7 +384,7 @@ export default noop.memo(function StackNavigator() {
           str = "modal";
         }
         const obj = {};
-        const merged = Object.assign(stateFromStores(10811)({ presentation: str }));
+        const merged = Object.assign(stateFromStores(10784)({ presentation: str }));
         const params3 = route.params;
         let presentation;
         if (params3 != null) {
@@ -465,7 +465,7 @@ export default noop.memo(function StackNavigator() {
             if (closure_1_15) {
               str = "default";
             }
-            const merged = Object.assign(animation(9194).getDefaultStackHeaderProps(navigation.navigation));
+            const merged = Object.assign(animation(9166).getDefaultStackHeaderProps(navigation.navigation));
             const merged1 = Object.assign(animation2);
             return { orientation: str, headerShown: false };
           },
@@ -503,20 +503,20 @@ export default noop.memo(function StackNavigator() {
                   type = action.type;
                 }
               }
-              obj = animation(5921);
+              obj = animation(5893);
               if ("GO_BACK" === type) {
                 let SWIPE = constants2.BACK_BUTTON;
               } else {
                 SWIPE = constants2.SWIPE;
               }
-              closure_1_1(5715).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-              const obj4 = closure_1_1(5715);
+              closure_1_1(5687).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+              const obj4 = closure_1_1(5687);
             },
           },
           options(arg0) {
-            const obj = { headerShown: true, header: styles(9194).renderHeader };
+            const obj = { headerShown: true, header: styles(9166).renderHeader };
             ({ navigation, route } = arg0);
-            const merged = Object.assign(styles(9194).getDefaultChannelStackHeaderProps(navigation, route));
+            const merged = Object.assign(styles(9166).getDefaultChannelStackHeaderProps(navigation, route));
             const merged1 = Object.assign(animation2);
             obj.animation = animation;
             return obj;
@@ -534,7 +534,7 @@ export default noop.memo(function StackNavigator() {
       name: "conversations",
       getComponent: getConversationsComponent,
       options() {
-        return stateFromStores(10811)();
+        return stateFromStores(10784)();
       },
     };
     const obj9 = { beforeRemove: resetChatKeyboard };
@@ -555,13 +555,13 @@ export default noop.memo(function StackNavigator() {
     items1[10] = refs(closure_16.Screen, {
       name: "settings",
       options() {
-        const tmp2 = stateFromStores(10811);
+        const tmp2 = stateFromStores(10784);
         let obj2;
         if (obj.isIpadOS()) {
           if (!tmp3Result.isDuo()) {
             obj2 = { presentation: "modal" };
           }
-          tmp3Result = styles(5284);
+          tmp3Result = styles(5256);
         }
         const obj3 = {};
         const merged = Object.assign(tmp2(obj2));
@@ -575,19 +575,19 @@ export default noop.memo(function StackNavigator() {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
-        return stateFromStores(10811)({ lockOrientation: false });
+        return stateFromStores(10784)({ lockOrientation: false });
       },
     });
     const obj20 = {
       name: "settings",
       options() {
-        const tmp2 = stateFromStores(10811);
+        const tmp2 = stateFromStores(10784);
         let obj2;
         if (obj.isIpadOS()) {
           if (!tmp3Result.isDuo()) {
             obj2 = { presentation: "modal" };
           }
-          tmp3Result = styles(5284);
+          tmp3Result = styles(5256);
         }
         const obj3 = {};
         const merged = Object.assign(tmp2(obj2));
@@ -601,7 +601,7 @@ export default noop.memo(function StackNavigator() {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
-        return stateFromStores(10811)({ lockOrientation: false });
+        return stateFromStores(10784)({ lockOrientation: false });
       },
     };
     tmp5Result = PlatformUtils2;
@@ -648,7 +648,7 @@ export default noop.memo(function StackNavigator() {
           }
           str2 = str3;
         }
-        const merged = Object.assign(stateFromStores(10811)({ presentation: str2 }));
+        const merged = Object.assign(stateFromStores(10784)({ presentation: str2 }));
         return obj;
       },
       getComponent: getModalComponent,

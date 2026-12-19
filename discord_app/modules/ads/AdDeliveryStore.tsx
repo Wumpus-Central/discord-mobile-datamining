@@ -74,7 +74,7 @@ let closure_13 = null;
 let c14 = false;
 let map2 = new Map();
 let set = new Set();
-let items = [fn(6207).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6207).AdPlacement.MOBILE_HOME_DOCK_AREA];
+let items = [fn(6179).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6179).AdPlacement.MOBILE_HOME_DOCK_AREA];
 const Store = initializeDefault.Store;
 class AdDeliveryStore extends Store {}
 const prototype = AdDeliveryStore.prototype;

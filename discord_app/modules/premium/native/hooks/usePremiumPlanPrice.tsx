@@ -27,11 +27,10 @@ export default function usePremiumPlanPrice(planIdForPremiumType, arg1) {
   priceState = undefined;
   c4 = undefined;
   closure_5 = undefined;
-  let formatPrice = _require;
   let amount = priceState;
-  const NitroGiftACOMExperiment = require("ACOMExperiments").NitroGiftACOMExperiment;
-  mobileStoreFront = mobileStoreFront(priceState[6]).useMobileStoreFront();
-  const obj2 = mobileStoreFront(priceState[6]);
+  mobileStoreFront = mobileStoreFront(priceState[5]).useMobileStoreFront();
+  let formatPrice = _require;
+  const obj2 = mobileStoreFront(priceState[5]);
   const tmp = mobileStoreFront;
   items = [c4];
   const items1 = [planIdForPremiumType];
@@ -47,7 +46,7 @@ export default function usePremiumPlanPrice(planIdForPremiumType, arg1) {
     items1,
   );
   const obj3 = require("initialize");
-  ({ price, priceState } = mobileStoreFront(priceState[8])(
+  ({ price, priceState } = mobileStoreFront(priceState[7])(
     stateFromStores,
     mobileStoreFront,
     flag ? constants.MOBILE_GIFT : constants.MOBILE,
@@ -57,7 +56,7 @@ export default function usePremiumPlanPrice(planIdForPremiumType, arg1) {
   if (null == planIdForPremiumType) {
     const items2 = [closure_5];
     const items3 = [null];
-    const stateFromStores1 = formatPrice(amount[7]).useStateFromStores(
+    const stateFromStores1 = formatPrice(amount[6]).useStateFromStores(
       items2,
       () => {
         let product = null;
@@ -68,23 +67,16 @@ export default function usePremiumPlanPrice(planIdForPremiumType, arg1) {
       },
       items3,
     );
-    const formatPriceResult = formatPrice(amount[7]);
-    let isIOSResult = formatPrice(amount[10]).isIOS();
-    if (isIOSResult) {
-      let enabled = !flag;
-      if (flag) {
-        enabled = NitroGiftACOMExperiment.useConfig({ location: "usePremiumPlanPrice" }).enabled;
-      }
-      isIOSResult = enabled;
-    }
+    const formatPriceResult = formatPrice(amount[6]);
+    const isIOSResult = formatPrice(amount[9]).isIOS();
     c4 = isIOSResult;
-    const tmp12 = tmp(amount[11])(() => new mobileStoreFront(priceState[12])(500, 10000));
+    const tmp12 = tmp(amount[10])(() => new mobileStoreFront(priceState[11])(500, 10000));
     closure_5 = tmp12;
     const items4 = [isIOSResult, planIdForPremiumType, priceState, mobileStoreFront, tmp12];
     const effect = productIdForGift.useEffect(() => {
       if (_undefined) {
         if (null != country) {
-          if (priceState !== planIdForPremiumType(priceState[8]).PriceStates.PRICE_AVAILABLE) {
+          if (priceState !== planIdForPremiumType(priceState[7]).PriceStates.PRICE_AVAILABLE) {
             country = undefined;
             if (mobileStoreFront != null) {
               country = mobileStoreFront.country;
@@ -122,7 +114,7 @@ export default function usePremiumPlanPrice(planIdForPremiumType, arg1) {
     if (tmp6 == planIdForPremiumType) {
       return null;
     } else if (isIOSResult) {
-      if (priceState === formatPrice(amount[8]).PriceStates.PRICE_AVAILABLE) {
+      if (priceState === formatPrice(amount[7]).PriceStates.PRICE_AVAILABLE) {
         if (tmp6 != price) {
           const obj4 = { price: null, currency: null, countryCode: null, priceString: null, source: null };
           ({ amount: obj8.price, currency: obj8.currency } = price);
@@ -132,7 +124,7 @@ export default function usePremiumPlanPrice(planIdForPremiumType, arg1) {
             country = mobileStoreFront.country;
           }
           obj4.countryCode = country;
-          priceState = formatPrice(amount[14]);
+          priceState = formatPrice(amount[13]);
           formatPrice = priceState.formatPrice;
           amount = price.amount;
           price = formatPrice(amount, price.currency);
@@ -154,16 +146,16 @@ export default function usePremiumPlanPrice(planIdForPremiumType, arg1) {
       obj5.priceString = stateFromStores1.priceString;
       obj5.source = obj.IAP;
     }
-    const formatPriceResult1 = formatPrice(amount[10]);
+    const formatPriceResult1 = formatPrice(amount[9]);
   } else {
-    const formatPriceResult2 = formatPrice(amount[9]);
+    const formatPriceResult2 = formatPrice(amount[8]);
     if (flag) {
       productIdForGift = formatPriceResult2.getProductIdForGift(planIdForPremiumType);
     } else {
       productIdForGift = formatPriceResult2.BasePlanIdToProductId[planIdForPremiumType];
     }
   }
-  const tmp5 = mobileStoreFront(priceState[8])(
+  const tmp5 = mobileStoreFront(priceState[7])(
     stateFromStores,
     mobileStoreFront,
     flag ? constants.MOBILE_GIFT : constants.MOBILE,

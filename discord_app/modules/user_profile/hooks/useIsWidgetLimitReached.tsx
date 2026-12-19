@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/hooks/useIsWidgetLimitReached.tsx
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
-import useUserProfileWidgetsDefault from "useUserProfileWidgets.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
+import useUserProfileWidgetsDefault from "useUserProfileWidgets.tsx";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;

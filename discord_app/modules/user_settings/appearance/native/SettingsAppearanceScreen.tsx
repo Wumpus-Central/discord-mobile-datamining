@@ -10,19 +10,19 @@ import ThemeStore from "../../ThemeStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const FontScaleStore = fn(17694);
+const FontScaleStore = fn(17751);
 ({ DEFAULT_FONT_SCALE_STORE_STATE: metroImportDefault, useFontScaleStore: closure_8 } = FontScaleStore);
-const MobileUserSettings = fn(8586).MobileUserSettings;
+const MobileUserSettings = fn(8558).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceScreen.tsx");
 
 export default noop.memo(function SettingsAppearanceScreen() {
-  nativeStackNavigation(5864)(() => {
+  nativeStackNavigation(5836)(() => {
     if (SelectivelySyncedUserSettingsStore.shouldSync("appearance")) {
-      const userCustomThemes = closure_0(17695).fetchUserCustomThemes();
-      const obj = closure_0(17695);
+      const userCustomThemes = closure_0(17752).fetchUserCustomThemes();
+      const obj = closure_0(17752);
     }
   });
   items = [ThemeStore, ClientThemesBackgroundStore];
@@ -61,7 +61,7 @@ export default noop.memo(function SettingsAppearanceScreen() {
       const obj2 = { headerRight: null };
       const intl = util.intl;
       obj2.headerRight = HeaderShared.getRenderHeaderTextButton(intl.string(util.t["R3BPH+"]), () =>
-        nativeStackNavigation(5894).setCustomFontScale(
+        nativeStackNavigation(5866).setCustomFontScale(
           closure_1_0.fontScale,
           closure_1_0.isClassicChatFontScaleEnabled,
         ),
@@ -112,9 +112,9 @@ export default noop.memo(function SettingsAppearanceScreen() {
     obj7.settings = items5;
     const intl3 = closure_0(1114).intl;
     const obj8 = { helpCenterLink: null };
-    const obj = closure_0(11993);
+    const obj = closure_0(12146);
     obj8.helpCenterLink = nativeStackNavigation(2197).getArticleURL(constants2.FAVORITES_GUILD);
-    obj7.subLabel = intl3.format(nativeStackNavigation(4042).GR2KOG, obj8);
+    obj7.subLabel = intl3.format(nativeStackNavigation(4012).GR2KOG, obj8);
     items1[4] = obj7;
     const obj10 = { label: null, settings: null };
     const intl4 = closure_0(1114).intl;
@@ -136,5 +136,5 @@ export default noop.memo(function SettingsAppearanceScreen() {
     return obj.createList(obj2);
   }, []);
   let obj2 = require("useNavigation");
-  return jsx(nativeStackNavigation(17002), { node }, "" + theme + "-" + gradientPresetId);
+  return jsx(nativeStackNavigation(17058), { node }, "" + theme + "-" + gradientPresetId);
 });

@@ -6,13 +6,13 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import EllipsisDefault from "../../Ellipsis/native/Ellipsis.tsx";
 import Status_StatusUtils from "StatusUtils.tsx";
 import getStatusContainerStyleDefault from "getStatusContainerStyle.tsx";
-import _modDef16386 from "../../../../../_runtime/metro/16386__.js";
-import _modDef16387 from "../../../../../_runtime/metro/16387__.js";
-import _modDef16388 from "../../../../../_runtime/metro/16388__.js";
-import _modDef16389 from "../../../../../_runtime/metro/16389__.js";
-import _modDef16390 from "../../../../../_runtime/metro/16390__.js";
-import _modDef16391 from "../../../../../_runtime/metro/16391__.js";
-import _modDef16392 from "../../../../../_runtime/metro/16392__.js";
+import _modDef16443 from "../../../../../_runtime/metro/16443__.js";
+import _modDef16444 from "../../../../../_runtime/metro/16444__.js";
+import _modDef16445 from "../../../../../_runtime/metro/16445__.js";
+import _modDef16446 from "../../../../../_runtime/metro/16446__.js";
+import _modDef16447 from "../../../../../_runtime/metro/16447__.js";
+import _modDef16448 from "../../../../../_runtime/metro/16448__.js";
+import _modDef16449 from "../../../../../_runtime/metro/16449__.js";
 import useFlashListAnimationDisabler from "../../../../modules/main_tabs_v2/native/shared_components/guild_channels/useFlashListAnimationDisabler.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -23,7 +23,7 @@ require = fn;
 const View = fn(17).View;
 const STATUS_PADDING = fn(1190).STATUS_PADDING;
 const StatusTypes = fn(1071).StatusTypes;
-const ChannelAnimationConstants = fn(15805);
+const ChannelAnimationConstants = fn(15860);
 ({
   TYPING_ENTERING: metroImportDefault,
   TYPING_EXITING: closure_8,
@@ -31,9 +31,9 @@ const ChannelAnimationConstants = fn(15805);
 } = ChannelAnimationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let closure_12 = createStyles.createStyles({ statusIcon: { width: "100%", height: "100%" } });
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_13 = createStyles.createStyles((items, arg1) => {
   const statusTypingDimensions = Status_StatusUtils.getStatusTypingDimensions(items);
   ({ height, dotSize } = statusTypingDimensions);
@@ -102,23 +102,23 @@ export default function Status(isMobileOnline) {
   const obj2 = { style: closure_12().statusIcon, source: null, resizeMode: "stretch" };
   const tmp = closure_12();
   if (streaming) {
-    let tmp4Result = _modDef16386;
+    let tmp4Result = _modDef16443;
   } else if (flag2) {
-    tmp4Result = _modDef16387;
+    tmp4Result = _modDef16444;
   } else if (flag) {
-    tmp4Result = _modDef16388;
+    tmp4Result = _modDef16445;
   } else if (StatusTypes.IDLE === status) {
-    tmp4Result = _modDef16389;
+    tmp4Result = _modDef16446;
   } else if (StatusTypes.DND === status) {
-    tmp4Result = _modDef16390;
+    tmp4Result = _modDef16447;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp4Result = _modDef16392;
+        tmp4Result = _modDef16449;
       }
     }
-    tmp4Result = _modDef16391;
+    tmp4Result = _modDef16448;
   }
   obj2.source = tmp4Result;
   obj.children = refs(FastImageDefault, obj2);
@@ -234,23 +234,23 @@ export function StatusWithTyping(status) {
   const obj6 = { style: tmp.statusIcon, source: null, resizeMode: "stretch" };
   const tmp5Result4 = _mod1661;
   if (streaming) {
-    let tmp3Result2 = _modDef16386;
+    let tmp3Result2 = _modDef16443;
   } else if (flag2) {
-    tmp3Result2 = _modDef16387;
+    tmp3Result2 = _modDef16444;
   } else if (flag) {
-    tmp3Result2 = _modDef16388;
+    tmp3Result2 = _modDef16445;
   } else if (StatusTypes.IDLE === status) {
-    tmp3Result2 = _modDef16389;
+    tmp3Result2 = _modDef16446;
   } else if (StatusTypes.DND === status) {
-    tmp3Result2 = _modDef16390;
+    tmp3Result2 = _modDef16447;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp3Result2 = _modDef16392;
+        tmp3Result2 = _modDef16449;
       }
     }
-    tmp3Result2 = _modDef16391;
+    tmp3Result2 = _modDef16448;
   }
   obj6.source = tmp3Result2;
   obj5.children = refs(FastImageDefault, obj6);

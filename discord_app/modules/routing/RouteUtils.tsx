@@ -25,14 +25,14 @@ export function isValidGuildId(guildId) {
     let obj = require;
     let pseudoGuild = dependencyMap;
     if (obj2.isPseudoGuildViewId(guildId)) {
-      obj = obj(5199);
+      obj = obj(5171);
       pseudoGuild = obj.getPseudoGuild(guildId);
       let isMatch = null != pseudoGuild;
     } else {
       let hasItem = PSEUDO_GUILD_IDS.includes(guildId);
       if (!hasItem) {
-        hasItem = obj(5199).isPseudoGuildViewId(guildId);
-        const objResult = obj(5199);
+        hasItem = obj(5171).isPseudoGuildViewId(guildId);
+        const objResult = obj(5171);
       }
       isMatch = hasItem;
       if (!isMatch) {

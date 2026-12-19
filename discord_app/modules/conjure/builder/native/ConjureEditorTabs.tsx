@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/builder/native/ConjureEditorTabs.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import conjurePreviewTargets from "../../preview/conjurePreviewTargets.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   scroll: { flexGrow: 0 },
   strip: {
@@ -64,7 +64,7 @@ export default function ConjureEditorTabs(arg0) {
     children: null,
   };
   const intl = util.intl;
-  obj2.accessibilityLabel = intl.string(_modDef4462.I2ucou);
+  obj2.accessibilityLabel = intl.string(_modDef4434.I2ucou);
   obj2.children = targets.map((item) => {
     closure_0 = item;
     const previewTargetKeyResult = require("conjurePreviewTargets").previewTargetKey(item);

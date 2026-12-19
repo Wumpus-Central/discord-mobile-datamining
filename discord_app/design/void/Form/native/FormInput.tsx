@@ -5,14 +5,14 @@ import native2 from "../../../../../discord_common/js/packages/design/native.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const native = TextArea(1189);
-const shared = TextArea(5334);
-const RedesignCompat = TextArea(7042);
-const TextInput = TextArea(7065);
-const TextArea2 = TextArea(7550);
+const shared = TextArea(5306);
+const RedesignCompat = TextArea(7014);
+const TextInput = TextArea(7037);
+const TextArea2 = TextArea(7522);
 require = fn;
 const KeyboardThemes = fn(1071).KeyboardThemes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   inputViewContainer: { paddingVertical: 13, paddingHorizontal: 15 },
   placeholderText: { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT },

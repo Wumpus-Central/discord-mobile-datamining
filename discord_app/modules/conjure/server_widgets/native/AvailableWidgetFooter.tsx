@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/server_widgets/native/AvailableWidgetFooter.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
@@ -39,9 +39,9 @@ function CreatorLine(creator) {
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  processColorStringsArray = creator(8573).useProcessColorStringsArray(colorStrings);
-  const tmpResult = creator(8573);
-  roleStyle = creator(8573).useIsRoleStyleAndRoleColorsEligibleForERC(
+  processColorStringsArray = creator(8545).useProcessColorStringsArray(colorStrings);
+  const tmpResult = creator(8545);
+  roleStyle = creator(8545).useIsRoleStyleAndRoleColorsEligibleForERC(
     guildId,
     creator.id,
     stateFromStores,
@@ -71,10 +71,10 @@ function CreatorLine(creator) {
     nick = member.nick;
   }
   if (nick == null) {
-    nick = tmp(5527).getName(creator);
-    const tmpResult4 = tmp(5527);
+    nick = tmp(5499).getName(creator);
+    const tmpResult4 = tmp(5499);
   }
-  obj2.children = intl.format(guildId(4462)["9Gdk53"], {
+  obj2.children = intl.format(guildId(4434)["9Gdk53"], {
     name: nick,
     creatorHook(children, id) {
       const obj = { variant: "body-sm/medium", style: name.name, gradientColors: null, children: null };
@@ -87,13 +87,13 @@ function CreatorLine(creator) {
       return metroImportDefault(Text_Text.Text, obj, id);
     },
   });
-  return closure_7(creator(5855).Text, obj2);
+  return closure_7(creator(5827).Text, obj2);
 }
 const View = fn(17).View;
-const CARD_PADDING = fn(7814).CARD_PADDING;
+const CARD_PADDING = fn(7786).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let obj2 = {
   footer: {
     flexDirection: "row",
@@ -137,7 +137,7 @@ let size = {
 obj2.avatar = size;
 obj2.lines = { flex: 1 };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_10 = createStyles.createStyles((arg0) => {
   let TEXT_SUBTLE = arg0;
   if (arg0 == null) {
@@ -157,7 +157,7 @@ export default function AvailableWidgetFooter(arg0) {
   const items1 = [metroImportDefault(View, { style: tmp.lines, children })];
   const obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = util.intl;
-  obj3.text = intl.string(_modDef4462.j6ztO0);
+  obj3.text = intl.string(_modDef4434.j6ztO0);
   obj3.loading = adding;
   obj3.disabled = disabled;
   obj3.onPress = onAdd;
@@ -215,8 +215,8 @@ export function ServerWidgetAttribution(guild) {
         return arg0;
       },
     };
-    obj5.children = intl.formatToPlainString(id(4462).CbSGXO, obj6);
-    items3[1] = closure_7(tmp3(5855).Text, obj5);
+    obj5.children = intl.formatToPlainString(id(4434).CbSGXO, obj6);
+    items3[1] = closure_7(tmp3(5827).Text, obj5);
     obj3.children = items3;
     items2[1] = closure_8(View, obj3);
     obj2.children = items2;
@@ -238,8 +238,8 @@ export function ServerWidgetAttribution(guild) {
       accessible: false,
       importantForAccessibility: "no-hide-descendants",
     };
-    closure_7(id(6051), obj7);
-    const tmp11 = id(6051);
+    closure_7(id(6023), obj7);
+    const tmp11 = id(6023);
   }
   let obj = guild(504);
 }

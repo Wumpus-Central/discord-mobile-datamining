@@ -64,7 +64,7 @@ export function useCollectiblesShopSearchPaging(firstPageSkus) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -176,7 +176,7 @@ export function useCollectiblesShopSearchPaging(firstPageSkus) {
             tmp38.current = null;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp38) {
         if (tmp5 === c4) {

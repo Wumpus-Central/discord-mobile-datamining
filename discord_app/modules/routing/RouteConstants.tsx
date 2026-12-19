@@ -8,7 +8,7 @@ import size from "../../../_runtime/metro/00002__.js";
 const CollectibleShopTab = CollectiblesShopConstants.CollectibleShopTab;
 ({ ApplicationDirectoryProfileSections: closure_1, GlobalDiscoveryAppsSections: c2 } = GlobalDiscoveryAppsConstants);
 let c3 = "@me";
-const items = ["@me", "@favorites", "@guilds-empty-nux", "@inbox", "@guild-upsell-list", "@waterwheels"];
+const items = ["@me", "@favorites", "@cap", "@guilds-empty-nux", "@inbox", "@guild-upsell-list", "@waterwheels"];
 const obj = {
   INDEX: "/",
   APP: "/app",

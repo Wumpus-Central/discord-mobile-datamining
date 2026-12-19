@@ -1,5 +1,5 @@
 // discord_app/modules/voice_panel/native/controls/buttons/VoicePanelStageAudienceButton.tsx
-import _modDef4592 from "../../../../stage_channels/StageChannel.messages.js";
+import _modDef4564 from "../../../../stage_channels/StageChannel.messages.js";
 import NativeViewDefault from "../../../../core/native/NativeView.tsx";
 import VoicePanelStateContextDefault from "../../VoicePanelStateContext.tsx";
 import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper.tsx";
@@ -14,7 +14,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const result = BADGE_SIZE / 2;
 const cutoutRadius = result + BADGE_PADDING;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_8 = createStyles.createStyles({
   iconContainer: {
     position: "absolute",
@@ -34,15 +34,15 @@ export default function StageAudienceButton(props) {
   props = props.props;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const voicePanelButtonStyles = channelId(20486).useVoicePanelButtonStyles(props.wrapperSpecs);
-  const obj = channelId(20486);
-  const canModerateRequestToSpeak = channelId(6173).useCanModerateRequestToSpeak(channelId);
-  const obj2 = channelId(6173);
+  const voicePanelButtonStyles = channelId(20443).useVoicePanelButtonStyles(props.wrapperSpecs);
+  const obj = channelId(20443);
+  const canModerateRequestToSpeak = channelId(6145).useCanModerateRequestToSpeak(channelId);
+  const obj2 = channelId(6145);
   let num = 0;
   if (canModerateRequestToSpeak) {
     num = obj3.useStageParticipantsCount(
       channelId,
-      channelId(6179).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY,
+      channelId(6151).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY,
     );
   }
   const element = {
@@ -53,13 +53,13 @@ export default function StageAudienceButton(props) {
     accessibilityLabel: null,
     children: null,
   };
-  obj3 = channelId(6185);
+  obj3 = channelId(6157);
   const intl = tmp4(1114).intl;
   if (num > 0) {
     const obj4 = { count: num };
-    let formatToPlainStringResult = intl.formatToPlainString(_modDef4592.IQmRBE, obj4);
+    let formatToPlainStringResult = intl.formatToPlainString(_modDef4564.IQmRBE, obj4);
   } else {
-    formatToPlainStringResult = intl.string(_modDef4592.Ds8IST);
+    formatToPlainStringResult = intl.string(_modDef4564.Ds8IST);
   }
   element.accessibilityLabel = formatToPlainStringResult;
   items = [
@@ -87,7 +87,7 @@ export default function StageAudienceButton(props) {
     scaleToPixelDensity: true,
   };
   const tmpResult = VoicePanelAnimatedButtonWrapperDefault;
-  obj6.children = closure_4(channelId(6909).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
+  obj6.children = closure_4(channelId(6881).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
   items[1] = closure_4(NativeViewDefault, obj6);
   const obj8 = { style: tmp3.badge, pointerEvents: "none", children: null };
   const obj7 = { color: voicePanelButtonStyles.iconFill.color };

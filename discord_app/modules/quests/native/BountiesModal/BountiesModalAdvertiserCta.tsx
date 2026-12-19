@@ -49,14 +49,14 @@ function BountiesModalAdvertiserCtaContent(bounty) {
     onButtonPress: callback2,
   });
 }
-let QuestsExperimentLocations = fn(6201).QuestsExperimentLocations;
+let QuestsExperimentLocations = fn(6173).QuestsExperimentLocations;
 const jsx = fn(21).jsx;
 let items = [
   {
     code: "(function BountiesModalAdvertiserCtaTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})",
   },
-  fn(5881).withTiming,
-  fn(6791).timingStandard,
+  fn(5853).withTiming,
+  fn(6763).timingStandard,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -75,8 +75,8 @@ let items2 = [
   {
     code: "(function BountiesModalAdvertiserCtaTsx2(visible,cleanUp){let[withTiming,timingFast]=this.__closure;return{opacity:withTiming(visible,timingFast,'respect-motion-settings',cleanUp)};})",
   },
-  fn(5881).withTiming,
-  fn(6791).timingFast,
+  fn(5853).withTiming,
+  fn(6763).timingFast,
 ];
 let closure_130_0;
 let closure_130_1;
@@ -101,10 +101,10 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17356).useIsBountiesModalTransitionsRefactorEnabled(
+  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17412).useIsBountiesModalTransitionsRefactorEnabled(
     QuestsExperimentLocations.VIDEO_MODAL_MOBILE,
   );
-  let obj = animatedStyle(17356);
+  let obj = animatedStyle(17412);
   items = [c4];
   let num = 0;
   const stateFromStores = animatedStyle(504).useStateFromStores(items, () => _undefined2.useReducedMotion);
@@ -114,12 +114,12 @@ export default function BountiesModalAdvertiserCta(visible) {
   const obj2 = animatedStyle(504);
   const items1 = [
     closure_10,
-    animatedStyle(5881).withTiming,
+    animatedStyle(5853).withTiming,
     animatedStyle(1661).interpolate,
     num,
     visible,
-    animatedStyle(6791).timingStandard,
-    animatedStyle(6791).timingFast,
+    animatedStyle(6763).timingStandard,
+    animatedStyle(6763).timingFast,
   ];
   animatedStyle = undefined;
   importDefault = undefined;
@@ -153,11 +153,11 @@ export default function BountiesModalAdvertiserCta(visible) {
     return <BountiesModalAdvertiserCtaContent />;
   }, items3);
   const tmp2Result = animatedStyle(1661);
-  const tmp2Result2 = animatedStyle(17357);
+  const tmp2Result2 = animatedStyle(17413);
   const visibilityTransition = tmp2Result2.useVisibilityTransition({
     visible,
-    entranceTiming: animatedStyle(6791).timingStandard,
-    exitTiming: animatedStyle(6791).timingFast,
+    entranceTiming: animatedStyle(6763).timingStandard,
+    exitTiming: animatedStyle(6763).timingFast,
   });
   let shouldRender = visibilityTransition.shouldRender;
   if (isBountiesModalTransitionsRefactorEnabled) {

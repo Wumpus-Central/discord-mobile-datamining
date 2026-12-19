@@ -99,9 +99,9 @@ function useFrecentApps(onlyActivityApps) {
     return found2;
   }, items5);
 }
-const FetchState = fn(7704).FetchState;
+const FetchState = fn(7676).FetchState;
 const WATCH_YOUTUBE_PROD_APP_ID = fn(2152).WATCH_YOUTUBE_PROD_APP_ID;
-const ApplicationCommandConstants = fn(6825);
+const ApplicationCommandConstants = fn(6797);
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
 let filters = { commandTypes: null };
 let items = [fn(2125).ApplicationCommandType.CHAT, fn(2125).ApplicationCommandType.PRIMARY_ENTRY_POINT];

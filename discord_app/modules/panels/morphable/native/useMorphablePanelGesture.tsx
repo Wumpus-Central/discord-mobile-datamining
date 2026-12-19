@@ -1,14 +1,14 @@
 // discord_app/modules/panels/morphable/native/useMorphablePanelGesture.tsx
 import _mod1714 from "../../../../../_runtime/metro/01714__.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07119_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07091_LegacyBaseButton.js";
 import updateSharedValueIfChangedDefault from "../../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import MorphablePanelUtils from "MorphablePanelUtils.tsx";
 import triggerIOSHapticDefault from "triggerIOSHaptic.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const MorphablePanelConstants = fn(11801);
+const MorphablePanelConstants = fn(11955);
 ({ IS_IOS: closure_4, MIN_PAN_GESTURE_MOVE: hasOwnProperty, MorphablePanelModes } = MorphablePanelConstants);
 ({
   PANEL_TAP_GESTURE_MAX_DISTANCE: metroImportDefault,

@@ -1,14 +1,14 @@
 // discord_app/modules/user_settings/premium/native/PremiumFeaturesBackground.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
-import LinearGradientDefault from "../../../../../_runtime/05882_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05854_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const Gradients = fn(6137).Gradients;
+const Gradients = fn(6109).Gradients;
 const PremiumTypes = fn(1393).PremiumTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = {
   cardContainer: {
     display: "flex",

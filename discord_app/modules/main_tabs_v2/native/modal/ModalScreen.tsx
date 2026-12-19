@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_11 = createStyles.createStyles((paddingLeft, paddingRight) => {
   const obj = {
     containerWithPadding: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingLeft, paddingRight },
@@ -30,15 +30,15 @@ export default function Modal(route) {
   importDefault = undefined;
   let isIpadOSResult = useIsWindowLargeDefault();
   if (isIpadOSResult) {
-    isIpadOSResult = modal(5284).isIpadOS();
-    const obj = modal(5284);
+    isIpadOSResult = modal(5256).isIpadOS();
+    const obj = modal(5256);
   }
   if (isIpadOSResult) {
     isIpadOSResult = "modal" === params.presentation;
   }
   if (!isIpadOSResult) {
-    isIpadOSResult = modal(20120).shouldExcludeSafeAreaForModalKey(modal.key);
-    const obj2 = modal(20120);
+    isIpadOSResult = modal(20077).shouldExcludeSafeAreaForModalKey(modal.key);
+    const obj2 = modal(20077);
   }
   ({ insets, styles } = useAppFrameDefault({ enabled: !isIpadOSResult }));
   const tmp7 = closure_11(insets.left, insets.right);
@@ -50,7 +50,7 @@ export default function Modal(route) {
   const obj3 = { enabled: !isIpadOSResult };
   const tmp6 = useAppFrameDefault({ enabled: !isIpadOSResult });
   const callback = noop.useCallback(() => {
-    closure_1(5903).pop();
+    closure_1(5875).pop();
   }, []);
   const obj4 = { type: null, name: null, properties: null };
   const tmp9 = _objectWithoutProperties(props, closure_3);
@@ -83,7 +83,7 @@ export default function Modal(route) {
     },
     [],
   );
-  const layoutEffect = noop.useLayoutEffect(() => modal(9864).trackAppUIViewed("ModalScreen"), []);
+  const layoutEffect = noop.useLayoutEffect(() => modal(9836).trackAppUIViewed("ModalScreen"), []);
   items = [absoluteFillObject.absoluteFillObject, ,];
   let containerWithPadding;
   if (!isIpadOSResult) {
@@ -93,7 +93,7 @@ export default function Modal(route) {
   items[1] = containerWithPadding;
   items[2] = styles.container;
   if (modal.closable) {
-    let pop = tmp(5903).pop;
+    let pop = tmp(5875).pop;
   } else {
     pop = NOOP;
   }
@@ -121,7 +121,7 @@ export default function Modal(route) {
   const items4 = [closure_10(closure_6, obj7)];
   const tmpResult = useTrackImpressionDefault;
   const tmp12Result = modal(1382);
-  items4[1] = modal(1382).isIOS() && closure_9(modal(19490).PortalKeyboardRenderer, { portal: false });
-  obj6.children = closure_10(modal(16811).SafeAreaProvider, { children: items4 });
+  items4[1] = modal(1382).isIOS() && closure_9(modal(19447).PortalKeyboardRenderer, { portal: false });
+  obj6.children = closure_10(modal(16868).SafeAreaProvider, { children: items4 });
   return closure_9(closure_6, obj6);
 }

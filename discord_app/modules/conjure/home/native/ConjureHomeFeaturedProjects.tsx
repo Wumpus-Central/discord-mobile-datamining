@@ -2,15 +2,15 @@
 import applyDefault from "../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef7020 from "../../../../../_runtime/metro/07020__.js";
+import _modDef6992 from "../../../../../_runtime/metro/06992__.js";
 import LocalSvgDefault from "../../../svg/native/LocalSvg.tsx";
 import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons.tsx";
 import conjureHomeInspirationArt from "conjureHomeInspirationArt.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
-import inlineStyles from "../../../../../_runtime/08204_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08176_inlineStyles.js";
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
 
@@ -27,7 +27,7 @@ const sum = PX_40 + 2 * PX_4;
 let size = { width: "100%", height: "100%", children: null };
 let obj = { children: null };
 let size1 = { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null };
-let items = [jsx(fn(8204).Rect, { width: "100%", height: "100%", fill: "white" })];
+let items = [jsx(fn(8176).Rect, { width: "100%", height: "100%", fill: "white" })];
 const size2 = {
   x: PX_12 - PX_4,
   y: "100%",
@@ -37,7 +37,7 @@ const size2 = {
   rx: nativeDefault.radii.sm + PX_4,
   fill: "black",
 };
-items[1] = jsx(fn(8204).Rect, {
+items[1] = jsx(fn(8176).Rect, {
   x: PX_12 - PX_4,
   y: "100%",
   translateY: -sum / 2,
@@ -47,10 +47,10 @@ items[1] = jsx(fn(8204).Rect, {
   fill: "black",
 });
 size1.children = items;
-obj.children = jsxs(fn(8204).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
+obj.children = jsxs(fn(8176).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
 let items1 = [
-  jsx(fn(8204).Defs, { children: null }),
-  jsx(fn(8204).Rect, { width: "100%", height: "100%", mask: "url(#cover)" }),
+  jsx(fn(8176).Defs, { children: null }),
+  jsx(fn(8176).Rect, { width: "100%", height: "100%", mask: "url(#cover)" }),
 ];
 size.children = items1;
 const maskElement = (
@@ -58,7 +58,7 @@ const maskElement = (
     {null}
   </inlineStyles>
 );
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   grid: { gap: nativeDefault.space.PX_12 },
   row: null,
@@ -189,7 +189,7 @@ let closure_9 = noop.memo(function FeaturedProject(inspiration) {
     const _HermesInternal = HermesInternal;
     obj10.accessibilityLabel = "" + inspiration.name + ", " + inspiration.shortPrompt;
     const intl = util.intl;
-    obj10.accessibilityHint = intl.string(_modDef4462["6CQjTy"]);
+    obj10.accessibilityHint = intl.string(_modDef4434["6CQjTy"]);
     obj10.children = tmp9;
   }
   return jsx(Card.Card, obj10);

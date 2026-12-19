@@ -17,10 +17,10 @@ function constructOrbChallengeItemFromUserAchievement(achievementIdentifier) {
 }
 const items = [
   null,
-  fn(15983).UserAchievementStatus.NONE,
-  fn(15983).UserAchievementStatus.IN_PROGRESS,
-  fn(15983).UserAchievementStatus.ELIGIBLE,
-  fn(15983).UserAchievementStatus.COMPLETED,
+  fn(16041).UserAchievementStatus.NONE,
+  fn(16041).UserAchievementStatus.IN_PROGRESS,
+  fn(16041).UserAchievementStatus.ELIGIBLE,
+  fn(16041).UserAchievementStatus.COMPLETED,
 ];
 const set = new Set(items);
 const ClientUnreadNotificationType = {
@@ -86,7 +86,7 @@ class OrbChallengesStore extends Store {
       nitroGatedOrbMultiplier: null,
       achievementUnreadState: null,
       lastFetchedPremiumType: "formatToPlainString",
-      userOpenedWalletViaProfileDCF: "M1 14H0V12H1V14Z",
+      userOpenedWalletViaProfileDCF: "M13 15v-1h-2v-2h1v-1h2v2h1v2h-2Z",
     };
     tmp21.challengesForOrbWalletCache = null;
     return tmp21;
@@ -132,7 +132,7 @@ prototype["handleReset"] = function handleReset() {
     nitroGatedOrbMultiplier: null,
     achievementUnreadState: null,
     lastFetchedPremiumType: "formatToPlainString",
-    userOpenedWalletViaProfileDCF: "M1 14H0V12H1V14Z",
+    userOpenedWalletViaProfileDCF: "M13 15v-1h-2v-2h1v-1h2v2h1v2h-2Z",
   };
 };
 prototype["handleConnectionOpen"] = function handleConnectionOpen() {

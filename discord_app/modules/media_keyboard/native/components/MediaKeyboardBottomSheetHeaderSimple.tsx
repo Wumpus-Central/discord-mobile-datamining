@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj = {
   headerHandleOnlyWrap: { height: fn(1632).HEADER_HANDLE_HEIGHT, paddingBottom: nativeDefault.space.PX_4 },
 };

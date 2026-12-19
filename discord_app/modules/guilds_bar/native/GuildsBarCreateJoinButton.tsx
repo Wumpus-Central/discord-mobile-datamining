@@ -23,7 +23,7 @@ let closure_14 = async function _handleCreateJoinGuildPress() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -108,7 +108,7 @@ const Constants = fn(1071);
 } = Constants);
 const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_13 = createStyles.createStyles({ stretch: { alignSelf: "stretch" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarCreateJoinButton.tsx");
@@ -122,9 +122,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
   const memo = noop.useMemo(
     () => ({
       onPress() {
-        const obj = { location: closure_1_1(7789).GUILDS_LIST, button: "add_server" };
-        closure_1_1(18915)(obj);
-        const tmp3 = closure_1_1(18915);
+        const obj = { location: closure_1_1(7761).GUILDS_LIST, button: "add_server" };
+        closure_1_1(18972)(obj);
+        const tmp3 = closure_1_1(18972);
         if (obj2.isAtGuildCapAndNonPremium()) {
           (function handleCreateJoinGuildPress() {
             const self = this;
@@ -137,9 +137,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
             return applyArgumentsResult;
           })();
         } else {
-          closure_1_1(15518)(closure_1_8);
+          closure_1_1(15578)(closure_1_8);
         }
-        obj2 = closure_1_0(7818);
+        obj2 = closure_1_0(7790);
       },
     }),
     [],

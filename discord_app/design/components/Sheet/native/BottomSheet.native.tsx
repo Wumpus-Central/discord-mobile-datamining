@@ -5,9 +5,9 @@ import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import useWindowDimensionsDefault from "../../../../modules/screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../../modules/safe_area/useSafeAreaInsets.native.tsx";
 import useIsScreenReaderEnabled from "../../../../modules/a11y/native/useIsScreenReaderEnabled.native.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05882_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05854_LinearGradient.js";
 import NavigatorConstants from "../../Navigator/native/NavigatorConstants.native.tsx";
-import BottomSheetModal from "../../../../../_runtime/07091_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../_runtime/07063_BottomSheetModal.js";
 import NavScrim from "../../Navigator/native/NavScrim.android.tsx";
 import BottomSheetSnapPoints from "BottomSheetSnapPoints.tsx";
 import ActionSheetHeaderBar from "ActionSheetHeaderBar.native.tsx";
@@ -54,7 +54,7 @@ function BorderGradientBackground(borderGradient) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ActionSheetConstants = fn(7749);
+const ActionSheetConstants = fn(7721);
 ({
   ACTION_SHEET_START_HEIGHT_RATIO: metroImportDefault,
   ACTION_SHEET_MAX_WIDTH: closure_8,
@@ -68,7 +68,7 @@ const ActionSheetConstants = fn(7749);
 } = ActionSheetConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_18 = createStyles.createStyles((arg0) => {
   let num = arg1;
   if (arg1 === undefined) {
@@ -487,7 +487,7 @@ export function BottomSheet(scrollable) {
   c12 = undefined;
   let ref2;
   ref = undefined;
-  const context = onExpand.useContext(right(7751));
+  const context = onExpand.useContext(right(7723));
   const transitionState = context.transitionState;
   const close = context.close;
   const onLeave = context.onLeave;
@@ -500,11 +500,11 @@ export function BottomSheet(scrollable) {
   const tmp7 = closure_18(handleDisabled, bound + num, flag);
   ref1 = obj.useRef(null);
   obj2 = left(1382);
-  const windowHeightClassifier = left(5477).useWindowHeightClassifier();
+  const windowHeightClassifier = left(5449).useWindowHeightClassifier();
   if (!startExpanded) {
-    startExpanded = windowHeightClassifier === tmp6(5477).WindowHeightClassifier.COMPACT;
+    startExpanded = windowHeightClassifier === tmp6(5449).WindowHeightClassifier.COMPACT;
   }
-  const tmp6Result = left(5477);
+  const tmp6Result = left(5449);
   [tmp11, c12] = footer(onExpand.useState(false), 2);
   ref2 = obj.useRef(false);
   ref = obj.useRef(true);
@@ -513,10 +513,10 @@ export function BottomSheet(scrollable) {
   const layoutEffect = obj.useLayoutEffect(() => {
     registerDismissHandler(onDismiss);
   }, items);
-  const tmp13 = onExpand.useContext(left(5341).AccessibilityPreferencesContext).reducedMotion.enabled
+  const tmp13 = onExpand.useContext(left(5313).AccessibilityPreferencesContext).reducedMotion.enabled
     ? registerDismissHandler
     : onLeave;
-  const bottomSheetImperativeHandle = left(7752).useBottomSheetImperativeHandle(ref, ref1);
+  const bottomSheetImperativeHandle = left(7724).useBottomSheetImperativeHandle(ref, ref1);
   let items1 = [transitionState, close];
   const effect = obj.useEffect(() => {
     let current = "exiting" !== transitionState;
@@ -538,8 +538,8 @@ export function BottomSheet(scrollable) {
       close();
     }
   }, items1);
-  const tmp6Result7 = left(7752);
-  const unmountEffect = left(5864).useUnmountEffect(() => {
+  const tmp6Result7 = left(7724);
+  const unmountEffect = left(5836).useUnmountEffect(() => {
     if (ref.current) {
       if (onDismiss != null) {
         tmp();
@@ -576,7 +576,7 @@ export function BottomSheet(scrollable) {
       onExpand();
     }
   }, items3);
-  const tmp6Result8 = left(5864);
+  const tmp6Result8 = left(5836);
   if (animatedIndex == null) {
     animatedIndex = tmp6Result9.useSharedValue(-1);
   }
@@ -685,7 +685,7 @@ export function BottomSheet(scrollable) {
     resyncOnRotation = tmp6(1382).isAndroid();
     const tmp6Result12 = tmp6(1382);
   }
-  const tmp37 = right(5468)();
+  const tmp37 = right(5440)();
   const items14 = [borderGradient];
   let backgroundComponent = merged.backgroundComponent;
   if (backgroundComponent == null) {
@@ -769,7 +769,7 @@ export function BottomSheet(scrollable) {
   obj3.extraContent = extraContent;
   if (resyncOnRotation) {
     const obj4 = { bottomSheetRef: ref1, isExitingRef: ref2 };
-    resyncOnRotation = closure_16(tmp6(7755).BottomSheetRotationResync, obj4);
+    resyncOnRotation = closure_16(tmp6(7727).BottomSheetRotationResync, obj4);
   }
   const items17 = [resyncOnRotation];
   const obj5 = { style: null, children: null };
@@ -788,7 +788,7 @@ export function BottomSheet(scrollable) {
   items19[1] = closure_16(borderGradient, obj8);
   obj5.children = items19;
   obj7.children = closure_17(borderGradient, obj5);
-  items17[1] = closure_16(left(7756).LayerScope, obj7);
+  items17[1] = closure_16(left(7728).LayerScope, obj7);
   obj3.children = items17;
   const tmp39Result = closure_17(flag ? ScrollableBottomSheetInner : ContentSizeBottomSheetInner, obj3);
   let tmp42Result2 = tmp39Result;
@@ -798,7 +798,7 @@ export function BottomSheet(scrollable) {
       tmp47 = null;
     }
     const obj9 = { gradient: tmp47, children: tmp39Result };
-    tmp42Result2 = closure_16(tmp6(5360).ThemeContextProvider, obj9);
+    tmp42Result2 = closure_16(tmp6(5332).ThemeContextProvider, obj9);
   }
   return tmp42Result2;
 }

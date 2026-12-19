@@ -23,9 +23,9 @@ let obj = {
   selectedRoleIds: new Set(),
   selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-  selectedJoinSourceType: "apply",
-  selectedSourceInviteCode: "title",
-  selectedSort: "LengthDelimited",
+  selectedJoinSourceType: "clearTimeout",
+  selectedSourceInviteCode: "TableRow",
+  selectedSort: "end",
 };
 let closure_4 = Object.freeze(obj);
 const size = fn(2);
@@ -43,9 +43,9 @@ class GuildMemberSafetySearch {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "apply",
-      selectedSourceInviteCode: "title",
-      selectedSort: "LengthDelimited",
+      selectedJoinSourceType: "clearTimeout",
+      selectedSourceInviteCode: "TableRow",
+      selectedSort: "end",
     };
     set = new Set();
     obj.selectedRoleIds = set;
@@ -73,9 +73,9 @@ prototype["reset"] = function reset() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "apply",
-    selectedSourceInviteCode: "title",
-    selectedSort: "LengthDelimited",
+    selectedJoinSourceType: "clearTimeout",
+    selectedSourceInviteCode: "TableRow",
+    selectedSort: "end",
   };
   this._searchState = obj;
   this.hasDefaultQuery = true;
@@ -101,9 +101,9 @@ prototype["resetSearchState"] = function resetSearchState() {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "apply",
-      selectedSourceInviteCode: "title",
-      selectedSort: "LengthDelimited",
+      selectedJoinSourceType: "clearTimeout",
+      selectedSourceInviteCode: "TableRow",
+      selectedSort: "end",
     };
     const _Set = Set;
     set = new Set();
@@ -299,9 +299,9 @@ export function getDefaultSearchState() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "apply",
-    selectedSourceInviteCode: "title",
-    selectedSort: "LengthDelimited",
+    selectedJoinSourceType: "clearTimeout",
+    selectedSourceInviteCode: "TableRow",
+    selectedSort: "end",
   };
   return obj;
 }

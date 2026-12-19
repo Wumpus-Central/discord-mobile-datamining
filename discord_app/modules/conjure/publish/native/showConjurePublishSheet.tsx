@@ -15,7 +15,7 @@ let closure_9 = async function _showConjurePublishSheet(arg0) {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

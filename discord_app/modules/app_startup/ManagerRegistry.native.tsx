@@ -93,7 +93,6 @@ const obj = {
   GuildOnboardingHomeManager: null,
   GuildOnboardingManager: null,
   GuildPowerupsManager: null,
-  GuildRoomManager: null,
   GuildScheduledEventManager: null,
   GuildVerificationManager: null,
   MemberVerificationApplicationManager: null,
@@ -530,13 +529,6 @@ obj.GuildPowerupsManager = {
   },
   neverLoadBeforeConnectionOpen: true,
   hasStoreChangeListeners: true,
-};
-obj.GuildRoomManager = {
-  actions: ["VOICE_STATE_UPDATES", "CONNECTION_RESUMED"],
-  inlineRequire() {
-    return require("GuildRoomManager").default;
-  },
-  neverLoadBeforeConnectionOpen: true,
 };
 obj.GuildScheduledEventManager = {
   actions: ["POST_CONNECTION_OPEN", "GUILD_DELETE", "GUILD_UNAVAILABLE", "INVITE_RESOLVE_SUCCESS", "CHANNEL_SELECT"],

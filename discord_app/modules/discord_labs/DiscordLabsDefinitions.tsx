@@ -1,14 +1,17 @@
 // discord_app/modules/discord_labs/DiscordLabsDefinitions.tsx
+import TestLabs from "labs/TestLabs.tsx";
+import LabsFeedbackPrompts from "feedback/LabsFeedbackPrompts.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 
-const TEST_LABS = fn(15913).TEST_LABS;
+require = fn;
+let TEST_LABS = fn(15967).TEST_LABS;
 const set = new Set(TEST_LABS.map((labId) => labId.labId));
-const TEST_LABS1 = fn(15913).TEST_LABS;
+const TEST_LABS1 = fn(15967).TEST_LABS;
 const set1 = new Set(TEST_LABS1.map((labId) => labId.labId));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/discord_labs/DiscordLabsDefinitions.tsx");
 
-export const LAB_DEFINITIONS = fn(15913).TEST_LABS;
+export const LAB_DEFINITIONS = fn(15967).TEST_LABS;
 export function isDefinedLab(arg0) {
   let hasItem1 = set.has(arg0);
   if (hasItem1) {
@@ -30,3 +33,16 @@ export function isDefinedLab(arg0) {
   return hasItem1;
 }
 export const RETIRED_LAB_IDS = new Set();
+export function getLabFeedbackPrompt(arg0) {
+  closure_0 = arg0;
+  const TEST_LABS = TestLabs.TEST_LABS;
+  const found = TEST_LABS.find((labId) => labId.labId === closure_0);
+  let feedbackPrompt;
+  if (found != null) {
+    feedbackPrompt = found.feedbackPrompt;
+  }
+  if (feedbackPrompt == null) {
+    feedbackPrompt = LabsFeedbackPrompts.GENERIC_FEEDBACK_PROMPT;
+  }
+  return feedbackPrompt;
+}

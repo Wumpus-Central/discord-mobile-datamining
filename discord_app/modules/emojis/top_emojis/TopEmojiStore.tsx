@@ -39,6 +39,9 @@ const topEmojiStore = new TopEmojiStore(DispatcherDefault, {
     closure_1.topEmojisByGuildId[guildId] = topEmojisMetadata.map((emojiId) => emojiId.emojiId);
     closure_2[guildId] = false;
   },
+  TOP_EMOJIS_FETCH_FAILURE: function handleTopEmojisFailed(guildId) {
+    closure_2[guildId.guildId] = false;
+  },
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emojis/top_emojis/TopEmojiStore.tsx");

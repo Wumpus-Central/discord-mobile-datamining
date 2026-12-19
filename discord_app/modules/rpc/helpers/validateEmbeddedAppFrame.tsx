@@ -6,77 +6,81 @@ import isPostMessageSocketDefault from "isPostMessageSocket.tsx";
 import RPCErrorDefault from "../RPCError.tsx";
 import conjurePreviewSurface from "../../conjure/preview/conjurePreviewSurface.tsx";
 import RPCHelpers from "../RPCHelpers.tsx";
+import isShareSurfaceDefault from "../../frames/utils/isShareSurface.tsx";
 import ConjureBuilderPreviewStore from "../../conjure/preview/ConjureBuilderPreviewStore.tsx";
 
 require = fn;
 function validateEmbeddedAppFrame(socket) {
-  return validateFrame(socket, false);
+  return validateFrame(socket, { anySurface: false, allowConjureMain: false });
 }
 function validateFrame(transport, arg1) {
+  ({ anySurface, allowConjureMain } = arg1);
   const result = RPCHelpers.validatePostMessageTransport(transport.transport);
   RPCHelpers.validateApplication(transport.application);
   if (obj3.isEmbeddedApplication(transport.application)) {
     if (isPostMessageSocketDefault(transport)) {
-      const tmp19 = getSocketFrameDefault(transport);
-      if (arg1) {
-        let tmp26 = null;
-        if (null != tmp19) {
-          tmp26 = null;
-          if (tmp19.applicationId === transport.application.id) {
-            tmp26 = tmp19;
+      const tmp18 = getSocketFrameDefault(transport);
+      if (anySurface) {
+        let tmp25 = null;
+        if (null != tmp18) {
+          tmp25 = null;
+          if (tmp18.applicationId === transport.application.id) {
+            tmp25 = tmp18;
           }
         }
-        let tmp21 = tmp26;
+        let tmp20 = tmp25;
       } else {
-        tmp21 = null;
-        if (null != tmp19) {
-          tmp21 = null;
-          if (tmp19.applicationId === transport.application.id) {
-            const tmp22 =
-              tmp19.applicationId === ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() ||
-              tmp19.data.runsInBackground;
-            const type = tmp19.surface.type;
+        tmp20 = null;
+        if (null != tmp18) {
+          tmp20 = null;
+          if (tmp18.applicationId === transport.application.id) {
+            const type = tmp18.surface.type;
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
               if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
-                tmp21 = tmp19;
+                tmp20 = tmp18;
                 if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY !== type) {
                   if (EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN === type) {
-                    let tmp23 = null;
-                    if (tmp22) {
-                      tmp23 = tmp19;
+                    if (allowConjureMain) {
+                      if (!isShareSurfaceDefault(tmp18.surface)) {
+                        tmp20 = tmp22;
+                      }
+                      tmp22 = tmp18;
                     }
-                    tmp21 = tmp23;
+                    tmp22 = null;
                   } else {
-                    tmp21 = null;
+                    tmp20 = null;
                     if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
-                      tmp21 = null;
+                      tmp20 = null;
                       if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-                        const surface = tmp19.surface;
-                        tmp21 = null;
+                        const surface = tmp18.surface;
+                        tmp20 = null;
                       }
                     }
                   }
                 }
               }
             }
-            let tmp24 = tmp19;
-            if (tmp19.surface.channelId === conjurePreviewSurface.CONJURE_UNKNOWN_CHANNEL) {
-              let tmp25 = null;
-              if (tmp22) {
-                tmp25 = tmp19;
+            let tmp23 = tmp18;
+            if (tmp18.surface.channelId === conjurePreviewSurface.CONJURE_UNKNOWN_CHANNEL) {
+              let tmp24 = null;
+              if (tmp21) {
+                tmp24 = tmp18;
               }
-              tmp24 = tmp25;
+              tmp23 = tmp24;
             }
-            tmp21 = tmp24;
+            tmp20 = tmp23;
+            tmp21 =
+              tmp18.applicationId === ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() ||
+              tmp18.data.runsInBackground;
           }
         }
       }
-      if (null == tmp21) {
+      if (null == tmp20) {
         const obj4 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-        const tmp31 = new RPCErrorDefault(obj4, "Command not available for this application");
-        throw tmp31;
+        const tmp30 = new RPCErrorDefault(obj4, "Command not available for this application");
+        throw tmp30;
       } else {
-        const obj5 = { frame: tmp21, iframeId: transport.source.iframeId };
+        const obj5 = { frame: tmp20, iframeId: transport.source.iframeId };
         return obj5;
       }
     } else {
@@ -96,8 +100,11 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateEmbeddedAppFrame.tsx");
 
 export default validateEmbeddedAppFrame;
+export function validateEmbeddedAppFeedbackFrame(socket) {
+  return validateFrame(socket, { anySurface: false, allowConjureMain: true });
+}
 export function validateEmbeddedAppFrameOnAnySurface(socket) {
-  return validateFrame(socket, true);
+  return validateFrame(socket, { anySurface: true, allowConjureMain: false });
 }
 export function tryValidateEmbeddedAppFrame(socket) {
   try {

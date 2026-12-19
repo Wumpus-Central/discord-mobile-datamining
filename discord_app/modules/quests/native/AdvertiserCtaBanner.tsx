@@ -20,7 +20,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = module_1661.createAnimatedComponent(Pressable);
 const result = 2 * nativeDefault.space.PX_12;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_10 = createStyles.createStyles(() => {
   const obj = {
     outerContainer: null,

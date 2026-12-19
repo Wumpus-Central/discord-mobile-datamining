@@ -201,7 +201,7 @@ function handleRelationshipAddOrUpdate(relationship) {
   }
   tmp14 = type === RelationshipTypes.BLOCKED || userIgnored;
 }
-const isGuildEventEnded = fn(5966).isGuildEventEnded;
+const isGuildEventEnded = fn(5938).isGuildEventEnded;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 let obj = {
   loading: false,
@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "String",
-  notifCenterActive: "bowling",
-  notifCenterTabFocused: "<string:2120383341>",
+  notifCenterActive: 30,
+  notifCenterTabFocused: "quests_3p_data_opted_out",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "bowling",
-      notifCenterTabFocused: "<string:2120383341>",
+      notifCenterActive: 30,
+      notifCenterTabFocused: "quests_3p_data_opted_out",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "bowling",
-      notifCenterTabFocused: "<string:2120383341>",
+      notifCenterActive: 30,
+      notifCenterTabFocused: "quests_3p_data_opted_out",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -599,7 +599,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9202);
+        obj = id(9174);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(
           user,
           since,
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "bowling",
-      notifCenterTabFocused: "<string:2120383341>",
+      notifCenterActive: 30,
+      notifCenterTabFocused: "quests_3p_data_opted_out",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

@@ -39,7 +39,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -138,7 +138,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -177,7 +177,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
             closure_129_0(closure_130_0.id);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp17) {
         c4 = tmp;
@@ -196,7 +196,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -233,7 +233,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
             const obj = tmp4(dependencyMap[3]);
           }
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp17) {
         dependencyMap = tmp;

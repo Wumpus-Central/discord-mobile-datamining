@@ -9,7 +9,7 @@ export default function useAutocompleter(searchOptions) {
   searchOptions = searchOptions.searchOptions;
   dependencyMap = undefined;
   [tmp2, c1] = noop.useState({ results: [], query: "", isSearching: false });
-  const tmp3 = searchOptions(6814)(() => {
+  const tmp3 = searchOptions(6786)(() => {
     let obj = new searchOptions(_undefined[3])((results, query) => {
       obj = { results, query, isSearching: obj.isSearching };
       c1(obj);

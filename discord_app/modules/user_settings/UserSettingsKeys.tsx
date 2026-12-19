@@ -371,8 +371,6 @@ export const WebUserSettings = {
   SOUNDBOARD_VOLUME_SETTING: "soundboard_volume_setting",
   SOUNDMOJI_VOLUME_SETTING: "soundmoji_volume_setting",
   ENTRANCE_SOUNDS_SETTING: "entrance_sounds_setting",
-  GUILD_ROOMS_CATEGORY: "guild_rooms_category",
-  GUILD_ROOMS_REMEMBER_LAST_VIEW_SETTING: "guild_rooms_remember_last_view_setting",
   POGGERMODE_SIDEBAR_ITEM: "poggermode_sidebar_item",
   POGGERMODE_PANEL: "poggermode_panel",
   POGGERMODE_CATEGORY: "poggermode_category",

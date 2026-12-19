@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/chat/native/ConjureNativeMarkdown.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import ConjureMarkdownBlocks from "../ConjureMarkdownBlocks.tsx";
 import conjureMarkup from "conjureMarkup.tsx";
+import ConjureMarkdownBlocks from "../ConjureMarkdownBlocks.tsx";
 import ConjureNativeMarkdownTableDefault from "ConjureNativeMarkdownTable.tsx";
 import useConjureRevealedText from "../useConjureRevealedText.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -39,7 +39,7 @@ class ConjureNativeMarkdown {
             obj.style = items;
             const obj3 = {
               style: list.marker,
-              children: closure_2_5(source(5855).Text, {
+              children: closure_2_5(source(5827).Text, {
                 variant: "body-md/normal",
                 color: "text-default",
                 children: children.marker,
@@ -50,9 +50,9 @@ class ConjureNativeMarkdown {
             const obj6 = {
               variant: "body-md/normal",
               color: "text-default",
-              children: source(19344).parseConjureMarkup(children.text, true, obj2),
+              children: source(11013).parseConjureMarkup(children.text, true, obj2),
             };
-            obj5.children = closure_2_5(source(5855).Text, obj6);
+            obj5.children = closure_2_5(source(5827).Text, obj6);
             items1[1] = closure_2_5(View, obj5);
             obj.children = items1;
             return closure_2_6(View, obj, index);
@@ -73,7 +73,7 @@ let obj2 = {};
 const merged = Object.assign(CONJURE_MARKUP_OPTIONS);
 obj2.allowList = false;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj4 = { blocks: { gap: nativeDefault.space.PX_8 }, list: null, item: null, marker: null, itemText: null };
 let obj5 = { gap: nativeDefault.space.PX_8 };
 obj4.list = { gap: nativeDefault.space.PX_4 };

@@ -18,7 +18,7 @@ export const EMOJI_ROW_END_INSET = 4;
 export const ExpressionSortOrder = {
   DEFAULT: "default",
   NEWEST: "newest",
-  FREQUENT: "frequent",
+  POPULAR: "popular",
   RECENT: "recent",
   ALPHABETICAL: "alphabetical",
 };

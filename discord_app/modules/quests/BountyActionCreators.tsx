@@ -34,7 +34,7 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -223,9 +223,9 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
           value: closure_131_13(
             { placement: closure_130_0, sharedAdRefresh: closure_130_1 },
             closure_131_3(async () => {
-              await tmp2(6167).getSession();
+              await tmp2(6139).getSession();
               closure_128_0 = value;
-              const orRefreshAdSession = tmp2(9849).getOrRefreshAdSession();
+              const orRefreshAdSession = tmp2(9821).getOrRefreshAdSession();
               const HTTP = tmp2(1288).HTTP;
               const request = {
                 url: constants.QUESTS_GET_DECISIONS,
@@ -340,7 +340,7 @@ let closure_17 = async function _fetchQuestBarCreativePreview(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -635,7 +635,7 @@ let closure_18 = async function _claimBountyReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -767,7 +767,7 @@ let closure_19 = async function _dismissAdContent(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -936,7 +936,7 @@ let closure_20 = async function _resetCreativePreviewDeliveryState(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -981,7 +981,7 @@ let closure_20 = async function _resetCreativePreviewDeliveryState(arg0) {
           const obj7 = { type: "ADS_CREATIVE_PREVIEW_DELIVERY_STATE_RESET", adCreativeId: closure_130_0 };
           closure_131_1(closure_131_2[9]).dispatch(obj7);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp13) {
         c5 = tmp;
@@ -1004,7 +1004,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1042,7 +1042,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
         } else {
           closure_129_1(closure_129_2[9]).dispatch({ type: "ADS_PREVIEW_DELIVERY_STATE_LOOKBACK_RESET" });
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp14) {
         c3 = tmp;
@@ -1051,7 +1051,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
     }
   })();
 };
-const QuestConstants = fn(6201);
+const QuestConstants = fn(6173);
 ({ EMPTY_AD_DECISION_DATA: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
 const Endpoints = fn(1071).Endpoints;
 let closure_11 = 15 * DurationsDefault.Millis.SECOND;

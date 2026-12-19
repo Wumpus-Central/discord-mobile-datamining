@@ -90,10 +90,10 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
     return {
       colorString: null,
       colorStrings: null,
-      colorRoleId: "apply",
-      hoistRoleId: "default",
-      iconRoleId: "id",
-      highestRoleId: "t",
+      colorRoleId: "JSON",
+      hoistRoleId: "clearTimeout",
+      iconRoleId: "next",
+      highestRoleId: "flexDirection",
     };
   } else {
     const iter = roles[Symbol.iterator]();
@@ -945,12 +945,12 @@ prototype["isGuestOrLurker"] = function isGuestOrLurker(guild_id, id) {
   }
   return false;
 };
-prototype["isCurrentUserGuest"] = function isCurrentUserGuest(guildId) {
-  if (null == guildId) {
+prototype["isCurrentUserGuest"] = function isCurrentUserGuest(guild_id) {
+  if (null == guild_id) {
     return false;
   } else {
     const id = AuthenticationStore.getId();
-    if (null != obj[guildId]) {
+    if (null != obj[guild_id]) {
       if (null != tmp4[id]) {
         const flags = tmp4[id].flags;
         let hasFlagResult = null != flags;

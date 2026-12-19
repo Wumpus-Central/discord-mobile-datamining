@@ -4,12 +4,14 @@ import getChannelIdForEmbeddedSurfaceDefault from "../../embedded_apps/utils/get
 import conjurePreviewSurface from "../preview/conjurePreviewSurface.tsx";
 import leaveFrame from "../../frames/leaveFrame.tsx";
 import FramesActionCreatorsDefault from "../../frames/FramesActionCreators.native.tsx";
+import openConjureProjectInBuilderDefault from "../projects/openConjureProjectInBuilder.native.tsx";
 import validateConjureAppFrame from "../../rpc/helpers/validateConjureAppFrame.tsx";
 import conjureBackgroundFrameRules from "conjureBackgroundFrameRules.tsx";
 import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../frames/FramesStore.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
+import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 require = fn;
 function isRunningInBackground(surface) {
@@ -66,8 +68,8 @@ function closeBackgroundedConjureAppFrames(applicationId, arg1) {
   }
   obj = validateConjureAppFrame;
 }
-const FramesConstants = fn(5509);
-({ FrameIntent: closure_6, makeFrameId: metroImportDefault } = FramesConstants);
+const FramesConstants = fn(5481);
+({ FrameIntent: metroImportDefault, makeFrameId: closure_8 } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFrames.tsx");
 
@@ -75,7 +77,7 @@ export default function useConjureFrameHandoff(arg0, arg1) {
   closure_0 = arg0;
   let tmp = null;
   if (null != arg1) {
-    tmp = closure_7(arg0, arg1);
+    tmp = closure_8(arg0, arg1);
   }
   closure_1 = tmp;
   items = [arg0, tmp];
@@ -113,36 +115,36 @@ export default function useConjureFrameHandoff(arg0, arg1) {
       return () => {
         frame = frame.getFrame(closure_1_1);
         if (null != frame) {
-          let result = closure_0(dependencyMap[4]).shouldRunInBackgroundOnRelease(frame);
+          let result = closure_0(dependencyMap[5]).shouldRunInBackgroundOnRelease(frame);
           if (result) {
-            result = !closure_0(dependencyMap[4]).isBuilderPreviewFrame(frame);
-            const tmp14Result = closure_0(dependencyMap[4]);
+            result = !closure_0(dependencyMap[5]).isBuilderPreviewFrame(frame);
+            const tmp14Result = closure_0(dependencyMap[5]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[5]).hasOwnPictureInPicture(frame);
-            const obj2 = closure_1(dependencyMap[5]);
+            result = !closure_1(dependencyMap[6]).hasOwnPictureInPicture(frame);
+            const obj2 = closure_1(dependencyMap[6]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[5]).isInHostWindow(frame);
-            const obj3 = closure_1(dependencyMap[5]);
+            result = !closure_1(dependencyMap[6]).isInHostWindow(frame);
+            const obj3 = closure_1(dependencyMap[6]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[5]).isActivityPopoutOpen();
-            const obj4 = closure_1(dependencyMap[5]);
+            result = !closure_1(dependencyMap[6]).isActivityPopoutOpen();
+            const obj4 = closure_1(dependencyMap[6]);
           }
           const intent = frame.intent;
           if (result) {
             if (intent === constants.INLINE) {
-              closure_1(dependencyMap[6]).promoteFrame(closure_1_1);
-              const obj6 = closure_1(dependencyMap[6]);
+              closure_1(dependencyMap[7]).promoteFrame(closure_1_1);
+              const obj6 = closure_1(dependencyMap[7]);
             }
-            const result1 = closure_1(dependencyMap[5]).enterPictureInPicture(closure_1_1);
-            const obj7 = closure_1(dependencyMap[5]);
+            const result1 = closure_1(dependencyMap[6]).enterPictureInPicture(closure_1_1);
+            const obj7 = closure_1(dependencyMap[6]);
           } else if (intent === constants.MAIN) {
-            closure_1(dependencyMap[6]).demoteMainFrame(closure_1_1);
-            const obj5 = closure_1(dependencyMap[6]);
+            closure_1(dependencyMap[7]).demoteMainFrame(closure_1_1);
+            const obj5 = closure_1(dependencyMap[7]);
           }
-          const obj8 = closure_0(dependencyMap[4]);
+          const obj8 = closure_0(dependencyMap[5]);
         }
       };
     }
@@ -151,8 +153,15 @@ export default function useConjureFrameHandoff(arg0, arg1) {
 export { closeBackgroundedConjureAppFrames };
 export function returnToConjureFrameSurface(frame) {
   if (frame.intent === constants.INLINE) {
-    if (!obj3.isConjurePreviewSurface(frame.surface)) {
-      if (tmp6Result.isConjureApplication(frame.applicationId)) {
+    if (obj3.isConjureApplication(frame.applicationId)) {
+      if (tmp11Result.isConjurePreviewSurface(frame.surface)) {
+        const result = ConjureProjectStore.findProjectByApplicationId(frame.applicationId);
+        let tmp9 = null != result;
+        if (tmp9) {
+          tmp9 = openConjureProjectInBuilderDefault(result);
+        }
+        return tmp9;
+      } else {
         const channel = ChannelStore.getChannel(getChannelIdForEmbeddedSurfaceDefault(frame.surface));
         let openSurfaceChannelResult = null != channel;
         if (openSurfaceChannelResult) {
@@ -161,9 +170,9 @@ export function returnToConjureFrameSurface(frame) {
         }
         return openSurfaceChannelResult;
       }
-      tmp6Result = validateConjureAppFrame;
+      tmp11Result = conjurePreviewSurface;
     }
-    obj3 = conjurePreviewSurface;
+    obj3 = validateConjureAppFrame;
   }
   return false;
 }

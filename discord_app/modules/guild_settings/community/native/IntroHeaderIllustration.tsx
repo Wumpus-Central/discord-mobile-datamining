@@ -1,10 +1,10 @@
 // discord_app/modules/guild_settings/community/native/IntroHeaderIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_21079";
-import "module_21080";
-import "module_21081";
-import "module_21082";
-import "module_21083";
+import "module_21038";
+import "module_21039";
+import "module_21040";
+import "module_21041";
+import "module_21042";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/intro_header_light-3x.png.js";
 
 const ThemeTypes = fn(1071).ThemeTypes;
@@ -13,29 +13,29 @@ let obj = { dark: null, darker: null, light: null };
 obj.dark = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7052).getAssetSource(obj2);
+  return metadata(7024).getAssetSource(obj2);
 };
 obj.darker = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7052).getAssetSource(obj2);
+  return metadata(7024).getAssetSource(obj2);
 };
 obj.light = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7052).getAssetSource(obj2);
+  return metadata(7024).getAssetSource(obj2);
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/community/native/IntroHeaderIllustration.tsx");
 
 export function IntroHeaderIllustration(arg0) {
-  obj = metadata(5360);
+  obj = metadata(5332);
   const theme = obj.useThemeContext().theme;
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp3 = theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX;
-  const tmp5 = metadata(6051);
-  obj2.source = metadata(9349).getIllustrationSource(theme, obj);
+  const tmp5 = metadata(6023);
+  obj2.source = metadata(9321).getIllustrationSource(theme, obj);
   obj2.width = 375;
   let num = 212;
   if (tmp3) {

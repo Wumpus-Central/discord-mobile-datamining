@@ -118,7 +118,7 @@ function CardBody(isTrial) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -134,13 +134,13 @@ function CardBody(isTrial) {
           } else {
             closure_128_0 = undefined;
             const _Date = Date;
-            const resubscribeAction = tmp5(17641).getResubscribeAction(subscription, isTrial, Date.now());
-            if (resubscribeAction !== tmp5(17641).ResubscribeAction.TRIAL_ALERT) {
-              if (resubscribeAction !== tmp5(17641).ResubscribeAction.PURCHASE_PAGE) {
+            const resubscribeAction = tmp5(17698).getResubscribeAction(subscription, isTrial, Date.now());
+            if (resubscribeAction !== tmp5(17698).ResubscribeAction.TRIAL_ALERT) {
+              if (resubscribeAction !== tmp5(17698).ResubscribeAction.PURCHASE_PAGE) {
                 dependencyMap = 1;
                 _slicedToArray(true);
                 closure_128_0 = false;
-                if (resubscribeAction === tmp5(17641).ResubscribeAction.NATIVE_PURCHASE) {
+                if (resubscribeAction === tmp5(17698).ResubscribeAction.NATIVE_PURCHASE) {
                   c4 = 3;
                   c5 = 1;
                   const obj5 = { value: resubscribeSubscription(), done: false };
@@ -149,13 +149,13 @@ function CardBody(isTrial) {
                   c4 = 2;
                   c5 = 1;
                   const obj6 = {
-                    value: tmp36(6086).resubscribeToSubscription(subscription, analyticsLocations),
+                    value: tmp36(6058).resubscribeToSubscription(subscription, analyticsLocations),
                     done: false,
                   };
                   return obj6;
                 }
               } else {
-                tmp3(17647)(guildId);
+                tmp3(17704)(guildId);
               }
             } else {
               const obj7 = { body: null, confirmText: null, isDismissable: true };
@@ -163,11 +163,11 @@ function CardBody(isTrial) {
               obj7.body = intl.string(tmp5(1114).t.NL7DFi);
               const intl2 = tmp5(1114).intl;
               obj7.confirmText = intl2.string(tmp5(1114).t["NX+WJN"]);
-              tmp3(5763).show(obj7);
-              const obj9 = tmp3(5763);
+              tmp3(5735).show(obj7);
+              const obj9 = tmp3(5735);
             }
             c5 = 3;
-            const obj8 = tmp5(17641);
+            const obj8 = tmp5(17698);
           }
         } else if (1 === tmp8) {
           dependencyMap = 0;
@@ -357,10 +357,10 @@ function CardBody(isTrial) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ Routes: closure_8, UserSettingsSections: closure_9 } = Constants);
-const StaticChannelRoute = fn(5185).StaticChannelRoute;
+const StaticChannelRoute = fn(5157).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   container: { padding: 0 },
   cardContent: { padding: 16 },
@@ -455,7 +455,7 @@ export default function ManageSubscriptionCard(subscription) {
         }
         items[1] = expanded;
         obj2.children = items;
-        tmp6Result = closure_12(tmp4(6954).Card, obj2);
+        tmp6Result = closure_12(tmp4(6926).Card, obj2);
       }
     }
   }

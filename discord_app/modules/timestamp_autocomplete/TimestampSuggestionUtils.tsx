@@ -2,7 +2,7 @@
 import util from "../../intl/index.native.tsx";
 import _modDef2177 from "../../../_runtime/metro/02177__.js";
 import TimeParsingUtils from "TimeParsingUtils.tsx";
-import _mod11388 from "../../../_runtime/metro/11388__.js";
+import _mod11542 from "../../../_runtime/metro/11542__.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import LocaleStore from "../user_settings/LocaleStore.tsx";
 
@@ -50,14 +50,14 @@ const items2 = [
     const TIME_FORMATS = TimeParsingUtils.TIME_FORMATS;
     return TIME_FORMATS.map((item) => "" + closure_0 + " " + item);
   }),
-  ...fn(11387).TIME_FORMATS,
+  ...fn(11541).TIME_FORMATS,
 ];
 HermesBuiltin.arraySpread(new Set(items2), 1);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/timestamp_autocomplete/TimestampSuggestionUtils.tsx");
 
 export function preloadTimestampParser() {
-  _mod11388;
+  _mod11542;
 }
 export function queryTimestampSuggestions(arg0) {
   let obj = cloneResult1;

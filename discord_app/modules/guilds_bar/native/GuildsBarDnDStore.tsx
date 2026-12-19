@@ -1,7 +1,7 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDnDStore.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod5243 from "../../../../_runtime/metro/05243__.js";
+import _mod5215 from "../../../../_runtime/metro/05215__.js";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 import identity from "../../../../_runtime/metro/01261__.js";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -21,12 +21,12 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragRegion: require("../../../../_runtime/metro/01661__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "apple",
-    scrollPosition: "red_apple",
-    windowSize: false,
-    setStateShallow: false,
-    dropStart: false,
-    dropComplete: false,
+    listInsets: "kissing_heart",
+    scrollPosition: "kissing",
+    windowSize: "kissing_face",
+    setStateShallow: "kissing_smiling_eyes",
+    dropStart: null,
+    dropComplete: null,
   };
   let obj2 = require("../../../../_runtime/metro/01661__.js");
   obj.gestureState = require("../../../../_runtime/metro/01661__.js").makeMutable(obj);
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -217,7 +217,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5243.shallow);
+  }, _mod5215.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

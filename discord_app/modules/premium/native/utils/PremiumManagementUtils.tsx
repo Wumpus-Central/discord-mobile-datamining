@@ -121,7 +121,7 @@ export function getExternalManagementMessage(subscription, arg1) {
                 const intl5 = tmp15(1114).intl;
                 const t2 = tmp15(1114).t;
                 obj2.text = intl5.string(tmp10 ? t2.tqSSSA : t2["olSp/D"]);
-                jsx(tmp15(10465).LinkButton, {
+                jsx(tmp15(10438).LinkButton, {
                   containerStyle: { justifyContent: "flex-start" },
                   onPress() {
                     if (null != _null) {

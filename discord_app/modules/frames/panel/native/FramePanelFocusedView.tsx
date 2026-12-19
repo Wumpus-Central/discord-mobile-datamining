@@ -10,49 +10,76 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../FramesStore.tsx";
 
 require = fn;
-const FramesConstants = fn(5509);
+const FramesConstants = fn(5481);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
-const ActivityPanelModes = fn(5511).ActivityPanelModes;
+const ActivityPanelConstants = fn(5483);
+({
+  ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: metroImportDefault,
+  ActivityPanelModes: closure_8,
+  LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: closure_9,
+} = ActivityPanelConstants);
 const jsx = fn(21).jsx;
-const size = fn(2);
+let size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelFocusedView.tsx");
 
 export default noop.memo(function FramePanelFocusedView(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
   let stateFromStores;
-  let landscapeSafeAreasConfig;
-  items = [landscapeSafeAreasConfig];
+  let wrapperDimensions;
+  let width;
+  items = [width];
   stateFromStores = transitionState(stateFromStores[5]).useStateFromStores(items, () => {
-    const tmp = callback(landscapeSafeAreasConfig.getMainFrame());
+    const tmp = height(width.getMainFrame());
     let id;
     if (tmp != null) {
       id = tmp.id;
     }
     return id;
   });
-  let obj = transitionState(stateFromStores[5]);
-  let obj2 = transitionState(stateFromStores[6]);
-  const baseActivityPanelFocusedView = obj2.useBaseActivityPanelFocusedView({
-    context: transitionCleanUp(stateFromStores[7]),
-  });
-  const portraitSafeAreasConfig = baseActivityPanelFocusedView.portraitSafeAreasConfig;
-  landscapeSafeAreasConfig = baseActivityPanelFocusedView.landscapeSafeAreasConfig;
-  const items1 = [stateFromStores];
-  const updateActivityPanelModeToPIP = portraitSafeAreasConfig.useCallback(() => {
-    if (null != stateFromStores) {
-      FramesActionCreatorsDefault.updateFramePanelMode(tmp, ActivityPanelModes.PIP);
+  wrapperDimensions = wrapperDimensions.useContext(transitionCleanUp(stateFromStores[6])).wrapperDimensions;
+  let size = transitionCleanUp(stateFromStores[7])();
+  width = size.width;
+  const height = size.height;
+  const top = transitionCleanUp(stateFromStores[8])().top;
+  const items1 = [wrapperDimensions, width, height, top];
+  const memo = wrapperDimensions.useMemo(() => {
+    const size = wrapperDimensions;
+    if (wrapperDimensions.isWindowLandscape) {
+      const obj2 = { right: null };
+      const _Math2 = Math;
+      obj2.right = Math.max(0, React6 - (width - size.width) / 2);
+      return obj2;
+    } else {
+      const obj = { top: null };
+      const _Math = Math;
+      obj.top = Math.max(0, metroImportDefault - (height - top - size.height) / 2);
+      return obj;
     }
   }, items1);
-  const items2 = [
+  let obj = transitionState(stateFromStores[5]);
+  let obj2 = transitionState(stateFromStores[9]);
+  const baseActivityPanelFocusedView = obj2.useBaseActivityPanelFocusedView({
+    context: transitionCleanUp(stateFromStores[6]),
+  });
+  const portraitSafeAreasConfig = baseActivityPanelFocusedView.portraitSafeAreasConfig;
+  const landscapeSafeAreasConfig = baseActivityPanelFocusedView.landscapeSafeAreasConfig;
+  const items2 = [stateFromStores];
+  const updateActivityPanelModeToPIP = wrapperDimensions.useCallback(() => {
+    if (null != stateFromStores) {
+      FramesActionCreatorsDefault.updateFramePanelMode(tmp, constants2.PIP);
+    }
+  }, items2);
+  const items3 = [
     stateFromStores,
+    memo,
     landscapeSafeAreasConfig,
     portraitSafeAreasConfig,
     transitionCleanUp,
     transitionState,
     updateActivityPanelModeToPIP,
   ];
-  return portraitSafeAreasConfig.useMemo(() => {
+  return wrapperDimensions.useMemo(() => {
     const obj = {
       transitionState,
       transitionCleanUp,
@@ -64,14 +91,18 @@ export default noop.memo(function FramePanelFocusedView(transitionState) {
     };
     let tmpResult = null;
     if (null != stateFromStores) {
-      const obj2 = { frameId: stateFromStores, children: null };
+      const obj2 = { frameId: stateFromStores, barStyle: memo, children: null };
       const obj3 = { frameId: stateFromStores, level: null, presentation: null };
       const tmp6Result = ConjureFrameUpdateBarDefault;
       obj3.level = FrameStackLevel.FrameStackLevel.AboveAppContent;
       const obj4 = { layoutMode: constants.FOCUSED, portraitSafeAreasConfig, landscapeSafeAreasConfig };
       obj3.presentation = obj4;
       obj2.children = jsx(FrameRenderTargetDefault, { frameId: stateFromStores, level: null, presentation: null });
-      tmpResult = <tmp6Result frameId={stateFromStores}>{null}</tmp6Result>;
+      tmpResult = (
+        <tmp6Result frameId={stateFromStores} barStyle={memo}>
+          {null}
+        </tmp6Result>
+      );
       const tmp6Result2 = FrameRenderTargetDefault;
     }
     obj.children = tmpResult;
@@ -84,5 +115,5 @@ export default noop.memo(function FramePanelFocusedView(transitionState) {
       header: jsx(FramePanelHeaderDefault, {}),
       children: null,
     });
-  }, items2);
+  }, items3);
 });

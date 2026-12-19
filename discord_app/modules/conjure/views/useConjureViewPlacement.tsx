@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/views/useConjureViewPlacement.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
 import ConjureViewsTypes from "ConjureViewsTypes.tsx";
 import conjureViewPlacement from "conjureViewPlacement.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -232,7 +232,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                     const obj = { value, label: null, missing: true };
                     const intl = util.intl;
                     const obj2 = { view: value };
-                    obj.label = intl.formatToPlainString(_modDef4462.qRfT8T, obj2);
+                    obj.label = intl.formatToPlainString(_modDef4434.qRfT8T, obj2);
                     items = [obj];
                     let items2 = items;
                   }
@@ -343,7 +343,7 @@ export default function useConjureViewPlacement(install_scope, views) {
             obj7.surfaceChoices = function surfaceChoices(value) {
               const obj = { value: null, label: null, missing: false };
               const intl = util.intl;
-              obj.label = intl.string(_modDef4462.tkc5qm);
+              obj.label = intl.string(_modDef4434.tkc5qm);
               items = [obj, ...viewChoices(value)];
               return items;
             };
@@ -378,14 +378,14 @@ export default function useConjureViewPlacement(install_scope, views) {
             obj7.removeAppChannel = function removeAppChannel(key) {
               closure_0 = key;
               return closure_13((appChannels) => {
-                const f145952 = () => null;
+                const f145865 = () => null;
                 const obj = {};
                 const merged = Object.assign(appChannels);
                 appChannels = appChannels.appChannels;
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f145955(key);
+                    items = f145868(key);
                     if (items == null) {
                       items = [];
                     }
@@ -401,7 +401,7 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_1 = arg1;
               closure_2 = arg2;
               return closure_13((appChannels) => {
-                const f145953 = (originalName) => {
+                const f145866 = (originalName) => {
                   const obj = {};
                   const merged = Object.assign(originalName);
                   rememberName = undefined;
@@ -417,7 +417,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                     rememberName = obj2;
                   }
                   const merged1 = Object.assign(rememberName);
-                  obj.name = f145953;
+                  obj.name = f145866;
                   return obj;
                 };
                 let obj = {};
@@ -426,7 +426,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f145955(key);
+                    items = f145868(key);
                     if (items == null) {
                       items = [];
                     }
@@ -441,10 +441,10 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_0 = key;
               closure_1 = arg1;
               return closure_13((appChannels) => {
-                const f145954 = (arg0) => {
+                const f145867 = (arg0) => {
                   const obj = {};
                   const merged = Object.assign(arg0);
-                  obj.view = f145954;
+                  obj.view = f145867;
                   return obj;
                 };
                 let obj = {};
@@ -453,7 +453,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f145955(key);
+                    items = f145868(key);
                     if (items == null) {
                       items = [];
                     }
@@ -473,10 +473,10 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_0 = arg0;
               closure_1 = arg1;
               return closure_13((appChannels) => {
-                const f145955 = (arg0) => {
+                const f145868 = (arg0) => {
                   const obj = {};
                   const merged = Object.assign(arg0);
-                  obj.private = f145955;
+                  obj.private = f145868;
                   return obj;
                 };
                 let obj = {};
@@ -485,7 +485,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f145955(key);
+                    items = f145868(key);
                     if (items == null) {
                       items = [];
                     }
@@ -516,19 +516,19 @@ export default function useConjureViewPlacement(install_scope, views) {
               value = channelErrors.get(key);
               if ("empty" === value) {
                 const intl3 = util.intl;
-                let stringResult = intl3.string(_modDef4462["6Eeo8t"]);
+                let stringResult = intl3.string(_modDef4434["6Eeo8t"]);
               } else if ("too_long" === value) {
                 const intl2 = util.intl;
                 const obj = { max: ConjureViewsTypes.CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH };
-                stringResult = intl2.formatToPlainString(_modDef4462["4dSq3U"], obj);
+                stringResult = intl2.formatToPlainString(_modDef4434["4dSq3U"], obj);
               } else if ("unusable" === value) {
                 const intl = util.intl;
-                stringResult = intl.string(_modDef4462.CUlTpp);
+                stringResult = intl.string(_modDef4434.CUlTpp);
               } else {
                 stringResult = null;
                 if ("duplicate" === value) {
                   const intl4 = util.intl;
-                  stringResult = intl4.string(_modDef4462.k4F0ZO);
+                  stringResult = intl4.string(_modDef4434.k4F0ZO);
                 }
               }
               return stringResult;
@@ -589,17 +589,17 @@ export default function useConjureViewPlacement(install_scope, views) {
 export function conjureAppChannelNameErrorMessage(arg0) {
   if ("empty" === arg0) {
     const intl4 = util.intl;
-    return intl4.string(_modDef4462["6Eeo8t"]);
+    return intl4.string(_modDef4434["6Eeo8t"]);
   } else if ("too_long" === arg0) {
     const intl3 = util.intl;
     const obj = { max: ConjureViewsTypes.CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH };
-    return intl3.formatToPlainString(_modDef4462["4dSq3U"], obj);
+    return intl3.formatToPlainString(_modDef4434["4dSq3U"], obj);
   } else if ("unusable" === arg0) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4462.CUlTpp);
+    return intl2.string(_modDef4434.CUlTpp);
   } else if ("duplicate" === arg0) {
     const intl = util.intl;
-    return intl.string(_modDef4462.k4F0ZO);
+    return intl.string(_modDef4434.k4F0ZO);
   } else {
     return null;
   }
@@ -609,7 +609,7 @@ export function conjureViewSettingChoices(surfaceChoices, value) {
   items = [...found.map((label) => ({ id: "view-" + label.value, label: label.label, value: label.value }))];
   const obj = { id: "off", label: null, value: null };
   const intl = util.intl;
-  obj.label = intl.string(_modDef4462.bcboiR);
+  obj.label = intl.string(_modDef4434.bcboiR);
   items[tmp] = obj;
   return items;
 }

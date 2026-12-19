@@ -16,30 +16,30 @@ export default function FormEmojiPicker(emoji) {
     if (emojiName == null) {
       emojiName = "";
     }
-    emojiId = onChange(5273).convertSurrogateToName(emojiName, false);
-    let obj = onChange(5273);
+    emojiId = onChange(5245).convertSurrogateToName(emojiName, false);
+    let obj = onChange(5245);
   }
-  const emojiByIdOrName = guildId(17669).useEmojiByIdOrName(guildId, emojiId);
+  const emojiByIdOrName = guildId(17726).useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
-    allEmojiNamesString = tmp3(5277).getAllEmojiNamesString(emojiByIdOrName);
-    const tmp3Result = tmp3(5277);
+    allEmojiNamesString = tmp3(5249).getAllEmojiNamesString(emojiByIdOrName);
+    const tmp3Result = tmp3(5249);
   }
   const intl = tmp3(1114).intl;
-  let obj2 = guildId(17669);
+  let obj2 = guildId(17726);
   if (null != emojiId) {
     const obj3 = { guildId, id: emojiId };
-    let tmp9 = jsx(onChange(17668), { guildId, id: emojiId });
+    let tmp9 = jsx(onChange(17725), { guildId, id: emojiId });
     let tmp8 = jsx;
   } else {
     tmp8 = jsx;
-    const obj4 = { IconComponent: tmp3(9633).ReactionIcon };
-    tmp9 = jsx(tmp3(6952).TableRow.Icon, { IconComponent: tmp3(9633).ReactionIcon });
+    const obj4 = { IconComponent: tmp3(9605).ReactionIcon };
+    tmp9 = jsx(tmp3(6924).TableRow.Icon, { IconComponent: tmp3(9605).ReactionIcon });
   }
   const obj5 = { icon: tmp9, label: null, arrow: true, onPress: null };
   if (allEmojiNamesString == null) {
     const obj6 = { variant: "body-md/medium", color: "text-muted", children: stringResult };
-    allEmojiNamesString = tmp8(tmp3(5855).Text, obj6);
+    allEmojiNamesString = tmp8(tmp3(5827).Text, obj6);
   }
   obj5.label = allEmojiNamesString;
   obj5.onPress = function handleSelectEmoji() {
@@ -61,5 +61,5 @@ export default function FormEmojiPicker(emoji) {
       pickerIntention: EmojiIntention.GUILD_ROLE_BENEFIT_EMOJI,
     });
   };
-  return tmp8(guildId(6952).TableRow, obj5);
+  return tmp8(guildId(6924).TableRow, obj5);
 }

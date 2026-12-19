@@ -10,8 +10,8 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8377).DraftType;
-const MessageSendLocation = fn(5332).MessageSendLocation;
+const DraftType = fn(8349).DraftType;
+const MessageSendLocation = fn(5304).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/useCreateThread.tsx");
 
@@ -26,7 +26,7 @@ export default function useCreateThread(arg0) {
     useDefaultThreadName,
   } = arg0);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  return analyticsLocations(10090).useCreateThreadCommon({
+  return analyticsLocations(10062).useCreateThreadCommon({
     parentChannel,
     parentMessageId,
     threadSettings,
@@ -58,7 +58,7 @@ export function useCreateForumPost(parentChannel) {
   const threadSettings = parentChannel.threadSettings;
   let analyticsLocations;
   ({ appliedTags, onThreadCreated } = parentChannel);
-  analyticsLocations = analyticsLocations(7762)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7734)().analyticsLocations;
   _require = asyncGeneratorStep(async (arg0) => {
     const guildId = arg0;
     c2 = 0;
@@ -66,11 +66,11 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11184)();
+      const obj7 = new analyticsLocations(11350)();
       closure_129_1 = obj7;
-      const maxFileSizeResult = guildId(6672).maxFileSize(guildId.getGuildId());
+      const maxFileSizeResult = guildId(6644).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;
-      const effectiveUploadLimit = guildId(6701).getEffectiveUploadLimit(maxFileSizeResult);
+      const effectiveUploadLimit = guildId(6673).getEffectiveUploadLimit(maxFileSizeResult);
       obj7.on("progress", (currentSize) => {
         if (currentSize.currentSize > closure_1_3) {
           analyticsLocations.cancel();
@@ -80,13 +80,13 @@ export function useCreateForumPost(parentChannel) {
             draftType: FirstThreadMessage.FirstThreadMessage,
             resetState: true,
           };
-          analyticsLocations(10093).setUploads(obj2);
+          analyticsLocations(10065).setUploads(obj2);
           const obj3 = { file: currentSize, maxSize: tmp, baseMaxSize, guildId: null, analyticsLocations: null };
-          const obj = analyticsLocations(10093);
+          const obj = analyticsLocations(10065);
           obj3.guildId = uploads.getGuildId();
           obj3.analyticsLocations = analyticsLocations;
-          analyticsLocations(10097)(obj3);
-          const tmp10 = analyticsLocations(10097);
+          analyticsLocations(10069)(obj3);
+          const tmp10 = analyticsLocations(10069);
         }
       });
       await obj7.uploadFiles(guildId);

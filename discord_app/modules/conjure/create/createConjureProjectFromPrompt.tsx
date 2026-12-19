@@ -1,12 +1,12 @@
 // discord_app/modules/conjure/create/createConjureProjectFromPrompt.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4462 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
 import ConjureCreateErrors from "ConjureCreateErrors.tsx";
 import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-const sendUserMessage = fn(7964).sendUserMessage;
+const sendUserMessage = fn(7936).sendUserMessage;
 const prototype = function ConjurePromptUploadError() {
   return HermesBuiltin.applyArguments(new.target, new.target);
 }.prototype;
@@ -29,7 +29,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -118,7 +118,7 @@ export default function createConjureProjectFromPrompt(arg0) {
 export function describeConjurePromptCreateFailure(reason) {
   if (reason instanceof prototype) {
     const intl = util.intl;
-    let stringResult = intl.string(_modDef4462["903H7m"]);
+    let stringResult = intl.string(_modDef4434["903H7m"]);
   } else {
     stringResult = ConjureCreateErrors.getConjureCreateErrorMessage(reason);
     const tmpResult = ConjureCreateErrors;

@@ -61,7 +61,7 @@ export function createSafetySystemNotificationEmbed(message) {
             const obj2 = {
               titleText: str,
               titleIcon: renderer_EmbedUtils.getAssetUriForEmbed(
-                Image.resolveAssetSource(importDefault("danger" === parseMessageForPropsResult.icon ? 8200 : 6858)),
+                Image.resolveAssetSource(importDefault("danger" === parseMessageForPropsResult.icon ? 8172 : 6830)),
               ),
               subtitleText: null,
               descriptionText: null,

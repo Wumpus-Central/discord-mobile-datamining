@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/preview/native/ConjureNativePreview.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../../projects/ConjureProjectTypes.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
@@ -447,12 +447,12 @@ function PreviewWidgetAuthorize(arg0) {
   const obj = { title: null, body: null, children: null };
   ({ pending, failed, authorize } = useConjureAuthorizePreviewWidgetDefault(projectId, applicationId));
   const intl = util.intl;
-  obj.title = intl.string(_modDef4462.HSmn1d);
+  obj.title = intl.string(_modDef4434.HSmn1d);
   const intl2 = util.intl;
-  obj.body = intl2.string(_modDef4462["5ptUPz"]);
+  obj.body = intl2.string(_modDef4434["5ptUPz"]);
   const obj2 = { variant: "primary", size: "sm", text: null, loading: null, onPress: null };
   const intl3 = util.intl;
-  obj2.text = intl3.string(_modDef4462.vYIlne);
+  obj2.text = intl3.string(_modDef4434.vYIlne);
   obj2.loading = pending;
   obj2.onPress = authorize;
   items = [set(components_Button_Button.Button, obj2)];
@@ -466,7 +466,7 @@ function PreviewWidgetAuthorize(arg0) {
       children: null,
     };
     const intl4 = util.intl;
-    obj3.children = intl4.string(_modDef4462.UWeNpn);
+    obj3.children = intl4.string(_modDef4434.UWeNpn);
     tmp8Result = set(Text_Text.Text, obj3);
   }
   items[1] = tmp8Result;
@@ -479,7 +479,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_26();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  const obj = applicationId(8895);
+  const obj = applicationId(8867);
   items = [AuthenticationStore];
   const stateFromStores = applicationId(504).useStateFromStores(items, () => id.getId());
   const items1 = [applicationId];
@@ -490,9 +490,9 @@ function PreviewWidget(applicationId) {
   if (revoked) {
     const obj3 = { title: null, body: null };
     const intl = tmp6(1114).intl;
-    obj3.title = intl.string(_modDef4462["08U+YO"]);
+    obj3.title = intl.string(_modDef4434["08U+YO"]);
     const intl2 = tmp6(1114).intl;
-    obj3.body = intl2.string(_modDef4462.pKBfrc);
+    obj3.body = intl2.string(_modDef4434.pKBfrc);
     let tmp13 = closure_24(StatusCard, obj3);
   } else {
     const obj4 = { contentContainerStyle: tmp.widget, children: null };
@@ -524,8 +524,8 @@ function PreviewBot(projectId) {
   let stateFromStores1;
   let stateFromStores2;
   const tmp = closure_26();
-  const token = projectId(5846).useToken(previewApplicationId(575).modules.mobile.CHAT_INPUT_FLOATING_OFFSET_MINIMUM);
-  let obj = projectId(5846);
+  const token = projectId(5818).useToken(previewApplicationId(575).modules.mobile.CHAT_INPUT_FLOATING_OFFSET_MINIMUM);
+  let obj = projectId(5818);
   let num = 0;
   if (obj2.isIOS()) {
     const _Math = Math;
@@ -636,14 +636,14 @@ function PreviewBot(projectId) {
   if (tmp7Result[0] === previewApplicationId) {
     const obj4 = { title: null, body: null, children: null };
     const intl = tmp4(1114).intl;
-    obj4.title = intl.string(tmp2(4462)["VP/O8s"]);
+    obj4.title = intl.string(tmp2(4434)["VP/O8s"]);
     const intl2 = tmp4(1114).intl;
-    obj4.body = intl2.string(tmp2(4462).Sl9ITD);
+    obj4.body = intl2.string(tmp2(4434).Sl9ITD);
     const obj5 = { variant: "secondary", size: "sm", text: null, onPress: null };
     const intl3 = tmp4(1114).intl;
     obj5.text = intl3.string(tmp4(1114).t["5911Lb"]);
     obj5.onPress = callback;
-    obj4.children = closure_24(tmp4(5869).Button, obj5);
+    obj4.children = closure_24(tmp4(5841).Button, obj5);
     let tmp30Result = closure_24(StatusCard, obj4);
   } else if (null == stateFromStores) {
     const obj6 = { style: tmp.centered, children: closure_24(closure_6, {}) };
@@ -662,10 +662,10 @@ function PreviewBot(projectId) {
       alwaysRespectKeyboard: true,
       disableGradient: true,
     };
-    const items9 = [closure_24(tmp2(11788), obj9, stateFromStores.id)];
+    const items9 = [closure_24(tmp2(11942), obj9, stateFromStores.id)];
     let tmp32Result = null;
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = closure_24(tmp4(19490).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = closure_24(tmp4(19447).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     obj7.children = items9;
@@ -676,7 +676,7 @@ function PreviewBot(projectId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19374);
+const conjureDesignFeedbackStore = fn(19393);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({
@@ -686,10 +686,10 @@ const Constants = fn(1071);
   AppStates: closure_21,
   ME: closure_22,
 } = Constants);
-let isLaunched = fn(5509).isLaunched;
+let isLaunched = fn(5481).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: closure_24, jsxs: closure_25 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = {
   frame: { flex: 1 },
   recovery: null,
@@ -780,14 +780,14 @@ export default function ConjureNativePreview(projectId) {
       if (!tmp5) {
         const obj4 = { title: null, body: null, children: null };
         const intl = tmp2(1114).intl;
-        obj4.title = intl.string(_modDef4462.xlEjZ8);
+        obj4.title = intl.string(_modDef4434.xlEjZ8);
         const intl2 = tmp2(1114).intl;
-        obj4.body = intl2.string(_modDef4462["4ByPbd"]);
+        obj4.body = intl2.string(_modDef4434["4ByPbd"]);
         const obj5 = { variant: "primary", size: "sm", text: null, onPress: null, loading: null };
         const intl3 = tmp2(1114).intl;
-        obj5.text = intl3.string(_modDef4462.RGeB11);
+        obj5.text = intl3.string(_modDef4434.RGeB11);
         ({ onAddBot: obj3.onPress, loading: obj3.loading } = botInstall);
-        obj4.children = closure_24(tmp2(5869).Button, obj5);
+        obj4.children = closure_24(tmp2(5841).Button, obj5);
         return closure_24(StatusCard, obj4);
       }
     }
@@ -796,8 +796,8 @@ export default function ConjureNativePreview(projectId) {
       const items2 = [closure_24(closure_6, {})];
       const obj7 = { variant: "body-md/normal", color: "text-muted", style: tmp.cardText, children: null };
       const intl8 = tmp2(1114).intl;
-      obj7.children = intl8.string(_modDef4462["+1Em5x"]);
-      items2[1] = closure_24(tmp2(5855).Text, obj7);
+      obj7.children = intl8.string(_modDef4434["+1Em5x"]);
+      items2[1] = closure_24(tmp2(5827).Text, obj7);
       obj6.children = items2;
       return closure_25(closure_8, obj6);
     } else if ("frame" === mode) {
@@ -814,9 +814,9 @@ export default function ConjureNativePreview(projectId) {
       } else {
         const obj9 = { title: null, body: null };
         const intl6 = tmp2(1114).intl;
-        obj9.title = intl6.string(_modDef4462["7k4GyN"]);
+        obj9.title = intl6.string(_modDef4434["7k4GyN"]);
         const intl7 = tmp2(1114).intl;
-        obj9.body = intl7.string(_modDef4462.zdIy3R);
+        obj9.body = intl7.string(_modDef4434.zdIy3R);
         tmp26Result = closure_24(StatusCard, obj9);
       }
       return tmp26Result;
@@ -841,7 +841,7 @@ export default function ConjureNativePreview(projectId) {
       return null;
     } else if (null === mode) {
       const intl4 = tmp2(1114).intl;
-      const tmp13 = _modDef4462;
+      const tmp13 = _modDef4434;
       if (stateFromStores) {
         let JZvIcM = tmp13.JZvIcM;
         let tmp15 = importDefault;
@@ -851,7 +851,7 @@ export default function ConjureNativePreview(projectId) {
       }
       const obj23 = { title: intl4.string(JZvIcM), body: null };
       const intl5 = tmp2(1114).intl;
-      const tmp15Result = tmp15(4462);
+      const tmp15Result = tmp15(4434);
       obj23.body = intl5.string(stateFromStores ? tmp15Result.VXcQmF : tmp15Result.zdIy3R);
       return closure_24(StatusCard, obj23);
     }

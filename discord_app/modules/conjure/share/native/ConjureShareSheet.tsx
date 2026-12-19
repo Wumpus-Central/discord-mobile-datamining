@@ -1,13 +1,13 @@
 // discord_app/modules/conjure/share/native/ConjureShareSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../../design/components/Sheet/native/ActionSheet.native.tsx";
-import ConjureProjectIconDefault from "../../projects/native/ConjureProjectIcon.tsx";
 import useConjureSharingModeDefault from "../useConjureSharingMode.tsx";
+import ConjureProjectIconDefault from "../../projects/native/ConjureProjectIcon.tsx";
 import ConjureShareAccessDefault from "ConjureShareAccess.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -19,7 +19,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const ConjureShareSheet = "ConjureShareSheet";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { header: { alignItems: "center", gap: nativeDefault.space.PX_12 }, body: null };
 let obj3 = { alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.body = { gap: nativeDefault.space.PX_16 };
@@ -48,10 +48,10 @@ export default function ConjureShareSheet(projectId) {
     str = "";
   }
   const obj3 = { header: null, children: null };
-  const stringResult = intl.string(_modDef4462.mbybxl);
+  const stringResult = intl.string(_modDef4434.mbybxl);
   items[1] = React4(BottomSheetTitleHeader.BottomSheetTitleHeader, {
-    title: intl2.formatToPlainString(_modDef4462.pgxjO4, { app: str }),
-    subtitle: intl.string(_modDef4462.mbybxl),
+    title: intl2.formatToPlainString(_modDef4434.pgxjO4, { app: str }),
+    subtitle: intl.string(_modDef4434.mbybxl),
   });
   obj.children = items;
   obj3.header = hasOwnProperty(View, obj);

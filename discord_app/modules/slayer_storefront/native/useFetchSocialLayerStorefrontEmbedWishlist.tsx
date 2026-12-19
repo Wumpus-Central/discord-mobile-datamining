@@ -15,11 +15,11 @@ let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
   wishlistId: "default",
-  wishlist: "M4 12H1v1h3v-1Z",
-  updatedAt: null,
-  storedUpdatedAt: "body-xs/medium",
-  fetching: "interactive-text-default",
-  error: 2,
+  wishlist: "2026-11-mobile-voice-message-playback-speed",
+  updatedAt: "user",
+  storedUpdatedAt: null,
+  fetching: null,
+  error: "voice-chat",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting(

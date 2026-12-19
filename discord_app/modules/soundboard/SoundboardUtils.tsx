@@ -126,7 +126,7 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -213,9 +213,9 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
                   })(closure_129_1)
                 ) {
                   (function playCustomJoinSound(sound, id) {
-                    closure_1_0(11972).playSoundLocally(id, sound);
-                    const obj = closure_1_0(11972);
-                    const result = closure_1_0(14636).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                    closure_1_0(12125).playSoundLocally(id, sound);
+                    const obj = closure_1_0(12125);
+                    const result = closure_1_0(14705).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                   })(closure_129_4, closure_129_1.id);
                 }
               }
@@ -227,15 +227,15 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
         }
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp38) {
       c4 = tmp;
       throw tmp38;
     }
   }
 };
-let closure_5 = fn(5182).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
-const SoundboardConstants = fn(6840);
+let closure_5 = fn(5154).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
+const SoundboardConstants = fn(6812);
 ({ CUSTOM_CALL_SOUND_GLOBAL_GUILD_ID: closure_12, DEFAULT_SOUND_GUILD_ID: map1 } = SoundboardConstants);
 const Constants = fn(1071);
 ({ Permissions: closure_14, AnalyticEvents: closure_15 } = Constants);
@@ -382,9 +382,9 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
         tmp6 = require;
       }
       if (null != joinSound.joinSound) {
-        let ADDED = tmp6(6842).AnalyticsChangeType.UPDATED;
+        let ADDED = tmp6(6814).AnalyticsChangeType.UPDATED;
       } else {
-        ADDED = tmp6(6842).AnalyticsChangeType.ADDED;
+        ADDED = tmp6(6814).AnalyticsChangeType.ADDED;
       }
       joinSound.joinSound = {
         soundId: guildId.soundId,
@@ -398,7 +398,7 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
       }
       obj2.guild_id = num;
       obj2.change_type = ADDED;
-      obj2.sound_type = tmp6(6842).AnalyticsSoundType.ENTRY;
+      obj2.sound_type = tmp6(6814).AnalyticsSoundType.ENTRY;
       obj2.sound_source = CUSTOM;
       AnalyticsUtilsDefault.track(constants2.USER_CUSTOM_CALL_SOUND_SETTING_UPDATED, obj2);
     },

@@ -5,7 +5,7 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import useTrackImpressionDefault from "../../app_analytics/useTrackImpression.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import _modDef7776 from "../../../../_runtime/metro/07776__.js";
+import _modDef7748 from "../../../../_runtime/metro/07748__.js";
 import useGameOrganizationGameDefault from "../../game_organizations/useGameOrganizationGame.tsx";
 import getGameOrganizationGameDisplay from "../../game_organizations/getGameOrganizationGameDisplay.tsx";
 import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow.tsx";
@@ -29,7 +29,7 @@ function GameSection(arg0) {
     const obj4 = { uri: gameOrganizationGameIconURL };
     let tmp2Result = obj4;
   } else {
-    tmp2Result = _modDef7776;
+    tmp2Result = _modDef7748;
   }
   items = [closure_5(FastImageDefault, { source: tmp2Result, style: tmp.gameIcon })];
   const obj6 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-muted", children: null };
@@ -49,10 +49,10 @@ function GameSection(arg0) {
   return closure_6(Stack_Stack.Stack, obj2);
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const days = fn(11698).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11852).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = {
   header: { paddingTop: nativeDefault.space.PX_8 },
   centeredText: { textAlign: "center" },
@@ -96,7 +96,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       obj2.style = items;
       const intl2 = tmp6(1114).intl;
       obj2.children = intl2.string(tmp6(1114).t.fEptJP);
-      let tmp13 = closure_5(tmp6(5855).Text, obj2);
+      let tmp13 = closure_5(tmp6(5827).Text, obj2);
     } else {
       const obj3 = { style: tmp.status };
       tmp13 = closure_5(ActivityIndicator, obj3);
@@ -108,8 +108,8 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       ({ centeredText: arr[0], status: arr[1] } = tmp);
       obj4.style = items1;
       const intl = tmp6(1114).intl;
-      obj4.children = intl.string(tmp2(2704).v7A3HG);
-      let tmp9 = closure_5(tmp6(5855).Text, obj4);
+      obj4.children = intl.string(tmp2(2706).v7A3HG);
+      let tmp9 = closure_5(tmp6(5827).Text, obj4);
       let tmp8 = closure_5;
     } else {
       tmp8 = closure_5;
@@ -118,7 +118,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
         style: tmp.sections,
         children: groups.map((group) => hasOwnProperty(GameSection, { group, userId, onInvite }, group.application.id)),
       };
-      tmp9 = closure_5(tmp6(5854).Stack, obj5);
+      tmp9 = closure_5(tmp6(5826).Stack, obj5);
     }
     const obj6 = { scrollable: true, dismissAccessibilityLabel: null, header: null, children: null };
     const intl3 = tmp6(1114).intl;
@@ -131,20 +131,20 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       children: null,
     };
     const intl4 = tmp6(1114).intl;
-    obj8.children = intl4.string(tmp2(2704)["v5/qxX"]);
-    const items2 = [tmp8(tmp6(5855).Heading, obj8)];
+    obj8.children = intl4.string(tmp2(2706)["v5/qxX"]);
+    const items2 = [tmp8(tmp6(5827).Heading, obj8)];
     const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: null };
     const intl5 = tmp6(1114).intl;
-    let str = tmp2(5527).getName(user);
+    let str = tmp2(5499).getName(user);
     if (str == null) {
       str = "";
     }
     const obj10 = { username: str, days };
-    obj9.children = intl5.formatToPlainString(tmp2(2704).txHfjn, obj10);
-    items2[1] = tmp8(tmp6(5855).Text, obj9);
+    obj9.children = intl5.formatToPlainString(tmp2(2706).txHfjn, obj10);
+    items2[1] = tmp8(tmp6(5827).Text, obj9);
     obj7.children = items2;
-    obj6.header = closure_6(tmp6(5854).Stack, obj7);
+    obj6.header = closure_6(tmp6(5826).Stack, obj7);
     obj6.children = tmp9;
-    return tmp8(tmp6(7804).ActionSheet, obj6);
+    return tmp8(tmp6(7776).ActionSheet, obj6);
   }
 }

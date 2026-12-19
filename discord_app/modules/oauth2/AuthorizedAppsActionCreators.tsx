@@ -51,7 +51,7 @@ let closure_10 = async function _fetchAuthorizedApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -127,9 +127,9 @@ let closure_10 = async function _fetchAuthorizedApps() {
     }
   })();
 };
-const FetchState = fn(7704).FetchState;
+const FetchState = fn(7676).FetchState;
 const Endpoints = fn(1071).Endpoints;
-const batchInvocationManager = new fn(5174).BatchInvocationManager(fetchAuthorizedApps, {
+const batchInvocationManager = new fn(5146).BatchInvocationManager(fetchAuthorizedApps, {
   predicate(arg0) {
     return AuthorizedAppsStore.getFetchStateForApplication(arg0) !== FetchState.FETCHING;
   },

@@ -21,7 +21,7 @@ export function useICYMIReloadHandler(showDot) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -35,7 +35,7 @@ export function useICYMIReloadHandler(showDot) {
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              const ICYMIAnalytics = tmp2(16626).ICYMIAnalytics;
+              const ICYMIAnalytics = tmp2(16683).ICYMIAnalytics;
               let str = "NoDotShown";
               if (tmp2) {
                 str = "DotShown";
@@ -44,7 +44,7 @@ export function useICYMIReloadHandler(showDot) {
               ICYMIAnalytics.trackFeedShown(obj5);
               v3 = 1;
               dependencyMap = 1;
-              const obj7 = { value: v3(9099).fetchDehydrated({ isReloading: true }), done: false };
+              const obj7 = { value: v3(9071).fetchDehydrated({ isReloading: true }), done: false };
               return obj7;
             }
           } else if (1 === tmp5) {
@@ -58,7 +58,7 @@ export function useICYMIReloadHandler(showDot) {
             } else {
               v3 = 2;
               dependencyMap = 1;
-              const obj9 = { value: v3(9099).reloadICYMITab(), done: false };
+              const obj9 = { value: v3(9071).reloadICYMITab(), done: false };
               return obj9;
             }
           } else if (2 === tmp5) {
@@ -72,7 +72,7 @@ export function useICYMIReloadHandler(showDot) {
             } else {
               v3 = 3;
               dependencyMap = 1;
-              const obj12 = { value: v3(9099).getGuildChannelScores(), done: false };
+              const obj12 = { value: v3(9071).getGuildChannelScores(), done: false };
               return obj12;
             }
           } else if (arg0 === 1) {
@@ -83,9 +83,9 @@ export function useICYMIReloadHandler(showDot) {
             const obj13 = { value, done: true };
             return obj13;
           } else {
-            const recommendedGuilds = v3(9099).getRecommendedGuilds();
+            const recommendedGuilds = v3(9071).getRecommendedGuilds();
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp19) {
           dependencyMap = tmp;

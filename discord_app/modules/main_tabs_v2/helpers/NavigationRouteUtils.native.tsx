@@ -270,7 +270,7 @@ export function navigateToChannel(openChannel) {
   return false;
 }
 export function navigateToRootTab(drawerOpen) {
-  const rootNavigationRef = icymiScreen(5473).getRootNavigationRef();
+  const rootNavigationRef = icymiScreen(5445).getRootNavigationRef();
   ({ screen, forceNavigate } = drawerOpen);
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
@@ -289,13 +289,13 @@ export function navigateToRootTab(drawerOpen) {
             const obj2 = { screen, params: null };
             const obj3 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
             obj2.params = obj3;
-            const rootNavigationRef1 = tmp(5473).getRootNavigationRef();
+            const rootNavigationRef1 = tmp(5445).getRootNavigationRef();
             if (null != rootNavigationRef1) {
               if (rootNavigationRef1.isReady()) {
                 if (tmp3) {
                   const rootState = rootNavigationRef1.getRootState();
                   const obj4 = { name: "tabs", key: null, params: null };
-                  const tmpResult3 = tmp(5474);
+                  const tmpResult3 = tmp(5446);
                   const _HermesInternal = HermesInternal;
                   obj4.key = "tabs-" + tmp(1272).v4();
                   obj4.params = obj2;
@@ -306,22 +306,23 @@ export function navigateToRootTab(drawerOpen) {
                     modalRoutesAboveMain(rootState.routes),
                     HermesBuiltin.arraySpread(tmpResult3.wrapRouteForRootNavigator(items), 0),
                   );
-                  let CommonActions = tmp(1509).CommonActions;
+                  const CommonActions2 = tmp(1509).CommonActions;
                   const obj5 = {};
                   const merged = Object.assign(rootState);
                   obj5.routes = items1;
                   obj5.index = items1.length - 1;
-                  rootNavigationRef1.dispatch(CommonActions.reset(obj5));
+                  rootNavigationRef1.dispatch(CommonActions2.reset(obj5));
                   const arraySpreadResult = HermesBuiltin.arraySpread(tmpResult3.wrapRouteForRootNavigator(items), 0);
                 } else {
                   rootNavigationRef1.navigate("tabs", obj2, { pop: true });
                 }
               }
             }
-            const tmpResult = tmp(5473);
+            const tmpResult = tmp(5445);
           } else {
+            let CommonActions = tmp(1509).CommonActions;
             const obj6 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
-            rootNavigationRef.setParams(obj6);
+            rootNavigationRef.dispatch(CommonActions.setParams(obj6));
           }
         } else if ("notifications" === screen) {
           if (forceNavigate) {
@@ -745,7 +746,7 @@ export function getOpenModalKey() {
 export function useOpenModalKey() {
   let tmp = _slicedToArray(
     closure_5(() => {
-      const rootNavigationRef = closure_0(5473).getRootNavigationRef();
+      const rootNavigationRef = closure_0(5445).getRootNavigationRef();
       let tmp;
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -780,7 +781,7 @@ export function useOpenModalKey() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5473).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5445).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -807,7 +808,7 @@ export function useOpenModalKey() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5473);
+        const obj = closure_0(5445);
       });
     }
   }, []);
@@ -829,7 +830,7 @@ export function getCurrentNavigationRouteName() {
 export function useCurrentNavigationRouteName() {
   let tmp = _slicedToArray(
     closure_5(() => {
-      const rootNavigationRef = closure_0(5473).getRootNavigationRef();
+      const rootNavigationRef = closure_0(5445).getRootNavigationRef();
       let tmp;
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -850,7 +851,7 @@ export function useCurrentNavigationRouteName() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5473).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5445).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -863,7 +864,7 @@ export function useCurrentNavigationRouteName() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5473);
+        const obj = closure_0(5445);
       });
     }
   }, []);
@@ -1028,19 +1029,20 @@ export function setHomeDrawerState(drawerOpen) {
     if (rootNavigationRef != null) {
       currentRoute = rootNavigationRef.getCurrentRoute();
     }
-    let tmp2 = null != currentRoute;
-    if (tmp2) {
-      let tmp3;
+    let tmp4 = null != currentRoute;
+    if (tmp4) {
+      let tmp5;
       if (null != currentRoute) {
         if ("guilds" === currentRoute.name) {
-          tmp3 = currentRoute;
+          tmp5 = currentRoute;
         }
       }
-      tmp2 = null != tmp3;
+      tmp4 = null != tmp5;
     }
-    if (tmp2) {
+    if (tmp4) {
+      const CommonActions = Link.CommonActions;
       const obj2 = { drawerOpen };
-      rootNavigationRef.setParams(obj2);
+      rootNavigationRef.dispatch(CommonActions.setParams(obj2));
     }
   }
 }

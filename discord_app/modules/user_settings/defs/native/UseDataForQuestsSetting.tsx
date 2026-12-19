@@ -8,11 +8,11 @@ import SettingBuilders_mod from "../../../settings/native/renderer/SettingBuilde
 import size from "../../../../../_runtime/metro/00002__.js";
 
 function useIsDisabled() {
-  let adPersonalizationTogglesDisabled = useAdPersonalizationTogglesDisabled.useAdPersonalizationTogglesDisabled();
-  if (!adPersonalizationTogglesDisabled) {
-    adPersonalizationTogglesDisabled = obj2.useIsParentallyControlled();
+  let adPersonalizationFirstPartyLocked = useAdPersonalizationTogglesDisabled.useAdPersonalizationFirstPartyLocked();
+  if (!adPersonalizationFirstPartyLocked) {
+    adPersonalizationFirstPartyLocked = obj2.useIsParentallyControlled();
   }
-  return adPersonalizationTogglesDisabled;
+  return adPersonalizationFirstPartyLocked;
 }
 function useDataToSupportQuestsSettingValue() {
   const DropsOptedOut = UserSettings.DropsOptedOut;

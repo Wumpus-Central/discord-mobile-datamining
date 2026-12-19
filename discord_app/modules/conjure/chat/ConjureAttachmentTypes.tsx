@@ -8,6 +8,13 @@ let c4 = 52428800;
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureAttachmentTypes.tsx");
 
 export const CONJURE_VIEWABLE_IMAGE_TYPES = set;
+export function isViewableConjureImage(id) {
+  let hasItem = null != id.id;
+  if (hasItem) {
+    hasItem = set.has(id.content_type);
+  }
+  return hasItem;
+}
 export const CONJURE_MAX_IMAGE_ATTACHMENT_BYTES = 5242880;
 export const CONJURE_MAX_ATTACHMENT_BYTES = 52428800;
 export const CONJURE_MAX_ATTACHMENTS_PER_MESSAGE = 10;

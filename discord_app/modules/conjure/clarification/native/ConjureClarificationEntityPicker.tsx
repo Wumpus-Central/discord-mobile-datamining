@@ -1,13 +1,13 @@
 // discord_app/modules/conjure/clarification/native/ConjureClarificationEntityPicker.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4462 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import ConjureUtils from "../../shared/ConjureUtils.tsx";
 import ChannelPickerActionSheetDefault from "../../../channel/native/ChannelPickerActionSheet.tsx";
-import ConjureServerPickerSheetDefault from "../../shared/native/ConjureServerPickerSheet.tsx";
 import ConjureGuildPickerSheetDefault from "../../guild_pickers/native/ConjureGuildPickerSheet.tsx";
+import ConjureServerPickerSheetDefault from "../../shared/native/ConjureServerPickerSheet.tsx";
 import ConjureClarification from "../ConjureClarification.tsx";
 import useConjureProjectPickerOptionsDefault from "../useConjureProjectPickerOptions.tsx";
 import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet.tsx";
@@ -284,9 +284,9 @@ function GuildEntityPicker(value) {
                             obj4.selectedChannel = found;
                             const intl = util.intl;
                             if ("category" === question.channel_filter) {
-                              let v6wd6aa = _modDef4462["6wd6aa"];
+                              let v6wd6aa = _modDef4434["6wd6aa"];
                             } else {
-                              v6wd6aa = _modDef4462["jtBVV+"];
+                              v6wd6aa = _modDef4434["jtBVV+"];
                             }
                             let obj = { content: null, key: null, stackingBehavior: "stack" };
                             obj4.noChannelOptionLabel = intl.string(v6wd6aa);

@@ -20,7 +20,7 @@ let closure_10 = async function _connectOrLurkStage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -202,15 +202,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(8106).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(8078).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(8106);
+    const obj2 = flag2(8078);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(8106).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(8106);
+      flag2(8078).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(8078);
     }
   }
 }

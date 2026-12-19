@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx
 import UserSettingsAccountActionCreators from "../../../../actions/UserSettingsAccountActionCreators.tsx";
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert.tsx";
 import WidgetActionCreatorsDefault from "../../../user_profile/WidgetActionCreators.tsx";
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -12,7 +12,7 @@ function discardPendingChanges() {
   UserSettingsAccountActionCreators.resetAllPending();
   WidgetActionCreatorsDefault.clearPendingWidgets();
 }
-const RootNavigatorScreen = fn(10547).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10520).RootNavigatorScreen;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx");
 
@@ -28,19 +28,33 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   closure_6 = tmp2[1];
   const effect = first.useEffect(
     () => () => {
-      const result = hasUnsavedChanges(7451).resetAndCloseUserProfileForm();
+      const result = hasUnsavedChanges(7423).resetAndCloseUserProfileForm();
       closure_1_6.resetState();
-      const obj = hasUnsavedChanges(7451);
-      shouldBlockExit(15165).clearPendingWidgets();
+      const obj = hasUnsavedChanges(7423);
+      shouldBlockExit(10917).clearPendingWidgets();
     },
     [],
   );
-  items = [onSave, getReturnSection];
+  items = [onSave];
   onSave = first.useCallback(
+    onSave(function* () {
+      closure_1 = tmp5;
+      yield onSave();
+      closure_128_0 = value;
+      if (true === closure_128_0) {
+        tmp2(5666).fireSurveyAction(tmp2(5679).SurveyActionTypes.PROFILE_SAVED);
+        tmp2(5666);
+      }
+      return closure_128_0;
+    }),
+    items,
+  );
+  const items1 = [onSave, getReturnSection];
+  const callback1 = first.useCallback(
     onSave(function* () {
       closure_0 = tmp2;
       closure_128_0 = getReturnSection();
-      yield onSave();
+      yield callback();
       closure_128_1 = value;
       let tmp8 = true === closure_128_1;
       if (tmp8) {
@@ -68,34 +82,34 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
       }
       return closure_128_1;
     }),
-    items,
+    items1,
   );
-  const items1 = [onSave];
-  const items2 = [hasUnsavedChanges, onSave];
+  const items2 = [callback1];
+  const items3 = [hasUnsavedChanges, onSave];
   const saveAndClose = first.useCallback(
     onSave(function* () {
       closure_1 = tmp5;
       closure_0 = tmp2;
-      yield callback();
+      yield callback1();
       closure_128_0 = value;
       if (false !== closure_128_0) {
         closure_129_6(true);
       }
       return closure_128_0;
     }),
-    items1,
+    items2,
   );
   const guardUnsavedChanges = first.useCallback((onContinue) => {
     maybeShowUnsavedChangesAlertDefault({ hasUnsavedChanges, onReset: discardPendingChanges, onContinue, onSave });
-  }, items2);
+  }, items3);
   let obj = hasUnsavedChanges(getReturnSection[9]);
   let obj2 = first;
   if (hasUnsavedChanges) {
-    let tmp8 = !isSubmitting;
+    let tmp9 = !isSubmitting;
     if (isSubmitting) {
-      tmp8 = shouldBlockExit;
+      tmp9 = shouldBlockExit;
     }
-    hasUnsavedChanges = tmp8;
+    hasUnsavedChanges = tmp9;
   }
   if (hasUnsavedChanges) {
     hasUnsavedChanges = !first;
@@ -105,20 +119,20 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
     if (!shouldBlockExit) {
       const obj = {
         hasUnsavedChanges: action,
-        onReset,
+        onReset: callback1,
         onContinue() {
           return nativeStackNavigation.dispatch(action);
         },
-        onSave,
+        onSave: callback1,
       };
-      shouldBlockExit(getReturnSection[10])(obj);
+      shouldBlockExit(getReturnSection[12])(obj);
     }
   });
-  const items3 = [first, nativeStackNavigation];
+  const items4 = [first, nativeStackNavigation];
   const effect1 = obj2.useEffect(() => {
     if (first) {
       nativeStackNavigation.goBack();
     }
-  }, items3);
+  }, items4);
   return { saveAndClose, guardUnsavedChanges };
 }

@@ -31,23 +31,23 @@ export default function UserProfileVoiceActivityIcon(channel) {
         if (tmp6) {
           const obj2 = {};
           const merged1 = Object.assign(merged);
-          let tmp8Result = jsx(tmp2(6916).StageLockIcon, {});
+          let tmp8Result = jsx(tmp2(6888).StageLockIcon, {});
         }
         return tmp8Result;
       }
       if (isGuildStageVoiceResult) {
         const obj3 = {};
         const merged2 = Object.assign(merged);
-        tmp8Result = jsx(tmp2(6917).StageIcon, {});
+        tmp8Result = jsx(tmp2(6889).StageIcon, {});
       } else if (channel.isNSFW()) {
         const obj4 = {};
         const merged3 = Object.assign(merged);
-        tmp8Result = jsx(tmp2(6919).VoiceWarningIcon, {});
+        tmp8Result = jsx(tmp2(6891).VoiceWarningIcon, {});
       } else {
         if (tmp6) {
-          let VoiceNormalIcon = tmp2(6918).VoiceLockIcon;
+          let VoiceNormalIcon = tmp2(6890).VoiceLockIcon;
         } else {
-          VoiceNormalIcon = tmp2(6921).VoiceNormalIcon;
+          VoiceNormalIcon = tmp2(6893).VoiceNormalIcon;
         }
         const obj5 = {};
         const merged4 = Object.assign(merged);
@@ -56,5 +56,5 @@ export default function UserProfileVoiceActivityIcon(channel) {
     }
   }
   const merged5 = Object.assign(merged);
-  return jsx(channel(9220).PhoneCallIcon, {});
+  return jsx(channel(9192).PhoneCallIcon, {});
 }

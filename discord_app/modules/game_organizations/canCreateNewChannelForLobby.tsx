@@ -1,8 +1,8 @@
 // discord_app/modules/game_organizations/canCreateNewChannelForLobby.tsx
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
-const constants = fn(21024).GameOrganizationChannelLinkType;
-const MAX_GUILD_CHANNELS = fn(5185).MAX_GUILD_CHANNELS;
+const constants = fn(20983).GameOrganizationChannelLinkType;
+const MAX_GUILD_CHANNELS = fn(5157).MAX_GUILD_CHANNELS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/canCreateNewChannelForLobby.tsx");
 
