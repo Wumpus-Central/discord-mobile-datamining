@@ -1,18 +1,18 @@
-// === Module 19252: GuildRoleSubscriptionPurchasePage ===
+// === Module 19309: GuildRoleSubscriptionPurchasePage ===
 
-// Module 19252 (GuildRoleSubscriptionPurchasePage)
+// Module 19309 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LinkingDefault from "Linking" /* 6043 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
-import _modDef13672 from "module_13672" /* 13672 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19262 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LinkingDefault from "Linking" /* 6015 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
+import _modDef13743 from "module_13743" /* 13743 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19319 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 const require = globalThis.__r;
 
@@ -40,7 +40,7 @@ function SocialBadge(onPress) {
   obj.onPress = onPress;
   items = [gesture(native.Icon, { source: iconSource, style: tmp.socialBadgeIcon, resizeMode: "contain", disableColor: true }), gesture(Text_Text.Text, { variant: "body-sm/medium", color: "text-default", children: text }), ];
   if (tmp5Result) {
-    const obj3 = { source: _modDef13672, style: tmp.socialBadgeArrow };
+    const obj3 = { source: _modDef13743, style: tmp.socialBadgeArrow };
     tmp5Result = gesture(native.Icon, obj3);
   }
   items[2] = tmp5Result;
@@ -53,7 +53,7 @@ const Constants = fn(1071);
 ({ AnalyticsLocations: closure_11, GuildFeatures: closure_12, MarketingURLs: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, heroImage: { aspectRatio: 4, width: "100%" }, guildIconContainer: null, guildIcon: null, contentCard: null, loadingContainer: null, socialBadge: null, socialBadgeIcon: null, socialBadgeArrow: null, separator: null, moneyBirbPlaceholder: null, gatedChannel: null, gatedChannelIcon: null };
 const rect = { borderWidth: 3, borderRadius: nativeDefault.radii.md, alignSelf: "flex-start", top: -35, left: 16, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW, position: "absolute" };
 obj2.guildIconContainer = rect;

@@ -1,13 +1,13 @@
-// === Module 8633: ApplicationCommandSourceSystemMessage ===
+// === Module 8605: ApplicationCommandSourceSystemMessage ===
 
-// Module 8633 (ApplicationCommandSourceSystemMessage)
+// Module 8605 (ApplicationCommandSourceSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6826 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8572 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8574 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8576 */;
-import ApplicationCommands from "ApplicationCommands" /* 8634 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6798 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8544 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8546 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8548 */;
+import ApplicationCommands from "ApplicationCommands" /* 8606 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;

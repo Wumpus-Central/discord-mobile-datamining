@@ -1,11 +1,11 @@
-// === Module 12526: useGameOrganizationCharacterEligibilityFetch ===
+// === Module 12611: useGameOrganizationCharacterEligibilityFetch ===
 
-// Module 12526 (useGameOrganizationCharacterEligibilityFetch)
+// Module 12611 (useGameOrganizationCharacterEligibilityFetch)
 import DurationsDefault from "Durations" /* 1088 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12346 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12347 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12473 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12474 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12348 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12475 */;
 
 const initialize = fn(504);
 const obj2 = {
@@ -33,7 +33,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -61,7 +61,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;

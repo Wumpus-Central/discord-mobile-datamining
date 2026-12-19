@@ -1,9 +1,9 @@
-// === Module 17484: QuestDockStore ===
+// === Module 17540: QuestDockStore ===
 
-// Module 17484 (QuestDockStore)
+// Module 17540 (QuestDockStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import QuestDockUtils from "QuestDockUtils" /* 17485 */;
+import QuestDockUtils from "QuestDockUtils" /* 17541 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -13,7 +13,7 @@ function initializeState() {
   isEligibleToBeVisible = false;
   isExpandedOnScreen = false;
 }
-const QuestDockMode = fn(6201).QuestDockMode;
+const QuestDockMode = fn(6173).QuestDockMode;
 let COLLAPSED = QuestDockMode.COLLAPSED;
 let questDockSoftDismissedAt = {};
 let isEligibleToBeVisible = false;

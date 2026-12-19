@@ -1,6 +1,6 @@
-// === Module 7986: ConjurePerfTraceLayout ===
+// === Module 7958: ConjurePerfTraceLayout ===
 
-// Module 7986 (ConjurePerfTraceLayout)
+// Module 7958 (ConjurePerfTraceLayout)
 import _slicedToArray from "module_32" /* 32 */;
 
 let require = fn;
@@ -468,7 +468,7 @@ export function visiblePerfTraceRows(key, arg1) {
 }
 export function overviewView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f95352 = (depth) => {
+  const f95248 = (depth) => {
     let tmp = depth.depth > 0;
     if (tmp) {
       const children = depth.children;
@@ -480,7 +480,7 @@ export function overviewView(children) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95369(children);
+      tmp = f95265(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -509,7 +509,7 @@ export function extendView(collapsed, memo, current) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95369(children);
+      tmp = f95265(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -544,12 +544,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   const obj = { collapsed: new Set(), revealed: null };
-  const f95368 = () => true;
+  const f95264 = () => true;
   const set1 = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95369(children);
+      tmp = f95265(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -565,12 +565,12 @@ export function expandedView(children) {
 }
 export function collapsedView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f95369 = (depth) => depth.depth > 0;
+  const f95265 = (depth) => depth.depth > 0;
   set = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95369(children);
+      tmp = f95265(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -649,19 +649,191 @@ export function perfSpanSelfTimes(ended_at, sharedTime) {
     HermesBuiltin.arraySpread(items1.flatMap(subtree), 1);
     return items;
   }
-  function walk(item10026) {
+  function share(trailing, arg1, arg2) {
+    let length;
+    let sum1;
+    closure_0 = trailing;
+    closure_1 = arg1;
+    closure_2 = arg2;
+    function line(trailing) {
+      value = undefined;
+      if (trailing !== closure_0) {
+        if (null != trailing.parent) {
+          value = map.get(trailing.parent);
+        }
+      }
+      if (null == value) {
+        items = [trailing];
+        let items1 = items;
+      } else {
+        items1 = [];
+        items1[HermesBuiltin.arraySpread(line(value), 0)] = trailing;
+      }
+      return items1;
+    }
+    const arr = line(trailing);
+    map = new Map(arr.map((id) => {
+      items = [id.id, id];
+      return items;
+    }));
+    while (tmp2 !== undefined) {
+      let result = sorted.set(tmp3.id, 0);
+      continue;
+    }
+    tmp2 = arr[Symbol.iterator]();
+    items = [...new Set(arr.flatMap(map))];
+    sorted = items.sort((arg0, arg1) => arg0 - arg1);
+    num = 0;
+    if (1 < sorted.length) {
+      do {
+        let tmp7 = (function _loop2(arg0) {
+          let as_of = arg0;
+          const found = arr.filter((start) => {
+            items = [Math.min(start.start, num), ];
+            as_of = start.end;
+            if (as_of == null) {
+              as_of = as_of.as_of;
+            }
+            items[1] = Math.min(as_of, num);
+            let tmp6 = _slicedToArray(items, 2)[0] <= sorted[as_of];
+            if (tmp6) {
+              tmp6 = tmp3 >= tmp4[tmp5 + 1];
+            }
+            return tmp6;
+          });
+          new Set(found.map((parent) => parent.parent));
+          const found1 = found.filter((id) => !set.has(id.id));
+          const reduced = found1.reduce((acc, parent) => {
+            let tmp = acc;
+            if (null == acc) {
+              tmp = parent;
+            } else {
+              if (tmp37 !== set(tmp)) {
+                set(parent) < set(tmp);
+                const tmp36Result = set(parent);
+              } else {
+                value = undefined;
+                if (parent !== tmp21) {
+                  if (null != parent.parent) {
+                    value = map.get(parent.parent);
+                  }
+                }
+                if (null == value) {
+                  items = [parent];
+                  let items3 = items;
+                } else {
+                  let value4;
+                  if (value !== tmp21) {
+                    if (null != value.parent) {
+                      value4 = map.get(value.parent);
+                    }
+                  }
+                  if (null == value4) {
+                    const items1 = [value];
+                    let tmp8 = items1;
+                  } else {
+                    const items2 = [];
+                    items2[HermesBuiltin.arraySpread(line(value4), 0)] = value;
+                    tmp8 = items2;
+                  }
+                  items3 = [];
+                  items3[HermesBuiltin.arraySpread(tmp8, 0)] = parent;
+                }
+                const items4 = [items3, ];
+                let value5;
+                if (tmp !== tmp21) {
+                  if (null != tmp.parent) {
+                    value5 = map.get(tmp.parent);
+                  }
+                }
+                if (null == value5) {
+                  const items5 = [tmp];
+                  let tmp20 = items5;
+                } else {
+                  let value6;
+                  if (value5 !== tmp21) {
+                    if (null != value5.parent) {
+                      value6 = map.get(value5.parent);
+                    }
+                  }
+                  if (null == value6) {
+                    const items6 = [value5];
+                    let tmp17 = items6;
+                  } else {
+                    const items7 = [];
+                    items7[HermesBuiltin.arraySpread(line(value6), 0)] = value5;
+                    tmp17 = items7;
+                  }
+                  const items8 = [];
+                  items8[HermesBuiltin.arraySpread(tmp17, 0)] = tmp;
+                  tmp20 = items8;
+                }
+                items4[1] = tmp20;
+                [obj, tmp21] = items4;
+                const findIndexResult = obj.findIndex((item, index) => item !== tmp21[index]);
+                let tmp23 = obj[findIndexResult];
+                if (tmp23 == null) {
+                  tmp23 = parent;
+                }
+                const _Math = Math;
+                const items9 = [Math.min(tmp23.start, arr), ];
+                as_of = tmp23.end;
+                if (as_of == null) {
+                  as_of = tmp21.as_of;
+                }
+                items9[1] = Math.min(as_of, arr);
+                const tmp28 = obj(items9, 2);
+                let tmp30 = tmp21[findIndexResult];
+                const diff = tmp28[1] - tmp28[0];
+                if (tmp30 == null) {
+                  tmp30 = tmp;
+                }
+                const _Math2 = Math;
+                const items10 = [Math.min(tmp30.start, arr), ];
+                let as_of2 = tmp30.end;
+                if (as_of2 == null) {
+                  as_of2 = tmp21.as_of;
+                }
+                items10[1] = Math.min(as_of2, arr);
+                const tmp27Result = obj(items10, 2);
+                const diff1 = diff - (tmp27Result[1] - tmp27Result[0]);
+                const _Math3 = Math;
+                if (Math.abs(diff1) < 0.001) {
+                  closure_1_2(parent) && !closure_1_2(tmp);
+                }
+              }
+              tmp37 = set(parent);
+            }
+            return tmp;
+          }, null);
+          if (null != reduced) {
+            num = sorted.get(reduced.id);
+            if (num == null) {
+              num = 0;
+            }
+            const result = sorted.set(reduced.id, num + sorted[arg0 + 1] - sorted[arg0]);
+          }
+        })(num);
+        let sum = num + 1;
+        num = sum;
+        length = sorted.length;
+        sum1 = sum + 1;
+      } while (sum1 < length);
+    }
+  }
+  function walk(item10027) {
     let withinResult;
     if (sharedTime != null) {
-      withinResult = sharedTime.within(item10026);
+      withinResult = sharedTime.within(item10027);
     }
     if (true !== withinResult) {
-      items = sharedTime.get(item10026.id);
+      items = sharedTime.get(item10027.id);
       if (items == null) {
         items = [];
       }
-      const tmp5 = items[Symbol.iterator]();
-      while (tmp5 !== undefined) {
-        let tmp10 = walk(tmp7);
+      const tmp6 = items[Symbol.iterator]();
+      while (tmp6 !== undefined) {
+        let tmp11 = walk(tmp8);
         continue;
       }
     } else {
@@ -669,66 +841,14 @@ export function perfSpanSelfTimes(ended_at, sharedTime) {
       if (fn == null) {
         fn = () => 0;
       }
-      (function share(item10026, fn) {
-        let length;
-        let sum1;
-        closure_0 = fn;
-        obj = closure_5(item10026);
-        while (tmp !== undefined) {
-          let result = closure_6.set(tmp2.id, 0);
-          continue;
-        }
-        tmp = obj[Symbol.iterator]();
-        items = [...new Set(obj.flatMap(closure_4))];
-        const sorted = items.sort((arg0, arg1) => arg0 - arg1);
-        num = 0;
-        if (1 < sorted.length) {
-          do {
-            let tmp6 = (function _loop2(arg0) {
-              closure_0 = arg0;
-              const found = set.filter((start) => {
-                items = [Math.min(start.start, num), ];
-                as_of = start.end;
-                if (as_of == null) {
-                  as_of = as_of.as_of;
-                }
-                items[1] = Math.min(as_of, num);
-                let tmp6 = obj(items, 2)[0] <= sorted[closure_0];
-                if (tmp6) {
-                  tmp6 = tmp3 >= tmp4[tmp5 + 1];
-                }
-                return tmp6;
-              });
-              const found1 = found.filter((id) => !set.has(id.id));
-              const reduced = found1.reduce((acc, item) => {
-                let tmp = acc;
-                if (null == acc) {
-                  tmp = item;
-                } else {
-                  closure_0(item);
-                }
-                return tmp;
-              }, null);
-              if (null != reduced) {
-                num = closure_1_6.get(reduced.id);
-                if (num == null) {
-                  num = 0;
-                }
-                const result = closure_1_6.set(reduced.id, num + sorted[arg0 + 1] - sorted[arg0]);
-              }
-              set = new Set(found.map((parent) => parent.parent));
-            })(num);
-            let sum = num + 1;
-            num = sum;
-            length = sorted.length;
-            sum1 = sum + 1;
-          } while (sum1 < length);
-        }
-        set = new Set(obj.flatMap(closure_4));
-      })(item10026, fn);
+      let fn2 = sharedTime.wins;
+      if (fn2 == null) {
+        fn2 = () => false;
+      }
+      share(item10027, fn, fn2);
     }
   }
-  let obj = map(ended_at);
+  const obj = map(ended_at);
   let num = ended_at.ended_at;
   if (num == null) {
     num = Infinity;
@@ -756,8 +876,8 @@ export function perfSpanSelfTimes(ended_at, sharedTime) {
     if (items == null) {
       items = [];
     }
-    for (const item10026 of items) {
-      let walkResult = walk(item10026);
+    for (const item10027 of items) {
+      let walkResult = walk(item10027);
       continue;
     }
   }

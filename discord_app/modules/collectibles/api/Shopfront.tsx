@@ -1,6 +1,6 @@
-// === Module 17422: Shopfront ===
+// === Module 17478: Shopfront ===
 
-// Module 17422 (Shopfront)
+// Module 17478 (Shopfront)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_4 = async function _search(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

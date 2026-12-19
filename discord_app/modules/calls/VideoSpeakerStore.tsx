@@ -1,14 +1,14 @@
-// === Module 10055: VideoSpeakerStore ===
+// === Module 10027: VideoSpeakerStore ===
 
-// Module 10055 (VideoSpeakerStore)
+// Module 10027 (VideoSpeakerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import SpeakingStore from "SpeakingStore" /* 6176 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import SpeakingStore from "SpeakingStore" /* 6148 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
@@ -136,7 +136,7 @@ function handleChannelRTCUpdate() {
   closure_11();
   return false;
 }
-const ParticipantTypes = fn(5521).ParticipantTypes;
+const ParticipantTypes = fn(5493).ParticipantTypes;
 let closure_11 = apply.throttle(updateSpeaker, 300, { trailing: true });
 const Store = initializeDefault.Store;
 class VideoSpeakerStoreClass extends Store {

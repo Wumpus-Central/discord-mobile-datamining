@@ -1,6 +1,6 @@
-// === Module 19767: ConjureServerProjectRow ===
+// === Module 19724: ConjureServerProjectRow ===
 
-// Module 19767 (ConjureServerProjectRow)
+// Module 19724 (ConjureServerProjectRow)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
 const more = "more";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { row: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.md }, deleting: { opacity: 0.5 }, icon: { flexShrink: 0 }, statusBadge: null, statusSpinner: null, body: null, caption: null, captionTime: null, captionDot: null, owner: null, ownerName: null, unreadPill: null };
 let size = { position: "absolute", right: -nativeDefault.space.PX_8, bottom: -nativeDefault.space.PX_6, width: PX_20, height: PX_20, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.statusBadge = size;
@@ -118,7 +118,7 @@ export default noop.memo(function ConjureServerProjectRow(project) {
         stringResult = null;
         if (null != tmp7) {
           const intl3 = tmp2(onMore[10]).intl;
-          stringResult = intl3.string(require("module_4462")["Y8pS+n"]);
+          stringResult = intl3.string(require("module_4434")["Y8pS+n"]);
         }
       }
       items3[1] = stringResult;
@@ -126,7 +126,7 @@ export default noop.memo(function ConjureServerProjectRow(project) {
       let stringResult1 = null;
       if (tmp11) {
         const intl4 = tmp2(onMore[10]).intl;
-        stringResult1 = intl4.string(require("module_4462")["N+3Pzk"]);
+        stringResult1 = intl4.string(require("module_4434")["N+3Pzk"]);
       }
       items3[3] = stringResult1;
       const _Boolean2 = Boolean;
@@ -157,7 +157,7 @@ export default noop.memo(function ConjureServerProjectRow(project) {
       let stringResult2;
       if (null != tmp13) {
         const intl5 = tmp2(onMore[10]).intl;
-        stringResult2 = intl5.string(require("module_4462").hfIuc7);
+        stringResult2 = intl5.string(require("module_4434").hfIuc7);
       }
       obj11.accessibilityHint = stringResult2;
       const obj12 = { disabled: deleting };
@@ -219,12 +219,12 @@ export default noop.memo(function ConjureServerProjectRow(project) {
   }
   if (deleting) {
     const intl2 = tmp2(onMore[10]).intl;
-    let stringResult3 = intl2.string(require("module_4462").Yh5pAc);
+    let stringResult3 = intl2.string(require("module_4434").Yh5pAc);
   } else {
     stringResult3 = tmp7;
     if (tmp7 == null) {
       const intl = tmp2(onMore[10]).intl;
-      stringResult3 = intl.string(require("module_4462")["Y8pS+n"]);
+      stringResult3 = intl.string(require("module_4434")["Y8pS+n"]);
     }
   }
   closure_5(project(onMore[12]).Text, { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: stringResult3 });

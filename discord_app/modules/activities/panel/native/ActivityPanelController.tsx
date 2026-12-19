@@ -1,21 +1,21 @@
-// === Module 20323: ActivityPanelController ===
+// === Module 20280: ActivityPanelController ===
 
-// Module 20323 (ActivityPanelController)
+// Module 20280 (ActivityPanelController)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
-import transitionToChannel from "transitionToChannel" /* 5895 */;
-import ChatInputUtils from "ChatInputUtils" /* 5921 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6169 */;
-import DeviceOrientation from "DeviceOrientation" /* 9084 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10075 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14495 */;
-import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20324 */;
+import transitionToChannel from "transitionToChannel" /* 5867 */;
+import ChatInputUtils from "ChatInputUtils" /* 5893 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
+import DeviceOrientation from "DeviceOrientation" /* 9056 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10047 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14564 */;
+import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20281 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import AppFreezeStore from "AppFreezeStore" /* 9045 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14546 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import AppFreezeStore from "AppFreezeStore" /* 9017 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14615 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 
 require = fn;
 class BaseActivityPanelController {
@@ -256,7 +256,7 @@ class BaseActivityPanelController {
   }
 }
 let closure_11 = fn(2152).ACTIVITY_LOCKED_ASPECT_RATIO;
-const ActivityPanelModes = fn(5511).ActivityPanelModes;
+const ActivityPanelModes = fn(5483).ActivityPanelModes;
 const jsx = fn(21).jsx;
 let closure_14 = { x: 0, y: 0, gestureActive: false };
 const FunctionUtils = fn(2169);
@@ -356,6 +356,6 @@ export default function ActivityPanelController(children) {
     }
   }, items1);
   let obj = mode(504);
-  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20327)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children.children}</BaseActivityPanelController>;
+  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20284)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children.children}</BaseActivityPanelController>;
 };
 export { BaseActivityPanelController };

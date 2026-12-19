@@ -1,17 +1,17 @@
-// === Module 11110: MessageNotificationHeader ===
+// === Module 11276: MessageNotificationHeader ===
 
-// Module 11110 (MessageNotificationHeader)
+// Module 11276 (MessageNotificationHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
-import ChatIcon2 from "ChatIcon" /* 6891 */;
-import ThreadIcon2 from "ThreadIcon" /* 6893 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
+import ChatIcon2 from "ChatIcon" /* 6863 */;
+import ThreadIcon2 from "ThreadIcon" /* 6865 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -61,7 +61,7 @@ function LocationText(channel) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, headerContent: { flex: 1, flexDirection: "row", alignItems: "center" }, primaryText: { flexShrink: 1, marginRight: 2 }, secondaryTextContainer: { flexDirection: "row", alignItems: "center", gap: 2, flex: 1, overflow: "hidden" }, separator: { marginHorizontal: 2 }, icon: { width: 16, height: 16 }, secondaryText: { flex: 1 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

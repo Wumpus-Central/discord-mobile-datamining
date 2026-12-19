@@ -1,13 +1,13 @@
-// === Module 14384: useCheckoutPlanPriceString ===
+// === Module 14453: useCheckoutPlanPriceString ===
 
-// Module 14384 (useCheckoutPlanPriceString)
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10255 */;
+// Module 14453 (useCheckoutPlanPriceString)
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10228 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const useNativeCheckoutStore = fn(6119).useNativeCheckoutStore;
+const useNativeCheckoutStore = fn(6091).useNativeCheckoutStore;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/hooks/useCheckoutPlanPriceString.tsx");
 

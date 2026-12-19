@@ -1,6 +1,6 @@
-// === Module 11012: InappropriateConversationsActionCreators ===
+// === Module 11180: InappropriateConversationsActionCreators ===
 
-// Module 11012 (InappropriateConversationsActionCreators)
+// Module 11180 (InappropriateConversationsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

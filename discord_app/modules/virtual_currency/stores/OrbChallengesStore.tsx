@@ -1,17 +1,17 @@
-// === Module 15982: OrbChallengesStore ===
+// === Module 16040: OrbChallengesStore ===
 
-// Module 15982 (OrbChallengesStore)
+// Module 16040 (OrbChallengesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 15983 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15984 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16041 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 16042 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 function constructOrbChallengeItemFromUserAchievement(achievementIdentifier) {
   return { achievementIdentifier: achievementIdentifier.achievement_identifier, achievementDefinitionId: String(achievementIdentifier.achievement_definition_id), title: achievementIdentifier.title, orbRewardAmount: achievementIdentifier.reward_amount, achievementStatus: achievementIdentifier.status };
 }
-const items = [null, fn(15983).UserAchievementStatus.NONE, fn(15983).UserAchievementStatus.IN_PROGRESS, fn(15983).UserAchievementStatus.ELIGIBLE, fn(15983).UserAchievementStatus.COMPLETED];
+const items = [null, fn(16041).UserAchievementStatus.NONE, fn(16041).UserAchievementStatus.IN_PROGRESS, fn(16041).UserAchievementStatus.ELIGIBLE, fn(16041).UserAchievementStatus.COMPLETED];
 const set = new Set(items);
 const ClientUnreadNotificationType = { NEW_ACHIEVEMENT: "new_achievement", UNCLAIMED_ACHIEVEMENT: "unclaimed_achievement" };
 let obj2 = { CLAIM_CHALLENGE: "claim_challenge", FETCH_CHALLENGES: "fetch_challenges" };
@@ -62,7 +62,7 @@ class OrbChallengesStore extends Store {
     };
     tmp21 = new tmp2(closure_1(closure_2[3]), obj, new.target, tmp2, tmp, new.target);
     closure_0 = tmp21;
-    tmp21.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M1 14H0V12H1V14Z" };
+    tmp21.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M13 15v-1h-2v-2h1v-1h2v2h1v2h-2Z" };
     tmp21.challengesForOrbWalletCache = null;
     return tmp21;
   }
@@ -96,7 +96,7 @@ prototype["handleCurrentUserPremiumTypeChange"] = function handleCurrentUserPrem
   }
 };
 prototype["handleReset"] = function handleReset() {
-  this.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M1 14H0V12H1V14Z" };
+  this.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M13 15v-1h-2v-2h1v-1h2v2h1v2h-2Z" };
 };
 prototype["handleConnectionOpen"] = function handleConnectionOpen() {
   const hasFetchedChallenges = this.state.hasFetchedChallenges;

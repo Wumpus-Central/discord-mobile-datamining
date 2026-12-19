@@ -1,14 +1,14 @@
-// === Module 12792: GuildAutomodActionCreators ===
+// === Module 12864: GuildAutomodActionCreators ===
 
-// Module 12792 (GuildAutomodActionCreators)
+// Module 12864 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import DataUtils from "DataUtils" /* 12793 */;
+import DataUtils from "DataUtils" /* 12865 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 
@@ -129,7 +129,7 @@ let closure_18 = async function _fetchAutomodRules(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -192,7 +192,7 @@ let closure_19 = async function _executeAlertAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ let closure_19 = async function _executeAlertAction() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp8) {
         c3 = tmp;
         throw tmp8;
@@ -313,7 +313,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -327,8 +327,8 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = { feedback_type: tmp2(8534).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
-            tmp2(5715).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
+            const obj4 = { feedback_type: tmp2(8506).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
+            tmp2(5687).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
             const HTTP = tmp2(1288).HTTP;
             const obj6 = { url: closure_1_8.GUILD_AUTOMOD_CLEAR_MENTION_RAID(_require), rejectWithError: true };
             c1 = 1;
@@ -346,7 +346,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
         } else {
           closure_128_2();
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp9) {
         dependencyMap = tmp;

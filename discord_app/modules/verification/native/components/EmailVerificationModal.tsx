@@ -1,9 +1,9 @@
-// === Module 6978: EmailVerificationModal ===
+// === Module 6950: EmailVerificationModal ===
 
-// Module 6978 (EmailVerificationModal)
+// Module 6950 (EmailVerificationModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6977 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6949 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -15,7 +15,7 @@ function closeModal() {
   resetChangeEmailStore();
   EmailVerificationModalActionCreatorsDefault.close();
 }
-const resetChangeEmailStore = fn(6979).resetChangeEmailStore;
+const resetChangeEmailStore = fn(6951).resetChangeEmailStore;
 const VerificationModalScenes = fn(1071).VerificationModalScenes;
 const jsx = fn(21).jsx;
 const size = fn(2);

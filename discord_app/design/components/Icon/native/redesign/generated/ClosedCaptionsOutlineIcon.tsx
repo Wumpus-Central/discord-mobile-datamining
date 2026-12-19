@@ -1,9 +1,9 @@
-// === Module 17381: ClosedCaptionsOutlineIcon ===
+// === Module 17437: ClosedCaptionsOutlineIcon ===
 
-// Module 17381 (ClosedCaptionsOutlineIcon)
+// Module 17437 (ClosedCaptionsOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod17382 from "module_17382" /* 17382 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod17438 from "module_17438" /* 17438 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClosedCaptionsOutlineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17382, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17438, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

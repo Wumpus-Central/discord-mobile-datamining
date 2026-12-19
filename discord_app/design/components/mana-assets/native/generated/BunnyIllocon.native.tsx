@@ -1,39 +1,47 @@
-// === Module 19622: BunnyIllocon ===
+// === Module 19579: BunnyIllocon ===
 
-// Module 19622 (BunnyIllocon)
-import FastImageDefault from "FastImage" /* 6051 */;
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef19623 from "module_19623" /* 19623 */;
-import _modDef19624 from "module_19624" /* 19624 */;
-import _modDef19625 from "module_19625" /* 19625 */;
+// Module 19579 (BunnyIllocon)
+import FastImageDefault from "FastImage" /* 6023 */;
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef19580 from "module_19580" /* 19580 */;
+import _modDef19581 from "module_19581" /* 19581 */;
+import _modDef19582 from "module_19582" /* 19582 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class BunnyIllocon {
+  constructor(arg0) {
+    num = global.size;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 64;
+    }
+    c0 = num;
+    items = [];
+    items[0] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = closure_1(closure_2[6]);
+    obj2 = c0(closure_2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj.resizeMode = resizeMode;
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19623 }, 3: null };
-const obj2 = { uri: _modDef19623 };
-obj[2] = { uri: _modDef19624 };
-const obj3 = { uri: _modDef19624 };
-obj[3] = { uri: _modDef19625 };
+let obj = { 1: null, 2: { uri: _modDef19580 }, 3: null };
+const obj2 = { uri: _modDef19580 };
+obj[2] = { uri: _modDef19581 };
+const obj3 = { uri: _modDef19581 };
+obj[3] = { uri: _modDef19582 };
+BunnyIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BunnyIllocon.native.tsx");
 
-export function BunnyIllocon(size) {
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  items = [num];
-  const memo = noop.useMemo(() => {
-    const size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7052).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  obj.resizeMode = resizeMode;
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { BunnyIllocon };

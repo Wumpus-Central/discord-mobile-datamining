@@ -1,6 +1,6 @@
-// === Module 17275: shouldWarnConnectedAccountTwoWay ===
+// === Module 17331: shouldWarnConnectedAccountTwoWay ===
 
-// Module 17275 (shouldWarnConnectedAccountTwoWay)
+// Module 17331 (shouldWarnConnectedAccountTwoWay)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

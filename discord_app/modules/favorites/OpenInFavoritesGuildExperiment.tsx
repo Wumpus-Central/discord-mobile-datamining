@@ -1,6 +1,6 @@
-// === Module 5897: OpenInFavoritesGuildExperiment ===
+// === Module 5869: OpenInFavoritesGuildExperiment ===
 
-// Module 5897 (OpenInFavoritesGuildExperiment)
+// Module 5869 (OpenInFavoritesGuildExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

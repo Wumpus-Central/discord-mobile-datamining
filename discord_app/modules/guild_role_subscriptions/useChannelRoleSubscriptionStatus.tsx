@@ -1,9 +1,9 @@
-// === Module 6833: useChannelRoleSubscriptionStatus ===
+// === Module 6805: useChannelRoleSubscriptionStatus ===
 
-// Module 6833 (useChannelRoleSubscriptionStatus)
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 6805 (useChannelRoleSubscriptionStatus)
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 

@@ -1,12 +1,12 @@
-// === Module 7713: UserGuildSettingsManager ===
+// === Module 7685: UserGuildSettingsManager ===
 
-// Module 7713 (UserGuildSettingsManager)
+// Module 7685 (UserGuildSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7714 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7686 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 require = fn;
 function handleConnectionOpen() {
@@ -42,7 +42,7 @@ let closure_14 = async function _saveUserGuildSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ let closure_14 = async function _saveUserGuildSettings(arg0) {
             return obj;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp13) {
         c3 = tmp;
@@ -135,7 +135,7 @@ let closure_16 = async function _saveUserGuildSettingsBulk() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

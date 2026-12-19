@@ -1,10 +1,10 @@
-// === Module 8126: FriendsUtils ===
+// === Module 8098: FriendsUtils ===
 
-// Module 8126 (FriendsUtils)
+// Module 8098 (FriendsUtils)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 8088 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 8060 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

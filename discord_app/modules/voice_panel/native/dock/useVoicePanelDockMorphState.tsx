@@ -1,16 +1,16 @@
-// === Module 20367: useVoicePanelDockMorphState ===
+// === Module 20324: useVoicePanelDockMorphState ===
 
-// Module 20367 (useVoicePanelDockMorphState)
-import spring_spring from "spring/spring" /* 5866 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11836 */;
-import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 20368 */;
+// Module 20324 (useVoicePanelDockMorphState)
+import spring_spring from "spring/spring" /* 5838 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
+import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 20325 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11800).VoicePanelModes;
-const VoicePanelDockConstants = fn(11824);
+const VoicePanelModes = fn(11954).VoicePanelModes;
+const VoicePanelDockConstants = fn(11978);
 ({ DOCK_PRESS_PHYSICS: hasOwnProperty, getVoicePanelDockHeight: closure_6 } = VoicePanelDockConstants);
 let closure_7 = { code: "(function useVoicePanelDockMorphStateTsx1(){let[isDockEnabled,getVoicePanelDockHeight,safeArea]=this.__closure;return isDockEnabled?getVoicePanelDockHeight(safeArea.get().bottom):0;})" };
 let closure_8 = { code: "(function useVoicePanelDockMorphStateTsx2(){let[mode]=this.__closure;return mode.get();})" };
@@ -261,7 +261,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx11.__initData = tmp53;
   const derivedValue4 = tmp(1661).useDerivedValue(useVoicePanelDockMorphStateTsx11);
   const tmpResult44 = tmp(1661);
-  const items24 = [closure_18, tmp(5866).withSpring, derivedValue4, c5];
+  const items24 = [closure_18, tmp(5838).withSpring, derivedValue4, c5];
   [tmp59, tmp60, tmp61, tmp62] = items24;
   function useVoicePanelDockMorphStateTsx12() {
     let num = 0;
@@ -276,7 +276,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx12.__initData = tmp59;
   const derivedValue5 = tmp(1661).useDerivedValue(useVoicePanelDockMorphStateTsx12);
   const tmpResult45 = tmp(1661);
-  const items26 = [closure_19, tmp(5866).withSpring, mode, c4, derivedValue1, tmp(11836).DOCK_SPACE_SPRING_CONFIG];
+  const items26 = [closure_19, tmp(5838).withSpring, mode, c4, derivedValue1, tmp(11990).DOCK_SPACE_SPRING_CONFIG];
   c4 = undefined;
   [tmp64, tmp65, tmp66, tmp67, tmp68, tmp69] = items26;
   function useVoicePanelDockMorphStateTsx13() {
@@ -296,7 +296,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   const derivedValue6 = tmp(1661).useDerivedValue(useVoicePanelDockMorphStateTsx13);
   const tmpResult46 = tmp(1661);
   const tmp71 = useIsDockCoveredByActivityDefault();
-  const items28 = [closure_20, tmp(5866).withSpring, tmp71, derivedValue2, tmp(11836).DOCK_SPACE_SPRING_CONFIG];
+  const items28 = [closure_20, tmp(5838).withSpring, tmp71, derivedValue2, tmp(11990).DOCK_SPACE_SPRING_CONFIG];
   [tmp72, tmp73, tmp74, tmp75, tmp76] = items28;
   function useVoicePanelDockMorphStateTsx14() {
     let num = 0;
@@ -316,7 +316,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   const tmpResult47 = tmp(1661);
   const sharedValue6 = tmp(1661).useSharedValue(mountsMinimized);
   const tmpResult48 = tmp(1661);
-  const items30 = [closure_21, derivedValue1, sharedValue, mode, c4, wrapperDimensions, derivedValue, heldSheetTop, tmp(1661).clamp, derivedValue2, sharedValue6, tmp(5866).withSpring, tmp(11836).SHEET_MORPH_PHYSICS];
+  const items30 = [closure_21, derivedValue1, sharedValue, mode, c4, wrapperDimensions, derivedValue, heldSheetTop, tmp(1661).clamp, derivedValue2, sharedValue6, tmp(5838).withSpring, tmp(11990).SHEET_MORPH_PHYSICS];
   c4 = undefined;
   c10 = undefined;
   c11 = undefined;
@@ -399,7 +399,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx18.__initData = tmp101;
   const derivedValue9 = tmp(1661).useDerivedValue(useVoicePanelDockMorphStateTsx18);
   const tmpResult52 = tmp(1661);
-  const items38 = [closure_25, sharedValue7, connected, derivedValue8, tmp(11836).SHEET_MORPH_PHYSICS, sharedValue, mode, c4];
+  const items38 = [closure_25, sharedValue7, connected, derivedValue8, tmp(11990).SHEET_MORPH_PHYSICS, sharedValue, mode, c4];
   c4 = undefined;
   [tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113] = items38;
   function useVoicePanelDockMorphStateTsx19() {
@@ -438,7 +438,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   const tmpResult53 = tmp(1661);
   const sharedValue8 = tmp(1661).useSharedValue(0);
   const tmpResult54 = tmp(1661);
-  const items42 = [closure_27, sharedValue, mode, c4, derivedValue3, derivedValue8, tmp(11836).SHEET_MORPH_PHYSICS];
+  const items42 = [closure_27, sharedValue, mode, c4, derivedValue3, derivedValue8, tmp(11990).SHEET_MORPH_PHYSICS];
   [tmp118, tmp119, tmp120, tmp121, tmp122, tmp123, tmp124] = items42;
   function useVoicePanelDockMorphStateTsx21() {
     const gestureActive = _undefined.get().gestureActive;
@@ -468,7 +468,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx21.__closure = items43;
   useVoicePanelDockMorphStateTsx21.__workletHash = 2660722775839;
   useVoicePanelDockMorphStateTsx21.__initData = tmp118;
-  const items44 = [closure_28, sharedValue8, tmp(5881).withTiming, tmp(11836).DOCK_CONTENT_SWAP_TIMING];
+  const items44 = [closure_28, sharedValue8, tmp(5853).withTiming, tmp(11990).DOCK_CONTENT_SWAP_TIMING];
   [tmp125, tmp126, tmp127, tmp128] = items44;
   function useVoicePanelDockMorphStateTsx22(arg0) {
     let tmp = arg0;
@@ -489,7 +489,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   const tmpResult56 = tmp(1661);
   const sharedValue10 = tmp(1661).useSharedValue(false);
   const tmpResult57 = tmp(1661);
-  const items46 = [closure_29, derivedValue1, sharedValue9, sharedValue, sharedValue10, derivedValue2, tmp(11836).SHEET_MORPH_PHYSICS, derivedValue8, derivedValue5, sharedValue8, sharedValue7];
+  const items46 = [closure_29, derivedValue1, sharedValue9, sharedValue, sharedValue10, derivedValue2, tmp(11990).SHEET_MORPH_PHYSICS, derivedValue8, derivedValue5, sharedValue8, sharedValue7];
   c7 = undefined;
   c8 = undefined;
   c9 = undefined;
@@ -602,7 +602,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx26.__closure = items53;
   useVoicePanelDockMorphStateTsx26.__workletHash = 9471924355921;
   useVoicePanelDockMorphStateTsx26.__initData = tmp154;
-  const items54 = [closure_33, sharedValue12, tmp(5866).withSpring, tmp(11836).SHEET_MORPH_PHYSICS];
+  const items54 = [closure_33, sharedValue12, tmp(5838).withSpring, tmp(11990).SHEET_MORPH_PHYSICS];
   [tmp162, tmp163, tmp164, tmp165] = items54;
   function useVoicePanelDockMorphStateTsx27(arg0, width) {
     width = arg0;

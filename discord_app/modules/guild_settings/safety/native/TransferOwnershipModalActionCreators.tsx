@@ -1,8 +1,8 @@
-// === Module 12762: TransferOwnershipModalActionCreators ===
+// === Module 12835: TransferOwnershipModalActionCreators ===
 
-// Module 12762 (TransferOwnershipModalActionCreators)
+// Module 12835 (TransferOwnershipModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import size from "module_2" /* 2 */;
 
 const TRANSFER_OWNERSHIP_MODAL_KEY = "TRANSFER_OWNERSHIP_MODAL_KEY";
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/safety/native/
 
 export default {
   open(guild, toUser) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12763, dependencyMap.paths), { guild, toUser }, TRANSFER_OWNERSHIP_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12836, dependencyMap.paths), { guild, toUser }, TRANSFER_OWNERSHIP_MODAL_KEY);
   },
   close() {
     ModalActionCreatorsDefault.popWithKey(TRANSFER_OWNERSHIP_MODAL_KEY);

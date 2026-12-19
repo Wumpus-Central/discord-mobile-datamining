@@ -1,6 +1,6 @@
-// === Module 12760: CommunicationDisabledActionCreators ===
+// === Module 12833: CommunicationDisabledActionCreators ===
 
-// Module 12760 (CommunicationDisabledActionCreators)
+// Module 12833 (CommunicationDisabledActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const size = fn(2);
@@ -25,7 +25,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -60,7 +60,7 @@ export default {
             return obj;
           } else {
             guildId = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp15) {
           guildId = tmp;

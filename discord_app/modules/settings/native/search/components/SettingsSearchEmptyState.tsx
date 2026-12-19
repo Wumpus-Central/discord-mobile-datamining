@@ -1,18 +1,18 @@
-// === Module 17015: SettingsSearchEmptyState ===
+// === Module 17071: SettingsSearchEmptyState ===
 
-// Module 17015 (SettingsSearchEmptyState)
+// Module 17071 (SettingsSearchEmptyState)
 import util from "util" /* 1114 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import NoResultsAlt from "NoResultsAlt" /* 9348 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import NoResultsAlt from "NoResultsAlt" /* 9320 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_6 = createStyles.createStyles({ container: { paddingTop: 24, justifyContent: "center", alignItems: "center" }, textContainer: { marginTop: 24 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/settings/native/search/components/SettingsSearchEmptyState.tsx");

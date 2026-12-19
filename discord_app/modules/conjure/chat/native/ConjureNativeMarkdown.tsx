@@ -1,12 +1,12 @@
-// === Module 19341: ConjureNativeMarkdown ===
+// === Module 11125: ConjureNativeMarkdown ===
 
-// Module 19341 (ConjureNativeMarkdown)
+// Module 11125 (ConjureNativeMarkdown)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 19342 */;
-import conjureMarkup from "conjureMarkup" /* 19344 */;
-import ConjureNativeMarkdownTableDefault from "ConjureNativeMarkdownTable" /* 19360 */;
-import useConjureRevealedText from "useConjureRevealedText" /* 19362 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import conjureMarkup from "conjureMarkup" /* 11013 */;
+import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 11126 */;
+import ConjureNativeMarkdownTableDefault from "ConjureNativeMarkdownTable" /* 11128 */;
+import useConjureRevealedText from "useConjureRevealedText" /* 11131 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class ConjureNativeMarkdown {
                 const obj = { style: null, children: null };
                 items = [list.item, { paddingLeft: children.depth * PX_16 }];
                 obj.style = items;
-                const obj3 = { style: list.marker, children: closure_2_5(source(5855).Text, { variant: "body-md/normal", color: "text-default", children: children.marker }) };
+                const obj3 = { style: list.marker, children: closure_2_5(source(5827).Text, { variant: "body-md/normal", color: "text-default", children: children.marker }) };
                 const items1 = [closure_2_5(View, obj3), ];
                 const obj5 = { style: list.itemText, children: null };
-                const obj6 = { variant: "body-md/normal", color: "text-default", children: source(19344).parseConjureMarkup(children.text, true, obj2) };
-                obj5.children = closure_2_5(source(5855).Text, obj6);
+                const obj6 = { variant: "body-md/normal", color: "text-default", children: source(11013).parseConjureMarkup(children.text, true, obj2) };
+                obj5.children = closure_2_5(source(5827).Text, obj6);
                 items1[1] = closure_2_5(View, obj5);
                 obj.children = items1;
                 return closure_2_6(View, obj, index);
@@ -60,7 +60,7 @@ let obj2 = {};
 const merged = Object.assign(CONJURE_MARKUP_OPTIONS);
 obj2.allowList = false;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj4 = { blocks: { gap: nativeDefault.space.PX_8 }, list: null, item: null, marker: null, itemText: null };
 let obj5 = { gap: nativeDefault.space.PX_8 };
 obj4.list = { gap: nativeDefault.space.PX_4 };

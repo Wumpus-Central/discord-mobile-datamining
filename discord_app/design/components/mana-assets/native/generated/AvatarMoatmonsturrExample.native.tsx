@@ -1,42 +1,51 @@
-// === Module 21164: AvatarMoatmonsturrExample ===
+// === Module 21123: AvatarMoatmonsturrExample ===
 
-// Module 21164 (AvatarMoatmonsturrExample)
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef21165 from "module_21165" /* 21165 */;
-import _modDef21166 from "module_21166" /* 21166 */;
-import _modDef21167 from "module_21167" /* 21167 */;
+// Module 21123 (AvatarMoatmonsturrExample)
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef21124 from "module_21124" /* 21124 */;
+import _modDef21125 from "module_21125" /* 21125 */;
+import _modDef21126 from "module_21126" /* 21126 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class AvatarMoatmonsturrExample {
+  constructor(arg0) {
+    width = global.width;
+    height = global.height;
+    num = global.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 1;
+    }
+    c2 = num;
+    items = [, , ];
+    items[0] = width;
+    items[1] = height;
+    items[2] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width, height, scale: num, intrinsicWidth: 100, intrinsicHeight: 100 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = height(c2[6]);
+    obj2 = width(c2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj3 = width(c2[5]);
+    obj.resizeMode = obj3.getAssetResizeMode(resizeMode);
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21165 }, 3: null };
-let obj2 = { uri: _modDef21165 };
-obj[2] = { uri: _modDef21166 };
-const obj3 = { uri: _modDef21166 };
-obj[3] = { uri: _modDef21167 };
+let obj = { 1: null, 2: { uri: _modDef21124 }, 3: null };
+let obj2 = { uri: _modDef21124 };
+obj[2] = { uri: _modDef21125 };
+const obj3 = { uri: _modDef21125 };
+obj[3] = { uri: _modDef21126 };
+AvatarMoatmonsturrExample.asset = { kind: "illustration", width: 100, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarMoatmonsturrExample.native.tsx");
 
-export function AvatarMoatmonsturrExample(width) {
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  items = [width, height, num];
-  const memo = noop.useMemo(() => {
-    const size = { width, height, scale: num, intrinsicWidth: 100, intrinsicHeight: 100 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  const tmp2 = height(num[6]);
-  obj.source = width(num[5]).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  const obj2 = width(num[5]);
-  obj.resizeMode = width(num[5]).getAssetResizeMode(resizeMode);
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { AvatarMoatmonsturrExample };

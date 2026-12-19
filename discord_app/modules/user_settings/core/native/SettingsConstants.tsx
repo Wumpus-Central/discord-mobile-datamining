@@ -1,6 +1,6 @@
-// === Module 8586: SettingsConstants ===
+// === Module 8558: SettingsConstants ===
 
-// Module 8586 (SettingsConstants)
+// Module 8558 (SettingsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/core/native/SettingsConstants.tsx");

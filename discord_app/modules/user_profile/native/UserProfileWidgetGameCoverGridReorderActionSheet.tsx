@@ -1,13 +1,13 @@
-// === Module 15203: UserProfileWidgetGameCoverGridReorderActionSheet ===
+// === Module 15266: UserProfileWidgetGameCoverGridReorderActionSheet ===
 
-// Module 15203 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 15266 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import DragHandle from "DragHandle" /* 6956 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import WidgetUtils from "WidgetUtils" /* 15162 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15176 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15178 */;
+import DragHandle from "DragHandle" /* 6928 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import WidgetUtils from "WidgetUtils" /* 10914 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15239 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15241 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -18,7 +18,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { dragHandle: { position: "absolute", top: nativeDefault.space.PX_8, start: 0 } };
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = noop.memo(function ReorderableGameCover(arg0) {

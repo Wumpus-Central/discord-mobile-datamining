@@ -1,16 +1,16 @@
-// === Module 10924: FavoritesCleanup ===
+// === Module 10897: FavoritesCleanup ===
 
-// Module 10924 (FavoritesCleanup)
+// Module 10897 (FavoritesCleanup)
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6261 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10925 */;
+import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6233 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10898 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import FavoriteStore from "FavoriteStore" /* 5525 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import FavoriteStore from "FavoriteStore" /* 5497 */;
 
 require = fn;
 function getFavoriteThreadIdsForCleanup(categoryIds) {
@@ -48,7 +48,7 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -76,7 +76,7 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -84,8 +84,8 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
     }
   }
 };
-const THREAD_CHANNEL_TYPES = fn(5182).THREAD_CHANNEL_TYPES;
-const FavoritesConstants = fn(5526);
+const THREAD_CHANNEL_TYPES = fn(5154).THREAD_CHANNEL_TYPES;
+const FavoritesConstants = fn(5498);
 ({ FAVORITES_AUTO_ADD_THREADS_PER_GUILD: closure_10, FAVORITES_AUTO_ADDED_THREADS_CATEGORY_NAME: closure_11, FAVORITES_PRUNE_WHEN_ARCHIVED: closure_12 } = FavoritesConstants);
 const Permissions = fn(1082).Permissions;
 const size = fn(2);

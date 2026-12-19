@@ -1,8 +1,8 @@
-// === Module 5872: springPresets ===
+// === Module 5844: springPresets ===
 
-// Module 5872 (springPresets)
+// Module 5844 (springPresets)
 import _mod1661 from "module_1661" /* 1661 */;
-import SMOOTH_FAST_SPRING from "SMOOTH_FAST_SPRING" /* 5873 */;
+import SMOOTH_FAST_SPRING from "SMOOTH_FAST_SPRING" /* 5845 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/animation/reanimated/spring/springPresets.tsx");

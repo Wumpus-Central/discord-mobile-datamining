@@ -1,10 +1,10 @@
-// === Module 7945: ApplicationWidgetConfigActions ===
+// === Module 7917: ApplicationWidgetConfigActions ===
 
-// Module 7945 (ApplicationWidgetConfigActions)
+// Module 7917 (ApplicationWidgetConfigActions)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7913 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
@@ -43,7 +43,7 @@ let closure_11 = async function _fetchFeaturedWidgetConfigsFromApi() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -98,7 +98,7 @@ let closure_11 = async function _fetchFeaturedWidgetConfigsFromApi() {
         closure_129_9.succeed();
         c3 = 0;
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp27) {
       closure_2 = tmp27;
@@ -132,7 +132,7 @@ let closure_13 = async function _fetchDeveloperWidgetConfigsFromApi() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -179,7 +179,7 @@ let closure_13 = async function _fetchDeveloperWidgetConfigsFromApi() {
         closure_129_1(closure_129_2[6]).dispatch(obj10);
         c3 = 0;
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp27) {
       closure_2 = tmp27;
@@ -207,7 +207,7 @@ let closure_15 = async function _fetchWidgetConfigsFromApi() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -257,7 +257,7 @@ let closure_15 = async function _fetchWidgetConfigsFromApi() {
           closure_130_1(closure_130_2[6]).dispatch(obj12);
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp30) {
         closure_3 = tmp30;
@@ -271,13 +271,13 @@ let closure_15 = async function _fetchWidgetConfigsFromApi() {
     }
   })();
 };
-const FetchState = fn(7913).FetchState;
+const FetchState = fn(7885).FetchState;
 const Endpoints = fn(1071).Endpoints;
-const promiseDeduper = new fn(5419).PromiseDeduper();
+const promiseDeduper = new fn(5391).PromiseDeduper();
 const importDefaultResult2 = new Backoff(DurationsDefault.Millis.SECOND, DurationsDefault.Millis.MINUTE, true);
 const subscription = Dispatcher.subscribe("LOGOUT", () => importDefaultResult2.succeed());
-const promiseDeduper3 = new fn(5419).PromiseDeduper();
-const promiseDeduper4 = new fn(5419).PromiseDeduper();
+const promiseDeduper3 = new fn(5391).PromiseDeduper();
+const promiseDeduper4 = new fn(5391).PromiseDeduper();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_widget/ApplicationWidgetConfigActions.tsx");
 
@@ -314,8 +314,8 @@ export function fetchDeveloperWidgetConfigs() {
   }
   resolved = promiseDeduper3.one(undefined, fetchDeveloperWidgetConfigsFromApi, { force: flag });
 }
-export function fetchWidgetConfigs(applicationId, arg1) {
-  closure_0 = applicationId;
+export function fetchWidgetConfigs(application_id, arg1) {
+  closure_0 = application_id;
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -330,7 +330,7 @@ export function fetchWidgetConfigs(applicationId, arg1) {
     }
     return resolved;
   }
-  resolved = promiseDeduper4.one(applicationId, () => (function fetchWidgetConfigsFromApi() {
+  resolved = promiseDeduper4.one(application_id, () => (function fetchWidgetConfigsFromApi() {
     const self = this;
     const apply = closure_1_15.apply;
     if (typeof apply === "unknown") {

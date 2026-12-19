@@ -1,23 +1,23 @@
-// === Module 18583: MessagesItemChannelBase ===
+// === Module 18640: MessagesItemChannelBase ===
 
-// Module 18583 (MessagesItemChannelBase)
+// Module 18640 (MessagesItemChannelBase)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5895 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
+import transitionToChannel from "transitionToChannel" /* 5867 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5716 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import PresenceStore from "PresenceStore" /* 5688 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_13 = createStyles.createStyles(() => {
   const obj = { pressable: { marginBottom: 1, borderRadius: nativeDefault.radii.md, marginHorizontal: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_4, flexDirection: "row", alignItems: "center", flex: 1 }, nameplate: null, rowActive: null, selectedBorder: null, rowSelected: null };
   const obj2 = { marginBottom: 1, borderRadius: nativeDefault.radii.md, marginHorizontal: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_4, flexDirection: "row", alignItems: "center", flex: 1 };
@@ -71,7 +71,7 @@ export default noop.memo(function MessagesItemChannelBase(channel) {
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       let obj3 = obj2;
     } else {
-      obj3 = { status: "resolve", activities: "unicodeVersion" };
+      obj3 = { status: "t", activities: "formatToPlainString" };
     }
     return obj3;
   });

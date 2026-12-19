@@ -1,8 +1,8 @@
-// === Module 10953: conjurePublishApprovalPrompt ===
+// === Module 10933: conjurePublishApprovalPrompt ===
 
-// Module 10953 (conjurePublishApprovalPrompt)
-import LinkingDefault from "Linking" /* 6043 */;
-import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10954 */;
+// Module 10933 (conjurePublishApprovalPrompt)
+import LinkingDefault from "Linking" /* 6015 */;
+import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10934 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ export function promptPublishApproval(approval_url, c4) {
   const obj = require("conjurePublishApproval");
   const tmp = _require;
   if (obj2.validPublishApproval(approval_url, publishApprovalKindResult)) {
-    ConjurePublishBlockedSheetDefault(tmp(10951).PUBLISH_APPROVAL_BLOCKED_REASONS[publishApprovalKindResult], c4, () => {
+    ConjurePublishBlockedSheetDefault(tmp(10931).PUBLISH_APPROVAL_BLOCKED_REASONS[publishApprovalKindResult], c4, () => {
       LinkingDefault.openURL(closure_0);
     });
   }

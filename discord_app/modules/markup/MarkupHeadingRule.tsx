@@ -1,6 +1,6 @@
-// === Module 6846: MarkupHeadingRule ===
+// === Module 6818: MarkupHeadingRule ===
 
-// Module 6846 (MarkupHeadingRule)
+// Module 6818 (MarkupHeadingRule)
 import _mod2076 from "module_2076" /* 2076 */;
 
 const _modDef2076 = _mod2076;

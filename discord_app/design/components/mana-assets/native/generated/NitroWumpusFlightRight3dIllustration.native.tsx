@@ -1,42 +1,51 @@
-// === Module 18147: NitroWumpusFlightRight3dIllustration ===
+// === Module 18204: NitroWumpusFlightRight3dIllustration ===
 
-// Module 18147 (NitroWumpusFlightRight3dIllustration)
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef18148 from "module_18148" /* 18148 */;
-import _modDef18149 from "module_18149" /* 18149 */;
-import _modDef18150 from "module_18150" /* 18150 */;
+// Module 18204 (NitroWumpusFlightRight3dIllustration)
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef18205 from "module_18205" /* 18205 */;
+import _modDef18206 from "module_18206" /* 18206 */;
+import _modDef18207 from "module_18207" /* 18207 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class NitroWumpusFlightRight3dIllustration {
+  constructor(arg0) {
+    width = global.width;
+    height = global.height;
+    num = global.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 1;
+    }
+    c2 = num;
+    items = [, , ];
+    items[0] = width;
+    items[1] = height;
+    items[2] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = height(c2[6]);
+    obj2 = width(c2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj3 = width(c2[5]);
+    obj.resizeMode = obj3.getAssetResizeMode(resizeMode);
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18148 }, 3: null };
-let obj2 = { uri: _modDef18148 };
-obj[2] = { uri: _modDef18149 };
-const obj3 = { uri: _modDef18149 };
-obj[3] = { uri: _modDef18150 };
+let obj = { 1: null, 2: { uri: _modDef18205 }, 3: null };
+let obj2 = { uri: _modDef18205 };
+obj[2] = { uri: _modDef18206 };
+const obj3 = { uri: _modDef18206 };
+obj[3] = { uri: _modDef18207 };
+NitroWumpusFlightRight3dIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroWumpusFlightRight3dIllustration.native.tsx");
 
-export function NitroWumpusFlightRight3dIllustration(width) {
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  items = [width, height, num];
-  const memo = noop.useMemo(() => {
-    const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  const tmp2 = height(num[6]);
-  obj.source = width(num[5]).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  const obj2 = width(num[5]);
-  obj.resizeMode = width(num[5]).getAssetResizeMode(resizeMode);
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { NitroWumpusFlightRight3dIllustration };

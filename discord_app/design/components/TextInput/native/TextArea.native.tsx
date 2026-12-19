@@ -1,10 +1,10 @@
-// === Module 7550: TextArea ===
+// === Module 7522: TextArea ===
 
-// Module 7550 (TextArea)
-import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5362 */;
-import Input from "Input" /* 7066 */;
-import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7067 */;
-import TextAreaField from "TextAreaField" /* 7551 */;
+// Module 7522 (TextArea)
+import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5334 */;
+import Input from "Input" /* 7038 */;
+import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7039 */;
+import TextAreaField from "TextAreaField" /* 7523 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

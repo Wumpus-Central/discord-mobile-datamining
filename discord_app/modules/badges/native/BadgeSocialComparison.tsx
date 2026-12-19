@@ -1,19 +1,19 @@
-// === Module 14184: BadgeSocialComparison ===
+// === Module 14252: BadgeSocialComparison ===
 
-// Module 14184 (BadgeSocialComparison)
+// Module 14252 (BadgeSocialComparison)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import BadgeId from "BadgeId" /* 8892 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14158 */;
-import BadgeUtils from "BadgeUtils" /* 14159 */;
-import BadgeUnit from "BadgeUnit" /* 14185 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import BadgeId from "BadgeId" /* 8864 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14226 */;
+import BadgeUtils from "BadgeUtils" /* 14227 */;
+import BadgeUnit from "BadgeUnit" /* 14253 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9007 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 
 require = fn;
 function getActivityStatCount(badge) {
@@ -135,7 +135,7 @@ function EligibleBadgeSocialComparison(arg0) {
           tmp13Result = null;
         }
       }
-      tmp11 = badge_id === tmp2(8892).BadgeId.GAME_VARIETY || badge_id === tmp2(8892).BadgeId.STREAMING || badge_id === tmp2(8892).BadgeId.GAME_TIME;
+      tmp11 = badge_id === tmp2(8864).BadgeId.GAME_VARIETY || badge_id === tmp2(8864).BadgeId.STREAMING || badge_id === tmp2(8864).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;
@@ -143,7 +143,7 @@ function EligibleBadgeSocialComparison(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { wrapper: { marginBottom: -nativeDefault.space.PX_12 }, comparison: null, card: null, label: null, metric: null, user: null, username: null, avatar: null };
 let obj3 = { marginBottom: -nativeDefault.space.PX_12 };
 obj.comparison = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
@@ -173,114 +173,133 @@ let closure_10 = noop.memo(function ComparisonCard(arg0) {
   if (complex_icon_static_url == null) {
     complex_icon_static_url = badge.complex_icon_static_url;
   }
-  if (badge.badge_id === BadgeId.BadgeId.PREMIUM_TENURE) {
-    if (null != badge.obtained_at) {
-      const _Date = Date;
-      const date = new Date(badge.obtained_at);
-      const _Number = Number;
-      if (!Number.isNaN(date.getTime())) {
-        const _Date2 = Date;
-        const date1 = new Date();
-        const uTCFullYear = date1.getUTCFullYear();
-        const result = 12 * (uTCFullYear - date.getUTCFullYear());
-        const sum = result + date1.getUTCMonth();
-        const diff = sum - date.getUTCMonth();
-        const _Date3 = Date;
-        const date2 = new Date(tmp8);
-        date2.setUTCDate(1);
-        date2.setUTCMonth(date.getUTCMonth() + diff);
-        const _Date4 = Date;
-        const _Date5 = Date;
-        const uTCFullYear1 = date2.getUTCFullYear();
-        const date3 = new Date(Date.UTC(uTCFullYear1, date2.getUTCMonth() + 1, 0));
-        const _Math = Math;
-        const uTCDate = date3.getUTCDate();
-        date2.setUTCDate(Math.min(date.getUTCDate(), uTCDate));
-        let diff1 = diff;
-        if (date1 < date2) {
-          diff1 = diff - 1;
-        }
-        if (diff1 >= 0) {
-          const _Math2 = Math;
-          const rounded = Math.floor(diff1 / 12);
-          const result1 = diff1 % 12;
-          if (rounded <= 0) {
-            if (rounded > 0) {
-              const intl3 = util.intl;
-              const obj = { years: rounded };
-              let formatToPlainStringResult = intl3.formatToPlainString(util.t.PClsrw, obj);
-            } else if (0 < result1) {
-              const intl2 = util.intl;
-              const obj2 = { months: result1 };
-              formatToPlainStringResult = intl2.formatToPlainString(util.t.kridzK, obj2);
-            } else {
-              const intl = util.intl;
-              formatToPlainStringResult = intl.string(util.t["0GsO43"]);
-            }
+  let formatToPlainStringResult;
+  if (badge.badge_id === BadgeId.BadgeId.ORB_VOID) {
+    const stats = badge.stats;
+    value = undefined;
+    if (stats != null) {
+      const iter = stats.find((unit) => unit.unit === require("BadgeUnit").BadgeUnit.BURNT_ORBS);
+      if (iter != null) {
+        value = iter.value;
+      }
+    }
+    if (null != value) {
+      const intl = util.intl;
+      const obj = { count: value };
+      formatToPlainStringResult = intl.formatToPlainString(util.t.IMO6EL, obj);
+    }
+  }
+  if (null == formatToPlainStringResult) {
+    if (badge.badge_id === BadgeId.BadgeId.PREMIUM_TENURE) {
+      if (null != badge.obtained_at) {
+        const _Date = Date;
+        const date = new Date(badge.obtained_at);
+        const _Number = Number;
+        if (!Number.isNaN(date.getTime())) {
+          const _Date2 = Date;
+          const date1 = new Date();
+          const uTCFullYear = date1.getUTCFullYear();
+          const result = 12 * (uTCFullYear - date.getUTCFullYear());
+          const sum = result + date1.getUTCMonth();
+          const diff = sum - date.getUTCMonth();
+          const _Date3 = Date;
+          const date2 = new Date(tmp10);
+          date2.setUTCDate(1);
+          date2.setUTCMonth(date.getUTCMonth() + diff);
+          const _Date4 = Date;
+          const _Date5 = Date;
+          const uTCFullYear1 = date2.getUTCFullYear();
+          const date3 = new Date(Date.UTC(uTCFullYear1, date2.getUTCMonth() + 1, 0));
+          const _Math = Math;
+          const uTCDate = date3.getUTCDate();
+          date2.setUTCDate(Math.min(date.getUTCDate(), uTCDate));
+          let diff1 = diff;
+          if (date1 < date2) {
+            diff1 = diff - 1;
           }
-          const intl4 = util.intl;
-          const obj3 = { years: rounded, months: result1 };
-          formatToPlainStringResult = intl4.formatToPlainString(util.t.X3Qd8c, obj3);
+          if (diff1 >= 0) {
+            const _Math2 = Math;
+            const rounded = Math.floor(diff1 / 12);
+            const result1 = diff1 % 12;
+            if (rounded <= 0) {
+              if (rounded > 0) {
+                const intl4 = util.intl;
+                const obj2 = { years: rounded };
+                let formatToPlainStringResult1 = intl4.formatToPlainString(util.t.PClsrw, obj2);
+              } else if (0 < result1) {
+                const intl3 = util.intl;
+                const obj3 = { months: result1 };
+                formatToPlainStringResult1 = intl3.formatToPlainString(util.t.kridzK, obj3);
+              } else {
+                const intl2 = util.intl;
+                formatToPlainStringResult1 = intl2.string(util.t["0GsO43"]);
+              }
+            }
+            const intl5 = util.intl;
+            const obj4 = { years: rounded, months: result1 };
+            formatToPlainStringResult1 = intl5.formatToPlainString(util.t.X3Qd8c, obj4);
+          }
         }
-      }
-      tmp8 = date;
-    }
-  }
-  if (null == formatToPlainStringResult1) {
-    const tmp42 = getActivityStatCount(badge);
-    if (null == tmp42) {
-      if (tmp2Result.isNullOrEmpty(badge.info_label)) {
-        let name = tier.milestone_text;
-        if (name == null) {
-          name = tier.name;
-        }
-        if (name == null) {
-          name = badge.name;
-        }
-        let info_label = name;
-      } else {
-        info_label = badge.info_label;
-      }
-      formatToPlainStringResult1 = info_label;
-      tmp2Result = StringUtils;
-    } else {
-      const badge_id = badge.badge_id;
-      if (BadgeId.BadgeId.GAME_VARIETY === badge_id) {
-        const intl6 = util.intl;
-        const obj4 = { count: tmp42 };
-        formatToPlainStringResult1 = intl6.formatToPlainString(util.t["r/EUap"], obj4);
-      } else {
-        const intl5 = util.intl;
-        const obj5 = { hours: tmp42 };
-        formatToPlainStringResult1 = intl5.formatToPlainString(util.t.xCjYxK, obj5);
+        tmp10 = date;
       }
     }
+    formatToPlainStringResult = tmp6;
+    if (null == tmp6) {
+      const tmp44 = getActivityStatCount(badge);
+      if (null == tmp44) {
+        if (tmp2Result.isNullOrEmpty(badge.info_label)) {
+          let name = tier.milestone_text;
+          if (name == null) {
+            name = tier.name;
+          }
+          if (name == null) {
+            name = badge.name;
+          }
+          let info_label = name;
+        } else {
+          info_label = badge.info_label;
+        }
+        formatToPlainStringResult = info_label;
+        tmp2Result = StringUtils;
+      } else {
+        const badge_id = badge.badge_id;
+        if (BadgeId.BadgeId.GAME_VARIETY === badge_id) {
+          const intl7 = util.intl;
+          const obj5 = { count: tmp44 };
+          formatToPlainStringResult = intl7.formatToPlainString(util.t["r/EUap"], obj5);
+        } else {
+          const intl6 = util.intl;
+          const obj6 = { hours: tmp44 };
+          formatToPlainStringResult = intl6.formatToPlainString(util.t.xCjYxK, obj6);
+        }
+      }
+    }
   }
-  const obj6 = { style: tmp.card, accessible: true, accessibilityLabel: "" + username + ", " + formatToPlainStringResult1, children: null };
-  let tmp33 = null != complex_icon_static_url;
-  if (tmp33) {
-    const obj7 = { url: complex_icon_static_url, height: 40 };
-    tmp33 = timestampProducer(BadgeArtImageDefault, obj7);
+  const obj7 = { style: tmp.card, accessible: true, accessibilityLabel: "" + username + ", " + formatToPlainStringResult, children: null };
+  let tmp35 = null != complex_icon_static_url;
+  if (tmp35) {
+    const obj8 = { url: complex_icon_static_url, height: 40 };
+    tmp35 = timestampProducer(BadgeArtImageDefault, obj8);
   }
-  items = [tmp33, ];
-  const obj8 = { style: tmp.label, children: null };
-  const items1 = [timestampProducer(Text_Text.Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 2, style: tmp.metric, children: formatToPlainStringResult1 }), ];
-  const obj10 = { style: tmp.user, children: null };
-  let tmp36Result = null != avatarUrl;
-  if (tmp36Result) {
-    const obj11 = { source: null, style: null, accessible: false, enableAnimation: false };
-    const obj12 = { uri: avatarUrl };
-    obj11.source = obj12;
-    obj11.style = tmp.avatar;
-    tmp36Result = timestampProducer(FastImageDefault, obj11);
+  items = [tmp35, ];
+  const obj9 = { style: tmp.label, children: null };
+  const items1 = [timestampProducer(Text_Text.Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 2, style: tmp.metric, children: formatToPlainStringResult }), ];
+  const obj11 = { style: tmp.user, children: null };
+  let tmp38Result = null != avatarUrl;
+  if (tmp38Result) {
+    const obj12 = { source: null, style: null, accessible: false, enableAnimation: false };
+    const obj13 = { uri: avatarUrl };
+    obj12.source = obj13;
+    obj12.style = tmp.avatar;
+    tmp38Result = timestampProducer(FastImageDefault, obj12);
   }
-  const items2 = [tmp36Result, timestampProducer(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.username, children: username })];
-  obj10.children = items2;
-  items1[1] = metroImportDefault(View, obj10);
-  obj8.children = items1;
-  items[1] = metroImportDefault(View, obj8);
-  obj6.children = items;
-  return metroImportDefault(View, obj6);
+  const items2 = [tmp38Result, timestampProducer(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.username, children: username })];
+  obj11.children = items2;
+  items1[1] = metroImportDefault(View, obj11);
+  obj9.children = items1;
+  items[1] = metroImportDefault(View, obj9);
+  obj7.children = items;
+  return metroImportDefault(View, obj7);
 });
 let closure_11 = { code: "(function BadgeSocialComparisonTsx1(){let[contentOpacity]=this.__closure;return{opacity:contentOpacity.get()};})" };
 size = fn(2);

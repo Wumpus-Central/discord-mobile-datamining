@@ -1,8 +1,8 @@
-// === Module 8174: AppStoreAgeSignalSupport ===
+// === Module 8146: AppStoreAgeSignalSupport ===
 
-// Module 8174 (AppStoreAgeSignalSupport)
+// Module 8146 (AppStoreAgeSignalSupport)
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import DeviceUtils from "DeviceUtils" /* 5284 */;
+import DeviceUtils from "DeviceUtils" /* 5256 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 26;

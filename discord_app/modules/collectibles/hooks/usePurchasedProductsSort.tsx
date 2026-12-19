@@ -1,8 +1,8 @@
-// === Module 17427: usePurchasedProductsSort ===
+// === Module 17483: usePurchasedProductsSort ===
 
-// Module 17427 (usePurchasedProductsSort)
+// Module 17483 (usePurchasedProductsSort)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8466 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -100,7 +100,7 @@ export function usePurchasedSkuIdsSort(arg0, arg1) {
           } else {
             let PARTIAL_OWNED_BUNDLE = closure_1_2.includes(product.skuId) ? constants.PURCHASED : constants.NOT_PURCHASED;
           }
-          tmp4Result = tmp4(8461);
+          tmp4Result = tmp4(8433);
         } else {
           items = product.items;
         }

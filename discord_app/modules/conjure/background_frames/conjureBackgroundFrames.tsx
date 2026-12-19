@@ -1,17 +1,19 @@
-// === Module 16740: conjureBackgroundFrames ===
+// === Module 16798: conjureBackgroundFrames ===
 
-// Module 16740 (conjureBackgroundFrames)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7928 */;
-import leaveFrame from "leaveFrame" /* 7951 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10018 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16657 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16741 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16743 */;
+// Module 16798 (conjureBackgroundFrames)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import leaveFrame from "leaveFrame" /* 7923 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11165 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16715 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16799 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16801 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 
 require = fn;
 function isRunningInBackground(surface) {
@@ -68,8 +70,8 @@ function closeBackgroundedConjureAppFrames(applicationId, arg1) {
   }
   obj = validateConjureAppFrame;
 }
-const FramesConstants = fn(5509);
-({ FrameIntent: closure_6, makeFrameId: metroImportDefault } = FramesConstants);
+const FramesConstants = fn(5481);
+({ FrameIntent: metroImportDefault, makeFrameId: closure_8 } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFrames.tsx");
 
@@ -77,7 +79,7 @@ export default function useConjureFrameHandoff(arg0, arg1) {
   closure_0 = arg0;
   let tmp = null;
   if (null != arg1) {
-    tmp = closure_7(arg0, arg1);
+    tmp = closure_8(arg0, arg1);
   }
   closure_1 = tmp;
   items = [arg0, tmp];
@@ -115,36 +117,36 @@ export default function useConjureFrameHandoff(arg0, arg1) {
       return () => {
         frame = frame.getFrame(closure_1_1);
         if (null != frame) {
-          let result = closure_0(dependencyMap[4]).shouldRunInBackgroundOnRelease(frame);
+          let result = closure_0(dependencyMap[5]).shouldRunInBackgroundOnRelease(frame);
           if (result) {
-            result = !closure_0(dependencyMap[4]).isBuilderPreviewFrame(frame);
-            const tmp14Result = closure_0(dependencyMap[4]);
+            result = !closure_0(dependencyMap[5]).isBuilderPreviewFrame(frame);
+            const tmp14Result = closure_0(dependencyMap[5]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[5]).hasOwnPictureInPicture(frame);
-            const obj2 = closure_1(dependencyMap[5]);
+            result = !closure_1(dependencyMap[6]).hasOwnPictureInPicture(frame);
+            const obj2 = closure_1(dependencyMap[6]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[5]).isInHostWindow(frame);
-            const obj3 = closure_1(dependencyMap[5]);
+            result = !closure_1(dependencyMap[6]).isInHostWindow(frame);
+            const obj3 = closure_1(dependencyMap[6]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[5]).isActivityPopoutOpen();
-            const obj4 = closure_1(dependencyMap[5]);
+            result = !closure_1(dependencyMap[6]).isActivityPopoutOpen();
+            const obj4 = closure_1(dependencyMap[6]);
           }
           const intent = frame.intent;
           if (result) {
             if (intent === constants.INLINE) {
-              closure_1(dependencyMap[6]).promoteFrame(closure_1_1);
-              const obj6 = closure_1(dependencyMap[6]);
+              closure_1(dependencyMap[7]).promoteFrame(closure_1_1);
+              const obj6 = closure_1(dependencyMap[7]);
             }
-            const result1 = closure_1(dependencyMap[5]).enterPictureInPicture(closure_1_1);
-            const obj7 = closure_1(dependencyMap[5]);
+            const result1 = closure_1(dependencyMap[6]).enterPictureInPicture(closure_1_1);
+            const obj7 = closure_1(dependencyMap[6]);
           } else if (intent === constants.MAIN) {
-            closure_1(dependencyMap[6]).demoteMainFrame(closure_1_1);
-            const obj5 = closure_1(dependencyMap[6]);
+            closure_1(dependencyMap[7]).demoteMainFrame(closure_1_1);
+            const obj5 = closure_1(dependencyMap[7]);
           }
-          const obj8 = closure_0(dependencyMap[4]);
+          const obj8 = closure_0(dependencyMap[5]);
         }
       };
     }
@@ -153,8 +155,15 @@ export default function useConjureFrameHandoff(arg0, arg1) {
 export { closeBackgroundedConjureAppFrames };
 export function returnToConjureFrameSurface(frame) {
   if (frame.intent === constants.INLINE) {
-    if (!obj3.isConjurePreviewSurface(frame.surface)) {
-      if (tmp6Result.isConjureApplication(frame.applicationId)) {
+    if (obj3.isConjureApplication(frame.applicationId)) {
+      if (tmp11Result.isConjurePreviewSurface(frame.surface)) {
+        const result = ConjureProjectStore.findProjectByApplicationId(frame.applicationId);
+        let tmp9 = null != result;
+        if (tmp9) {
+          tmp9 = openConjureProjectInBuilderDefault(result);
+        }
+        return tmp9;
+      } else {
         const channel = ChannelStore.getChannel(getChannelIdForEmbeddedSurfaceDefault(frame.surface));
         let openSurfaceChannelResult = null != channel;
         if (openSurfaceChannelResult) {
@@ -163,9 +172,9 @@ export function returnToConjureFrameSurface(frame) {
         }
         return openSurfaceChannelResult;
       }
-      tmp6Result = validateConjureAppFrame;
+      tmp11Result = conjurePreviewSurface;
     }
-    obj3 = conjurePreviewSurface;
+    obj3 = validateConjureAppFrame;
   }
   return false;
 }

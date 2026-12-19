@@ -1,32 +1,32 @@
-// === Module 15156: UserProfileAddGameActionSheet ===
+// === Module 15224: UserProfileAddGameActionSheet ===
 
-// Module 15156 (UserProfileAddGameActionSheet)
+// Module 15224 (UserProfileAddGameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import TableRow from "TableRow" /* 6952 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7955 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8318 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9006 */;
-import _mod9791 from "module_9791" /* 9791 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13566 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15155 */;
-import WidgetUtils from "WidgetUtils" /* 15162 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import TableRow from "TableRow" /* 6924 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7927 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8290 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
+import _mod9763 from "module_9763" /* 9763 */;
+import WidgetUtils from "WidgetUtils" /* 10914 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13637 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15223 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 15157 */;
+import WidgetStore from "WidgetStore" /* 10913 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(8891).TrackUserProfileEditActions;
+let closure_8 = fn(8863).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { searchBar: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12 }, list: null, loading: null, emptyState: null, emptyStateText: null, gameIcon: null, gameIconBackground: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12 };
 obj.list = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -255,7 +255,7 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     if (!closure_4) {
       if ("" !== query.trim()) {
         const obj2 = { keys: ["label"] };
-        let length = _mod9791.matchSorter(memo1, query, obj2).length;
+        let length = _mod9763.matchSorter(memo1, query, obj2).length;
       }
       return length;
     }

@@ -1,25 +1,25 @@
-// === Module 15936: GuildMediaStateStore ===
+// === Module 15994: GuildMediaStateStore ===
 
-// Module 15936 (GuildMediaStateStore)
+// Module 15994 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 15937 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5966 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 15995 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 
 require = fn;
 function markAllStale() {
@@ -245,7 +245,7 @@ function computeGuildMediaState(id) {
           const basicChannel = ChannelStore.getBasicChannel(item);
           let tmp2 = null != basicChannel;
           if (tmp2) {
-            tmp2 = closure_1(5942)(basicChannel, PermissionStore);
+            tmp2 = closure_1(5914)(basicChannel, PermissionStore);
           }
           return tmp2;
         });
@@ -256,12 +256,12 @@ function computeGuildMediaState(id) {
           _location = first.location;
         }
         let embeddedActivityLocationChannelId = obj5.getEmbeddedActivityLocationChannelId(_location);
-        let tmp29Result = tmp29(12471);
+        let tmp29Result = tmp29(11074);
         if (tmp29Result.isActivitiesInTextEnabled(ChannelStore.getChannel(embeddedActivityLocationChannelId))) {
           let someResult2 = found.length > 0;
         } else {
           someResult2 = found.some((location) => {
-            const channel = ChannelStore.getChannel(id(5249).getEmbeddedActivityLocationChannelId(location.location));
+            const channel = ChannelStore.getChannel(id(5221).getEmbeddedActivityLocationChannelId(location.location));
             let tmp2 = null != channel;
             if (tmp2) {
               tmp2 = isVoiceChannel(channel.type);
@@ -270,7 +270,7 @@ function computeGuildMediaState(id) {
           });
         }
         let obj4 = { audio: flag2, video: flag, screenshare: someResult, liveStage: someResult1, activeEvent: null, activity: null, isCurrentUserConnected: false };
-        let tmp29Result2 = tmp29(9248);
+        let tmp29Result2 = tmp29(9220);
         obj4.activeEvent = null != tmp29Result2.getGuildActiveEvent(arg0);
         obj4.activity = someResult2;
         return obj4;
@@ -309,7 +309,7 @@ function handleSelectedChannelChange() {
   }
   return tmp2;
 }
-const isVoiceChannel = fn(5182).isVoiceChannel;
+const isVoiceChannel = fn(5154).isVoiceChannel;
 const Constants = fn(1071);
 ({ BasicPermissions: closure_18, ME: closure_19 } = Constants);
 let closure_20 = Object.freeze({ audio: false, video: false, screenshare: false, liveStage: false, activeEvent: false, activity: false, isCurrentUserConnected: false });

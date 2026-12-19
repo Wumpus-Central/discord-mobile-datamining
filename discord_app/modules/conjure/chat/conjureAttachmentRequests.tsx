@@ -1,7 +1,7 @@
-// === Module 19355: conjureAttachmentRequests ===
+// === Module 11024: conjureAttachmentRequests ===
 
-// Module 19355 (conjureAttachmentRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15356 */;
+// Module 11024 (conjureAttachmentRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -33,7 +33,7 @@ let closure_4 = async function _importAttachmentFromUrl(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -162,7 +162,7 @@ let closure_8 = async function _deleteStagedAttachment(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -194,7 +194,7 @@ let closure_8 = async function _deleteStagedAttachment(arg0) {
         closure_130_0 = value;
         if (closure_130_0.ok) {
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;
@@ -229,7 +229,7 @@ let closure_10 = async function _getAttachmentUrl(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -319,7 +319,7 @@ let closure_11 = async function _isAttachmentAvailable(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

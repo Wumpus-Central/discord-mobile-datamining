@@ -1,22 +1,22 @@
-// === Module 7899: ChannelMemberStore ===
+// === Module 7871: ChannelMemberStore ===
 
-// Module 7899 (ChannelMemberStore)
+// Module 7871 (ChannelMemberStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import MurmurHashV3Default from "MurmurHashV3" /* 1254 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
-import ExperimentStore from "ExperimentStore" /* 5753 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
+import ExperimentStore from "ExperimentStore" /* 5725 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5696 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PresenceStore from "PresenceStore" /* 5716 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7900 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5668 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PresenceStore from "PresenceStore" /* 5688 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
 import UserStore from "UserStore" /* 1391 */;
 
 let require = fn;
@@ -195,7 +195,7 @@ prototype["insert"] = function insert(arg0, arg1) {
           if (null != guild) {
             role = GuildRoleStore.getRole(guild.id, id);
           }
-          let obj2 = { type: obj.GROUP, key: id, id, title: null, count: null, index: "fileFinishedImporting" };
+          let obj2 = { type: obj.GROUP, key: id, id, title: null, count: null, index: "assign" };
           let str = "";
           if (null != role) {
             str = role.name;
@@ -290,7 +290,7 @@ prototype["update"] = function update(arg0, arg1) {
           if (null != guild) {
             role = GuildRoleStore.getRole(guild.id, id2);
           }
-          let obj2 = { type: obj.GROUP, key: id2, id: id2, title: null, count: null, index: "fileFinishedImporting" };
+          let obj2 = { type: obj.GROUP, key: id2, id: id2, title: null, count: null, index: "assign" };
           let str = "";
           if (null != role) {
             str = role.name;

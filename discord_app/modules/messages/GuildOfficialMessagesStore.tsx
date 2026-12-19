@@ -1,14 +1,14 @@
-// === Module 15961: GuildOfficialMessagesStore ===
+// === Module 16019: GuildOfficialMessagesStore ===
 
-// Module 15961 (GuildOfficialMessagesStore)
+// Module 16019 (GuildOfficialMessagesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6237 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;

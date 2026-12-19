@@ -1,6 +1,6 @@
-// === Module 11035: NotificationSettingsStore ===
+// === Module 11203: NotificationSettingsStore ===
 
-// Module 11035 (NotificationSettingsStore)
+// Module 11203 (NotificationSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;

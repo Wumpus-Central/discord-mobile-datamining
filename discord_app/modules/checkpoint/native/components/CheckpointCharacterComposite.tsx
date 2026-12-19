@@ -1,9 +1,9 @@
-// === Module 12884: CheckpointCharacterComposite ===
+// === Module 12956: CheckpointCharacterComposite ===
 
-// Module 12884 (CheckpointCharacterComposite)
+// Module 12956 (CheckpointCharacterComposite)
 import jsxProd from "jsxProd" /* 21 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 ({ StyleSheet: c2, View: c3 } = get_ActivityIndicator);

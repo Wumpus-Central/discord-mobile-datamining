@@ -1,8 +1,8 @@
-// === Module 10162: UID ===
+// === Module 10134: UID ===
 
-// Module 10162 (UID)
-import uniqueIdDefault from "uniqueId" /* 5863 */;
-import useInitialValueDefault from "useInitialValue" /* 6814 */;
+// Module 10134 (UID)
+import uniqueIdDefault from "uniqueId" /* 5835 */;
+import useInitialValueDefault from "useInitialValue" /* 6786 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/core/web/UID.tsx");

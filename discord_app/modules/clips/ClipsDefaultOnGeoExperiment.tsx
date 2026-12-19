@@ -1,6 +1,6 @@
-// === Module 21273: ClipsDefaultOnGeoExperiment ===
+// === Module 21232: ClipsDefaultOnGeoExperiment ===
 
-// Module 21273 (ClipsDefaultOnGeoExperiment)
+// Module 21232 (ClipsDefaultOnGeoExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

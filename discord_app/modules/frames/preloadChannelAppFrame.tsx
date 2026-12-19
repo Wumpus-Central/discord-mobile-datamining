@@ -1,12 +1,12 @@
-// === Module 18774: preloadChannelAppFrame ===
+// === Module 18831: preloadChannelAppFrame ===
 
-// Module 18774 (preloadChannelAppFrame)
-import frameLaunchSteps from "frameLaunchSteps" /* 7930 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7932 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7933 */;
-import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7940 */;
-import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 18775 */;
-import FramesStore from "FramesStore" /* 5508 */;
+// Module 18831 (preloadChannelAppFrame)
+import frameLaunchSteps from "frameLaunchSteps" /* 7902 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7904 */;
+import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7906 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7915 */;
+import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 18832 */;
+import FramesStore from "FramesStore" /* 5480 */;
 
 require = fn;
 const size = fn(2);

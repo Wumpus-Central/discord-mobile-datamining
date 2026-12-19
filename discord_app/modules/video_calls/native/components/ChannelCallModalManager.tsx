@@ -1,9 +1,9 @@
-// === Module 14544: ChannelCallModalManager ===
+// === Module 14613: ChannelCallModalManager ===
 
-// Module 14544 (ChannelCallModalManager)
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9234 */;
+// Module 14613 (ChannelCallModalManager)
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 
 require = fn;

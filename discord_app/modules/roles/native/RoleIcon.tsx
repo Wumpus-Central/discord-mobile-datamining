@@ -1,9 +1,9 @@
-// === Module 7812: RoleIcon ===
+// === Module 7784: RoleIcon ===
 
-// Module 7812 (RoleIcon)
+// Module 7784 (RoleIcon)
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

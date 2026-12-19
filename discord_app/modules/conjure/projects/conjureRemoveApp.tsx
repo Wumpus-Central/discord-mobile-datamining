@@ -1,24 +1,24 @@
-// === Module 12773: conjureRemoveApp ===
+// === Module 10997: conjureRemoveApp ===
 
-// Module 12773 (conjureRemoveApp)
+// Module 10997 (conjureRemoveApp)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
-import conjureAppInServer from "conjureAppInServer" /* 7952 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10959 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
+import conjureAppInServer from "conjureAppInServer" /* 7924 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 
 const require = globalThis.__r;
 
@@ -36,11 +36,11 @@ function readConjureRemoveTarget(project) {
   if (null != guild) {
     let tmp5 = guild.id === project.guild_id;
     if (tmp5) {
-      tmp5 = "in_server" === found(7952).readConjureAppServerPresence(project);
-      const obj = found(7952);
+      tmp5 = "in_server" === found(7924).readConjureAppServerPresence(project);
+      const obj = found(7924);
     }
     if (tmp5) {
-      const result = found(7952).findConjureAppChannels(guild.id, project.application_id);
+      const result = found(7924).findConjureAppChannels(guild.id, project.application_id);
       found = result.filter((item) => PermissionStore.can(constants.MANAGE_CHANNELS, item));
       const obj5 = { projectName: project.name, appName: null, previewAppName: null, guildId: null, guildName: null, channelNames: null, keptChannelNames: null, canRemoveBot: null, canRemovePreviewBot: null };
       const application = ApplicationStore.getApplication(project.application_id);
@@ -73,14 +73,14 @@ function readConjureRemoveTarget(project) {
       obj5.channelNames = found.map(channelName);
       const found1 = result.filter((item) => !found.includes(item));
       obj5.keptChannelNames = found1.map(channelName);
-      const obj2 = found(7952);
-      const tmp6Result = found(7952);
-      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(7952).conjureProductionBotUserId(project));
+      const obj2 = found(7924);
+      const tmp6Result = found(7924);
+      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(7924).conjureProductionBotUserId(project));
       let canRemoveConjureBotResult = null == project.preview_application_id;
       if (!canRemoveConjureBotResult) {
-        const tmp6Result5 = tmp6(7952);
-        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(7952).conjurePreviewBotUserId(project));
-        const tmp6Result6 = tmp6(7952);
+        const tmp6Result5 = tmp6(7924);
+        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(7924).conjurePreviewBotUserId(project));
+        const tmp6Result6 = tmp6(7924);
       }
       obj5.canRemovePreviewBot = canRemoveConjureBotResult;
       return obj5;
@@ -91,7 +91,7 @@ function readConjureRemoveTarget(project) {
 function channelName(channel) {
   return useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
 }
-const isProjectOwner = fn(5481).isProjectOwner;
+const isProjectOwner = fn(5453).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 let items = [ConjureProjectStore, GuildStore, GuildChannelStore, GuildMemberStore, UserProfileStore, ApplicationStore, PermissionStore, UserStore, RelationshipStore];
 let closure_17 = [];
@@ -200,7 +200,7 @@ export function conjureRemoveAppKeptChannels(target) {
     const listFormat = new Intl.ListFormat(util.intl.currentLocale, { type: "conjunction" });
     const intl = util.intl;
     const obj = { channels: listFormat.format(keptChannelNames.map((item) => "#" + item)) };
-    return intl.formatToPlainString(_modDef4462.pE4Cec, obj);
+    return intl.formatToPlainString(_modDef4434.pE4Cec, obj);
   }
 }
 export function conjureTitleWithAppTag(arg0) {
@@ -209,12 +209,12 @@ export function conjureTitleWithAppTag(arg0) {
 export function conjureDeleteProjectBody(target) {
   ({ appName, guildName } = target);
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4462["9CvVB9"], { app, server });
+  return intl.formatToPlainString(_modDef4434["9CvVB9"], { app, server });
 }
 export function conjureUnpublishAppBody(project) {
   if ("guild" === project.install_scope) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4462["6upWvS"]);
+    return intl2.string(_modDef4434["6upWvS"]);
   } else {
     const supported_surfaces = project.supported_surfaces;
     let hasItem;
@@ -223,9 +223,9 @@ export function conjureUnpublishAppBody(project) {
     }
     const intl = util.intl;
     if (true === hasItem) {
-      let wve4kB = _modDef4462["2v0NoQ"];
+      let wve4kB = _modDef4434["2v0NoQ"];
     } else {
-      wve4kB = _modDef4462.wve4kB;
+      wve4kB = _modDef4434.wve4kB;
     }
     return intl.string(wve4kB);
   }

@@ -1,9 +1,9 @@
-// === Module 15153: RibbonIcon ===
+// === Module 15221: RibbonIcon ===
 
-// Module 15153 (RibbonIcon)
+// Module 15221 (RibbonIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod15154 from "module_15154" /* 15154 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod15222 from "module_15222" /* 15222 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RibbonIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15154, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15222, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

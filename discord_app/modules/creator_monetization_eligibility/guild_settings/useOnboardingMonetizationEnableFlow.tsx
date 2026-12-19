@@ -1,13 +1,13 @@
-// === Module 21179: useOnboardingMonetizationEnableFlow ===
+// === Module 21138: useOnboardingMonetizationEnableFlow ===
 
-// Module 21179 (useOnboardingMonetizationEnableFlow)
+// Module 21138 (useOnboardingMonetizationEnableFlow)
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(5197).isGuildOwner;
+const isGuildOwner = fn(5169).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_6, HelpdeskArticles: metroImportDefault, MarketingURLs: closure_8 } = Constants);
 const size = fn(2);
@@ -38,18 +38,18 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   if (features != null) {
     id = features.id;
   }
-  const tmp10 = refresh(21180);
-  ({ submittedRequest, error, loading, createEnableRequest } = refresh(21180)(id));
+  const tmp10 = refresh(21139);
+  ({ submittedRequest, error, loading, createEnableRequest } = refresh(21139)(id));
   let id1;
-  const tmp10Result = refresh(21180)(id);
+  const tmp10Result = refresh(21139)(id);
   if (features != null) {
     id1 = features.id;
   }
-  const tmp9ResultResult = refresh(21181)(id1);
+  const tmp9ResultResult = refresh(21140)(id1);
   refresh = tmp9ResultResult.refresh;
   ({ eligibility, loading: loading2, error: error2 } = tmp9ResultResult);
-  const tmp9Result = refresh(21181);
-  ({ isApplicationRejected, requestCooldownDuration } = refresh(21182)(eligibility));
+  const tmp9Result = refresh(21140);
+  ({ isApplicationRejected, requestCooldownDuration } = refresh(21141)(eligibility));
   let hasItem2;
   if (features != null) {
     const features3 = features.features;
@@ -64,7 +64,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     }
     tmp19 = true === hasItem3;
   }
-  const tmp16 = refresh(21182)(eligibility);
+  const tmp16 = refresh(21141)(eligibility);
   let id2;
   if (features != null) {
     id2 = features.id;

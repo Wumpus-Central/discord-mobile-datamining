@@ -1,6 +1,6 @@
-// === Module 18966: useRecomputeBlocksOnChunkBaseChange ===
+// === Module 19023: useRecomputeBlocksOnChunkBaseChange ===
 
-// Module 18966 (useRecomputeBlocksOnChunkBaseChange)
+// Module 19023 (useRecomputeBlocksOnChunkBaseChange)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

@@ -1,23 +1,23 @@
-// === Module 16678: channels ===
+// === Module 16736: channels ===
 
-// Module 16678 (channels)
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5972 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7883 */;
-import RPCErrorDefault from "RPCError" /* 7889 */;
-import botScopedAccess from "botScopedAccess" /* 7892 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8090 */;
-import RPCHelpers from "RPCHelpers" /* 14515 */;
-import guildVoice from "guildVoice" /* 16660 */;
+// Module 16736 (channels)
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import botScopedAccess from "botScopedAccess" /* 7864 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8062 */;
+import RPCHelpers from "RPCHelpers" /* 14584 */;
+import guildVoice from "guildVoice" /* 16718 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import SpeakingStore from "SpeakingStore" /* 6176 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SpeakingStore from "SpeakingStore" /* 6148 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 
 require = fn;
 let closure_18 = async function _validateUserAllowsJoiningVoice() {
@@ -65,17 +65,17 @@ let closure_19 = async function _getGuildVoiceSnapshot() {
   });
   return obj;
 };
-const ChannelRecord = fn(5182);
+const ChannelRecord = fn(5154);
 ({ isVoiceChannel: hasOwnProperty, isTextChannel: closure_6 } = ChannelRecord);
-let Constants = fn(6013);
+let Constants = fn(5985);
 ({ RPC_SCOPE_CONFIG, RPC_EMBEDDED_APP_SCOPE } = Constants);
 Constants = fn(1071);
 ({ Routes: closure_14, Permissions: closure_15, RPCCommands, RPCErrors: closure_16, ChannelTypes: closure_17 } = Constants);
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16664);
+let CONTEXT_MENU_ICON_NAMES = fn(16722);
 let obj3 = { scope: null, validateAccess: null, handler: null };
 let obj4 = {};
-let items = [fn(5972).OAuth2Scopes.RPC, fn(5972).OAuth2Scopes.GUILDS, fn(5972).OAuth2Scopes.GUILDS_CHANNELS_READ, fn(5972).OAuth2Scopes.BOT, fn(5972).OAuth2Scopes.SDK_SOCIAL_LAYER];
+let items = [fn(5944).OAuth2Scopes.RPC, fn(5944).OAuth2Scopes.GUILDS, fn(5944).OAuth2Scopes.GUILDS_CHANNELS_READ, fn(5944).OAuth2Scopes.BOT, fn(5944).OAuth2Scopes.SDK_SOCIAL_LAYER];
 obj4[RPC_SCOPE_CONFIG.ANY] = items;
 obj3.scope = obj4;
 obj3.validateAccess = function validateAccess(botScopeOnly) {
@@ -143,10 +143,10 @@ obj3.handler = function handler(args) {
   obj2 = guildVoice;
 };
 obj[RPCCommands.GET_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_CHANNEL, obj3);
-CONTEXT_MENU_ICON_NAMES = fn(16664);
+CONTEXT_MENU_ICON_NAMES = fn(16722);
 let obj6 = { scope: null, validateAccess: null, handler: null };
 let obj7 = {};
-const items1 = [fn(5972).OAuth2Scopes.RPC, fn(5972).OAuth2Scopes.BOT, fn(5972).OAuth2Scopes.SDK_SOCIAL_LAYER];
+const items1 = [fn(5944).OAuth2Scopes.RPC, fn(5944).OAuth2Scopes.BOT, fn(5944).OAuth2Scopes.SDK_SOCIAL_LAYER];
 obj7[RPC_SCOPE_CONFIG.ANY] = items1;
 obj6.scope = obj7;
 obj6.validateAccess = function validateAccess(args) {
@@ -168,10 +168,10 @@ obj6.handler = function handler(args) {
   let guild;
   if (obj.isGuildVoiceSocket(socket)) {
     const obj3 = { errorCode: constants3.INVALID_GUILD };
-    const tmp19 = new guild(7889)(obj3, "Invalid guild");
+    const tmp19 = new guild(7861)(obj3, "Invalid guild");
     throw tmp19;
   }
-  obj = socket(16660);
+  obj = socket(16718);
   const tmp3 = guild;
   const values = guild(12).values(ChannelStore.loadAllGuildAndPrivateChannelsFromDisk());
   let found = values;
@@ -182,7 +182,7 @@ obj6.handler = function handler(args) {
       if (null == guild) {
         const obj4 = { errorCode: constants3.INVALID_GUILD };
         const _HermesInternal = HermesInternal;
-        const tmp3Result1 = new tmp3(7889)(obj4, "Invalid guild id: " + guild_id);
+        const tmp3Result1 = new tmp3(7861)(obj4, "Invalid guild id: " + guild_id);
         throw tmp3Result1;
       } else {
         found = values.filter((guild_id) => guild_id.guild_id === guild.id);
@@ -210,10 +210,10 @@ obj6.handler = function handler(args) {
   return obj5;
 };
 obj[RPCCommands.GET_CHANNELS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_CHANNELS, obj6);
-CONTEXT_MENU_ICON_NAMES = fn(16664);
+CONTEXT_MENU_ICON_NAMES = fn(16722);
 let obj9 = { scope: null, validateAccess: null, handler: null };
 let obj10 = {};
-const items2 = [fn(5972).OAuth2Scopes.GUILDS_MEMBERS_READ, fn(5972).OAuth2Scopes.GUILDS_CHANNELS_READ, fn(5972).OAuth2Scopes.BOT];
+const items2 = [fn(5944).OAuth2Scopes.GUILDS_MEMBERS_READ, fn(5944).OAuth2Scopes.GUILDS_CHANNELS_READ, fn(5944).OAuth2Scopes.BOT];
 obj10[RPC_SCOPE_CONFIG.ANY] = items2;
 obj9.scope = obj10;
 obj9.validateAccess = function validateAccess(socket) {
@@ -250,10 +250,10 @@ obj9.handler = function handler(socket) {
   }
 };
 obj[RPCCommands.GET_CHANNEL_PERMISSIONS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_CHANNEL_PERMISSIONS, obj9);
-CONTEXT_MENU_ICON_NAMES = fn(16664);
+CONTEXT_MENU_ICON_NAMES = fn(16722);
 let obj12 = { scope: null, handler: null };
 let obj13 = {};
-const items3 = [fn(5972).OAuth2Scopes.RPC, RPC_EMBEDDED_APP_SCOPE, fn(5972).OAuth2Scopes.SDK_SOCIAL_LAYER];
+const items3 = [fn(5944).OAuth2Scopes.RPC, RPC_EMBEDDED_APP_SCOPE, fn(5944).OAuth2Scopes.SDK_SOCIAL_LAYER];
 obj13[RPC_SCOPE_CONFIG.ANY] = items3;
 obj12.scope = obj13;
 obj12.handler = function handler(args) {
@@ -414,7 +414,7 @@ obj12.handler = function handler(args) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -568,10 +568,10 @@ obj12.handler = function handler(args) {
   obj = require("guildVoice");
 };
 obj[RPCCommands.SELECT_VOICE_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.SELECT_VOICE_CHANNEL, obj12);
-CONTEXT_MENU_ICON_NAMES = fn(16664);
+CONTEXT_MENU_ICON_NAMES = fn(16722);
 const obj15 = { scope: null, handler: null };
 const obj16 = {};
-const items4 = [fn(5972).OAuth2Scopes.RPC, fn(5972).OAuth2Scopes.RPC_VOICE_READ];
+const items4 = [fn(5944).OAuth2Scopes.RPC, fn(5944).OAuth2Scopes.RPC_VOICE_READ];
 obj16[RPC_SCOPE_CONFIG.ANY] = items4;
 obj15.scope = obj16;
 obj15.handler = function handler(socket) {
@@ -589,9 +589,9 @@ obj15.handler = function handler(socket) {
   return transformChannelResult;
 };
 obj[RPCCommands.GET_SELECTED_VOICE_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_SELECTED_VOICE_CHANNEL, obj15);
-CONTEXT_MENU_ICON_NAMES = fn(16664);
+CONTEXT_MENU_ICON_NAMES = fn(16722);
 obj[RPCCommands.SELECT_TEXT_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.SELECT_TEXT_CHANNEL, {
-  scope: fn(5972).OAuth2Scopes.RPC,
+  scope: fn(5944).OAuth2Scopes.RPC,
   handler(args) {
     ({ server, socket } = args);
     args = args.args;
@@ -607,10 +607,10 @@ obj[RPCCommands.SELECT_TEXT_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(
     } else {
       const storeWaitResult = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num);
       const catchPromise = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num).catch(() => {
-        throw new channel_id(7889)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
+        throw new channel_id(7861)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
       });
       nextPromise1 = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num).catch(() => {
-        throw new channel_id(7889)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
+        throw new channel_id(7861)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
       }).then((type) => {
         if (null == type) {
           const obj4 = { errorCode: constants3.INVALID_CHANNEL };
@@ -630,20 +630,20 @@ obj[RPCCommands.SELECT_TEXT_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(
       }).then((result) => {
         [tmp, tmp2] = result;
         if (null == tmp2.guild_id) {
-          const privateChannel = channel_id(6169).selectPrivateChannel(tmp.id);
-          const obj3 = channel_id(6169);
+          const privateChannel = channel_id(6141).selectPrivateChannel(tmp.id);
+          const obj3 = channel_id(6141);
         } else if (PermissionStore.can(constants.VIEW_CHANNEL, tmp)) {
           socket(1100).replaceWith(closure_1_14.CHANNEL(tmp2.guild_id, tmp.id));
           const obj2 = socket(1100);
         } else {
           const obj = { errorCode: constants2.INVALID_CHANNEL };
-          const tmp9 = new channel_id(7889)(obj, "No permission to see channel");
+          const tmp9 = new channel_id(7861)(obj, "No permission to see channel");
           throw tmp9;
         }
         return tmp2;
       });
       const nextPromise = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num).catch(() => {
-        throw new channel_id(7889)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
+        throw new channel_id(7861)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
       }).then((type) => {
         if (null == type) {
           const obj4 = { errorCode: constants3.INVALID_CHANNEL };
@@ -665,9 +665,9 @@ obj[RPCCommands.SELECT_TEXT_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(
     return nextPromise1;
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(16664);
+CONTEXT_MENU_ICON_NAMES = fn(16722);
 const obj18 = {
-  scope: fn(5972).OAuth2Scopes.RPC,
+  scope: fn(5944).OAuth2Scopes.RPC,
   handler(args) {
     ({ server, socket } = args);
     args = args.args;
@@ -683,10 +683,10 @@ const obj18 = {
     } else {
       const storeWaitResult = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num);
       const catchPromise = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num).catch(() => {
-        throw new channel_id(7889)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
+        throw new channel_id(7861)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
       });
       nextPromise1 = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num).catch(() => {
-        throw new channel_id(7889)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
+        throw new channel_id(7861)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
       }).then((type) => {
         if (null == type) {
           const obj4 = { errorCode: constants3.INVALID_CHANNEL };
@@ -706,20 +706,20 @@ const obj18 = {
       }).then((result) => {
         [tmp, tmp2] = result;
         if (null == tmp2.guild_id) {
-          const privateChannel = channel_id(6169).selectPrivateChannel(tmp.id);
-          const obj3 = channel_id(6169);
+          const privateChannel = channel_id(6141).selectPrivateChannel(tmp.id);
+          const obj3 = channel_id(6141);
         } else if (PermissionStore.can(constants.VIEW_CHANNEL, tmp)) {
           socket(1100).replaceWith(closure_1_14.CHANNEL(tmp2.guild_id, tmp.id));
           const obj2 = socket(1100);
         } else {
           const obj = { errorCode: constants2.INVALID_CHANNEL };
-          const tmp9 = new channel_id(7889)(obj, "No permission to see channel");
+          const tmp9 = new channel_id(7861)(obj, "No permission to see channel");
           throw tmp9;
         }
         return tmp2;
       });
       const nextPromise = server.storeWait(socket, () => ChannelStore.getChannel(channel_id), num).catch(() => {
-        throw new channel_id(7889)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
+        throw new channel_id(7861)({ errorCode: constants2.SELECT_CHANNEL_TIMED_OUT }, "Request to select text channel timed out.");
       }).then((type) => {
         if (null == type) {
           const obj4 = { errorCode: constants3.INVALID_CHANNEL };
@@ -742,7 +742,7 @@ const obj18 = {
   }
 };
 obj[RPCCommands.CREATE_CHANNEL_INVITE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.CREATE_CHANNEL_INVITE, {
-  scope: fn(5972).OAuth2Scopes.RPC,
+  scope: fn(5944).OAuth2Scopes.RPC,
   handler(args) {
     args = args.args;
     const channel_id = args.channel_id;

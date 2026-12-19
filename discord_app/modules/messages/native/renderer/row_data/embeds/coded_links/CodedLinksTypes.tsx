@@ -1,6 +1,6 @@
-// === Module 13191: CodedLinksTypes ===
+// === Module 13263: CodedLinksTypes ===
 
-// Module 13191 (CodedLinksTypes)
+// Module 13263 (CodedLinksTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinksTypes.tsx");

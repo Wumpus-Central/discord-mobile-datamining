@@ -1,16 +1,16 @@
-// === Module 18580: MessageRequestsButton ===
+// === Module 18637: MessageRequestsButton ===
 
-// Module 18580 (MessageRequestsButton)
+// Module 18637 (MessageRequestsButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import IconButton from "IconButton" /* 8201 */;
-import _modDef10888 from "module_10888" /* 10888 */;
-import IconActionButton from "IconActionButton" /* 14882 */;
-import _mod18581 from "module_18581" /* 18581 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import IconButton from "IconButton" /* 8173 */;
+import _modDef10861 from "module_10861" /* 10861 */;
+import IconActionButton from "IconActionButton" /* 14951 */;
+import _mod18638 from "module_18638" /* 18638 */;
 import noop from "module_19" /* 19 */;
-import MessageRequestStore from "MessageRequestStore" /* 5504 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5505 */;
+import MessageRequestStore from "MessageRequestStore" /* 5476 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5477 */;
 
 const IconActionButtonDefault = IconActionButton;
 
@@ -32,12 +32,12 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod18581.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18638.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_9 = createStyles.createStyles({ buttonContainer: { position: "relative" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/MessageRequestsButton.tsx");
@@ -82,7 +82,7 @@ export default function MessageRequestsButton(alternateVariant) {
     obj3.children = items2;
     return React5(View, obj3);
   } else {
-    const obj6 = { source: _modDef10888, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
+    const obj6 = { source: _modDef10861, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
     const intl = util.intl;
     obj6.accessibilityLabel = intl.string(util.t.e7GWjQ);
     let str2;

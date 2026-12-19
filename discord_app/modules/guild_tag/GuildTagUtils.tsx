@@ -1,15 +1,15 @@
-// === Module 8822: GuildTagUtils ===
+// === Module 8794: GuildTagUtils ===
 
-// Module 8822 (GuildTagUtils)
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5265 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
+// Module 8794 (GuildTagUtils)
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5237 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildTagConstants = fn(8544);
+const GuildTagConstants = fn(8516);
 ({ GuildTagBadgeMediaProxySizes, GuildTagBadgeMediaProxySizesMobile: hasOwnProperty, GuildTagBadgeSize: closure_6 } = GuildTagConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);

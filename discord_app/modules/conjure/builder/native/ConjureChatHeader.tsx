@@ -1,12 +1,12 @@
-// === Module 19318: ConjureChatHeader ===
+// === Module 19375: ConjureChatHeader ===
 
-// Module 19318 (ConjureChatHeader)
+// Module 19375 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6984 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9210 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 19319 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6956 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 19376 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_7 = createStyles.createStyles((paddingTop) => {
   const obj = { header: { flexDirection: "row", alignItems: "center", flexShrink: 0, minHeight: paddingTop + PX_48, paddingTop, paddingStart: nativeDefault.space.PX_8, paddingEnd: nativeDefault.space.PX_16 }, back: null };
   const obj2 = { flexDirection: "row", alignItems: "center", flexShrink: 0, minHeight: paddingTop + PX_48, paddingTop, paddingStart: nativeDefault.space.PX_8, paddingEnd: nativeDefault.space.PX_16 };

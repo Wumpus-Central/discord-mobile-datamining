@@ -1,8 +1,8 @@
-// === Module 12130: useSortedOnboardingPrompts ===
+// === Module 12283: useSortedOnboardingPrompts ===
 
-// Module 12130 (useSortedOnboardingPrompts)
+// Module 12283 (useSortedOnboardingPrompts)
 import noop from "module_19" /* 19 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7564 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7536 */;
 
 const require = globalThis.__r;
 

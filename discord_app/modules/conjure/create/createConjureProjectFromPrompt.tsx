@@ -1,14 +1,14 @@
-// === Module 19758: createConjureProjectFromPrompt ===
+// === Module 19715: createConjureProjectFromPrompt ===
 
-// Module 19758 (createConjureProjectFromPrompt)
+// Module 19715 (createConjureProjectFromPrompt)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7920 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19759 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19716 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const sendUserMessage = fn(7964).sendUserMessage;
+const sendUserMessage = fn(7936).sendUserMessage;
 const prototype = function ConjurePromptUploadError() {
   return HermesBuiltin.applyArguments(new.target, new.target);
 }.prototype;
@@ -32,7 +32,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -121,7 +121,7 @@ export default function createConjureProjectFromPrompt(arg0) {
 export function describeConjurePromptCreateFailure(reason) {
   if (reason instanceof prototype) {
     const intl = util.intl;
-    let stringResult = intl.string(_modDef4462["903H7m"]);
+    let stringResult = intl.string(_modDef4434["903H7m"]);
   } else {
     stringResult = ConjureCreateErrors.getConjureCreateErrorMessage(reason);
     const tmpResult = ConjureCreateErrors;

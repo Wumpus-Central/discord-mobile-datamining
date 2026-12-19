@@ -1,6 +1,6 @@
-// === Module 8739: UserAffinitiesConstants ===
+// === Module 8711: UserAffinitiesConstants ===
 
-// Module 8739 (UserAffinitiesConstants)
+// Module 8711 (UserAffinitiesConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 8 * DurationsDefault.Millis.HOUR;

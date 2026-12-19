@@ -1,9 +1,9 @@
-// === Module 10917: Graphic ===
+// === Module 10890: Graphic ===
 
-// Module 10917 (Graphic)
-import native from "native" /* 5360 */;
-import GraphicTypes from "GraphicTypes" /* 5458 */;
-import FastImageDefault from "FastImage" /* 6051 */;
+// Module 10890 (Graphic)
+import native from "native" /* 5332 */;
+import GraphicTypes from "GraphicTypes" /* 5430 */;
+import FastImageDefault from "FastImage" /* 6023 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -62,7 +62,7 @@ function IllustrationGraphic(size) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const ASPECT_RATIO_MAP = { "21/9": 2.3333333333333335, "16/9": 1.7777777777777777, "6/4": 1.5, "2/1": 2, "1/1": 1 };
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_7 = createStyles.createStyles({ container: { width: "100%", justifyContent: "center", alignItems: "center", overflow: "hidden" }, image: { width: "100%", height: "100%" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/Graphic/native/Graphic.native.tsx");
@@ -104,7 +104,7 @@ export function Graphic(aspectRatio) {
     return tmp4;
   }, items);
   if (null == str) {
-    const obj = merged(5360);
+    const obj = merged(5332);
     graphicOwnAspectRatio = obj.getGraphicOwnAspectRatio(merged);
   }
   if (graphicOwnAspectRatio == null) {

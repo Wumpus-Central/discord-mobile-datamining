@@ -1,11 +1,11 @@
-// === Module 6752: MemberVerificationAlertRejected ===
+// === Module 6724: MemberVerificationAlertRejected ===
 
-// Module 6752 (MemberVerificationAlertRejected)
+// Module 6724 (MemberVerificationAlertRejected)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5698 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
 
 const require = fn;
 const jsxProd = fn(21);
@@ -71,7 +71,7 @@ export default function MemberVerificationAlertRejected(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -90,7 +90,7 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (stateFromStores2 != null) {
               isPending = stateFromStores2.isPending;
             }
-            const obj4 = v1(6750);
+            const obj4 = v1(6722);
             if (isPending) {
               v1 = 2;
               dependencyMap = 1;
@@ -124,9 +124,9 @@ export default function MemberVerificationAlertRejected(guildId) {
           if (closure_128_1 != null) {
             tmp6();
           }
-          const result = guildId(6780).openMemberVerificationModal(closure_128_0);
+          const result = guildId(6752).openMemberVerificationModal(closure_128_0);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp19) {
         dependencyMap = tmp;
@@ -165,7 +165,7 @@ export default function MemberVerificationAlertRejected(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -184,7 +184,7 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (stateFromStores2 != null) {
               isPending = stateFromStores2.isPending;
             }
-            const obj4 = v1(6750);
+            const obj4 = v1(6722);
             if (isPending) {
               v1 = 2;
               dependencyMap = 1;
@@ -218,9 +218,9 @@ export default function MemberVerificationAlertRejected(guildId) {
           if (closure_128_1 != null) {
             tmp6();
           }
-          const result = guildId(6780).openMemberVerificationModal(closure_128_0);
+          const result = guildId(6752).openMemberVerificationModal(closure_128_0);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp19) {
         dependencyMap = tmp;

@@ -1,9 +1,9 @@
-// === Module 18946: useChannelUnreadBadgeState ===
+// === Module 19003: useChannelUnreadBadgeState ===
 
-// Module 18946 (useChannelUnreadBadgeState)
-import NewChannelsStore from "NewChannelsStore" /* 9906 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+// Module 19003 (useChannelUnreadBadgeState)
+import NewChannelsStore from "NewChannelsStore" /* 9878 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 
 const require = globalThis.__r;
 

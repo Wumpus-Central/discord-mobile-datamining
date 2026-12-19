@@ -1,8 +1,8 @@
-// === Module 10976: applicationWidgetSurfaces ===
+// === Module 10968: applicationWidgetSurfaces ===
 
-// Module 10976 (applicationWidgetSurfaces)
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10977 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10978 */;
+// Module 10968 (applicationWidgetSurfaces)
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10969 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10970 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/applicationWidgetSurfaces.tsx");

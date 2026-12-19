@@ -1,6 +1,6 @@
-// === Module 21351: ? ===
+// === Module 21310: ? ===
 
-// Module 21351
+// Module 21310
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PlaneIllocon-1x.png.js");

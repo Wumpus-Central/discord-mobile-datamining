@@ -1,8 +1,8 @@
-// === Module 12520: trackGameOrganizationInviteJoinClicked ===
+// === Module 12605: trackGameOrganizationInviteJoinClicked ===
 
-// Module 12520 (trackGameOrganizationInviteJoinClicked)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
-import getGameOrganizationInviteAnalyticsPropertiesDefault from "getGameOrganizationInviteAnalyticsProperties" /* 12521 */;
+// Module 12605 (trackGameOrganizationInviteJoinClicked)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
+import getGameOrganizationInviteAnalyticsPropertiesDefault from "getGameOrganizationInviteAnalyticsProperties" /* 12606 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;

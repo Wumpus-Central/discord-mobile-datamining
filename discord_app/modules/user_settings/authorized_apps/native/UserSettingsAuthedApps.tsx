@@ -1,29 +1,29 @@
-// === Module 17283: UserSettingsAuthedApps ===
+// === Module 17339: UserSettingsAuthedApps ===
 
-// Module 17283 (UserSettingsAuthedApps)
+// Module 17339 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6068 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7456 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7460 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7770 */;
-import applications from "applications" /* 8005 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9321 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9330 */;
-import EmbedIcon from "EmbedIcon" /* 15341 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7428 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7742 */;
+import applications from "applications" /* 7977 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9293 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9302 */;
+import EmbedIcon from "EmbedIcon" /* 15406 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7704 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7676 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
-const FetchState = fn(7704).FetchState;
+const FetchState = fn(7676).FetchState;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { spinner: { padding: nativeDefault.space.PX_16 }, emptyText: null, headerDescription: null, appListHeader: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.emptyText = { marginTop: nativeDefault.space.PX_16 };
@@ -114,5 +114,5 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  return closure_10(app(6952).TableRow, obj2);
+  return closure_10(app(6924).TableRow, obj2);
 }

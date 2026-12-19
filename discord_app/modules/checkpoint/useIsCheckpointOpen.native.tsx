@@ -1,8 +1,8 @@
-// === Module 18975: useIsCheckpointOpen ===
+// === Module 19032: useIsCheckpointOpen ===
 
-// Module 18975 (useIsCheckpointOpen)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12874 */;
+// Module 19032 (useIsCheckpointOpen)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12946 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;

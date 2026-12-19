@@ -1,6 +1,6 @@
-// === Module 18368: CollectiblesShopSearchResultsStatus ===
+// === Module 18425: CollectiblesShopSearchResultsStatus ===
 
-// Module 18368 (CollectiblesShopSearchResultsStatus)
+// Module 18425 (CollectiblesShopSearchResultsStatus)
 import size from "module_2" /* 2 */;
 
 const CollectiblesShopSearchResultsStatus = { LOADING: "loading", RESULTS: "results", NO_RESULTS: "no_results", ERROR: "error" };

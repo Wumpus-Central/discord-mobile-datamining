@@ -1,19 +1,19 @@
-// === Module 20124: MessageRequestRowSenderDetails ===
+// === Module 20081: MessageRequestRowSenderDetails ===
 
-// Module 20124 (MessageRequestRowSenderDetails)
+// Module 20081 (MessageRequestRowSenderDetails)
 import nativeDefault from "native" /* 575 */;
 import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1420 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import MessageRequestPreviewDefault from "MessageRequestPreview" /* 20126 */;
-import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 20127 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import MessageRequestPreviewDefault from "MessageRequestPreview" /* 20083 */;
+import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 20084 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = { avatar: { borderRadius: fn(1189).AVATAR_SIZE_MAP[fn(undefined, 1189).AvatarSizes.NORMAL] / 2, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, avatarContainer: { marginRight: 16, alignItems: "flex-start", height: "100%" }, detailsContainer: { marginRight: 8, justifyContent: "flex-start", alignItems: "flex-start", flex: 1 }, messageDetails: { flexDirection: "row", alignItems: "center" }, username: null, timestampSeparator: null, messagePreview: null, usernameTextContainer: null };
 let obj3 = { borderRadius: fn(1189).AVATAR_SIZE_MAP[fn(undefined, 1189).AvatarSizes.NORMAL] / 2, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.username = { flexShrink: 1, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
@@ -44,12 +44,12 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     return tmp2;
   });
   let obj = otherUser(504);
-  const messageRequestRelativeTimestampText = otherUser(20125).useMessageRequestRelativeTimestampText(channel);
+  const messageRequestRelativeTimestampText = otherUser(20082).useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const rounded = Math.floor(random * utils_AvatarUtilsDefault.DEFAULT_AVATARS.length);
   const obj3 = { style: tmp.avatarContainer, children: null };
   if (null != otherUser) {
-    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration: "header" };
+    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration: "body-md/medium" };
     let avatarDecoration;
     if (otherUser != null) {
       avatarDecoration = otherUser.avatarDecoration;
@@ -78,18 +78,18 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     stringResult = intl.string(otherUser(1114).t["30mdIx"]);
   }
   obj9.children = stringResult;
-  const items2 = [closure_5(otherUser(5855).Text, obj9), ];
+  const items2 = [closure_5(otherUser(5827).Text, obj9), ];
   let tmp9Result = null != stateFromStores;
   if (tmp9Result) {
     const obj10 = { variant: "body-md/medium", color: "text-muted", children: null };
-    const items3 = [" ", otherUser(5527).getUserTag(otherUser)];
+    const items3 = [" ", otherUser(5499).getUserTag(otherUser)];
     obj10.children = items3;
-    tmp9Result = closure_6(otherUser(5855).Text, obj10);
-    const tmp2Result = otherUser(5527);
+    tmp9Result = closure_6(otherUser(5827).Text, obj10);
+    const tmp2Result = otherUser(5499);
   }
   items2[1] = tmp9Result;
   obj8.children = items2;
-  const items4 = [closure_6(otherUser(5855).Text, obj8), closure_5(otherUser(5855).Text, { style: tmp.timestampSeparator, variant: "body-xs/medium", color: "text-muted", children: "\u00B7" }), closure_5(otherUser(5855).Text, { variant: "body-xs/semibold", color: "text-muted", children: messageRequestRelativeTimestampText })];
+  const items4 = [closure_6(otherUser(5827).Text, obj8), closure_5(otherUser(5827).Text, { style: tmp.timestampSeparator, variant: "body-xs/medium", color: "text-muted", children: "\u00B7" }), closure_5(otherUser(5827).Text, { variant: "body-xs/semibold", color: "text-muted", children: messageRequestRelativeTimestampText })];
   obj7.children = items4;
   const items5 = [closure_6(View, obj7), , ];
   let tmp11Result = !flag;

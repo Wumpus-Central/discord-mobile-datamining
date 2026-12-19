@@ -1,19 +1,19 @@
-// === Module 19980: FriendsScreen ===
+// === Module 19937: FriendsScreen ===
 
-// Module 19980 (FriendsScreen)
+// Module 19937 (FriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
-import SendMessageIcon from "SendMessageIcon" /* 6062 */;
-import TableRow from "TableRow" /* 6952 */;
-import NoResultsDefault from "NoResults" /* 12108 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17508 */;
-import _modDef19149 from "module_19149" /* 19149 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import SendMessageIcon from "SendMessageIcon" /* 6034 */;
+import TableRow from "TableRow" /* 6924 */;
+import NoResultsDefault from "NoResults" /* 12261 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17564 */;
+import _modDef19206 from "module_19206" /* 19206 */;
 import noop from "module_19" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9927 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_8, flex: 1 }, requestsButtonContainer: null, emptyContainer: null, buttonContainer: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_8, flex: 1 };
 obj2.requestsButtonContainer = { marginHorizontal: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
@@ -80,7 +80,7 @@ export default function FriendsScreen() {
     }
     items = [];
     if (tmp2) {
-      const obj = { icon: _modDef19149, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
+      const obj = { icon: _modDef19206, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
       const intl = util.intl;
       obj.label = intl.string(util.t.fyA115);
       const intl2 = util.intl;
@@ -123,7 +123,7 @@ export default function FriendsScreen() {
       let v1IEawz = require;
       let obj9 = dependencyMap;
       let obj7 = { start: true, end: true, icon: null, trailing: null, label: null, subLabel: null, onPress: null };
-      const obj8 = { source: _modDef19149 };
+      const obj8 = { source: _modDef19206 };
       obj7.icon = metroImportDefault(TableRow.TableRow.Icon, obj8);
       obj7.trailing = metroImportDefault(TableRow.TableRow.Arrow, {});
       const intl5 = util.intl;

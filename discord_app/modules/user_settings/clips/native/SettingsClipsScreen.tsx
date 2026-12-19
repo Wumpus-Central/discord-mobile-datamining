@@ -1,12 +1,12 @@
-// === Module 17302: SettingsClipsScreen ===
+// === Module 17358: SettingsClipsScreen ===
 
-// Module 17302 (SettingsClipsScreen)
-import SettingBuilders from "SettingBuilders" /* 11993 */;
-import SettingLayoutDefault from "SettingLayout" /* 17002 */;
+// Module 17358 (SettingsClipsScreen)
+import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingLayoutDefault from "SettingLayout" /* 17058 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8586).MobileUserSettings;
+const MobileUserSettings = fn(8558).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/clips/native/SettingsClipsScreen.tsx");

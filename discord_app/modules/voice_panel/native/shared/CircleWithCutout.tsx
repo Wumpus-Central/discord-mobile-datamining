@@ -1,8 +1,8 @@
-// === Module 20490: CircleWithCutout ===
+// === Module 20447: CircleWithCutout ===
 
-// Module 20490 (CircleWithCutout)
-import inlineStyles from "inlineStyles" /* 8204 */;
-import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10063 */;
+// Module 20447 (CircleWithCutout)
+import inlineStyles from "inlineStyles" /* 8176 */;
+import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10035 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -67,5 +67,5 @@ export default noop.memo(function CircleWithCutout(arg0) {
   size.children = items2;
   return React4(inlineStylesDefault, size);
 });
-export const getBadgeLeft = fn(10063).getBadgeLeft;
-export const getBadgeTop = fn(10063).getBadgeTop;
+export const getBadgeLeft = fn(10035).getBadgeLeft;
+export const getBadgeTop = fn(10035).getBadgeTop;

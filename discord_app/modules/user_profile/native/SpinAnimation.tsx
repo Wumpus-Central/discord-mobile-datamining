@@ -1,8 +1,8 @@
-// === Module 16837: SpinAnimation ===
+// === Module 16894: SpinAnimation ===
 
-// Module 16837 (SpinAnimation)
+// Module 16894 (SpinAnimation)
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5881 */;
+import timing_timing from "timing/timing" /* 5853 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

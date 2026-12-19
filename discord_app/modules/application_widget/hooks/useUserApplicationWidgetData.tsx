@@ -1,21 +1,21 @@
-// === Module 19311: useUserApplicationWidgetData ===
+// === Module 19368: useUserApplicationWidgetData ===
 
-// Module 19311 (useUserApplicationWidgetData)
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7946 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8907 */;
-import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15269 */;
+// Module 19368 (useUserApplicationWidgetData)
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7918 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
+import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15332 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 7947 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7913 */;
+import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 7919 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-fn(7947).FetchState;
-const FetchState = fn(7913).FetchState;
+fn(7919).FetchState;
+const FetchState = fn(7885).FetchState;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_widget/hooks/useUserApplicationWidgetData.tsx");
 

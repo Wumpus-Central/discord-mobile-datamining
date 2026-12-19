@@ -1,9 +1,9 @@
-// === Module 13713: GuildPowerupRollbackSheet ===
+// === Module 13784: GuildPowerupRollbackSheet ===
 
-// Module 13713 (GuildPowerupRollbackSheet)
+// Module 13784 (GuildPowerupRollbackSheet)
 import jsxProd from "jsxProd" /* 21 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import PromoSheet from "PromoSheet" /* 10916 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import PromoSheet from "PromoSheet" /* 10889 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

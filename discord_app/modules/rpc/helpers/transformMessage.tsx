@@ -1,15 +1,15 @@
-// === Module 14516: transformMessage ===
+// === Module 14585: transformMessage ===
 
-// Module 14516 (transformMessage)
+// Module 14585 (transformMessage)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2125 */;
-import useMessageAuthor from "useMessageAuthor" /* 6641 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6819 */;
-import transformUserDefault from "transformUser" /* 7887 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14517 */;
+import useMessageAuthor from "useMessageAuthor" /* 6613 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
+import transformUserDefault from "transformUser" /* 7859 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14586 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 11061: SoundpackStore ===
+// === Module 11229: SoundpackStore ===
 
-// Module 11061 (SoundpackStore)
+// Module 11229 (SoundpackStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 11062 */;
+import Constants from "Constants" /* 11230 */;
 import size from "module_2" /* 2 */;
 
 const Soundpacks = Constants.Soundpacks;

@@ -1,9 +1,9 @@
-// === Module 9963: QuestOrbMultiplierHooks ===
+// === Module 9935: QuestOrbMultiplierHooks ===
 
-// Module 9963 (QuestOrbMultiplierHooks)
+// Module 9935 (QuestOrbMultiplierHooks)
 import initialize from "initialize" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9964 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9936 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;

@@ -1,21 +1,21 @@
-// === Module 11327: GIFPickerItemActionSheet ===
+// === Module 11492: GIFPickerItemActionSheet ===
 
-// Module 11327 (GIFPickerItemActionSheet)
+// Module 11492 (GIFPickerItemActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11311 */;
-import GifIcon from "GifIcon" /* 11328 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11476 */;
+import GifIcon from "GifIcon" /* 11493 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { contentWrapper: { paddingHorizontal: nativeDefault.space.PX_16 }, gifContainer: { flexDirection: "column", alignItems: "center" }, gifImage: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.gifImage = { borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };

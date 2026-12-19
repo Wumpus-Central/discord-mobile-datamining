@@ -1,24 +1,24 @@
-// === Module 12599: conjurePublishReview ===
+// === Module 12683: conjurePublishReview ===
 
-// Module 12599 (conjurePublishReview)
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10959 */;
+// Module 12683 (conjurePublishReview)
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4462.UnoAgo];
+let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4434.UnoAgo];
 let items1 = [items, , , , , ];
-let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4462["I88/iG"]];
+let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4434["I88/iG"]];
 items1[1] = items2;
-let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4462.skjf5I];
+let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4434.skjf5I];
 items1[2] = items3;
-let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4462.gXY1x1];
+let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4434.gXY1x1];
 items1[3] = items4;
-const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4462.Q9ruoM];
+const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4434.Q9ruoM];
 items1[4] = items5;
-const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4462.KR5R34];
+const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4434.KR5R34];
 items1[5] = items6;
 const items7 = [
   ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL,
@@ -57,7 +57,7 @@ export function conjureReviewComponents(supported_surfaces) {
     return obj;
   });
 }
-export const CONJURE_REVIEW_PERMISSION_LABELS = { screen_capture: _modDef4462["8/7kE7"], connect_user_to_voice: _modDef4462.uvDWXa };
+export const CONJURE_REVIEW_PERMISSION_LABELS = { screen_capture: _modDef4434["8/7kE7"], connect_user_to_voice: _modDef4434.uvDWXa };
 export function conjureAddedSurfaces(project) {
   let supported_surfaces = project.supported_surfaces;
   if (supported_surfaces == null) {
@@ -111,7 +111,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
         str = "adds_surfaces";
       }
       tmp = str2;
-      obj = set(10959);
+      obj = set(10939);
     }
   }
   return tmp;

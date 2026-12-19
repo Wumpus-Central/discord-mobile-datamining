@@ -1,18 +1,18 @@
-// === Module 7851: StorefrontUtils ===
+// === Module 7823: StorefrontUtils ===
 
-// Module 7851 (StorefrontUtils)
+// Module 7823 (StorefrontUtils)
 import applyDefault from "apply" /* 12 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import PriceUtils from "PriceUtils" /* 6123 */;
-import StorefrontTypes from "StorefrontTypes" /* 7853 */;
-import SlayerStorefrontPriceUtils from "SlayerStorefrontPriceUtils" /* 7854 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7855 */;
+import PriceUtils from "PriceUtils" /* 6095 */;
+import StorefrontTypes from "StorefrontTypes" /* 7825 */;
+import SlayerStorefrontPriceUtils from "SlayerStorefrontPriceUtils" /* 7826 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7827 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import UserStore from "UserStore" /* 1391 */;
-import SKUPricesStore from "SKUPricesStore" /* 7852 */;
+import SKUPricesStore from "SKUPricesStore" /* 7824 */;
 
 const require = globalThis.__r;
 
@@ -60,7 +60,7 @@ function useSKUPrice(sku) {
       if (null != stateFromStores1) {
         let tmp12 = stateFromStores1[SELF_PURCHASE];
         if (tmp12 == null) {
-          tmp12 = stateFromStores1[tmp4(undefined, 7853).StorefrontPurchaseType.SELF_PURCHASE];
+          tmp12 = stateFromStores1[tmp4(undefined, 7825).StorefrontPurchaseType.SELF_PURCHASE];
         }
         let found;
         if (tmp12 != null) {
@@ -236,7 +236,7 @@ export function transformStorefrontPricesServer(storefront_pricing) {
     const obj = { userPrice: null, prices: null };
     user_price = user_price.user_price;
     obj.userPrice = user_price.map((currency) => ({ currency: currency.currency, amount: currency.amount }));
-    obj.prices = closure_1_1(dependencyMap[6]).mapValues(user_price.prices, (arg0) => closure_1_1(closure_1_2[6]).mapValues(arg0, (arr) => arr.map(/* F94929 */ function() { ... })));
+    obj.prices = closure_1_1(dependencyMap[6]).mapValues(user_price.prices, (arg0) => closure_1_1(closure_1_2[6]).mapValues(arg0, (arr) => arr.map(/* F94825 */ function() { ... })));
     return obj;
   }));
   obj.rewardResultIdMap = applyDefault.mapValues(storefront_pricing.reward_result_id_map, (arg0) => applyDefault.mapValues(arg0, (type) => ({ type: type.type, amount: type.amount })));
@@ -344,7 +344,7 @@ export function useSKUOrbPrice(sku) {
       if (null != stateFromStores1) {
         let tmp12 = stateFromStores1[SELF_PURCHASE];
         if (tmp12 == null) {
-          tmp12 = stateFromStores1[tmp4(undefined, 7853).StorefrontPurchaseType.SELF_PURCHASE];
+          tmp12 = stateFromStores1[tmp4(undefined, 7825).StorefrontPurchaseType.SELF_PURCHASE];
         }
         let found;
         if (tmp12 != null) {

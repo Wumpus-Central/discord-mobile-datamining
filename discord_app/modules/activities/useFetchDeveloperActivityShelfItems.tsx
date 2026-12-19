@@ -1,12 +1,12 @@
-// === Module 13338: useFetchDeveloperActivityShelfItems ===
+// === Module 13409: useFetchDeveloperActivityShelfItems ===
 
-// Module 13338 (useFetchDeveloperActivityShelfItems)
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10025 */;
+// Module 13409 (useFetchDeveloperActivityShelfItems)
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9997 */;
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5514 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5486 */;
 
 require = fn;
-const DevShelfFetchState = fn(5514).DevShelfFetchState;
+const DevShelfFetchState = fn(5486).DevShelfFetchState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/useFetchDeveloperActivityShelfItems.tsx");
 

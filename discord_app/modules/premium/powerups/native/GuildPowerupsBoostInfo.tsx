@@ -1,14 +1,14 @@
-// === Module 13756: GuildPowerupsBoostInfo ===
+// === Module 13827: GuildPowerupsBoostInfo ===
 
-// Module 13756 (GuildPowerupsBoostInfo)
+// Module 13827 (GuildPowerupsBoostInfo)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8626 */;
-import BoostGemIcon from "BoostGemIcon" /* 10251 */;
-import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 13757 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8598 */;
+import BoostGemIcon from "BoostGemIcon" /* 10224 */;
+import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 13828 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

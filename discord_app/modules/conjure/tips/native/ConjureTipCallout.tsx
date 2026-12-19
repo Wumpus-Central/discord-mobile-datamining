@@ -1,13 +1,13 @@
-// === Module 19575: ConjureTipCallout ===
+// === Module 19532: ConjureTipCallout ===
 
-// Module 19575 (ConjureTipCallout)
+// Module 19532 (ConjureTipCallout)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import XSmallIcon from "XSmallIcon" /* 7036 */;
-import IconButton from "IconButton" /* 8201 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19413 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19570 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import XSmallIcon from "XSmallIcon" /* 7008 */;
+import IconButton from "IconButton" /* 8173 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 10999 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19527 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const firstLineInset = nativeDefault.space.PX_12 + 1;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { card: { gap: nativeDefault.space.PX_4 }, title: null, actions: null, dismiss: null };
 let obj3 = { gap: nativeDefault.space.PX_4 };
 obj2.title = { paddingRight: nativeDefault.space.PX_32 };

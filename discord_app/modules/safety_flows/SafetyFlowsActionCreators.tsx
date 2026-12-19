@@ -1,8 +1,8 @@
-// === Module 21333: SafetyFlowsActionCreators ===
+// === Module 21292: SafetyFlowsActionCreators ===
 
-// Module 21333 (SafetyFlowsActionCreators)
+// Module 21292 (SafetyFlowsActionCreators)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -40,7 +40,7 @@ let closure_7 = async function _resendVerificationCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

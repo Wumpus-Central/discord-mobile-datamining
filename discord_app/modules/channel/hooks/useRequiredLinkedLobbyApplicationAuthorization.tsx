@@ -1,10 +1,10 @@
-// === Module 13637: useRequiredLinkedLobbyApplicationAuthorization ===
+// === Module 13708: useRequiredLinkedLobbyApplicationAuthorization ===
 
-// Module 13637 (useRequiredLinkedLobbyApplicationAuthorization)
+// Module 13708 (useRequiredLinkedLobbyApplicationAuthorization)
 import _mod19 from "module_19" /* 19 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7704 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7763 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7770 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7676 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7735 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7742 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import size from "module_2" /* 2 */;
 

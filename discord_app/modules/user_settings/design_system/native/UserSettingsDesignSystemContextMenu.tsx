@@ -1,19 +1,19 @@
-// === Module 18252: UserSettingsDesignSystemContextMenu ===
+// === Module 18309: UserSettingsDesignSystemContextMenu ===
 
-// Module 18252 (UserSettingsDesignSystemContextMenu)
+// Module 18309 (UserSettingsDesignSystemContextMenu)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import _modDef6074 from "module_6074" /* 6074 */;
-import Card from "Card" /* 6954 */;
-import _modDef7559 from "module_7559" /* 7559 */;
-import _modDef8578 from "module_8578" /* 8578 */;
-import _modDef12141 from "module_12141" /* 12141 */;
-import _modDef12146 from "module_12146" /* 12146 */;
-import _modDef14029 from "module_14029" /* 14029 */;
-import _modDef18253 from "module_18253" /* 18253 */;
-import _modDef18254 from "module_18254" /* 18254 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import _modDef6046 from "module_6046" /* 6046 */;
+import Card from "Card" /* 6926 */;
+import _modDef7531 from "module_7531" /* 7531 */;
+import _modDef8550 from "module_8550" /* 8550 */;
+import _modDef12294 from "module_12294" /* 12294 */;
+import _modDef12299 from "module_12299" /* 12299 */;
+import _modDef14097 from "module_14097" /* 14097 */;
+import _modDef18310 from "module_18310" /* 18310 */;
+import _modDef18311 from "module_18311" /* 18311 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ function DemoContextMenu(align) {
         const obj2 = text(num[13]);
         const obj3 = { length };
         return Array.from({ length }).map((item, index) => {
-          const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "jumpNone" };
+          const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "getLastBreadcrumb" };
           let str = "default";
           if (index === closure_0 - 1) {
             str = "destructive";
@@ -68,7 +68,7 @@ function DemoContextMenu(align) {
       const _Array2 = Array;
       const obj4 = { length: num };
       mapped = Array.from(obj4).map((item, index) => {
-        const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "jumpNone" };
+        const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "getLastBreadcrumb" };
         let str = "default";
         if (index === closure_0 - 1) {
           str = "destructive";
@@ -103,9 +103,9 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [_modDef14029, _modDef7559, _modDef8578, _modDef12146, _modDef6074, _modDef18253, _modDef18254, _modDef12141];
+let items = [_modDef14097, _modDef7531, _modDef8550, _modDef12299, _modDef6046, _modDef18310, _modDef18311, _modDef12294];
 let closure_8 = ["Launch Probe!", "Activate Laser", "Teleport Widget", "Engage Hyperdrive", "Deploy Robots", "Initiate Time Warp", "Beam Up Snacks", "Hack Database", "Trigger Cosmic Boom", "Unleash Space Vortex", "Activate Cloaking Device"];
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flexDirection: "column", gap: 12, padding: 16 }, card: { gap: 12 }, divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 12 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

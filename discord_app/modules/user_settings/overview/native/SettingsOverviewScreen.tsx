@@ -1,15 +1,15 @@
-// === Module 20158: SettingsOverviewScreen ===
+// === Module 20115: SettingsOverviewScreen ===
 
-// Module 20158 (SettingsOverviewScreen)
+// Module 20115 (SettingsOverviewScreen)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17927 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17984 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 
 require = fn;
-const MobileUserSettings = fn(8586).MobileUserSettings;
+const MobileUserSettings = fn(8558).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/overview/native/SettingsOverviewScreen.tsx");

@@ -1,6 +1,6 @@
-// === Module 13093: useCheckpointCharacterLoadedTextureNames ===
+// === Module 13165: useCheckpointCharacterLoadedTextureNames ===
 
-// Module 13093 (useCheckpointCharacterLoadedTextureNames)
+// Module 13165 (useCheckpointCharacterLoadedTextureNames)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

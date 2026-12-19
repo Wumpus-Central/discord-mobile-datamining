@@ -1,21 +1,21 @@
-// === Module 8374: ThreadActionCreators ===
+// === Module 8346: ThreadActionCreators ===
 
-// Module 8374 (ThreadActionCreators)
+// Module 8346 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8402 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8403 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8375 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8375 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5261 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8401 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8347 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8373 */;
 
 const require = globalThis.__r;
 
@@ -44,11 +44,11 @@ function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
   obj.dispatch({ type: "THREAD_MEMBER_LOCAL_UPDATE", id: id.id, guildId: id.getGuildId(), userId: AuthenticationStore.getId(), isJoining });
 }
-let closure_4 = fn(5182).createChannelRecordFromServer;
-const PAGE_SIZE = fn(8375).PAGE_SIZE;
+let closure_4 = fn(5154).createChannelRecordFromServer;
+const PAGE_SIZE = fn(8347).PAGE_SIZE;
 const Constants = fn(1071);
 ({ Endpoints: closure_12, AbortCodes: map1, AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-const ChannelFlags = fn(5185).ChannelFlags;
+const ChannelFlags = fn(5157).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadActionCreators.tsx");
 
@@ -91,7 +91,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -149,7 +149,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -207,7 +207,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -362,7 +362,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -409,7 +409,7 @@ export default {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp9) {
           c0 = tmp;
           throw tmp9;
@@ -452,7 +452,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -524,7 +524,7 @@ export default {
                 dispatchThreadMemberLocalUpdate(closure_129_0, false);
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -566,7 +566,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -728,7 +728,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -875,7 +875,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

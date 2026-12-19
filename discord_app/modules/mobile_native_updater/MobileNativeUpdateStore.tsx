@@ -1,11 +1,11 @@
-// === Module 16620: MobileNativeUpdateStore ===
+// === Module 16677: MobileNativeUpdateStore ===
 
-// Module 16620 (MobileNativeUpdateStore)
+// Module 16677 (MobileNativeUpdateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MobileNativeUpdateUtils from "MobileNativeUpdateUtils" /* 15633 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 6080 */;
+import MobileNativeUpdateUtils from "MobileNativeUpdateUtils" /* 15693 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 6052 */;
 import size from "module_2" /* 2 */;
 
 ({ UPDATE_CONFIG: c3, UPDATE_CHECK_INTERVAL: closure_4 } = MobileNativeUpdateConstants);

@@ -1,8 +1,8 @@
-// === Module 5219: GuildEntityDao ===
+// === Module 5191: GuildEntityDao ===
 
-// Module 5219 (GuildEntityDao)
-import Table from "Table" /* 5211 */;
-import TableId from "TableId" /* 5213 */;
+// Module 5191 (GuildEntityDao)
+import Table from "Table" /* 5183 */;
+import TableId from "TableId" /* 5185 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

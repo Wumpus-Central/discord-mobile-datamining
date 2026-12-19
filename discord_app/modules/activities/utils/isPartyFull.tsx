@@ -1,6 +1,6 @@
-// === Module 12436: isPartyFull ===
+// === Module 12560: isPartyFull ===
 
-// Module 12436 (isPartyFull)
+// Module 12560 (isPartyFull)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isPartyFull.tsx");

@@ -1,10 +1,10 @@
-// === Module 17076: TwoFASetupStyles ===
+// === Module 17132: TwoFASetupStyles ===
 
-// Module 17076 (TwoFASetupStyles)
+// Module 17132 (TwoFASetupStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5327 */;
-import TextStyles from "TextStyles" /* 5940 */;
+import createStyles from "createStyles" /* 5299 */;
+import TextStyles from "TextStyles" /* 5912 */;
 import size from "module_2" /* 2 */;
 
 const obj = { text: { textAlign: "center", marginLeft: 20, marginRight: 20 }, modalHeader: null, modalBody: null };

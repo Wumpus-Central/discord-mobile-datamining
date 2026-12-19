@@ -1,13 +1,13 @@
-// === Module 21283: QuestFetchManager ===
+// === Module 21242: QuestFetchManager ===
 
-// Module 21283 (QuestFetchManager)
+// Module 21242 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import QuestsEligibility from "QuestsEligibility" /* 9832 */;
-import QuestActionCreators from "QuestActionCreators" /* 9843 */;
+import QuestsEligibility from "QuestsEligibility" /* 9804 */;
+import QuestActionCreators from "QuestActionCreators" /* 9815 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import QuestStore from "QuestStore" /* 9807 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import QuestStore from "QuestStore" /* 9779 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 require = fn;
 const DAY = DurationsDefault.Millis.DAY;
@@ -50,7 +50,7 @@ class QuestFetchManager extends tmp2 {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -68,7 +68,7 @@ class QuestFetchManager extends tmp2 {
                 lastFetchAttemptedAt._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp7) {
             c0 = tmp;

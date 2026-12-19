@@ -1,29 +1,29 @@
-// === Module 19077: SoundboardSoundPicker ===
+// === Module 19134: SoundboardSoundPicker ===
 
-// Module 19077 (SoundboardSoundPicker)
+// Module 19134 (SoundboardSoundPicker)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5766 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5767 */;
-import SoundboardTypes from "SoundboardTypes" /* 6842 */;
-import searchSounds from "searchSounds" /* 15382 */;
-import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19086 */;
+import HapticUtils from "HapticUtils" /* 5738 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5739 */;
+import SoundboardTypes from "SoundboardTypes" /* 6814 */;
+import searchSounds from "searchSounds" /* 15441 */;
+import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19143 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
-const ExpressionPickerStore = fn(19078);
+const ExpressionPickerStore = fn(19135);
 ({ setSearchQuery: closure_6, useExpressionPickerStore: metroImportDefault } = ExpressionPickerStore);
-let SoundboardPickerType = fn(6840).SoundboardPickerType;
+let SoundboardPickerType = fn(6812).SoundboardPickerType;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5327);
-let obj = { title: { marginBottom: 8 }, container: { flex: 1, alignItems: "center" }, header: { paddingHorizontal: fn(19079).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" }, body: { flex: 1, width: "100%" } };
+const createStyles = fn(5299);
+let obj = { title: { marginBottom: 8 }, container: { flex: 1, alignItems: "center" }, header: { paddingHorizontal: fn(19136).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" }, body: { flex: 1, width: "100%" } };
 let closure_14 = createStyles.createStyles(obj);
-let obj3 = { paddingHorizontal: fn(19079).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" };
+let obj3 = { paddingHorizontal: fn(19136).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSoundPicker.tsx");
 

@@ -1,10 +1,10 @@
-// === Module 9914: AppDatabaseManager ===
+// === Module 9886: AppDatabaseManager ===
 
-// Module 9914 (AppDatabaseManager)
+// Module 9886 (AppDatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Dispatcher from "Dispatcher" /* 572 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5223 */;
-import actions2 from "actions" /* 9915 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5195 */;
+import actions2 from "actions" /* 9887 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -71,7 +71,7 @@ prototype["executeModules"] = function executeModules(type, databaseResult) {
   if (null != value) {
     if (0 !== value.length) {
       if (null != databaseResult) {
-        if (stateResult === require("module_5207").DatabaseState.Open) {
+        if (stateResult === require("module_5179").DatabaseState.Open) {
           let combined = null;
           if (!set.has(type.type)) {
             const _HermesInternal2 = HermesInternal;

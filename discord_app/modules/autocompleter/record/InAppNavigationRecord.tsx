@@ -1,12 +1,12 @@
-// === Module 6200: InAppNavigationRecord ===
+// === Module 6172: InAppNavigationRecord ===
 
-// Module 6200 (InAppNavigationRecord)
-import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6211 */;
+// Module 6172 (InAppNavigationRecord)
+import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6183 */;
 import Record from "Record" /* 1411 */;
 
 require = fn;
 const Routes = fn(1071).Routes;
-const RewardFilterTypes = fn(6201).RewardFilterTypes;
+const RewardFilterTypes = fn(6173).RewardFilterTypes;
 const UserSettingsPath = fn(1081).UserSettingsPath;
 const InAppNavigationType = { SHOP: "SHOP", SHOP_ORBS_TAB: "SHOP_ORBS_TAB", NITRO_HOME: "NITRO_HOME", QUEST_HOME: "QUEST_HOME", QUEST_ORBS: "QUEST_ORBS", APPS_HOME: "APPS_HOME", SETTINGS: "SETTINGS", PLAYGROUND: "PLAYGROUND" };
 const prototype = function InAppNavigationRecord(collectionId) {

@@ -1,6 +1,6 @@
-// === Module 13990: HubEmailConnectionWaitlist ===
+// === Module 14058: HubEmailConnectionWaitlist ===
 
-// Module 13990 (HubEmailConnectionWaitlist)
+// Module 14058 (HubEmailConnectionWaitlist)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -8,7 +8,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center" }, header: { marginBottom: 16 }, title: { fontFamily: fn(1071).Fonts.PRIMARY_BOLD, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, fontSize: 24, textAlign: "center", marginBottom: 8 }, description: { textAlign: "center", marginBottom: 16 }, redesignButton: { paddingHorizontal: 16, width: "100%" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

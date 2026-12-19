@@ -1,13 +1,13 @@
-// === Module 16720: userSettings ===
+// === Module 16778: userSettings ===
 
-// Module 16720 (userSettings)
+// Module 16778 (userSettings)
 import LocaleStore from "LocaleStore" /* 2198 */;
 
 const RPCCommands = fn(1071).RPCCommands;
 const obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16664);
+const CONTEXT_MENU_ICON_NAMES = fn(16722);
 obj[RPCCommands.USER_SETTINGS_GET_LOCALE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.USER_SETTINGS_GET_LOCALE, {
-  scope: fn(5972).OAuth2Scopes.IDENTIFY,
+  scope: fn(5944).OAuth2Scopes.IDENTIFY,
   handler() {
     return { locale: LocaleStore.locale };
   }

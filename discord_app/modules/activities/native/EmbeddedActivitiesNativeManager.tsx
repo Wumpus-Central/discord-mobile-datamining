@@ -1,22 +1,22 @@
-// === Module 16765: EmbeddedActivitiesNativeManager ===
+// === Module 16823: EmbeddedActivitiesNativeManager ===
 
-// Module 16765 (EmbeddedActivitiesNativeManager)
+// Module 16823 (EmbeddedActivitiesNativeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5748 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
-import ChatInputUtils from "ChatInputUtils" /* 5921 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10075 */;
-import activityWebViewController from "activityWebViewController" /* 14498 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16766 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16767 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5720 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
+import ChatInputUtils from "ChatInputUtils" /* 5893 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10047 */;
+import activityWebViewController from "activityWebViewController" /* 14567 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16824 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16825 */;
 
 require = fn;
 const Constants = fn(1071);

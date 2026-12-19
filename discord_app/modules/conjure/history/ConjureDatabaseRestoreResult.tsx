@@ -1,6 +1,6 @@
-// === Module 19328: databaseRestoreResultFromStatus ===
+// === Module 11116: databaseRestoreResultFromStatus ===
 
-// Module 19328 (databaseRestoreResultFromStatus)
+// Module 11116 (databaseRestoreResultFromStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureDatabaseRestoreResult.tsx");

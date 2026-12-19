@@ -1,14 +1,14 @@
-// === Module 13743: GuildPowerupsDeactivateAlert ===
+// === Module 13814: GuildPowerupsDeactivateAlert ===
 
-// Module 13743 (GuildPowerupsDeactivateAlert)
+// Module 13814 (GuildPowerupsDeactivateAlert)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2932 from "module_2932" /* 2932 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13744 */;
-import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13745 */;
+import _modDef2902 from "module_2902" /* 2902 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13815 */;
+import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13816 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,13 +39,13 @@ export default function GuildPowerupsDeactivateAlert(arg0) {
   obj3.children = closure_4(require("CircleErrorIcon").CircleErrorIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "custom", style: { width: 40, height: 40 } });
   obj2.header = closure_4(View, obj3);
   const intl = require("util").intl;
-  obj2.title = intl.formatToPlainString(_modDef2932.iEBw1M, { perk: powerup.title });
+  obj2.title = intl.formatToPlainString(_modDef2902.iEBw1M, { perk: powerup.title });
   const intl2 = require("util").intl;
-  obj2.content = intl2.formatToPlainString(_modDef2932["7o0K+2"], { perk: powerup.title });
+  obj2.content = intl2.formatToPlainString(_modDef2902["7o0K+2"], { perk: powerup.title });
   let tmp7Result = null != error;
   if (tmp7Result) {
     const obj7 = { style: tmp.warningText, variant: "body-xs/semibold", color: "text-feedback-critical", children: error };
-    tmp7Result = closure_4(tmp5(5855).Text, obj7);
+    tmp7Result = closure_4(tmp5(5827).Text, obj7);
   }
   const obj8 = { children: null };
   items = [tmp7Result, , ];
@@ -58,7 +58,7 @@ export default function GuildPowerupsDeactivateAlert(arg0) {
     text: null
   };
   const intl3 = tmp5(1114).intl;
-  obj9.text = intl3.string(_modDef2932.PYPdl4);
+  obj9.text = intl3.string(_modDef2902.PYPdl4);
   items[1] = closure_4(require("AlertModal").AlertActionButton, obj9, "deactivate");
   const obj10 = {
     onPress() {

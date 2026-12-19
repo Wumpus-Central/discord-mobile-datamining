@@ -1,6 +1,6 @@
-// === Module 7501: config ===
+// === Module 7473: config ===
 
-// Module 7501 (config)
+// Module 7473 (config)
 import size from "module_2" /* 2 */;
 
 const designConfig = {

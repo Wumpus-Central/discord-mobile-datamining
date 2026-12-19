@@ -1,9 +1,9 @@
-// === Module 5513: TestModeStore ===
+// === Module 5485: TestModeStore ===
 
-// Module 5513 (TestModeStore)
+// Module 5485 (TestModeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5155 */;
+import UserSettings from "UserSettings" /* 5127 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2171 */;

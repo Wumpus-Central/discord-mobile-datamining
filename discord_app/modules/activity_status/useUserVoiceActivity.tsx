@@ -1,9 +1,9 @@
-// === Module 10741: useUserVoiceActivity ===
+// === Module 10714: useUserVoiceActivity ===
 
-// Module 10741 (useUserVoiceActivity)
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+// Module 10714 (useUserVoiceActivity)
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 
 const require = fn;
 function getVisibleUserVoiceActivity(arg0, arg1) {
@@ -75,7 +75,7 @@ function getVisibleUserVoiceActivity(arg0, arg1) {
 }
 const Permissions = fn(1082).Permissions;
 let closure_6 = { ChannelStore, PermissionStore, VoiceStateStore };
-let closure_7 = Object.freeze({ voiceState: "resolve", voiceChannel: "unicodeVersion" });
+let closure_7 = Object.freeze({ voiceState: "t", voiceChannel: "formatToPlainString" });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activity_status/useUserVoiceActivity.tsx");
 

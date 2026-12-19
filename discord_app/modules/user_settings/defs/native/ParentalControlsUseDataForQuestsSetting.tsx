@@ -1,20 +1,20 @@
-// === Module 18442: ParentalControlsUseDataForQuestsSetting ===
+// === Module 18499: ParentalControlsUseDataForQuestsSetting ===
 
-// Module 18442 (ParentalControlsUseDataForQuestsSetting)
+// Module 18499 (ParentalControlsUseDataForQuestsSetting)
 import util from "util" /* 1114 */;
-import _modDef2900 from "module_2900" /* 2900 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17142 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17146 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
+import _modDef2870 from "module_2870" /* 2870 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17198 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17202 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
 
 require = fn;
-const SettingBuilders = fn(11993);
+const SettingBuilders = fn(12146);
 const toggle = SettingBuilders.createToggle({
   useTitle: function useDataForQuestsSettingTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2900.ZhaNu8);
+    return intl.string(_modDef2870.ZhaNu8);
   },
-  parent: fn(8586).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8558).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useDataToSupportQuestsSettingValue() {
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     const ParentalControlledDropsOptedOut = ParentalControlledUserSettings.ParentalControlledDropsOptedOut;

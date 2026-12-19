@@ -1,19 +1,19 @@
-// === Module 20418: VoicePanelGridAlignmentSentry ===
+// === Module 20375: VoicePanelGridAlignmentSentry ===
 
-// Module 20418 (VoicePanelGridAlignmentSentry)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11799 */;
+// Module 20375 (VoicePanelGridAlignmentSentry)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import _toArray from "_toArray" /* 717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const VoicePanelModes = fn(11800).VoicePanelModes;
-const ParticipantTypes = fn(5521).ParticipantTypes;
+const VoicePanelModes = fn(11954).VoicePanelModes;
+const ParticipantTypes = fn(5493).ParticipantTypes;
 const map = new Map();
 let c12 = false;
 let closure_13 = { code: "(function VoicePanelGridAlignmentSentryTsx1(){let[mode,workletVoicePanelModesPanel,focused]=this.__closure;return mode.get()===workletVoicePanelModesPanel&&focused.get()==null;})" };
@@ -133,7 +133,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F149129 */ function() { ... });
+                                              obj.measureInWindow(/* F149041 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

@@ -1,9 +1,9 @@
-// === Module 20539: updateRules ===
+// === Module 20496: updateRules ===
 
-// Module 20539 (updateRules)
+// Module 20496 (updateRules)
 import native from "native" /* 1189 */;
 import _modDef2076 from "module_2076" /* 2076 */;
-import LinkingDefault from "Linking" /* 6043 */;
+import LinkingDefault from "Linking" /* 6015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

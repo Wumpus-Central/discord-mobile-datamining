@@ -1,14 +1,14 @@
-// === Module 13752: usePowerupGroupConfig ===
+// === Module 13823: usePowerupGroupConfig ===
 
-// Module 13752 (usePowerupGroupConfig)
+// Module 13823 (usePowerupGroupConfig)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import _modDef2932 from "module_2932" /* 2932 */;
-import GuildTagUtils from "GuildTagUtils" /* 8822 */;
-import _modDef13753 from "module_13753" /* 13753 */;
-import _modDef13754 from "module_13754" /* 13754 */;
+import _modDef2902 from "module_2902" /* 2902 */;
+import GuildTagUtils from "GuildTagUtils" /* 8794 */;
+import _modDef13824 from "module_13824" /* 13824 */;
+import _modDef13825 from "module_13825" /* 13825 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 const require = globalThis.__r;
 
@@ -33,15 +33,15 @@ export default function usePowerupGroupConfig(arg0, arg1) {
     if ("guildTagsBadgePacks" === group.group) {
       const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "JSON", forceStaticImages: "JSON" };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef2932.KC9HRW);
+      obj2.title = intl.string(_modDef2902.KC9HRW);
       const intl2 = util.intl;
-      obj2.description = intl2.string(_modDef2932.GJiSmP);
-      const obj3 = { staticUrl: _modDef13753, animatedUrl: _modDef13754 };
+      obj2.description = intl2.string(_modDef2902.GJiSmP);
+      const obj3 = { staticUrl: _modDef13824, animatedUrl: _modDef13825 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {
         const intl3 = util.intl;
-        stringResult = intl3.string(_modDef2932.lvk1Gc);
+        stringResult = intl3.string(_modDef2902.lvk1Gc);
       }
       obj2.disabledReason = stringResult;
       return obj2;

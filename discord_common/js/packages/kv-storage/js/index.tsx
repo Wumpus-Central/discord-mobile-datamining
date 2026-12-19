@@ -1,7 +1,7 @@
-// === Module 5207: ? ===
+// === Module 5179: ? ===
 
-// Module 5207
-import "module_5208";
+// Module 5179
+import "module_5180";
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

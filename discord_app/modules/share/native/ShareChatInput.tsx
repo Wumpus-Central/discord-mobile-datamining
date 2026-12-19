@@ -1,12 +1,12 @@
-// === Module 14935: ShareChatInput ===
+// === Module 15004: ShareChatInput ===
 
-// Module 14935 (ShareChatInput)
+// Module 15004 (ShareChatInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Pressables from "Pressables" /* 6961 */;
-import FormInputDefault from "FormInput" /* 8356 */;
-import ReactionIcon from "ReactionIcon" /* 9633 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10089 */;
+import Pressables from "Pressables" /* 6933 */;
+import FormInputDefault from "FormInput" /* 8328 */;
+import ReactionIcon from "ReactionIcon" /* 9605 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10061 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, flexDirection: "row", backgroundColor: nativeDefault.colors.SHARE_CHAT_INPUT_BACKGROUND, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_BORDER_RADIUS, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_PILL_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_DEFAULT, paddingHorizontal: nativeDefault.space.PX_12 }, chatInput: null, chatText: null, inputPlaceholder: null, emojiButton: null, focused: null };
 let obj3 = { flex: 1, flexDirection: "row", backgroundColor: nativeDefault.colors.SHARE_CHAT_INPUT_BACKGROUND, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_BORDER_RADIUS, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_PILL_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_DEFAULT, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.chatInput = { flex: 1, paddingVertical: 0, paddingHorizontal: nativeDefault.space.PX_4, maxHeight: 80 };

@@ -1,17 +1,17 @@
-// === Module 19472: ConjureAddToServerProfile ===
+// === Module 19429: ConjureAddToServerProfile ===
 
-// Module 19472 (ConjureAddToServerProfile)
+// Module 19429 (ConjureAddToServerProfile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import Card from "Card" /* 6954 */;
-import BottomSheetTextInput from "BottomSheetTextInput" /* 9344 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 19408 */;
-import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 19413 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import Card from "Card" /* 6926 */;
+import BottomSheetTextInput from "BottomSheetTextInput" /* 9316 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 10987 */;
+import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 10999 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -104,7 +104,7 @@ function ProfileImage(cover) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { coverColumn: { alignSelf: "center", width: "100%", maxWidth: 400 }, cover: { width: "100%", aspectRatio: 1.7777777777777777, borderRadius: nativeDefault.radii.md }, icon: null, tile: null, image: null, editCover: null, profile: null, text: null, name: null, description: null };
 let size = { alignSelf: "flex-start", width: nativeDefault.space.PX_48, height: nativeDefault.space.PX_48, borderRadius: nativeDefault.radii.md };
 obj2.icon = size;
@@ -117,13 +117,13 @@ obj2.profile = { gap: nativeDefault.space.PX_16 };
 let obj5 = { gap: nativeDefault.space.PX_16 };
 obj2.text = { gap: nativeDefault.space.PX_8 };
 let obj7 = {};
-const merged = Object.assign(fn(5855).TextStyleSheet["heading-lg/semibold"]);
+const merged = Object.assign(fn(5827).TextStyleSheet["heading-lg/semibold"]);
 obj7.color = nativeDefault.colors.TEXT_STRONG;
 obj7.alignSelf = "stretch";
 obj7.padding = 0;
 obj2.name = obj7;
 const obj8 = {};
-const merged1 = Object.assign(fn(5855).TextStyleSheet["body-sm/normal"]);
+const merged1 = Object.assign(fn(5827).TextStyleSheet["body-sm/normal"]);
 obj8.color = nativeDefault.colors.TEXT_SUBTLE;
 obj8.alignSelf = "stretch";
 obj8.padding = 0;
@@ -145,9 +145,9 @@ export default function ConjureAddToServerProfile(arg0) {
   if (editable) {
     const obj6 = { style: tmp.name, accessibilityLabel: null, placeholder: null, value: null, onChangeText: null, autoCorrect: false, spellCheck: false, maxLength: null, editable: null };
     const intl = util.intl;
-    obj6.accessibilityLabel = intl.string(_modDef4462.knevPu);
+    obj6.accessibilityLabel = intl.string(_modDef4434.knevPu);
     const intl2 = util.intl;
-    obj6.placeholder = intl2.string(_modDef4462["BC/eIO"]);
+    obj6.placeholder = intl2.string(_modDef4434["BC/eIO"]);
     ({ name: obj8.value, setName: obj8.onChangeText } = review);
     obj6.maxLength = ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH;
     obj6.editable = !saving;
@@ -160,9 +160,9 @@ export default function ConjureAddToServerProfile(arg0) {
     items2[1] = tmp4Result;
     const obj9 = { style: tmp.description, accessibilityLabel: null, placeholder: null, value: null, onChangeText: null, onSelectionChange: null, maxLength: null, multiline: true, scrollEnabled: false, editable: null };
     const intl3 = util.intl;
-    obj9.accessibilityLabel = intl3.string(_modDef4462.ynaGa1);
+    obj9.accessibilityLabel = intl3.string(_modDef4434.ynaGa1);
     const intl4 = util.intl;
-    obj9.placeholder = intl4.string(_modDef4462["I+3UTL"]);
+    obj9.placeholder = intl4.string(_modDef4434["I+3UTL"]);
     ({ description: obj10.value, setDescription: obj10.onChangeText } = identity);
     obj9.onSelectionChange = function onSelectionChange(nativeEvent) {
       let tmpResult;

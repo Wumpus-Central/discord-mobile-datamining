@@ -1,6 +1,6 @@
-// === Module 13155: useFriendsAnimationState ===
+// === Module 13227: useFriendsAnimationState ===
 
-// Module 13155 (useFriendsAnimationState)
+// Module 13227 (useFriendsAnimationState)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

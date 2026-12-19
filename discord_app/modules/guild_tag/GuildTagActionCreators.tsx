@@ -1,6 +1,6 @@
-// === Module 15644: GuildTagActionCreators ===
+// === Module 15704: GuildTagActionCreators ===
 
-// Module 15644 (GuildTagActionCreators)
+// Module 15704 (GuildTagActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -21,7 +21,7 @@ let closure_6 = async function _adoptGuildIdentity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

@@ -1,11 +1,11 @@
-// === Module 19774: ConjureAddToServerScene ===
+// === Module 19731: ConjureAddToServerScene ===
 
-// Module 19774 (ConjureAddToServerScene)
+// Module 19731 (ConjureAddToServerScene)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ConjureChatHeader from "ConjureChatHeader" /* 19318 */;
+import ConjureChatHeader from "ConjureChatHeader" /* 19375 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 
 require = fn;
 function AndroidReviewScrollView(isAtDescriptionEnd) {
@@ -232,7 +232,7 @@ get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let closure_10 = createStyles.createStyles((paddingTop, arg1, arg2) => {
   const obj = { page: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, header: null, back: null, content: null, footer: null, fade: null, actions: null };
   const obj2 = { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -248,7 +248,7 @@ let closure_10 = createStyles.createStyles((paddingTop, arg1, arg2) => {
   obj.actions = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: Math.max(arg1, nativeDefault.space.PX_16), gap: nativeDefault.space.PX_12 };
   return obj;
 });
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_11 = createStyles.createStyles((marginBottom) => {
   const obj = { scroll: { marginBottom } };
   return obj;
@@ -266,8 +266,8 @@ export default function ConjureAddToServerScene(projectId) {
   const stateFromStores = projectId(504).useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
   const obj3 = { guildId, platform: null };
   const obj2 = projectId(504);
-  obj3.platform = projectId(19320).CONJURE_NATIVE_PUBLISH_PLATFORM;
-  const tmp3Result = navigation(10979)(projectId, obj3);
+  obj3.platform = projectId(19377).CONJURE_NATIVE_PUBLISH_PLATFORM;
+  const tmp3Result = navigation(10955)(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];
   const effect = noop.useEffect(() => {

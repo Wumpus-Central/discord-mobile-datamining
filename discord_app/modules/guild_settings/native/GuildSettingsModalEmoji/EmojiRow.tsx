@@ -1,14 +1,14 @@
-// === Module 20888: GuildSettingsModalEmoji/EmojiRow ===
+// === Module 20844: GuildSettingsModalEmoji/EmojiRow ===
 
-// Module 20888 (GuildSettingsModalEmoji/EmojiRow)
+// Module 20844 (GuildSettingsModalEmoji/EmojiRow)
 import nativeDefault from "native" /* 575 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5277 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11278 */;
-import showEmojiOverflowActionSheetDefault from "showEmojiOverflowActionSheet" /* 20889 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11443 */;
+import showEmojiOverflowActionSheetDefault from "showEmojiOverflowActionSheet" /* 20845 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { flex: { flex: 1 }, flexCenterRow: { flexDirection: "row", alignItems: "center" }, nameContainer: { paddingVertical: 4, borderRadius: nativeDefault.radii.xs, alignItems: "center", flexDirection: "row" }, activeNameContainer: null, usernameContainer: null, emojiText: null, colon: null, username: null, emojiImage: null, overflowIcon: null };
 let PlatformUtils = fn(1382);
 let num = 4;

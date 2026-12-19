@@ -1,6 +1,6 @@
-// === Module 5994: AgeGatedFeature ===
+// === Module 5966: AgeGatedFeature ===
 
-// Module 5994 (AgeGatedFeature)
+// Module 5966 (AgeGatedFeature)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AgeGatedFeature.tsx");

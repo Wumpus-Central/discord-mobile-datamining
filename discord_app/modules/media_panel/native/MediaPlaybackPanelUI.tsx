@@ -1,35 +1,35 @@
-// === Module 20530: MediaPlaybackPanelUI ===
+// === Module 20487: MediaPlaybackPanelUI ===
 
-// Module 20530 (MediaPlaybackPanelUI)
+// Module 20487 (MediaPlaybackPanelUI)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import timingPresets from "timingPresets" /* 6791 */;
-import LayerScope from "LayerScope" /* 7756 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10059 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11804 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 20330 */;
-import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20332 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20529 */;
-import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20531 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import timingPresets from "timingPresets" /* 6763 */;
+import LayerScope from "LayerScope" /* 7728 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10031 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 20287 */;
+import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20289 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20486 */;
+import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20488 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14546 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14615 */;
 
 const _modDef1661 = _mod1661;
 const useMorphablePanelGestureDefault = useMorphablePanelGesture;
 
 require = fn;
 const useContext = fn(19).useContext;
-const MediaPlaybackPanelConstants = fn(16773);
+const MediaPlaybackPanelConstants = fn(16830);
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: closure_8 } = MediaPlaybackPanelConstants);
-const IS_IOS = fn(11801).IS_IOS;
-const BORDER_RADIUS_PHYSICS = fn(11800).BORDER_RADIUS_PHYSICS;
+const IS_IOS = fn(11955).IS_IOS;
+const BORDER_RADIUS_PHYSICS = fn(11954).BORDER_RADIUS_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = { wrapperAnimationPresets: { opacity: 0 }, wrapper: { position: "absolute", top: 0, left: 0, zIndex: 1 }, mask: null, maskElevation: null, maskEmptyElevation: null, content: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, overflow: "hidden", borderWidth: 1, borderRadius: nativeDefault.radii.xl, borderColor: nativeDefault.colors.CHAT_BORDER };
 obj2.mask = rect;

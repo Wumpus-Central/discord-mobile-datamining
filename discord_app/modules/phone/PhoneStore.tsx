@@ -1,9 +1,9 @@
-// === Module 7419: PhoneStore ===
+// === Module 7391: PhoneStore ===
 
-// Module 7419 (PhoneStore)
+// Module 7391 (PhoneStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5984 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5956 */;
 import size from "module_2" /* 2 */;
 
 function handleSetLocationMetadata(countryCode) {

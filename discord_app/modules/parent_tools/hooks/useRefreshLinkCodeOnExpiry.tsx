@@ -1,7 +1,7 @@
-// === Module 15590: useRefreshLinkCodeOnExpiry ===
+// === Module 15650: useRefreshLinkCodeOnExpiry ===
 
-// Module 15590 (useRefreshLinkCodeOnExpiry)
-import useStableCallbackDefault from "useStableCallback" /* 7440 */;
+// Module 15650 (useRefreshLinkCodeOnExpiry)
+import useStableCallbackDefault from "useStableCallback" /* 7412 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

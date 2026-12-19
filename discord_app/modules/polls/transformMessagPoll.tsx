@@ -1,6 +1,6 @@
-// === Module 6647: transformMessagPoll ===
+// === Module 6619: transformMessagPoll ===
 
-// Module 6647 (transformMessagPoll)
+// Module 6619 (transformMessagPoll)
 import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
 

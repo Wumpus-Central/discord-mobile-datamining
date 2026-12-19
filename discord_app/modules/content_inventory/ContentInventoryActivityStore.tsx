@@ -1,18 +1,18 @@
-// === Module 15909: ContentInventoryActivityStore ===
+// === Module 15963: ContentInventoryActivityStore ===
 
-// Module 15909 (ContentInventoryActivityStore)
+// Module 15963 (ContentInventoryActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityTypes from "ActivityTypes" /* 5717 */;
-import utils from "utils" /* 8806 */;
-import matchUtils from "matchUtils" /* 8914 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8915 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9110 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PresenceStore from "PresenceStore" /* 5716 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 9088 */;
+import ActivityTypes from "ActivityTypes" /* 5689 */;
+import utils from "utils" /* 8778 */;
+import matchUtils from "matchUtils" /* 8886 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8887 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9082 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PresenceStore from "PresenceStore" /* 5688 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 9060 */;
 
 require = fn;
 function entryToKey(content) {
@@ -24,7 +24,7 @@ function getMatchingActivity(author_type) {
   if (!obj.isEntryExpired(author_type)) {
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(9110).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(9082).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           if (type.type === ActivityTypes.ActivityTypes.PLAYING) {
@@ -48,7 +48,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8806);
+    tmpResult = tmp(8778);
   }
   return tmp3;
 }
@@ -155,7 +155,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8802).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8774).ContentInventoryEntryType.LISTENED_SESSION];
 new Set(items);
 const map = new Map();
 let set = new Set();

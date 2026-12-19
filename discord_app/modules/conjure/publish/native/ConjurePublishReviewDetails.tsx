@@ -1,20 +1,20 @@
-// === Module 19471: ConjurePublishReviewDetails ===
+// === Module 19428: ConjurePublishReviewDetails ===
 
-// Module 19471 (ConjurePublishReviewDetails)
+// Module 19428 (ConjurePublishReviewDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import AppsLockIcon2 from "AppsLockIcon" /* 6925 */;
-import Badge from "Badge" /* 6968 */;
-import ShieldIcon from "ShieldIcon" /* 11005 */;
-import conjurePublishReview from "conjurePublishReview" /* 12599 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12600 */;
-import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 19405 */;
-import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19472 */;
-import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19473 */;
-import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19474 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19475 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import AppsLockIcon2 from "AppsLockIcon" /* 6897 */;
+import Badge from "Badge" /* 6940 */;
+import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 10980 */;
+import ShieldIcon from "ShieldIcon" /* 11173 */;
+import conjurePublishReview from "conjurePublishReview" /* 12683 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12684 */;
+import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19429 */;
+import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19430 */;
+import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19431 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -199,8 +199,8 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { screen_capture: fn(9695).ScreenIcon, connect_user_to_voice: fn(6921).VoiceNormalIcon };
-const createStyles = fn(5327);
+let obj = { screen_capture: fn(9667).ScreenIcon, connect_user_to_voice: fn(6893).VoiceNormalIcon };
+const createStyles = fn(5299);
 let obj3 = { section: { gap: nativeDefault.space.PX_4 }, row: null, rowLabel: null, rowTrailing: null, readOnlyIcon: null, readOnlyText: null };
 let obj4 = { gap: nativeDefault.space.PX_4 };
 obj3.row = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: nativeDefault.space.PX_32 };
@@ -240,13 +240,13 @@ export default function ConjurePublishReviewDetails(onDescriptionSelectionChange
   items[1] = tmp8Result;
   const obj7 = { title: null, rows: null };
   let intl = util.intl;
-  obj7.title = intl.string(_modDef4462.BQlj3j);
+  obj7.title = intl.string(_modDef4434.BQlj3j);
   const botPermissions = review.botPermissions;
   obj7.rows = botPermissions.map((label) => closure_1_4(ContentRow, { icon: ShieldIcon.ShieldIcon, label }, label));
   items[2] = tmp11(RowSection, obj7);
   const obj8 = { title: null, rows: null };
   const intl2 = util.intl;
-  obj8.title = intl2.string(_modDef4462.LnqeFd);
+  obj8.title = intl2.string(_modDef4434.LnqeFd);
   const devicePermissions = review.devicePermissions;
   obj8.rows = devicePermissions.map((item) => {
     obj = { icon: closure_1_7[item], label: null };

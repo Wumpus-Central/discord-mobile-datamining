@@ -1,8 +1,8 @@
-// === Module 6671: ClipsEventTracker ===
+// === Module 6643: ClipsEventTracker ===
 
-// Module 6671 (ClipsEventTracker)
-import Constants from "Constants" /* 5531 */;
-import ClipsConstants from "ClipsConstants" /* 6669 */;
+// Module 6643 (ClipsEventTracker)
+import Constants from "Constants" /* 5503 */;
+import ClipsConstants from "ClipsConstants" /* 6641 */;
 import size from "module_2" /* 2 */;
 
 const ClipSignalTypes = ClipsConstants.ClipSignalTypes;

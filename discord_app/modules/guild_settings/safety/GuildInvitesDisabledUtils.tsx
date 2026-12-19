@@ -1,8 +1,8 @@
-// === Module 13548: GuildInvitesDisabledUtils ===
+// === Module 13619: GuildInvitesDisabledUtils ===
 
-// Module 13548 (GuildInvitesDisabledUtils)
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11034 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 13619 (GuildInvitesDisabledUtils)
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11202 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 

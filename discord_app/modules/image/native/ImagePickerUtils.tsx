@@ -1,6 +1,6 @@
-// === Module 6679: ImagePickerUtils ===
+// === Module 6651: ImagePickerUtils ===
 
-// Module 6679 (ImagePickerUtils)
+// Module 6651 (ImagePickerUtils)
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import size from "module_2" /* 2 */;
 

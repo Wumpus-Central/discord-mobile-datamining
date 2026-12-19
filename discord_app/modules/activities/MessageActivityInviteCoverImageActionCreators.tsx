@@ -1,6 +1,6 @@
-// === Module 15134: MessageActivityInviteCoverImageActionCreators ===
+// === Module 15203: MessageActivityInviteCoverImageActionCreators ===
 
-// Module 15134 (MessageActivityInviteCoverImageActionCreators)
+// Module 15203 (MessageActivityInviteCoverImageActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

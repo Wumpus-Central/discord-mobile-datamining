@@ -1,10 +1,10 @@
-// === Module 8190: useInitiateAgeVerification ===
+// === Module 8162: useInitiateAgeVerification ===
 
-// Module 8190 (useInitiateAgeVerification)
+// Module 8162 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8117 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8139 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8191 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8089 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8111 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8163 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -57,7 +57,7 @@ function useAgeVerificationRunner(onComplete) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -195,7 +195,7 @@ function useAgeVerificationRunner(onComplete) {
   };
 }
 const AbortCodes = fn(1071).AbortCodes;
-const SafetyToastType = fn(8112).SafetyToastType;
+const SafetyToastType = fn(8084).SafetyToastType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/hooks/useInitiateAgeVerification.tsx");
 

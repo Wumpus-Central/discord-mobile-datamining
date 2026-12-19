@@ -1,21 +1,21 @@
-// === Module 12124: openStaticChannelRoute ===
+// === Module 12277: openStaticChannelRoute ===
 
-// Module 12124 (openStaticChannelRoute)
+// Module 12277 (openStaticChannelRoute)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7829 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7801 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 require = fn;
-const StaticChannelRoute = fn(5185).StaticChannelRoute;
+const StaticChannelRoute = fn(5157).StaticChannelRoute;
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, Routes: closure_8 } = Constants);
-const GuildOnboardingTab = fn(7565).GuildOnboardingTab;
-let closure_10 = fn(7561).CHANNELS_AND_ROLES_MODAL_KEY;
+const GuildOnboardingTab = fn(7537).GuildOnboardingTab;
+let closure_10 = fn(7533).CHANNELS_AND_ROLES_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/native/openStaticChannelRoute.tsx");
 
@@ -31,13 +31,13 @@ export default function openStaticChannelRoute(arg0) {
         const features3 = guild.features;
         if (features3.has(constants.COMMUNITY)) {
           const obj3 = { guildId, defaultTab: GuildOnboardingTab.BROWSE };
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12125, dependencyMap.paths), obj3, closure_10);
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12278, dependencyMap.paths), obj3, closure_10);
         }
       } else if ("customize" === staticRoute) {
         const features2 = guild.features;
         if (features2.has(constants.COMMUNITY)) {
           const obj5 = { guildId, defaultTab: GuildOnboardingTab.CUSTOMIZE };
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12125, dependencyMap.paths), obj5, closure_10);
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12278, dependencyMap.paths), obj5, closure_10);
         }
       } else {
         if ("home" !== staticRoute) {
@@ -53,14 +53,14 @@ export default function openStaticChannelRoute(arg0) {
                       const _HermesInternal = HermesInternal;
                       const obj2 = ActionSheetActionCreatorsDefault;
                       const obj6 = { role, guildId };
-                      obj2.openLazy(asyncRequireImpl(12139, dependencyMap.paths), "GuildRoleConnectionsConnectAccountsActionSheet-" + role.id, obj6);
-                      const tmp9 = asyncRequireImpl(12139, dependencyMap.paths);
+                      obj2.openLazy(asyncRequireImpl(12292, dependencyMap.paths), "GuildRoleConnectionsConnectAccountsActionSheet-" + role.id, obj6);
+                      const tmp9 = asyncRequireImpl(12292, dependencyMap.paths);
                     }
                   }
                 }
               }
               const obj8 = { guildId };
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12148, dependencyMap.paths), obj8);
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12301, dependencyMap.paths), obj8);
             } else {
               GlobalUtils.assertNever(staticRoute);
             }

@@ -1,6 +1,6 @@
-// === Module 5333: CrossPlatformNativeUtils ===
+// === Module 5305: CrossPlatformNativeUtils ===
 
-// Module 5333 (CrossPlatformNativeUtils)
+// Module 5305 (CrossPlatformNativeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/CrossPlatformNativeUtils.native.tsx");

@@ -1,21 +1,21 @@
-// === Module 9906: NewChannelsStore ===
+// === Module 9878: NewChannelsStore ===
 
-// Module 9906 (NewChannelsStore)
+// Module 9878 (NewChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import NSFWContentGate from "NSFWContentGate" /* 6025 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7707 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8408 */;
+import NSFWContentGate from "NSFWContentGate" /* 5997 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7679 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8380 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 
 require = fn;
 function guildHasCommunity(nextResult) {
@@ -125,7 +125,7 @@ function pruneNewChannels() {
     closure_16[item] = new Set(items.filter((item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(closure_0, item)));
   });
 }
-let closure_7 = fn(5258).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5230).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_12, AnalyticsObjectTypes: map1, GuildFeatures: closure_14 } = Constants);
 let set = new Set();

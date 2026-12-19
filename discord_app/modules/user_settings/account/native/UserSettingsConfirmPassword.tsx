@@ -1,16 +1,16 @@
-// === Module 7458: UserSettingsConfirmPassword ===
+// === Module 7430: UserSettingsConfirmPassword ===
 
-// Module 7458 (UserSettingsConfirmPassword)
+// Module 7430 (UserSettingsConfirmPassword)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import TextInput from "TextInput" /* 7065 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7417 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7459 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7460 */;
-import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7462 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import TextInput from "TextInput" /* 7037 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7389 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7431 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
+import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -22,7 +22,7 @@ get_ActivityIndicator = fn(17);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { background: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: { paddingVertical: 12, paddingHorizontal: 16 }, title: { textAlign: "center" }, prompt: { marginTop: 8, lineHeight: 18, textAlign: "center" }, input: { marginTop: 24 }, button: { marginTop: 16 }, hint: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.hint = { color: nativeDefault.unsafe_rawColors.RED_400 };
@@ -53,7 +53,7 @@ class UserSettingsConfirmPasswordInner {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

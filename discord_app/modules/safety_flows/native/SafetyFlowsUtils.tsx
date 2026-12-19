@@ -1,12 +1,12 @@
-// === Module 21337: SafetyFlowsUtils ===
+// === Module 21296: SafetyFlowsUtils ===
 
-// Module 21337 (SafetyFlowsUtils)
+// Module 21296 (SafetyFlowsUtils)
 import util from "util" /* 1114 */;
-import _modDef3328 from "module_3328" /* 3328 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import constants from "constants" /* 20782 */;
-import types from "types" /* 21332 */;
+import _modDef3298 from "module_3298" /* 3298 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import constants from "constants" /* 20738 */;
+import types from "types" /* 21291 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -39,7 +39,7 @@ function navigateToScreenForTask(arr, task_type) {
     ModalActionCreatorsDefault.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
     const obj3 = { text: null, variant: "success" };
     const intl = util.intl;
-    obj3.text = intl.string(_modDef3328["/fHz9S"]);
+    obj3.text = intl.string(_modDef3298["/fHz9S"]);
     ToastActionCreatorsDefault.open("SAFETY_FLOWS_VERIFY_EMAIL_SUCCESS", obj3);
   } else {
     task_type = task_type.task_type;
@@ -115,7 +115,7 @@ export function useOnTaskComplete() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ export function useOnTaskComplete() {
             closure_129_0 = value;
             navigateToScreenForTask(data, closure_129_0);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp15) {
           c4 = tmp;

@@ -1,8 +1,8 @@
-// === Module 5175: isActionRequired ===
+// === Module 5147: isActionRequired ===
 
-// Module 5175 (isActionRequired)
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5172 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5173 */;
+// Module 5147 (isActionRequired)
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5144 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5145 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/core/isActionRequired.tsx");

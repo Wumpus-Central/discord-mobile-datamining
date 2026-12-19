@@ -1,35 +1,35 @@
-// === Module 9902: ChannelListState ===
+// === Module 9874: ChannelListState ===
 
-// Module 9902 (ChannelListState)
+// Module 9874 (ChannelListState)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ChannelListUtils from "ChannelListUtils" /* 5944 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7869 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9909 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import ChannelListUtils from "ChannelListUtils" /* 5916 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7841 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9881 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStatusStore from "ChannelStatusStore" /* 9903 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5966 */;
-import ImpersonateStore from "ImpersonateStore" /* 5233 */;
-import FavoritesSuggestionStore from "FavoritesSuggestionStore" /* 9904 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9905 */;
-import NewChannelsStore from "NewChannelsStore" /* 9906 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6259 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5261 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7714 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9901 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5524 */;
-import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 9907 */;
+import ChannelStatusStore from "ChannelStatusStore" /* 9875 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import ImpersonateStore from "ImpersonateStore" /* 5205 */;
+import FavoritesSuggestionStore from "FavoritesSuggestionStore" /* 9876 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9877 */;
+import NewChannelsStore from "NewChannelsStore" /* 9878 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6231 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7686 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
+import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 9879 */;
 
 require = fn;
 function computeSubtitle(type, arg1, arg2) {
@@ -223,12 +223,12 @@ function shouldShowInRecents(guild, record, initializationData) {
     return false;
   }
 }
-const ChannelRecord = fn(5182);
+const ChannelRecord = fn(5154);
 ({ ChannelRecordBase: closure_14, isGuildReadableType: closure_15, isThread: closure_16, THREADED_CHANNEL_TYPES: closure_17 } = ChannelRecord);
-const ChannelListGuildActionRow = fn(9908).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9880).ChannelListGuildActionRow;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_30, GuildFeatures: closure_31 } = Constants);
-const ChannelFlags = fn(5185).ChannelFlags;
+const ChannelFlags = fn(5157).ChannelFlags;
 const Permissions = fn(1082).Permissions;
 let c34 = "placeholder-channel-id";
 const keyExtractor = { CannotShow: 1, [1]: "CannotShow", DoNotShow: 2, [2]: "DoNotShow", WouldShowIfUncollapsed: 3, [3]: "WouldShowIfUncollapsed", Show: 4, [4]: "Show" };

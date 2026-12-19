@@ -1,27 +1,27 @@
-// === Module 20065: ChannelSettingsInstantInvites ===
+// === Module 20022: ChannelSettingsInstantInvites ===
 
-// Module 20065 (ChannelSettingsInstantInvites)
+// Module 20022 (ChannelSettingsInstantInvites)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import InstantInvite from "InstantInvite" /* 10818 */;
+import InstantInvite from "InstantInvite" /* 10791 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8373 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8345 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
-const FastestListDefault = tmp2(7521);
-const _modDef10905 = tmp2(10905);
-const _modDef10906 = tmp2(10906);
-const InstantInviteSelfMeasurerDefault = tmp2(20066);
+const FastestListDefault = tmp2(7493);
+const _modDef10878 = tmp2(10878);
+const _modDef10879 = tmp2(10879);
+const InstantInviteSelfMeasurerDefault = tmp2(20023);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 }, gap: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 };
 obj2.gap = { height: nativeDefault.space.PX_16 };
@@ -105,7 +105,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }, items7);
   if (!loading) {
     if (0 === memo1.length) {
-      const obj5 = { lightSource: _modDef10905, darkSource: _modDef10906, title: null, body: null };
+      const obj5 = { lightSource: _modDef10878, darkSource: _modDef10879, title: null, body: null };
       const intl = tmpResult(1114).intl;
       obj5.title = intl.string(tmpResult(1114).t["+nLJkZ"]);
       const intl2 = tmpResult(1114).intl;
@@ -123,7 +123,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }
   const obj8 = { style: tmp.content, children: null };
   tmp = closure_9;
-  const items8 = [closure_9(tmpResult(7504).SceneLoadingIndicator, {}), ];
+  const items8 = [closure_9(tmpResult(7476).SceneLoadingIndicator, {}), ];
   tmpResult = null;
   if (memo1.length > 0) {
     tmp2 = InstantInviteSelfMeasurerDefault;

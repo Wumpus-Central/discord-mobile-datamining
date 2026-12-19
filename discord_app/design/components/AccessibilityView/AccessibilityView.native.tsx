@@ -1,7 +1,7 @@
-// === Module 5835: AccessibilityView ===
+// === Module 5807: AccessibilityView ===
 
-// Module 5835 (AccessibilityView)
-import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5836 */;
+// Module 5807 (AccessibilityView)
+import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5808 */;
 import noop from "module_19" /* 19 */;
 import module_1661 from "module_1661" /* 1661 */;
 

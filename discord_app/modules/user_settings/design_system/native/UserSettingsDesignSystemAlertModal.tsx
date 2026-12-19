@@ -1,9 +1,9 @@
-// === Module 18244: UserSettingsDesignSystemAlertModal ===
+// === Module 18301: UserSettingsDesignSystemAlertModal ===
 
-// Module 18244 (UserSettingsDesignSystemAlertModal)
-import useAlertStore from "useAlertStore" /* 5777 */;
-import AlertModal from "AlertModal" /* 5781 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
+// Module 18301 (UserSettingsDesignSystemAlertModal)
+import useAlertStore from "useAlertStore" /* 5749 */;
+import AlertModal from "AlertModal" /* 5753 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +20,7 @@ function DemoModal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -49,7 +49,7 @@ function DemoModal() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp10) {
         c0 = tmp;
@@ -68,7 +68,7 @@ function openDemoModal() {
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_9 = createStyles.createStyles({ container: { padding: 16, flex: 1, alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/UserSettingsDesignSystemAlertModal.tsx");

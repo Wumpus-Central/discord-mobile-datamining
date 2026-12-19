@@ -1,12 +1,12 @@
-// === Module 20302: ExternalPipView ===
+// === Module 20259: ExternalPipView ===
 
-// Module 20302 (ExternalPipView)
-import ExternalPipDefault from "ExternalPip" /* 5639 */;
-import ExternalPipAutoEnterExperiment from "ExternalPipAutoEnterExperiment" /* 20305 */;
-import ExternalPipViewVideoDefault from "ExternalPipViewVideo" /* 20306 */;
+// Module 20259 (ExternalPipView)
+import ExternalPipDefault from "ExternalPip" /* 5611 */;
+import ExternalPipAutoEnterExperiment from "ExternalPipAutoEnterExperiment" /* 20262 */;
+import ExternalPipViewVideoDefault from "ExternalPipViewVideo" /* 20263 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AppFreezeStore from "AppFreezeStore" /* 9045 */;
+import AppFreezeStore from "AppFreezeStore" /* 9017 */;
 
 require = fn;
 function FreezeAfterLayoutPipView() {
@@ -32,11 +32,11 @@ const result = size.fileFinishedImporting("modules/external_pip/ExternalPipView.
 
 export default function ExternalPipView() {
   let obj = { disabled: null };
-  const tmp = callback(20303);
-  obj.disabled = !callback(5639).isSupported();
+  const tmp = callback(20260);
+  obj.disabled = !callback(5611).isSupported();
   const externalPipEnabled = tmp(obj).externalPipEnabled;
   closure_129_0 = undefined;
-  let obj2 = callback(5639);
+  let obj2 = callback(5611);
   [tmp3, closure_129_0] = noop.useState(false);
   callback = noop.useCallback((arg0) => {
     externalPipEnabled(arg0);
@@ -59,7 +59,7 @@ export default function ExternalPipView() {
   }, items);
   const items1 = [callback];
   const effect2 = noop.useEffect(() => {
-    closure_0 = callback(5639).addOnPipModeChangedListener((arg0) => {
+    closure_0 = callback(5611).addOnPipModeChangedListener((arg0) => {
       callback(arg0);
     });
     return () => {
@@ -72,7 +72,7 @@ export default function ExternalPipView() {
   }, items1);
   const items2 = [callback];
   const effect3 = noop.useEffect(() => {
-    closure_0 = callback(5639).addOnPipModeWillChangeListener(() => {
+    closure_0 = callback(5611).addOnPipModeWillChangeListener(() => {
       callback(true);
     });
     return () => {

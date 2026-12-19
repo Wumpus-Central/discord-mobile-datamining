@@ -1,7 +1,7 @@
-// === Module 5224: StartupData ===
+// === Module 5196: StartupData ===
 
-// Module 5224 (StartupData)
-import NativeAppDatabaseModuleDefault from "NativeAppDatabaseModule" /* 5225 */;
+// Module 5196 (StartupData)
+import NativeAppDatabaseModuleDefault from "NativeAppDatabaseModule" /* 5197 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_database/system/StartupData.native.tsx");

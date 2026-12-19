@@ -1,13 +1,13 @@
-// === Module 18111: DevToolsProfilingScreen ===
+// === Module 18168: DevToolsProfilingScreen ===
 
-// Module 18111 (DevToolsProfilingScreen)
+// Module 18168 (DevToolsProfilingScreen)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import TableRow from "TableRow" /* 6952 */;
-import TableRowGroup from "TableRowGroup" /* 7043 */;
-import ComponentProfiler from "ComponentProfiler" /* 11130 */;
-import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 18112 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import TableRow from "TableRow" /* 6924 */;
+import TableRowGroup from "TableRowGroup" /* 7015 */;
+import ComponentProfiler from "ComponentProfiler" /* 11296 */;
+import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 18169 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: null, monospace: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

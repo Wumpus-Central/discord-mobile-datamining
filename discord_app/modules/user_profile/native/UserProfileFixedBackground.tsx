@@ -1,10 +1,10 @@
-// === Module 16019: UserProfileFixedBackground ===
+// === Module 16077: UserProfileFixedBackground ===
 
-// Module 16019 (UserProfileFixedBackground)
-import native from "native" /* 5360 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import useUserProfileColors from "useUserProfileColors" /* 8895 */;
-import useUserProfileGradientColors from "useUserProfileGradientColors" /* 14980 */;
+// Module 16077 (UserProfileFixedBackground)
+import native from "native" /* 5332 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import useUserProfileColors from "useUserProfileColors" /* 8867 */;
+import useUserProfileGradientColors from "useUserProfileGradientColors" /* 15049 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

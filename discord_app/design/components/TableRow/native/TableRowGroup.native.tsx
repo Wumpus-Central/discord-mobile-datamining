@@ -1,11 +1,11 @@
-// === Module 7043: TableRowGroup ===
+// === Module 7015: TableRowGroup ===
 
-// Module 7043 (TableRowGroup)
+// Module 7015 (TableRowGroup)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5846 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import TableRowDivider from "TableRowDivider" /* 6949 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 6953 */;
+import useToken from "useToken" /* 5818 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import TableRowDivider from "TableRowDivider" /* 6921 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 6925 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ class TableRowGroupTitle {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flexShrink: 0 }, content: { borderRadius: nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS, overflow: "hidden", flexGrow: 1, flexShrink: 0, padding: 0 }, title: { marginBottom: 8 }, description: { marginBottom: 8 }, hasTrailingText: null, helperText: null };
 let obj3 = { borderRadius: nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS, overflow: "hidden", flexGrow: 1, flexShrink: 0, padding: 0 };
 obj2.hasTrailingText = { borderBottomLeftRadius: nativeDefault.radii.none, borderBottomRightRadius: nativeDefault.radii.none };

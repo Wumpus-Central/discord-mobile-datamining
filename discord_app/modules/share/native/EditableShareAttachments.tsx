@@ -1,10 +1,10 @@
-// === Module 15622: EditableShareAttachments ===
+// === Module 15682: EditableShareAttachments ===
 
-// Module 15622 (EditableShareAttachments)
-import UploadDefault from "Upload" /* 6664 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10095 */;
-import ShareUtils from "ShareUtils" /* 15623 */;
+// Module 15682 (EditableShareAttachments)
+import UploadDefault from "Upload" /* 6636 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10067 */;
+import ShareUtils from "ShareUtils" /* 15683 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -46,7 +46,7 @@ function EditableShareAttachmentTile(attachment) {
   ({ id: arr3[0], name: arr3[1] } = attachment);
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
-    const size = { uri: uri.uri, name: null, mimeType: null, width: null, height: null, originalSize: "fileFinishedImporting" };
+    const size = { uri: uri.uri, name: null, mimeType: null, width: null, height: null, originalSize: "assign" };
     let name = uri.filename;
     if (name == null) {
       name = attachment.name;
@@ -72,7 +72,7 @@ function EditableShareAttachmentTile(attachment) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -178,7 +178,7 @@ function EditableShareAttachmentTile(attachment) {
   return disabled(attachment(onRemove[12]).UploadAttachmentTile, obj);
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_6 = createStyles.createStyles({ carousel: { marginBottom: 0 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/share/native/EditableShareAttachments.tsx");

@@ -1,8 +1,8 @@
-// === Module 18519: components/MFA ===
+// === Module 18576: components/MFA ===
 
-// Module 18519 (components/MFA)
+// Module 18576 (components/MFA)
 import applyDefault from "apply" /* 12 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6004 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -23,7 +23,7 @@ export default function ConnectedMFA() {
   ({ inContainer, isMultiAccount } = obj);
   const navigation = isMultiAccount(1508).useNavigation();
   if (inContainer) {
-    inContainer = navigation(7420)();
+    inContainer = navigation(7392)();
   }
   const obj2 = isMultiAccount(1508);
   items = [AuthenticationStore];
@@ -56,7 +56,7 @@ export default function ConnectedMFA() {
       tmp13 = obj4;
     }
     obj3.headerRightContainerStyle = tmp13;
-    return jsx(isMultiAccount(18120).MFAModal, obj3);
+    return jsx(isMultiAccount(18177).MFAModal, obj3);
   } else {
     const tmpResult2 = isMultiAccount(1362);
     tmp4(575).space;

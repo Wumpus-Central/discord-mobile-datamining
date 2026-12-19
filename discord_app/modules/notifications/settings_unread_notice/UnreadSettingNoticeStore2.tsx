@@ -1,17 +1,17 @@
-// === Module 11907: UnreadSettingNoticeStore2 ===
+// === Module 12061: UnreadSettingNoticeStore2 ===
 
-// Module 11907 (UnreadSettingNoticeStore2)
+// Module 12061 (UnreadSettingNoticeStore2)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 11908 */;
+import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 12062 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 
 require = fn;
 function startInterval() {
@@ -123,7 +123,7 @@ function shouldTrackChannel(channelId) {
   }
 }
 const UserNotificationSettings = fn(1071).UserNotificationSettings;
-const UnreadSetting = fn(6196).UnreadSetting;
+const UnreadSetting = fn(6168).UnreadSetting;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 let items = [{ timeSinceJoin: DurationsDefault.Millis.HOUR, sends: 1, viewTime: DurationsDefault.Millis.MINUTE }, , , ];
 let obj = { timeSinceJoin: DurationsDefault.Millis.HOUR, sends: 1, viewTime: DurationsDefault.Millis.MINUTE };

@@ -1,11 +1,11 @@
-// === Module 10947: requestConjureDevicePermissions ===
+// === Module 10927: requestConjureDevicePermissions ===
 
-// Module 10947 (requestConjureDevicePermissions)
+// Module 10927 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10948 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10928 */;
 
 const require = fn;
 let closure_10 = async function _requestConjureDevicePermissions(arg0) {
@@ -19,7 +19,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -84,7 +84,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -238,7 +238,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
     }
   }
 };
-const FrameLayoutModes = fn(5509).FrameLayoutModes;
+const FrameLayoutModes = fn(5481).FrameLayoutModes;
 const set = new Set();
 const SECOND = DurationsDefault.Millis.SECOND;
 const size = fn(2);

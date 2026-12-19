@@ -1,20 +1,20 @@
-// === Module 18438: ParentalControlsGoreMediaFiltersFriendsDMsSetting ===
+// === Module 18495: ParentalControlsGoreMediaFiltersFriendsDMsSetting ===
 
-// Module 18438 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
+// Module 18495 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
 import util from "util" /* 1114 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8773 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17141 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17145 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8745 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17197 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17201 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
 
 require = fn;
-const SettingBuilders = fn(11993);
+const SettingBuilders = fn(12146);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;
     return intl.string(util.t["+uI23H"]);
   },
-  parent: fn(8586).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
+  parent: fn(8558).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
   useTrailing: function useGoreContentFriendsDmSettingValue() {
     const parentalControlledGoreContentSettings = useParentalControlSettings.useParentalControlledGoreContentSettings();
     let goreContentFriendDm;
@@ -31,7 +31,7 @@ const pressable = SettingBuilders.createPressable({
   onPress: function onGoreContentFriendsDmOnPress() {
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     if (null != selectedTeenId) {
-      const obj = selectedTeenId(17145);
+      const obj = selectedTeenId(17201);
       const obj3 = { title: null, subtitle: null, handlePress: null, currentValue: null, excluded: null };
       const intl = selectedTeenId(1114).intl;
       obj3.title = intl.string(selectedTeenId(1114).t["16/3Bi"]);
@@ -43,8 +43,8 @@ const pressable = SettingBuilders.createPressable({
       obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentFriendDm;
       items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];
       obj3.excluded = items;
-      const result = selectedTeenId(17151).handleSensitiveMediaFilterPress(obj3);
-      const obj2 = selectedTeenId(17151);
+      const result = selectedTeenId(17207).handleSensitiveMediaFilterPress(obj3);
+      const obj2 = selectedTeenId(17207);
     }
   },
   unsearchable: true

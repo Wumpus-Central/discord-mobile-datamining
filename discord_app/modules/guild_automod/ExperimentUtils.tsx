@@ -1,7 +1,7 @@
-// === Module 20821: guild_automod/ExperimentUtils ===
+// === Module 20777: guild_automod/ExperimentUtils ===
 
-// Module 20821 (guild_automod/ExperimentUtils)
-import AutomodExperiment from "AutomodExperiment" /* 20822 */;
+// Module 20777 (guild_automod/ExperimentUtils)
+import AutomodExperiment from "AutomodExperiment" /* 20778 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/ExperimentUtils.tsx");

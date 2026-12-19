@@ -1,18 +1,18 @@
-// === Module 20459: useVoicePanelDockPIPStream ===
+// === Module 20416: useVoicePanelDockPIPStream ===
 
-// Module 20459 (useVoicePanelDockPIPStream)
-import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+// Module 20416 (useVoicePanelDockPIPStream)
+import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20460 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20417 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const ParticipantTypes = fn(5521).ParticipantTypes;
+const ParticipantTypes = fn(5493).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockPIPStream.tsx");
 

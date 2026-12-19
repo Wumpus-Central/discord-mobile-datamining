@@ -1,20 +1,20 @@
-// === Module 17315: PremiumManageSubscriptionsSetting ===
+// === Module 17371: PremiumManageSubscriptionsSetting ===
 
-// Module 17315 (PremiumManageSubscriptionsSetting)
+// Module 17371 (PremiumManageSubscriptionsSetting)
 import util from "util" /* 1114 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10365 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10394 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10338 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10367 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(11993);
+const SettingBuilders = fn(12146);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["z5YcJ+"]);
   },
   parent: null,
-  IconComponent: fn(17316).SubscriptionIcon,
+  IconComponent: fn(17372).SubscriptionIcon,
   usePreNavigationAction: function useCanNavigateToPaymentSetting() {
     return noop.useCallback(() => {
       const isPaymentsBlocked = BlockedPaymentsCountryExperiment.getIsPaymentsBlocked();

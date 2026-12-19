@@ -1,10 +1,10 @@
-// === Module 19666: useConjureOverlayBackground ===
+// === Module 19623: useConjureOverlayBackground ===
 
-// Module 19666 (useConjureOverlayBackground)
+// Module 19623 (useConjureOverlayBackground)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7975 */;
+import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7947 */;
 
 const require = globalThis.__r;
 
@@ -57,7 +57,7 @@ export default function useConjureOverlayBackground(projectId, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -100,7 +100,7 @@ export default function useConjureOverlayBackground(projectId, arg1) {
               v0(closure_130_0);
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp22) {
           if (tmp4 === v0) {

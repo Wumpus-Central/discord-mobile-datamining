@@ -1,20 +1,20 @@
-// === Module 11043: isChannelFocused ===
+// === Module 11211: isChannelFocused ===
 
-// Module 11043 (isChannelFocused)
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
-import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5474 */;
-import useChatLayout from "useChatLayout" /* 5476 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 11045 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11046 */;
+// Module 11211 (isChannelFocused)
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5446 */;
+import useChatLayout from "useChatLayout" /* 5448 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 11213 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11214 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
-import NavigationHistoryStore from "NavigationHistoryStore" /* 11044 */;
-import VoicePanelStore from "VoicePanelStore" /* 8107 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import NavigationHistoryStore from "NavigationHistoryStore" /* 11212 */;
+import VoicePanelStore from "VoicePanelStore" /* 8079 */;
 
 const useChatLayoutDefault = useChatLayout;
 
-const NavigationRouteUtils = params(5472);
+const NavigationRouteUtils = params(5444);
 require = fn;
 function getFocusedChannelId() {
   let params = require;
@@ -139,7 +139,7 @@ function getFocusedChannelId() {
     }
   }
 }
-const CHANNEL_PREFIX = fn(11044).CHANNEL_PREFIX;
+const CHANNEL_PREFIX = fn(11212).CHANNEL_PREFIX;
 let c9 = null;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/isChannelFocused.native.tsx");

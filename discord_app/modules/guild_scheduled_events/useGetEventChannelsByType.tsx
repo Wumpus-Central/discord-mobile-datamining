@@ -1,10 +1,10 @@
-// === Module 9299: useGetEventChannelsByType ===
+// === Module 9271: useGetEventChannelsByType ===
 
-// Module 9299 (useGetEventChannelsByType)
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9256 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 9271 (useGetEventChannelsByType)
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9228 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 
@@ -51,8 +51,8 @@ function getEventChannelsByType(id, channelTypeFromEntity) {
     return items1;
   }
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5258).GUILD_VOCAL_CHANNELS_KEY;
-const PermissionsConstants = fn(9257);
+const GUILD_VOCAL_CHANNELS_KEY = fn(5230).GUILD_VOCAL_CHANNELS_KEY;
+const PermissionsConstants = fn(9229);
 ({ CREATE_GUILD_EVENT_VOICE_CHANNEL_PERMISSIONS: closure_6, CREATE_GUILD_EVENT_STAGE_CHANNEL_PERMISSIONS: metroImportDefault } = PermissionsConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useGetEventChannelsByType.tsx");

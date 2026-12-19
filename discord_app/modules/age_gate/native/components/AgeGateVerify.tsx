@@ -1,23 +1,23 @@
-// === Module 20575: AgeGateVerify ===
+// === Module 20532: AgeGateVerify ===
 
-// Module 20575 (AgeGateVerify)
+// Module 20532 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5992 */;
-import AgeGateUtils from "AgeGateUtils" /* 5998 */;
-import ButtonGroup from "ButtonGroup" /* 6187 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8135 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
+import AgeGateUtils from "AgeGateUtils" /* 5970 */;
+import ButtonGroup from "ButtonGroup" /* 6159 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { padding: nativeDefault.space.PX_16, flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_16 }, header: { textAlign: "center" }, body: { textAlign: "center" }, buttonWrapper: null };
 let obj3 = { padding: nativeDefault.space.PX_16, flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_16 };
-obj2.buttonWrapper = { width: "100%", maxWidth: fn(11796).BUTTON_GROUP_MAX_WIDTH };
+obj2.buttonWrapper = { width: "100%", maxWidth: fn(11950).BUTTON_GROUP_MAX_WIDTH };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/AgeGateVerify.tsx");

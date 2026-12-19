@@ -1,13 +1,13 @@
-// === Module 14971: getMediaViewerStateForScreen ===
+// === Module 15040: getMediaViewerStateForScreen ===
 
-// Module 14971 (getMediaViewerStateForScreen)
-import MediaSourceUtil from "MediaSourceUtil" /* 9021 */;
+// Module 15040 (getMediaViewerStateForScreen)
+import MediaSourceUtil from "MediaSourceUtil" /* 8993 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/media_viewer/native/getMediaViewerStateForScreen.tsx");
 
-export default function getMediaViewerStateForScreen(width, height, found2) {
-  const size = MediaSourceUtil.flattenSource(found2, true);
+export default function getMediaViewerStateForScreen(width, height, found1) {
+  const size = MediaSourceUtil.flattenSource(found1, true);
   if (null == size) {
     const size1 = { maximumZoomScale: 1, width, height };
     return size1;

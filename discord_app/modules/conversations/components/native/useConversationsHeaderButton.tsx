@@ -1,17 +1,17 @@
-// === Module 14875: useConversationsHeaderButton ===
+// === Module 14944: useConversationsHeaderButton ===
 
-// Module 14875 (useConversationsHeaderButton)
+// Module 14944 (useConversationsHeaderButton)
 import util from "util" /* 1114 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12164 */;
-import PaperIcon from "PaperIcon" /* 14876 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12317 */;
+import PaperIcon from "PaperIcon" /* 14945 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12165 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12318 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ConversationConstants = fn(5901);
+const ConversationConstants = fn(5873);
 ({ CONVERSATION_HAS_MORE_EXPIRATION_MS: hasOwnProperty, MOBILE_FETCH_LIMIT: closure_6, MOBILE_PREVIEW_MESSAGE_COUNT: metroImportDefault } = ConversationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/components/native/useConversationsHeaderButton.tsx");
@@ -47,7 +47,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

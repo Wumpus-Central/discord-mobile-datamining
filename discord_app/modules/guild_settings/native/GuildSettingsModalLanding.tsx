@@ -1,49 +1,49 @@
-// === Module 20793: GuildSettingsModalLanding ===
+// === Module 20749: GuildSettingsModalLanding ===
 
-// Module 20793 (GuildSettingsModalLanding)
+// Module 20749 (GuildSettingsModalLanding)
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import ClipboardListIcon from "ClipboardListIcon" /* 6747 */;
-import TableRow2 from "TableRow" /* 6952 */;
-import TableRowGroup from "TableRowGroup" /* 7043 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9340 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
-import ReactionIcon from "ReactionIcon" /* 9633 */;
-import StickerIcon from "StickerIcon" /* 11075 */;
-import StampIcon from "StampIcon" /* 12309 */;
-import RobotIcon from "RobotIcon" /* 12315 */;
-import HammerIcon from "HammerIcon" /* 12780 */;
-import SoundboardIcon from "SoundboardIcon" /* 13728 */;
-import _modDef15105 from "module_15105" /* 15105 */;
-import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20798 */;
-import ModerationIcon from "ModerationIcon" /* 20799 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import ClipboardListIcon from "ClipboardListIcon" /* 6719 */;
+import TableRow2 from "TableRow" /* 6924 */;
+import TableRowGroup from "TableRowGroup" /* 7015 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import ReactionIcon from "ReactionIcon" /* 9605 */;
+import StickerIcon from "StickerIcon" /* 11243 */;
+import StampIcon from "StampIcon" /* 12436 */;
+import RobotIcon from "RobotIcon" /* 12442 */;
+import HammerIcon from "HammerIcon" /* 12852 */;
+import SoundboardIcon from "SoundboardIcon" /* 13799 */;
+import _modDef15174 from "module_15174" /* 15174 */;
+import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20754 */;
+import ModerationIcon from "ModerationIcon" /* 20755 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18693 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18750 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 
 require = fn;
 function SettingsSection(guild) {
   guild = guild.guild;
   ({ isGuildAdmin, canManageGuild, canManageChannels, pushScreen: importDefault } = guild);
   ({ canManageWebhooks, canUnlinkChannelLobbies, categories } = guild);
-  const linkedGameOrganizationExperimentEnabled = guild(20794).useLinkedGameOrganizationExperimentEnabled(guild.id, "GuildSettingsModalLanding");
+  const linkedGameOrganizationExperimentEnabled = guild(20750).useLinkedGameOrganizationExperimentEnabled(guild.id, "GuildSettingsModalLanding");
   const obj2 = { label: null, arrow: true, icon: null, onPress: null };
   const intl = guild(1114).intl;
   obj2.label = intl.string(guild(1114).t["/dp6yY"]);
-  const obj = guild(20794);
-  obj2.icon = closure_15(guild(6952).TableRow.Icon, { IconComponent: guild(6068).CircleInformationIcon });
+  const obj = guild(20750);
+  obj2.icon = closure_15(guild(6924).TableRow.Icon, { IconComponent: guild(6040).CircleInformationIcon });
   obj2.onPress = function onPress() {
     return importDefault(constants2.OVERVIEW);
   };
-  items = [closure_15(guild(6952).TableRow, obj2, "overview")];
+  items = [closure_15(guild(6924).TableRow, obj2, "overview")];
   const currentUser = UserStore.getCurrentUser();
   if (!canManageChannels) {
     let canManageACategoryResult = null != currentUser;
@@ -56,13 +56,13 @@ function SettingsSection(guild) {
     const obj5 = { label: null, arrow: true, icon: null, onPress: null };
     const intl2 = tmp(1114).intl;
     obj5.label = intl2.string(tmp(1114).t.OGiMXJ);
-    const obj6 = { IconComponent: tmp(20795).ChannelListIcon };
-    obj5.icon = closure_15(tmp(6952).TableRow.Icon, obj6);
+    const obj6 = { IconComponent: tmp(20751).ChannelListIcon };
+    obj5.icon = closure_15(tmp(6924).TableRow.Icon, obj6);
     obj5.onPress = function onPress() {
       guild = GuildSettingsModalChannelsStore.initGuild(guild.id);
       importDefault(constants2.CHANNELS);
     };
-    items.push(closure_15(tmp(6952).TableRow, obj5, "channels"));
+    items.push(closure_15(tmp(6924).TableRow, obj5, "channels"));
   }
   let tmp10 = canManageGuild;
   if (!canManageGuild) {
@@ -75,12 +75,12 @@ function SettingsSection(guild) {
     const obj7 = { label: null, arrow: true, icon: null, onPress: null };
     const intl3 = tmp(1114).intl;
     obj7.label = intl3.string(tmp(1114).t.CIsNZw);
-    const obj8 = { IconComponent: tmp(20062).PuzzlePieceIcon };
-    obj7.icon = closure_15(tmp(6952).TableRow.Icon, obj8);
+    const obj8 = { IconComponent: tmp(20019).PuzzlePieceIcon };
+    obj7.icon = closure_15(tmp(6924).TableRow.Icon, obj8);
     obj7.onPress = function onPress() {
       return importDefault(constants2.INTEGRATIONS);
     };
-    items.push(closure_15(tmp(6952).TableRow, obj7, "integrations"));
+    items.push(closure_15(tmp(6924).TableRow, obj7, "integrations"));
   }
   let tmp12 = isGuildAdmin;
   if (isGuildAdmin) {
@@ -89,51 +89,51 @@ function SettingsSection(guild) {
   if (tmp12) {
     const obj9 = { label: null, arrow: true, badge: "beta", icon: null, onPress: null };
     const intl4 = tmp(1114).intl;
-    obj9.label = intl4.string(_modDef2706["81y3Y1"]);
-    const obj10 = { IconComponent: tmp(9619).ExperimentalGameControllerLinkIcon };
-    obj9.icon = closure_15(tmp(6952).TableRow.Icon, obj10);
+    obj9.label = intl4.string(_modDef2708["81y3Y1"]);
+    const obj10 = { IconComponent: tmp(9591).ExperimentalGameControllerLinkIcon };
+    obj9.icon = closure_15(tmp(6924).TableRow.Icon, obj10);
     obj9.onPress = function onPress() {
       return importDefault(constants2.LINKED_GAME_ORGANIZATION);
     };
-    items.push(closure_15(tmp(6952).TableRow, obj9, "linked-game-organization"));
+    items.push(closure_15(tmp(6924).TableRow, obj9, "linked-game-organization"));
   }
-  const obj3 = { IconComponent: guild(6068).CircleInformationIcon };
+  const obj3 = { IconComponent: guild(6040).CircleInformationIcon };
   if (tmpResult.canUseMobileServerTagSettings(guild.id)) {
     const obj11 = { label: null, arrow: true, icon: null, onPress: null };
     const intl5 = tmp(1114).intl;
     obj11.label = intl5.string(tmp(1114).t["2QmKZ2"]);
-    const obj12 = { IconComponent: tmp(8975).TagIcon };
-    obj11.icon = closure_15(tmp(6952).TableRow.Icon, obj12);
+    const obj12 = { IconComponent: tmp(8947).TagIcon };
+    obj11.icon = closure_15(tmp(6924).TableRow.Icon, obj12);
     obj11.onPress = function onPress() {
       return importDefault(constants2.TAG);
     };
-    items.push(closure_15(tmp(6952).TableRow, obj11, "server-tag"));
+    items.push(closure_15(tmp(6924).TableRow, obj11, "server-tag"));
   }
   if (isGuildAdmin) {
-    isGuildAdmin = tmp(20797).canSeeVanityUrlSettings(guild);
-    const tmpResult2 = tmp(20797);
+    isGuildAdmin = tmp(20753).canSeeVanityUrlSettings(guild);
+    const tmpResult2 = tmp(20753);
   }
   if (isGuildAdmin) {
     const obj13 = { label: null, arrow: true, icon: null, onPress: null };
     const intl6 = tmp(1114).intl;
     obj13.label = intl6.string(tmp(1114).t["5XZKy/"]);
-    const obj14 = { IconComponent: tmp(6060).LinkIcon };
-    obj13.icon = closure_15(tmp(6952).TableRow.Icon, obj14);
+    const obj14 = { IconComponent: tmp(6032).LinkIcon };
+    obj13.icon = closure_15(tmp(6924).TableRow.Icon, obj14);
     obj13.onPress = function onPress() {
       return importDefault(constants2.VANITY_URL);
     };
-    items.push(closure_15(tmp(6952).TableRow, obj13, "vanity"));
+    items.push(closure_15(tmp(6924).TableRow, obj13, "vanity"));
   }
   if (canManageGuild) {
     const obj15 = { label: null, arrow: true, icon: null, onPress: null };
     const intl7 = tmp(1114).intl;
     obj15.label = intl7.string(tmp(1114).t.KUw7Ss);
-    const obj16 = { source: _modDef15105 };
-    obj15.icon = closure_15(tmp(6952).TableRow.Icon, obj16);
+    const obj16 = { source: _modDef15174 };
+    obj15.icon = closure_15(tmp(6924).TableRow.Icon, obj16);
     obj15.onPress = function onPress() {
       return importDefault(constants2.GUILD_TEMPLATES);
     };
-    items.push(closure_15(tmp(6952).TableRow, obj15, "guild-template"));
+    items.push(closure_15(tmp(6924).TableRow, obj15, "guild-template"));
   }
   let tmp4Result = null;
   if (0 !== items.length) {
@@ -141,7 +141,7 @@ function SettingsSection(guild) {
     const intl8 = tmp(1114).intl;
     obj17.title = intl8.string(tmp(1114).t["3D5yo/"]);
     obj17.children = items;
-    tmp4Result = closure_15(tmp(7043).TableRowGroup, obj17);
+    tmp4Result = closure_15(tmp(7015).TableRowGroup, obj17);
   }
   return tmp4Result;
 }
@@ -209,38 +209,38 @@ function PeopleSection(pushScreen) {
   const obj = { label: null, arrow: true, icon: null, onPress: null };
   const intl = pushScreen(1114).intl;
   obj.label = intl.string(pushScreen(1114).t["9Oq93m"]);
-  obj.icon = closure_15(pushScreen(6952).TableRow.Icon, { IconComponent: pushScreen(6909).GroupIcon });
+  obj.icon = closure_15(pushScreen(6924).TableRow.Icon, { IconComponent: pushScreen(6881).GroupIcon });
   obj.onPress = function onPress() {
     return pushScreen(constants2.MEMBERS);
   };
-  items = [closure_15(pushScreen(6952).TableRow, obj, "members")];
+  items = [closure_15(pushScreen(6924).TableRow, obj, "members")];
   if (canManageRoles) {
     const obj3 = { label: null, arrow: true, icon: null, onPress: null };
     const intl2 = tmp2(1114).intl;
     obj3.label = intl2.string(tmp2(1114).t["LPJmL/"]);
-    const obj4 = { IconComponent: tmp2(9340).ShieldUserIcon };
-    obj3.icon = closure_15(tmp2(6952).TableRow.Icon, obj4);
+    const obj4 = { IconComponent: tmp2(9312).ShieldUserIcon };
+    obj3.icon = closure_15(tmp2(6924).TableRow.Icon, obj4);
     obj3.onPress = function onPress() {
       return pushScreen(constants2.ROLES);
     };
-    items.push(closure_15(tmp2(6952).TableRow, obj3, "roles"));
+    items.push(closure_15(tmp2(6924).TableRow, obj3, "roles"));
   }
   if (canManageGuild) {
     const obj5 = { label: null, arrow: true, icon: null, onPress: null };
     const intl3 = tmp2(1114).intl;
     obj5.label = intl3.string(tmp2(1114).t.ngRFjZ);
-    const obj6 = { IconComponent: tmp2(6060).LinkIcon };
-    obj5.icon = closure_15(tmp2(6952).TableRow.Icon, obj6);
+    const obj6 = { IconComponent: tmp2(6032).LinkIcon };
+    obj5.icon = closure_15(tmp2(6924).TableRow.Icon, obj6);
     obj5.onPress = function onPress() {
       return pushScreen(constants2.INSTANT_INVITES);
     };
-    items.push(closure_15(tmp2(6952).TableRow, obj5, "invites"));
+    items.push(closure_15(tmp2(6924).TableRow, obj5, "invites"));
   }
   const obj7 = { title: null, hasIcons: true, children: null };
   const intl4 = tmp2(1114).intl;
   obj7.title = intl4.string(pushScreen(1114).t.bMAKMK);
   obj7.children = items;
-  return closure_15(pushScreen(7043).TableRowGroup, obj7);
+  return closure_15(pushScreen(7015).TableRowGroup, obj7);
 }
 function ModerationSection(arg0) {
   ({ canManageGuild, canViewAuditLog, canManageBans, pushScreen: require } = arg0);
@@ -325,12 +325,12 @@ function CommunitySection(pushScreen) {
       const obj2 = { label: null, arrow: true, icon: null, onPress: null };
       const intl2 = pushScreen(1114).intl;
       obj2.label = intl2.string(pushScreen(1114).t["0wWfUG"]);
-      const obj3 = { IconComponent: pushScreen(11331).AnalyticsIcon };
-      obj2.icon = closure_15(pushScreen(6952).TableRow.Icon, obj3);
+      const obj3 = { IconComponent: pushScreen(11496).AnalyticsIcon };
+      obj2.icon = closure_15(pushScreen(6924).TableRow.Icon, obj3);
       obj2.onPress = function onPress() {
         return pushScreen(constants2.ANALYTICS);
       };
-      items.push(closure_15(pushScreen(6952).TableRow, obj2, "analytics"));
+      items.push(closure_15(pushScreen(6924).TableRow, obj2, "analytics"));
     }
     let tmp9 = null;
     if (0 !== items.length) {
@@ -338,21 +338,21 @@ function CommunitySection(pushScreen) {
       const intl3 = pushScreen(1114).intl;
       obj4.title = intl3.string(pushScreen(1114).t["1g9A/f"]);
       obj4.children = items;
-      tmp9 = closure_15(pushScreen(7043).TableRowGroup, obj4);
+      tmp9 = closure_15(pushScreen(7015).TableRowGroup, obj4);
     }
     return tmp9;
   } else {
     let TreehouseIcon = dependencyMap;
-    const TableRow = pushScreen(6952).TableRow;
+    const TableRow = pushScreen(6924).TableRow;
     const obj = { label: null, arrow: true, icon: null, onPress: null };
     const intl = pushScreen(1114).intl;
     let Icon = intl.string;
     let t = pushScreen(1114).t;
     if (hasItem) {
       obj.label = Icon(t.nRtNqn);
-      Icon = tmp3(6952).TableRow.Icon;
+      Icon = tmp3(6924).TableRow.Icon;
       const obj5 = { IconComponent: null };
-      TreehouseIcon = tmp3(18041).TreehouseIcon;
+      TreehouseIcon = tmp3(18098).TreehouseIcon;
       obj5.IconComponent = TreehouseIcon;
       obj.icon = closure_15(Icon, obj5);
       obj.onPress = function onPress() {
@@ -361,8 +361,8 @@ function CommunitySection(pushScreen) {
       let tmp2Result = closure_15(TableRow, obj, "community-overview");
     } else {
       obj.label = Icon(t.ElKTeb);
-      const obj6 = { IconComponent: tmp3(18041).TreehouseIcon };
-      obj.icon = closure_15(tmp3(6952).TableRow.Icon, obj6);
+      const obj6 = { IconComponent: tmp3(18098).TreehouseIcon };
+      obj.icon = closure_15(tmp3(6924).TableRow.Icon, obj6);
       obj.onPress = function onPress() {
         return pushScreen(constants2.COMMUNITY_INTRO, {});
       };
@@ -374,9 +374,9 @@ function CommunitySection(pushScreen) {
 function GuildSettingsModalLandingInner(guild) {
   guild = guild.guild;
   const updateErrors = guild.updateErrors;
-  const token = guild(5846).useToken(updateErrors(575).modules.mobile.TABLE_ROW_PADDING);
+  const token = guild(5818).useToken(updateErrors(575).modules.mobile.TABLE_ROW_PADDING);
   const tmp5 = closure_18();
-  let obj = guild(5846);
+  let obj = guild(5818);
   const navigation = guild(1508).useNavigation();
   let obj2 = guild(1508);
   items = [GuildChannelStore];
@@ -420,13 +420,13 @@ function GuildSettingsModalLandingInner(guild) {
   }, items2);
   ({ canManageGuild, isGuildAdmin, canManageRoles, canManageBans, canManageGuildExpressions, canManageChannels, canViewAuditLog, canManageWebhooks, canViewGuildAnalytics } = stateFromStoresObject);
   const obj4 = guild(504);
-  const obj6 = guild(20801);
-  const tmp11 = guild(20801).useChannelsAllowedToUnlink(guild.id).length > 0;
-  const canManageGuildRoleSubscriptions = guild(7844).useCanManageGuildRoleSubscriptions(guild);
+  const obj6 = guild(20757);
+  const tmp11 = guild(20757).useChannelsAllowedToUnlink(guild.id).length > 0;
+  const canManageGuildRoleSubscriptions = guild(7816).useCanManageGuildRoleSubscriptions(guild);
   let result = canManageGuild;
   if (canManageGuild) {
-    result = tmp(7871).isGuildOfficialMessagesEnabled(guild, "GuildSettingsModalLanding");
-    const tmpResult = tmp(7871);
+    result = tmp(7843).isGuildOfficialMessagesEnabled(guild, "GuildSettingsModalLanding");
+    const tmpResult = tmp(7843);
   }
   const items3 = [updateErrors.message];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -439,7 +439,7 @@ function GuildSettingsModalLandingInner(guild) {
   obj8.contentContainerStyle = items4;
   const obj9 = { style: { paddingHorizontal: token }, spacing: updateErrors(575).space.PX_24, children: null };
   const items5 = [
-    closure_15(updateErrors(20098), {
+    closure_15(updateErrors(20055), {
       iconProps: {
         onUpload: function handleGuildIconUpload(icon) {
           GuildSettingsActionCreatorsDefault.updateIcon(guild.id, icon);
@@ -470,13 +470,13 @@ function GuildSettingsModalLandingInner(guild) {
   let tmp17Result = canManageGuildRoleSubscriptions;
   if (canManageGuildRoleSubscriptions) {
     const obj12 = { guild, pushScreen: callback };
-    tmp17Result = closure_15(tmp3(20802), obj12);
+    tmp17Result = closure_15(tmp3(20758), obj12);
   }
   const obj13 = { children: null };
   items5[6] = tmp17Result;
   obj9.children = items5;
-  obj8.children = closure_16(guild(5854).Stack, obj9);
-  const items6 = [closure_15(guild(8348).Form, obj8), closure_15(guild(7505).NavScrim, {})];
+  obj8.children = closure_16(guild(5826).Stack, obj9);
+  const items6 = [closure_15(guild(8320).Form, obj8), closure_15(guild(7477).NavScrim, {})];
   obj13.children = items6;
   return closure_16(closure_17, obj13);
 }
@@ -484,7 +484,7 @@ const Constants = fn(1071);
 ({ GuildFeatures: closure_11, GuildSettingsSections: closure_12, ChannelTypes: map1, AnalyticEvents: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_18 = createStyles.createStyles({ container: { flex: 1 }, containerContent: { paddingTop: 16 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalLanding.tsx");

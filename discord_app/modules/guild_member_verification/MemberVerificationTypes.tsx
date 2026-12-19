@@ -1,6 +1,6 @@
-// === Module 5700: MemberVerificationTypes ===
+// === Module 5672: MemberVerificationTypes ===
 
-// Module 5700 (MemberVerificationTypes)
+// Module 5672 (MemberVerificationTypes)
 import size from "module_2" /* 2 */;
 
 const VerificationFormFieldTypes = { TERMS: "TERMS", TEXT_INPUT: "TEXT_INPUT", PARAGRAPH: "PARAGRAPH", MULTIPLE_CHOICE: "MULTIPLE_CHOICE", VERIFICATION: "VERIFICATION" };

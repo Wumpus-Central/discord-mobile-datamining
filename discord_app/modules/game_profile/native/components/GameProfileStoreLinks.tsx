@@ -1,12 +1,12 @@
-// === Module 9565: GameProfileStoreLinks ===
+// === Module 9537: GameProfileStoreLinks ===
 
-// Module 9565 (GameProfileStoreLinks)
+// Module 9537 (GameProfileStoreLinks)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import LinkingDefault from "Linking" /* 6043 */;
-import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9516 */;
-import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9544 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import LinkingDefault from "Linking" /* 6015 */;
+import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9488 */;
+import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9516 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileStoreLinksActionSheetDefault = GameProfileStoreLinksActionSheet;
@@ -30,7 +30,7 @@ function WebsiteGameStoreLinkButton(data) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flexDirection: "column", gap: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

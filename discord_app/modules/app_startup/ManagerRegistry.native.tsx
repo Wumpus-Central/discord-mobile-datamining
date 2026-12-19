@@ -1,9 +1,9 @@
-// === Module 20567: ManagerRegistry ===
+// === Module 20524: ManagerRegistry ===
 
-// Module 20567 (ManagerRegistry)
+// Module 20524 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21363 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21365 */;
+import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21322 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -95,7 +95,6 @@ const obj = {
   GuildOnboardingHomeManager: null,
   GuildOnboardingManager: null,
   GuildPowerupsManager: null,
-  GuildRoomManager: null,
   GuildScheduledEventManager: null,
   GuildVerificationManager: null,
   MemberVerificationApplicationManager: null,
@@ -464,13 +463,6 @@ obj.GuildPowerupsManager = {
   },
   neverLoadBeforeConnectionOpen: true,
   hasStoreChangeListeners: true
-};
-obj.GuildRoomManager = {
-  actions: ["VOICE_STATE_UPDATES", "CONNECTION_RESUMED"],
-  inlineRequire() {
-    return require("GuildRoomManager").default;
-  },
-  neverLoadBeforeConnectionOpen: true
 };
 obj.GuildScheduledEventManager = {
   actions: ["POST_CONNECTION_OPEN", "GUILD_DELETE", "GUILD_UNAVAILABLE", "INVITE_RESOLVE_SUCCESS", "CHANNEL_SELECT"],

@@ -1,17 +1,17 @@
-// === Module 16844: useProfileSelection ===
+// === Module 16900: useProfileSelection ===
 
-// Module 16844 (useProfileSelection)
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10555 */;
+// Module 16900 (useProfileSelection)
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10528 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10554 */;
-import SortedGuildStore from "SortedGuildStore" /* 6192 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;
+import SortedGuildStore from "SortedGuildStore" /* 6164 */;
 
 const require = globalThis.__r;
 
 require = fn;
 let closure_6 = fn(1081).ProfileCustomizationSubsection;
-const UserProfileSections = fn(8891).UserProfileSections;
+const UserProfileSections = fn(8863).UserProfileSections;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileSelection.tsx");
 

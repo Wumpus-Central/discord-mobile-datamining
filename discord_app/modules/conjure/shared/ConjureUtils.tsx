@@ -1,14 +1,14 @@
-// === Module 7832: ConjureUtils ===
+// === Module 7804: ConjureUtils ===
 
-// Module 7832 (ConjureUtils)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5720 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7833 */;
+// Module 7804 (ConjureUtils)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7805 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5258 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5230 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 
 require = fn;
 function conjureChannelAppId(channel) {
@@ -26,7 +26,7 @@ function conjureChannelAppId(channel) {
   }
   return tmp2;
 }
-let GuildChannelStore = fn(5258);
+let GuildChannelStore = fn(5230);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);

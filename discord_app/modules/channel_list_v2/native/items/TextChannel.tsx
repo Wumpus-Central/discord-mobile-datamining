@@ -1,28 +1,28 @@
-// === Module 18773: TextChannel ===
+// === Module 18830: TextChannel ===
 
-// Module 18773 (TextChannel)
+// Module 18830 (TextChannel)
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1112 */;
-import transitionToChannel from "transitionToChannel" /* 5895 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6833 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18774 */;
+import transitionToChannel from "transitionToChannel" /* 5867 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6805 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18831 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 
 require = fn;
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5892);
+const RedesignChannelListConstants = fn(5864);
 ({ CHANNEL_MARGIN_VERTICAL: closure_11, CHANNEL_TITLE_LINE_HEIGHT: closure_12 } = RedesignChannelListConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_15 = createStyles.createStyles((arg0, arg1) => {
   const obj = { container: { position: "relative", marginVertical, marginHorizontal: 8, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS, flexGrow: 1 }, selected: null, selectedBorder: null, row: null, rowWithSubtitle: null, appSoundIcon: null, channelLabel: null, channelLabelText: null };
   const obj2 = { position: "relative", marginVertical, marginHorizontal: 8, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS, flexGrow: 1 };

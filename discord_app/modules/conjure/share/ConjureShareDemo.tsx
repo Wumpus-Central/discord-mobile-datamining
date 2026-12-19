@@ -1,8 +1,8 @@
-// === Module 7948: ConjureShareDemo ===
+// === Module 7920: ConjureShareDemo ===
 
-// Module 7948 (ConjureShareDemo)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7922 */;
+// Module 7920 (ConjureShareDemo)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let closure_3 = async function _requestDemo(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_3 = async function _requestDemo(arg0) {
         return obj;
       } else {
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp9) {
       c3 = tmp;

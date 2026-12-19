@@ -1,9 +1,9 @@
-// === Module 16231: UserProfileTabPages ===
+// === Module 16288: UserProfileTabPages ===
 
-// Module 16231 (UserProfileTabPages)
+// Module 16288 (UserProfileTabPages)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

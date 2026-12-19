@@ -1,6 +1,6 @@
-// === Module 6082: useVirtualCurrencyMobileEnabled ===
+// === Module 6054: useVirtualCurrencyMobileEnabled ===
 
-// Module 6082 (useVirtualCurrencyMobileEnabled)
+// Module 6054 (useVirtualCurrencyMobileEnabled)
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import size from "module_2" /* 2 */;
 

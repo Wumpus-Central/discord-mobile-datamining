@@ -1,14 +1,14 @@
-// === Module 8351: BackgroundBlurView ===
+// === Module 8323: BackgroundBlurView ===
 
-// Module 8351 (BackgroundBlurView)
-import BackgroundBlurFill from "BackgroundBlurFill" /* 8352 */;
+// Module 8323 (BackgroundBlurView)
+import BackgroundBlurFill from "BackgroundBlurFill" /* 8324 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_5 = createStyles.createStyles({ container: { position: "relative", overflow: "hidden" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/BackgroundBlurView/native/BackgroundBlurView.native.tsx");

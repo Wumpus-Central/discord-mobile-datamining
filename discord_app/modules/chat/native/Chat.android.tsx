@@ -1,16 +1,16 @@
-// === Module 12399: Chat ===
+// === Module 12526: Chat ===
 
-// Module 12399 (Chat)
+// Module 12526 (Chat)
 import initialize from "initialize" /* 504 */;
-import ChatNativeComponentDefault from "ChatNativeComponent" /* 11693 */;
-import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12406 */;
+import ChatNativeComponentDefault from "ChatNativeComponent" /* 11847 */;
+import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12533 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 
 require = fn;
 function DCDChatList() {
   const tmp = closure_7();
-  navigationTTIContentPainted = navigationTTIContentPainted(12400).useNavigationTTIContentPainted();
+  navigationTTIContentPainted = navigationTTIContentPainted(12527).useNavigationTTIContentPainted();
   items = [navigationTTIContentPainted];
   const memo = noop.useMemo(() => {
     const Gesture = navigationTTIContentPainted(dependencyMap[5]).Gesture;
@@ -20,14 +20,14 @@ function DCDChatList() {
   const callback = noop.useCallback((nativeEvent) => navigationTTIContentPainted(nativeEvent.nativeEvent), items);
   const obj2 = { gesture: memo, children: null };
   const obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: null };
-  const obj = navigationTTIContentPainted(12400);
-  obj3.children = closure_5(navigationTTIContentPainted(12407).TTIFirstContentfulPaint, { label: "chat_list_android" });
+  const obj = navigationTTIContentPainted(12527);
+  obj3.children = closure_5(navigationTTIContentPainted(12534).TTIFirstContentfulPaint, { label: "chat_list_android" });
   obj2.children = closure_5(ChatListNativeComponentDefault, obj3);
-  return closure_5(navigationTTIContentPainted(7119).GestureDetector, obj2);
+  return closure_5(navigationTTIContentPainted(7091).GestureDetector, obj2);
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_7 = createStyles.createStyles({ chatList: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat/native/Chat.android.tsx");

@@ -1,31 +1,31 @@
-// === Module 8637: AutoModerationActionSystemMessage ===
+// === Module 8609: AutoModerationActionSystemMessage ===
 
-// Module 8637 (AutoModerationActionSystemMessage)
+// Module 8609 (AutoModerationActionSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1420 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import DateUtils from "DateUtils" /* 5152 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5247 */;
-import shared from "shared" /* 5334 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import useMessageAuthor from "useMessageAuthor" /* 6641 */;
-import _modDef7071 from "module_7071" /* 7071 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8520 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8524 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8576 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8600 */;
-import AutomodRaidAlertTypes from "AutomodRaidAlertTypes" /* 8638 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8639 */;
-import _modDef8643 from "module_8643" /* 8643 */;
-import getRoleIcon from "getRoleIcon" /* 8644 */;
+import DateUtils from "DateUtils" /* 5124 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5219 */;
+import shared from "shared" /* 5306 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import useMessageAuthor from "useMessageAuthor" /* 6613 */;
+import _modDef7043 from "module_7043" /* 7043 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8492 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8496 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8548 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8572 */;
+import AutomodRaidAlertTypes from "AutomodRaidAlertTypes" /* 8610 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8611 */;
+import _modDef8615 from "module_8615" /* 8615 */;
+import getRoleIcon from "getRoleIcon" /* 8616 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -84,7 +84,7 @@ export function createAutoModerationActionSystemMessage(message) {
             const internal5 = nativeDefault.internal;
             obj2.headerColor = RowGeneratorStyleSheet.processColorOrThrow(internal5.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL));
             const tmpResult38 = RowGeneratorStyleSheet;
-            obj2.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7071)).uri;
+            obj2.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7043)).uri;
             const tmpResult39 = AvatarUtils;
             const internal6 = nativeDefault.internal;
             obj2.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal6.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL));
@@ -122,7 +122,7 @@ export function createAutoModerationActionSystemMessage(message) {
               const internal3 = nativeDefault.internal;
               obj3.headerColor = RowGeneratorStyleSheet.processColorOrThrow(internal3.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_POSITIVE));
               const tmpResult42 = RowGeneratorStyleSheet;
-              obj3.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef8643)).uri;
+              obj3.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef8615)).uri;
               const tmpResult43 = AvatarUtils;
               const internal4 = nativeDefault.internal;
               obj3.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal4.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_POSITIVE));
@@ -173,7 +173,7 @@ export function createAutoModerationActionSystemMessage(message) {
             const internal = nativeDefault.internal;
             obj5.headerColor = RowGeneratorStyleSheet.processColorOrThrow(internal.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
             const tmpResult47 = RowGeneratorStyleSheet;
-            obj5.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7071)).uri;
+            obj5.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7043)).uri;
             const tmpResult48 = AvatarUtils;
             const internal2 = nativeDefault.internal;
             obj5.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal2.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
@@ -190,7 +190,7 @@ export function createAutoModerationActionSystemMessage(message) {
             const internal9 = nativeDefault.internal;
             obj6.headerColor = RowGeneratorStyleSheet.processColorOrThrow(internal9.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
             const tmpResult50 = RowGeneratorStyleSheet;
-            obj6.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7071)).uri;
+            obj6.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7043)).uri;
             const tmpResult51 = AvatarUtils;
             const internal10 = nativeDefault.internal;
             obj6.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal10.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
@@ -241,7 +241,7 @@ export function createAutoModerationActionSystemMessage(message) {
       let getRaidAlertResolveCTAText = React4.resolveAssetSource;
       let internal8 = AvatarUtils;
       let intl11 = internal8.makeSource;
-      obj9.headerIconURL = getRaidAlertResolveCTAText(intl11(importDefault(tmp43 ? 8642 : 7071))).uri;
+      obj9.headerIconURL = getRaidAlertResolveCTAText(intl11(importDefault(tmp43 ? 8614 : 7043))).uri;
       const tmpResult53 = RowGeneratorStyleSheet;
       internal8 = nativeDefault.internal;
       obj9.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL));
@@ -353,7 +353,7 @@ export function createAutoModerationActionSystemMessage(message) {
       }
       obj13.reasonDisplayText = formatToPlainStringResult1;
       const tmpResult62 = DateUtils;
-      obj13.actionsIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(importDefault(result1 ? 8645 : 8646))).uri;
+      obj13.actionsIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(importDefault(result1 ? 8617 : 8618))).uri;
       const intl18 = util.intl;
       const string2 = intl18.string;
       const t3 = util.t;

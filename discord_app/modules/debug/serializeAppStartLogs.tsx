@@ -1,8 +1,8 @@
-// === Module 11129: serializeAppStartLogs ===
+// === Module 11295: serializeAppStartLogs ===
 
-// Module 11129 (serializeAppStartLogs)
+// Module 11295 (serializeAppStartLogs)
 import applyDefault from "apply" /* 12 */;
-import ThreadUtils from "ThreadUtils" /* 8414 */;
+import ThreadUtils from "ThreadUtils" /* 8386 */;
 import size from "module_2" /* 2 */;
 
 function getDisplayName(tag) {

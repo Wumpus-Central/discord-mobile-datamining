@@ -1,13 +1,13 @@
-// === Module 8452: CollectiblesProductRecord ===
+// === Module 8424: CollectiblesProductRecord ===
 
-// Module 8452 (CollectiblesProductRecord)
+// Module 8424 (CollectiblesProductRecord)
 import getPricesFromServerDefault from "getPricesFromServer" /* 2178 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8453 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8459 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8425 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8431 */;
 
 const require = fn;
-const CollectiblesItemRecord = fn(8454);
+const CollectiblesItemRecord = fn(8426);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } = CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const Constants = fn(1071);
@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "clearTimeout", items: "t", categorySkuId: "clearTimeout", categoryWillUnpublishAt: "globalThis", isCategoryReward: "useSharedValue", prices: "fileFinishedImporting", previewAssets: "Button", googleSkuIds: "AnalyticEvents", eligibleOffers: "AnalyticEvents", variants: "AnalyticEvents", bundledProducts: "_oneway", isFirstParty: "Button" };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "code", items: "br", categorySkuId: "blockQuote", categoryWillUnpublishAt: "Avatar02/Stroke", isCategoryReward: "overlaySurface", prices: "LegacyScrollView", previewAssets: "codeBlock", googleSkuIds: "br", eligibleOffers: "attachmentLink", variants: "mention", bundledProducts: "roleMention", isFirstParty: "channel" };
               let str;
               if (first != null) {
                 str = first.optionValue;

@@ -1,9 +1,9 @@
-// === Module 20502: MobilePhoneDenyIcon ===
+// === Module 20459: MobilePhoneDenyIcon ===
 
-// Module 20502 (MobilePhoneDenyIcon)
+// Module 20459 (MobilePhoneDenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod20503 from "module_20503" /* 20503 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod20460 from "module_20460" /* 20460 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MobilePhoneDenyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20503, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20460, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

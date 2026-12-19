@@ -1,12 +1,12 @@
-// === Module 15360: conjureSettingsConnection ===
+// === Module 11007: conjureSettingsConnection ===
 
-// Module 15360 (conjureSettingsConnection)
+// Module 11007 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7994 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15356 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7966 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7978 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 
 require = fn;
 function noteSettingsWrite(arg0) {
@@ -37,7 +37,7 @@ let closure_8 = async function _fetchProjectSettings(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -168,7 +168,7 @@ let closure_11 = async function _fetchWithRetry(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -223,7 +223,7 @@ let closure_11 = async function _fetchWithRetry(arg0) {
         const backoff = closure_130_1.backoff;
         backoff.succeed();
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp29) {
       if (tmp4 === c4) {
@@ -274,52 +274,151 @@ let closure_13 = async function _submitProjectSettings(arg0) {
   c6 = 0;
   c4 = 0;
   return (async (arg0, value) => {
-    closure_3 = tmp3;
-    closure_130_0 = closure_0;
-    closure_130_1 = json;
-    await conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/settings", { method: "PUT", json });
-    closure_130_2 = value;
-    if (!closure_130_2.ok) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const error = new Error("settings submission failed (" + closure_130_2.status + ")");
-      throw error;
-    }
-    closure_130_3 = null;
-    await closure_130_2.json();
-    if (2 === tmp7) {
-      c4 = 0;
-    } else if (arg0 === 1) {
+    if (c6 === 2) {
       c6 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 0;
-      c6 = 3;
-      return { value, done: true };
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp7 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "+95" };
+      }
     } else {
-      closure_130_3 = value;
-      c4 = 0;
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_3 = tmp4;
+            closure_2 = tmp8;
+            closure_130_0 = closure_0;
+            closure_130_1 = json;
+            closure_130_2 = undefined;
+            closure_130_3 = undefined;
+            closure_130_4 = undefined;
+            closure_130_5 = undefined;
+            let settings;
+            const obj5 = { method: "PUT", json };
+            c5 = 1;
+            c6 = 1;
+            const obj7 = { value: conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/settings", obj5), done: false };
+            return obj7;
+          }
+        } else {
+          if (1 === tmp8) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj8 = { value, done: true };
+              return obj8;
+            } else {
+              closure_130_2 = value;
+              if (closure_130_2.ok) {
+                closure_130_5 = null;
+                c4 = 1;
+                c5 = 5;
+                c6 = 1;
+                const obj9 = { value: closure_130_2.json(), done: false };
+                return obj9;
+              } else {
+                closure_130_3 = null;
+                c4 = 2;
+                c5 = 4;
+                c6 = 1;
+                const obj10 = { value: closure_130_2.text(), done: false };
+                return obj10;
+              }
+            }
+          } else {
+            if (2 === tmp8) {
+              c4 = 0;
+            } else if (3 === tmp8) {
+              c4 = 0;
+            } else if (4 === tmp8) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                c6 = 3;
+                const obj11 = { value, done: true };
+                return obj11;
+              } else {
+                closure_130_4 = value.trim();
+                let tmp12 = "" !== closure_130_4;
+                if (tmp12) {
+                  tmp12 = closure_130_4.length <= 300;
+                }
+                if (tmp12) {
+                  tmp12 = !closure_130_4.startsWith("<");
+                }
+                if (tmp12) {
+                  closure_130_3 = closure_130_4;
+                }
+                c4 = 0;
+              }
+            } else if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 0;
+              c6 = 3;
+              const obj = { value, done: true };
+              return obj;
+            } else {
+              closure_130_5 = value;
+              c4 = 0;
+            }
+            closure_131_6(closure_130_0);
+            settings = closure_131_4.getSettings(closure_130_0);
+            let tmp27 = null != settings;
+            if (tmp27) {
+              tmp27 = null != closure_130_1.values;
+            }
+            if (tmp27) {
+              const obj12 = { type: "CONJURE_SETTINGS_SET", projectId: closure_130_0, settings: null };
+              const obj13 = {};
+              const merged = Object.assign(settings);
+              const obj3 = closure_131_1(closure_131_2[2]);
+              obj13.values = closure_131_0(closure_131_2[7]).mergeSubmittedSettingValues(settings.values, closure_130_1.values);
+              obj12.settings = obj13;
+              obj3.dispatch(obj12);
+              const obj6 = closure_131_0(closure_131_2[7]);
+            }
+            let rebuild_required;
+            if (closure_130_5 != null) {
+              rebuild_required = closure_130_5.rebuild_required;
+            }
+            const obj14 = { rebuildRequired: true === rebuild_required };
+            c6 = 3;
+            const obj16 = { value: obj14, done: true };
+            return obj16;
+          }
+          const conjureSettingsSaveError = new closure_131_0(closure_131_2[6]).ConjureSettingsSaveError(closure_130_2.status, closure_130_3);
+          throw conjureSettingsSaveError;
+        }
+      } catch (tmp61) {
+        if (tmp5 === c4) {
+          c6 = tmp3;
+          throw tmp61;
+        } else if (tmp2 === tmp62) {
+          c5 = tmp;
+        } else {
+          c5 = tmp3;
+        }
+      }
     }
-    closure_131_6(closure_130_0);
-    const settings = closure_131_4.getSettings(closure_130_0);
-    let tmp17 = null != settings;
-    if (tmp17) {
-      tmp17 = null != closure_130_1.values;
-    }
-    if (tmp17) {
-      const obj11 = { type: "CONJURE_SETTINGS_SET", projectId: closure_130_0, settings: null };
-      const obj12 = {};
-      const merged = Object.assign(settings);
-      obj12.values = closure_131_0(closure_131_2[6]).mergeSubmittedSettingValues(settings.values, closure_130_1.values);
-      obj11.settings = obj12;
-      closure_131_1(closure_131_2[2]).dispatch(obj11);
-      closure_131_0(closure_131_2[6]);
-      closure_131_1(closure_131_2[2]);
-    }
-    if (closure_130_3 != null) {
-      const rebuild_required = closure_130_3.rebuild_required;
-    }
-    return { rebuildRequired: true === rebuild_required };
   })();
 };
 const map = new Map();
@@ -327,6 +426,8 @@ const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsConnection.tsx");
 
+export const ConjureSettingsSaveError = fn(11010).ConjureSettingsSaveError;
+export const conjureSettingsSaveErrorMessage = fn(11010).conjureSettingsSaveErrorMessage;
 export const settingsFrameHandlers = {
   settings(schema, projectId) {
     projectId = projectId.projectId;

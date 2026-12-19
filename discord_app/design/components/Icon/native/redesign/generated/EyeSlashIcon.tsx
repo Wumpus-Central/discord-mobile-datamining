@@ -1,9 +1,9 @@
-// === Module 7079: EyeSlashIcon ===
+// === Module 7051: EyeSlashIcon ===
 
-// Module 7079 (EyeSlashIcon)
+// Module 7051 (EyeSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod7080 from "module_7080" /* 7080 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod7052 from "module_7052" /* 7052 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EyeSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7080, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7052, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

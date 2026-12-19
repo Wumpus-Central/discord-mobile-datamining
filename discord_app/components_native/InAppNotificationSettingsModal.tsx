@@ -1,17 +1,17 @@
-// === Module 11099: InAppNotificationSettingsModal ===
+// === Module 11265: InAppNotificationSettingsModal ===
 
-// Module 11099 (InAppNotificationSettingsModal)
+// Module 11265 (InAppNotificationSettingsModal)
 import util from "util" /* 1114 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7711 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7716 */;
-import Form from "Form" /* 8348 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11100 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7683 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
+import Form from "Form" /* 8320 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11266 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -32,7 +32,7 @@ function ConnectedInAppNotificationSettingsScreen(channel) {
     })
   });
 }
-const isMultiUserDM = fn(5182).isMultiUserDM;
+const isMultiUserDM = fn(5154).isMultiUserDM;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, UserSettingsSections: closure_10 } = Constants);
 const jsxProd = fn(21);
@@ -144,11 +144,11 @@ export default noop.memo(function InAppNotificationSettingsModal(channelId) {
         obj.title = intl.string(channelId(1114).t.h850Ss);
         let channelName = null;
         if (null != closure_0) {
-          const tmp3Result = channelId(5952);
+          const tmp3Result = channelId(5924);
           channelName = tmp3Result.computeChannelName(closure_0, UserStore, RelationshipStore, true);
         }
         obj.subtitle = channelName;
-        return closure_2_11(channelId(6980).NavigatorHeader, obj);
+        return closure_2_11(channelId(6952).NavigatorHeader, obj);
       },
       headerLeft: NavigatorHeader.getHeaderCloseButton(onClose),
       render() {
@@ -158,5 +158,5 @@ export default noop.memo(function InAppNotificationSettingsModal(channelId) {
     obj.IN_APP_NOTIFICATION_SETTINGS = obj2;
     return obj;
   }, items);
-  return closure_11(channelId(7464).Navigator, { screens, initialRouteName: "IN_APP_NOTIFICATION_SETTINGS" });
+  return closure_11(channelId(7436).Navigator, { screens, initialRouteName: "IN_APP_NOTIFICATION_SETTINGS" });
 });

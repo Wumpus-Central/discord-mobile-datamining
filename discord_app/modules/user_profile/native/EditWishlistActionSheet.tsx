@@ -1,23 +1,23 @@
-// === Module 16224: EditWishlistActionSheet ===
+// === Module 16281: EditWishlistActionSheet ===
 
-// Module 16224 (EditWishlistActionSheet)
+// Module 16281 (EditWishlistActionSheet)
 import Discord from "Discord" /* 0 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import DragHandle from "DragHandle" /* 6956 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8905 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9006 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14119 */;
-import WishlistUtils from "WishlistUtils" /* 16127 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 16194 */;
+import DragHandle from "DragHandle" /* 6928 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8877 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14187 */;
+import WishlistUtils from "WishlistUtils" /* 16184 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 16251 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import WishlistStore from "WishlistStore" /* 8898 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import WishlistStore from "WishlistStore" /* 8870 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 
 const require = globalThis.__r;
 
@@ -28,13 +28,13 @@ function getMovedAnnouncement(from, to) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const getWishlistProductLines = fn(8899).getWishlistProductLines;
-let closure_13 = fn(8891).TrackUserProfileWishlistActions;
-const ACTION_SHEET_MAX_WIDTH = fn(7749).ACTION_SHEET_MAX_WIDTH;
+const getWishlistProductLines = fn(8871).getWishlistProductLines;
+let closure_13 = fn(8863).TrackUserProfileWishlistActions;
+const ACTION_SHEET_MAX_WIDTH = fn(7721).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 const remove = "remove";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 }, loadingContainer: null, toggleRow: null, reorderDescription: null, reorderGrid: null, dragHandle: null, reorderRemoveButton: null, itemsContainer: null, itemWrapper: null, deleteButton: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.loadingContainer = { flex: 1, justifyContent: "center", alignItems: "center", paddingTop: nativeDefault.space.PX_48 };
@@ -57,7 +57,7 @@ const obj8 = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeD
 const springifyResult = LinearTransition.springify();
 const massResult = LinearTransition.springify().mass(0.8);
 let closure_20 = LinearTransition.springify().mass(0.8).damping(100).stiffness(300);
-let items = [{ code: "(function exitingAnimation_EditWishlistActionSheetTsx1(_values){let[withTiming]=this.__closure;return{animations:{opacity:withTiming(0,{duration:150}),transform:[{scale:withTiming(0.8,{duration:150})}]},initialValues:{opacity:1,transform:[{scale:1}]}};})" }, fn(5881).withTiming];
+let items = [{ code: "(function exitingAnimation_EditWishlistActionSheetTsx1(_values){let[withTiming]=this.__closure;return{animations:{opacity:withTiming(0,{duration:150}),transform:[{scale:withTiming(0.8,{duration:150})}]},initialValues:{opacity:1,transform:[{scale:1}]}};})" }, fn(5853).withTiming];
 let closure_129_0;
 [tmp4, tmp5] = items;
 function exitingAnimation() {

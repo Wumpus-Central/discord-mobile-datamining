@@ -1,13 +1,13 @@
-// === Module 20704: resolveMessageInvite ===
+// === Module 20660: resolveMessageInvite ===
 
-// Module 20704 (resolveMessageInvite)
+// Module 20660 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5955 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15311 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5927 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15374 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InviteStore from "InviteStore" /* 5954 */;
+import InviteStore from "InviteStore" /* 5926 */;
 
 require = fn;
 function scheduleBudgetNotification() {
@@ -415,7 +415,7 @@ let closure_28 = async function _resolveMessageInvite(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -492,7 +492,7 @@ let closure_30 = async function _resolveWithReservation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -544,7 +544,7 @@ let closure_30 = async function _resolveWithReservation(arg0) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "+95" };
                     }
                   } else {
                     try {
@@ -807,7 +807,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -940,7 +940,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f123921 = () => {
+  const f123820 = () => {
     signal = signal.signal;
     if (signal != null) {
       const removed = signal.removeEventListener("abort", closure_3);
@@ -966,7 +966,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f123921();
+    f123820();
     set1.delete(retry);
     let tmp4 = 0 === set1.size;
     if (tmp4) {

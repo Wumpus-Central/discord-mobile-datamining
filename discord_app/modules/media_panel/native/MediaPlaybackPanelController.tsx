@@ -1,17 +1,17 @@
-// === Module 20528: MediaPlaybackPanelController ===
+// === Module 20485: MediaPlaybackPanelController ===
 
-// Module 20528 (MediaPlaybackPanelController)
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16772 */;
+// Module 20485 (MediaPlaybackPanelController)
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16829 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import VoicePanelStore from "VoicePanelStore" /* 8107 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import VoicePanelStore from "VoicePanelStore" /* 8079 */;
 
 const require = fn;
-const MediaPlaybackPanelModes = fn(16773).MediaPlaybackPanelModes;
-const ActivityPanelModes = fn(5511).ActivityPanelModes;
-const MorphablePanelModes = fn(11801).MorphablePanelModes;
+const MediaPlaybackPanelModes = fn(16830).MediaPlaybackPanelModes;
+const ActivityPanelModes = fn(5483).ActivityPanelModes;
+const MorphablePanelModes = fn(11955).MorphablePanelModes;
 const jsx = fn(21).jsx;
 let closure_12 = { code: "(function MediaPlaybackPanelControllerTsx1(){let[mode,workletMediaPlaybackPanelModesPip,workletMorphablePanelModesPip,workletMorphablePanelModesUndefined]=this.__closure;switch(mode.get()){case workletMediaPlaybackPanelModesPip:{return workletMorphablePanelModesPip;}default:{return workletMorphablePanelModesUndefined;}}})" };
 const size = fn(2);

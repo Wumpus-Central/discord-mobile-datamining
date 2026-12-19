@@ -1,10 +1,10 @@
-// === Module 13703: GuildPowerupsNotificationsDCF ===
+// === Module 13774: GuildPowerupsNotificationsDCF ===
 
-// Module 13703 (GuildPowerupsNotificationsDCF)
-import dismissible_content from "dismissible_content" /* 5163 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9825 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13699 */;
-import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 13704 */;
+// Module 13774 (GuildPowerupsNotificationsDCF)
+import dismissible_content from "dismissible_content" /* 5135 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13770 */;
+import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 13775 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/GuildPowerupsNotificationsDCF.native.tsx");

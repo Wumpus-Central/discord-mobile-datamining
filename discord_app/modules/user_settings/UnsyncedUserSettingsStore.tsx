@@ -158,6 +158,12 @@ Object.defineProperty(prototype, "threadSidebarWidth", {
   },
   set: undefined
 });
+Object.defineProperty(prototype, "capDetailsSidebarWidth", {
+  get: function capDetailsSidebarWidth() {
+    return closure_16.capDetailsSidebarWidth;
+  },
+  set: undefined
+});
 Object.defineProperty(prototype, "postSidebarWidth", {
   get: function postSidebarWidth() {
     let postSidebarWidth = closure_16.postSidebarWidth;

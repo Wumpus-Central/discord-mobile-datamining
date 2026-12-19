@@ -1,6 +1,6 @@
-// === Module 8413: ApplicationCommandTypes ===
+// === Module 8385: ApplicationCommandTypes ===
 
-// Module 8413 (ApplicationCommandTypes)
+// Module 8385 (ApplicationCommandTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandTypes.tsx");

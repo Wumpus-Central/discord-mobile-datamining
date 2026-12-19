@@ -1,8 +1,8 @@
-// === Module 19928: useSearchMessageResultsAnalytics ===
+// === Module 19885: useSearchMessageResultsAnalytics ===
 
-// Module 19928 (useSearchMessageResultsAnalytics)
-import SearchUtils from "SearchUtils" /* 12079 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12101 */;
+// Module 19885 (useSearchMessageResultsAnalytics)
+import SearchUtils from "SearchUtils" /* 12232 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12254 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

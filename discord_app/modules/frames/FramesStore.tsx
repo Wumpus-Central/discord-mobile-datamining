@@ -1,15 +1,15 @@
-// === Module 5508: FramesStore ===
+// === Module 5480: FramesStore ===
 
-// Module 5508 (FramesStore)
+// Module 5480 (FramesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5512 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5515 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5484 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5487 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
 import size from "module_2" /* 2 */;
 
 function computeMuted(poolVisibility, userMuted) {
@@ -158,7 +158,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const applicationId = value.applicationId;
           const obj2 = { id: value.id, applicationId, intent: null, surface: null, launchRequestId: null, state: "launched", data: null };
           ({ intent: obj3.intent, surface: obj3.surface, launchRequestId: obj3.launchRequestId } = value);
-          const obj4 = { url: tmp6, connectedSince: null, layoutMode: null, activityPanelMode: null, proxyTicket: null, proxyTicketRefreshing: false, proxyTicketForRefresh: null, orientationLock: null, pipOrientationLock: null, runsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", muted: null, userMuted: false };
+          const obj4 = { url: tmp6, connectedSince: null, layoutMode: null, activityPanelMode: null, proxyTicket: null, proxyTicketRefreshing: false, proxyTicketRequestId: null, proxyTicketForRefresh: null, orientationLock: null, pipOrientationLock: null, runsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", muted: null, userMuted: false };
           const _Date2 = Date;
           obj4.connectedSince = Date.now();
           obj4.layoutMode = constants2.FOCUSED;
@@ -360,22 +360,29 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
-      if (tmp5) {
-        let flag2 = tmp2(value.data);
-        if (flag2) {
-          const obj2 = {};
+      let tmp6 = React5(value);
+      if (tmp6) {
+        const tmp3Result = tmp3(value.data);
+        if (!tmp3Result) {
+          tmp6 = tmp3Result;
+        } else {
+          let obj2 = {};
           const merged = Object.assign(value);
           const obj3 = {};
           const merged1 = Object.assign(value.data);
-          obj3.proxyTicketRefreshing = tmp;
-          obj2.data = obj3;
-          const result = map.set(frameId, obj2);
-          flag2 = true;
+          if (tmp) {
+            obj3.proxyTicketRefreshing = true;
+            obj3.proxyTicketRequestId = tmp2;
+            let tmp13 = obj3;
+          } else {
+            obj3.proxyTicketRefreshing = false;
+            tmp13 = obj3;
+          }
+          obj2.data = tmp13;
+          obj2 = map.set(frameId, obj2);
         }
-        tmp5 = flag2;
       }
-      flag = tmp5;
+      flag = tmp6;
     }
     return flag;
   },

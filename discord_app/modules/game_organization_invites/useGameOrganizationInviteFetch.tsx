@@ -1,13 +1,13 @@
-// === Module 20701: useGameOrganizationInviteFetch ===
+// === Module 20657: useGameOrganizationInviteFetch ===
 
-// Module 20701 (useGameOrganizationInviteFetch)
+// Module 20657 (useGameOrganizationInviteFetch)
 import DurationsDefault from "Durations" /* 1088 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12346 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12347 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12473 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12474 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11697 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
 
-const constants = fn(11698).GameOrganizationInviteStates;
+const constants = fn(11852).GameOrganizationInviteStates;
 const initialize = fn(504);
 const obj2 = {
   getQueryId: fn(1071).QueryIds.GAME_ORGANIZATION_INVITE,
@@ -43,7 +43,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;

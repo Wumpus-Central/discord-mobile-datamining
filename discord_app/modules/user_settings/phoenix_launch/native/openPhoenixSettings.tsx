@@ -1,7 +1,7 @@
-// === Module 14189: openPhoenixSettings ===
+// === Module 14257: openPhoenixSettings ===
 
-// Module 14189 (openPhoenixSettings)
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14190 */;
+// Module 14257 (openPhoenixSettings)
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -16,7 +16,7 @@ let closure_4 = async function _openPhoenixSettings() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -54,7 +54,7 @@ let closure_4 = async function _openPhoenixSettings() {
         }
         closure_129_0(closure_129_1[3]).openUserSettings(tmp10);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp17) {
       c3 = tmp;

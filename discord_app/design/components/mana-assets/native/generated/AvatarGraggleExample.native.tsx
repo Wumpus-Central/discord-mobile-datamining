@@ -1,42 +1,51 @@
-// === Module 21160: AvatarGraggleExample ===
+// === Module 21119: AvatarGraggleExample ===
 
-// Module 21160 (AvatarGraggleExample)
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef21161 from "module_21161" /* 21161 */;
-import _modDef21162 from "module_21162" /* 21162 */;
-import _modDef21163 from "module_21163" /* 21163 */;
+// Module 21119 (AvatarGraggleExample)
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef21120 from "module_21120" /* 21120 */;
+import _modDef21121 from "module_21121" /* 21121 */;
+import _modDef21122 from "module_21122" /* 21122 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class AvatarGraggleExample {
+  constructor(arg0) {
+    width = global.width;
+    height = global.height;
+    num = global.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 1;
+    }
+    c2 = num;
+    items = [, , ];
+    items[0] = width;
+    items[1] = height;
+    items[2] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width, height, scale: num, intrinsicWidth: 100, intrinsicHeight: 100 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = height(c2[6]);
+    obj2 = width(c2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj3 = width(c2[5]);
+    obj.resizeMode = obj3.getAssetResizeMode(resizeMode);
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21161 }, 3: null };
-let obj2 = { uri: _modDef21161 };
-obj[2] = { uri: _modDef21162 };
-const obj3 = { uri: _modDef21162 };
-obj[3] = { uri: _modDef21163 };
+let obj = { 1: null, 2: { uri: _modDef21120 }, 3: null };
+let obj2 = { uri: _modDef21120 };
+obj[2] = { uri: _modDef21121 };
+const obj3 = { uri: _modDef21121 };
+obj[3] = { uri: _modDef21122 };
+AvatarGraggleExample.asset = { kind: "illustration", width: 100, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarGraggleExample.native.tsx");
 
-export function AvatarGraggleExample(width) {
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  items = [width, height, num];
-  const memo = noop.useMemo(() => {
-    const size = { width, height, scale: num, intrinsicWidth: 100, intrinsicHeight: 100 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  const tmp2 = height(num[6]);
-  obj.source = width(num[5]).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  const obj2 = width(num[5]);
-  obj.resizeMode = width(num[5]).getAssetResizeMode(resizeMode);
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { AvatarGraggleExample };

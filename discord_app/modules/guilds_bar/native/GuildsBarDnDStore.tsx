@@ -1,10 +1,10 @@
-// === Module 18891: GuildsBarDnDStore ===
+// === Module 18948: GuildsBarDnDStore ===
 
-// Module 18891 (GuildsBarDnDStore)
+// Module 18948 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import _mod5243 from "module_5243" /* 5243 */;
-import SortedGuildStore from "SortedGuildStore" /* 6192 */;
+import _mod5215 from "module_5215" /* 5215 */;
+import SortedGuildStore from "SortedGuildStore" /* 6164 */;
 import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "apple", scrollPosition: "red_apple", windowSize: false, setStateShallow: false, dropStart: false, dropComplete: false };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "kissing_heart", scrollPosition: "kissing", windowSize: "kissing_face", setStateShallow: "kissing_smiling_eyes", dropStart: null, dropComplete: null };
   let obj2 = require("module_1661");
   obj.gestureState = require("module_1661").makeMutable(obj);
   let obj3 = require("module_1661");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5243.shallow);
+  }, _mod5215.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

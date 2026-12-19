@@ -1,13 +1,13 @@
-// === Module 8811: createMessageFailedEmbed ===
+// === Module 8783: createMessageFailedEmbed ===
 
-// Module 8811 (createMessageFailedEmbed)
+// Module 8783 (createMessageFailedEmbed)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import FileUtils from "FileUtils" /* 6672 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8517 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
-import _modDef8812 from "module_8812" /* 8812 */;
-import _modDef8813 from "module_8813" /* 8813 */;
+import FileUtils from "FileUtils" /* 6644 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8489 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
+import _modDef8784 from "module_8784" /* 8784 */;
+import _modDef8785 from "module_8785" /* 8785 */;
 import size from "module_2" /* 2 */;
 
 const MessageFailureState = RowGeneratorConstants.MessageFailureState;
@@ -24,7 +24,7 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
       obj2.failureState = MessageFailureState.UNSPECIFIED;
       obj2.bodyTextColor = colors.failedMessageBodyTextColor;
       colors = renderer_EmbedUtils.getAssetUriForEmbed;
-      obj2.iconURL = colors(_modDef8813);
+      obj2.iconURL = colors(_modDef8785);
       let obj3 = obj2;
     } else {
       obj3 = { type: MessageEmbedTypes.TEXT, numAttachments: null, failureState: null, attachmentsSize: null, bodyTextColor: null };
@@ -51,6 +51,6 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
   }
 };
 export function createAutomodBlockedMessageEmbed(errorMessage) {
-  const obj = { type: MessageEmbedTypes.TEXT, messageSendError: errorMessage.errorMessage, failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE, disableBackgroundColor: true, bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor, iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8812) };
+  const obj = { type: MessageEmbedTypes.TEXT, messageSendError: errorMessage.errorMessage, failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE, disableBackgroundColor: true, bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor, iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8784) };
   return obj;
 }

@@ -1,23 +1,23 @@
-// === Module 19597: useConjureVoiceChannelPin ===
+// === Module 19554: useConjureVoiceChannelPin ===
 
-// Module 19597 (useConjureVoiceChannelPin)
-import useChannelName from "useChannelName" /* 5952 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10955 */;
+// Module 19554 (useConjureVoiceChannelPin)
+import useChannelName from "useChannelName" /* 5924 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10935 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7980 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7952 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5258).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5230).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
 const size = fn(2);
@@ -109,7 +109,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

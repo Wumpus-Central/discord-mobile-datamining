@@ -1,8 +1,8 @@
-// === Module 15151: UserProfileGameWidgetTagMetadata ===
+// === Module 15220: UserProfileGameWidgetTagMetadata ===
 
-// Module 15151 (UserProfileGameWidgetTagMetadata)
+// Module 15220 (UserProfileGameWidgetTagMetadata)
 import util from "util" /* 1114 */;
-import WidgetGameTag from "WidgetGameTag" /* 15152 */;
+import WidgetGameTag from "WidgetGameTag" /* 10918 */;
 import size from "module_2" /* 2 */;
 
 let obj = { RIBBON: "ribbon", THUMBS_UP: "thumbsUp", THUMBS_DOWN: "thumbsDown", FRIENDS: "friends" };

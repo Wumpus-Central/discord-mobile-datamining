@@ -1,16 +1,16 @@
-// === Module 20339: ActivityInviteSheetList ===
+// === Module 20296: ActivityInviteSheetList ===
 
-// Module 20339 (ActivityInviteSheetList)
+// Module 20296 (ActivityInviteSheetList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import Pressables from "Pressables" /* 6961 */;
-import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20340 */;
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import Pressables from "Pressables" /* 6933 */;
+import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20297 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 5940 */;
+import TextStyles_mod from "TextStyles" /* 5912 */;
 
 require = fn;
 function keyExtractor(item) {
@@ -57,7 +57,7 @@ function FriendsEmptyComponent() {
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = { emptyTitle: null, emptyBody: null, goToFriendsLink: null };
 let obj3 = {};
 let TextStyles = TextStyles_mod;

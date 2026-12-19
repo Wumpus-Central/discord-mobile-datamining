@@ -1,8 +1,8 @@
-// === Module 8588: useUserCommunicationDisabled ===
+// === Module 8560: useUserCommunicationDisabled ===
 
-// Module 8588 (useUserCommunicationDisabled)
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5247 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+// Module 8560 (useUserCommunicationDisabled)
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5219 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
@@ -68,7 +68,7 @@ export function useCurrentUserCommunicationDisabled(guild_id) {
   }
   const items3 = [prop, ];
   const tmpResult = id(504);
-  items3[1] = id(5247).isMemberCommunicationDisabled(stateFromStores1);
+  items3[1] = id(5219).isMemberCommunicationDisabled(stateFromStores1);
   return items3;
 }
 export function userCommunicationDisabled(id, guildId) {

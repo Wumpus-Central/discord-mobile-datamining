@@ -1,6 +1,6 @@
-// === Module 6361: ? ===
+// === Module 6333: ? ===
 
-// Module 6361
+// Module 6333
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/shoes/western_boots.png.js");

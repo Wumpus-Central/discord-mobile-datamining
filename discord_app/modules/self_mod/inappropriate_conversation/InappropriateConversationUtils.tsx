@@ -1,13 +1,13 @@
-// === Module 11891: InappropriateConversationUtils ===
+// === Module 12045: InappropriateConversationUtils ===
 
-// Module 11891 (InappropriateConversationUtils)
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11856 */;
+// Module 12045 (InappropriateConversationUtils)
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12010 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserStore from "UserStore" /* 1391 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10791 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10764 */;
 
 require = fn;
-const SafetyWarningTypes = fn(10791).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10764).SafetyWarningTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/InappropriateConversationUtils.tsx");
 

@@ -1,13 +1,13 @@
-// === Module 21289: SocialRpcNetworkConfigManager ===
+// === Module 21248: SocialRpcNetworkConfigManager ===
 
-// Module 21289 (SocialRpcNetworkConfigManager)
+// Module 21248 (SocialRpcNetworkConfigManager)
 import _mod17 from "module_17" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 function updateSocialRpcNetworkConfig() {

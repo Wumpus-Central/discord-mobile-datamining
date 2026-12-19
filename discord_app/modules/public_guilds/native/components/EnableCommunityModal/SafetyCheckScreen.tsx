@@ -1,10 +1,10 @@
-// === Module 21088: SafetyCheckScreen ===
+// === Module 21047: SafetyCheckScreen ===
 
-// Module 21088 (SafetyCheckScreen)
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
+// Module 21047 (SafetyCheckScreen)
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 
 const require = fn;
 const View = fn(17).View;

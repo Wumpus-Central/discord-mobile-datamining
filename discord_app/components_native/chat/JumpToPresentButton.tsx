@@ -1,20 +1,20 @@
-// === Module 13485: JumpToPresentButton ===
+// === Module 13556: JumpToPresentButton ===
 
-// Module 13485 (JumpToPresentButton)
+// Module 13556 (JumpToPresentButton)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5846 */;
+import useToken from "useToken" /* 5818 */;
 import noop from "module_19" /* 19 */;
-import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 10049 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
-import MessageStore from "MessageStore" /* 6263 */;
+import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 10021 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
+import MessageStore from "MessageStore" /* 6235 */;
 
 require = fn;
 const View = fn(17).View;
-let useChatBottomManagerUIStore = fn(10049);
+let useChatBottomManagerUIStore = fn(10021);
 ({ useChatInputContainerHeight: closure_4, useSmallSuggestionBarHeight: hasOwnProperty } = useChatBottomManagerUIStore);
 let useChatBottomManagerUIStore = useChatBottomManagerUIStore_mod;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { borderRadius: nativeDefault.radii.round, position: "absolute", right: nativeDefault.modules.mobile.JUMP_TO_PRESENT_RIGHT_SPACING }, containerIOS: { bottom: "100%", pointerEvents: "box-none" } };
 let closure_10 = createStyles.createStyles(obj2);
 const PlatformUtils = fn(1382);
@@ -55,10 +55,10 @@ export default function JumpToPresentButton(channelId) {
     return tmp;
   });
   const obj = channelId(504);
-  const isVoicePanelMounted = channelId(11759).useIsVoicePanelMounted(channelId);
-  const obj2 = channelId(11759);
-  const isVoicePanelOpen = channelId(11759).useIsVoicePanelOpen(channelId);
-  const obj3 = channelId(11759);
+  const isVoicePanelMounted = channelId(11913).useIsVoicePanelMounted(channelId);
+  const obj2 = channelId(11913);
+  const isVoicePanelOpen = channelId(11913).useIsVoicePanelOpen(channelId);
+  const obj3 = channelId(11913);
   const items1 = [MessageStore];
   const stateFromStores = channelId(504).useStateFromStores(items1, () => null != MessageStore.getMessages(channelId).jumpReturnTargetId);
   if (!tmp5) {
@@ -82,11 +82,11 @@ export default function JumpToPresentButton(channelId) {
   const items3 = [tmp.container, tmp10];
   obj5.style = items3;
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13487), onPress: channelId.onJumpToPresent };
-    let tmp12Result = jsx(screenIndex(13486), { accessibilityLabel: stringResult, icon: screenIndex(13487), onPress: channelId.onJumpToPresent });
-    const tmp16 = screenIndex(13486);
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13558), onPress: channelId.onJumpToPresent };
+    let tmp12Result = jsx(screenIndex(13557), { accessibilityLabel: stringResult, icon: screenIndex(13558), onPress: channelId.onJumpToPresent });
+    const tmp16 = screenIndex(13557);
   } else {
-    tmp12Result = jsx(tmp3(13488).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = jsx(tmp3(13559).MemoedVoicePanelDismissChatButton, {});
   }
   obj5.children = tmp12Result;
   return <View style={null}>{null}</View>;

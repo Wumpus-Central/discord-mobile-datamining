@@ -1,12 +1,12 @@
-// === Module 14610: JoinStageView ===
+// === Module 14679: JoinStageView ===
 
-// Module 14610 (JoinStageView)
+// Module 14679 (JoinStageView)
 import util from "util" /* 1114 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6179 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6185 */;
-import StageChannelUtils from "StageChannelUtils" /* 8113 */;
-import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 14552 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14571 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6151 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6157 */;
+import StageChannelUtils from "StageChannelUtils" /* 8085 */;
+import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 14621 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14640 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

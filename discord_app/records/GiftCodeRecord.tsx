@@ -1,10 +1,10 @@
-// === Module 10589: GiftCodeRecord ===
+// === Module 10562: GiftCodeRecord ===
 
-// Module 10589 (GiftCodeRecord)
+// Module 10562 (GiftCodeRecord)
 import _modDef2177 from "module_2177" /* 2177 */;
 import Record from "Record" /* 1411 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6156 */;
-import PromotionRecord from "PromotionRecord" /* 9740 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6128 */;
+import PromotionRecord from "PromotionRecord" /* 9712 */;
 import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2179 */;
 
 const require = fn;

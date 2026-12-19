@@ -1,6 +1,6 @@
-// === Module 5358: isPerModeThemingActive ===
+// === Module 5330: isPerModeThemingActive ===
 
-// Module 5358 (isPerModeThemingActive)
+// Module 5330 (isPerModeThemingActive)
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 

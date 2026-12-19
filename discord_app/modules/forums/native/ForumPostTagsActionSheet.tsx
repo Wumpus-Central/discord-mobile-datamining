@@ -1,18 +1,18 @@
-// === Module 11645: ForumPostTagsActionSheet ===
+// === Module 11799: ForumPostTagsActionSheet ===
 
-// Module 11645 (ForumPostTagsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9228 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11646 */;
+// Module 11799 (ForumPostTagsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9200 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11800 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const MAX_FORUM_POST_TAGS = fn(8391).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8363).MAX_FORUM_POST_TAGS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_9 = createStyles.createStyles({ tagsContainer: { display: "flex", flexDirection: "row", flexWrap: "wrap" }, saveButton: { marginTop: 8, marginHorizontal: 16, marginBottom: 16 }, subtitle: { marginTop: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/ForumPostTagsActionSheet.tsx");
@@ -45,15 +45,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(11178).useAppliedTags(thread);
+  let appliedTags = thread(11344).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(11178);
+  let obj = thread(11344);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(11178).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(11344).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -69,8 +69,8 @@ export default function ForumPostTagsActionSheet(thread) {
   const intl2 = tmp4(1114).intl;
   obj3.subtitle = intl2.string(thread(1114).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
-  obj2.header = toggleTag(thread(7747).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(11178);
+  obj2.header = toggleTag(thread(7719).BottomSheetTitleHeader, obj3);
+  const tmp4Result = thread(11344);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,
@@ -108,8 +108,8 @@ export default function ForumPostTagsActionSheet(thread) {
     }
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  obj5.children = toggleTag(thread(5869).Button, obj6);
+  obj5.children = toggleTag(thread(5841).Button, obj6);
   items[1] = toggleTag(closure_5, obj5);
   obj2.children = items;
-  return closure_8(thread(7804).ActionSheet, obj2);
+  return closure_8(thread(7776).ActionSheet, obj2);
 };

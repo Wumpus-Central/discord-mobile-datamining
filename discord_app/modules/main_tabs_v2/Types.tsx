@@ -1,6 +1,6 @@
-// === Module 5905: Types ===
+// === Module 5877: Types ===
 
-// Module 5905 (Types)
+// Module 5877 (Types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/Types.tsx");

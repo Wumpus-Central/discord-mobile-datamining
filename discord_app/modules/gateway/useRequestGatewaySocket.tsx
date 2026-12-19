@@ -1,8 +1,8 @@
-// === Module 16795: useRequestGatewaySocket ===
+// === Module 16852: useRequestGatewaySocket ===
 
-// Module 16795 (useRequestGatewaySocket)
-import DiscordAppStateDefault from "DiscordAppState" /* 9972 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11188 */;
+// Module 16852 (useRequestGatewaySocket)
+import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11354 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

@@ -1,13 +1,13 @@
-// === Module 14248: referralBannerContent ===
+// === Module 14316: referralBannerContent ===
 
-// Module 14248 (referralBannerContent)
+// Module 14316 (referralBannerContent)
 import Constants2 from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6154 */;
-import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14232 */;
-import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14233 */;
-import Constants from "Constants" /* 14231 */;
+import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6126 */;
+import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14300 */;
+import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14301 */;
+import Constants from "Constants" /* 14299 */;
 import size from "module_2" /* 2 */;
 
 ({ REFERRAL_INCENTIVE_DISCOUNT_PERCENTAGE: c3, REFERRAL_INCENTIVE_ORBS_PER_CONVERSION: closure_4 } = Constants);
@@ -66,7 +66,7 @@ export function getReferralBannerBodyText(arg0, numSent, arg2) {
     if (null == arg2) {
       let v1aEjsH = require;
       if (numSent.numSent === useReferralProgramBannerDetails.MAX_REFERRALS_SENT) {
-        if (numSent.numRedeemed === v1aEjsH(14232).MAX_REFERRALS_SENT) {
+        if (numSent.numRedeemed === v1aEjsH(14300).MAX_REFERRALS_SENT) {
           const intl4 = v1aEjsH(1114).intl;
           v1aEjsH = v1aEjsH(1114).t["1aEjsH"];
           const obj3 = { helpdeskArticle: articleURL };
@@ -84,8 +84,8 @@ export function getReferralBannerBodyText(arg0, numSent, arg2) {
     }
     let OluhLp = require;
     if (numSent.numRewardGranted !== useReferralProgramBannerDetails.MAX_REFERRALS_SENT) {
-      if (numSent.numSent === OluhLp(14232).MAX_REFERRALS_SENT) {
-        if (arg2 === OluhLp(14233).ReferralRewardType.ORBS) {
+      if (numSent.numSent === OluhLp(14300).MAX_REFERRALS_SENT) {
+        if (arg2 === OluhLp(14301).ReferralRewardType.ORBS) {
           const intl9 = OluhLp(1114).intl;
           const obj6 = { helpdeskArticle: articleURL };
           let formatResult2 = intl9.format(OluhLp(1114).t["1aV1j9"], obj6);
@@ -95,7 +95,7 @@ export function getReferralBannerBodyText(arg0, numSent, arg2) {
           formatResult2 = intl8.format(OluhLp(1114).t.QNrPuS, obj7);
         }
       } else if (arg0) {
-        if (arg2 === OluhLp(14233).ReferralRewardType.ORBS) {
+        if (arg2 === OluhLp(14301).ReferralRewardType.ORBS) {
           const intl7 = OluhLp(1114).intl;
           const obj8 = { numOrbs, helpdeskArticle: articleURL };
           let formatResult3 = intl7.format(OluhLp(1114).t.cfE0uG, obj8);
@@ -110,7 +110,7 @@ export function getReferralBannerBodyText(arg0, numSent, arg2) {
         intl5.format(OluhLp(1114).t["a0+Jwv"], obj10);
       }
     }
-    if (arg2 === OluhLp(14233).ReferralRewardType.ORBS) {
+    if (arg2 === OluhLp(14301).ReferralRewardType.ORBS) {
       const intl11 = OluhLp(1114).intl;
       OluhLp = OluhLp(1114).t.OluhLp;
       obj = { helpdeskArticle: articleURL };

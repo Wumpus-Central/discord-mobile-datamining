@@ -1,6 +1,6 @@
-// === Module 13909: FriendsScreenConstants ===
+// === Module 13977: FriendsScreenConstants ===
 
-// Module 13909 (FriendsScreenConstants)
+// Module 13977 (FriendsScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/screens/FriendsScreenConstants.tsx");

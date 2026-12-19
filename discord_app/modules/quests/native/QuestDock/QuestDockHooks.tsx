@@ -1,38 +1,70 @@
-// === Module 17483: QuestDockHooks ===
+// === Module 17539: QuestDockHooks ===
 
-// Module 17483 (QuestDockHooks)
+// Module 17539 (QuestDockHooks)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import useToken from "useToken" /* 5846 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9210 */;
-import captureAdUserAction from "captureAdUserAction" /* 9845 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
-import AssetUtils from "AssetUtils" /* 9956 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10059 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11831 */;
-import QuestDockUtils from "QuestDockUtils" /* 17485 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17487 */;
-import useYouBarMargins from "useYouBarMargins" /* 17488 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17490 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17492 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 17494 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import useToken from "useToken" /* 5818 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5820 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import AssetUtils from "AssetUtils" /* 9928 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10031 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11985 */;
+import QuestDockUtils from "QuestDockUtils" /* 17541 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17543 */;
+import useYouBarMargins from "useYouBarMargins" /* 17544 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17546 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17548 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 17550 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17484 */;
+import QuestDockStore from "QuestDockStore" /* 17540 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6201);
+function useActionSheetPressHandler(bountyCreative, stack, arg2) {
+  _require = bountyCreative;
+  closure_1 = stack;
+  let obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  let QUEST_BAR_MOBILE = obj.surfaceId;
+  if (QUEST_BAR_MOBILE === undefined) {
+    QUEST_BAR_MOBILE = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
+  }
+  let QUEST_BAR_MOBILE2 = obj.sourceQuestContent;
+  if (QUEST_BAR_MOBILE2 === undefined) {
+    QUEST_BAR_MOBILE2 = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
+  }
+  const onClose = obj.onClose;
+  const onNavigateAway = obj.onNavigateAway;
+  const questImpressionId = require("ContentImpressionTrackerHooks").useQuestImpressionId();
+  items = [bountyCreative, questImpressionId, stack, QUEST_BAR_MOBILE, QUEST_BAR_MOBILE2, onClose, onNavigateAway];
+  return onClose.useCallback(() => {
+    const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL };
+    const obj = captureAdUserAction;
+    const merged = Object.assign(AdCreativeUtils.getCreativeAnalyticsParams(creative));
+    obj2.questContentCTA = AnalyticsTypes.QuestContentCTA.OPEN_CONTEXT_MENU;
+    obj2.surfaceId = QUEST_BAR_MOBILE;
+    obj2.sourceQuestContent = QUEST_BAR_MOBILE2;
+    obj2.impressionId = questImpressionId;
+    obj.captureAdUserAction(obj2);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17551, dependencyMap.paths), "QuestDockContextMenuActionSheet", { creative, impressionId: questImpressionId, onClose, onNavigateAway }, closure_1);
+  }, items);
+}
+const QuestConstants = fn(6173);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
-const QuestDockConstants = fn(17486);
+const QuestDockConstants = fn(17542);
 ({ QUEST_DOCK_CLOSED_HEIGHT: closure_8, QUEST_DOCK_COLLAPSED_HEIGHT: closure_9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: closure_10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: closure_11, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
 let closure_14 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };
 let closure_15 = { code: "(function QuestDockHooksTsx2(props,previous){let[cheapWorkletShallowEqual,QuestDockMode,scheduleOnRN,setRestingQuestDockMode,questDockWrapperSpecs,getQuestDockCollapsedWidth,youBarHorizontalMargin,QUEST_DOCK_COLLAPSED_HEIGHT,activeQuestDockMode,getQuestDockClosedWidth,QUEST_DOCK_CLOSED_HEIGHT,getQuestDockExpandedHeightLimits,youBarHeight,QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,getQuestDockExpandedWidth]=this.__closure;var _previous$restingQues;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{restingQuestDockMode:restingQuestDockMode,minExpandedContentHeight:minExpandedContentHeight,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea}=props;switch(restingQuestDockMode){case QuestDockMode.RESET_TO_PREVIOUS:if((previous===null||previous===void 0?void 0:previous.restingQuestDockMode)===QuestDockMode.RESET_TO_PREVIOUS)return;scheduleOnRN(setRestingQuestDockMode,(_previous$restingQues=previous===null||previous===void 0?void 0:previous.restingQuestDockMode)!==null&&_previous$restingQues!==void 0?_previous$restingQues:QuestDockMode.COLLAPSED);return;case QuestDockMode.COLLAPSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockCollapsedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_COLLAPSED_HEIGHT});activeQuestDockMode.set(QuestDockMode.COLLAPSED);break;case QuestDockMode.CLOSED:case QuestDockMode.SOFT_DISMISSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockClosedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_CLOSED_HEIGHT});activeQuestDockMode.set(restingQuestDockMode);break;case QuestDockMode.EXPANDED:const minContentHeight=minExpandedContentHeight;const{minHeight:minHeight,maxHeight:maxHeight}=getQuestDockExpandedHeightLimits(windowHeight,safeArea.top,minContentHeight);const heightMidpoint=(maxHeight+minHeight)/2;let height;if(questDockWrapperSpecs.get().height<=QUEST_DOCK_COLLAPSED_HEIGHT){height=maxHeight;}else if(previous!=null&&questDockWrapperSpecs.get().height===getQuestDockExpandedHeightLimits(previous.windowHeight,previous.safeArea.top,minContentHeight).maxHeight){height=maxHeight;}else if(questDockWrapperSpecs.get().height>=heightMidpoint){height=maxHeight;}else{height=maxHeight;}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:youBarHeight>0?youBarHeight:QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,width:getQuestDockExpandedWidth(windowWidth,safeArea.left,safeArea.right),height:height});activeQuestDockMode.set(QuestDockMode.EXPANDED);break;}})" };
@@ -265,34 +297,22 @@ export function useQuestDockDismissalReset(autoCloseEnabled) {
     };
   }, items);
 }
-export function useActionSheetPressHandler(questCreative, stack, arg2) {
-  _require = questCreative;
-  closure_1 = stack;
+export { useActionSheetPressHandler };
+export function useActionSheetPressHandlerWithFocus(questCreative, stack, arg2) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
-  let QUEST_BAR_MOBILE = obj.surfaceId;
-  if (QUEST_BAR_MOBILE === undefined) {
-    QUEST_BAR_MOBILE = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
-  }
-  let QUEST_BAR_MOBILE2 = obj.sourceQuestContent;
-  if (QUEST_BAR_MOBILE2 === undefined) {
-    QUEST_BAR_MOBILE2 = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
-  }
-  const questImpressionId = require("ContentImpressionTrackerHooks").useQuestImpressionId();
-  items = [questCreative, questImpressionId, stack, QUEST_BAR_MOBILE, QUEST_BAR_MOBILE2];
-  return questImpressionId.useCallback(() => {
-    const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL };
-    const obj = captureAdUserAction;
-    const merged = Object.assign(AdCreativeUtils.getCreativeAnalyticsParams(creative));
-    obj2.questContentCTA = AnalyticsTypes.QuestContentCTA.OPEN_CONTEXT_MENU;
-    obj2.surfaceId = QUEST_BAR_MOBILE;
-    obj2.sourceQuestContent = QUEST_BAR_MOBILE2;
-    obj2.impressionId = questImpressionId;
-    obj.captureAdUserAction(obj2);
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17495, dependencyMap.paths), "QuestDockContextMenuActionSheet", { creative, impressionId: questImpressionId }, closure_1);
-  }, items);
+  const ref = noop.useRef(null);
+  const obj2 = { onPress: null, menuButtonRef: null };
+  const obj3 = {};
+  const merged = Object.assign(obj);
+  obj3.onClose = noop.useCallback(() => {
+    const result = setAccessibilityFocus.setAccessibilityFocus({ ref, delay: 300 });
+  }, []);
+  obj2.onPress = useActionSheetPressHandler(questCreative, stack, obj3);
+  obj2.menuButtonRef = ref;
+  return obj2;
 }
 export function useQuestDockExpandHandler(questDockCreative) {
   _require = questDockCreative;

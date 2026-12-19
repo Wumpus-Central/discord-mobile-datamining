@@ -1,6 +1,6 @@
-// === Module 8534: AutomodFeedback ===
+// === Module 8506: AutomodFeedback ===
 
-// Module 8534 (AutomodFeedback)
+// Module 8506 (AutomodFeedback)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// === Module 12168: lurkGuildFromRoute ===
+// === Module 12321: lurkGuildFromRoute ===
 
-// Module 12168 (lurkGuildFromRoute)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
+// Module 12321 (lurkGuildFromRoute)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 require = fn;
 let closure_7 = async function _lurk(arg0) {
@@ -19,7 +19,7 @@ let closure_7 = async function _lurk(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

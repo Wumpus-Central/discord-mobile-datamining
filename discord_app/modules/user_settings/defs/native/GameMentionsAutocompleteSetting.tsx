@@ -1,10 +1,10 @@
-// === Module 17758: GameMentionsAutocompleteSetting ===
+// === Module 17815: GameMentionsAutocompleteSetting ===
 
-// Module 17758 (GameMentionsAutocompleteSetting)
+// Module 17815 (GameMentionsAutocompleteSetting)
 import util from "util" /* 1114 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

@@ -1,8 +1,8 @@
-// === Module 18562: SidebarCoachmarkOverlay ===
+// === Module 18619: SidebarCoachmarkOverlay ===
 
-// Module 18562 (SidebarCoachmarkOverlay)
-import useInitialValueDefault from "useInitialValue" /* 6814 */;
-import LayerContext from "LayerContext" /* 7757 */;
+// Module 18619 (SidebarCoachmarkOverlay)
+import useInitialValueDefault from "useInitialValue" /* 6786 */;
+import LayerContext from "LayerContext" /* 7729 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

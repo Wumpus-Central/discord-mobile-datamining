@@ -1,15 +1,15 @@
-// === Module 7714: CategoryCollapseStore ===
+// === Module 7686: CategoryCollapseStore ===
 
-// Module 7714 (CategoryCollapseStore)
+// Module 7686 (CategoryCollapseStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6194 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 
 require = fn;
 function incrementVersion() {

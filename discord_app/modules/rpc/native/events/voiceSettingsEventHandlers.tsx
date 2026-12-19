@@ -1,9 +1,9 @@
-// === Module 16755: voiceSettingsEventHandlers ===
+// === Module 16813: voiceSettingsEventHandlers ===
 
-// Module 16755 (voiceSettingsEventHandlers)
-import VoiceSettingsEventsFactory from "VoiceSettingsEventsFactory" /* 16756 */;
+// Module 16813 (voiceSettingsEventHandlers)
+import VoiceSettingsEventsFactory from "VoiceSettingsEventsFactory" /* 16814 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/native/events/voiceSettingsEventHandlers.tsx");
 
-export const voiceSettingsEventHandlers = VoiceSettingsEventsFactory(fn(14514).getDeprecatedVoiceSettings, fn(14514).getVoiceSettings);
+export const voiceSettingsEventHandlers = VoiceSettingsEventsFactory(fn(14583).getDeprecatedVoiceSettings, fn(14583).getVoiceSettings);

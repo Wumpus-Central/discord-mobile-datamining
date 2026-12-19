@@ -1,6 +1,6 @@
-// === Module 11807: fitCardsInGrid ===
+// === Module 11961: fitCardsInGrid ===
 
-// Module 11807 (fitCardsInGrid)
+// Module 11961 (fitCardsInGrid)
 import size from "module_2" /* 2 */;
 
 function isNewLayoutBetter(unusedSpace, unusedSpace2) {

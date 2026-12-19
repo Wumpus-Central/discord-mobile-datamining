@@ -1,7 +1,7 @@
-// === Module 6943: AgeRestrictionUtils ===
+// === Module 6915: AgeRestrictionUtils ===
 
-// Module 6943 (AgeRestrictionUtils)
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6935 */;
+// Module 6915 (AgeRestrictionUtils)
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6907 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/modules/content_classification/lib/AgeRestrictionUtils.tsx");

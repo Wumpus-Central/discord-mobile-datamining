@@ -1,16 +1,16 @@
-// === Module 6960: AnimatedPressableHighlight ===
+// === Module 6932: AnimatedPressableHighlight ===
 
-// Module 6960 (AnimatedPressableHighlight)
+// Module 6932 (AnimatedPressableHighlight)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5846 */;
-import useIOSPressEffects from "useIOSPressEffects" /* 6963 */;
+import useToken from "useToken" /* 5818 */;
+import useIOSPressEffects from "useIOSPressEffects" /* 6935 */;
 import noop from "module_19" /* 19 */;
 import module_1661 from "module_1661" /* 1661 */;
 
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-let closure_6 = module_1661.createAnimatedComponent(fn(6961).PressableHighlight);
+let closure_6 = module_1661.createAnimatedComponent(fn(6933).PressableHighlight);
 const PlatformUtils = fn(1382);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/Pressables/native/AnimatedPressableHighlight.native.tsx");

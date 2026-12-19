@@ -1,11 +1,11 @@
-// === Module 8680: useCurrentChangelog ===
+// === Module 8652: useCurrentChangelog ===
 
-// Module 8680 (useCurrentChangelog)
+// Module 8652 (useCurrentChangelog)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8681 */;
+import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8653 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import ChangelogStore from "ChangelogStore" /* 8120 */;
+import ChangelogStore from "ChangelogStore" /* 8092 */;
 
 require = fn;
 function useChangelog(changelogId, stateFromStores) {
@@ -66,7 +66,7 @@ function useChangelog(changelogId, stateFromStores) {
   }
   return obj4;
 }
-const ChangelogLoadState = fn(5230).ChangelogLoadState;
+const ChangelogLoadState = fn(5202).ChangelogLoadState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/changelog/useCurrentChangelog.tsx");
 

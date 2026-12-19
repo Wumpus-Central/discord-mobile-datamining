@@ -1,10 +1,10 @@
-// === Module 12012: UserProfileEmbedFrameFetches ===
+// === Module 12164: UserProfileEmbedFrameFetches ===
 
-// Module 12012 (UserProfileEmbedFrameFetches)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12010 */;
+// Module 12164 (UserProfileEmbedFrameFetches)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12162 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8450 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
 
 require = fn;
 let closure_4 = async function _fetchUnloadedFrame(arg0) {
@@ -18,7 +18,7 @@ let closure_4 = async function _fetchUnloadedFrame(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -52,7 +52,7 @@ let closure_4 = async function _fetchUnloadedFrame(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp7) {
       c1 = tmp;
       throw tmp7;
@@ -108,7 +108,7 @@ prototype["fetchInTurn"] = function fetchInTurn(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

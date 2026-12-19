@@ -1,6 +1,6 @@
-// === Module 17593: QuestBarExpandRateV1Experiment ===
+// === Module 17650: QuestBarExpandRateV1Experiment ===
 
-// Module 17593 (QuestBarExpandRateV1Experiment)
+// Module 17650 (QuestBarExpandRateV1Experiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

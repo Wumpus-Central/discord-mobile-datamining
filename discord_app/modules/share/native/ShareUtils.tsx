@@ -1,9 +1,9 @@
-// === Module 15623: ShareUtils ===
+// === Module 15683: ShareUtils ===
 
-// Module 15623 (ShareUtils)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6068 */;
-import UploadPlatform from "UploadPlatform" /* 6665 */;
+// Module 15683 (ShareUtils)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
+import UploadPlatform from "UploadPlatform" /* 6637 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -18,7 +18,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -57,9 +57,9 @@ let closure_6 = async function _sendShareMessage(arg0) {
         } else {
           id = closure_130_1.id;
           closure_130_4 = closure_130_0.map((uri) => {
-            const size = { uri: uri.uri, originalUri: uri.uri, mimeType: uri.mimeType, filename: uri.name, platform: closure_0(6665).UploadPlatform.REACT_NATIVE, width: null, height: null, preTranscodeSourceSize: null };
+            const size = { uri: uri.uri, originalUri: uri.uri, mimeType: uri.mimeType, filename: uri.name, platform: closure_0(6637).UploadPlatform.REACT_NATIVE, width: null, height: null, preTranscodeSourceSize: null };
             ({ width: obj.width, height: obj.height, originalSize: obj.preTranscodeSourceSize } = uri);
-            const cloudUpload = new closure_0(6663).CloudUpload(size, guildId.id);
+            const cloudUpload = new closure_0(6635).CloudUpload(size, guildId.id);
             let flag = uri.spoiler;
             if (flag == null) {
               flag = false;
@@ -92,10 +92,10 @@ let closure_6 = async function _sendShareMessage(arg0) {
                       const obj = { uploadError: { file, guildId: guildId.getGuildId(), code, reason } };
                       closure_1_6.reject(obj);
                       const obj2 = { file, guildId: guildId.getGuildId(), code, reason };
-                      guildId(10093).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
-                      const obj3 = guildId(10093);
+                      guildId(10065).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
+                      const obj3 = guildId(10065);
                       const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
-                      guildId(8402).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
+                      guildId(8374).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
                     }
           };
           c4 = 2;
@@ -122,8 +122,8 @@ let closure_6 = async function _sendShareMessage(arg0) {
     }
   }
 };
-const DraftType = fn(8377).DraftType;
-const MessageSendLocation = fn(5332).MessageSendLocation;
+const DraftType = fn(8349).DraftType;
+const MessageSendLocation = fn(5304).MessageSendLocation;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");
 

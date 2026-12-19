@@ -1,13 +1,13 @@
-// === Module 10733: PeopleUtils ===
+// === Module 10706: PeopleUtils ===
 
-// Module 10733 (PeopleUtils)
+// Module 10706 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8122 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10734 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10735 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10707 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10708 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 
 require = fn;
 function acceptFriendRequest(location) {
@@ -47,7 +47,7 @@ let closure_8 = async function _acceptConfirmedFriendRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -86,7 +86,7 @@ let closure_8 = async function _acceptConfirmedFriendRequest(arg0) {
           onConfirm3();
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
@@ -110,7 +110,7 @@ let closure_8 = async function _acceptConfirmedFriendRequest(arg0) {
           onSuccess();
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp25) {
       closure_3 = tmp25;

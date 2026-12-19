@@ -1,9 +1,9 @@
-// === Module 19222: CaughtUpRow ===
+// === Module 19279: CaughtUpRow ===
 
-// Module 19222 (CaughtUpRow)
+// Module 19279 (CaughtUpRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -15,8 +15,8 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let closure_9 = module_1661.createAnimatedComponent(fn(5855).Text);
-const createICYMIStyles = fn(19161);
+let closure_9 = module_1661.createAnimatedComponent(fn(5827).Text);
+const createICYMIStyles = fn(19218);
 let closure_10 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = { container: { flex: 1, display: "flex", alignItems: "center", justifyContent: "center", marginVertical: nativeDefault.space.PX_32 }, textContainer: null, recommendedGuildsContainer: null, iconWrapper: null, icon: null, headerText: null, subtitleText: null, buttonContainer: null, gradient: null };
   const obj2 = { flex: 1, display: "flex", alignItems: "center", justifyContent: "center", marginVertical: nativeDefault.space.PX_32 };
@@ -70,7 +70,7 @@ export default function ExploreServersRow(visible) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -85,14 +85,14 @@ export default function ExploreServersRow(visible) {
             return obj3;
           } else {
             dependencyMap(true);
-            v1(9099).itemInteracted("caught_up", "caught_up", "press_explore");
-            const obj5 = v1(9099);
+            v1(9071).itemInteracted("caught_up", "caught_up", "press_explore");
+            const obj5 = v1(9071);
             const obj4 = { itemId: "caught_up", itemType: "caught_up", actionParameters: { actionGestureType: "press", actionTargetElement: "browse_servers_button", actionIntentType: "open", actionDestinationType: null } };
-            v1(9099).feedItemActioned(obj4);
-            const obj6 = v1(9099);
+            v1(9071).feedItemActioned(obj4);
+            const obj6 = v1(9071);
             v1 = 1;
             dependencyMap = 1;
-            const obj7 = { value: tmp4(19178).maybeFetchGuildDiscoveryCategories(), done: false };
+            const obj7 = { value: tmp4(19235).maybeFetchGuildDiscoveryCategories(), done: false };
             return obj7;
           }
         } else if (arg0 === 1) {
@@ -111,7 +111,7 @@ export default function ExploreServersRow(visible) {
             }, 500);
           }, 100);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp8) {
         dependencyMap = tmp;

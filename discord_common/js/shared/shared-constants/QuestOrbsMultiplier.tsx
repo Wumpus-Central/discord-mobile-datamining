@@ -1,6 +1,6 @@
-// === Module 9980: QuestOrbsMultiplier ===
+// === Module 9952: QuestOrbsMultiplier ===
 
-// Module 9980 (QuestOrbsMultiplier)
+// Module 9952 (QuestOrbsMultiplier)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestOrbsMultiplier.tsx");

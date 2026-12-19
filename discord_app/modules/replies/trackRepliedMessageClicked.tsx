@@ -1,10 +1,10 @@
-// === Module 12421: trackRepliedMessageClicked ===
+// === Module 12547: trackRepliedMessageClicked ===
 
-// Module 12421 (trackRepliedMessageClicked)
+// Module 12547 (trackRepliedMessageClicked)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8539 */;
-import maybeCreateMessageRecordFromSnapshotDefault from "maybeCreateMessageRecordFromSnapshot" /* 9628 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8511 */;
+import maybeCreateMessageRecordFromSnapshotDefault from "maybeCreateMessageRecordFromSnapshot" /* 9600 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageState = ReferencedMessageStore.ReferencedMessageState;

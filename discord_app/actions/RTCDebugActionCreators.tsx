@@ -1,8 +1,8 @@
-// === Module 5551: RTCDebugActionCreators ===
+// === Module 5523: RTCDebugActionCreators ===
 
-// Module 5551 (RTCDebugActionCreators)
+// Module 5523 (RTCDebugActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordNativeDefault from "DiscordNative" /* 5141 */;
+import DiscordNativeDefault from "DiscordNative" /* 5113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("actions/RTCDebugActionCreators.tsx");

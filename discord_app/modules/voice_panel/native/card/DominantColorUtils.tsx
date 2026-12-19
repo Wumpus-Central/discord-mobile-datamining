@@ -1,6 +1,6 @@
-// === Module 8970: DominantColorUtils ===
+// === Module 8942: DominantColorUtils ===
 
-// Module 8970 (DominantColorUtils)
+// Module 8942 (DominantColorUtils)
 import nativeDefault from "native" /* 575 */;
 import privDefault from "priv" /* 1459 */;
 import _slicedToArray from "module_32" /* 32 */;

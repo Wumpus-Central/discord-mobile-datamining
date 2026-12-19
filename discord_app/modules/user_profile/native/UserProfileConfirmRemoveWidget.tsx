@@ -1,8 +1,8 @@
-// === Module 13838: UserProfileConfirmRemoveWidget ===
+// === Module 13906: UserProfileConfirmRemoveWidget ===
 
-// Module 13838 (UserProfileConfirmRemoveWidget)
+// Module 13906 (UserProfileConfirmRemoveWidget)
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5781 */;
+import AlertModal from "AlertModal" /* 5753 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

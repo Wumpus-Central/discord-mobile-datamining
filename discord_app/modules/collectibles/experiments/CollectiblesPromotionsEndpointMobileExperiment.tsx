@@ -1,6 +1,6 @@
-// === Module 8837: CollectiblesPromotionsEndpointMobileExperiment ===
+// === Module 8809: CollectiblesPromotionsEndpointMobileExperiment ===
 
-// Module 8837 (CollectiblesPromotionsEndpointMobileExperiment)
+// Module 8809 (CollectiblesPromotionsEndpointMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

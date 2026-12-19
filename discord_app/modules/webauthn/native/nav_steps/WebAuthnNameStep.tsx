@@ -1,12 +1,12 @@
-// === Module 17111: WebAuthnNameStep ===
+// === Module 17167: WebAuthnNameStep ===
 
-// Module 17111 (WebAuthnNameStep)
+// Module 17167 (WebAuthnNameStep)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useNavigation from "useNavigation" /* 1508 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7459 */;
-import Form from "Form" /* 8348 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7431 */;
+import Form from "Form" /* 8320 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_10 = createStyles.createStyles({ margin: { margin: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/webauthn/native/nav_steps/WebAuthnNameStep.tsx");
@@ -33,7 +33,7 @@ export default function WebAuthnNameStep() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ export default function WebAuthnNameStep() {
           v3(tmp32[10]).open("WEBAUTHN_CREDENTIAL_REGISTER_SUCCESS_TOAST_KEY", obj8);
           const replaced = closure_128_2.replace(constants.WEBAUTHN_SUCCESS);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp32) {
         if (tmp5 === c3) {

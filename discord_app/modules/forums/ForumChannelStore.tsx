@@ -1,16 +1,16 @@
-// === Module 12694: ForumChannelStore ===
+// === Module 12768: ForumChannelStore ===
 
-// Module 12694 (ForumChannelStore)
+// Module 12768 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8386 */;
-import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8387 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8358 */;
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8359 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 let set = new Set();
-let obj = { layoutType: fn(5188).ForumLayout.LIST, sortOrder: fn(5187).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(5189).ThreadSearchTagSetting.MATCH_SOME };
+let obj = { layoutType: fn(5160).ForumLayout.LIST, sortOrder: fn(5159).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(5161).ThreadSearchTagSetting.MATCH_SOME };
 let closure_6 = function ForumChannelStoreState(set, get) {
   obj = Object.create(new.target.prototype);
   obj.channelStates = {};
@@ -165,7 +165,7 @@ export function useForumChannelStore(parent_id) {
       if (!gameInvitesListViewEnabled) {
         const obj4 = {};
         const merged = Object.assign(channelState);
-        obj4.layoutType = tmp(5188).ForumLayout.GRID;
+        obj4.layoutType = tmp(5160).ForumLayout.GRID;
         tmp5 = obj4;
       }
     }

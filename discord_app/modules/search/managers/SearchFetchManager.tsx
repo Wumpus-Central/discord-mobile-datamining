@@ -1,8 +1,8 @@
-// === Module 12119: SearchFetchManager ===
+// === Module 12272: SearchFetchManager ===
 
-// Module 12119 (SearchFetchManager)
-import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 12117 */;
-import SearchFetcher from "SearchFetcher" /* 12118 */;
+// Module 12272 (SearchFetchManager)
+import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 12270 */;
+import SearchFetcher from "SearchFetcher" /* 12271 */;
 import size from "module_2" /* 2 */;
 
 const AbstractSearchFetchManager = AbstractSearchFetchManager2.AbstractSearchFetchManager;

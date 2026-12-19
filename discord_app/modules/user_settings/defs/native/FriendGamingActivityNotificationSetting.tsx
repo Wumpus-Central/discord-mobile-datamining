@@ -1,11 +1,11 @@
-// === Module 17959: FriendGamingActivityNotificationSetting ===
+// === Module 18016: FriendGamingActivityNotificationSetting ===
 
-// Module 17959 (FriendGamingActivityNotificationSetting)
+// Module 18016 (FriendGamingActivityNotificationSetting)
 import util from "util" /* 1114 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 17960 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 18017 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

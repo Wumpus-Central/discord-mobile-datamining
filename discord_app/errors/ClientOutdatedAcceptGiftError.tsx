@@ -1,6 +1,6 @@
-// === Module 6016: ClientOutdatedAcceptGiftError ===
+// === Module 5988: ClientOutdatedAcceptGiftError ===
 
-// Module 6016 (ClientOutdatedAcceptGiftError)
+// Module 5988 (ClientOutdatedAcceptGiftError)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

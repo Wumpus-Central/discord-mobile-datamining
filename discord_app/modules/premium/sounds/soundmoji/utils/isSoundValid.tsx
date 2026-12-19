@@ -1,12 +1,12 @@
-// === Module 6839: isSoundValid ===
+// === Module 6811: isSoundValid ===
 
-// Module 6839 (isSoundValid)
+// Module 6811 (isSoundValid)
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 
-const DEFAULT_SOUND_GUILD_ID = fn(6840).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6812).DEFAULT_SOUND_GUILD_ID;
 const Permissions = fn(1082).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/sounds/soundmoji/utils/isSoundValid.tsx");

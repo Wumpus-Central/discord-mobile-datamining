@@ -1,10 +1,10 @@
-// === Module 19215: ContentInventoryEntryContainer ===
+// === Module 19272: ContentInventoryEntryContainer ===
 
-// Module 19215 (ContentInventoryEntryContainer)
+// Module 19272 (ContentInventoryEntryContainer)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9099 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createICYMIStyles = fn(19161);
+const createICYMIStyles = fn(19218);
 const iCYMIStyles = createICYMIStyles.createICYMIStyles((marginBottom, arg1) => {
   let num = 0;
   if (!arg1) {

@@ -1,9 +1,9 @@
-// === Module 19190: ICYMIPopularGuildsStore ===
+// === Module 19247: ICYMIPopularGuildsStore ===
 
-// Module 19190 (ICYMIPopularGuildsStore)
+// Module 19247 (ICYMIPopularGuildsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 const require = fn;
 let closure_3 = [];

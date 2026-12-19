@@ -1,19 +1,19 @@
-// === Module 15939: HomeRecentMessagesStore ===
+// === Module 15997: HomeRecentMessagesStore ===
 
-// Module 15939 (HomeRecentMessagesStore)
+// Module 15997 (HomeRecentMessagesStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
-import uniqByDefault from "uniqBy" /* 15941 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6237 */;
+import uniqByDefault from "uniqBy" /* 15999 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const HomeConstants = fn(15940);
+const HomeConstants = fn(15998);
 ({ RECENT_MESSAGES_FETCH_INTERVAL_MS: closure_6, RECENT_MESSAGES_PER_CHANNEL: metroImportDefault } = HomeConstants);
 let closure_8 = Object.freeze([]);
 let map = new Map();
@@ -138,7 +138,7 @@ const homeRecentMessagesStore = new HomeRecentMessagesStore(DispatcherDefault, {
         if (value.fetchedAt === startedAt.startedAt) {
           const backoff = value.backoff;
           backoff.succeed();
-          const mapped = messages.map((item) => id(6265).createMessageRecord(item));
+          const mapped = messages.map((item) => id(6237).createMessageRecord(item));
           const sorted = mapped.sort((id, id2) => SnowflakeUtilsDefault.compare(id2.id, id.id));
           const first = sorted[0];
           id = undefined;

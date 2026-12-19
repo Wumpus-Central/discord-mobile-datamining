@@ -1,11 +1,11 @@
-// === Module 8390: ForumUtils ===
+// === Module 8362: ForumUtils ===
 
-// Module 8390 (ForumUtils)
+// Module 8362 (ForumUtils)
 import util from "util" /* 1114 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5187 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5159 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
 
 require = fn;
 function getCreationDefaultFormatter() {
@@ -14,8 +14,8 @@ function getCreationDefaultFormatter() {
   time.month = intl.string(util.t["nBNJ/L"]);
   return time;
 }
-const ForumTimestampFormats = fn(8391).ForumTimestampFormats;
-const ChannelFlags = fn(5185).ChannelFlags;
+const ForumTimestampFormats = fn(8363).ForumTimestampFormats;
+const ChannelFlags = fn(5157).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/ForumUtils.tsx");
 

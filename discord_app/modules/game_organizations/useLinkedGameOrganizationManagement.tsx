@@ -1,12 +1,12 @@
-// === Module 21058: useLinkedGameOrganizationManagement ===
+// === Module 21017: useLinkedGameOrganizationManagement ===
 
-// Module 21058 (useLinkedGameOrganizationManagement)
+// Module 21017 (useLinkedGameOrganizationManagement)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -35,13 +35,7 @@ export default function useLinkedGameOrganizationManagement(id, id2) {
   const items3 = [id, id2, applicationId];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(items2, () => {
     const sortedRoles = GuildRoleStore.getSortedRoles(id);
-    return sortedRoles.filter((tags) => {
-      let tmp = tags.tags.game_organization_id === id2;
-      if (tmp) {
-        tmp = tags.tags.game_organization_application_id === applicationId;
-      }
-      return tmp;
-    });
+    return sortedRoles.filter((item) => closure_0(id2[12]).isRoleFromGameOrganization(item, { id, applicationId }));
   }, items3);
   const obj4 = require("initialize");
   const items4 = [stateFromStoresArray1];
@@ -65,7 +59,7 @@ export default function useLinkedGameOrganizationManagement(id, id2) {
   const obj6 = { application: getOrFetchApplication, game: tmp2, canUnlink: tmp3, canManageRoles: stateFromStores, canManageLinkedChannels: tmp5, roles: stateFromStoresArray, channelLinks: null };
   const items6 = [stateFromStoresArray1];
   obj6.channelLinks = applicationId(() => stateFromStoresArray1.map((id) => {
-    const obj = { id: id.id, channelName: id(id2[12]).computeChannelName(id, closure_1_8, closure_1_7), chatName: null };
+    const obj = { id: id.id, channelName: id(id2[13]).computeChannelName(id, closure_1_8, closure_1_7), chatName: null };
     const linkedLobby = id.linkedLobby;
     let lobby_name;
     if (linkedLobby != null) {

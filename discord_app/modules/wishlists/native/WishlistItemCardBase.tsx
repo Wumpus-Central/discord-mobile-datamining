@@ -1,19 +1,19 @@
-// === Module 8894: WishlistItemCardBase ===
+// === Module 8866: WishlistItemCardBase ===
 
-// Module 8894 (WishlistItemCardBase)
+// Module 8866 (WishlistItemCardBase)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import native from "native" /* 5360 */;
-import useToken from "useToken" /* 5846 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import LockIcon from "LockIcon" /* 6915 */;
-import useUserProfileColors from "useUserProfileColors" /* 8895 */;
-import useWishlistHooks from "useWishlistHooks" /* 8897 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8922 */;
-import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 8923 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8924 */;
-import IndicatorDot from "IndicatorDot" /* 8926 */;
+import native from "native" /* 5332 */;
+import useToken from "useToken" /* 5818 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import LockIcon from "LockIcon" /* 6887 */;
+import useUserProfileColors from "useUserProfileColors" /* 8867 */;
+import useWishlistHooks from "useWishlistHooks" /* 8869 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8894 */;
+import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 8895 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8896 */;
+import IndicatorDot from "IndicatorDot" /* 8898 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function SourceIcon(toastText) {
     accessible: false,
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
-    children: closure_5(toastText(8887).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
+    children: closure_5(toastText(8859).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
   };
   return closure_5(closure_3, obj);
 }
@@ -36,7 +36,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_8 };
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { card: { borderWidth: 1, borderRadius: nativeDefault.radii.lg, borderColor: nativeDefault.colors.BORDER_MUTED, justifyContent: "center", alignItems: "center", overflow: "hidden" }, overlayContainer: null, previewWrap: null, dimmedPreview: null, sourceIcon: null, newContentDot: null, lockBadge: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

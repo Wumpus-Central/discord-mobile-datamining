@@ -1,8 +1,8 @@
-// === Module 5949: WebViewWebmSupportTest ===
+// === Module 5921: WebViewWebmSupportTest ===
 
-// Module 5949 (WebViewWebmSupportTest)
+// Module 5921 (WebViewWebmSupportTest)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import DeviceUtils from "DeviceUtils" /* 5284 */;
+import DeviceUtils from "DeviceUtils" /* 5256 */;
 import size from "module_2" /* 2 */;
 
 const ARM64_ = "ARM64_";

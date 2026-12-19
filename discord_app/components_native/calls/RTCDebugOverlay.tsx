@@ -1,20 +1,20 @@
-// === Module 14707: RTCDebugOverlay ===
+// === Module 14776: RTCDebugOverlay ===
 
-// Module 14707 (RTCDebugOverlay)
+// Module 14776 (RTCDebugOverlay)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5551 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14708 */;
+import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5523 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14777 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import RTCDebugStore from "RTCDebugStore" /* 5550 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5912 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import RTCDebugStore from "RTCDebugStore" /* 5522 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5884 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -96,9 +96,9 @@ function RTCDebugGeneral() {
   }
   const obj5 = { title: "general", children: null };
   const obj6 = { obj: null };
-  const tmp4 = channelId(5952)(stateFromStores1);
+  const tmp4 = channelId(5924)(stateFromStores1);
   obj4.name = name;
-  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(5952)(stateFromStores1) } };
+  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(5924)(stateFromStores1) } };
   obj5.children = closure_14(ObjectKV, obj6);
   return closure_14(Section, obj5);
 }
@@ -139,17 +139,17 @@ function RTCDebugContext(context) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet } = get_ActivityIndicator);
-const MediaEngineContextTypes = fn(5531).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5503).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 function asString(arg0) {
 
 }
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { container: null, scroller: null, indent: null, row: null, text: null, buttonClose: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
-const ColorUtils = fn(5324);
+const ColorUtils = fn(5296);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.7);
 obj.container = obj3;
 obj.scroller = { flex: 1, margin: 8 };

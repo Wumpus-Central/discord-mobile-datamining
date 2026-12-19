@@ -1,13 +1,13 @@
-// === Module 15698: useGameOrganizationInviteSuggestions ===
+// === Module 15758: useGameOrganizationInviteSuggestions ===
 
-// Module 15698 (useGameOrganizationInviteSuggestions)
-import InstantInviteUtils from "InstantInviteUtils" /* 10837 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10850 */;
+// Module 15758 (useGameOrganizationInviteSuggestions)
+import InstantInviteUtils from "InstantInviteUtils" /* 10810 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10848 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10821 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ export default function useGameOrganizationInviteSuggestions() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -80,7 +80,7 @@ export default function useGameOrganizationInviteSuggestions() {
               obj5.omitUserIds = set;
               c4 = 3;
               c5 = 1;
-              const obj6 = { value: closure_2_0(10850).loadInviteSuggestions(obj5), done: false };
+              const obj6 = { value: closure_2_0(10823).loadInviteSuggestions(obj5), done: false };
               return obj6;
             }
           } else if (1 === tmp8) {
@@ -91,7 +91,7 @@ export default function useGameOrganizationInviteSuggestions() {
             c3 = 0;
             tmp4(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
@@ -117,11 +117,11 @@ export default function useGameOrganizationInviteSuggestions() {
             c3 = 0;
             tmp4(false);
             if ("" !== tmp31.current) {
-              const result = closure_2_0(10850).searchInviteSuggestions(tmp31.current);
-              const obj = closure_2_0(10850);
+              const result = closure_2_0(10823).searchInviteSuggestions(tmp31.current);
+              const obj = closure_2_0(10823);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp31) {
           if (tmp5 === c3) {

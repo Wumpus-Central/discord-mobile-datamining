@@ -1,6 +1,6 @@
-// === Module 14313: SubscriptionGroupMemberRecord ===
+// === Module 14382: SubscriptionGroupMemberRecord ===
 
-// Module 14313 (SubscriptionGroupMemberRecord)
+// Module 14382 (SubscriptionGroupMemberRecord)
 import Record from "Record" /* 1411 */;
 import UserRecord from "UserRecord" /* 1410 */;
 

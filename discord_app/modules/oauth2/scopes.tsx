@@ -1,8 +1,8 @@
-// === Module 5971: scopes ===
+// === Module 5943: scopes ===
 
-// Module 5971 (scopes)
+// Module 5943 (scopes)
 import util from "util" /* 1114 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5972 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
 import size from "module_2" /* 2 */;
 
 let items = [

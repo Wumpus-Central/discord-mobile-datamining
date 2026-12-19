@@ -1,9 +1,9 @@
-// === Module 13789: getBoostRowMessageText ===
+// === Module 13860: getBoostRowMessageText ===
 
-// Module 13789 (getBoostRowMessageText)
+// Module 13860 (getBoostRowMessageText)
 import util from "util" /* 1114 */;
-import _modDef2932 from "module_2932" /* 2932 */;
-import getBoostLifecyclePhase from "getBoostLifecyclePhase" /* 13784 */;
+import _modDef2902 from "module_2902" /* 2902 */;
+import getBoostLifecyclePhase from "getBoostLifecyclePhase" /* 13855 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getBoostRowMessageText.tsx");
@@ -12,7 +12,7 @@ export default function getBoostRowMessageText(phase) {
   phase = phase.phase;
   if ("gave" === phase) {
     const intl3 = util.intl;
-    return intl3.string(_modDef2932.plwH8d);
+    return intl3.string(_modDef2902.plwH8d);
   } else if ("expiring" === phase) {
     const intl2 = util.intl;
     let endsAt = phase.boost.endsAt;
@@ -21,9 +21,9 @@ export default function getBoostRowMessageText(phase) {
       endsAt = new Date(phase.sortKey + getBoostLifecyclePhase.BOOST_EXPIRING_DISPLAY_WINDOW_MS);
     }
     const obj = { date: endsAt };
-    return intl2.formatToPlainString(_modDef2932.vct4l8, obj);
+    return intl2.formatToPlainString(_modDef2902.vct4l8, obj);
   } else if ("expired" === phase) {
     const intl = util.intl;
-    return intl.string(_modDef2932.hSXjlI);
+    return intl.string(_modDef2902.hSXjlI);
   }
 };

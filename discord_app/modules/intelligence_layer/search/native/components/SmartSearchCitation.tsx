@@ -1,12 +1,12 @@
-// === Module 19900: SmartSearchCitation ===
+// === Module 19857: SmartSearchCitation ===
 
-// Module 19900 (SmartSearchCitation)
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19901 */;
+// Module 19857 (SmartSearchCitation)
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19858 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_5 = fn(9216).SEARCH_MESSAGES_DEFAULT_LINE_CLAMP;
+let closure_5 = fn(9188).SEARCH_MESSAGES_DEFAULT_LINE_CLAMP;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/native/components/SmartSearchCitation.tsx");
@@ -34,7 +34,7 @@ export function SmartSearchCitation(smartSearchQuery) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -50,7 +50,7 @@ export function SmartSearchCitation(smartSearchQuery) {
           } else {
             closure_0 = tmp3;
             const obj4 = { smartSearchQuery, citation, index, numCitationsPresented };
-            const result = v2(12101).trackSmartSearchCitationOpened(obj4, v2(12094));
+            const result = v2(12254).trackSmartSearchCitationOpened(obj4, v2(12247));
             if ("conversation" === citation.sourceType) {
               dependencyMap = 1;
               v2 = 2;
@@ -58,7 +58,7 @@ export function SmartSearchCitation(smartSearchQuery) {
               const obj5 = { value: onPressConversationCitation(citation), done: false };
               return obj5;
             }
-            const obj6 = v2(12101);
+            const obj6 = v2(12254);
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;

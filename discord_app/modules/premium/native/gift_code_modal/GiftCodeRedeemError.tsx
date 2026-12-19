@@ -1,16 +1,16 @@
-// === Module 11984: GiftCodeRedeemError ===
+// === Module 12137: GiftCodeRedeemError ===
 
-// Module 11984 (GiftCodeRedeemError)
+// Module 12137 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Link from "Link" /* 1509 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
-import _modDef11985 from "module_11985" /* 11985 */;
-import _modDef11986 from "module_11986" /* 11986 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
+import _modDef12138 from "module_12138" /* 12138 */;
+import _modDef12139 from "module_12139" /* 12139 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, body: { flex: 1, alignItems: "center", justifyContent: "center", paddingTop: 28, paddingBottom: 12, paddingHorizontal: 32 }, header: { marginTop: 32, textAlign: "center" }, message: { marginTop: 8, textAlign: "center" }, footer: { paddingHorizontal: 24 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -30,9 +30,9 @@ export default function GiftCodeRedeemError(children) {
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { contentContainerStyle: tmp.body, alwaysBounceVertical: false, children: null };
   if (theme.dark) {
-    let tmp8Result = _modDef11985;
+    let tmp8Result = _modDef12138;
   } else {
-    tmp8Result = _modDef11986;
+    tmp8Result = _modDef12139;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: null };

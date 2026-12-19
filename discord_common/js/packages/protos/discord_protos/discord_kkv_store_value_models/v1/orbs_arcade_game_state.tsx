@@ -1,6 +1,6 @@
-// === Module 17440: orbs_arcade_game_state ===
+// === Module 17496: orbs_arcade_game_state ===
 
-// Module 17440 (orbs_arcade_game_state)
+// Module 17496 (orbs_arcade_game_state)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;

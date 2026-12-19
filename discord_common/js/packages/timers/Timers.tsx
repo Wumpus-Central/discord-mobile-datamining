@@ -1,6 +1,6 @@
-// === Module 5174: Timers ===
+// === Module 5146: Timers ===
 
-// Module 5174 (Timers)
+// Module 5146 (Timers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 class Timeout {
@@ -232,7 +232,7 @@ prototype5["_flush"] = function _flush() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

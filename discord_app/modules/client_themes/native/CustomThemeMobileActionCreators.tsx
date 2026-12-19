@@ -1,6 +1,6 @@
-// === Module 13198: CustomThemeMobileActionCreators ===
+// === Module 13270: CustomThemeMobileActionCreators ===
 
-// Module 13198 (CustomThemeMobileActionCreators)
+// Module 13270 (CustomThemeMobileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

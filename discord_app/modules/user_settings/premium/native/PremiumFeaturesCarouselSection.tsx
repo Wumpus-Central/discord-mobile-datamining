@@ -1,16 +1,16 @@
-// === Module 14285: PremiumFeaturesCarouselSection ===
+// === Module 14354: PremiumFeaturesCarouselSection ===
 
-// Module 14285 (PremiumFeaturesCarouselSection)
+// Module 14354 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14286 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14289 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14292 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14295 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14355 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14358 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14361 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,7 +51,7 @@ function PremiumFeaturesCarousel(arg0) {
   let mapped;
   noop = undefined;
   const tmp = closure_14();
-  const isScreenReaderEnabled = onEndReached(5838).useIsScreenReaderEnabled();
+  const isScreenReaderEnabled = onEndReached(5810).useIsScreenReaderEnabled();
   const tmp5 = mapped(noop.useState(0), 2);
   const currentIndex = tmp5[0];
   dependencyMap = tmp7;
@@ -137,7 +137,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp7
       };
-      let tmp19 = closure_10(currentIndex(10622), obj3);
+      let tmp19 = closure_10(currentIndex(10595), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -145,7 +145,7 @@ function PremiumFeaturesCarousel(arg0) {
     obj2.children = items3;
     return closure_11(closure_6, obj2);
   }
-  let obj = onEndReached(5838);
+  let obj = onEndReached(5810);
   tmp19 = closure_10(closure_5, { style: tmp.carousel, contentContainerStyle: { paddingHorizontal: bound, gap: PX_12 }, horizontal: true, showsHorizontalScrollIndicator: false, decelerationRate: "fast", snapToOffsets: mapped.map((item, index) => index * c4), scrollEventThrottle: 100, onScroll: callback, children: mapped });
   tmp17 = closure_10;
   const obj5 = { style: tmp.carousel, contentContainerStyle: { paddingHorizontal: bound, gap: PX_12 }, horizontal: true, showsHorizontalScrollIndicator: false, decelerationRate: "fast", snapToOffsets: mapped.map((item, index) => index * c4), scrollEventThrottle: 100, onScroll: callback, children: mapped };
@@ -153,18 +153,18 @@ function PremiumFeaturesCarousel(arg0) {
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Gradients = fn(6137).Gradients;
+const Gradients = fn(6109).Gradients;
 const PremiumTypes = fn(1393).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = 0.85;
 const PX_12 = nativeDefault.space.PX_12;
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let obj2 = { container: { flex: 1 }, headerText: { textAlign: "center" }, carouselContainer: { flex: 1, marginTop: nativeDefault.space.PX_16 }, carousel: { flex: 1, minHeight: 262 }, indicators: null };
 let obj3 = { flex: 1, marginTop: nativeDefault.space.PX_16 };
 obj2.indicators = { marginBottom: -nativeDefault.space.PX_48 };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5327);
+createStyles = fn(5299);
 const obj6 = { cardContainer: { flex: 1 }, card: null, image: null, cardTitle: null };
 let obj4 = { marginBottom: -nativeDefault.space.PX_48 };
 obj6.card = { flex: 1, alignSelf: "center", justifyContent: "space-between", borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
@@ -172,7 +172,7 @@ obj6.image = { alignSelf: "center" };
 const obj7 = { flex: 1, alignSelf: "center", justifyContent: "space-between", borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj6.cardTitle = { marginTop: nativeDefault.space.PX_24, marginHorizontal: nativeDefault.space.PX_24 };
 const colors = createStyles.createStyles(obj6);
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_16 = createStyles.createStyles({ emojiImage: { alignSelf: "flex-end" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesCarouselSection.tsx");
@@ -181,9 +181,9 @@ export default function PremiumFeaturesCarouselSection(style) {
   first = undefined;
   dependencyMap = undefined;
   const tmp = closure_14();
-  const analyticsLocations = first(7762)().analyticsLocations;
+  const analyticsLocations = first(7734)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
-  ({ width, ref, onLayout } = first(8978)());
+  ({ width, ref, onLayout } = first(8950)());
   if (undefined === width) {
     width = analyticsLocations(1502).getWindowDimensions().width;
     let obj2 = analyticsLocations(1502);
@@ -202,7 +202,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   const obj4 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: null };
   const intl = analyticsLocations(1114).intl;
   obj4.children = intl.string(analyticsLocations(1114).t.RGadQR);
-  const items2 = [closure_10(analyticsLocations(5855).Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
+  const items2 = [closure_10(analyticsLocations(5827).Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
   obj3.children = items2;
   return closure_11(closure_6, obj3);
 };

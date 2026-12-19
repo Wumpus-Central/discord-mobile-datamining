@@ -1,11 +1,11 @@
-// === Module 19662: conjurePlanExperienceSurfaces ===
+// === Module 19619: conjurePlanExperienceSurfaces ===
 
-// Module 19662 (conjurePlanExperienceSurfaces)
+// Module 19619 (conjurePlanExperienceSurfaces)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19317 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19663 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19374 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19620 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanExperienceSurfaces.tsx");
@@ -15,7 +15,7 @@ export function conjurePlanExperiencePlacement(proposal, experience) {
     return null;
   } else {
     const intl = util.intl;
-    closure_0 = intl.string(_modDef4462["6/3tGY"]);
+    closure_0 = intl.string(_modDef4434["6/3tGY"]);
     const surfaces3 = experience.surfaces;
     items = [];
     if (!surfaces3.includes(ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL)) {

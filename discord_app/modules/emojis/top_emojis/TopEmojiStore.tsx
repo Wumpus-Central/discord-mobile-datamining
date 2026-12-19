@@ -1,6 +1,6 @@
-// === Module 6215: TopEmojiStore ===
+// === Module 6187: TopEmojiStore ===
 
-// Module 6215 (TopEmojiStore)
+// Module 6187 (TopEmojiStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -41,6 +41,9 @@ const topEmojiStore = new TopEmojiStore(DispatcherDefault, {
     ({ guildId, topEmojisMetadata } = arg0);
     closure_1.topEmojisByGuildId[guildId] = topEmojisMetadata.map((emojiId) => emojiId.emojiId);
     closure_2[guildId] = false;
+  },
+  TOP_EMOJIS_FETCH_FAILURE: function handleTopEmojisFailed(guildId) {
+    closure_2[guildId.guildId] = false;
   }
 });
 const size = fn(2);

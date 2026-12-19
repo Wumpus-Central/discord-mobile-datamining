@@ -1,13 +1,13 @@
-// === Module 16221: ProfileReadStateActionCreators ===
+// === Module 16278: ProfileReadStateActionCreators ===
 
-// Module 16221 (ProfileReadStateActionCreators)
+// Module 16278 (ProfileReadStateActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7961 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7962 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7933 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7934 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import WishlistStore from "WishlistStore" /* 8898 */;
+import WishlistStore from "WishlistStore" /* 8870 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 
 const require = globalThis.__r;
 
@@ -24,12 +24,12 @@ function canTrackProfile(arg0, arg1) {
     let obj = require;
     let profileReadStateConfigPeek = dependencyMap;
     if (ProfileReadStateSection.ProfileReadStateSection.WISHLIST === arg1) {
-      obj = obj(16191);
+      obj = obj(16248);
       profileReadStateConfigPeek = obj.getProfileReadStateConfigPeek();
       let tmp6 = null != profileReadStateConfigPeek;
-    } else if (obj(7962).ProfileReadStateSection.WIDGETS === arg1) {
-      tmp6 = null != obj(16192).getProfileWidgetReadStateConfigPeek();
-      const objResult = obj(16192);
+    } else if (obj(7934).ProfileReadStateSection.WIDGETS === arg1) {
+      tmp6 = null != obj(16249).getProfileWidgetReadStateConfigPeek();
+      const objResult = obj(16249);
     }
   }
 }
@@ -54,7 +54,7 @@ let closure_11 = async function _ackProfileSection(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -173,7 +173,7 @@ let closure_12 = async function _sendAck(arg0) {
       if (id !== closure_132_1) {
         c7 = 0;
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } else {
         const obj8 = { type: "PROFILE_READ_STATE_ACK", ownerId: closure_132_0, ackedAt: null };
         const result = closure_133_0(closure_133_2[8]).parseProfileReadState(closure_132_3.body);

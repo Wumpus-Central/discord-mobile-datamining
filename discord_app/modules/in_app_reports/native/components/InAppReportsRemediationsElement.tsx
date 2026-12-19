@@ -1,15 +1,15 @@
-// === Module 15290: InAppReportsRemediationsElement ===
+// === Module 15353: InAppReportsRemediationsElement ===
 
-// Module 15290 (InAppReportsRemediationsElement)
+// Module 15353 (InAppReportsRemediationsElement)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import TableRowGroup from "TableRowGroup" /* 7043 */;
+import TableRowGroup from "TableRowGroup" /* 7015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_32 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

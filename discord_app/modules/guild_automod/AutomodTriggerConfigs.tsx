@@ -1,12 +1,12 @@
-// === Module 20820: AutomodTriggerConfigs ===
+// === Module 20776: AutomodTriggerConfigs ===
 
-// Module 20820 (AutomodTriggerConfigs)
+// Module 20776 (AutomodTriggerConfigs)
 import util from "util" /* 1114 */;
-import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 19683 */;
+import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 19640 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const Constants = fn(12787);
+const Constants = fn(12859);
 ({ AutomodActionType, AutomodEventType, AutomodTriggerType } = Constants);
 const mentionTotalLimit = Constants.MENTION_SPAM_LIMIT_DEFAULT;
 let obj = { NEW: "new", RECOMMENDED: "recommended", BETA: "beta", ALPHA: "alpha" };

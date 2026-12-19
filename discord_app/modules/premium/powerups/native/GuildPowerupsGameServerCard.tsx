@@ -1,18 +1,18 @@
-// === Module 13777: GuildPowerupsGameServerCard ===
+// === Module 13848: GuildPowerupsGameServerCard ===
 
-// Module 13777 (GuildPowerupsGameServerCard)
+// Module 13848 (GuildPowerupsGameServerCard)
 import nativeDefault from "native" /* 575 */;
-import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 13774 */;
-import useGameServerPowerupStatusDefault from "useGameServerPowerupStatus" /* 13778 */;
-import useGameServerPerkDefault from "useGameServerPerk" /* 13779 */;
+import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 13845 */;
+import useGameServerPowerupStatusDefault from "useGameServerPowerupStatus" /* 13849 */;
+import useGameServerPerkDefault from "useGameServerPerk" /* 13850 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import GameServerStore from "GameServerStore" /* 8622 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import GameServerStore from "GameServerStore" /* 8594 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = { riveContainer: { flex: 1, paddingVertical: nativeDefault.space.PX_8 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -39,7 +39,7 @@ export default function GuildPowerupsGameServerCard(guildId) {
       const obj6 = { stateMachine: "SM_Auto", dataBinding: null };
       const obj10 = { reducedMotion: stateFromStores1 };
       obj6.dataBinding = obj10;
-      obj5.children = jsx(tmp2(5446).GameServerHostingRive, { stateMachine: "SM_Auto", dataBinding: null });
+      obj5.children = jsx(tmp2(5418).GameServerHostingRive, { stateMachine: "SM_Auto", dataBinding: null });
       obj4.riveComponent = <View style={tmp.riveContainer}>{null}</View>;
       obj4.status = tmp6;
       obj4.onPress = tmp9;

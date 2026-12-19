@@ -1,6 +1,6 @@
-// === Module 6626: ? ===
+// === Module 6598: ? ===
 
-// Module 6626
+// Module 6598
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/magnetic.png.js");

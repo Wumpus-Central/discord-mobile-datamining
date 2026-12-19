@@ -1,13 +1,13 @@
-// === Module 15157: WidgetStore ===
+// === Module 10913: WidgetStore ===
 
-// Module 15157 (WidgetStore)
+// Module 10913 (WidgetStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 
 require = fn;
 let c6 = null;

@@ -1,7 +1,7 @@
-// === Module 10255: PremiumBundledPlansUtils ===
+// === Module 10228: PremiumBundledPlansUtils ===
 
-// Module 10255 (PremiumBundledPlansUtils)
-import ProductIds from "ProductIds" /* 8721 */;
+// Module 10228 (PremiumBundledPlansUtils)
+import ProductIds from "ProductIds" /* 8693 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -233,8 +233,8 @@ export function excludeNitroOnlyPlansForActiveTrial(premiumTier) {
 }
 export { getSubscriptionItemsForProduct };
 export function getModifySubscriptionItemsForProduct(productId, subscription) {
-  if (productId in found(8721).AppStorePremiumProductIdsToPremiumBundledItems) {
-    const tmp8 = tmp(8721).AppStorePremiumProductIdsToPremiumBundledItems[productId];
+  if (productId in found(8693).AppStorePremiumProductIdsToPremiumBundledItems) {
+    const tmp8 = tmp(8693).AppStorePremiumProductIdsToPremiumBundledItems[productId];
     if (null != tmp8.premiumTier) {
       if (tmpResult.isBoostOnlySubscription(subscription)) {
         const itemsWithUpsertedPremiumPlanId = tmp(2182).getItemsWithUpsertedPremiumPlanId(subscription, tmp8.basePlanId);

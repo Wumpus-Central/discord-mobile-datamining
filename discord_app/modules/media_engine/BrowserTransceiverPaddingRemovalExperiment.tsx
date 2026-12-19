@@ -1,6 +1,6 @@
-// === Module 5651: BrowserTransceiverPaddingRemovalExperiment ===
+// === Module 5623: BrowserTransceiverPaddingRemovalExperiment ===
 
-// Module 5651 (BrowserTransceiverPaddingRemovalExperiment)
+// Module 5623 (BrowserTransceiverPaddingRemovalExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

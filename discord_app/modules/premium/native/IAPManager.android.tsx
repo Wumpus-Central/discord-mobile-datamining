@@ -1,7 +1,7 @@
-// === Module 20677: IAPManager ===
+// === Module 20633: IAPManager ===
 
-// Module 20677 (IAPManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+// Module 20633 (IAPManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 const prototype = function IAPManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

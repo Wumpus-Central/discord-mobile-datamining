@@ -1,12 +1,12 @@
-// === Module 17002: SettingLayout ===
+// === Module 17058: SettingLayout ===
 
-// Module 17002 (SettingLayout)
-import SettingListRenderer from "SettingListRenderer" /* 17003 */;
-import SettingSegmentedControlRendererDefault from "SettingSegmentedControlRenderer" /* 17017 */;
+// Module 17058 (SettingLayout)
+import SettingListRenderer from "SettingListRenderer" /* 17059 */;
+import SettingSegmentedControlRendererDefault from "SettingSegmentedControlRenderer" /* 17073 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const NodeType = fn(11994).NodeType;
+const NodeType = fn(12147).NodeType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/settings/native/renderer/SettingLayout.tsx");

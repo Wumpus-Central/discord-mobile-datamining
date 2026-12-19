@@ -1,29 +1,29 @@
-// === Module 16698: ActivityShareLinkModal ===
+// === Module 16756: ActivityShareLinkModal ===
 
-// Module 16698 (ActivityShareLinkModal)
+// Module 16756 (ActivityShareLinkModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import LinkIcon from "LinkIcon" /* 6060 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import HeaderActionButton from "HeaderActionButton" /* 8021 */;
-import formatResults from "formatResults" /* 9133 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13353 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16697 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import LinkIcon from "LinkIcon" /* 6032 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import HeaderActionButton from "HeaderActionButton" /* 7993 */;
+import formatResults from "formatResults" /* 9105 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13424 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16755 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import UserStore from "UserStore" /* 1391 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 
 require = fn;
 const View = fn(17).View;
-const UserRowModes = fn(9132).UserRowModes;
-const MessageSendLocation = fn(5332).MessageSendLocation;
+const UserRowModes = fn(9104).UserRowModes;
+const MessageSendLocation = fn(5304).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -100,7 +100,7 @@ export default function ActivityShareLinkModal(applicationId) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ export default function ActivityShareLinkModal(applicationId) {
             if (null != first3) {
               dependencyMap = 1;
               c3 = 1;
-              let obj4 = { value: Promise.all(first1.map(tmp2(9133).getOrResolveChannelIdFromDestinationId)), done: false };
+              let obj4 = { value: Promise.all(first1.map(tmp2(9105).getOrResolveChannelIdFromDestinationId)), done: false };
               return obj4;
             } else {
               c3 = 3;
@@ -130,7 +130,7 @@ export default function ActivityShareLinkModal(applicationId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_0 = value.filter(tmp2(1258).isNotNullish);
-          closure_128_1 = tmp2(16699).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
+          closure_128_1 = tmp2(16757).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
           closure_129_7(true);
           const item = closure_128_0.forEach((() => {
             closure_0 = closure_1_3(function*(arg0) {
@@ -144,7 +144,7 @@ export default function ActivityShareLinkModal(applicationId) {
                   const obj4 = { value, done: true };
                   return obj4;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -160,11 +160,11 @@ export default function ActivityShareLinkModal(applicationId) {
                     } else {
                       channel = channel.getChannel(closure_0);
                       if (null != channel) {
-                        const obj2 = closure_2_1(6158);
+                        const obj2 = closure_2_1(6130);
                         const obj6 = { location: constants.ACTIVITY_SHARE };
                         c2 = 1;
                         c1 = 1;
-                        const obj7 = { value: obj2.sendMessage(closure_0, closure_2_1(8750).parse(channel, c1), false, obj6), done: false };
+                        const obj7 = { value: obj2.sendMessage(closure_0, closure_2_1(8722).parse(channel, c1), false, obj6), done: false };
                         return obj7;
                       }
                     }
@@ -177,7 +177,7 @@ export default function ActivityShareLinkModal(applicationId) {
                     return obj;
                   }
                   c1 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 } catch (tmp12) {
                   c1 = tmp;
                   throw tmp12;
@@ -195,16 +195,16 @@ export default function ActivityShareLinkModal(applicationId) {
               return applyArgumentsResult;
             };
           })());
-          let obj5 = tmp2(16699);
+          let obj5 = tmp2(16757);
           let obj7 = { text: null };
           const intl = tmp2(1114).intl;
           const obj8 = { applicationName: closure_129_15.name };
           obj7.text = intl.formatToPlainString(tmp2(1114).t.jQULqL, obj8);
-          tmp3(6046).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
+          tmp3(6018).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
           closure_129_5(true, closure_129_8);
-          let obj6 = tmp3(6046);
-          const result = tmp2(16697).closeActivityShareLinkModal();
-          const obj9 = tmp2(16697);
+          let obj6 = tmp3(6018);
+          const result = tmp2(16755).closeActivityShareLinkModal();
+          const obj9 = tmp2(16755);
         }
         c3 = 3;
         let obj = { value, done: true };

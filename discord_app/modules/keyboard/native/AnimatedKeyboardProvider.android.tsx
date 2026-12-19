@@ -1,7 +1,7 @@
-// === Module 16808: AnimatedKeyboardProvider ===
+// === Module 16865: AnimatedKeyboardProvider ===
 
-// Module 16808 (AnimatedKeyboardProvider)
-import AnimatedKeyboardProviderControllerDefault from "AnimatedKeyboardProviderController" /* 16809 */;
+// Module 16865 (AnimatedKeyboardProvider)
+import AnimatedKeyboardProviderControllerDefault from "AnimatedKeyboardProviderController" /* 16866 */;
 import NativeSafeAreaInsetsModule from "NativeSafeAreaInsetsModule" /* 1648 */;
 
 const result = NativeSafeAreaInsetsModule.setNavigationBarContrastEnforced(false);

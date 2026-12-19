@@ -1,8 +1,8 @@
-// === Module 5424: BoostThisServerRive ===
+// === Module 5396: BoostThisServerRive ===
 
-// Module 5424 (BoostThisServerRive)
-import BaseRive from "BaseRive" /* 5368 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5421 */;
+// Module 5396 (BoostThisServerRive)
+import BaseRive from "BaseRive" /* 5340 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5393 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

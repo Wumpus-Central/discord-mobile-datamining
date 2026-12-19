@@ -1,21 +1,21 @@
-// === Module 20335: ActivityPanelHeader ===
+// === Module 20292: ActivityPanelHeader ===
 
-// Module 20335 (ActivityPanelHeader)
+// Module 20292 (ActivityPanelHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import native from "native" /* 5360 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7768 */;
-import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20174 */;
-import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20332 */;
-import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20336 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20337 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20341 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20342 */;
+import native from "native" /* 5332 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7740 */;
+import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20131 */;
+import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20289 */;
+import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20293 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20294 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20298 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 20299 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 
 require = fn;
 function useBaseActivityPanelHeaderContent(landscape) {
@@ -137,12 +137,12 @@ class BaseActivityPanelContent {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const ActivityPanelConstants = fn(5511);
+const ActivityPanelConstants = fn(5483);
 ({ ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: closure_8, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: closure_9, ActivityPanelModes: closure_10 } = ActivityPanelConstants);
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let obj = { panelHeader: null, panelLandscape: null, headerContainer: null, pullIndicator: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -157,7 +157,7 @@ let size = { backgroundColor: nativeDefault.colors.WHITE, borderRadius: nativeDe
 obj.pullIndicator = size;
 let closure_14 = createStyles.createStyles(obj);
 let closure_15 = { code: "(function ActivityPanelHeaderTsx1(){let[scheduleOnRN,setMode,workletActivityPanelModesPip]=this.__closure;scheduleOnRN(setMode,workletActivityPanelModesPip);})" };
-createStyles = fn(5327);
+createStyles = fn(5299);
 let obj4 = { buttonContainer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, flexShrink: 1 }, buttonContainerLandscape: { flexDirection: "column-reverse" } };
 const styles = createStyles.createStyles(obj4);
 let closure_19 = noop.memo(function ActivityPanelHeaderContentInner(wrapperOffset) {
@@ -228,7 +228,7 @@ export default noop.memo(function ActivityPanelHeader() {
   let wrapperDimensions;
   const tmp2 = closure_14();
   const headerContainer = tmp2;
-  const context = noop.useContext(wrapperDimensions(20327));
+  const context = noop.useContext(wrapperDimensions(20284));
   wrapperDimensions = context.wrapperDimensions;
   items = [tmp2.headerContainer, wrapperDimensions.isWindowLandscape];
   ({ setMode, wrapperOffset, pipState } = context);

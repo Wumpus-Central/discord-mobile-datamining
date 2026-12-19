@@ -1,24 +1,24 @@
-// === Module 14163: BadgeDetailsSheet ===
+// === Module 14231: BadgeDetailsSheet ===
 
-// Module 14163 (BadgeDetailsSheet)
+// Module 14231 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6068 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9012 */;
-import BadgeUtils from "BadgeUtils" /* 14159 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14160 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14162 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14178 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
+import BadgeUtils from "BadgeUtils" /* 14227 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14228 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14230 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14246 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import UserStore from "UserStore" /* 1391 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14161 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9007 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14229 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 
 const _modDef1661 = _mod1661;
 
@@ -629,10 +629,10 @@ function BadgeDetailsPage(badgeId) {
 get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_6 } = get_ActivityIndicator);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-let closure_12 = fn(7749).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_12 = fn(7721).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { content: { flexGrow: 1 }, page: { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 }, header: null, newTag: null, graphic: null, graphicAnimated: null, identity: null, centeredText: null, eyebrow: null, title: null, identityArea: null, unlockLabel: null, uppercase: null, accessoryLine: null, accessoryDot: null, card: null, cardContent: null, descriptionGroup: null, divider: null, notice: null, noticeIcon: null, noticeText: null };
 let obj3 = { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };
 obj2.header = { alignItems: "center", paddingTop: nativeDefault.space.PX_8 };
@@ -785,7 +785,7 @@ export default function BadgeDetailsSheet(badgeId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -815,7 +815,7 @@ export default function BadgeDetailsSheet(badgeId) {
           } else {
             closure_1_6(true);
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp11) {
           c2 = tmp;

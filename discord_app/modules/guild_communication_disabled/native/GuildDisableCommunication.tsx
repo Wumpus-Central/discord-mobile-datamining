@@ -1,17 +1,17 @@
-// === Module 12759: GuildDisableCommunication ===
+// === Module 12832: GuildDisableCommunication ===
 
-// Module 12759 (GuildDisableCommunication)
+// Module 12832 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useMountEffectDefault from "useMountEffect" /* 5864 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import TableRadioGroup from "TableRadioGroup" /* 7041 */;
-import TableRadioRow from "TableRadioRow" /* 7044 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7448 */;
-import TextArea from "TextArea" /* 7550 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11640 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useMountEffectDefault from "useMountEffect" /* 5836 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import TableRadioGroup from "TableRadioGroup" /* 7013 */;
+import TableRadioRow from "TableRadioRow" /* 7016 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
+import TextArea from "TextArea" /* 7522 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11794 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildDisableCommunicationConstants = fn(5242);
+const GuildDisableCommunicationConstants = fn(5214);
 ({ DisableCommunicationDuration, GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8, SET_COMMUNICATION_DISABLED_MODAL_NAME: closure_9 } = GuildDisableCommunicationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -68,7 +68,7 @@ let items = [
     }
   }
 ];
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, reasonTextArea: null, buttonContainer: null };
 let obj = {
   value: DisableCommunicationDuration.DURATION_60_SEC,
@@ -103,7 +103,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -121,7 +121,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           } else {
             timestampProducer(true);
             c3 = 1;
-            const obj7 = tmp3(12760);
+            const obj7 = tmp3(12833);
             dependencyMap = 2;
             c4 = 1;
             const obj5 = { value: obj7.setCommunicationDisabledDuration(guild_id, id.id, items[asyncGeneratorStep].value, ref.current), done: false };
@@ -132,7 +132,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           const obj6 = { text: null, variant: "critical" };
           const intl = user(1114).intl;
           obj6.text = intl.string(user(1114).t.fEptJP);
-          tmp3(6046).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
+          tmp3(6018).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
           closure_129_6(false);
           c4 = 3;
           const obj8 = { value: undefined, done: true };
@@ -143,8 +143,8 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
         } else if (arg0 !== 2) {
           c3 = 0;
           const intl2 = user(1114).intl;
-          const obj11 = tmp3(6046);
-          const name = tmp3(5951).getName(closure_129_1, null, closure_129_0);
+          const obj11 = tmp3(6018);
+          const name = tmp3(5923).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";
@@ -154,7 +154,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           obj.text = intl2.formatToPlainString(user(1114).t.O9C3Nt, obj9);
           obj11.open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
           closure_129_2();
-          const obj12 = tmp3(5951);
+          const obj12 = tmp3(5923);
         }
         c3 = 0;
         c4 = 3;

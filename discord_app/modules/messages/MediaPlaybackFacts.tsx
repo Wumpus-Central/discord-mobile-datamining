@@ -1,6 +1,6 @@
-// === Module 11695: MediaPlaybackFacts ===
+// === Module 11849: MediaPlaybackFacts ===
 
-// Module 11695 (MediaPlaybackFacts)
+// Module 11849 (MediaPlaybackFacts)
 import size from "module_2" /* 2 */;
 
 const map = new Map();
@@ -24,12 +24,17 @@ export function rememberMediaPlaybackFacts(id) {
       if (size == null) {
         size = null;
       }
-      const obj = { fileSize: size, fileDurationSec: null };
+      const obj = { fileSize: size, fileDurationSec: null, flags: null };
       let duration_secs = id.duration_secs;
       if (duration_secs == null) {
         duration_secs = null;
       }
       obj.fileDurationSec = duration_secs;
+      let flags = id.flags;
+      if (flags == null) {
+        flags = null;
+      }
+      obj.flags = flags;
       const result = map.set(id, obj);
     }
   }
@@ -114,7 +119,7 @@ export function resolveReportedMediaFacts(mediaSource, fileDurationSec) {
   if (fileSize == null) {
     fileSize = null;
   }
-  const obj = { fileSize, fileDurationSec: null };
+  const obj = { fileSize, fileDurationSec: null, attachmentId: null, attachmentFlags: null };
   fileDurationSec = undefined;
   if (tmp5 != null) {
     fileDurationSec = tmp5.fileDurationSec;
@@ -123,6 +128,19 @@ export function resolveReportedMediaFacts(mediaSource, fileDurationSec) {
     fileDurationSec = tmp8;
   }
   obj.fileDurationSec = fileDurationSec;
+  let tmp11 = null;
+  if (null != tmp5) {
+    tmp11 = tmp;
+  }
+  obj.attachmentId = tmp11;
+  let flags;
+  if (tmp5 != null) {
+    flags = tmp5.flags;
+  }
+  if (flags == null) {
+    flags = null;
+  }
+  obj.attachmentFlags = flags;
   return obj;
 }
 export function clearMediaPlaybackFactsForTest() {

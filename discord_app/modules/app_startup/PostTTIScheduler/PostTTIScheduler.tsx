@@ -1,6 +1,6 @@
-// === Module 9934: PostTTIScheduler ===
+// === Module 9906: PostTTIScheduler ===
 
-// Module 9934 (PostTTIScheduler)
+// Module 9906 (PostTTIScheduler)
 import size from "module_2" /* 2 */;
 
 const obj = {

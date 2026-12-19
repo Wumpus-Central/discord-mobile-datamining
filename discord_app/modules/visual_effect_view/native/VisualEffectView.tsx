@@ -1,17 +1,17 @@
-// === Module 5841: VisualEffectView ===
+// === Module 5813: VisualEffectView ===
 
-// Module 5841 (VisualEffectView)
+// Module 5813 (VisualEffectView)
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewIOS from "VisualEffectViewIOS" /* 5843 */;
-import useToken from "useToken" /* 5846 */;
-import VisualEffectViewAndroid from "VisualEffectViewAndroid" /* 5847 */;
+import VisualEffectViewIOS from "VisualEffectViewIOS" /* 5815 */;
+import useToken from "useToken" /* 5818 */;
+import VisualEffectViewAndroid from "VisualEffectViewAndroid" /* 5819 */;
 import noop from "module_19" /* 19 */;
 
 const VisualEffectViewAndroidDefault = VisualEffectViewAndroid;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(5842).useVisualEffectViewOverrides;
+let closure_4 = fn(5814).useVisualEffectViewOverrides;
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
 const PlatformUtils = fn(1382);

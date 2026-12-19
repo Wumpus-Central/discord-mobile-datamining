@@ -1,8 +1,8 @@
-// === Module 14048: useFavoritesGuildCategoryAddAction ===
+// === Module 14116: useFavoritesGuildCategoryAddAction ===
 
-// Module 14048 (useFavoritesGuildCategoryAddAction)
-import _modDef4042 from "module_4042" /* 4042 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14049 */;
+// Module 14116 (useFavoritesGuildCategoryAddAction)
+import _modDef4012 from "module_4012" /* 4012 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14117 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export default function useFavoritesGuildCategoryAddAction(id) {
     if (id.type === ChannelTypes.GUILD_CATEGORY) {
       const obj2 = { label: null, perform: null };
       const intl = require("util").intl;
-      obj2.label = intl.string(_modDef4042["1QJmIL"]);
+      obj2.label = intl.string(_modDef4012["1QJmIL"]);
       obj2.perform = callback;
       tmp4 = obj2;
     }

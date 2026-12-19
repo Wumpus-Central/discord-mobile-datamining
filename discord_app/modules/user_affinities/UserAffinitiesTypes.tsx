@@ -1,6 +1,6 @@
-// === Module 10721: UserAffinitiesTypes ===
+// === Module 10694: UserAffinitiesTypes ===
 
-// Module 10721 (UserAffinitiesTypes)
+// Module 10694 (UserAffinitiesTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_affinities/UserAffinitiesTypes.tsx");

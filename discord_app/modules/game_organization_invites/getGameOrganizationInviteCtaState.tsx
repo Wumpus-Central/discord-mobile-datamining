@@ -1,8 +1,8 @@
-// === Module 11704: getGameOrganizationInviteCtaState ===
+// === Module 11858: getGameOrganizationInviteCtaState ===
 
-// Module 11704 (getGameOrganizationInviteCtaState)
+// Module 11858 (getGameOrganizationInviteCtaState)
 import util from "util" /* 1114 */;
-import _modDef2704 from "module_2704" /* 2704 */;
+import _modDef2706 from "module_2706" /* 2706 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteCtaState.tsx");
@@ -13,7 +13,7 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
     if (displayNoun.canGoToGuild) {
       const obj2 = { kind: "go_to_server", label: null, actionable: true };
       const intl5 = util.intl;
-      obj2.label = intl5.string(_modDef2704.H1wMHV);
+      obj2.label = intl5.string(_modDef2706.H1wMHV);
       let obj3 = obj2;
     } else {
       obj3 = { kind: "joined", label: null, actionable: false };
@@ -25,18 +25,18 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
       const obj4 = { kind: "full", label: null, actionable: false };
       const intl3 = util.intl;
       const obj5 = { displayNoun };
-      obj4.label = intl3.formatToPlainString(_modDef2704.rMimTG, obj5);
+      obj4.label = intl3.formatToPlainString(_modDef2706.rMimTG, obj5);
       let obj = obj4;
     } else if (tmp) {
       const obj6 = { kind: "awaiting", label: null, actionable: false };
       const intl2 = util.intl;
-      obj6.label = intl2.string(_modDef2704.OkMPbI);
+      obj6.label = intl2.string(_modDef2706.OkMPbI);
       obj = obj6;
     } else {
       obj = { kind: "join", label: null, actionable: true };
       const intl = util.intl;
       const obj7 = { displayNoun };
-      obj.label = intl.formatToPlainString(_modDef2704["Cz/ZUM"], obj7);
+      obj.label = intl.formatToPlainString(_modDef2706["Cz/ZUM"], obj7);
     }
     return obj;
   }

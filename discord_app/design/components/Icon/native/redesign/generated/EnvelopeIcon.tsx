@@ -1,9 +1,9 @@
-// === Module 7546: EnvelopeIcon ===
+// === Module 7518: EnvelopeIcon ===
 
-// Module 7546 (EnvelopeIcon)
+// Module 7518 (EnvelopeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod7547 from "module_7547" /* 7547 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod7519 from "module_7519" /* 7519 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EnvelopeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7547, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7519, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

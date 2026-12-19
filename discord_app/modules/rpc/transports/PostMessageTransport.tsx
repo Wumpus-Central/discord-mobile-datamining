@@ -1,24 +1,24 @@
-// === Module 14508: PostMessageTransport ===
+// === Module 14577: PostMessageTransport ===
 
-// Module 14508 (PostMessageTransport)
+// Module 14577 (PostMessageTransport)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import RPCErrorDefault from "RPCError" /* 7889 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7932 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7933 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14509 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7904 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7915 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14578 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import FramesStore from "FramesStore" /* 5508 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import FramesStore from "FramesStore" /* 5480 */;
 
 require = fn;
-let Constants = fn(6013);
+let Constants = fn(5985);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, ComponentActions: closure_10, RPCCloseCodes: closure_11, RPCErrors: closure_12, RPCCommands: map1 } = Constants);
-const asLaunched = fn(5509).asLaunched;
+const asLaunched = fn(5481).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -65,9 +65,9 @@ class PostMessageTransport extends EventEmitter {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
           const obj = closure_1_1(1259);
-          obj2.channel_id = closure_1_0(5249).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(5249);
-          obj2.guild_id = closure_1_0(5249).getEmbeddedActivityLocationGuildId(tmp2.location);
+          obj2.channel_id = closure_1_0(5221).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(5221);
+          obj2.guild_id = closure_1_0(5221).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });
@@ -161,7 +161,7 @@ class PostMessageTransport extends EventEmitter {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -354,7 +354,7 @@ class PostMessageTransport extends EventEmitter {
                   }
                 }
                 constants = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else if (arg0 === 1) {
                 constants = 3;
                 throw value;
@@ -394,7 +394,7 @@ class PostMessageTransport extends EventEmitter {
               }
               c7 = 0;
               constants = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp216) {
             closure_6 = tmp216;
@@ -435,7 +435,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -484,7 +484,7 @@ class PostMessageTransport extends EventEmitter {
                 closure_131_1.disconnectSocket(closure_130_0, closure_130_1);
               }
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             c5 = 0;
@@ -755,7 +755,7 @@ prototype["handleFrameTicketRefresh"] = function handleFrameTicketRefresh(contex
                                     const obj2 = { value, done: true };
                                     return obj2;
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "JSON", done: "+95" };
                                   }
                                 } else {
                                   try {
@@ -821,7 +821,7 @@ prototype["handleFrameTicketRefresh"] = function handleFrameTicketRefresh(contex
                                           const pendingTicketRefreshes2 = tmp59.pendingTicketRefreshes;
                                           pendingTicketRefreshes2.delete(source.iframeId);
                                           c5 = 3;
-                                          return { value: "JSON", done: null };
+                                          return { value: "JSON", done: "+95" };
                                         }
                                       } else if (arg0 === 1) {
                                         c5 = 3;

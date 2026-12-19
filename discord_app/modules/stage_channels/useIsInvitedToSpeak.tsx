@@ -1,10 +1,10 @@
-// === Module 11758: useIsInvitedToSpeak ===
+// === Module 11912: useIsInvitedToSpeak ===
 
-// Module 11758 (useIsInvitedToSpeak)
+// Module 11912 (useIsInvitedToSpeak)
 import initialize from "initialize" /* 504 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5945 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5917 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 
 const useAudienceRequestToSpeakStateDefault = useAudienceRequestToSpeakState;
 

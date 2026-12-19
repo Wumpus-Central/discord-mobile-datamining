@@ -1,41 +1,41 @@
-// === Module 18614: useHappeningNowData ===
+// === Module 18671: useHappeningNowData ===
 
-// Module 18614 (useHappeningNowData)
+// Module 18671 (useHappeningNowData)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12338 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12339 */;
-import ActiveChannelsActionCreators from "ActiveChannelsActionCreators" /* 18615 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12465 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12466 */;
+import ActiveChannelsActionCreators from "ActiveChannelsActionCreators" /* 18672 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
-import ActiveChannelsStore from "ActiveChannelsStore" /* 15934 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5966 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
+import ActiveChannelsStore from "ActiveChannelsStore" /* 15992 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5938 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7899 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import PresenceStore from "PresenceStore" /* 5716 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7871 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import PresenceStore from "PresenceStore" /* 5688 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let GuildScheduledEventStore = fn(5966);
+let GuildScheduledEventStore = fn(5938);
 ({ eventScheduledToStartWithin: closure_8, isEventUpcoming: closure_9, isGuildScheduledEventActive: closure_10 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-const MemberListRowTypes = fn(7899).MemberListRowTypes;
-let closure_20 = fn(5258).GUILD_SELECTABLE_CHANNELS_KEY;
-const HappeningNowItem = fn(17730).HappeningNowItem;
+const MemberListRowTypes = fn(7871).MemberListRowTypes;
+let closure_20 = fn(5230).GUILD_SELECTABLE_CHANNELS_KEY;
+const HappeningNowItem = fn(17787).HappeningNowItem;
 const Constants = fn(1071);
 ({ ActivityFlags: closure_29, GuildFeatures: closure_30, Permissions: closure_31, StatusTypes: closure_32 } = Constants);
 let items = [ChannelStore, ChannelMemberStore, VoiceStateStore, UserStore];
@@ -306,7 +306,7 @@ export default function useHappeningNowData(has, guildId) {
                         if (closure_2_3) {
                           const found = embeddedActivitiesForChannel.filter((userIds) => {
                             items = [...userIds.userIds];
-                            return items.some(/* F148834 */ function() { ... });
+                            return items.some(/* F148754 */ function() { ... });
                           });
                           closure_1_4[channel.id] = found.map((activity) => ({ kind: "embedded-activity", userId, voiceState, guildId: set1, activity }));
                         } else {

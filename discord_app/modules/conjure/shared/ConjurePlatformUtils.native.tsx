@@ -1,21 +1,21 @@
-// === Module 7996: ConjurePlatformUtils ===
+// === Module 7968: ConjurePlatformUtils ===
 
-// Module 7996 (ConjurePlatformUtils)
+// Module 7968 (ConjurePlatformUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7928 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7998 */;
-import ApplicationUtils from "ApplicationUtils" /* 12641 */;
-import PushNotificationDefault from "PushNotification" /* 13593 */;
-import restartFrames from "restartFrames" /* 14886 */;
-import conjurePreviewCall from "conjurePreviewCall" /* 15345 */;
-import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15347 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15348 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
+import ApplicationUtils from "ApplicationUtils" /* 12719 */;
+import PushNotificationDefault from "PushNotification" /* 13664 */;
+import restartFrames from "restartFrames" /* 14955 */;
+import conjurePreviewCall from "conjurePreviewCall" /* 15410 */;
+import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15412 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15413 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5765 */;
+import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 
 const require = globalThis.__r;
 
@@ -233,7 +233,7 @@ let closure_16 = async function _relayPreviewCapture(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -387,7 +387,7 @@ let closure_19 = async function _inspectConjurePreviewPoint(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -466,7 +466,7 @@ let closure_20 = async function _relayPreviewControl(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -633,14 +633,14 @@ let closure_20 = async function _relayPreviewControl(arg0) {
     }
   }
 };
-const isLaunched = fn(5509).isLaunched;
-const LocalNotificationTypes = fn(7997).LocalNotificationTypes;
-let items = [fn(5972).OAuth2Scopes.BOT, fn(5972).OAuth2Scopes.APPLICATIONS_COMMANDS];
+const isLaunched = fn(5481).isLaunched;
+const LocalNotificationTypes = fn(7969).LocalNotificationTypes;
+let items = [fn(5944).OAuth2Scopes.BOT, fn(5944).OAuth2Scopes.APPLICATIONS_COMMANDS];
 const ConjureAppInstallSheet = "ConjureAppInstallSheet";
 let c17 = 0;
 let c18 = 0;
 let c21 = 0;
-const conjurePreviewControlLease = fn(15347);
+const conjurePreviewControlLease = fn(15412);
 let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -743,7 +743,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
     const obj4 = require("WebView");
   }
 });
-const conjurePreviewOperationSurfaces = fn(15353);
+const conjurePreviewOperationSurfaces = fn(15417);
 let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -752,14 +752,14 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
   }
   let tmp3 = null;
   if (null != prop) {
-    const conjureBuilderPreviewFrame = iframeId(7928).getConjureBuilderPreviewFrame(prop);
+    const conjureBuilderPreviewFrame = iframeId(7900).getConjureBuilderPreviewFrame(prop);
     let tmp7 = null;
     if (null != conjureBuilderPreviewFrame) {
       const obj3 = { applicationId: prop, launched: isLaunched(conjureBuilderPreviewFrame) };
       tmp7 = obj3;
     }
     tmp3 = tmp7;
-    const obj2 = iframeId(7928);
+    const obj2 = iframeId(7900);
   }
   let launched;
   if (tmp3 != null) {
@@ -780,13 +780,13 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
     }
     let tmp12 = null;
     if (null != prop1) {
-      const conjureBuilderPreviewFrame1 = iframeId(7928).getConjureBuilderPreviewFrame(prop1);
+      const conjureBuilderPreviewFrame1 = iframeId(7900).getConjureBuilderPreviewFrame(prop1);
       iframeId = null;
       if (isLaunched(conjureBuilderPreviewFrame1)) {
         iframeId = conjureBuilderPreviewFrame1.data.iframeId;
       }
       tmp12 = iframeId;
-      const obj5 = iframeId(7928);
+      const obj5 = iframeId(7900);
     }
     iframeId = tmp12;
     const obj6 = {
@@ -866,7 +866,7 @@ export default {
     };
     if (ActionSheetStore.isOpen()) {
       const obj3 = ActionSheetActionCreatorsDefault;
-      const tmp16 = asyncRequireImpl(7999, dependencyMap.paths);
+      const tmp16 = asyncRequireImpl(7971, dependencyMap.paths);
       const obj2 = {};
       const merged = Object.assign(obj);
       obj2.sheetKey = ConjureAppInstallSheet;

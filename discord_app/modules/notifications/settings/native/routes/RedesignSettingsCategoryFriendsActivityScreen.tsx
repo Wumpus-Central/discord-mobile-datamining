@@ -1,17 +1,17 @@
-// === Module 18471: RedesignSettingsCategoryFriendsActivityScreen ===
+// === Module 18528: RedesignSettingsCategoryFriendsActivityScreen ===
 
-// Module 18471 (RedesignSettingsCategoryFriendsActivityScreen)
+// Module 18528 (RedesignSettingsCategoryFriendsActivityScreen)
 import util from "util" /* 1114 */;
-import _modDef3360 from "module_3360" /* 3360 */;
-import useMountEffectDefault from "useMountEffect" /* 5864 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
-import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17925 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18461 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18462 */;
+import _modDef3330 from "module_3330" /* 3330 */;
+import useMountEffectDefault from "useMountEffect" /* 5836 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
+import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17982 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18518 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18519 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8586).MobileUserSettings;
+const MobileUserSettings = fn(8558).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsCategoryFriendsActivityScreen.tsx");
@@ -32,14 +32,14 @@ export default noop.memo(function RedesignSettingsCategoryFriendsActivityScreen(
     const obj7 = {};
     const merged = Object.assign(friendActivityTitleSettingsSection);
     const intl2 = util.intl;
-    obj7.label = intl2.string(_modDef3360.B0OBFd);
+    obj7.label = intl2.string(_modDef3330.B0OBFd);
     const items2 = [...items];
     obj7.settings = items2;
     const items3 = [obj7, , ];
     const obj8 = {};
     const merged1 = Object.assign(categoryFriendsActivitySettingsSection);
     const intl3 = util.intl;
-    obj8.label = intl3.string(_modDef3360.wB1ASV);
+    obj8.label = intl3.string(_modDef3330.wB1ASV);
     items3[1] = obj8;
     items3[2] = obj3;
     obj6.sections = items3;
@@ -47,7 +47,7 @@ export default noop.memo(function RedesignSettingsCategoryFriendsActivityScreen(
     const obj10 = { sections: null };
     const obj11 = { label: null, settings: null };
     const intl4 = util.intl;
-    obj11.label = intl4.string(_modDef3360.B0OBFd);
+    obj11.label = intl4.string(_modDef3330.B0OBFd);
     obj11.settings = items;
     const items4 = [obj11, obj3];
     obj10.sections = items4;

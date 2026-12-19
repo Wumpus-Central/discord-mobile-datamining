@@ -1,9 +1,9 @@
-// === Module 11730: BookmarkIcon ===
+// === Module 11884: BookmarkIcon ===
 
-// Module 11730 (BookmarkIcon)
+// Module 11884 (BookmarkIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod11731 from "module_11731" /* 11731 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod11885 from "module_11885" /* 11885 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BookmarkIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11731, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11885, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

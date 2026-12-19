@@ -1,6 +1,6 @@
-// === Module 15903: LayoutUtils ===
+// === Module 15957: LayoutUtils ===
 
-// Module 15903 (LayoutUtils)
+// Module 15957 (LayoutUtils)
 import size from "module_2" /* 2 */;
 
 function getAnchorCoordsFromLayoutSize(arg0, height) {
@@ -346,7 +346,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
     point = { x: 0, y: 0 };
   }
   ({ width, height } = arg1);
-  const rect = { top: top + point.y, left: "t", bottom: "AnalyticEvents", right: right - point.x };
+  const rect = { top: top + point.y, left: "t", bottom: "JSON", right: right - point.x };
   ({ width: width2, height: height2 } = width);
   let num = 0;
   if (typeof width === "number") {
@@ -427,7 +427,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "options", bottom: "clearTimeout", left: "replace", right: "y" };
+  const rect = { top: "done", bottom: "unicodeVersion", left: "enabled", right: "source" };
   if (null != top2.top) {
     rect.top = top.top;
   }

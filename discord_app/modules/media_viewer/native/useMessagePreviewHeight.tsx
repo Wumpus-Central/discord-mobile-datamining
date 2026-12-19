@@ -1,6 +1,6 @@
-// === Module 12053: useMessagePreviewHeight ===
+// === Module 12205: useMessagePreviewHeight ===
 
-// Module 12053 (useMessagePreviewHeight)
+// Module 12205 (useMessagePreviewHeight)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

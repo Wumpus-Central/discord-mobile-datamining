@@ -1,13 +1,13 @@
-// === Module 17011: useAutoScrollToSetting ===
+// === Module 17067: useAutoScrollToSetting ===
 
-// Module 17011 (useAutoScrollToSetting)
+// Module 17067 (useAutoScrollToSetting)
 import noop from "module_19" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17004 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17060 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const NodeType = fn(11994).NodeType;
+const NodeType = fn(12147).NodeType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/settings/native/renderer/hooks/useAutoScrollToSetting.tsx");
 
@@ -23,14 +23,14 @@ export function useAutoScrollToSearchResultSetting(ref, memo, scrollTarget) {
   let flag = false;
   if (null != current) {
     flag = false;
-    if (tmp(16816).SETTING_RENDERER_CONFIG[current].type !== current.ROUTE) {
-      let initialScrollIndex = tmp(17006).getInitialScrollIndex(current, memo);
+    if (tmp(16873).SETTING_RENDERER_CONFIG[current].type !== current.ROUTE) {
+      let initialScrollIndex = tmp(17062).getInitialScrollIndex(current, memo);
       let tmp7 = 0 !== initialScrollIndex;
       if (tmp7) {
         tmp7 = 1 !== initialScrollIndex;
       }
       flag = tmp7;
-      const tmpResult = tmp(17006);
+      const tmpResult = tmp(17062);
     }
   }
   items = [memo, flag, ref, navigation, current];

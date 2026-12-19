@@ -1,6 +1,6 @@
-// === Module 18778: getChannelSubtitleData ===
+// === Module 18835: getChannelSubtitleData ===
 
-// Module 18778 (getChannelSubtitleData)
+// Module 18835 (getChannelSubtitleData)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

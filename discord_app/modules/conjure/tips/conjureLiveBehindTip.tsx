@@ -1,8 +1,8 @@
-// === Module 19559: conjureLiveBehindTip ===
+// === Module 19516: conjureLiveBehindTip ===
 
-// Module 19559 (conjureLiveBehindTip)
-import conjurePublishCard from "conjurePublishCard" /* 19524 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19560 */;
+// Module 19516 (conjureLiveBehindTip)
+import conjurePublishCard from "conjurePublishCard" /* 19481 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19517 */;
 import size from "module_2" /* 2 */;
 
 function resolveLiveBehindTip(draftHasText) {
@@ -16,21 +16,28 @@ function resolveLiveBehindTip(draftHasText) {
       if ("action_needed" === state) {
         if (publish.isUpdate) {
           if (null == publish.disabledReason) {
-            if (tmp >= c3) {
-              if (null == turn.publishCta) {
-                conjureTipImpressions;
-                let tmp9 = "hint";
-              } else {
-                conjurePublishCard;
-              }
+            const status = publish.status;
+            let safetyHold;
+            if (status != null) {
+              safetyHold = status.safetyHold;
             }
-            return tmp9;
+            if (true !== safetyHold) {
+              if (tmp >= c3) {
+                if (null == turn.publishCta) {
+                  conjureTipImpressions;
+                  let tmp10 = "hint";
+                } else {
+                  conjurePublishCard;
+                }
+              }
+              return tmp10;
+            }
           }
         }
       }
     }
   }
-  tmp9 = null;
+  tmp10 = null;
 }
 const live_behind = "live_behind";
 let c3 = 120000;

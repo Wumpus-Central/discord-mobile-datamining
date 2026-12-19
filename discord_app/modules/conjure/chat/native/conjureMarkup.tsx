@@ -1,11 +1,11 @@
-// === Module 19344: conjureMarkup ===
+// === Module 11013: conjureMarkup ===
 
-// Module 19344 (conjureMarkup)
-import MarkupUtilsDefault from "MarkupUtils" /* 6819 */;
-import conjureDeepLinks from "conjureDeepLinks" /* 19345 */;
-import ConjureDeepLinkDefault from "ConjureDeepLink" /* 19347 */;
-import conjureFileMentions from "conjureFileMentions" /* 19348 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 19352 */;
+// Module 11013 (conjureMarkup)
+import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
+import conjureDeepLinks from "conjureDeepLinks" /* 11014 */;
+import ConjureDeepLinkDefault from "ConjureDeepLink" /* 11016 */;
+import conjureFileMentions from "conjureFileMentions" /* 11017 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 11021 */;
 import noop from "module_19" /* 19 */;
 import apply from "apply" /* 12 */;
 

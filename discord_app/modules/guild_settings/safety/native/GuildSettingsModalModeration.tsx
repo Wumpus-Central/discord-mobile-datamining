@@ -1,20 +1,20 @@
-// === Module 20814: GuildSettingsModalModeration ===
+// === Module 20770: GuildSettingsModalModeration ===
 
-// Module 20814 (GuildSettingsModalModeration)
+// Module 20770 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import TableRadioRow from "TableRadioRow" /* 7044 */;
-import NavScrim from "NavScrim" /* 7505 */;
-import HeaderActionButton from "HeaderActionButton" /* 8021 */;
-import Form from "Form" /* 8348 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import TableRadioRow from "TableRadioRow" /* 7016 */;
+import NavScrim from "NavScrim" /* 7477 */;
+import HeaderActionButton from "HeaderActionButton" /* 7993 */;
+import Form from "Form" /* 8320 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 
 require = fn;
 function GuildSettingsOwnerConfiguredContentLevel(guild) {
@@ -27,9 +27,9 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   let obj = guild(504);
   const tmp5 = closure_4(stateFromStores);
-  const isAgeRestrictedServerSettingVisible = guild(11794).useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  let obj2 = guild(11794);
-  const restrictedServerSettingNotice = guild(11794).useRestrictedServerSettingNotice(stateFromStores);
+  const isAgeRestrictedServerSettingVisible = guild(11948).useIsAgeRestrictedServerSettingVisible(stateFromStores);
+  let obj2 = guild(11948);
+  const restrictedServerSettingNotice = guild(11948).useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
     const obj4 = { spacing: nativeDefault.space.PX_8, children: null };
@@ -45,25 +45,25 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
     obj8.value = DEFAULT === constants4.AGE_RESTRICTED;
     obj8.onValueChange = tmp8;
     obj8.disabled = tmp5;
-    obj5.children = closure_12(tmp2(7807).TableSwitchRow, obj8);
-    const items1 = [closure_12(tmp2(7043).TableRowGroup, obj5, "filter-section"), ];
+    obj5.children = closure_12(tmp2(7779).TableSwitchRow, obj8);
+    const items1 = [closure_12(tmp2(7015).TableRowGroup, obj5, "filter-section"), ];
     let tmp12Result = null;
     if (null != restrictedServerSettingNotice) {
       const obj9 = { type: "info", message: restrictedServerSettingNotice, role: "none" };
-      tmp12Result = closure_12(tmp2(8198).InlineNotice, obj9);
+      tmp12Result = closure_12(tmp2(8170).InlineNotice, obj9);
     }
     items1[1] = tmp12Result;
     obj4.children = items1;
-    tmp10Result = closure_13(tmp2(5854).Stack, obj4);
+    tmp10Result = closure_13(tmp2(5826).Stack, obj4);
   }
   return tmp10Result;
 }
-let closure_4 = fn(5197).isGuildAgeRestrictedByDiscord;
+let closure_4 = fn(5169).isGuildAgeRestrictedByDiscord;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_8, HelpdeskArticles: closure_9, Permissions: closure_10, GuildNSFWContentLevel: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { stack: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING } };
 let closure_15 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
@@ -121,7 +121,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     return self.handleVerificationLevelChange(verificationLevel);
   };
   const features = guild.features;
-  const verificationLevelOptions = self(17162).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
+  const verificationLevelOptions = self(17218).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
   obj.children = verificationLevelOptions.map((item) => {
     ({ name, color, value } = item);
     ({ desc, disabled } = item);
@@ -144,7 +144,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     obj.disabled = tmp5;
     return application_id(TableRadioRow.TableRadioRow, obj, "level-" + value);
   });
-  return closure_12(self(7041).TableRadioGroup, obj, "level-section");
+  return closure_12(self(7013).TableRadioGroup, obj, "level-section");
 };
 prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter() {
   const self = this;
@@ -160,7 +160,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     return self.handleExplicitContentFilterChange(explicitContentFilter);
   };
   const features = guild.features;
-  const contentFilterOptions = self(17162).generateContentFilterOptions(features.has(constants.COMMUNITY));
+  const contentFilterOptions = self(17218).generateContentFilterOptions(features.has(constants.COMMUNITY));
   obj.children = contentFilterOptions.map((value) => {
     value = value.value;
     ({ name, desc, disabled } = value);
@@ -173,7 +173,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     obj.disabled = tmp2;
     return application_id(TableRadioRow.TableRadioRow, obj, "filter-" + value);
   });
-  return closure_12(self(7041).TableRadioGroup, obj, "filter-section");
+  return closure_12(self(7013).TableRadioGroup, obj, "filter-section");
 };
 prototype["render"] = function render() {
   const props = this.props;
@@ -207,7 +207,7 @@ prototype["handleVerificationLevelChange"] = function handleVerificationLevelCha
 prototype["handleExplicitContentFilterChange"] = function handleExplicitContentFilterChange(explicitContentFilter) {
   GuildSettingsActionCreatorsDefault.updateGuild({ explicitContentFilter });
 };
-GuildSettingsModalModeration.contextType = fn(5360).ThemeContext;
+GuildSettingsModalModeration.contextType = fn(5332).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/safety/native/GuildSettingsModalModeration.tsx");
 

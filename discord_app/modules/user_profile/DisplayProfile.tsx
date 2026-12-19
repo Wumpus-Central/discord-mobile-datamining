@@ -1,9 +1,9 @@
-// === Module 8911: DisplayProfile ===
+// === Module 8883: DisplayProfile ===
 
-// Module 8911 (DisplayProfile)
+// Module 8883 (DisplayProfile)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8823 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8795 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

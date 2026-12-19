@@ -1,6 +1,6 @@
-// === Module 16288: MuteAwareNoiseCancellationExperiment ===
+// === Module 16345: MuteAwareNoiseCancellationExperiment ===
 
-// Module 16288 (MuteAwareNoiseCancellationExperiment)
+// Module 16345 (MuteAwareNoiseCancellationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

@@ -1,42 +1,51 @@
-// === Module 10781: WinnerTrophyBadge ===
+// === Module 10754: WinnerTrophyBadge ===
 
-// Module 10781 (WinnerTrophyBadge)
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef10782 from "module_10782" /* 10782 */;
-import _modDef10783 from "module_10783" /* 10783 */;
-import _modDef10784 from "module_10784" /* 10784 */;
+// Module 10754 (WinnerTrophyBadge)
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef10755 from "module_10755" /* 10755 */;
+import _modDef10756 from "module_10756" /* 10756 */;
+import _modDef10757 from "module_10757" /* 10757 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class WinnerTrophyBadge {
+  constructor(arg0) {
+    width = global.width;
+    height = global.height;
+    num = global.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 1;
+    }
+    c2 = num;
+    items = [, , ];
+    items[0] = width;
+    items[1] = height;
+    items[2] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width, height, scale: num, intrinsicWidth: 24, intrinsicHeight: 24 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = height(c2[6]);
+    obj2 = width(c2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj3 = width(c2[5]);
+    obj.resizeMode = obj3.getAssetResizeMode(resizeMode);
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10782 }, 3: null };
-let obj2 = { uri: _modDef10782 };
-obj[2] = { uri: _modDef10783 };
-const obj3 = { uri: _modDef10783 };
-obj[3] = { uri: _modDef10784 };
+let obj = { 1: null, 2: { uri: _modDef10755 }, 3: null };
+let obj2 = { uri: _modDef10755 };
+obj[2] = { uri: _modDef10756 };
+const obj3 = { uri: _modDef10756 };
+obj[3] = { uri: _modDef10757 };
+WinnerTrophyBadge.asset = { kind: "illustration", width: 24, height: 24 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WinnerTrophyBadge.native.tsx");
 
-export function WinnerTrophyBadge(width) {
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  items = [width, height, num];
-  const memo = noop.useMemo(() => {
-    const size = { width, height, scale: num, intrinsicWidth: 24, intrinsicHeight: 24 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  const tmp2 = height(num[6]);
-  obj.source = width(num[5]).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  const obj2 = width(num[5]);
-  obj.resizeMode = width(num[5]).getAssetResizeMode(resizeMode);
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { WinnerTrophyBadge };

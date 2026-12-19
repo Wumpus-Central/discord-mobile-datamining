@@ -1,11 +1,11 @@
-// === Module 21053: GameOrganizationRolePills ===
+// === Module 21012: GameOrganizationRolePills ===
 
-// Module 21053 (GameOrganizationRolePills)
+// Module 21012 (GameOrganizationRolePills)
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_2 = createStyles.createStyles({ roles: { flexDirection: "row", flexWrap: "wrap" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationRolePills.tsx");

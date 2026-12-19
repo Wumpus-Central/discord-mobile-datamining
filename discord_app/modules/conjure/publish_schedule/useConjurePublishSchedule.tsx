@@ -1,17 +1,17 @@
-// === Module 19438: useConjurePublishSchedule ===
+// === Module 11135: useConjurePublishSchedule ===
 
-// Module 19438 (useConjurePublishSchedule)
+// Module 11135 (useConjurePublishSchedule)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
+import _modDef4434 from "module_4434" /* 4434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ensureConnection = fn(7964).ensureConnection;
+const ensureConnection = fn(7936).ensureConnection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishSchedule.tsx");
 
@@ -60,7 +60,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
         }).catch(() => {
           if (ref.current.value === sum) {
             const intl = util.intl;
-            closure_2_8(intl.string(_modDef4462.n25haz));
+            closure_2_8(intl.string(_modDef4434.n25haz));
             closure_4(false);
           }
         });
@@ -96,7 +96,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -166,7 +166,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                   closure_129_7(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else {
                 closure_129_3(closure_128_1);
                 const intl = tmp6(tmp80[6]).intl;

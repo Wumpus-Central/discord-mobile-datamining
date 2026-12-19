@@ -1,11 +1,11 @@
-// === Module 15289: InAppReportsVoiceCallRemediations ===
+// === Module 15352: InAppReportsVoiceCallRemediations ===
 
-// Module 15289 (InAppReportsVoiceCallRemediations)
-import InAppReportsRemediationsElementDefault from "InAppReportsRemediationsElement" /* 15290 */;
-import InAppReportsLeaveVoiceCallElementDefault from "InAppReportsLeaveVoiceCallElement" /* 15291 */;
-import InAppReportsLeaveGuildElementDefault from "InAppReportsLeaveGuildElement" /* 15292 */;
+// Module 15352 (InAppReportsVoiceCallRemediations)
+import InAppReportsRemediationsElementDefault from "InAppReportsRemediationsElement" /* 15353 */;
+import InAppReportsLeaveVoiceCallElementDefault from "InAppReportsLeaveVoiceCallElement" /* 15354 */;
+import InAppReportsLeaveGuildElementDefault from "InAppReportsLeaveGuildElement" /* 15355 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 const require = fn;
 function runImmediately(fn) {

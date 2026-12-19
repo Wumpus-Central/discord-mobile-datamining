@@ -1,25 +1,25 @@
-// === Module 15006: UserProfileAboutMeCard ===
+// === Module 15075: UserProfileAboutMeCard ===
 
-// Module 15006 (UserProfileAboutMeCard)
+// Module 15075 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
-import useToken from "useToken" /* 5846 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ChatInputUtils from "ChatInputUtils" /* 5921 */;
-import GuildIconDefault from "GuildIcon" /* 6803 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7813 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8082 */;
-import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 9005 */;
-import BioTextDefault from "BioText" /* 15007 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 15008 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15010 */;
+import useToken from "useToken" /* 5818 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import ChatInputUtils from "ChatInputUtils" /* 5893 */;
+import GuildIconDefault from "GuildIcon" /* 6775 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7785 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8054 */;
+import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8977 */;
+import BioTextDefault from "BioText" /* 15076 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 15077 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15079 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 require = fn;
 function Heading(children) {
@@ -127,13 +127,13 @@ function MemberJoinDates(userId) {
     return member;
   });
   const obj3 = userId(504);
-  const obj4 = userId(7786);
+  const obj4 = userId(7758);
   const createdAtDate = obj4.getCreatedAtDate(SnowflakeUtilsDefault.extractTimestamp(userId), stateFromStores);
   let joinedAt;
   if (stateFromStores2 != null) {
     joinedAt = stateFromStores2.joinedAt;
   }
-  const createdAtDate1 = userId(7786).getCreatedAtDate(joinedAt, stateFromStores);
+  const createdAtDate1 = userId(7758).getCreatedAtDate(joinedAt, stateFromStores);
   const obj7 = { themeType, children: null };
   const intl = tmp4(1114).intl;
   obj7.children = intl.string(userId(1114).t.a6XYD9);
@@ -141,7 +141,7 @@ function MemberJoinDates(userId) {
   const obj8 = { style: null, children: null };
   const items4 = [tmp.memberJoinDates, { columnGap }];
   obj8.style = items4;
-  const obj9 = { themeType, icon: closure_11(userId(10676).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
+  const obj9 = { themeType, icon: closure_11(userId(10649).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
   const intl2 = tmp4(1114).intl;
   obj9.accessibilityLabel = intl2.formatToPlainString(userId(1114).t["9t7w53"], { date: createdAtDate });
   obj9.children = createdAtDate;
@@ -150,9 +150,9 @@ function MemberJoinDates(userId) {
   if (tmp13Result) {
     const obj10 = { children: null };
     const obj11 = { variant: textVariant, color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children };
-    const items6 = [closure_11(tmp4(5855).Text, obj11), ];
+    const items6 = [closure_11(tmp4(5827).Text, obj11), ];
     const obj12 = { themeType, icon: null, accessibilityLabel: null, children: null };
-    const obj13 = { guild: stateFromStores1, size: tmp4(6803).GuildIconSizes.XXSMALL };
+    const obj13 = { guild: stateFromStores1, size: tmp4(6775).GuildIconSizes.XXSMALL };
     obj12.icon = closure_11(GuildIconDefault, obj13);
     const intl3 = tmp4(1114).intl;
     const obj14 = { guildName: stateFromStores1.name, date: createdAtDate1 };
@@ -289,7 +289,7 @@ function BotSlashCommands(channel) {
   return tmp8Result;
 }
 const View = fn(17).View;
-const Constants = fn(7814);
+const Constants = fn(7786);
 ({ DIVIDER_DOT: closure_8, UserProfileThemeTypes } = Constants);
 const Routes = fn(1071).Routes;
 const AppLauncherRouteName = fn(1507).AppLauncherRouteName;
@@ -297,7 +297,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 let closure_14 = { headingVariant: "body-sm/semibold", textVariant: "body-md/normal", headingSpacing: 8, rowGap: 24, columnGap: 6 };
 const dependencyMap = { [UserProfileThemeTypes.PREVIEW]: { headingVariant: "body-xs/semibold", textVariant: "body-sm/normal", headingSpacing: 4, rowGap: 12, columnGap: 3 } };
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_16 = createStyles.createStyles({ card: { flexDirection: "column" }, textWithIcon: { flexDirection: "row", alignItems: "center" }, memberJoinDates: { flexDirection: "row", flexWrap: "wrap" }, slashCommands: { flex: 1, flexDirection: "row", flexWrap: "wrap", marginBottom: 12 }, policyLinks: { rowGap: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileAboutMeCard.tsx");

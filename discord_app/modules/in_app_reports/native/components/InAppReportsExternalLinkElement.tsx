@@ -1,15 +1,15 @@
-// === Module 15301: InAppReportsExternalLinkElement ===
+// === Module 15364: InAppReportsExternalLinkElement ===
 
-// Module 15301 (InAppReportsExternalLinkElement)
+// Module 15364 (InAppReportsExternalLinkElement)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LinkingDefault from "Linking" /* 6043 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8431 */;
-import LinkExternalMediumIcon from "LinkExternalMediumIcon" /* 15302 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LinkingDefault from "Linking" /* 6015 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8403 */;
+import LinkExternalMediumIcon from "LinkExternalMediumIcon" /* 15365 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 function ExternalLinkItem(data) {

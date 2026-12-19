@@ -1,9 +1,9 @@
-// === Module 17740: useSyncedModeThemeName ===
+// === Module 17797: useSyncedModeThemeName ===
 
-// Module 17740 (useSyncedModeThemeName)
+// Module 17797 (useSyncedModeThemeName)
 import util from "util" /* 1114 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
-import _modDef3264 from "module_3264" /* 3264 */;
+import _modDef3234 from "module_3234" /* 3234 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ export function useSyncedModeThemeName(DARK) {
     }
     if (null != prop) {
       const intl = util.intl;
-      let stringResult = intl.string(_modDef3264.yl1iMm);
+      let stringResult = intl.string(_modDef3234.yl1iMm);
     } else {
       let prop1;
       if (syncedClientTheme != null) {

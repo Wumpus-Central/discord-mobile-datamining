@@ -1,14 +1,14 @@
-// === Module 5355: HexagonCampaignUtils ===
+// === Module 5327: HexagonCampaignUtils ===
 
-// Module 5355 (HexagonCampaignUtils)
+// Module 5327 (HexagonCampaignUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import PerksStateUtils from "PerksStateUtils" /* 1397 */;
 import DisplayNameFont from "DisplayNameFont" /* 1401 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1402 */;
 import user from "user" /* 1404 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
-import AppIconTypes from "AppIconTypes" /* 5353 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
+import AppIconTypes from "AppIconTypes" /* 5325 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5324 */;
 import size from "module_2" /* 2 */;
 
 ({ HEXAGON_CAMPAIGN_CLIENT_THEME_PRESET_IDS: c2, HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: c3, HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_4, HEXAGON_CAMPAIGN_PERK_MINIMUM_PREMIUM_TYPE: hasOwnProperty, HEXAGON_CAMPAIGN_PERK_TO_PERK: closure_6, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: metroImportDefault, HexagonCampaignPerkAvailability: closure_8 } = HexagonCampaignConstants);

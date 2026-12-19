@@ -1,6 +1,6 @@
-// === Module 9151: ForwardAgeRestrictedDestinationsExperiment ===
+// === Module 9123: ForwardAgeRestrictedDestinationsExperiment ===
 
-// Module 9151 (ForwardAgeRestrictedDestinationsExperiment)
+// Module 9123 (ForwardAgeRestrictedDestinationsExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1456 */;
 
 const obj = { kind: "user", name: "2026-08-forward-age-restricted-destinations", defaultConfig: { disableAgeRestrictedDestinations: false }, variations: null };

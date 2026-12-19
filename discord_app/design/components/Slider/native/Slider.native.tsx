@@ -1,10 +1,10 @@
-// === Module 14631: Slider ===
+// === Module 14700: Slider ===
 
-// Module 14631 (Slider)
+// Module 14700 (Slider)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5766 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5767 */;
-import _modDef9033 from "module_9033" /* 9033 */;
+import HapticUtils from "HapticUtils" /* 5738 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5739 */;
+import _modDef9005 from "module_9005" /* 9005 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = { container: { flexGrow: 1, flexDirection: "row", alignItems: "center" }, disabled: { opacity: 0.5 }, slider: { flex: 1 }, minimumTrackTintColor: { backgroundColor: nativeDefault.colors.SLIDER_INDICATOR_BACKGROUND }, maximumTrackTintColor: null, startIcon: null, endIcon: null };
 let obj3 = { backgroundColor: nativeDefault.colors.SLIDER_INDICATOR_BACKGROUND };
 obj2.maximumTrackTintColor = { backgroundColor: nativeDefault.colors.SLIDER_TRACK_BACKGROUND };
@@ -71,7 +71,7 @@ export function Slider(maxValue) {
   if (tmp7 == null) {
     tmp7 = minValue;
   }
-  let obj = step(5360);
+  let obj = step(5332);
   [tmp9, tmp10] = noop.useState(tmp7);
   const tmp4Result3 = _slicedToArray(noop.useState(first), 2);
   if (first !== tmp4Result3[0]) {
@@ -131,11 +131,11 @@ export function Slider(maxValue) {
       tmp2(arg0);
     }
   };
-  const tmp21 = _modDef9033;
+  const tmp21 = _modDef9005;
   if (tmp2Result.isThemeDark(obj.useThemeContext().theme)) {
-    let tmp2Result3 = tmp2(14632);
+    let tmp2Result3 = tmp2(14701);
   } else {
-    tmp2Result3 = tmp2(14633);
+    tmp2Result3 = tmp2(14702);
   }
   obj5.thumbImage = tmp2Result3;
   obj5.thumbSize = 1.625 * num2;
@@ -150,7 +150,7 @@ export function Slider(maxValue) {
   }
   obj5.accessibilityValue = tmp23;
   obj5.testID = testID;
-  tmp2Result = step(5461);
+  tmp2Result = step(5433);
   let fn;
   if (tmp2Result4.isAndroid()) {
     fn = () => true;

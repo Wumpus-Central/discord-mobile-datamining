@@ -1,8 +1,8 @@
-// === Module 12589: findLoadedAppChannel ===
+// === Module 12673: findLoadedAppChannel ===
 
-// Module 12589 (findLoadedAppChannel)
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 12673 (findLoadedAppChannel)
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 function isViewableAppChannel(channel, arg1) {
   let canResult = null != channel;

@@ -1,6 +1,6 @@
-// === Module 10031: ChannelCallConstants ===
+// === Module 10003: ChannelCallConstants ===
 
-// Module 10031 (ChannelCallConstants)
+// Module 10003 (ChannelCallConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

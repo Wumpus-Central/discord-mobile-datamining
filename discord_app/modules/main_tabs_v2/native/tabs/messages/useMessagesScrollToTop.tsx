@@ -1,8 +1,8 @@
-// === Module 18599: useMessagesScrollToTop ===
+// === Module 18656: useMessagesScrollToTop ===
 
-// Module 18599 (useMessagesScrollToTop)
+// Module 18656 (useMessagesScrollToTop)
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 
 const require = fn;
 const size = fn(2);
@@ -15,7 +15,7 @@ export default function useMessagesScrollToTop(listRef) {
   const ref = noop.useRef(noop.useMemo(() => ({
     scrollToTopTimeout: -1,
     scrollToTop() {
-      if (null != obj.coerceGuildsRoute(listRefHappeningNow(12417)())) {
+      if (null != obj.coerceGuildsRoute(listRefHappeningNow(12543)())) {
         const self = this;
         if (-1 === this.scrollToTopTimeout) {
           const _setTimeout = setTimeout;

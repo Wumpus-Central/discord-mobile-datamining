@@ -1,6 +1,6 @@
-// === Module 10154: ScheduledMessageStore ===
+// === Module 10126: ScheduledMessageStore ===
 
-// Module 10154 (ScheduledMessageStore)
+// Module 10126 (ScheduledMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

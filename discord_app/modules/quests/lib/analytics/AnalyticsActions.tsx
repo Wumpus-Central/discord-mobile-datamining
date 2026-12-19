@@ -1,20 +1,20 @@
-// === Module 9846: AnalyticsActions ===
+// === Module 9818: AnalyticsActions ===
 
-// Module 9846 (AnalyticsActions)
+// Module 9818 (AnalyticsActions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6167 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9849 */;
-import QuestDataUtils from "QuestDataUtils" /* 9851 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9852 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9854 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6139 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9821 */;
+import QuestDataUtils from "QuestDataUtils" /* 9823 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9824 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9847 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9819 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
-import QuestStore from "QuestStore" /* 9807 */;
+import QuestStore from "QuestStore" /* 9779 */;
 
 require = fn;
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
@@ -184,7 +184,7 @@ let closure_13 = async function _getCommonClickEventProperties(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

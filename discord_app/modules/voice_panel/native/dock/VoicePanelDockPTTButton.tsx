@@ -1,19 +1,19 @@
-// === Module 19104: VoicePanelDockPTTButton ===
+// === Module 19161: VoicePanelDockPTTButton ===
 
-// Module 19104 (VoicePanelDockPTTButton)
+// Module 19161 (VoicePanelDockPTTButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11787 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11941 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11824);
+const VoicePanelDockConstants = fn(11978);
 ({ DOCK_ROW_HEIGHT, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
@@ -39,7 +39,7 @@ getDockPTTIndicatorDrag.__closure = items1;
 getDockPTTIndicatorDrag.__workletHash = 14207531924828;
 getDockPTTIndicatorDrag.__initData = tmp5;
 const diff = result - 1;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { ring: { padding: diff, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.md }, buttonShadow: null };
 let obj3 = { padding: diff, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.md };
 obj.buttonShadow = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
@@ -120,13 +120,13 @@ export default noop.memo(function VoicePanelDockPTTButton(measureGlowOffset) {
       let withTiming = require;
       let obj2 = dependencyMap;
       if (useReducedMotion.get()) {
-        withTiming = withTiming(5881).withTiming;
+        withTiming = withTiming(5853).withTiming;
         obj2 = { duration: 150 };
         let withTimingResult3 = withTiming(0, obj2);
-        const withTimingResult2 = withTiming(5881);
+        const withTimingResult2 = withTiming(5853);
       } else {
-        withTimingResult3 = withTiming(5866).withSpring(0, closure_10);
-        const withTimingResult4 = withTiming(5866);
+        withTimingResult3 = withTiming(5838).withSpring(0, closure_10);
+        const withTimingResult4 = withTiming(5838);
       }
       const result2 = sharedValue4.set(withTimingResult3);
     }

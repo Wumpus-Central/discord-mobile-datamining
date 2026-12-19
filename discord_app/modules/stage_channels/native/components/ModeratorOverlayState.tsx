@@ -1,7 +1,7 @@
-// === Module 14548: ModeratorOverlayState ===
+// === Module 14617: ModeratorOverlayState ===
 
-// Module 14548 (ModeratorOverlayState)
-import _mod5243 from "module_5243" /* 5243 */;
+// Module 14617 (ModeratorOverlayState)
+import _mod5215 from "module_5215" /* 5215 */;
 import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ const result = size.fileFinishedImporting("modules/stage_channels/native/compone
 
 export function useModeratorOverlayChannelState(id) {
   closure_0 = id;
-  closure_1 = closure_2((dismissOverlay) => dismissOverlay.dismissOverlay, _mod5243.shallow);
-  items = [!closure_2((overlayDismissedChannelIds) => overlayDismissedChannelIds.overlayDismissedChannelIds, _mod5243.shallow).has(id), () => closure_1(closure_0)];
+  closure_1 = closure_2((dismissOverlay) => dismissOverlay.dismissOverlay, _mod5215.shallow);
+  items = [!closure_2((overlayDismissedChannelIds) => overlayDismissedChannelIds.overlayDismissedChannelIds, _mod5215.shallow).has(id), () => closure_1(closure_0)];
   return items;
 }

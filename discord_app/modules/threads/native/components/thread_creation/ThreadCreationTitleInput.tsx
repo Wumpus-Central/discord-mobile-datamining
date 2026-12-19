@@ -1,10 +1,10 @@
-// === Module 19811: ThreadCreationTitleInput ===
+// === Module 19768: ThreadCreationTitleInput ===
 
-// Module 19811 (ThreadCreationTitleInput)
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8402 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9317 */;
+// Module 19768 (ThreadCreationTitleInput)
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const require = fn;
 const MAX_CHANNEL_NAME_LENGTH = fn(1071).MAX_CHANNEL_NAME_LENGTH;

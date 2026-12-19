@@ -1,7 +1,7 @@
-// === Module 11811: VisibleMessagesWindowHandler ===
+// === Module 11965: VisibleMessagesWindowHandler ===
 
-// Module 11811 (VisibleMessagesWindowHandler)
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8517 */;
+// Module 11965 (VisibleMessagesWindowHandler)
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8489 */;
 import size from "module_2" /* 2 */;
 
 const RowType = RowGeneratorConstants.RowType;

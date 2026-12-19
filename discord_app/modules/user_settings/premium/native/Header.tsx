@@ -1,19 +1,19 @@
-// === Module 14277: premium/Header ===
+// === Module 14346: premium/Header ===
 
-// Module 14277 (premium/Header)
+// Module 14346 (premium/Header)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import useThemeDefault from "useTheme" /* 6144 */;
-import _modDef14278 from "module_14278" /* 14278 */;
-import _modDef14279 from "module_14279" /* 14279 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import useThemeDefault from "useTheme" /* 6116 */;
+import _modDef14347 from "module_14347" /* 14347 */;
+import _modDef14348 from "module_14348" /* 14348 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_6 = createStyles.createStyles({ container: { flexDirection: "column", alignItems: "center" }, headerText: { marginTop: 16, marginBottom: 24 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/Header.tsx");
@@ -29,9 +29,9 @@ export default function Header(style) {
   obj2.accessibilityLabel = intl.string(util.t.lpNrPu);
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef14278;
+    let tmp2Result = _modDef14347;
   } else {
-    tmp2Result = _modDef14279;
+    tmp2Result = _modDef14348;
   }
   obj2.source = tmp2Result;
   const items1 = [React4(tmp8, obj2), ];

@@ -1,8 +1,8 @@
-// === Module 19345: conjureDeepLinks ===
+// === Module 11014: conjureDeepLinks ===
 
-// Module 19345 (conjureDeepLinks)
+// Module 11014 (conjureDeepLinks)
 import _modDef2076 from "module_2076" /* 2076 */;
-import ConjureLiveDestinationTypes from "ConjureLiveDestinationTypes" /* 19346 */;
+import ConjureLiveDestinationTypes from "ConjureLiveDestinationTypes" /* 11015 */;
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("\\[([^\\]]+)\\]\\((conjure:\\/\\/[^\\s)]+)\\)");

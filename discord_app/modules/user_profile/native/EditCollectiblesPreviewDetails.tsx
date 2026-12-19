@@ -1,13 +1,13 @@
-// === Module 15058: EditCollectiblesPreviewDetails ===
+// === Module 15127: EditCollectiblesPreviewDetails ===
 
-// Module 15058 (EditCollectiblesPreviewDetails)
+// Module 15127 (EditCollectiblesPreviewDetails)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import DateUtils from "DateUtils" /* 5152 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8462 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8830 */;
+import DateUtils from "DateUtils" /* 5124 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8802 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 
@@ -111,7 +111,7 @@ function EditCollectiblesPreviewDescription(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_8 = createStyles.createStyles({ productDetailsContainer: { width: "100%", marginVertical: 12, alignItems: "center", gap: 2 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/EditCollectiblesPreviewDetails.tsx");

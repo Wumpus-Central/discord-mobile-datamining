@@ -1,6 +1,6 @@
-// === Module 11931: PinotMemberNoticeCaret ===
+// === Module 12085: PinotMemberNoticeCaret ===
 
-// Module 11931 (PinotMemberNoticeCaret)
+// Module 12085 (PinotMemberNoticeCaret)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/PinotMemberNoticeCaret.tsx");

@@ -1,8 +1,8 @@
-// === Module 10665: carouselMediaItems ===
+// === Module 10638: carouselMediaItems ===
 
-// Module 10665 (carouselMediaItems)
-import StoreUtils from "StoreUtils" /* 6085 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7846 */;
+// Module 10638 (carouselMediaItems)
+import StoreUtils from "StoreUtils" /* 6057 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7818 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/slayer_storefront/utils/carouselMediaItems.tsx");

@@ -1,20 +1,20 @@
-// === Module 19392: ConjureSettingsSheet ===
+// === Module 10942: ConjureSettingsSheet ===
 
-// Module 19392 (ConjureSettingsSheet)
+// Module 10942 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10971 */;
-import openConjureProject from "openConjureProject" /* 12630 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19332 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19435 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11104 */;
+import openConjureProject from "openConjureProject" /* 11106 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11107 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 11108 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7974 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5481 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7946 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5453 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
 
@@ -110,7 +110,7 @@ class ConjureSettingsSheet {
     obj1 = { readOnly: !tmp10 };
     tmp16Result = tmpResult1(projectId, guild_id, obj1);
     closure_7 = tmp16Result;
-    tmp19 = tmp(stringResult[16])({ projectId, scopeKeys, note, notifyAgent, onSaved, isPreview });
+    tmp19 = tmp(stringResult[16])({ projectId, scopeKeys, note, notifyAgent, onSaved, isPreview, inlineSaveErrorWhenScoped: false });
     closure_8 = tmp19;
     tmp20 = tmp(stringResult[17])(projectId, tmp12);
     tmp21 = tmp(stringResult[18])(projectId);
@@ -205,7 +205,7 @@ class ConjureSettingsSheet {
     callback1 = obj.useCallback(() => {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSettingsSheet);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequireImpl(19332, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, { projectId, initialTab: "database" });
+      obj2.openLazy(asyncRequireImpl(11108, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, { projectId, initialTab: "database" });
     }, items8);
     tmp29 = closure_4(obj.useState(null), 2);
     tmp30 = tmp29[1];
@@ -275,7 +275,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -371,11 +371,11 @@ class ConjureSettingsSheet {
     } else {
       A7dQd9 = intl(stringResult[26]).t["R3BPH+"];
     }
-    obj23 = { text: intl2.string(A7dQd9), variant: "primary", loading: saving, disabled: !canSave, onPress: callback2 };
-    tmp34Result = tmp34(intl(stringResult[25]).Button, obj23);
-    obj24 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", dismissAccessibilityLabel: null, header: null, footer: null, children: null };
+    obj24 = { text: intl2.string(A7dQd9), variant: "primary", loading: saving, disabled: !canSave, onPress: callback2 };
+    tmp34Result = tmp34(intl(stringResult[25]).Button, obj24);
+    obj25 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", dismissAccessibilityLabel: null, header: null, footer: null, children: null };
     intl3 = intl(stringResult[26]).intl;
-    obj24.dismissAccessibilityLabel = intl3.string(tmp(stringResult[8]).bA4VU5);
+    obj25.dismissAccessibilityLabel = intl3.string(tmp(stringResult[8]).bA4VU5);
     if (isScoped) {
       intlResult = intl(stringResult[29]);
       name = undefined;
@@ -387,14 +387,14 @@ class ConjureSettingsSheet {
       intl4 = intl(stringResult[26]).intl;
       conjureSetupTitleResult = intl4.string(tmp(stringResult[8]).I2XSKe);
     }
-    obj25 = { title: conjureSetupTitleResult, subtitle: null, trailing: null };
+    obj26 = { title: conjureSetupTitleResult, subtitle: null, trailing: null };
     formatToPlainStringResult = undefined;
     if (null != tmp19.progress) {
       intl5 = intl(stringResult[26]).intl;
       formatToPlainStringResult = intl5.formatToPlainString(tmp(stringResult[8]).hoevP8, tmp19.progress);
     }
-    obj25.subtitle = formatToPlainStringResult;
-    obj26 = {
+    obj26.subtitle = formatToPlainStringResult;
+    obj27 = {
       onPress() {
             const current = ref1.current;
             let closeActionSheetResult;
@@ -404,59 +404,66 @@ class ConjureSettingsSheet {
             return closeActionSheetResult;
           }
     };
-    obj25.trailing = tmp34(intl(stringResult[30]).ActionSheetCloseButton, obj26);
-    obj24.header = tmp34(intl(stringResult[28]).BottomSheetTitleHeader, obj25);
+    obj26.trailing = tmp34(intl(stringResult[30]).ActionSheetCloseButton, obj27);
+    obj25.header = tmp34(intl(stringResult[28]).BottomSheetTitleHeader, obj26);
     tmp41Result = undefined;
     if (isScoped) {
-      obj27 = { style: null, ref: null, onLayout: null, children: null };
-      obj27.style = tmp4Result.footer;
-      obj27.ref = ref;
-      obj27.onLayout = onLayout;
+      obj28 = { style: null, ref: null, onLayout: null, children: null };
+      obj28.style = tmp4Result.footer;
+      obj28.ref = ref;
+      obj28.onLayout = onLayout;
       tmp34Result1 = null;
       tmp41 = closure_13;
       tmp42 = closure_6;
+      if (null != tmp19.saveError) {
+        obj29 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityLiveRegion: "polite", children: null };
+        obj29.children = tmp19.saveError;
+        tmp34Result1 = tmp34(intl(stringResult[31]).Text, obj29);
+      }
+      items11 = [, , ];
+      items11[0] = tmp34Result1;
+      tmp34Result2 = null;
       if (null != tmp19.status) {
         str3 = "text-muted";
         if (tmp19.statusIsError) {
           str3 = "text-feedback-critical";
         }
-        obj28 = { variant: "body-xs/normal", color: null, lineClamp: null, accessibilityLabel: null, accessibilityLiveRegion: "polite", children: null };
-        obj28.color = str3;
-        obj28.lineClamp = intl(stringResult[29]).SETUP_STATUS_MAX_LINES;
-        ({ status: obj12.accessibilityLabel, status: obj12.children } = tmp19);
-        tmp34Result1 = tmp34(intl(stringResult[31]).Text, obj28);
+        obj30 = { variant: "body-xs/normal", color: null, lineClamp: null, accessibilityLabel: null, accessibilityLiveRegion: "polite", children: null };
+        obj30.color = str3;
+        obj30.lineClamp = intl(stringResult[29]).SETUP_STATUS_MAX_LINES;
+        ({ status: obj13.accessibilityLabel, status: obj13.children } = tmp19);
+        tmp34Result2 = tmp34(intl(stringResult[31]).Text, obj30);
       }
-      items11 = [, ];
-      items11[0] = tmp34Result1;
-      obj29 = { bottom: true, children: null };
-      obj29.children = tmp34Result;
-      items11[1] = tmp34(intl(stringResult[32]).SafeAreaPaddingView, obj29);
-      obj27.children = items11;
-      tmp41Result = tmp41(tmp42, obj27);
+      items11[1] = tmp34Result2;
+      obj31 = { bottom: true, children: null };
+      obj31.children = tmp34Result;
+      items11[2] = tmp34(intl(stringResult[32]).SafeAreaPaddingView, obj31);
+      obj28.children = items11;
+      tmp41Result = tmp41(tmp42, obj28);
     }
-    obj24.footer = tmp41Result;
-    tmp44 = closure_13;
-    obj30 = { style: tmp4Result.container, children: null };
-    tmp34Result2 = null;
-    tmp45 = closure_6;
+    obj25.footer = tmp41Result;
+    tmp45 = closure_13;
+    obj32 = { style: tmp4Result.container, children: null };
+    tmp34Result3 = null;
+    tmp46 = closure_6;
     if (!isScoped) {
       num2 = 1;
-      tmp34Result2 = null;
+      tmp34Result3 = null;
       if (memo.length > 1) {
-        tmp34Result2 = null;
+        tmp34Result3 = null;
         if (null != found) {
-          tmp47 = SettingsTabStrip;
-          obj31 = { tabs: null, selected: null, onSelect: null };
-          obj31.tabs = memo;
-          obj31.selected = found;
-          obj31.onSelect = tmp30;
+          tmp48 = SettingsTabStrip;
+          obj33 = { tabs: null, selected: null, onSelect: null };
+          obj33.tabs = memo;
+          obj33.selected = found;
+          obj33.onSelect = tmp30;
           str4 = ",";
-          tmp34Result2 = tmp34(SettingsTabStrip, obj31, memo.join(","));
+          tmp34Result3 = tmp34(SettingsTabStrip, obj33, memo.join(","));
         }
       }
     }
     items12 = [, , , , , , , , , , ];
-    items12[0] = tmp34Result2;
+    items12[0] = tmp34Result3;
     if (isScoped) {
       fields = tmp19.fields;
     } else {
@@ -464,65 +471,65 @@ class ConjureSettingsSheet {
       fields = null;
     }
     items12[1] = fields;
-    tmp44Result = null;
+    tmp45Result = null;
     if (!isScoped) {
       str6 = "project";
-      tmp44Result = null;
+      tmp45Result = null;
       if ("project" === found) {
-        obj32 = { spacing: null, children: null };
-        obj32.spacing = tmp(stringResult[10]).space.PX_24;
+        obj34 = { spacing: null, children: null };
+        obj34.spacing = tmp(stringResult[10]).space.PX_24;
         items13 = [, ];
         items13[0] = tmp16Result.fields;
-        obj33 = { projectId: null, canEdit: null };
-        obj33.projectId = projectId;
-        obj33.canEdit = tmp12;
-        items13[1] = tmp34(tmp(stringResult[34]), obj33, projectId);
-        obj32.children = items13;
-        tmp44Result = tmp44(intl(stringResult[33]).Stack, obj32);
+        obj35 = { projectId: null, canEdit: null };
+        obj35.projectId = projectId;
+        obj35.canEdit = tmp12;
+        items13[1] = tmp34(tmp(stringResult[34]), obj35, projectId);
+        obj34.children = items13;
+        tmp45Result = tmp45(intl(stringResult[33]).Stack, obj34);
       }
     }
-    items12[2] = tmp44Result;
-    tmp34Result3 = null;
-    if (!isScoped) {
-      str7 = "linked";
-      tmp34Result3 = null;
-      if ("linked" === found) {
-        obj34 = { linkedApps: null, onOpenSettings: null, onConnectApp: null };
-        obj34.linkedApps = tmp20;
-        tmp52 = saving;
-        obj34.onOpenSettings = saving;
-        tmp53 = undefined;
-        tmpResult2 = tmp(stringResult[35]);
-        if (tmp12) {
-          tmp53 = callback;
-        }
-        obj34.onConnectApp = tmp53;
-        tmp34Result3 = tmp34(tmpResult2, obj34);
-      }
-    }
-    items12[3] = tmp34Result3;
+    items12[2] = tmp45Result;
     tmp34Result4 = null;
     if (!isScoped) {
-      str8 = "database";
+      str7 = "linked";
       tmp34Result4 = null;
+      if ("linked" === found) {
+        obj36 = { linkedApps: null, onOpenSettings: null, onConnectApp: null };
+        obj36.linkedApps = tmp20;
+        tmp53 = saving;
+        obj36.onOpenSettings = saving;
+        tmp54 = undefined;
+        tmpResult2 = tmp(stringResult[35]);
+        if (tmp12) {
+          tmp54 = callback;
+        }
+        obj36.onConnectApp = tmp54;
+        tmp34Result4 = tmp34(tmpResult2, obj36);
+      }
+    }
+    items12[3] = tmp34Result4;
+    tmp34Result5 = null;
+    if (!isScoped) {
+      str8 = "database";
+      tmp34Result5 = null;
       if ("database" === found) {
-        obj35 = { projectId: null, hasPreview: null, isLive: null, hasConnectedApps: null, onManageBackups: null, onOpenConnectedApps: null };
-        obj35.projectId = projectId;
-        obj35.hasPreview = tmp20.hasPreview;
+        obj37 = { projectId: null, hasPreview: null, isLive: null, hasConnectedApps: null, onManageBackups: null, onOpenConnectedApps: null };
+        obj37.projectId = projectId;
+        obj37.hasPreview = tmp20.hasPreview;
         tmpResult3 = tmp(stringResult[36]);
         if (!live) {
           live = tmp20.live;
         }
-        obj35.isLive = live;
-        obj35.hasConnectedApps = tmp23;
-        obj35.onManageBackups = callback1;
-        obj35.onOpenConnectedApps = function onOpenConnectedApps() {
+        obj37.isLive = live;
+        obj37.hasConnectedApps = tmp23;
+        obj37.onManageBackups = callback1;
+        obj37.onOpenConnectedApps = function onOpenConnectedApps() {
           return closure_15("linked");
         };
-        tmp34Result4 = tmp34(tmpResult3, obj35);
+        tmp34Result5 = tmp34(tmpResult3, obj37);
       }
     }
-    items12[4] = tmp34Result4;
+    items12[4] = tmp34Result5;
     experimentalFields = null;
     if (!isScoped) {
       str9 = "experimental";
@@ -541,51 +548,51 @@ class ConjureSettingsSheet {
       }
     }
     items12[6] = secretFields;
-    tmp34Result5 = null;
-    if (!isScoped) {
-      str11 = "permissions";
-      tmp34Result5 = null;
-      if ("permissions" === found) {
-        tmp34Result5 = null;
-        if (null != tmp21) {
-          obj36 = { permissions: null };
-          obj36.permissions = tmp21;
-          tmp34Result5 = tmp34(tmp(stringResult[37]), obj36);
-        }
-      }
-    }
-    items12[7] = tmp34Result5;
     tmp34Result6 = null;
     if (!isScoped) {
-      str12 = "model";
+      str11 = "permissions";
       tmp34Result6 = null;
-      if ("model" === found) {
-        obj37 = { projectId: null };
-        obj37.projectId = projectId;
-        tmp34Result6 = tmp34(intl(stringResult[38]).ConjureModelSettingsContent, obj37);
+      if ("permissions" === found) {
+        tmp34Result6 = null;
+        if (null != tmp21) {
+          obj38 = { permissions: null };
+          obj38.permissions = tmp21;
+          tmp34Result6 = tmp34(tmp(stringResult[37]), obj38);
+        }
       }
     }
-    items12[8] = tmp34Result6;
-    tmp60 = null;
+    items12[7] = tmp34Result6;
+    tmp34Result7 = null;
     if (!isScoped) {
-      tmp60 = null;
+      str12 = "model";
+      tmp34Result7 = null;
+      if ("model" === found) {
+        obj39 = { projectId: null };
+        obj39.projectId = projectId;
+        tmp34Result7 = tmp34(intl(stringResult[38]).ConjureModelSettingsContent, obj39);
+      }
+    }
+    items12[8] = tmp34Result7;
+    tmp61 = null;
+    if (!isScoped) {
+      tmp61 = null;
       if (null == found) {
         if (stateFromStores2) {
-          obj38 = { variant: "body-sm/normal", color: "text-muted", children: null };
+          obj40 = { variant: "body-sm/normal", color: "text-muted", children: null };
           intl = intl(stringResult[26]).intl;
           stringResult = intl.string(tmp(stringResult[8]).lJJayk);
-          obj38.children = stringResult;
-          tmp34Result7 = tmp34(intl(stringResult[31]).Text, obj38);
+          obj40.children = stringResult;
+          tmp34Result8 = tmp34(intl(stringResult[31]).Text, obj40);
         } else {
-          tmp34Result7 = tmp34(intl(stringResult[39]).ActivityIndicator, {});
+          tmp34Result8 = tmp34(intl(stringResult[39]).ActivityIndicator, {});
         }
-        tmp62 = tmp34Result7;
+        tmp63 = tmp34Result8;
       }
     }
-    items12[9] = tmp60;
-    tmp63 = null;
+    items12[9] = tmp61;
+    tmp64 = null;
     if (!isScoped) {
-      tmp63 = null;
+      tmp64 = null;
       if (hasItem) {
         str13 = "linked";
         if ("linked" !== found) {
@@ -593,15 +600,15 @@ class ConjureSettingsSheet {
           if ("database" !== found) {
             str15 = "permissions";
           }
-          tmp63 = tmp34Result;
+          tmp64 = tmp34Result;
         }
-        tmp63 = null;
+        tmp64 = null;
       }
     }
-    items12[10] = tmp63;
-    obj30.children = items12;
-    obj24.children = tmp44(tmp45, obj30);
-    return tmp34(intl(stringResult[27]).ActionSheet, obj24);
+    items12[10] = tmp64;
+    obj32.children = items12;
+    obj25.children = tmp45(tmp46, obj32);
+    return tmp34(intl(stringResult[27]).ActionSheet, obj25);
   }
 }
 function SettingsTabStrip(tabs) {
@@ -654,14 +661,14 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(5481);
+let ConjureProjectStore = fn(5453);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const ConjureSettingsSheet = "ConjureSettingsSheet";
-let obj = { project: _modDef4462.W0eQfN, app: _modDef4462.lFaJYF, secrets: _modDef4462.vDpCPU, permissions: _modDef4462.mfJiDj, model: _modDef4462.Rs3qc9, linked: _modDef4462.fBEHdq, database: _modDef4462["8sBs86"], experimental: _modDef4462["0Pe9uw"] };
-const createStyles = fn(5327);
+let obj = { project: _modDef4434.W0eQfN, app: _modDef4434.lFaJYF, secrets: _modDef4434.vDpCPU, permissions: _modDef4434.mfJiDj, model: _modDef4434.Rs3qc9, linked: _modDef4434.fBEHdq, database: _modDef4434["8sBs86"], experimental: _modDef4434["0Pe9uw"] };
+const createStyles = fn(5299);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

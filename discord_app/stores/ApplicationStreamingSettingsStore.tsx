@@ -1,10 +1,10 @@
-// === Module 5734: ApplicationStreamingSettingsStore ===
+// === Module 5706: ApplicationStreamingSettingsStore ===
 
-// Module 5734 (ApplicationStreamingSettingsStore)
+// Module 5706 (ApplicationStreamingSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5531 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5626 */;
+import Constants from "Constants" /* 5503 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5598 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationStreamPresets = StreamSettingsConstants.ApplicationStreamPresets;

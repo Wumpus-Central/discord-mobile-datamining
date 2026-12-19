@@ -1,6 +1,6 @@
-// === Module 5331: GameModeExperiment ===
+// === Module 5303: GameModeExperiment ===
 
-// Module 5331 (GameModeExperiment)
+// Module 5303 (GameModeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

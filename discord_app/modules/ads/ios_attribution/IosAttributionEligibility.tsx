@@ -1,10 +1,10 @@
-// === Module 10004: IosAttributionEligibility ===
+// === Module 9976: IosAttributionEligibility ===
 
-// Module 10004 (IosAttributionEligibility)
+// Module 9976 (IosAttributionEligibility)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import QuestDataUtils from "QuestDataUtils" /* 9851 */;
-import apexExperiment from "apexExperiment" /* 9979 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 10005 */;
+import QuestDataUtils from "QuestDataUtils" /* 9823 */;
+import apexExperiment from "apexExperiment" /* 9951 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9977 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/ios_attribution/IosAttributionEligibility.tsx");

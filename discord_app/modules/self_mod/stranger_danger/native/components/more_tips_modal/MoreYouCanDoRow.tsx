@@ -1,7 +1,7 @@
-// === Module 11880: MoreYouCanDoRow ===
+// === Module 12034: MoreYouCanDoRow ===
 
-// Module 11880 (MoreYouCanDoRow)
-import TableRow from "TableRow" /* 6952 */;
+// Module 12034 (MoreYouCanDoRow)
+import TableRow from "TableRow" /* 6924 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

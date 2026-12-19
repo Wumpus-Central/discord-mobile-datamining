@@ -1,9 +1,9 @@
-// === Module 20702: resolveStorefrontCodedLink ===
+// === Module 20658: resolveStorefrontCodedLink ===
 
-// Module 20702 (resolveStorefrontCodedLink)
+// Module 20658 (resolveStorefrontCodedLink)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SKUStore from "SKUStore" /* 6724 */;
+import SKUStore from "SKUStore" /* 6696 */;
 
 const require = fn;
 const set = new Set();
@@ -11,9 +11,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/slayer_storefront/resolveStorefrontCodedLink.tsx");
 
 export default function resolveStorefrontCodedLink(arg0, code) {
-  const result = obj3(5977).parseStorefrontCodedLink(code);
+  const result = obj3(5949).parseStorefrontCodedLink(code);
   if (null != result) {
-    if (arg0 === tmp(5957).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
+    if (arg0 === tmp(5929).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
       let obj2 = { type: "application", applicationId: result.scopeId };
       obj3 = obj2;
     } else {
@@ -36,7 +36,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -52,10 +52,10 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   } else if ("application" === obj3.type) {
                     c1 = 2;
                     v3 = 1;
-                    const obj6 = { value: v3(10534).fetchSocialLayerStorefrontForApplication(tmp14.applicationId, { eager: false }), done: false };
+                    const obj6 = { value: v3(10507).fetchSocialLayerStorefrontForApplication(tmp14.applicationId, { eager: false }), done: false };
                     return obj6;
                   } else {
-                    obj3 = v3(10534);
+                    obj3 = v3(10507);
                     c1 = 1;
                     v3 = 1;
                     const obj7 = { value: obj3.fetchSocialLayerStorefront(tmp14.guildId, { eager: false }), done: false };
@@ -80,7 +80,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     return obj;
                   }
                   v3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp9) {
                 v3 = tmp;
@@ -90,7 +90,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
           });
           if (!set.has(combined)) {
             set.add(combined);
-            const result1 = tmp(12013).queueMessageLinkFetch(asyncGeneratorStep(async () => {
+            const result1 = tmp(12165).queueMessageLinkFetch(asyncGeneratorStep(async () => {
               if (c4 === 2) {
                 c4 = 3;
                 throw new TypeError("Generator functions may not be called on executing generators");
@@ -101,7 +101,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -139,7 +139,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     c3 = 0;
                     set.delete(closure_128_0);
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } catch (tmp23) {
                   closure_2 = tmp23;
@@ -152,20 +152,20 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 }
               }
             }));
-            const tmpResult6 = tmp(12013);
+            const tmpResult6 = tmp(12165);
           }
         }
-        tmpResult5 = tmp(12038);
+        tmpResult5 = tmp(12190);
       }
-      tmpResult = tmp(12037);
+      tmpResult = tmp(12189);
     } else {
       const skuId = _slicedToArray(result.skuIds, 1)[0];
       if (!tmp4) {
-        const obj5 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10535)().withGoogleSkuIds };
+        const obj5 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10508)().withGoogleSkuIds };
         skuId(572).dispatch(obj5);
         let obj4 = skuId(572);
         items = [skuId];
-        const storefrontCodedLink = tmp(5977).makeStorefrontCodedLink(items, result.scopeId);
+        const storefrontCodedLink = tmp(5949).makeStorefrontCodedLink(items, result.scopeId);
         closure_129_0 = storefrontCodedLink;
         closure_129_1 = asyncGeneratorStep(async () => {
           if (v3 === 2) {
@@ -178,7 +178,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             try {
@@ -225,7 +225,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   return obj;
                 }
                 v3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } catch (tmp9) {
               v3 = tmp;
@@ -235,7 +235,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
         });
         if (!set.has(storefrontCodedLink)) {
           set.add(storefrontCodedLink);
-          const result2 = tmp(12013).queueMessageLinkFetch(asyncGeneratorStep(async () => {
+          const result2 = tmp(12165).queueMessageLinkFetch(asyncGeneratorStep(async () => {
             if (c4 === 2) {
               c4 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -246,7 +246,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -284,7 +284,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   c3 = 0;
                   set.delete(closure_128_0);
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp23) {
                 closure_2 = tmp23;
@@ -297,12 +297,12 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               }
             }
           }));
-          const tmpResult8 = tmp(12013);
+          const tmpResult8 = tmp(12165);
         }
-        const tmpResult7 = tmp(5977);
+        const tmpResult7 = tmp(5949);
       }
       tmp4 = null != SKUStore.get(skuId) || SKUStore.isFetching(skuId) || SKUStore.didFetchingSkuFail(skuId);
     }
   }
-  let obj = obj3(5977);
+  let obj = obj3(5949);
 };

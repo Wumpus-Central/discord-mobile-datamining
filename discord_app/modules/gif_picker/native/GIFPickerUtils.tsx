@@ -1,9 +1,9 @@
-// === Module 11316: gif_picker/GIFPickerUtils ===
+// === Module 11481: gif_picker/GIFPickerUtils ===
 
-// Module 11316 (gif_picker/GIFPickerUtils)
+// Module 11481 (gif_picker/GIFPickerUtils)
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9186 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -60,9 +60,9 @@ let result = size.fileFinishedImporting("modules/gif_picker/native/GIFPickerUtil
 
 export const GIF_HEADER_HEIGHT = 56;
 export function useFavoriteGIFsMobile() {
-  sortedFavoriteGIFs = sortedFavoriteGIFs(11317).useSortedFavoriteGIFs(transformFavoriteGifUrl);
+  sortedFavoriteGIFs = sortedFavoriteGIFs(11482).useSortedFavoriteGIFs(transformFavoriteGifUrl);
   items = [sortedFavoriteGIFs];
-  let obj = sortedFavoriteGIFs(11317);
+  let obj = sortedFavoriteGIFs(11482);
   return {
     favorites: sortedFavoriteGIFs,
     favoritesCategory: noop.useMemo(() => {

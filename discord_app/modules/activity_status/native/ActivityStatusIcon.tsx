@@ -1,10 +1,10 @@
-// === Module 10744: ActivityStatusIcon ===
+// === Module 10717: ActivityStatusIcon ===
 
-// Module 10744 (ActivityStatusIcon)
+// Module 10717 (ActivityStatusIcon)
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_1 = createStyles.createStyles({ icon: { flexShrink: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activity_status/native/ActivityStatusIcon.tsx");

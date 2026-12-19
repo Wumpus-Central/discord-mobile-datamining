@@ -1,8 +1,8 @@
-// === Module 19931: SearchIndexingScreen ===
+// === Module 19888: SearchIndexingScreen ===
 
-// Module 19931 (SearchIndexingScreen)
-import TrackingDefault from "Tracking" /* 12093 */;
-import pages_ErrorScreenDefault from "pages/ErrorScreen" /* 19914 */;
+// Module 19888 (SearchIndexingScreen)
+import TrackingDefault from "Tracking" /* 12246 */;
+import pages_ErrorScreenDefault from "pages/ErrorScreen" /* 19871 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,6 +16,6 @@ export default function SearchIndexingScreen(searchContext) {
   const effect = noop.useEffect(() => {
     TrackingDefault.trackSearchIndexing({ searchContext });
   }, items);
-  const text = searchContext(12079).getIndexingErrorText(searchContext);
+  const text = searchContext(12232).getIndexingErrorText(searchContext);
   return jsx(pages_ErrorScreenDefault, { text });
 };

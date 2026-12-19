@@ -1,10 +1,10 @@
-// === Module 21397: libDiscoreSmokeTest ===
+// === Module 21359: libDiscoreSmokeTest ===
 
-// Module 21397 (libDiscoreSmokeTest)
+// Module 21359 (libDiscoreSmokeTest)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import initLibdiscore from "initLibdiscore" /* 1372 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5203 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5175 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -29,7 +29,7 @@ let closure_7 = async function _libDiscoreSmokeTest() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

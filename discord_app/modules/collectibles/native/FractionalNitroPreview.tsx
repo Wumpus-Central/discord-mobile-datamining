@@ -1,13 +1,13 @@
-// === Module 15013: FractionalNitroPreview ===
+// === Module 15082: FractionalNitroPreview ===
 
-// Module 15013 (FractionalNitroPreview)
+// Module 15082 (FractionalNitroPreview)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7731 */;
-import _modDef15014 from "module_15014" /* 15014 */;
-import NitroIconDefault from "NitroIcon" /* 15015 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7703 */;
+import _modDef15083 from "module_15083" /* 15083 */;
+import NitroIconDefault from "NitroIcon" /* 15084 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const VerticalGradient = fn(1071).VerticalGradient;
 const PremiumTypes = fn(1393).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flexDirection: "column", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.lg, overflow: "hidden", alignSelf: "center", gap: nativeDefault.space.PX_16 }, gradient: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0 }, headerImage: { width: 211, height: 157, resizeMode: "cover" }, nitroIconContainer: { alignSelf: "flex-start" }, benefits: null, benefitRow: null };
 let obj3 = { flexDirection: "column", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.lg, overflow: "hidden", alignSelf: "center", gap: nativeDefault.space.PX_16 };
 obj2.benefits = { display: "flex", flexDirection: "column", gap: nativeDefault.space.PX_8 };
@@ -54,7 +54,7 @@ export function FractionalNitroPreview() {
   const obj8 = { uri: null };
   const obj4 = require("PremiumUtils");
   const obj6 = { colors: ["#000000", "#36266d"], start: VerticalGradient.START, end: VerticalGradient.END, style: tmp.gradient };
-  obj8.uri = _modDef15014;
+  obj8.uri = _modDef15083;
   obj7.source = obj8;
   obj7.style = tmp.headerImage;
   items1[1] = closure_6(FastImageDefault, obj7);

@@ -1,19 +1,19 @@
-// === Module 11861: MoreTipsModal ===
+// === Module 12015: MoreTipsModal ===
 
-// Module 11861 (MoreTipsModal)
+// Module 12015 (MoreTipsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6091 */;
-import MetricEvents from "MetricEvents" /* 6096 */;
-import HeaderActionButton from "HeaderActionButton" /* 8021 */;
-import _modDef8022 from "module_8022" /* 8022 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11856 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11862 */;
-import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 11868 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
+import MetricEvents from "MetricEvents" /* 6068 */;
+import HeaderActionButton from "HeaderActionButton" /* 7993 */;
+import _modDef7994 from "module_7994" /* 7994 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12010 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 12016 */;
+import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 12022 */;
 import noop from "module_19" /* 19 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10791 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10764 */;
 
 require = fn;
 function MoreTipsModalScreen(learnMore) {
@@ -49,7 +49,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { scroll: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, contentContainer: null, tipsContainer: null, learnMore: null, header: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.contentContainer = { marginHorizontal: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
@@ -89,7 +89,7 @@ export default function MoreTipsModal(headerStyle) {
             onPress() {
               return warningId(senderId[12]).popWithKey(channelId);
             },
-            source: _modDef8022,
+            source: _modDef7994,
             iconSize: native.IconSizes.MEDIUM,
             accessibilityLabel: null
           };

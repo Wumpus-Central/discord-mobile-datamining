@@ -1,22 +1,22 @@
-// === Module 16665: definitions ===
+// === Module 16723: definitions ===
 
-// Module 16665 (definitions)
+// Module 16723 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2153 */;
 import EntitlementTypes from "EntitlementTypes" /* 2181 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import ActivityTypes from "ActivityTypes" /* 5717 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5968 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5972 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8038 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10752 */;
-import ActivityPlatform from "ActivityPlatform" /* 14511 */;
-import ThermalStates from "ThermalStates" /* 16662 */;
-import SKUTypes from "SKUTypes" /* 16666 */;
-import discord_common_helpers from "discord_common/helpers" /* 16667 */;
-import contextMenuIcons from "contextMenuIcons" /* 16668 */;
-import Constants from "Constants" /* 12453 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import ActivityTypes from "ActivityTypes" /* 5689 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5940 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8010 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10725 */;
+import ActivityPlatform from "ActivityPlatform" /* 14580 */;
+import ThermalStates from "ThermalStates" /* 16720 */;
+import SKUTypes from "SKUTypes" /* 16724 */;
+import discord_common_helpers from "discord_common/helpers" /* 16725 */;
+import contextMenuIcons from "contextMenuIcons" /* 16726 */;
+import Constants from "Constants" /* 11035 */;
 import size from "module_2" /* 2 */;
 
 function joiEnum(number, EmbeddedActivityOrientationLockState, arg2) {
@@ -84,7 +84,7 @@ class QuestEnrollmentStatus {
   }
 }
 function LocalClip(string) {
-  const obj = { id: string.string().required(), session_id: string.string(), pov_group_id: string.string(), is_distributed_pov: null, title: null, game: null, created_at_ms: null, sync_timestamp_ms: null, recording_duration_ms: null, duration_ms: null, thumbnail: null, playback_start_ms: null, playback_end_ms: null, participant_user_ids: null, speaking_events: null, audio_events: null, game_events: null };
+  const obj = { id: string.string().required(), session_id: string.string(), pov_group_id: string.string(), is_distributed_pov: null, title: null, game: null, created_at_ms: null, sync_timestamp_ms: null, recording_duration_ms: null, duration_ms: null, thumbnail: null, playback_start_ms: null, playback_end_ms: null, participant_user_ids: null, speaking_events: null, audio_events: null, game_events: null, is_favorite: null, clip_method: null, decision: null, guild_id: null, channel_id: null, activity: null, is_posted: null, max_participants: null };
   const stringResult = string.string();
   obj.is_distributed_pov = string.boolean().required();
   const booleanResult = string.boolean();
@@ -116,17 +116,17 @@ function LocalClip(string) {
   obj.participant_user_ids = string.array().items(string.string()).required();
   const itemsResult = string.array().items(string.string());
   const obj3 = { user_id: null, timestamp_ms: null, speaking: null };
-  const arrayResult4 = string.array();
+  const arrayResult5 = string.array();
   obj3.user_id = string.string().required();
   const stringResult4 = string.string();
   obj3.timestamp_ms = string.number().required();
   const numberResult5 = string.number();
   obj3.speaking = string.boolean().required();
   const booleanResult1 = string.boolean();
-  obj.speaking_events = arrayResult4.items(string.object(obj3)).required();
-  const itemsResult1 = arrayResult4.items(string.object(obj3));
+  obj.speaking_events = arrayResult5.items(string.object(obj3)).required();
+  const itemsResult1 = arrayResult5.items(string.object(obj3));
   const obj4 = { timestamp_ms: null, type: null, start_ms: null, end_ms: null, user_id: null };
-  const arrayResult5 = string.array();
+  const arrayResult6 = string.array();
   obj4.timestamp_ms = string.number().required();
   const numberResult6 = string.number();
   const stringResult5 = string.string();
@@ -135,17 +135,41 @@ function LocalClip(string) {
   obj4.end_ms = string.number();
   obj4.user_id = string.string();
   const validResult = string.string().valid("laughter", "shouting");
-  obj.audio_events = arrayResult5.items(string.object(obj4)).required();
-  const itemsResult2 = arrayResult5.items(string.object(obj4));
+  obj.audio_events = arrayResult6.items(string.object(obj4)).required();
+  const itemsResult2 = arrayResult6.items(string.object(obj4));
   const obj5 = { timestamp_ms: null, type: null, name: null, description: null };
-  const arrayResult6 = string.array();
+  const arrayResult7 = string.array();
   obj5.timestamp_ms = string.number().required();
   const numberResult7 = string.number();
   obj5.type = string.string().required();
   obj5.name = string.string();
   obj5.description = string.string();
   const stringResult6 = string.string();
-  obj.game_events = arrayResult6.items(string.object(obj5)).required();
+  obj.game_events = arrayResult7.items(string.object(obj5)).required();
+  const itemsResult3 = arrayResult7.items(string.object(obj5));
+  obj.is_favorite = string.boolean().required();
+  const booleanResult2 = string.boolean();
+  const stringResult7 = string.string();
+  obj.clip_method = string.string().valid("auto", "manual").required();
+  const obj6 = { signal_type: null, importance: null, score: null };
+  const validResult2 = string.string().valid("auto", "manual");
+  obj6.signal_type = string.string().required();
+  obj6.importance = string.number();
+  obj6.score = string.number();
+  obj.decision = string.object(obj6);
+  obj.guild_id = string.string();
+  obj.channel_id = string.string();
+  const obj7 = { state: string.string(), details: string.string(), timestamps: null, party: null };
+  const stringResult8 = string.string();
+  obj7.timestamps = string.object({ start: string.number(), end: string.number() });
+  const obj9 = { id: string.string(), size: null };
+  const obj8 = { start: string.number(), end: string.number() };
+  obj9.size = string.array().items(string.number());
+  obj7.party = string.object(obj9);
+  obj.activity = string.object(obj7);
+  const arrayResult8 = string.array();
+  obj.is_posted = string.boolean().required();
+  obj.max_participants = string.number();
   return string.object(obj);
 }
 function Channel(string) {
@@ -1348,7 +1372,7 @@ const obj46 = {
     return obj;
   }
 };
-const obj47 = {
+const obj48 = {
   embeddedAppSDK: true,
   request: "t",
   response(array) {
@@ -1369,7 +1393,7 @@ const obj47 = {
     return obj;
   }
 };
-const obj49 = {
+const obj50 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -1388,14 +1412,14 @@ const obj49 = {
     return obj;
   }
 };
-const obj51 = {
+const obj52 = {
   embeddedAppSDK: true,
   request: "t",
   response(arg0) {
     return User(arg0).allow(null);
   }
 };
-const obj54 = {
+const obj55 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -1411,7 +1435,7 @@ const obj54 = {
     return obj;
   }
 };
-const obj55 = {
+const obj56 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -1419,25 +1443,17 @@ const obj55 = {
     return obj;
   }
 };
-const obj58 = {
+const obj59 = {
   request: "t",
   response(number) {
     const obj = { layout_mode: joiEnum(number, "ActivityLayoutMode").required() };
     return obj;
   }
 };
-const obj59 = {
+const obj60 = {
   request: "t",
   response(boolean) {
     const obj = { opened: boolean.boolean().required() };
-    return obj;
-  }
-};
-const obj62 = {
-  embeddedAppSDK: true,
-  request: "t",
-  response(boolean) {
-    const obj = { enabled: boolean.boolean().required() };
     return obj;
   }
 };
@@ -1445,11 +1461,19 @@ const obj63 = {
   embeddedAppSDK: true,
   request: "t",
   response(boolean) {
-    const obj = { iosKeyboardResizesView: boolean.boolean().optional() };
+    const obj = { enabled: boolean.boolean().required() };
     return obj;
   }
 };
 const obj64 = {
+  embeddedAppSDK: true,
+  request: "t",
+  response(boolean) {
+    const obj = { iosKeyboardResizesView: boolean.boolean().optional() };
+    return obj;
+  }
+};
+const obj65 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -1457,7 +1481,7 @@ const obj64 = {
     return obj;
   }
 };
-const obj68 = {
+const obj69 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -1468,7 +1492,7 @@ const obj68 = {
     return obj;
   }
 };
-const obj69 = {
+const obj70 = {
   embeddedAppSDK: true,
   request: "t",
   response(array) {
@@ -1478,7 +1502,7 @@ const obj69 = {
     return obj;
   }
 };
-const obj70 = {
+const obj71 = {
   embeddedAppSDK: true,
   request: "t",
   response(array) {
@@ -1488,13 +1512,13 @@ const obj70 = {
     return obj;
   }
 };
-const obj74 = {
+const obj75 = {
   request: "t",
   response(arg0) {
     return Channel(arg0).allow(null);
   }
 };
-const obj79 = {
+const obj80 = {
   request: "t",
   response(array) {
     const obj = { guilds: null };
@@ -1512,7 +1536,7 @@ const obj79 = {
     return obj;
   }
 };
-const obj86 = {
+const obj87 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(number) {
@@ -1520,14 +1544,14 @@ const obj86 = {
     return obj;
   }
 };
-const obj87 = {
+const obj88 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(arg0) {
     return User(arg0);
   }
 };
-const obj89 = {
+const obj90 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(string) {
@@ -1535,7 +1559,7 @@ const obj89 = {
     return obj;
   }
 };
-const obj90 = {
+const obj91 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(number) {
@@ -1543,8 +1567,8 @@ const obj90 = {
     return obj;
   }
 };
-const obj91 = { embeddedAppSDK: true, subscribeArgs: "t", payload: ActivityInstanceParticipants };
-const obj92 = {
+const obj92 = { embeddedAppSDK: true, subscribeArgs: "t", payload: ActivityInstanceParticipants };
+const obj93 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload: function Relationship(number) {
@@ -1560,7 +1584,7 @@ const obj92 = {
     return number.object(obj);
   }
 };
-const obj93 = {
+const obj94 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(string) {
@@ -1572,7 +1596,7 @@ const obj93 = {
     return obj;
   }
 };
-const obj95 = {
+const obj96 = {
   subscribeArgs: "t",
   payload(string) {
     const obj = { session: null };
@@ -1599,7 +1623,7 @@ const obj95 = {
     return obj;
   }
 };
-const obj96 = {
+const obj97 = {
   subscribeArgs: "t",
   payload(string) {
     const obj = { session_id: string.string().required(), timestamp_ms: null, type: null, name: null, description: null, importance: null, score: null, window: null };
@@ -1620,7 +1644,7 @@ const obj96 = {
     return obj;
   }
 };
-const obj97 = {
+const obj98 = {
   subscribeArgs: "t",
   payload(string) {
     const obj = { session_id: string.string().required(), timestamp_ms: null, type: null, user_id: null, confidence: null, speaking: null };
@@ -1636,7 +1660,7 @@ const obj97 = {
     return obj;
   }
 };
-const obj98 = {
+const obj99 = {
   subscribeArgs: "t",
   payload(string) {
     const obj = { clip: LocalClip(string).required() };
@@ -2389,7 +2413,7 @@ export const RPCCommandSchemas = {
   },
   [discord_common_helpers.RPCCommand.GET_LOCAL_CLIPS]: {
     request(string) {
-      const obj = { application_id: string.string().max(128), game_name: null, created_after_ms: null, created_before_ms: null, cursor: null, limit: null };
+      const obj = { application_id: string.string().max(128), game_name: null, created_after_ms: null, created_before_ms: null, favorites_only: null, guild_id: null, cursor: null, limit: null };
       const stringResult = string.string();
       obj.game_name = string.string().max(256);
       const stringResult1 = string.string();
@@ -2398,13 +2422,16 @@ export const RPCCommandSchemas = {
       const integerResult = string.number().integer();
       const numberResult1 = string.number();
       obj.created_before_ms = string.number().integer().min(0);
-      const obj2 = { created_at_ms: null, id: null };
+      obj.favorites_only = string.boolean();
       const integerResult1 = string.number().integer();
+      obj.guild_id = string.string().max(128);
+      const obj2 = { created_at_ms: null, id: null };
+      const stringResult2 = string.string();
       const numberResult2 = string.number();
       const integerResult2 = string.number().integer();
       obj2.created_at_ms = string.number().integer().min(0).required();
       const minResult = string.number().integer().min(0);
-      const stringResult2 = string.string();
+      const stringResult3 = string.string();
       obj2.id = string.string().max(128).required();
       obj.cursor = string.object(obj2);
       const maxResult = string.string().max(128);
@@ -2467,7 +2494,66 @@ export const RPCCommandSchemas = {
   },
   [discord_common_helpers.RPCCommand.CREATE_LOCAL_CLIP]: obj45,
   [discord_common_helpers.RPCCommand.END_LOCAL_CLIPS_SESSION]: obj46,
-  [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj47,
+  [discord_common_helpers.RPCCommand.SAVE_LOCAL_CLIP_EXPORT]: {
+    request(string) {
+      const obj = { clip_id: null, edit: null };
+      const stringResult = string.string();
+      obj.clip_id = string.string().max(128).required();
+      const obj2 = { start_ms: null, end_ms: null, application_audio: null, voice_audio: null, soundboard_audio: null, application_volume: null, soundboard_volume: null, speaker_volumes: null, muted_speaker_ids: null, crop: null, overlays: null };
+      const maxResult = string.string().max(128);
+      obj2.start_ms = string.number().min(0);
+      const numberResult = string.number();
+      obj2.end_ms = string.number().min(0);
+      obj2.application_audio = string.boolean();
+      obj2.voice_audio = string.boolean();
+      obj2.soundboard_audio = string.boolean();
+      obj2.application_volume = string.number();
+      obj2.soundboard_volume = string.number();
+      const numberResult1 = string.number();
+      const obj3 = { user_id: null, volume: null };
+      const arrayResult = string.array();
+      obj3.user_id = string.string().required();
+      const stringResult1 = string.string();
+      obj3.volume = string.number().required();
+      obj2.speaker_volumes = arrayResult.items(string.object(obj3));
+      const numberResult2 = string.number();
+      obj2.muted_speaker_ids = string.array().items(string.string());
+      const size = { x: string.number(), y: string.number(), width: string.number(), height: string.number(), aspect_ratio: string.number() };
+      obj2.crop = string.object(size);
+      const arrayResult3 = string.array();
+      const size1 = { start_ms: null, end_ms: null, x: null, y: null, width: null, height: null, opacity: null, png: null };
+      const arrayResult4 = string.array();
+      const numberResult3 = string.number();
+      const integerResult = string.number().integer();
+      size1.start_ms = string.number().integer().min(0).required();
+      const minResult = string.number().integer().min(0);
+      const numberResult4 = string.number();
+      const integerResult1 = string.number().integer();
+      size1.end_ms = string.number().integer().min(0).required();
+      const minResult1 = string.number().integer().min(0);
+      size1.x = string.number().required();
+      const numberResult5 = string.number();
+      size1.y = string.number().required();
+      const numberResult6 = string.number();
+      size1.width = string.number().required();
+      const numberResult7 = string.number();
+      size1.height = string.number().required();
+      size1.opacity = string.number();
+      const numberResult8 = string.number();
+      size1.png = string.string().required();
+      obj2.overlays = arrayResult4.items(string.object(size1));
+      const stringResult2 = string.string();
+      obj.edit = string.object(obj2).required();
+      return obj;
+    },
+    response(string) {
+      const obj = { status: null };
+      const stringResult = string.string();
+      obj.status = string.string().valid("saved", "cancelled", "unsupported", "permission_required", "permission_denied", "not_found", "frame_hidden", "busy", "export_failed").required();
+      return obj;
+    }
+  },
+  [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj48,
   [discord_common_helpers.RPCCommand.INVITE_USER_EMBEDDED]: {
     embeddedAppSDK: true,
     request(string) {
@@ -2479,7 +2565,7 @@ export const RPCCommandSchemas = {
     },
     response: "Boolean"
   },
-  [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj49,
+  [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj50,
   [discord_common_helpers.RPCCommand.GET_USER]: {
     embeddedAppSDK: true,
     request(string) {
@@ -2492,7 +2578,7 @@ export const RPCCommandSchemas = {
       return User(arg0).allow(null);
     }
   },
-  [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj51,
+  [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj52,
   [discord_common_helpers.RPCCommand.GET_QUEST_ENROLLMENT_STATUS]: {
     embeddedAppSDK: true,
     request(string) {
@@ -2516,8 +2602,8 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.GET_QUEST]: obj54,
-  [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj55,
+  [discord_common_helpers.RPCCommand.GET_QUEST]: obj55,
+  [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj56,
   [discord_common_helpers.RPCCommand.SET_RUNS_IN_BACKGROUND]: {
     request(boolean) {
       const obj = { enabled: boolean.boolean().required() };
@@ -2543,8 +2629,8 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj58,
-  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj59,
+  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj59,
+  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj60,
   [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: {
     request(string) {
       const obj = { type: null };
@@ -2570,9 +2656,9 @@ export const RPCCommandSchemas = {
     },
     response: "Boolean"
   },
-  [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj62,
-  [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj63,
-  [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj64,
+  [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj63,
+  [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj64,
+  [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj65,
   [discord_common_helpers.RPCCommand.SET_ORIENTATION_LOCK_STATE]: {
     embeddedAppSDK: true,
     request(number) {
@@ -2613,9 +2699,9 @@ export const RPCCommandSchemas = {
       return boolean.object(obj).default({ opened: null });
     }
   },
-  [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj68,
-  [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj69,
-  [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj70,
+  [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj69,
+  [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj70,
+  [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj71,
   [discord_common_helpers.RPCCommand.START_PURCHASE]: {
     embeddedAppSDK: true,
     request(string) {
@@ -2668,7 +2754,7 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj74,
+  [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj75,
   [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: {
     request(string) {
       const obj = { channel_id: null, expected_channel_id: null, timeout: null, force: null, navigate: null };
@@ -2801,7 +2887,7 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.GET_GUILDS]: obj79,
+  [discord_common_helpers.RPCCommand.GET_GUILDS]: obj80,
   [discord_common_helpers.RPCCommand.GET_ROLES]: {
     embeddedAppSDK: true,
     request(string) {
@@ -3056,8 +3142,8 @@ export const RPCEventSchemas = {
   },
   [discord_common_helpers.RPCEvent.SPEAKING_START]: obj14,
   [discord_common_helpers.RPCEvent.SPEAKING_STOP]: obj14,
-  [discord_common_helpers.RPCEvent.ACTIVITY_LAYOUT_MODE_UPDATE]: obj86,
-  [discord_common_helpers.RPCEvent.CURRENT_USER_UPDATE]: obj87,
+  [discord_common_helpers.RPCEvent.ACTIVITY_LAYOUT_MODE_UPDATE]: obj87,
+  [discord_common_helpers.RPCEvent.CURRENT_USER_UPDATE]: obj88,
   [discord_common_helpers.RPCEvent.CURRENT_GUILD_MEMBER_UPDATE]: {
     embeddedAppSDK: true,
     subscribeArgs(string) {
@@ -3070,11 +3156,11 @@ export const RPCEventSchemas = {
       return GuildMember(string, { legacyCompat: true });
     }
   },
-  [discord_common_helpers.RPCEvent.ENTITLEMENT_CREATE]: obj89,
-  [discord_common_helpers.RPCEvent.THERMAL_STATE_UPDATE]: obj90,
-  [discord_common_helpers.RPCEvent.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE]: obj91,
-  [discord_common_helpers.RPCEvent.RELATIONSHIP_UPDATE]: obj92,
-  [discord_common_helpers.RPCEvent.ACTIVITY_JOIN]: obj93,
+  [discord_common_helpers.RPCEvent.ENTITLEMENT_CREATE]: obj90,
+  [discord_common_helpers.RPCEvent.THERMAL_STATE_UPDATE]: obj91,
+  [discord_common_helpers.RPCEvent.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE]: obj92,
+  [discord_common_helpers.RPCEvent.RELATIONSHIP_UPDATE]: obj93,
+  [discord_common_helpers.RPCEvent.ACTIVITY_JOIN]: obj94,
   [discord_common_helpers.RPCEvent.QUEST_ENROLLMENT_STATUS_UPDATE]: {
     embeddedAppSDK: true,
     subscribeArgs(string) {
@@ -3085,9 +3171,9 @@ export const RPCEventSchemas = {
     },
     payload: QuestEnrollmentStatus
   },
-  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_SESSION_UPDATE]: obj95,
-  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_GAME_EVENT]: obj96,
-  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_AUDIO_EVENT]: obj97,
-  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_LIBRARY_UPDATE]: obj98
+  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_SESSION_UPDATE]: obj96,
+  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_GAME_EVENT]: obj97,
+  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_AUDIO_EVENT]: obj98,
+  [discord_common_helpers.RPCEvent.LOCAL_CLIPS_LIBRARY_UPDATE]: obj99
 };
 export const RPCNamedSchemas = items;

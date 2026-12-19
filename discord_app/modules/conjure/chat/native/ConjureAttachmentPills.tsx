@@ -1,66 +1,62 @@
-// === Module 19591: ConjureAttachmentPills ===
+// === Module 19548: ConjureAttachmentPills ===
 
-// Module 19591 (ConjureAttachmentPills)
+// Module 19548 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19355 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 10983 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11024 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11029 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+let jsx = fn(21).jsx;
+const createStyles = fn(5299);
 let obj2 = { attachmentPills: { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 }, attachmentPill: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 };
 obj2.attachmentPill = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.round, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureAttachmentPills.tsx");
+let result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureAttachmentPills.tsx");
 
 export default function ConjureAttachmentPills(projectId) {
   projectId = projectId.projectId;
   const attachments = projectId.attachments;
+  let memo;
   const tmp = closure_6();
-  closure_1 = tmp;
-  items = [projectId];
-  dependencyMap = noop.useCallback((arg0) => {
+  closure_2 = tmp;
+  items = [attachments];
+  memo = memo.useMemo(() => attachments.filter(ConjureAttachmentTypes.isViewableConjureImage), items);
+  const items1 = [projectId, memo];
+  closure_4 = memo.useCallback((index) => {
+    const result = openConjureNativeImages.openConjureNativeImages(projectId, memo.map((id) => ({ id: id.id, alt: id.name })), index);
+  }, items1);
+  const items2 = [projectId];
+  jsx = memo.useCallback((arg0) => {
     const attachmentUrl = conjureAttachmentRequests.getAttachmentUrl(projectId, arg0);
-    attachmentUrl.then((result) => closure_1_1(dependencyMap[6]).openURL(result)).catch(() => {
+    attachmentUrl.then((result) => attachments(closure_1_2[8]).openURL(result)).catch(() => {
 
     });
-  }, items);
-  return <View style={tmp.attachmentPills}>{attachments.map((id, index) => {
+  }, items2);
+  return <closure_4 style={tmp.attachmentPills}>{attachments.map((id, index) => {
     if (null != id.id) {
-      const obj = {
-        style: closure_1.attachmentPill,
-        onPress() {
-            return closure_2(id.id);
-          },
-        accessibilityLabel: null,
-        children: null
-      };
-      const intl = projectId(1114).intl;
-      const obj2 = { name: id.name };
-      obj.accessibilityLabel = intl.formatToPlainString(closure_1(4462).GtNukg, obj2);
-      const obj3 = { variant: "body-xs/medium", color: "text-default", children: id.name };
-      obj.children = jsx(projectId(5855).Text, { variant: "body-xs/medium", color: "text-default", children: id.name });
-      let tmp12 = jsx(projectId(6954).Card, {
-        style: closure_1.attachmentPill,
-        onPress() {
-            return closure_2(id.id);
-          },
-        accessibilityLabel: null,
-        children: null
-      }, id.id);
+      const obj = { style: closure_2.attachmentPill, onPress: projectId(closure_2[5]).isViewableConjureImage(id) ? (() => closure_4(memo.indexOf(closure_0))) : (() => closure_5(id.id)), accessibilityLabel: null, children: null };
+      const intl = projectId(closure_2[10]).intl;
+      const obj3 = { name: id.name };
+      obj.accessibilityLabel = intl.formatToPlainString(attachments(closure_2[11]).GtNukg, obj3);
+      const obj4 = { variant: "body-xs/medium", color: "text-default", children: id.name };
+      obj.children = closure_5(projectId(closure_2[12]).Text, obj4);
+      id = id.id;
+      closure_5(projectId(closure_2[9]).Card, obj, id);
+      const obj2 = projectId(closure_2[5]);
     } else {
-      const obj4 = { style: closure_1.attachmentPill, children: null };
-      const obj5 = { variant: "body-xs/medium", color: "text-muted", children: null };
-      const intl2 = projectId(1114).intl;
-      const obj6 = { name: id.name };
-      obj5.children = intl2.formatToPlainString(closure_1(4462).nd81jR, obj6);
-      obj4.children = jsx(projectId(5855).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
+      const obj5 = { style: closure_2.attachmentPill, children: null };
+      const obj6 = { variant: "body-xs/medium", color: "text-muted", children: null };
+      const intl2 = projectId(closure_2[10]).intl;
+      const obj7 = { name: id.name };
+      obj6.children = intl2.formatToPlainString(attachments(closure_2[11]).nd81jR, obj7);
+      obj5.children = closure_5(projectId(closure_2[12]).Text, obj6);
       const _HermesInternal = HermesInternal;
-      tmp12 = <View key={"" + id.name + "-" + index} style={closure_1.attachmentPill}>{null}</View>;
+      return closure_5(closure_4, obj5, "" + id.name + "-" + index);
     }
-    return tmp12;
-  })}</View>;
+  })}</closure_4>;
 };

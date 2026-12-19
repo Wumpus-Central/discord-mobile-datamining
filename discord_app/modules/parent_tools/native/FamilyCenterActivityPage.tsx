@@ -1,25 +1,25 @@
-// === Module 17197: FamilyCenterActivityPage ===
+// === Module 17253: FamilyCenterActivityPage ===
 
-// Module 17197 (FamilyCenterActivityPage)
+// Module 17253 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
-import useUserLinks from "useUserLinks" /* 8443 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17198 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
+import useUserLinks from "useUserLinks" /* 8415 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17254 */;
 import noop from "module_19" /* 19 */;
 
-const FamilyCenterDataConfirmationDefault = tmp2(12840);
-const FamilyCenterLockedParentDefault = tmp2(17199);
-const FamilyCenterParentalConsentNoticeDefault = tmp2(17201);
-const FamilyCenterParentVerificationNoticeDefault = tmp2(17203);
-const FamilyCenterActivityBannerDefault = tmp2(17204);
-const FamilyCenterFeatureRowDefault = tmp2(17213);
-const FamilyCenterActivityCardDefault = tmp2(17217);
+const FamilyCenterDataConfirmationDefault = tmp2(12912);
+const FamilyCenterLockedParentDefault = tmp2(17255);
+const FamilyCenterParentalConsentNoticeDefault = tmp2(17257);
+const FamilyCenterParentVerificationNoticeDefault = tmp2(17259);
+const FamilyCenterActivityBannerDefault = tmp2(17260);
+const FamilyCenterFeatureRowDefault = tmp2(17269);
+const FamilyCenterActivityCardDefault = tmp2(17273);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { scrollView: { flex: 1 }, dataConfirmation: { marginTop: nativeDefault.space.PX_8 }, container: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8 };
 obj2.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };

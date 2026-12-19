@@ -1,22 +1,22 @@
-// === Module 12002: useUserProfileEmbedUsers ===
+// === Module 12154: useUserProfileEmbedUsers ===
 
-// Module 12002 (useUserProfileEmbedUsers)
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8780 */;
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12003 */;
-import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12012 */;
+// Module 12154 (useUserProfileEmbedUsers)
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8752 */;
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12155 */;
+import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12164 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8450 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8466 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import SortedGuildStore from "SortedGuildStore" /* 6192 */;
-import StreamerModeStore from "StreamerModeStore" /* 5528 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import StreamerModeStore from "StreamerModeStore" /* 5500 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 
 const require = globalThis.__r;
 

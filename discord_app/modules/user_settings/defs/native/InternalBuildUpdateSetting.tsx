@@ -1,17 +1,17 @@
-// === Module 18214: InternalBuildUpdateSetting ===
+// === Module 18271: InternalBuildUpdateSetting ===
 
-// Module 18214 (InternalBuildUpdateSetting)
+// Module 18271 (InternalBuildUpdateSetting)
 import initialize from "initialize" /* 504 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import DownloadIcon from "DownloadIcon" /* 6066 */;
-import RefreshIcon2 from "RefreshIcon" /* 12621 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14191 */;
-import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15633 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16620 */;
+import DownloadIcon from "DownloadIcon" /* 6038 */;
+import RefreshIcon2 from "RefreshIcon" /* 12700 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14259 */;
+import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15693 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16677 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11993);
+const SettingBuilders = fn(12146);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "Internal Build Update";

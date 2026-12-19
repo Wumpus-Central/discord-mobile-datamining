@@ -1,16 +1,16 @@
-// === Module 11822: useChannelSafeAreaHeightSharedValue ===
+// === Module 11976: useChannelSafeAreaHeightSharedValue ===
 
-// Module 11822 (useChannelSafeAreaHeightSharedValue)
+// Module 11976 (useChannelSafeAreaHeightSharedValue)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useToken from "useToken" /* 5846 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11823 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11830 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11831 */;
-import useSafeAreaBottomKeyboardInfoControllerDefault from "useSafeAreaBottomKeyboardInfoController" /* 11833 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11834 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11836 */;
+import useToken from "useToken" /* 5818 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11977 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11984 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11985 */;
+import useSafeAreaBottomKeyboardInfoControllerDefault from "useSafeAreaBottomKeyboardInfoController" /* 11987 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11988 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

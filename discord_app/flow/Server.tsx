@@ -13,6 +13,7 @@ export const EmbeddedActivitySurfaces = { VOICE_LAUNCHER: "voice_launcher", TEXT
 export const GameLinkTypes = { LINKED: 1, [1]: "LINKED", OFFICIAL: 2, [2]: "OFFICIAL", NVIDIA: 3, [3]: "NVIDIA" };
 export const ApplicationDirectoryEntryCarouselItemType = { MEDIA_PROXY: 1, [1]: "MEDIA_PROXY", YOUTUBE: 2, [2]: "YOUTUBE" };
 export const CheckoutContextPaymentNoticeSubjectType = { PAYMENT_SOURCE: "payment_source", GENERAL: "general" };
+export const SubscriptionPauseIneligibleReason = { LIMIT_REACHED: "LIMIT_REACHED" };
 export const InteractionContextType = { GUILD: 0, [0]: "GUILD", BOT_DM: 1, [1]: "BOT_DM", PRIVATE_CHANNEL: 2, [2]: "PRIVATE_CHANNEL" };
 export const ApplicationCommandHandler = { APP_HANDLER: 1, [1]: "APP_HANDLER", DISCORD_LAUNCH_ACTIVITY: 2, [2]: "DISCORD_LAUNCH_ACTIVITY" };
 export const ApplicationCommandOptionType = { SUB_COMMAND: 1, [1]: "SUB_COMMAND", SUB_COMMAND_GROUP: 2, [2]: "SUB_COMMAND_GROUP", STRING: 3, [3]: "STRING", INTEGER: 4, [4]: "INTEGER", BOOLEAN: 5, [5]: "BOOLEAN", USER: 6, [6]: "USER", CHANNEL: 7, [7]: "CHANNEL", ROLE: 8, [8]: "ROLE", MENTIONABLE: 9, [9]: "MENTIONABLE", NUMBER: 10, [10]: "NUMBER", ATTACHMENT: 11, [11]: "ATTACHMENT" };

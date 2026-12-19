@@ -1,14 +1,14 @@
-// === Module 9690: StorefrontCollectionActionCreators ===
+// === Module 9662: StorefrontCollectionActionCreators ===
 
-// Module 9690 (StorefrontCollectionActionCreators)
+// Module 9662 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StoreUtils from "StoreUtils" /* 6085 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9686 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9689 */;
+import StoreUtils from "StoreUtils" /* 6057 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9658 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9661 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8880 */;
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8468 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8852 */;
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8440 */;
 
 require = fn;
 function fetchCollectionsWithProducts() {
@@ -32,7 +32,7 @@ let closure_9 = async function _fetchCollectionsWithProducts(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -139,7 +139,7 @@ let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -342,7 +342,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -451,7 +451,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
                       const _Date = Date;
                       if (Date.now() - collectionPageFetchedAt <= closure_130_19) {
                         c7 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                     }
                   }
@@ -551,7 +551,7 @@ let closure_15 = async function _maybeFetchCollectionsAfter(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -603,7 +603,7 @@ let closure_15 = async function _maybeFetchCollectionsAfter(arg0) {
                       const _Date = Date;
                       if (Date.now() - collectionsAfterFetchedAt <= TWELVE_HOURS_MS) {
                         c6 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                     }
                   }
@@ -672,7 +672,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -754,7 +754,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
                       }
                     }
                     c6 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 }
                 c4 = 1;

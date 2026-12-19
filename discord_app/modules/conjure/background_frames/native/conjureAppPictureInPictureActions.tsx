@@ -1,35 +1,23 @@
-// === Module 20318: conjureAppPictureInPictureActions ===
+// === Module 20275: conjureAppPictureInPictureActions ===
 
-// Module 20318 (conjureAppPictureInPictureActions)
-import _modDef4462 from "module_4462" /* 4462 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7802 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7928 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10970 */;
-import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 14040 */;
-import closeFrameDefault from "closeFrame" /* 14043 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14074 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16740 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+// Module 20275 (conjureAppPictureInPictureActions)
+import _modDef4434 from "module_4434" /* 4434 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7774 */;
+import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 14108 */;
+import closeFrameDefault from "closeFrame" /* 14111 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14142 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16798 */;
+import FramesStore from "FramesStore" /* 5480 */;
 
 require = fn;
 function getConjureAppPictureInPictureActions(id, c8, c9) {
   _require = id;
-  let obj = { label: null, IconComponent: null, onPress: null };
+  const obj = { label: null, IconComponent: null, onPress: null };
   const intl = require("util").intl;
-  obj.label = intl.formatToPlainString(_modDef4462.dPf03z, { appName });
+  obj.label = intl.formatToPlainString(_modDef4434.dPf03z, { appName });
   obj.IconComponent = require("WindowLaunchIcon").WindowLaunchIcon;
   obj.onPress = function onPress() {
-    if (obj.isConjurePreviewSurface(id.surface)) {
-      const result = ConjureProjectStore.findProjectByApplicationId(id.applicationId);
-      if (null != result) {
-        openConjureProjectInBuilderDefault(result);
-      }
-    } else {
-      const result1 = conjureBackgroundFrames.returnToConjureFrameSurface(id);
-      const tmp2Result = conjureBackgroundFrames;
-    }
-    obj = conjurePreviewSurface;
+    return conjureBackgroundFrames.returnToConjureFrameSurface(closure_0);
   };
   items = [obj];
   if (c9) {
@@ -45,24 +33,12 @@ function getConjureAppPictureInPictureActions(id, c8, c9) {
   items.push(obj3);
   return items;
 }
-const asLaunched = fn(5509).asLaunched;
+const asLaunched = fn(5481).asLaunched;
 const ConjureAppPictureInPicture = "ConjureAppPictureInPicture";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx");
 
 export const CONJURE_APP_PICTURE_IN_PICTURE_LOCATION = "ConjureAppPictureInPicture";
-export function openConjureAppPictureInPictureFrame(surface) {
-  if (obj.isConjurePreviewSurface(surface.surface)) {
-    const result = ConjureProjectStore.findProjectByApplicationId(surface.applicationId);
-    if (null != result) {
-      openConjureProjectInBuilderDefault(result);
-    }
-  } else {
-    const result1 = conjureBackgroundFrames.returnToConjureFrameSurface(surface);
-    const tmpResult = conjureBackgroundFrames;
-  }
-  obj = conjurePreviewSurface;
-}
 export { getConjureAppPictureInPictureActions };
 export function showConjureAppPictureInPictureActions(c0, c8) {
   const tmp = asLaunched(FramesStore.getFrame(c0));

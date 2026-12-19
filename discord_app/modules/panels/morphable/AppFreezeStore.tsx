@@ -1,6 +1,6 @@
-// === Module 9045: AppFreezeStore ===
+// === Module 9017: AppFreezeStore ===
 
-// Module 9045 (AppFreezeStore)
+// Module 9017 (AppFreezeStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

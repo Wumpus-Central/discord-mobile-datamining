@@ -1,11 +1,11 @@
-// === Module 16783: CollectiblesMarketingManager ===
+// === Module 16840: CollectiblesMarketingManager ===
 
-// Module 16783 (CollectiblesMarketingManager)
+// Module 16840 (CollectiblesMarketingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
-import CollectiblesMarketingReleaseType2 from "CollectiblesMarketingReleaseType" /* 8504 */;
-import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 16784 */;
-import DevSettingsStore from "DevSettingsStore" /* 5858 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
+import CollectiblesMarketingReleaseType2 from "CollectiblesMarketingReleaseType" /* 8476 */;
+import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 16841 */;
+import DevSettingsStore from "DevSettingsStore" /* 5830 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 
 require = fn;

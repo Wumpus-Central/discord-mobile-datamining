@@ -1,18 +1,18 @@
-// === Module 19699: ConjureClarificationProjectSheet ===
+// === Module 19656: ConjureClarificationProjectSheet ===
 
-// Module 19699 (ConjureClarificationProjectSheet)
+// Module 19656 (ConjureClarificationProjectSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import BottomSheetModal from "BottomSheetModal" /* 7091 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7747 */;
-import ActionSheet from "ActionSheet" /* 7804 */;
-import ActionSheetRow from "ActionSheetRow" /* 7806 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import BottomSheetModal from "BottomSheetModal" /* 7063 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
+import ActionSheet from "ActionSheet" /* 7776 */;
+import ActionSheetRow from "ActionSheetRow" /* 7778 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_4 = createStyles.createStyles((arg0) => {
   const obj = { scrollContent: { paddingBottom: nativeDefault.space.PX_16 + arg0 } };
   return obj;

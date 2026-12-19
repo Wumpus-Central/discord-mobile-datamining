@@ -1,10 +1,10 @@
-// === Module 17086: MfaFactorUtils ===
+// === Module 17142: MfaFactorUtils ===
 
-// Module 17086 (MfaFactorUtils)
+// Module 17142 (MfaFactorUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6018 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5990 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import WebAuthnStore from "WebAuthnStore" /* 16995 */;
+import WebAuthnStore from "WebAuthnStore" /* 17051 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -19,7 +19,7 @@ let closure_6 = async function _isLastRemainingMfaFactor(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

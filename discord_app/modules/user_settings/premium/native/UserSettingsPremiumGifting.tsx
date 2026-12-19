@@ -1,23 +1,23 @@
-// === Module 14388: UserSettingsPremiumGifting ===
+// === Module 14457: UserSettingsPremiumGifting ===
 
-// Module 14388 (UserSettingsPremiumGifting)
+// Module 14457 (UserSettingsPremiumGifting)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6083 */;
-import TableRowGroup from "TableRowGroup" /* 7043 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7456 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7460 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8501 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10236 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10367 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14389 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14394 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14404 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6055 */;
+import TableRowGroup from "TableRowGroup" /* 7015 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7428 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8473 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10340 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14458 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14463 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14473 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9007 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import EntitlementStore from "EntitlementStore" /* 8498 */;
+import EntitlementStore from "EntitlementStore" /* 8470 */;
 
 const require = globalThis.__r;
 
@@ -33,7 +33,7 @@ const PremiumConstants = fn(1393);
 ({ PremiumTypes: closure_12, SubscriptionPlans: map1 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { scrollView: { paddingHorizontal: nativeDefault.modules.mobile.GIFTING_SETTINGS_PADDING_HORIZONTAL }, giftingSettingsContainer: { flex: 1 }, inventorySectionWrapper: { flex: 1 }, giftPurchaseSectionWrapper: { flex: 1, paddingTop: 36, paddingBottom: 16 }, emptyGiftLinks: null, emptyImage: null, emptyGiftHeader: null, emptyGiftDescription: null, emptyGiftInformation: null, titleWrapper: null, cardText: null, tierCard: null, giftPurchaseButton: null, buttonWrapper: null, loading: null, warningMargins: null };
 let obj3 = { paddingHorizontal: nativeDefault.modules.mobile.GIFTING_SETTINGS_PADDING_HORIZONTAL };
 obj2.emptyGiftLinks = { flex: 1, flexDirection: "row", alignItems: "center", paddingVertical: 16, borderWidth: StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };

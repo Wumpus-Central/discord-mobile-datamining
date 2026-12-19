@@ -1,12 +1,12 @@
-// === Module 19478: ConjurePublishChangesSheet ===
+// === Module 19435: ConjurePublishChangesSheet ===
 
-// Module 19478 (ConjurePublishChangesSheet)
+// Module 19435 (ConjurePublishChangesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19462 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19419 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -49,18 +49,18 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(12600).INCLUDE_ICONS);
-obj.name = fn(8975).TagIcon;
-obj.description = fn(6068).CircleInformationIcon;
-obj.icon = fn(6907).ImageIcon;
-obj.cover = fn(17895).ImageTextIcon;
-obj.permission = fn(11005).ShieldIcon;
+const merged = Object.assign(fn(12684).INCLUDE_ICONS);
+obj.name = fn(8947).TagIcon;
+obj.description = fn(6040).CircleInformationIcon;
+obj.icon = fn(6879).ImageIcon;
+obj.cover = fn(17952).ImageTextIcon;
+obj.permission = fn(11173).ShieldIcon;
 let items = [
   {
     group: "added",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4462.X26fLM);
+      return intl.string(_modDef4434.X26fLM);
     },
     color: "text-feedback-positive"
   },
@@ -68,7 +68,7 @@ let items = [
     group: "modified",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4462.A7KWfD);
+      return intl.string(_modDef4434.A7KWfD);
     },
     color: "text-subtle"
   },
@@ -76,7 +76,7 @@ let items = [
     group: "removed",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4462.XhxiEn);
+      return intl.string(_modDef4434.XhxiEn);
     },
     color: "text-feedback-critical"
   },
@@ -84,18 +84,18 @@ let items = [
     group: "cant_add",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4462.TK2mQq);
+      return intl.string(_modDef4434.TK2mQq);
     },
     color: "text-feedback-warning"
   }
 ];
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let obj4 = { section: { gap: nativeDefault.space.PX_8 }, rows: null, row: null, label: null, summary: null };
 let obj2 = {
   group: "added",
   label() {
     const intl = util.intl;
-    return intl.string(_modDef4462.X26fLM);
+    return intl.string(_modDef4434.X26fLM);
   },
   color: "text-feedback-positive"
 };
@@ -107,7 +107,7 @@ obj4.label = { flexShrink: 1 };
 let obj7 = { flexDirection: "row", alignItems: "center", minHeight: nativeDefault.space.PX_48, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_12 };
 obj4.summary = { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 };
 let closure_10 = createStyles.createStyles(obj4);
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_11 = createStyles.createStyles((arg0) => {
   obj = { content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_32 }, fade: null, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_32 };
@@ -131,7 +131,7 @@ export default function ConjurePublishChangesSheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

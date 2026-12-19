@@ -1,8 +1,8 @@
-// === Module 12827: openAccountStanding ===
+// === Module 12899: openAccountStanding ===
 
-// Module 12827 (openAccountStanding)
+// Module 12899 (openAccountStanding)
 import Constants from "Constants" /* 1071 */;
-import openUserSettings from "openUserSettings" /* 8369 */;
+import openUserSettings from "openUserSettings" /* 8341 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

@@ -1,13 +1,13 @@
-// === Module 15097: FriendInvite ===
+// === Module 15166: FriendInvite ===
 
-// Module 15097 (FriendInvite)
+// Module 15166 (FriendInvite)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import Constants from "Constants" /* 5967 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8546 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import Constants from "Constants" /* 5939 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;

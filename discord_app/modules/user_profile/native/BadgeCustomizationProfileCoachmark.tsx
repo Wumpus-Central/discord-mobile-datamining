@@ -1,13 +1,13 @@
-// === Module 20032: BadgeCustomizationProfileCoachmark ===
+// === Module 19989: BadgeCustomizationProfileCoachmark ===
 
-// Module 20032 (BadgeCustomizationProfileCoachmark)
+// Module 19989 (BadgeCustomizationProfileCoachmark)
 import util from "util" /* 1114 */;
-import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5367 */;
+import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5339 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const ContentDismissActionType = fn(5176).ContentDismissActionType;
+const ContentDismissActionType = fn(5148).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/BadgeCustomizationProfileCoachmark.tsx");
 

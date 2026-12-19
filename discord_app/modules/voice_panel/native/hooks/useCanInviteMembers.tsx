@@ -1,8 +1,8 @@
-// === Module 19027: useCanInviteMembers ===
+// === Module 19084: useCanInviteMembers ===
 
-// Module 19027 (useCanInviteMembers)
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 19084 (useCanInviteMembers)
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 

@@ -1,12 +1,12 @@
-// === Module 12693: ForumPost ===
+// === Module 12767: ForumPost ===
 
-// Module 12693 (ForumPost)
-import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12695 */;
-import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12699 */;
-import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12710 */;
+// Module 12767 (ForumPost)
+import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12769 */;
+import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12773 */;
+import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12784 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 
 const require = fn;
 function ForumPostGrid(arg0) {
@@ -97,7 +97,7 @@ function ConnectedForumPost(arg0) {
   }
   const obj8 = require("initialize");
 }
-const useForumChannelStore = fn(12694).useForumChannelStore;
+const useForumChannelStore = fn(12768).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
@@ -127,14 +127,14 @@ export function ForumPostListDisabled(threadId) {
   const items1 = [ChannelStore];
   const stateFromStores1 = threadId(504).useStateFromStores(items1, () => ChannelStore.getChannel(stateFromStores.parent_id));
   const obj2 = threadId(504);
-  const firstForumPostMessage = threadId(11709).useFirstForumPostMessage(stateFromStores);
+  const firstForumPostMessage = threadId(11863).useFirstForumPostMessage(stateFromStores);
   ({ firstMessage, loaded } = firstForumPostMessage);
-  threadId(9225);
+  threadId(9197);
   if (loaded) {
     const obj4 = { style, children: null };
     const obj5 = { thread: stateFromStores, parentChannel: stateFromStores1, firstMessage, messageContent: tmp10, media: localDeviceMedia, hasUnreads: true, isNew: false, firstMessageLoaded: loaded, isLocalDeviceMedia: true };
-    obj4.children = closure_6(tmp4(12717), obj5);
-    tmp5 = closure_6(tmp(12716).ForumPostDisabledContainer, obj4);
+    obj4.children = closure_6(tmp4(12791), obj5);
+    tmp5 = closure_6(tmp(12790).ForumPostDisabledContainer, obj4);
   }
   return tmp5;
 }

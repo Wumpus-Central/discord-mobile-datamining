@@ -1,7 +1,7 @@
-// === Module 9509: useOpenGameProfileModal ===
+// === Module 9481: useOpenGameProfileModal ===
 
-// Module 9509 (useOpenGameProfileModal)
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9513 */;
+// Module 9481 (useOpenGameProfileModal)
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9485 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

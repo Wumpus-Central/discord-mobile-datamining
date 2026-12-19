@@ -1,16 +1,16 @@
-// === Module 14756: convertRouteToNavigation ===
+// === Module 14825: convertRouteToNavigation ===
 
-// Module 14756 (convertRouteToNavigation)
+// Module 14825 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
-import useChatLayout from "useChatLayout" /* 5476 */;
-import matchPathCompat from "matchPathCompat" /* 5486 */;
-import RouteUtils from "RouteUtils" /* 5499 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5720 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9219 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10971 */;
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+import useChatLayout from "useChatLayout" /* 5448 */;
+import matchPathCompat from "matchPathCompat" /* 5458 */;
+import RouteUtils from "RouteUtils" /* 5471 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9191 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11107 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -103,7 +103,7 @@ export function convertRouteToNavigation(pathname) {
                   const tmpResult26 = NavigationRouteUtils;
                 }
                 if (tmp19) {
-                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, conjureListFromChannels: null, replaceChannelAndFixRoot: "fileFinishedImporting" };
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, conjureListFromChannels: null, replaceChannelAndFixRoot: "assign" };
                   let tmp20 = channelId === StaticChannelRoute.CONJURE_PROJECT;
                   if (tmp20) {
                     tmp20 = null == tmp15;

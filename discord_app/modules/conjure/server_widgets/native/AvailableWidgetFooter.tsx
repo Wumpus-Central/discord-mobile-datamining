@@ -1,18 +1,18 @@
-// === Module 16163: AvailableWidgetFooter ===
+// === Module 16220: AvailableWidgetFooter ===
 
-// Module 16163 (AvailableWidgetFooter)
+// Module 16220 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
-import transitionToGuild from "transitionToGuild" /* 9116 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import transitionToGuild from "transitionToGuild" /* 9088 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 
 require = fn;
 function CreatorLine(creator) {
@@ -41,9 +41,9 @@ function CreatorLine(creator) {
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  processColorStringsArray = creator(8573).useProcessColorStringsArray(colorStrings);
-  const tmpResult = creator(8573);
-  roleStyle = creator(8573).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
+  processColorStringsArray = creator(8545).useProcessColorStringsArray(colorStrings);
+  const tmpResult = creator(8545);
+  roleStyle = creator(8545).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const obj2 = {
     variant: "body-sm/normal",
     color: "text-subtle",
@@ -68,10 +68,10 @@ function CreatorLine(creator) {
     nick = member.nick;
   }
   if (nick == null) {
-    nick = tmp(5527).getName(creator);
-    const tmpResult4 = tmp(5527);
+    nick = tmp(5499).getName(creator);
+    const tmpResult4 = tmp(5499);
   }
-  obj2.children = intl.format(guildId(4462)["9Gdk53"], {
+  obj2.children = intl.format(guildId(4434)["9Gdk53"], {
     name: nick,
     creatorHook(children, id) {
       const obj = { variant: "body-sm/medium", style: name.name, gradientColors: null, children: null };
@@ -84,13 +84,13 @@ function CreatorLine(creator) {
       return metroImportDefault(Text_Text.Text, obj, id);
     }
   });
-  return closure_7(creator(5855).Text, obj2);
+  return closure_7(creator(5827).Text, obj2);
 }
 const View = fn(17).View;
-const CARD_PADDING = fn(7814).CARD_PADDING;
+const CARD_PADDING = fn(7786).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let obj2 = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED }, server: null, copy: null, attribution: null, avatar: null, lines: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED };
 obj2.server = { minHeight: nativeDefault.space.PX_64 };
@@ -102,7 +102,7 @@ let size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32
 obj2.avatar = size;
 obj2.lines = { flex: 1 };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_10 = createStyles.createStyles((arg0) => {
   let TEXT_SUBTLE = arg0;
   if (arg0 == null) {
@@ -122,7 +122,7 @@ export default function AvailableWidgetFooter(arg0) {
   const items1 = [metroImportDefault(View, { style: tmp.lines, children }), ];
   const obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = util.intl;
-  obj3.text = intl.string(_modDef4462.j6ztO0);
+  obj3.text = intl.string(_modDef4434.j6ztO0);
   obj3.loading = adding;
   obj3.disabled = disabled;
   obj3.onPress = onAdd;
@@ -176,8 +176,8 @@ export function ServerWidgetAttribution(guild) {
           return arg0;
         }
     };
-    obj5.children = intl.formatToPlainString(id(4462).CbSGXO, obj6);
-    items3[1] = closure_7(tmp3(5855).Text, obj5);
+    obj5.children = intl.formatToPlainString(id(4434).CbSGXO, obj6);
+    items3[1] = closure_7(tmp3(5827).Text, obj5);
     obj3.children = items3;
     items2[1] = closure_8(View, obj3);
     obj2.children = items2;
@@ -194,8 +194,8 @@ export function ServerWidgetAttribution(guild) {
       guildMemberAvatarSource = creator.getAvatarSource(guild.id, false, 64);
     }
     const obj7 = { source: guildMemberAvatarSource, style: tmp.avatar, accessible: false, importantForAccessibility: "no-hide-descendants" };
-    closure_7(id(6051), obj7);
-    const tmp11 = id(6051);
+    closure_7(id(6023), obj7);
+    const tmp11 = id(6023);
   }
   let obj = guild(504);
 }

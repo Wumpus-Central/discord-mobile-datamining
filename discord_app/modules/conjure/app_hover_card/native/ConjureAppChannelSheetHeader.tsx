@@ -1,9 +1,9 @@
-// === Module 14081: ConjureAppChannelSheetHeader ===
+// === Module 14149: ConjureAppChannelSheetHeader ===
 
-// Module 14081 (ConjureAppChannelSheetHeader)
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12044 */;
+// Module 14149 (ConjureAppChannelSheetHeader)
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12196 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -39,12 +39,12 @@ export default function ConjureAppChannelSheetHeader(arg0) {
   const obj2 = { application, coverURL, onCoverError, onClose, types: memo, actions: null, footer: null };
   const obj = conjureProjectId(504);
   const tmp5 = stateFromStores;
-  obj2.actions = jsx(stateFromStores(12605), { remixProject, editProject, guildId, onClose });
+  obj2.actions = jsx(stateFromStores(12689), { remixProject, editProject, guildId, onClose });
   let tmp4Result = null;
   if (null != creator) {
     const obj3 = { creator, guildId, onClose };
-    tmp4Result = jsx(tmp5(12632), { creator, guildId, onClose });
+    tmp4Result = jsx(tmp5(12710), { creator, guildId, onClose });
   }
   obj2.footer = tmp4Result;
-  return jsx(stateFromStores(12580), { application, coverURL, onCoverError, onClose, types: memo, actions: null, footer: null });
+  return jsx(stateFromStores(12665), { application, coverURL, onCoverError, onClose, types: memo, actions: null, footer: null });
 };

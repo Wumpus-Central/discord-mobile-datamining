@@ -1,6 +1,6 @@
-// === Module 5558: DirectVideoStream ===
+// === Module 5530: DirectVideoStream ===
 
-// Module 5558 (DirectVideoStream)
+// Module 5530 (DirectVideoStream)
 import inject from "inject" /* 2141 */;
 import size from "module_2" /* 2 */;
 

@@ -1,29 +1,29 @@
-// === Module 12262: LongPressMessageActionSheet ===
+// === Module 12389: LongPressMessageActionSheet ===
 
-// Module 12262 (LongPressMessageActionSheet)
+// Module 12389 (LongPressMessageActionSheet)
 import FlagUtils from "FlagUtils" /* 1409 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7762 */;
-import ActionSheet from "ActionSheet" /* 7804 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12261 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 12300 */;
-import EmojiRowDefault from "EmojiRow" /* 12301 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7734 */;
+import ActionSheet from "ActionSheet" /* 7776 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12388 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12427 */;
+import EmojiRowDefault from "EmojiRow" /* 12428 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8522 */;
-import ReportToModStore from "ReportToModStore" /* 12263 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11722 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8494 */;
+import ReportToModStore from "ReportToModStore" /* 12390 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(5270).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5332).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(5242).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5304).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, AnalyticsPages: closure_15, ChannelTypes: closure_16, GuildFeatures: closure_17, LOCAL_BOT_ID: closure_18, MessageAttachmentFlags: closure_19, MessageFlags: closure_20, MessageStates: closure_21, MessageTypes: closure_22, MessageTypesSets: closure_23, Permissions: closure_24 } = Constants);
 const jsx = fn(21).jsx;
@@ -209,7 +209,7 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

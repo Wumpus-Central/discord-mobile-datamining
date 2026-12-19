@@ -1,9 +1,9 @@
-// === Module 19742: WidgetsIcon ===
+// === Module 19699: WidgetsIcon ===
 
-// Module 19742 (WidgetsIcon)
+// Module 19699 (WidgetsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod19743 from "module_19743" /* 19743 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod19700 from "module_19700" /* 19700 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WidgetsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19743, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19700, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

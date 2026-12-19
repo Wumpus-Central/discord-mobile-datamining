@@ -1,6 +1,6 @@
-// === Module 12944: ? ===
+// === Module 13016: ? ===
 
-// Module 12944
+// Module 13016
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_base_06_mighnight.webp.js");

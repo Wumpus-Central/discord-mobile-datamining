@@ -1,21 +1,21 @@
-// === Module 17602: QuestDockBlurredHeaderPlaceholder ===
+// === Module 17659: QuestDockBlurredHeaderPlaceholder ===
 
-// Module 17602 (QuestDockBlurredHeaderPlaceholder)
+// Module 17659 (QuestDockBlurredHeaderPlaceholder)
 import _modDef1661 from "module_1661" /* 1661 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import thumbHashToRGBA from "thumbHashToRGBA" /* 17603 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import thumbHashToRGBA from "thumbHashToRGBA" /* 17660 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
-const QuestDockMode = fn(6201).QuestDockMode;
-const QuestDockConstants = fn(17486);
+const QuestDockMode = fn(6173).QuestDockMode;
+const QuestDockConstants = fn(17542);
 ({ QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { imageContainer: null, overlay: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

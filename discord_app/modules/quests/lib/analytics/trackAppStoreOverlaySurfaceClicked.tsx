@@ -1,12 +1,12 @@
-// === Module 10006: trackAppStoreOverlaySurfaceClicked ===
+// === Module 9978: trackAppStoreOverlaySurfaceClicked ===
 
-// Module 10006 (trackAppStoreOverlaySurfaceClicked)
-import QuestTypes from "QuestTypes" /* 6204 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import captureAdUserAction from "captureAdUserAction" /* 9845 */;
-import AnalyticsActions from "AnalyticsActions" /* 9846 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
+// Module 9978 (trackAppStoreOverlaySurfaceClicked)
+import QuestTypes from "QuestTypes" /* 6176 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
 import size from "module_2" /* 2 */;
 
 function captureAppStoreOverlaySurfaceClick(overlaySurface, arg1, arg2) {

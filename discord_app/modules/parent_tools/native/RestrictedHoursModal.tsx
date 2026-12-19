@@ -1,15 +1,15 @@
-// === Module 20562: RestrictedHoursModal ===
+// === Module 20519: RestrictedHoursModal ===
 
-// Module 20562 (RestrictedHoursModal)
+// Module 20519 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5849 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6004 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6797 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20561 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20565 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5821 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20518 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20522 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -145,7 +145,7 @@ function RestrictedHoursScreen(visible) {
   const obj12 = { source: null, resizeMode: "cover", style: null };
   const obj10 = { style: tmp.backgroundFill, pointerEvents: "none" };
   const tmp6Result2 = require("module_1661");
-  obj12.source = require("module_20564");
+  obj12.source = require("module_20521");
   obj12.style = tmp.sunbeamGradient;
   obj11.children = closure_7(require("FastImage"), obj12);
   items9[1] = closure_7(require("module_1661").View, obj11);
@@ -159,7 +159,7 @@ function RestrictedHoursScreen(visible) {
   const obj16 = { style: tmp.footer, children: null };
   const obj17 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.description, children: null };
   const intl3 = tmp6(tmp3[13]).intl;
-  obj17.children = intl3.format(require("module_2900").iqeKDz, {
+  obj17.children = intl3.format(require("module_2870").iqeKDz, {
     username: stateFromStores,
     loginHook(children, id) {
       return metroImportDefault(Text_Text.Text, { variant: "body-sm/normal", color: "text-link", onPress, children }, id);
@@ -177,7 +177,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "rgb(0, 3, 40)";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_24 }, backgroundFill: null, assetLayers: null, sunbeamGradient: null, riveContainer: null, content: null, description: null, footer: null, logoutBlockingLayer: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

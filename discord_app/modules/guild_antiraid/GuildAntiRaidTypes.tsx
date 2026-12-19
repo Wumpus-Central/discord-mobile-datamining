@@ -1,6 +1,6 @@
-// === Module 8641: GuildAntiRaidTypes ===
+// === Module 8613: GuildAntiRaidTypes ===
 
-// Module 8641 (GuildAntiRaidTypes)
+// Module 8613 (GuildAntiRaidTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_antiraid/GuildAntiRaidTypes.tsx");

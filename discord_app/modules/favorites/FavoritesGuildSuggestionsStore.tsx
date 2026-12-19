@@ -1,15 +1,15 @@
-// === Module 18749: FavoritesGuildSuggestionsStore ===
+// === Module 18806: FavoritesGuildSuggestionsStore ===
 
-// Module 18749 (FavoritesGuildSuggestionsStore)
+// Module 18806 (FavoritesGuildSuggestionsStore)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5171 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5143 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const NOOP = fn(1071).NOOP;
-const ContentDismissActionType = fn(5176).ContentDismissActionType;
+const ContentDismissActionType = fn(5148).ContentDismissActionType;
 let items = [];
 const module_560 = fn(560);
 const state = module_560.create(() => ({ suggestions: items, dismiss: NOOP }));
@@ -32,7 +32,7 @@ export function setFavoritesGuildSuggestions(suggestions) {
 export function useFavoritesGuildSuggestionsVisibility() {
   const tmp = DismissibleContentShownStateStore((postConnectionOpen) => postConnectionOpen.postConnectionOpen);
   if (tmp) {
-    items = [tmp2(5163).DismissibleContent.FAVORITES_GUILD_SUGGESTIONS];
+    items = [tmp2(5135).DismissibleContent.FAVORITES_GUILD_SUGGESTIONS];
     let items1 = items;
   } else {
     items1 = [];

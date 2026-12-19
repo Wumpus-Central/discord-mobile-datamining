@@ -1,8 +1,8 @@
-// === Module 20054: getCannotSwapApplicationText ===
+// === Module 20011: getCannotSwapApplicationText ===
 
-// Module 20054 (getCannotSwapApplicationText)
+// Module 20011 (getCannotSwapApplicationText)
 import LocaleStore from "LocaleStore" /* 2198 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 
@@ -18,7 +18,7 @@ export default function getCannotSwapApplicationText(arg0) {
     const _Intl = Intl;
     const listFormat = new Intl.ListFormat(LocaleStore.locale);
     const intl = tmp(1114).intl;
-    const obj = { permissions: listFormat.format(found.map(tmp(7916).getPermissionName)), count: found.length };
+    const obj = { permissions: listFormat.format(found.map(tmp(7888).getPermissionName)), count: found.length };
     return intl.formatToPlainString(tmp(1114).t.na1rJc, obj);
   }
 };

@@ -1,16 +1,16 @@
-// === Module 6973: UserVerification ===
+// === Module 6945: UserVerification ===
 
-// Module 6973 (UserVerification)
+// Module 6945 (UserVerification)
 import util from "util" /* 1114 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5700 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6974 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6946 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_6 = createStyles.createStyles({ emailPhoneNote: { marginTop: 8, marginBottom: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/components/form_fields/UserVerification.tsx");

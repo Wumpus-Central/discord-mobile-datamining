@@ -1,10 +1,10 @@
-// === Module 17391: BountiesScrollIndicatorOverlay ===
+// === Module 17447: BountiesScrollIndicatorOverlay ===
 
-// Module 17391 (BountiesScrollIndicatorOverlay)
+// Module 17447 (BountiesScrollIndicatorOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17392 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17448 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,8 +15,8 @@ let StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const colors = ["rgba(0,0,0,0)", "rgba(0,0,0,0.7)", "rgba(0,0,0,1)"];
-let closure_9 = 5000 + fn(6791).timingSlowDuration;
-const createStyles = fn(5327);
+let closure_9 = 5000 + fn(6763).timingSlowDuration;
+const createStyles = fn(5299);
 let closure_10 = createStyles.createStyles(() => {
   const obj = { scrollIndicator: null, scrollIndicatorContent: null, scrollIndicatorText: null };
   const rect = { position: "absolute", left: 0, right: 0, bottom: 0, height: "45%", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 };
@@ -73,7 +73,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
             if (closure_1_0) {
               num = closure_2_9;
             }
-            let timeout = setTimeout(/* F148065 */ function() { ... }, num);
+            let timeout = setTimeout(/* F147995 */ function() { ... }, num);
           }, num);
         }, num);
       }, closure_1_9);

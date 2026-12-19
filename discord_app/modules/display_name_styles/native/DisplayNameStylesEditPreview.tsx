@@ -1,23 +1,23 @@
-// === Module 17791: DisplayNameStylesEditPreview ===
+// === Module 17848: DisplayNameStylesEditPreview ===
 
-// Module 17791 (DisplayNameStylesEditPreview)
+// Module 17848 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import _modDef3456 from "module_3456" /* 3456 */;
-import DateUtils from "DateUtils" /* 5152 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8816 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8826 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8993 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10044 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10577 */;
-import types from "types" /* 10578 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 14995 */;
+import _modDef3426 from "module_3426" /* 3426 */;
+import DateUtils from "DateUtils" /* 5124 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8788 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8798 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8965 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10016 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10550 */;
+import types from "types" /* 10551 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15064 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
 
 require = fn;
 function ChatPreview(chatMessage) {
@@ -67,7 +67,7 @@ function ChatPreview(chatMessage) {
   const obj11 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: null };
   if (chatMessage == null) {
     const intl = util.intl;
-    chatMessage = intl.string(_modDef3456.h5Cuej);
+    chatMessage = intl.string(_modDef3426.h5Cuej);
   }
   obj11.children = chatMessage;
   items4[1] = metroImportDefault(Text_Text.Text, obj11);
@@ -80,7 +80,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "body-md/semibold";
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let obj2 = { previewSection: { marginBottom: nativeDefault.space.PX_24, alignItems: "center", alignSelf: "center", width: "100%", maxWidth: 360 }, previewSectionTilted: { marginBottom: 0 }, profilePreviewTilted: null, chatPreviewWrapper: null, chatPreviewWrapperTilted: null, nameplatePreviewWrapper: null, chatContainer: null, chatContent: null, chatHeader: null, chatUsername: null, chatTimestamp: null, chatMessageText: null };
 let obj4 = { transform: null };
 let items = [{ rotate: "-2.63deg" }];
@@ -101,12 +101,12 @@ obj2.chatUsername = { flexShrink: 1, minWidth: 0 };
 obj2.chatTimestamp = { marginTop: -8, flexShrink: 0 };
 obj2.chatMessageText = {};
 let closure_10 = createStyles.createStyles(obj2);
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_11 = createStyles.createStyles((minHeight) => {
   const obj = { chatHeaderStable: { minHeight } };
   return obj;
 });
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_12 = createStyles.createStyles((scale) => {
   const obj = { appIconTilted: null };
   const rect = { position: "absolute", top: 64, right: 0, borderRadius: nativeDefault.radii.xl, borderCurve: "continuous", borderWidth: 0, transform: null };

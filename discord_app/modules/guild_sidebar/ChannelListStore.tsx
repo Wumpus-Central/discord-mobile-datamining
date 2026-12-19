@@ -1,26 +1,26 @@
-// === Module 9900: ChannelListStore ===
+// === Module 9872: ChannelListStore ===
 
-// Module 9900 (ChannelListStore)
+// Module 9872 (ChannelListStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
-import ChannelListStateDefault from "ChannelListState" /* 9902 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5966 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6259 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5261 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
+import ChannelListStateDefault from "ChannelListState" /* 9874 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6231 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7714 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9901 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7686 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 
 require = fn;
 function handleReset() {

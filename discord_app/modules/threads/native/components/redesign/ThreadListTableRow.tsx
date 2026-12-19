@@ -1,10 +1,10 @@
-// === Module 19938: ThreadListTableRow ===
+// === Module 19895: ThreadListTableRow ===
 
-// Module 19938 (ThreadListTableRow)
-import TableRow from "TableRow" /* 6952 */;
-import ThreadBrowserRowSubtext from "ThreadBrowserRowSubtext" /* 19939 */;
+// Module 19895 (ThreadListTableRow)
+import TableRow from "TableRow" /* 6924 */;
+import ThreadBrowserRowSubtext from "ThreadBrowserRowSubtext" /* 19896 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 require = fn;
 function ThreadListTableRow(thread) {
@@ -23,7 +23,7 @@ function ThreadListTableRow(thread) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_6 = createStyles.createStyles({ subLabel: { maxWidth: "100%", marginTop: 2 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/components/redesign/ThreadListTableRow.tsx");

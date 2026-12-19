@@ -1,8 +1,8 @@
-// === Module 12629: conjureMakeYourOwnServerId ===
+// === Module 12708: conjureMakeYourOwnServerId ===
 
-// Module 12629 (conjureMakeYourOwnServerId)
-import ConjureUtils from "ConjureUtils" /* 7832 */;
-import GuildStore from "GuildStore" /* 5191 */;
+// Module 12708 (conjureMakeYourOwnServerId)
+import ConjureUtils from "ConjureUtils" /* 7804 */;
+import GuildStore from "GuildStore" /* 5163 */;
 
 require = fn;
 const size = fn(2);

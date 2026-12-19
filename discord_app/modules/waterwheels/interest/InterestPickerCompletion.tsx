@@ -1,6 +1,6 @@
-// === Module 18867: InterestPickerCompletion ===
+// === Module 18924: InterestPickerCompletion ===
 
-// Module 18867 (InterestPickerCompletion)
+// Module 18924 (InterestPickerCompletion)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/interest/InterestPickerCompletion.tsx");

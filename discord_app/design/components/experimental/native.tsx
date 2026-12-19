@@ -1,17 +1,17 @@
-// === Module 9273: native ===
+// === Module 9245: native ===
 
-// Module 9273 (native)
-import AnimatedPressableHighlight from "AnimatedPressableHighlight" /* 6960 */;
-import BackgroundBlurView from "BackgroundBlurView" /* 8351 */;
-import BackgroundBlurFill from "BackgroundBlurFill" /* 8352 */;
-import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9274 */;
-import TwinButtons from "TwinButtons" /* 9275 */;
-import Button_HeaderButton from "Button/HeaderButton" /* 9276 */;
-import InputButton from "InputButton" /* 9277 */;
-import PressableScale from "PressableScale" /* 9278 */;
-import CollapsibleFloatingActionButton from "CollapsibleFloatingActionButton" /* 9279 */;
-import CollapsibleFloatingActionButtonState from "CollapsibleFloatingActionButtonState" /* 9281 */;
-import ActionSheetDragHandle from "ActionSheetDragHandle" /* 9282 */;
+// Module 9245 (native)
+import AnimatedPressableHighlight from "AnimatedPressableHighlight" /* 6932 */;
+import BackgroundBlurView from "BackgroundBlurView" /* 8323 */;
+import BackgroundBlurFill from "BackgroundBlurFill" /* 8324 */;
+import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9246 */;
+import TwinButtons from "TwinButtons" /* 9247 */;
+import Button_HeaderButton from "Button/HeaderButton" /* 9248 */;
+import InputButton from "InputButton" /* 9249 */;
+import PressableScale from "PressableScale" /* 9250 */;
+import CollapsibleFloatingActionButton from "CollapsibleFloatingActionButton" /* 9251 */;
+import CollapsibleFloatingActionButtonState from "CollapsibleFloatingActionButtonState" /* 9253 */;
+import ActionSheetDragHandle from "ActionSheetDragHandle" /* 9254 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/experimental/native.tsx");

@@ -1,12 +1,12 @@
-// === Module 15826: InputHost ===
+// === Module 15880: InputHost ===
 
-// Module 15826 (InputHost)
+// Module 15880 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import RTCConnection from "RTCConnection" /* 5533 */;
-import InputEvent from "InputEvent" /* 15825 */;
-import PtcAnalytics from "PtcAnalytics" /* 15827 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15829 */;
+import RTCConnection from "RTCConnection" /* 5505 */;
+import InputEvent from "InputEvent" /* 15879 */;
+import PtcAnalytics from "PtcAnalytics" /* 15881 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15883 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -78,7 +78,7 @@ prototype["_connectHook"] = function _connectHook(pid) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -114,7 +114,7 @@ prototype["_connectHook"] = function _connectHook(pid) {
         } else {
           pid.hook = value;
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp10) {
         c2 = tmp;

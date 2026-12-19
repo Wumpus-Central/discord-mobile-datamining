@@ -1,6 +1,6 @@
-// === Module 15472: UserProfilePremiumTryItOutMobileRefreshExperiment ===
+// === Module 15532: UserProfilePremiumTryItOutMobileRefreshExperiment ===
 
-// Module 15472 (UserProfilePremiumTryItOutMobileRefreshExperiment)
+// Module 15532 (UserProfilePremiumTryItOutMobileRefreshExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

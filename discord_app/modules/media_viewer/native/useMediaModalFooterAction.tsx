@@ -1,6 +1,6 @@
-// === Module 10001: useMediaModalFooterAction ===
+// === Module 9973: useMediaModalFooterAction ===
 
-// Module 10001 (useMediaModalFooterAction)
+// Module 9973 (useMediaModalFooterAction)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

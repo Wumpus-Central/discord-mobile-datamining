@@ -1,24 +1,24 @@
-// === Module 11773: ChannelFollowSuccessAlert ===
+// === Module 11927: ChannelFollowSuccessAlert ===
 
-// Module 11773 (ChannelFollowSuccessAlert)
+// Module 11927 (ChannelFollowSuccessAlert)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
-import common_AlertDefault from "common/Alert" /* 5887 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import useThemeDefault from "useTheme" /* 6144 */;
-import _modDef11775 from "module_11775" /* 11775 */;
-import _modDef11777 from "module_11777" /* 11777 */;
-import _modDef11779 from "module_11779" /* 11779 */;
-import _modDef11781 from "module_11781" /* 11781 */;
-import _modDef11783 from "module_11783" /* 11783 */;
-import _modDef11785 from "module_11785" /* 11785 */;
+import common_AlertDefault from "common/Alert" /* 5859 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import useThemeDefault from "useTheme" /* 6116 */;
+import _modDef11929 from "module_11929" /* 11929 */;
+import _modDef11931 from "module_11931" /* 11931 */;
+import _modDef11933 from "module_11933" /* 11933 */;
+import _modDef11935 from "module_11935" /* 11935 */;
+import _modDef11937 from "module_11937" /* 11937 */;
+import _modDef11939 from "module_11939" /* 11939 */;
 import noop from "module_19" /* 19 */;
-import metadata_mod from "module_11774" /* 11774 */;
-import metadata_mod from "module_11776" /* 11776 */;
-import metadata_mod from "module_11778" /* 11778 */;
-import metadata_mod from "module_11780" /* 11780 */;
-import metadata_mod from "module_11782" /* 11782 */;
-import metadata_mod from "module_11784" /* 11784 */;
+import metadata_mod from "module_11928" /* 11928 */;
+import metadata_mod from "module_11930" /* 11930 */;
+import metadata_mod from "module_11932" /* 11932 */;
+import metadata_mod from "module_11934" /* 11934 */;
+import metadata_mod from "module_11936" /* 11936 */;
+import metadata_mod from "module_11938" /* 11938 */;
 
 const require = globalThis.__r;
 
@@ -27,32 +27,32 @@ const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let metadata = metadata_mod;
 let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj[3] = { uri: _modDef11775 };
+obj[3] = { uri: _modDef11929 };
 let items = [obj, , ];
 let metadata = metadata_mod;
 let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj2 = { uri: _modDef11775 };
-obj3[3] = { uri: _modDef11777 };
+let obj2 = { uri: _modDef11929 };
+obj3[3] = { uri: _modDef11931 };
 items[1] = obj3;
 let metadata = metadata_mod;
 let obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj4 = { uri: _modDef11777 };
-obj5[3] = { uri: _modDef11779 };
+const obj4 = { uri: _modDef11931 };
+obj5[3] = { uri: _modDef11933 };
 items[2] = obj5;
 let metadata = metadata_mod;
 const obj7 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj6 = { uri: _modDef11779 };
-obj7[3] = { uri: _modDef11781 };
+const obj6 = { uri: _modDef11933 };
+obj7[3] = { uri: _modDef11935 };
 let items1 = [obj7, , ];
 let metadata = metadata_mod;
 const obj9 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj8 = { uri: _modDef11781 };
-obj9[3] = { uri: _modDef11783 };
+const obj8 = { uri: _modDef11935 };
+obj9[3] = { uri: _modDef11937 };
 items1[1] = obj9;
 let metadata = metadata_mod;
 const obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj10 = { uri: _modDef11783 };
-obj11[3] = { uri: _modDef11785 };
+const obj10 = { uri: _modDef11937 };
+obj11[3] = { uri: _modDef11939 };
 items1[2] = obj11;
 const items2 = [
   () => {
@@ -96,7 +96,7 @@ const items2 = [
     return intl.string(util.t.jgC65t);
   }
 ];
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_8 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" }, image: { alignSelf: "center", marginTop: -72, marginBottom: 16, width: "100%", height: 120, resizeMode: "contain" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_following/native/components/ChannelFollowSuccessAlert.tsx");

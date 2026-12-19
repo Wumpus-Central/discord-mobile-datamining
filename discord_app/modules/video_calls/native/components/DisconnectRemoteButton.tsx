@@ -1,11 +1,11 @@
-// === Module 14684: DisconnectRemoteButton ===
+// === Module 14753: DisconnectRemoteButton ===
 
-// Module 14684 (DisconnectRemoteButton)
-import CallsUtils from "CallsUtils" /* 9410 */;
-import CallBarActionAll from "CallBarAction" /* 10061 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14667 */;
+// Module 14753 (DisconnectRemoteButton)
+import CallsUtils from "CallsUtils" /* 9382 */;
+import CallBarActionAll from "CallBarAction" /* 10033 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14736 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5517 */;
+import GameConsoleStore from "GameConsoleStore" /* 5489 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -17,7 +17,7 @@ export function DisconnectRemoteButton(channel) {
   items = [GameConsoleStore];
   const stateFromStoresObject = channel(504).useStateFromStoresObject(items, () => ({ awaitingRemote: null != GameConsoleStore.getAwaitingRemoteSessionInfo(), remoteSessionId: GameConsoleStore.getRemoteSessionId() }));
   const remoteSessionId = stateFromStoresObject.remoteSessionId;
-  let obj2 = { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 8022 : 14616), accessibilityLabel: null, isSmallSize: null, onPress: null };
+  let obj2 = { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 7994 : 14685), accessibilityLabel: null, isSmallSize: null, onPress: null };
   const intl = tmp(1114).intl;
   obj2.accessibilityLabel = intl.string(channel(1114).t["6vrfgt"]);
   obj2.isSmallSize = channel.isSmallSize;
@@ -29,5 +29,5 @@ export function DisconnectRemoteButton(channel) {
       GameConsoleActionCreators.disconnectRemote();
     }
   };
-  return jsx(CallBarActionAll.PrimaryActionButton, { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 8022 : 14616), accessibilityLabel: null, isSmallSize: null, onPress: null });
+  return jsx(CallBarActionAll.PrimaryActionButton, { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 7994 : 14685), accessibilityLabel: null, isSmallSize: null, onPress: null });
 }

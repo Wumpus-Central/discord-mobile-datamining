@@ -1,7 +1,7 @@
-// === Module 9391: SegmentedControlState ===
+// === Module 9363: SegmentedControlState ===
 
-// Module 9391 (SegmentedControlState)
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
+// Module 9363 (SegmentedControlState)
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

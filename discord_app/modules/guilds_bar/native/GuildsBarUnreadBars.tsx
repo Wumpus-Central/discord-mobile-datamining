@@ -1,14 +1,14 @@
-// === Module 18960: GuildsBarUnreadBars ===
+// === Module 19017: GuildsBarUnreadBars ===
 
-// Module 18960 (GuildsBarUnreadBars)
+// Module 19017 (GuildsBarUnreadBars)
 import initialize from "initialize" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
-import FastList from "FastList" /* 7538 */;
+import FastList from "FastList" /* 7510 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9197 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
-import SortedGuildStore from "SortedGuildStore" /* 6192 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import SortedGuildStore from "SortedGuildStore" /* 6164 */;
 
 const require = globalThis.__r;
 
@@ -204,7 +204,7 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, top
               }
               return tmp37;
             }
-            let obj6 = { beforeItem: null, afterItem: "JSON" };
+            let obj6 = { beforeItem: null, afterItem: "isArray" };
             let obj7 = { section: sum, row: tmp32.item, mention: true };
             obj6.beforeItem = obj7;
             return obj6;
@@ -216,16 +216,16 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, top
   }
 }
 const View = fn(17).View;
-const GuildsNodeType = fn(6192).GuildsNodeType;
-const GuildsBarConstants = fn(18888);
+const GuildsNodeType = fn(6164).GuildsNodeType;
+const GuildsBarConstants = fn(18945);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11, GUILD_LIST_WIDTH } = GuildsBarConstants);
-const YouBarConstants = fn(17489);
+const YouBarConstants = fn(17545);
 ({ YOU_BAR_HEIGHT: closure_12, YOU_BAR_MARGIN: map1 } = YouBarConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_15 = createStyles.createStyles({ wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } });
-let closure_17 = { beforeItem: "resolve", afterItem: "unicodeVersion" };
-let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "JSON" };
+let closure_17 = { beforeItem: "t", afterItem: "formatToPlainString" };
+let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };
 const size = fn(2);

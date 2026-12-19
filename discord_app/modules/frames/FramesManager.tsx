@@ -1,15 +1,15 @@
-// === Module 16769: FramesManager ===
+// === Module 16827: FramesManager ===
 
-// Module 16769 (FramesManager)
+// Module 16827 (FramesManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import leaveFrame from "leaveFrame" /* 7951 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 14044 */;
-import isShareSurfaceDefault from "isShareSurface" /* 16770 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16771 */;
-import FramesStore from "FramesStore" /* 5508 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import leaveFrame from "leaveFrame" /* 7923 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 14112 */;
+import isShareSurfaceDefault from "isShareSurface" /* 16714 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16828 */;
+import FramesStore from "FramesStore" /* 5480 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 const isPrivate = ChannelRecord.isPrivate;
@@ -24,22 +24,22 @@ const prototype = function FramesManager() {
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16674).trackFrameSessionStart(applicationId, analyticsContext);
-        const obj = applyArgumentsResult(16674);
+        const result = applyArgumentsResult(16732).trackFrameSessionStart(applicationId, analyticsContext);
+        const obj = applyArgumentsResult(16732);
       }
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16674).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
-        const obj = applyArgumentsResult(16674);
+        const result = applyArgumentsResult(16732).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        const obj = applyArgumentsResult(16732);
       }
     },
     FRAME_STOP(arg0) {
       ({ applicationId, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        applyArgumentsResult(16674).trackFrameSessionEnd(applicationId);
-        const obj = applyArgumentsResult(16674);
+        applyArgumentsResult(16732).trackFrameSessionEnd(applicationId);
+        const obj = applyArgumentsResult(16732);
       }
     },
     VOICE_CHANNEL_SELECT(arg0) {
@@ -48,7 +48,7 @@ const prototype = function FramesManager() {
     CHANNEL_DELETE(channel) {
       const framesForChannel = FramesStore.getFramesForChannel(channel.channel.id);
       for (const item10010 of framesForChannel) {
-        let obj = applyArgumentsResult(7951);
+        let obj = applyArgumentsResult(7923);
         let leaveFrameResult = obj.leaveFrame(item10010.id);
         continue;
       }
@@ -58,15 +58,15 @@ const prototype = function FramesManager() {
       if (!("unavailable" in guild)) {
         const allFrames = FramesStore.getAllFrames();
         for (const item10014 of allFrames) {
-          let tmp8 = item10014.surface.type !== applyArgumentsResult(5510).EmbeddedSurfaceType.MAIN;
+          let tmp8 = item10014.surface.type !== applyArgumentsResult(5482).EmbeddedSurfaceType.MAIN;
           if (tmp8) {
-            tmp8 = item10014.surface.type !== applyArgumentsResult(5510).EmbeddedSurfaceType.OVERLAY;
+            tmp8 = item10014.surface.type !== applyArgumentsResult(5482).EmbeddedSurfaceType.OVERLAY;
           }
           if (tmp8) {
             tmp8 = item10014.surface.guildId === guild.id;
           }
           if (tmp8) {
-            let tmp6Result = applyArgumentsResult(7951);
+            let tmp6Result = applyArgumentsResult(7923);
             let leaveFrameResult = tmp6Result.leaveFrame(item10014.id);
           }
           continue;
@@ -78,12 +78,12 @@ const prototype = function FramesManager() {
         if (!isPrivate(item10008.type)) {
           let framesForChannel = FramesStore.getFramesForChannel(item10008.id);
           for (const item10022 of framesForChannel) {
-            let tmp12 = item10022.surface.type !== applyArgumentsResult(5510).EmbeddedSurfaceType.MAIN;
+            let tmp12 = item10022.surface.type !== applyArgumentsResult(5482).EmbeddedSurfaceType.MAIN;
             if (tmp12) {
               tmp12 = item10022.applicationId !== item10008.application_id;
             }
             if (tmp12) {
-              let tmp10Result = applyArgumentsResult(7951);
+              let tmp10Result = applyArgumentsResult(7923);
               let leaveFrameResult = tmp10Result.leaveFrame(item10022.id);
             }
             continue;
@@ -97,10 +97,10 @@ const prototype = function FramesManager() {
     currentVoiceChannelId = currentVoiceChannelId.currentVoiceChannelId;
     if (null != currentVoiceChannelId) {
       if (currentVoiceChannelId !== currentVoiceChannelId.channelId) {
-        const obj2 = { type: applyArgumentsResult(5510).EmbeddedSurfaceType.VOICE_CHANNEL, channelId: currentVoiceChannelId };
+        const obj2 = { type: applyArgumentsResult(5482).EmbeddedSurfaceType.VOICE_CHANNEL, channelId: currentVoiceChannelId };
         const framesForSurface = FramesStore.getFramesForSurface(obj2);
         for (const item10005 of framesForSurface) {
-          let obj = applyArgumentsResult(7951);
+          let obj = applyArgumentsResult(7923);
           let leaveFrameResult = obj.leaveFrame(item10005.id);
           continue;
         }

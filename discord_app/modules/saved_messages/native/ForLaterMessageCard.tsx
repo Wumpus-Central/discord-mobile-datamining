@@ -1,12 +1,12 @@
-// === Module 11727: ForLaterMessageCard ===
+// === Module 11881: ForLaterMessageCard ===
 
-// Module 11727 (ForLaterMessageCard)
+// Module 11881 (ForLaterMessageCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef6072 from "module_6072" /* 6072 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11728 */;
+import _modDef6044 from "module_6044" /* 6044 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11882 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 require = fn;
 class ForLaterDeletedMessageCard {
@@ -63,7 +63,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, ChannelTypes: closure_8, Permissions: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { card: { gap: 16, marginBottom: 16 }, cardDivider: { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, deletedCard: { flexDirection: "row", alignItems: "center", gap: 8 }, deletedText: { flex: 1 }, deletedActionButton: { marginLeft: "auto" } };
 const application_id = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
@@ -88,7 +88,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -139,7 +139,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     } else {
                       c1 = 1;
                       c2 = 1;
-                      const obj5 = { value: v3(11732).savedMessageJumpToMessage(tmp4, c1), done: false };
+                      const obj5 = { value: v3(11886).savedMessageJumpToMessage(tmp4, c1), done: false };
                       return obj5;
                     }
                   } else if (arg0 === 1) {
@@ -150,8 +150,8 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     const obj6 = { value, done: true };
                     return obj6;
                   } else {
-                    v1(5903).pop();
-                    const arr = v1(5903);
+                    v1(5875).pop();
+                    const arr = v1(5875);
                     const obj8 = { channel_id: tmp4.saveData.channelId, message_id: tmp4.saveData.messageId, message_author_id: null, type: null, due_duration: null };
                     const message = tmp4.message;
                     let id;
@@ -160,9 +160,9 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     }
                     obj8.message_author_id = id;
                     if (null != tmp4.saveData.dueAt) {
-                      let BOOKMARK = v3(11718).SavedMessageSortTypes.REMINDER;
+                      let BOOKMARK = v3(11872).SavedMessageSortTypes.REMINDER;
                     } else {
-                      BOOKMARK = v3(11718).SavedMessageSortTypes.BOOKMARK;
+                      BOOKMARK = v3(11872).SavedMessageSortTypes.BOOKMARK;
                     }
                     obj8.type = BOOKMARK;
                     let diffResult;
@@ -173,7 +173,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     obj8.due_duration = diffResult;
                     v1(1259).track(constants.FOR_LATER_SAVED_MESSAGE_JUMP, obj8);
                     c2 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } catch (tmp26) {
                   c2 = tmp;
@@ -197,7 +197,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp8) {
         c0 = tmp;
         throw tmp8;

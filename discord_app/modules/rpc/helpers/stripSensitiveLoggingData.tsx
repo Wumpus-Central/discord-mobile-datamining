@@ -1,6 +1,6 @@
-// === Module 14507: stripSensitiveLoggingData ===
+// === Module 14576: stripSensitiveLoggingData ===
 
-// Module 14507 (stripSensitiveLoggingData)
+// Module 14576 (stripSensitiveLoggingData)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -22,11 +22,11 @@ export default function stripSensitiveLoggingData(arg0) {
   let merged1 = obj;
   if (!tmp2) {
     const data = merged1.data;
-    let tmp13 = typeof data === "object";
+    let tmp20 = typeof data === "object";
     if (typeof data === "object") {
-      tmp13 = typeof merged1.cmd === "string";
+      tmp20 = typeof merged1.cmd === "string";
     }
-    if (!tmp13) {
+    if (!tmp20) {
       return merged1;
     } else {
       if (merged1.cmd === constants.DISPATCH) {
@@ -63,16 +63,24 @@ export default function stripSensitiveLoggingData(arg0) {
     const cmd = obj.cmd;
     if (constants.AUTHENTICATE !== cmd) {
       if (constants.GET_PROVIDER_ACCESS_TOKEN !== cmd) {
-        const obj7 = {};
-        const merged6 = Object.assign(obj);
+        if (constants.SAVE_LOCAL_CLIP_EXPORT !== cmd) {
+          const obj7 = {};
+          const merged6 = Object.assign(obj);
+        }
       }
+      const obj8 = {};
+      const merged7 = Object.assign(obj);
+      const obj9 = {};
+      const merged8 = Object.assign(obj.args);
+      obj9.edit = removed;
+      obj8.args = obj9;
     }
-    const obj8 = {};
-    const merged7 = Object.assign(obj);
-    const obj9 = {};
-    const merged8 = Object.assign(obj.args);
+    const obj10 = {};
+    const merged9 = Object.assign(obj);
+    const obj11 = {};
+    const merged10 = Object.assign(obj.args);
     obj = removed;
-    obj9.access_token = removed;
-    obj8.args = obj9;
+    obj11.access_token = removed;
+    obj10.args = obj11;
   }
 };

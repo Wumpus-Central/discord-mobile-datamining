@@ -1,8 +1,8 @@
-// === Module 10419: UserTrialActionCreators ===
+// === Module 10392: UserTrialActionCreators ===
 
-// Module 10419 (UserTrialActionCreators)
+// Module 10392 (UserTrialActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6155 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6127 */;
 
 const require = fn;
 const Constants = fn(1071);
@@ -23,7 +23,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

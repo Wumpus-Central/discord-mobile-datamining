@@ -1,8 +1,8 @@
-// === Module 18152: DevSettingsActions ===
+// === Module 18209: DevSettingsActions ===
 
-// Module 18152 (DevSettingsActions)
+// Module 18209 (DevSettingsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DevSettingsStore from "DevSettingsStore" /* 5858 */;
+import DevSettingsStore from "DevSettingsStore" /* 5830 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/devtools/dev_settings/DevSettingsActions.tsx");

@@ -1,14 +1,14 @@
-// === Module 21277: FriendOnlineTimer ===
+// === Module 21236: FriendOnlineTimer ===
 
-// Module 21277 (FriendOnlineTimer)
+// Module 21236 (FriendOnlineTimer)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import UserSettings from "UserSettings" /* 5155 */;
+import UserSettings from "UserSettings" /* 5127 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7900 */;
-import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21278 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21237 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 require = fn;
 let closure_10 = async function _reportSessionMeaningfullyOnline() {

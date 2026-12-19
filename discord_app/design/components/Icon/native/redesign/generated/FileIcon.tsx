@@ -1,9 +1,9 @@
-// === Module 11094: FileIcon ===
+// === Module 11026: FileIcon ===
 
-// Module 11094 (FileIcon)
+// Module 11026 (FileIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod11095 from "module_11095" /* 11095 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod11027 from "module_11027" /* 11027 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FileIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11095, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11027, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,18 +1,18 @@
-// === Module 21028: NoLinkableGameOrganizationsScreen ===
+// === Module 20987: NoLinkableGameOrganizationsScreen ===
 
-// Module 21028 (NoLinkableGameOrganizationsScreen)
+// Module 20987 (NoLinkableGameOrganizationsScreen)
 import util from "util" /* 1114 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import ModalScreen from "ModalScreen" /* 8143 */;
-import ModalContent from "ModalContent" /* 8145 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12530 */;
-import ModalFooter from "ModalFooter" /* 12538 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21029 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import ModalScreen from "ModalScreen" /* 8115 */;
+import ModalContent from "ModalContent" /* 8117 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12615 */;
+import ModalFooter from "ModalFooter" /* 12623 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20988 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const onPress = fn(21027).closeLinkGameOrganizationModal;
+const onPress = fn(20986).closeLinkGameOrganizationModal;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);
@@ -25,9 +25,9 @@ export default function NoLinkableGameOrganizationsScreen(game) {
   const obj2 = { children: null };
   const obj3 = { title: null, subtitle: null };
   const intl = util.intl;
-  obj3.title = intl.formatToPlainString(_modDef2706.Jua0d6, { displayNoun });
+  obj3.title = intl.formatToPlainString(_modDef2708.Jua0d6, { displayNoun });
   const intl2 = util.intl;
-  obj3.subtitle = intl2.formatToPlainString(_modDef2706["uJQ/fg"], { displayNoun, gameName: game.name });
+  obj3.subtitle = intl2.formatToPlainString(_modDef2708["uJQ/fg"], { displayNoun, gameName: game.name });
   obj2.children = React4(LinkGameOrganizationStepHeaderDefault, obj3);
   items = [React4(ModalContent.ModalContent, obj2), ];
   const obj5 = { children: null };

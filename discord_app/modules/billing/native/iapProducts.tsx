@@ -1,6 +1,6 @@
-// === Module 10393: billing/iapProducts ===
+// === Module 10366: billing/iapProducts ===
 
-// Module 10393 (billing/iapProducts)
+// Module 10366 (billing/iapProducts)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/billing/native/iapProducts.tsx");

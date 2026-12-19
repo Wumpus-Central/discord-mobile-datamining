@@ -1,8 +1,8 @@
-// === Module 16673: getCurrentEmbeddedActivityChannel ===
+// === Module 16731: getCurrentEmbeddedActivityChannel ===
 
-// Module 16673 (getCurrentEmbeddedActivityChannel)
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+// Module 16731 (getCurrentEmbeddedActivityChannel)
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/helpers/getCurrentEmbeddedActivityChannel.tsx");

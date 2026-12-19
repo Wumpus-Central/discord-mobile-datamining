@@ -1,42 +1,51 @@
-// === Module 14566: MicrophoneSpotIllustration ===
+// === Module 14635: MicrophoneSpotIllustration ===
 
-// Module 14566 (MicrophoneSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef14567 from "module_14567" /* 14567 */;
-import _modDef14568 from "module_14568" /* 14568 */;
-import _modDef14569 from "module_14569" /* 14569 */;
+// Module 14635 (MicrophoneSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef14636 from "module_14636" /* 14636 */;
+import _modDef14637 from "module_14637" /* 14637 */;
+import _modDef14638 from "module_14638" /* 14638 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class MicrophoneSpotIllustration {
+  constructor(arg0) {
+    width = global.width;
+    height = global.height;
+    num = global.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 1;
+    }
+    c2 = num;
+    items = [, , ];
+    items[0] = width;
+    items[1] = height;
+    items[2] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = height(c2[6]);
+    obj2 = width(c2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj3 = width(c2[5]);
+    obj.resizeMode = obj3.getAssetResizeMode(resizeMode);
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14567 }, 3: null };
-let obj2 = { uri: _modDef14567 };
-obj[2] = { uri: _modDef14568 };
-const obj3 = { uri: _modDef14568 };
-obj[3] = { uri: _modDef14569 };
+let obj = { 1: null, 2: { uri: _modDef14636 }, 3: null };
+let obj2 = { uri: _modDef14636 };
+obj[2] = { uri: _modDef14637 };
+const obj3 = { uri: _modDef14637 };
+obj[3] = { uri: _modDef14638 };
+MicrophoneSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MicrophoneSpotIllustration.native.tsx");
 
-export function MicrophoneSpotIllustration(width) {
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  items = [width, height, num];
-  const memo = noop.useMemo(() => {
-    const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  const tmp2 = height(num[6]);
-  obj.source = width(num[5]).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  const obj2 = width(num[5]);
-  obj.resizeMode = width(num[5]).getAssetResizeMode(resizeMode);
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { MicrophoneSpotIllustration };

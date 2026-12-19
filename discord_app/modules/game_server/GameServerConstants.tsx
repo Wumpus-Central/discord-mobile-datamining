@@ -1,8 +1,8 @@
-// === Module 8627: GameServerConstants ===
+// === Module 8599: GameServerConstants ===
 
-// Module 8627 (GameServerConstants)
+// Module 8599 (GameServerConstants)
 import UserStoreConstants from "UserStoreConstants" /* 1408 */;
-import GameServerProviderType from "GameServerProviderType" /* 8628 */;
+import GameServerProviderType from "GameServerProviderType" /* 8600 */;
 import size from "module_2" /* 2 */;
 
 const obj = { SELECT_GAME: "select-game", SERVER_SETTINGS: "server-settings" };

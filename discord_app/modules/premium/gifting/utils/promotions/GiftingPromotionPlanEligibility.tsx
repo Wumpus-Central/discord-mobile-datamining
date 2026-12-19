@@ -1,6 +1,6 @@
-// === Module 10606: GiftingPromotionPlanEligibility ===
+// === Module 10579: GiftingPromotionPlanEligibility ===
 
-// Module 10606 (GiftingPromotionPlanEligibility)
+// Module 10579 (GiftingPromotionPlanEligibility)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 

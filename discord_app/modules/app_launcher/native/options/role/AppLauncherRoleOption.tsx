@@ -1,12 +1,12 @@
-// === Module 13412: AppLauncherRoleOption ===
+// === Module 13483: AppLauncherRoleOption ===
 
-// Module 13412 (AppLauncherRoleOption)
+// Module 13483 (AppLauncherRoleOption)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13410 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13481 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 
 const require = globalThis.__r;
 
@@ -68,7 +68,7 @@ export default function AppLauncherRoleOption(option) {
       tmp();
     }
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13410, dependencyMap.paths), AppLauncherRoleListActionSheet.APP_LAUNCHER_ROLE_LIST_ACTION_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(13481, dependencyMap.paths), AppLauncherRoleListActionSheet.APP_LAUNCHER_ROLE_LIST_ACTION_SHEET_KEY, {
       option,
       channel,
       onRolePress(role) {

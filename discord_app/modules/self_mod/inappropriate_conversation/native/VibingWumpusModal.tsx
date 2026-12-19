@@ -1,15 +1,15 @@
-// === Module 11896: VibingWumpusModal ===
+// === Module 12050: VibingWumpusModal ===
 
-// Module 11896 (VibingWumpusModal)
+// Module 12050 (VibingWumpusModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Navigator from "Navigator" /* 7464 */;
-import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 11012 */;
-import _modDef11898 from "module_11898" /* 11898 */;
-import _modDef11899 from "module_11899" /* 11899 */;
+import Navigator from "Navigator" /* 7436 */;
+import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 11180 */;
+import _modDef12052 from "module_12052" /* 12052 */;
+import _modDef12053 from "module_12053" /* 12053 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 
 require = fn;
 class VibingWumpusScreen {
@@ -158,20 +158,20 @@ class VibingWumpusScreen {
   }
 }
 const View = fn(17).View;
-const VIBING_WUMPUS_MODAL_KEY = fn(11843).VIBING_WUMPUS_MODAL_KEY;
-const InappropriateConversationsConstants = fn(11897);
+const VIBING_WUMPUS_MODAL_KEY = fn(11997).VIBING_WUMPUS_MODAL_KEY;
+const InappropriateConversationsConstants = fn(12051);
 ({ VibingWumpusAction: closure_8, VibingWumpusSource: closure_9 } = InappropriateConversationsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef11898 }, 3: null };
-let obj2 = { uri: _modDef11898 };
-obj[2] = { uri: _modDef11898 };
-let obj3 = { uri: _modDef11898 };
-obj[3] = { uri: _modDef11899 };
-const createStyles = fn(5327);
+let obj = { 1: null, 2: { uri: _modDef12052 }, 3: null };
+let obj2 = { uri: _modDef12052 };
+obj[2] = { uri: _modDef12052 };
+let obj3 = { uri: _modDef12052 };
+obj[3] = { uri: _modDef12053 };
+const createStyles = fn(5299);
 let obj6 = { container: null, warningText: null, ctaContainer: null, takeoverHeader: null, takeoverDescription: null, wumpus: null, rings: null };
-let obj4 = { uri: _modDef11899 };
+let obj4 = { uri: _modDef12053 };
 obj6.container = { display: "flex", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16, height: "100%" };
 let obj7 = { display: "flex", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16, height: "100%" };
 obj6.warningText = { marginBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_4 };

@@ -1,9 +1,9 @@
-// === Module 12522: gameOrganizationAccountLinkStatus ===
+// === Module 12607: gameOrganizationAccountLinkStatus ===
 
-// Module 12522 (gameOrganizationAccountLinkStatus)
-import useAuthorizationApp from "useAuthorizationApp" /* 7767 */;
+// Module 12607 (gameOrganizationAccountLinkStatus)
+import useAuthorizationApp from "useAuthorizationApp" /* 7739 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7704 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7676 */;
 
 const require = globalThis.__r;
 
@@ -48,7 +48,7 @@ function getGameOrganizationAccountLinkStatus(id) {
     return str;
   }
 }
-const FetchState = fn(7704).FetchState;
+const FetchState = fn(7676).FetchState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/gameOrganizationAccountLinkStatus.tsx");
 

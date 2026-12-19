@@ -1,6 +1,6 @@
-// === Module 14511: ActivityPlatform ===
+// === Module 14580: ActivityPlatform ===
 
-// Module 14511 (ActivityPlatform)
+// Module 14580 (ActivityPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/constants/ActivityPlatform.tsx");

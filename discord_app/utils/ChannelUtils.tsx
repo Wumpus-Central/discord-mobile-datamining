@@ -1,22 +1,22 @@
-// === Module 5943: ChannelUtils ===
+// === Module 5915: ChannelUtils ===
 
-// Module 5943 (ChannelUtils)
+// Module 5915 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import Server from "Server" /* 2125 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import ChannelListUtils from "ChannelListUtils" /* 5944 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5945 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5980 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5524 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import ChannelListUtils from "ChannelListUtils" /* 5916 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5917 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5952 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 6651: DimensionStore ===
+// === Module 6623: DimensionStore ===
 
-// Module 6651 (DimensionStore)
+// Module 6623 (DimensionStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

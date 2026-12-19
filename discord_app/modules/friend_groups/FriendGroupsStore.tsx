@@ -1,11 +1,11 @@
-// === Module 15929: FriendGroupsStore ===
+// === Module 15987: FriendGroupsStore ===
 
-// Module 15929 (FriendGroupsStore)
+// Module 15987 (FriendGroupsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
-import ConsentStore from "ConsentStore" /* 6006 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
+import ConsentStore from "ConsentStore" /* 5978 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 let items = [];

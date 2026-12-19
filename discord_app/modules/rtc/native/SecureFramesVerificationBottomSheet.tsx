@@ -1,17 +1,17 @@
-// === Module 9469: SecureFramesVerificationBottomSheet ===
+// === Module 9441: SecureFramesVerificationBottomSheet ===
 
-// Module 9469 (SecureFramesVerificationBottomSheet)
+// Module 9441 (SecureFramesVerificationBottomSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const SecureFramesConstants = fn(9455);
+const SecureFramesConstants = fn(9427);
 ({ EPOCH_AUTHENTICATOR_CHUNK_SIZE: hasOwnProperty, EPOCH_AUTHENTICATOR_COLUMNS: closure_6, EPOCH_AUTHENTICATOR_LENGTH: metroImportDefault } = SecureFramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { iconContainer: null, icon: null, share: null, content: null, subtitle: null, footer: null };
 let size = { height: 80, width: 80, borderRadius: 40, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
 obj2.iconContainer = size;
@@ -28,7 +28,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   onShareClick = onShareClick.onShareClick;
   ({ title, subtitle, footer, epochAuthenticator } = onShareClick);
   const tmp = closure_10();
-  const readableSecureFramesFingerprint = onShareClick(9462).useReadableSecureFramesFingerprint({ fingerprintBase64: epochAuthenticator, chunkSize, desiredLength });
+  const readableSecureFramesFingerprint = onShareClick(9434).useReadableSecureFramesFingerprint({ fingerprintBase64: epochAuthenticator, chunkSize, desiredLength });
   items = [readableSecureFramesFingerprint, onShareClick];
   const callback = noop.useCallback(() => {
     if (null != readableSecureFramesFingerprint) {
@@ -41,26 +41,26 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
     readableSecureFramesFingerprint(dependencyMap[7]).hideActionSheet();
   }, []);
   const obj3 = { startExpanded: true, header: null, children: null };
-  const obj4 = { title: null, leading: closure_8(onShareClick(7805).ActionSheetCloseButton, { onPress: callback1 }), trailing: null };
+  const obj4 = { title: null, leading: closure_8(onShareClick(7777).ActionSheetCloseButton, { onPress: callback1 }), trailing: null };
   const obj5 = { style: tmp.share, hitSlop: 8, onPress: callback, disabled: null == readableSecureFramesFingerprint, accessibilityRole: "button", accessibilityLabel: null, children: null };
   const intl = onShareClick(1114).intl;
   obj5.accessibilityLabel = intl.string(onShareClick(1114).t.RDE0Sc);
   const obj6 = { variant: "body-md/semibold", color: "text-brand", children: null };
   const intl2 = onShareClick(1114).intl;
   obj6.children = intl2.string(onShareClick(1114).t.RDE0Sc);
-  obj5.children = closure_8(onShareClick(5855).Text, obj6);
-  obj4.trailing = closure_8(onShareClick(6961).PressableOpacity, obj5);
-  obj3.header = closure_8(onShareClick(7747).BottomSheetTitleHeader, obj4);
+  obj5.children = closure_8(onShareClick(5827).Text, obj6);
+  obj4.trailing = closure_8(onShareClick(6933).PressableOpacity, obj5);
+  obj3.header = closure_8(onShareClick(7719).BottomSheetTitleHeader, obj4);
   const obj7 = { style: tmp.content, children: null };
   const obj8 = { spacing: 8, justify: "center", align: "center", direction: "vertical", children: null };
   const obj9 = { style: tmp.iconContainer, children: null };
-  const obj = onShareClick(9462);
+  const obj = onShareClick(9434);
   let obj2 = { fingerprintBase64: epochAuthenticator, chunkSize, desiredLength };
   const tmp2 = onShareClick;
-  obj9.children = closure_8(onShareClick(6915).LockIcon, { style: tmp.icon, color: readableSecureFramesFingerprint(575).colors.TEXT_SUBTLE });
-  const items1 = [closure_8(View, obj9), closure_8(onShareClick(5855).Text, { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: title }), closure_8(onShareClick(5855).Text, { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: subtitle })];
+  obj9.children = closure_8(onShareClick(6887).LockIcon, { style: tmp.icon, color: readableSecureFramesFingerprint(575).colors.TEXT_SUBTLE });
+  const items1 = [closure_8(View, obj9), closure_8(onShareClick(5827).Text, { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: title }), closure_8(onShareClick(5827).Text, { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: subtitle })];
   obj8.children = items1;
-  const items2 = [closure_9(onShareClick(5854).Stack, obj8), , ];
+  const items2 = [closure_9(onShareClick(5826).Stack, obj8), , ];
   const obj12 = { title: null, trailing: null, chunks: null, columns: null };
   const obj10 = { style: tmp.icon, color: readableSecureFramesFingerprint(575).colors.TEXT_SUBTLE };
   const obj11 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: subtitle };
@@ -70,14 +70,14 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   let tmp7Result = null != readableSecureFramesFingerprint;
   if (tmp7Result) {
     const obj13 = { chunks: readableSecureFramesFingerprint };
-    tmp7Result = closure_8(tmp10(9470), obj13);
+    tmp7Result = closure_8(tmp10(9442), obj13);
   }
   obj12.trailing = tmp7Result;
   obj12.chunks = readableSecureFramesFingerprint;
   obj12.columns = columns;
-  items2[1] = closure_8(readableSecureFramesFingerprint(9467), obj12);
-  items2[2] = closure_8(tmp2(5855).Text, { style: tmp.footer, variant: "body-xs/normal", color: "text-muted", children: footer });
+  items2[1] = closure_8(readableSecureFramesFingerprint(9439), obj12);
+  items2[2] = closure_8(tmp2(5827).Text, { style: tmp.footer, variant: "body-xs/normal", color: "text-muted", children: footer });
   obj7.children = items2;
   obj3.children = closure_9(View, obj7);
-  return closure_8(onShareClick(7748).BottomSheet, obj3);
+  return closure_8(onShareClick(7720).BottomSheet, obj3);
 };

@@ -1,17 +1,17 @@
-// === Module 9961: QuestRewardUtils ===
+// === Module 9933: QuestRewardUtils ===
 
-// Module 9961 (QuestRewardUtils)
+// Module 9933 (QuestRewardUtils)
 import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9812 */;
-import QuestDataUtils from "QuestDataUtils" /* 9851 */;
-import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9962 */;
-import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9963 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9964 */;
-import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9965 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9966 */;
-import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9967 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9784 */;
+import QuestDataUtils from "QuestDataUtils" /* 9823 */;
+import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9934 */;
+import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9935 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9936 */;
+import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9937 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
+import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9939 */;
 import size from "module_2" /* 2 */;
 
 function _getDefaultRewardName(rewardsConfig, stateFromStores, arg2) {

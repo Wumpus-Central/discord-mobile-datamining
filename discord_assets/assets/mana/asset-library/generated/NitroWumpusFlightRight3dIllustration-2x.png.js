@@ -1,6 +1,6 @@
-// === Module 18149: ? ===
+// === Module 18206: ? ===
 
-// Module 18149
+// Module 18206
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/NitroWumpusFlightRight3dIllustration-2x.png.js");

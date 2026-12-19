@@ -1,6 +1,6 @@
-// === Module 8640: GuildAntiRaidConstants ===
+// === Module 8612: GuildAntiRaidConstants ===
 
-// Module 8640 (GuildAntiRaidConstants)
+// Module 8612 (GuildAntiRaidConstants)
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1114 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;

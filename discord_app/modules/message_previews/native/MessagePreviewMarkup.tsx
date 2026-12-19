@@ -1,14 +1,14 @@
-// === Module 11082: MessagePreviewMarkup ===
+// === Module 11250: MessagePreviewMarkup ===
 
-// Module 11082 (MessagePreviewMarkup)
+// Module 11250 (MessagePreviewMarkup)
 import privDefault from "priv" /* 1459 */;
 import _modDef2076 from "module_2076" /* 2076 */;
-import MarkupTypes from "MarkupTypes" /* 5889 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6819 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6823 */;
-import MarkupRulesDefault from "MarkupRules" /* 6824 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9217 */;
-import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 11083 */;
+import MarkupTypes from "MarkupTypes" /* 5861 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6795 */;
+import MarkupRulesDefault from "MarkupRules" /* 6796 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
+import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 11251 */;
 import size from "module_2" /* 2 */;
 
 function parseMessagePreviewMarkup(fontScale) {

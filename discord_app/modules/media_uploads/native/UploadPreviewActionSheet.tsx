@@ -1,15 +1,15 @@
-// === Module 11602: UploadPreviewActionSheet ===
+// === Module 11756: UploadPreviewActionSheet ===
 
-// Module 11602 (UploadPreviewActionSheet)
+// Module 11756 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6676 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10095 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11603 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11604 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6648 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10067 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11757 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,10 +17,10 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACTION_SHEET_MAX_WIDTH = fn(7749).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7721).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { contentContainer: { padding: 16 }, imageWrap: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md, width: "100%" }, imageContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md, width: "100%" };
 obj2.imageContainer = { overflow: "hidden", alignSelf: "center", borderRadius: nativeDefault.radii.md - nativeDefault.space.PX_4 };

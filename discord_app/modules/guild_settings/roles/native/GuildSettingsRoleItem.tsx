@@ -1,8 +1,8 @@
-// === Module 20997: GuildSettingsRoleItem ===
+// === Module 20953: GuildSettingsRoleItem ===
 
-// Module 20997 (GuildSettingsRoleItem)
+// Module 20953 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,9 +15,9 @@ const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "body-md/semibold";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { row: { flexDirection: "row", gap: 4, alignItems: "center" }, everyone: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: 20, padding: 8 }, label: null, sparkleIcon: null, container: null, gradient: null, image: null };
-let prop = fn(5855).TextStyleSheet["body-md/semibold"];
+let prop = fn(5827).TextStyleSheet["body-md/semibold"];
 let num;
 if (prop != null) {
   num = prop.lineHeight;
@@ -111,7 +111,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -127,7 +127,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                   } else if (closure_1_5) {
                     c1 = 1;
                     c2 = 1;
-                    const obj6 = { value: tmp2(12152).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
+                    const obj6 = { value: tmp2(12305).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
                     return obj6;
                   }
                 } else if (arg0 === 1) {
@@ -140,7 +140,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                 }
                 GuildActionCreatorsDefault.deleteRole(guildId, tmp2.id);
                 c2 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } catch (tmp16) {
                 c2 = tmp;
                 throw tmp16;
@@ -167,6 +167,11 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
       }
       tmp15 = role.managed && !tmp8;
     }
+    if (tmp5Result.isGameOrganizationRole(role)) {
+      let ShieldUserIcon = tmp5(onMoveUp[18]).ExperimentalBannerIcon;
+    } else {
+      ShieldUserIcon = tmp5(onMoveUp[19]).ShieldUserIcon;
+    }
     if (null != roleIconProps) {
       const obj10 = {};
       const merged1 = Object.assign(roleIconProps);
@@ -190,14 +195,14 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
               const obj12 = { style: tmp4.container, children: null };
               const obj13 = { colors: null, start: null, end: null, style: null };
               const items2 = [role.colors.primary_color, role.colors.secondary_color, role.colors.tertiary_color];
-              const found = items2.filter(tmp5(onMoveUp[20]).isNotNullish);
-              obj13.colors = found.map((item) => role(onMoveUp[21]).int2hex(item));
+              const found = items2.filter(tmp5(onMoveUp[23]).isNotNullish);
+              obj13.colors = found.map((item) => role(onMoveUp[24]).int2hex(item));
               obj13.start = { x: 0, y: 0 };
               obj13.end = { x: 1, y: 0 };
               obj13.style = tmp4.gradient;
               const items3 = [closure_7(require("LinearGradient"), obj13), ];
               const obj14 = { size: "md", style: tmp4.image };
-              items3[1] = closure_7(tmp5(onMoveUp[22]).ShieldUserIcon, obj14);
+              items3[1] = closure_7(ShieldUserIcon, obj14);
               obj12.children = items3;
               tmp20Result = closure_8(closure_5, obj12);
               tmp23 = closure_7;
@@ -211,7 +216,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
         items4[1] = obj16;
         obj15.style = items4;
         const obj17 = { size: "md", style: tmp4.image };
-        obj15.children = closure_7(tmp5(onMoveUp[22]).ShieldUserIcon, obj17);
+        obj15.children = closure_7(ShieldUserIcon, obj17);
         tmp20Result = closure_7(closure_5, obj15);
         tmp23 = closure_7;
       }
@@ -235,7 +240,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     obj18.trailing = tmp17;
     obj18.arrow = flag;
     if (isEveryoneRole) {
-      const obj19 = { style: tmp4.everyone, children: tmp23(tmp5(onMoveUp[24]).GroupIcon, {}) };
+      const obj19 = { style: tmp4.everyone, children: tmp23(tmp5(onMoveUp[26]).GroupIcon, {}) };
       let obj20 = obj19;
     } else {
       obj20 = { children: tmp20Result };
@@ -251,16 +256,16 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     }
     let tmp23Result = null;
     if (null != prop) {
-      const obj23 = { size: tmp5(onMoveUp[25]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11238"), "aria-label": null, style: null };
+      const obj23 = { size: tmp5(onMoveUp[27]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11403"), "aria-label": null, style: null };
       const intl6 = tmp5(onMoveUp[11]).intl;
       obj23["aria-label"] = intl6.string(tmp5(onMoveUp[11]).t.a2Ak8b);
       obj23.style = tmp4.sparkleIcon;
-      tmp23Result = tmp23(tmp5(onMoveUp[25]).Icon, obj23);
+      tmp23Result = tmp23(tmp5(onMoveUp[27]).Icon, obj23);
     }
     items5[1] = tmp23Result;
     let tmp23Result2 = null;
     if (locked) {
-      tmp23Result2 = tmp23(tmp5(onMoveUp[27]).LockIcon, { size: "xxs", color: "icon-subtle" });
+      tmp23Result2 = tmp23(tmp5(onMoveUp[29]).LockIcon, { size: "xxs", color: "icon-subtle" });
     }
     items5[2] = tmp23Result2;
     obj21.children = items5;
@@ -277,7 +282,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     obj18.subLabel = stringResult;
     obj18.start = isFirstRole;
     obj18.end = isLastRole;
-    return tmp23(tmp5(onMoveUp[23]).TableRow, obj18);
+    return tmp23(tmp5(onMoveUp[25]).TableRow, obj18);
   }
   flag = false;
   flag2 = false;

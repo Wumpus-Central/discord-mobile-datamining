@@ -1,13 +1,13 @@
-// === Module 18393: UseDataForQuests3PSetting ===
+// === Module 18450: UseDataForQuests3PSetting ===
 
-// Module 18393 (UseDataForQuests3PSetting)
+// Module 18450 (UseDataForQuests3PSetting)
 import util from "util" /* 1114 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17141 */;
-import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 18391 */;
-import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18392 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11993 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17197 */;
+import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 18448 */;
+import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18449 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 function useDataToSupportQuests3PSettingValue() {
@@ -15,17 +15,17 @@ function useDataToSupportQuests3PSettingValue() {
   return !Quests3PDataOptedOut.useSetting();
 }
 function useDataToSupportQuests3PSettingIsDisabled() {
-  let adPersonalizationTogglesDisabled = useAdPersonalizationTogglesDisabled.useAdPersonalizationTogglesDisabled();
+  let adPersonalizationThirdPartyLocked = useAdPersonalizationTogglesDisabled.useAdPersonalizationThirdPartyLocked();
   const DropsOptedOut = UserSettings.DropsOptedOut;
   const setting = DropsOptedOut.useSetting();
   const isParentallyControlled = useParentalControlSettings.useIsParentallyControlled();
-  if (!adPersonalizationTogglesDisabled) {
-    adPersonalizationTogglesDisabled = setting;
+  if (!adPersonalizationThirdPartyLocked) {
+    adPersonalizationThirdPartyLocked = setting;
   }
-  if (!adPersonalizationTogglesDisabled) {
-    adPersonalizationTogglesDisabled = isParentallyControlled;
+  if (!adPersonalizationThirdPartyLocked) {
+    adPersonalizationThirdPartyLocked = isParentallyControlled;
   }
-  return adPersonalizationTogglesDisabled;
+  return adPersonalizationThirdPartyLocked;
 }
 function onDataToSupportQuests3PSettingValueChange(arg0) {
   const Quests3PDataOptedOut = UserSettings.Quests3PDataOptedOut;

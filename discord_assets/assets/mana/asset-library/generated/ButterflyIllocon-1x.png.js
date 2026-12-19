@@ -1,6 +1,6 @@
-// === Module 19635: ? ===
+// === Module 19592: ? ===
 
-// Module 19635
+// Module 19592
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ButterflyIllocon-1x.png.js");

@@ -1,8 +1,8 @@
-// === Module 10926: DismissibleContentFrameworkActionCreators ===
+// === Module 10899: DismissibleContentFrameworkActionCreators ===
 
-// Module 10926 (DismissibleContentFrameworkActionCreators)
+// Module 10899 (DismissibleContentFrameworkActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5171 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5143 */;
 import size from "module_2" /* 2 */;
 
 const resetFatigueCooldown = DismissibleContentShownStateStore.resetFatigueCooldown;

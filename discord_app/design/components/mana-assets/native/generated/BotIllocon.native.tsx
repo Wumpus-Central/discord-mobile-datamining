@@ -1,39 +1,47 @@
-// === Module 19650: BotIllocon ===
+// === Module 19607: BotIllocon ===
 
-// Module 19650 (BotIllocon)
-import FastImageDefault from "FastImage" /* 6051 */;
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef19651 from "module_19651" /* 19651 */;
-import _modDef19652 from "module_19652" /* 19652 */;
-import _modDef19653 from "module_19653" /* 19653 */;
+// Module 19607 (BotIllocon)
+import FastImageDefault from "FastImage" /* 6023 */;
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef19608 from "module_19608" /* 19608 */;
+import _modDef19609 from "module_19609" /* 19609 */;
+import _modDef19610 from "module_19610" /* 19610 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class BotIllocon {
+  constructor(arg0) {
+    num = global.size;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 64;
+    }
+    c0 = num;
+    items = [];
+    items[0] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = closure_1(closure_2[6]);
+    obj2 = c0(closure_2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj.resizeMode = resizeMode;
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19651 }, 3: null };
-const obj2 = { uri: _modDef19651 };
-obj[2] = { uri: _modDef19652 };
-const obj3 = { uri: _modDef19652 };
-obj[3] = { uri: _modDef19653 };
+let obj = { 1: null, 2: { uri: _modDef19608 }, 3: null };
+const obj2 = { uri: _modDef19608 };
+obj[2] = { uri: _modDef19609 };
+const obj3 = { uri: _modDef19609 };
+obj[3] = { uri: _modDef19610 };
+BotIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BotIllocon.native.tsx");
 
-export function BotIllocon(size) {
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  items = [num];
-  const memo = noop.useMemo(() => {
-    const size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7052).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  obj.resizeMode = resizeMode;
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { BotIllocon };

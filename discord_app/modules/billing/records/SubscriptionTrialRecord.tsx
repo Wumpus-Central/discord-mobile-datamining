@@ -1,6 +1,6 @@
-// === Module 6156: SubscriptionTrialRecord ===
+// === Module 6128: SubscriptionTrialRecord ===
 
-// Module 6156 (SubscriptionTrialRecord)
+// Module 6128 (SubscriptionTrialRecord)
 import Record from "Record" /* 1411 */;
 
 let SubscriptionTrialRecord;

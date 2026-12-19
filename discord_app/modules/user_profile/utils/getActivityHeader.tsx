@@ -1,13 +1,13 @@
-// === Module 16080: getActivityHeader ===
+// === Module 16138: getActivityHeader ===
 
-// Module 16080 (getActivityHeader)
+// Module 16138 (getActivityHeader)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import ActivityTypes from "ActivityTypes" /* 5717 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10755 */;
-import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 16081 */;
-import getActivityPlatformDefault from "getActivityPlatform" /* 16082 */;
-import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 16085 */;
+import ActivityTypes from "ActivityTypes" /* 5689 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10728 */;
+import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 16139 */;
+import getActivityPlatformDefault from "getActivityPlatform" /* 16140 */;
+import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 16143 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

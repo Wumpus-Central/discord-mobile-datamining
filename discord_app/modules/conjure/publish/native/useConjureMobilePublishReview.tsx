@@ -1,9 +1,9 @@
-// === Module 19464: useConjureMobilePublishReview ===
+// === Module 19421: useConjureMobilePublishReview ===
 
-// Module 19464 (useConjureMobilePublishReview)
-import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19465 */;
-import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19469 */;
-import requestConjureAppCoverDefault from "requestConjureAppCover" /* 19470 */;
+// Module 19421 (useConjureMobilePublishReview)
+import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19422 */;
+import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19426 */;
+import requestConjureAppCoverDefault from "requestConjureAppCover" /* 19427 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -41,7 +41,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -140,7 +140,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
             closure_129_0(closure_130_0.id);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp17) {
         c4 = tmp;
@@ -198,7 +198,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -235,7 +235,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
             const obj = tmp4(dependencyMap[3]);
           }
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp17) {
         dependencyMap = tmp;

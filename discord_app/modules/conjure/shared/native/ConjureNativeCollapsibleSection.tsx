@@ -1,11 +1,11 @@
-// === Module 19659: ConjureNativeCollapsibleSection ===
+// === Module 19616: ConjureNativeCollapsibleSection ===
 
-// Module 19659 (ConjureNativeCollapsibleSection)
+// Module 19616 (ConjureNativeCollapsibleSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import spring_spring from "spring/spring" /* 5866 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import spring_spring from "spring/spring" /* 5838 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,9 +18,9 @@ const jsxProd = fn(21);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_8 = nativeDefault.space.PX_8;
 let obj = {};
-const merged = Object.assign(fn(5872).SUBTLE_SPRING);
+const merged = Object.assign(fn(5844).SUBTLE_SPRING);
 obj.overshootClamping = true;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj3 = { root: { gap: PX_8 }, header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 }, headerTrailing: null, headerToggle: null, headerToggleExpanded: null };
 let obj4 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 };
 obj3.headerTrailing = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
@@ -216,14 +216,14 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   if (!flag3) {
     first1 = tmp5[0];
   }
-  const items6 = [ref2(obj10(5855).Text, { variant: "body-sm/medium", color: "text-subtle", children: title }), ];
+  const items6 = [ref2(obj10(5827).Text, { variant: "body-sm/medium", color: "text-subtle", children: title }), ];
   const obj2 = { style: obj.headerTrailing, children: null };
   const items7 = [meta, ];
   let tmp29Result = null;
   if (flag2) {
     const obj4 = { style: animatedStyle1, children: null };
     const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    obj4.children = tmp29(obj10(7815).ChevronSmallRightIcon, obj6);
+    obj4.children = tmp29(obj10(7787).ChevronSmallRightIcon, obj6);
     tmp29Result = tmp29(_modDef1661.View, obj4);
   }
   const obj7 = { children: null };
@@ -270,7 +270,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
     obj.accessibilityState = obj10;
     obj.onPress = callback1;
     obj.children = tmp27Result;
-    let tmp29Result4 = tmp29(obj10(9273).PressableScale, obj);
+    let tmp29Result4 = tmp29(obj10(9245).PressableScale, obj);
   } else {
     const obj11 = { style: obj.header, children: tmp27Result };
     tmp29Result4 = tmp29(tmp30, obj11);

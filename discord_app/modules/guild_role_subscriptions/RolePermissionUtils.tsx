@@ -1,9 +1,9 @@
-// === Module 5251: RolePermissionUtils ===
+// === Module 5223: RolePermissionUtils ===
 
-// Module 5251 (RolePermissionUtils)
+// Module 5223 (RolePermissionUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5235 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5207 */;
 import size from "module_2" /* 2 */;
 
 const hasPermission = GuildRoleRecord.hasPermission;

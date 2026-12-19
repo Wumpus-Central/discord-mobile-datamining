@@ -1,9 +1,9 @@
-// === Module 11015: MessageRequestActionCreators ===
+// === Module 11183: MessageRequestActionCreators ===
 
-// Module 11015 (MessageRequestActionCreators)
+// Module 11183 (MessageRequestActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6004 */;
-import MessageRequestTypes from "MessageRequestTypes" /* 11016 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
+import MessageRequestTypes from "MessageRequestTypes" /* 11184 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -18,7 +18,7 @@ let closure_5 = async function _acceptMessageRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -56,7 +56,7 @@ let closure_5 = async function _acceptMessageRequest(arg0) {
         const obj7 = { type: "MESSAGE_REQUEST_ACCEPT_OPTIMISTIC", channelId: closure_129_0 };
         closure_130_1(closure_130_2[4]).dispatch(obj7);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp12) {
       c4 = tmp;

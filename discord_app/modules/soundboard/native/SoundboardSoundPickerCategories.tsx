@@ -1,21 +1,21 @@
-// === Module 19097: SoundboardSoundPickerCategories ===
+// === Module 19154: SoundboardSoundPickerCategories ===
 
-// Module 19097 (SoundboardSoundPickerCategories)
+// Module 19154 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import ClockIcon from "ClockIcon" /* 6073 */;
-import GuildIconDefault from "GuildIcon" /* 6803 */;
-import SoundboardTypes from "SoundboardTypes" /* 6842 */;
-import LockIcon from "LockIcon" /* 6915 */;
-import Pressables from "Pressables" /* 6961 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import IndicatorDot from "IndicatorDot" /* 8926 */;
-import ClipViewDefault from "ClipView" /* 8943 */;
-import TrophyIcon from "TrophyIcon" /* 9556 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10202 */;
-import _modDef11340 from "module_11340" /* 11340 */;
-import _modDef19095 from "module_19095" /* 19095 */;
+import ClockIcon from "ClockIcon" /* 6045 */;
+import GuildIconDefault from "GuildIcon" /* 6775 */;
+import SoundboardTypes from "SoundboardTypes" /* 6814 */;
+import LockIcon from "LockIcon" /* 6887 */;
+import Pressables from "Pressables" /* 6933 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import IndicatorDot from "IndicatorDot" /* 8898 */;
+import ClipViewDefault from "ClipView" /* 8915 */;
+import TrophyIcon from "TrophyIcon" /* 9528 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10174 */;
+import _modDef11505 from "module_11505" /* 11505 */;
+import _modDef19152 from "module_19152" /* 19152 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -50,7 +50,7 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
     stringResult = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11340;
+    tmp5 = _modDef11505;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
@@ -63,13 +63,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     stringResult = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef19095;
+    tmp5 = _modDef19152;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     stringResult = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef19095;
+    tmp5 = _modDef19152;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
@@ -150,9 +150,9 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const diff = NODE_SIZE - 5 - 4 - (NODE_SIZE - CATEGORY_ICON_SIZE) / 2 - 6;
-const point = { shape: fn(8943).CutoutShape.Circle, x: diff, y: diff, size: 12 };
+const point = { shape: fn(8915).CutoutShape.Circle, x: diff, y: diff, size: 12 };
 let items = [point];
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { container: { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, list: { flex: 1, height: EXPRESSION_FOOTER_HEIGHT }, item: { margin: NODE_MARGIN, height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2, alignItems: "center", justifyContent: "center" }, fadedItem: { opacity: 0.5 }, activeItem: null, guildItem: null, keyboardItem: null, lockContainer: null, newSoundsDot: null, lock: null };
 let obj2 = { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.activeItem = { opacity: 1, backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };

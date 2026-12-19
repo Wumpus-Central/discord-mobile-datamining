@@ -1,18 +1,18 @@
-// === Module 11903: SafetyToolsSafetyTipsActionSheet ===
+// === Module 12057: SafetyToolsSafetyTipsActionSheet ===
 
-// Module 11903 (SafetyToolsSafetyTipsActionSheet)
+// Module 12057 (SafetyToolsSafetyTipsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11862 */;
-import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11893 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 12016 */;
+import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 12047 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(11843).getInappropriateConversationsSafetyTips;
+let closure_4 = fn(11997).getInappropriateConversationsSafetyTips;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { safetyTipsContainer: { marginHorizontal: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

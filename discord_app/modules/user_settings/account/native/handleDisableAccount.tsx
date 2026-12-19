@@ -1,9 +1,9 @@
-// === Module 17131: handleDisableAccount ===
+// === Module 17187: handleDisableAccount ===
 
-// Module 17131 (handleDisableAccount)
-import TeamActionCreatorsDefault from "TeamActionCreators" /* 17132 */;
+// Module 17187 (handleDisableAccount)
+import TeamActionCreatorsDefault from "TeamActionCreators" /* 17188 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = fn;
@@ -40,7 +40,7 @@ let closure_8 = async function _showAccountRemovalAlert(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -182,7 +182,7 @@ let closure_9 = async function _handleDisableAccount() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

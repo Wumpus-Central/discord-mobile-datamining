@@ -1,6 +1,6 @@
-// === Module 6035: RobloxSubgameTypes ===
+// === Module 6007: RobloxSubgameTypes ===
 
-// Module 6035 (RobloxSubgameTypes)
+// Module 6007 (RobloxSubgameTypes)
 import size from "module_2" /* 2 */;
 
 class ROBLOX_PROTOCOL_URL {

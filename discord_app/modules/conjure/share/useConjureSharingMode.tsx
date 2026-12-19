@@ -1,19 +1,19 @@
-// === Module 12609: useConjureSharingMode ===
+// === Module 10953: useConjureSharingMode ===
 
-// Module 12609 (useConjureSharingMode)
+// Module 10953 (useConjureSharingMode)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
+import _modDef4434 from "module_4434" /* 4434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 
 const require = globalThis.__r;
 
 require = fn;
 function conjureSharingOptions(install_scope) {
   const intl = util.intl;
-  const tmp5 = _modDef4462;
+  const tmp5 = _modDef4434;
   if ("user" === install_scope) {
     let GLdC7b = tmp5.umob1Q;
     let tmp6 = importDefault;
@@ -23,24 +23,24 @@ function conjureSharingOptions(install_scope) {
   }
   const obj = { value: "collaborators", label: intl.string(GLdC7b), description: null };
   const intl2 = util.intl;
-  const tmp6Result = tmp6(4462);
+  const tmp6Result = tmp6(4434);
   obj.description = intl2.string("user" === install_scope ? tmp6Result.mU6fzr : tmp6Result.Nvva0C);
   items = [obj, , ];
   const obj2 = { value: "link", label: null, description: null };
   const intl3 = util.intl;
-  obj2.label = intl3.string(tmp6(4462)["ezD+PA"]);
+  obj2.label = intl3.string(tmp6(4434)["ezD+PA"]);
   const intl4 = util.intl;
-  obj2.description = intl4.string(tmp6(4462).EcB0kq);
+  obj2.description = intl4.string(tmp6(4434).EcB0kq);
   items[1] = obj2;
   const obj3 = { value: "public", label: null, description: null };
   const intl5 = util.intl;
-  obj3.label = intl5.string(tmp6(4462).f9AcX6);
+  obj3.label = intl5.string(tmp6(4434).f9AcX6);
   const intl6 = util.intl;
-  obj3.description = intl6.string(tmp6(4462).vA37l0);
+  obj3.description = intl6.string(tmp6(4434).vA37l0);
   items[2] = obj3;
   return items;
 }
-let isProjectOwner = fn(5481).isProjectOwner;
+let isProjectOwner = fn(5453).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
 
@@ -85,7 +85,7 @@ export default function useConjureSharingMode(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

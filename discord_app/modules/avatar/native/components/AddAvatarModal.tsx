@@ -1,25 +1,25 @@
-// === Module 15542: AddAvatarModal ===
+// === Module 15602: AddAvatarModal ===
 
-// Module 15542 (AddAvatarModal)
+// Module 15602 (AddAvatarModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
-import Navigator from "Navigator" /* 7464 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8826 */;
-import VideoBackground from "VideoBackground" /* 8994 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 15529 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15538 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15540 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
+import Navigator from "Navigator" /* 7436 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8798 */;
+import VideoBackground from "VideoBackground" /* 8966 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 15589 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15598 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15600 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
-import TextStyles from "TextStyles" /* 5940 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
+import TextStyles from "TextStyles" /* 5912 */;
 
 require = fn;
 function AddAvatarScreen() {
@@ -34,7 +34,7 @@ function AddAvatarScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -55,7 +55,7 @@ function AddAvatarScreen() {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6676).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6648).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (noop === 1) {
@@ -71,23 +71,23 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15538);
-              obj11.description = tmp2(8826).generateAvatarDescription();
+              const obj = tmp2(15598);
+              obj11.description = tmp2(8798).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8826);
+              const obj3 = tmp2(8798);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8821).setPendingChanges(obj12);
-            const obj4 = tmp2(8821);
+            tmp2(8793).setPendingChanges(obj12);
+            const obj4 = tmp2(8793);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8823).announcePendingAvatarChange(str);
+            const result = tmp2(8795).announcePendingAvatarChange(str);
             closure_129_2(undefined);
             c3 = 3;
-            const obj6 = tmp2(8823);
+            const obj6 = tmp2(8795);
           }
           closure_129_0(true);
         }
@@ -150,7 +150,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(15539), {
+    closure_9(selectedAvatar(15599), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -176,7 +176,7 @@ function AddAvatarScreen() {
   obj10.children = closure_9(native.LegacyText, obj11);
   items3[2] = closure_9(View, obj10);
   obj5.children = items3;
-  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15529), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
+  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15589), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };
   const intl4 = util.intl;
@@ -203,7 +203,7 @@ class AddAvatarModal {
           obj.onPress = function onPress() {
             return closure_1_0(dependencyMap[25]).showSkipAvatarModal();
           };
-          return closure_1_9(closure_1_0(8021).HeaderActionButton, obj);
+          return closure_1_9(closure_1_0(7993).HeaderActionButton, obj);
         },
         headerLeft() {
           return null;
@@ -226,8 +226,8 @@ const Constants = fn(1071);
 ({ UPLOAD_MEDIUM_SIZE: closure_8, Fonts, ModalAnimation } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
-let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(7038).NAV_BAR_HEIGHT + 32, alignItems: "center" }, headerContainer: { display: "flex", alignItems: "center" }, buttonContainer: { marginHorizontal: 16, marginBottom: 16 }, title: { marginBottom: 8, textAlign: "center" }, subtitle: { textAlign: "center" }, errorContainer: { alignSelf: "center", paddingTop: 24 }, errorText: null };
+const createStyles = fn(5299);
+let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(7010).NAV_BAR_HEIGHT + 32, alignItems: "center" }, headerContainer: { display: "flex", alignItems: "center" }, buttonContainer: { marginHorizontal: 16, marginBottom: 16 }, title: { marginBottom: 8, textAlign: "center" }, subtitle: { textAlign: "center" }, errorContainer: { alignSelf: "center", paddingTop: 24 }, errorText: null };
 const merged = Object.assign(TextStyles(Fonts.DISPLAY_MEDIUM, nativeDefault.unsafe_rawColors.RED_400, 12));
 obj2.errorText = {};
 let closure_11 = createStyles.createStyles(obj2);

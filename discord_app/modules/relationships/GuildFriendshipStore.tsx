@@ -1,9 +1,9 @@
-// === Module 15966: GuildFriendshipStore ===
+// === Module 16024: GuildFriendshipStore ===
 
-// Module 15966 (GuildFriendshipStore)
+// Module 16024 (GuildFriendshipStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 
 function resetStates() {
   closure_3 = {};

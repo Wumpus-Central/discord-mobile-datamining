@@ -1,9 +1,9 @@
-// === Module 13917: create_guild/CreateGuildConstants ===
+// === Module 13985: create_guild/CreateGuildConstants ===
 
-// Module 13917 (create_guild/CreateGuildConstants)
+// Module 13985 (create_guild/CreateGuildConstants)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

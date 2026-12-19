@@ -1,16 +1,16 @@
-// === Module 7952: conjureAppInServer ===
+// === Module 7924: conjureAppInServer ===
 
-// Module 7952 (conjureAppInServer)
+// Module 7924 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7832 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7915 */;
+import ConjureUtils from "ConjureUtils" /* 7804 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -62,7 +62,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -213,7 +213,7 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5258).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5230).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
@@ -350,7 +350,7 @@ export function readConjureAppServerPresence(project) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5482);
+              obj2 = application_id(5454);
             }
             str2 = tmp7;
           }

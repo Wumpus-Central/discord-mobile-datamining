@@ -1,20 +1,20 @@
-// === Module 10369: IAPUtils ===
+// === Module 10342: IAPUtils ===
 
-// Module 10369 (IAPUtils)
+// Module 10342 (IAPUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import v1 from "v1" /* 1272 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1381 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
-import DeviceUtils from "DeviceUtils" /* 5284 */;
-import ProductIds from "ProductIds" /* 8721 */;
-import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10390 */;
-import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10391 */;
+import DeviceUtils from "DeviceUtils" /* 5256 */;
+import ProductIds from "ProductIds" /* 8693 */;
+import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10363 */;
+import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10364 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5858 */;
+import DevSettingsStore from "DevSettingsStore" /* 5830 */;
 import UserStore from "UserStore" /* 1391 */;
-import IAPStore from "IAPStore" /* 6134 */;
+import IAPStore from "IAPStore" /* 6106 */;
 
 const require = globalThis.__r;
 
@@ -51,7 +51,7 @@ let closure_16 = async function _makeIAPRequest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -78,7 +78,7 @@ let closure_16 = async function _makeIAPRequest() {
               const obj6 = { requestJSONString, sku, appAccountToken: convertToUUID(currentUser.id), andDangerouslyFinishTransactionAutomaticallyIOS: false, useACOM };
               c7 = 2;
               c8 = 1;
-              const obj7 = { value: require("module_10371").requestPurchase(obj6), done: false };
+              const obj7 = { value: require("module_10344").requestPurchase(obj6), done: false };
               return obj7;
             }
           }
@@ -141,7 +141,7 @@ let closure_17 = async function _purchaseProduct(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -168,7 +168,7 @@ let closure_17 = async function _purchaseProduct(arg0) {
           } else {
             c5 = 1;
             c6 = 1;
-            const obj5 = { value: require("module_10371").clearTransactionIOS(), done: false };
+            const obj5 = { value: require("module_10344").clearTransactionIOS(), done: false };
             return obj5;
           }
         }
@@ -228,7 +228,7 @@ let closure_18 = async function _restorePurchases(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -425,7 +425,7 @@ let closure_21 = async function _fetchStoreFront() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -446,7 +446,7 @@ let closure_21 = async function _fetchStoreFront() {
             c3 = 1;
             c4 = 2;
             c5 = 1;
-            const obj6 = { value: require("module_10371").getStorefront(), done: false };
+            const obj6 = { value: require("module_10344").getStorefront(), done: false };
             return obj6;
           } else {
             c5 = 3;
@@ -486,7 +486,7 @@ let closure_21 = async function _fetchStoreFront() {
     }
   }
 };
-const convertToAlpha2 = fn(5984).convertToAlpha2;
+const convertToAlpha2 = fn(5956).convertToAlpha2;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_8, IOS_BUNDLE_ID } = Constants);
 const NAMESPACE_SNOWFLAKE_UUID = fn(1393).NAMESPACE_SNOWFLAKE_UUID;
@@ -494,9 +494,9 @@ const RNIapIosSk2 = fn(17).NativeModules.RNIapIosSk2;
 let PlatformUtils = fn(1382);
 let _default = null;
 if (PlatformUtils.isIOS()) {
-  _default = fn(10370).default;
+  _default = fn(10343).default;
 }
-let items = [fn(10371).ErrorCode.E_USER_CANCELLED, Constants.StoreKitErrors.PAYMENT_CANCELED, fn(10371).ErrorCode.E_UNKNOWN];
+let items = [fn(10344).ErrorCode.E_USER_CANCELLED, Constants.StoreKitErrors.PAYMENT_CANCELED, fn(10344).ErrorCode.E_UNKNOWN];
 let set = new Set(items);
 new LoggerDefault("IAPUtils.tsx");
 let obj = {
@@ -581,8 +581,8 @@ if (PlatformUtils) {
     let _HermesInternal = HermesInternal;
     let isRunningOnSimulator = Identifier.startsWith("" + IOS_BUNDLE_ID + ".local");
     if (!isRunningOnSimulator) {
-      isRunningOnSimulator = fn(5284).getIsRunningOnSimulator();
-      let obj7 = fn(5284);
+      isRunningOnSimulator = fn(5256).getIsRunningOnSimulator();
+      let obj7 = fn(5256);
     }
     isIOSResult1 = isRunningOnSimulator;
     const importAllResult = ClientInfoUtilsAll;
@@ -595,7 +595,7 @@ if (PlatformUtils) {
   let obj5 = fn(1382);
 }
 if (PlatformUtils) {
-  obj = fn(10392).default;
+  obj = fn(10365).default;
 }
 function shouldMockIAPForceEnable() {
   let isIOSResult = PlatformUtils2.isIOS();

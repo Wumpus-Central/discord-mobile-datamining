@@ -1,12 +1,12 @@
-// === Module 17784: DisplayNameStylesCustomColorButton ===
+// === Module 17841: DisplayNameStylesCustomColorButton ===
 
-// Module 17784 (DisplayNameStylesCustomColorButton)
+// Module 17841 (DisplayNameStylesCustomColorButton)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1114 */;
-import GummyStripesDefault from "GummyStripes" /* 16959 */;
-import useCustomSwatchA11yDefault from "useCustomSwatchA11y" /* 17785 */;
-import EyeDropperIcon from "EyeDropperIcon" /* 17786 */;
+import GummyStripesDefault from "GummyStripes" /* 17015 */;
+import useCustomSwatchA11yDefault from "useCustomSwatchA11y" /* 17842 */;
+import EyeDropperIcon from "EyeDropperIcon" /* 17843 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: c3, StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_8 = createStyles.createStyles((color) => {
   const size = { width: nativeDefault.space.PX_40, height: nativeDefault.space.PX_40, borderRadius: nativeDefault.radii.sm, overflow: "hidden", flexDirection: "row", backgroundColor: null };
   if (null != color) {

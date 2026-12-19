@@ -1,23 +1,23 @@
-// === Module 9198: RecentMentionsStore ===
+// === Module 9170: RecentMentionsStore ===
 
-// Module 9198 (RecentMentionsStore)
+// Module 9170 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5535 */;
-import AgeGateUtils from "AgeGateUtils" /* 5998 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
-import isMessageMentioned from "isMessageMentioned" /* 6646 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6722 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9199 */;
-import MessageRecord from "MessageRecord" /* 5270 */;
+import TimeUtils from "TimeUtils" /* 5507 */;
+import AgeGateUtils from "AgeGateUtils" /* 5970 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6237 */;
+import isMessageMentioned from "isMessageMentioned" /* 6618 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6694 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9171 */;
+import MessageRecord from "MessageRecord" /* 5242 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const isMessageMentionedDefault = isMessageMentioned;

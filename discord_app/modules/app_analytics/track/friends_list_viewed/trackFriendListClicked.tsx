@@ -1,9 +1,9 @@
-// === Module 19985: trackFriendListClicked ===
+// === Module 19942: trackFriendListClicked ===
 
-// Module 19985 (trackFriendListClicked)
+// Module 19942 (trackFriendListClicked)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import getTrackFriendsListViewedDataDefault from "getTrackFriendsListViewedData" /* 19983 */;
+import getTrackFriendsListViewedDataDefault from "getTrackFriendsListViewedData" /* 19940 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

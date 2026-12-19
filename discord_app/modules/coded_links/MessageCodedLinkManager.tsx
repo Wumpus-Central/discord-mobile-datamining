@@ -1,18 +1,18 @@
-// === Module 20699: MessageCodedLinkManager ===
+// === Module 20655: MessageCodedLinkManager ===
 
-// Module 20699 (MessageCodedLinkManager)
-import findCodedLinksDefault from "findCodedLinks" /* 5953 */;
-import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20700 */;
-import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20702 */;
-import resolveAppDirectoryProfileCodedLinkDefault from "resolveAppDirectoryProfileCodedLink" /* 20703 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20705 */;
+// Module 20655 (MessageCodedLinkManager)
+import findCodedLinksDefault from "findCodedLinks" /* 5925 */;
+import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20656 */;
+import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20658 */;
+import resolveAppDirectoryProfileCodedLinkDefault from "resolveAppDirectoryProfileCodedLink" /* 20659 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20661 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6161 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8406 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6133 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8378 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 let _terminate1 = fn;
 function resolveMessageCodedLinks(content) {
@@ -43,7 +43,7 @@ function resolveMessageCodedLinks(content) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -71,7 +71,7 @@ function resolveMessageCodedLinks(content) {
                   return obj;
                 }
                 c0 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } catch (tmp10) {
                 c0 = tmp;
                 throw tmp10;
@@ -112,7 +112,7 @@ function resolveMessageCodedLinks(content) {
                                                       const obj2 = { value, done: true };
                                                       return obj2;
                                                     } else {
-                                                      return { value: "JSON", done: null };
+                                                      return { value: "JSON", done: "+95" };
                                                     }
                                                   } else {
                                                     try {
@@ -126,7 +126,7 @@ function resolveMessageCodedLinks(content) {
                                                           const obj3 = { value, done: true };
                                                           return obj3;
                                                         } else {
-                                                          const useGameOrganizationInviteFetch = tmp4(20701).useGameOrganizationInviteFetch;
+                                                          const useGameOrganizationInviteFetch = tmp4(20657).useGameOrganizationInviteFetch;
                                                           items = [code];
                                                           v1 = 1;
                                                           dependencyMap = 1;
@@ -141,9 +141,9 @@ function resolveMessageCodedLinks(content) {
                                                         const obj = { value, done: true };
                                                         return obj;
                                                       } else {
-                                                        v1(12569)(closure_128_0).catch(closure_1_9);
+                                                        v1(12654)(closure_128_0).catch(closure_1_9);
                                                         dependencyMap = 3;
-                                                        return { value: "JSON", done: null };
+                                                        return { value: "JSON", done: "+95" };
                                                       }
                                                     } catch (tmp14) {
                                                       dependencyMap = tmp;
@@ -214,7 +214,7 @@ function resolveMessageCodedLinks(content) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } else {
                   try {
@@ -242,7 +242,7 @@ function resolveMessageCodedLinks(content) {
                       return obj;
                     }
                     c0 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   } catch (tmp10) {
                     c0 = tmp;
                     throw tmp10;
@@ -283,7 +283,7 @@ function resolveMessageCodedLinks(content) {
                                                           const obj2 = { value, done: true };
                                                           return obj2;
                                                         } else {
-                                                          return { value: "JSON", done: null };
+                                                          return { value: "JSON", done: "+95" };
                                                         }
                                                       } else {
                                                         try {
@@ -297,7 +297,7 @@ function resolveMessageCodedLinks(content) {
                                                               const obj3 = { value, done: true };
                                                               return obj3;
                                                             } else {
-                                                              const useGameOrganizationInviteFetch = tmp4(20701).useGameOrganizationInviteFetch;
+                                                              const useGameOrganizationInviteFetch = tmp4(20657).useGameOrganizationInviteFetch;
                                                               items = [code];
                                                               v1 = 1;
                                                               dependencyMap = 1;
@@ -312,9 +312,9 @@ function resolveMessageCodedLinks(content) {
                                                             const obj = { value, done: true };
                                                             return obj;
                                                           } else {
-                                                            v1(12569)(closure_128_0).catch(closure_1_9);
+                                                            v1(12654)(closure_128_0).catch(closure_1_9);
                                                             dependencyMap = 3;
-                                                            return { value: "JSON", done: null };
+                                                            return { value: "JSON", done: "+95" };
                                                           }
                                                         } catch (tmp14) {
                                                           dependencyMap = tmp;
@@ -478,7 +478,7 @@ prototype["getMessageInvites"] = function getMessageInvites(value) {
       const nextResult = iter.next();
       while (iter !== undefined) {
         let tmp2 = nextResult;
-        if (nextResult.type === _terminate1(5957).CodedLinkType.INVITE) {
+        if (nextResult.type === _terminate1(5929).CodedLinkType.INVITE) {
           let obj = set;
           if (set == null) {
             let _Set = Set;
@@ -546,7 +546,7 @@ prototype["setMessageInvites"] = function setMessageInvites(channel_id, id, mess
           } else {
             let inviteSubscriptions4 = self.inviteSubscriptions;
             let obj = { count: 1, unsubscribe: null };
-            let obj5 = _terminate1(20704);
+            let obj5 = _terminate1(20660);
             obj.unsubscribe = obj5.watchMessageInvite(tmp16);
             let result = inviteSubscriptions4.set(tmp16, obj);
           }
@@ -596,7 +596,7 @@ prototype["pruneChannelInvites"] = function pruneChannelInvites(channelId) {
   }
 };
 prototype["setupInviteSubscriptions"] = function setupInviteSubscriptions() {
-  let f123904 = (message) => closure_0.updateMessageInvites(message.message);
+  let f123803 = (message) => closure_0.updateMessageInvites(message.message);
   this.actions.MESSAGE_CREATE = {
     autoSubscribe: false,
     callback: (arg0) => {
@@ -605,19 +605,19 @@ prototype["setupInviteSubscriptions"] = function setupInviteSubscriptions() {
       } else if (closure_0 != null) {
         closure_0.callback(arg0);
       }
-      f123904(arg0);
+      f123803(arg0);
     }
   };
-  f123904 = (message) => closure_0.updateMessageInvites(message.message);
+  f123803 = (message) => closure_0.updateMessageInvites(message.message);
   this.actions.MESSAGE_UPDATE = (arg0) => {
     if (typeof closure_0 === "function") {
       closure_0(arg0);
     } else if (closure_0 != null) {
       closure_0.callback(arg0);
     }
-    f123904(arg0);
+    f123803(arg0);
   };
-  f123904 = (messages) => {
+  f123803 = (messages) => {
     messages = messages.messages;
     return messages.forEach(closure_0.updateMessageInvites);
   };
@@ -627,10 +627,10 @@ prototype["setupInviteSubscriptions"] = function setupInviteSubscriptions() {
     } else if (closure_0 != null) {
       closure_0.callback(arg0);
     }
-    f123904(arg0);
+    f123803(arg0);
   };
   const MESSAGE_CREATE = this.actions.LOAD_MESSAGES_AROUND_SUCCESS;
-  f123904 = (messages) => {
+  f123803 = (messages) => {
     messages = messages.messages;
     return messages.forEach(closure_0.updateMessageInvites);
   };
@@ -640,7 +640,7 @@ prototype["setupInviteSubscriptions"] = function setupInviteSubscriptions() {
     } else if (closure_0 != null) {
       closure_0.callback(arg0);
     }
-    f123904(arg0);
+    f123803(arg0);
   };
   this.actions.LOCAL_MESSAGES_LOADED = {
     autoSubscribe: false,

@@ -1,6 +1,6 @@
-// === Module 13861: NativeScreenWakeLockModule ===
+// === Module 13929: NativeScreenWakeLockModule ===
 
-// Module 13861 (NativeScreenWakeLockModule)
+// Module 13929 (NativeScreenWakeLockModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

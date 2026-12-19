@@ -1,12 +1,12 @@
-// === Module 17044: AccountAgeGroupAssignedAdultSetting ===
+// === Module 17100: AccountAgeGroupAssignedAdultSetting ===
 
-// Module 17044 (AccountAgeGroupAssignedAdultSetting)
+// Module 17100 (AccountAgeGroupAssignedAdultSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import _modDef3684 from "module_3684" /* 3684 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17045 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import _modDef3654 from "module_3654" /* 3654 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17101 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,7 +20,7 @@ const route = SettingBuilders.createRoute({
   useTrailing() {
     const intl = util.intl;
     const intl2 = util.intl;
-    return "" + intl.string(util.t.XxRj7f) + " \u2022 " + intl2.string(_modDef3684.FTawSP);
+    return "" + intl.string(util.t.XxRj7f) + " \u2022 " + intl2.string(_modDef3654.FTawSP);
   },
   usePredicate: AgeGroupScreenRowProps.useShowAssignedAdultAgeGroupRow,
   screen: {

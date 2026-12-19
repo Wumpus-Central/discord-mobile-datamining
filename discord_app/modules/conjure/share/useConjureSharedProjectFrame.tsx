@@ -1,13 +1,13 @@
-// === Module 12587: useConjureSharedProjectFrame ===
+// === Module 12672: useConjureSharedProjectFrame ===
 
-// Module 12587 (useConjureSharedProjectFrame)
-import GuildRecord from "GuildRecord" /* 5197 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
-import openFrameDefault from "openFrame" /* 10942 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12589 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 12672 (useConjureSharedProjectFrame)
+import GuildRecord from "GuildRecord" /* 5169 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
+import openFrameDefault from "openFrame" /* 10922 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12673 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

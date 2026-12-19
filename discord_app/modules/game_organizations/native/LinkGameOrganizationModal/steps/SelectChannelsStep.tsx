@@ -1,14 +1,14 @@
-// === Module 21037: SelectChannelsStep ===
+// === Module 20996: SelectChannelsStep ===
 
-// Module 21037 (SelectChannelsStep)
-import Text_Text from "Text/Text" /* 5855 */;
-import TextIcon from "TextIcon" /* 6900 */;
-import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21038 */;
-import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21040 */;
-import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21041 */;
-import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21042 */;
+// Module 20996 (SelectChannelsStep)
+import Text_Text from "Text/Text" /* 5827 */;
+import TextIcon from "TextIcon" /* 6872 */;
+import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 20997 */;
+import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 20999 */;
+import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21000 */;
+import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21001 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 
 const require = globalThis.__r;
 
@@ -34,7 +34,7 @@ function ChannelLinkChoiceField(linkableChannels) {
   if (type === constants.EXISTING) {
     found = linkableChannels.find((id) => id.id === choice.existing_channel_id);
   }
-  let str = linkableChannels(5952)(found);
+  let str = linkableChannels(5924)(found);
   let type1;
   if (choice != null) {
     type1 = choice.type;
@@ -54,9 +54,9 @@ function ChannelLinkChoiceField(linkableChannels) {
   } else {
     const intl3 = choice(1114).intl;
     if (null != new_channel_name) {
-      let QhvmZM = tmp4(2706)["1GilEt"];
+      let QhvmZM = tmp4(2708)["1GilEt"];
     } else {
-      QhvmZM = tmp4(2706).QhvmZM;
+      QhvmZM = tmp4(2708).QhvmZM;
     }
     const stringResult = intl3.string(QhvmZM);
     let str2 = "text-muted";
@@ -64,13 +64,13 @@ function ChannelLinkChoiceField(linkableChannels) {
       str2 = "text-strong";
     }
     let obj = { variant: "body-md/medium", color: str2, lineClamp: 1, children: stringResult };
-    tmp9Result = closure_8(choice(5855).Text, obj);
+    tmp9Result = closure_8(choice(5827).Text, obj);
     tmp11 = stringResult;
     tmp12 = closure_8;
   }
   const obj3 = { spacing: linkableChannels(575).space.PX_8, children: null };
   items = [
-    tmp12(linkableChannels(16892), {
+    tmp12(linkableChannels(16948), {
       label: name,
       onPress: function handlePress() {
         const obj = { lobbyName: name, channels: getSelectableChannelsForLobbyDefault(c5, linkableChannels, dependencyMap), selectedValue: null, canCreateNewChannel: null, onSelect: null };
@@ -92,24 +92,24 @@ function ChannelLinkChoiceField(linkableChannels) {
     const obj5 = { accessibilityLabel: null, placeholder: null, leadingIcon: null, value: null, onChange: null, maxLength: null, autoFocus: true };
     const intl = choice(1114).intl;
     const obj6 = { chatName: name };
-    obj5.accessibilityLabel = intl.formatToPlainString(tmp4(2706).phi7L5, obj6);
+    obj5.accessibilityLabel = intl.formatToPlainString(tmp4(2708).phi7L5, obj6);
     const intl2 = choice(1114).intl;
-    obj5.placeholder = intl2.string(tmp4(2706).mWRWZh);
-    obj5.leadingIcon = choice(6900).TextIcon;
+    obj5.placeholder = intl2.string(tmp4(2708).mWRWZh);
+    obj5.leadingIcon = choice(6872).TextIcon;
     obj5.value = new_channel_name;
     obj5.onChange = function onChange(arg0) {
       return constants(c5, channelLinkChoiceOptions.getNewChannelLinkChoice(arg0));
     };
     obj5.maxLength = MAX_CHANNEL_NAME_LENGTH;
-    tmp12Result = tmp12(choice(7065).TextInput, obj5);
+    tmp12Result = tmp12(choice(7037).TextInput, obj5);
   }
   items[1] = tmp12Result;
   obj3.children = items;
-  return closure_10(choice(5854).Stack, obj3);
+  return closure_10(choice(5826).Stack, obj3);
 }
-const GameOrganizationsConstants = fn(21024);
+const GameOrganizationsConstants = fn(20983);
 ({ GameOrganizationChannelLinkType: closure_4, LinkGameOrganizationStep: hasOwnProperty } = GameOrganizationsConstants);
-const onPress = fn(21027).closeLinkGameOrganizationModal;
+const onPress = fn(20986).closeLinkGameOrganizationModal;
 const MAX_CHANNEL_NAME_LENGTH = fn(1071).MAX_CHANNEL_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
@@ -131,9 +131,9 @@ export function SelectChannelsStep(onChannelLinkChoiceChange) {
   const obj6 = { title: null, subtitle: null };
   const obj2 = require("initialize");
   const intl = require("util").intl;
-  obj6.title = intl.formatToPlainString(require("module_2706")["z/blIz"], { displayNoun: tmp(game.getOfficialApplicationId()).displayNoun });
+  obj6.title = intl.formatToPlainString(require("module_2708")["z/blIz"], { displayNoun: tmp(game.getOfficialApplicationId()).displayNoun });
   const intl2 = require("util").intl;
-  obj6.subtitle = intl2.string(require("module_2706").KHLp70);
+  obj6.subtitle = intl2.string(require("module_2708").KHLp70);
   const items1 = [closure_8(require("LinkGameOrganizationStepHeader"), obj6), ];
   const tmp2 = require("LinkGameOrganizationStepHeader");
   items1[1] = closure_8(require("Stack/Stack").Stack, { spacing: require("native").space.PX_24, children: channels.map((lobby) => React5(ChannelLinkChoiceField, { lobby, choice: channelLinkChoices[lobby.lobbyId], linkableChannels, channelLinkChoices, canCreateNewChannel: canCreateNewChannelForLobbyDefault(lobby.lobbyId, channelLinkChoices, closure_5), onChange: onChannelLinkChoiceChange }, lobby.lobbyId)) });

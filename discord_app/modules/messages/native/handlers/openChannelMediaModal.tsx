@@ -1,19 +1,19 @@
-// === Module 12069: openChannelMediaModal ===
+// === Module 12222: openChannelMediaModal ===
 
-// Module 12069 (openChannelMediaModal)
-import useMediaViewerSources from "useMediaViewerSources" /* 9016 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12115 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12116 */;
-import SearchMessageStore from "SearchMessageStore" /* 8407 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+// Module 12222 (openChannelMediaModal)
+import useMediaViewerSources from "useMediaViewerSources" /* 8988 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12268 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12269 */;
+import SearchMessageStore from "SearchMessageStore" /* 8379 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ SearchModes: closure_6, SearchTypes: metroImportDefault } = Constants);
-const SearchConstants = fn(9216);
+const SearchConstants = fn(9188);
 ({ MAX_SEARCH_RESULTS_LIMIT: closure_8, SearchTabs: closure_9 } = SearchConstants);
 let c10 = 0;
 const size = fn(2);
@@ -85,17 +85,17 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
     items = [];
   } else {
     let substr = reversed.slice(0, findIndexResult);
-    const tmpResult = tmp(12071);
-    items = tmpResult.getMediaViewerSources(tmp(12071).getMedia(channelDetailsSearchContext, substr));
-    const tmpResult5 = tmp(12071);
+    const tmpResult = tmp(12224);
+    items = tmpResult.getMediaViewerSources(tmp(12224).getMedia(channelDetailsSearchContext, substr));
+    const tmpResult5 = tmp(12224);
   }
   if (hasMoreAfter) {
     let items1 = [];
   } else {
     const substr1 = reversed.slice(findIndexResult + 1);
-    const tmpResult6 = tmp(12071);
-    items1 = tmpResult6.getMediaViewerSources(tmp(12071).getMedia(channelDetailsSearchContext, substr1));
-    const tmpResult7 = tmp(12071);
+    const tmpResult6 = tmp(12224);
+    items1 = tmpResult6.getMediaViewerSources(tmp(12224).getMedia(channelDetailsSearchContext, substr1));
+    const tmpResult7 = tmp(12224);
   }
   const items2 = [...items1];
   if (hasMoreAfter) {
@@ -132,12 +132,12 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
         const found = substr.filter((id) => message(11).compare(id.id, closure_1_7) > 0);
         const reversed = found.reverse();
         length = arr.length;
-        const obj2 = closure_0(12071);
-        const mediaViewerSources = obj2.getMediaViewerSources(closure_0(12071).getMedia(channelDetailsSearchContext, reversed));
+        const obj2 = closure_0(12224);
+        const mediaViewerSources = obj2.getMediaViewerSources(closure_0(12224).getMedia(channelDetailsSearchContext, reversed));
         items = [...items];
-        const obj3 = closure_0(12071);
-        const result = closure_0(9016).prependMediaViewerSources(mediaViewerSources);
-        const MediaViewerSourcesStore = closure_0(9016).MediaViewerSourcesStore;
+        const obj3 = closure_0(12224);
+        const result = closure_0(8988).prependMediaViewerSources(mediaViewerSources);
+        const MediaViewerSourcesStore = closure_0(8988).MediaViewerSourcesStore;
         const field = MediaViewerSourcesStore.getField("sources");
       });
     };
@@ -148,10 +148,10 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
       items = [];
       const found = arr.filter((id) => message(11).compare(id.id, closure_1_8) < 0);
       const arraySpreadResult = HermesBuiltin.arraySpread(items2, HermesBuiltin.arraySpread(closure_1_10, 0));
-      const obj = closure_0(12071);
-      HermesBuiltin.arraySpread(obj.getMediaViewerSources(closure_0(12071).getMedia(channelDetailsSearchContext, found)), arraySpreadResult);
-      const obj2 = closure_0(12071);
-      const result = closure_0(9016).updateMediaViewerSources(items);
+      const obj = closure_0(12224);
+      HermesBuiltin.arraySpread(obj.getMediaViewerSources(closure_0(12224).getMedia(channelDetailsSearchContext, found)), arraySpreadResult);
+      const obj2 = closure_0(12224);
+      const result = closure_0(8988).updateMediaViewerSources(items);
     });
   };
   obj2.thumbnailsPerMessage = true;

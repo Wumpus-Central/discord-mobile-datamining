@@ -1,6 +1,6 @@
-// === Module 7959: TieredTenureBadgeUtils ===
+// === Module 7931: TieredTenureBadgeUtils ===
 
-// Module 7959 (TieredTenureBadgeUtils)
+// Module 7931 (TieredTenureBadgeUtils)
 import _modDef2177 from "module_2177" /* 2177 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;

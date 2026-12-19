@@ -1,6 +1,6 @@
-// === Module 11098: InAppNotificationContext ===
+// === Module 11264: InAppNotificationContext ===
 
-// Module 11098 (InAppNotificationContext)
+// Module 11264 (InAppNotificationContext)
 import noop from "module_19" /* 19 */;
 
 let context = noop.createContext(undefined);

@@ -1,8 +1,8 @@
-// === Module 20874: useConjureServerApplicationIds ===
+// === Module 20830: useConjureServerApplicationIds ===
 
-// Module 20874 (useConjureServerApplicationIds)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5720 */;
-import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 10998 */;
+// Module 20830 (useConjureServerApplicationIds)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
+import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11143 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 

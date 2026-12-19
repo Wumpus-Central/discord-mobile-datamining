@@ -1,6 +1,6 @@
-// === Module 14062: useAutocompleter ===
+// === Module 14130: useAutocompleter ===
 
-// Module 14062 (useAutocompleter)
+// Module 14130 (useAutocompleter)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ export default function useAutocompleter(searchOptions) {
   searchOptions = searchOptions.searchOptions;
   dependencyMap = undefined;
   [tmp2, c1] = noop.useState({ results: [], query: "", isSearching: false });
-  const tmp3 = searchOptions(6814)(() => {
+  const tmp3 = searchOptions(6786)(() => {
     let obj = new searchOptions(_undefined[3])((results, query) => {
       obj = { results, query, isSearching: obj.isSearching };
       c1(obj);

@@ -1,7 +1,7 @@
-// === Module 13113: useCheckpointPressSound ===
+// === Module 13185: useCheckpointPressSound ===
 
-// Module 13113 (useCheckpointPressSound)
-import useCheckpointSoundDefault from "useCheckpointSound" /* 12916 */;
+// Module 13185 (useCheckpointPressSound)
+import useCheckpointSoundDefault from "useCheckpointSound" /* 12988 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

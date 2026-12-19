@@ -1,9 +1,9 @@
-// === Module 5235: GuildRoleRecord ===
+// === Module 5207: GuildRoleRecord ===
 
-// Module 5235 (GuildRoleRecord)
+// Module 5207 (GuildRoleRecord)
 import applyDefault from "apply" /* 12 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
-import PlainRecord from "PlainRecord" /* 5192 */;
+import PlainRecord from "PlainRecord" /* 5164 */;
 import size from "module_2" /* 2 */;
 
 const TypeTag = PlainRecord.TypeTag;

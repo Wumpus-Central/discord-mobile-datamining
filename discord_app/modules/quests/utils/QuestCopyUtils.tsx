@@ -1,12 +1,12 @@
-// === Module 9966: QuestCopyUtils ===
+// === Module 9938: QuestCopyUtils ===
 
-// Module 9966 (QuestCopyUtils)
+// Module 9938 (QuestCopyUtils)
 import util from "util" /* 1114 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import captureAdUserAction from "captureAdUserAction" /* 9845 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
 import size from "module_2" /* 2 */;
 
 ({ QuestHomeSortMethods: c2, RewardFilterTypes: c3, TaskFilterTypes: closure_4 } = QuestConstants);

@@ -1,12 +1,12 @@
-// === Module 15610: RoleSubscriptionsOnboardingGuildPickerFeatureSpec ===
+// === Module 15670: RoleSubscriptionsOnboardingGuildPickerFeatureSpec ===
 
-// Module 15610 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
+// Module 15670 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import ExperimentStore from "ExperimentStore" /* 5753 */;
+import ExperimentStore from "ExperimentStore" /* 5725 */;
 
 require = fn;
-const isGuildOwner = fn(5197).isGuildOwner;
+const isGuildOwner = fn(5169).isGuildOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_role_subscriptions/ui/RoleSubscriptionsOnboardingGuildPickerFeatureSpec.tsx");
 
@@ -26,12 +26,12 @@ export default {
       let result = closure_1_3(guild, arg1);
       if (result) {
         const obj2 = { guild, isOwner: true, canManageGuildRoleSubscriptions: true, isUserInCreatorMonetizationEligibleCountry: null, shouldRestrictUpdatingRoleSubscriptionSettings: null };
-        const obj = closure_1_0(7844);
-        obj2.isUserInCreatorMonetizationEligibleCountry = closure_1_0(7845).isUserInCreatorMonetizationEligibleCountry();
-        const obj3 = closure_1_0(7845);
-        obj2.shouldRestrictUpdatingRoleSubscriptionSettings = closure_1_0(5252).shouldRestrictUpdatingCreatorMonetizationSettings(guild.id);
+        const obj = closure_1_0(7816);
+        obj2.isUserInCreatorMonetizationEligibleCountry = closure_1_0(7817).isUserInCreatorMonetizationEligibleCountry();
+        const obj3 = closure_1_0(7817);
+        obj2.shouldRestrictUpdatingRoleSubscriptionSettings = closure_1_0(5224).shouldRestrictUpdatingCreatorMonetizationSettings(guild.id);
         result = obj.canSeeGuildRoleSubscriptionSettings(obj2);
-        const obj4 = closure_1_0(5252);
+        const obj4 = closure_1_0(5224);
       }
       return result;
     }, [], initialize.statesWillNeverBeEqual);

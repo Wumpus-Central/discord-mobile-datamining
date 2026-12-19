@@ -1,6 +1,6 @@
-// === Module 5459: ? ===
+// === Module 5431: ? ===
 
-// Module 5459
+// Module 5431
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx");

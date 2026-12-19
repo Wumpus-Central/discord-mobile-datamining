@@ -1,19 +1,19 @@
-// === Module 15987: ActivityTrackingStore ===
+// === Module 16045: ActivityTrackingStore ===
 
-// Module 15987 (ActivityTrackingStore)
+// Module 16045 (ActivityTrackingStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6033 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11997 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6005 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11080 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import DetectableGameStore from "DetectableGameStore" /* 2167 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2171 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 
 require = fn;
 function stopActivity(applicationId) {
@@ -69,7 +69,7 @@ function updateActivity(applicationId) {
   ActivitiesActionCreatorsDefault.updateActivity(obj3);
   applicationId.updatedAt = timestamp;
   if (null == dependencyMap[applicationId.applicationId]) {
-    const interval = new tmp3(5174).Interval();
+    const interval = new tmp3(5146).Interval();
     tmp11[applicationId.applicationId] = interval;
     interval.start(closure_12, () => {
       updateActivity(closure_0);

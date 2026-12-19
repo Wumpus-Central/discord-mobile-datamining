@@ -1,12 +1,12 @@
-// === Module 14116: GiftingBadgeProgress ===
+// === Module 14184: GiftingBadgeProgress ===
 
-// Module 14116 (GiftingBadgeProgress)
+// Module 14184 (GiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2996 from "module_2996" /* 2996 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10612 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10613 */;
+import _modDef2966 from "module_2966" /* 2966 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10585 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10586 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,10 +20,10 @@ function GiftingBadgeProgressBar(percent) {
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
-let closure_4 = fn(9007).getSingleRequirementThreshold;
+let closure_4 = fn(8979).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", padding: nativeDefault.space.PX_16 }, content: null, progressBarTrack: null, progressBarFill: null, labels: null };
 let obj3 = { flexDirection: "row", alignItems: "center", padding: nativeDefault.space.PX_16 };
 obj2.content = { flex: 1, paddingHorizontal: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_4 };
@@ -77,7 +77,7 @@ export default function GiftingBadgeProgress(title) {
     const obj8 = { variant: "body-xs/normal", color: "text-muted", children: null };
     const intl = util.intl;
     const obj9 = { count: progress, threshold: tmp6 };
-    obj8.children = intl.format(_modDef2996.iIpfQe, obj9);
+    obj8.children = intl.format(_modDef2966.iIpfQe, obj9);
     tmp16Result = hasOwnProperty(Text_Text.Text, obj8);
   }
   obj7.children = tmp16Result;

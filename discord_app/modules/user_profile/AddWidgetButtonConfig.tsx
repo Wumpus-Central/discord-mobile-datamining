@@ -1,15 +1,15 @@
-// === Module 16167: AddWidgetButtonConfig ===
+// === Module 16224: AddWidgetButtonConfig ===
 
-// Module 16167 (AddWidgetButtonConfig)
+// Module 16224 (AddWidgetButtonConfig)
 import util from "util" /* 1114 */;
-import _modDef2672 from "module_2672" /* 2672 */;
-import SampleGameWidgetData from "SampleGameWidgetData" /* 16168 */;
+import _modDef2674 from "module_2674" /* 2674 */;
+import SampleGameWidgetData from "SampleGameWidgetData" /* 16225 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 
 require = fn;
-const WIDGET_TITLES_BY_TYPE = fn(7956).WIDGET_TITLES_BY_TYPE;
+const WIDGET_TITLES_BY_TYPE = fn(7928).WIDGET_TITLES_BY_TYPE;
 const dependencyMap = {
-  [fn(7954).WidgetType.FAVORITE_GAMES]: {
+  [fn(7926).WidgetType.FAVORITE_GAMES]: {
     placeholder() {
       return { variant: "details", applicationId: SampleGameWidgetData.SampleGameIds.LEAGUE_OF_LEGENDS };
     },
@@ -18,7 +18,7 @@ const dependencyMap = {
       return intl.string(util.t.xJtdIm);
     }
   },
-  [fn(7954).WidgetType.CURRENT_GAMES]: {
+  [fn(7926).WidgetType.CURRENT_GAMES]: {
     placeholder() {
       return { variant: "details", applicationId: SampleGameWidgetData.SampleGameIds.VALORANT };
     },
@@ -27,7 +27,7 @@ const dependencyMap = {
       return intl.string(util.t.Ae8tRi);
     }
   },
-  [fn(7954).WidgetType.PLAYED_GAMES]: {
+  [fn(7926).WidgetType.PLAYED_GAMES]: {
     placeholder() {
       const obj = { variant: "grid", applicationIds: null };
       items = [SampleGameWidgetData.SampleGameIds.PEAK, SampleGameWidgetData.SampleGameIds.BATTLEFIELD_6, SampleGameWidgetData.SampleGameIds.REPO, SampleGameWidgetData.SampleGameIds.BALDURS_GATE_3];
@@ -39,7 +39,7 @@ const dependencyMap = {
       return intl.string(util.t["pBR+4j"]);
     }
   },
-  [fn(7954).WidgetType.WANT_TO_PLAY_GAMES]: {
+  [fn(7926).WidgetType.WANT_TO_PLAY_GAMES]: {
     placeholder() {
       const obj = { variant: "grid", applicationIds: null };
       items = [SampleGameWidgetData.SampleGameIds.MARVEL_RIVALS, SampleGameWidgetData.SampleGameIds.WORLD_OF_WARCRAFT, SampleGameWidgetData.SampleGameIds.RUST, SampleGameWidgetData.SampleGameIds.SILKSONG];
@@ -51,7 +51,7 @@ const dependencyMap = {
       return intl.string(util.t.NtoBi1);
     }
   },
-  [fn(7954).WidgetType.APPLICATION]: {
+  [fn(7926).WidgetType.APPLICATION]: {
     placeholder(applicationId) {
       return { variant: "application-widget", applicationId: applicationId.applicationId };
     },
@@ -68,13 +68,13 @@ const dependencyMap = {
       return intl.formatToPlainString(util.t.KfGahB, { applicationName });
     }
   },
-  [fn(7954).WidgetType.CLIPS_GALLERY]: {
+  [fn(7926).WidgetType.CLIPS_GALLERY]: {
     placeholder() {
       return { variant: "clips-gallery" };
     },
     getAriaLabel() {
       const intl = util.intl;
-      return intl.string(_modDef2672["7AVpta"]);
+      return intl.string(_modDef2674["7AVpta"]);
     }
   }
 };

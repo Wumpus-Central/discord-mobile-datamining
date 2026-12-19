@@ -1,7 +1,7 @@
-// === Module 16815: SettingBlocklistStore ===
+// === Module 16872: SettingBlocklistStore ===
 
-// Module 16815 (SettingBlocklistStore)
-import ZustandStore from "ZustandStore" /* 5925 */;
+// Module 16872 (SettingBlocklistStore)
+import ZustandStore from "ZustandStore" /* 5897 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => {

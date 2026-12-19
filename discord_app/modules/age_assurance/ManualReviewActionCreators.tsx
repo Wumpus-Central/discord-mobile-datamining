@@ -1,10 +1,10 @@
-// === Module 8343: ManualReviewActionCreators ===
+// === Module 8315: ManualReviewActionCreators ===
 
-// Module 8343 (ManualReviewActionCreators)
+// Module 8315 (ManualReviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8140 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8112 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -32,7 +32,7 @@ let closure_14 = async function _handleManualReviewCta() {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -154,7 +154,7 @@ let closure_14 = async function _handleManualReviewCta() {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const SafetyToastType = fn(8112).SafetyToastType;
+const SafetyToastType = fn(8084).SafetyToastType;
 const ManualReviewStatus = { IN_PROGRESS: "in_progress", SUBMITTED: "submitted", DECIDED_TEEN: "decided_teen" };
 const MINUTE = DurationsDefault.Millis.MINUTE;
 let c11 = false;

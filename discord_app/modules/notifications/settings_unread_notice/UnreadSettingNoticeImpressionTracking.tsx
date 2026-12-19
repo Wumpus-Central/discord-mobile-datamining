@@ -1,8 +1,8 @@
-// === Module 11940: UnreadSettingNoticeImpressionTracking ===
+// === Module 12094: UnreadSettingNoticeImpressionTracking ===
 
-// Module 11940 (UnreadSettingNoticeImpressionTracking)
+// Module 12094 (UnreadSettingNoticeImpressionTracking)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5862 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings_unread_notice/UnreadSettingNoticeImpressionTracking.tsx");

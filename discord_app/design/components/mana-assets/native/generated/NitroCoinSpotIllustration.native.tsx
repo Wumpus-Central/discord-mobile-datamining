@@ -1,42 +1,51 @@
-// === Module 9648: NitroCoinSpotIllustration ===
+// === Module 9620: NitroCoinSpotIllustration ===
 
-// Module 9648 (NitroCoinSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7052 */;
-import _modDef9649 from "module_9649" /* 9649 */;
-import _modDef9650 from "module_9650" /* 9650 */;
-import _modDef9651 from "module_9651" /* 9651 */;
+// Module 9620 (NitroCoinSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7024 */;
+import _modDef9621 from "module_9621" /* 9621 */;
+import _modDef9622 from "module_9622" /* 9622 */;
+import _modDef9623 from "module_9623" /* 9623 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+class NitroCoinSpotIllustration {
+  constructor(arg0) {
+    width = global.width;
+    height = global.height;
+    num = global.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = global);
+    if (num === undefined) {
+      num = 1;
+    }
+    c2 = num;
+    items = [, , ];
+    items[0] = width;
+    items[1] = height;
+    items[2] = num;
+    memo = closure_3.useMemo(() => {
+      const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      return assetHelpers.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
+    tmp2 = height(c2[6]);
+    obj2 = width(c2[5]);
+    obj.source = obj2.getAssetSource(closure_5);
+    obj.style = memo;
+    obj.accessible = accessible;
+    obj.accessibilityLabel = accessibilityLabel;
+    obj3 = width(c2[5]);
+    obj.resizeMode = obj3.getAssetResizeMode(resizeMode);
+    return jsx(tmp2, obj);
+  }
+}
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef9649 }, 3: null };
-let obj2 = { uri: _modDef9649 };
-obj[2] = { uri: _modDef9650 };
-const obj3 = { uri: _modDef9650 };
-obj[3] = { uri: _modDef9651 };
+let obj = { 1: null, 2: { uri: _modDef9621 }, 3: null };
+let obj2 = { uri: _modDef9621 };
+obj[2] = { uri: _modDef9622 };
+const obj3 = { uri: _modDef9622 };
+obj[3] = { uri: _modDef9623 };
+NitroCoinSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroCoinSpotIllustration.native.tsx");
 
-export function NitroCoinSpotIllustration(width) {
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  items = [width, height, num];
-  const memo = noop.useMemo(() => {
-    const size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    return assetHelpers.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  const tmp2 = height(num[6]);
-  obj.source = width(num[5]).getAssetSource(obj);
-  obj.style = memo;
-  obj.accessible = accessible;
-  obj.accessibilityLabel = accessibilityLabel;
-  const obj2 = width(num[5]);
-  obj.resizeMode = width(num[5]).getAssetResizeMode(resizeMode);
-  return <tmp2 fadeDuration={0} source={null} style={null} accessible={null} accessibilityLabel={null} resizeMode={null} />;
-}
+export { NitroCoinSpotIllustration };

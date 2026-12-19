@@ -1,6 +1,6 @@
-// === Module 5867: ReanimatedConstants ===
+// === Module 5839: ReanimatedConstants ===
 
-// Module 5867 (ReanimatedConstants)
+// Module 5839 (ReanimatedConstants)
 import _mod1661 from "module_1661" /* 1661 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// === Module 7566: DefaultChannelUtils ===
+// === Module 7538: DefaultChannelUtils ===
 
-// Module 7566 (DefaultChannelUtils)
+// Module 7538 (DefaultChannelUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const require = globalThis.__r;
 

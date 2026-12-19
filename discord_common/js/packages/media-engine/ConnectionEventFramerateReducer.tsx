@@ -1,8 +1,8 @@
-// === Module 5568: ConnectionEventFramerateReducer ===
+// === Module 5540: ConnectionEventFramerateReducer ===
 
-// Module 5568 (ConnectionEventFramerateReducer)
+// Module 5540 (ConnectionEventFramerateReducer)
 import logger_Logger from "logger/Logger" /* 4 */;
-import Constants from "Constants" /* 5531 */;
+import Constants from "Constants" /* 5503 */;
 import size from "module_2" /* 2 */;
 
 ({ SpeakingFlags: c2, VIDEO_QUALITY_FRAMRATE_NOT_SPEAKING_TIMEOUT: c3 } = Constants);

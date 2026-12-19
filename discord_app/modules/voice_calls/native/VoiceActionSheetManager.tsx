@@ -1,9 +1,9 @@
-// === Module 9236: VoiceActionSheetManager ===
+// === Module 9208: VoiceActionSheetManager ===
 
-// Module 9236 (VoiceActionSheetManager)
+// Module 9208 (VoiceActionSheetManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 
 let require = fn;
@@ -16,9 +16,9 @@ class VoiceActionSheetManager extends tmp2 {
       const channel = applyArgumentsResult.channel;
       if (null != channel) {
         DispatcherDefault.wait(() => {
-          const result = applyArgumentsResult(9234).dismissVoiceChannelScreens(channel);
-          const obj = applyArgumentsResult(9234);
-          applyArgumentsResult(9234).openChannelCallModal(channel);
+          const result = applyArgumentsResult(9206).dismissVoiceChannelScreens(channel);
+          const obj = applyArgumentsResult(9206);
+          applyArgumentsResult(9206).openChannelCallModal(channel);
         });
         applyArgumentsResult.terminate();
       }

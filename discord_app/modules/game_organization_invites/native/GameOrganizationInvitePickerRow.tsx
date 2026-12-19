@@ -1,24 +1,24 @@
-// === Module 12382: GameOrganizationInvitePickerRow ===
+// === Module 12509: GameOrganizationInvitePickerRow ===
 
-// Module 12382 (GameOrganizationInvitePickerRow)
+// Module 12509 (GameOrganizationInvitePickerRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2704 from "module_2704" /* 2704 */;
-import useToken from "useToken" /* 5846 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import GroupIcon from "GroupIcon" /* 6909 */;
-import TableRow from "TableRow" /* 6952 */;
-import InviteButtonDefault from "InviteButton" /* 10901 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12383 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12384 */;
+import _modDef2706 from "module_2706" /* 2706 */;
+import useToken from "useToken" /* 5818 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import GroupIcon from "GroupIcon" /* 6881 */;
+import TableRow from "TableRow" /* 6924 */;
+import InviteButtonDefault from "InviteButton" /* 10874 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12510 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12511 */;
 import noop from "module_19" /* 19 */;
 
 const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSendStateKey;
 
 require = fn;
-let closure_4 = fn(10899).useInstantInviteSendStates;
-const InviteSendStates = fn(5967).InviteSendStates;
+let closure_4 = fn(10872).useInstantInviteSendStates;
+const InviteSendStates = fn(5939).InviteSendStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -59,7 +59,7 @@ export default noop.memo(function GameOrganizationInvitePickerRow(organization) 
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: null };
       const intl = util.intl;
       const obj7 = { count: memberCount, max: maxMembers };
-      obj6.children = intl.formatToPlainString(_modDef2704.VuENGl, obj7);
+      obj6.children = intl.formatToPlainString(_modDef2706.VuENGl, obj7);
       items1[1] = timestampProducer(Text_Text.Text, obj6);
       obj4.children = items1;
       tmp10 = metroImportDefault(Stack_Stack.Stack, obj4);

@@ -1,16 +1,16 @@
-// === Module 19380: conjureProjectActions ===
+// === Module 19399: conjureProjectActions ===
 
-// Module 19380 (conjureProjectActions)
+// Module 19399 (conjureProjectActions)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import CopyIcon from "CopyIcon" /* 6064 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12773 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19383 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import CopyIcon from "CopyIcon" /* 6036 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 10997 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19402 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ let closure_8 = async function _importIntoProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -119,9 +119,9 @@ let closure_8 = async function _importIntoProject(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(7964);
+const ConjureConnectionStore = fn(7936);
 ({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
-const isProjectOwner = fn(5481).isProjectOwner;
+const isProjectOwner = fn(5453).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/conjureProjectActions.tsx");
 
@@ -131,7 +131,7 @@ export function exportConjureProject(project, fn) {
   }
   React4(project.id);
   const intl = util.intl;
-  hasOwnProperty(project.id, intl.string(_modDef4462.oU20rd));
+  hasOwnProperty(project.id, intl.string(_modDef4434.oU20rd));
 }
 export function importConjureProject(project, dependencyMap) {
   (function importIntoProject() {
@@ -145,14 +145,14 @@ export function importConjureProject(project, dependencyMap) {
     return applyArgumentsResult;
   })(project, dependencyMap).catch(() => {
     const intl = require("util").intl;
-    require("ToastUtils").presentError(intl.string(_modDef4462["Q+l4Hv"]));
+    require("ToastUtils").presentError(intl.string(_modDef4434["Q+l4Hv"]));
   });
 }
 export function copyConjureProjectId(project) {
   ClipboardUtils.copy(project.id);
   const obj3 = { text: null, icon: null };
   const intl = util.intl;
-  obj3.text = intl.string(_modDef4462.CmfaZG);
+  obj3.text = intl.string(_modDef4434.CmfaZG);
   obj3.icon = CopyIcon.CopyIcon;
   ToastActionCreatorsDefault.open("CONJURE_PROJECT_ID_COPIED", obj3);
 }
@@ -169,15 +169,15 @@ export function deleteConjureProject(project, removeTarget) {
     const obj3 = { key: "ConjureProjectDelete", title: null, content: null, confirmText: null, onConfirm: null };
     let intl = require("util").intl;
     const obj4 = { name: project.name };
-    obj3.title = intl.formatToPlainString(_modDef4462.CJBhb2, obj4);
+    obj3.title = intl.formatToPlainString(_modDef4434.CJBhb2, obj4);
     const intl2 = require("util").intl;
-    obj3.content = intl2.string(_modDef4462["0OmrVn"]);
+    obj3.content = intl2.string(_modDef4434["0OmrVn"]);
     const intl3 = require("util").intl;
     obj3.confirmText = intl3.string(require("util").t.oyYWHE);
     obj3.onConfirm = function onConfirm() {
       const result = ConjureActionCreators.deleteProjectInBackground(project.id, () => {
         const intl = project(1114).intl;
-        return project(6045).presentError(intl.string(closure_1_1(4462)["0XDHob"]));
+        return project(6017).presentError(intl.string(closure_1_1(4434)["0XDHob"]));
       });
     };
     require("AlertModal").showConfirmModal(obj3);

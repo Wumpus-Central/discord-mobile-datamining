@@ -1,6 +1,6 @@
-// === Module 13681: ? ===
+// === Module 13752: ? ===
 
-// Module 13681
+// Module 13752
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BrushIllocon-2x.png.js");

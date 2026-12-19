@@ -1,7 +1,7 @@
-// === Module 6749: MemberVerificationAlertCancelPending ===
+// === Module 6721: MemberVerificationAlertCancelPending ===
 
-// Module 6749 (MemberVerificationAlertCancelPending)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6750 */;
+// Module 6721 (MemberVerificationAlertCancelPending)
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6722 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -35,13 +35,13 @@ export default function MemberVerificationAlertCancelPending(guildId) {
     confirmText = intl3.string(tmp7(1114).t.OzHPde);
   }
   const obj2 = { children: null };
-  const items1 = [closure_4(guildId(5869).Button, { variant: "destructive", text: confirmText, onPress: callback }), ];
+  const items1 = [closure_4(guildId(5841).Button, { variant: "destructive", text: confirmText, onPress: callback }), ];
   const obj3 = { text: null, variant: "secondary", onPress: null };
   const intl4 = tmp7(1114).intl;
   obj3.text = intl4.string(guildId(1114).t.bANR0R);
   obj3.onPress = onClose;
-  items1[1] = closure_4(guildId(5869).Button, obj3);
+  items1[1] = closure_4(guildId(5841).Button, obj3);
   obj2.children = items1;
   obj.buttons = closure_6(closure_5, obj2);
-  return closure_4(onClose(6746), obj);
+  return closure_4(onClose(6718), obj);
 };

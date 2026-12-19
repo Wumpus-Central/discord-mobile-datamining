@@ -1,9 +1,9 @@
-// === Module 17691: PaintPaletteIcon ===
+// === Module 17748: PaintPaletteIcon ===
 
-// Module 17691 (PaintPaletteIcon)
+// Module 17748 (PaintPaletteIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod17692 from "module_17692" /* 17692 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod17749 from "module_17749" /* 17749 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PaintPaletteIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17692, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17749, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

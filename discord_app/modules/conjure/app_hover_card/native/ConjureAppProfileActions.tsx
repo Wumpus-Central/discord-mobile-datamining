@@ -1,11 +1,11 @@
-// === Module 12605: ConjureAppProfileActions ===
+// === Module 12689: ConjureAppProfileActions ===
 
-// Module 12605 (ConjureAppProfileActions)
+// Module 12689 (ConjureAppProfileActions)
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10971 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12607 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12627 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12628 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11107 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12691 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12706 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12707 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const ConjureAppProfileActions = "ConjureAppProfileActions";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { actions: { flexDirection: "row", flexWrap: "wrap", marginHorizontal: -nativeDefault.space.PX_4, rowGap: nativeDefault.space.PX_8 }, action: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", marginHorizontal: -nativeDefault.space.PX_4, rowGap: nativeDefault.space.PX_8 };
 obj2.action = { flexGrow: 1, minWidth: "50%", maxWidth: "100%", paddingHorizontal: nativeDefault.space.PX_4 };
@@ -71,7 +71,7 @@ export default function ConjureAppProfileActions(arg0) {
         const obj9 = { style: tmp.action, children: null };
         const obj10 = { variant: "primary", size: "md", grow: true, text: null, onPress: null };
         const intl = require("util").intl;
-        obj10.text = intl.string(require("module_4462").XWgAfc);
+        obj10.text = intl.string(require("module_4434").XWgAfc);
         obj10.onPress = function onPress() {
           closure_1_1();
           openConjureSharedProjectRemixSheetDefault(copyProject, require, copyTicket);
@@ -83,9 +83,9 @@ export default function ConjureAppProfileActions(arg0) {
       const obj11 = { style: tmp.action, children: null };
       const intl2 = require("util").intl;
       if (null != linkRemix) {
-        let ORN9V2 = require("module_4462")["wjP/aC"];
+        let ORN9V2 = require("module_4434")["wjP/aC"];
       } else {
-        ORN9V2 = require("module_4462").ORN9V2;
+        ORN9V2 = require("module_4434").ORN9V2;
       }
       const obj12 = {
         variant: "secondary",

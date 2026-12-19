@@ -1,19 +1,19 @@
-// === Module 21400: AppShare ===
+// === Module 21362: AppShare ===
 
-// Module 21400 (AppShare)
+// Module 21362 (AppShare)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
-import useMountEffectDefault from "useMountEffect" /* 5864 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6004 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6691 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9119 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9864 */;
-import ShareFlowDefault from "ShareFlow" /* 15617 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16628 */;
-import AppContainerDefault from "AppContainer" /* 16790 */;
-import AppToastContainerDefault from "AppToastContainer" /* 20256 */;
-import ShareUnavailableScreenDefault from "ShareUnavailableScreen" /* 21401 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
+import useMountEffectDefault from "useMountEffect" /* 5836 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6663 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9091 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9836 */;
+import ShareFlowDefault from "ShareFlow" /* 15677 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16685 */;
+import AppContainerDefault from "AppContainer" /* 16847 */;
+import AppToastContainerDefault from "AppToastContainer" /* 20213 */;
+import ShareUnavailableScreenDefault from "ShareUnavailableScreen" /* 21363 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -22,10 +22,10 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(6166);
-const ShareStore = fn(16622);
+const AnalyticsTrackingStore = fn(6138);
+const ShareStore = fn(16679);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13601).MultiAccountSwitchLocation;
+let closure_8 = fn(13672).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -62,8 +62,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13604);
-        closure_0(13604).switchAccount(targetUserId, false, constants.SHARE_EXTENSION).then(() => {
+        const obj = closure_0(13675);
+        closure_0(13675).switchAccount(targetUserId, false, constants.SHARE_EXTENSION).then(() => {
           closure_1_3(true);
         });
       }, 18);
@@ -141,7 +141,7 @@ export default function AppShare(targetUserId) {
     tmp23Result = closure_9(ShareFlowDefault, obj6);
     tmp25 = closure_9;
   } else {
-    tmp23Result = closure_9(tmp9(7504).SceneLoadingIndicator, {});
+    tmp23Result = closure_9(tmp9(7476).SceneLoadingIndicator, {});
     tmp25 = closure_9;
   }
   const items5 = [tmp23Result, tmp25(require("MainShared").ActionSheetContainer, { appEntryKey: share }), tmp25(AppToastContainerDefault, { appChrome: false }), tmp25(require("AlertModal").AlertModalContainer, {})];

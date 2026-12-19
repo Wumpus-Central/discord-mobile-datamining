@@ -1,6 +1,6 @@
-// === Module 7526: useFastestListPropsEstimatedListSize ===
+// === Module 7498: useFastestListPropsEstimatedListSize ===
 
-// Module 7526 (useFastestListPropsEstimatedListSize)
+// Module 7498 (useFastestListPropsEstimatedListSize)
 import useWindowDimensions from "useWindowDimensions" /* 1502 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

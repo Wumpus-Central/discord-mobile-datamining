@@ -1,8 +1,8 @@
-// === Module 14625: useIsVideoBackgroundEnabled ===
+// === Module 14694: useIsVideoBackgroundEnabled ===
 
-// Module 14625 (useIsVideoBackgroundEnabled)
+// Module 14694 (useIsVideoBackgroundEnabled)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useIsVideoBackgroundSupportedDefault from "useIsVideoBackgroundSupported" /* 14626 */;
+import useIsVideoBackgroundSupportedDefault from "useIsVideoBackgroundSupported" /* 14695 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_backgrounds/useIsVideoBackgroundEnabled.tsx");

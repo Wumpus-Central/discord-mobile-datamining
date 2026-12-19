@@ -1,6 +1,6 @@
-// === Module 10957: conjureProjectSaveQueue ===
+// === Module 10937: conjureProjectSaveQueue ===
 
-// Module 10957 (conjureProjectSaveQueue)
+// Module 10937 (conjureProjectSaveQueue)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_2 = async function _settle() {
@@ -32,7 +32,7 @@ let closure_3 = async function _queueConjureProjectSave(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

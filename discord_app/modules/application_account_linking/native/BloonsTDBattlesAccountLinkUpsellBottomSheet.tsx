@@ -1,15 +1,15 @@
-// === Module 20233: BloonsTDBattlesAccountLinkUpsellBottomSheet ===
+// === Module 20190: BloonsTDBattlesAccountLinkUpsellBottomSheet ===
 
-// Module 20233 (BloonsTDBattlesAccountLinkUpsellBottomSheet)
-import _modDef3942 from "module_3942" /* 3942 */;
-import GameIconDefault from "GameIcon" /* 7772 */;
-import CutoutableAvatarImageDefault from "CutoutableAvatarImage" /* 15804 */;
-import AccountLinkManager from "AccountLinkManager" /* 20228 */;
+// Module 20190 (BloonsTDBattlesAccountLinkUpsellBottomSheet)
+import _modDef3912 from "module_3912" /* 3912 */;
+import GameIconDefault from "GameIcon" /* 7744 */;
+import CutoutableAvatarImageDefault from "CutoutableAvatarImage" /* 15859 */;
+import AccountLinkManager from "AccountLinkManager" /* 20185 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-let closure_5 = fn(7766).ApplicationAccountLinkingConstants;
+let closure_5 = fn(7738).ApplicationAccountLinkingConstants;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -20,19 +20,19 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
   items = [UserStore];
   const stateFromStores = BLOONS_TD_BATTLES_2_APPLICATION_ID(563).useStateFromStores(items, () => currentUser.getCurrentUser());
   const obj = BLOONS_TD_BATTLES_2_APPLICATION_ID(563);
-  const accountLinkBottomSheetStyles = BLOONS_TD_BATTLES_2_APPLICATION_ID(20234).useAccountLinkBottomSheetStyles();
+  const accountLinkBottomSheetStyles = BLOONS_TD_BATTLES_2_APPLICATION_ID(20191).useAccountLinkBottomSheetStyles();
   BLOONS_TD_BATTLES_2_APPLICATION_ID = closure_5.BLOONS_TD_BATTLES_2_APPLICATION_ID;
-  const obj2 = BLOONS_TD_BATTLES_2_APPLICATION_ID(20234);
-  const getOrFetchApplication = BLOONS_TD_BATTLES_2_APPLICATION_ID(7768).useGetOrFetchApplication(BLOONS_TD_BATTLES_2_APPLICATION_ID);
-  const bloonsTDBattlesUpsellExperiment = BLOONS_TD_BATTLES_2_APPLICATION_ID(20235).bloonsTDBattlesUpsellExperiment;
+  const obj2 = BLOONS_TD_BATTLES_2_APPLICATION_ID(20191);
+  const getOrFetchApplication = BLOONS_TD_BATTLES_2_APPLICATION_ID(7740).useGetOrFetchApplication(BLOONS_TD_BATTLES_2_APPLICATION_ID);
+  const bloonsTDBattlesUpsellExperiment = BLOONS_TD_BATTLES_2_APPLICATION_ID(20192).bloonsTDBattlesUpsellExperiment;
   [][0] = BLOONS_TD_BATTLES_2_APPLICATION_ID;
   if (null != stateFromStores) {
     if (null != getOrFetchApplication) {
       const obj4 = { align: "flex-start", direction: "vertical", spacing: 24, style: accountLinkBottomSheetStyles.content, children: null };
-      const obj5 = { game: getOrFetchApplication, size: tmp(7772).GameIconSizes.LARGE };
-      const items1 = [closure_6(GameIconDefault, obj5), closure_6(tmp(20238).UnionOrbsIcon, {}), ];
-      const obj6 = { guildId: "Array", user: stateFromStores, size: "default", "aria-label": "M4 12H1v1h3v-1Z" };
-      obj6.size = tmp(15804).AvatarSizes.XXLARGE;
+      const obj5 = { game: getOrFetchApplication, size: tmp(7744).GameIconSizes.LARGE };
+      const items1 = [closure_6(GameIconDefault, obj5), closure_6(tmp(20195).UnionOrbsIcon, {}), ];
+      const obj6 = { guildId: "Array", user: stateFromStores, size: "default", "aria-label": "2026-11-mobile-voice-message-playback-speed" };
+      obj6.size = tmp(15859).AvatarSizes.XXLARGE;
       let username;
       if (stateFromStores != null) {
         username = stateFromStores.username;
@@ -41,22 +41,22 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
       obj6["aria-label"] = username;
       items1[2] = closure_6(CutoutableAvatarImageDefault, obj6);
       obj7.children = items1;
-      const items2 = [closure_7(tmp(5854).Stack, obj7), ];
+      const items2 = [closure_7(tmp(5826).Stack, obj7), ];
       const obj8 = { justify: "center", children: null };
       const obj9 = { variant: "heading-xl/semibold", color: "text-strong", style: accountLinkBottomSheetStyles.text, children: null };
       const intl = tmp(1114).intl;
       const obj10 = { orbCount: bloonsTDBattlesUpsellExperiment.useConfig({ location: "AccountLinkUpsellBottomSheet" }).orbQuantity, applicationName: getOrFetchApplication.name };
-      obj9.children = intl.format(_modDef3942.T0vNuI, obj10);
-      const items3 = [closure_6(tmp(5855).Text, obj9), ];
+      obj9.children = intl.format(_modDef3912.T0vNuI, obj10);
+      const items3 = [closure_6(tmp(5827).Text, obj9), ];
       const obj11 = { variant: "body-md/medium", color: "text-subtle", style: accountLinkBottomSheetStyles.text, children: null };
       const intl2 = tmp(1114).intl;
-      obj11.children = intl2.string(_modDef3942["ru+EPb"]);
-      items3[1] = closure_6(tmp(5855).Text, obj11);
+      obj11.children = intl2.string(_modDef3912["ru+EPb"]);
+      items3[1] = closure_6(tmp(5827).Text, obj11);
       obj8.children = items3;
-      items2[1] = closure_7(tmp(5854).Stack, obj8);
+      items2[1] = closure_7(tmp(5826).Stack, obj8);
       obj4.children = items2;
-      const obj12 = { markAsDismissed: markAsDismissed.markAsDismissed, application: getOrFetchApplication, body: closure_7(tmp(5854).Stack, obj4), onSuccess: tmp6 };
-      return closure_6(tmp(20234).AccountLinkUpsellBottomSheet, obj12);
+      const obj12 = { markAsDismissed: markAsDismissed.markAsDismissed, application: getOrFetchApplication, body: closure_7(tmp(5826).Stack, obj4), onSuccess: tmp6 };
+      return closure_6(tmp(20191).AccountLinkUpsellBottomSheet, obj12);
     }
   }
   return null;

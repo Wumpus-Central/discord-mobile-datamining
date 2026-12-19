@@ -1,13 +1,13 @@
-// === Module 9736: GameProfileFloatingNav ===
+// === Module 9708: GameProfileFloatingNav ===
 
-// Module 9736 (GameProfileFloatingNav)
+// Module 9708 (GameProfileFloatingNav)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import native from "native" /* 9273 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9737 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14795 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import native from "native" /* 9245 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9709 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14864 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -108,19 +108,19 @@ function FloatingNav(navigation) {
   GameProfileFloatingNavTsx1.__workletHash = 15050593289877;
   GameProfileFloatingNavTsx1.__initData = tmp11;
   if (isGameProfileCommunitiesMobileEnabled) {
-    let obj3 = { tab: tmp4(9543).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(8026).GameControllerIcon, label: null };
+    let obj3 = { tab: tmp4(9515).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(7998).GameControllerIcon, label: null };
     const intl = tmp4(1114).intl;
     obj3.label = intl.string(tmp4(1114).t.qHmbyh);
     const items3 = [obj3, ];
-    let obj4 = { tab: tmp4(9543).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6909).GroupIcon, label: null };
+    let obj4 = { tab: tmp4(9515).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6881).GroupIcon, label: null };
     const intl2 = tmp4(1114).intl;
     obj4.label = intl2.string(tmp4(1114).t["3xFZEo"]);
     items3[1] = obj4;
     const obj5 = { style: tmp3.wrap, pointerEvents: "box-none", onLayout: navigation.onLayout, children: null };
     const obj6 = { colors: memo, style: tmp3.scrim, pointerEvents: "none" };
-    const items4 = [closure_7(tmp(5882), obj6), ];
+    const items4 = [closure_7(tmp(5854), obj6), ];
     const obj7 = { style: tmp3.pill, accessibilityRole: "tablist", children: null };
-    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(tmp4(9273).BackgroundBlurFill, {}) };
+    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(tmp4(9245).BackgroundBlurFill, {}) };
     const items5 = [closure_7(closure_5, obj8), ];
     const obj9 = { style: tmp3.pillRow, children: null };
     const obj10 = { style: null, pointerEvents: "none" };
@@ -145,7 +145,7 @@ function FloatingNav(navigation) {
           }, tab);
         })
     };
-    items7[1] = closure_7(tmp4(14795).YouScreenNavIconMeasurer, obj11);
+    items7[1] = closure_7(tmp4(14864).YouScreenNavIconMeasurer, obj11);
     obj9.children = items7;
     items5[1] = closure_8(closure_5, obj9);
     obj7.children = items5;
@@ -167,7 +167,7 @@ const PX_48 = nativeDefault.space.PX_48;
 const PX_6 = nativeDefault.space.PX_6;
 const Easing = fn(1661).Easing;
 let closure_13 = Easing.inOut(fn(1661).Easing.cubic);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_14 = createStyles.createStyles((bottom) => {
   const obj = { wrap: null, scrim: null, pill: null, pillBlur: null, pillRow: null, selection: null, item: null, label: null };
   const obj2 = {};

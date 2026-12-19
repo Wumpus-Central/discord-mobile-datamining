@@ -1,9 +1,9 @@
-// === Module 14903: HomeIcon ===
+// === Module 14972: HomeIcon ===
 
-// Module 14903 (HomeIcon)
+// Module 14972 (HomeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod14904 from "module_14904" /* 14904 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod14973 from "module_14973" /* 14973 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HomeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14904, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14973, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

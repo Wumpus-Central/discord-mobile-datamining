@@ -1,6 +1,6 @@
-// === Module 17789: getDisplayNameStylesGradientLocations ===
+// === Module 17846: getDisplayNameStylesGradientLocations ===
 
-// Module 17789 (getDisplayNameStylesGradientLocations)
+// Module 17846 (getDisplayNameStylesGradientLocations)
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1400 */;
 import size from "module_2" /* 2 */;

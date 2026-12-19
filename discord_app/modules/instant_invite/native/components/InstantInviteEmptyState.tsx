@@ -1,18 +1,18 @@
-// === Module 10855: InstantInviteEmptyState ===
+// === Module 10828: InstantInviteEmptyState ===
 
-// Module 10855 (InstantInviteEmptyState)
+// Module 10828 (InstantInviteEmptyState)
 import nativeDefault from "native" /* 575 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7415 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10837 */;
-import _modDef10856 from "module_10856" /* 10856 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7387 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10810 */;
+import _modDef10829 from "module_10829" /* 10829 */;
 import noop from "module_19" /* 19 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10836 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10809 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { padding: 16 }, emptyStateContainer: { padding: 0, marginBottom: 16 }, emptyStateArt: { marginBottom: 16 }, emptyStateTitle: { marginBottom: 4 }, linkContainer: { maxWidth: "100%", flexDirection: "row", marginBottom: 8, gap: 8 }, inviteInput: { flexShrink: 1 }, expireCaption: { marginBottom: 16 }, settingsButton: null };
 let size = { width: 48, height: 48, justifyContent: "center", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs };
 obj2.settingsButton = size;
@@ -28,7 +28,7 @@ export default function InstantInviteEmptyState(link) {
   items = [CreateInviteModalStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => inviteSettings.getInviteSettings());
   const obj2 = { style: tmp.container, children: null };
-  const obj3 = { containerStyle: tmp.emptyStateContainer, imageStyle: tmp.emptyStateArt, titleStyle: tmp.emptyStateTitle, source: _modDef10856, title: null, body: null };
+  const obj3 = { containerStyle: tmp.emptyStateContainer, imageStyle: tmp.emptyStateArt, titleStyle: tmp.emptyStateTitle, source: _modDef10829, title: null, body: null };
   const intl = stateFromStores(1114).intl;
   obj3.title = intl.string(stateFromStores(1114).t.tQc0l8);
   const intl2 = stateFromStores(1114).intl;
@@ -49,8 +49,8 @@ export default function InstantInviteEmptyState(link) {
   obj6.accessibilityLabel = intl3.string(stateFromStores(1114).t["3D5yo/"]);
   obj6.onPress = onPressSettings;
   obj6.style = tmp.settingsButton;
-  obj6.children = closure_5(stateFromStores(10857).SettingsIcon, {});
-  items2[1] = closure_5(stateFromStores(6961).PressableOpacity, obj6);
+  obj6.children = closure_5(stateFromStores(10830).SettingsIcon, {});
+  items2[1] = closure_5(stateFromStores(6933).PressableOpacity, obj6);
   obj4.children = items2;
   items1[1] = closure_6(View, obj4);
   const obj7 = { style: tmp.expireCaption, variant: "body-xs/medium", color: "text-muted", children: null };
@@ -61,7 +61,7 @@ export default function InstantInviteEmptyState(link) {
     const intl5 = tmp2(1114).intl;
     obj8.text = intl5.string(tmp2(1114).t.Ej3B3Y);
     obj8.onPress = onShare;
-    items1[3] = closure_5(tmp2(5869).Button, obj8);
+    items1[3] = closure_5(tmp2(5841).Button, obj8);
     obj2.children = items1;
     return closure_6(View, obj2);
   } else {

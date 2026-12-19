@@ -1,11 +1,11 @@
-// === Module 20682: InteractionIframeModal ===
+// === Module 20638: InteractionIframeModal ===
 
-// Module 20682 (InteractionIframeModal)
+// Module 20638 (InteractionIframeModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import makeIframeIdDefault from "makeIframeId" /* 14499 */;
-import closeIFrameModalDefault from "closeIFrameModal" /* 20683 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import makeIframeIdDefault from "makeIframeId" /* 14568 */;
+import closeIFrameModalDefault from "closeIFrameModal" /* 20639 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const BotTagTypes = fn(1367).BotTagTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, flex: 1 }, header: { flexDirection: "row", padding: 16, justifyContent: "space-between", alignItems: "center" }, headerCenterContainer: { flexDirection: "column", alignItems: "center" }, headerTitleContainer: { flexDirection: "row", marginBottom: 2 }, closeButton: { marginEnd: 8 }, spacerView: { marginStart: 8, width: 32 }, botTag: { marginStart: 4 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

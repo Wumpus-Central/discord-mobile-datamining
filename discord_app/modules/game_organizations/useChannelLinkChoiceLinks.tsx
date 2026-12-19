@@ -1,14 +1,14 @@
-// === Module 21045: useChannelLinkChoiceLinks ===
+// === Module 21004: useChannelLinkChoiceLinks ===
 
-// Module 21045 (useChannelLinkChoiceLinks)
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+// Module 21004 (useChannelLinkChoiceLinks)
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_5 = fn(21024).GameOrganizationChannelLinkType;
+let closure_5 = fn(20983).GameOrganizationChannelLinkType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/useChannelLinkChoiceLinks.tsx");
 
@@ -26,8 +26,8 @@ export default function useChannelLinkChoiceLinks(arr, arg1) {
       channel = channel.getChannel(tmp.existing_channel_id);
       let str = "";
       if (null != channel) {
-        str = closure_0(5952).computeChannelName(channel, UserStore, items2);
-        const obj = closure_0(5952);
+        str = closure_0(5924).computeChannelName(channel, UserStore, items2);
+        const obj = closure_0(5924);
       }
       return str;
     }

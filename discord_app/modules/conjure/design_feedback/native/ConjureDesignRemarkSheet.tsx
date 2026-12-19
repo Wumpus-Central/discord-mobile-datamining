@@ -1,19 +1,19 @@
-// === Module 19485: ConjureDesignRemarkSheet ===
+// === Module 19442: ConjureDesignRemarkSheet ===
 
-// Module 19485 (ConjureDesignRemarkSheet)
+// Module 19442 (ConjureDesignRemarkSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19486 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19443 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7964).sendUserMessage;
+const sendUserMessage = fn(7936).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const ConjureDesignRemarkSheet = "ConjureDesignRemarkSheet";
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { content: { gap: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 }, actions: null };
 let obj3 = { gap: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
 obj2.actions = { flexDirection: "row", gap: nativeDefault.space.PX_8 };

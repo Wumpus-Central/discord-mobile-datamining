@@ -1,6 +1,6 @@
-// === Module 14533: nativeShellOrigin ===
+// === Module 14602: nativeShellOrigin ===
 
-// Module 14533 (nativeShellOrigin)
+// Module 14602 (nativeShellOrigin)
 import size from "module_2" /* 2 */;
 
 const shell = "shell";

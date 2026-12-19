@@ -1,8 +1,8 @@
-// === Module 15925: requestReviewModal ===
+// === Module 15983: requestReviewModal ===
 
-// Module 15925 (requestReviewModal)
+// Module 15983 (requestReviewModal)
 import LoggerDefault from "Logger" /* 3 */;
-import NativeAppRatingRequestModuleDefault from "NativeAppRatingRequestModule" /* 15926 */;
+import NativeAppRatingRequestModuleDefault from "NativeAppRatingRequestModule" /* 15984 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_4 = async function _requestReviewModal() {
@@ -16,7 +16,7 @@ let closure_4 = async function _requestReviewModal() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

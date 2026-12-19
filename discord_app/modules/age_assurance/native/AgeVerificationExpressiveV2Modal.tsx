@@ -1,15 +1,15 @@
-// === Module 8177: AgeVerificationExpressiveV2Modal ===
+// === Module 8149: AgeVerificationExpressiveV2Modal ===
 
-// Module 8177 (AgeVerificationExpressiveV2Modal)
+// Module 8149 (AgeVerificationExpressiveV2Modal)
 import nativeDefault from "native" /* 575 */;
 import user from "user" /* 1404 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5992 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8135 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8160 */;
-import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8161 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8132 */;
+import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8133 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -72,7 +72,7 @@ function MethodsScreen(onClose) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -402,11 +402,11 @@ function MethodsScreen(onClose) {
   return tmp20Result;
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const TRUSTED_PROVIDERS_URL = fn(5991).TRUSTED_PROVIDERS_URL;
+const TRUSTED_PROVIDERS_URL = fn(5963).TRUSTED_PROVIDERS_URL;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" }, container: { alignSelf: "stretch" }, header: { textAlign: "center" }, loadingContainer: null, emptyContainer: null, footer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" };
 obj2.loadingContainer = { marginTop: nativeDefault.space.PX_24 };

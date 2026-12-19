@@ -1,9 +1,9 @@
-// === Module 19109: useVoicePanelDockMicLive ===
+// === Module 19166: useVoicePanelDockMicLive ===
 
-// Module 19109 (useVoicePanelDockMicLive)
-import timing_timing from "timing/timing" /* 5881 */;
+// Module 19166 (useVoicePanelDockMicLive)
+import timing_timing from "timing/timing" /* 5853 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const require = globalThis.__r;
 

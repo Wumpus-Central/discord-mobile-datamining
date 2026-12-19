@@ -1,10 +1,10 @@
-// === Module 17478: OrbsArcadeGameContextMenu ===
+// === Module 17534: OrbsArcadeGameContextMenu ===
 
-// Module 17478 (OrbsArcadeGameContextMenu)
+// Module 17534 (OrbsArcadeGameContextMenu)
 import util from "util" /* 1114 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10572 */;
-import RefreshIcon from "RefreshIcon" /* 12621 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17443 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10545 */;
+import RefreshIcon from "RefreshIcon" /* 12700 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -55,9 +55,9 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17446).trackOrbsArcadeCtaClicked(id, game(17446).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17446).OrbsArcadeCtaLocation.GAME_TILE, surface);
-      const obj = game(17446);
-      const result1 = game(17447).openOrbsArcadeInfoSheet(id.id, surface);
+      const result = game(17502).trackOrbsArcadeCtaClicked(id, game(17502).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17502).OrbsArcadeCtaLocation.GAME_TILE, surface);
+      const obj = game(17502);
+      const result1 = game(17503).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;
@@ -89,7 +89,7 @@ export default function OrbsArcadeGameContextMenu(game) {
   } else {
     items4 = [memo];
   }
-  return jsx(game(10159).ContextMenu, {
+  return jsx(game(10131).ContextMenu, {
     items: items4,
     triggerOnTap: true,
     children(ref) {
@@ -98,12 +98,12 @@ export default function OrbsArcadeGameContextMenu(game) {
       const merged1 = Object.assign(merged);
       obj.variant = "secondary-overlay";
       obj.size = "sm";
-      obj.icon = surface(8016);
+      obj.icon = surface(7988);
       const intl = game(1114).intl;
       obj.accessibilityLabel = intl.string(game(1114).t.reWgFH);
       const intl2 = game(1114).intl;
       obj.accessibilityHint = intl2.string(game(1114).t.hd0b7t);
-      return jsx(game(8201).IconButton, { ref: ref.ref });
+      return jsx(game(8173).IconButton, { ref: ref.ref });
     }
   });
 };

@@ -1,6 +1,6 @@
-// === Module 10339: ? ===
+// === Module 10312: ? ===
 
-// Module 10339
+// Module 10312
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/activated/img_nitro_tier_2_activated_dark-3x.png.js");

@@ -1,6 +1,6 @@
-// === Module 6271: InteractionCallbackError ===
+// === Module 6243: InteractionCallbackError ===
 
-// Module 6271 (InteractionCallbackError)
+// Module 6243 (InteractionCallbackError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/errors/InteractionCallbackError.tsx");

@@ -30,7 +30,7 @@ let closure_5 = async function _deliverStorageValue() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -60,7 +60,7 @@ let closure_5 = async function _deliverStorageValue() {
         } else {
           closure_2(value);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp8) {
         c4 = tmp;
@@ -240,7 +240,7 @@ prototype["asyncGetRaw"] = function asyncGetRaw(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

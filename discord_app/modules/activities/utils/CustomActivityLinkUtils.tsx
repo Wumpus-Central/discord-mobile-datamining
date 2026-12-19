@@ -1,9 +1,9 @@
-// === Module 15086: CustomActivityLinkUtils ===
+// === Module 15155: CustomActivityLinkUtils ===
 
-// Module 15086 (CustomActivityLinkUtils)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
+// Module 15155 (CustomActivityLinkUtils)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15087 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15156 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -34,7 +34,7 @@ let closure_7 = async function _fetchCustomActivityLink(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ let closure_8 = async function _getCustomActivityLinkParams(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -236,7 +236,7 @@ function loadCustomActivityLink(id, linkId) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -279,7 +279,7 @@ function loadCustomActivityLink(id, linkId) {
                       }
                     }
                     c3 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } catch (tmp24) {
                   c3 = tmp;

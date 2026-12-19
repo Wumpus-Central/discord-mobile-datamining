@@ -1,30 +1,30 @@
-// === Module 10097: showUploadFileSizeError ===
+// === Module 10069: showUploadFileSizeError ===
 
-// Module 10097 (showUploadFileSizeError)
+// Module 10069 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
-import _modDef3036 from "module_3036" /* 3036 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import FileSizeUtils from "FileSizeUtils" /* 6014 */;
-import UploadUtils from "UploadUtils" /* 6666 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6667 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6676 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 10098 */;
-import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 10099 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10100 */;
-import FileUploadAlertType2 from "FileUploadAlertType" /* 10101 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10102 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10103 */;
+import _modDef3006 from "module_3006" /* 3006 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import FileSizeUtils from "FileSizeUtils" /* 5986 */;
+import UploadUtils from "UploadUtils" /* 6638 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6639 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6648 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10070 */;
+import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 10071 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10072 */;
+import FileUploadAlertType2 from "FileUploadAlertType" /* 10073 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10075 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5332).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5304).FileUploadErrorTypes;
 const PremiumConstants = fn(1393);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
 const size = fn(2);
@@ -118,7 +118,7 @@ export default function showUploadFileSizeError(arg0) {
       const intl4 = util.intl;
       const stringResult2 = intl4.string(util.t["/tGlcj"]);
       if (tmp2Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
-        let fxEKdS = _modDef3036["pWVgH/"];
+        let fxEKdS = _modDef3006["pWVgH/"];
       } else {
         fxEKdS = util.t.fxEKdS;
       }

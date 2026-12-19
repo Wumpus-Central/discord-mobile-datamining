@@ -5,7 +5,7 @@ import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
-import _modDef4846 from "module_4846" /* 4846 */;
+import _modDef4818 from "module_4818" /* 4818 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -364,7 +364,7 @@ const obj24 = {
   angle: 135,
   getName() {
     const intl = util.intl;
-    return intl.string(_modDef4846["+xs8ZP"]);
+    return intl.string(_modDef4818["+xs8ZP"]);
   },
   midpointPercentage: 35,
   unsupported_overlayOpacityMultiplier: 0.8

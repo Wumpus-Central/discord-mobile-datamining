@@ -1,9 +1,9 @@
-// === Module 10251: BoostGemIcon ===
+// === Module 10224: BoostGemIcon ===
 
-// Module 10251 (BoostGemIcon)
+// Module 10224 (BoostGemIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod10252 from "module_10252" /* 10252 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod10225 from "module_10225" /* 10225 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BoostGemIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10252, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10225, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

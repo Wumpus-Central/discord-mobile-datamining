@@ -1,9 +1,9 @@
-// === Module 8131: GuildTemplateTooltipActionCreators ===
+// === Module 8103: GuildTemplateTooltipActionCreators ===
 
-// Module 8131 (GuildTemplateTooltipActionCreators)
+// Module 8103 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
@@ -23,7 +23,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -55,7 +55,7 @@ export default {
             return obj;
           }
           guildId = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp7) {
           guildId = tmp;
           throw tmp7;

@@ -1,29 +1,29 @@
-// === Module 18567: MainChannels ===
+// === Module 18624: MainChannels ===
 
-// Module 18567 (MainChannels)
+// Module 18624 (MainChannels)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import useChatLayoutDefault from "useChatLayout" /* 5476 */;
-import useRefValueDefault from "useRefValue" /* 6805 */;
-import LayerScope from "LayerScope" /* 7756 */;
-import StartupProfiler from "StartupProfiler" /* 12049 */;
-import useAppFrameDefault from "useAppFrame" /* 12171 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16261 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18554 */;
-import getJankScreenName from "getJankScreenName" /* 18556 */;
-import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 18559 */;
-import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 18570 */;
-import useChannelListWidthDefault from "useChannelListWidth" /* 18571 */;
-import NativeFreezeScreens from "NativeFreezeScreens" /* 18572 */;
-import messages_MessagesDefault from "messages/Messages" /* 18573 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18574 */;
-import RedesignChannelListDefault from "RedesignChannelList" /* 18655 */;
-import HomePanelContent from "HomePanelContent" /* 18887 */;
-import NonCollapsableGestureDetector from "NonCollapsableGestureDetector" /* 18969 */;
+import useChatLayoutDefault from "useChatLayout" /* 5448 */;
+import useRefValueDefault from "useRefValue" /* 6777 */;
+import LayerScope from "LayerScope" /* 7728 */;
+import StartupProfiler from "StartupProfiler" /* 12201 */;
+import useAppFrameDefault from "useAppFrame" /* 12324 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16318 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18611 */;
+import getJankScreenName from "getJankScreenName" /* 18613 */;
+import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 18616 */;
+import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 18627 */;
+import useChannelListWidthDefault from "useChannelListWidth" /* 18628 */;
+import NativeFreezeScreens from "NativeFreezeScreens" /* 18629 */;
+import messages_MessagesDefault from "messages/Messages" /* 18630 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18631 */;
+import RedesignChannelListDefault from "RedesignChannelList" /* 18712 */;
+import HomePanelContent from "HomePanelContent" /* 18944 */;
+import NonCollapsableGestureDetector from "NonCollapsableGestureDetector" /* 19026 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18568 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18625 */;
 
 const StartupProfilerDefault = StartupProfiler;
 
@@ -135,10 +135,10 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ DM_WIDTH: closure_8, ME: closure_9 } = Constants);
-const HOME_DRAWER_SCREEN = fn(18557).HOME_DRAWER_SCREEN;
+const HOME_DRAWER_SCREEN = fn(18614).HOME_DRAWER_SCREEN;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_14 = createStyles.createStyles(() => {
   let flag = arg0;
   if (arg0 === undefined) {

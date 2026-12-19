@@ -1,25 +1,25 @@
-// === Module 19855: MediaGridPlaceholder ===
+// === Module 19812: MediaGridPlaceholder ===
 
-// Module 19855 (MediaGridPlaceholder)
+// Module 19812 (MediaGridPlaceholder)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12071 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19854 */;
-import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19856 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12224 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19811 */;
+import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19813 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9216);
+const SearchConstants = fn(9188);
 ({ MEDIA_NUM_COLUMNS: hasOwnProperty, MEDIA_ITEM_GAP_WIDTH: closure_6, SEARCH_LIST_SECTION_TOP_PADDING, SEARCH_LIST_HORIZONTAL_PADDING } = SearchConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { zIndex: 1, position: "absolute", width: "100%" }, recentsContainer: { position: "relative", paddingHorizontal: SEARCH_LIST_HORIZONTAL_PADDING }, row: { flexDirection: "row" }, section: { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between", textTransform: "none", paddingTop: SEARCH_LIST_SECTION_TOP_PADDING, paddingBottom: 8 }, sectionItem: { borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BORDER_SUBTLE }, sectionText: { opacity: 0 } };
 let closure_9 = createStyles.createStyles(obj2);
 let size = fn(2);

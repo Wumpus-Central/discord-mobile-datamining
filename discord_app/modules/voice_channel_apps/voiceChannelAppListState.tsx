@@ -1,6 +1,6 @@
-// === Module 20058: voiceChannelAppListState ===
+// === Module 20015: voiceChannelAppListState ===
 
-// Module 20058 (voiceChannelAppListState)
+// Module 20015 (voiceChannelAppListState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_apps/voiceChannelAppListState.tsx");

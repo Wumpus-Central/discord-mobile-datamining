@@ -1,6 +1,6 @@
-// === Module 5642: WindowVisibilityUtils ===
+// === Module 5614: WindowVisibilityUtils ===
 
-// Module 5642 (WindowVisibilityUtils)
+// Module 5614 (WindowVisibilityUtils)
 import AppStateStore from "AppStateStore" /* 2126 */;
 
 const AppStates = fn(1071).AppStates;

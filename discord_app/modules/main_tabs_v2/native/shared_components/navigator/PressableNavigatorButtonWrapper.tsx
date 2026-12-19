@@ -1,11 +1,11 @@
-// === Module 9204: PressableNavigatorButtonWrapper ===
+// === Module 9176: PressableNavigatorButtonWrapper ===
 
-// Module 9204 (PressableNavigatorButtonWrapper)
+// Module 9176 (PressableNavigatorButtonWrapper)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import MainTabsV2Constants from "MainTabsV2Constants" /* 9195 */;
-import createStyles from "createStyles" /* 5327 */;
+import MainTabsV2Constants from "MainTabsV2Constants" /* 9167 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = _mod17.View;

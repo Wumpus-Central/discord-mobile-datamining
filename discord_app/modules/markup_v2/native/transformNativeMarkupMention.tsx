@@ -1,11 +1,11 @@
-// === Module 8705: transformNativeMarkupMention ===
+// === Module 8677: transformNativeMarkupMention ===
 
-// Module 8705 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5889 */;
-import MarkupRules from "MarkupRules" /* 6824 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6832 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6849 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8706 */;
+// Module 8677 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5861 */;
+import MarkupRules from "MarkupRules" /* 6796 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6804 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6821 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8678 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -27,9 +27,9 @@ export function transformNativeMention(value, allowGameMentions) {
     obj5.id = str1;
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "apply", everyoneOrHere: true }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "apply", everyoneOrHere: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000245647015541939 }, allowGameMentions);
   } else if ("here" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "apply", everyoneOrHere: true }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "apply", everyoneOrHere: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001501147650326824 }, allowGameMentions);
   } else if ("role" === type) {
     return MarkupRules.hydrateRoleMention(value.value.toString(), allowGameMentions);
   } else if ("game" === type) {

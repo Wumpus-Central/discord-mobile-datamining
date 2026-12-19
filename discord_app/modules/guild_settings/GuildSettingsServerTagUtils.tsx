@@ -1,9 +1,9 @@
-// === Module 9359: GuildSettingsServerTagUtils ===
+// === Module 9331: GuildSettingsServerTagUtils ===
 
-// Module 9359 (GuildSettingsServerTagUtils)
-import GuildTagUtils from "GuildTagUtils" /* 8822 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 9331 (GuildSettingsServerTagUtils)
+import GuildTagUtils from "GuildTagUtils" /* 8794 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;

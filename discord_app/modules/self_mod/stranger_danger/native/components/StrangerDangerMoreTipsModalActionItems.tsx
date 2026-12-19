@@ -1,20 +1,20 @@
-// === Module 11878: StrangerDangerMoreTipsModalActionItems ===
+// === Module 12032: StrangerDangerMoreTipsModalActionItems ===
 
-// Module 11878 (StrangerDangerMoreTipsModalActionItems)
+// Module 12032 (StrangerDangerMoreTipsModalActionItems)
 import util from "util" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 7079 */;
-import EyeIcon from "EyeIcon" /* 7081 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8122 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11856 */;
-import DenyIcon from "DenyIcon" /* 11879 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 7051 */;
+import EyeIcon from "EyeIcon" /* 7053 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12010 */;
+import DenyIcon from "DenyIcon" /* 12033 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const SafetyWarningTypes = fn(10791).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10764).SafetyWarningTypes;
 let jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/stranger_danger/native/components/StrangerDangerMoreTipsModalActionItems.tsx");

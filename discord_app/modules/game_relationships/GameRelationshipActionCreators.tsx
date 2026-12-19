@@ -1,10 +1,10 @@
-// === Module 10734: GameRelationshipActionCreators ===
+// === Module 10707: GameRelationshipActionCreators ===
 
-// Module 10734 (GameRelationshipActionCreators)
+// Module 10707 (GameRelationshipActionCreators)
 import util from "util" /* 1114 */;
-import shared from "shared" /* 5334 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6008 */;
+import shared from "shared" /* 5306 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5980 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -42,7 +42,7 @@ let closure_8 = async function _deleteGameRelationship(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -116,7 +116,7 @@ let closure_9 = async function _removeGameFriend() {
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5334).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = closure_1_0(5306).AccessibilityAnnouncer;
       const intl = closure_1_0(1114).intl;
       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t.zRf8cO));
     }
@@ -131,7 +131,7 @@ let closure_10 = async function _cancelGameFriendRequest() {
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5334).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = closure_1_0(5306).AccessibilityAnnouncer;
       const intl = closure_1_0(1114).intl;
       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t.XMf21q));
     }
@@ -170,7 +170,7 @@ export default {
       const intl = util.intl;
       AccessibilityAnnouncer.announce(intl.string(util.t.taJiuc));
     }).catch((error) => {
-      const aPIError = new onSuccess(6008).APIError(error);
+      const aPIError = new onSuccess(5980).APIError(error);
       let anyErrorMessage = aPIError.getAnyErrorMessage();
       const obj = { title: null, body: null };
       const intl = onSuccess(1114).intl;

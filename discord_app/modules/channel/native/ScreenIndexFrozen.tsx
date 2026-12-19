@@ -1,6 +1,6 @@
-// === Module 5922: ScreenIndexFrozen ===
+// === Module 5894: ScreenIndexFrozen ===
 
-// Module 5922 (ScreenIndexFrozen)
+// Module 5894 (ScreenIndexFrozen)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

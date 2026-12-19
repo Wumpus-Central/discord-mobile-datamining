@@ -1,6 +1,6 @@
-// === Module 12579: useConjureAppProfileCover ===
+// === Module 12664: useConjureAppProfileCover ===
 
-// Module 12579 (useConjureAppProfileCover)
+// Module 12664 (useConjureAppProfileCover)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

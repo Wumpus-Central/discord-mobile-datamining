@@ -1,9 +1,9 @@
-// === Module 9314: PinotDiscoverable ===
+// === Module 9286: PinotDiscoverable ===
 
-// Module 9314 (PinotDiscoverable)
+// Module 9286 (PinotDiscoverable)
 import util from "util" /* 1114 */;
-import _modDef3748 from "module_3748" /* 3748 */;
-import PinotConstants from "PinotConstants" /* 9315 */;
+import _modDef3718 from "module_3718" /* 3718 */;
+import PinotConstants from "PinotConstants" /* 9287 */;
 import size from "module_2" /* 2 */;
 
 const PinotDiscoverableOption = { ALL_CONTENT: "all_content", SUMMARIES: "summaries", MESSAGES: "messages", NONE: "none" };
@@ -14,7 +14,7 @@ const dependencyMap = { [PinotDiscoverableOption.ALL_CONTENT]: 0, [PinotDiscover
 const result = size.fileFinishedImporting("modules/pinot/PinotDiscoverable.tsx");
 
 export { PinotDiscoverableOption };
-export const PINOT_DISCOVERABLE_OPTION_LABELS = { [ALL_CONTENT]: _modDef3748.QsbbMS, [SUMMARIES]: util.t.q21fUr, [MESSAGES]: util.t.OIgYlQ, [NONE]: util.t.PoWNfe };
+export const PINOT_DISCOVERABLE_OPTION_LABELS = { [ALL_CONTENT]: _modDef3718.QsbbMS, [SUMMARIES]: util.t.q21fUr, [MESSAGES]: util.t.OIgYlQ, [NONE]: util.t.PoWNfe };
 export function getPinotDiscoverableFlags(arg0, serverFlags) {
   if (arg0 === obj.NONE) {
     let tmp3 = dependencyMap[arg0];

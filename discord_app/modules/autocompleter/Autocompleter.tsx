@@ -1,20 +1,20 @@
-// === Module 9136: Autocompleter ===
+// === Module 9108: Autocompleter ===
 
-// Module 9136 (Autocompleter)
+// Module 9108 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import _modDef2076 from "module_2076" /* 2076 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5160 */;
-import findCodedLinks from "findCodedLinks" /* 5953 */;
-import CodedLink from "CodedLink" /* 5957 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6199 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6728 */;
-import GuildUtilsDefault from "GuildUtils" /* 6729 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9138 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7874 */;
-import LinkRecord from "LinkRecord" /* 9137 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
+import findCodedLinks from "findCodedLinks" /* 5925 */;
+import CodedLink from "CodedLink" /* 5929 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6171 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6700 */;
+import GuildUtilsDefault from "GuildUtils" /* 6701 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9110 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7846 */;
+import LinkRecord from "LinkRecord" /* 9109 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;
@@ -28,8 +28,8 @@ function getAutocompleterBoosterMap(USER, options) {
   }
   return boosterMap;
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5258).GUILD_VOCAL_CHANNELS_KEY;
-fn(6725).AutocompleterResultTypes;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5230).GUILD_VOCAL_CHANNELS_KEY;
+fn(6697).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");

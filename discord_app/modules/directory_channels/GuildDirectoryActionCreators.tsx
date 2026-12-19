@@ -1,10 +1,10 @@
-// === Module 13524: GuildDirectoryActionCreators ===
+// === Module 13595: GuildDirectoryActionCreators ===
 
-// Module 13524 (GuildDirectoryActionCreators)
+// Module 13595 (GuildDirectoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13511 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13582 */;
 import "debounce";
 import debounce_mod from "debounce" /* 551 */;
 
@@ -73,7 +73,7 @@ let closure_9 = async function _fetchGuildEntriesForIds(arg0) {
     return value;
   })();
 };
-const DirectoryEntryCategories = fn(13513).DirectoryEntryCategories;
+const DirectoryEntryCategories = fn(13584).DirectoryEntryCategories;
 let Endpoints = fn(1071).Endpoints;
 asyncGeneratorStep(async (arg0, category_id) => {
   closure_0 = arg0;
@@ -149,7 +149,7 @@ let closure_0 = asyncGeneratorStep(async (channelId, query) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

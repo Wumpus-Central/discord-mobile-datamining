@@ -1,9 +1,9 @@
-// === Module 16367: Checkbox/Checkbox ===
+// === Module 16424: Checkbox/Checkbox ===
 
-// Module 16367 (Checkbox/Checkbox)
-import FastImageDefault from "FastImage" /* 6051 */;
-import _modDef16368 from "module_16368" /* 16368 */;
-import _modDef16369 from "module_16369" /* 16369 */;
+// Module 16424 (Checkbox/Checkbox)
+import FastImageDefault from "FastImage" /* 6023 */;
+import _modDef16425 from "module_16425" /* 16425 */;
+import _modDef16426 from "module_16426" /* 16426 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
@@ -14,10 +14,10 @@ export default function Checkbox(arg0) {
   ({ style, selected } = arg0);
   const obj = { style, source: null };
   if (selected) {
-    obj.source = _modDef16368;
+    obj.source = _modDef16425;
     let tmp5 = obj;
   } else {
-    obj.source = _modDef16369;
+    obj.source = _modDef16426;
     tmp5 = obj;
   }
   return jsx(FastImageDefault, tmp5);

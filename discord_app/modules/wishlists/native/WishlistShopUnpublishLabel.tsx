@@ -1,12 +1,12 @@
-// === Module 8923: WishlistShopUnpublishLabel ===
+// === Module 8895: WishlistShopUnpublishLabel ===
 
-// Module 8923 (WishlistShopUnpublishLabel)
+// Module 8895 (WishlistShopUnpublishLabel)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Badge from "Badge" /* 6968 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8922 */;
-import createStyles from "createStyles" /* 5327 */;
+import Badge from "Badge" /* 6940 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8894 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

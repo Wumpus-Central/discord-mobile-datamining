@@ -1,8 +1,8 @@
-// === Module 9154: ForwardStaffToNonStaffWarningModal ===
+// === Module 9126: ForwardStaffToNonStaffWarningModal ===
 
-// Module 9154 (ForwardStaffToNonStaffWarningModal)
+// Module 9126 (ForwardStaffToNonStaffWarningModal)
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5781 */;
+import AlertModal from "AlertModal" /* 5753 */;
 import jsxProd from "jsxProd" /* 21 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// === Module 20961: useAddCommandPermissions ===
+// === Module 20917: useAddCommandPermissions ===
 
-// Module 20961 (useAddCommandPermissions)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8412 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8413 */;
-import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 20962 */;
-import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 20964 */;
+// Module 20917 (useAddCommandPermissions)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8384 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
+import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 20918 */;
+import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 20920 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_5 = fn(6825).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_5 = fn(6797).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/useAddCommandPermissions.tsx");
 

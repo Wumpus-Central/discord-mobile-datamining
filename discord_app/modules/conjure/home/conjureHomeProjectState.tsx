@@ -1,16 +1,16 @@
-// === Module 14789: conjureHomeProjectState ===
+// === Module 14858: conjureHomeProjectState ===
 
-// Module 14789 (conjureHomeProjectState)
-import _modDef4462 from "module_4462" /* 4462 */;
-import getTimestampString from "getTimestampString" /* 6279 */;
-import conjureUnread from "conjureUnread" /* 7918 */;
-import conjureProjectMute from "conjureProjectMute" /* 7919 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10959 */;
+// Module 14858 (conjureHomeProjectState)
+import _modDef4434 from "module_4434" /* 4434 */;
+import getTimestampString from "getTimestampString" /* 6251 */;
+import conjureUnread from "conjureUnread" /* 7890 */;
+import conjureProjectMute from "conjureProjectMute" /* 7891 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import ConjureChatStore from "ConjureChatStore" /* 7905 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
 const getTimestampStringDefault = getTimestampString;
@@ -19,7 +19,7 @@ require = fn;
 function getFullFormatterWithWeeks() {
   const obj = {};
   const merged = Object.assign(getTimestampString.getFullFormatter());
-  obj.weeks = _modDef4462["ArVv/D"];
+  obj.weeks = _modDef4434["ArVv/D"];
   return obj;
 }
 function readConjureHomeProjectState(id) {
@@ -194,9 +194,9 @@ export function useConjureProjectItemState(project) {
     num = 0;
   }
   closure_1 = tmp;
-  let result = id(10959).conjureProjectHasBuild(project, null);
+  let result = id(10939).conjureProjectHasBuild(project, null);
   dependencyMap = result;
-  const obj = id(10959);
+  const obj = id(10939);
   items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(items, () => {
     const publishStatus = ConjurePublishStatusStore.getPublishStatus(id);

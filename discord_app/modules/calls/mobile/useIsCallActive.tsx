@@ -1,13 +1,13 @@
-// === Module 8594: useIsCallActive ===
+// === Module 8566: useIsCallActive ===
 
-// Module 8594 (useIsCallActive)
-import CallStore from "CallStore" /* 8130 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+// Module 8566 (useIsCallActive)
+import CallStore from "CallStore" /* 8102 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ParticipantTypes = fn(5521).ParticipantTypes;
+const ParticipantTypes = fn(5493).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/calls/mobile/useIsCallActive.tsx");
 

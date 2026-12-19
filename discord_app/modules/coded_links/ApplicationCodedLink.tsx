@@ -1,10 +1,10 @@
-// === Module 15084: ApplicationCodedLink ===
+// === Module 15153: ApplicationCodedLink ===
 
-// Module 15084 (ApplicationCodedLink)
+// Module 15153 (ApplicationCodedLink)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import CodedLink from "CodedLink" /* 5957 */;
-import storefrontMessageEmbedCodedLink from "storefrontMessageEmbedCodedLink" /* 5976 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13195 */;
+import CodedLink from "CodedLink" /* 5929 */;
+import storefrontMessageEmbedCodedLink from "storefrontMessageEmbedCodedLink" /* 5948 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13267 */;
 import size from "module_2" /* 2 */;
 
 const items = [CodedLink.CodedLinkType.APP_DIRECTORY_PROFILE, CodedLink.CodedLinkType.ACTIVITY_BOOKMARK, CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT, CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT_SKU, CodedLink.CodedLinkType.APP_OAUTH2_LINK];

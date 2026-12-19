@@ -1,12 +1,12 @@
-// === Module 15198: SortableGestureDetector ===
+// === Module 15261: SortableGestureDetector ===
 
-// Module 15198 (SortableGestureDetector)
+// Module 15261 (SortableGestureDetector)
 import _mod1714 from "module_1714" /* 1714 */;
-import NativeViewDefault from "NativeView" /* 6806 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13303 */;
-import SortableAnnouncements from "SortableAnnouncements" /* 15199 */;
-import SortableHaptics from "SortableHaptics" /* 15200 */;
+import NativeViewDefault from "NativeView" /* 6778 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
+import SortableAnnouncements from "SortableAnnouncements" /* 15262 */;
+import SortableHaptics from "SortableHaptics" /* 15263 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

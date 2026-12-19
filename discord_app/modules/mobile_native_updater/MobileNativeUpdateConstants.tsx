@@ -1,6 +1,6 @@
-// === Module 6080: MobileNativeUpdateConstants ===
+// === Module 6052: MobileNativeUpdateConstants ===
 
-// Module 6080 (MobileNativeUpdateConstants)
+// Module 6052 (MobileNativeUpdateConstants)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import hooks from "module_2177" /* 2177 */;
 

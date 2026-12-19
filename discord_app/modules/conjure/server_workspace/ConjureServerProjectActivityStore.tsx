@@ -1,6 +1,6 @@
-// === Module 15906: ConjureServerProjectActivityStore ===
+// === Module 15960: ConjureServerProjectActivityStore ===
 
-// Module 15906 (ConjureServerProjectActivityStore)
+// Module 15960 (ConjureServerProjectActivityStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

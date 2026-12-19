@@ -1,8 +1,8 @@
-// === Module 13199: sharedClientThemeViewed ===
+// === Module 13271: sharedClientThemeViewed ===
 
-// Module 13199 (sharedClientThemeViewed)
+// Module 13271 (sharedClientThemeViewed)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import useTrackImpression from "useTrackImpression" /* 5862 */;
+import useTrackImpression from "useTrackImpression" /* 5834 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/client_themes/native/chat/sharedClientThemeViewed.tsx");

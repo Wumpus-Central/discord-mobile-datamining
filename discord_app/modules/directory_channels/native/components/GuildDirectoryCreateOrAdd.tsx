@@ -1,18 +1,18 @@
-// === Module 13519: GuildDirectoryCreateOrAdd ===
+// === Module 13590: GuildDirectoryCreateOrAdd ===
 
-// Module 13519 (GuildDirectoryCreateOrAdd)
+// Module 13590 (GuildDirectoryCreateOrAdd)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import GuildIconDefault from "GuildIcon" /* 6803 */;
-import TableRow from "TableRow" /* 6952 */;
-import SegmentedControlState from "SegmentedControlState" /* 9391 */;
-import SegmentedControl from "SegmentedControl" /* 9392 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import GuildIconDefault from "GuildIcon" /* 6775 */;
+import TableRow from "TableRow" /* 6924 */;
+import SegmentedControlState from "SegmentedControlState" /* 9363 */;
+import SegmentedControl from "SegmentedControl" /* 9364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13520 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13591 */;
 
 const require = globalThis.__r;
 
@@ -61,10 +61,10 @@ function GuildDirectoryCreateOrAddFooter(handleFooterPress) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6 } = get_ActivityIndicator);
-const GuildDirectoryCreate = fn(13518).GuildDirectoryCreate;
+const GuildDirectoryCreate = fn(13589).GuildDirectoryCreate;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { loadingContainer: { flex: 1, alignItems: "center", justifyContent: "center" }, container: { flex: 1 }, guildIcon: { borderRadius: nativeDefault.radii.sm }, header: { padding: 16, alignItems: "center", justifyContent: "center" }, title: { marginBottom: 8, textAlign: "center" }, description: { textAlign: "center" }, footerSafeAreaContainer: null, footerContainer: null, footerTitle: null, segmentedControl: null };
 let obj3 = { borderRadius: nativeDefault.radii.sm };
 obj.footerSafeAreaContainer = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, position: "absolute", bottom: 0, width: "100%" };
@@ -80,8 +80,8 @@ let closure_12 = noop.memo(function GuildDirectoryEntryEditRow(guild) {
   const tmp = closure_11();
   items = [GuildDirectoryStore];
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildDirectoryStore.getDirectoryEntry(directoryChannelId, guild.id));
-  const obj2 = { label: guild.name, icon: closure_9(directoryChannelId(6803), { style: tmp.guildIcon, guild }), trailing: closure_9(directoryChannelId(13521), { entry: stateFromStores }), start, end };
-  return closure_9(guild(6952).TableRow, obj2);
+  const obj2 = { label: guild.name, icon: closure_9(directoryChannelId(6775), { style: tmp.guildIcon, guild }), trailing: closure_9(directoryChannelId(13592), { entry: stateFromStores }), start, end };
+  return closure_9(guild(6924).TableRow, obj2);
 });
 let closure_13 = noop.memo(function GuildDirectoryEntryAddRow(guild) {
   guild = guild.guild;

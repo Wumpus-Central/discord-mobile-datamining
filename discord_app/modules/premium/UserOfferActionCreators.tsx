@@ -1,13 +1,13 @@
-// === Module 8730: UserOfferActionCreators ===
+// === Module 8702: UserOfferActionCreators ===
 
-// Module 8730 (UserOfferActionCreators)
+// Module 8702 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8731 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6155 */;
-import UserOfferStore from "UserOfferStore" /* 6151 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8703 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6127 */;
+import UserOfferStore from "UserOfferStore" /* 6123 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

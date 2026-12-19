@@ -1,7 +1,7 @@
-// === Module 13800: getApplicationFromBotUserId ===
+// === Module 13871: getApplicationFromBotUserId ===
 
-// Module 13800 (getApplicationFromBotUserId)
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+// Module 13871 (getApplicationFromBotUserId)
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 
 const require = globalThis.__r;
 

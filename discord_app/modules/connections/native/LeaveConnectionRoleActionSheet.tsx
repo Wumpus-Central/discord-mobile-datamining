@@ -1,17 +1,17 @@
-// === Module 12150: LeaveConnectionRoleActionSheet ===
+// === Module 12303: LeaveConnectionRoleActionSheet ===
 
-// Module 12150 (LeaveConnectionRoleActionSheet)
+// Module 12303 (LeaveConnectionRoleActionSheet)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_5 = createStyles.createStyles({ container: { padding: 12 }, marginTop: { marginTop: 8 }, button: { marginTop: 8, marginBottom: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/native/LeaveConnectionRoleActionSheet.tsx");

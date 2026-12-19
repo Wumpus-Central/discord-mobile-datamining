@@ -1,14 +1,14 @@
-// === Module 10830: DetailedGuildIdentityUserRow ===
+// === Module 10803: DetailedGuildIdentityUserRow ===
 
-// Module 10830 (DetailedGuildIdentityUserRow)
+// Module 10803 (DetailedGuildIdentityUserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5951 */;
-import TableRow from "TableRow" /* 6952 */;
-import Form from "Form" /* 8348 */;
-import DiscordTagDefault from "DiscordTag" /* 9405 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
+import TableRow from "TableRow" /* 6924 */;
+import Form from "Form" /* 8320 */;
+import DiscordTagDefault from "DiscordTag" /* 9377 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { mainIdentity: { flexDirection: "row", alignItems: "center" }, primaryAvatar: { marginRight: nativeDefault.space.PX_4 }, mainTag: null };
 let obj3 = { marginRight: nativeDefault.space.PX_4 };
 obj.mainTag = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, fontSize: 12 };

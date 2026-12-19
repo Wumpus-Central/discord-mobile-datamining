@@ -1,26 +1,26 @@
-// === Module 20345: QuestProgressBottomSheet ===
+// === Module 20302: QuestProgressBottomSheet ===
 
-// Module 20345 (QuestProgressBottomSheet)
+// Module 20302 (QuestProgressBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import _modDef8016 from "module_8016" /* 8016 */;
-import IconButton from "IconButton" /* 8201 */;
-import showShareActionSheet from "showShareActionSheet" /* 9118 */;
-import QuestUtils from "QuestUtils" /* 9837 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9966 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10018 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import _modDef7988 from "module_7988" /* 7988 */;
+import IconButton from "IconButton" /* 8173 */;
+import showShareActionSheet from "showShareActionSheet" /* 9090 */;
+import QuestUtils from "QuestUtils" /* 9809 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import QuestStore from "QuestStore" /* 9807 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import QuestStore from "QuestStore" /* 9779 */;
 
 require = fn;
 function contextMenuButton(arg0) {
   const obj = {};
   const merged = Object.assign(arg0);
-  obj.icon = _modDef8016;
+  obj.icon = _modDef7988;
   obj.variant = "secondary-overlay";
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t["UKOtz+"]);
@@ -30,27 +30,27 @@ function contextMenuButton(arg0) {
 function QuestProgressBottomSheet(quest) {
   quest = quest.quest;
   claim = undefined;
-  const isScreenLandscape = quest(10071).useIsScreenLandscape();
+  const isScreenLandscape = quest(10043).useIsScreenLandscape();
   const tmp4 = closure_13(isScreenLandscape);
-  let obj = quest(10071);
-  let obj2 = quest(7768);
-  const getOrFetchApplication = obj2.useGetOrFetchApplication(quest(9854).getActivityApplicationId(quest));
+  let obj = quest(10043);
+  let obj2 = quest(7740);
+  const getOrFetchApplication = obj2.useGetOrFetchApplication(quest(9826).getActivityApplicationId(quest));
   let id;
-  let obj3 = quest(9854);
+  let obj3 = quest(9826);
   if (getOrFetchApplication != null) {
     id = getOrFetchApplication.id;
   }
-  const url = claim(13275)({ applicationId: id, size: 600, names: ["embedded_cover"] }).url;
-  const tmp7 = claim(13275);
-  const questTaskDetails = quest(9840).useQuestTaskDetails(quest);
+  const url = claim(13346)({ applicationId: id, size: 600, names: ["embedded_cover"] }).url;
+  const tmp7 = claim(13346);
+  const questTaskDetails = quest(9812).useQuestTaskDetails(quest);
   const intl = tmp(1114).intl;
   let obj4 = { questName: quest.config.messages.questName };
-  let tmpResult = quest(9840);
+  let tmpResult = quest(9812);
   const formatToPlainStringResult = intl.formatToPlainString(quest(1114).t.EAYZAr, { questName: quest.config.messages.questName });
-  const tmpResult4 = quest(14769);
+  const tmpResult4 = quest(14838);
   const userStatus = quest.userStatus;
   let completedAt;
-  const questsInstructionsToWinReward = tmpResult4.useQuestsInstructionsToWinReward({ quest, taskDetails: questTaskDetails, location: QuestsExperimentLocations.QUEST_ACTIVITY_BOTTOM_SHEET, sourceQuestContent: quest(6204).QuestContent.RUNNING_ACTIVITY });
+  const questsInstructionsToWinReward = tmpResult4.useQuestsInstructionsToWinReward({ quest, taskDetails: questTaskDetails, location: QuestsExperimentLocations.QUEST_ACTIVITY_BOTTOM_SHEET, sourceQuestContent: quest(6176).QuestContent.RUNNING_ACTIVITY });
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
@@ -63,11 +63,11 @@ function QuestProgressBottomSheet(quest) {
     }
     tmp14 = null == claimedAt;
   }
-  let obj5 = { quest, taskDetails: questTaskDetails, location: QuestsExperimentLocations.QUEST_ACTIVITY_BOTTOM_SHEET, sourceQuestContent: quest(6204).QuestContent.RUNNING_ACTIVITY };
-  const isQuestAccessSuspended = quest(9840).useIsQuestAccessSuspended();
-  const tmpResult5 = quest(9840);
-  const tmpResult6 = quest(17520);
-  const questRewardClaimHandler = tmpResult6.useQuestRewardClaimHandler({ quest, questContent: quest(6204).QuestContent.RUNNING_ACTIVITY, sourceQuestContent: quest(6204).QuestContent.RUNNING_ACTIVITY });
+  let obj5 = { quest, taskDetails: questTaskDetails, location: QuestsExperimentLocations.QUEST_ACTIVITY_BOTTOM_SHEET, sourceQuestContent: quest(6176).QuestContent.RUNNING_ACTIVITY };
+  const isQuestAccessSuspended = quest(9812).useIsQuestAccessSuspended();
+  const tmpResult5 = quest(9812);
+  const tmpResult6 = quest(17577);
+  const questRewardClaimHandler = tmpResult6.useQuestRewardClaimHandler({ quest, questContent: quest(6176).QuestContent.RUNNING_ACTIVITY, sourceQuestContent: quest(6176).QuestContent.RUNNING_ACTIVITY });
   ({ isClaiming, claim } = questRewardClaimHandler);
   items = [claim];
   const items1 = [quest.id];
@@ -82,7 +82,7 @@ function QuestProgressBottomSheet(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ function QuestProgressBottomSheet(quest) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp19) {
         c3 = tmp;
@@ -156,21 +156,21 @@ function QuestProgressBottomSheet(quest) {
     const obj9 = { uri: url };
     obj8.source = obj9;
     obj8.style = tmp4.heroImg;
-    tmp24 = closure_11(tmp6(6051), obj8);
+    tmp24 = closure_11(tmp6(6023), obj8);
   }
   const items3 = [tmp24, , , ];
   const obj10 = { style: tmp4.heroGradient, start: null, end: null, colors: null };
-  const obj6 = { quest, questContent: quest(6204).QuestContent.RUNNING_ACTIVITY, sourceQuestContent: quest(6204).QuestContent.RUNNING_ACTIVITY };
+  const obj6 = { quest, questContent: quest(6176).QuestContent.RUNNING_ACTIVITY, sourceQuestContent: quest(6176).QuestContent.RUNNING_ACTIVITY };
   obj10.start = quest(1091).VerticalGradient.START;
   obj10.end = quest(1091).VerticalGradient.END;
   const items4 = ["rgba(0, 0, 0, 0)", closure_14().gradientEnd];
   obj10.colors = items4;
-  items3[1] = closure_11(claim(5882), obj10);
+  items3[1] = closure_11(claim(5854), obj10);
   const obj11 = { style: tmp4.gameTileContainer, children: null };
   const size = { quest, height: null, width: null };
   let num = 80;
   let num2 = 80;
-  const tmp6Result = claim(5882);
+  const tmp6Result = claim(5854);
   if (isScreenLandscape) {
     num2 = 56;
   }
@@ -179,18 +179,18 @@ function QuestProgressBottomSheet(quest) {
     num = 56;
   }
   size.width = num;
-  obj11.children = closure_11(claim(14765), size);
+  obj11.children = closure_11(claim(14834), size);
   items3[2] = closure_11(closure_5, obj11);
   const obj12 = { style: tmp4.contextMenuContainer, children: null };
-  const obj13 = { icon: claim(9373), onPress: callback2, variant: "secondary-overlay", size: "sm", accessibilityLabel: null };
+  const obj13 = { icon: claim(9345), onPress: callback2, variant: "secondary-overlay", size: "sm", accessibilityLabel: null };
   const intl2 = tmp(1114).intl;
   obj13.accessibilityLabel = intl2.string(quest(1114).t.RDE0Sc);
-  const items5 = [closure_11(quest(8201).IconButton, obj13), ];
+  const items5 = [closure_11(quest(8173).IconButton, obj13), ];
   const obj14 = { quest, showShareLink: true, location: QuestsExperimentLocations.QUEST_ACTIVITY_BOTTOM_SHEET, sourceQuestContent: null, children: null };
-  const tmp6Result4 = claim(14765);
-  obj14.sourceQuestContent = quest(6204).QuestContent.RUNNING_ACTIVITY;
+  const tmp6Result4 = claim(14834);
+  obj14.sourceQuestContent = quest(6176).QuestContent.RUNNING_ACTIVITY;
   obj14.children = contextMenuButton;
-  items5[1] = closure_11(claim(17548), obj14);
+  items5[1] = closure_11(claim(17605), obj14);
   obj12.children = items5;
   items3[3] = closure_12(closure_5, obj12);
   obj7.children = items3;
@@ -201,7 +201,7 @@ function QuestProgressBottomSheet(quest) {
   if (isScreenLandscape) {
     str = "heading-sm/semibold";
   }
-  const items7 = [closure_11(quest(5855).Text, { variant: str, color: "mobile-text-heading-primary", children: formatToPlainStringResult }), ];
+  const items7 = [closure_11(quest(5827).Text, { variant: str, color: "mobile-text-heading-primary", children: formatToPlainStringResult }), ];
   const obj17 = { style: tmp4.questDescription, variant: null, color: "text-muted", children: null };
   let str2 = "body-md/normal";
   if (isScreenLandscape) {
@@ -209,9 +209,9 @@ function QuestProgressBottomSheet(quest) {
   }
   obj17.variant = str2;
   obj17.children = questsInstructionsToWinReward;
-  items7[1] = closure_11(quest(5855).Text, obj17);
+  items7[1] = closure_11(quest(5827).Text, obj17);
   obj16.children = items7;
-  const items8 = [closure_12(quest(5854).Stack, obj16), ];
+  const items8 = [closure_12(quest(5826).Stack, obj16), ];
   const obj18 = { direction: "vertical", spacing: claim(575).space.PX_12, style: tmp4.buttonsContainer, children: null };
   const intl3 = tmp(1114).intl;
   const t = tmp(1114).t;
@@ -232,31 +232,31 @@ function QuestProgressBottomSheet(quest) {
   let tmp6Result6;
   if (isQuestAccessSuspended) {
     if (tmp14) {
-      tmp6Result6 = tmp6(17514);
+      tmp6Result6 = tmp6(17570);
     }
   }
   const obj20 = { handleDisabled: true, startExpanded: true, children: null };
   obj19.onPressDisabled = tmp6Result6;
-  const items9 = [closure_11(quest(5869).Button, obj19), ];
+  const items9 = [closure_11(quest(5841).Button, obj19), ];
   const obj21 = { size: "lg", text: null, onPress: null, variant: "secondary", grow: true };
   const intl4 = tmp(1114).intl;
   obj21.text = intl4.string(quest(1114).t.cpT0Cq);
   obj21.onPress = callback3;
-  items9[1] = closure_11(quest(5869).Button, obj21);
+  items9[1] = closure_11(quest(5841).Button, obj21);
   obj18.children = items9;
-  items8[1] = closure_12(quest(5854).Stack, obj18);
+  items8[1] = closure_12(quest(5826).Stack, obj18);
   obj15.children = items8;
   items6[1] = closure_12(closure_5, obj15);
   obj20.children = items6;
-  return closure_12(quest(7748).BottomSheet, obj20);
+  return closure_12(quest(7720).BottomSheet, obj20);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const QuestsExperimentLocations = fn(6201).QuestsExperimentLocations;
-const ActivityPanelModes = fn(5511).ActivityPanelModes;
+const QuestsExperimentLocations = fn(6173).QuestsExperimentLocations;
+const ActivityPanelModes = fn(5483).ActivityPanelModes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let createStyles = fn(5327);
+let createStyles = fn(5299);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = { contentContainer: { display: "flex", paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 }, heroContainer: null, heroImg: null, heroGradient: null, gameTileContainer: null, contextMenuContainer: null, textContainer: null, questDescription: null, buttonsContainer: null };
   let num = 140;
@@ -301,7 +301,7 @@ let closure_13 = createStyles.createStyles((arg0) => {
   obj.buttonsContainer = { paddingTop: PX_161 };
   return obj;
 });
-createStyles = fn(5327);
+createStyles = fn(5299);
 let closure_14 = createStyles.createStyleProperties(() => ({ gradientEnd: nativeDefault.colors.MOBILE_ACTIONSHEET_GRADIENT_BACKGROUND_DEFAULT }));
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestProgressBottomSheet.tsx");
@@ -315,13 +315,13 @@ export default function QuestProgressBottomSheetConnected(questId) {
     const obj2 = {
       overrideVisibility: true,
       questOrQuests: stateFromStores,
-      questContent: tmp(6204).QuestContent.RUNNING_ACTIVITY,
-      sourceQuestContent: tmp(6204).QuestContent.RUNNING_ACTIVITY,
+      questContent: tmp(6176).QuestContent.RUNNING_ACTIVITY,
+      sourceQuestContent: tmp(6176).QuestContent.RUNNING_ACTIVITY,
       children() {
           return closure_2_11(QuestProgressBottomSheet, { quest: stateFromStores });
         }
     };
-    tmp4 = closure_11(tmp(14772).QuestContentImpressionTrackerNative, obj2);
+    tmp4 = closure_11(tmp(14841).QuestContentImpressionTrackerNative, obj2);
   }
   return tmp4;
 };

@@ -1,12 +1,12 @@
-// === Module 8658: getTagProperties ===
+// === Module 8630: getTagProperties ===
 
-// Module 8658 (getTagProperties)
+// Module 8630 (getTagProperties)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
-import MessageConstants from "MessageConstants" /* 5332 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8659 */;
-import isCrosspostDefault from "isCrosspost" /* 8661 */;
-import _modDef8663 from "module_8663" /* 8663 */;
+import MessageConstants from "MessageConstants" /* 5304 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8631 */;
+import isCrosspostDefault from "isCrosspost" /* 8633 */;
+import _modDef8635 from "module_8635" /* 8635 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -35,7 +35,7 @@ export default function getTagProperties(arg0) {
           const intl = util.intl;
           let uri;
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(_modDef8663).uri;
+            uri = Image.resolveAssetSource(_modDef8635).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = intl.string(util.t["9RNkeF"]);
@@ -62,7 +62,7 @@ export default function getTagProperties(arg0) {
         const intl6 = util.intl;
         stringResult2 = intl6.string(util.t.fyE8sH);
       }
-      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "unicodeVersion", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: false, opTagBackgroundColor: false };
+      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "backgroundColor", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: "y", opTagBackgroundColor: "t" };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;
     } else {

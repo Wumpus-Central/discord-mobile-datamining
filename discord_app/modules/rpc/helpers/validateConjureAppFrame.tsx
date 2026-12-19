@@ -1,14 +1,14 @@
-// === Module 16657: validateConjureAppFrame ===
+// === Module 16715: validateConjureAppFrame ===
 
-// Module 16657 (validateConjureAppFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import RPCErrorDefault from "RPCError" /* 7889 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7998 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12448 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16656 */;
+// Module 16715 (validateConjureAppFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 11059 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16713 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 require = fn;
 const RPCErrors = fn(1071).RPCErrors;
@@ -46,10 +46,10 @@ export function isUserScopedConjureApplication(applicationId) {
     return result1;
   }
 }
-export function isVoiceChannelInFrameGuild(frame, channelId) {
+export function isVoiceChannelInFrameGuild(surface, channelId) {
   let guildId;
-  if (frame.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY) {
-    guildId = frame.surface.guildId;
+  if (surface.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY) {
+    guildId = surface.surface.guildId;
   }
   const channel = ChannelStore.getChannel(channelId);
   return null != guildId && null != channel && channel.isGuildVocal() && channel.getGuildId() === guildId;

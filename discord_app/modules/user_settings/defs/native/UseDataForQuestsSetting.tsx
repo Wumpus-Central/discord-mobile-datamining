@@ -1,20 +1,20 @@
-// === Module 18390: UseDataForQuestsSetting ===
+// === Module 18447: UseDataForQuestsSetting ===
 
-// Module 18390 (UseDataForQuestsSetting)
+// Module 18447 (UseDataForQuestsSetting)
 import util from "util" /* 1114 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 18391 */;
-import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18392 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11993 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 18448 */;
+import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18449 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 function useIsDisabled() {
-  let adPersonalizationTogglesDisabled = useAdPersonalizationTogglesDisabled.useAdPersonalizationTogglesDisabled();
-  if (!adPersonalizationTogglesDisabled) {
-    adPersonalizationTogglesDisabled = obj2.useIsParentallyControlled();
+  let adPersonalizationFirstPartyLocked = useAdPersonalizationTogglesDisabled.useAdPersonalizationFirstPartyLocked();
+  if (!adPersonalizationFirstPartyLocked) {
+    adPersonalizationFirstPartyLocked = obj2.useIsParentallyControlled();
   }
-  return adPersonalizationTogglesDisabled;
+  return adPersonalizationFirstPartyLocked;
 }
 function useDataToSupportQuestsSettingValue() {
   const DropsOptedOut = UserSettings.DropsOptedOut;

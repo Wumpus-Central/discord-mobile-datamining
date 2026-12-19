@@ -1,11 +1,11 @@
-// === Module 6198: LegacyTokens ===
+// === Module 6170: LegacyTokens ===
 
-// Module 6198 (LegacyTokens)
+// Module 6170 (LegacyTokens)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5324 */;
-import shared from "shared" /* 5334 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import ColorUtils from "ColorUtils" /* 5296 */;
+import shared from "shared" /* 5306 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const Platform = _mod17.Platform;

@@ -1,23 +1,26 @@
-// === Module 17487: QuestDockGestureContext ===
+// === Module 17543: QuestDockGestureContext ===
 
-// Module 17487 (QuestDockGestureContext)
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13251 */;
+// Module 17543 (QuestDockGestureContext)
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13322 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17484 */;
+import QuestDockStore from "QuestDockStore" /* 17540 */;
 
 const require = fn;
-const QuestDockMode = fn(6201).QuestDockMode;
-const height = fn(17486).QUEST_DOCK_COLLAPSED_HEIGHT;
+const QuestDockMode = fn(6173).QuestDockMode;
+const height = fn(17542).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
-const obj = { questDockWrapperSpecs: null, windowDimensions: null, activeQuestDockMode: null, minExpandedContentHeight: null };
-let ReanimatedHelperTypes = fn(7539);
+const obj = { questDockWrapperSpecs: null, windowDimensions: null, activeQuestDockMode: null, minExpandedContentHeight: null, contentScrollOffset: null, panGestureRef: null };
+let ReanimatedHelperTypes = fn(7511);
 obj.questDockWrapperSpecs = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, x: 0, y: 0, prevDeltaY: 0 });
-ReanimatedHelperTypes = fn(7539);
+ReanimatedHelperTypes = fn(7511);
 obj.windowDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, maxContentHeight: 0, landscape: false });
-ReanimatedHelperTypes = fn(7539);
+ReanimatedHelperTypes = fn(7511);
 obj.activeQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
-ReanimatedHelperTypes = fn(7539);
+ReanimatedHelperTypes = fn(7511);
 obj.minExpandedContentHeight = ReanimatedHelperTypes.createFakeSharedValue(0);
+ReanimatedHelperTypes = fn(7511);
+obj.contentScrollOffset = ReanimatedHelperTypes.createFakeSharedValue(null);
+obj.panGestureRef = { current: "isArray" };
 const context = noop.createContext(obj);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockGestureContext.tsx");
@@ -29,8 +32,6 @@ export const QuestDockGestureContextProvider = noop.memo(function QuestDockGestu
   const size1 = { width: size.width, height: size.height, landscape: size.width > size.height, maxContentHeight: size.height };
   sharedValue = sharedValue(sharedValue2[7]).useSharedValue(size1);
   const obj2 = sharedValue(sharedValue2[7]);
-  const tmp2 = sharedValue;
-  const tmp3 = sharedValue2;
   const youBarHorizontalMargin = sharedValue(sharedValue2[8]).useYouBarHorizontalMargin();
   const obj4 = sharedValue(sharedValue2[8]);
   const safeAreaInsets = sharedValue(sharedValue2[9]).getSafeAreaInsets();
@@ -46,16 +47,19 @@ export const QuestDockGestureContextProvider = noop.memo(function QuestDockGestu
   if (creativeId == null) {
     creativeId = null;
   }
-  sharedValue2 = obj9.useSharedValue(sharedValue(sharedValue2[10]).isSoftDismissed(QuestDockStore.getQuestDockSoftDismissedAt(creativeId)) ? QuestDockMode.SOFT_DISMISSED : QuestDockMode.COLLAPSED);
+  sharedValue2 = obj9.useSharedValue(sharedValue(sharedValue2[10]).isSoftDismissed(sharedValue4.getQuestDockSoftDismissedAt(creativeId)) ? tmp9.SOFT_DISMISSED : tmp9.COLLAPSED);
   const obj10 = sharedValue(sharedValue2[10]);
-  sharedValue3 = tmp2(tmp3[7]).useSharedValue(children.expandedHeight);
+  sharedValue3 = sharedValue(sharedValue2[7]).useSharedValue(children.expandedHeight);
+  const tmp2Result = sharedValue(sharedValue2[7]);
+  sharedValue4 = sharedValue(sharedValue2[7]).useSharedValue(null);
+  const panGestureRef = obj.useRef(undefined);
   items = [sharedValue];
   const effect = obj.useEffect(() => subscribeToWindowDimensionsDefault((arg0) => {
     ({ width, height } = arg0);
     const size = { width, height, landscape: width > height, maxContentHeight: height };
     const result = sharedValue.set(size);
   }), items);
-  const items1 = [sharedValue, sharedValue1, sharedValue2, sharedValue3];
-  const tmp2Result = tmp2(tmp3[7]);
-  return <context.Provider value={sharedValue3.useMemo(() => ({ windowDimensions: sharedValue, questDockWrapperSpecs: sharedValue1, activeQuestDockMode: sharedValue2, minExpandedContentHeight: sharedValue3 }), items1)}>{children.children}</context.Provider>;
+  const items1 = [sharedValue, sharedValue1, sharedValue2, sharedValue3, sharedValue4];
+  const tmp2Result2 = sharedValue(sharedValue2[7]);
+  return <context.Provider value={sharedValue3.useMemo(() => ({ windowDimensions: sharedValue, questDockWrapperSpecs: sharedValue1, activeQuestDockMode: sharedValue2, minExpandedContentHeight: sharedValue3, contentScrollOffset: sharedValue4, panGestureRef }), items1)}>{children.children}</context.Provider>;
 });

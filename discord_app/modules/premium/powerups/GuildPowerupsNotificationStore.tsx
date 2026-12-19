@@ -1,12 +1,12 @@
-// === Module 13696: GuildPowerupsNotificationStore ===
+// === Module 13767: GuildPowerupsNotificationStore ===
 
-// Module 13696 (GuildPowerupsNotificationStore)
+// Module 13767 (GuildPowerupsNotificationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13697 */;
-import GameServerStore from "GameServerStore" /* 8622 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8625 */;
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13768 */;
+import GameServerStore from "GameServerStore" /* 8594 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8597 */;
 
 require = fn;
 let closure_5 = {};

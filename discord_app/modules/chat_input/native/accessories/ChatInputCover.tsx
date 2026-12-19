@@ -1,6 +1,6 @@
-// === Module 13471: ChatInputCover ===
+// === Module 13542: ChatInputCover ===
 
-// Module 13471 (ChatInputCover)
+// Module 13542 (ChatInputCover)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

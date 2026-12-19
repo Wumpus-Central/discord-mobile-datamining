@@ -1,29 +1,29 @@
-// === Module 12585: ConjureRecipientFrame ===
+// === Module 12670: ConjureRecipientFrame ===
 
-// Module 12585 (ConjureRecipientFrame)
+// Module 12670 (ConjureRecipientFrame)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6797 */;
-import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12586 */;
-import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12590 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12592 */;
-import FrameStackLevel from "FrameStackLevel" /* 12596 */;
-import conjureShareIncludesDefault from "conjureShareIncludes" /* 12598 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12600 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12671 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12674 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12676 */;
+import FrameStackLevel from "FrameStackLevel" /* 12680 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 12682 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12684 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const FrameLayoutModes = fn(5509).FrameLayoutModes;
+const FrameLayoutModes = fn(5481).FrameLayoutModes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { stage: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginHorizontal: -nativeDefault.space.PX_16, justifyContent: "center" }, notice: null, rows: null, row: null, name: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginHorizontal: -nativeDefault.space.PX_16, justifyContent: "center" };
 obj2.notice = { padding: nativeDefault.space.PX_12 };
@@ -67,9 +67,9 @@ export default function ConjureRecipientFrame(shared) {
     const obj5 = { spacing: nativeDefault.space.PX_12, align: "center", style: tmp3.notice, children: null };
     const intl3 = util.intl;
     if ("pending" === state) {
-      let ierTQT = _modDef4462.ierTQT;
+      let ierTQT = _modDef4434.ierTQT;
     } else {
-      const tmpResult2 = _modDef4462;
+      const tmpResult2 = _modDef4434;
       ierTQT = demo ? tmpResult2.X0c9Bw : tmpResult2.yP8QfR;
     }
     const obj6 = { variant: "body-md/normal", color: "text-default", accessibilityRole: "alert", children: intl3.string(ierTQT) };
@@ -80,7 +80,7 @@ export default function ConjureRecipientFrame(shared) {
       const intl = tmp15(1114).intl;
       obj7.text = intl.string(tmp15(1114).t["5911Lb"]);
       obj7.onPress = retry;
-      tmp10Result3 = hasOwnProperty(tmp15(5869).Button, obj7);
+      tmp10Result3 = hasOwnProperty(tmp15(5841).Button, obj7);
     }
     items1[1] = tmp10Result3;
     obj5.children = items1;
@@ -92,8 +92,8 @@ export default function ConjureRecipientFrame(shared) {
   if (demo) {
     const obj8 = { variant: "body-sm/normal", color: "text-subtle", style: tmp3.notice, children: null };
     const intl2 = tmp15(1114).intl;
-    obj8.children = intl2.string(_modDef4462["cYSEh+"]);
-    tmp10Result4 = hasOwnProperty(tmp15(5855).Text, obj8);
+    obj8.children = intl2.string(_modDef4434["cYSEh+"]);
+    tmp10Result4 = hasOwnProperty(tmp15(5827).Text, obj8);
   }
   children[1] = tmp10Result4;
   return timestampProducer(View, { children });
@@ -108,7 +108,7 @@ export function ConjureShareIncludes(shared) {
     let obj = { spacing: nativeDefault.space.PX_8, children: null };
     const obj2 = { variant: "body-sm/medium", color: "text-subtle", children: null };
     const intl = require("util").intl;
-    obj2.children = intl.string(_modDef4462.BqNMms);
+    obj2.children = intl.string(_modDef4434.BqNMms);
     items = [closure_5(require("Text/Text").Text, obj2), ];
     const obj3 = {
       style: tmp.rows,

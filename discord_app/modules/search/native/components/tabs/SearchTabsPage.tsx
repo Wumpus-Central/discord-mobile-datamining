@@ -1,22 +1,22 @@
-// === Module 19845: SearchTabsPage ===
+// === Module 19802: SearchTabsPage ===
 
-// Module 19845 (SearchTabsPage)
+// Module 19802 (SearchTabsPage)
 import _modDef38 from "module_38" /* 38 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9023 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11795 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11797 */;
-import RecentScreenDefault from "RecentScreen" /* 19846 */;
-import PeopleScreenDefault from "PeopleScreen" /* 19915 */;
-import MembersScreenDefault from "MembersScreen" /* 19917 */;
-import ChannelsScreenDefault from "ChannelsScreen" /* 19923 */;
-import MediaScreenDefault from "MediaScreen" /* 19924 */;
-import FilesScreenDefault from "FilesScreen" /* 19933 */;
-import LinksScreenDefault from "LinksScreen" /* 19935 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19942 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 19946 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11949 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11951 */;
+import RecentScreenDefault from "RecentScreen" /* 19803 */;
+import PeopleScreenDefault from "PeopleScreen" /* 19872 */;
+import MembersScreenDefault from "MembersScreen" /* 19874 */;
+import ChannelsScreenDefault from "ChannelsScreen" /* 19880 */;
+import MediaScreenDefault from "MediaScreen" /* 19881 */;
+import FilesScreenDefault from "FilesScreen" /* 19890 */;
+import LinksScreenDefault from "LinksScreen" /* 19892 */;
+import MessagesScreenDefault from "MessagesScreen" /* 19899 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 19903 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const require = fn;
 function SearchTabsPage(selectMediaTab) {
@@ -38,8 +38,8 @@ function SearchTabsPage(selectMediaTab) {
     return ChannelStore.getChannel(channelId);
   });
   const obj = searchContext(504);
-  const isChannelSpoilerGated = searchContext(6026).useIsChannelSpoilerGated(stateFromStores);
-  searchContext(5998);
+  const isChannelSpoilerGated = searchContext(5998).useIsChannelSpoilerGated(stateFromStores);
+  searchContext(5970);
   if (tmp2) {
     if (tab !== SearchTabs.MEMBERS) {
       if (searchContext.type === SearchTypes.GUILD_CHANNEL) {
@@ -75,7 +75,7 @@ function SearchTabsPage(selectMediaTab) {
       return jsx(LinksScreenDefault, { tab, searchContext, isFocused, width });
     } else if (SearchTabs.THREADS === tab) {
       const obj12 = { searchContext };
-      return jsx(searchContext(19936).SearchTabsThreadScreen, { searchContext });
+      return jsx(searchContext(19893).SearchTabsThreadScreen, { searchContext });
     } else if (SearchTabs.MESSAGES === tab) {
       const obj26 = { tab, searchContext, isFocused };
       return jsx(MessagesScreenDefault, { tab, searchContext, isFocused });
@@ -88,13 +88,13 @@ function SearchTabsPage(selectMediaTab) {
   } else {
     return null;
   }
-  const obj2 = searchContext(6026);
+  const obj2 = searchContext(5998);
 }
 const View = fn(17).View;
-const SearchTabs = fn(9216).SearchTabs;
+const SearchTabs = fn(9188).SearchTabs;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_10 = createStyles.createStyles({ container: { flex: 1 } });
 let context = noop.createContext(undefined);
 const size = fn(2);

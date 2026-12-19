@@ -1,11 +1,11 @@
-// === Module 6264: EphemeralMessageStore ===
+// === Module 6236: EphemeralMessageStore ===
 
-// Module 6264 (EphemeralMessageStore)
+// Module 6236 (EphemeralMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6237 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 require = fn;
 function dropChannelIfEmpty(channelId, value) {

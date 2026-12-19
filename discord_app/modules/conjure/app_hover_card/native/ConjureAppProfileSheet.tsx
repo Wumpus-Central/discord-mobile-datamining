@@ -1,14 +1,14 @@
-// === Module 12577: ConjureAppProfileSheet ===
+// === Module 12662: ConjureAppProfileSheet ===
 
-// Module 12577 (ConjureAppProfileSheet)
+// Module 12662 (ConjureAppProfileSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12044 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12576 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12631 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12632 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12196 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12661 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12709 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12710 */;
 import noop from "module_19" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 
 require = fn;
 function hideSheet() {
@@ -27,7 +27,7 @@ function Creator(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { state: { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 }, notice: { flexShrink: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 19491: PortalKeyboardRendererComponent ===
+// === Module 19448: PortalKeyboardRendererComponent ===
 
-// Module 19491 (PortalKeyboardRendererComponent)
-import useBackPressHandler from "useBackPressHandler" /* 5849 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8560 */;
+// Module 19448 (PortalKeyboardRendererComponent)
+import useBackPressHandler from "useBackPressHandler" /* 5821 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8532 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -19,7 +19,7 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
   ({ state, cleanUp } = item);
   let channel;
   let memo;
-  const tmp3 = state === channelId(5360).TransitionStates.YEETED;
+  const tmp3 = state === channelId(5332).TransitionStates.YEETED;
   dependencyMap = tmp3;
   items = [chatInputRef, tmp3];
   const layoutEffect = channel.useLayoutEffect(() => {
@@ -53,14 +53,14 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
   if (null != memo) {
     if (undefined !== memo1) {
       if (tmp(1634).KeyboardTypes.APP_LAUNCHER === type) {
-        const obj2 = { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12414).AppLauncherEntrypoint.TEXT };
-        return jsx(chatInputRef(13252), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12414).AppLauncherEntrypoint.TEXT });
+        const obj2 = { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(11043).AppLauncherEntrypoint.TEXT };
+        return jsx(chatInputRef(13323), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(11043).AppLauncherEntrypoint.TEXT });
       } else if (tmp(1634).KeyboardTypes.MEDIA === type) {
         const obj3 = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19492), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19449), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1634).KeyboardTypes.EXPRESSION === type) {
         let obj = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19498), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19455), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

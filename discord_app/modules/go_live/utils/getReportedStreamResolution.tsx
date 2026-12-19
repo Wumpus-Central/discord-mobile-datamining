@@ -1,8 +1,8 @@
-// === Module 5735: getReportedStreamResolution ===
+// === Module 5707: getReportedStreamResolution ===
 
-// Module 5735 (getReportedStreamResolution)
-import Constants from "Constants" /* 5531 */;
-import getReportedPresetResolutionDefault from "getReportedPresetResolution" /* 5736 */;
+// Module 5707 (getReportedStreamResolution)
+import Constants from "Constants" /* 5503 */;
+import getReportedPresetResolutionDefault from "getReportedPresetResolution" /* 5708 */;
 import size from "module_2" /* 2 */;
 
 const ResolutionTypes = Constants.ResolutionTypes;

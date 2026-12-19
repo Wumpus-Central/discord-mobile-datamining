@@ -1,16 +1,16 @@
-// === Module 21347: AgeUpdateFooter ===
+// === Module 21306: AgeUpdateFooter ===
 
-// Module 21347 (AgeUpdateFooter)
+// Module 21306 (AgeUpdateFooter)
 import util from "util" /* 1114 */;
-import _modDef3328 from "module_3328" /* 3328 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5992 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8135 */;
+import _modDef3298 from "module_3298" /* 3298 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_4 = createStyles.createStyles({ text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parental_consent/native/AgeUpdateFooter.tsx");
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/parental_consent/native/AgeUp
 export default function AgeUpdateFooter() {
   let obj = { variant: "body-md/medium", color: "text-muted", style: closure_4().text, children: null };
   const intl = util.intl;
-  obj.children = intl.format(_modDef3328.ifObbX, {
+  obj.children = intl.format(_modDef3298.ifObbX, {
     handleAgeVerifyHook() {
       const obj = AgeVerificationActionCreatorsDefault;
       return obj.showAgeVerificationGetStartedModal({ entryPoint: AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.PARENTAL_CONSENT_LOCKOUT });

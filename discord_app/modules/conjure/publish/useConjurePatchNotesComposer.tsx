@@ -1,18 +1,18 @@
-// === Module 10944: useConjurePatchNotesComposer ===
+// === Module 10924: useConjurePatchNotesComposer ===
 
-// Module 10944 (useConjurePatchNotesComposer)
-import ConjureUtils from "ConjureUtils" /* 7832 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 10945 */;
+// Module 10924 (useConjurePatchNotesComposer)
+import ConjureUtils from "ConjureUtils" /* 7804 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 10925 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_7 = fn(5258).GUILD_SELECTABLE_CHANNELS_KEY;
-const MessageSendLocation = fn(5332).MessageSendLocation;
+let closure_7 = fn(5230).GUILD_SELECTABLE_CHANNELS_KEY;
+const MessageSendLocation = fn(5304).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePatchNotesComposer.tsx");
 
@@ -106,7 +106,7 @@ export default function useConjurePatchNotesComposer(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -133,7 +133,7 @@ export default function useConjurePatchNotesComposer(projectId) {
             c2 = 0;
             if (closure_129_0.cancelled) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               closure_1_10(false);
               closure_1_11(true);
@@ -230,7 +230,7 @@ export default function useConjurePatchNotesComposer(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

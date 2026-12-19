@@ -1,9 +1,9 @@
-// === Module 17285: AuthorizedAppSetting ===
+// === Module 17341: AuthorizedAppSetting ===
 
-// Module 17285 (AuthorizedAppSetting)
+// Module 17341 (AuthorizedAppSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

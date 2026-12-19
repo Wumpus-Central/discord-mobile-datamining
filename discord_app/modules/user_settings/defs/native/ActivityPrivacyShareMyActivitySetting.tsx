@@ -1,21 +1,21 @@
-// === Module 18444: ActivityPrivacyShareMyActivitySetting ===
+// === Module 18501: ActivityPrivacyShareMyActivitySetting ===
 
-// Module 18444 (ActivityPrivacyShareMyActivitySetting)
+// Module 18501 (ActivityPrivacyShareMyActivitySetting)
 import util from "util" /* 1114 */;
-import _modDef3200 from "module_3200" /* 3200 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import _modDef3170 from "module_3170" /* 3170 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3200.WhdCGP);
+    return intl.string(_modDef3170.WhdCGP);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3200.UQ9RHJ);
+    return intl.string(_modDef3170.UQ9RHJ);
   },
   parent: SettingsConstants.MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.ShowCurrentGame.useSetting,

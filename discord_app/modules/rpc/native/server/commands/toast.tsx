@@ -1,13 +1,13 @@
-// === Module 16736: toast ===
+// === Module 16794: toast ===
 
-// Module 16736 (toast)
+// Module 16794 (toast)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 6013 */;
-import toastUtils from "toastUtils" /* 6047 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16656 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16682 */;
-import frameToast from "frameToast" /* 16737 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16664 */;
+import Constants2 from "Constants" /* 5985 */;
+import toastUtils from "toastUtils" /* 6019 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16713 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16740 */;
+import frameToast from "frameToast" /* 16795 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16722 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;
@@ -16,19 +16,19 @@ obj[RPCCommands.SHOW_TOAST] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCComman
   scope: Constants2.RPC_EMBEDDED_APP_SCOPE,
   handler(args) {
     ({ message, type } = args.args);
-    ({ frame, iframeId } = validateEmbeddedAppFrameDefault(args.socket));
-    const tmp2 = validateEmbeddedAppFrameDefault(args.socket);
-    if (obj.isEmbeddedAppFrameVisible(frame)) {
-      if (tmp3Result.canShowFrameToast(iframeId)) {
-        const obj2 = { text: message, variant: frameToast.FRAME_TOAST_VARIANTS[type] };
-        toastUtils.showToast(obj2);
-        const tmp3Result2 = toastUtils;
+    const result = validateEmbeddedAppFrame.validateEmbeddedAppFeedbackFrame(args.socket);
+    ({ frame, iframeId } = result);
+    if (obj2.isEmbeddedAppFrameVisible(frame)) {
+      if (tmpResult.canShowFrameToast(iframeId)) {
+        const obj3 = { text: message, variant: frameToast.FRAME_TOAST_VARIANTS[type] };
+        toastUtils.showToast(obj3);
+        const tmpResult2 = toastUtils;
       }
       return { shown: false };
     }
-    obj = socketFrameVisibility;
+    obj2 = socketFrameVisibility;
   }
 });
-const result = size.fileFinishedImporting("modules/rpc/native/server/commands/toast.tsx");
+let result = size.fileFinishedImporting("modules/rpc/native/server/commands/toast.tsx");
 
 export default obj;

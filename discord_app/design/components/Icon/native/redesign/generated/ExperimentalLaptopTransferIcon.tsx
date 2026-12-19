@@ -1,9 +1,9 @@
-// === Module 19057: ExperimentalLaptopTransferIcon ===
+// === Module 19114: ExperimentalLaptopTransferIcon ===
 
-// Module 19057 (ExperimentalLaptopTransferIcon)
+// Module 19114 (ExperimentalLaptopTransferIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod19058 from "module_19058" /* 19058 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod19115 from "module_19115" /* 19115 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalLaptopTransferIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19058, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19115, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

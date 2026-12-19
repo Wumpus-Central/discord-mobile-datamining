@@ -1,16 +1,16 @@
-// === Module 10914: FavoritesGuildUpsellSheet ===
+// === Module 10887: FavoritesGuildUpsellSheet ===
 
-// Module 10914 (FavoritesGuildUpsellSheet)
+// Module 10887 (FavoritesGuildUpsellSheet)
 import router_utils from "router_utils" /* 1100 */;
-import _modDef4042 from "module_4042" /* 4042 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10236 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10359 */;
-import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10915 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10922 */;
+import _modDef4012 from "module_4012" /* 4012 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
+import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10888 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10895 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MAX_FAVORITE_CHANNELS = fn(5526).MAX_FAVORITE_CHANNELS;
+const MAX_FAVORITE_CHANNELS = fn(5498).MAX_FAVORITE_CHANNELS;
 const FAVORITES = fn(1071).FAVORITES;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -20,18 +20,18 @@ let result = size.fileFinishedImporting("modules/favorites/native/FavoritesGuild
 export default function FavoritesGuildUpsellSheet(limit) {
   let FREE_FAVORITE_LIMIT = limit.limit;
   if (FREE_FAVORITE_LIMIT === undefined) {
-    FREE_FAVORITE_LIMIT = analyticsLocations(10912).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = analyticsLocations(10885).FREE_FAVORITE_LIMIT;
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = noop.useCallback(() => {
-    closure_1(5764).hideActionSheet(analyticsLocations(10913).FAVORITES_UPSELL_SHEET_KEY);
+    closure_1(5736).hideActionSheet(analyticsLocations(10886).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
   let obj = { title: null, description: null, illustration: null, actions: null };
   const intl = analyticsLocations(1114).intl;
-  obj.title = intl.string(_modDef4042.hINqUs);
+  obj.title = intl.string(_modDef4012.hINqUs);
   const intl2 = analyticsLocations(1114).intl;
-  obj.description = intl2.formatToPlainString(_modDef4042.D7S0Zo, { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS });
-  obj.illustration = closure_6(analyticsLocations(10918).FavoritesSpotIllustration, {});
+  obj.description = intl2.formatToPlainString(_modDef4012.D7S0Zo, { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS });
+  obj.illustration = closure_6(analyticsLocations(10891).FavoritesSpotIllustration, {});
   const obj3 = { children: null };
   const obj4 = { size: "lg", variant: "primary", text: null, onPress: null };
   const intl3 = analyticsLocations(1114).intl;
@@ -41,17 +41,17 @@ export default function FavoritesGuildUpsellSheet(limit) {
     const obj = { analyticsLocations, premiumFeatureCardOrder: PremiumFeaturesCards.PremiumFeatureCardOrder.TIER_2_LEADING };
     openPremiumModalDefault(obj);
   };
-  items = [closure_6(analyticsLocations(5869).Button, obj4), ];
+  items = [closure_6(analyticsLocations(5841).Button, obj4), ];
   const obj5 = { size: "lg", variant: "secondary", text: null, onPress: null };
   const intl4 = analyticsLocations(1114).intl;
-  obj5.text = intl4.string(_modDef4042.PprSsy);
+  obj5.text = intl4.string(_modDef4012.PprSsy);
   obj5.onPress = function onPress() {
     closure_1();
     const result = FavoritesGuildAnalytics.setNextFavoritesGuildViewSource("upsell_modal");
     router_utils.transitionToGuild(FAVORITES);
   };
-  items[1] = closure_6(analyticsLocations(5869).Button, obj5);
+  items[1] = closure_6(analyticsLocations(5841).Button, obj5);
   obj3.children = items;
-  obj.actions = closure_7(analyticsLocations(6187).ButtonGroup, obj3);
-  return closure_6(analyticsLocations(10916).PromoSheet, obj);
+  obj.actions = closure_7(analyticsLocations(6159).ButtonGroup, obj3);
+  return closure_6(analyticsLocations(10889).PromoSheet, obj);
 };

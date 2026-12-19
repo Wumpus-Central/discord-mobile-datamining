@@ -1,15 +1,15 @@
-// === Module 14951: MediaModalOverlayFooter ===
+// === Module 15020: MediaModalOverlayFooter ===
 
-// Module 14951 (MediaModalOverlayFooter)
+// Module 15020 (MediaModalOverlayFooter)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12053 */;
-import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 14952 */;
-import MediaMessagePreviewDefault from "MediaMessagePreview" /* 14953 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12205 */;
+import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 15021 */;
+import MediaMessagePreviewDefault from "MediaMessagePreview" /* 15022 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +20,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { drawerContainer: { overflow: "hidden", backgroundColor: "unicodeVersion" }, drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 }, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
 let c9 = -1;
@@ -695,7 +695,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items28 = [animatedStyle1, tmp.thumbnailsContainer];
     obj10.style = items28;
     const obj11 = { syncer };
-    obj10.children = tmp81(tmp53(14943), obj11);
+    obj10.children = tmp81(tmp53(15012), obj11);
     tmp81Result = tmp81(tmp53(1661).View, obj10);
   }
   const rect = { bottom: true, left: true, right: true, children: null };

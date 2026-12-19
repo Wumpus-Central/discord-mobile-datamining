@@ -1,9 +1,9 @@
-// === Module 15709: GuildPopoutStore ===
+// === Module 15769: GuildPopoutStore ===
 
-// Module 15709 (GuildPopoutStore)
+// Module 15769 (GuildPopoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9115 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

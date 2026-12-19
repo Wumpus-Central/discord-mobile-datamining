@@ -1,19 +1,19 @@
-// === Module 20662: CallTransferManager ===
+// === Module 20619: CallTransferManager ===
 
-// Module 20662 (CallTransferManager)
+// Module 20619 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 11828 */;
-import CallTransferSession from "CallTransferSession" /* 11829 */;
-import StreamActionCreators from "StreamActionCreators" /* 12197 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19067 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
+import CallTransferExperiment2 from "CallTransferExperiment" /* 11982 */;
+import CallTransferSession from "CallTransferSession" /* 11983 */;
+import StreamActionCreators from "StreamActionCreators" /* 12350 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19124 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 require = fn;
 function isRemoteControlsEnabled() {
@@ -22,7 +22,7 @@ function isRemoteControlsEnabled() {
 }
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_9, RTCConnectionStates: closure_10 } = Constants);
-const MediaEngineContextTypes = fn(5531).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5503).MediaEngineContextTypes;
 const CallTransferManager = "CallTransferManager";
 let closure_13 = new LoggerDefault("CallTransferManager");
 class CallTransferManager extends tmp4 {
@@ -216,7 +216,7 @@ class CallTransferManager extends tmp4 {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -272,11 +272,11 @@ class CallTransferManager extends tmp4 {
                     return null;
                   } else {
                     const selectedParticipantId2 = selectedParticipantId.getSelectedParticipantId(found[0].channelId);
-                    let found1 = found.find((item) => closure_2_0(5917).encodeStreamKey(item) === closure_1);
+                    let found1 = found.find((item) => closure_2_0(5889).encodeStreamKey(item) === closure_1);
                     if (found1 == null) {
                       found1 = found[0];
                     }
-                    return id2(5917).encodeStreamKey(found1);
+                    return id2(5889).encodeStreamKey(found1);
                   }
                 })());
                 c7 = 3;
@@ -306,28 +306,28 @@ class CallTransferManager extends tmp4 {
                             let tmp = closure_1;
                             if (closure_1 !== selfDeaf.isSelfDeaf()) {
                               const obj3 = { syncRemote: false, location: _location };
-                              closure_2_1(5682).toggleSelfDeaf(obj3);
-                              const obj2 = closure_2_1(5682);
+                              closure_2_1(5654).toggleSelfDeaf(obj3);
+                              const obj2 = closure_2_1(5654);
                             }
                             if (!tmp) {
                               tmp = closure_0 === selfDeaf.getSettings().mute;
                             }
                             if (!tmp) {
-                              closure_2_1(5682).setSelfMute(constants2.DEFAULT, closure_0);
-                              const obj4 = closure_2_1(5682);
+                              closure_2_1(5654).setSelfMute(constants2.DEFAULT, closure_0);
+                              const obj4 = closure_2_1(5654);
                             }
                           });
                         })(self_mute, self_deaf);
                         c7 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                     }
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DISCONNECT === type) {
                 if (isRemoteControlsEnabled()) {
                   if (null != RTCConnectionStore.getChannelId()) {
@@ -338,7 +338,7 @@ class CallTransferManager extends tmp4 {
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else {
                 if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
                   watchedStreamCarry = closure_131_1.watchedStreamCarry;
@@ -357,10 +357,10 @@ class CallTransferManager extends tmp4 {
                     }
                   }
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             }
           } else if (arg0 === 1) {

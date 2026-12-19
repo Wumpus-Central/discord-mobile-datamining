@@ -1,20 +1,20 @@
-// === Module 17680: OutputVolumeSetting ===
+// === Module 17737: OutputVolumeSetting ===
 
-// Module 17680 (OutputVolumeSetting)
+// Module 17737 (OutputVolumeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5682 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14624 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14693 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 
 require = fn;
-const SettingBuilders = fn(11993);
+const SettingBuilders = fn(12146);
 const volumeSlider = SettingBuilders.createVolumeSlider({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.xPHVBs);
   },
-  parent: fn(8586).MobileUserSettings.VOICE,
+  parent: fn(8558).MobileUserSettings.VOICE,
   maximum: 200,
   useValue: function useOutputVolumeSettingValue() {
     items = [MediaEngineStore];

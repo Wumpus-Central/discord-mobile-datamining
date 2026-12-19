@@ -1,12 +1,12 @@
-// === Module 19702: ConjureLinkedAppHeader ===
+// === Module 19659: ConjureLinkedAppHeader ===
 
-// Module 19702 (ConjureLinkedAppHeader)
+// Module 19659 (ConjureLinkedAppHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import AppsIcon from "AppsIcon" /* 6926 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10996 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19441 */;
-import ConjureLinkedAppConnectorDefault from "ConjureLinkedAppConnector" /* 19703 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import AppsIcon from "AppsIcon" /* 6898 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 11140 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11141 */;
+import ConjureLinkedAppConnectorDefault from "ConjureLinkedAppConnector" /* 19660 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ function AppName(children) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { header: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, app: null, name: null, iconPlaceholder: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.app = { flexDirection: "row", alignItems: "center", flexShrink: 1, gap: nativeDefault.space.PX_8 };

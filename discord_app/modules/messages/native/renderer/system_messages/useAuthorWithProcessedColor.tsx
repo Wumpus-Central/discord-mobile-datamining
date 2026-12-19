@@ -1,9 +1,9 @@
-// === Module 8572: useAuthorWithProcessedColor ===
+// === Module 8544: useAuthorWithProcessedColor ===
 
-// Module 8572 (useAuthorWithProcessedColor)
+// Module 8544 (useAuthorWithProcessedColor)
 import _mod17 from "module_17" /* 17 */;
-import useMessageAuthor from "useMessageAuthor" /* 6641 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8573 */;
+import useMessageAuthor from "useMessageAuthor" /* 6613 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8545 */;
 import size from "module_2" /* 2 */;
 
 const processColor = _mod17.processColor;

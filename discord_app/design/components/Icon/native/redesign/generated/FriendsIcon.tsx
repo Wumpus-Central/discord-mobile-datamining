@@ -1,9 +1,9 @@
-// === Module 6049: FriendsIcon ===
+// === Module 6021: FriendsIcon ===
 
-// Module 6049 (FriendsIcon)
+// Module 6021 (FriendsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod6053 from "module_6053" /* 6053 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod6025 from "module_6025" /* 6025 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FriendsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6053, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6025, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

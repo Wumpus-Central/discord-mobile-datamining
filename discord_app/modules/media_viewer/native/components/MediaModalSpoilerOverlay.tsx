@@ -1,15 +1,15 @@
-// === Module 14967: MediaModalSpoilerOverlay ===
+// === Module 15036: MediaModalSpoilerOverlay ===
 
-// Module 14967 (MediaModalSpoilerOverlay)
+// Module 15036 (MediaModalSpoilerOverlay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5841 */;
-import useToken from "useToken" /* 5846 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6901 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14944 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
+import useToken from "useToken" /* 5818 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6873 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 15013 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { spoilerOverlayContainer: { justifyContent: "center", alignContent: "center", flex: 1 }, obscureContentContainer: { gap: nativeDefault.space.PX_4, justifyContent: "center", alignItems: "center", alignSelf: "center" }, spoilerOverlayBackground: null };
 let obj4 = { paddingHorizontal: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, height: nativeDefault.space.PX_32, backgroundColor: null, flexGrow: 0, justifyContent: "center", alignItems: "center", alignSelf: "center" };
 let PlatformUtils = fn(1382);

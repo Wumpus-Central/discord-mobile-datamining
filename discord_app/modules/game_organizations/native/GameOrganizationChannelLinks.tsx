@@ -1,13 +1,13 @@
-// === Module 21054: GameOrganizationChannelLinks ===
+// === Module 21013: GameOrganizationChannelLinks ===
 
-// Module 21054 (GameOrganizationChannelLinks)
+// Module 21013 (GameOrganizationChannelLinks)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import TextControllerIcon from "TextControllerIcon" /* 6899 */;
-import Card from "Card" /* 6954 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import TextControllerIcon from "TextControllerIcon" /* 6871 */;
+import Card from "Card" /* 6926 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_5 = createStyles.createStyles({ linkText: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationChannelLinks.tsx");
@@ -36,13 +36,13 @@ export default function GameOrganizationChannelLinks(links) {
           channelName,
           chatName,
           channelHook(children, arg1) {
-              return closure_1_3(closure_1_0(5855).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
+              return closure_1_3(closure_1_0(5827).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
             },
           chatHook(children, arg1) {
-              return closure_1_3(closure_1_0(5855).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
+              return closure_1_3(closure_1_0(5827).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
             }
         };
-        obj3.children = intl.format(_modDef2706["zw+ian"], obj4);
+        obj3.children = intl.format(_modDef2708["zw+ian"], obj4);
         let obj5 = obj3;
       } else {
         obj5 = { variant: "body-sm/medium", color: "text-strong", style: closure_0.linkText, children: channelName };

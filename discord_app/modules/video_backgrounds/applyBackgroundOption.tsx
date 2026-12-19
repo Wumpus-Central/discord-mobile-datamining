@@ -1,16 +1,16 @@
-// === Module 5708: applyBackgroundOption ===
+// === Module 5680: applyBackgroundOption ===
 
-// Module 5708 (applyBackgroundOption)
+// Module 5680 (applyBackgroundOption)
 import AvatarUtils from "AvatarUtils" /* 1418 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5552 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5711 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5713 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5724 */;
-import getFilterImageDefault from "getFilterImage" /* 5729 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5730 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5683 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5685 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5696 */;
+import getFilterImageDefault from "getFilterImage" /* 5701 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5702 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5709 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5681 */;
 
 require = fn;
 let closure_9 = async function _getFilterBlob() {
@@ -54,7 +54,7 @@ let closure_12 = async function _applyBackgroundOption(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -79,11 +79,11 @@ let closure_12 = async function _applyBackgroundOption(arg0, arg1, arg2) {
             if (null == asset) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.NONE);
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else if (asset === closure_2_7) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.BACKGROUND_BLUR);
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               if (typeof asset !== "string") {
                 if (typeof asset !== "number") {
@@ -252,7 +252,7 @@ let closure_15 = async function _applyBackgroundOptionPreview(arg0, arg1, arg2) 
   iter.next();
   return iter;
 };
-const VideoBackgroundConstants = fn(5710);
+const VideoBackgroundConstants = fn(5682);
 ({ BACKGROUND_REPLACEMENT_SIZE: closure_6, BLUR_BACKGROUND_OPTION: metroImportDefault } = VideoBackgroundConstants);
 const NOOP = fn(1071).NOOP;
 const size = fn(2);

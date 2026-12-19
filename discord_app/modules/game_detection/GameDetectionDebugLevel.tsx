@@ -1,6 +1,6 @@
-// === Module 6771: GameDetectionDebugLevel ===
+// === Module 6743: GameDetectionDebugLevel ===
 
-// Module 6771 (GameDetectionDebugLevel)
+// Module 6743 (GameDetectionDebugLevel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_detection/GameDetectionDebugLevel.tsx");

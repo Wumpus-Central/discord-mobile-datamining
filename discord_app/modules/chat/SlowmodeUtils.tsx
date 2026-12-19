@@ -1,10 +1,10 @@
-// === Module 9152: SlowmodeUtils ===
+// === Module 9124: SlowmodeUtils ===
 
-// Module 9152 (SlowmodeUtils)
+// Module 9124 (SlowmodeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 const require = globalThis.__r;
 

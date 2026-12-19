@@ -1,20 +1,20 @@
-// === Module 20479: VoicePanelFloatingCTAContainer ===
+// === Module 20436: VoicePanelFloatingCTAContainer ===
 
-// Module 20479 (VoicePanelFloatingCTAContainer)
+// Module 20436 (VoicePanelFloatingCTAContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import native from "native" /* 5360 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import RowButton from "RowButton" /* 8350 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11799 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13303 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13416 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20362 */;
-import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20365 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20480 */;
+import native from "native" /* 5332 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import RowButton from "RowButton" /* 8322 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13487 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20319 */;
+import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20322 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20437 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 require = fn;
 function FloatingCTA(arg0) {
@@ -181,11 +181,11 @@ class VoicePanelFloatingCTAContainer {
     return tmp27(tmp2(tmp3[19]).View, obj1);
   }
 }
-const UI_SHOW_HIDE_PHYSICS = fn(11800).UI_SHOW_HIDE_PHYSICS;
-const CALL_TILE_GUTTER = fn(11803).CALL_TILE_GUTTER;
+const UI_SHOW_HIDE_PHYSICS = fn(11954).UI_SHOW_HIDE_PHYSICS;
+const CALL_TILE_GUTTER = fn(11957).CALL_TILE_GUTTER;
 const ThemeTypes = fn(1082).ThemeTypes;
 let jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: null };
 const rect = { zIndex: 1, position: "absolute", bottom: 0, left: "50%", overflow: "hidden", alignItems: "center", borderRadius: nativeDefault.radii.lg };
 obj2.container = rect;

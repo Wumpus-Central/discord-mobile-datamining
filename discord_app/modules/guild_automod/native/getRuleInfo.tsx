@@ -1,14 +1,14 @@
-// === Module 20828: getRuleInfo ===
+// === Module 20784: getRuleInfo ===
 
-// Module 20828 (getRuleInfo)
-import LinkIcon from "LinkIcon" /* 6060 */;
-import AtIcon from "AtIcon" /* 6910 */;
-import RobotIcon from "RobotIcon" /* 12315 */;
-import Constants from "Constants" /* 12787 */;
-import MenuIcon from "MenuIcon" /* 18369 */;
-import ChannelListPlusIcon from "ChannelListPlusIcon" /* 20829 */;
-import _modDef20831 from "module_20831" /* 20831 */;
-import BaseRuleInfo from "BaseRuleInfo" /* 20832 */;
+// Module 20784 (getRuleInfo)
+import LinkIcon from "LinkIcon" /* 6032 */;
+import AtIcon from "AtIcon" /* 6882 */;
+import RobotIcon from "RobotIcon" /* 12442 */;
+import Constants from "Constants" /* 12859 */;
+import MenuIcon from "MenuIcon" /* 18426 */;
+import ChannelListPlusIcon from "ChannelListPlusIcon" /* 20785 */;
+import _modDef20787 from "module_20787" /* 20787 */;
+import BaseRuleInfo from "BaseRuleInfo" /* 20788 */;
 import size from "module_2" /* 2 */;
 
 const AutomodTriggerType = Constants.AutomodTriggerType;
@@ -40,7 +40,7 @@ export function getRuleInfo(triggerType, rule) {
             }
           }
         }
-        const obj7 = { source: _modDef20831 };
+        const obj7 = { source: _modDef20787 };
         tmp9 = obj7;
       }
       if (tmp9 == null) {

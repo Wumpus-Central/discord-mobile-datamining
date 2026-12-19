@@ -1,9 +1,9 @@
-// === Module 19325: useConjurePublishButton ===
+// === Module 19382: useConjurePublishButton ===
 
-// Module 19325 (useConjurePublishButton)
+// Module 19382 (useConjurePublishButton)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10979 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10955 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,64 +13,81 @@ const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePub
 export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   items = [guildId, platform, busy];
   const memo = noop.useMemo(() => ({ guildId, platform, busy }), items);
-  const tmp4 = useConjurePublishActionDefault(arg0, memo, true);
+  let ebqlWe = dependencyMap;
+  const tmp3 = useConjurePublishActionDefault(arg0, memo, true);
   let str;
-  if (tmp4 != null) {
-    str = tmp4.state;
+  if (tmp3 != null) {
+    str = tmp3.state;
   }
   if (str == null) {
     str = "hidden";
   }
-  let tmp5 = "up_to_date" === str;
-  if (!tmp5) {
-    tmp5 = "auto_synced" === str;
-  }
-  const obj = { publishOptions: memo, publish: tmp4, state: str, variant: null, text: null, hint: null, pendingChanges: null };
-  let str3 = "primary";
-  if (tmp5) {
-    str3 = "secondary";
-  }
-  obj.variant = str3;
-  if (tmp5) {
-    const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4462.kAfbEN);
-  } else {
-    stringResult = undefined;
-    if (tmp4 != null) {
-      stringResult = tmp4.label;
+  let safetyHold;
+  if (tmp3 != null) {
+    const status = tmp3.status;
+    if (status != null) {
+      safetyHold = status.safetyHold;
     }
-    if (stringResult == null) {
+  }
+  let tmp6 = tmp5;
+  if (true !== safetyHold) {
+    tmp6 = "up_to_date" === str;
+  }
+  if (!tmp6) {
+    tmp6 = "auto_synced" === str;
+  }
+  const obj = { publishOptions: memo, publish: tmp3, state: str, variant: null, text: null, hint: null, pendingChanges: null };
+  let str4 = "primary";
+  if (tmp6) {
+    str4 = "secondary";
+  }
+  obj.variant = str4;
+  if (tmp6) {
+    if (!tmp5) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4462["120EFN"]);
+      let stringResult = intl.string(_modDef4434.kAfbEN);
     }
-  }
-  obj.text = stringResult;
-  let failure;
-  if (tmp4 != null) {
-    failure = tmp4.failure;
-  }
-  if (failure == null) {
-    let stringResult1 = null;
-    if ("auto_synced" === str) {
-      const intl3 = util.intl;
-      stringResult1 = intl3.string(_modDef4462.W4LzCY);
+    obj.text = stringResult;
+    let failure;
+    if (tmp3 != null) {
+      failure = tmp3.failure;
     }
-    failure = stringResult1;
-  }
-  obj.hint = failure;
-  let tmp12 = null != tmp4;
-  if (tmp12) {
-    let isUpdate = tmp4.isUpdate;
-    if (!isUpdate) {
-      const status = tmp4.status;
-      let publishState;
-      if (status != null) {
-        publishState = status.publishState;
+    if (failure != null) {
+      obj.hint = failure;
+      let tmp16 = null != tmp3;
+      if (tmp16) {
+        let isUpdate = tmp3.isUpdate;
+        if (!isUpdate) {
+          const status2 = tmp3.status;
+          let publishState;
+          if (status2 != null) {
+            publishState = status2.publishState;
+          }
+          isUpdate = "not_live" === publishState;
+        }
+        tmp16 = isUpdate;
       }
-      isUpdate = "not_live" === publishState;
+      obj.pendingChanges = tmp16;
+      return obj;
+    } else if (tmp5) {
+      const intl4 = util.intl;
+      ebqlWe = _modDef4434.ebqlWe;
+      let stringResult1 = intl4.string(ebqlWe);
+    } else {
+      stringResult1 = null;
+      if ("auto_synced" === str) {
+        const intl3 = util.intl;
+        stringResult1 = intl3.string(_modDef4434.W4LzCY);
+      }
     }
-    tmp12 = isUpdate;
   }
-  obj.pendingChanges = tmp12;
-  return obj;
+  let label;
+  if (tmp3 != null) {
+    label = tmp3.label;
+  }
+  if (label == null) {
+    const intl2 = util.intl;
+    label = intl2.string(_modDef4434["120EFN"]);
+  }
+  stringResult = label;
 };

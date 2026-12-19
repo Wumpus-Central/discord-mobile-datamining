@@ -1,11 +1,11 @@
-// === Module 5351: ClientThemesBackgroundStore ===
+// === Module 5323: ClientThemesBackgroundStore ===
 
-// Module 5351 (ClientThemesBackgroundStore)
+// Module 5323 (ClientThemesBackgroundStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5359 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5331 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -171,7 +171,7 @@ function handleUserSettingsProtoStoreUpdate() {
   }
 }
 const dependencyMap = fn(1243).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5352).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5324).HexagonCampaignPerk;
 const SystemThemeState = fn(1197).SystemThemeState;
 let closure_13 = true;
 let c14 = false;

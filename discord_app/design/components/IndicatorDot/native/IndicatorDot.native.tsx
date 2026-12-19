@@ -1,11 +1,11 @@
-// === Module 8926: IndicatorDot ===
+// === Module 8898: IndicatorDot ===
 
-// Module 8926 (IndicatorDot)
+// Module 8898 (IndicatorDot)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import IndicatorDotShared from "IndicatorDotShared" /* 8927 */;
-import createStyles from "createStyles" /* 5327 */;
+import IndicatorDotShared from "IndicatorDotShared" /* 8899 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

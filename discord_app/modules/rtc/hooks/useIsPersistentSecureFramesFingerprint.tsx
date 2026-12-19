@@ -1,12 +1,12 @@
-// === Module 9463: useIsPersistentSecureFramesFingerprint ===
+// === Module 9435: useIsPersistentSecureFramesFingerprint ===
 
-// Module 9463 (useIsPersistentSecureFramesFingerprint)
+// Module 9435 (useIsPersistentSecureFramesFingerprint)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_5 = fn(9455).SECURE_FRAMES_PUBLIC_KEY_VERSION;
+let closure_5 = fn(9427).SECURE_FRAMES_PUBLIC_KEY_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/hooks/useIsPersistentSecureFramesFingerprint.tsx");
 
@@ -31,7 +31,7 @@ export function useIsPersistentSecureFramesFingerprint(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

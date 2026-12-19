@@ -1,13 +1,13 @@
-// === Module 8826: RecentAvatarUtils ===
+// === Module 8798: RecentAvatarUtils ===
 
-// Module 8826 (RecentAvatarUtils)
+// Module 8798 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
 import _modDef1495 from "module_1495" /* 1495 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7455 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7427 */;
 import size from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {

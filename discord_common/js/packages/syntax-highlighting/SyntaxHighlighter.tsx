@@ -1,6 +1,6 @@
-// === Module 8674: SyntaxHighlighter ===
+// === Module 8646: SyntaxHighlighter ===
 
-// Module 8674 (SyntaxHighlighter)
+// Module 8646 (SyntaxHighlighter)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function encode(arg0) {
@@ -34,7 +34,7 @@ SyntaxHighlighter["load"] = function load(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

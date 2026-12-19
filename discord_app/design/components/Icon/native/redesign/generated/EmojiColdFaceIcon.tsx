@@ -1,9 +1,9 @@
-// === Module 17803: EmojiColdFaceIcon ===
+// === Module 17860: EmojiColdFaceIcon ===
 
-// Module 17803 (EmojiColdFaceIcon)
+// Module 17860 (EmojiColdFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod17804 from "module_17804" /* 17804 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod17861 from "module_17861" /* 17861 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiColdFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17804, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17861, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

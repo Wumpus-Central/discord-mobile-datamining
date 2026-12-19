@@ -1,6 +1,6 @@
-// === Module 5679: AV1BitrateTuningExperiment ===
+// === Module 5651: AV1BitrateTuningExperiment ===
 
-// Module 5679 (AV1BitrateTuningExperiment)
+// Module 5651 (AV1BitrateTuningExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

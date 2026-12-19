@@ -1,6 +1,6 @@
-// === Module 8732: ReverseTrialUtils ===
+// === Module 8704: ReverseTrialUtils ===
 
-// Module 8732 (ReverseTrialUtils)
+// Module 8704 (ReverseTrialUtils)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1391 */;
 

@@ -1,8 +1,8 @@
-// === Module 13466: DynamicRive ===
+// === Module 13537: DynamicRive ===
 
-// Module 13466 (DynamicRive)
-import BaseRive from "BaseRive" /* 5368 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5421 */;
+// Module 13537 (DynamicRive)
+import BaseRive from "BaseRive" /* 5340 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5393 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

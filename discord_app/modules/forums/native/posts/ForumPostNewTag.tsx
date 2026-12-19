@@ -1,13 +1,13 @@
-// === Module 12708: ForumPostNewTag ===
+// === Module 12782: ForumPostNewTag ===
 
-// Module 12708 (ForumPostNewTag)
+// Module 12782 (ForumPostNewTag)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 const obj2 = { container: { paddingVertical: 1, backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND } };
 let closure_3 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,18 +1,18 @@
-// === Module 18781: ChannelBadge ===
+// === Module 18838: ChannelBadge ===
 
-// Module 18781 (ChannelBadge)
+// Module 18838 (ChannelBadge)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import NumberUtils from "NumberUtils" /* 2033 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import NewBadgeDefault from "NewBadge" /* 13505 */;
-import MentionsBadgeDefault from "MentionsBadge" /* 18782 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import NewBadgeDefault from "NewBadge" /* 13576 */;
+import MentionsBadgeDefault from "MentionsBadge" /* 18839 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let closure_6 = createStyles.createStyles(() => ({ channelInfoContainer: { paddingStart: 4 } }));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/ChannelBadge.tsx");

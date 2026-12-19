@@ -1,6 +1,6 @@
-// === Module 13960: ? ===
+// === Module 14028: ? ===
 
-// Module 13960
+// Module 14028
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HelloWumpusSpotIllustration-1x.png.js");

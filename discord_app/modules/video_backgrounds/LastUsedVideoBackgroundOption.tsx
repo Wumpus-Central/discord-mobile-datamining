@@ -1,8 +1,8 @@
-// === Module 5713: LastUsedVideoBackgroundOption ===
+// === Module 5685: LastUsedVideoBackgroundOption ===
 
-// Module 5713 (LastUsedVideoBackgroundOption)
+// Module 5685 (LastUsedVideoBackgroundOption)
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5714 */;
+import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5686 */;
 import noop from "module_19" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

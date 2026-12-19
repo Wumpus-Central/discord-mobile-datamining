@@ -1,13 +1,13 @@
-// === Module 11732: SavedMessageUtils ===
+// === Module 11886: SavedMessageUtils ===
 
-// Module 11732 (SavedMessageUtils)
+// Module 11886 (SavedMessageUtils)
 import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 
 const require = globalThis.__r;
 
@@ -29,7 +29,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -74,11 +74,11 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
             if (null == closure_130_2.recipients) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else if (closure_130_2.recipients.length > 1) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               const recipients = closure_130_2.recipients;
               c6 = 3;
@@ -109,7 +109,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
         const obj12 = { openChannel: true, navigationReplace: closure_131_0(closure_131_2[11]).isGuildsOnTopOfTabs() };
         const result = obj5.safeTransitionToForDirectNavigation(CHANNELResult, obj12);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp33) {
         closure_4 = tmp33;
         if (tmp4 === c5) {
@@ -122,7 +122,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
     }
   })();
 };
-const ChannelRecord = fn(5182);
+const ChannelRecord = fn(5154);
 ({ PrivateChannelRecord: hasOwnProperty, UnknownChannelRecord: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Routes: closure_10 } = Constants);

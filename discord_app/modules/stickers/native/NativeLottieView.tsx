@@ -1,8 +1,8 @@
-// === Module 8608: NativeLottieView ===
+// === Module 8580: NativeLottieView ===
 
-// Module 8608 (NativeLottieView)
+// Module 8580 (NativeLottieView)
 import jsxProd from "jsxProd" /* 21 */;
-import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8609 */;
+import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8581 */;
 import noop_mod from "module_19" /* 19 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;

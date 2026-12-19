@@ -1,6 +1,6 @@
-// === Module 7456: UserSettingsModalActionCreators ===
+// === Module 7428: UserSettingsModalActionCreators ===
 
-// Module 7456 (UserSettingsModalActionCreators)
+// Module 7428 (UserSettingsModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

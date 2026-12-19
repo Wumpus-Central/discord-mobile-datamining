@@ -1,9 +1,9 @@
-// === Module 11973: useGuildIdsToFetchSoundsFor ===
+// === Module 12126: useGuildIdsToFetchSoundsFor ===
 
-// Module 11973 (useGuildIdsToFetchSoundsFor)
+// Module 12126 (useGuildIdsToFetchSoundsFor)
 import _mod19 from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import SoundboardStore from "SoundboardStore" /* 5522 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import SoundboardStore from "SoundboardStore" /* 5494 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

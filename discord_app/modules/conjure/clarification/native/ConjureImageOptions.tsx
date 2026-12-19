@@ -1,22 +1,22 @@
-// === Module 19696: clarification/ConjureImageOptions ===
+// === Module 19653: clarification/ConjureImageOptions ===
 
-// Module 19696 (clarification/ConjureImageOptions)
+// Module 19653 (clarification/ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5361 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import TrashIcon from "TrashIcon" /* 6071 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6901 */;
-import Card from "Card" /* 6954 */;
-import FormCheckbox from "FormCheckbox" /* 6971 */;
-import FormRadio from "FormRadio" /* 7045 */;
-import IconButton from "IconButton" /* 8201 */;
-import openMediaModal from "openMediaModal" /* 9015 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19358 */;
-import MaximizeIcon2 from "MaximizeIcon" /* 19361 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19694 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5333 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import TrashIcon from "TrashIcon" /* 6043 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6873 */;
+import Card from "Card" /* 6926 */;
+import FormCheckbox from "FormCheckbox" /* 6943 */;
+import FormRadio from "FormRadio" /* 7017 */;
+import IconButton from "IconButton" /* 8173 */;
+import openMediaModal from "openMediaModal" /* 8987 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11028 */;
+import MaximizeIcon2 from "MaximizeIcon" /* 11129 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19651 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -44,7 +44,7 @@ function ImageOptionPicture(onMeasured) {
     const items1 = [React5(ImageWarningIcon.ImageWarningIcon, obj4), ];
     const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.brokenText, children: null };
     const intl = util.intl;
-    obj5.children = intl.string(_modDef4462.lhgD88);
+    obj5.children = intl.string(_modDef4434.lhgD88);
     items1[1] = React5(Text_Text.Text, obj5);
     obj3.children = items1;
     obj2.children = React6(metroImportDefault, obj3);
@@ -109,11 +109,11 @@ function ImageOptionTile(option) {
   obj6.disabled = tmp11;
   ({ accessibilityRole: obj5.accessibilityRole, accessibilityState: obj5.accessibilityState } = radioA11yNative);
   const intl2 = util.intl;
-  obj6.accessibilityLabel = intl2.formatToPlainString(_modDef4462.AQbxhf, { answer: option.label });
+  obj6.accessibilityLabel = intl2.formatToPlainString(_modDef4434.AQbxhf, { answer: option.label });
   if (null != onRemove) {
     const obj8 = { name: "remove", label: null };
     const intl3 = util.intl;
-    obj8.label = intl3.string(_modDef4462.HQEXJM);
+    obj8.label = intl3.string(_modDef4434.HQEXJM);
     const items1 = [obj8];
     let tmp12 = items1;
   } else if (null != option.image) {
@@ -179,7 +179,7 @@ function ImageOptionTile(option) {
           obj16.onPress = onRemove;
           const intl4 = util.intl;
           const obj17 = { answer: option.label };
-          obj16.accessibilityLabel = intl4.formatToPlainString(_modDef4462.JGjZMs, obj17);
+          obj16.accessibilityLabel = intl4.formatToPlainString(_modDef4434.JGjZMs, obj17);
           obj14.children = tmp13(IconButton.IconButton, obj16);
           tmp13Result = tmp13(metroImportDefault, obj14);
         }
@@ -200,13 +200,13 @@ function ImageOptionTile(option) {
   obj18.children = tmp13Result3;
   tmp13(metroImportDefault, obj18);
   const obj7 = { answer: option.label };
-  stringResult = intl.string(_modDef4462["4/eeDD"]);
+  stringResult = intl.string(_modDef4434["4/eeDD"]);
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { row: { flexDirection: "row", gap: nativeDefault.space.PX_8 }, own: null, galleryContent: null, rowTile: null, card: null, ring: null, ringSelected: null, frame: null, frameInert: null, image: null, broken: null, brokenText: null, indicator: null, caption: null, view: null };
 let obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_8 };
 obj2.own = { marginTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, alignItems: "flex-start" };
@@ -401,7 +401,7 @@ export default function ConjureImageOptions(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -420,7 +420,7 @@ export default function ConjureImageOptions(projectId) {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(19697).pickConjurePhotos("photo", 1), done: false };
+            const obj5 = { value: tmp2(19654).pickConjurePhotos("photo", 1), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -434,11 +434,11 @@ export default function ConjureImageOptions(projectId) {
           closure_128_0 = value;
           closure_128_1 = own(closure_128_0, 1)[0];
           if (null != closure_128_1) {
-            closure_129_4.onUpload(tmp2(19697).uploadConjurePickedFile(closure_129_0, closure_128_1));
-            const obj = tmp2(19697);
+            closure_129_4.onUpload(tmp2(19654).uploadConjurePickedFile(closure_129_0, closure_128_1));
+            const obj = tmp2(19654);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         c3 = tmp;

@@ -1,16 +1,16 @@
-// === Module 19393: useConjureProjectSettingsForm ===
+// === Module 10944: useConjureProjectSettingsForm ===
 
-// Module 19393 (useConjureProjectSettingsForm)
+// Module 10944 (useConjureProjectSettingsForm)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 12619 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 10976 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 
 const require = globalThis.__r;
 
@@ -19,7 +19,7 @@ const View = fn(17).View;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, collaboratorRolesSubLabel: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.collaboratorRolesSubLabel = { gap: nativeDefault.space.PX_8 };
@@ -74,7 +74,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     if (showsManageServerDefault) {
       let obj = { id: "anyone_with_manage_server", label: null };
       const intl = util.intl;
-      obj.label = intl.string(_modDef4462.Ukbq9W);
+      obj.label = intl.string(_modDef4434.Ukbq9W);
       items = [obj];
       let mapped = items;
     } else {
@@ -105,7 +105,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   const items3 = [handleSharingModeChange, sharingMode, sharingOptions];
   const callback = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(12619, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(10976, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
       options: sharingOptions,
       value: sharingMode,
       onChange(arg0) {
@@ -127,7 +127,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp7) {
           sharingOptions = 0;
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
@@ -166,7 +166,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             v2(sharingOptions[17])(obj);
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         }
         sharingOptions = 0;

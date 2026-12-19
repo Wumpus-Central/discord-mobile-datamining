@@ -1,11 +1,11 @@
-// === Module 14972: useMediaViewerPanGesture ===
+// === Module 15041: useMediaViewerPanGesture ===
 
-// Module 14972 (useMediaViewerPanGesture)
+// Module 15041 (useMediaViewerPanGesture)
 import _mod1714 from "module_1714" /* 1714 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9017 */;
-import useVideoControls from "useVideoControls" /* 9018 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8989 */;
+import useVideoControls from "useVideoControls" /* 8990 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

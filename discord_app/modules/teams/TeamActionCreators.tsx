@@ -1,6 +1,6 @@
-// === Module 17132: TeamActionCreators ===
+// === Module 17188: TeamActionCreators ===
 
-// Module 17132 (TeamActionCreators)
+// Module 17188 (TeamActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;

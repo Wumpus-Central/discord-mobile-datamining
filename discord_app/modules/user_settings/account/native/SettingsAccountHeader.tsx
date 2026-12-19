@@ -1,17 +1,17 @@
-// === Module 16999: SettingsAccountHeader ===
+// === Module 17055: SettingsAccountHeader ===
 
-// Module 16999 (SettingsAccountHeader)
+// Module 17055 (SettingsAccountHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import TableRow from "TableRow" /* 6952 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6977 */;
-import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7462 */;
-import openUserSettings from "openUserSettings" /* 8369 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17000 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import TableRow from "TableRow" /* 6924 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6949 */;
+import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7434 */;
+import openUserSettings from "openUserSettings" /* 8341 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17056 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -27,10 +27,10 @@ function RestrictedAccountRedirect() {
 }
 const View = fn(17).View;
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const SafetySettingsNoticeType = fn(8112).SafetySettingsNoticeType;
+const SafetySettingsNoticeType = fn(8084).SafetySettingsNoticeType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj = { header: { paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };
 let closure_11 = createStyles.createStyles(obj);
 const obj3 = { paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 };

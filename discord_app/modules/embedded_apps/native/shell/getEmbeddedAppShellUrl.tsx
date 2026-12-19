@@ -1,8 +1,8 @@
-// === Module 14531: getEmbeddedAppShellUrl ===
+// === Module 14600: getEmbeddedAppShellUrl ===
 
-// Module 14531 (getEmbeddedAppShellUrl)
+// Module 14600 (getEmbeddedAppShellUrl)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14532 */;
+import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14601 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getEmbeddedAppShellUrl.tsx");

@@ -1,10 +1,10 @@
-// === Module 20958: CommandPermissionLockout ===
+// === Module 20914: CommandPermissionLockout ===
 
-// Module 20958 (CommandPermissionLockout)
+// Module 20914 (CommandPermissionLockout)
 import util from "util" /* 1114 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8413 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9310 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 
 require = fn;
 const InvalidAction = { REMOVE_SELF: 0, [0]: "REMOVE_SELF", REMOVE_ROLE: 1, [1]: "REMOVE_ROLE", DENY_ROLE: 2, [2]: "DENY_ROLE" };

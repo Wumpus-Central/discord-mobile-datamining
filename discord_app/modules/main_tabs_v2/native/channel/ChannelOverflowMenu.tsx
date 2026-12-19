@@ -1,11 +1,11 @@
-// === Module 14881: ChannelOverflowMenu ===
+// === Module 14950: ChannelOverflowMenu ===
 
-// Module 14881 (ChannelOverflowMenu)
+// Module 14950 (ChannelOverflowMenu)
 import util from "util" /* 1114 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8015 */;
-import ContextMenu from "ContextMenu" /* 10159 */;
-import IconActionButtonDefault from "IconActionButton" /* 14882 */;
-import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 14883 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7987 */;
+import ContextMenu from "ContextMenu" /* 10131 */;
+import IconActionButtonDefault from "IconActionButton" /* 14951 */;
+import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 14952 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

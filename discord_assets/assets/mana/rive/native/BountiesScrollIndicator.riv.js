@@ -1,6 +1,6 @@
-// === Module 5429: ? ===
+// === Module 5401: ? ===
 
-// Module 5429
+// Module 5401
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BountiesScrollIndicator.riv.js");

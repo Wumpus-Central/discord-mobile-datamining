@@ -1,10 +1,10 @@
-// === Module 17534: modules/SimpleMuxWrapper ===
+// === Module 17591: modules/SimpleMuxWrapper ===
 
-// Module 17534 (modules/SimpleMuxWrapper)
+// Module 17591 (modules/SimpleMuxWrapper)
 import logger_Logger from "logger/Logger" /* 4 */;
-import SessionManager2 from "SessionManager" /* 17535 */;
-import MuxIntegration2 from "MuxIntegration" /* 17536 */;
-import UDefault from "U" /* 17537 */;
+import SessionManager2 from "SessionManager" /* 17592 */;
+import MuxIntegration2 from "MuxIntegration" /* 17593 */;
+import UDefault from "U" /* 17594 */;
 import size from "module_2" /* 2 */;
 
 const logger = new logger_Logger.Logger("SimpleMuxWrapper");

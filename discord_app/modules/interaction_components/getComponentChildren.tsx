@@ -1,6 +1,6 @@
-// === Module 6274: getComponentChildren ===
+// === Module 6246: getComponentChildren ===
 
-// Module 6274 (getComponentChildren)
+// Module 6246 (getComponentChildren)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2125 */;
 import _slicedToArray from "module_32" /* 32 */;

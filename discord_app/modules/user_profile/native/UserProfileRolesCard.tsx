@@ -1,19 +1,19 @@
-// === Module 7792: UserProfileRolesCard ===
+// === Module 7764: UserProfileRolesCard ===
 
-// Module 7792 (UserProfileRolesCard)
+// Module 7764 (UserProfileRolesCard)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5238 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import useRoleGradient from "useRoleGradient" /* 7793 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7810 */;
-import RoleIconDefault from "RoleIcon" /* 7812 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5210 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import useRoleGradient from "useRoleGradient" /* 7765 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7782 */;
+import RoleIconDefault from "RoleIcon" /* 7784 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 
 require = fn;
 function RoleDot(guildId) {
@@ -181,7 +181,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 const application_id = { FILLED: "filled", OUTLINED: "outlined" };
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { roleContainer: { flexDirection: "row", gap: 8, flexWrap: "wrap" }, role: { flexDirection: "row", alignItems: "center", columnGap: 4, borderRadius: nativeDefault.radii.sm }, roleFilled: null, roleOutlined: null, roleDot: null };
 let obj3 = { flexDirection: "row", alignItems: "center", columnGap: 4, borderRadius: nativeDefault.radii.sm };
 obj2.roleFilled = { padding: 6, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
@@ -214,8 +214,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7813), obj2);
-    const tmp7 = guildId(7813);
+    tmp4 = closure_9(guildId(7785), obj2);
+    const tmp7 = guildId(7785);
   }
   return tmp4;
 };

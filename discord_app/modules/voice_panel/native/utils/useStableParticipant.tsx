@@ -1,11 +1,11 @@
-// === Module 20391: useStableParticipant ===
+// === Module 20348: useStableParticipant ===
 
-// Module 20391 (useStableParticipant)
+// Module 20348 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import NicknameUtils from "NicknameUtils" /* 5951 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10044 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11805 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import NicknameUtils from "NicknameUtils" /* 5923 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10016 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11959 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -24,7 +24,7 @@ function areStableParticipantsEqual(arg0, arg1) {
   }
   return tmp;
 }
-const ParticipantTypes = fn(5521).ParticipantTypes;
+const ParticipantTypes = fn(5493).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/useStableParticipant.tsx");
 
@@ -40,7 +40,7 @@ export default function useStableParticipant(id, channelId, guildId) {
       if (null == participant) {
         const user = UserStore.getUser(id);
         if (null != user) {
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "CONJURE_SANDBOX_RESTART_RESULT", isSelf: null };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: 0, isSelf: 0.6 };
           id = AuthenticationStore.getId();
           obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);
           obj3.userAvatarDecoration = useAvatarDecoration.getAvatarDecoration(user, closure_2);

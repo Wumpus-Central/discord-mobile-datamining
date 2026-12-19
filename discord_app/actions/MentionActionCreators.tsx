@@ -1,6 +1,6 @@
-// === Module 19115: MentionActionCreators ===
+// === Module 19172: MentionActionCreators ===
 
-// Module 19115 (MentionActionCreators)
+// Module 19172 (MentionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import Constants from "Constants" /* 1071 */;

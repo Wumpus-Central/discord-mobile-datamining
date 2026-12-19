@@ -1,9 +1,9 @@
-// === Module 9996: StarIcon ===
+// === Module 9968: StarIcon ===
 
-// Module 9996 (StarIcon)
+// Module 9968 (StarIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod9997 from "module_9997" /* 9997 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod9969 from "module_9969" /* 9969 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StarIcon(YELLOW_300) {
   }
   const merged = Object.assign(YELLOW_300, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9997, color: INTERACTIVE_ICON_DEFAULT, style: YELLOW_300.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9969, color: INTERACTIVE_ICON_DEFAULT, style: YELLOW_300.style });
 }

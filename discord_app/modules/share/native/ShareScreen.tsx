@@ -1,20 +1,20 @@
-// === Module 15620: ShareScreen ===
+// === Module 15680: ShareScreen ===
 
-// Module 15620 (ShareScreen)
+// Module 15680 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Pressables from "Pressables" /* 6961 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15622 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15624 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15628 */;
+import Pressables from "Pressables" /* 6933 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15682 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15684 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15688 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13600 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15621 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import MultiAccountStore from "MultiAccountStore" /* 13671 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15681 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -205,7 +205,7 @@ function ShareScreenContent(appEntryKey) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -293,7 +293,7 @@ function ShareScreenContent(appEntryKey) {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: null };
+                                  return { value: "JSON", done: "+95" };
                                 }
                               } else {
                                 try {
@@ -446,7 +446,7 @@ function ShareScreenContent(appEntryKey) {
             closure_129_12(false);
             closure_129_13.current = false;
             React = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           React = 3;
@@ -580,15 +580,15 @@ function ShareScreenContent(appEntryKey) {
   return closure_19(appEntryKey(onClose[37]).SafeAreaProviderCompat, obj10);
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5182);
+const ChannelRecord = fn(5154);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9131).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9132).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9104).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);

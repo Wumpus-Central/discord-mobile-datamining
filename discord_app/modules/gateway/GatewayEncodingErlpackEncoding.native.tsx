@@ -1,6 +1,6 @@
-// === Module 15834: GatewayEncodingErlpackEncoding ===
+// === Module 15888: GatewayEncodingErlpackEncoding ===
 
-// Module 15834 (GatewayEncodingErlpackEncoding)
+// Module 15888 (GatewayEncodingErlpackEncoding)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/GatewayEncodingErlpackEncoding.native.tsx");

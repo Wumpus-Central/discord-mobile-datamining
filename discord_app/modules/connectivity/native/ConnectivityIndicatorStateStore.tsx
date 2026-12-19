@@ -1,14 +1,14 @@
-// === Module 15907: ConnectivityIndicatorStateStore ===
+// === Module 15961: ConnectivityIndicatorStateStore ===
 
-// Module 15907 (ConnectivityIndicatorStateStore)
+// Module 15961 (ConnectivityIndicatorStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
-import CacheStore from "CacheStore" /* 9865 */;
+import CacheStore from "CacheStore" /* 9837 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
 
 function updateState() {
@@ -36,12 +36,12 @@ function updateState() {
           } else if (tmp9.CONNECTING === UNKNOWN) {
             const obj4 = { state: tmp13.WAITING_FOR_NETWORK, delayMs: null };
             if (CacheStore.hasCache()) {
-              let num2 = state(15908).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
+              let num2 = state(15962).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num2 == null) {
                 num2 = 10000;
               }
               let tmp25 = num2;
-              const obj17 = state(15908);
+              const obj17 = state(15962);
             } else {
               tmp25 = delayMs2;
             }
@@ -64,12 +64,12 @@ function updateState() {
           } else if (tmp9.CONNECTING === UNKNOWN) {
             const obj8 = { state: tmp13.WAITING_FOR_NETWORK, delayMs: null };
             if (CacheStore.hasCache()) {
-              let num = state(15908).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
+              let num = state(15962).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num == null) {
                 num = 10000;
               }
               let tmp20 = num;
-              const obj12 = state(15908);
+              const obj12 = state(15962);
             } else {
               tmp20 = delayMs2;
             }

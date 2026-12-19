@@ -1,27 +1,27 @@
-// === Module 20396: VoicePanelHeaderSpeaker ===
+// === Module 20353: VoicePanelHeaderSpeaker ===
 
-// Module 20396 (VoicePanelHeaderSpeaker)
+// Module 20353 (VoicePanelHeaderSpeaker)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import dismissible_content from "dismissible_content" /* 5163 */;
-import NativeViewDefault from "NativeView" /* 6806 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
-import showAudioOutputSelector from "showAudioOutputSelector" /* 9417 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14839 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20346 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20399 */;
+import dismissible_content from "dismissible_content" /* 5135 */;
+import NativeViewDefault from "NativeView" /* 6778 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
+import showAudioOutputSelector from "showAudioOutputSelector" /* 9389 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14908 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20303 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20356 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5517 */;
-import AudioRouteStore from "AudioRouteStore" /* 5547 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20398 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SessionsStore from "SessionsStore" /* 5518 */;
+import GameConsoleStore from "GameConsoleStore" /* 5489 */;
+import AudioRouteStore from "AudioRouteStore" /* 5519 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20355 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SessionsStore from "SessionsStore" /* 5490 */;
 
 require = fn;
 let closure_3 = ["ref"];
 const NativeModules = fn(17).NativeModules;
-const setVoiceUpsellDismissed = fn(20397).setVoiceUpsellDismissed;
+const setVoiceUpsellDismissed = fn(20354).setVoiceUpsellDismissed;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
@@ -245,7 +245,7 @@ export default noop.memo(function VoicePanelHeaderSpeaker(isConnectedToVoiceChan
     function renderButton(arg0) {
       let tmp = arg0;
       if (arg0 == null) {
-        const obj = { onPress, ref: "JSON" };
+        const obj = { onPress, ref: "isArray" };
         tmp = obj;
       }
       const obj2 = { targetRef: ref, canShowTooltip: null };

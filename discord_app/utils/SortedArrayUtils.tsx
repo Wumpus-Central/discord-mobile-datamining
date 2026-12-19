@@ -1,6 +1,6 @@
-// === Module 6656: SortedArrayUtils ===
+// === Module 6628: SortedArrayUtils ===
 
-// Module 6656 (SortedArrayUtils)
+// Module 6628 (SortedArrayUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/SortedArrayUtils.tsx");

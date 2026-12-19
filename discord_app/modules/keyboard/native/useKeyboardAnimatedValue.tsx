@@ -1,9 +1,9 @@
-// === Module 6800: useKeyboardAnimatedValue ===
+// === Module 6772: useKeyboardAnimatedValue ===
 
-// Module 6800 (useKeyboardAnimatedValue)
+// Module 6772 (useKeyboardAnimatedValue)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import useKeyboardDuration from "useKeyboardDuration" /* 6801 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import useKeyboardDuration from "useKeyboardDuration" /* 6773 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

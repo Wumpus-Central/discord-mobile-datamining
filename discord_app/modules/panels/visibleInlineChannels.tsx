@@ -1,6 +1,6 @@
-// === Module 16260: visibleInlineChannels ===
+// === Module 16317: visibleInlineChannels ===
 
-// Module 16260 (visibleInlineChannels)
+// Module 16317 (visibleInlineChannels)
 import size from "module_2" /* 2 */;
 
 const map = new Map();

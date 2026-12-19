@@ -1,23 +1,23 @@
-// === Module 17018: AccountUsernameSetting ===
+// === Module 17074: AccountUsernameSetting ===
 
-// Module 17018 (AccountUsernameSetting)
+// Module 17074 (AccountUsernameSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 12796 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 12868 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11993);
+const SettingBuilders = fn(12146);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.IEpCBQ);
   },
-  parent: fn(8586).MobileUserSettings.ACCOUNT,
+  parent: fn(8558).MobileUserSettings.ACCOUNT,
   useTrailing: function useAccountUsernameSettingTrailing() {
     items = [UserStore];
     return initialize.useStateFromStores(items, () => UserUtilsDefault.getUserTag(currentUser.getCurrentUser(), { decoration: "never" }));

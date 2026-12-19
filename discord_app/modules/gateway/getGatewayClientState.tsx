@@ -1,10 +1,10 @@
-// === Module 15865: getGatewayClientState ===
+// === Module 15919: getGatewayClientState ===
 
-// Module 15865 (getGatewayClientState)
-import isCacheEnabled from "isCacheEnabled" /* 9918 */;
-import GuildVersionsDefault from "GuildVersions" /* 9922 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9923 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9925 */;
+// Module 15919 (getGatewayClientState)
+import isCacheEnabled from "isCacheEnabled" /* 9890 */;
+import GuildVersionsDefault from "GuildVersions" /* 9894 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9895 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9897 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -20,7 +20,7 @@ let closure_5 = async function _getGatewayClientState() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {

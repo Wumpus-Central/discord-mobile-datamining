@@ -1,22 +1,22 @@
-// === Module 19698: ConjureClarificationEntityPicker ===
+// === Module 19655: ConjureClarificationEntityPicker ===
 
-// Module 19698 (ConjureClarificationEntityPicker)
+// Module 19655 (ConjureClarificationEntityPicker)
 import util from "util" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
-import TableRow from "TableRow" /* 6952 */;
-import TableRowGroup from "TableRowGroup" /* 7043 */;
-import ConjureUtils from "ConjureUtils" /* 7832 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10960 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10994 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19431 */;
-import ConjureClarification from "ConjureClarification" /* 19527 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19544 */;
-import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19699 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
+import TableRow from "TableRow" /* 6924 */;
+import TableRowGroup from "TableRowGroup" /* 7015 */;
+import ConjureUtils from "ConjureUtils" /* 7804 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10940 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11097 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11170 */;
+import ConjureClarification from "ConjureClarification" /* 19484 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19501 */;
+import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19656 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 
 require = fn;
 function ServerPicker(onChange) {
@@ -224,9 +224,9 @@ function GuildEntityPicker(value) {
                                     obj4.selectedChannel = found;
                                     const intl = util.intl;
                                     if ("category" === question.channel_filter) {
-                                      let v6wd6aa = _modDef4462["6wd6aa"];
+                                      let v6wd6aa = _modDef4434["6wd6aa"];
                                     } else {
-                                      v6wd6aa = _modDef4462["jtBVV+"];
+                                      v6wd6aa = _modDef4434["jtBVV+"];
                                     }
                                     let obj = { content: null, key: null, stackingBehavior: "stack" };
                                     obj4.noChannelOptionLabel = intl.string(v6wd6aa);

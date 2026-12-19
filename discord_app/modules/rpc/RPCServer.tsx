@@ -1,16 +1,16 @@
-// === Module 7886: RPCServer ===
+// === Module 7858: RPCServer ===
 
-// Module 7886 (RPCServer)
+// Module 7858 (RPCServer)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import transformUserDefault from "transformUser" /* 7887 */;
-import RPCErrorDefault from "RPCError" /* 7889 */;
-import validateScopeDefault from "validateScope" /* 7891 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7894 */;
+import transformUserDefault from "transformUser" /* 7859 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import validateScopeDefault from "validateScope" /* 7863 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7866 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const TransportTypes = fn(6013).TransportTypes;
+const TransportTypes = fn(5985).TransportTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, RPCCloseCodes: closure_6, RPCCommands: metroImportDefault, RPCErrors: closure_8, RPCEvents: closure_9 } = Constants);
 const RPC_STORE_WAIT = "RPC_STORE_WAIT";
@@ -95,7 +95,7 @@ prototype["handleRequest"] = function handleRequest(socket, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

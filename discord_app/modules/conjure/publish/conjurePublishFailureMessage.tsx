@@ -1,9 +1,9 @@
-// === Module 10981: conjurePublishFailureMessage ===
+// === Module 10957: conjurePublishFailureMessage ===
 
-// Module 10981 (conjurePublishFailureMessage)
+// Module 10957 (conjurePublishFailureMessage)
 import util from "util" /* 1114 */;
 import V8APIError from "V8APIError" /* 1341 */;
-import _modDef4462 from "module_4462" /* 4462 */;
+import _modDef4434 from "module_4434" /* 4434 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishFailureMessage.tsx");
@@ -20,10 +20,10 @@ export default function conjurePublishFailureMessage(detail) {
   }
   if (20088 === detail.code) {
     const intl2 = util.intl;
-    intl2.string(_modDef4462.UXEDPw);
+    intl2.string(_modDef4434.UXEDPw);
   } else {
     const intl = util.intl;
-    intl.string(_modDef4462.gMWZeG);
+    intl.string(_modDef4434.gMWZeG);
   }
 };
 export const PREVIEW_BOT_NOT_INSTALLED_CODE = 20088;
@@ -35,7 +35,7 @@ export function conjurePublishSaveErrorMessage(status) {
   if (typeof status === "number") {
     if (status >= 500) {
       const intl3 = util.intl;
-      return intl3.string(_modDef4462.Fi7boI);
+      return intl3.string(_modDef4434.Fi7boI);
     }
   }
   if (status instanceof V8APIError.APIError) {
@@ -59,7 +59,7 @@ export function conjurePublishSaveErrorMessage(status) {
         return trimmed1;
       }
       const intl2 = util.intl;
-      trimmed1 = intl2.string(_modDef4462.Fi7boI);
+      trimmed1 = intl2.string(_modDef4434.Fi7boI);
     } catch (err) {
     }
   } else {
@@ -99,6 +99,6 @@ export function conjurePublishSaveErrorMessage(status) {
       }
     }
     const intl = util.intl;
-    return intl.string(_modDef4462.Fi7boI);
+    return intl.string(_modDef4434.Fi7boI);
   }
 }

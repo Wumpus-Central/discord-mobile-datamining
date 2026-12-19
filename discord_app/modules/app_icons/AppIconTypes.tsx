@@ -1,6 +1,6 @@
-// === Module 5353: AppIconTypes ===
+// === Module 5325: AppIconTypes ===
 
-// Module 5353 (AppIconTypes)
+// Module 5325 (AppIconTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { DEFAULT: "AppIcon" };

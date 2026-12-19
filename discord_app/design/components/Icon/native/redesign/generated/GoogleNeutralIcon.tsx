@@ -1,9 +1,9 @@
-// === Module 8182: GoogleNeutralIcon ===
+// === Module 8154: GoogleNeutralIcon ===
 
-// Module 8182 (GoogleNeutralIcon)
+// Module 8154 (GoogleNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6050 */;
-import _mod8183 from "module_8183" /* 8183 */;
+import BaseIconImage from "BaseIconImage" /* 6022 */;
+import _mod8155 from "module_8155" /* 8155 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GoogleNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8183, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8155, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

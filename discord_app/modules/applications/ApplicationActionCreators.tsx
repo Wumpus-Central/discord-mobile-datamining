@@ -1,8 +1,8 @@
-// === Module 7763: ApplicationActionCreators ===
+// === Module 7735: ApplicationActionCreators ===
 
-// Module 7763 (ApplicationActionCreators)
+// Module 7735 (ApplicationActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7764 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7736 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -29,7 +29,7 @@ let closure_11 = async function _fetchApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -144,7 +144,7 @@ let closure_18 = async function _fetchApplicationOpportunistically(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -255,7 +255,7 @@ let closure_18 = async function _fetchApplicationOpportunistically(arg0) {
         return obj;
       } else {
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp14) {
       c4 = tmp;
@@ -342,7 +342,7 @@ class OpportunisticApplicationQueue {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         while (true) {
@@ -541,7 +541,7 @@ class OpportunisticApplicationQueue {
                     let scheduleBatchResult3 = closure_133_0.scheduleBatch();
                   }
                   c9 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 } else {
                   body = closure_132_3.body;
                   let _Set = Set;
@@ -588,7 +588,7 @@ class OpportunisticApplicationQueue {
             let scheduleBatchResult5 = closure_133_0.scheduleBatch();
           }
           c9 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       }
     });
@@ -821,7 +821,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -982,7 +982,7 @@ obj4.sendBatch = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     while (true) {
@@ -1181,7 +1181,7 @@ obj4.sendBatch = asyncGeneratorStep(async () => {
                 let scheduleBatchResult3 = closure_133_0.scheduleBatch();
               }
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               body = closure_132_3.body;
               let _Set = Set;
@@ -1228,7 +1228,7 @@ obj4.sendBatch = asyncGeneratorStep(async () => {
         let scheduleBatchResult5 = closure_133_0.scheduleBatch();
       }
       c9 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   }
 });

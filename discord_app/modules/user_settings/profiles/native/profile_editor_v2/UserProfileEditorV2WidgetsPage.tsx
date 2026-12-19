@@ -1,8 +1,8 @@
-// === Module 16901: UserProfileEditorV2WidgetsPage ===
+// === Module 16957: UserProfileEditorV2WidgetsPage ===
 
-// Module 16901 (UserProfileEditorV2WidgetsPage)
+// Module 16957 (UserProfileEditorV2WidgetsPage)
 import initialize from "initialize" /* 504 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7955 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7927 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -62,7 +62,7 @@ function WidgetsBoard(userId) {
   }
   return tmp15;
 }
-const UserProfileSections = fn(8891).UserProfileSections;
+const UserProfileSections = fn(8863).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);

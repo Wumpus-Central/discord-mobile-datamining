@@ -1,6 +1,6 @@
-// === Module 8388: GameInvitesListViewExperiment ===
+// === Module 8360: GameInvitesListViewExperiment ===
 
-// Module 8388 (GameInvitesListViewExperiment)
+// Module 8360 (GameInvitesListViewExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

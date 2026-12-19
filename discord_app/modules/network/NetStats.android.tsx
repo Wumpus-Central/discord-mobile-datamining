@@ -1,15 +1,15 @@
-// === Module 6165: NetStats ===
+// === Module 6137: NetStats ===
 
-// Module 6165 (NetStats)
+// Module 6137 (NetStats)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import configure from "configure" /* 1486 */;
-import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5742 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9937 */;
+import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5714 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9909 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6166 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6138 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import NetworkUtils_mod from "utils/NetworkUtils" /* 1485 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
@@ -158,7 +158,7 @@ prototype["writeExistingEventStorage"] = function writeExistingEventStorage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -226,7 +226,7 @@ prototype["track"] = function track() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

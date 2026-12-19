@@ -1,20 +1,20 @@
-// === Module 17798: CustomTypingIndicatorTypingSuggestionPickerSheet ===
+// === Module 17855: CustomTypingIndicatorTypingSuggestionPickerSheet ===
 
-// Module 17798 (CustomTypingIndicatorTypingSuggestionPickerSheet)
+// Module 17855 (CustomTypingIndicatorTypingSuggestionPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4464 from "module_4464" /* 4464 */;
-import TableRadioGroup from "TableRadioGroup" /* 7041 */;
-import TableRadioRow from "TableRadioRow" /* 7044 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7747 */;
-import ActionSheet from "ActionSheet" /* 7804 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13217 */;
+import _modDef4436 from "module_4436" /* 4436 */;
+import TableRadioGroup from "TableRadioGroup" /* 7013 */;
+import TableRadioRow from "TableRadioRow" /* 7016 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
+import ActionSheet from "ActionSheet" /* 7776 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13288 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5327);
+const createStyles = fn(5299);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -28,10 +28,10 @@ export default function CustomTypingIndicatorTypingSuggestionPickerSheet(arg0) {
   const obj = { contentStyles: closure_6().content, onDismiss, header: null, dismissAccessibilityLabel: null, children: null };
   let obj2 = { title: null };
   let intl = util.intl;
-  obj2.title = intl.string(_modDef4464["X+ijyw"]);
+  obj2.title = intl.string(_modDef4436["X+ijyw"]);
   obj.header = jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null });
   const intl2 = util.intl;
-  obj.dismissAccessibilityLabel = intl2.string(_modDef4464.hrl2cG);
+  obj.dismissAccessibilityLabel = intl2.string(_modDef4436.hrl2cG);
   const tmp = closure_6();
   obj.children = jsx(TableRadioGroup.TableRadioGroup, {
     value: tmp2[0],

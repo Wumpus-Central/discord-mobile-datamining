@@ -1,6 +1,6 @@
-// === Module 9372: ShareEventUtils ===
+// === Module 9344: ShareEventUtils ===
 
-// Module 9372 (ShareEventUtils)
+// Module 9344 (ShareEventUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/ShareEventUtils.tsx");

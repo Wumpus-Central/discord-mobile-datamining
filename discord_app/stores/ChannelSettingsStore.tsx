@@ -1,20 +1,20 @@
-// === Module 8373: ChannelSettingsStore ===
+// === Module 8345: ChannelSettingsStore ===
 
-// Module 8373 (ChannelSettingsStore)
+// Module 8345 (ChannelSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5187 */;
-import ForumLayout2 from "ForumLayout" /* 5188 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
-import ReactionUtils from "ReactionUtils" /* 5271 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5273 */;
-import InviteRecord from "InviteRecord" /* 8092 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5159 */;
+import ForumLayout2 from "ForumLayout" /* 5160 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
+import ReactionUtils from "ReactionUtils" /* 5243 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
+import InviteRecord from "InviteRecord" /* 8064 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import Constants from "Constants" /* 1071 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;

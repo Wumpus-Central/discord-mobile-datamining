@@ -1,6 +1,6 @@
-// === Module 16018: isPortraitToLandscapeChannelReset ===
+// === Module 16076: isPortraitToLandscapeChannelReset ===
 
-// Module 16018 (isPortraitToLandscapeChannelReset)
+// Module 16076 (isPortraitToLandscapeChannelReset)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/isPortraitToLandscapeChannelReset.tsx");

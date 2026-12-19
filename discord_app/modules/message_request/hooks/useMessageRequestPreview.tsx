@@ -1,12 +1,12 @@
-// === Module 13802: useMessageRequestPreview ===
+// === Module 13873: useMessageRequestPreview ===
 
-// Module 13802 (useMessageRequestPreview)
+// Module 13873 (useMessageRequestPreview)
 import applyDefault from "apply" /* 12 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import MessageRequestPreviewStore from "MessageRequestPreviewStore" /* 13803 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import MessageRequestPreviewStore from "MessageRequestPreviewStore" /* 13874 */;
 
 require = fn;
 function loadMessageRequestData() {
@@ -30,7 +30,7 @@ let closure_11 = async function _loadMessageRequestData() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -50,7 +50,7 @@ let closure_11 = async function _loadMessageRequestData() {
             c3 = 0;
             closure_128_9 = null;
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else {
             closure_128_12();
             c1 = 2;
@@ -105,7 +105,7 @@ let closure_13 = async function _loadMessageRequestDataHelper() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     while (true) {
