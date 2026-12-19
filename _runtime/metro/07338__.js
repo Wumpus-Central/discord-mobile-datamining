@@ -1,29 +1,17 @@
 // _runtime/metro/07338__.js
-import _mod7339 from "07339__.js";
-
-export default function _objectWithoutProperties(arg0, arr) {
-  if (null == arg0) {
-    return {};
+function _setPrototypeOf(arg0, arg1) {
+  if (Object.setPrototypeOf) {
+    const _Object = Object;
+    exports = setPrototypeOf.bind();
   } else {
-    const tmp8 = _mod7339(arg0, arr);
-    const _Object2 = Object;
-    if (Object.getOwnPropertySymbols) {
-      const _Object = Object;
-      const ownPropertySymbols = Object.getOwnPropertySymbols(arg0);
-      let num = 0;
-      if (0 < ownPropertySymbols.length) {
-        const tmp2 = -1 === arr.indexOf(ownPropertySymbols[num]);
-        while (!tmp2) {
-          if (tmp2) {
-            tmp8[tmp] = arg0[tmp];
-          }
-          num = num + 1;
-        }
-        const propertyIsEnumerable = {}.propertyIsEnumerable;
-        const call = propertyIsEnumerable.call;
-        typeof call === "unknown" ? propertyIsEnumerable(ownPropertySymbols[num]) : call(arg0, ownPropertySymbols[num]);
-      }
-    }
-    return tmp8;
+    exports = (arg0, arg1) => {
+      arg0.__proto__ = arg1;
+      return arg0;
+    };
   }
+  module.exports = exports;
+  return exports(arg0, arg1);
 }
+let exports = _setPrototypeOf;
+
+export default _setPrototypeOf;

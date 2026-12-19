@@ -1,16 +1,9 @@
 // _runtime/metro/07304__.js
-import _mod17 from "00017__.js";
-import value2 from "../07092_value2.js";
+import _mod7305 from "07305__.js";
+import _mod7306 from "07306__.js";
+import _mod7307 from "07307__.js";
+import _mod7309 from "07309__.js";
 
-const StyleSheet = _mod17.StyleSheet;
-const obj = { container: { padding: 10, cursor: "grab" }, indicator: null };
-const size = {
-  alignSelf: "center",
-  width: (7.5 * value2.WINDOW_WIDTH) / 100,
-  height: 4,
-  borderRadius: 4,
-  backgroundColor: "rgba(0, 0, 0, 0.75)",
-};
-obj.indicator = size;
-
-export const styles = StyleSheet.create(obj);
+export default function _slicedToArray(arg0, arg1) {
+  return _mod7305(arg0) || _mod7306(arg0, arg1) || _mod7307(arg0, arg1) || _mod7309();
+}

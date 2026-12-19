@@ -6,8 +6,8 @@ import noop from "metro/00019__.js";
 
 const require = globalThis.__r;
 
-function instrumentReactRouter(f126915, arg1, arg2, location, reactrouter_v4) {
-  _require = f126915;
+function instrumentReactRouter(f126814, arg1, arg2, location, reactrouter_v4) {
+  _require = f126814;
   dependencyMap = reactrouter_v4;
   items = _slicedToArray;
   if (_slicedToArray === undefined) {
@@ -53,7 +53,7 @@ function instrumentReactRouter(f126915, arg1, arg2, location, reactrouter_v4) {
       obj3[require("metro/00681__.js").SEMANTIC_ATTRIBUTE_SENTRY_ORIGIN] = "auto.pageload.react." + reactrouter_v4;
       obj3[require("metro/00681__.js").SEMANTIC_ATTRIBUTE_SENTRY_SOURCE] = tmp6;
       obj2.attributes = obj3;
-      let result = require("feedbackAsyncIntegration").startBrowserTracingPageLoadSpan(f126915, obj2);
+      let result = require("feedbackAsyncIntegration").startBrowserTracingPageLoadSpan(f126814, obj2);
       let obj = require("feedbackAsyncIntegration");
     }
   }
@@ -167,7 +167,7 @@ function matchRoutes(pathname, search, arg2) {
                           if (items === undefined) {
                             items = [];
                           }
-                          routes.some(/* F83505 */ function() { ... });
+                          routes.some(/* F83429 */ function() { ... });
                         }
                       }
                       return match;
@@ -201,9 +201,9 @@ export function reactRouterV4BrowserTracingIntegration(instrumentNavigation) {
   closure_5 = undefined === instrumentNavigation || instrumentNavigation;
   const obj3 = {};
   const merged1 = Object.assign(result);
-  obj3.afterAllSetup = function afterAllSetup(f126915) {
-    result.afterAllSetup(f126915);
-    instrumentReactRouter(f126915, closure_4, closure_5, dependencyMap, "reactrouter_v4", _slicedToArray, noop);
+  obj3.afterAllSetup = function afterAllSetup(f126814) {
+    result.afterAllSetup(f126814);
+    instrumentReactRouter(f126814, closure_4, closure_5, dependencyMap, "reactrouter_v4", _slicedToArray, noop);
   };
   return obj3;
 }
@@ -220,9 +220,9 @@ export function reactRouterV5BrowserTracingIntegration(instrumentNavigation) {
   closure_5 = undefined === instrumentNavigation || instrumentNavigation;
   const obj3 = {};
   const merged1 = Object.assign(result);
-  obj3.afterAllSetup = function afterAllSetup(f126915) {
-    result.afterAllSetup(f126915);
-    instrumentReactRouter(f126915, closure_4, closure_5, dependencyMap, "reactrouter_v5", _slicedToArray, noop);
+  obj3.afterAllSetup = function afterAllSetup(f126814) {
+    result.afterAllSetup(f126814);
+    instrumentReactRouter(f126814, closure_4, closure_5, dependencyMap, "reactrouter_v5", _slicedToArray, noop);
   };
   return obj3;
 }

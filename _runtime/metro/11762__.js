@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "f9f36b748bcc7c6393cf056bc860ba1e",
-  name: "HandRequestSpeakIcon",
+  hash: "651f23c3c753462d68eac15857d95d39",
+  name: "PollsIcon",
   type: "png",
 });

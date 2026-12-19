@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "0cbf6a63eb42fee45267174e07a266f8",
-  name: "WindowTopIcon",
+  hash: "f32d9237628628dc39ab04879ac15862",
+  name: "ScreenArrowIcon",
   type: "png",
 });

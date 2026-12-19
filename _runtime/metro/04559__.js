@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/friends",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
-  hash: "5f21e108a3d9801673c368eded39e38f",
-  name: "Friends.compiled.messages",
+  hash: "abe3f50ab9b8d69c2f51b8f6cfc3b403",
+  name: "uk.messages.abe3f50ab9b8d69c2f51b8f6cfc3b403.compiled.messages",
   type: "jsona",
 });

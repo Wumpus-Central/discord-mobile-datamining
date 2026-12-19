@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "ae39bece93fb2e7db2a552f53a1d8fa1",
-  name: "TwitterNeutralIcon",
+  hash: "8f839a723b53700388132c9e91d8b71b",
+  name: "ArrowLargeUpIcon",
   type: "png",
 });

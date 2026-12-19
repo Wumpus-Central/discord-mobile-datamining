@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/GamingIcon",
-  width: 60,
-  height: 60,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "27dc2bbcf6aa3b0cbef53a5212edf486",
-  name: "GamingIcon",
+  hash: "a55e771de04b13c26603a57cb2527fa8",
+  name: "BoostGemIcon",
   type: "png",
 });

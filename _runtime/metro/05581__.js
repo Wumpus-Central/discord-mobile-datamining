@@ -1,24 +1,24 @@
 // _runtime/metro/05581__.js
-import arrayPush from "../00657_arrayPush.js";
-import stubArray from "../00658_stubArray.js";
-import _mod659 from "00659__.js";
-import _mod5577 from "05577__.js";
+import _mod514 from "00514__.js";
+import _mod523 from "00523__.js";
+import baseIsArguments from "../00533_baseIsArguments.js";
 
-if (Object.getOwnPropertySymbols) {
-  let fn = (arg0) => {
-    let tmp = arg0;
-    items = [];
-    if (arg0) {
-      do {
-        let tmp4 = arrayPush;
-        let tmp4Result = tmp4(items, stubArray(tmp));
-        tmp = _mod5577(tmp);
-      } while (tmp);
-    }
-    return items;
-  };
-} else {
-  fn = _mod659;
+let isConcatSpreadable;
+if (_mod523) {
+  isConcatSpreadable = _mod523.isConcatSpreadable;
 }
 
-export default fn;
+export default function isFlattenable(arg0) {
+  let tmp3 = _mod514(arg0) || baseIsArguments(arg0);
+  if (!tmp3) {
+    let tmp5 = isConcatSpreadable;
+    if (isConcatSpreadable) {
+      tmp5 = arg0;
+    }
+    if (tmp5) {
+      tmp5 = arg0[isConcatSpreadable];
+    }
+    tmp3 = tmp5;
+  }
+  return tmp3;
+}

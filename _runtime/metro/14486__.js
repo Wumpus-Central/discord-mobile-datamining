@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/user_profile",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/premium/logos",
+  width: 157.5,
+  height: 32,
   scales: [2, 3],
-  hash: "af427c90f62cf9f5d8fe96c2adf6bb3f",
-  name: "ic_video_disabled_white",
+  hash: "36d9703e2de5395d486bc2216f1d5930",
+  name: "img_logo_premium_tier_0_full",
   type: "png",
 });

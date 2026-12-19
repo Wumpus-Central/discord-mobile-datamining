@@ -1,33 +1,18 @@
 // _runtime/metro/05799__.js
-import get_ActivityIndicator from "00017__.js";
+import _modDef5800 from "05800__.js";
+import noop from "00019__.js";
 
-({ Platform, UIManager: closure_0 } = get_ActivityIndicator);
+const StyleSheet = fn(17).StyleSheet;
+const jsx = fn(21).jsx;
+const styles = StyleSheet.create({ flex: { flex: 1 } });
 
-export const isNativePlatformSupported = true;
-export function enableScreens() {
-  flag = arg0;
-  if (arg0 === undefined) {
-    flag = true;
-  }
-  if (flag) {
-    flag = !viewManagerConfig.getViewManagerConfig("RNSScreen");
-  }
-  if (flag) {
-    const _console = console;
-    console.error(
-      "Screen native module hasn't been linked. Please check the react-native-screens README for more details",
-    );
-  }
-}
-export function enableFreeze() {
-  flag = arg0;
-  if (arg0 === undefined) {
-    flag = true;
-  }
-}
-export function screensEnabled() {
-  return flag;
-}
-export function freezeEnabled() {
-  return flag;
+export function SafeAreaView(style) {
+  const obj = {};
+  const merged = Object.assign(style);
+  items = [styles.flex, style.style];
+  obj.style = items;
+  const rect = { top: false, bottom: false, left: false, right: false };
+  const merged1 = Object.assign(style.edges);
+  obj.edges = rect;
+  return jsx(_modDef5800, {});
 }

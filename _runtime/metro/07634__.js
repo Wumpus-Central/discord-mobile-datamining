@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "108517ec1c0ebdbb7171adf1b1ef15b7",
-  name: "img_account_sync_xbox_custom",
+  hash: "e0fcff705b60ad228f8934b127b63657",
+  name: "img_account_sync_paypal_light_and_dark",
   type: "png",
 });

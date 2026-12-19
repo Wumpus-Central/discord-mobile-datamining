@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 228,
-  height: 60,
+  width: 255,
+  height: 255,
   scales: [1],
-  hash: "0bb27de2f1b5a855e060166d68a98581",
-  name: "img_account_sync_samsung_light_and_dark",
+  hash: "267a8dd66b567343016eb7bda7db7c01",
+  name: "img_account_sync_paypal_white",
   type: "png",
 });

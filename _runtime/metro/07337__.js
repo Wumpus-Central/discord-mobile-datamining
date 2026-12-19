@@ -1,8 +1,22 @@
 // _runtime/metro/07337__.js
+import _mod7338 from "07338__.js";
 
-export default function _nonIterableRest() {
-  const typeError = new TypeError(
-    "Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.",
-  );
-  throw typeError;
+export default function _inherits(value, fn) {
+  if (typeof fn !== "function") {
+    if (null !== fn) {
+      const _TypeError = TypeError;
+      const typeError = new TypeError("Super expression must either be null or a function");
+      throw typeError;
+    }
+  }
+  let prototype = fn;
+  if (fn) {
+    prototype = fn.prototype;
+  }
+  value.prototype = Object.create(prototype, { constructor: { value, writable: true, configurable: true } });
+  Object.defineProperty(value, "prototype", { writable: false });
+  if (fn) {
+    _mod7338(value, fn);
+  }
+  const obj = { constructor: { value, writable: true, configurable: true } };
 }

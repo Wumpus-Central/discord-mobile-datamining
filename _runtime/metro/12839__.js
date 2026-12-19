@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/parent_tools/images",
-  width: 240,
-  height: 150,
+  httpServerLocation: "/assets/images/native",
+  width: 78,
+  height: 15,
   scales: [2, 3],
-  hash: "c2eb0116929382e00b3bb673c7aef843",
-  name: "family_center_activity_checklist_image",
+  hash: "6686c0dca54e6176e93ab454fcbd7545",
+  name: "img_transfer_arrow",
   type: "png",
 });

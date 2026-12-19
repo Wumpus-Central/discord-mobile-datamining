@@ -1,20 +1,29 @@
 // _runtime/metro/05593__.js
-import _mod523 from "00523__.js";
+import _mod552 from "00552__.js";
+import baseClamp from "../05594_baseClamp.js";
 
-let prototype;
-if (_mod523) {
-  prototype = _mod523.prototype;
-}
-let valueOf;
-if (prototype) {
-  valueOf = prototype.valueOf;
-}
-
-export default function cloneSymbol(arg0) {
-  if (valueOf) {
-    const call = valueOf.call;
-    Object(typeof call === "unknown" ? valueOf() : call(arg0));
-  } else {
-    return {};
+export default function clamp(arg0, arg1, arg2) {
+  let tmp = arg2;
+  if (undefined === arg2) {
+    tmp = arg1;
   }
+  let tmp3 = tmp;
+  if (undefined !== tmp) {
+    const tmp6 = _mod552(tmp);
+    let num = 0;
+    if (tmp6 == tmp6) {
+      num = tmp6;
+    }
+    tmp3 = num;
+  }
+  let tmp7 = tmp2;
+  if (undefined !== arg1) {
+    const tmp10 = _mod552(tmp2);
+    let num2 = 0;
+    if (tmp10 == tmp10) {
+      num2 = tmp10;
+    }
+    tmp7 = num2;
+  }
+  return baseClamp(_mod552(arg0), tmp7, tmp3);
 }

@@ -1,4 +1,13 @@
 // _runtime/metro/16308__.js
-import _mod16297 from "16297__.js";
+import registerAsset from "01120__.js";
 
-export default (arg0, arg1) => new _mod16297(arg0, arg1).minor;
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "5ad61954329ae43fee881a48ae602d3b",
+  name: "ic_paperclip_24px",
+  type: "png",
+});

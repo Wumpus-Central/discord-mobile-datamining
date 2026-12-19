@@ -1,13 +1,15 @@
 // _runtime/metro/07071__.js
-import registerAsset from "01120__.js";
+import _mod19 from "00019__.js";
+import _mod7072 from "07072__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "db11ea9da81d79144310eac53428fbe9",
-  name: "CircleErrorIcon-primary",
-  type: "png",
-});
+const useContext = _mod19.useContext;
+
+export function useBottomSheetInternal(arg0) {
+  const tmp = useContext(_mod7072.BottomSheetInternalContext);
+  if (true !== arg0) {
+    if (null === tmp) {
+      throw "'useBottomSheetInternal' cannot be used out of the BottomSheet!";
+    }
+  }
+  return tmp;
+}

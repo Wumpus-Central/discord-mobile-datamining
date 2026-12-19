@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/stream_feedback/dark-theme-desaturated",
+  width: 64,
+  height: 64,
   scales: [2, 3],
-  hash: "17f7b21a5b26889a6dffe34b080f6103",
-  name: "TimerIcon",
+  hash: "8c873b9cb75ee33da36a337b20746c97",
+  name: "feedback-modal-sad-desaturated",
   type: "png",
 });

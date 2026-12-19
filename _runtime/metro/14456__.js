@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "a2b44ab2faf9e7aa1dac11a1e1d9c4d6",
-  name: "fullscreen",
+  httpServerLocation: "/assets/images/native/premium/plan_selection",
+  width: 200,
+  height: 90,
+  scales: [1],
+  hash: "d354a91b7a8b3b1cf9e4de447250911f",
+  name: "yearly_upsell_wumpus",
   type: "png",
 });

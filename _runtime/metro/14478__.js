@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/vc_effects/min/premium",
+  httpServerLocation: "/assets/images/native/gifting/seasonal",
+  width: 144,
+  height: 150,
   scales: [1],
-  hash: "f5fba56670fb9152d447b0a3c7e06c7e",
-  name: "FrameEffect09_1",
-  type: "lottiejson",
+  hash: "ccdfa582cc7b9c2866cdcd81d25dbd3c",
+  name: "box_idle",
+  type: "png",
 });

@@ -1,17 +1,9 @@
 // _runtime/metro/07218__.js
-import ComposedGestureName from "../07181_ComposedGestureName.js";
-import resolveInternalConfigProps from "../07190_resolveInternalConfigProps.js";
-import _mod7207 from "07207__.js";
+import _mod17 from "00017__.js";
+import 00065__ from "00065__.js";
 
-require = arg1;
-const dependencyMap = arg6;
-let closure_2 = {};
+const codegenNativeComponent = _mod17.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerRootView", validAttributes: { pointerEvents: true, moduleId: true, unstable_forceActive: true } };
 
-export function useManualGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
-  }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod7207.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
-}
+export default module_65.get("RNGestureHandlerRootView", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

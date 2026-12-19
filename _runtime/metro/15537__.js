@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/avatar/images",
-  width: 1024,
-  height: 1024,
+  httpServerLocation: "/assets/modules/virtual_currency/images/native",
+  width: 576,
+  height: 324,
   scales: [1],
-  hash: "fa0aaae3edbbde006938c94f1c8a8c4f",
-  name: "defaultAvatar8",
+  hash: "ba7e281a2ca746d1371e1bedab9bc3a5",
+  name: "hero-orbs",
   type: "png",
 });

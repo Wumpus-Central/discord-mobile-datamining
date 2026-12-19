@@ -1,13 +1,15 @@
 // _runtime/metro/05575__.js
-import _mod545 from "00545__.js";
-import object from "../05576_object.js";
-import _mod5577 from "05577__.js";
+import identity from "../00549_identity.js";
+import _mod668 from "00668__.js";
+import constant from "../05576_constant.js";
 
-export default function initCloneObject(arg0) {
-  if (typeof arg0.constructor === "function") {
-    if (!_mod545(arg0)) {
-      object(_mod5577(arg0));
-    }
-    return {};
-  }
+if (_mod668) {
+  let fn = (arg0, arg1) => {
+    const obj = { configurable: true, enumerable: false, value: constant(arg1), writable: true };
+    return _mod668(arg0, "toString", obj);
+  };
+} else {
+  fn = identity;
 }
+
+export default fn;

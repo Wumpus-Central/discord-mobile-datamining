@@ -1,72 +1,80 @@
 // _runtime/metro/07258__.js
-import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import _classCallCheck_mod from "00041__classCallCheck.js";
-import _createClass from "00042__createClass.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _get from "00096__get.js";
-import _inherits from "../00098__inherits.js";
+import jsxProd from "../react/00021_jsxProd.js";
+import value2 from "../07064_value2.js";
+import _mod7259 from "07259__.js";
+import noop_mod from "00019__.js";
+import get_ActivityIndicator from "00017__.js";
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {}
-}
-let _classCallCheck = _classCallCheck_mod;
-_possibleConstructorReturnDefault;
-let items = [{ code: "(function changeEventCalculator_Pnpm_manualGestureTs1(current,_previous){return current;})" }];
-[tmp4] = items;
-function changeEventCalculator(arg0, arg1) {
-  return arg0;
-}
-changeEventCalculator.__workletHash = 8372703750542;
-changeEventCalculator.__initData = tmp4;
-class ManualGesture {
-  constructor() {
-    self = this;
-    tmp = closure_0(this, ManualGesture);
-    tmp2 = c2;
-    obj = c2(ManualGesture);
-    tmp3 = closure_1;
-    if (closure_4()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, undefined);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    tmp3Result.handlerName = "ManualGestureHandler";
-    return tmp3Result;
+let noop = noop_mod;
+({ useMemo: c2, useRef: c3 } = noop);
+let noop = noop_mod;
+({ StatusBar: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
+const jsx = jsxProd.jsx;
+const memoResult = noop.memo(function BottomSheetHostingContainerComponent(bottomInset) {
+  ({ containerHeight: require, containerOffset: dependencyMap, topInset } = bottomInset);
+  if (topInset === undefined) {
+    topInset = 0;
   }
-}
-_classCallCheck = ManualGesture;
-_inherits(ManualGesture, fn(7139).ContinousBaseGesture);
-const entry = {
-  key: "onChange",
-  value: function onChange(arg0) {
-    this.handlers.changeEventCalculator = hasOwnProperty;
-    const self = this;
-    let fn = _get(_getPrototypeOf(_classCallCheck.prototype), "onChange", this);
-    if (typeof fn === "function") {
-      fn = (items) => fn.apply(self, items);
+  let num = bottomInset.bottomInset;
+  if (num === undefined) {
+    num = 0;
+  }
+  let flag = bottomInset.shouldCalculateHeight;
+  if (flag === undefined) {
+    flag = true;
+  }
+  const detached = bottomInset.detached;
+  const style = bottomInset.style;
+  const tmp = num(null);
+  const ref = tmp;
+  items = [style, detached, topInset, num];
+  const tmp2 = topInset(() => {
+    items = [style, _mod7259.styles.container];
+    const rect = { top: topInset, bottom: num, overflow: null };
+    let str = "hidden";
+    if (detached) {
+      str = "visible";
     }
-    items = [arg0];
-    return fn(items);
-  },
-};
-const items1 = [entry];
+    rect.overflow = str;
+    items[2] = rect;
+    return items;
+  }, items);
+  const obj2 = { ref: tmp, pointerEvents: "box-none", onLayout: null, style: null, collapsable: true, children: null };
+  let stableCallback;
+  if (flag) {
+    stableCallback = obj.useStableCallback(function handleLayoutEvent(nativeEvent) {
+      const height = nativeEvent.nativeEvent.layout.height;
+      height.value = height;
+      const current = ref.current;
+      if (current != null) {
+        current.measure((arg0, arg1, arg2, arg3, arg4, arg5) => {
+          if (value.value) {
+            num = arg5;
+            let num2 = arg5;
+            if (arg5 == null) {
+              num2 = 0;
+            }
+            const rect = { top: num2, left: 0, right: 0, bottom: null };
+            if (num == null) {
+              num = 0;
+            }
+            let num3 = currentHeight.currentHeight;
+            const sum = num + height;
+            if (num3 == null) {
+              num3 = 0;
+            }
+            rect.bottom = Math.max(0, value2.WINDOW_HEIGHT - (sum + num3));
+            tmp.value = rect;
+          }
+        });
+      }
+    });
+  }
+  obj2.onLayout = stableCallback;
+  obj2.style = tmp2;
+  obj2.children = bottomInset.children;
+  return ref(style, obj2);
+});
+memoResult.displayName = "BottomSheetHostingContainer";
 
-export const ManualGesture = _createClass(ManualGesture, items1);
+export const BottomSheetHostingContainer = memoResult;

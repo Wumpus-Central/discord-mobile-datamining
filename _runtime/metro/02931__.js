@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/parent_tools",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Bvd2VydXBz",
   scales: [1],
-  hash: "186adcaf02522ecba9a7a41560a70e16",
-  name: "FamilyCenter.compiled.messages",
+  hash: "5159776c28aec97efc18316dcc85cd74",
+  name: "zh-CN.messages.5159776c28aec97efc18316dcc85cd74.compiled.messages",
   type: "jsona",
 });

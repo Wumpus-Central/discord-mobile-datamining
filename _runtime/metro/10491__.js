@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks",
-  width: 108,
-  height: 59,
+  width: 96,
+  height: 56,
   scales: [1],
-  hash: "77b221eb1d7a4c1235887bcd96bc0e24",
-  name: "early_access",
+  hash: "77e4e1e3b6499ed3cd449f26cc43bbb3",
+  name: "sticker",
   type: "png",
 });

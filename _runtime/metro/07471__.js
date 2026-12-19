@@ -1,19 +1,16 @@
 // _runtime/metro/07471__.js
-import LegacyBaseButton from "../07119_LegacyBaseButton.js";
-import GestureHandlerRefContext from "../07472_GestureHandlerRefContext.js";
+import GestureHandlerRefContext from "../07444_GestureHandlerRefContext.js";
 import noop from "00019__.js";
 
-require = fn;
-const jsx = fn(21).jsx;
+require = arg1;
 
-export function PanGestureHandler(arg0) {
-  const ref = noop.useRef(null);
-  const obj = { value: ref, children: null };
-  const obj2 = {};
-  const merged = Object.assign(arg0);
-  obj2.ref = ref;
-  obj.children = jsx(LegacyBaseButton.PanGestureHandler, {});
-  return jsx(GestureHandlerRefContext.GestureHandlerRefContext.Provider, { value: ref, children: null });
+export function useGestureHandlerRef() {
+  const context = noop.useContext(GestureHandlerRefContext.GestureHandlerRefContext);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find a ref for gesture handler. Are you inside a screen in Stack?");
+    throw error;
+  } else {
+    return context;
+  }
 }
-export const GestureHandlerRootView = fn(7119).GestureHandlerRootView;
-export const GestureState = fn(7119).State;

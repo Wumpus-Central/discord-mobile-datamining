@@ -1,6 +1,10 @@
 // _runtime/metro/07321__.js
-import _mod17 from "00017__.js";
+import PlatformConfig2 from "../07319_PlatformConfig.js";
 
-const StyleSheet = _mod17.StyleSheet;
+require = arg1;
+const dependencyMap = arg6;
 
-export const styles = StyleSheet.create({ container: { flex: 1, overflow: "visible" } });
+export function getInvertedTransformStyle(horizontal) {
+  const PlatformConfig = PlatformConfig2.PlatformConfig;
+  return horizontal ? PlatformConfig.invertedTransformStyleHorizontal : PlatformConfig.invertedTransformStyle;
+}

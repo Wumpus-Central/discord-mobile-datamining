@@ -1,15 +1,19 @@
 // _runtime/metro/16586__.js
-import _mod16538 from "16538__.js";
-import sum from "../16545_sum.js";
+import _mod16584 from "16584__.js";
+import _mod16587 from "16587__.js";
+import _mod16589 from "16589__.js";
 
-let closure_2 = _mod16538("keys");
+let fn = Object;
+let closure_3 = _mod16587("".split);
+if (_mod16584(() => !Object("z").propertyIsEnumerable(0))) {
+  fn = (arg0) => {
+    if ("String" === _mod16589(arg0)) {
+      let tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
+    }
+    return tmp2;
+  };
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = sum(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default fn;

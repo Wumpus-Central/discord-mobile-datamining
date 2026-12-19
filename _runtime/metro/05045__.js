@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2Fubm91bmNlbWVudA==",
+  httpServerLocation: "/assets/modules/guild_settings/native",
   scales: [1],
-  hash: "ee2694d336643f6bfce4593404d013e5",
-  name: "es-419.messages.ee2694d336643f6bfce4593404d013e5.compiled.messages",
+  hash: "8a8aa97e2b0a4ed939bd5b20d425f15b",
+  name: "ChannelReorder.compiled.messages",
   type: "jsona",
 });

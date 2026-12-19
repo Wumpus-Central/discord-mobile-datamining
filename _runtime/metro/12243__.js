@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/stream_feedback/dark-theme-desaturated",
-  width: 64,
-  height: 64,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "8c873b9cb75ee33da36a337b20746c97",
-  name: "feedback-modal-sad-desaturated",
+  hash: "32771d83b99e21d6b5e0c30976058344",
+  name: "TiktokNeutralIcon",
   type: "png",
 });

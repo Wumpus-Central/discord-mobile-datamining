@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/badge",
+  width: 30,
+  height: 30,
   scales: [2, 3],
-  hash: "3ff20d8b065b920141a9f16bda783b82",
-  name: "ic_feedback_dark",
+  hash: "581374036ac67fb316291b50b3effd2f",
+  name: "ic_badge_nitro",
   type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2Fubm91bmNlbWVudA==",
+  httpServerLocation: "/assets/modules/people/web",
   scales: [1],
-  hash: "30c9dac6e8902b0e34b36d8bfa2d8f54",
-  name: "hu.messages.30c9dac6e8902b0e34b36d8bfa2d8f54.compiled.messages",
+  hash: "aba9f7140c3e4372fa461a1511832bf6",
+  name: "SuggestionRow.compiled.messages",
   type: "jsona",
 });

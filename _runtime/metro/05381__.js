@@ -1,49 +1,57 @@
 // _runtime/metro/05381__.js
-import _mod5373 from "05373__.js";
+import c from "../05363_c.js";
+import _mod5376 from "05376__.js";
+import _slicedToArray from "00032__.js";
 
-require = arg1;
-const dependencyMap = arg6;
-const map = new Map();
+const RiveColor2 = tmp(5371);
+require = fn;
+fn(19).useCallback;
+const f35106 = (colorProperty, arg1) => colorProperty.colorProperty(arg1);
 
-export function getHybridObjectConstructor(arg0) {
-  closure_0 = arg0;
-  if (map.has(arg0)) {
-    return map.get(arg0);
-  } else {
-    function constructorFunc() {
-      const NitroModules = _mod5373.NitroModules;
-      const hybridObject = NitroModules.createHybridObject(closure_0);
-      const prototypeOf = Object.getPrototypeOf(hybridObject);
-      if (constructorFunc.prototype !== prototypeOf) {
-        constructorFunc.prototype = prototypeOf;
-        constructorFunc.prototypeInitialized = true;
-      }
-      return hybridObject;
+export function useRiveColor(FillColor, instance) {
+  const cResult = c.c(8);
+  const tmp4 = _slicedToArray(_mod5376.useRiveProperty(instance, FillColor, f35106), 3);
+  [tmp5, tmp6] = tmp4;
+  require = tmp6;
+  if (cResult[0] !== tmp5) {
+    let fromIntResult;
+    if (undefined !== tmp5) {
+      let RiveColor = RiveColor2.RiveColor;
+      fromIntResult = RiveColor.fromInt(tmp5);
     }
-    constructorFunc.prototypeInitialized = false;
-    let _Object = Object;
-    const _Symbol = Symbol;
-    const obj2 = {
-      value(arg0) {
-        if (!constructorFunc.prototypeInitialized) {
-          const NitroModules = _mod5373.NitroModules;
-          const _Object = Object;
-          constructorFunc.prototype = Object.getPrototypeOf(NitroModules.createHybridObject(closure_0));
-          constructorFunc.prototypeInitialized = true;
-        }
-        let prototypeOf = Object.getPrototypeOf(arg0);
-        if (null != prototypeOf) {
-          while (prototypeOf !== constructorFunc.prototype) {
-            let _Object2 = Object;
-            prototypeOf = Object.getPrototypeOf(prototypeOf);
-          }
-          return true;
-        }
-        return false;
-      },
-    };
-    Object.defineProperty(constructorFunc, Symbol.hasInstance, obj2);
-    const result = map.set(arg0, constructorFunc);
-    return constructorFunc;
+    cResult[0] = tmp5;
+    cResult[1] = fromIntResult;
+    let tmp8 = fromIntResult;
+  } else {
+    tmp8 = cResult[1];
   }
+  if (cResult[2] !== tmp6) {
+    const fn = function p(str) {
+      let fromHexStringResult = str;
+      if (typeof str === "string") {
+        const RiveColor = RiveColor2.RiveColor;
+        fromHexStringResult = RiveColor.fromHexString(str);
+      }
+      tmp6(fromHexStringResult.toInt());
+    };
+    cResult[2] = tmp6;
+    cResult[3] = fn;
+    let tmp10 = fn;
+  } else {
+    tmp10 = cResult[3];
+  }
+  if (cResult[4] === tmp4[2]) {
+    if (cResult[5] === tmp10) {
+      if (cResult[6] === tmp8) {
+        let tmp11 = cResult[7];
+      }
+      return tmp11;
+    }
+  }
+  const obj3 = { value: tmp8, setValue: tmp10, error: tmp4[2] };
+  cResult[4] = tmp4[2];
+  cResult[5] = tmp10;
+  cResult[6] = tmp8;
+  cResult[7] = obj3;
+  tmp11 = obj3;
 }

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "d6f2100bc35d4631ec4aaba26d151036",
-  name: "LettersIcon",
+  hash: "fa8fba4f08666ddc130e1c29719257b7",
+  name: "PawPrintIcon",
   type: "png",
 });

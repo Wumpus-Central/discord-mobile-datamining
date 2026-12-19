@@ -1,7 +1,11 @@
 // _runtime/metro/16590__.js
-import _mod17 from "00017__.js";
-import setupURLPolyfill_mod from "../16591_setupURLPolyfill.js";
+import _mod16591 from "16591__.js";
 
-const Platform = _mod17.Platform;
-let setupURLPolyfill = setupURLPolyfill_mod;
-setupURLPolyfill = setupURLPolyfill.setupURLPolyfill();
+export default (arg0) => {
+  if (_mod16591(arg0)) {
+    const tmp4 = new TypeError("Can't call method on " + arg0);
+    throw tmp4;
+  } else {
+    return arg0;
+  }
+};

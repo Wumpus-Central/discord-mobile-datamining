@@ -1,14 +1,24 @@
 // _runtime/metro/06991__.js
-import registerAsset from "01120__.js";
+import noop from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation:
-    "/assets/../node_modules/.pnpm/@react-navigation+elements@2.9.34_uvkordladmmn2jfdjahig4vaii/node_modules/@react-navigation/elements/lib/module/assets",
-  width: 96,
-  height: 96,
-  scales: [1, 1, 2, 3, 4],
-  hash: "3162e8a244d8f6fbd259e79043e23ce4",
-  name: "close-icon",
-  type: "png",
-});
+const UIManager = fn(17).UIManager;
+const jsx = fn(21).jsx;
+try {
+  let closure_0 = fn(6992).default;
+  let closure_2 = null != UIManager.getViewManagerConfig("RNCMaskedView");
+  exports.MaskedView = function MaskedView(children) {
+    children = children.children;
+    const merged = Object.assign(children, Object.assign({ children: 0 }));
+    let tmp2 = children;
+    if (closure_2) {
+      tmp2 = children;
+      if (closure_0) {
+        const obj = {};
+        const merged1 = Object.assign(merged);
+        obj.children = children;
+        tmp2 = <tmp3 />;
+      }
+    }
+    return tmp2;
+  };
+} catch (err) {}

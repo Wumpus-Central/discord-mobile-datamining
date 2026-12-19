@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/age_assurance/age_notice/intl",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
-  hash: "137d791340560be7b4b0c9b1b311aa43",
-  name: "AgeNotice.compiled.messages",
+  hash: "a464fd2408c728306b5dc8e9b7649700",
+  name: "zh-CN.messages.a464fd2408c728306b5dc8e9b7649700.compiled.messages",
   type: "jsona",
 });

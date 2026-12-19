@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "9dd37f954b23d7c3c7ed4428be93436f",
-  name: "ClydeIcon",
-  type: "png",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box",
+  scales: [1],
+  hash: "2651fc20fc527fb6e01fd73be4dbceff",
+  name: "box-action",
+  type: "lottiejson",
 });

@@ -370,7 +370,7 @@ if (null) {
             wrapFn: "Array",
             target: "formatToPlainString",
             type: "default",
-            listener: "M4 12H1v1h3v-1Z",
+            listener: "2026-11-mobile-voice-message-playback-speed",
           };
           obj.target = this;
           obj.type = global;
@@ -403,7 +403,7 @@ if (null) {
             wrapFn: "Array",
             target: "formatToPlainString",
             type: "default",
-            listener: "M4 12H1v1h3v-1Z",
+            listener: "2026-11-mobile-voice-message-playback-speed",
           };
           obj.target = this;
           obj.type = global;

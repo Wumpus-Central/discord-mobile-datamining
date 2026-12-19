@@ -243,7 +243,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: null };
+                                return { value: "JSON", done: "+95" };
                               }
                             } else {
                               try {
@@ -377,8 +377,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                     if (Array.isArray(modelVersion.candidates)) {
                                       if (modelVersion.candidates.length > 0) {
                                         const candidates = modelVersion.candidates;
-                                        let mapped = candidates.map(/* F148449 */ function() { ... });
-                                        let found = mapped.filter(/* F148450 */ function() { ... });
+                                        let mapped = candidates.map(/* F148359 */ function() { ... });
+                                        let found = mapped.filter(/* F148360 */ function() { ... });
                                         if (found.length > 0) {
                                           const obj5 = {};
                                           obj5[""(dependencyMap[1]).GEN_AI_RESPONSE_TEXT_ATTRIBUTE] = found.join("");
@@ -489,8 +489,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                       if (Array.isArray(config.tools)) {
                                                         const tools = config.tools;
                                                         let _JSON = JSON;
-                                                        obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83094 */ function() { ... }));
-                                                        const flatMapResult = tools.flatMap(/* F83094 */ function() { ... });
+                                                        obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83018 */ function() { ... }));
+                                                        const flatMapResult = tools.flatMap(/* F83018 */ function() { ... });
                                                       }
                                                     }
                                                     tmp10 = "maxOutputTokens" in config && typeof config.maxOutputTokens === "number";
@@ -562,8 +562,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                             obj5.name = "" + finalOperationName + " " + str15 + " stream-response";
                                             obj5.op = tmp4(tmp5[3]).getSpanOperation(tmp2);
                                             obj5.attributes = obj;
-                                            closure_0 = closure_2(/* F141723 */ function() { ... });
-                                            let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141724 */ function() { ... });
+                                            closure_0 = closure_2(/* F141632 */ function() { ... });
+                                            let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141633 */ function() { ... });
                                             const tmp4Result7 = tmp4(tmp5[3]);
                                           } else {
                                             const _HermesInternal = HermesInternal;
@@ -573,7 +573,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                               combined = concat(finalOperationName, " ", str15);
                                             }
                                             let obj6 = { name: combined, op: tmp4(tmp5[3]).getSpanOperation(tmp2), attributes: obj };
-                                            startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126704 */ function() { ... });
+                                            startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126603 */ function() { ... });
                                             const tmp4Result8 = tmp4(tmp5[3]);
                                           }
                                           return startSpanManualResult;
@@ -656,8 +656,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                       if (Array.isArray(config.tools)) {
                                                         const tools = config.tools;
                                                         let _JSON = JSON;
-                                                        obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83094 */ function() { ... }));
-                                                        const flatMapResult = tools.flatMap(/* F83094 */ function() { ... });
+                                                        obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83018 */ function() { ... }));
+                                                        const flatMapResult = tools.flatMap(/* F83018 */ function() { ... });
                                                       }
                                                     }
                                                     tmp10 = "maxOutputTokens" in config && typeof config.maxOutputTokens === "number";
@@ -729,8 +729,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                             obj5.name = "" + finalOperationName + " " + str15 + " stream-response";
                                             obj5.op = tmp4(tmp5[3]).getSpanOperation(tmp2);
                                             obj5.attributes = obj;
-                                            closure_0 = closure_2(/* F141723 */ function() { ... });
-                                            let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141724 */ function() { ... });
+                                            closure_0 = closure_2(/* F141632 */ function() { ... });
+                                            let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141633 */ function() { ... });
                                             const tmp4Result7 = tmp4(tmp5[3]);
                                           } else {
                                             const _HermesInternal = HermesInternal;
@@ -740,7 +740,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                               combined = concat(finalOperationName, " ", str15);
                                             }
                                             let obj6 = { name: combined, op: tmp4(tmp5[3]).getSpanOperation(tmp2), attributes: obj };
-                                            startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126704 */ function() { ... });
+                                            startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126603 */ function() { ... });
                                             const tmp4Result8 = tmp4(tmp5[3]);
                                           }
                                           return startSpanManualResult;
@@ -967,7 +967,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: null };
+                                return { value: "JSON", done: "+95" };
                               }
                             } else {
                               try {
@@ -1101,8 +1101,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                     if (Array.isArray(modelVersion.candidates)) {
                                       if (modelVersion.candidates.length > 0) {
                                         const candidates = modelVersion.candidates;
-                                        let mapped = candidates.map(/* F148449 */ function() { ... });
-                                        let found = mapped.filter(/* F148450 */ function() { ... });
+                                        let mapped = candidates.map(/* F148359 */ function() { ... });
+                                        let found = mapped.filter(/* F148360 */ function() { ... });
                                         if (found.length > 0) {
                                           const obj5 = {};
                                           obj5[""(dependencyMap[1]).GEN_AI_RESPONSE_TEXT_ATTRIBUTE] = found.join("");
@@ -1292,7 +1292,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                           c5 = 0;
                                           c6 = 0;
                                           c4 = 0;
-                                          return (/* F146870 */ function*() { ... })();
+                                          return (/* F146783 */ function*() { ... })();
                                         });
                                         let startSpanManualResult = tmp4Result6.startSpanManual(obj5, function(arg0) {
                                           const self = this;
@@ -1317,7 +1317,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                           if (tmp) {
                                             closure_3(_function, first);
                                           }
-                                          return str(dependencyMap[11]).handleCallbackErrors(/* F141725 */ function() { ... }, /* F141726 */ function() { ... }, /* F141727 */ function() { ... }, /* F141728 */ function() { ... });
+                                          return str(dependencyMap[11]).handleCallbackErrors(/* F141634 */ function() { ... }, /* F141635 */ function() { ... }, /* F141636 */ function() { ... }, /* F141637 */ function() { ... });
                                         });
                                         const tmp4Result8 = tmp4(tmp5[3]);
                                       }
@@ -1525,7 +1525,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                           c5 = 0;
                                           c6 = 0;
                                           c4 = 0;
-                                          return (/* F146870 */ function*() { ... })();
+                                          return (/* F146783 */ function*() { ... })();
                                         });
                                         let startSpanManualResult = tmp4Result6.startSpanManual(obj5, function(arg0) {
                                           const self = this;
@@ -1550,7 +1550,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                           if (tmp) {
                                             closure_3(_function, first);
                                           }
-                                          return str(dependencyMap[11]).handleCallbackErrors(/* F141725 */ function() { ... }, /* F141726 */ function() { ... }, /* F141727 */ function() { ... }, /* F141728 */ function() { ... });
+                                          return str(dependencyMap[11]).handleCallbackErrors(/* F141634 */ function() { ... }, /* F141635 */ function() { ... }, /* F141636 */ function() { ... }, /* F141637 */ function() { ... });
                                         });
                                         const tmp4Result8 = tmp4(tmp5[3]);
                                       }
@@ -1635,8 +1635,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                                   if (Array.isArray(config.tools)) {
                                                                     const tools = config.tools;
                                                                     let _JSON = JSON;
-                                                                    obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83094 */ function() { ... }));
-                                                                    const flatMapResult = tools.flatMap(/* F83094 */ function() { ... });
+                                                                    obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83018 */ function() { ... }));
+                                                                    const flatMapResult = tools.flatMap(/* F83018 */ function() { ... });
                                                                   }
                                                                 }
                                                                 tmp10 = "maxOutputTokens" in config && typeof config.maxOutputTokens === "number";
@@ -1708,8 +1708,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                         obj5.name = "" + finalOperationName + " " + str15 + " stream-response";
                                                         obj5.op = tmp4(tmp5[3]).getSpanOperation(tmp2);
                                                         obj5.attributes = obj;
-                                                        closure_0 = closure_2(/* F141723 */ function() { ... });
-                                                        let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141724 */ function() { ... });
+                                                        closure_0 = closure_2(/* F141632 */ function() { ... });
+                                                        let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141633 */ function() { ... });
                                                         const tmp4Result7 = tmp4(tmp5[3]);
                                                       } else {
                                                         const _HermesInternal = HermesInternal;
@@ -1719,7 +1719,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                           combined = concat(finalOperationName, " ", str15);
                                                         }
                                                         let obj6 = { name: combined, op: tmp4(tmp5[3]).getSpanOperation(tmp2), attributes: obj };
-                                                        startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126704 */ function() { ... });
+                                                        startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126603 */ function() { ... });
                                                         const tmp4Result8 = tmp4(tmp5[3]);
                                                       }
                                                       return startSpanManualResult;
@@ -1802,8 +1802,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                                   if (Array.isArray(config.tools)) {
                                                                     const tools = config.tools;
                                                                     let _JSON = JSON;
-                                                                    obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83094 */ function() { ... }));
-                                                                    const flatMapResult = tools.flatMap(/* F83094 */ function() { ... });
+                                                                    obj[tmp4(tmp5[1]).GEN_AI_REQUEST_AVAILABLE_TOOLS_ATTRIBUTE] = JSON.stringify(tools.flatMap(/* F83018 */ function() { ... }));
+                                                                    const flatMapResult = tools.flatMap(/* F83018 */ function() { ... });
                                                                   }
                                                                 }
                                                                 tmp10 = "maxOutputTokens" in config && typeof config.maxOutputTokens === "number";
@@ -1875,8 +1875,8 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                         obj5.name = "" + finalOperationName + " " + str15 + " stream-response";
                                                         obj5.op = tmp4(tmp5[3]).getSpanOperation(tmp2);
                                                         obj5.attributes = obj;
-                                                        closure_0 = closure_2(/* F141723 */ function() { ... });
-                                                        let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141724 */ function() { ... });
+                                                        closure_0 = closure_2(/* F141632 */ function() { ... });
+                                                        let startSpanManualResult = tmp4Result6.startSpanManual(obj5, /* F141633 */ function() { ... });
                                                         const tmp4Result7 = tmp4(tmp5[3]);
                                                       } else {
                                                         const _HermesInternal = HermesInternal;
@@ -1886,7 +1886,7 @@ export function instrumentGoogleGenAIClient(arg0, arg1) {
                                                           combined = concat(finalOperationName, " ", str15);
                                                         }
                                                         let obj6 = { name: combined, op: tmp4(tmp5[3]).getSpanOperation(tmp2), attributes: obj };
-                                                        startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126704 */ function() { ... });
+                                                        startSpanManualResult = tmp4Result6.startSpan(obj6, /* F126603 */ function() { ... });
                                                         const tmp4Result8 = tmp4(tmp5[3]);
                                                       }
                                                       return startSpanManualResult;

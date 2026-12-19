@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls/dark_theme",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/gifting",
+  width: 80,
+  height: 80,
   scales: [2, 3],
-  hash: "530ba220f07acfc32feb554b142fc895",
-  name: "voice_bar_mute_on",
+  hash: "900d6a1aeefc6f4c571ad9d81203dc5c",
+  name: "img_premium_classic_icon_80px",
   type: "png",
 });

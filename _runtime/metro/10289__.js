@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 17,
-  height: 15,
+  width: 33,
+  height: 18,
   scales: [1],
-  hash: "bc184b9700cd60fe174890cb6745f927",
-  name: "img_bundle_mobile",
+  hash: "0954eeb3f5a63dad8dee08cb29d7d466",
+  name: "img_logo_nitro_tier_0_light",
   type: "png",
 });

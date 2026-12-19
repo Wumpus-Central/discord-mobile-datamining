@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 256,
-  height: 256,
+  width: 255,
+  height: 255,
   scales: [1],
-  hash: "5de31cd2c9db12c0dfd39e4c1dd0eb1f",
-  name: "img_roblox_light",
+  hash: "1ddf442417ed1160d13af8ba539d68f6",
+  name: "img_account_sync_mastodon_light_and_dark",
   type: "png",
 });

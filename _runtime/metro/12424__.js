@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/polls/native/images",
+  width: 140.5,
+  height: 131,
   scales: [2, 3],
-  hash: "d884288c334e9055542f154b2caf3b3e",
-  name: "TopicsIcon",
+  hash: "2634e77a356f1f01c169d19e1ee5e0b0",
+  name: "load-issue-light",
   type: "png",
 });

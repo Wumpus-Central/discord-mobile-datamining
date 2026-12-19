@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
-  width: 137,
-  height: 107,
+  httpServerLocation: "/assets/modules/guild_automod/native/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "ce32488238d2e7b00e66ed407523473c",
-  name: "img_verify_phone_darker",
+  hash: "7508dd06eca0e95324ea1e11c69f1b63",
+  name: "ic_emoji_zipper_24px",
   type: "png",
 });

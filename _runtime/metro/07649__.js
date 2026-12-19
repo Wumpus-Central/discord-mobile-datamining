@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 255,
-  height: 255,
+  width: 1000,
+  height: 1000,
   scales: [1],
-  hash: "8e2bbfe1d3e4356ba435a2b178386105",
-  name: "img_account_sync_epic_light",
+  hash: "4d8e6567a4b7a6a074dee33bdf087deb",
+  name: "img_account_sync_instagram_white",
   type: "svg",
 });

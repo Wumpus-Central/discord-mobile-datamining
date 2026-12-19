@@ -1,8 +1,12 @@
 // _runtime/metro/16588__.js
-import _mod16566 from "16566__.js";
-import _mod16567 from "16567__.js";
+import _mod16584 from "16584__.js";
 
-export default Object.keys ||
-  function keys(arg0) {
-    return _mod16567(arg0, _mod16566);
-  };
+export default !_mod16584(() => {
+  const fn = () => {};
+  const bindResult = fn.bind();
+  let hasOwnPropertyResult = typeof bindResult !== "function";
+  if (typeof bindResult === "function") {
+    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
+  }
+  return hasOwnPropertyResult;
+});

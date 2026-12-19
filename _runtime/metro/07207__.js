@@ -1,109 +1,91 @@
 // _runtime/metro/07207__.js
-import handlerIDToTag from "../07122_handlerIDToTag.js";
-import transformIntoHandlerTags from "../07150_transformIntoHandlerTags.js";
-import NativeProxy2 from "../07165_NativeProxy.js";
-import resolveInternalConfigProps from "../07190_resolveInternalConfigProps.js";
-import noop from "00019__.js";
+import resolveInternalConfigProps from "../07162_resolveInternalConfigProps.js";
 
 const require = globalThis.__r;
 
-({ useEffect: c2, useMemo: c3 } = noop);
+require = arg1;
+let dependencyMap = arg6;
 
-export function useGesture(Fling, clonedAndRemappedConfig) {
-  _require = Fling;
-  dependencyMap = clonedAndRemappedConfig;
-  const tmp2 = jsEventHandler(() => type(config[1]).getNextHandlerTag(), []);
-  const handlerTag = tmp2;
-  if (clonedAndRemappedConfig.disableReanimated !== jsEventHandler(() => config.disableReanimated, [])) {
+export function useComposedGesture(type) {
+  _require = type;
+  const substr = [...arguments].slice();
+  const flatMapResult = substr.flatMap((type) => {
+    if (obj.isComposedGesture(type)) {
+      if (type.type === closure_0) {
+        let gestures = type.gestures;
+      }
+      return gestures;
+    }
+    gestures = [type];
+    obj = resolveInternalConfigProps;
+  });
+  dependencyMap = flatMapResult;
+  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
+    if (obj.isComposedGesture(handlerTags)) {
+      handlerTags = handlerTags.handlerTags;
+    } else {
+      handlerTags = [];
+      handlerTags[0] = handlerTags.handlerTag;
+    }
+    return handlerTags;
+  });
+  if (obj2.containsDuplicates(flatMapResult1)) {
     const _Error2 = Error;
-    const error = new Error(
-      require("tagMessage").tagMessage(
-        'The "disableReanimated" property must not be changed after the handler is created.',
-      ),
-    );
+    const error = new Error(tmp2(7095).tagMessage("Each gesture can be used only once in the gesture composition."));
     throw error;
   } else {
-    const gestureCallbacks = require("07208__.js").useGestureCallbacks(tmp2, clonedAndRemappedConfig);
-    jsEventHandler = gestureCallbacks.jsEventHandler;
-    const reanimatedEventHandler = gestureCallbacks.reanimatedEventHandler;
-    const animatedEventHandler = gestureCallbacks.animatedEventHandler;
-    if (clonedAndRemappedConfig.shouldUseReanimatedDetector) {
-      if (!reanimatedEventHandler) {
+    let obj = {
+      shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector),
+      dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents),
+    };
+    if (obj.shouldUseReanimatedDetector) {
+      if (obj.dispatchesAnimatedEvents) {
         const _Error = Error;
-        const error1 = new Error(require("tagMessage").tagMessage("Failed to create reanimated event handlers."));
+        const error1 = new Error(
+          tmp2(7095).tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."),
+        );
         throw error1;
       }
     }
-    items = [tmp2, , ,];
-    ({ simultaneousWith: arr[1], requireToFail: arr[2], block: arr[3] } = clonedAndRemappedConfig);
-    const tmpResult = tmp(
-      () =>
-        resolveInternalConfigProps.prepareRelations(
-          { simultaneousWith: config.simultaneousWith, requireToFail: config.requireToFail, block: config.block },
-          closure_2,
-        ),
-      items,
+    const Reanimated = tmp2(7135).Reanimated;
+    let composedEventHandler;
+    if (Reanimated != null) {
+      composedEventHandler = Reanimated.useComposedEventHandler(
+        flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null),
+      );
+    }
+    const found = flatMapResult.filter(
+      (detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler,
     );
-    const gestureRelations = tmpResult;
-    const items1 = [
-      tmp2,
-      Fling,
-      clonedAndRemappedConfig,
-      jsEventHandler,
-      reanimatedEventHandler,
-      animatedEventHandler,
-      tmpResult,
-    ];
-    const tmpResult2 = tmp(() => {
-      const obj = {
-        handlerTag,
-        type,
-        config,
-        detectorCallbacks: { jsEventHandler, animatedEventHandler, reanimatedEventHandler },
-        gestureRelations,
-      };
-      Object.defineProperties(obj, {
-        type: { enumerable: false },
-        config: { enumerable: false },
-        detectorCallbacks: { enumerable: false },
-        gestureRelations: { enumerable: false },
-      });
-      return obj;
-    }, items1);
-    closure_7 = tmpResult2;
-    const items2 = [Fling, tmp2];
-    handlerTag(() => {
-      let NativeProxy = NativeProxy2.NativeProxy;
-      NativeProxy.createGestureHandler(closure_0, closure_2, {});
-      let result = transformIntoHandlerTags.scheduleFlushOperations();
-      return () => {
-        const NativeProxy = closure_0(7165).NativeProxy;
-        NativeProxy.dropGestureHandler(handlerTag);
-        const result = closure_0(7150).scheduleFlushOperations();
-      };
-    }, items2);
-    const items3 = [tmp2, clonedAndRemappedConfig, Fling, tmpResult2];
-    handlerTag(() => {
-      const result = type(config[4]).prepareConfigForNativeSide(c0, config);
-      const NativeProxy = type(config[5]).NativeProxy;
-      const result1 = NativeProxy.setGestureHandlerConfig(closure_2, result);
-      c0 = false;
-      let obj = type(config[4]);
-      const result2 = type(config[6]).scheduleOperationToBeFlushed(() => {
-        if (!c0) {
-          resolveInternalConfigProps.bindSharedValues(closure_1, closure_2);
+    let animatedEventHandler;
+    if (found.length > 0) {
+      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
+    }
+    const obj3 = {
+      handlerTags: flatMapResult1,
+      type,
+      config: obj,
+      detectorCallbacks: null,
+      externalSimultaneousHandlers: null,
+      gestures: null,
+    };
+    const obj4 = {
+      jsEventHandler(arg0) {
+        for (const item10007 of c1) {
+          if (item10007.detectorCallbacks.jsEventHandler) {
+            let detectorCallbacks = tmp.detectorCallbacks;
+            let jsEventHandlerResult = detectorCallbacks.jsEventHandler(arg0);
+          }
+          continue;
         }
-      });
-      const obj2 = type(config[6]);
-      const result3 = type(config[6]).scheduleFlushOperations();
-      const obj3 = type(config[6]);
-      type(config[7]).registerGesture(closure_2, closure_7);
-      return () => {
-        c0 = true;
-        resolveInternalConfigProps.unbindSharedValues(closure_1, closure_2);
-        handlerIDToTag.unregisterGesture(closure_2);
-      };
-    }, items3);
-    return tmpResult2;
+      },
+      reanimatedEventHandler: composedEventHandler,
+      animatedEventHandler,
+    };
+    obj3.detectorCallbacks = obj4;
+    obj3.externalSimultaneousHandlers = [];
+    obj3.gestures = flatMapResult;
+    return obj3;
   }
+  obj2 = require("resolveInternalConfigProps");
 }

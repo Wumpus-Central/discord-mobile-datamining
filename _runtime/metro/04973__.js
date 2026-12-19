@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/user_settings/phoenix_launch",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL3NlbmRfZmVlZGJhY2s=",
   scales: [1],
-  hash: "c31425e0710bc977b6af3d1b8b4ed0a5",
-  name: "PhoenixSettings.compiled.messages",
+  hash: "80c9983634f238dd0166089fc1744794",
+  name: "uk.messages.80c9983634f238dd0166089fc1744794.compiled.messages",
   type: "jsona",
 });

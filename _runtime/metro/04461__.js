@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/private_channels/clean_up_inactive_gdms",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jdXN0b21fdHlwaW5nX2luZGljYXRvci9pbnRs",
   scales: [1],
-  hash: "66261af7b06fa88086c9a722b283d1b8",
-  name: "CleanUpInactiveGDMs.compiled.messages",
+  hash: "53f83d5e3f3124c70cae7a424370a18e",
+  name: "th.messages.53f83d5e3f3124c70cae7a424370a18e.compiled.messages",
   type: "jsona",
 });

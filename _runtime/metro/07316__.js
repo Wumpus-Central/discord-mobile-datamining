@@ -1,19 +1,29 @@
 // _runtime/metro/07316__.js
-import _mod19 from "00019__.js";
-import _mod7096 from "07096__.js";
+import _mod7317 from "07317__.js";
 
-_mod19.useCallback;
-
-export function useBottomSheetContentSizeSetter() {
-  const bottomSheetInternal = _mod7096.useBottomSheetInternal();
-  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
-  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
-  const obj2 = { setContentSize: null };
-  items = [enableDynamicSizing, animatedContentHeight];
-  obj2.setContentSize = useCallback((arg0) => {
-    if (enableDynamicSizing) {
-      const result = animatedContentHeight.set(arg0);
+export default function toPrimitive(arg0, arg1) {
+  if ("object" == obj.default(arg0)) {
+    if (arg0) {
+      let str = arg1;
+      const _Symbol = Symbol;
+      if (undefined !== arg0[Symbol.toPrimitive]) {
+        const call = tmp4.call;
+        if (!str) {
+          str = "default";
+        }
+        const tmp5 = typeof call === "unknown" ? tmp4(str) : call(arg0, str);
+        if ("object" != tmpResult.default(tmp5)) {
+          return tmp5;
+        } else {
+          const _TypeError = TypeError;
+          const typeError = new TypeError("@@toPrimitive must return a primitive value.");
+          throw typeError;
+        }
+        tmpResult = _mod7317;
+      } else {
+        return "string" === str ? String : Number(arg0);
+      }
     }
-  }, items);
-  return obj2;
+  }
+  return arg0;
 }

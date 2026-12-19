@@ -1,4 +1,20 @@
 // _runtime/metro/09035__.js
-import _mod9036 from "09036__.js";
 
-export default _mod9036.default;
+export default {
+  NONE: "",
+  INVERT: "CIColorInvert",
+  MONOCHROME: "CIColorMonochrome",
+  POSTERIZE: "CIColorPosterize",
+  FALSE: "CIFalseColor",
+  MAXIMUMCOMPONENT: "CIMaximumComponent",
+  MINIMUMCOMPONENT: "CIMinimumComponent",
+  CHROME: "CIPhotoEffectChrome",
+  FADE: "CIPhotoEffectFade",
+  INSTANT: "CIPhotoEffectInstant",
+  MONO: "CIPhotoEffectMono",
+  NOIR: "CIPhotoEffectNoir",
+  PROCESS: "CIPhotoEffectProcess",
+  TONAL: "CIPhotoEffectTonal",
+  TRANSFER: "CIPhotoEffectTransfer",
+  SEPIA: "CISepiaTone",
+};

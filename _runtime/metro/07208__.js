@@ -1,42 +1,14 @@
 // _runtime/metro/07208__.js
-import reanimatedWrapper from "../07163_reanimatedWrapper.js";
-import resolveInternalConfigProps from "../07190_resolveInternalConfigProps.js";
-import _mod7209 from "07209__.js";
-import useReanimatedEventHandler from "../07211_useReanimatedEventHandler.js";
+import ComposedGestureName from "../07153_ComposedGestureName.js";
+import _mod7207 from "07207__.js";
 
 require = arg1;
 const dependencyMap = arg6;
-let closure_2 = {};
 
-export function useGestureCallbacks(arg0, disableReanimated) {
-  const memoizedGestureCallbacks = resolveInternalConfigProps.useMemoizedGestureCallbacks(disableReanimated);
-  let reanimatedEventHandler;
-  if (!disableReanimated.disableReanimated) {
-    let tmp6 = memoizedGestureCallbacks;
-    if (true === disableReanimated.runOnJS) {
-      tmp6 = closure_2;
-    }
-    const Reanimated = reanimatedWrapper.Reanimated;
-    let handler;
-    if (Reanimated != null) {
-      handler = Reanimated.useHandler(tmp6);
-    }
-    const tmpResult = useReanimatedEventHandler;
-    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(
-      arg0,
-      tmp6,
-      handler,
-      disableReanimated.changeEventCalculator,
-      disableReanimated.fillInDefaultValues,
-    );
-  }
-  let animatedEventHandler;
-  if (disableReanimated.dispatchesAnimatedEvents) {
-    animatedEventHandler = disableReanimated.onUpdate;
-  }
-  return {
-    jsEventHandler: _mod7209.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated),
-    reanimatedEventHandler,
-    animatedEventHandler,
-  };
+export function useExclusiveGestures() {
+  items = [...arguments];
+  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
+  const applyResult = _mod7207.useComposedGesture.apply(items1);
+  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
+  return applyResult;
 }

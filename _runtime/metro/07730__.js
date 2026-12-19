@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/icons",
-  width: 30,
-  height: 30,
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "b845947570ae5a0cc8ded11809e80b37",
-  name: "ic_loading_emoji_light",
+  hash: "caac2b07bc236ca13298daea751700e3",
+  name: "ic_arrow_down",
   type: "png",
 });

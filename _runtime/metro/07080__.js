@@ -1,13 +1,17 @@
 // _runtime/metro/07080__.js
-import registerAsset from "01120__.js";
+import normalizeSnapPoint from "../07081_normalizeSnapPoint.js";
+import animate from "../07082_animate.js";
+import getKeyboardAnimationConfigs from "../07083_getKeyboardAnimationConfigs.js";
+import _mod7084 from "07084__.js";
+import noop from "../07085_noop.js";
+import _mod7086 from "07086__.js";
+import _mod7087 from "07087__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "14a4fdad987e2761599ba055042fdafa",
-  name: "EyeSlashIcon",
-  type: "png",
-});
+export const normalizeSnapPoint = normalizeSnapPoint.normalizeSnapPoint;
+export const animate = animate.animate;
+export const getKeyboardAnimationConfigs = getKeyboardAnimationConfigs.getKeyboardAnimationConfigs;
+export const print = _mod7084.print;
+export const noop = noop.noop;
+export const workletNoop = noop.workletNoop;
+export const isFabricInstalled = _mod7086.isFabricInstalled;
+export const findNodeHandle = _mod7087.findNodeHandle;

@@ -1,12 +1,19 @@
 // _runtime/metro/07237__.js
-import ComposedGestureName from "../07181_ComposedGestureName.js";
-import _mod7235 from "07235__.js";
+import _modDef7234 from "07234__.js";
+import noop from "00019__.js";
 
-require = arg1;
-const dependencyMap = arg6;
+const jsx = fn(21).jsx;
 
-export function useSimultaneousGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
-  return _mod7235.useComposedGesture.apply(items1);
+export default function _default(delayLongPress) {
+  let num = delayLongPress.delayLongPress;
+  if (num === undefined) {
+    num = 600;
+  }
+  let extraButtonProps = delayLongPress.extraButtonProps;
+  if (extraButtonProps === undefined) {
+    extraButtonProps = { rippleColor: "transparent", exclusive: true };
+  }
+  const merged = Object.assign(delayLongPress, Object.assign({ delayLongPress: 0, extraButtonProps: 0 }));
+  const merged1 = Object.assign(merged);
+  return jsx(_modDef7234, { delayLongPress: num, extraButtonProps });
 }

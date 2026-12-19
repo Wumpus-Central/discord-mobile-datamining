@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/HoloWavesIcon",
-  width: 60,
-  height: 60,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "88fd60fc6961a4cc52d32c54b3209f38",
-  name: "HoloWavesIcon",
+  hash: "26d707b294c340a6d911d79614dfcf77",
+  name: "UserSquareIcon",
   type: "png",
 });

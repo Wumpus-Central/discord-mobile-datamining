@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3RlbnVyZV9yZXdhcmQ=",
+  httpServerLocation: "/assets/modules/premium/tenure_reward",
   scales: [1],
-  hash: "4082465a3a3d34048c22ab968adef56c",
-  name: "bg.messages.4082465a3a3d34048c22ab968adef56c.compiled.messages",
+  hash: "06ea6515959c10cef1d7469b9bfa3b67",
+  name: "TenureReward.compiled.messages",
   type: "jsona",
 });

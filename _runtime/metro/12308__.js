@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "6adfcc7a553215ee3085ec15a5a3e3a4",
-  name: "ClockXIcon",
+  httpServerLocation: "/assets/images",
+  width: 54,
+  height: 54,
+  scales: [1],
+  hash: "9a03a674792f2187c83109744abce109",
+  name: "connections-profile-steam-dota2",
   type: "png",
 });
