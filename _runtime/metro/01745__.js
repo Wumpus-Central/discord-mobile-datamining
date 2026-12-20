@@ -425,7 +425,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "fill", contentType: "AnalyticEvents" };
+              obj2 = { data: "hasDiversityParent", contentType: "find" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

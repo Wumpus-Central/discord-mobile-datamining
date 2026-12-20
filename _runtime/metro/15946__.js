@@ -8580,7 +8580,7 @@ export { custom };
 export const late = { object: _module2Result14.lazycreate };
 export const ZodFirstPartyTypeKind = obj6;
 export (name) => {
-  let f112457 = name;
+  let f112464 = name;
   let obj = arg1;
   if (arg1 === undefined) {
     let obj2 = { message: null };
@@ -8588,7 +8588,7 @@ export (name) => {
     obj2.message = "Input not instance of " + name.name;
     obj = obj2;
   }
-  f112457 = (arg0) => arg0 instanceof f112457;
+  f112464 = (arg0) => arg0 instanceof f112464;
   if (obj === undefined) {
     obj = {};
   }

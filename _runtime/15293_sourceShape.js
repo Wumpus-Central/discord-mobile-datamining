@@ -32,7 +32,7 @@ function mirrorShape(arg0, _zod, ownKeysResult, fn) {
     if (iter.enumerable) {
       if (iter.get) {
         closure_0 = iter;
-        const f135694 = () => {
+        const f135714 = () => {
           let tmp3Result = tmp2;
           if (closure_2) {
             tmp3Result = tmp3(tmp2, tmp);
@@ -42,7 +42,7 @@ function mirrorShape(arg0, _zod, ownKeysResult, fn) {
         const _Object2 = Object;
         const obj2 = {
           get() {
-                const tmp = f144985();
+                const tmp = f145011();
                 Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                 return tmp;
               },
@@ -200,15 +200,15 @@ function extended(_zod, arg1) {
     closure_1 = arg1;
     function _loop2(iter) {
       closure_0 = iter;
-      iter = Object.getOwnPropertyDescriptor(f144985, iter);
+      iter = Object.getOwnPropertyDescriptor(f145011, iter);
       if (iter.enumerable) {
         if (iter.get) {
           closure_0 = iter;
-          f144985 = () => closure_1[closure_0];
+          f145011 = () => closure_1[closure_0];
           const _Object2 = Object;
           const obj2 = {
             get() {
-                  const tmp = f144985();
+                  const tmp = f145011();
                   Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                   return tmp;
                 },
@@ -860,15 +860,15 @@ export function safeExtend(_zod, arg1) {
       closure_1 = arg1;
       function _loop2(iter) {
         closure_0 = iter;
-        iter = Object.getOwnPropertyDescriptor(f144985, iter);
+        iter = Object.getOwnPropertyDescriptor(f145011, iter);
         if (iter.enumerable) {
           if (iter.get) {
             closure_0 = iter;
-            f144985 = () => closure_1[closure_0];
+            f145011 = () => closure_1[closure_0];
             const _Object2 = Object;
             const obj2 = {
               get() {
-                    const tmp = f144985();
+                    const tmp = f145011();
                     Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                     return tmp;
                   },
@@ -1621,7 +1621,7 @@ export function installLazyProp(_zod, shape, arg2, enumerable) {
     let obj = {
       configurable: true,
       get() {
-          const obj = { configurable: true, writable: true, enumerable, value: "t" };
+          const obj = { configurable: true, writable: true, enumerable, value: "Date" };
           Object.defineProperty(this, closure_0, obj);
           obj.value = closure_1(this);
           Object.defineProperty(this, closure_0, obj);
