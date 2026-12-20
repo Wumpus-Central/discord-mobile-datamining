@@ -527,7 +527,7 @@ function ShareScreenContent(appEntryKey) {
         };
         obj.androidRippleConfig = { borderless: true, foreground: true };
         const merged = Object.assign(arg0);
-        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "apply" });
+        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "t" });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };
     }

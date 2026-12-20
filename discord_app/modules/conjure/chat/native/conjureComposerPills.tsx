@@ -1,6 +1,6 @@
-// === Module 19694: conjureComposerPills ===
+// === Module 19693: conjureComposerPills ===
 
-// Module 19694 (conjureComposerPills)
+// Module 19693 (conjureComposerPills)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import UserUtils from "UserUtils" /* 5499 */;

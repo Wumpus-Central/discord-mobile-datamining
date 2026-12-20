@@ -200,7 +200,7 @@ export default noop.memo(function HappeningNow(listRef) {
   let callback2;
   let tmp = closure_13();
   const isFocused1 = listRef(children[14]).useIsFocused();
-  const obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: true, isFocused: isFocused1 };
+  const obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "(function ShareAttachmentsTsx1(){let[withTiming,contentOffset,GRADIENT_EASING_CONFIG]=this.__closure;return{opacity:withTiming(contentOffset.get()<=0?0:1,GRADIENT_EASING_CONFIG)};})", isFocused: isFocused1 };
   const tmp7 = _slicedToArray(isFocused1(children[15])(listRef.cards, obj2), 2);
   children = tmp7[0];
   _slicedToArray = tmp8;

@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "AnalyticEvents", renderKey: "clearTimeout", props: "name" });
+let closure_23 = Object.freeze({ renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "AnalyticEvents", renderKey: "clearTimeout", props: "name" };
+        return { renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" };
       }
     }
   });

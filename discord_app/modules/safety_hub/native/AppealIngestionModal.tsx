@@ -61,7 +61,7 @@ export default function AppealIngestionModal(classificationId) {
       const obj2 = {
         headerLeft: NavigatorHeader.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
         headerTitle() {
-          return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "apply" });
+          return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "backgroundColor" });
         },
         render() {
           return closure_2_11(flag(12884), { isDsaEligible, isCoppa, isDeveloperClassification });
@@ -73,7 +73,7 @@ export default function AppealIngestionModal(classificationId) {
       const obj4 = { headerLeft: null, headerTitle: null, render: null, impressionName: null, impressionProperties: null };
       obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
       obj4.headerTitle = function headerTitle() {
-        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "apply" });
+        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj4.render = function render() {
         return closure_2_11(flag(12893), { isDsaEligible });
@@ -84,7 +84,7 @@ export default function AppealIngestionModal(classificationId) {
       const obj6 = { headerLeft: null, headerTitle: null, render: null, impressionName: null, impressionProperties: null };
       obj6.headerLeft = NavigatorHeader.getHeaderBackButton();
       obj6.headerTitle = function headerTitle() {
-        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "apply" });
+        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj6.render = function render() {
         return closure_2_11(flag(12895), { isDsaEligible });
@@ -95,7 +95,7 @@ export default function AppealIngestionModal(classificationId) {
       const obj8 = { headerLeft: null, headerTitle: null, render: null, impressionName: null, impressionProperties: null };
       obj8.headerLeft = NavigatorHeader.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close);
       obj8.headerTitle = function headerTitle() {
-        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "apply" });
+        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj8.render = function render() {
         return closure_1_11(isCoppa(12897), {});
@@ -106,7 +106,7 @@ export default function AppealIngestionModal(classificationId) {
       const obj10 = { headerLeft: null, headerTitle: null, render: null, impressionName: null, impressionProperties: null };
       obj10.headerLeft = NavigatorHeader.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close);
       obj10.headerTitle = function headerTitle() {
-        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "apply" });
+        return closure_1_11(isDsaEligible(5827).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj10.render = function render() {
         return closure_1_11(isCoppa(12899), {});

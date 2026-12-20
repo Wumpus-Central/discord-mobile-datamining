@@ -55,7 +55,7 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
       const result1 = closure_1(6702).toggleGuildFolderExpand(closure_1_0);
     }
   }), items2);
-  const obj4 = { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "older_adult", config: "older_person", externalChildren: "t", children: "" };
+  const obj4 = { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" };
   const obj3 = id(1661);
   obj4.id = "" + id;
   obj4.accessibilityActions = accessibilityActions;
@@ -73,5 +73,5 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   }
   obj4.externalChildren = tmp8Result;
   obj4.children = jsx(id(15342).HourglassIcon, {});
-  return jsx(GuildsBarAnimatedItemWrapperDefault, { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "older_adult", config: "older_person", externalChildren: "t", children: "" });
+  return jsx(GuildsBarAnimatedItemWrapperDefault, { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" });
 });

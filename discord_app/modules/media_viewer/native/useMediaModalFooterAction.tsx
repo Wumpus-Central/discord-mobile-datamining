@@ -19,5 +19,5 @@ export function setMediaModalFooterAction(footerAction) {
   });
 }
 export function clearMediaModalFooterAction() {
-  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "isArray" }));
+  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "fileFinishedImporting" }));
 }

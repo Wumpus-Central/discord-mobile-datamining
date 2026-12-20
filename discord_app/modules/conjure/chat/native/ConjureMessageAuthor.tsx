@@ -7,6 +7,7 @@ import _modDef4434 from "module_4434" /* 4434 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import Pressables from "Pressables" /* 6933 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19530 */;
 import ConjureMessageTime from "ConjureMessageTime" /* 19540 */;
 import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19541 */;
 import _modDef19544 from "module_19544" /* 19544 */;
@@ -109,16 +110,30 @@ export function ConjureUserAvatar(size) {
     const obj2 = { onPress: callback, onLongPress: callback, accessibilityRole: "button", accessibilityLabel: null, children: null };
     const intl = tmp3(1114).intl;
     obj2.accessibilityLabel = intl.string(tmp3(1114).t.iXAna6);
-    const obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "apply" };
+    const obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "t" };
     obj2.children = closure_5(tmp3(1189).Avatar, obj3);
     tmp7 = closure_5(tmp3(6933).PressableOpacity, obj2);
   }
   return tmp7;
 }
 export function ConjureAvatar() {
-  const obj = { source: null, style: null };
-  const tmp = closure_7();
-  obj.source = _modDef19544;
-  obj.style = tmp.agentAvatar;
-  return hasOwnProperty(FastImageDefault, obj);
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let MESSAGE_AVATAR_SIZE = obj.size;
+  if (MESSAGE_AVATAR_SIZE === undefined) {
+    MESSAGE_AVATAR_SIZE = ConjureNativeStatusLine.MESSAGE_AVATAR_SIZE;
+  }
+  let tmp5;
+  if (MESSAGE_AVATAR_SIZE !== ConjureNativeStatusLine.MESSAGE_AVATAR_SIZE) {
+    const size = { width: MESSAGE_AVATAR_SIZE, height: MESSAGE_AVATAR_SIZE, borderRadius: MESSAGE_AVATAR_SIZE / 2 };
+    tmp5 = size;
+  }
+  const obj2 = { source: null, style: null };
+  const tmp3 = closure_7();
+  obj2.source = _modDef19544;
+  items = [tmp3.agentAvatar, tmp5];
+  obj2.style = items;
+  return hasOwnProperty(FastImageDefault, obj2);
 }

@@ -133,7 +133,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
                               const merged = Object.assign(value);
                               obj8.accessoryType = "embed";
                               obj8.description = closure_131_1;
-                              obj8.disableDownload = true;
+                              obj8.disableDownload = false;
                               c6 = 3;
                               const obj = { value: obj8, done: true };
                               return obj;
@@ -174,7 +174,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
       } else {
         closure_131_2 = value;
         c5 = 0;
-        const obj6 = { initialSources: closure_131_2, initialIndex: null, analyticsSource: "ConjureChat", shareable: false, disableDownload: true, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
+        const obj6 = { initialSources: closure_131_2, initialIndex: null, analyticsSource: "ConjureChat", shareable: true, disableDownload: false, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
         const _Math = Math;
         obj6.initialIndex = Math.max(0, closure_131_1);
         closure_132_0(closure_132_1[3]).openMediaModal(obj6);

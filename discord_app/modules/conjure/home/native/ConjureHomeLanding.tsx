@@ -184,7 +184,7 @@ export default function ConjureHomeLanding(focusRequest) {
   const obj17 = { style: tmp2.composerAccessory, children: null };
   const items9 = [closure_7(first(19723), { target: CONJURE_TARGET_USER, guilds: conjureEligibleGuilds, onChange: tmp13[1] }), ];
   const obj18 = { IconComponent: null, onPress: null, disabled: null, accessibilityLabel: null };
-  const tmp6Result = first(19693);
+  const tmp6Result = first(19692);
   obj18.IconComponent = require("FiltersHorizontalIcon").FiltersHorizontalIcon;
   obj18.onPress = callback4;
   obj18.disabled = sending;

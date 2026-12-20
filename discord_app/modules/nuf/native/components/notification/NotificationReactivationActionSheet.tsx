@@ -31,8 +31,8 @@ export default function NotificationReactivationActionSheet(location) {
     });
   }, items);
   const callback1 = noop.useCallback(() => {
-    AnalyticsUtilsDefault.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "apply" });
-    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "apply" };
+    AnalyticsUtilsDefault.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" });
+    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" };
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items1);
   let obj = { illustration: null, title: null, description: null, actions: null };

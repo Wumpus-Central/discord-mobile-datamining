@@ -167,7 +167,7 @@ function PreviewItem(overState) {
   const memo = noop.useMemo(() => {
     if ("convert-after" === c1) {
       if (null != c0) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "apply", expanded: null, children: null };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "code", expanded: null, children: null };
         items = [tmp2];
         element.children = items;
         return element;
@@ -422,7 +422,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       if (null != dragSpecs) {
         if (null != overSpecs) {
           state = overSpecs.state;
-          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/images/platforms", dragRegion: 24, windowSize: 24, dropComplete: null, listInsets: "07d32c275cec4eea23627ed6a4c37375" };
+          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/images/platforms", dragRegion: 255, windowSize: 255, dropComplete: null, listInsets: "353a91a70e129c6496d346cd0dd42f3d" };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;
           let node;

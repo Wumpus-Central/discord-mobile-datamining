@@ -284,7 +284,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 const PlatformUtils = fn(1382);
 let obj3 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj3 = { lineHeight: "isArray" };
+  obj3 = { lineHeight: "fileFinishedImporting" };
 }
 let merged = Object.assign(obj3);
 obj.topicText = { paddingVertical: 5 };

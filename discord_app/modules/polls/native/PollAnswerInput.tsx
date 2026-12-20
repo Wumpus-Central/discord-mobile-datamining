@@ -161,7 +161,7 @@ export default function PollAnswerInput(answer) {
     }),
 
   ];
-  const obj5 = { ref: inputRef, textAlignVertical: "center", showTopContainer: false, showBorder: false, placeholder: null, onChange: null, onSubmitEditing: null, onFocus: null, onBlur: null, submitBehavior: "submit", style: null, selectionColor: "clearTimeout", textContentType: true, accessibilityLabel: true, accessibilityHint: true, maxLength: true, returnKeyType: true, required: true, autoCorrect: true, "aria-invalid": true };
+  const obj5 = { ref: inputRef, textAlignVertical: "center", showTopContainer: false, showBorder: false, placeholder: null, onChange: null, onSubmitEditing: null, onFocus: null, onBlur: null, submitBehavior: "submit", style: null, selectionColor: "code", textContentType: -1370422493, accessibilityLabel: 1090589184, accessibilityHint: 105421, maxLength: -219987695, returnKeyType: -1066270719, required: 1811939328, autoCorrect: 16777216, "aria-invalid": 30385986 };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);
   obj5.onChange = function onChange(text) {

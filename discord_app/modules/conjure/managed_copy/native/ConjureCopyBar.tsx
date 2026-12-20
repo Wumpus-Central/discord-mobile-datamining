@@ -1,6 +1,6 @@
-// === Module 19692: ConjureCopyBar ===
+// === Module 19691: ConjureCopyBar ===
 
-// Module 19692 (ConjureCopyBar)
+// Module 19691 (ConjureCopyBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;

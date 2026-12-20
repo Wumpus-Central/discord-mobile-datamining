@@ -25,7 +25,7 @@ export function useCommandPermissionChannel(id, id, getChannelIconComponentWithG
   const items1 = [getChannelIconComponentWithGuild, id, id, tmp];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     if (closure_3) {
-      return { icon: "AnalyticEvents", name: "clearTimeout", categoryName: "name" };
+      return { icon: "fileBytes", name: "AnalyticEvents", categoryName: "AnalyticEvents" };
     } else {
       const channel = ChannelStore.getChannel(closure_1);
       let parent_id;

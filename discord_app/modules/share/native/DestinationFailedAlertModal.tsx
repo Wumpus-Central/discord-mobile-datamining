@@ -41,7 +41,7 @@ function FailedUserRow(user) {
   let tmp9Result = null;
   if (null != user) {
     const obj3 = { style: tmp.row, children: null };
-    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: null, isVROnline: null, size: "updateConnectionMuteDeaf", avatarDecoration: "updateVideo", autoStatusCutout: "MEDIA_ENGINE_VIDEO_FILTER_ERROR" };
+    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: null, isVROnline: null, size: "updateConnectionMuteDeaf", avatarDecoration: "updateVideo", autoStatusCutout: "MediaEngineStore go live" };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {
       tmp13 = status;

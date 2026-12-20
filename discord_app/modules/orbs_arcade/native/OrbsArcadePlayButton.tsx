@@ -87,7 +87,7 @@ export default function OrbsArcadePlayButton(game) {
     return tmp18Result2;
   }
   if (null != str) {
-    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "Array" };
+    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "t" };
     const kind = str.kind;
     if ("enrollmentClosed" === kind) {
       const intl2 = formatOrbsArcadeTimeUntil(tmp4[6]).intl;

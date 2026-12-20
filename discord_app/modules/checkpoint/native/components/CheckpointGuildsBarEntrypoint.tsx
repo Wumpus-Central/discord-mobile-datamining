@@ -156,7 +156,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
   const callback2 = obj3.useCallback(() => {
     coachmark(false);
   }, items8);
-  const obj8 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: null, expandedChildren: "gif", children: "Gif" };
+  const obj8 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: "light", expandedChildren: "midnight", children: "darker" };
   const tmpResult2 = require("useCoachmark");
   let intl = tmp(1114).intl;
   obj8.label = intl.string(_modDef3650["8hclXY"]);

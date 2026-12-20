@@ -7,7 +7,7 @@ import DurationsDefault from "Durations" /* 1088 */;
 import privDefault from "priv" /* 1459 */;
 
 let closure_2 = { taken: null, error: "JSON", rateLimited: null };
-let obj = { validations: new privDefault({ max: 100, maxAge: 60000 }), currentUsernameInvalid: false, retryAfterTime: null, suggestions: { migration: { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null } } };
+let obj = { validations: new privDefault({ max: 100, maxAge: 60000 }), currentUsernameInvalid: false, retryAfterTime: null, suggestions: { migration: { suggestion: { username: "fileFinishedImporting" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "fileFinishedImporting" }, source: "formatToPlainString", fetched: null } } };
 const Store = initializeDefault.Store;
 class UniqueUsernamesStore extends Store {
 }
@@ -80,8 +80,8 @@ const uniqueUsernamesStore = new UniqueUsernamesStore(DispatcherDefault, {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false };
-    obj.suggestions.registration = { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null };
+    obj.suggestions.migration = { suggestion: { username: "fileFinishedImporting" }, fetched: false, usernameSuggestionLoading: false };
+    obj.suggestions.registration = { suggestion: { username: "fileFinishedImporting" }, source: "formatToPlainString", fetched: null };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

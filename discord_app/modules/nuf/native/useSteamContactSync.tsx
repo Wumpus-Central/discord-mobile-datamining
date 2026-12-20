@@ -140,12 +140,12 @@ export default function useSteamContactSync(current) {
                                   }
                                 }
                                 set.delete(userId);
-                                v2(/* F148979 */ function() { ... });
+                                v2(/* F149005 */ function() { ... });
                                 c5 = 3;
                                 return { value: 0, done: true };
                               } else {
                                 c5 = 3;
-                                const obj7 = { value: { v: "isArray" }, done: true };
+                                const obj7 = { value: { v: "fileFinishedImporting" }, done: true };
                                 return obj7;
                               }
                             }
@@ -157,7 +157,7 @@ export default function useSteamContactSync(current) {
                                 c5 = 3;
                               } else {
                                 c5 = 3;
-                                const obj9 = { value: { v: "isArray" }, done: true };
+                                const obj9 = { value: { v: "fileFinishedImporting" }, done: true };
                                 return obj9;
                               }
                             } else if (arg0 === 1) {
@@ -172,12 +172,12 @@ export default function useSteamContactSync(current) {
                                 const _Set = Set;
                                 set = new Set(closure_130_0.sentIds);
                                 closure_1_6(set);
-                                v2(/* F148980 */ function() { ... });
+                                v2(/* F149006 */ function() { ... });
                                 c3 = 0;
                               } else {
                                 c3 = 0;
                                 c5 = 3;
-                                const obj = { value: { v: "isArray" }, done: true };
+                                const obj = { value: { v: "fileFinishedImporting" }, done: true };
                                 return obj;
                               }
                             }

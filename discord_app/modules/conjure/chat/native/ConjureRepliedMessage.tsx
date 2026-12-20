@@ -29,16 +29,25 @@ export default function ConjureRepliedMessage(replied) {
   replied = replied.replied;
   const onJump = replied.onJump;
   const tmp = closure_8();
-  const messageAuthorUser = replied(12201).useMessageAuthorUser(replied.userId);
+  let userId;
+  if ("assistant" !== replied.role) {
+    userId = replied.userId;
+  }
+  const messageAuthorUser = replied(12201).useMessageAuthorUser(userId);
   const obj = replied(12201);
-  let str = replied(5499).useName(messageAuthorUser);
-  if (str == null) {
-    str = "";
+  const name = replied(5499).useName(messageAuthorUser);
+  if ("assistant" === replied.role) {
+    const intl = tmp3(1114).intl;
+    let str = intl.string(_modDef4434.uk6jhJ);
+  } else {
+    str = name;
+    if (name == null) {
+      str = "";
+    }
   }
   items = [replied.content];
   const memo = noop.useMemo(() => ConjureDesignFeedback.parseConjureDesignRemark(replied.content), items);
-  const obj2 = replied(5499);
-  const tmp2Result = replied(19459);
+  const tmp3Result = replied(5499);
   let body;
   if (memo != null) {
     body = memo.body;
@@ -46,41 +55,59 @@ export default function ConjureRepliedMessage(replied) {
   if (body == null) {
     body = replied.content;
   }
-  const tmp2Result2 = replied(11014);
+  const tmp3Result3 = replied(11014);
   const str2 = replied(11014).stripConjureDeepLinks(body);
-  const conjureMentionNames = tmp2Result.useConjureMentionNames(replied(11014).stripConjureDeepLinks(body).replace(/\s+/g, " ").trim());
-  const obj3 = { style: tmp.root, onPress: onJump, disabled: null == onJump, accessibilityRole: "button", accessibilityLabel: null, children: null };
-  const intl = tmp2(1114).intl;
-  obj3.accessibilityLabel = intl.formatToPlainString(_modDef4434.K0046m, { name: str, content: conjureMentionNames });
+  const trimmed = replied(11014).stripConjureDeepLinks(body).replace(/\s+/g, " ").trim();
+  const str3 = replied(11014).stripConjureDeepLinks(body).replace(/\s+/g, " ");
+  let conjureMentionNames = replied(19459).useConjureMentionNames(trimmed);
+  if ("" === conjureMentionNames) {
+    let str4 = replied.previewFallback;
+    if (str4 == null) {
+      str4 = "";
+    }
+    conjureMentionNames = str4;
+  }
+  const obj2 = { style: tmp.root, onPress: onJump, disabled: null == onJump, accessibilityRole: "button", accessibilityLabel: null, children: null };
+  const intl2 = tmp3(1114).intl;
+  obj2.accessibilityLabel = intl2.formatToPlainString(_modDef4434.K0046m, { name: str, content: conjureMentionNames });
   const items1 = [closure_6(closure_5, { style: tmp.spine }), , , ];
-  let tmp11Result = null;
-  if (null != messageAuthorUser) {
-    const obj5 = { style: tmp.avatar, children: null };
-    const obj6 = { userId: replied.userId, size: tmp2(1189).AvatarSizes.SIZE_16 };
-    obj5.children = closure_6(tmp2(19539).ConjureUserAvatar, obj6);
-    tmp11Result = closure_6(closure_5, obj5);
-  }
-  items1[1] = tmp11Result;
-  items1[2] = closure_6(replied(5827).Text, { variant: "body-xs/semibold", color: "text-default", style: tmp.name, lineClamp: 1, children: str });
-  const obj8 = { variant: "body-xs/medium", color: "interactive-text-default", style: tmp.content, lineClamp: 1, children: null };
-  let tmp11Result2 = null;
-  if (null != memo) {
-    const obj9 = { label: memo.label, variant: "body-xs/medium" };
-    tmp11Result2 = closure_6(ConjureSelectedMentionDefault, obj9);
-  }
-  const items2 = [tmp11Result2, , ];
-  let str4 = null;
-  if (null != memo) {
-    str4 = null;
-    if ("" !== conjureMentionNames) {
-      str4 = " ";
+  if ("assistant" === replied.role) {
+    const obj4 = { style: tmp.avatar, children: closure_6(tmp3(19539).ConjureAvatar, { size: 16 }) };
+    let tmp17Result = closure_6(closure_5, obj4);
+  } else {
+    tmp17Result = null;
+    if (null != messageAuthorUser) {
+      const obj5 = { style: tmp.avatar, children: null };
+      const obj6 = { userId: replied.userId, size: tmp3(1189).AvatarSizes.SIZE_16 };
+      obj5.children = closure_6(tmp3(19539).ConjureUserAvatar, obj6);
+      tmp17Result = closure_6(closure_5, obj5);
     }
   }
-  items2[1] = str4;
+  items1[1] = tmp17Result;
+  let str5 = "text-default";
+  if ("assistant" === replied.role) {
+    str5 = "text-brand";
+  }
+  items1[2] = closure_6(replied(5827).Text, { variant: "body-xs/semibold", color: str5, style: tmp.name, lineClamp: 1, children: str });
+  const obj8 = { variant: "body-xs/medium", color: "interactive-text-default", style: tmp.content, lineClamp: 1, children: null };
+  let tmp17Result2 = null;
+  if (null != memo) {
+    const obj9 = { label: memo.label, variant: "body-xs/medium" };
+    tmp17Result2 = closure_6(ConjureSelectedMentionDefault, obj9);
+  }
+  const items2 = [tmp17Result2, , ];
+  let str6 = null;
+  if (null != memo) {
+    str6 = null;
+    if ("" !== conjureMentionNames) {
+      str6 = " ";
+    }
+  }
+  items2[1] = str6;
   items2[2] = conjureMentionNames;
   obj8.children = items2;
   items1[3] = closure_7(replied(5827).Text, obj8);
-  obj3.children = items1;
-  return closure_7(closure_4, obj3);
+  obj2.children = items1;
+  return closure_7(closure_4, obj2);
 };
 export const REPLY_PREVIEW_HEIGHT = 20;

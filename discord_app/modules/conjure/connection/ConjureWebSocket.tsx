@@ -97,7 +97,7 @@ prototype["sendUserMessage"] = function sendUserMessage(content, nonce, attachme
     const _WebSocket = WebSocket;
     if (self.socket.readyState === WebSocket.OPEN) {
       const socket = self.socket;
-      const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, queue_behind_turn: tmp3, clarification_answers: tmp4, link_embeds: tmp5, theme: null };
+      const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, queue_behind_turn: tmp3, clarification_answers: tmp4, link_embeds: tmp5, in_reply_to: tmp6, theme: null };
       let str = "light";
       if (obj3.isThemeDark(ThemeStore.theme)) {
         str = "dark";

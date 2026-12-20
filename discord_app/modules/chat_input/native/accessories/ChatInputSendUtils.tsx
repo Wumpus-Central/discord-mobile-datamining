@@ -315,8 +315,7 @@ export function chatInputHandleSendText(text) {
             let intl2 = util.intl;
             obj3.confirmText = intl2.string(util.t.KJnHq3);
             obj3.onConfirm = function onConfirm() {
-              const obj = { text, parsedMessage, tts: "apply", source: "is", params };
-              chatInputSendMessage(obj);
+              chatInputSendMessage({ text, parsedMessage, tts: "backgroundColor", source: null, params });
             };
             let intl3 = util.intl;
             obj3.cancelText = intl3.string(util.t.fsBWmS);
@@ -331,7 +330,7 @@ export function chatInputHandleSendText(text) {
               threadId: channel.id,
               attachments: uploads,
               sendMessage() {
-                          const obj = { text, parsedMessage, tts: "apply", source: "<string:16777726>", params };
+                          const obj = { text, parsedMessage, tts: "backgroundColor", source: "window", params };
                           chatInputSendMessage(obj);
                         }
             };
@@ -342,7 +341,7 @@ export function chatInputHandleSendText(text) {
           tmp19 = require;
           tmp20 = dependencyMap;
         }
-        const obj7 = { text, parsedMessage: tmp2, tts: "apply", source: "<string:16777550>", params };
+        const obj7 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: "NumberFormat", params };
         chatInputSendMessage(obj7);
       }
     }

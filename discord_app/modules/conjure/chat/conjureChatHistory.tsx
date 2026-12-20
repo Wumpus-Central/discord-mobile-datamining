@@ -11,7 +11,7 @@ function newMessage(assistant, content, arg2) {
   if (arg2 === undefined) {
     obj = {};
   }
-  ({ ts, id, userId, turnId } = obj);
+  ({ ts, id, userId, turnId, inReplyTo } = obj);
   if (id == null) {
     const sum = c7 + 1;
     c7 = sum;
@@ -32,6 +32,13 @@ function newMessage(assistant, content, arg2) {
     obj6 = {};
   }
   const merged1 = Object.assign(obj6);
+  if (null != inReplyTo) {
+    const obj7 = { in_reply_to: inReplyTo };
+    let obj8 = obj7;
+  } else {
+    obj8 = {};
+  }
+  const merged2 = Object.assign(obj8);
   obj2.steps = [];
   if (null != ts) {
     const _Date2 = Date;
@@ -45,7 +52,7 @@ function newMessage(assistant, content, arg2) {
   return obj2;
 }
 function newMessageFromHistory(ts) {
-  const tmp = newMessage(ts.role, ts.content, { ts: ts.ts, id: ts.id, userId: ts.user_id, attachments: ts.attachments });
+  const tmp = newMessage(ts.role, ts.content, { ts: ts.ts, id: ts.id, userId: ts.user_id, attachments: ts.attachments, inReplyTo: ts.in_reply_to });
   const tmp2 = snowflakeTimeOf(ts.id);
   let tmp3 = null == tmp2;
   if (!tmp3) {
