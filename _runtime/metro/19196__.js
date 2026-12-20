@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/main_tabs",
-  width: 48,
-  height: 48,
-  scales: [1],
-  hash: "d403a76fe06b002d87c86cb172b2d488",
-  name: "NitroWheelIconWithGradient",
+  httpServerLocation: "/assets/images/native/icons",
+  width: 23,
+  height: 29,
+  scales: [1, 2],
+  hash: "9b2d7ede4e6a66812c53739302a187c3",
+  name: "ic_update_profile",
   type: "png",
 });

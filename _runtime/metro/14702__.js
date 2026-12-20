@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 130,
   height: 130,
   scales: [1],
-  hash: "7921e5de0110b886c8f0f2c298ac5582",
-  name: "SliderThumbLight",
+  hash: "b06c17e714dab1fee205f0ba204c94ba",
+  name: "SliderThumbDark",
   type: "png",
 });

@@ -1,28 +1,38 @@
 // _runtime/metro/16596__.js
-import _mod16580 from "16580__.js";
-import _mod16581 from "16581__.js";
-import _mod16597 from "16597__.js";
+import withoutSetter from "../16597_withoutSetter.js";
+import _mod16608 from "16608__.js";
+import _mod16610 from "16610__.js";
+import _mod16613 from "16613__.js";
+import _mod16616 from "16616__.js";
+import _mod16617 from "16617__.js";
 
-let prop = _mod16580["__core-js_shared__"];
-if (!prop) {
-  prop = _mod16581("__core-js_shared__", {});
-}
-let versions = prop.versions;
-if (!versions) {
-  const items = [];
-  prop.versions = items;
-  versions = items;
-}
-let str2 = "global";
-if (_mod16597) {
-  str2 = "pure";
-}
-versions.push({
-  version: "3.41.0",
-  mode: str2,
-  copyright: "\u00A9 2014-2025 Denis Pushkarev (zloirock.ru)",
-  license: "https://github.com/zloirock/core-js/blob/v3.41.0/LICENSE",
-  source: "https://github.com/zloirock/core-js",
-});
+let closure_3 = withoutSetter("toPrimitive");
 
-export default prop;
+export default (arg0, arg1) => {
+  if (_mod16608(arg0)) {
+    if (!_mod16610(arg0)) {
+      let str = arg1;
+      const tmp4 = _mod16613(arg0, closure_3);
+      if (tmp4) {
+        if (undefined === str) {
+          str = "default";
+        }
+        const tmp5 = _mod16616(tmp4, arg0, str);
+        if (_mod16608(tmp5)) {
+          if (!_mod16610(tmp5)) {
+            const tmp9 = new TypeError("Can't convert object to primitive value");
+            throw tmp9;
+          }
+        }
+        return tmp5;
+      } else {
+        let str2 = str;
+        if (undefined === str) {
+          str2 = "number";
+        }
+        return _mod16617(arg0, str2);
+      }
+    }
+  }
+  return arg0;
+};

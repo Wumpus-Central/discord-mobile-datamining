@@ -147,7 +147,7 @@ export () => {
                 let obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -190,7 +190,7 @@ export () => {
                   let found;
                   if (null !== spans) {
                     if (debug1 !== closure_129_4) {
-                      found = closure_129_4.find(/* F148985 */ function() { ... });
+                      found = closure_129_4.find(/* F149018 */ function() { ... });
                     }
                   }
                   closure_128_1 = found;
@@ -259,7 +259,7 @@ export () => {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -306,7 +306,7 @@ export () => {
                       let found;
                       if (null !== spans) {
                         if (debug1 !== closure_129_4) {
-                          found = closure_129_4.find(/* F148987 */ function() { ... });
+                          found = closure_129_4.find(/* F149020 */ function() { ... });
                         }
                       }
                       closure_128_1 = found;
@@ -356,7 +356,7 @@ export () => {
                     }
                   }
                   c3 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp83) {
                 c3 = tmp;

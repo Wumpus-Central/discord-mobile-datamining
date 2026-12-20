@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native",
-  width: 48,
-  height: 48,
-  scales: [2, 3],
-  hash: "0406d1cf6b9925d8481e48401f2fcd5a",
-  name: "ic_invites_disabled",
+  width: 121,
+  height: 80,
+  scales: [1, 2, 3],
+  hash: "dc39c8debe144867da8663a97ac0ae70",
+  name: "link_expired_light",
   type: "png",
 });

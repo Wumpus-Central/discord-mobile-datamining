@@ -1,4 +1,11 @@
 // _runtime/metro/16604__.js
-import _mod16590 from "16590__.js";
+import _mod16583 from "16583__.js";
 
-export default (arg0) => Object(_mod16590(arg0));
+const tmp = _mod16583.navigator && _mod16583.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
+
+export default str;

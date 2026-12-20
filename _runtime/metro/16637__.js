@@ -1,45 +1,74 @@
 // _runtime/metro/16637__.js
-import _mod16581 from "16581__.js";
-import _mod16606 from "16606__.js";
-import _mod16634 from "16634__.js";
+import _mod16586 from "16586__.js";
+import text from "../16595_text.js";
+import _mod16618 from "16618__.js";
+import _mod16635 from "16635__.js";
 import _mod16638 from "16638__.js";
 
-export default (arg0, arg1, value, arg3) => {
-  let obj = arg3;
-  if (!arg3) {
-    obj = {};
-  }
-  let flag = obj.enumerable;
-  let name = arg1;
-  if (undefined !== obj.name) {
-    name = obj.name;
-  }
-  if (_mod16606(value)) {
-    _mod16638(value, name, obj);
-  }
-  if (obj.global) {
-    if (flag) {
-      arg0[arg1] = value;
-    } else {
-      _mod16581(arg1, value);
-    }
-  } else {
-    try {
-      if (obj.unsafe) {
-        if (arg0[arg1]) {
-          flag = true;
+const enumerable = "enumerable";
+const configurable = "configurable";
+const writable = "writable";
+if (_mod16586) {
+  if (_mod16638) {
+    defineProperty = function defineProperty(fn, arg1, value) {
+      _mod16635(fn);
+      const tmp2 = text(arg1);
+      _mod16635(value);
+      let tmp4 = value;
+      if (typeof fn === "function") {
+        tmp4 = value;
+        if ("prototype" === tmp2) {
+          tmp4 = value;
+          if ("value" in value) {
+            tmp4 = value;
+            if (writable in value) {
+              tmp4 = value;
+              if (!value[writable]) {
+                const tmp7 = getOwnPropertyDescriptor(fn, tmp2);
+                let tmp8 = tmp7;
+                if (tmp7) {
+                  tmp8 = tmp7[writable];
+                }
+                tmp4 = value;
+                if (tmp8) {
+                  fn[tmp2] = value.value;
+                  const obj = {
+                    configurable: configurable in value ? value[configurable] : tmp7[configurable],
+                    enumerable: enumerable in value ? value[enumerable] : tmp7[enumerable],
+                    writable: false,
+                  };
+                }
+              }
+            }
+          }
         }
-      } else {
-        delete tmp[tmp2];
       }
-      if (flag) {
-        arg0[arg1] = value;
-      } else {
-        const obj2 = { value, enumerable: false, configurable: !obj.nonConfigurable, writable: !obj.nonWritable };
-        _mod16634.f(arg0, arg1, obj2);
-        const tmp3Result = _mod16634;
-      }
-    } catch (err) {}
+      return defineProperty(fn, tmp2, tmp4);
+    };
   }
-  return arg0;
-};
+  let defineProperty2 = defineProperty;
+} else {
+  defineProperty2 = function defineProperty(arg0, arg1, value) {
+    _mod16635(arg0);
+    const tmp2 = text(arg1);
+    _mod16635(value);
+    if (!_mod16618) {
+      if (!("get" in value)) {
+        if (!("set" in value)) {
+          if ("value" in value) {
+            arg0[tmp2] = value.value;
+          }
+          return arg0;
+        }
+      }
+      const tmp8 = new TypeError("Accessors not supported");
+      throw tmp8;
+    } else {
+      try {
+        return defineProperty(arg0, tmp2, value);
+      } catch (err) {}
+    }
+  };
+}
+
+export const f = defineProperty2;

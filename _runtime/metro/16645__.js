@@ -1,8 +1,12 @@
 // _runtime/metro/16645__.js
-import _mod16623 from "16623__.js";
-import _mod16624 from "16624__.js";
+import _mod16583 from "16583__.js";
+import all from "16609__.js";
 
-export default Object.keys ||
-  function keys(arg0) {
-    return _mod16624(arg0, _mod16623);
-  };
+let _moduleResult = all(_mod16583.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  _moduleResult = /native code/.test(String(_mod16583.WeakMap));
+  const obj = /native code/;
+}
+
+export default _moduleResult;

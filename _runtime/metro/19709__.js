@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 640,
   height: 360,
   scales: [1],
-  hash: "8b54cd04bd5f3c4281ade11f3a79e5da",
-  name: "conjure-home-aram-widget",
+  hash: "1e29e4cf41c3219554df046d75188234",
+  name: "conjure-home-spoilers-automod",
   type: "svg",
 });

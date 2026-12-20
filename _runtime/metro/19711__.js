@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 640,
   height: 360,
   scales: [1],
-  hash: "815a2fea57a68e478728272eae378873",
-  name: "conjure-home-featured-backdrop",
+  hash: "8b54cd04bd5f3c4281ade11f3a79e5da",
+  name: "conjure-home-aram-widget",
   type: "svg",
 });

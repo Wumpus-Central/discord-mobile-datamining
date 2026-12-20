@@ -1,5 +1,5 @@
 // _runtime/00079_insetsDiffer.js
-let closure_0 = { top: "done", left: "unicodeVersion", right: "enabled", bottom: "source" };
+let closure_0 = { top: "t", left: "Symbol", right: "y", bottom: "JSON" };
 
 export default function insetsDiffer(arg0, arg1) {
   let rect = arg0;

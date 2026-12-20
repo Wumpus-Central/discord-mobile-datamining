@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 640,
   height: 360,
   scales: [1],
-  hash: "1e29e4cf41c3219554df046d75188234",
-  name: "conjure-home-spoilers-automod",
+  hash: "5ad6d1ca16caf444b7764486db181c90",
+  name: "conjure-home-trivia",
   type: "svg",
 });

@@ -1,6 +1,6 @@
 // _runtime/metro/15317__.js
-import _mod15288 from "15288__.js";
-import _mod15306 from "15306__.js";
+import _mod15309 from "15309__.js";
+import _mod15318 from "15318__.js";
 
 const self = this;
 let self2 = this;
@@ -53,23 +53,22 @@ if (self2) {
       };
     }
     const _Object3 = Object;
-    exports.string = function string(zodLazy) {
-      return closure_3._coercedString(closure_4.ZodString, zodLazy);
+    exports.deepPartial = function deepPartial(arg0) {
+      return _mod15318.visit(arg0, {
+        object(partial) {
+          return partial.partial();
+        },
+        union(_zod) {
+          let unionResult = _zod;
+          const def = _zod._zod.def;
+          if (undefined !== def.discriminator) {
+            unionResult = closure_1_5.union(def.options);
+          }
+          return unionResult;
+        },
+      });
     };
-    exports.number = function number(zodLazy) {
-      return closure_3._coercedNumber(closure_4.ZodNumber, zodLazy);
-    };
-    exports.boolean = function boolean(zodLazy) {
-      return closure_3._coercedBoolean(closure_4.ZodBoolean, zodLazy);
-    };
-    exports.bigint = function bigint(zodLazy) {
-      return closure_3._coercedBigint(closure_4.ZodBigInt, zodLazy);
-    };
-    exports.date = function date(zodLazy) {
-      return closure_3._coercedDate(closure_4.ZodDate, zodLazy);
-    };
-    let closure_3 = fn(_mod15288);
-    let closure_4 = fn(_mod15306);
+    let closure_5 = fn(_mod15309);
     (() => {
       let tmp = exports;
       const ownPropertyNames = Object.getOwnPropertyNames(exports);

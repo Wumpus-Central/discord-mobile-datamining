@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/voice_panel/native/images",
-  width: 20,
-  height: 20,
-  scales: [2, 3, 4],
-  hash: "5a813340285bff666799bb29479c6b31",
-  name: "maximize",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "95d7e93c2793e11c61d9325838069af2",
+  name: "StageModeratorIcon",
   type: "png",
 });

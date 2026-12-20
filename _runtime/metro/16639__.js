@@ -1,11 +1,11 @@
 // _runtime/metro/16639__.js
-import _mod16587 from "16587__.js";
-import _mod16596 from "16596__.js";
-import all from "16606__.js";
+import _mod16586 from "16586__.js";
+import _mod16620 from "16620__.js";
+import _mod16637 from "16637__.js";
 
-let closure_0 = _mod16587(Function.toString);
-if (!all(_mod16596.inspectSource)) {
-  _mod16596.inspectSource = (arg0) => closure_0(arg0);
-}
-
-export default _mod16596.inspectSource;
+export default _mod16586
+  ? (arg0, arg1, arg2) => _mod16637.f(arg0, arg1, _mod16620(1, arg2))
+  : (arg0, arg1, arg2) => {
+      arg0[arg1] = arg2;
+      return arg0;
+    };

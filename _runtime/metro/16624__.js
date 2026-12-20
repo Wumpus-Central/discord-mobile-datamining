@@ -1,38 +1,19 @@
 // _runtime/metro/16624__.js
-import _mod16585 from "16585__.js";
-import _mod16587 from "16587__.js";
-import _mod16603 from "16603__.js";
-import _mod16625 from "16625__.js";
-import _mod16626 from "16626__.js";
+import _mod16590 from "16590__.js";
+import _mod16611 from "16611__.js";
+import f2 from "../16625_f.js";
+import _mod16635 from "16635__.js";
+import _mod16636 from "16636__.js";
 
-let closure_2 = _mod16587([].push);
+let closure_2 = _mod16590([].concat);
 
-export default (arg0, arg1) => {
-  const tmp = _mod16585(arg0);
-  items = [];
-  for (const key10010 in tmp) {
-    let tmp14 = _mod16603;
-    let tmp14Result = tmp14(_mod16625, key10010);
-    let tmp2 = !tmp14Result;
-    if (!tmp14Result) {
-      tmp2 = _mod16603(tmp, key10010);
+export default _mod16611("Reflect", "ownKeys") ||
+  function ownKeys(arg0) {
+    const fResult = f2.f(_mod16635(arg0));
+    const f = _mod16636.f;
+    let tmp2 = fResult;
+    if (f) {
+      tmp2 = closure_2(fResult, f(arg0));
     }
-    if (!tmp2) {
-      continue;
-    } else {
-      let tmp4 = closure_2(items, key10010);
-      continue;
-    }
-    continue;
-  }
-  for (let num = 0; arg1.length > num; num = num + 1) {
-    let tmp7 = arg1[num];
-    if (_mod16603(tmp, tmp7)) {
-      let tmp5Result = _mod16626;
-      if (!~tmp5Result.indexOf(items, tmp7)) {
-        let tmp10 = closure_2(items, tmp7);
-      }
-    }
-  }
-  return items;
-};
+    return tmp2;
+  };
