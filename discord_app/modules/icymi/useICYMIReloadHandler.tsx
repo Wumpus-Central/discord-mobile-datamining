@@ -1,6 +1,6 @@
-// === Module 19253: useICYMIReloadHandler ===
+// === Module 19256: useICYMIReloadHandler ===
 
-// Module 19253 (useICYMIReloadHandler)
+// Module 19256 (useICYMIReloadHandler)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -22,7 +22,7 @@ export function useICYMIReloadHandler(showDot) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -36,7 +36,7 @@ export function useICYMIReloadHandler(showDot) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const ICYMIAnalytics = tmp2(16683).ICYMIAnalytics;
+            const ICYMIAnalytics = tmp2(16686).ICYMIAnalytics;
             let str = "NoDotShown";
             if (tmp2) {
               str = "DotShown";
@@ -86,7 +86,7 @@ export function useICYMIReloadHandler(showDot) {
         } else {
           const recommendedGuilds = v3(9071).getRecommendedGuilds();
           dependencyMap = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         dependencyMap = tmp;

@@ -1,13 +1,13 @@
-// === Module 16934: EditableTileBannerImageButton ===
+// === Module 16937: EditableTileBannerImageButton ===
 
-// Module 16934 (EditableTileBannerImageButton)
+// Module 16937 (EditableTileBannerImageButton)
 import initialize from "initialize" /* 504 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16923 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16926 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 

@@ -1,6 +1,6 @@
-// === Module 20378: VoicePanelNoVideoParticipantsCard ===
+// === Module 20380: VoicePanelNoVideoParticipantsCard ===
 
-// Module 20378 (VoicePanelNoVideoParticipantsCard)
+// Module 20380 (VoicePanelNoVideoParticipantsCard)
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
 import NativeViewDefault from "NativeView" /* 6778 */;

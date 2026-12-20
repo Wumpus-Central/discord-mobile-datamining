@@ -1,14 +1,14 @@
-// === Module 12776: ForumPostMedia ===
+// === Module 12777: ForumPostMedia ===
 
-// Module 12776 (ForumPostMedia)
+// Module 12777 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
 import utils_ImageUtils from "utils/ImageUtils" /* 1501 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import SpoilerIconDefault from "SpoilerIcon" /* 12777 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12779 */;
+import SpoilerIconDefault from "SpoilerIcon" /* 12778 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12780 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -80,9 +80,9 @@ function ForumPostMedia(obscureReason) {
   if (obscureReason.isMediaPost) {
     const obj2 = {};
     const merged = Object.assign(obscureReason);
-    let tmp6Result = closure_9(ref(12778), obj2);
+    let tmp6Result = closure_9(ref(12779), obj2);
     let tmp12 = closure_9;
-    const tmp19 = ref(12778);
+    const tmp19 = ref(12779);
   } else {
     if (tmp3Result.isAndroid()) {
       const obj3 = {};

@@ -1,6 +1,6 @@
-// === Module 19691: ConjureNativeComposer ===
+// === Module 19693: ConjureNativeComposer ===
 
-// Module 19691 (ConjureNativeComposer)
+// Module 19693 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -16,26 +16,26 @@ import conjureComposerPrefill2 from "conjureComposerPrefill" /* 11105 */;
 import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 11150 */;
 import ImageCarousel from "ImageCarousel" /* 11750 */;
 import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11892 */;
-import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12091 */;
-import FileUpIcon from "FileUpIcon" /* 12754 */;
-import ChatInputParser from "ChatInputParser" /* 12761 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13311 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13524 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13531 */;
-import ImagesIcon from "ImagesIcon" /* 13804 */;
-import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17403 */;
-import conjureMentions from "conjureMentions" /* 19457 */;
-import StopIcon from "StopIcon" /* 19475 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19495 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19654 */;
-import conjureComposerPills from "conjureComposerPills" /* 19692 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19693 */;
+import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12093 */;
+import FileUpIcon from "FileUpIcon" /* 12755 */;
+import ChatInputParser from "ChatInputParser" /* 12762 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13312 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13525 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13532 */;
+import ImagesIcon from "ImagesIcon" /* 13805 */;
+import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17406 */;
+import conjureMentions from "conjureMentions" /* 19459 */;
+import StopIcon from "StopIcon" /* 19477 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19497 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 19656 */;
+import conjureComposerPills from "conjureComposerPills" /* 19694 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19695 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7946 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19497 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19499 */;
 
 const require = globalThis.__r;
 const ConjureModelSettingsSheetDefault = ConjureModelSettingsSheet;
@@ -602,7 +602,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -619,7 +619,7 @@ export default function ConjureNativeComposer(projectId) {
             projectId = callback6;
             c1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: projectId(19654).pickConjurePhotos("mixed", projectId(10983).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE), done: false };
+            const obj5 = { value: projectId(19656).pickConjurePhotos("mixed", projectId(10983).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -632,7 +632,7 @@ export default function ConjureNativeComposer(projectId) {
         } else {
           projectId(value);
           dependencyMap = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         dependencyMap = tmp;
@@ -667,7 +667,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -716,7 +716,7 @@ export default function ConjureNativeComposer(projectId) {
               }));
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c4 = tmp;
@@ -856,7 +856,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -871,10 +871,10 @@ export default function ConjureNativeComposer(projectId) {
               return obj3;
             } else {
               closure_0 = tmp4;
-              const obj6 = commitSend(19457);
-              const conjureTypedMentions = obj6.resolveConjureTypedMentions(commitSend(19692).encodeConjurePills(str, ref.current), closure_1_37);
+              const obj6 = commitSend(19459);
+              const conjureTypedMentions = obj6.resolveConjureTypedMentions(commitSend(19694).encodeConjurePills(str, ref.current), closure_1_37);
               if (null == onSendFiles) {
-                const result = commitSend(19495).takeConjureAttachmentRefs(closure_0, "chat");
+                const result = commitSend(19497).takeConjureAttachmentRefs(closure_0, "chat");
                 if (c2 != null) {
                   let tmp13;
                   if (result.length > 0) {
@@ -884,14 +884,14 @@ export default function ConjureNativeComposer(projectId) {
                 }
                 callback11();
                 c2 = 3;
-                const tmp22Result = commitSend(19495);
+                const tmp22Result = commitSend(19497);
               } else {
                 c1 = 1;
                 c2 = 1;
                 const obj4 = { value: tmp28(conjureTypedMentions, first1.map((file) => file.file)), done: false };
                 return obj4;
               }
-              const obj7 = commitSend(19692);
+              const obj7 = commitSend(19694);
             }
           } else if (arg0 === 1) {
             c2 = 3;

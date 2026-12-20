@@ -1,6 +1,6 @@
-// === Module 14212: GiftingPostPurchaseBadgeSection ===
+// === Module 14213: GiftingPostPurchaseBadgeSection ===
 
-// Module 14212 (GiftingPostPurchaseBadgeSection)
+// Module 14213 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2966 from "module_2966" /* 2966 */;
@@ -9,8 +9,8 @@ import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import _modDef8727 from "module_8727" /* 8727 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10586 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14206 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14213 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14207 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14214 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -106,7 +106,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(14213).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(14214).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {

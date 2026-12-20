@@ -1,6 +1,6 @@
-// === Module 19667: ConjureRestoreProposalCard ===
+// === Module 19669: ConjureRestoreProposalCard ===
 
-// Module 19667 (ConjureRestoreProposalCard)
+// Module 19669 (ConjureRestoreProposalCard)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;

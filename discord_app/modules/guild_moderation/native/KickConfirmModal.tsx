@@ -1,7 +1,7 @@
-// === Module 12851: KickConfirmModal ===
+// === Module 12852: KickConfirmModal ===
 
-// Module 12851 (KickConfirmModal)
-import KickConfirmDefault from "KickConfirm" /* 12840 */;
+// Module 12852 (KickConfirmModal)
+import KickConfirmDefault from "KickConfirm" /* 12841 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

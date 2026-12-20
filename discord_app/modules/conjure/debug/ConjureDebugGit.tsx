@@ -1,8 +1,8 @@
-// === Module 19766: ConjureDebugGit ===
+// === Module 19768: ConjureDebugGit ===
 
-// Module 19766 (ConjureDebugGit)
+// Module 19768 (ConjureDebugGit)
 import conjureDebugConnection from "conjureDebugConnection" /* 7957 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19751 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19753 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 7937 */;

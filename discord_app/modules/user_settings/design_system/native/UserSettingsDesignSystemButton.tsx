@@ -1,6 +1,6 @@
-// === Module 18286: UserSettingsDesignSystemButton ===
+// === Module 18289: UserSettingsDesignSystemButton ===
 
-// Module 18286 (UserSettingsDesignSystemButton)
+// Module 18289 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
@@ -17,11 +17,11 @@ import _modDef10866 from "module_10866" /* 10866 */;
 import ImageButton from "ImageButton" /* 10868 */;
 import _modDef11191 from "module_11191" /* 11191 */;
 import _modDef11775 from "module_11775" /* 11775 */;
-import ToggleButton from "ToggleButton" /* 15838 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15839 */;
-import ToggleIconButton from "ToggleIconButton" /* 15840 */;
-import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18287 */;
-import _modDef18288 from "module_18288" /* 18288 */;
+import ToggleButton from "ToggleButton" /* 15841 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15842 */;
+import ToggleIconButton from "ToggleIconButton" /* 15843 */;
+import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18290 */;
+import _modDef18291 from "module_18291" /* 18291 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -71,7 +71,7 @@ function ExampleButton(arg0) {
   obj.size = buttonSize;
   let tmpResult;
   if (showIcon) {
-    tmpResult = _modDef18288;
+    tmpResult = _modDef18291;
   }
   obj.icon = tmpResult;
   obj.iconPosition = iconPosition;

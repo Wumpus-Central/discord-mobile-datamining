@@ -1,8 +1,8 @@
-// === Module 12467: useMemberListAction ===
+// === Module 12469: useMemberListAction ===
 
-// Module 12467 (useMemberListAction)
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12468 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12477 */;
+// Module 12469 (useMemberListAction)
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12470 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12479 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
@@ -21,7 +21,7 @@ const Constants = fn(1071);
 let closure_15 = fn(11852).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-let closure_18 = { listActionRenderer: "t", listActionHeight: "formatToPlainString" };
+let closure_18 = { listActionRenderer: "fill", listActionHeight: "AnalyticEvents" };
 let closure_19 = [];
 const createStyles = fn(5299);
 let closure_20 = createStyles.createStyles({ wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } });

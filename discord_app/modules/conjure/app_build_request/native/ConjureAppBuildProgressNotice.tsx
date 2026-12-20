@@ -1,9 +1,9 @@
-// === Module 19688: ConjureAppBuildProgressNotice ===
+// === Module 19690: ConjureAppBuildProgressNotice ===
 
-// Module 19688 (ConjureAppBuildProgressNotice)
+// Module 19690 (ConjureAppBuildProgressNotice)
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
-import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19502 */;
+import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19504 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,11 +20,11 @@ let result = size.fileFinishedImporting("modules/conjure/app_build_request/nativ
 export default function ConjureAppBuildProgressNotice(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_7();
-  const conjureAppBuildProgress = projectId(19502).useConjureAppBuildProgress(projectId);
+  const conjureAppBuildProgress = projectId(19504).useConjureAppBuildProgress(projectId);
   if (null == conjureAppBuildProgress) {
     return null;
   } else {
-    const result = tmp2(19502).formatConjureAppBuildProgress(conjureAppBuildProgress);
+    const result = tmp2(19504).formatConjureAppBuildProgress(conjureAppBuildProgress);
     if ("publish_failed" === conjureAppBuildProgress.phase) {
       const obj2 = { type: "warning", role: "alert", message: result };
       let tmp6 = closure_5(tmp2(8170).InlineNotice, obj2);
@@ -45,5 +45,5 @@ export default function ConjureAppBuildProgressNotice(projectId) {
     }
     return tmp6;
   }
-  const obj = projectId(19502);
+  const obj = projectId(19504);
 };

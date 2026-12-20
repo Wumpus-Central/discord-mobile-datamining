@@ -31,7 +31,7 @@ export function loadLaunchCSP(span, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -65,7 +65,7 @@ export function loadLaunchCSP(span, arg1, arg2) {
           closure_129_1 = value;
           closure_129_0.setStatus(closure_2_5[closure_129_1]);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         c4 = tmp;
@@ -97,7 +97,7 @@ export function prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, co
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -131,7 +131,7 @@ export function prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, co
             closure_129_0.setStatus(closure_0(7915).StepStatus.PREFETCHED);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         c4 = tmp;
@@ -165,7 +165,7 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -199,7 +199,7 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
           closure_129_1 = value;
           closure_129_0.setStatus(closure_2_5[closure_129_1]);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         c4 = tmp;
@@ -222,7 +222,7 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -255,7 +255,7 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c1 = tmp;

@@ -6,7 +6,7 @@ import Storage2 from "Storage" /* 510 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import Timers from "Timers" /* 5146 */;
+import Timers from "Timers" /* 5147 */;
 import WidgetType from "WidgetType" /* 7926 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7927 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
@@ -521,7 +521,7 @@ function handleProfileFetchFailure(arg0) {
   set.delete(userId);
   let value4 = map1.get(userId);
   if (value4 == null) {
-    obj = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "unicodeVersion" };
+    obj = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "color" };
     value4 = obj;
   }
   const timestamp = Date.now();

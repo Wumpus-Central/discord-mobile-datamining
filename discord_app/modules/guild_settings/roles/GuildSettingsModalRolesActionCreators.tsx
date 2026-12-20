@@ -1,6 +1,6 @@
-// === Module 20948: GuildSettingsModalRolesActionCreators ===
+// === Module 20950: GuildSettingsModalRolesActionCreators ===
 
-// Module 20948 (GuildSettingsModalRolesActionCreators)
+// Module 20950 (GuildSettingsModalRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -26,7 +26,7 @@ let closure_6 = async function _updateGuildRole(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

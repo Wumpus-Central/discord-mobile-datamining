@@ -1,6 +1,6 @@
-// === Module 12799: ForumPostPlaceholder ===
+// === Module 12800: ForumPostPlaceholder ===
 
-// Module 12799 (ForumPostPlaceholder)
+// Module 12800 (ForumPostPlaceholder)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;

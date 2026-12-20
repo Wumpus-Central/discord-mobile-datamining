@@ -1,6 +1,6 @@
-// === Module 19409: useConjureMoveProgress ===
+// === Module 19412: useConjureMoveProgress ===
 
-// Module 19409 (useConjureMoveProgress)
+// Module 19412 (useConjureMoveProgress)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureProgressSteps from "ConjureProgressSteps" /* 11166 */;
@@ -114,7 +114,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -229,7 +229,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -294,7 +294,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                               closure_1_8(2);
                             }
                             c2 = 3;
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } catch (tmp32) {
                           c2 = tmp;
@@ -329,7 +329,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                                       const obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "JSON", done: "+95" };
+                                      return { value: "JSON", done: null };
                                     }
                                   } else {
                                     try {

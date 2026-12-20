@@ -1,6 +1,6 @@
-// === Module 18795: GameClaimCardStack ===
+// === Module 18798: GameClaimCardStack ===
 
-// Module 18795 (GameClaimCardStack)
+// Module 18798 (GameClaimCardStack)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import PlusSmallIcon from "PlusSmallIcon" /* 9648 */;

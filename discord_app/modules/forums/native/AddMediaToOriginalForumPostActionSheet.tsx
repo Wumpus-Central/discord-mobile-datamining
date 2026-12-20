@@ -1,6 +1,6 @@
-// === Module 12765: AddMediaToOriginalForumPostActionSheet ===
+// === Module 12766: AddMediaToOriginalForumPostActionSheet ===
 
-// Module 12765 (AddMediaToOriginalForumPostActionSheet)
+// Module 12766 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -25,7 +25,7 @@ let closure_16 = async function _upload2(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

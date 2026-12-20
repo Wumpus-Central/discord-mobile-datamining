@@ -11,7 +11,7 @@ import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5246 */;
-import MemoizerUtils from "MemoizerUtils" /* 16322 */;
+import MemoizerUtils from "MemoizerUtils" /* 16325 */;
 
 require = fn;
 function getURL(name) {
@@ -40,7 +40,7 @@ let closure_8 = async function _getEmojiColors(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

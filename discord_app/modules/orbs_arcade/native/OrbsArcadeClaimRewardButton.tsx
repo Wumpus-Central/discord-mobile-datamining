@@ -1,12 +1,12 @@
-// === Module 17513: OrbsArcadeClaimRewardButton ===
+// === Module 17516: OrbsArcadeClaimRewardButton ===
 
-// Module 17513 (OrbsArcadeClaimRewardButton)
+// Module 17516 (OrbsArcadeClaimRewardButton)
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17494 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17497 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17493 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17496 */;
 
 require = fn;
 function showOrbsArcadeClaimRewardsError() {
@@ -42,7 +42,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -61,19 +61,19 @@ export default function OrbsArcadeClaimRewardButton(game) {
             let orbsArcadeClaimableRewards;
             let gameState;
             closure_128_3 = undefined;
-            orbsArcadeClaimableRewards = tmp5(17494).getOrbsArcadeClaimableRewards(game.rewards, gameStateForGame.getGameStateForGame(game.id));
+            orbsArcadeClaimableRewards = tmp5(17497).getOrbsArcadeClaimableRewards(game.rewards, gameStateForGame.getGameStateForGame(game.id));
             dependencyMap = 1;
-            const obj6 = tmp5(17494);
+            const obj6 = tmp5(17497);
             c3 = 2;
             c4 = 1;
-            const obj4 = { value: tmp5(17499).claimOrbsArcadeRewards(game.id), done: false };
+            const obj4 = { value: tmp5(17502).claimOrbsArcadeRewards(game.id), done: false };
             return obj4;
           }
         } else if (1 === tmp8) {
           dependencyMap = 0;
           showOrbsArcadeClaimRewardsError();
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -98,12 +98,12 @@ export default function OrbsArcadeClaimRewardButton(game) {
               showOrbsArcadeClaimRewardsError();
             }
             if (closure_128_3.length > 0) {
-              const result = tmp5(17514).openOrbsArcadeRewardsCollectedModal(closure_128_3, closure_128_0.entitlements);
-              const obj = tmp5(17514);
+              const result = tmp5(17517).openOrbsArcadeRewardsCollectedModal(closure_128_3, closure_128_0.entitlements);
+              const obj = tmp5(17517);
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp24) {
         if (tmp4 === dependencyMap) {

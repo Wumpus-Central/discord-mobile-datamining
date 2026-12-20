@@ -1,6 +1,6 @@
-// === Module 15684: ShareAttachments ===
+// === Module 15687: ShareAttachments ===
 
-// Module 15684 (ShareAttachments)
+// Module 15687 (ShareAttachments)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5296 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;

@@ -1,6 +1,6 @@
-// === Module 20042: IntegrationsSettingsWebhooksOverview ===
+// === Module 20044: IntegrationsSettingsWebhooksOverview ===
 
-// Module 20042 (IntegrationsSettingsWebhooksOverview)
+// Module 20044 (IntegrationsSettingsWebhooksOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,7 +9,7 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import NavScrim from "NavScrim" /* 7477 */;
 import Form from "Form" /* 8320 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20044 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -17,7 +17,7 @@ import GuildChannelStore_mod from "GuildChannelStore" /* 5230 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
-import WebhooksStore from "WebhooksStore" /* 20043 */;
+import WebhooksStore from "WebhooksStore" /* 20045 */;
 
 require = fn;
 function WebhookItem(avatar) {
@@ -115,7 +115,7 @@ function CreateWebhookButton(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -223,7 +223,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   }
   items[1] = tmp4Result;
   if (0 === found.length) {
-    const obj2 = { Illustration: webhookType(20047).WebhookEmptyIllustration, title: null };
+    const obj2 = { Illustration: webhookType(20049).WebhookEmptyIllustration, title: null };
     if (webhookType === constants3.CHANNEL_FOLLOWER) {
       const intl2 = webhookType(1114).intl;
       dkHRkE = webhookType(1114).t.dkHRkE;

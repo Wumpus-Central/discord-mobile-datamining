@@ -1,6 +1,6 @@
-// === Module 17325: useTimeValue ===
+// === Module 17328: useTimeValue ===
 
-// Module 17325 (useTimeValue)
+// Module 17328 (useTimeValue)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

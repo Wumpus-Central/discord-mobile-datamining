@@ -1,6 +1,6 @@
-// === Module 20377: getRandomNumberInRange ===
+// === Module 20379: getRandomNumberInRange ===
 
-// Module 20377 (getRandomNumberInRange)
+// Module 20379 (getRandomNumberInRange)
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getRandomNumberInRange_getRandomNumberInRangeTsx1(min,max){return Math.random()*(max-min)+min;})" }];

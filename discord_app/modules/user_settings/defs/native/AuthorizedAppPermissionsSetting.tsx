@@ -1,10 +1,10 @@
-// === Module 17343: AuthorizedAppPermissionsSetting ===
+// === Module 17346: AuthorizedAppPermissionsSetting ===
 
-// Module 17343 (AuthorizedAppPermissionsSetting)
+// Module 17346 (AuthorizedAppPermissionsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

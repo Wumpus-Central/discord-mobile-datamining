@@ -1,6 +1,6 @@
-// === Module 15220: UserProfileGameWidgetTagMetadata ===
+// === Module 15223: UserProfileGameWidgetTagMetadata ===
 
-// Module 15220 (UserProfileGameWidgetTagMetadata)
+// Module 15223 (UserProfileGameWidgetTagMetadata)
 import util from "util" /* 1114 */;
 import WidgetGameTag from "WidgetGameTag" /* 10918 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 15104: useOrbCheckoutOrder ===
+// === Module 15107: useOrbCheckoutOrder ===
 
-// Module 15104 (useOrbCheckoutOrder)
+// Module 15107 (useOrbCheckoutOrder)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -45,7 +45,7 @@ export function useOrbCheckoutOrder(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

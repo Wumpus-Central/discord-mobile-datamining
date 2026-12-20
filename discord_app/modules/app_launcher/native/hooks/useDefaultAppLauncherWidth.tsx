@@ -1,6 +1,6 @@
-// === Module 12541: useDefaultAppLauncherWidth ===
+// === Module 12543: useDefaultAppLauncherWidth ===
 
-// Module 12541 (useDefaultAppLauncherWidth)
+// Module 12543 (useDefaultAppLauncherWidth)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11043 */;

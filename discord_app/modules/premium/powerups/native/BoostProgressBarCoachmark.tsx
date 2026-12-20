@@ -1,6 +1,6 @@
-// === Module 18772: BoostProgressBarCoachmark ===
+// === Module 18775: BoostProgressBarCoachmark ===
 
-// Module 18772 (BoostProgressBarCoachmark)
+// Module 18775 (BoostProgressBarCoachmark)
 import util from "util" /* 1114 */;
 import _modDef2902 from "module_2902" /* 2902 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_7 = createStyles.createStyles({ riveContainer: { width: 120, height: 80, alignSelf: "center" } });

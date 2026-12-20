@@ -1,6 +1,6 @@
-// === Module 19465: ConjureInviteSheet ===
+// === Module 19467: ConjureInviteSheet ===
 
-// Module 19465 (ConjureInviteSheet)
+// Module 19467 (ConjureInviteSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,7 +13,7 @@ import NicknameUtils from "NicknameUtils" /* 5923 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
 import CrownIcon from "CrownIcon" /* 10736 */;
 import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 10977 */;
-import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19467 */;
+import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19469 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 

@@ -1,6 +1,6 @@
-// === Module 13845: GuildPowerupsPerkCard ===
+// === Module 13846: GuildPowerupsPerkCard ===
 
-// Module 13845 (GuildPowerupsPerkCard)
+// Module 13846 (GuildPowerupsPerkCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,9 +8,9 @@ import shared from "shared" /* 5306 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import useThemeDefault from "useTheme" /* 6116 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13794 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13795 */;
-import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13842 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13795 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13796 */;
+import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13843 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

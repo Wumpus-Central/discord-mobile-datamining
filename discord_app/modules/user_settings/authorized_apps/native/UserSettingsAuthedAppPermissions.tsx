@@ -1,9 +1,9 @@
-// === Module 17345: UserSettingsAuthedAppPermissions ===
+// === Module 17348: UserSettingsAuthedAppPermissions ===
 
-// Module 17345 (UserSettingsAuthedAppPermissions)
+// Module 17348 (UserSettingsAuthedAppPermissions)
 import Text_Text from "Text/Text" /* 5827 */;
 import disclosures from "disclosures" /* 7976 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17339 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17342 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

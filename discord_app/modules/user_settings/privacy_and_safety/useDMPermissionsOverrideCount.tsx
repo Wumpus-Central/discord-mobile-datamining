@@ -1,6 +1,6 @@
-// === Module 18465: useDMPermissionsOverrideCount ===
+// === Module 18468: useDMPermissionsOverrideCount ===
 
-// Module 18465 (useDMPermissionsOverrideCount)
+// Module 18468 (useDMPermissionsOverrideCount)
 import GuildStore from "GuildStore" /* 5163 */;
 
 const require = fn;

@@ -1,6 +1,6 @@
-// === Module 20543: ATTManager ===
+// === Module 20545: ATTManager ===
 
-// Module 20543 (ATTManager)
+// Module 20545 (ATTManager)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AdUserActionCreators from "AdUserActionCreators" /* 9833 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

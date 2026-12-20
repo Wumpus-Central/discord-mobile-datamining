@@ -1,19 +1,19 @@
-// === Module 12493: ChatGDMUpsellImage ===
+// === Module 12495: ChatGDMUpsellImage ===
 
-// Module 12493 (ChatGDMUpsellImage)
+// Module 12495 (ChatGDMUpsellImage)
 import FastImageDefault from "FastImage" /* 6023 */;
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef12494 from "module_12494" /* 12494 */;
-import _modDef12495 from "module_12495" /* 12495 */;
+import _modDef12496 from "module_12496" /* 12496 */;
+import _modDef12497 from "module_12497" /* 12497 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12494 }, 3: null };
-const obj2 = { uri: _modDef12494 };
-obj[2] = { uri: _modDef12494 };
-const obj3 = { uri: _modDef12494 };
-obj[3] = { uri: _modDef12495 };
+let obj = { 1: null, 2: { uri: _modDef12496 }, 3: null };
+const obj2 = { uri: _modDef12496 };
+obj[2] = { uri: _modDef12496 };
+const obj3 = { uri: _modDef12496 };
+obj[3] = { uri: _modDef12497 };
 let closure_5 = { width: 275, height: 150 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/native/ChatGDMUpsellImage.tsx");

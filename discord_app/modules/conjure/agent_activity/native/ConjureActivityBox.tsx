@@ -1,15 +1,15 @@
-// === Module 19565: ConjureActivityBox ===
+// === Module 19567: ConjureActivityBox ===
 
-// Module 19565 (ConjureActivityBox)
+// Module 19567 (ConjureActivityBox)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import WarningIcon from "WarningIcon" /* 8171 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19528 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19566 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19530 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19568 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const ConjureNativeStepImagesDefault = tmp5(19613);
+const ConjureNativeStepImagesDefault = tmp5(19615);
 require = fn;
 function TurnStatusLine(epoch) {
   ({ projectId: require, tree, turnActive } = epoch);
@@ -186,7 +186,7 @@ function TimelineRow(inGutter) {
   });
   let obj = { line: null, live: null, settled: null, failed: null, presentation: null, crestColor: null, inGutter: null, epoch: null, trailing: null };
   let tmp7 = ConjureNativeStatusLineDefault;
-  obj.line = node(19473).describeNode(node);
+  obj.line = node(19475).describeNode(node);
   obj.live = flag2;
   let tmp9 = !flag2;
   if (!flag2) {
@@ -257,10 +257,10 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5299);
-let obj2 = { activityBox: { marginLeft: -fn(19535).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
-let obj3 = { marginLeft: -fn(19535).RAIL_INDENT };
-obj2.activityDetail = { paddingLeft: fn(19535).RAIL_INDENT };
-let obj4 = { paddingLeft: fn(19535).RAIL_INDENT };
+let obj2 = { activityBox: { marginLeft: -fn(19537).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
+let obj3 = { marginLeft: -fn(19537).RAIL_INDENT };
+obj2.activityDetail = { paddingLeft: fn(19537).RAIL_INDENT };
+let obj4 = { paddingLeft: fn(19537).RAIL_INDENT };
 obj2.stepDetail = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 let obj5 = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 obj2.stepLine = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

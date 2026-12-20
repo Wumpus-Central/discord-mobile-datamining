@@ -1,6 +1,6 @@
-// === Module 19631: ApplicationAssetVisibility ===
+// === Module 19633: ApplicationAssetVisibility ===
 
-// Module 19631 (ApplicationAssetVisibility)
+// Module 19633 (ApplicationAssetVisibility)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationAssetVisibility.tsx");

@@ -1,6 +1,6 @@
-// === Module 15063: UserProfilePrimaryInfo ===
+// === Module 15066: UserProfilePrimaryInfo ===
 
-// Module 15063 (UserProfilePrimaryInfo)
+// Module 15066 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -18,9 +18,9 @@ import captureAdUserAction from "captureAdUserAction" /* 9817 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10550 */;
 import types from "types" /* 10551 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14222 */;
-import BadgeUtils from "BadgeUtils" /* 14227 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14246 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14223 */;
+import BadgeUtils from "BadgeUtils" /* 14228 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14247 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;

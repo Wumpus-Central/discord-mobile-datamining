@@ -1,6 +1,6 @@
-// === Module 14827: useModalPanGesture ===
+// === Module 14828: useModalPanGesture ===
 
-// Module 14827 (useModalPanGesture)
+// Module 14828 (useModalPanGesture)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import spring_spring from "spring/spring" /* 5838 */;

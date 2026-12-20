@@ -1,6 +1,6 @@
-// === Module 19845: MarkupSearchResultLinkPreviewReactRules ===
+// === Module 19847: MarkupSearchResultLinkPreviewReactRules ===
 
-// Module 19845 (MarkupSearchResultLinkPreviewReactRules)
+// Module 19847 (MarkupSearchResultLinkPreviewReactRules)
 import MarkupMessagePreviewReactRules from "MarkupMessagePreviewReactRules" /* 11251 */;
 import size from "module_2" /* 2 */;
 

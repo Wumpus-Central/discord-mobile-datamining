@@ -15,15 +15,18 @@ export default function useConjureAppIdentityDraft(arg0) {
   if (arg1 === undefined) {
     flag = true;
   }
-  let first;
+  first = undefined;
   _slicedToArray = undefined;
+  let iconURL;
   first1 = undefined;
-  closure_5 = undefined;
+  closure_6 = undefined;
   let trimmed1;
+  closure_10 = undefined;
+  closure_11 = undefined;
   let description;
   const tmp = flag(first[2])(arg0);
   items = [arg0, flag];
-  const effect = first1.useEffect(() => {
+  const effect = iconURL.useEffect(() => {
     if (flag) {
       const result = ConjureActionCreators.refreshPreviewApplication(closure_0);
       result.catch(() => {
@@ -31,42 +34,67 @@ export default function useConjureAppIdentityDraft(arg0) {
       });
     }
   }, items);
-  const tmp3 = _slicedToArray(first1.useState(null), 2);
-  first = tmp3[0];
-  _slicedToArray = tmp5;
-  [first1, closure_5] = first1.useState(null);
-  const callback = first1.useCallback((image) => closure_5({ image, screenshot: false }), []);
-  const callback1 = first1.useCallback((image) => closure_5({ image, screenshot: true }), []);
-  [str, tmp11] = first1.useState(null);
-  c6 = tmp11;
-  const tmp10 = _slicedToArray(first1.useState(null), 2);
-  const str2 = _slicedToArray(first1.useState(tmp.description), 2)[0];
+  [first, _slicedToArray] = iconURL.useState(null);
+  iconURL = tmp.iconURL;
+  const items1 = [iconURL];
+  const callback = iconURL.useCallback((image) => closure_3({ image }), []);
+  const callback1 = iconURL.useCallback(() => {
+    let obj = null;
+    if (null != iconURL) {
+      obj = { image: null };
+    }
+    return closure_3(obj);
+  }, items1);
+  [first1, closure_6] = iconURL.useState(null);
+  const callback2 = iconURL.useCallback((image) => closure_6({ image, screenshot: false }), []);
+  const coverURL = tmp.coverURL;
+  const items2 = [coverURL];
+  const callback3 = iconURL.useCallback((image) => closure_6({ image, screenshot: true }), []);
+  const callback4 = iconURL.useCallback(() => {
+    let obj = null;
+    if (null != coverURL) {
+      obj = { image: null, screenshot: false };
+    }
+    return closure_6(obj);
+  }, items2);
+  [str, tmp13] = iconURL.useState(null);
+  c8 = tmp13;
+  const tmp12 = _slicedToArray(iconURL.useState(null), 2);
+  const str2 = _slicedToArray(iconURL.useState(tmp.description), 2)[0];
   if (str2 !== tmp.description) {
-    tmp13(tmp.description);
+    tmp15(tmp.description);
     let trimmed;
     if (str != null) {
       trimmed = str.trim();
     }
     if (trimmed === str2.trim()) {
-      tmp11(null);
+      tmp13(null);
     }
   }
-  let str3 = str;
-  if (str == null) {
-    str3 = tmp.description;
+  trimmed1 = str.trim();
+  let tmp20 = null;
+  if (trimmed1 !== str3.trim()) {
+    tmp20 = trimmed1;
   }
-  trimmed1 = str3.trim();
-  let tmp18 = null;
-  if (trimmed1 !== str4.trim()) {
-    tmp18 = trimmed1;
+  trimmed1 = tmp20;
+  let tmp21 = null != first;
+  if (tmp21) {
+    tmp21 = null != first.image || null != tmp.iconURL;
+    const tmp22 = null != first.image || null != tmp.iconURL;
   }
-  trimmed1 = tmp18;
-  const items1 = [first, tmp18, first1];
+  closure_10 = tmp21;
+  let tmp23 = null != first1;
+  if (tmp23) {
+    tmp23 = null != first1.image || null != tmp.coverURL;
+    const tmp24 = null != first1.image || null != tmp.coverURL;
+  }
+  closure_11 = tmp23;
+  const items3 = [tmp21, first, tmp20, tmp23, first1];
   description = tmp.description;
-  const items2 = [description];
+  const items4 = [description];
   const memo = obj.useMemo(() => {
-    if (null != first) {
-      const obj2 = { icon: tmp };
+    if (closure_10) {
+      const obj2 = { icon: first.image };
       let obj = obj2;
     } else {
       obj = {};
@@ -79,45 +107,52 @@ export default function useConjureAppIdentityDraft(arg0) {
       obj5 = {};
     }
     const merged1 = Object.assign(obj5);
-    if (null != first1) {
-      const obj6 = { cover_image: tmp5.image };
+    if (closure_11) {
+      const obj6 = { cover_image: first1.image };
       let obj7 = obj6;
     } else {
       obj7 = {};
     }
     const merged2 = Object.assign(obj7);
     return {};
-  }, items1);
-  const callback2 = obj.useCallback((arg0) => {
+  }, items3);
+  const callback5 = obj.useCallback((arg0) => {
     let tmp2 = null;
     if (arg0 !== description) {
       tmp2 = arg0;
     }
     return _undefined(tmp2);
-  }, items2);
-  let iconURL = first;
-  const callback3 = obj.useCallback((arg0) => {
+  }, items4);
+  let obj2 = { iconURL: null != first ? first.image : tmp.iconURL, setIcon: callback, clearIcon: callback1, description: str, setDescription: callback5, coverURL: null != first1 ? first1.image : tmp.coverURL, setCover: callback2, setScreenshotCover: callback3, clearCover: callback4, coverFromScreenshot: null, changes: null, changed: null, commit: null };
+  let screenshot;
+  const callback6 = obj.useCallback((arg0) => {
     closure_0 = arg0;
-    closure_3((arg0) => {
+    closure_3((image) => {
       let tmp2 = null;
       if (null != closure_0) {
-        tmp2 = null;
-        if (arg0 !== tmp.icon) {
-          tmp2 = arg0;
+        if (!("icon" in closure_0)) {
+          tmp2 = image;
+        } else {
+          image = undefined;
+          if (image != null) {
+            image = image.image;
+          }
+          tmp2 = null;
         }
       }
       return tmp2;
     });
-    closure_5((image) => {
+    closure_6((image) => {
       let tmp2 = null;
       if (null != closure_0) {
-        image = undefined;
-        if (image != null) {
-          image = image.image;
-        }
-        tmp2 = null;
-        if (image !== tmp.cover_image) {
+        if (!("cover_image" in closure_0)) {
           tmp2 = image;
+        } else {
+          image = undefined;
+          if (image != null) {
+            image = image.image;
+          }
+          tmp2 = null;
         }
       }
       return tmp2;
@@ -137,27 +172,18 @@ export default function useConjureAppIdentityDraft(arg0) {
       return tmp2;
     });
   }, []);
-  if (first == null) {
-    iconURL = tmp.iconURL;
-  }
-  let obj2 = { iconURL, setIcon: tmp3[1], description: str3, setDescription: callback2, coverURL: null, setCover: null, setScreenshotCover: null, coverFromScreenshot: null, changes: null, changed: null, commit: null };
-  let image;
-  if (first1 != null) {
-    image = first1.image;
-  }
-  if (image == null) {
-    image = tmp.coverURL;
-  }
-  obj2.coverURL = image;
-  obj2.setCover = callback;
-  obj2.setScreenshotCover = callback1;
-  let screenshot;
   if (first1 != null) {
     screenshot = first1.screenshot;
   }
   obj2.coverFromScreenshot = true === screenshot;
   obj2.changes = memo;
-  obj2.changed = null != first || null != tmp18 || null != first1;
-  obj2.commit = callback3;
+  if (!tmp21) {
+    tmp21 = null != tmp20;
+  }
+  if (!tmp21) {
+    tmp21 = tmp23;
+  }
+  obj2.changed = tmp21;
+  obj2.commit = callback6;
   return obj2;
 };

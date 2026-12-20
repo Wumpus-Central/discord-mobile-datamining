@@ -1,17 +1,17 @@
-// === Module 14614: ChannelCallNavigator ===
+// === Module 14615: ChannelCallNavigator ===
 
-// Module 14614 (ChannelCallNavigator)
+// Module 14615 (ChannelCallNavigator)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 11197 */;
 import VoiceChatModalContext from "VoiceChatModalContext" /* 11198 */;
-import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 14105 */;
-import StageChannelCallNavigatorDefault from "StageChannelCallNavigator" /* 14616 */;
+import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 14106 */;
+import StageChannelCallNavigatorDefault from "StageChannelCallNavigator" /* 14617 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14615 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14616 */;
 
 const _modDef1661 = _mod1661;
 
@@ -209,7 +209,7 @@ function MainCallScreen(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -244,7 +244,7 @@ function MainCallScreen(channel) {
           } else {
             closure_129_0 = true;
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp7) {
           c3 = tmp;
@@ -265,7 +265,7 @@ function MainCallScreen(channel) {
       }
     };
   }, []);
-  isConnectedToVoiceChannel(14677);
+  isConnectedToVoiceChannel(14678);
   if (isChannelContentGated) {
     let obj3 = { onReturnToSafety: id(5875).pop, guildId: null, channelId: null };
     ({ guild_id: obj6.guildId, id: obj6.channelId } = channel);
@@ -284,7 +284,7 @@ function MainCallScreen(channel) {
     let tmp14Result = null;
     if (channel.isGuildStageVoice()) {
       let obj7 = { channel };
-      tmp14Result = closure_12(id(14616), obj7);
+      tmp14Result = closure_12(id(14617), obj7);
     }
     obj5.children = tmp14Result;
     tmp14Result2 = closure_12(closure_6, obj5);
@@ -292,7 +292,7 @@ function MainCallScreen(channel) {
   }
   let obj2 = isConnectedToVoiceChannel(5970);
   const tmp21 = id(5440)();
-  const tmp22 = id(14628);
+  const tmp22 = id(14629);
   const tmp2Result = isConnectedToVoiceChannel(1382);
   const tmp23 = isConnectedToVoiceChannel(1382).isAndroid() || !isConnectedToVoiceChannel;
   return tmp11(tmp22, { forceHide: isConnectedToVoiceChannel(1382).isAndroid() || !isConnectedToVoiceChannel, showWhenParticipantOnScreen: !isConnectedToVoiceChannel, children: tmp11(isConnectedToVoiceChannel(5332).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }) });
@@ -301,7 +301,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
 const ChannelCallScreens = fn(10003).ChannelCallScreens;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_11 = fn(12675).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_11 = fn(12676).OAUTH2_AUTHORIZE_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5299);

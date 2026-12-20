@@ -1,6 +1,6 @@
-// === Module 17032: useProfileFrameSections ===
+// === Module 17035: useProfileFrameSections ===
 
-// Module 17032 (useProfileFrameSections)
+// Module 17035 (useProfileFrameSections)
 import util from "util" /* 1114 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -29,7 +29,7 @@ export default function useProfileFrameSections() {
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
   obj2 = stateFromStores(563);
-  return first(15118)(useMemo(() => {
+  return first(15121)(useMemo(() => {
     let obj = CollectiblesUtils;
     const profileFrames = obj.getProfileFrames(stateFromStores, first);
     const reduced = profileFrames.reduce((premium_purchase, skuId) => {

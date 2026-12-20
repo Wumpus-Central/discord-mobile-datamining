@@ -11,9 +11,9 @@ import conjurePublishConnection from "conjurePublishConnection" /* 10926 */;
 import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10964 */;
 import conjureMediaTickets from "conjureMediaTickets" /* 11009 */;
 import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 11136 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15419 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15424 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15428 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15422 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15427 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15431 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -384,7 +384,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -435,7 +435,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
           closure_131_7 = closure_5;
           if (closure_131_1.disposed) {
             c8 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else {
             let status;
             if (closure_131_7 != null) {
@@ -523,7 +523,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
         }
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp91) {
       closure_5 = tmp91;
@@ -551,7 +551,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp28(15426).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    const conjureSocketHeartbeat = new tmp28(15429).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       value = map.get(closure_0);
       if (null != value) {
         const ws = value.ws;
@@ -799,13 +799,13 @@ const merged11 = Object.assign(fn(11136).publishScheduleFrameHandlers);
 const merged12 = Object.assign(fn(10906).remixFrameHandlers);
 const merged13 = Object.assign(fn(11007).settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(fn(15421).appBuildRequestStepHandlers);
+const merged14 = Object.assign(fn(15424).appBuildRequestStepHandlers);
 const merged15 = Object.assign(fn(7953).chatStepHandlers);
 const merged16 = Object.assign(fn(7957).debugStepHandlers);
 const merged17 = Object.assign(fn(7965).previewStepHandlers);
-const merged18 = Object.assign(fn(15422).projectStepHandlers);
+const merged18 = Object.assign(fn(15425).projectStepHandlers);
 const merged19 = Object.assign(fn(10926).publishStepHandlers);
-const merged20 = Object.assign(fn(15423).usageStepHandlers);
+const merged20 = Object.assign(fn(15426).usageStepHandlers);
 const set2 = new Set(["hello", "preview_bot_ready", "history", "capture_preview", "control_preview", "control_claim", "control_abort", "capture_claim", "preview_operation", "request_upstream_ticket", "host_approvals", "active_users"]);
 const set3 = new Set(["smart_context", "context_switch", "preview_add_bot_prompt"]);
 const map3 = new Map();

@@ -1,10 +1,10 @@
-// === Module 12187: SocialLayerStorefrontEmbedStore ===
+// === Module 12189: SocialLayerStorefrontEmbedStore ===
 
-// Module 12187 (SocialLayerStorefrontEmbedStore)
+// Module 12189 (SocialLayerStorefrontEmbedStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12188 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12190 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserProfileStore from "UserProfileStore" /* 7925 */;
 import WishlistStore from "WishlistStore" /* 8870 */;

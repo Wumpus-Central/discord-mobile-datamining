@@ -1,10 +1,10 @@
-// === Module 15070: TieredTenureBadgeCoachmark ===
+// === Module 15073: TieredTenureBadgeCoachmark ===
 
-// Module 15070 (TieredTenureBadgeCoachmark)
+// Module 15073 (TieredTenureBadgeCoachmark)
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14271 */;
+import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14272 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -33,7 +33,7 @@ function CoachmarkImg(badge) {
 }
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_9 = createStyles.createStyles({ image: { width: "100%", height: "100%" }, imageContainer: { width: 110, height: 72, marginTop: 16 } });

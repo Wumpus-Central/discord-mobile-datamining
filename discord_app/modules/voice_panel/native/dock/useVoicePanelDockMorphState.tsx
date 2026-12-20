@@ -1,9 +1,9 @@
-// === Module 20324: useVoicePanelDockMorphState ===
+// === Module 20326: useVoicePanelDockMorphState ===
 
-// Module 20324 (useVoicePanelDockMorphState)
+// Module 20326 (useVoicePanelDockMorphState)
 import spring_spring from "spring/spring" /* 5838 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
-import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 20325 */;
+import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 20327 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

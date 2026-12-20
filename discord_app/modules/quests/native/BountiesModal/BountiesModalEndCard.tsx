@@ -1,6 +1,6 @@
-// === Module 17465: BountiesModalEndCard ===
+// === Module 17468: BountiesModalEndCard ===
 
-// Module 17465 (BountiesModalEndCard)
+// Module 17468 (BountiesModalEndCard)
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;

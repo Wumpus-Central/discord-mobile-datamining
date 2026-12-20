@@ -1,6 +1,6 @@
-// === Module 12396: useReportToModHooks ===
+// === Module 12398: useReportToModHooks ===
 
-// Module 12396 (useReportToModHooks)
+// Module 12398 (useReportToModHooks)
 import _mod19 from "module_19" /* 19 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7841 */;

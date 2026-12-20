@@ -1,6 +1,6 @@
-// === Module 19816: DMRow ===
+// === Module 19818: DMRow ===
 
-// Module 19816 (DMRow)
+// Module 19818 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5499 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import _modDef9313 from "module_9313" /* 9313 */;
 import BotTagDefault from "BotTag" /* 9378 */;
 import ActivityStatusDefault from "ActivityStatus" /* 10711 */;
-import _modDef14397 from "module_14397" /* 14397 */;
+import _modDef14398 from "module_14398" /* 14398 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -91,7 +91,7 @@ export default noop.memo(function DMRow(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -130,7 +130,7 @@ export default noop.memo(function DMRow(user) {
           c3 = 0;
           closure_128_8(false);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp23) {
         closure_2 = tmp23;
@@ -171,7 +171,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result3 = null != premiumSince;
       if (tmp4Result3) {
         const obj6 = { style: title.tag, children: null };
-        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14397, disableColor: true };
+        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14398, disableColor: true };
         obj6.children = state(native.Icon, obj7);
         tmp4Result3 = state(timestampProducer, obj6);
       }

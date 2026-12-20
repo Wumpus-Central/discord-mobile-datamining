@@ -1,9 +1,9 @@
-// === Module 14078: GuildDirectoryEmpty ===
+// === Module 14079: GuildDirectoryEmpty ===
 
-// Module 14078 (GuildDirectoryEmpty)
+// Module 14079 (GuildDirectoryEmpty)
 import nativeDefault from "native" /* 575 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13587 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13588 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 
@@ -32,13 +32,13 @@ export default function GuildDirectoryEmpty(guild) {
   const obj = guild(504);
   const obj3 = { contentContainerStyle: null, children: null };
   const items1 = [tmp.container, ];
-  const obj2 = guild(13586);
+  const obj2 = guild(13587);
   items1[1] = { paddingBottom: channel(1636)().bottom + 16 };
   obj3.contentContainerStyle = items1;
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
   const obj5 = { source: null, style: null };
   const obj4 = { paddingBottom: channel(1636)().bottom + 16 };
-  obj5.source = channel(14079);
+  obj5.source = channel(14080);
   obj5.style = tmp.header;
   const items2 = [closure_6(channel(6023), obj5), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", children: null };
@@ -56,7 +56,7 @@ export default function GuildDirectoryEmpty(guild) {
       onPress() {
           return GuildDirectoryAddModalActionCreatorsDefault.open({ directoryGuildName: guild.name, directoryGuildId: guild.id, directoryChannelId: channel.id });
         },
-      iconSource: tmp2(14080),
+      iconSource: tmp2(14081),
       title: null
     };
     const intl3 = tmp4(1114).intl;
@@ -69,7 +69,7 @@ export default function GuildDirectoryEmpty(guild) {
     onPress() {
       return instant_invite_InstantInviteUtils.handleOpenInviteActionsheet(guild, channel.id, closure_2, constants.HUB_EMPTY_STATE);
     },
-    iconSource: channel(14081),
+    iconSource: channel(14082),
     title: null
   };
   const intl4 = tmp4(1114).intl;

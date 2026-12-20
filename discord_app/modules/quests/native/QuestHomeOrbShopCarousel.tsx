@@ -1,6 +1,6 @@
-// === Module 17489: QuestHomeOrbShopCarousel ===
+// === Module 17492: QuestHomeOrbShopCarousel ===
 
-// Module 17489 (QuestHomeOrbShopCarousel)
+// Module 17492 (QuestHomeOrbShopCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -8,7 +8,7 @@ import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8823 
 import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
 import AnalyticsActions from "AnalyticsActions" /* 9818 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17490 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17493 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BountyStore from "BountyStore" /* 9814 */;
@@ -72,7 +72,7 @@ const jsxProd = fn(21);
 const PX_20 = nativeDefault.space.PX_20;
 const PX_12 = nativeDefault.space.PX_12;
 const contentContainerStyle = { backgroundColor: "transparent" };
-const data = Array.from({ length: fn(17477).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
+const data = Array.from({ length: fn(17480).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestHomeOrbShopCarousel.tsx");
 
@@ -147,7 +147,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   if (!tmp10) {
     return null;
   } else {
-    let obj2 = { theme: obtainableOrbRewards(17017).ThemeTypes.ONYX, children: null };
+    let obj2 = { theme: obtainableOrbRewards(17020).ThemeTypes.ONYX, children: null };
     const obj3 = { orbRewardAmount: obtainableOrbRewards };
     const items6 = [length(QuestHomeOrbShopCarouselHeading, obj3), ];
     let obj4 = { style: memo, children: null };

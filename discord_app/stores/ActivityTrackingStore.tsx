@@ -1,6 +1,6 @@
-// === Module 16045: ActivityTrackingStore ===
+// === Module 16048: ActivityTrackingStore ===
 
-// Module 16045 (ActivityTrackingStore)
+// Module 16048 (ActivityTrackingStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -69,7 +69,7 @@ function updateActivity(applicationId) {
   ActivitiesActionCreatorsDefault.updateActivity(obj3);
   applicationId.updatedAt = timestamp;
   if (null == dependencyMap[applicationId.applicationId]) {
-    const interval = new tmp3(5146).Interval();
+    const interval = new tmp3(5147).Interval();
     tmp11[applicationId.applicationId] = interval;
     interval.start(closure_12, () => {
       updateActivity(closure_0);

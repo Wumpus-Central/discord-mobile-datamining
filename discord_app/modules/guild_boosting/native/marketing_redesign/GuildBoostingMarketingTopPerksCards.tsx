@@ -1,14 +1,14 @@
-// === Module 15473: GuildBoostingMarketingTopPerksCards ===
+// === Module 15476: GuildBoostingMarketingTopPerksCards ===
 
-// Module 15473 (GuildBoostingMarketingTopPerksCards)
+// Module 15476 (GuildBoostingMarketingTopPerksCards)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import LottieAnimationViewDefault from "LottieAnimationView" /* 6710 */;
-import _modDef15474 from "module_15474" /* 15474 */;
-import _mod15475 from "module_15475" /* 15475 */;
-import _modDef15476 from "module_15476" /* 15476 */;
+import _modDef15477 from "module_15477" /* 15477 */;
+import _mod15478 from "module_15478" /* 15478 */;
+import _modDef15479 from "module_15479" /* 15479 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 
@@ -37,7 +37,7 @@ let items = [
       return intl.string(util.t.HTvLGu);
     },
     getGraphic(style) {
-      const obj = { style, source: _modDef15474 };
+      const obj = { style, source: _modDef15477 };
       return hasOwnProperty(FastImageDefault, obj);
     }
   },
@@ -51,7 +51,7 @@ let items = [
       return intl.string(util.t.wOYbTv);
     },
     getGraphic(style) {
-      const obj = { source: _mod15475, autoPlay: !AccessibilityStore.useReducedMotion, style };
+      const obj = { source: _mod15478, autoPlay: !AccessibilityStore.useReducedMotion, style };
       return hasOwnProperty(LottieAnimationViewDefault, obj);
     }
   },
@@ -65,7 +65,7 @@ let items = [
       return intl.string(util.t.yCjoUC);
     },
     getGraphic(style) {
-      const obj = { style, source: _modDef15476 };
+      const obj = { style, source: _modDef15479 };
       return hasOwnProperty(FastImageDefault, obj);
     }
   }

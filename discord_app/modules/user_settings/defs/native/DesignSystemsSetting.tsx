@@ -1,10 +1,10 @@
-// === Module 18281: DesignSystemsSetting ===
+// === Module 18284: DesignSystemsSetting ===
 
-// Module 18281 (DesignSystemsSetting)
+// Module 18284 (DesignSystemsSetting)
 import Constants from "Constants" /* 1071 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17748 */;
-import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 18282 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17751 */;
+import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 18285 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

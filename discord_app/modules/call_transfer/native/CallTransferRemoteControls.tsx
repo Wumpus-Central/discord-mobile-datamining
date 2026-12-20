@@ -1,6 +1,6 @@
-// === Module 19132: CallTransferRemoteControls ===
+// === Module 19135: CallTransferRemoteControls ===
 
-// Module 19132 (CallTransferRemoteControls)
+// Module 19135 (CallTransferRemoteControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
@@ -10,17 +10,17 @@ import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9194 */;
 import CallsUtils from "CallsUtils" /* 9382 */;
 import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9399 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
-import SoundboardIcon from "SoundboardIcon" /* 13799 */;
-import HeadphonesIcon2 from "HeadphonesIcon" /* 13801 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14677 */;
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14711 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16162 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19124 */;
+import SoundboardIcon from "SoundboardIcon" /* 13800 */;
+import HeadphonesIcon2 from "HeadphonesIcon" /* 13802 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14678 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14712 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16165 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19127 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;
-import CallTransferStore from "CallTransferStore" /* 15948 */;
+import CallTransferStore from "CallTransferStore" /* 15951 */;
 
 require = fn;
 function CallTransferRemoteMuteButton(arg0) {
@@ -84,20 +84,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(19118).useTransferDevice(sessionId).name;
+  name = sessionId(19121).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(19118);
-  const canInviteMembers = sessionId(19084).useCanInviteMembers(id);
+  const tmp4Result = sessionId(19121);
+  const canInviteMembers = sessionId(19087).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(19084);
-  const inviteMembersCallback = sessionId(19085).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(19087);
+  const inviteMembersCallback = sessionId(19088).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {
@@ -214,7 +214,7 @@ function CallTransferRemoteMuteButton(arg0) {
         const obj6 = { size: "sm", color: require("native").colors.ICON_VOICE_MUTED };
         tmp7Result = jsx(sessionId(button[36]).MicrophoneSlashIcon, { size: "sm", color: require("native").colors.ICON_VOICE_MUTED });
       } else {
-        tmp7Result = require("module_12966");
+        tmp7Result = require("module_12967");
       }
       obj3.icon = tmp7Result;
       obj3.onPress = handlePress;

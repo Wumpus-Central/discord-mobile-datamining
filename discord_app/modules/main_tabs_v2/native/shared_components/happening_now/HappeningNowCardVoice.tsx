@@ -1,6 +1,6 @@
-// === Module 18697: HappeningNowCardVoice ===
+// === Module 18700: HappeningNowCardVoice ===
 
-// Module 18697 (HappeningNowCardVoice)
+// Module 18700 (HappeningNowCardVoice)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -34,7 +34,7 @@ function formatVoiceActivityTitle(stateFromStoresArray, guildId) {
   }
 }
 const View = fn(17).View;
-let closure_8 = fn(17787).HappeningNowCardTrackingType;
+let closure_8 = fn(17790).HappeningNowCardTrackingType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

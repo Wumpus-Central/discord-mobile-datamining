@@ -1,6 +1,6 @@
-// === Module 13553: DMMessageStickerGreeting ===
+// === Module 13554: DMMessageStickerGreeting ===
 
-// Module 13553 (DMMessageStickerGreeting)
+// Module 13554 (DMMessageStickerGreeting)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import StickersActionCreators from "StickersActionCreators" /* 11500 */;
@@ -60,8 +60,8 @@ export default function DMMessageStickerGreeting(channel) {
   }
   const intl2 = Text(1114).intl;
   const formatToPlainStringResult = intl2.formatToPlainString(Text(1114).t.m0zYbV, { username: name });
-  const showConvoStarterInDM = Text(13555).useShowConvoStarterInDM(channel);
-  const TextResult = Text(13555);
+  const showConvoStarterInDM = Text(13556).useShowConvoStarterInDM(channel);
+  const TextResult = Text(13556);
   const items2 = [c7];
   const items3 = [showConvoStarterInDM];
   const stateFromStores2 = Text(504).useStateFromStores(items2, () => {
@@ -100,7 +100,7 @@ export default function DMMessageStickerGreeting(channel) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -132,7 +132,7 @@ export default function DMMessageStickerGreeting(channel) {
                 v2(false);
                 showErrorToast(tmp26);
                 c5 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 c3 = 1;
                 const obj4 = { channelId: _undefined.id, source: "In-channel greet" };

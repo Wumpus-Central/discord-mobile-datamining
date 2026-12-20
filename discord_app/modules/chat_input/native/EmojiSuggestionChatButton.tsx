@@ -1,12 +1,12 @@
-// === Module 13691: EmojiSuggestionChatButton ===
+// === Module 13692: EmojiSuggestionChatButton ===
 
-// Module 13691 (EmojiSuggestionChatButton)
+// Module 13692 (EmojiSuggestionChatButton)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13684 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13685 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const ExpressionPickerViewType = fn(1230).ExpressionPickerViewType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

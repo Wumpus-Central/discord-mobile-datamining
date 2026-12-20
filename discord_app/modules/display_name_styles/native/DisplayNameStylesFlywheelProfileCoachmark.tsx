@@ -1,7 +1,7 @@
-// === Module 19984: DisplayNameStylesFlywheelProfileCoachmark ===
+// === Module 19986: DisplayNameStylesFlywheelProfileCoachmark ===
 
-// Module 19984 (DisplayNameStylesFlywheelProfileCoachmark)
-import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19985 */;
+// Module 19986 (DisplayNameStylesFlywheelProfileCoachmark)
+import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19987 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -10,7 +10,7 @@ function CoachmarkImage() {
   return <View style={closure_8().coachmarkImageContainer}>{jsx(DisplayNameLockeAbstractUI.DisplayNameLockeAbstractUI, { width: 160, height: 68, resizeMode: "contain" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_8 = createStyles.createStyles({ coachmarkImageContainer: { alignItems: "center", justifyContent: "center" } });

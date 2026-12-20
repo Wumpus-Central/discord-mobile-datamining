@@ -1,11 +1,11 @@
-// === Module 13970: ContactSyncLandingOnboardingRedesign ===
+// === Module 13971: ContactSyncLandingOnboardingRedesign ===
 
-// Module 13970 (ContactSyncLandingOnboardingRedesign)
+// Module 13971 (ContactSyncLandingOnboardingRedesign)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13963 */;
-import _modDef13971 from "module_13971" /* 13971 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13972 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13964 */;
+import _modDef13972 from "module_13972" /* 13972 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13973 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -50,7 +50,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -82,7 +82,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c2 = tmp;
@@ -90,7 +90,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
       }
     }
   }), items);
-  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13971 };
+  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13972 };
   const items1 = [closure_7(FastImageDefault, obj3), , , , ];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = onNext(1114).intl;

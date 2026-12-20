@@ -1,6 +1,6 @@
-// === Module 16287: AddToWishlistItemCard ===
+// === Module 16290: AddToWishlistItemCard ===
 
-// Module 16287 (AddToWishlistItemCard)
+// Module 16290 (AddToWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
 import HeartOutlineIcon from "HeartOutlineIcon" /* 8857 */;
 import SKUPreviewDefault from "SKUPreview" /* 8865 */;
@@ -56,7 +56,7 @@ export default function AddToWishlistItemCard(sku) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

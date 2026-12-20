@@ -1,6 +1,6 @@
-// === Module 19394: useCanShareConjureProject ===
+// === Module 19397: useCanShareConjureProject ===
 
-// Module 19394 (useCanShareConjureProject)
+// Module 19397 (useCanShareConjureProject)
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
 import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7889 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;

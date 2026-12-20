@@ -1,6 +1,6 @@
-// === Module 12854: showBanConfirmModal ===
+// === Module 12855: showBanConfirmModal ===
 
-// Module 12854 (showBanConfirmModal)
+// Module 12855 (showBanConfirmModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting("modules/guild_moderation/native/showB
 
 export default function showBanConfirmModal(merged) {
   ActionSheetActionCreatorsDefault.hideActionSheet();
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12855, dependencyMap.paths), merged);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12856, dependencyMap.paths), merged);
 };

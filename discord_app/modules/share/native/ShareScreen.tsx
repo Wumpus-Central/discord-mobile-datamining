@@ -1,18 +1,18 @@
-// === Module 15680: ShareScreen ===
+// === Module 15683: ShareScreen ===
 
-// Module 15680 (ShareScreen)
+// Module 15683 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 6933 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15682 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15684 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15688 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15685 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15687 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15691 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13671 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15681 */;
+import MultiAccountStore from "MultiAccountStore" /* 13672 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15684 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -205,7 +205,7 @@ function ShareScreenContent(appEntryKey) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -293,7 +293,7 @@ function ShareScreenContent(appEntryKey) {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: "+95" };
+                                  return { value: "JSON", done: null };
                                 }
                               } else {
                                 try {
@@ -446,7 +446,7 @@ function ShareScreenContent(appEntryKey) {
             closure_129_12(false);
             closure_129_13.current = false;
             React = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           React = 3;
@@ -527,7 +527,7 @@ function ShareScreenContent(appEntryKey) {
         };
         obj.androidRippleConfig = { borderless: true, foreground: true };
         const merged = Object.assign(arg0);
-        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "t" });
+        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "apply" });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };
     }

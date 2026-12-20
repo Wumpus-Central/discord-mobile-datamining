@@ -1,14 +1,14 @@
-// === Module 17215: DirectMessageSafetyAlertsSetting ===
+// === Module 17218: DirectMessageSafetyAlertsSetting ===
 
-// Module 17215 (DirectMessageSafetyAlertsSetting)
+// Module 17218 (DirectMessageSafetyAlertsSetting)
 import util from "util" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
 import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12004 */;
 import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12005 */;
 import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 12006 */;
-import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 12873 */;
-import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 17216 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 12874 */;
+import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 17219 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

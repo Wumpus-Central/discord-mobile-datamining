@@ -1,16 +1,16 @@
-// === Module 20218: useLaunchPadGesture ===
+// === Module 20220: useLaunchPadGesture ===
 
-// Module 20218 (useLaunchPadGesture)
+// Module 20220 (useLaunchPadGesture)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13321 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13322 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const LaunchPadConstants = fn(12142);
+const LaunchPadConstants = fn(12144);
 ({ LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE: closure_4, LAUNCH_PAD_END_TRANSLATION_THRESHOLD: hasOwnProperty, LAUNCH_PAD_END_VELOCITY_THRESHOLD: closure_6, LAUNCH_PAD_PULL_TAB_HEIGHT: metroImportDefault, LAUNCH_PAD_PULL_TAB_HIT_SLOP: closure_8, LAUNCH_PAD_PULL_TAB_SCALE_FACTOR: closure_9, LAUNCH_PAD_PULL_TAB_WIDTH: closure_10, LaunchPadTypes: closure_11 } = LaunchPadConstants);
 let closure_12 = { code: "(function useLaunchPadGestureTsx1(event){let[gestureState,launchPadSharedState]=this.__closure;const{x:x,y:y}=event.changedTouches[0];gestureState.set({active:false,initialLaunchPadPosition:launchPadSharedState.get(),initialPullTabPosition:0,initialTouchX:x,initialTouchY:y,positionOffsetX:0,positionOffsetY:0,startTime:Date.now(),requiresPop:launchPadSharedState.get()===0,startShown:!(launchPadSharedState.get()===0)});})" };
 let closure_13 = { code: "(function useLaunchPadGestureTsx2(event,manager){let[gestureState,workletStateBegan,getWindowDimensionsWorklet,launchPadType,workletLaunchPadTypesDisabled,workletLaunchPadTypesGestureEdge,LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE,workletLaunchPadTypesPullTab,LAUNCH_PAD_PULL_TAB_WIDTH,LAUNCH_PAD_PULL_TAB_HIT_SLOP,launchPadPullTabState,LAUNCH_PAD_PULL_TAB_HEIGHT,updaters,LAUNCH_PAD_PULL_TAB_SCALE_FACTOR,workletLaunchPadTypesGestureFull,launchPadSharedState,MANUAL_ACTIVATION_THRESHOLD]=this.__closure;const{active:active,initialLaunchPadPosition:initialLaunchPadPosition,initialTouchX:initialTouchX,initialTouchY:initialTouchY}=gestureState.get();if(event.state!==workletStateBegan||active)return;const currentTouch=event.changedTouches[0];if(currentTouch==null){manager.fail();return;}const{x:x,y:y}=currentTouch;const{width:windowWidth}=getWindowDimensionsWorklet();switch(launchPadType){case workletLaunchPadTypesDisabled:manager.fail();return;case workletLaunchPadTypesGestureEdge:if(initialLaunchPadPosition===0&&initialTouchX<windowWidth-LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE){manager.fail();return;}break;case workletLaunchPadTypesPullTab:{if(initialLaunchPadPosition>0)break;const inPullTabX=x>windowWidth-LAUNCH_PAD_PULL_TAB_WIDTH-LAUNCH_PAD_PULL_TAB_HIT_SLOP&&x<windowWidth;const inPullTabY=y>launchPadPullTabState.get().position-LAUNCH_PAD_PULL_TAB_HIT_SLOP&&y<launchPadPullTabState.get().position+LAUNCH_PAD_PULL_TAB_HEIGHT+LAUNCH_PAD_PULL_TAB_HIT_SLOP;if(!inPullTabX||!inPullTabY){manager.fail();return;}gestureState.set({...gestureState.get(),initialPullTabPosition:launchPadPullTabState.get().position,active:true});updaters.setLaunchPadPullTabScale(LAUNCH_PAD_PULL_TAB_SCALE_FACTOR);updaters.setLaunchPadShown(true);manager.activate();return;}case workletLaunchPadTypesGestureFull:break;default:launchPadType;manager.fail();return;}const horizontalDistance=x-initialTouchX;const verticalDistance=Math.abs(y-initialTouchY);const hasMovedCorrectDirection=launchPadSharedState.get()>0&&horizontalDistance>0||launchPadSharedState.get()<=0&&horizontalDistance<0;if(hasMovedCorrectDirection&&Math.abs(horizontalDistance)>verticalDistance){if(Math.abs(horizontalDistance)<MANUAL_ACTIVATION_THRESHOLD){return;}gestureState.set({...gestureState.get(),active:true});updaters.setLaunchPadShown(true);manager.activate();return;}manager.fail();})" };

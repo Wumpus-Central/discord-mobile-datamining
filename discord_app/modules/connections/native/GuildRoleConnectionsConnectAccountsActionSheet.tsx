@@ -1,6 +1,6 @@
-// === Module 12292: GuildRoleConnectionsConnectAccountsActionSheet ===
+// === Module 12294: GuildRoleConnectionsConnectAccountsActionSheet ===
 
-// Module 12292 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 12294 (GuildRoleConnectionsConnectAccountsActionSheet)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -27,11 +27,11 @@ import ConnectionsUtils from "ConnectionsUtils" /* 7758 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7760 */;
 import openUserSettings from "openUserSettings" /* 8341 */;
 import BotTagDefault from "BotTag" /* 9378 */;
-import _modDef12294 from "module_12294" /* 12294 */;
-import _modDef12295 from "module_12295" /* 12295 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12296 */;
-import _modDef12299 from "module_12299" /* 12299 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12305 */;
+import _modDef12296 from "module_12296" /* 12296 */;
+import _modDef12297 from "module_12297" /* 12297 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12298 */;
+import _modDef12301 from "module_12301" /* 12301 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12307 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -453,7 +453,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp20 = tmp19 <= c8;
     }
     if (tmp3) {
-      const obj3 = { source: _modDef12294, style: closure_5.connectionsChecksGroupCheckmark };
+      const obj3 = { source: _modDef12296, style: closure_5.connectionsChecksGroupCheckmark };
       let tmp22Result = closure_1_29(tmp15(1189).Icon, obj3);
       let tmp24 = closure_1_29;
     } else if (tmp20) {
@@ -463,7 +463,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp22Result = closure_1_29(tmp15(5827).Text, obj4);
       tmp24 = closure_1_29;
     } else if (tmp8) {
-      const obj5 = { source: _modDef12295, style: closure_5.connectionsChecksGroupCaret };
+      const obj5 = { source: _modDef12297, style: closure_5.connectionsChecksGroupCaret };
       tmp22Result = closure_1_29(tmp15(1189).Icon, obj5);
       tmp24 = closure_1_29;
     } else {
@@ -586,7 +586,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
           },
         children: null
       };
-      const obj17 = { source: _modDef12299, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
+      const obj17 = { source: _modDef12301, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
       obj16.children = tmp24(tmp15(1189).Icon, obj17);
       tmp24Result8 = tmp24(c7, obj16);
     }
@@ -782,7 +782,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -811,7 +811,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c0 = tmp;
@@ -1072,7 +1072,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 const obj2 = { default: closure_1_40 };
                 const obj4 = { role, guildId, initialAttemptedPlatformType: platformType, initialAttemptedApplicationId: null, overrideUrl: null, onCloseModal: null };
                 let tmp7 = null;
-                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12300).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
+                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12302).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
                 if (null != platformType) {
                   tmp7 = id;
                 }
@@ -1080,7 +1080,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 obj4.overrideUrl = { overrideUrl: prop }.overrideUrl;
                 obj4.onCloseModal = onCloseModal;
                 obj.openLazy(resolved, guildRoleConnectionsConnectAccountsActionSheetKey, obj4);
-                const obj3 = platformType(12300);
+                const obj3 = platformType(12302);
               },
               overrideUrl: null
             };

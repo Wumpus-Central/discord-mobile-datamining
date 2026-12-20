@@ -1,6 +1,6 @@
-// === Module 12758: ChatInputSendUtils ===
+// === Module 12759: ChatInputSendUtils ===
 
-// Module 12758 (ChatInputSendUtils)
+// Module 12759 (ChatInputSendUtils)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
@@ -14,7 +14,7 @@ import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreator
 import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10068 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import ChatRestrictions from "ChatRestrictions" /* 11361 */;
-import ChatInputContentLength from "ChatInputContentLength" /* 12763 */;
+import ChatInputContentLength from "ChatInputContentLength" /* 12764 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DraftStore from "DraftStore" /* 8349 */;
 import SlowmodeStore from "SlowmodeStore" /* 10063 */;
@@ -73,7 +73,7 @@ function chatInputSendMessage(params) {
     current2.showSideActions();
   }
   let obj3 = chatInputRef(8374);
-  const handleLegacyCommandsResult = channel(12759).handleLegacyCommands(text, { channel, isEdit: false });
+  const handleLegacyCommandsResult = channel(12760).handleLegacyCommands(text, { channel, isEdit: false });
   let tmp14 = tts;
   parsed = parsedMessage;
   let tmp16 = text;
@@ -104,8 +104,8 @@ function chatInputSendMessage(params) {
   if (null != mentionTimestamps) {
     result = tmp16;
     if (mentionTimestamps.size > 0) {
-      result = tmp12(12760).serializeComposerTimestampMentions(tmp16, mentionTimestamps);
-      const tmp12Result = tmp12(12760);
+      result = tmp12(12761).serializeComposerTimestampMentions(tmp16, mentionTimestamps);
+      const tmp12Result = tmp12(12761);
     }
   }
   if (parsed == null) {
@@ -114,7 +114,7 @@ function chatInputSendMessage(params) {
   }
   parsed.tts = tmp14;
   const obj5 = {};
-  const obj4 = channel(12759);
+  const obj4 = channel(12760);
   const merged = Object.assign(chatInputRef(6130).getSendMessageOptionsForReply(params.pendingReply));
   obj5.location = MessageSendLocation.CHAT_INPUT;
   const id = channel.id;
@@ -143,7 +143,7 @@ function chatInputSendMessage(params) {
     if (scheduledMessage != null) {
       scheduledTimestamp = scheduledMessage.scheduledTimestamp;
     }
-    tmp12(12398).deletePendingReply(channel.id);
+    tmp12(12400).deletePendingReply(channel.id);
     if (applicationCommandManager != null) {
       const result1 = applicationCommandManager.clearTimestampMentions();
     }
@@ -161,7 +161,7 @@ function chatInputSendMessage(params) {
       }
       obj2 = { file, guildId: channel.getGuildId(), analyticsLocations, code, reason };
     };
-    const tmp12Result2 = tmp12(12398);
+    const tmp12Result2 = tmp12(12400);
     tmp6Result8.sendMessage(id2, parsed, undefined, obj8).catch((error) => {
       if (null != scheduledTimestamp) {
         const obj = { channel, chatInputRef, content: parsed.content, attachmentsToUpload: items };
@@ -315,7 +315,7 @@ export function chatInputHandleSendText(text) {
             let intl2 = util.intl;
             obj3.confirmText = intl2.string(util.t.KJnHq3);
             obj3.onConfirm = function onConfirm() {
-              const obj = { text, parsedMessage, tts: "apply", source: 16777644, params };
+              const obj = { text, parsedMessage, tts: "apply", source: "is", params };
               chatInputSendMessage(obj);
             };
             let intl3 = util.intl;
@@ -331,18 +331,18 @@ export function chatInputHandleSendText(text) {
               threadId: channel.id,
               attachments: uploads,
               sendMessage() {
-                          const obj = { text, parsedMessage, tts: "apply", source: 1951465728, params };
+                          const obj = { text, parsedMessage, tts: "apply", source: "<string:16777726>", params };
                           chatInputSendMessage(obj);
                         }
             };
-            params(5736).openLazy(tmp19(2127)(12765, tmp20.paths), "add-media-to-original-forum-post", obj5);
+            params(5736).openLazy(tmp19(2127)(12766, tmp20.paths), "add-media-to-original-forum-post", obj5);
             const obj6 = params(5736);
           }
           obj4 = ForumPostMediaUtils;
           tmp19 = require;
           tmp20 = dependencyMap;
         }
-        const obj7 = { text, parsedMessage: tmp2, tts: "apply", source: "id", params };
+        const obj7 = { text, parsedMessage: tmp2, tts: "apply", source: "<string:16777550>", params };
         chatInputSendMessage(obj7);
       }
     }

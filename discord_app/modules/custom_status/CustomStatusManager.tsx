@@ -1,6 +1,6 @@
-// === Module 20573: CustomStatusManager ===
+// === Module 20575: CustomStatusManager ===
 
-// Module 20573 (CustomStatusManager)
+// Module 20575 (CustomStatusManager)
 import setUserStatusDefault from "setUserStatus" /* 11217 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
@@ -8,9 +8,9 @@ import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 let require = fn;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_4, StatusTypes: hasOwnProperty } = Constants);
-const timeout = new fn(5146).Timeout();
-const timeout1 = new fn(5146).Timeout();
-const timeout2 = new fn(5146).Timeout();
+const timeout = new fn(5147).Timeout();
+const timeout1 = new fn(5147).Timeout();
+const timeout2 = new fn(5147).Timeout();
 const prototype = function CustomStatusManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;

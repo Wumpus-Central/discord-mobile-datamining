@@ -1,6 +1,6 @@
-// === Module 17678: QuestDockBountyBody ===
+// === Module 17681: QuestDockBountyBody ===
 
-// Module 17678 (QuestDockBountyBody)
+// Module 17681 (QuestDockBountyBody)
 import util from "util" /* 1114 */;
 import QuestTypes from "QuestTypes" /* 6176 */;
 import AdCreativeType from "AdCreativeType" /* 6180 */;
@@ -10,8 +10,8 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
 import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 9984 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17406 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 17408 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17409 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 17411 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

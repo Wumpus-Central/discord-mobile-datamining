@@ -1,6 +1,6 @@
-// === Module 14098: ChannelNavbar ===
+// === Module 14099: ChannelNavbar ===
 
-// Module 14098 (ChannelNavbar)
+// Module 14099 (ChannelNavbar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -103,7 +103,7 @@ const THREAD_CHANNEL_TYPES = fn(5154).THREAD_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, Fonts } = Constants);
 const StaticChannelRoute = fn(5157).StaticChannelRoute;
-const DismissibleContentConstants = fn(5148);
+const DismissibleContentConstants = fn(5146);
 ({ ContentDismissActionType: closure_14, DismissibleContentGroupName: closure_15 } = DismissibleContentConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
@@ -420,7 +420,7 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12876), obj), ];
+      const children1 = [closure_16(closure_1(12877), obj), ];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };

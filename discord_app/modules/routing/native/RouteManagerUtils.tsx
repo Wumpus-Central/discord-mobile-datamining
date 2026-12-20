@@ -1,6 +1,6 @@
-// === Module 14816: RouteManagerUtils ===
+// === Module 14817: RouteManagerUtils ===
 
-// Module 14816 (RouteManagerUtils)
+// Module 14817 (RouteManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -12,10 +12,10 @@ import Client from "Client" /* 6626 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11214 */;
-import MemoryRouter from "MemoryRouter" /* 14817 */;
-import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 14822 */;
-import RouteManagerDefault from "RouteManager" /* 14823 */;
-import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 14826 */;
+import MemoryRouter from "MemoryRouter" /* 14818 */;
+import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 14823 */;
+import RouteManagerDefault from "RouteManager" /* 14824 */;
+import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 14827 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5447 */;
@@ -109,7 +109,7 @@ function saveLastNonVoiceRouteListener(pathname) {
   const obj2 = { path: items, strict: false, exact: false };
 }
 function updateSelectedChannelListener(location, arg1) {
-  const matchPathResult = channel2(14817).matchPath(location.pathname, { path: items, strict: false, exact: false });
+  const matchPathResult = channel2(14818).matchPath(location.pathname, { path: items, strict: false, exact: false });
   let params;
   if (matchPathResult != null) {
     params = matchPathResult.params;
@@ -223,7 +223,7 @@ function updateSelectedChannelListener(location, arg1) {
     obj12.isAppStartupNavigation = tmp19;
     const channel3 = SelectedChannelActionCreatorsDefault.selectChannel(obj12);
   }
-  const obj = channel2(14817);
+  const obj = channel2(14818);
   const obj2 = { path: items, strict: false, exact: false };
   const obj4 = { match: matchPathResult, location };
   const tmpResult8 = channel2(5444);

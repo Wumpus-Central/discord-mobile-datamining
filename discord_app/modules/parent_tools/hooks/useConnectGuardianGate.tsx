@@ -1,6 +1,6 @@
-// === Module 15648: useConnectGuardianGate ===
+// === Module 15651: useConnectGuardianGate ===
 
-// Module 15648 (useConnectGuardianGate)
+// Module 15651 (useConnectGuardianGate)
 import initialize from "initialize" /* 504 */;
 import useMountEffectDefault from "useMountEffect" /* 5836 */;
 import _slicedToArray from "module_32" /* 32 */;

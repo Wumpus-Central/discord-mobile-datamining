@@ -1,6 +1,6 @@
-// === Module 13798: GuildBoostingMarketingUtils ===
+// === Module 13799: GuildBoostingMarketingUtils ===
 
-// Module 13798 (GuildBoostingMarketingUtils)
+// Module 13799 (GuildBoostingMarketingUtils)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import StageIcon from "StageIcon" /* 6889 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
@@ -9,10 +9,10 @@ import StarIcon from "StarIcon" /* 9968 */;
 import UploadIcon from "UploadIcon" /* 10220 */;
 import StickerIcon from "StickerIcon" /* 11243 */;
 import GifIcon from "GifIcon" /* 11493 */;
-import SoundboardIcon from "SoundboardIcon" /* 13799 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13801 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13803 */;
-import ImagesIcon from "ImagesIcon" /* 13804 */;
+import SoundboardIcon from "SoundboardIcon" /* 13800 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13802 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13804 */;
+import ImagesIcon from "ImagesIcon" /* 13805 */;
 import size from "module_2" /* 2 */;
 
 const PerkIcons = PremiumConstants.PerkIcons;

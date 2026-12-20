@@ -1,6 +1,6 @@
-// === Module 20506: captcha/CaptchaUtils ===
+// === Module 20508: captcha/CaptchaUtils ===
 
-// Module 20506 (captcha/CaptchaUtils)
+// Module 20508 (captcha/CaptchaUtils)
 import initialize from "initialize" /* 504 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6061 */;
@@ -34,7 +34,7 @@ export default {
     };
     const merged = Object.assign(obj);
     const merged1 = Object.assign(options.options);
-    obj2.openLazy(require("asyncRequireImpl")(20507, dependencyMap.paths), CAPTCHA_MODAL_KEY, obj3);
+    obj2.openLazy(require("asyncRequireImpl")(20509, dependencyMap.paths), CAPTCHA_MODAL_KEY, obj3);
   },
   showCaptchaAsync(nextResult1) {
     if (arg1 === undefined) {

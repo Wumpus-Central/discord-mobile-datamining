@@ -1,6 +1,6 @@
-// === Module 18309: UserSettingsDesignSystemContextMenu ===
+// === Module 18312: UserSettingsDesignSystemContextMenu ===
 
-// Module 18309 (UserSettingsDesignSystemContextMenu)
+// Module 18312 (UserSettingsDesignSystemContextMenu)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -9,11 +9,11 @@ import _modDef6046 from "module_6046" /* 6046 */;
 import Card from "Card" /* 6926 */;
 import _modDef7531 from "module_7531" /* 7531 */;
 import _modDef8550 from "module_8550" /* 8550 */;
-import _modDef12294 from "module_12294" /* 12294 */;
-import _modDef12299 from "module_12299" /* 12299 */;
-import _modDef14097 from "module_14097" /* 14097 */;
-import _modDef18310 from "module_18310" /* 18310 */;
-import _modDef18311 from "module_18311" /* 18311 */;
+import _modDef12296 from "module_12296" /* 12296 */;
+import _modDef12301 from "module_12301" /* 12301 */;
+import _modDef14098 from "module_14098" /* 14098 */;
+import _modDef18313 from "module_18313" /* 18313 */;
+import _modDef18314 from "module_18314" /* 18314 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ function DemoContextMenu(align) {
         const obj2 = text(num[13]);
         const obj3 = { length };
         return Array.from({ length }).map((item, index) => {
-          const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "getLastBreadcrumb" };
+          const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "SOURCE" };
           let str = "default";
           if (index === closure_0 - 1) {
             str = "destructive";
@@ -68,7 +68,7 @@ function DemoContextMenu(align) {
       const _Array2 = Array;
       const obj4 = { length: num };
       mapped = Array.from(obj4).map((item, index) => {
-        const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "getLastBreadcrumb" };
+        const obj = { label: length[index % length.length], IconComponent: "Array", iconSource: length2[index % length2.length], variant: true, action: "SOURCE" };
         let str = "default";
         if (index === closure_0 - 1) {
           str = "destructive";
@@ -103,7 +103,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [_modDef14097, _modDef7531, _modDef8550, _modDef12299, _modDef6046, _modDef18310, _modDef18311, _modDef12294];
+let items = [_modDef14098, _modDef7531, _modDef8550, _modDef12301, _modDef6046, _modDef18313, _modDef18314, _modDef12296];
 let closure_8 = ["Launch Probe!", "Activate Laser", "Teleport Widget", "Engage Hyperdrive", "Deploy Robots", "Initiate Time Warp", "Beam Up Snacks", "Hack Database", "Trigger Cosmic Boom", "Unleash Space Vortex", "Activate Cloaking Device"];
 const createStyles = fn(5299);
 let obj2 = { container: { flexDirection: "column", gap: 12, padding: 16 }, card: { gap: 12 }, divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 12 } };

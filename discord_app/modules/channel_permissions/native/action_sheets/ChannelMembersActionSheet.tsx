@@ -1,6 +1,6 @@
-// === Module 12500: ChannelMembersActionSheet ===
+// === Module 12502: ChannelMembersActionSheet ===
 
-// Module 12500 (ChannelMembersActionSheet)
+// Module 12502 (ChannelMembersActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -19,9 +19,9 @@ import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9311 */;
 import SettingsIcon from "SettingsIcon" /* 10830 */;
 import GroupPlusIcon from "GroupPlusIcon" /* 11175 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12499 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12501 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12502 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12501 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12503 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12504 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

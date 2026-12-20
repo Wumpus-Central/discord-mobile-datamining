@@ -1,6 +1,6 @@
-// === Module 20337: VoicePanelUI ===
+// === Module 20339: VoicePanelUI ===
 
-// Module 20337 (VoicePanelUI)
+// Module 20339 (VoicePanelUI)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -18,15 +18,15 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
 import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11964 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13321 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14624 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20267 */;
-import PanelSizeUtils from "PanelSizeUtils" /* 20323 */;
-import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20339 */;
-import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20340 */;
-import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20342 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20343 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13322 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14625 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20269 */;
+import PanelSizeUtils from "PanelSizeUtils" /* 20325 */;
+import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20341 */;
+import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20342 */;
+import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20344 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20345 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -38,16 +38,16 @@ const module_1661 = _mod1661;
 
 const closeVoicePanelsDefault = tmp2(9991);
 const calculateVoicePanelHeaderSpecsDefault = tmp2(11960);
-const useControlsLockDefault = tmp2(20338);
-const useControlsHoverGestureDefault = tmp2(20344);
-const VoicePanelHeaderDefault = tmp2(20345);
-const VoicePanelCardViewDefault = tmp2(20366);
-const VoicePanelPreJoinContentDefault = tmp2(20399);
-const VoicePanelVoiceChannelAppDefault = tmp2(20403);
-const VoicePanelSystemUIManagerDefault = tmp2(20406);
-const VoicePanelAccessibilityViewDefault = tmp2(20407);
-const VoicePanelDismissableContentDefault = tmp2(20408);
-const VoicePanelControlsDefault = tmp2(20429);
+const useControlsLockDefault = tmp2(20340);
+const useControlsHoverGestureDefault = tmp2(20346);
+const VoicePanelHeaderDefault = tmp2(20347);
+const VoicePanelCardViewDefault = tmp2(20368);
+const VoicePanelPreJoinContentDefault = tmp2(20401);
+const VoicePanelVoiceChannelAppDefault = tmp2(20405);
+const VoicePanelSystemUIManagerDefault = tmp2(20408);
+const VoicePanelAccessibilityViewDefault = tmp2(20409);
+const VoicePanelDismissableContentDefault = tmp2(20410);
+const VoicePanelControlsDefault = tmp2(20431);
 require = fn;
 function NOOP() {
 
@@ -2075,12 +2075,12 @@ export default noop.memo(function VoicePanelUI() {
     let tmp108Result = tmp110;
     if (isDockEnabled) {
       const obj23 = { children: tmp110 };
-      tmp108Result = closure_18(tmp13(20340).VoicePanelContentWithDock, obj23);
+      tmp108Result = closure_18(tmp13(20342).VoicePanelContentWithDock, obj23);
     }
     obj22.children = tmp108Result;
     items37[1] = closure_18(AnimatedWrapper, obj22);
     const obj24 = { children: null };
-    items37[2] = closure_18(tmp2(isDockEnabled ? 20410 : 20420), {});
+    items37[2] = closure_18(tmp2(isDockEnabled ? 20412 : 20422), {});
     tmp2 = VoicePanelControlsDefault;
     const obj25 = { gestureState: sharedValue4 };
     tmp108Result3 = closure_18(tmp2, obj25);

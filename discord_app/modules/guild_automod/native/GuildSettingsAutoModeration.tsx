@@ -1,19 +1,19 @@
-// === Module 20771: GuildSettingsAutoModeration ===
+// === Module 20773: GuildSettingsAutoModeration ===
 
-// Module 20771 (GuildSettingsAutoModeration)
+// Module 20773 (GuildSettingsAutoModeration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20776 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20778 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const AutomodStore = fn(20772);
+const AutomodStore = fn(20774);
 ({ useAutomodRulesList: closure_4, useSyncAutomodRulesEffect: hasOwnProperty } = AutomodStore);
-let closure_6 = fn(20774).useAutomodEditingRuleState;
+let closure_6 = fn(20776).useAutomodEditingRuleState;
 const Constants = fn(1071);
 ({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: closure_8 } = Constants);
 const jsxProd = fn(21);

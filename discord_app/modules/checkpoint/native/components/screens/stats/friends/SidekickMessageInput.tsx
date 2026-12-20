@@ -1,12 +1,12 @@
-// === Module 13229: SidekickMessageInput ===
+// === Module 13230: SidekickMessageInput ===
 
-// Module 13229 (SidekickMessageInput)
+// Module 13230 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5449 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10558 */;
-import Tracking from "Tracking" /* 12938 */;
+import Tracking from "Tracking" /* 12939 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ export default function SidekickMessageInput(user) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

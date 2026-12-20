@@ -1,6 +1,6 @@
-// === Module 16732: ActivitySessionAnalytics ===
+// === Module 16735: ActivitySessionAnalytics ===
 
-// Module 16732 (ActivitySessionAnalytics)
+// Module 16735 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -14,7 +14,7 @@ import CommandPermissionContext from "CommandPermissionContext" /* 10053 */;
 import getPlatformDefault from "getPlatform" /* 11044 */;
 import getShelfItemDataDefault from "getShelfItemData" /* 11063 */;
 import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 11066 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14496 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14497 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -22,7 +22,7 @@ import QuestStore from "QuestStore" /* 9779 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import UserStore from "UserStore" /* 1391 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16733 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16736 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 
 require = fn;
@@ -106,7 +106,7 @@ let closure_18 = async function _trackFrameSessionStartFailed(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

@@ -1,6 +1,6 @@
-// === Module 20166: CollectiblesMobileAnnouncementActionSheet ===
+// === Module 20168: CollectiblesMobileAnnouncementActionSheet ===
 
-// Module 20166 (CollectiblesMobileAnnouncementActionSheet)
+// Module 20168 (CollectiblesMobileAnnouncementActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -10,8 +10,8 @@ import FastImageDefault from "FastImage" /* 6023 */;
 import BottomSheetModal from "BottomSheetModal" /* 7063 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
-import _modDef20167 from "module_20167" /* 20167 */;
-import _modDef20168 from "module_20168" /* 20168 */;
+import _modDef20169 from "module_20169" /* 20169 */;
+import _modDef20170 from "module_20170" /* 20170 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;
@@ -55,7 +55,7 @@ function CatEarsBackdrop() {
   obj4.style = items3;
   const obj5 = { source: null, style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
   const obj6 = { uri: null };
-  obj6.uri = _modDef20167;
+  obj6.uri = _modDef20169;
   obj5.source = obj6;
   obj5.style = tmp.mascotImage;
   obj4.children = React5(FastImageDefault, obj5);
@@ -74,7 +74,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 let closure_5 = fn(1073).CollectiblesMobileShopScreen;
 const ACTION_SHEET_MAX_WIDTH = fn(7721).ACTION_SHEET_MAX_WIDTH;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5299);
@@ -130,7 +130,7 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   let obj = { onDismiss: callback1, backdropChildren: memo, children: null };
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-  const obj4 = { uri: _modDef20168 };
+  const obj4 = { uri: _modDef20170 };
   obj3.source = obj4;
   obj3.style = tmp.framePreviewImage;
   const items3 = [closure_8(FastImageDefault, obj3), , , ];
@@ -139,15 +139,15 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   obj5.children = intl.string(markAsDismissed(1114).t.vRCvqo);
   items3[1] = closure_8(markAsDismissed(5827).Text, obj5);
   const obj6 = { style: tmp.featureRows, children: null };
-  const obj7 = { icon: closure_8(markAsDismissed(14009).PaintIllocon, { size: 32 }), text: null };
+  const obj7 = { icon: closure_8(markAsDismissed(14010).PaintIllocon, { size: 32 }), text: null };
   const intl2 = markAsDismissed(1114).intl;
   obj7.text = intl2.string(markAsDismissed(1114).t["6ZWB0C"]);
   const items4 = [closure_8(FeatureRow, obj7), , ];
-  const obj8 = { icon: closure_8(markAsDismissed(13997).HeartIllocon, { size: 32 }), text: null };
+  const obj8 = { icon: closure_8(markAsDismissed(13998).HeartIllocon, { size: 32 }), text: null };
   const intl3 = markAsDismissed(1114).intl;
   obj8.text = intl3.string(markAsDismissed(1114).t.MkVbBY);
   items4[1] = closure_8(FeatureRow, obj8);
-  const obj9 = { icon: closure_8(markAsDismissed(20169).ShopIllocon, { size: 32 }), text: null };
+  const obj9 = { icon: closure_8(markAsDismissed(20171).ShopIllocon, { size: 32 }), text: null };
   const intl4 = markAsDismissed(1114).intl;
   obj9.text = intl4.string(markAsDismissed(1114).t["/4bQuG"]);
   items4[2] = closure_8(FeatureRow, obj9);

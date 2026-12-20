@@ -1,6 +1,6 @@
-// === Module 18727: GuildRoleSubscriptionGatedChannelIcon ===
+// === Module 18730: GuildRoleSubscriptionGatedChannelIcon ===
 
-// Module 18727 (GuildRoleSubscriptionGatedChannelIcon)
+// Module 18730 (GuildRoleSubscriptionGatedChannelIcon)
 import native from "native" /* 1189 */;
 import _modDef11403 from "module_11403" /* 11403 */;
 import noop from "module_19" /* 19 */;

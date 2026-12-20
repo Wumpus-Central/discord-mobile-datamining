@@ -1,6 +1,6 @@
-// === Module 12232: SearchUtils ===
+// === Module 12234: SearchUtils ===
 
-// Module 12232 (SearchUtils)
+// Module 12234 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,8 +8,8 @@ import util from "util" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import useChannelName from "useChannelName" /* 5924 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 12230 */;
-import SearchTokens from "SearchTokens" /* 12233 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 12232 */;
+import SearchTokens from "SearchTokens" /* 12235 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;

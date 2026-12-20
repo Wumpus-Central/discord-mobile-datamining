@@ -1,11 +1,11 @@
-// === Module 14224: BadgeDirectoryView ===
+// === Module 14225: BadgeDirectoryView ===
 
-// Module 14224 (BadgeDirectoryView)
+// Module 14225 (BadgeDirectoryView)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
-import BadgeUtils from "BadgeUtils" /* 14227 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14230 */;
+import BadgeUtils from "BadgeUtils" /* 14228 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14231 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -172,9 +172,9 @@ export default function BadgeDirectoryView(arg0) {
   if (!(null != targetUserId && targetUserId !== stateFromStores)) {
     someResult = stateFromStoresArray.some((has_updates) => true === has_updates.has_updates);
   }
-  isBadgeUnreadStateEnabled = targetUsername(14185).useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
-  const tmp5Result7 = targetUsername(14185);
-  badgeIndicatorIds = targetUsername(14228).useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp31Result }).badgeIndicatorIds;
+  isBadgeUnreadStateEnabled = targetUsername(14186).useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
+  const tmp5Result7 = targetUsername(14186);
+  badgeIndicatorIds = targetUsername(14229).useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp31Result }).badgeIndicatorIds;
   const items11 = [stateFromStoresArray, isBadgeUnreadStateEnabled, null != targetUserId && targetUserId !== stateFromStores, badgeIndicatorIds];
   const memo1 = obj7.useMemo(() => {
     if (!closure_2) {
@@ -296,5 +296,5 @@ export default function BadgeDirectoryView(arg0) {
   }
   const intl = targetUsername(1114).intl;
   formatToPlainStringResult = intl.string(targetUsername(1114).t.UqnlQF);
-  const tmp5Result8 = targetUsername(14228);
+  const tmp5Result8 = targetUsername(14229);
 };

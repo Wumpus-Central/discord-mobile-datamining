@@ -1,6 +1,6 @@
-// === Module 21218: NotificationSettingsModal ===
+// === Module 21220: NotificationSettingsModal ===
 
-// Module 21218 (NotificationSettingsModal)
+// Module 21220 (NotificationSettingsModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -28,14 +28,14 @@ import Form2 from "Form" /* 8320 */;
 import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11267 */;
 import MutedUntilTextDefault from "MutedUntilText" /* 11272 */;
 import notifications_NotificationUtils from "notifications/NotificationUtils" /* 11273 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 14077 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 14078 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7680 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5668 */;
 import GuildStore from "GuildStore" /* 5163 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20737 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20739 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -505,7 +505,7 @@ export default function NotificationSettingsModal() {
     obj4.title = intl2.string(util.t.s7vIQT);
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.render = function render(guildId, navigation) {
-      return closure_1_29(closure_1_1(21219), { guildId: guildId.guildId, navigation });
+      return closure_1_29(closure_1_1(21221), { guildId: guildId.guildId, navigation });
     };
     obj[constants.ADD_OVERRIDE] = obj4;
     const obj6 = { headerLeft: null, title: null, render: null };

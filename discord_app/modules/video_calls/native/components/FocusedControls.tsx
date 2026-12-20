@@ -1,6 +1,6 @@
-// === Module 14623: FocusedControls ===
+// === Module 14624: FocusedControls ===
 
-// Module 14623 (FocusedControls)
+// Module 14624 (FocusedControls)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
@@ -180,7 +180,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   const animatedStyle = require("module_1661").useAnimatedStyle(FocusedControlsTsx5);
   const tmpResult4 = require("module_1661");
   analyticsLocations = analyticsLocations(7734)(tmp5(7761).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13349)();
+  dependencyMap = tmp5(13350)();
   if (containerStyle == null) {
     containerStyle = absoluteFill.absoluteFill;
   }
@@ -225,7 +225,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
         reveal,
         children
       };
-      tmp27Result = closure_7(tmp5(14632), obj5);
+      tmp27Result = closure_7(tmp5(14633), obj5);
     }
   }
   items7[2] = tmp27Result;

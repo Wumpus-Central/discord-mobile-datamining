@@ -1,6 +1,6 @@
-// === Module 20375: VoicePanelGridAlignmentSentry ===
+// === Module 20377: VoicePanelGridAlignmentSentry ===
 
-// Module 20375 (VoicePanelGridAlignmentSentry)
+// Module 20377 (VoicePanelGridAlignmentSentry)
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import _toArray from "_toArray" /* 717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -133,7 +133,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F149041 */ function() { ... });
+                                              obj.measureInWindow(/* F149074 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

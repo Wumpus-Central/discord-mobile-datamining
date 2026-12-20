@@ -1,13 +1,13 @@
-// === Module 17961: SaveCameraUploadsToDeviceSetting ===
+// === Module 17964: SaveCameraUploadsToDeviceSetting ===
 
-// Module 17961 (SaveCameraUploadsToDeviceSetting)
+// Module 17964 (SaveCameraUploadsToDeviceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5695 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
 require = fn;
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

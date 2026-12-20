@@ -1,6 +1,6 @@
-// === Module 14790: StageSectionHeader ===
+// === Module 14791: StageSectionHeader ===
 
-// Module 14790 (StageSectionHeader)
+// Module 14791 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _mod1661 from "module_1661" /* 1661 */;

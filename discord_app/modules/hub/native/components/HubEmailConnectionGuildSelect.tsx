@@ -1,6 +1,6 @@
-// === Module 14061: HubEmailConnectionGuildSelect ===
+// === Module 14062: HubEmailConnectionGuildSelect ===
 
-// Module 14061 (HubEmailConnectionGuildSelect)
+// Module 14062 (HubEmailConnectionGuildSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -70,7 +70,7 @@ function HubEmailConnectionGuildSelectFooter(onFooterButtonPressed) {
   return React5(View, obj);
 }
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(14037).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(14038).HubEmailConnectionSteps;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5299);
@@ -147,7 +147,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -168,7 +168,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                   c3 = 2;
                   c4 = 3;
                   v3 = 1;
-                  const obj5 = { value: email(14053).sendVerificationEmail(email, true, id), done: false };
+                  const obj5 = { value: email(14054).sendVerificationEmail(email, true, id), done: false };
                   return obj5;
                 }
               } else if (1 === tmp8) {

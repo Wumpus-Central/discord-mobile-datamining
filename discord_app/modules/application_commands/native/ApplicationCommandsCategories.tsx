@@ -1,17 +1,17 @@
-// === Module 13652: ApplicationCommandsCategories ===
+// === Module 13653: ApplicationCommandsCategories ===
 
-// Module 13652 (ApplicationCommandsCategories)
+// Module 13653 (ApplicationCommandsCategories)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5739 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13516 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13517 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 
 require = fn;
 const View = fn(17).View;
-const ApplicationCommandsCategoriesConstants = fn(13649);
+const ApplicationCommandsCategoriesConstants = fn(13650);
 ({ ICON_SIZE, NODE_SIZE, NODE_MARGIN, ITEM_WIDTH: closure_6 } = ApplicationCommandsCategoriesConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);

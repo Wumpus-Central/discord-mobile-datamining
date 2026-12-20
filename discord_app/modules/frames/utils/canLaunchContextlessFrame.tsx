@@ -1,6 +1,6 @@
-// === Module 13435: canLaunchContextlessFrame ===
+// === Module 13436: canLaunchContextlessFrame ===
 
-// Module 13435 (canLaunchContextlessFrame)
+// Module 13436 (canLaunchContextlessFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 11040 */;
 import size from "module_2" /* 2 */;

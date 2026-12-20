@@ -1,15 +1,15 @@
-// === Module 17147: AccountSmsBackupSetting ===
+// === Module 17150: AccountSmsBackupSetting ===
 
-// Module 17147 (AccountSmsBackupSetting)
+// Module 17150 (AccountSmsBackupSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import PhoneActionCreators from "PhoneActionCreators" /* 7483 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 17136 */;
-import account_MFAUtils from "account/MFAUtils" /* 17141 */;
-import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 17144 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 17139 */;
+import account_MFAUtils from "account/MFAUtils" /* 17144 */;
+import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 17147 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
@@ -52,7 +52,7 @@ let closure_6 = apply.debounce(function toggleSMS(user) {
     const tmp5 = asyncRequireImpl(7480, dependencyMap.paths);
   }
 }, 200);
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -98,7 +98,7 @@ const toggle = SettingBuilders.createToggle({
     }
     return sMSBackupDisabledMessage;
   },
-  usePredicate: fn(17053).useIsTOTPEnabled
+  usePredicate: fn(17056).useIsTOTPEnabled
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountSmsBackupSetting.tsx");

@@ -1,7 +1,7 @@
-// === Module 20990: getInitialChannelLinkChoices ===
+// === Module 20992: getInitialChannelLinkChoices ===
 
-// Module 20990 (getInitialChannelLinkChoices)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20983 */;
+// Module 20992 (getInitialChannelLinkChoices)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20985 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = GameOrganizationsConstants.GameOrganizationChannelLinkType;

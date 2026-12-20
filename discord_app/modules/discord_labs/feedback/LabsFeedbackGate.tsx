@@ -1,8 +1,8 @@
-// === Module 15972: LabsFeedbackGate ===
+// === Module 15975: LabsFeedbackGate ===
 
-// Module 15972 (LabsFeedbackGate)
+// Module 15975 (LabsFeedbackGate)
 import DurationsDefault from "Durations" /* 1088 */;
-import LabsFeedbackTypes from "LabsFeedbackTypes" /* 15973 */;
+import LabsFeedbackTypes from "LabsFeedbackTypes" /* 15976 */;
 
 require = fn;
 const result = 7 * DurationsDefault.Millis.DAY;

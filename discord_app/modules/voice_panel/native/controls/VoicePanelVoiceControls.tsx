@@ -1,6 +1,6 @@
-// === Module 20471: VoicePanelVoiceControls ===
+// === Module 20473: VoicePanelVoiceControls ===
 
-// Module 20471 (VoicePanelVoiceControls)
+// Module 20473 (VoicePanelVoiceControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
@@ -10,16 +10,16 @@ import TableRowGroup from "TableRowGroup" /* 7015 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11914 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13265 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14677 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14693 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14715 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14936 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 19084 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20346 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20466 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20472 */;
-import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20482 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13266 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14678 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14694 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14716 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14937 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 19087 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20348 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20468 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20474 */;
+import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20484 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import module_1661 from "module_1661" /* 1661 */;

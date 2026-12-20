@@ -1,12 +1,12 @@
-// === Module 20463: VoicePanelStageAudienceButton ===
+// === Module 20465: VoicePanelStageAudienceButton ===
 
-// Module 20463 (VoicePanelStageAudienceButton)
+// Module 20465 (VoicePanelStageAudienceButton)
 import _modDef4564 from "module_4564" /* 4564 */;
 import NativeViewDefault from "NativeView" /* 6778 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20444 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20447 */;
-import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20464 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20446 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20449 */;
+import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20466 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -25,8 +25,8 @@ export default function StageAudienceButton(props) {
   props = props.props;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const voicePanelButtonStyles = channelId(20443).useVoicePanelButtonStyles(props.wrapperSpecs);
-  const obj = channelId(20443);
+  const voicePanelButtonStyles = channelId(20445).useVoicePanelButtonStyles(props.wrapperSpecs);
+  const obj = channelId(20445);
   const canModerateRequestToSpeak = channelId(6145).useCanModerateRequestToSpeak(channelId);
   const obj2 = channelId(6145);
   let num = 0;

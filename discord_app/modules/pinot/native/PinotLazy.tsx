@@ -4,8 +4,8 @@
 import useIsPinotChannelLabelVisible from "useIsPinotChannelLabelVisible" /* 12064 */;
 import usePinotMemberNotice from "usePinotMemberNotice" /* 12066 */;
 import PinotChannelLabel from "PinotChannelLabel" /* 12074 */;
-import PinotMemberNoticeBar from "PinotMemberNoticeBar" /* 12084 */;
-import PinotMemberNoticeHeaderArrow from "PinotMemberNoticeHeaderArrow" /* 12086 */;
+import PinotMemberNoticeBar from "PinotMemberNoticeBar" /* 12086 */;
+import PinotMemberNoticeHeaderArrow from "PinotMemberNoticeHeaderArrow" /* 12088 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/native/PinotLazy.tsx");

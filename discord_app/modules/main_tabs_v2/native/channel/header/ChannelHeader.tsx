@@ -1,16 +1,16 @@
-// === Module 14969: ChannelHeader ===
+// === Module 14970: ChannelHeader ===
 
-// Module 14969 (ChannelHeader)
+// Module 14970 (ChannelHeader)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ChatInputUtils from "ChatInputUtils" /* 5893 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12144 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14970 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14971 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14974 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14979 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14980 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12146 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14971 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14972 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14975 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14980 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14981 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 

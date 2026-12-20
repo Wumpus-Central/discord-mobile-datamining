@@ -1,14 +1,14 @@
-// === Module 17516: OrbsArcadePlayButton ===
+// === Module 17519: OrbsArcadePlayButton ===
 
-// Module 17516 (OrbsArcadePlayButton)
+// Module 17519 (OrbsArcadePlayButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ButtonConstants from "ButtonConstants" /* 5846 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17502 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17520 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17505 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17523 */;
 import noop from "module_19" /* 19 */;
 import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9810 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17493 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17496 */;
 
 require = fn;
 function OrbsArcadePaidPlayLabel(count) {
@@ -87,7 +87,7 @@ export default function OrbsArcadePlayButton(game) {
     return tmp18Result2;
   }
   if (null != str) {
-    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "t" };
+    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "Array" };
     const kind = str.kind;
     if ("enrollmentClosed" === kind) {
       const intl2 = formatOrbsArcadeTimeUntil(tmp4[6]).intl;

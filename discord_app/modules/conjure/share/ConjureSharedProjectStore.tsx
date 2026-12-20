@@ -1,6 +1,6 @@
-// === Module 12193: ConjureSharedProjectStore ===
+// === Module 12195: ConjureSharedProjectStore ===
 
-// Module 12193 (ConjureSharedProjectStore)
+// Module 12195 (ConjureSharedProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectLink from "conjureProjectLink" /* 5950 */;

@@ -1,6 +1,6 @@
-// === Module 12759: LegacyCommands ===
+// === Module 12760: LegacyCommands ===
 
-// Module 12759 (LegacyCommands)
+// Module 12760 (LegacyCommands)
 import UserSettings from "UserSettings" /* 5127 */;
 import ReactionUtils from "ReactionUtils" /* 5243 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;

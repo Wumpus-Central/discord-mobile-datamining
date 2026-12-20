@@ -1,6 +1,6 @@
-// === Module 13744: GuildProgressHooks ===
+// === Module 13745: GuildProgressHooks ===
 
-// Module 13744 (GuildProgressHooks)
+// Module 13745 (GuildProgressHooks)
 import applyDefault from "apply" /* 12 */;
 import canViewInviteModal from "canViewInviteModal" /* 9343 */;
 import noop from "module_19" /* 19 */;
@@ -9,7 +9,7 @@ import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5230 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5668 */;
 import GuildStore from "GuildStore" /* 5163 */;
-import LayerStore from "LayerStore" /* 13745 */;
+import LayerStore from "LayerStore" /* 13746 */;
 import MessageStore from "MessageStore" /* 6235 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 

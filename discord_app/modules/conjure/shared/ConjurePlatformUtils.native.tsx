@@ -6,12 +6,12 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
-import ApplicationUtils from "ApplicationUtils" /* 12719 */;
-import PushNotificationDefault from "PushNotification" /* 13664 */;
-import restartFrames from "restartFrames" /* 14955 */;
-import conjurePreviewCall from "conjurePreviewCall" /* 15410 */;
-import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15412 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15413 */;
+import ApplicationUtils from "ApplicationUtils" /* 12720 */;
+import PushNotificationDefault from "PushNotification" /* 13665 */;
+import restartFrames from "restartFrames" /* 14956 */;
+import conjurePreviewCall from "conjurePreviewCall" /* 15413 */;
+import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15415 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15416 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
@@ -233,7 +233,7 @@ let closure_16 = async function _relayPreviewCapture(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -387,7 +387,7 @@ let closure_19 = async function _inspectConjurePreviewPoint(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -466,7 +466,7 @@ let closure_20 = async function _relayPreviewControl(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -640,7 +640,7 @@ const ConjureAppInstallSheet = "ConjureAppInstallSheet";
 let c17 = 0;
 let c18 = 0;
 let c21 = 0;
-const conjurePreviewControlLease = fn(15412);
+const conjurePreviewControlLease = fn(15415);
 let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -743,7 +743,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
     const obj4 = require("WebView");
   }
 });
-const conjurePreviewOperationSurfaces = fn(15417);
+const conjurePreviewOperationSurfaces = fn(15420);
 let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;

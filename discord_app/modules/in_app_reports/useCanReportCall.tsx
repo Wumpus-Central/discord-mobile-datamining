@@ -1,6 +1,6 @@
-// === Module 14151: useCanReportCall ===
+// === Module 14152: useCanReportCall ===
 
-// Module 14151 (useCanReportCall)
+// Module 14152 (useCanReportCall)
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 

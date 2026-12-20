@@ -1,12 +1,12 @@
-// === Module 14944: useConversationsHeaderButton ===
+// === Module 14945: useConversationsHeaderButton ===
 
-// Module 14944 (useConversationsHeaderButton)
+// Module 14945 (useConversationsHeaderButton)
 import util from "util" /* 1114 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12317 */;
-import PaperIcon from "PaperIcon" /* 14945 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12319 */;
+import PaperIcon from "PaperIcon" /* 14946 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12318 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12320 */;
 
 const require = globalThis.__r;
 
@@ -47,7 +47,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

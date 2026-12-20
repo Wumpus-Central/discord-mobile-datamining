@@ -1,6 +1,6 @@
-// === Module 18545: Auth ===
+// === Module 18548: Auth ===
 
-// Module 18545 (Auth)
+// Module 18548 (Auth)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
@@ -10,16 +10,16 @@ import useWideAuthViewDefault from "useWideAuthView" /* 7392 */;
 import WideAuthScrollContext from "WideAuthScrollContext" /* 7415 */;
 import Navigator from "Navigator" /* 7436 */;
 import StackNavigator from "StackNavigator" /* 7439 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18546 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18552 */;
-import RegistrationUtils from "RegistrationUtils" /* 18555 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18597 */;
-import _mod18598 from "module_18598" /* 18598 */;
-import AuthManagerDefault from "AuthManager" /* 18599 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18601 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18549 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18555 */;
+import RegistrationUtils from "RegistrationUtils" /* 18558 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18600 */;
+import _mod18601 from "module_18601" /* 18601 */;
+import AuthManagerDefault from "AuthManager" /* 18602 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18604 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13671 */;
+import MultiAccountStore from "MultiAccountStore" /* 13672 */;
 
 require = fn;
 function getInitialAuthRouteStack() {
@@ -64,7 +64,7 @@ function NavigatorWithCaptchaHook() {
     closure_1(false);
   }, []);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
-  obj3.backgroundImageSource = _mod18598;
+  obj3.backgroundImageSource = _mod18601;
   const children = [closure_9(BackgroundImageDefault, obj3), , ];
   let tmp18Result = null;
   if (tmp5) {
@@ -145,7 +145,7 @@ get_ActivityIndicator = fn(17);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-let RegistrationStepsUtils = fn(18547);
+let RegistrationStepsUtils = fn(18550);
 RegistrationStepsUtils = RegistrationStepsUtils.getAllAuthScreens();
 RegistrationStepsUtils = Object.entries(RegistrationStepsUtils);
 const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {

@@ -1,11 +1,11 @@
-// === Module 14009: PaintIllocon ===
+// === Module 14010: PaintIllocon ===
 
-// Module 14009 (PaintIllocon)
+// Module 14010 (PaintIllocon)
 import FastImageDefault from "FastImage" /* 6023 */;
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14010 from "module_14010" /* 14010 */;
 import _modDef14011 from "module_14011" /* 14011 */;
 import _modDef14012 from "module_14012" /* 14012 */;
+import _modDef14013 from "module_14013" /* 14013 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class PaintIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14010 }, 3: null };
-const obj2 = { uri: _modDef14010 };
-obj[2] = { uri: _modDef14011 };
-const obj3 = { uri: _modDef14011 };
-obj[3] = { uri: _modDef14012 };
+let obj = { 1: null, 2: { uri: _modDef14011 }, 3: null };
+const obj2 = { uri: _modDef14011 };
+obj[2] = { uri: _modDef14012 };
+const obj3 = { uri: _modDef14012 };
+obj[3] = { uri: _modDef14013 };
 PaintIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PaintIllocon.native.tsx");

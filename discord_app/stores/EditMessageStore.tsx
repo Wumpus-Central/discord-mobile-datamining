@@ -1,6 +1,6 @@
-// === Module 12110: EditMessageStore ===
+// === Module 12112: EditMessageStore ===
 
-// Module 12110 (EditMessageStore)
+// Module 12112 (EditMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5127 */;

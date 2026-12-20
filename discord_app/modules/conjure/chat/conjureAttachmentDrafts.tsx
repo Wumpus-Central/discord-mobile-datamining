@@ -1,6 +1,6 @@
-// === Module 19495: conjureAttachmentDrafts ===
+// === Module 19497: conjureAttachmentDrafts ===
 
-// Module 19495 (conjureAttachmentDrafts)
+// Module 19497 (conjureAttachmentDrafts)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 10983 */;

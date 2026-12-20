@@ -1,11 +1,11 @@
-// === Module 17993: EmailSettingsActionCreators ===
+// === Module 17996: EmailSettingsActionCreators ===
 
-// Module 17993 (EmailSettingsActionCreators)
+// Module 17996 (EmailSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 16039 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 16042 */;
 
 require = fn;
 let closure_7 = async function _fetchEmailSettings() {
@@ -19,7 +19,7 @@ let closure_7 = async function _fetchEmailSettings() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -174,7 +174,7 @@ let closure_10 = async function _updateMarketingEmailSettings() {
   }
   return value;
 };
-const MarketingEmailCategories = fn(17994).MarketingEmailCategories;
+const MarketingEmailCategories = fn(17997).MarketingEmailCategories;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/notifications/EmailSettingsActionCreators.tsx");

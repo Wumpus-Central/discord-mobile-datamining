@@ -1,18 +1,18 @@
-// === Module 13357: AppLauncherSearchUtils ===
+// === Module 13358: AppLauncherSearchUtils ===
 
-// Module 13357 (AppLauncherSearchUtils)
+// Module 13358 (AppLauncherSearchUtils)
 import Server from "Server" /* 2125 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 10053 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13359 */;
-import ArraySearch from "ArraySearch" /* 13360 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13361 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13360 */;
+import ArraySearch from "ArraySearch" /* 13361 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13362 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10050 */;
 import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10049 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13358 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13359 */;
 
 const require = globalThis.__r;
 
@@ -135,7 +135,7 @@ function sortCommandsAlpha(displayName, displayName2) {
 }
 const ApplicationCommandIndexStore = fn(10048);
 ({ appLauncherOnlyCompareNames: metroImportDefault, getSection: closure_8, useContextIndexState: closure_9, useUserIndexState: closure_10 } = ApplicationCommandIndexStore);
-const FetchState = fn(13358).FetchState;
+const FetchState = fn(13359).FetchState;
 const BuiltInSectionId = fn(6797).BuiltInSectionId;
 const COMMAND_SENTINEL = fn(6798).COMMAND_SENTINEL;
 const size = fn(2);

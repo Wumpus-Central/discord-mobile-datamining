@@ -27,7 +27,7 @@ let closure_15 = async function _launchFrame(arg0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -124,7 +124,7 @@ let closure_15 = async function _launchFrame(arg0) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -347,7 +347,7 @@ let closure_20 = async function _refreshProxyTicket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -474,7 +474,7 @@ let closure_21 = async function _requestProxyTicket(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -640,8 +640,8 @@ export function setFramePictureInPictureInteractive(id, enabled) {
 export function resetFrameGuestClaims(frameId) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled: false });
 }
-export function setFrameUserMuted(id, muted) {
-  DispatcherDefault.dispatch({ type: "FRAME_SET_USER_MUTED", frameId: id, muted });
+export function setFrameUserMuted(frameId, muted) {
+  DispatcherDefault.dispatch({ type: "FRAME_SET_USER_MUTED", frameId, muted });
 }
 export function updateFramePanelMode(id, PIP) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_PANEL_MODE", frameId: id, activityPanelMode: PIP });

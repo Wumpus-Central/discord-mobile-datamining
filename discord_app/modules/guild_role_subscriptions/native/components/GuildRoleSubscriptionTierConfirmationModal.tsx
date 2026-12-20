@@ -1,19 +1,19 @@
-// === Module 21191: GuildRoleSubscriptionTierConfirmationModal ===
+// === Module 21193: GuildRoleSubscriptionTierConfirmationModal ===
 
-// Module 21191 (GuildRoleSubscriptionTierConfirmationModal)
+// Module 21193 (GuildRoleSubscriptionTierConfirmationModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
-import FormStylesDefault from "FormStyles" /* 21160 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21162 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 21170 */;
-import GuildRoleSubscriptionListingPreview from "GuildRoleSubscriptionListingPreview" /* 21192 */;
+import FormStylesDefault from "FormStyles" /* 21162 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21164 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 21172 */;
+import GuildRoleSubscriptionListingPreview from "GuildRoleSubscriptionListingPreview" /* 21194 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21159 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21161 */;
 
 require = fn;
 const View = fn(17).View;
@@ -53,7 +53,7 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -92,7 +92,7 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_2 = tmp22;

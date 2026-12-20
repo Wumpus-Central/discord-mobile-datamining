@@ -1,12 +1,12 @@
-// === Module 20179: EclairAnnouncementPromoSheet ===
+// === Module 20181: EclairAnnouncementPromoSheet ===
 
-// Module 20179 (EclairAnnouncementPromoSheet)
+// Module 20181 (EclairAnnouncementPromoSheet)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5299);
@@ -35,11 +35,11 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items1);
   const obj = markAsDismissed(5836);
-  const eclairAnnouncementCopy = markAsDismissed(20180).getEclairAnnouncementCopy(markAsDismissed(20181).EclairAnnouncementVariant.SUBSCRIBER);
+  const eclairAnnouncementCopy = markAsDismissed(20182).getEclairAnnouncementCopy(markAsDismissed(20183).EclairAnnouncementVariant.SUBSCRIBER);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
-  const items2 = [closure_5(markAsDismissed(20174).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6940).Badge, { type: "beta", variant: "primary" })];
+  const items2 = [closure_5(markAsDismissed(20176).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6940).Badge, { type: "beta", variant: "primary" })];
   obj4.children = items2;
   obj3.illustration = closure_6(View, obj4);
   obj3.title = title;

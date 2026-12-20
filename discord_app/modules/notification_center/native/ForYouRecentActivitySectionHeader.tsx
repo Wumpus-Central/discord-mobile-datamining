@@ -1,6 +1,6 @@
-// === Module 19198: ForYouRecentActivitySectionHeader ===
+// === Module 19201: ForYouRecentActivitySectionHeader ===
 
-// Module 19198 (ForYouRecentActivitySectionHeader)
+// Module 19201 (ForYouRecentActivitySectionHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;

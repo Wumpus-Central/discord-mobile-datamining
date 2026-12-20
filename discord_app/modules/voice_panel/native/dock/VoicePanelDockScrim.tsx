@@ -1,11 +1,11 @@
-// === Module 14082: VoicePanelDockScrim ===
+// === Module 14083: VoicePanelDockScrim ===
 
-// Module 14082 (VoicePanelDockScrim)
+// Module 14083 (VoicePanelDockScrim)
 import nativeDefault from "native" /* 575 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5438 */;
 import useToken from "useToken" /* 5818 */;
 import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11977 */;
-import ChatInputScrimGradient from "ChatInputScrimGradient" /* 13551 */;
+import ChatInputScrimGradient from "ChatInputScrimGradient" /* 13552 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

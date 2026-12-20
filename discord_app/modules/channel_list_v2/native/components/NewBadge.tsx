@@ -1,6 +1,6 @@
-// === Module 13576: NewBadge ===
+// === Module 13577: NewBadge ===
 
-// Module 13576 (NewBadge)
+// Module 13577 (NewBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;

@@ -1,6 +1,6 @@
-// === Module 20105: RestrictedMessagePreviewActions ===
+// === Module 20107: RestrictedMessagePreviewActions ===
 
-// Module 20105 (RestrictedMessagePreviewActions)
+// Module 20107 (RestrictedMessagePreviewActions)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
 import ReportModals from "ReportModals" /* 8392 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10706 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13899 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13900 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 
@@ -136,7 +136,7 @@ export default function RestrictedMessagePreviewActions(channel) {
     tmp18 = null;
     formatResult = null;
   } else if (constants2.PENDING_OUTGOING === stateFromStores) {
-    const obj11 = { size: "sm", variant: "active", text: null, disabled: true, onPress: "Array" };
+    const obj11 = { size: "sm", variant: "active", text: null, disabled: true, onPress: "Boolean" };
     const intl3 = tmp2(tmp3[20]).intl;
     obj11.text = intl3.string(tmp2(tmp3[20]).t.xMH6vD);
     tmp19 = closure_9(tmp2(tmp3[19]).Button, obj11);

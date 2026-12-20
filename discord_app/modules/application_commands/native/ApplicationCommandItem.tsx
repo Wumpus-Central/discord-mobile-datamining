@@ -1,8 +1,8 @@
-// === Module 13654: ApplicationCommandItem ===
+// === Module 13655: ApplicationCommandItem ===
 
-// Module 13654 (ApplicationCommandItem)
+// Module 13655 (ApplicationCommandItem)
 import nativeDefault from "native" /* 575 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13516 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13517 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 

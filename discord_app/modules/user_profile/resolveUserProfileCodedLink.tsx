@@ -1,6 +1,6 @@
-// === Module 20656: resolveUserProfileCodedLink ===
+// === Module 20658: resolveUserProfileCodedLink ===
 
-// Module 20656 (resolveUserProfileCodedLink)
+// Module 20658 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8879 */;
@@ -45,7 +45,7 @@ let closure_11 = async function _runLookup(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -228,7 +228,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -281,7 +281,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
               const pendingLookupKeys = closure_128_3.pendingLookupKeys;
               pendingLookupKeys.delete(closure_128_2);
               c4 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp25) {
             closure_2 = tmp25;

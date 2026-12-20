@@ -1,9 +1,9 @@
-// === Module 16301: WishlistViewerCoachmark ===
+// === Module 16304: WishlistViewerCoachmark ===
 
-// Module 16301 (WishlistViewerCoachmark)
+// Module 16304 (WishlistViewerCoachmark)
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import _modDef16302 from "module_16302" /* 16302 */;
+import _modDef16305 from "module_16305" /* 16305 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,14 +11,14 @@ function CoachmarkImage() {
   const tmp = closure_7();
   const obj = { style: tmp.imageContainer, children: null };
   const obj2 = { source: null, style: null };
-  const obj3 = { uri: _modDef16302 };
+  const obj3 = { uri: _modDef16305 };
   obj2.source = obj3;
   obj2.style = tmp.image;
   obj.children = jsx(FastImageDefault, { source: null, style: null });
   return <View style={tmp.imageContainer}>{null}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" }, image: { width: 160, height: 106 } });

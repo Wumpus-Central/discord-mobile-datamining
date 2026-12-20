@@ -1,10 +1,10 @@
-// === Module 20453: SoundboardButtonCoachmark ===
+// === Module 20455: SoundboardButtonCoachmark ===
 
-// Module 20453 (SoundboardButtonCoachmark)
+// Module 20455 (SoundboardButtonCoachmark)
 import util from "util" /* 1114 */;
-import _modDef13800 from "module_13800" /* 13800 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19133 */;
-import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20454 */;
+import _modDef13801 from "module_13801" /* 13801 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19136 */;
+import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20456 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ function SoundboardButtonCoachmarkImage() {
   return <View style={closure_7().imageContainer}>{jsx(SpeakerSpotIllustration.SpeakerSpotIllustration, { width: 150, resizeMode: "contain" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" } });
@@ -46,7 +46,7 @@ export default function SoundboardButtonCoachmark(isVisible) {
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.DISMISS);
     };
-    obj.buttonIcon = _modDef13800;
+    obj.buttonIcon = _modDef13801;
     const intl3 = util.intl;
     obj.buttonLabel = intl3.string(util.t["6EJvHt"]);
     obj.onButtonPress = onButtonPress;

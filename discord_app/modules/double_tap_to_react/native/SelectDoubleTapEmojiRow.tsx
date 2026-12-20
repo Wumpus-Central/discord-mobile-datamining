@@ -1,6 +1,6 @@
-// === Module 13631: SelectDoubleTapEmojiRow ===
+// === Module 13632: SelectDoubleTapEmojiRow ===
 
-// Module 13631 (SelectDoubleTapEmojiRow)
+// Module 13632 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import EmojiDefault from "Emoji" /* 7700 */;

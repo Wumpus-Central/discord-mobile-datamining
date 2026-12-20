@@ -1,6 +1,6 @@
-// === Module 20133: PictureInPictureGlobal ===
+// === Module 20135: PictureInPictureGlobal ===
 
-// Module 20133 (PictureInPictureGlobal)
+// Module 20135 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -12,7 +12,7 @@ import transitionToActivityDefault from "transitionToActivity" /* 10001 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10012 */;
 import PictureInPictureDefault from "PictureInPicture" /* 10024 */;
 import isChannelFocused from "isChannelFocused" /* 11211 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20134 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20136 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;

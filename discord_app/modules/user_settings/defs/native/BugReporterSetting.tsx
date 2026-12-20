@@ -1,6 +1,6 @@
-// === Module 18267: BugReporterSetting ===
+// === Module 18270: BugReporterSetting ===
 
-// Module 18267 (BugReporterSetting)
+// Module 18270 (BugReporterSetting)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
@@ -11,14 +11,14 @@ require = fn;
 function useBugReporterExperimentSettingPredicate() {
   return BugReporterExperimentDefault.useConfig({ location: "native-settings" }).hasBugReporterAccess;
 }
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["/tZh0A"]);
   },
   parent: null,
-  IconComponent: fn(18268).BugIcon,
+  IconComponent: fn(18271).BugIcon,
   onPress: function handleBugReporterSettingPress() {
     if (!BugReportStore.getField("isReportOpen")) {
       BugReportStore.setState({ isReportOpen: true });

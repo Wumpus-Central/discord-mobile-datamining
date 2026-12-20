@@ -1,13 +1,13 @@
-// === Module 20692: PhoenixRolloutManager ===
+// === Module 20694: PhoenixRolloutManager ===
 
-// Module 20692 (PhoenixRolloutManager)
+// Module 20694 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14260 */;
-import LaunchClient from "LaunchClient" /* 14262 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 14263 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20693 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14261 */;
+import LaunchClient from "LaunchClient" /* 14263 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 14264 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20695 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13671 */;
+import MultiAccountStore from "MultiAccountStore" /* 13672 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
@@ -35,7 +35,7 @@ let closure_10 = async function _withTimeout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -165,7 +165,7 @@ let closure_15 = async function _applyReevaluation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -389,7 +389,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(14262).LaunchClient.LEGACY;
+let LEGACY = fn(14263).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

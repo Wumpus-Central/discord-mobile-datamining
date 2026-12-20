@@ -1,9 +1,9 @@
-// === Module 21092: useCreatorMonetizationEligibilityItems ===
+// === Module 21094: useCreatorMonetizationEligibilityItems ===
 
-// Module 21092 (useCreatorMonetizationEligibilityItems)
+// Module 21094 (useCreatorMonetizationEligibilityItems)
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import formatDurationFromDaysDefault from "formatDurationFromDays" /* 21095 */;
+import formatDurationFromDaysDefault from "formatDurationFromDays" /* 21097 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
           tmp13();
         }
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp16) {
         c2 = tmp;
         throw tmp16;

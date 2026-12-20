@@ -1,6 +1,6 @@
-// === Module 14991: ForwardMessageFooter ===
+// === Module 14994: ForwardMessageFooter ===
 
-// Module 14991 (ForwardMessageFooter)
+// Module 14994 (ForwardMessageFooter)
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

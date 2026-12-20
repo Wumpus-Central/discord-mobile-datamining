@@ -1,6 +1,6 @@
-// === Module 17635: MobileQuestPreviewControlBar ===
+// === Module 17638: MobileQuestPreviewControlBar ===
 
-// Module 17635 (MobileQuestPreviewControlBar)
+// Module 17638 (MobileQuestPreviewControlBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7774 */;
@@ -97,7 +97,7 @@ class MobileQuestPreviewControlBar {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -162,7 +162,7 @@ class MobileQuestPreviewControlBar {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -227,7 +227,7 @@ class MobileQuestPreviewControlBar {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

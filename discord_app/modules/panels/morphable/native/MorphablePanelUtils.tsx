@@ -1,6 +1,6 @@
-// === Module 20287: MorphablePanelUtils ===
+// === Module 20289: MorphablePanelUtils ===
 
-// Module 20287 (MorphablePanelUtils)
+// Module 20289 (MorphablePanelUtils)
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
 import size from "module_2" /* 2 */;
 

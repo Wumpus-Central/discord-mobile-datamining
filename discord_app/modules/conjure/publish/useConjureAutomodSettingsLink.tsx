@@ -1,6 +1,6 @@
-// === Module 19562: useConjureAutomodSettingsLink ===
+// === Module 19564: useConjureAutomodSettingsLink ===
 
-// Module 19562 (useConjureAutomodSettingsLink)
+// Module 19564 (useConjureAutomodSettingsLink)
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import openConjureDestination from "openConjureDestination" /* 10911 */;

@@ -1,6 +1,6 @@
-// === Module 19907: SearchTabsTransitionGroup ===
+// === Module 19909: SearchTabsTransitionGroup ===
 
-// Module 19907 (SearchTabsTransitionGroup)
+// Module 19909 (SearchTabsTransitionGroup)
 import _modDef1661 from "module_1661" /* 1661 */;
 import native from "native" /* 5332 */;
 import Tabs_Tabs from "Tabs/Tabs" /* 11111 */;
@@ -111,7 +111,7 @@ function AnimatedTabs(cleanUp) {
     }
     combined = "(" + Tabs_Tabs.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = noop.useContext(tmp(13693).SwipeForMemberListContext);
+  const context = noop.useContext(tmp(13694).SwipeForMemberListContext);
   let disallowGesture;
   if (context != null) {
     disallowGesture = context.disallowGesture;

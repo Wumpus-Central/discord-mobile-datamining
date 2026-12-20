@@ -1,6 +1,6 @@
-// === Module 17389: OrbChallengeListItem ===
+// === Module 17392: OrbChallengeListItem ===
 
-// Module 17389 (OrbChallengeListItem)
+// Module 17392 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2440 from "module_2440" /* 2440 */;
@@ -8,8 +8,8 @@ import components_Button_Button from "components/Button/Button" /* 5841 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7787 */;
 import OrbsIcon from "OrbsIcon" /* 8841 */;
 import _modDef9940 from "module_9940" /* 9940 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14835 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 16041 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14836 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16044 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -81,7 +81,7 @@ export function OrbChallengeListItem(achievementIdentifier) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

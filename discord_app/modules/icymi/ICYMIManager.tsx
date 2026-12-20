@@ -1,6 +1,6 @@
-// === Module 16838: ICYMIManager ===
+// === Module 16841: ICYMIManager ===
 
-// Module 16838 (ICYMIManager)
+// Module 16841 (ICYMIManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9069 */;
@@ -70,7 +70,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
               let _clearTimeout = clearTimeout;
               clearTimeout(timeout);
             }
-            timeout = setTimeout(/* F114016 */ function() { ... }, 15 * closure_1_1(closure_1_2[2]).Millis.MINUTE);
+            timeout = setTimeout(/* F114045 */ function() { ... }, 15 * closure_1_1(closure_1_2[2]).Millis.MINUTE);
             obj = closure_1_0(closure_1_2[0]);
           }, 15 * closure_1_1(closure_1_2[2]).Millis.MINUTE);
           obj = closure_1_0(closure_1_2[0]);

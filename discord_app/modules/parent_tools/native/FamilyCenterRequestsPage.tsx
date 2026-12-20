@@ -1,6 +1,6 @@
-// === Module 17299: FamilyCenterRequestsPage ===
+// === Module 17302: FamilyCenterRequestsPage ===
 
-// Module 17299 (FamilyCenterRequestsPage)
+// Module 17302 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2870 from "module_2870" /* 2870 */;
@@ -8,12 +8,12 @@ import Text_Text from "Text/Text" /* 5827 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
 import useUserLinks from "useUserLinks" /* 8415 */;
 import useHelpLineVisibility from "useHelpLineVisibility" /* 12041 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12913 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12914 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17254 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17257 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17305 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17313 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12914 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12915 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17257 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17260 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17308 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17316 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -96,7 +96,7 @@ export default function FamilyCenterRequestsPage() {
   const obj2 = { style: tmp.container, children: null };
   items = [React5(FamilyCenterParentalConsentNoticeDefault, {}), , , , , ];
   const obj3 = { bottom: true, children: null };
-  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 17255 : 17300), {});
+  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 17258 : 17303), {});
   items[2] = React5(FamilyCenterAcceptedLinksDefault, {});
   items[3] = React5(FamilyCenterPendingLinksDefault, {});
   items[4] = React5(FamilyCenterMaxConnectionsBlurb, {});

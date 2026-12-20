@@ -1,12 +1,12 @@
-// === Module 19447: PortalKeyboardRenderer ===
+// === Module 19449: PortalKeyboardRenderer ===
 
-// Module 19447 (PortalKeyboardRenderer)
+// Module 19449 (PortalKeyboardRenderer)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import native from "native" /* 5332 */;
 import useKeyboardType from "useKeyboardType" /* 5895 */;
 import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5896 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19448 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19450 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1504 */;
 

@@ -1,6 +1,6 @@
-// === Module 13277: createConversationHeader ===
+// === Module 13278: createConversationHeader ===
 
-// Module 13277 (createConversationHeader)
+// Module 13278 (createConversationHeader)
 import util from "util" /* 1114 */;
 import _modDef4306 from "module_4306" /* 4306 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;

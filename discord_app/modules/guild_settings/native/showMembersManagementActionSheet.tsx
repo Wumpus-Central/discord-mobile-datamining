@@ -1,6 +1,6 @@
-// === Module 19348: showMembersManagementActionSheet ===
+// === Module 19351: showMembersManagementActionSheet ===
 
-// Module 19348 (showMembersManagementActionSheet)
+// Module 19351 (showMembersManagementActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -16,7 +16,7 @@ export default function showMembersManagementActionSheet(guild) {
   const intl = guild(1114).intl;
   obj.label = intl.string(guild(1114).t.pEasFX);
   obj.onPress = function onPress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19349, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19352, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
   };
   items = [obj];
   if (canPrune == null) {
@@ -28,7 +28,7 @@ export default function showMembersManagementActionSheet(guild) {
     const intl2 = tmp(1114).intl;
     obj2.label = intl2.string(tmp(1114).t["2mIlKQ"]);
     obj2.onPress = function onPress() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19350, dependencyMap.paths), "MembersPrune", { guild });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19353, dependencyMap.paths), "MembersPrune", { guild });
     };
     items.push(obj2);
   }
@@ -42,7 +42,7 @@ export function getMembersManagementActions(guild) {
   const intl = guild(1114).intl;
   obj.label = intl.string(guild(1114).t.pEasFX);
   obj.action = function action() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19349, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19352, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
   };
   items = [obj];
   if (canPrune == null) {
@@ -54,7 +54,7 @@ export function getMembersManagementActions(guild) {
     const intl2 = tmp(1114).intl;
     obj2.label = intl2.string(tmp(1114).t["2mIlKQ"]);
     obj2.action = function action() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19350, dependencyMap.paths), "MembersPrune", { guild });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19353, dependencyMap.paths), "MembersPrune", { guild });
     };
     items.push(obj2);
   }

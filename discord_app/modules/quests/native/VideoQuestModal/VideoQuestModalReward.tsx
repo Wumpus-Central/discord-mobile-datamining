@@ -1,9 +1,9 @@
-// === Module 17603: VideoQuestModalReward ===
+// === Module 17606: VideoQuestModalReward ===
 
-// Module 17603 (VideoQuestModalReward)
+// Module 17606 (VideoQuestModalReward)
 import nativeDefault from "native" /* 575 */;
 import QuestUtils from "QuestUtils" /* 9809 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17586 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17589 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,8 +28,8 @@ export default noop.memo(function VideoQuestModalReward(style) {
     str = size;
   }
   ({ withRewardTileAnimation, onTextBlockLayout } = style);
-  quest = quest(17581).useVideoQuestModalContext().quest;
-  const obj = quest(17581);
+  quest = quest(17584).useVideoQuestModalContext().quest;
+  const obj = quest(17584);
   items = [quest.id];
   const questTaskDetails = quest(9812).useQuestTaskDetails(quest);
   const callback = noop.useCallback(() => {

@@ -1,6 +1,6 @@
-// === Module 12845: useConjureRemoveFromServer ===
+// === Module 12846: useConjureRemoveFromServer ===
 
-// Module 12845 (useConjureRemoveFromServer)
+// Module 12846 (useConjureRemoveFromServer)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 10997 */;
@@ -76,7 +76,7 @@ export default function useConjureRemoveFromServer(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

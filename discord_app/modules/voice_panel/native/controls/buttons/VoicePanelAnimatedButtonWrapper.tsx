@@ -1,6 +1,6 @@
-// === Module 20444: VoicePanelAnimatedButtonWrapper ===
+// === Module 20446: VoicePanelAnimatedButtonWrapper ===
 
-// Module 20444 (VoicePanelAnimatedButtonWrapper)
+// Module 20446 (VoicePanelAnimatedButtonWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import spring_spring from "spring/spring" /* 5838 */;

@@ -1,8 +1,8 @@
-// === Module 12621: MultiCharacterContent ===
+// === Module 12623: MultiCharacterContent ===
 
-// Module 12621 (MultiCharacterContent)
+// Module 12623 (MultiCharacterContent)
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
-import GameOrganizationCharacterListDefault from "GameOrganizationCharacterList" /* 12622 */;
+import GameOrganizationCharacterListDefault from "GameOrganizationCharacterList" /* 12624 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

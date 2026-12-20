@@ -1,6 +1,6 @@
-// === Module 12285: OptInOnboardingUtils ===
+// === Module 12287: OptInOnboardingUtils ===
 
-// Module 12285 (OptInOnboardingUtils)
+// Module 12287 (OptInOnboardingUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7541 */;

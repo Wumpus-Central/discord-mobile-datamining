@@ -1,12 +1,12 @@
-// === Module 12204: MediaModalOverlayAltTextSheet ===
+// === Module 12206: MediaModalOverlayAltTextSheet ===
 
-// Module 12204 (MediaModalOverlayAltTextSheet)
+// Module 12206 (MediaModalOverlayAltTextSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12205 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12207 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

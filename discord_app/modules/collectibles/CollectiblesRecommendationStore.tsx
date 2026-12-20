@@ -1,6 +1,6 @@
-// === Module 15119: CollectiblesRecommendationStore ===
+// === Module 15122: CollectiblesRecommendationStore ===
 
-// Module 15119 (CollectiblesRecommendationStore)
+// Module 15122 (CollectiblesRecommendationStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

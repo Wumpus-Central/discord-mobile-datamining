@@ -257,9 +257,15 @@ export default function useConjureHistoryData(arg0) {
                       const map = new Map();
                       if ("loaded" === state2.status) {
                         const entries = state2.data.entries;
-                        for (const item10015 of entries) {
+                        const iter = entries[Symbol.iterator]();
+                        const nextResult = iter.next();
+                        while (iter !== undefined) {
+                          let tmp6 = nextResult;
                           let obj2 = ConjureHistoryFormat;
-                          let result = map.set(item10015.sha, obj2.versionTitle(item10015.subject).short);
+                          let namedVersionTitleResult = obj2.namedVersionTitle(nextResult.subject);
+                          if (null != namedVersionTitleResult) {
+                            let result = map.set(tmp6.sha, tmp10);
+                          }
                           continue;
                         }
                       }

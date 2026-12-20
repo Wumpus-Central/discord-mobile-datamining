@@ -1,6 +1,6 @@
-// === Module 13925: ChannelSafeAreaBottomAnimated ===
+// === Module 13926: ChannelSafeAreaBottomAnimated ===
 
-// Module 13925 (ChannelSafeAreaBottomAnimated)
+// Module 13926 (ChannelSafeAreaBottomAnimated)
 import _mod1661 from "module_1661" /* 1661 */;
 import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11976 */;
 import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 11981 */;

@@ -1,6 +1,6 @@
-// === Module 18694: typing_indicators/TypingIndicator ===
+// === Module 18697: typing_indicators/TypingIndicator ===
 
-// Module 18694 (typing_indicators/TypingIndicator)
+// Module 18697 (typing_indicators/TypingIndicator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import shared from "shared" /* 5306 */;

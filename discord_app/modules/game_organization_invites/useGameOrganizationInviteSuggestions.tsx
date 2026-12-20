@@ -1,6 +1,6 @@
-// === Module 15758: useGameOrganizationInviteSuggestions ===
+// === Module 15761: useGameOrganizationInviteSuggestions ===
 
-// Module 15758 (useGameOrganizationInviteSuggestions)
+// Module 15761 (useGameOrganizationInviteSuggestions)
 import InstantInviteUtils from "InstantInviteUtils" /* 10810 */;
 import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -58,7 +58,7 @@ export default function useGameOrganizationInviteSuggestions() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -91,7 +91,7 @@ export default function useGameOrganizationInviteSuggestions() {
             c3 = 0;
             tmp4(false);
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
@@ -121,7 +121,7 @@ export default function useGameOrganizationInviteSuggestions() {
               const obj = closure_2_0(10823);
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp31) {
           if (tmp5 === c3) {

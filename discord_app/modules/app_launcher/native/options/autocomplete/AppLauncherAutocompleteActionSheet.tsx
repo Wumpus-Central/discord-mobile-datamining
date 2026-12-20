@@ -1,6 +1,6 @@
-// === Module 13471: AppLauncherAutocompleteActionSheet ===
+// === Module 13472: AppLauncherAutocompleteActionSheet ===
 
-// Module 13471 (AppLauncherAutocompleteActionSheet)
+// Module 13472 (AppLauncherAutocompleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,7 +10,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import _mod6080 from "module_6080" /* 6080 */;
 import TableRow from "TableRow" /* 6924 */;
 import executeCommandDefault from "executeCommand" /* 11045 */;
-import _modDef13468 from "module_13468" /* 13468 */;
+import _modDef13469 from "module_13469" /* 13469 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8376 */;
@@ -126,7 +126,7 @@ function Item(arg0) {
   }).exhaustive();
 }
 function AutocompleteFailedEmptyState() {
-  const obj = { style: closure_12().emptyState, lightSource: _modDef13468, darkSource: _modDef13468, title: null };
+  const obj = { style: closure_12().emptyState, lightSource: _modDef13469, darkSource: _modDef13469, title: null };
   const intl = util.intl;
   obj.title = intl.string(util.t.rTAbPn);
   return React6(native.EmptyState, obj);

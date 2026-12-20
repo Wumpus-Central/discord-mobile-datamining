@@ -1,6 +1,6 @@
-// === Module 20860: showGuildSettingsStickerCreateModal ===
+// === Module 20862: showGuildSettingsStickerCreateModal ===
 
-// Module 20860 (showGuildSettingsStickerCreateModal)
+// Module 20862 (showGuildSettingsStickerCreateModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting("modules/guild_settings/server_monetiz
 
 export default function showGuildSettingsStickerCreateModal(merged) {
   ActionSheetActionCreatorsDefault.hideActionSheet();
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20861, dependencyMap.paths), merged, "guild-settings-sticker-create", { presentation: "modal" });
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20863, dependencyMap.paths), merged, "guild-settings-sticker-create", { presentation: "modal" });
 };

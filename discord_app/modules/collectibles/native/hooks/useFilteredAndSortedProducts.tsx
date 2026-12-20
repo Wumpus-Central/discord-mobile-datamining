@@ -1,6 +1,6 @@
-// === Module 17480: useFilteredAndSortedProducts ===
+// === Module 17483: useFilteredAndSortedProducts ===
 
-// Module 17480 (useFilteredAndSortedProducts)
+// Module 17483 (useFilteredAndSortedProducts)
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 

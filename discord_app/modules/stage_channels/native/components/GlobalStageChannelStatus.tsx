@@ -1,6 +1,6 @@
-// === Module 14630: GlobalStageChannelStatus ===
+// === Module 14631: GlobalStageChannelStatus ===
 
-// Module 14630 (GlobalStageChannelStatus)
+// Module 14631 (GlobalStageChannelStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useMountEffectDefault from "useMountEffect" /* 5836 */;
@@ -9,7 +9,7 @@ import StageChannelActionCreators from "StageChannelActionCreators" /* 8083 */;
 import StatusBarDefault from "StatusBar" /* 10017 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10042 */;
 import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11912 */;
-import PushNotificationDefault from "PushNotification" /* 13664 */;
+import PushNotificationDefault from "PushNotification" /* 13665 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ class StageChannelRaiseHandAck {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

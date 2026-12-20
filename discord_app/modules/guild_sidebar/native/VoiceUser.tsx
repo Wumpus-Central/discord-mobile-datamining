@@ -1,6 +1,6 @@
-// === Module 18731: VoiceUser ===
+// === Module 18734: VoiceUser ===
 
-// Module 18731 (VoiceUser)
+// Module 18734 (VoiceUser)
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;

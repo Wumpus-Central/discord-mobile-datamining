@@ -1,6 +1,6 @@
-// === Module 19080: VoicePanelDockGlow ===
+// === Module 19083: VoicePanelDockGlow ===
 
-// Module 19080 (VoicePanelDockGlow)
+// Module 19083 (VoicePanelDockGlow)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import ColorUtils from "ColorUtils" /* 5296 */;
@@ -9,9 +9,9 @@ import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import inlineStyles from "inlineStyles" /* 8176 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13696 */;
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13697 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13701 */;
+import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13697 */;
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13698 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13702 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

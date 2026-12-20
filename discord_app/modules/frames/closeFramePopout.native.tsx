@@ -1,6 +1,6 @@
-// === Module 14112: closeFramePopout ===
+// === Module 14113: closeFramePopout ===
 
-// Module 14112 (closeFramePopout)
+// Module 14113 (closeFramePopout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/closeFramePopout.native.tsx");

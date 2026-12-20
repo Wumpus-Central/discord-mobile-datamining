@@ -1,6 +1,6 @@
-// === Module 12212: ChannelLatestMessageLoadingStatsManager ===
+// === Module 12214: ChannelLatestMessageLoadingStatsManager ===
 
-// Module 12212 (ChannelLatestMessageLoadingStatsManager)
+// Module 12214 (ChannelLatestMessageLoadingStatsManager)
 import Constants from "Constants" /* 1071 */;
 import Clickstream from "Clickstream" /* 8370 */;
 import size from "module_2" /* 2 */;

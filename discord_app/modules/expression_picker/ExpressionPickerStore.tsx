@@ -1,6 +1,6 @@
-// === Module 19135: ExpressionPickerStore ===
+// === Module 19138: ExpressionPickerStore ===
 
-// Module 19135 (ExpressionPickerStore)
+// Module 19138 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import uniqueIdDefault from "uniqueId" /* 5835 */;
 import identity_mod from "module_1261" /* 1261 */;
@@ -176,7 +176,7 @@ export function toggleExpressionPicker(activeView, activeViewType, activeChannel
 }
 export function setExpressionPickerView(activeView) {
   _require = activeView;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "apply" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "fileBytes" }));
 }
 export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;

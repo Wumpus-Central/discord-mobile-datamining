@@ -1,6 +1,6 @@
-// === Module 15145: ? ===
+// === Module 15148: ? ===
 
-// Module 15145
+// Module 15148
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/gifting/wumpus_box_premium120-3x.png.js");

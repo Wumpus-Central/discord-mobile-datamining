@@ -1,9 +1,9 @@
-// === Module 18302: DesignSystemsBackgroundBlurViewSetting ===
+// === Module 18305: DesignSystemsBackgroundBlurViewSetting ===
 
-// Module 18302 (DesignSystemsBackgroundBlurViewSetting)
+// Module 18305 (DesignSystemsBackgroundBlurViewSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

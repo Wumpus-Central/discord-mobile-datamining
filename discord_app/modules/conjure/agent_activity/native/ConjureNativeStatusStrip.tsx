@@ -1,15 +1,15 @@
-// === Module 19681: ConjureNativeStatusStrip ===
+// === Module 19683: ConjureNativeStatusStrip ===
 
-// Module 19681 (ConjureNativeStatusStrip)
+// Module 19683 (ConjureNativeStatusStrip)
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19472 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19474 */;
-import ConjureUsageSheet from "ConjureUsageSheet" /* 19682 */;
-import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19683 */;
-import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19684 */;
+import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19474 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19476 */;
+import ConjureUsageSheet from "ConjureUsageSheet" /* 19684 */;
+import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19685 */;
+import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19686 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
@@ -135,7 +135,7 @@ function ThinkingIndicator(line) {
   return closure_9(ref2, obj3);
 }
 const View = fn(17).View;
-const AI_LOADER_CYCLE_MS = fn(15799).AI_LOADER_CYCLE_MS;
+const AI_LOADER_CYCLE_MS = fn(15802).AI_LOADER_CYCLE_MS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5299);
@@ -215,14 +215,14 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj3.publishPending = tmp9;
   obj3.publishing = stateFromStores;
   obj3.publishAdds = stateFromStores1;
-  const thinkingLabelResult = projectId(19474).thinkingLabel(obj3);
-  const tmp2Result = projectId(19474);
+  const thinkingLabelResult = projectId(19476).thinkingLabel(obj3);
+  const tmp2Result = projectId(19476);
   const tmp12 = useConjureRetryCountdownDefault(retry);
-  const thinkingLabelTextResult = projectId(19474).thinkingLabelText(thinkingLabelResult, retry, tmp12);
+  const thinkingLabelTextResult = projectId(19476).thinkingLabelText(thinkingLabelResult, retry, tmp12);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19474).runesUsedLabels(projectUsage);
-    const tmp2Result5 = tmp2(19474);
+    runesUsedLabelsResult = tmp2(19476).runesUsedLabels(projectUsage);
+    const tmp2Result5 = tmp2(19476);
   }
   let tmp15 = null != activity;
   if (tmp15) {
@@ -308,7 +308,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       return closure_9(View, obj4);
     }
   }
-  const tmp22 = thinkingLabelResult === projectId(19474).RECALLING_LINES[0];
+  const tmp22 = thinkingLabelResult === projectId(19476).RECALLING_LINES[0];
   let tmp23 = thinking;
   if (!thinking) {
     tmp23 = tmp22;
@@ -331,8 +331,8 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj16.accessibilityState = tmp25;
   if (tmp24) {
     if (null != retry) {
-      let retrySpokenLineResult = tmp2(19474).retrySpokenLine(retry);
-      const tmp2Result6 = tmp2(19474);
+      let retrySpokenLineResult = tmp2(19476).retrySpokenLine(retry);
+      const tmp2Result6 = tmp2(19476);
     }
     obj16.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
@@ -350,5 +350,5 @@ export default function ConjureNativeStatusStrip(projectId) {
   if (thinking) {
     retrySpokenLineResult = thinkingLabelTextResult;
   }
-  const tmp2Result4 = projectId(19474);
+  const tmp2Result4 = projectId(19476);
 };

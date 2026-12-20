@@ -1,6 +1,6 @@
-// === Module 13425: AppDetailsOverflowMenu ===
+// === Module 13426: AppDetailsOverflowMenu ===
 
-// Module 13425 (AppDetailsOverflowMenu)
+// Module 13426 (AppDetailsOverflowMenu)
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import noop from "module_19" /* 19 */;
@@ -15,7 +15,7 @@ export default function AppDetailsOverflowMenu(application) {
   const onAddAppMenuClick = application.onAddAppMenuClick;
   dependencyMap = application(11041).getInstallAppProps(application);
   let obj = application(11041);
-  const tmp3 = onAddAppMenuClick(13426);
+  const tmp3 = onAddAppMenuClick(13427);
   let tmp3Result = tmp3(application(11041).getInstallableApplication(application));
   if (tmp3Result) {
     tmp3Result = null != onAddAppMenuClick;
@@ -28,7 +28,7 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.action = function action() {
       return onAddAppMenuClick({ installAppProps });
     };
-    obj3.IconComponent = tmp(12265).CirclePlusIcon;
+    obj3.IconComponent = tmp(12267).CirclePlusIcon;
     items.push(obj3);
   }
   const DeveloperMode = tmp(5127).DeveloperMode;

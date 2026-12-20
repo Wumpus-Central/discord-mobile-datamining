@@ -1,25 +1,25 @@
-// === Module 16784: activities ===
+// === Module 16787: activities ===
 
-// Module 16784 (activities)
-import RPCHelpers from "RPCHelpers" /* 14584 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16721 */;
+// Module 16787 (activities)
+import RPCHelpers from "RPCHelpers" /* 14585 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16724 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16722);
+let CONTEXT_MENU_ICON_NAMES = fn(16725);
 obj[RPCCommands.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS, {
-  scope: fn(16721).activityInstanceConnectedParticipantsScope,
+  scope: fn(16724).activityInstanceConnectedParticipantsScope,
   handler(socket) {
     const result = RPCHelpers.validatePostMessageTransport(socket.socket.transport);
     return activityInstanceConnectedParticipants.activityInstanceConnectedParticipants();
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(16722);
+CONTEXT_MENU_ICON_NAMES = fn(16725);
 let obj3 = {
-  scope: fn(16721).activityInstanceConnectedParticipantsScope,
+  scope: fn(16724).activityInstanceConnectedParticipantsScope,
   handler(socket) {
     const result = RPCHelpers.validatePostMessageTransport(socket.socket.transport);
     return activityInstanceConnectedParticipants.activityInstanceConnectedParticipants();
@@ -40,7 +40,7 @@ obj[RPCCommands.REQUEST_PROXY_TICKET_REFRESH] = CONTEXT_MENU_ICON_NAMES.createRP
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

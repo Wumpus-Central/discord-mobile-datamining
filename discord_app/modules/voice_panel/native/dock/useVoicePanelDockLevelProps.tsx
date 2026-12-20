@@ -1,6 +1,6 @@
-// === Module 13697: useVoicePanelDockLevelProps ===
+// === Module 13698: useVoicePanelDockLevelProps ===
 
-// Module 13697 (useVoicePanelDockLevelProps)
+// Module 13698 (useVoicePanelDockLevelProps)
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const DEFAULT_VAD_THRESHOLD = fn(2139).DEFAULT_VAD_THRESHOLD;
-let closure_9 = fn(13698).VoicePanelDockHiddenContext;
+let closure_9 = fn(13699).VoicePanelDockHiddenContext;
 const InputModes = fn(1071).InputModes;
 let closure_11 = { tween: true, riseDurationMs: 90, fallDurationMs: 180, tweenFrameRate: 20 };
 const size = fn(2);
@@ -24,7 +24,7 @@ export function useVoicePanelDockGlowLevelProps() {
   items = [SelectedChannelStore, ChannelStore];
   const stateFromStores = num2(504).useStateFromStores(items, () => channel.getChannel(voiceChannelId.getVoiceChannelId()));
   const obj3 = num2(504);
-  const obj4 = num2(13699);
+  const obj4 = num2(13700);
   const items1 = [MediaEngineStore, SpeakingStore];
   const stateFromStoresObject = num2(504).useStateFromStoresObject(items1, () => {
     const mode = MediaEngineStore.getMode();
@@ -42,7 +42,7 @@ export function useVoicePanelDockGlowLevelProps() {
     let num = 0;
   } else if (!shouldAnimateSpeakerLevels) {
     num2 = 0;
-    if (!obj4.createMuteHandler(floorDb(13700)(stateFromStores)).mute) {
+    if (!obj4.createMuteHandler(floorDb(13701)(stateFromStores)).mute) {
       num2 = 0;
       if (tmp8) {
         num2 = 1;

@@ -1,6 +1,6 @@
-// === Module 18794: GameClaimCoachmark ===
+// === Module 18797: GameClaimCoachmark ===
 
-// Module 18794 (GameClaimCoachmark)
+// Module 18797 (GameClaimCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -10,10 +10,10 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
 import Card from "Card" /* 6926 */;
 import Pressables from "Pressables" /* 6933 */;
 import XSmallIcon from "XSmallIcon" /* 7008 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12807 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15239 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18795 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18796 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12808 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15242 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18798 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18799 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ GuildFeatures: hasOwnProperty, RelativeMarketingURLs: closure_6 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
@@ -105,7 +105,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -134,7 +134,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           v3 = tmp;

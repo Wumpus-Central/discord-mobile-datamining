@@ -1,6 +1,6 @@
-// === Module 12790: ForumPostContainer ===
+// === Module 12791: ForumPostContainer ===
 
-// Module 12790 (ForumPostContainer)
+// Module 12791 (ForumPostContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import Card from "Card" /* 6926 */;

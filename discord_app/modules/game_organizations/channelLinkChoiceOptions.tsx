@@ -1,8 +1,8 @@
-// === Module 20999: channelLinkChoiceOptions ===
+// === Module 21001: channelLinkChoiceOptions ===
 
-// Module 20999 (channelLinkChoiceOptions)
+// Module 21001 (channelLinkChoiceOptions)
 import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5952 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20983 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20985 */;
 import size from "module_2" /* 2 */;
 
 const constants = GameOrganizationsConstants.GameOrganizationChannelLinkType;

@@ -1,10 +1,10 @@
-// === Module 20130: OrbsArcadeFrameHeaderInfo ===
+// === Module 20132: OrbsArcadeFrameHeaderInfo ===
 
-// Module 20130 (OrbsArcadeFrameHeaderInfo)
+// Module 20132 (OrbsArcadeFrameHeaderInfo)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17493 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17496 */;
 
 const require = fn;
 const View = fn(17).View;

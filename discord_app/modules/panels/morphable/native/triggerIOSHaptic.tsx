@@ -1,6 +1,6 @@
-// === Module 20290: triggerIOSHaptic ===
+// === Module 20292: triggerIOSHaptic ===
 
-// Module 20290 (triggerIOSHaptic)
+// Module 20292 (triggerIOSHaptic)
 import HapticUtils from "HapticUtils" /* 5738 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
 import size from "module_2" /* 2 */;

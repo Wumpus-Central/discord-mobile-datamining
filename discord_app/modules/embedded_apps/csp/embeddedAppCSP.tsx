@@ -1,6 +1,6 @@
-// === Module 14598: embeddedAppCSP ===
+// === Module 14599: embeddedAppCSP ===
 
-// Module 14598 (embeddedAppCSP)
+// Module 14599 (embeddedAppCSP)
 import size from "module_2" /* 2 */;
 
 let c0 = "object-src 'none'";

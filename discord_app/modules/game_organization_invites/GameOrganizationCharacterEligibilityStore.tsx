@@ -1,6 +1,6 @@
-// === Module 12475: GameOrganizationCharacterEligibilityStore ===
+// === Module 12477: GameOrganizationCharacterEligibilityStore ===
 
-// Module 12475 (GameOrganizationCharacterEligibilityStore)
+// Module 12477 (GameOrganizationCharacterEligibilityStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import fromServerGameOrganization from "fromServerGameOrganization" /* 11854 */;

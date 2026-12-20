@@ -1,6 +1,6 @@
-// === Module 15325: UserProfileApplicationWidgetHeroImage ===
+// === Module 15328: UserProfileApplicationWidgetHeroImage ===
 
-// Module 15325 (UserProfileApplicationWidgetHeroImage)
+// Module 15328 (UserProfileApplicationWidgetHeroImage)
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import _modDef6992 from "module_6992" /* 6992 */;

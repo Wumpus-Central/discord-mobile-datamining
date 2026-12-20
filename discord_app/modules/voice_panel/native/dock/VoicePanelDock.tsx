@@ -1,6 +1,6 @@
-// === Module 19082: VoicePanelDock ===
+// === Module 19085: VoicePanelDock ===
 
-// Module 19082 (VoicePanelDock)
+// Module 19085 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
@@ -14,9 +14,9 @@ import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
-import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 19081 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19083 */;
-import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 19104 */;
+import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 19084 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19086 */;
+import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 19107 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 
@@ -729,14 +729,14 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   if (null != dockedSessionId) {
     const obj9 = { children: null };
     const obj10 = { channelId, sessionId: dockedSessionId, onExpand: callback, onContextMenuOpen: callback4 };
-    const items26 = [closure_19(tmp5(19132).CallTransferRemoteControls, obj10), ];
+    const items26 = [closure_19(tmp5(19135).CallTransferRemoteControls, obj10), ];
     const obj11 = { channelId, sessionId: dockedSessionId };
-    items26[1] = closure_19(tmp5(19109).CallTransferButton, obj11);
+    items26[1] = closure_19(tmp5(19112).CallTransferButton, obj11);
     obj9.children = items26;
     let tmp72Result = closure_21(closure_20, obj9);
   } else {
     const obj12 = { measureGlowOffset };
-    tmp72Result = closure_19(tmp2(19157), obj12);
+    tmp72Result = closure_19(tmp2(19160), obj12);
   }
   items25[1] = tmp72Result;
   obj7.children = items25;

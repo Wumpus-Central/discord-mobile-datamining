@@ -1,6 +1,6 @@
-// === Module 13586: useCanManageGuildDirectoryEntry ===
+// === Module 13587: useCanManageGuildDirectoryEntry ===
 
-// Module 13586 (useCanManageGuildDirectoryEntry)
+// Module 13587 (useCanManageGuildDirectoryEntry)
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;

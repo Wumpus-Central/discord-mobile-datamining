@@ -1,6 +1,6 @@
-// === Module 18778: ? ===
+// === Module 18781: ? ===
 
-// Module 18778
+// Module 18781
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/powerups/vanity_url_powerup_2x.gif.js");

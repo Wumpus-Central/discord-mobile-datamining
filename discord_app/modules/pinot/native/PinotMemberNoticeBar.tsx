@@ -1,6 +1,6 @@
-// === Module 12084: PinotMemberNoticeBar ===
+// === Module 12086: PinotMemberNoticeBar ===
 
-// Module 12084 (PinotMemberNoticeBar)
+// Module 12086 (PinotMemberNoticeBar)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -17,7 +17,7 @@ const hitSlop = { top: 8, bottom: 8, left: 8, right: 8 };
 const createStyles = fn(5299);
 let obj2 = { underlay: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, bar: null, text: null, link: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
-obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(12085).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
+obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(12087).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
 obj2.text = { flex: 1 };
 obj2.link = { textDecorationLine: "underline" };
 let closure_9 = createStyles.createStyles(obj2);

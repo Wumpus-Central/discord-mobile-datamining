@@ -1,9 +1,9 @@
-// === Module 15389: URLCallout ===
+// === Module 15392: URLCallout ===
 
-// Module 15389 (URLCallout)
+// Module 15392 (URLCallout)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import SharedStateUtils from "SharedStateUtils" /* 15390 */;
+import SharedStateUtils from "SharedStateUtils" /* 15393 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

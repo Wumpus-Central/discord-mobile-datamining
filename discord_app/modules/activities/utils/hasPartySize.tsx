@@ -1,6 +1,6 @@
-// === Module 12559: hasPartySize ===
+// === Module 12561: hasPartySize ===
 
-// Module 12559 (hasPartySize)
+// Module 12561 (hasPartySize)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/hasPartySize.tsx");

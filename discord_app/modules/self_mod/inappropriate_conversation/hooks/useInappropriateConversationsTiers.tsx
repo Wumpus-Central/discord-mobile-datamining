@@ -1,6 +1,6 @@
-// === Module 14115: useInappropriateConversationsTiers ===
+// === Module 14116: useInappropriateConversationsTiers ===
 
-// Module 14115 (useInappropriateConversationsTiers)
+// Module 14116 (useInappropriateConversationsTiers)
 import initialize from "initialize" /* 504 */;
 import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 12003 */;
 import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12004 */;

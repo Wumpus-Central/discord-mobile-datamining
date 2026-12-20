@@ -1,6 +1,6 @@
-// === Module 12473: isRetryableFetchError ===
+// === Module 12475: isRetryableFetchError ===
 
-// Module 12473 (isRetryableFetchError)
+// Module 12475 (isRetryableFetchError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/isRetryableFetchError.tsx");

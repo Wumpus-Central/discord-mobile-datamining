@@ -1,24 +1,24 @@
-// === Module 18192: PasskeyUpsellPromoSheet ===
+// === Module 18195: PasskeyUpsellPromoSheet ===
 
-// Module 18192 (PasskeyUpsellPromoSheet)
+// Module 18195 (PasskeyUpsellPromoSheet)
 import FastImageDefault from "FastImage" /* 6023 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7397 */;
-import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18191 */;
-import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18194 */;
+import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18194 */;
+import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18197 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/webauthn/native/PasskeyUpsellPromoSheet.tsx");
 
 export default function PasswordlessUpsellPromoSheet() {
-  let obj = { source: require("module_18193"), style: { height: 190, width: 220, resizeMode: "contain" } };
+  let obj = { source: require("module_18196"), style: { height: 190, width: 220, resizeMode: "contain" } };
   _require = noop.useRef(false);
   let obj2 = { illustration: closure_6(FastImageDefault, obj), title: null, description: null, onDismiss: null, actions: null };
   let intl = require("util").intl;

@@ -1,18 +1,18 @@
-// === Module 20286: ActivityPanelPIPView ===
+// === Module 20288: ActivityPanelPIPView ===
 
-// Module 20286 (ActivityPanelPIPView)
+// Module 20288 (ActivityPanelPIPView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14563 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20284 */;
-import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20289 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14564 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20286 */;
+import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20291 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14615 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14616 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 
@@ -332,7 +332,7 @@ const View = fn(17).View;
 const ActivityPanelConstants = fn(5483);
 const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
 ({ ActivityPanelModes: closure_10, ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_11, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_12, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: map1 } = ActivityPanelConstants);
-let closure_14 = fn(20129).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_14 = fn(20131).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 let ThemeTypes = fn(1071).ThemeTypes;
 const PIP_WINDOW_OFFSET = fn(11955).PIP_WINDOW_OFFSET;
 const ActivityLayoutMode = fn(11035).ActivityLayoutMode;

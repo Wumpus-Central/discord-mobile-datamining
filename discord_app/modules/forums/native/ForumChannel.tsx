@@ -1,6 +1,6 @@
-// === Module 14085: ForumChannel ===
+// === Module 14086: ForumChannel ===
 
-// Module 14085 (ForumChannel)
+// Module 14086 (ForumChannel)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -17,9 +17,9 @@ import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9485
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
 import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11339 */;
 import ForumPostDataLoader from "ForumPostDataLoader" /* 11863 */;
-import ForumPostDefault from "ForumPost" /* 12767 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12799 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14094 */;
+import ForumPostDefault from "ForumPost" /* 12768 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12800 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14095 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5232 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6232 */;
@@ -132,7 +132,7 @@ function SortAndViewOptions(channel) {
   items = [id];
   const callback = noop.useCallback(() => {
     const combined = "ForumDisplaySettingsActionSheet-" + id;
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14088, dependencyMap.paths), combined, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14089, dependencyMap.paths), combined, {
       channelId: id,
       onClose() {
         ActionSheetActionCreatorsDefault.hideActionSheet(combined);
@@ -148,7 +148,7 @@ function SortAndViewOptions(channel) {
     stringResult = string(t.xyYt8A);
   }
   isMediaChannelResult = channel.isMediaChannel();
-  return closure_15(id(5841).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13447).ArrowsUpDownIcon, { size: "xxs" }) });
+  return closure_15(id(5841).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13448).ArrowsUpDownIcon, { size: "xxs" }) });
 }
 function TagFilter(channel) {
   channel = channel.channel;
@@ -156,7 +156,7 @@ function TagFilter(channel) {
   const intl = channel(1114).intl;
   obj.text = intl.string(channel(1114).t["112vVE"]);
   obj.onPress = function handlePress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14089, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14090, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
   };
   obj.icon = closure_15(channel(8947).TagIcon, { size: "xxs" });
   return closure_15(channel(5841).Button, obj);
@@ -414,7 +414,7 @@ function onCreatePostWithoutPermission() {
   ToastActionCreatorsDefault.open("FORUM_NO_POST_PERMISSION_HELP", obj2);
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12768).useForumChannelStore;
+const useForumChannelStore = fn(12769).useForumChannelStore;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_11, AnalyticsPages: closure_12, AnalyticsSections: map1 } = Constants);
 let closure_14 = fn(11978).getVoicePanelDockButtonsTop;
@@ -637,7 +637,7 @@ export default function ForumChannel(channel) {
   const obj14 = { accessibilityLabel: null, icon: null, disabled: null, positionBottom: null, onPress: null, onPressDisabled: null, accessibilityHint: null };
   const intl = tmp2(tmp3[17]).intl;
   obj14.accessibilityLabel = intl.string(channel(analyticsLocations[17]).t.TyAuoT);
-  obj14.icon = require("module_14097");
+  obj14.icon = require("module_14098");
   obj14.disabled = tmp17;
   obj14.positionBottom = sum;
   obj14.onPress = callback1;

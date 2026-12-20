@@ -1,6 +1,6 @@
-// === Module 16315: MessageRequestUtils ===
+// === Module 16318: MessageRequestUtils ===
 
-// Module 16315 (MessageRequestUtils)
+// Module 16318 (MessageRequestUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import MessageRequestStore from "MessageRequestStore" /* 5476 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5477 */;

@@ -1,6 +1,6 @@
-// === Module 12614: useResolvedGameOrganizationInvite ===
+// === Module 12616: useResolvedGameOrganizationInvite ===
 
-// Module 12614 (useResolvedGameOrganizationInvite)
+// Module 12616 (useResolvedGameOrganizationInvite)
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
 
 const require = globalThis.__r;

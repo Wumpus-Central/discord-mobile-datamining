@@ -1,6 +1,6 @@
-// === Module 16121: ContentInventoryActivityImageUtils ===
+// === Module 16124: ContentInventoryActivityImageUtils ===
 
-// Module 16121 (ContentInventoryActivityImageUtils)
+// Module 16124 (ContentInventoryActivityImageUtils)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -14,9 +14,9 @@ import ContentInventoryTypes from "ContentInventoryTypes" /* 8887 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8890 */;
 import useGame from "useGame" /* 9456 */;
 import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10728 */;
-import isOnXboxDefault from "isOnXbox" /* 16054 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 16122 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 16127 */;
+import isOnXboxDefault from "isOnXbox" /* 16057 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 16125 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 16130 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -214,7 +214,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame.useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "t", smallImage: "formatToPlainString" };
+    return { largeImage: "fill", smallImage: "AnalyticEvents" };
   } else {
     let large_image;
     if (activity != null) {

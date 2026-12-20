@@ -1,21 +1,21 @@
-// === Module 20330: useControllerPIPState ===
+// === Module 20332: useControllerPIPState ===
 
-// Module 20330 (useControllerPIPState)
+// Module 20332 (useControllerPIPState)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
 import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11074 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19163 */;
-import useSelfHasVideoDefault from "useSelfHasVideo" /* 20332 */;
-import calculatePIPStateDefault from "calculatePIPState" /* 20333 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19166 */;
+import useSelfHasVideoDefault from "useSelfHasVideo" /* 20334 */;
+import calculatePIPStateDefault from "calculatePIPState" /* 20335 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import FramesStore from "FramesStore" /* 5480 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16043 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16046 */;
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20334);
+const useExternalPipSelectedTileDefault = tmp6(20336);
 require = fn;
 const VoicePanelModes = fn(11954).VoicePanelModes;
 const ActivityPanelModes = fn(5483).ActivityPanelModes;

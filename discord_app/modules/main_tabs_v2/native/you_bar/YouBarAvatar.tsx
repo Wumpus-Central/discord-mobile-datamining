@@ -1,6 +1,6 @@
-// === Module 19057: YouBarAvatar ===
+// === Module 19060: YouBarAvatar ===
 
-// Module 19057 (YouBarAvatar)
+// Module 19060 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef1661 from "module_1661" /* 1661 */;
@@ -372,7 +372,7 @@ function YouBarAvatar(transitionState) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const YouBarConstants = fn(17545);
+const YouBarConstants = fn(17548);
 ({ YOU_BAR_AVATAR_LARGE_SIZE: closure_11, YOU_BAR_AVATAR_PLACEHOLDER_SIZE: closure_12, YOU_BAR_AVATAR_SIZE: map1, YOU_BAR_STATUS_INSET: closure_14, YOU_BAR_HEIGHT } = YouBarConstants);
 ({ YOU_BAR_LARGE_STATUS_SIZE: closure_16, YOU_BAR_PADDING } = YouBarConstants);
 ({ YOU_BAR_SPRING_CONFIG: closure_18, YOU_BAR_STATUS_OFFSET: closure_19, YOU_BAR_AVATAR_LARGE_PX } = YouBarConstants);
@@ -452,7 +452,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -486,7 +486,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
           value.openUserSettings();
           closure_128_2(false);
           paths = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         paths = tmp;

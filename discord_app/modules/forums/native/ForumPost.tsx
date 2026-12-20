@@ -1,9 +1,9 @@
-// === Module 12767: ForumPost ===
+// === Module 12768: ForumPost ===
 
-// Module 12767 (ForumPost)
-import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12769 */;
-import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12773 */;
-import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12784 */;
+// Module 12768 (ForumPost)
+import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12770 */;
+import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12774 */;
+import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12785 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
@@ -97,7 +97,7 @@ function ConnectedForumPost(arg0) {
   }
   const obj8 = require("initialize");
 }
-const useForumChannelStore = fn(12768).useForumChannelStore;
+const useForumChannelStore = fn(12769).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
@@ -133,8 +133,8 @@ export function ForumPostListDisabled(threadId) {
   if (loaded) {
     const obj4 = { style, children: null };
     const obj5 = { thread: stateFromStores, parentChannel: stateFromStores1, firstMessage, messageContent: tmp10, media: localDeviceMedia, hasUnreads: true, isNew: false, firstMessageLoaded: loaded, isLocalDeviceMedia: true };
-    obj4.children = closure_6(tmp4(12791), obj5);
-    tmp5 = closure_6(tmp(12790).ForumPostDisabledContainer, obj4);
+    obj4.children = closure_6(tmp4(12792), obj5);
+    tmp5 = closure_6(tmp(12791).ForumPostDisabledContainer, obj4);
   }
   return tmp5;
 }

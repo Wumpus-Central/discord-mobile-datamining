@@ -1,6 +1,6 @@
-// === Module 12090: ForumPostReactions ===
+// === Module 12092: ForumPostReactions ===
 
-// Module 12090 (ForumPostReactions)
+// Module 12092 (ForumPostReactions)
 import nativeDefault from "native" /* 575 */;
 import ForumHooks from "ForumHooks" /* 9197 */;
 import ForumPostReactionButton from "ForumPostReactionButton" /* 11332 */;

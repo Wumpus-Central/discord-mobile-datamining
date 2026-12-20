@@ -1,6 +1,6 @@
-// === Module 19432: ConjurePrivateAppChannelCheckbox ===
+// === Module 19434: ConjurePrivateAppChannelCheckbox ===
 
-// Module 19432 (ConjurePrivateAppChannelCheckbox)
+// Module 19434 (ConjurePrivateAppChannelCheckbox)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;

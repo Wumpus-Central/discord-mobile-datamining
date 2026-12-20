@@ -1,6 +1,6 @@
-// === Module 13648: ApplicationCommandDiscovery ===
+// === Module 13649: ApplicationCommandDiscovery ===
 
-// Module 13648 (ApplicationCommandDiscovery)
+// Module 13649 (ApplicationCommandDiscovery)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,9 +12,9 @@ import useFontScale from "useFontScale" /* 5848 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
 import _modDef11533 from "module_11533" /* 11533 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13650 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13651 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13652 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13651 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13652 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13653 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, SectionList: metroImportDefault } = get_ActivityIndicator);
 const ApplicationCommandConstants = fn(6797);
 ({ BuiltInSectionId: closure_8, DISCOVERY_COMMANDS_QUERY_LIMIT: closure_9 } = ApplicationCommandConstants);
-const ITEM_HEIGHT = fn(13649).ITEM_HEIGHT;
+const ITEM_HEIGHT = fn(13650).ITEM_HEIGHT;
 const AUTOCOMPLETE_ROW_HEIGHT = fn(11367).AUTOCOMPLETE_ROW_HEIGHT;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, SectionListElementType: map1 } = Constants);
@@ -308,7 +308,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const section = item.section;
     let found;
     if (item.inputType === ApplicationCommandTypes.ApplicationCommandInputType.PLACEHOLDER) {
-      return filteredSectionId(onHeightChange(13653), {});
+      return filteredSectionId(onHeightChange(13654), {});
     } else {
       found = sectionDescriptors.find((id) => id.id === item.applicationId);
       const obj = {
@@ -324,7 +324,7 @@ export default function ApplicationCommandDiscovery(channel) {
         showIcon: item.applicationId !== section.section.id,
         guildId: found.guild_id
       };
-      return filteredSectionId(onHeightChange(13654), obj);
+      return filteredSectionId(onHeightChange(13655), obj);
     }
   };
   obj9.renderSectionHeader = function renderSectionHeader(section) {

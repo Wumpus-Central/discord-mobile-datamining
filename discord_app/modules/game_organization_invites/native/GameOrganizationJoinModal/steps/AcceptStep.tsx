@@ -1,6 +1,6 @@
-// === Module 12624: AcceptStep ===
+// === Module 12626: AcceptStep ===
 
-// Module 12624 (AcceptStep)
+// Module 12626 (AcceptStep)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -10,7 +10,7 @@ const require = fn;
 const View = fn(17).View;
 const GameOrganizationInviteConstants = fn(11852);
 ({ GameOrganizationInviteJoinImpressionSteps: metroImportDefault, GameOrganizationCharacterMode: closure_8, GameOrganizationInviteAcceptStatus: closure_9 } = GameOrganizationInviteConstants);
-const onPress = fn(12618).closeGameOrganizationJoinModal;
+const onPress = fn(12620).closeGameOrganizationJoinModal;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5299);
@@ -37,7 +37,7 @@ export function AcceptStep(code) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

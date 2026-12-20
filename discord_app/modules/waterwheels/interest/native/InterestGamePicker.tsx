@@ -1,6 +1,6 @@
-// === Module 15626: InterestGamePicker ===
+// === Module 15629: InterestGamePicker ===
 
-// Module 15626 (InterestGamePicker)
+// Module 15629 (InterestGamePicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -16,11 +16,11 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6901 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7061 */;
 import useGame2 from "useGame" /* 9456 */;
-import useGameRecordsDefault from "useGameRecords" /* 15227 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 15615 */;
-import useInterestGameSearchDefault from "useInterestGameSearch" /* 15628 */;
-import InterestReviewGamesSheetDefault from "InterestReviewGamesSheet" /* 15629 */;
-import InterestGameTileDefault from "InterestGameTile" /* 15637 */;
+import useGameRecordsDefault from "useGameRecords" /* 15230 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 15618 */;
+import useInterestGameSearchDefault from "useInterestGameSearch" /* 15631 */;
+import InterestReviewGamesSheetDefault from "InterestReviewGamesSheet" /* 15632 */;
+import InterestGameTileDefault from "InterestGameTile" /* 15640 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -33,7 +33,7 @@ const useKeyboardIsOpenDefault = useKeyboardIsOpen;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, PixelRatio: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const InterestGamePickerConstants = fn(15614);
+const InterestGamePickerConstants = fn(15617);
 ({ FIRST_RUN_TRAY_ENTER: closure_10, FIRST_RUN_TRAY_EXIT: closure_11, FOOTER_BORDER_WIDTH: closure_12, GRID_GAP: map1, MAX_GRID_TILE_WIDTH: closure_14, MIN_GRID_COLUMNS: closure_15, MAX_SELECTIONS: closure_16, MIN_SELECTIONS: closure_17, SCREEN_HORIZONTAL_PADDING: closure_18, INTEREST_GAME_TRAY_HEIGHT: closure_19, TILE_ASPECT_RATIO: closure_20 } = InterestGamePickerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -162,7 +162,7 @@ export default function InterestGamePicker(catalog) {
       const obj2 = {};
       const merged = Object.assign(_undefined2);
       const merged1 = Object.assign(arg0);
-      obj2.sample_rate = c0(15615).COVER_LOAD_SAMPLE_RATE;
+      obj2.sample_rate = c0(15618).COVER_LOAD_SAMPLE_RATE;
       return c1(1259).track(constants.WATERWHEELS_INTEREST_COVER_LOADED, obj2);
     }, (arg0) => {
       const merged = Object.assign(_undefined2);
@@ -558,9 +558,9 @@ export default function InterestGamePicker(catalog) {
     if (!tmp49) {
       tmp60 = !tmp58;
     }
-    const tmp6ResultResult = tmp6(15623)(onRowSeen, tmp60, tmp75, bound);
+    const tmp6ResultResult = tmp6(15626)(onRowSeen, tmp60, tmp75, bound);
     closure_63 = tmp6ResultResult;
-    const tmp6Result = tmp6(15623);
+    const tmp6Result = tmp6(15626);
     const tmp83 = tmp6(7412)((arg0, arg1, arg2) => {
       let tmp = closure_43;
       if (!closure_43) {
@@ -573,7 +573,7 @@ export default function InterestGamePicker(catalog) {
         closure_63.onScroll(arg0, arg1);
       }
     });
-    const interestScrollHeader = tmp4(15624).useInterestScrollHeader(tmp83, sharedValue);
+    const interestScrollHeader = tmp4(15627).useInterestScrollHeader(tmp83, sharedValue);
     scrollY = interestScrollHeader.scrollY;
     if (tmp24) {
       let num8 = 0;
@@ -591,7 +591,7 @@ export default function InterestGamePicker(catalog) {
         sum2 = sum1 + num7;
       }
     }
-    const tmp4Result12 = tmp4(15624);
+    const tmp4Result12 = tmp4(15627);
     sharedValue1 = tmp4(1661).useSharedValue(0);
     const tmp4Result13 = tmp4(1661);
     const items21 = [sharedValue, stateFromStores, flag, sharedValue1, first1, sum1, tmp6(575)];
@@ -865,7 +865,7 @@ export default function InterestGamePicker(catalog) {
     const items34 = [ref3(onSearch, obj11), , ];
     const obj13 = { style: tmp11.navTitle, collapsable: false, children: null };
     const obj14 = { title, scrollY, collapseOffset: tmp20 };
-    obj13.children = ref3(tmp4(15624).InterestCompactTitle, obj14);
+    obj13.children = ref3(tmp4(15627).InterestCompactTitle, obj14);
     items34[1] = ref3(onSearch, obj13);
     const obj15 = {
       style: tmp11.navActions,
@@ -940,7 +940,7 @@ export default function InterestGamePicker(catalog) {
     const obj24 = { children: null };
     const obj25 = { style: tmp11.search, children: null };
     const obj26 = { scrollY, collapseOffset: tmp20 };
-    const items39 = [ref3(tmp6(15633), obj26), ];
+    const items39 = [ref3(tmp6(15636), obj26), ];
     const obj27 = { style: tmp11.searchField, children: null };
     const obj28 = { ref: ref1, grow: false, spellCheck: false, autoComplete: "off", textContentType: "none", importantForAutofill: "no", accessibilityLabel: null, onChange: null, onFocus: null, onBlur: null, onSubmitEditing: null, placeholder: null };
     const intl4 = tmp4(1114).intl;
@@ -1026,7 +1026,7 @@ export default function InterestGamePicker(catalog) {
               items = [, ];
               ({ screen: arr[0], tileWrapper: arr[1] } = closure_1_12);
               obj2.style = items;
-              const items1 = [closure_22(c1(15617), obj2), closure_22(c1(15634), { radius })];
+              const items1 = [closure_22(c1(15620), obj2), closure_22(c1(15637), { radius })];
               obj.children = items1;
               return c23(onSearch, obj, arg1);
             })
@@ -1038,7 +1038,7 @@ export default function InterestGamePicker(catalog) {
       }
       const items41 = [arr, ];
       const obj33 = { count: num3 * bound, columns: bound, sidePadding: result1, tileWidth: roundToNearestPixelResult1, columnGap: sum, radius: roundToNearestPixelResult };
-      items41[1] = tmp115(tmp6(15635), obj33);
+      items41[1] = tmp115(tmp6(15638), obj33);
       obj30.children = items41;
       tmp113Result = tmp113(tmp114, obj30);
     }
@@ -1131,7 +1131,7 @@ export default function InterestGamePicker(catalog) {
         setGridRevealed = tmp6ResultResult.setGridRevealed;
       }
       obj41.onRevealedChange = setGridRevealed;
-      const tmp6Result2 = tmp6(15636);
+      const tmp6Result2 = tmp6(15639);
       obj41.children = roundToNearestPixelResult1 > 0 && memo5.map((arr, index) => {
         closure_0 = index;
         let obj = {
@@ -1218,7 +1218,7 @@ export default function InterestGamePicker(catalog) {
       const obj43 = { pointerEvents: "none", style: null, children: null };
       const items47 = [tmp11.fade, animatedStyle1];
       obj43.style = items47;
-      obj43.children = tmp115(tmp6(15639), {});
+      obj43.children = tmp115(tmp6(15642), {});
       tmp115Result7 = tmp115(tmp6(1661).View, obj43);
     }
     items46[1] = tmp115Result7;
@@ -1308,7 +1308,7 @@ export default function InterestGamePicker(catalog) {
           }
         })
     };
-    obj52.children = ref3(tmp6(15640), obj54);
+    obj52.children = ref3(tmp6(15643), obj54);
     items50[1] = ref3(onSearch, obj52);
     obj45.children = items50;
     obj44.children = c23(onSearch, obj45);

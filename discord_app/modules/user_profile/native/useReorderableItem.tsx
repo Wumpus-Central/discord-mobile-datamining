@@ -1,6 +1,6 @@
-// === Module 15257: useReorderableItem ===
+// === Module 15260: useReorderableItem ===
 
-// Module 15257 (useReorderableItem)
+// Module 15260 (useReorderableItem)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
@@ -8,8 +8,8 @@ import HapticUtils from "HapticUtils" /* 5738 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import timingPresets from "timingPresets" /* 6763 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import ReorderUtils from "ReorderUtils" /* 15254 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15258 */;
+import ReorderUtils from "ReorderUtils" /* 15257 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15261 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

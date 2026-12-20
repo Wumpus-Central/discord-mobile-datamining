@@ -1,24 +1,24 @@
-// === Module 20232: LaunchPadSearchResults ===
+// === Module 20234: LaunchPadSearchResults ===
 
-// Module 20232 (LaunchPadSearchResults)
+// Module 20234 (LaunchPadSearchResults)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import GuildIconDefault from "GuildIcon" /* 6775 */;
 import transitionToGuild from "transitionToGuild" /* 9088 */;
 import sortByMatchScore from "sortByMatchScore" /* 9107 */;
-import RedesignCategory from "RedesignCategory" /* 18715 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19828 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19829 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19830 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19831 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20233 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20234 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20235 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 20236 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 20241 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20242 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20244 */;
+import RedesignCategory from "RedesignCategory" /* 18718 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19830 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19831 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19832 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19833 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20235 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20236 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20237 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 20238 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 20243 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20244 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20246 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;

@@ -8,7 +8,7 @@ import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5451 */;
 import matchPathCompat from "matchPathCompat" /* 5458 */;
 import RouteUtils from "RouteUtils" /* 5471 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16318 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16321 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5447 */;

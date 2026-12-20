@@ -1,6 +1,6 @@
-// === Module 15181: createSocialLayerStorefrontProductDetailsEmbed ===
+// === Module 15184: createSocialLayerStorefrontProductDetailsEmbed ===
 
-// Module 15181 (createSocialLayerStorefrontProductDetailsEmbed)
+// Module 15184 (createSocialLayerStorefrontProductDetailsEmbed)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
@@ -12,12 +12,12 @@ import StorefrontUtils from "StorefrontUtils" /* 7823 */;
 import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7827 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
 import _modDef8842 from "module_8842" /* 8842 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12188 */;
-import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12189 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13261 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13877 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15179 */;
-import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15180 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12190 */;
+import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12191 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13262 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13878 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15182 */;
+import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15183 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import UserProfileStore from "UserProfileStore" /* 7925 */;
 import WishlistStore from "WishlistStore" /* 8870 */;

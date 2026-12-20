@@ -1,6 +1,6 @@
-// === Module 12636: GameOrganizationBenefitsCarousel ===
+// === Module 12638: GameOrganizationBenefitsCarousel ===
 
-// Module 12636 (GameOrganizationBenefitsCarousel)
+// Module 12638 (GameOrganizationBenefitsCarousel)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -10,8 +10,8 @@ import Text_Text from "Text/Text" /* 5827 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import Card from "Card" /* 6926 */;
 import CarouselDefault from "Carousel" /* 10206 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12637 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12638 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12639 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12640 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -99,7 +99,7 @@ function BenefitsCarousel(cardWidth) {
     children: null
   };
   const tmp16 = _slicedToArray(noop.useState(0), 2);
-  const prop = cardWidth(12637).GAME_ORGANIZATION_BENEFITS;
+  const prop = cardWidth(12639).GAME_ORGANIZATION_BENEFITS;
   obj5.children = prop.map((key, index) => {
     const obj = { cardWidth, text: null, Illustration: null, isLast: null };
     const intl = util.intl;
@@ -139,12 +139,12 @@ function BenefitsCarousel(cardWidth) {
   obj4.children = items;
   const items5 = [c7(closure_5, obj4), ];
   let tmp20Result4 = null;
-  if (cardWidth(12637).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12639).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp20Result4 = null;
     if (tmp15 > 0) {
       tmp20Result4 = null;
       if (tmp17 > tmp15) {
-        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: tmp9(12637).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp5[0] };
+        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: tmp9(12639).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp5[0] };
         tmp20Result4 = tmp20(tmp9(1189).CarouselPagination, obj8);
       }
     }

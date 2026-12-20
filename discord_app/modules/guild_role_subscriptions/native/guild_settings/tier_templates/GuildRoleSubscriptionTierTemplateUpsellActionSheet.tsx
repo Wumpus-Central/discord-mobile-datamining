@@ -1,6 +1,6 @@
-// === Module 18862: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
+// === Module 18865: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
 
-// Module 18862 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 18865 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -18,7 +18,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ GuildSettingsSections: metroImportDefault, GuildSettingsSubsections: closure_8 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const src = { videoURI: "https://cdn.discordapp.com/assets/server-subscription-tier-template/upsell.mov" };

@@ -1,6 +1,6 @@
-// === Module 21238: InappropriateConversationsManager ===
+// === Module 21240: InappropriateConversationsManager ===
 
-// Module 21238 (InappropriateConversationsManager)
+// Module 21240 (InappropriateConversationsManager)
 import _modDef5593 from "module_5593" /* 5593 */;
 import SoundUtils from "SoundUtils" /* 11228 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

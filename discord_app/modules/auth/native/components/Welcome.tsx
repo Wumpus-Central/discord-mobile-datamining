@@ -1,6 +1,6 @@
-// === Module 18550: Welcome ===
+// === Module 18553: Welcome ===
 
-// Module 18550 (Welcome)
+// Module 18553 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,12 +13,12 @@ import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7393 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9836 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13942 */;
-import _modDef15174 from "module_15174" /* 15174 */;
-import _mod15549 from "module_15549" /* 15549 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18547 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13943 */;
+import _modDef15177 from "module_15177" /* 15177 */;
+import _mod15552 from "module_15552" /* 15552 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18550 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 18551 */;
+import AgeGateStore from "AgeGateStore" /* 18554 */;
 import ExperimentStore from "ExperimentStore" /* 5725 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6133 */;
 import UserRecord from "UserRecord" /* 1410 */;
@@ -89,7 +89,7 @@ function GuildTemplateCard(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.container, style];
   obj.style = items;
-  const obj2 = { source: _modDef15174 };
+  const obj2 = { source: _modDef15177 };
   const items1 = [closure_1_19(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.text, children: null };
   const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: null };
@@ -111,7 +111,7 @@ function Centerpiece(inlineButtons) {
   }
   const obj = { style: tmp4.centerpieceContainer, children: null };
   const obj2 = { alwaysBounceVertical: false, contentContainerStyle: tmp4.scrollViewContainer, children: null };
-  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15549 }), , ];
+  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15552 }), , ];
   const obj4 = { style: tmp4.header, lineClamp: null, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: null };
   let num = 2;
   if (tmp3) {

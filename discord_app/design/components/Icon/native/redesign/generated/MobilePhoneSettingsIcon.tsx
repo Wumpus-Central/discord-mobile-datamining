@@ -1,9 +1,9 @@
-// === Module 18064: MobilePhoneSettingsIcon ===
+// === Module 18067: MobilePhoneSettingsIcon ===
 
-// Module 18064 (MobilePhoneSettingsIcon)
+// Module 18067 (MobilePhoneSettingsIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod18065 from "module_18065" /* 18065 */;
+import _mod18068 from "module_18068" /* 18068 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MobilePhoneSettingsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18065, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18068, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

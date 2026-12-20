@@ -13,13 +13,13 @@ import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9194 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9200 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11194 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12144 */;
-import useSearchContext from "useSearchContext" /* 12223 */;
-import TrackingDefault from "Tracking" /* 12246 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13579 */;
-import IconActionButtonDefault from "IconActionButton" /* 14951 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 14962 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14964 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12146 */;
+import useSearchContext from "useSearchContext" /* 12225 */;
+import TrackingDefault from "Tracking" /* 12248 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13580 */;
+import IconActionButtonDefault from "IconActionButton" /* 14952 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 14963 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14965 */;
 import noop from "module_19" /* 19 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6232 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -85,6 +85,7 @@ function ChannelActionButtons(channel) {
     }
     const obj9 = {
       IconComponent: tmp5(tmp3[12]).ChatIcon,
+      iconSize: "md",
       onPress() {
           openChannelSecondaryViewChatDefault(channel.guild_id, channel.id);
         },
@@ -393,7 +394,7 @@ export default function ChannelActions(channelId) {
   const obj3 = { style: containerStyle, children: null };
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    let tmp4Result = closure_14(tmp(14963).ForumChannelCloseSearchButton, obj4);
+    let tmp4Result = closure_14(tmp(14964).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

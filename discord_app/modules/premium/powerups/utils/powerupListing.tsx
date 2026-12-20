@@ -1,6 +1,6 @@
-// === Module 13785: powerupListing ===
+// === Module 13786: powerupListing ===
 
-// Module 13785 (powerupListing)
+// Module 13786 (powerupListing)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8597 */;

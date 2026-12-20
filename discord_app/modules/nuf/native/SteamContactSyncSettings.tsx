@@ -1,6 +1,6 @@
-// === Module 15565: SteamContactSyncSettings ===
+// === Module 15568: SteamContactSyncSettings ===
 
-// Module 15565 (SteamContactSyncSettings)
+// Module 15568 (SteamContactSyncSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7757 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -19,7 +19,7 @@ let closure_9 = async function _saveSteamContactSyncSettings(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

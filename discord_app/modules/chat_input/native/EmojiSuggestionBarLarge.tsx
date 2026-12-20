@@ -1,13 +1,13 @@
-// === Module 13683: EmojiSuggestionBarLarge ===
+// === Module 13684: EmojiSuggestionBarLarge ===
 
-// Module 13683 (EmojiSuggestionBarLarge)
+// Module 13684 (EmojiSuggestionBarLarge)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import native from "native" /* 5332 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
 import EmojiPickerListRow from "EmojiPickerListRow" /* 11412 */;
 import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11434 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13684 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13685 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

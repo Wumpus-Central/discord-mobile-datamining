@@ -1,6 +1,6 @@
-// === Module 21058: CommunityRequirementSatisfiedForm ===
+// === Module 21060: CommunityRequirementSatisfiedForm ===
 
-// Module 21058 (CommunityRequirementSatisfiedForm)
+// Module 21060 (CommunityRequirementSatisfiedForm)
 import ToastUtils from "ToastUtils" /* 6017 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ let result = size.fileFinishedImporting("modules/public_guilds/native/components
 
 export default function CommunityRequirementSatisfiedForm(formSwitchDisabled) {
   formSwitchDisabled = formSwitchDisabled.formSwitchDisabled;
-  const enableCommunitySharedStyles = formSwitchDisabled(21048).useEnableCommunitySharedStyles();
+  const enableCommunitySharedStyles = formSwitchDisabled(21050).useEnableCommunitySharedStyles();
   const obj2 = { style: enableCommunitySharedStyles.communityRequirementSatisfiedFormWrapper, children: null };
   items = [formSwitchDisabled.children, ];
   let tmp6 = null;

@@ -1,7 +1,7 @@
-// === Module 18612: JankChatPanelReporter ===
+// === Module 18615: JankChatPanelReporter ===
 
-// Module 18612 (JankChatPanelReporter)
-import getJankScreenName from "getJankScreenName" /* 18613 */;
+// Module 18615 (JankChatPanelReporter)
+import getJankScreenName from "getJankScreenName" /* 18616 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,6 +22,6 @@ export default function JankChatPanelReporter(channelId) {
     ({ channelId, showCreateThread } = ref.current);
     return getJankScreenName.getChatPanelScreenName(channelId, showCreateThread);
   }, []);
-  const obj = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: callback, resolveClosedName: channelId(18613).getPanelListScreenName };
-  return jsx(showCreateThread(18616), { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: callback, resolveClosedName: channelId(18613).getPanelListScreenName });
+  const obj = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: callback, resolveClosedName: channelId(18616).getPanelListScreenName };
+  return jsx(showCreateThread(18619), { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: callback, resolveClosedName: channelId(18616).getPanelListScreenName });
 };

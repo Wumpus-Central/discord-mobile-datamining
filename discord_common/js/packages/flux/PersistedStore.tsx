@@ -9,7 +9,7 @@ import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 require = fn;
 let closure_3 = ["_state", "_version"];
 const Store = fn(506).Store;
-let closure_6 = { _state: "t", _version: "formatToPlainString" };
+let closure_6 = { _state: "fill", _version: "AnalyticEvents" };
 let c7 = null;
 const logger = new fn(4).Logger("PersistedStore");
 let c9 = false;
@@ -111,7 +111,7 @@ PersistedStore["clearAll"] = function clearAll(arg0) {
   if (null == PersistedStore._clearAllPromise) {
     const promise = new Promise((arg0) => {
       closure_0 = arg0;
-      requestIdleCallback(() => {
+      const fn = () => {
         PersistedStore.clearPersistQueue(closure_0);
         const allPersistKeys = PersistedStore.allPersistKeys;
         const item = allPersistKeys.forEach((item) => {
@@ -133,7 +133,13 @@ PersistedStore["clearAll"] = function clearAll(arg0) {
         });
         PersistedStore._clearAllPromise = null;
         closure_0();
-      }, { timeout: 500 });
+      };
+      if (typeof requestIdleCallback === "function") {
+        requestIdleCallback(fn, { timeout: 500 });
+      } else {
+        const _setTimeout = setTimeout;
+        const timerId = setTimeout(fn, 0);
+      }
     });
     PersistedStore._clearAllPromise = promise;
   }
@@ -169,9 +175,15 @@ PersistedStore["clearPersistQueue"] = function clearPersistQueue(arg0) {
       PersistedStore._writePromises.delete(index);
       const _writeResolvers = PersistedStore._writeResolvers;
       _writeResolvers.delete(index);
-      cancelIdleCallback(tmp2);
-      tmp(false);
+      let cancelIdleCallbackResult = globalThis;
+      if (typeof cancelIdleCallback === "function") {
+        cancelIdleCallbackResult = cancelIdleCallbackResult.cancelIdleCallback(tmp2);
+      } else {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(tmp2);
+      }
       const _writePromises = PersistedStore._writePromises;
+      tmp = tmp(false);
     }
   });
   PersistedStore._writePromises.clear();
@@ -314,8 +326,16 @@ prototype["asyncPersist"] = function asyncPersist() {
       if (null == value) {
         const promise = new Promise((arg0) => {
           closure_0 = arg0;
+          const tmp = closure_0 > 0 ? (() => self.throttledCallback(closure_0)) : (() => self.callback(closure_0));
           _writeResolvers = _writeResolvers._writeResolvers;
-          items = [arg0, requestIdleCallback(closure_0 > 0 ? (() => self.throttledCallback(closure_0)) : (() => self.callback(closure_0)), { timeout: 500 })];
+          items = [arg0, ];
+          if (typeof requestIdleCallback === "function") {
+            let idleCallback = requestIdleCallback(tmp, { timeout: 500 });
+          } else {
+            const _setTimeout = setTimeout;
+            idleCallback = setTimeout(tmp, 0);
+          }
+          items[1] = idleCallback;
           const result = _writeResolvers.set(persistKey, items);
         });
         let result = PersistedStore._writePromises.set(persistKey, promise);

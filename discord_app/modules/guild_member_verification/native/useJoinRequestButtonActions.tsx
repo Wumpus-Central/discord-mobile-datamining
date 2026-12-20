@@ -1,6 +1,6 @@
-// === Module 13914: useJoinRequestButtonActions ===
+// === Module 13915: useJoinRequestButtonActions ===
 
-// Module 13914 (useJoinRequestButtonActions)
+// Module 13915 (useJoinRequestButtonActions)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -44,7 +44,7 @@ export function useJoinRequestButtonActions(joinRequest, interviewChannelId, cal
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -169,7 +169,7 @@ export function useJoinRequestButtonActions(joinRequest, interviewChannelId, cal
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -259,8 +259,8 @@ export function useJoinRequestButtonActions(joinRequest, interviewChannelId, cal
       const _HermesInternal = HermesInternal;
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { joinRequest, onError, onDismiss };
-      obj.openLazy(asyncRequireImpl(13915, dependencyMap.paths), "RejectionReason-" + joinRequestId, obj2);
-      const tmp9 = asyncRequireImpl(13915, dependencyMap.paths);
+      obj.openLazy(asyncRequireImpl(13916, dependencyMap.paths), "RejectionReason-" + joinRequestId, obj2);
+      const tmp9 = asyncRequireImpl(13916, dependencyMap.paths);
     }
   }, items2);
   obj2.submitting = submitting;

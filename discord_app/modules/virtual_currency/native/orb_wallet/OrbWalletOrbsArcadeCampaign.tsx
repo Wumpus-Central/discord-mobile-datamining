@@ -1,11 +1,11 @@
-// === Module 17393: OrbWalletOrbsArcadeCampaign ===
+// === Module 17396: OrbWalletOrbsArcadeCampaign ===
 
-// Module 17393 (OrbWalletOrbsArcadeCampaign)
+// Module 17396 (OrbWalletOrbsArcadeCampaign)
 import initialize from "initialize" /* 504 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9801 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17394 */;
-import OrbsHoldoutExperiment2 from "OrbsHoldoutExperiment" /* 17395 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17397 */;
+import OrbsHoldoutExperiment2 from "OrbsHoldoutExperiment" /* 17398 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 require = fn;

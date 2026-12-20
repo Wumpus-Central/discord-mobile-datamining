@@ -1,6 +1,6 @@
-// === Module 19392: ConjureProjectMoreSheet ===
+// === Module 19395: ConjureProjectMoreSheet ===
 
-// Module 19392 (ConjureProjectMoreSheet)
+// Module 19395 (ConjureProjectMoreSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -9,10 +9,10 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import Text_Text from "Text/Text" /* 5827 */;
 import ConjureSettingsSheet from "ConjureSettingsSheet" /* 10942 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11141 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12691 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12709 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 14858 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19403 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12692 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12710 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 14859 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19406 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -99,7 +99,7 @@ function MoreRow(row) {
   }
 }
 const View = fn(17).View;
-const conjureDesignFeedbackStore = fn(19393);
+const conjureDesignFeedbackStore = fn(19396);
 ({ enterConjureDesignFeedback: closure_4, exitConjureDesignFeedback: hasOwnProperty, useConjureDesignFeedback: closure_6 } = conjureDesignFeedbackStore);
 const ConjureProjectStore = fn(5453);
 ({ canPublishProject: metroImportDefault, canRemixProject: closure_8 } = ConjureProjectStore);

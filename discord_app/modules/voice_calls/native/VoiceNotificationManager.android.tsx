@@ -1,9 +1,9 @@
-// === Module 16705: VoiceNotificationManager ===
+// === Module 16708: VoiceNotificationManager ===
 
-// Module 16705 (VoiceNotificationManager)
+// Module 16708 (VoiceNotificationManager)
 import nativeDefault from "native" /* 575 */;
 import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11353 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14777 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14778 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -182,7 +182,7 @@ class VoiceNotificationManager {
           obj.icon = stringResult1;
           obj.color = callIcon;
           const obj5 = obj2(5924);
-          obj.acquireWifiLock = obj2(16706).shouldAcquireCallWifiLock();
+          obj.acquireWifiLock = obj2(16709).shouldAcquireCallWifiLock();
           intl3 = tmp23(1114).intl;
           stringResult1 = intl3.string(obj2(1114).t["6vrfgt"]);
           obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
@@ -191,7 +191,7 @@ class VoiceNotificationManager {
           tmp16 = tmp16(11353);
           updateServiceHandler = tmp16.updateServiceHandler;
           updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-          const tmp23Result = obj2(16706);
+          const tmp23Result = obj2(16709);
         } else {
           obj2 = ForegroundServiceManagerDefault;
           obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);
@@ -225,8 +225,8 @@ prototype["getCallIcon"] = function getCallIcon(channel) {
   if (null != guild) {
     let channelIconURL = React5(guild, 128);
   } else {
-    channelIconURL = obj2(15165).getChannelIconURL(channel, 128);
-    const obj = obj2(15165);
+    channelIconURL = obj2(15168).getChannelIconURL(channel, 128);
+    const obj = obj2(15168);
   }
   let tmp6 = channelIconURL;
   if (typeof channelIconURL === "number") {
@@ -400,7 +400,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       obj.icon = stringResult1;
       obj.color = callIcon;
       const obj5 = obj2(5924);
-      obj.acquireWifiLock = obj2(16706).shouldAcquireCallWifiLock();
+      obj.acquireWifiLock = obj2(16709).shouldAcquireCallWifiLock();
       intl3 = tmp23(1114).intl;
       stringResult1 = intl3.string(obj2(1114).t["6vrfgt"]);
       obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
@@ -409,7 +409,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       tmp16 = tmp16(11353);
       updateServiceHandler = tmp16.updateServiceHandler;
       updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-      const tmp23Result = obj2(16706);
+      const tmp23Result = obj2(16709);
     } else {
       obj2 = ForegroundServiceManagerDefault;
       obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);

@@ -1,6 +1,6 @@
-// === Module 15229: SuggestedGameHooks ===
+// === Module 15232: SuggestedGameHooks ===
 
-// Module 15229 (SuggestedGameHooks)
+// Module 15232 (SuggestedGameHooks)
 import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,10 +1,10 @@
-// === Module 17396: ControllerSpotIllustration ===
+// === Module 17399: ControllerSpotIllustration ===
 
-// Module 17396 (ControllerSpotIllustration)
+// Module 17399 (ControllerSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef17397 from "module_17397" /* 17397 */;
-import _modDef17398 from "module_17398" /* 17398 */;
-import _modDef17399 from "module_17399" /* 17399 */;
+import _modDef17400 from "module_17400" /* 17400 */;
+import _modDef17401 from "module_17401" /* 17401 */;
+import _modDef17402 from "module_17402" /* 17402 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class ControllerSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17397 }, 3: null };
-let obj2 = { uri: _modDef17397 };
-obj[2] = { uri: _modDef17398 };
-const obj3 = { uri: _modDef17398 };
-obj[3] = { uri: _modDef17399 };
+let obj = { 1: null, 2: { uri: _modDef17400 }, 3: null };
+let obj2 = { uri: _modDef17400 };
+obj[2] = { uri: _modDef17401 };
+const obj3 = { uri: _modDef17401 };
+obj[3] = { uri: _modDef17402 };
 ControllerSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerSpotIllustration.native.tsx");

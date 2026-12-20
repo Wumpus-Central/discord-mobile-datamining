@@ -1,6 +1,6 @@
-// === Module 13565: GuildOnboardingHomeActionCreators ===
+// === Module 13566: GuildOnboardingHomeActionCreators ===
 
-// Module 13565 (GuildOnboardingHomeActionCreators)
+// Module 13566 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -47,7 +47,7 @@ let closure_11 = async function _fetchNewMemberActions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

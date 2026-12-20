@@ -1,9 +1,9 @@
-// === Module 21166: useArchiveOrDelete ===
+// === Module 21168: useArchiveOrDelete ===
 
-// Module 21166 (useArchiveOrDelete)
+// Module 21168 (useArchiveOrDelete)
 import util from "util" /* 1114 */;
 import ToastUtilsAll from "ToastUtils" /* 6017 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17710 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17713 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -31,7 +31,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

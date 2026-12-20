@@ -1,10 +1,10 @@
-// === Module 19715: createConjureProjectFromPrompt ===
+// === Module 19717: createConjureProjectFromPrompt ===
 
-// Module 19715 (createConjureProjectFromPrompt)
+// Module 19717 (createConjureProjectFromPrompt)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19716 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19718 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

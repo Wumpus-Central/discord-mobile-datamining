@@ -1,6 +1,6 @@
-// === Module 18818: GuildMemberDashChannelRow ===
+// === Module 18821: GuildMemberDashChannelRow ===
 
-// Module 18818 (GuildMemberDashChannelRow)
+// Module 18821 (GuildMemberDashChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
@@ -27,7 +27,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   const tmp = closure_8();
   const id = guild.id;
-  let num = id(18819).useSubmittedGuildJoinRequestTotal({ guildId: id });
+  let num = id(18822).useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
   }
@@ -44,10 +44,10 @@ export default function GuildMemberDashChannelRow(arg0) {
   const callback = noop.useCallback(() => {
     router_utils.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13627).ChannelModes;
+  const ChannelModes = tmp2(13628).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
   let obj2 = { onPress: callback, style: tmp.container, accessible: true, accessibilityLabel: null, accessibilityState: null, mode: null, name: null, icon: null, channelInfo: null };
-  let obj = id(18819);
+  let obj = id(18822);
   const intl = tmp2(1114).intl;
   obj2.accessibilityLabel = intl.string(id(1114).t["9Oq93m"]);
   obj2.accessibilityState = { selected };
@@ -56,9 +56,9 @@ export default function GuildMemberDashChannelRow(arg0) {
   const intl2 = tmp2(1114).intl;
   obj3.name = intl2.string(id(1114).t["9Oq93m"]);
   obj3.mode = tmp7;
-  obj2.name = jsx(id(13627).BaseChannelName, { name: null, mode: null });
-  const tmp9 = hasItem(13627);
-  obj2.icon = jsx(id(13627).BaseChannelIcon, { mode: tmp7, IconComponent: id(6881).GroupIcon });
+  obj2.name = jsx(id(13628).BaseChannelName, { name: null, mode: null });
+  const tmp9 = hasItem(13628);
+  obj2.icon = jsx(id(13628).BaseChannelIcon, { mode: tmp7, IconComponent: id(6881).GroupIcon });
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: null };

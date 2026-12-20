@@ -1,13 +1,13 @@
-// === Module 20493: executeRunnable ===
+// === Module 20495: executeRunnable ===
 
-// Module 20493 (executeRunnable)
+// Module 20495 (executeRunnable)
 import LoggerDefault from "Logger" /* 3 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11354 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15918 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15921 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
-const NativeAppStartup = fn(20494);
+const NativeAppStartup = fn(20496);
 ({ init: hasOwnProperty, applicationReady: closure_6 } = NativeAppStartup);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_startup/native/executeRunnable.tsx");

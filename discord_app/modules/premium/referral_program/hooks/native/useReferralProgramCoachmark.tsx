@@ -1,10 +1,10 @@
-// === Module 19977: useReferralProgramCoachmark ===
+// === Module 19979: useReferralProgramCoachmark ===
 
-// Module 19977 (useReferralProgramCoachmark)
+// Module 19979 (useReferralProgramCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import _modDef19978 from "module_19978" /* 19978 */;
+import _modDef19980 from "module_19980" /* 19980 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,13 +14,13 @@ require = fn;
 function ReferralProgramCoachmarkImg() {
   const tmp = closure_9();
   const obj = { style: tmp.coachmarkImageContainer, children: null };
-  const obj2 = { source: _modDef19978, style: tmp.coachmarkImage };
-  obj.children = jsx(FastImageDefault, { source: _modDef19978, style: tmp.coachmarkImage });
+  const obj2 = { source: _modDef19980, style: tmp.coachmarkImage };
+  obj.children = jsx(FastImageDefault, { source: _modDef19980, style: tmp.coachmarkImage });
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_9 = createStyles.createStyles({ coachmarkImageContainer: { alignItems: "center", justifyContent: "center" }, coachmarkImage: { width: 200, height: 112 } });

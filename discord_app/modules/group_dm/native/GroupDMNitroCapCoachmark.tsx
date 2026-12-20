@@ -1,6 +1,6 @@
-// === Module 14978: GroupDMNitroCapCoachmark ===
+// === Module 14979: GroupDMNitroCapCoachmark ===
 
-// Module 14978 (GroupDMNitroCapCoachmark)
+// Module 14979 (GroupDMNitroCapCoachmark)
 import util from "util" /* 1114 */;
 import _modDef11176 from "module_11176" /* 11176 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -8,8 +8,8 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(12480).MAX_GROUP_DM_NITRO_PARTICIPANTS;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+let closure_6 = fn(12482).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/native/GroupDMNitroCapCoachmark.tsx");
@@ -20,8 +20,8 @@ export default function GroupDMNitroCapCoachmark(channelId) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   const ref = noop.useRef(null);
-  const groupDMNitroAudience = channelId(12478).useGroupDMNitroAudience();
-  const obj2 = channelId(12478);
+  const groupDMNitroAudience = channelId(12480).useGroupDMNitroAudience();
+  const obj2 = channelId(12480);
   channelId(9797);
   if (obj3.useConfig({ location: _location }).enabled) {
     if ("entitled" === groupDMNitroAudience) {
@@ -46,7 +46,7 @@ export default function GroupDMNitroCapCoachmark(channelId) {
       obj.buttonLabel = intl3.string(util.t.yZOtoD);
       obj.buttonIcon = _modDef11176;
       obj.onButtonPress = function onButtonPress() {
-        _location(12477)(channelId, closure_1_1);
+        _location(12479)(channelId, closure_1_1);
         dependencyMap(constants.TAKE_ACTION);
       };
       return obj;
@@ -55,5 +55,5 @@ export default function GroupDMNitroCapCoachmark(channelId) {
     const obj4 = { ref, collapsable: false, children: channelId.children };
     return <View ref={ref} collapsable={false}>{channelId.children}</View>;
   }
-  obj3 = _location(12483);
+  obj3 = _location(12485);
 };

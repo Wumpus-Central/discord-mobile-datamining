@@ -1,6 +1,6 @@
-// === Module 19301: StandaloneChannelScreen ===
+// === Module 19304: StandaloneChannelScreen ===
 
-// Module 19301 (StandaloneChannelScreen)
+// Module 19304 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9168 */;
@@ -13,7 +13,7 @@ function Header(channelId) {
   ({ screenIndex, guildId } = channelId);
   const frame = channelId.frame;
   ({ showCreateThread, onBackPress } = channelId);
-  ({ isNavigationScreen, isBackEnabled, measureNavigationTTI } = channelId);
+  ({ isNavigationScreen, isBackEnabled, measureNavigationTTI, hideBottomBorder } = channelId);
   let tmp = closure_15();
   const headerWrapper = tmp;
   const top = guildId(frame[9])().top;
@@ -88,27 +88,32 @@ function Header(channelId) {
           return application_id(PressableNavigatorBackIcon.PressableNavigatorBackIcon, obj);
         }
     };
-    let tmp11Result2 = closure_12(tmp4(tmp3[16]).ContextMenu, obj4);
+    let tmp11Result3 = closure_12(tmp4(tmp3[16]).ContextMenu, obj4);
     let tmp11 = closure_12;
   } else {
     const obj5 = { onPress: onBackPress };
-    tmp11Result2 = closure_12(tmp4(tmp3[17]).PressableNavigatorBackIcon, obj5);
+    tmp11Result3 = closure_12(tmp4(tmp3[17]).PressableNavigatorBackIcon, obj5);
     tmp11 = closure_12;
   }
-  const items5 = [tmp11(headerWrapper, { style: tmp.headerBottomBorder }), ];
+  let tmp11Result = null;
+  if (!hideBottomBorder) {
+    const obj6 = { style: tmp.headerBottomBorder };
+    tmp11Result = tmp11(headerWrapper, obj6);
+  }
+  const items5 = [tmp11Result, ];
   if (!isBackEnabled) {
     const obj7 = { style: tmp.spacer };
-    tmp11Result2 = tmp11(tmp14, obj7);
+    tmp11Result3 = tmp11(headerWrapper, obj7);
   }
-  const items6 = [tmp11Result2, , , ];
-  let tmp11Result = null;
+  const items6 = [tmp11Result3, , , ];
+  let tmp11Result4 = null;
   if (!showCreateThread) {
     const obj8 = { channelId };
-    tmp11Result = tmp11(tmp4(tmp3[19]).PinotMemberNoticeHeaderArrow, obj8);
+    tmp11Result4 = tmp11(tmp4(tmp3[19]).PinotMemberNoticeHeaderArrow, obj8);
   }
   const obj9 = { children: null };
   const obj10 = { children: null };
-  items6[1] = tmp11Result;
+  items6[1] = tmp11Result4;
   items6[2] = tmp11(guildId(frame[20]), { channelId, isNavigationScreen, screenIndex, showCreateThread });
   items6[3] = tmp11(guildId(frame[21]), { containerStyle: tmp.actions, channelId, screenIndex, showCreateThread });
   obj10.children = items6;
@@ -117,13 +122,13 @@ function Header(channelId) {
   const tmp12Result = closure_13(closure_14, obj9);
   if (measureNavigationTTI) {
     const obj12 = { name: "channel_header", tracking: "include", style: memo, children: tmp12Result };
-    let tmp11Result3 = tmp11(tmp4(tmp3[22]).NavTTIView, obj12);
+    let tmp11Result5 = tmp11(tmp4(tmp3[22]).NavTTIView, obj12);
   } else {
     const obj13 = { style: memo, children: tmp12Result };
-    tmp11Result3 = tmp11(tmp14, obj13);
+    tmp11Result5 = tmp11(headerWrapper, obj13);
   }
   const obj14 = { children: null };
-  const items7 = [tmp11Result3, frame];
+  const items7 = [tmp11Result5, frame];
   obj14.children = items7;
   return closure_13(closure_14, obj14);
 }
@@ -238,87 +243,128 @@ export default noop.memo(function StandaloneChannelScreen(frame) {
   if (stateFromStores != null) {
     type = stateFromStores.type;
   }
-  const tmp2Result5 = channelId(frame[30]);
-  let tmp20 = null;
-  if (type === constants.GUILD_APP || null != dMAppChannelApplicationId) {
-    tmp20 = channelId;
+  let tmp20 = type === constants.GUILD_APP;
+  if (!tmp20) {
+    tmp20 = null != dMAppChannelApplicationId;
   }
-  const dismissChannelSecondaryViewChatOnFrameDeepLink = channelId(frame[31]).useDismissChannelSecondaryViewChatOnFrameDeepLink(tmp20);
+  const tmp19 = constants;
+  const tmp2Result5 = channelId(frame[30]);
+  let tmp21 = null;
+  if (tmp20) {
+    tmp21 = channelId;
+  }
+  const dismissChannelSecondaryViewChatOnFrameDeepLink = channelId(frame[31]).useDismissChannelSecondaryViewChatOnFrameDeepLink(tmp21);
   if (null != channelId) {
     if (null != guildId) {
       if (channelId !== StaticChannelRoute.ROLE_SUBSCRIPTIONS) {
         if (!needSubscriptionToAccess) {
           if (channelId === StaticChannelRoute.GUILD_HOME) {
             const obj5 = { style: memo, children: null };
-            const obj6 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: false };
-            const items4 = [closure_12(Header, obj6), ];
-            const obj7 = { style: contentContainer, children: null };
-            let tmp45Result = null;
-            if (canSeeOnboardingHome) {
-              const obj8 = { guildId };
-              tmp45Result = closure_12(isNavigationScreen(tmp3[36]), obj8);
+            const obj6 = {};
+            let flag7 = obj6.measureNavigationTTI;
+            if (flag7 === undefined) {
+              flag7 = false;
             }
-            const items5 = [tmp45Result, closure_12(isNavigationScreen(tmp3[35]), {})];
-            obj7.children = items5;
-            items4[1] = closure_13(navigation, obj7);
+            let flag8 = obj6.hideBottomBorder;
+            if (flag8 === undefined) {
+              flag8 = false;
+            }
+            const obj7 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: flag7, hideBottomBorder: flag8 };
+            const items4 = [closure_12(Header, obj7), ];
+            const obj8 = { style: contentContainer, children: null };
+            let tmp46Result = null;
+            if (canSeeOnboardingHome) {
+              const obj9 = { guildId };
+              tmp46Result = closure_12(isNavigationScreen(tmp3[36]), obj9);
+            }
+            const items5 = [tmp46Result, closure_12(isNavigationScreen(tmp3[35]), {})];
+            obj8.children = items5;
+            items4[1] = closure_13(navigation, obj8);
             obj5.children = items4;
             return closure_13(navigation, obj5);
           } else if (channelId === StaticChannelRoute.MEMBER_SAFETY) {
-            const obj9 = { style: tmp.container, children: null };
+            const obj10 = { style: tmp.container, children: null };
             const items6 = [closure_12(isNavigationScreen(tmp3[33]), { absolute: true }), , ];
-            const obj10 = { guildId };
-            items6[1] = closure_12(isNavigationScreen(tmp3[37]), obj10);
+            const obj11 = { guildId };
+            items6[1] = closure_12(isNavigationScreen(tmp3[37]), obj11);
             items6[2] = closure_12(isNavigationScreen(tmp3[35]), {});
-            obj9.children = items6;
-            return closure_13(navigation, obj9);
+            obj10.children = items6;
+            return closure_13(navigation, obj10);
           } else if (channelId === StaticChannelRoute.CONJURE_PROJECT) {
-            const obj11 = { guildId, projectId: subRouteId, inline: true, onBack: null };
-            let tmp38;
+            const obj12 = { guildId, projectId: subRouteId, inline: true, onBack: null };
+            let tmp39;
             if (tmp14) {
-              tmp38 = callback;
+              tmp39 = callback;
             }
-            obj11.onBack = tmp38;
+            obj12.onBack = tmp39;
             if (subRouteId == null) {
               subRouteId = "";
             }
             const _HermesInternal = HermesInternal;
-            return closure_12(isNavigationScreen(tmp3[38]), obj11, "" + guildId + ":" + subRouteId);
+            return closure_12(isNavigationScreen(tmp3[38]), obj12, "" + guildId + ":" + subRouteId);
           } else if (showCreateThread) {
-            const obj12 = { style: contentContainer, children: null };
-            const obj13 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: false };
-            const items7 = [closure_12(Header, obj13), ];
-            const obj14 = { channelId, screenIndex };
-            items7[1] = closure_12(channelId(tmp3[39]).CreateThreadView, obj14);
-            obj12.children = items7;
-            return closure_13(navigation, obj12);
+            const obj13 = { style: contentContainer, children: null };
+            const obj14 = {};
+            let flag5 = obj14.measureNavigationTTI;
+            if (flag5 === undefined) {
+              flag5 = false;
+            }
+            let flag6 = obj14.hideBottomBorder;
+            if (flag6 === undefined) {
+              flag6 = false;
+            }
+            const obj15 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: flag5, hideBottomBorder: flag6 };
+            const items7 = [closure_12(Header, obj15), ];
+            const obj16 = { channelId, screenIndex };
+            items7[1] = closure_12(channelId(tmp3[39]).CreateThreadView, obj16);
+            obj13.children = items7;
+            return closure_13(navigation, obj13);
           } else {
             if (null != stateFromStores) {
-              if (tmp19) {
-                const obj15 = { style: memo, children: null };
-                const obj16 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: false };
-                const items8 = [closure_12(Header, obj16), ];
-                const obj17 = { style: contentContainer, children: null };
-                const obj18 = { channel: stateFromStores };
-                obj17.children = closure_12(isNavigationScreen(tmp3[40]), obj18);
-                items8[1] = closure_12(navigation, obj17);
-                obj15.children = items8;
-                return closure_13(navigation, obj15);
+              if (tmp20) {
+                const obj17 = { style: memo, children: null };
+                const obj18 = { hideBottomBorder: stateFromStores.type === tmp19.GUILD_APP };
+                let flag3 = obj18.measureNavigationTTI;
+                if (flag3 === undefined) {
+                  flag3 = false;
+                }
+                let flag4 = obj18.hideBottomBorder;
+                if (flag4 === undefined) {
+                  flag4 = false;
+                }
+                const obj19 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: flag3, hideBottomBorder: flag4 };
+                const items8 = [closure_12(Header, obj19), ];
+                const obj20 = { style: contentContainer, children: null };
+                const obj21 = { channel: stateFromStores };
+                obj20.children = closure_12(isNavigationScreen(tmp3[40]), obj21);
+                items8[1] = closure_12(navigation, obj20);
+                obj17.children = items8;
+                return closure_13(navigation, obj17);
               }
             }
-            const obj19 = { children: null };
-            const obj20 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: true };
-            const items9 = [closure_12(Header, obj20), ];
-            const obj21 = { name: "chat_container", tracking: "include", style: contentContainer, children: null };
-            const obj22 = { guildId, channelId, isActive: frame.isActive, chatInputRef: ref, screenIndex };
-            obj21.children = closure_12(isNavigationScreen(tmp3[41]), obj22);
-            items9[1] = closure_12(channelId(tmp3[22]).NavTTIView, obj21);
-            obj19.children = items9;
-            const tmp26 = closure_13(closure_14, obj19);
+            const obj22 = { measureNavigationTTI: true };
+            let flag = obj22.measureNavigationTTI;
+            if (flag === undefined) {
+              flag = false;
+            }
+            let flag2 = obj22.hideBottomBorder;
+            if (flag2 === undefined) {
+              flag2 = false;
+            }
+            const obj23 = { children: null };
+            const obj24 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: flag, hideBottomBorder: flag2 };
+            const items9 = [closure_12(Header, obj24), ];
+            const obj25 = { name: "chat_container", tracking: "include", style: contentContainer, children: null };
+            const obj26 = { guildId, channelId, isActive: frame.isActive, chatInputRef: ref, screenIndex };
+            obj25.children = closure_12(isNavigationScreen(tmp3[41]), obj26);
+            items9[1] = closure_12(channelId(tmp3[22]).NavTTIView, obj25);
+            obj23.children = items9;
+            const tmp23Result = closure_13(closure_14, obj23);
             if (isSwipeToMemberListEnabled) {
-              const obj23 = { style: memo, channelId, isNavigationTTIVisible, screenIndex, isBackEnabled: tmp14, children: tmp26 };
-              let tmp24Result = closure_12(isNavigationScreen(tmp3[42]), obj23);
+              const obj27 = { style: memo, channelId, isNavigationTTIVisible, screenIndex, isBackEnabled: tmp14, children: tmp23Result };
+              let tmp25Result = closure_12(isNavigationScreen(tmp3[42]), obj27);
             } else {
-              const obj24 = {
+              const obj28 = {
                 name: "channel_screen",
                 navigationKey: channelId,
                 definition: channelId(tmp3[44]).CHANNEL_NAVIGATION_TTI,
@@ -332,41 +378,50 @@ export default noop.memo(function StandaloneChannelScreen(frame) {
                               }
                             },
                 style: memo,
-                children: tmp26
+                children: tmp23Result
               };
-              tmp24Result = closure_12(channelId(tmp3[43]).NavTTISurfaceProvider, obj24);
+              tmp25Result = closure_12(channelId(tmp3[43]).NavTTISurfaceProvider, obj28);
             }
-            return tmp24Result;
+            return tmp25Result;
           }
         }
       }
-      const obj25 = { style: memo, children: null };
-      const obj26 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: false };
-      const items10 = [closure_12(Header, obj26), ];
-      const obj27 = { style: contentContainer, children: null };
-      const items11 = [closure_12(isNavigationScreen(tmp3[33]), { absolute: true }), , ];
-      const obj28 = { guildId, gatedChannelId: null };
-      let tmp53;
-      if (needSubscriptionToAccess) {
-        tmp53 = channelId;
+      const obj29 = { style: memo, children: null };
+      const obj30 = {};
+      let flag9 = obj30.measureNavigationTTI;
+      if (flag9 === undefined) {
+        flag9 = false;
       }
-      obj28.gatedChannelId = tmp53;
-      items11[1] = closure_12(isNavigationScreen(tmp3[34]), obj28);
+      let flag10 = obj30.hideBottomBorder;
+      if (flag10 === undefined) {
+        flag10 = false;
+      }
+      const obj31 = { channelId, frame, guildId, isNavigationScreen, screenIndex, showCreateThread, isBackEnabled: tmp14, onBackPress: callback, measureNavigationTTI: flag9, hideBottomBorder: flag10 };
+      const items10 = [closure_12(Header, obj31), ];
+      const obj32 = { style: contentContainer, children: null };
+      const items11 = [closure_12(isNavigationScreen(tmp3[33]), { absolute: true }), , ];
+      const obj33 = { guildId, gatedChannelId: null };
+      let tmp54;
+      if (needSubscriptionToAccess) {
+        tmp54 = channelId;
+      }
+      obj33.gatedChannelId = tmp54;
+      items11[1] = closure_12(isNavigationScreen(tmp3[34]), obj33);
       items11[2] = closure_12(isNavigationScreen(tmp3[35]), {});
-      obj27.children = items11;
-      items10[1] = closure_13(navigation, obj27);
-      obj25.children = items10;
-      return closure_13(navigation, obj25);
+      obj32.children = items11;
+      items10[1] = closure_13(navigation, obj32);
+      obj29.children = items10;
+      return closure_13(navigation, obj29);
     }
   }
-  const obj29 = { style: null, children: null };
+  const obj34 = { style: null, children: null };
   const items12 = [memo, tmp.containerEmpty];
-  obj29.style = items12;
-  const obj30 = { title: null, body: null };
+  obj34.style = items12;
+  const obj35 = { title: null, body: null };
   const intl = channelId(tmp3[14]).intl;
-  obj30.title = intl.string(channelId(frame[14]).t.ai6Lbr);
+  obj35.title = intl.string(channelId(frame[14]).t.ai6Lbr);
   const intl2 = channelId(tmp3[14]).intl;
-  obj30.body = intl2.string(channelId(frame[14]).t["LTr+x9"]);
-  obj29.children = closure_12(channelId(frame[32]).EmptyState, obj30);
-  return closure_12(navigation, obj29);
+  obj35.body = intl2.string(channelId(frame[14]).t["LTr+x9"]);
+  obj34.children = closure_12(channelId(frame[32]).EmptyState, obj35);
+  return closure_12(navigation, obj34);
 });

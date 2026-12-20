@@ -1,6 +1,6 @@
-// === Module 14326: useGiftCardMobileConsumptionHalfsheet ===
+// === Module 14327: useGiftCardMobileConsumptionHalfsheet ===
 
-// Module 14326 (useGiftCardMobileConsumptionHalfsheet)
+// Module 14327 (useGiftCardMobileConsumptionHalfsheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
@@ -8,11 +8,11 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6058 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WalletBalanceStore from "WalletBalanceStore" /* 14327 */;
+import WalletBalanceStore from "WalletBalanceStore" /* 14328 */;
 import PaymentSourceStore from "PaymentSourceStore" /* 2184 */;
 
 require = fn;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const PaymentSourceTypes = fn(1082).PaymentSourceTypes;
 const GiftCardMobileConsumptionActionSheet = "GiftCardMobileConsumptionActionSheet";
 let obj = { Idle: "idle", Opening: "opening", Opened: "opened" };
@@ -21,8 +21,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkout/native/useGiftCardMobileConsumptionHalfsheet.tsx");
 
 export function useGiftCardMobileConsumptionHalfsheet() {
-  enabled = enabled(14328).useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
-  obj = enabled(14328);
+  enabled = enabled(14329).useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
+  obj = enabled(14329);
   let tmp = enabled;
   items = [markAsDismissed];
   let items1 = [enabled];
@@ -126,7 +126,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
         c0 = false;
         obj = DispatcherDefault;
         const subscription = obj.subscribe("SHOW_ACTION_SHEET", handleShow);
-        const promise = asyncRequireImpl(14329, dependencyMap.paths);
+        const promise = asyncRequireImpl(14330, dependencyMap.paths);
         promise.catch(() => {
           let tmp = c0;
           if (!c0) {

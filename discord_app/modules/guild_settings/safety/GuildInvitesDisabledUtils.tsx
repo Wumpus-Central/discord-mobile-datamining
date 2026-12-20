@@ -1,6 +1,6 @@
-// === Module 13619: GuildInvitesDisabledUtils ===
+// === Module 13620: GuildInvitesDisabledUtils ===
 
-// Module 13619 (GuildInvitesDisabledUtils)
+// Module 13620 (GuildInvitesDisabledUtils)
 import GuildIncidentsStore from "GuildIncidentsStore" /* 11202 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 

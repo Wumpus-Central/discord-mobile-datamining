@@ -1,8 +1,8 @@
-// === Module 12164: UserProfileEmbedFrameFetches ===
+// === Module 12166: UserProfileEmbedFrameFetches ===
 
-// Module 12164 (UserProfileEmbedFrameFetches)
+// Module 12166 (UserProfileEmbedFrameFetches)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12162 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12164 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
 
@@ -18,7 +18,7 @@ let closure_4 = async function _fetchUnloadedFrame(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -52,7 +52,7 @@ let closure_4 = async function _fetchUnloadedFrame(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp7) {
       c1 = tmp;
       throw tmp7;
@@ -108,7 +108,7 @@ prototype["fetchInTurn"] = function fetchInTurn(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 19466: useConjureCollaboratorSettings ===
+// === Module 19468: useConjureCollaboratorSettings ===
 
-// Module 19466 (useConjureCollaboratorSettings)
+// Module 19468 (useConjureCollaboratorSettings)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -35,7 +35,7 @@ let closure_10 = async function _saveRoleChange(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -239,7 +239,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -284,7 +284,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             set.delete(closure_0);
             callback(false);
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp35) {
           closure_2 = tmp35;
@@ -341,7 +341,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

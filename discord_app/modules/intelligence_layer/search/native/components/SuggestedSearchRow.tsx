@@ -1,17 +1,17 @@
-// === Module 19866: SuggestedSearchRow ===
+// === Module 19868: SuggestedSearchRow ===
 
-// Module 19866 (SuggestedSearchRow)
+// Module 19868 (SuggestedSearchRow)
 import nativeDefault from "native" /* 575 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12224 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12247 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12254 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12255 */;
-import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 12274 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12226 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12249 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12256 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12257 */;
+import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 12276 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const SmartSearchConstants = fn(12226);
+const SmartSearchConstants = fn(12228);
 ({ SUGGESTED_SEARCHES_WINDOW_SIZE: hasOwnProperty, SUGGESTED_SEARCH_COMPACT_LABEL_HEIGHT } = SmartSearchConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);

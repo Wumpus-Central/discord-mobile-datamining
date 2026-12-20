@@ -1,6 +1,6 @@
-// === Module 14875: ConjureProjectGroupList ===
+// === Module 14876: ConjureProjectGroupList ===
 
-// Module 14875 (ConjureProjectGroupList)
+// Module 14876 (ConjureProjectGroupList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
@@ -16,9 +16,9 @@ import native from "native" /* 9245 */;
 import openConjureProject from "openConjureProject" /* 11106 */;
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11107 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11141 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13255 */;
-import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14868 */;
-import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14877 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13256 */;
+import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14869 */;
+import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14878 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
@@ -189,8 +189,8 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     hideServer = false;
   }
   let tmp = closure_11();
-  const conjureHomeProjectState = project(14858).useConjureHomeProjectState(project.id);
-  let obj = project(14858);
+  const conjureHomeProjectState = project(14859).useConjureHomeProjectState(project.id);
+  let obj = project(14859);
   items = [ConjurePublishStatusStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(items, () => {
@@ -205,9 +205,9 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     return publishState;
   }, items1);
   let obj2 = project(504);
-  let result = project(14858).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj3 = project(14858);
-  const conjureProjectShareTargetDetails = project(14876).useConjureProjectShareTargetDetails(project);
+  let result = project(14859).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
+  let obj3 = project(14859);
+  const conjureProjectShareTargetDetails = project(14877).useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     let tmp10 = conjureProjectShareTargetDetails;
   } else {
@@ -217,8 +217,8 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     }
     tmp10 = null;
   }
-  let obj4 = project(14876);
-  let result1 = project(14858).conjureProjectActivityTimeLabel(project, "abbreviated");
+  let obj4 = project(14877);
+  let result1 = project(14859).conjureProjectActivityTimeLabel(project, "abbreviated");
   let stringResult = null;
   if (result) {
     const intl = tmp2(1114).intl;
@@ -243,7 +243,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         stringResult2 = intl2.string(_modDef4434.poYQxw);
       }
       label = stringResult2;
-      tmp2Result2 = tmp2(14876);
+      tmp2Result2 = tmp2(14877);
     }
     items2[1] = label;
     items2[2] = stringResult;
@@ -337,7 +337,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     tmp38 = stringResult1;
   }
   tmp42Result = tmp38;
-  const tmp2Result = project(14858);
+  const tmp2Result = project(14859);
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectGroupList.tsx");
@@ -402,7 +402,7 @@ export default function ConjureProjectGroupList(query) {
     const items2 = [closure_8(tmp5(7015).TableRowGroup, obj11), ];
     let tmp18Result = null;
     if (collaborating.length > 0) {
-      const obj12 = { groupKey: tmp5(14879).CONJURE_COLLABORATING_GROUP_KEY, title: null, projects: null, forceExpanded: null };
+      const obj12 = { groupKey: tmp5(14880).CONJURE_COLLABORATING_GROUP_KEY, title: null, projects: null, forceExpanded: null };
       const intl6 = tmp5(1114).intl;
       obj12.title = intl6.string(_modDef4434.dOfCq0);
       obj12.projects = collaborating;

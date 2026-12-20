@@ -1,6 +1,6 @@
-// === Module 13917: NonRecycledViewNativeComponent ===
+// === Module 13918: NonRecycledViewNativeComponent ===
 
-// Module 13917 (NonRecycledViewNativeComponent)
+// Module 13918 (NonRecycledViewNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 12793: GameInvitesChannelUtils ===
+// === Module 12794: GameInvitesChannelUtils ===
 
-// Module 12793 (GameInvitesChannelUtils)
+// Module 12794 (GameInvitesChannelUtils)
 import _modDef38 from "module_38" /* 38 */;
 import ActivityTypes from "ActivityTypes" /* 5689 */;
 import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6233 */;

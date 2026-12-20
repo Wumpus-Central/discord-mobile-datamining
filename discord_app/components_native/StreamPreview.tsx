@@ -1,14 +1,14 @@
-// === Module 14799: StreamPreview ===
+// === Module 14800: StreamPreview ===
 
-// Module 14799 (StreamPreview)
+// Module 14800 (StreamPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import Pressables from "Pressables" /* 6933 */;
-import _modDef14800 from "module_14800" /* 14800 */;
 import _modDef14801 from "module_14801" /* 14801 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14802 */;
+import _modDef14802 from "module_14802" /* 14802 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14803 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -38,9 +38,9 @@ DefaultFallback.prototype["render"] = function render() {
   const obj2 = { resizeMode: "contain", style: tmp.fallbackImage, source: null };
   const tmp6 = FastImageDefault;
   if (obj3.isThemeDark(this.props.theme)) {
-    let tmp4Result = _modDef14800;
+    let tmp4Result = _modDef14801;
   } else {
-    tmp4Result = _modDef14801;
+    tmp4Result = _modDef14802;
   }
   obj2.source = tmp4Result;
   obj.children = hasOwnProperty(tmp6, obj2);
@@ -49,7 +49,7 @@ DefaultFallback.prototype["render"] = function render() {
 DefaultFallback.contextType = fn(5332).ThemeContext;
 createStyles = fn(5299);
 const obj6 = { touchable: null, imageContainer: null, image: null };
-let size = { flex: 1, width: "100%", height: "__packager_asset", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
+let size = { flex: 1, width: "100%", height: "unicodeVersion", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj6.touchable = size;
 let obj4 = { textAlign: "center", fontSize: 14, lineHeight: 18, marginTop: 16, color: nativeDefault.colors.TEXT_MUTED };
 obj6.imageContainer = { flex: 1, backgroundColor: nativeDefault.unsafe_rawColors.BLACK };

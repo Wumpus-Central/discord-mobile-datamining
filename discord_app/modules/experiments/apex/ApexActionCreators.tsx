@@ -1,6 +1,6 @@
-// === Module 12175: ApexActionCreators ===
+// === Module 12177: ApexActionCreators ===
 
-// Module 12175 (ApexActionCreators)
+// Module 12177 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import experiment from "experiment" /* 5934 */;
@@ -53,7 +53,7 @@ let closure_10 = async function _fetchUserExperimentAssignments(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -87,7 +87,7 @@ let closure_10 = async function _fetchUserExperimentAssignments(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp8) {
       c1 = tmp;
       throw tmp8;
@@ -170,7 +170,7 @@ let closure_13 = async function _fetchAppExperimentAssignments() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -266,7 +266,7 @@ let closure_13 = async function _fetchAppExperimentAssignments() {
               } else {
                 c4 = 0;
                 c6 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else {
               const obj12 = { type: "APEX_EXPERIMENTS_FETCH_FAILURE", unitId: closure_129_0, request: closure_129_1 };

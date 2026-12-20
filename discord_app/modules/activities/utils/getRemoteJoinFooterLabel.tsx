@@ -1,6 +1,6 @@
-// === Module 15193: getRemoteJoinFooterLabel ===
+// === Module 15196: getRemoteJoinFooterLabel ===
 
-// Module 15193 (getRemoteJoinFooterLabel)
+// Module 15196 (getRemoteJoinFooterLabel)
 import util from "util" /* 1114 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8010 */;
 import size from "module_2" /* 2 */;

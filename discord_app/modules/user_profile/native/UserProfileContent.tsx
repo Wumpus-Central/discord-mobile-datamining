@@ -1,6 +1,6 @@
-// === Module 16183: UserProfileContent ===
+// === Module 16186: UserProfileContent ===
 
-// Module 16183 (UserProfileContent)
+// Module 16186 (UserProfileContent)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -11,24 +11,24 @@ import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 80
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8958 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 9991 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13899 */;
-import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13907 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15075 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 16118 */;
-import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16174 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 16177 */;
-import WishlistUtils from "WishlistUtils" /* 16184 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16208 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16241 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16254 */;
-import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16257 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16258 */;
-import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16261 */;
-import UserProfileConnections from "UserProfileConnections" /* 16262 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16267 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16273 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16282 */;
-import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16291 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13900 */;
+import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13908 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15078 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 16121 */;
+import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16177 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 16180 */;
+import WishlistUtils from "WishlistUtils" /* 16187 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16211 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16244 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16257 */;
+import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16260 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16261 */;
+import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16264 */;
+import UserProfileConnections from "UserProfileConnections" /* 16265 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16270 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16276 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16285 */;
+import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16294 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
@@ -69,7 +69,7 @@ function CustomStatusBubble(guildId) {
   const items2 = [channelId, guildId, user];
   let tmp7 = null;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15061, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15064, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
   }, items2);
   if (null == customStatusActivity) {
     tmp7 = null;
@@ -130,7 +130,7 @@ function RemoveGameFriendIconButton(user) {
   const channelId = user.channelId;
   items = [channelId, guildId, user];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16186, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16189, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
   }, items);
   const obj = { size: "sm", variant: "secondary-overlay", icon: closure_19(user(channelId[33]).UserPlatformIcon, { size: "sm", color: "white" }), accessibilityLabel: null, onPress: null };
   const intl = user(channelId[30]).intl;
@@ -276,7 +276,7 @@ function EditSection(initialTab) {
   const obj3 = { style: tmp3.primaryButtons, maxWidth: ACTION_SHEET_MAX_WIDTH, primaryButton: null, secondaryButton: null };
   const obj2 = guildId(504);
   const obj4 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
-  const tmp7 = trackUserProfileAction(16116);
+  const tmp7 = trackUserProfileAction(16119);
   obj4.icon = closure_19(guildId(10130).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
   if (null != stateFromStores) {
     const intl2 = tmp4(1114).intl;
@@ -332,7 +332,7 @@ const Constants = fn(7786);
 ({ PROFILE_CONTENT_BOTTOM_PADDING: closure_14, PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: closure_15 } = Constants);
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const ACTION_SHEET_MAX_WIDTH = fn(7721).ACTION_SHEET_MAX_WIDTH;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const size = fn(2);

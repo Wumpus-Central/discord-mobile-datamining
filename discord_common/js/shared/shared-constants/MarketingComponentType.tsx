@@ -1,6 +1,6 @@
-// === Module 18228: MarketingComponentType ===
+// === Module 18231: MarketingComponentType ===
 
-// Module 18228 (MarketingComponentType)
+// Module 18231 (MarketingComponentType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/MarketingComponentType.tsx");

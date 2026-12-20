@@ -1,17 +1,17 @@
-// === Module 12151: MessagesHooks ===
+// === Module 12153: MessagesHooks ===
 
-// Module 12151 (MessagesHooks)
+// Module 12153 (MessagesHooks)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5937 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7735 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 11803 */;
-import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 12152 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12153 */;
+import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 12154 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12155 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12103 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12105 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PresenceStore from "PresenceStore" /* 5688 */;

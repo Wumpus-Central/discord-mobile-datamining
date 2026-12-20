@@ -1,6 +1,6 @@
-// === Module 19943: NewMessageScreen ===
+// === Module 19945: NewMessageScreen ===
 
-// Module 19943 (NewMessageScreen)
+// Module 19945 (NewMessageScreen)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -21,13 +21,13 @@ import HeaderShared from "HeaderShared" /* 9166 */;
 import GroupPlusIcon from "GroupPlusIcon" /* 11175 */;
 import _modDef11176 from "module_11176" /* 11176 */;
 import ChatViewDefault from "ChatView" /* 11942 */;
-import NewMessageUserListDefault from "NewMessageUserList" /* 12260 */;
-import NoResultsDefault from "NoResults" /* 12261 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12479 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12483 */;
-import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 19878 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 19944 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19945 */;
+import NewMessageUserListDefault from "NewMessageUserList" /* 12262 */;
+import NoResultsDefault from "NoResults" /* 12263 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12481 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12485 */;
+import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 19880 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 19946 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19947 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -98,7 +98,7 @@ let closure_23 = async function _findMatchingPrivateChannelId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -243,7 +243,7 @@ function ChatPreview(channelId) {
   const obj4 = { portal: null };
   const obj3 = { guildId, channelId, chatInputRef: noop.useRef(null), HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: channelId.tagListInputRef };
   obj4.portal = channelId(1382).isAndroid();
-  items2[1] = closure_17(channelId(19447).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(19449).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
@@ -363,7 +363,7 @@ export default function NewMessageScreen(navigation) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -463,7 +463,7 @@ export default function NewMessageScreen(navigation) {
         return () => {
           const obj2 = { type: "CHANNEL_DELETE", channel: null };
           const obj = source_page(572);
-          obj2.channel = { id: navigation(8532).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "JSON" };
+          obj2.channel = { id: navigation(8532).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "push" };
           obj.dispatch(obj2);
         };
       }
@@ -491,8 +491,8 @@ export default function NewMessageScreen(navigation) {
   require("GroupDMNitroUpsellModel");
   enabled = config.enabled;
   if (enabled) {
-    enabled = tmp13(12478).isGroupDMNitroUpsellAudience(tmp23);
-    const tmp13Result = tmp13(12478);
+    enabled = tmp13(12480).isGroupDMNitroUpsellAudience(tmp23);
+    const tmp13Result = tmp13(12480);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -529,7 +529,7 @@ export default function NewMessageScreen(navigation) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

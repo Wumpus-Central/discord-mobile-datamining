@@ -1,6 +1,6 @@
-// === Module 12240: SearchQueryTagManager ===
+// === Module 12242: SearchQueryTagManager ===
 
-// Module 12240 (SearchQueryTagManager)
+// Module 12242 (SearchQueryTagManager)
 import TrackingConstants from "TrackingConstants" /* 9187 */;
 import SearchConstants from "SearchConstants" /* 9188 */;
 import size from "module_2" /* 2 */;

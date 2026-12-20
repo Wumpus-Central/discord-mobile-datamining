@@ -1,6 +1,6 @@
-// === Module 12358: ExecutedApplicationCommandPopout ===
+// === Module 12360: ExecutedApplicationCommandPopout ===
 
-// Module 12358 (ExecutedApplicationCommandPopout)
+// Module 12360 (ExecutedApplicationCommandPopout)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1420 */;
@@ -15,7 +15,7 @@ import ToastUtils from "ToastUtils" /* 6017 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8760 */;
-import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 12359 */;
+import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 12361 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

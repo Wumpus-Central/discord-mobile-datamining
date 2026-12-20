@@ -1,9 +1,9 @@
-// === Module 16160: VoicePanelStreamPreview ===
+// === Module 16163: VoicePanelStreamPreview ===
 
-// Module 16160 (VoicePanelStreamPreview)
+// Module 16163 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14802 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14803 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
@@ -124,7 +124,7 @@ export function VoicePanelStreamPreview(stream) {
       if (!tmp4Result.isLoading) {
         tmp22 = null;
         if (!stateFromStores) {
-          const obj5 = { style: closure_5.absoluteFill, children: closure_9(tmp12(14795).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
+          const obj5 = { style: closure_5.absoluteFill, children: closure_9(tmp12(14796).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
           tmp22 = closure_9(closure_6, obj5);
         }
       }

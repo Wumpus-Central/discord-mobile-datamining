@@ -1,12 +1,12 @@
-// === Module 12136: GiftCodeRedeemSuccess ===
+// === Module 12138: GiftCodeRedeemSuccess ===
 
-// Module 12136 (GiftCodeRedeemSuccess)
+// Module 12138 (GiftCodeRedeemSuccess)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8954 */;
 import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10548 */;
 import NameplatePreview from "NameplatePreview" /* 10549 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12132 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12134 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SKUStore from "SKUStore" /* 6696 */;
@@ -40,11 +40,11 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   items = [SKUStore];
   const stateFromStores = giftCode(504).useStateFromStores(items, () => SKUStore.get(giftCode.skuId));
   let obj = giftCode(504);
-  const getOrFetchSubscriptionPlan = giftCode(12119).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
-  const obj2 = giftCode(12119);
+  const getOrFetchSubscriptionPlan = giftCode(12121).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
+  const obj2 = giftCode(12121);
   const getOrFetchApplication = giftCode(7740).useGetOrFetchApplication(giftCode.applicationId);
   const obj3 = giftCode(7740);
-  const obj4 = giftCode(12123);
+  const obj4 = giftCode(12125);
   let skuId = null;
   if (obj5.isCollectiblesGiftCode(giftCode)) {
     skuId = giftCode.skuId;

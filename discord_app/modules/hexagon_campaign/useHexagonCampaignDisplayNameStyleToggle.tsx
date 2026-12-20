@@ -1,6 +1,6 @@
-// === Module 17023: useHexagonCampaignDisplayNameStyleToggle ===
+// === Module 17026: useHexagonCampaignDisplayNameStyleToggle ===
 
-// Module 17023 (useHexagonCampaignDisplayNameStyleToggle)
+// Module 17026 (useHexagonCampaignDisplayNameStyleToggle)
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5327 */;
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6614 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8793 */;
@@ -66,7 +66,7 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

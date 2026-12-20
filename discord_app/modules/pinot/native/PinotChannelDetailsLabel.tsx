@@ -1,6 +1,6 @@
-// === Module 19921: PinotChannelDetailsLabel ===
+// === Module 19923: PinotChannelDetailsLabel ===
 
-// Module 19921 (PinotChannelDetailsLabel)
+// Module 19923 (PinotChannelDetailsLabel)
 import nativeDefault from "native" /* 575 */;
 import _modDef3718 from "module_3718" /* 3718 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;

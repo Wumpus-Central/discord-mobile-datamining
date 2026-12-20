@@ -1,6 +1,6 @@
-// === Module 18841: ChannelItemEmbeddedActivities ===
+// === Module 18844: ChannelItemEmbeddedActivities ===
 
-// Module 18841 (ChannelItemEmbeddedActivities)
+// Module 18844 (ChannelItemEmbeddedActivities)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import GameIcon from "GameIcon" /* 7744 */;

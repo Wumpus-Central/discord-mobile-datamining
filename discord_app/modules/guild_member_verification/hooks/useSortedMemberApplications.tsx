@@ -1,6 +1,6 @@
-// === Module 19359: useSortedMemberApplications ===
+// === Module 19362: useSortedMemberApplications ===
 
-// Module 19359 (useSortedMemberApplications)
+// Module 19362 (useSortedMemberApplications)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
 import noop from "module_19" /* 19 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6132 */;

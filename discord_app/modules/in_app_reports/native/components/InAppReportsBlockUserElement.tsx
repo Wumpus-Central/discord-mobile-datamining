@@ -1,6 +1,6 @@
-// === Module 15359: InAppReportsBlockUserElement ===
+// === Module 15362: InAppReportsBlockUserElement ===
 
-// Module 15359 (InAppReportsBlockUserElement)
+// Module 15362 (InAppReportsBlockUserElement)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8089 */;

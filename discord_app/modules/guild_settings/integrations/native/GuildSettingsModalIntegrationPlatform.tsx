@@ -1,6 +1,6 @@
-// === Module 20898: GuildSettingsModalIntegrationPlatform ===
+// === Module 20900: GuildSettingsModalIntegrationPlatform ===
 
-// Module 20898 (GuildSettingsModalIntegrationPlatform)
+// Module 20900 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
@@ -14,8 +14,8 @@ import PlatformsDefault from "Platforms" /* 7545 */;
 import TableSwitchRow from "TableSwitchRow" /* 7779 */;
 import openUserSettings from "openUserSettings" /* 8341 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import IntegrationTypes from "IntegrationTypes" /* 20799 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20827 */;
+import IntegrationTypes from "IntegrationTypes" /* 20801 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20829 */;
 import noop from "module_19" /* 19 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 

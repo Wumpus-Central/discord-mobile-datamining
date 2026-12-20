@@ -63,10 +63,14 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
   let changed;
   let changed2;
   let setIcon;
+  let clearIcon;
   let setDescription;
+  let setCover;
+  let setScreenshotCover;
+  let clearCover;
   let setChecked;
   let setChecked2;
-  let callback6;
+  let callback10;
   items = [changes];
   let items1 = [arg0];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ConjureProjectStore.getProject(closure_0), items1);
@@ -274,27 +278,51 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
       changed2 = conjureRequireHostApprovalSetting.changed;
     }
     setIcon = tmp7.setIcon;
+    clearIcon = tmp7.clearIcon;
     setDescription = tmp7.setDescription;
+    setCover = tmp7.setCover;
+    setScreenshotCover = tmp7.setScreenshotCover;
+    clearCover = tmp7.clearCover;
     setChecked = conjureLiveReloadSetting.setChecked;
     setChecked2 = conjureRequireHostApprovalSetting.setChecked;
     const items4 = [setIcon];
-    const items5 = [setDescription];
+    const items5 = [clearIcon];
     const callback = obj5.useCallback((channelId) => {
       setIcon(channelId);
       closure_24(null);
     }, items4);
-    const callback1 = obj5.useCallback((description) => {
-      setDescription(description);
+    const items6 = [setCover];
+    const callback1 = obj5.useCallback(() => {
+      clearIcon();
       closure_24(null);
     }, items5);
-    const items6 = [num2];
+    const items7 = [setScreenshotCover];
     const callback2 = obj5.useCallback((arg0) => {
+      setCover(arg0);
+      closure_24(null);
+    }, items6);
+    const items8 = [clearCover];
+    const callback3 = obj5.useCallback((arg0) => {
+      setScreenshotCover(arg0);
+      closure_24(null);
+    }, items7);
+    const items9 = [setDescription];
+    const callback4 = obj5.useCallback(() => {
+      clearCover();
+      closure_24(null);
+    }, items8);
+    const callback5 = obj5.useCallback((description) => {
+      setDescription(description);
+      closure_24(null);
+    }, items9);
+    const items10 = [num2];
+    const callback6 = obj5.useCallback((arg0) => {
       _undefined(arg0);
       _undefined2(null);
       closure_24(null);
     }, []);
-    const items7 = [num2, conjureSharingModeResult];
-    const callback3 = obj5.useCallback((arg0, arg1) => {
+    const items11 = [num2, conjureSharingModeResult];
+    const callback7 = obj5.useCallback((arg0, arg1) => {
       closure_0 = arg0;
       closure_1 = arg1;
       closure_14((value) => {
@@ -308,9 +336,9 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
       });
       _undefined3(null);
       closure_24(null);
-    }, items6);
-    const items8 = [setChecked];
-    const callback4 = obj5.useCallback((arg0) => {
+    }, items10);
+    const items12 = [setChecked];
+    const callback8 = obj5.useCallback((arg0) => {
       closure_0 = arg0;
       closure_14((value) => {
         const PUBLIC = ConjureProjectTypes.ConjureProjectFlags.PUBLIC;
@@ -327,13 +355,13 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
       }
       closure_16(tmp3);
       closure_24(null);
-    }, items7);
-    const callback5 = obj5.useCallback((arg0) => {
+    }, items11);
+    const callback9 = obj5.useCallback((arg0) => {
       setChecked(arg0);
       closure_24(null);
-    }, items8);
-    const items9 = [arg1, stateFromStores];
-    callback6 = obj5.useCallback(saveTimeoutMs(function*() {
+    }, items12);
+    const items13 = [arg1, stateFromStores];
+    callback10 = obj5.useCallback(saveTimeoutMs(function*() {
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -344,7 +372,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -470,7 +498,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           }
         }
       }
-    }), items9);
+    }), items13);
     _require = saveTimeoutMs(function*(arg0) {
       if (c5 === 2) {
         c5 = 3;
@@ -482,7 +510,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -510,7 +538,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                 if (closure_0.some((item) => !closure_1_17.includes(item))) {
                   c4 = 2;
                   c5 = 1;
-                  const obj5 = { value: callback6(), done: false };
+                  const obj5 = { value: callback10(), done: false };
                   return obj5;
                 }
               }
@@ -548,9 +576,9 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         }
       }
     });
-    const items10 = [callback6, first1];
-    const items11 = [roleIds];
-    const callback7 = obj5.useCallback(function() {
+    const items14 = [callback10, first1];
+    const items15 = [roleIds];
+    const callback11 = obj5.useCallback(function() {
       const self = this;
       const apply = closure_0.apply;
       if (typeof apply === "unknown") {
@@ -559,21 +587,21 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         applyArgumentsResult = apply(self, arguments);
       }
       return applyArgumentsResult;
-    }, items10);
-    const items12 = [setChecked2];
-    const callback8 = obj5.useCallback(() => {
+    }, items14);
+    const items16 = [setChecked2];
+    const callback12 = obj5.useCallback(() => {
       closure_14(closure_7);
       items = [...roleIds];
       closure_18(items);
       _undefined3(null);
-    }, items11);
-    const callback9 = obj5.useCallback((arg0) => {
+    }, items15);
+    const callback13 = obj5.useCallback((arg0) => {
       setChecked2(arg0);
       _undefined4(null);
-    }, items12);
-    const items13 = [commit, iter, num2 & ~iter.mask | iter.value & iter.mask, tmp71, arg1, changed2, changes, tmp69, -1, stateFromStores, arg0, changed, tmp72, save2, save, saveTimeoutMs, first2, str, first1, setShareLinksEnabled, tmp64, undefined !== tmp64, first, trimmed];
-    let obj7 = { iconURL: null, description: null, liveReload: null, hostApproval: null, name: null, nameError: null, nameChanged: null, sharingMode: null, sharingOptions: null, sharingLoading: null, canChangeSharing: null, isGuildCollaboration: null, selectedRoleIds: null, showsManageServerDefault: null, supportsVisibility: null, supportsCollaboration: null, supportsCollaboratorRoles: null, checkingAppInGuild: null, saving: null, selectionError: null, saveError: null, experimentalError: null, canSave: null, handleIconChange: null, handleNameChange: null, handleDescriptionChange: null, handleFlagChange: null, handleSharingModeChange: null, handleLiveReloadChange: null, handleRoleSelectionChange: null, flagsChanged: null, rolesChanged: null, revertCollaboration: null, ensureAppInGuild: null, handleRequireHostApprovalChange: null, submit: null };
-    ({ iconURL: obj11.iconURL, description: obj11.description } = tmp7);
+    }, items16);
+    const items17 = [commit, iter, num2 & ~iter.mask | iter.value & iter.mask, tmp71, arg1, changed2, changes, tmp69, -1, stateFromStores, arg0, changed, tmp72, save2, save, saveTimeoutMs, first2, str, first1, setShareLinksEnabled, tmp64, undefined !== tmp64, first, trimmed];
+    let obj7 = { iconURL: null, coverURL: null, coverFromScreenshot: null, description: null, liveReload: null, hostApproval: null, name: null, nameError: null, nameChanged: null, sharingMode: null, sharingOptions: null, sharingLoading: null, canChangeSharing: null, isGuildCollaboration: null, selectedRoleIds: null, showsManageServerDefault: null, supportsVisibility: null, supportsCollaboration: null, supportsCollaboratorRoles: null, checkingAppInGuild: null, saving: null, selectionError: null, saveError: null, experimentalError: null, canSave: null, handleIconChange: null, handleIconRemove: null, handleCoverChange: null, handleScreenshotCoverChange: null, handleCoverRemove: null, handleNameChange: null, handleDescriptionChange: null, handleFlagChange: null, handleSharingModeChange: null, handleLiveReloadChange: null, handleRoleSelectionChange: null, flagsChanged: null, rolesChanged: null, revertCollaboration: null, ensureAppInGuild: null, handleRequireHostApprovalChange: null, submit: null };
+    ({ iconURL: obj11.iconURL, coverURL: obj11.coverURL, coverFromScreenshot: obj11.coverFromScreenshot, description: obj11.description } = tmp7);
     obj7.liveReload = conjureLiveReloadSetting;
     obj7.hostApproval = conjureRequireHostApprovalSetting;
     obj7.name = str3;
@@ -582,8 +610,8 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     obj7.sharingMode = tmp61;
     obj7.sharingOptions = memo;
     obj7.sharingLoading = tmp62;
-    let tmp85 = tmp48;
-    const callback10 = obj5.useCallback(saveTimeoutMs(function*() {
+    let tmp89 = tmp48;
+    const callback14 = obj5.useCallback(saveTimeoutMs(function*() {
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -594,7 +622,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -845,11 +873,11 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           }
         }
       }
-    }), items13);
+    }), items17);
     if (tmp48) {
-      tmp85 = !tmp62;
+      tmp89 = !tmp62;
     }
-    obj7.canChangeSharing = tmp85;
+    obj7.canChangeSharing = tmp89;
     obj7.isGuildCollaboration = isGuildCollaboration;
     obj7.selectedRoleIds = first1;
     if (isGuildCollaboration) {
@@ -869,18 +897,22 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     }
     obj7.canSave = changed2;
     obj7.handleIconChange = callback;
-    obj7.handleNameChange = callback2;
-    obj7.handleDescriptionChange = callback1;
-    obj7.handleFlagChange = callback3;
-    obj7.handleSharingModeChange = callback4;
-    obj7.handleLiveReloadChange = callback5;
-    obj7.handleRoleSelectionChange = callback7;
+    obj7.handleIconRemove = callback1;
+    obj7.handleCoverChange = callback2;
+    obj7.handleScreenshotCoverChange = callback3;
+    obj7.handleCoverRemove = callback4;
+    obj7.handleNameChange = callback6;
+    obj7.handleDescriptionChange = callback5;
+    obj7.handleFlagChange = callback7;
+    obj7.handleSharingModeChange = callback8;
+    obj7.handleLiveReloadChange = callback9;
+    obj7.handleRoleSelectionChange = callback11;
     obj7.flagsChanged = tmp71;
     obj7.rolesChanged = tmp72;
-    obj7.revertCollaboration = callback8;
-    obj7.ensureAppInGuild = callback6;
-    obj7.handleRequireHostApprovalChange = callback9;
-    obj7.submit = callback10;
+    obj7.revertCollaboration = callback12;
+    obj7.ensureAppInGuild = callback10;
+    obj7.handleRequireHostApprovalChange = callback13;
+    obj7.submit = callback14;
     return obj7;
   } else if ("collaboration" === str) {
     let GUILD_COLLABORATION = tmp(tmp2[9]).ConjureProjectFlags.GUILD_COLLABORATION;

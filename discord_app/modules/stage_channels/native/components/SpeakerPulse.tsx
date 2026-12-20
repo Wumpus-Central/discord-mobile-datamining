@@ -1,6 +1,6 @@
-// === Module 16452: SpeakerPulse ===
+// === Module 16455: SpeakerPulse ===
 
-// Module 16452 (SpeakerPulse)
+// Module 16455 (SpeakerPulse)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;

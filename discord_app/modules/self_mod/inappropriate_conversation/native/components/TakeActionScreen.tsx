@@ -1,6 +1,6 @@
-// === Module 18242: TakeActionScreen ===
+// === Module 18245: TakeActionScreen ===
 
-// Module 18242 (TakeActionScreen)
+// Module 18245 (TakeActionScreen)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 6015 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
@@ -80,7 +80,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

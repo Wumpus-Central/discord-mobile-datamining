@@ -1,6 +1,6 @@
-// === Module 15187: GameOrganizationInviteEmbed ===
+// === Module 15190: GameOrganizationInviteEmbed ===
 
-// Module 15187 (GameOrganizationInviteEmbed)
+// Module 15190 (GameOrganizationInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2706 from "module_2706" /* 2706 */;
@@ -13,15 +13,15 @@ import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
 import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11858 */;
 import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11859 */;
 import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11860 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12508 */;
-import _modDef12514 from "module_12514" /* 12514 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12510 */;
+import _modDef12516 from "module_12516" /* 12516 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12104 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12106 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(13261).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13262).CodedLinkExtendedType;
 const GameOrganizationInviteConstants = fn(11852);
 ({ GameOrganizationDisplayNouns: closure_8, GameOrganizationInviteStates: closure_9 } = GameOrganizationInviteConstants);
 const InviteTypes = fn(5939).InviteTypes;
@@ -76,7 +76,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         obj8.headerText = intl6.formatToPlainString(_modDef2706["jKi+kc"], obj9);
         ({ name: obj16.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = _modDef12514;
+          iconUrl = _modDef12516;
         }
         obj8.thumbnailUrl = iconUrl;
         obj8.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

@@ -1,6 +1,6 @@
-// === Module 14578: RPCOpcodes ===
+// === Module 14579: RPCOpcodes ===
 
-// Module 14578 (RPCOpcodes)
+// Module 14579 (RPCOpcodes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/RPCOpcodes.tsx");

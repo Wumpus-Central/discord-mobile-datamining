@@ -1,6 +1,6 @@
-// === Module 12753: FileUploadActionComponent ===
+// === Module 12754: FileUploadActionComponent ===
 
-// Module 12753 (FileUploadActionComponent)
+// Module 12754 (FileUploadActionComponent)
 import util from "util" /* 1114 */;
 import FileSizeUtils from "FileSizeUtils" /* 5986 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6239 */;
@@ -11,7 +11,7 @@ import IconButton from "IconButton" /* 8173 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
 import AttachmentPreview from "AttachmentPreview" /* 11312 */;
 import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
-import FileUpIcon from "FileUpIcon" /* 12754 */;
+import FileUpIcon from "FileUpIcon" /* 12755 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -136,7 +136,7 @@ export default function FileUploadActionComponent(maxValues) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -172,7 +172,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp5) {
           let v1 = 0;

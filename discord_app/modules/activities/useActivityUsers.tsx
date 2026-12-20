@@ -1,6 +1,6 @@
-// === Module 20389: useActivityUsers ===
+// === Module 20391: useActivityUsers ===
 
-// Module 20389 (useActivityUsers)
+// Module 20391 (useActivityUsers)
 import UserStore from "UserStore" /* 1391 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 

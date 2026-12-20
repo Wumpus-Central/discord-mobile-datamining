@@ -1,6 +1,6 @@
-// === Module 12878: SafetyHubActionCreators ===
+// === Module 12879: SafetyHubActionCreators ===
 
-// Module 12878 (SafetyHubActionCreators)
+// Module 12879 (SafetyHubActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -29,7 +29,7 @@ let closure_11 = async function _getSafetyHubData() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -188,7 +188,7 @@ let closure_11 = async function _getSafetyHubData() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp11) {
       c0 = tmp;
@@ -210,7 +210,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -342,7 +342,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c1 = tmp;
@@ -367,7 +367,7 @@ let closure_13 = async function _requestReview(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -435,7 +435,7 @@ let closure_13 = async function _requestReview(arg0) {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         c3 = tmp;
@@ -458,7 +458,7 @@ let closure_14 = async function _requestSuspendedUserAgeVerification() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -512,7 +512,7 @@ let closure_14 = async function _requestSuspendedUserAgeVerification() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp5) {
         c1 = tmp;
@@ -542,7 +542,7 @@ let closure_16 = async function _checkSuspendedUserAgeVerification() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -606,7 +606,7 @@ let closure_16 = async function _checkSuspendedUserAgeVerification() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp5) {
       c0 = tmp;
@@ -638,7 +638,7 @@ let closure_18 = async function _checkSuspendedUserAgeVerificationV() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -707,7 +707,7 @@ let closure_18 = async function _checkSuspendedUserAgeVerificationV() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp5) {
         c1 = tmp;

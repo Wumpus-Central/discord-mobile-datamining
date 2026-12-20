@@ -1,6 +1,6 @@
-// === Module 15242: UserProfileWidgetRemoveGameButton ===
+// === Module 15245: UserProfileWidgetRemoveGameButton ===
 
-// Module 15242 (UserProfileWidgetRemoveGameButton)
+// Module 15245 (UserProfileWidgetRemoveGameButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;

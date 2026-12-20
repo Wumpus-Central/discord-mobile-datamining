@@ -1,6 +1,6 @@
-// === Module 12202: MessagesRenderer ===
+// === Module 12204: MessagesRenderer ===
 
-// Module 12202 (MessagesRenderer)
+// Module 12204 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
@@ -19,13 +19,13 @@ import computeScrollData from "computeScrollData" /* 11845 */;
 import NativeChatUtilsDefault from "NativeChatUtils" /* 11846 */;
 import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11848 */;
 import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11850 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12186 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12203 */;
-import MessagesHandlers from "MessagesHandlers" /* 12216 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12275 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12529 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13278 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 13279 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12188 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12205 */;
+import MessagesHandlers from "MessagesHandlers" /* 12218 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12277 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12531 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13279 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 13280 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -135,7 +135,7 @@ class MessagesRenderer {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -168,7 +168,7 @@ class MessagesRenderer {
                     const tmp26 = findMessageIndex(tmp11(tmp12[22]).castChannelIdAsMessageId(channel.id));
                     if (null == tmp26) {
                       previousMessages = 3;
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     } else {
                       const obj8 = { animated: !useReducedMotion };
                       tmp11(tmp12[17]).scrollTo(ref.current, tmp26, obj8);

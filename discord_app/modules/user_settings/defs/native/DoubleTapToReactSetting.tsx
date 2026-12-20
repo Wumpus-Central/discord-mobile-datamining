@@ -1,10 +1,10 @@
-// === Module 18485: DoubleTapToReactSetting ===
+// === Module 18488: DoubleTapToReactSetting ===
 
-// Module 18485 (DoubleTapToReactSetting)
+// Module 18488 (DoubleTapToReactSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

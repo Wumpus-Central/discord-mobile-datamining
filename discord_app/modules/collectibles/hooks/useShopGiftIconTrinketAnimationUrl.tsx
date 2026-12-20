@@ -1,6 +1,6 @@
-// === Module 15097: useShopGiftIconTrinketAnimationUrl ===
+// === Module 15100: useShopGiftIconTrinketAnimationUrl ===
 
-// Module 15097 (useShopGiftIconTrinketAnimationUrl)
+// Module 15100 (useShopGiftIconTrinketAnimationUrl)
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9715 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10500 */;
 import size from "module_2" /* 2 */;

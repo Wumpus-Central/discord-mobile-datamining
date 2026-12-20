@@ -1,6 +1,6 @@
-// === Module 21093: useIsMFAEnabled ===
+// === Module 21095: useIsMFAEnabled ===
 
-// Module 21093 (useIsMFAEnabled)
+// Module 21095 (useIsMFAEnabled)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import UserStore from "UserStore" /* 1391 */;

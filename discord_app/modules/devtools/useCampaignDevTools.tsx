@@ -1,8 +1,8 @@
-// === Module 18226: useCampaignDevTools ===
+// === Module 18229: useCampaignDevTools ===
 
-// Module 18226 (useCampaignDevTools)
+// Module 18229 (useCampaignDevTools)
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9762 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 18196 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 18199 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -48,7 +48,7 @@ let closure_13 = module_560.create((arg0) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ let closure_13 = module_560.create((arg0) => {
             closure_129_0({ campaignsLoading: false });
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp43) {
         if (tmp5 === c3) {
@@ -151,7 +151,7 @@ export default function useCampaignDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -273,7 +273,7 @@ export default function useCampaignDevTools() {
   const items1 = [closure_7];
   const stateFromStoresArray = campaigns(504).useStateFromStoresArray(items1, () => closure_7.campaignOverrideRows);
   let obj3 = campaigns(504);
-  const tmp8 = reload(18227)(stateFromStores, stateFromStoresArray);
+  const tmp8 = reload(18230)(stateFromStores, stateFromStoresArray);
   const items2 = [locale];
   stateFromStores1 = campaigns(504).useStateFromStores(items2, () => locale.locale);
   let end_date;

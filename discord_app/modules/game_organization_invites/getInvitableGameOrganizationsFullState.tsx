@@ -1,6 +1,6 @@
-// === Module 12476: getInvitableGameOrganizationsFullState ===
+// === Module 12478: getInvitableGameOrganizationsFullState ===
 
-// Module 12476 (getInvitableGameOrganizationsFullState)
+// Module 12478 (getInvitableGameOrganizationsFullState)
 import util from "util" /* 1114 */;
 import _modDef2706 from "module_2706" /* 2706 */;
 import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11860 */;

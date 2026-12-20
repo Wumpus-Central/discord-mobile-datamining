@@ -27,7 +27,7 @@ let closure_7 = async function _loadLastBackup(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -131,7 +131,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -188,7 +188,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
               v3(obj);
             }
             v3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           v3 = tmp;

@@ -1,8 +1,8 @@
-// === Module 13806: useGuildPowerupCardFooterConfig ===
+// === Module 13807: useGuildPowerupCardFooterConfig ===
 
-// Module 13806 (useGuildPowerupCardFooterConfig)
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13788 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13789 */;
+// Module 13807 (useGuildPowerupCardFooterConfig)
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13789 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13790 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
 const require = globalThis.__r;

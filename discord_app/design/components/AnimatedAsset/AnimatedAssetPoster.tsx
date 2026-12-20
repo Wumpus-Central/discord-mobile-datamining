@@ -1,8 +1,8 @@
-// === Module 18352: AnimatedAssetPoster ===
+// === Module 18355: AnimatedAssetPoster ===
 
-// Module 18352 (AnimatedAssetPoster)
-import AnimatedAssetLayout from "AnimatedAssetLayout" /* 18351 */;
-import webpLadder from "webpLadder" /* 18353 */;
+// Module 18355 (AnimatedAssetPoster)
+import AnimatedAssetLayout from "AnimatedAssetLayout" /* 18354 */;
+import webpLadder from "webpLadder" /* 18356 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 4096;

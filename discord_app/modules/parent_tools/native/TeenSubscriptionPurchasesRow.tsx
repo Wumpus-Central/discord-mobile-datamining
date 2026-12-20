@@ -1,6 +1,6 @@
-// === Module 17295: TeenSubscriptionPurchasesRow ===
+// === Module 17298: TeenSubscriptionPurchasesRow ===
 
-// Module 17295 (TeenSubscriptionPurchasesRow)
+// Module 17298 (TeenSubscriptionPurchasesRow)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef2870 from "module_2870" /* 2870 */;

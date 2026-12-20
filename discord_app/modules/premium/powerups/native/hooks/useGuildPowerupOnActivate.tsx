@@ -1,6 +1,6 @@
-// === Module 13808: useGuildPowerupOnActivate ===
+// === Module 13809: useGuildPowerupOnActivate ===
 
-// Module 13808 (useGuildPowerupOnActivate)
+// Module 13809 (useGuildPowerupOnActivate)
 import BoostingActionCreators from "BoostingActionCreators" /* 6160 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8587 */;
 import noop from "module_19" /* 19 */;

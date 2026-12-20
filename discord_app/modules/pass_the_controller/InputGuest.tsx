@@ -1,11 +1,11 @@
-// === Module 15884: InputGuest ===
+// === Module 15887: InputGuest ===
 
-// Module 15884 (InputGuest)
+// Module 15887 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import InputEvent from "InputEvent" /* 15879 */;
-import PtcAnalytics from "PtcAnalytics" /* 15881 */;
+import InputEvent from "InputEvent" /* 15882 */;
+import PtcAnalytics from "PtcAnalytics" /* 15884 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -161,7 +161,7 @@ prototype["_captureMouse"] = function _captureMouse() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

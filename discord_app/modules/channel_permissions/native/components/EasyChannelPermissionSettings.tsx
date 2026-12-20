@@ -1,17 +1,17 @@
-// === Module 20024: EasyChannelPermissionSettings ===
+// === Module 20026: EasyChannelPermissionSettings ===
 
-// Module 20024 (EasyChannelPermissionSettings)
+// Module 20026 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
 import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
 import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9283 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9311 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12499 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12501 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20025 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20027 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import GuildRoleStore from "GuildRoleStore" /* 5206 */;
@@ -50,7 +50,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           return obj;
         } else {
           dependencyMap = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         items = [closure_128_0];
         v2 = 2;
@@ -130,7 +130,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           return obj;
         } else if (!value) {
           dependencyMap = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         const intl = tmp5(1114).intl;
         const string = intl.string;

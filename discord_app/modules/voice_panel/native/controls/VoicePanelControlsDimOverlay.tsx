@@ -1,13 +1,13 @@
-// === Module 20469: VoicePanelControlsDimOverlay ===
+// === Module 20471: VoicePanelControlsDimOverlay ===
 
-// Module 20469 (VoicePanelControlsDimOverlay)
+// Module 20471 (VoicePanelControlsDimOverlay)
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(15789).BACKDROP_OPAQUE_MAX_OPACITY;
+let closure_4 = fn(15792).BACKDROP_OPAQUE_MAX_OPACITY;
 const VoicePanelConstants = fn(11954);
 ({ PANEL_CONTROLS_HEIGHT_PHYSICS: hasOwnProperty, VoicePanelModes: closure_6 } = VoicePanelConstants);
 let VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;

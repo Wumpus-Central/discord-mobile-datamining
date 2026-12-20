@@ -1,11 +1,11 @@
-// === Module 20243: VoiceOrStageSummaryRow ===
+// === Module 20245: VoiceOrStageSummaryRow ===
 
-// Module 20243 (VoiceOrStageSummaryRow)
+// Module 20245 (VoiceOrStageSummaryRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import _modDef19823 from "module_19823" /* 19823 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19828 */;
+import _modDef19825 from "module_19825" /* 19825 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19830 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,7 +90,7 @@ export default noop.memo(function VoiceOrStageSummaryRow(arg0) {
     const items3 = [, ];
     ({ badge: arr4[0], audienceBadge: arr4[1] } = tmp4);
     obj4.style = items3;
-    let obj5 = { size: max(1189).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: _modDef19823 };
+    let obj5 = { size: max(1189).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: _modDef19825 };
     const items4 = [closure_4(max(1189).Icon, obj5), ];
     let obj6 = { variant: "body-sm/semibold", style: { marginLeft: 4 }, children: audienceCount };
     items4[1] = closure_4(max(5827).Text, obj6);

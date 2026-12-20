@@ -1,6 +1,6 @@
-// === Module 19074: NumericRatingSelector ===
+// === Module 19077: NumericRatingSelector ===
 
-// Module 19074 (NumericRatingSelector)
+// Module 19077 (NumericRatingSelector)
 import nativeDefault from "native" /* 575 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5333 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;

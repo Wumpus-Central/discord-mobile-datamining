@@ -1,6 +1,6 @@
-// === Module 19143: SoundboardSoundPickerList ===
+// === Module 19146: SoundboardSoundPickerList ===
 
-// Module 19143 (SoundboardSoundPickerList)
+// Module 19146 (SoundboardSoundPickerList)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -17,8 +17,8 @@ import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11408 *
 import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11409 */;
 import chunkDefault from "chunk" /* 11451 */;
 import _modDef11505 from "module_11505" /* 11505 */;
-import SoundButton from "SoundButton" /* 19144 */;
-import _modDef19152 from "module_19152" /* 19152 */;
+import SoundButton from "SoundButton" /* 19147 */;
+import _modDef19155 from "module_19155" /* 19155 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -110,7 +110,7 @@ function SoundPickerButtonRow(section) {
   let obj = section(504);
 }
 const View = fn(17).View;
-const SoundboardStyleConstants = fn(19136);
+const SoundboardStyleConstants = fn(19139);
 ({ SOUND_ROW_HORIZONTAL_PADDING, SOUNDS_PER_ROW: metroImportDefault, SOUND_BUTTON_HEIGHT, SOUND_ROW_SPACING } = SoundboardStyleConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -567,7 +567,7 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
               return !closure_1_0.includes(tmp);
             }));
           });
-        }, channel(19144).NEW_SOUND_SHEEN_TOTAL_MS));
+        }, channel(19147).NEW_SOUND_SHEEN_TOTAL_MS));
       }
     }
   });
@@ -644,7 +644,7 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
         const obj3 = { size: GuildIcon.GuildIconSizes.XXSMALL_12, guild: tmp2.category.categoryInfo.guild, style: sectionHeader.sectionIcon };
         let tmp12Result = React5(GuildIconDefault, obj3);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
-        const obj4 = { source: _modDef19152, style: sectionHeader.sectionIcon };
+        const obj4 = { source: _modDef19155, style: sectionHeader.sectionIcon };
         tmp12Result = React5(native.Icon, obj4);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
         const obj5 = { source: _modDef11505, style: sectionHeader.sectionIcon };

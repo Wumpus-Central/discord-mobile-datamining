@@ -1,13 +1,13 @@
-// === Module 18506: NotifyFriendsOnCustomStatusUpdateSetting ===
+// === Module 18509: NotifyFriendsOnCustomStatusUpdateSetting ===
 
-// Module 18506 (NotifyFriendsOnCustomStatusUpdateSetting)
+// Module 18509 (NotifyFriendsOnCustomStatusUpdateSetting)
 import util from "util" /* 1114 */;
 import _modDef3170 from "module_3170" /* 3170 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 18507 */;
-import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 18508 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 18510 */;
+import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 18511 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

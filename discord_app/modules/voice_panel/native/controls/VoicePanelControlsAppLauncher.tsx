@@ -1,13 +1,13 @@
-// === Module 20483: VoicePanelControlsAppLauncher ===
+// === Module 20485: VoicePanelControlsAppLauncher ===
 
-// Module 20483 (VoicePanelControlsAppLauncher)
+// Module 20485 (VoicePanelControlsAppLauncher)
 import _modDef38 from "module_38" /* 38 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13372 */;
-import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13561 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13373 */;
+import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13562 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 

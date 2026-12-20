@@ -1,6 +1,6 @@
-// === Module 15034: useMediaLoading ===
+// === Module 15037: useMediaLoading ===
 
-// Module 15034 (useMediaLoading)
+// Module 15037 (useMediaLoading)
 import hooks_useStableCallbackDefault from "hooks/useStableCallback" /* 7413 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,13 +1,13 @@
-// === Module 17672: QuestDockBountySmokeLayer ===
+// === Module 17675: QuestDockBountySmokeLayer ===
 
-// Module 17672 (QuestDockBountySmokeLayer)
+// Module 17675 (QuestDockBountySmokeLayer)
 import FastImageDefault from "FastImage" /* 6023 */;
-import QuestDockUtils from "QuestDockUtils" /* 17541 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17642 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17654 */;
-import _modDef17673 from "module_17673" /* 17673 */;
-import _modDef17674 from "module_17674" /* 17674 */;
-import _modDef17675 from "module_17675" /* 17675 */;
+import QuestDockUtils from "QuestDockUtils" /* 17544 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17645 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17657 */;
+import _modDef17676 from "module_17676" /* 17676 */;
+import _modDef17677 from "module_17677" /* 17677 */;
+import _modDef17678 from "module_17678" /* 17678 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -15,7 +15,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 require = fn;
 function QuestDockBountySmokePlaceholder() {
   const obj = { source: null, style: null, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-  const obj2 = { uri: _modDef17674 };
+  const obj2 = { uri: _modDef17677 };
   obj.source = obj2;
   obj.style = StyleSheet.absoluteFillObject;
   return metroImportDefault(FastImageDefault, obj);
@@ -50,7 +50,7 @@ function QuestDockBountySmokeLayerIOS(paused) {
   let tmp18Result = !stateFromStores;
   if (!stateFromStores) {
     const obj3 = { style: tmp7 ? video.video : video.hiddenVideo, source: null, resizeMode: "cover", paused: null, muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants", onReadyForDisplay: null, onError: null };
-    const obj4 = { uri: _modDef17675 };
+    const obj4 = { uri: _modDef17678 };
     obj3.source = obj4;
     if (!flag) {
       flag = !tmp5;
@@ -115,7 +115,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   if (!stateFromStores) {
     tmp4Result = null;
     if (tmp11) {
-      tmp4Result = tmp4(17676);
+      tmp4Result = tmp4(17679);
     }
   }
   const tmp6Result = tmp6(noop.useState(tmp4Result), 2);
@@ -160,7 +160,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   let tmp30 = !tmp8;
   if (!tmp8) {
     const obj5 = { source: null, style: null, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-    const obj6 = { uri: tmp4(17673) };
+    const obj6 = { uri: tmp4(17676) };
     obj5.source = obj6;
     obj5.style = StyleSheet.absoluteFillObject;
     tmp30 = closure_7(tmp4(6023), obj5);
@@ -208,9 +208,9 @@ export const QUEST_DOCK_BOUNTY_SMOKE_ART_ASPECT_RATIO = 3.75;
 export { QuestDockBountySmokeSurface };
 export function getQuestDockBountySmokeCollapsedPlaceholderUrl() {
   if (obj.isAndroid()) {
-    let tmp2Result = _modDef17673;
+    let tmp2Result = _modDef17676;
   } else {
-    tmp2Result = _modDef17674;
+    tmp2Result = _modDef17677;
   }
   return tmp2Result;
 }

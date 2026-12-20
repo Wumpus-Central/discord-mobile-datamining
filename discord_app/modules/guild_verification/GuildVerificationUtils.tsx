@@ -1,6 +1,6 @@
-// === Module 15379: GuildVerificationUtils ===
+// === Module 15382: GuildVerificationUtils ===
 
-// Module 15379 (GuildVerificationUtils)
+// Module 15382 (GuildVerificationUtils)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
 import transitionToMemberVerification from "transitionToMemberVerification" /* 6707 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6752 */;

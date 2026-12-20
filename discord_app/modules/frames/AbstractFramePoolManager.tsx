@@ -1,7 +1,7 @@
-// === Module 12679: AbstractFramePoolManager ===
+// === Module 12680: AbstractFramePoolManager ===
 
-// Module 12679 (AbstractFramePoolManager)
-import FrameStackLevel from "FrameStackLevel" /* 12680 */;
+// Module 12680 (AbstractFramePoolManager)
+import FrameStackLevel from "FrameStackLevel" /* 12681 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

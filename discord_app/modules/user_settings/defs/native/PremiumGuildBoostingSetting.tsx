@@ -1,10 +1,10 @@
-// === Module 17376: PremiumGuildBoostingSetting ===
+// === Module 17379: PremiumGuildBoostingSetting ===
 
-// Module 17376 (PremiumGuildBoostingSetting)
+// Module 17379 (PremiumGuildBoostingSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import BoostGemIcon from "BoostGemIcon" /* 10224 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

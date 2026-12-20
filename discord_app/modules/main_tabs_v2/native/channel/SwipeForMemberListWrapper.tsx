@@ -1,6 +1,6 @@
-// === Module 19783: SwipeForMemberListWrapper ===
+// === Module 19785: SwipeForMemberListWrapper ===
 
-// Module 19783 (SwipeForMemberListWrapper)
+// Module 19785 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -13,11 +13,11 @@ import useBackPressHandlerDefault from "useBackPressHandler" /* 5821 */;
 import ChatInputUtils from "ChatInputUtils" /* 5893 */;
 import useThemeDefault from "useTheme" /* 6116 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import useChatWidthDefault from "useChatWidth" /* 12181 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14082 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18607 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18618 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 19785 */;
+import useChatWidthDefault from "useChatWidth" /* 12183 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14083 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18610 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18621 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 19787 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -470,9 +470,9 @@ export default function _default(channelId) {
   const tmp12Result15 = require("module_1661");
   let tmp63 = null;
   if (tmp12Result16.isJankScreenReportingEnabled()) {
-    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18613).getBaseScreenName, resolveClosedName: tmp12(18613).getBaseScreenName, onCoveringChange: callback2 };
-    tmp63 = navigation(tmp2(18616), obj4);
-    const tmp2Result = tmp2(18616);
+    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18616).getBaseScreenName, resolveClosedName: tmp12(18616).getBaseScreenName, onCoveringChange: callback2 };
+    tmp63 = navigation(tmp2(18619), obj4);
+    const tmp2Result = tmp2(18619);
   }
   const items30 = [tmp63, ];
   let obj5 = { gesture: memo2, children: null };

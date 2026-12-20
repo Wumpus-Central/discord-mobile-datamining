@@ -1,6 +1,6 @@
-// === Module 13408: AppLauncherGlobalSearchOnboardingBanner ===
+// === Module 13409: AppLauncherGlobalSearchOnboardingBanner ===
 
-// Module 13408 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13409 (AppLauncherGlobalSearchOnboardingBanner)
 import nativeDefault from "native" /* 575 */;
 import AppsIcon from "AppsIcon" /* 6898 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const View = fn(17).View;
 const DEFAULT_CONTENT_PADDING = fn(1507).DEFAULT_CONTENT_PADDING;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 const obj2 = { appsIcon: null, appsIconImage: null };

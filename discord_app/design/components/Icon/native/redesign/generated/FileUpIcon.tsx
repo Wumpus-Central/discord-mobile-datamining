@@ -1,9 +1,9 @@
-// === Module 12754: FileUpIcon ===
+// === Module 12755: FileUpIcon ===
 
-// Module 12754 (FileUpIcon)
+// Module 12755 (FileUpIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod12755 from "module_12755" /* 12755 */;
+import _mod12756 from "module_12756" /* 12756 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FileUpIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12755, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12756, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

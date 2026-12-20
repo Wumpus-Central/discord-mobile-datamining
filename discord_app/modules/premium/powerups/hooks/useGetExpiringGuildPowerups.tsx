@@ -1,8 +1,8 @@
-// === Module 13832: useGetExpiringGuildPowerups ===
+// === Module 13833: useGetExpiringGuildPowerups ===
 
-// Module 13832 (useGetExpiringGuildPowerups)
+// Module 13833 (useGetExpiringGuildPowerups)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13768 */;
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13769 */;
 import noop from "module_19" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8597 */;
 

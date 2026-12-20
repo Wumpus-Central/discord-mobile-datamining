@@ -1,6 +1,6 @@
-// === Module 16903: HexagonCampaignAnalytics ===
+// === Module 16906: HexagonCampaignAnalytics ===
 
-// Module 16903 (HexagonCampaignAnalytics)
+// Module 16906 (HexagonCampaignAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AdCreativeType from "AdCreativeType" /* 6180 */;
 import AnalyticsActions from "AnalyticsActions" /* 9818 */;

@@ -1,6 +1,6 @@
-// === Module 15683: ShareUtils ===
+// === Module 15686: ShareUtils ===
 
-// Module 15683 (ShareUtils)
+// Module 15686 (ShareUtils)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
 import UploadPlatform from "UploadPlatform" /* 6637 */;
@@ -18,7 +18,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

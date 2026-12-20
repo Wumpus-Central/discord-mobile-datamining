@@ -1,6 +1,6 @@
-// === Module 17563: QuestDisclosureModalInner ===
+// === Module 17566: QuestDisclosureModalInner ===
 
-// Module 17563 (QuestDisclosureModalInner)
+// Module 17566 (QuestDisclosureModalInner)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5827 */;

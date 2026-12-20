@@ -1,6 +1,6 @@
-// === Module 13635: Autocomplete ===
+// === Module 13636: Autocomplete ===
 
-// Module 13635 (Autocomplete)
+// Module 13636 (Autocomplete)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -19,8 +19,8 @@ import Form from "Form" /* 8320 */;
 import _modDef8768 from "module_8768" /* 8768 */;
 import StickerDefault from "Sticker" /* 11280 */;
 import StickersHooks from "StickersHooks" /* 11499 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13636 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13637 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13637 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13638 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;

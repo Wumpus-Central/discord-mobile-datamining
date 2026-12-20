@@ -1,6 +1,6 @@
-// === Module 12618: GameOrganizationJoinModalConstants ===
+// === Module 12620: GameOrganizationJoinModalConstants ===
 
-// Module 12618 (GameOrganizationJoinModalConstants)
+// Module 12620 (GameOrganizationJoinModalConstants)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
 import size from "module_2" /* 2 */;

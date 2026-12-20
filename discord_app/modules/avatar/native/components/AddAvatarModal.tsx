@@ -1,6 +1,6 @@
-// === Module 15602: AddAvatarModal ===
+// === Module 15605: AddAvatarModal ===
 
-// Module 15602 (AddAvatarModal)
+// Module 15605 (AddAvatarModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,9 +12,9 @@ import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import Navigator from "Navigator" /* 7436 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 8798 */;
 import VideoBackground from "VideoBackground" /* 8966 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 15589 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15598 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15600 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 15592 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15601 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15603 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ function AddAvatarScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -71,7 +71,7 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15598);
+              const obj = tmp2(15601);
               obj11.description = tmp2(8798).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
               const obj3 = tmp2(8798);
@@ -150,7 +150,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(15599), {
+    closure_9(selectedAvatar(15602), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -176,7 +176,7 @@ function AddAvatarScreen() {
   obj10.children = closure_9(native.LegacyText, obj11);
   items3[2] = closure_9(View, obj10);
   obj5.children = items3;
-  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15589), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
+  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15592), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };
   const intl4 = util.intl;

@@ -1,10 +1,10 @@
-// === Module 20702: RTCLatencyTestManager ===
+// === Module 20704: RTCLatencyTestManager ===
 
-// Module 20702 (RTCLatencyTestManager)
+// Module 20704 (RTCLatencyTestManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20703 */;
+import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20705 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import RTCRegionStore from "RTCRegionStore" /* 5597 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

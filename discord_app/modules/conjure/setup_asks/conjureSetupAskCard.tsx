@@ -1,7 +1,7 @@
-// === Module 19556: conjureSetupAskCard ===
+// === Module 19558: conjureSetupAskCard ===
 
-// Module 19556 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19489 */;
+// Module 19558 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19491 */;
 import noop from "module_19" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 
@@ -55,12 +55,12 @@ export function useConjureSetupAskCard(projectId, merged) {
     const fields1 = request.fields;
     obj4.tags = fields1.map((id) => ({ id: id.name, label: id.label }));
     const fields2 = request.fields;
-    obj4.summary = tmp2(19491).conjureSavedKeysSummary(fields2.map((label) => label.label));
+    obj4.summary = tmp2(19493).conjureSavedKeysSummary(fields2.map((label) => label.label));
     obj4.awaiting = null != awaiting;
     obj4.transitionId = cardId;
     let tmp9 = askId1;
     let obj6 = obj4;
-    const tmp2Result = tmp2(19491);
+    const tmp2Result = tmp2(19493);
   } else {
     const request2 = merged.request;
     const summary = conjureSettingsAskSource.summary;

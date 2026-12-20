@@ -1,6 +1,6 @@
-// === Module 13634: AutocompleteWrapper ===
+// === Module 13635: AutocompleteWrapper ===
 
-// Module 13634 (AutocompleteWrapper)
+// Module 13635 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
@@ -17,9 +17,9 @@ import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11366 */;
 import AutocompleteOptions from "AutocompleteOptions" /* 11538 */;
 import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11540 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13516 */;
-import Autocomplete from "Autocomplete" /* 13635 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13646 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13517 */;
+import Autocomplete from "Autocomplete" /* 13636 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13647 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8377 */;

@@ -1,6 +1,6 @@
-// === Module 18040: LabFeatureActions ===
+// === Module 18043: LabFeatureActions ===
 
-// Module 18040 (LabFeatureActions)
+// Module 18043 (LabFeatureActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LabFeatureStore from "LabFeatureStore" /* 8642 */;
 

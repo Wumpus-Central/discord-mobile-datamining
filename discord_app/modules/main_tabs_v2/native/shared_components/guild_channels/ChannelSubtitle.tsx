@@ -1,6 +1,6 @@
-// === Module 19821: guild_channels/ChannelSubtitle ===
+// === Module 19823: guild_channels/ChannelSubtitle ===
 
-// Module 19821 (guild_channels/ChannelSubtitle)
+// Module 19823 (guild_channels/ChannelSubtitle)
 import Text_Text from "Text/Text" /* 5827 */;
 import ChannelListLayout from "ChannelListLayout" /* 11245 */;
 import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11250 */;

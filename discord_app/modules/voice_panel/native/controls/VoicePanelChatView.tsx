@@ -1,6 +1,6 @@
-// === Module 13559: VoicePanelChatView ===
+// === Module 13560: VoicePanelChatView ===
 
-// Module 13559 (VoicePanelChatView)
+// Module 13560 (VoicePanelChatView)
 import util from "util" /* 1114 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
@@ -8,7 +8,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
 import _modDef10734 from "module_10734" /* 10734 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13557 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13558 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;

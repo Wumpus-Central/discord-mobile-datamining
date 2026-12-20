@@ -1,10 +1,10 @@
-// === Module 13659: ChatInputAppCommandManager ===
+// === Module 13660: ChatInputAppCommandManager ===
 
-// Module 13659 (ChatInputAppCommandManager)
+// Module 13660 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
 import useGameProfileObscured from "useGameProfileObscured" /* 6903 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12760 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13660 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12761 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13661 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8376 */;

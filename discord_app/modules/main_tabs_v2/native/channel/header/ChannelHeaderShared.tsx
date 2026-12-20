@@ -5,29 +5,28 @@ import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import useToken from "useToken" /* 5818 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import useChannelName from "useChannelName" /* 5924 */;
-import FastImageDefault from "FastImage" /* 6023 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
 import Pressables from "Pressables" /* 6933 */;
-import BotTagDefault from "BotTag" /* 9378 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10550 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11144 */;
 import _modDef12082 from "module_12082" /* 12082 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 12083 */;
+import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12083 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12084 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 
+const GuildActionSheetMemberCountDefault = GuildActionSheetMemberCount;
+
 require = fn;
 function TitleWrapper(headerAccessibilityLabel) {
   ({ children, onPress, titleContentHeight } = headerAccessibilityLabel);
   c1 = undefined;
-  const tmp = closure_12();
+  const tmp = closure_11();
   [tmp3, c1] = noop.useState(undefined);
   [][0] = titleContentHeight;
   const callback = noop.useCallback((nativeEvent) => {
@@ -47,13 +46,17 @@ function TitleWrapper(headerAccessibilityLabel) {
   }
   return tmp6Result;
 }
+function ChannelTitleArrow() {
+  const tmp = closure_11();
+  return React5(native.Icon, { source: _modDef12082, size: native.Icon.Sizes.REFRESH_SMALL_16, style: closure_11().arrowIcon });
+}
 function ChannelTitle(guildId) {
   ({ title, accessibleTitle, subtitle, disableArrow } = guildId);
   if (disableArrow === undefined) {
     disableArrow = false;
   }
   ({ userId, icon } = guildId);
-  const tmp = closure_12();
+  const tmp = closure_11();
   const obj = { style: tmp.channelContent, children: null };
   const obj2 = { style: tmp.nameWithArrow, children: null };
   let tmp4 = null;
@@ -75,16 +78,15 @@ function ChannelTitle(guildId) {
   items[1] = tmp8;
   let tmp5Result = !disableArrow;
   if (!disableArrow) {
-    const obj6 = { source: _modDef12082, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
-    tmp5Result = tmp5(native.Icon, obj6);
+    tmp5Result = tmp5(ChannelTitleArrow, {});
   }
   items[2] = tmp5Result;
   obj2.children = items;
   const items1 = [React6(hasOwnProperty, obj2), ];
   let tmp5Result2 = null != subtitle;
   if (tmp5Result2) {
-    const obj11 = { style: tmp.subTitleContainer, children: subtitle };
-    tmp5Result2 = tmp5(hasOwnProperty, obj11);
+    const obj9 = { style: tmp.subTitleContainer, children: subtitle };
+    tmp5Result2 = tmp5(hasOwnProperty, obj9);
   }
   items1[1] = tmp5Result2;
   obj.children = items1;
@@ -105,7 +107,7 @@ function UserAvatar(user) {
   obj.status = tmp3;
   obj.isMobileOnline = isMobileOnline;
   obj.isVROnline = isVROnline;
-  obj.style = closure_12().channelIcon;
+  obj.style = closure_11().channelIcon;
   return React5(native.Avatar, obj);
 }
 function ChannelIconRaw(IconComponent) {
@@ -151,7 +153,7 @@ class SubtitleText {
     obj.variant = "body-sm/medium";
     obj.color = "text-subtle";
     obj.maxFontSizeMultiplier = 2;
-    return jsx(closure_0(closure_2[11]).Text, obj);
+    return jsx(closure_0(closure_2[8]).Text, obj);
   }
 }
 function ParentChannelSubTitle(channel) {
@@ -159,82 +161,35 @@ function ParentChannelSubTitle(channel) {
   const obj = { lineClamp: 1, accessibilityLabel: null, style: null, children: null };
   const intl = util.intl;
   const obj2 = { channelName: null };
-  const tmp = closure_12();
+  const tmp = closure_11();
   obj2.channelName = useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
   obj.accessibilityLabel = intl.formatToPlainString(util.t.BjYvHO, obj2);
   obj.style = tmp.parentChannelName;
   obj.children = useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
   return React5(SubtitleText, obj);
 }
-function AppSubTitle(application) {
-  application = application.application;
-  const tmp = closure_12();
-  const obj = { style: tmp.appSubTitle, children: null };
-  if (null != application.icon) {
-    const obj2 = { source: null, style: null };
-    const tmp12 = FastImageDefault;
-    const obj4 = { id: null, icon: null, size: null };
-    ({ id: obj6.id, icon: obj6.icon } = application);
-    obj4.size = v16;
-    obj2.source = AvatarUtilsDefault.getApplicationIconSource(obj4);
-    obj2.style = tmp.appIcon;
-    let tmp4 = React5(tmp12, obj2);
-  } else {
-    tmp4 = null;
-    if (null != application.conjureProjectId) {
-      const obj7 = { style: tmp.appIcon, children: null };
-      const obj8 = { applicationId: null, name: null, size: null };
-      ({ id: obj3.applicationId, name: obj3.name } = application);
-      obj8.size = v16;
-      obj7.children = React5(ConjureAppIconTileDefault, obj8);
-      tmp4 = React5(hasOwnProperty, obj7);
-    }
-  }
-  items = [tmp4, React5(Text_Text.Text, { lineClamp: 1, maxFontSizeMultiplier: 2, variant: "body-xs/normal", color: "text-subtle", style: tmp.appName, children: application.name }), React5(BotTagDefault, { verified: application.isVerified, size: "sm" })];
-  obj.children = items;
-  return React6(hasOwnProperty, obj);
-}
-function AppSubTitleSkeleton() {
-  const tmp = closure_12();
-  const obj = { style: tmp.appSubTitle, "aria-hidden": true, children: null };
-  items = [React5(hasOwnProperty, { style: tmp.skeletonIcon }), React5(hasOwnProperty, { style: tmp.skeletonName })];
-  obj.children = items;
-  return React6(hasOwnProperty, obj);
-}
-function NoAppSubTitle() {
-  const obj = { lineClamp: 1, maxFontSizeMultiplier: 2, variant: "body-xs/normal", color: "text-subtle", style: closure_12().noApp, children: null };
-  const intl = util.intl;
-  obj.children = intl.string(util.t.tU5fiM);
-  return React5(Text_Text.Text, obj);
-}
 function EmptyIcon() {
-  return React5(hasOwnProperty, { style: closure_12().channelIconWrapper });
+  return React5(hasOwnProperty, { style: closure_11().channelIconWrapper });
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Platform } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-let c11 = 16;
 const createStyles = fn(5299);
-let closure_12 = createStyles.createStyles(() => {
-  const obj = { wrapper: { flex: 1, alignItems: "center", flexShrink: 1, flexDirection: "row", paddingEnd: 8 }, channelContent: { flex: 1, flexShrink: 1, justifyContent: "center", marginTop: 4 }, nameWithArrow: { flexDirection: "row", alignItems: "center", flexShrink: 1 }, channelNameContainer: { flexShrink: 1 }, channelName: { flexShrink: 1 }, arrowIcon: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 }, channelIcon: { marginRight: 12, flexShrink: 0 }, channelIconWrapper: { width: 32, height: 32, justifyContent: "center", alignItems: "center" }, guildChannelIcon: null, subTitleContainer: null, appSubTitle: null, appIcon: null, appName: null, noApp: null, skeletonIcon: null, skeletonName: null, parentChannelName: null };
+let closure_11 = createStyles.createStyles(() => {
+  const obj = { wrapper: { flex: 1, alignItems: "center", flexShrink: 1, flexDirection: "row", paddingEnd: 8 }, channelContent: { flex: 1, flexShrink: 1, justifyContent: "center", marginTop: 4 }, nameWithArrow: { flexDirection: "row", alignItems: "center", flexShrink: 1 }, channelNameContainer: { flexShrink: 1 }, channelName: { flexShrink: 1 }, arrowIcon: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 }, channelIcon: { marginRight: 12, flexShrink: 0 }, channelIconWrapper: { width: 32, height: 32, justifyContent: "center", alignItems: "center" }, guildChannelIcon: null, subTitleContainer: null, appTitle: null, appNameWithArrow: null, appSubtitle: null, parentChannelName: null };
   const obj2 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 };
   obj.guildChannelIcon = { tintColor: nativeDefault.colors.TEXT_STRONG };
   obj.subTitleContainer = { flexDirection: "row", alignItems: "center", gap: 4, marginBottom: 4 };
   const obj3 = { tintColor: nativeDefault.colors.TEXT_STRONG };
-  obj.appSubTitle = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, flexShrink: 1 };
-  const size = { width: v16, height: v16, borderRadius: nativeDefault.radii.xs, overflow: "hidden" };
-  obj.appIcon = size;
-  obj.appName = { flexShrink: 1 };
-  obj.noApp = { fontStyle: "italic" };
-  const size1 = { width: v16, height: v16, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
-  obj.skeletonIcon = size1;
-  const size2 = { width: 96, height: 10, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
-  obj.skeletonName = size2;
+  obj.appTitle = { flexDirection: "row", alignItems: "center", flex: 1, gap: nativeDefault.space.PX_8 };
+  const obj4 = { flexDirection: "row", alignItems: "center", flex: 1, gap: nativeDefault.space.PX_8 };
+  obj.appNameWithArrow = { minHeight: Text_Text.TextStyleSheet["heading-md/semibold"].lineHeight, flexDirection: "row", alignItems: "center" };
+  obj.appSubtitle = { marginTop: -2 };
   obj.parentChannelName = { lineHeight: 20, flexShrink: 1 };
   return obj;
 });
-let size = fn(2);
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/header/ChannelHeaderShared.tsx");
 
 export function renderTitleWrapper(tmp33Result, callback, joined, titleContentHeight) {
@@ -287,14 +242,44 @@ export { SubtitleText };
 export function renderParentChannelSubTitle(stateFromStores2) {
   return React5(ParentChannelSubTitle, { channel: stateFromStores2 });
 }
-export function renderAppSubTitle(appChannelApplication, arg1) {
-  if (null != appChannelApplication) {
-    const obj = { application: appChannelApplication };
-    let tmp2 = React5(AppSubTitle, obj);
-  } else {
-    tmp2 = React5(arg1 ? AppSubTitleSkeleton : NoAppSubTitle, {});
+export function AppChannelTitle(arg0) {
+  ({ application, subtitle, disableArrow } = arg0);
+  ({ title, accessibleTitle } = arg0);
+  const tmp = closure_11();
+  const obj2 = { style: tmp.appTitle, children: null };
+  let tmp7 = null;
+  const memberCountTextStyle = GuildActionSheetMemberCount.useMemberCountTextStyle();
+  if (null != application) {
+    const obj3 = { application, variant: "header" };
+    tmp7 = React5(AppChannelIconDefault, obj3);
   }
-  return tmp2;
+  items = [tmp7, ];
+  const obj4 = { style: tmp.channelContent, children: null };
+  const obj5 = { style: tmp.appNameWithArrow, children: null };
+  const items1 = [React5(Text_Text.Text, { variant: "body-md/medium", color: "text-default", accessibilityLabel: accessibleTitle, accessibilityRole: "header", lineClamp: 1, maxFontSizeMultiplier: 2, style: tmp.channelName, children: title }), ];
+  let tmp10Result = !disableArrow;
+  if (!disableArrow) {
+    tmp10Result = React5(ChannelTitleArrow, {});
+  }
+  items1[1] = tmp10Result;
+  obj5.children = items1;
+  const items2 = [React6(hasOwnProperty, obj5), ];
+  const obj7 = { style: tmp.subTitleContainer, children: null };
+  let tmp10Result2 = null;
+  if (null != subtitle) {
+    const obj8 = { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, maxFontSizeMultiplier: 2, style: null, children: null };
+    const items3 = [memberCountTextStyle, , ];
+    ({ channelNameContainer: arr4[1], appSubtitle: arr4[2] } = tmp);
+    obj8.style = items3;
+    obj8.children = subtitle;
+    tmp10Result2 = React5(Text_Text.Text, obj8);
+  }
+  obj7.children = tmp10Result2;
+  items2[1] = React5(hasOwnProperty, obj7);
+  obj4.children = items2;
+  items[1] = React6(hasOwnProperty, obj4);
+  obj2.children = items;
+  return React6(hasOwnProperty, obj2);
 }
 export function renderEmptyIcon() {
   return React5(EmptyIcon, {});

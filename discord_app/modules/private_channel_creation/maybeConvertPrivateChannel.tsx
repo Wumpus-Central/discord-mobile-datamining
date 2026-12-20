@@ -1,6 +1,6 @@
-// === Module 15521: maybeConvertPrivateChannel ===
+// === Module 15524: maybeConvertPrivateChannel ===
 
-// Module 15521 (maybeConvertPrivateChannel)
+// Module 15524 (maybeConvertPrivateChannel)
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8532 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

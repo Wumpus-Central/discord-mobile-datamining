@@ -1,15 +1,15 @@
-// === Module 18264: BuildOverridesScreen ===
+// === Module 18267: BuildOverridesScreen ===
 
-// Module 18264 (BuildOverridesScreen)
+// Module 18267 (BuildOverridesScreen)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12601 */;
-import RecentBuildOverrides from "RecentBuildOverrides" /* 12603 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12603 */;
+import RecentBuildOverrides from "RecentBuildOverrides" /* 12605 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12102 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12104 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
@@ -47,7 +47,7 @@ export default noop.memo(function BuildOverridesScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ export default noop.memo(function BuildOverridesScreen() {
           c4 = 0;
           closure_129_5(false);
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -110,7 +110,7 @@ export default noop.memo(function BuildOverridesScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -211,7 +211,7 @@ export default noop.memo(function BuildOverridesScreen() {
     const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
     let tmp;
     if (overrides != null) {
-      tmp = overrides[stateFromStores(undefined, 12601).DEVICE_FIELD];
+      tmp = overrides[stateFromStores(undefined, 12603).DEVICE_FIELD];
     }
     return tmp;
   });
@@ -220,17 +220,17 @@ export default noop.memo(function BuildOverridesScreen() {
   dependencyMap = tmp5[1];
   let obj = stateFromStores(504);
   let obj2 = noop;
-  [arr2, asyncGeneratorStep] = first1(noop.useState(stateFromStores(12603).getRecentDeviceBuildOverrides), 2);
+  [arr2, asyncGeneratorStep] = first1(noop.useState(stateFromStores(12605).getRecentDeviceBuildOverrides), 2);
   const tmp8 = first1(noop.useState(false), 2);
   first1 = tmp8[0];
   noop = tmp8[1];
-  const tmp7 = first1(noop.useState(stateFromStores(12603).getRecentDeviceBuildOverrides), 2);
+  const tmp7 = first1(noop.useState(stateFromStores(12605).getRecentDeviceBuildOverrides), 2);
   [tmp11, ScrollView] = first1(noop.useState(false), 2);
   const tmp10 = first1(noop.useState(false), 2);
   [tmp13, BuildOverrideStore] = first1(noop.useState(), 2);
   const trimmed = first.id.trim();
   let str2 = "Discord Android";
-  if ("discord_ios" === stateFromStores(12601).DEVICE_FIELD) {
+  if ("discord_ios" === stateFromStores(12603).DEVICE_FIELD) {
     str2 = "Discord iOS";
   }
   const items1 = [stateFromStores];
@@ -273,7 +273,7 @@ export default noop.memo(function BuildOverridesScreen() {
   let tmp18Result = null != stateFromStores;
   if (tmp18Result) {
     let obj5 = { children: null };
-    let obj6 = { icon: tmp16(tmp3(12700).RefreshIcon, {}), label: "Refresh override", onPress: tmp3(12601).refreshBuildOverride, arrow: true };
+    let obj6 = { icon: tmp16(tmp3(12701).RefreshIcon, {}), label: "Refresh override", onPress: tmp3(12603).refreshBuildOverride, arrow: true };
     const items3 = [tmp16(tmp3(6924).TableRow, obj6), ];
     let obj7 = {
       icon: tmp16(tmp3(6043).TrashIcon, { color: "text-feedback-critical" }),
@@ -308,13 +308,13 @@ export default noop.memo(function BuildOverridesScreen() {
   let obj9 = { icon: trimmed(stateFromStores(7408).MobilePhoneIcon, {}), label: "Project", subLabel: str2 };
   const items6 = [trimmed(stateFromStores(7016).TableRadioRow, { value: "branch", label: "Branch name", icon: trimmed(stateFromStores(8947).TagIcon, {}) }), ];
   const obj11 = { value: "branch", label: "Branch name", icon: trimmed(stateFromStores(8947).TagIcon, {}) };
-  items6[1] = trimmed(stateFromStores(7016).TableRadioRow, { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(18265).HashmarkIcon, {}) });
+  items6[1] = trimmed(stateFromStores(7016).TableRadioRow, { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(18268).HashmarkIcon, {}) });
   obj10.children = items6;
   items5[1] = closure_10(stateFromStores(7013).TableRadioGroup, obj10);
   if ("branch" === first.type) {
     let HashmarkIcon = tmp3(8947).TagIcon;
   } else {
-    HashmarkIcon = tmp3(18265).HashmarkIcon;
+    HashmarkIcon = tmp3(18268).HashmarkIcon;
   }
   const obj13 = { leadingIcon: HashmarkIcon, label: null, value: null, onChange: null, placeholder: null, autoCapitalize: "none", autoCorrect: false, autoComplete: "off" };
   let str7 = "Commit SHA";
@@ -356,7 +356,7 @@ export default noop.memo(function BuildOverridesScreen() {
   obj14.children = items5;
   items4[1] = closure_10(stateFromStores(5826).Stack, obj14);
   if (0 === arr2.length) {
-    const obj16 = { icon: tmp16(tmp3(12700).RefreshIcon, {}), label: "No recent builds", subLabel: "Your recent builds will appear here after you apply an override." };
+    const obj16 = { icon: tmp16(tmp3(12701).RefreshIcon, {}), label: "No recent builds", subLabel: "Your recent builds will appear here after you apply an override." };
     let mapped = tmp16(tmp3(6924).TableRow, obj16);
   } else {
     mapped = arr2.map((id) => {
@@ -369,7 +369,7 @@ export default noop.memo(function BuildOverridesScreen() {
       if ("branch" === id.type) {
         let tmp4Result = trimmed(stateFromStores(8947).TagIcon, {});
       } else {
-        tmp4Result = trimmed(stateFromStores(18265).HashmarkIcon, {});
+        tmp4Result = trimmed(stateFromStores(18268).HashmarkIcon, {});
       }
       const obj = { icon: tmp4Result, arrow: !tmp3, label: id.id, subLabel: null, disabled: null, onPress: null };
       let str = "Active";
@@ -402,7 +402,7 @@ export default noop.memo(function BuildOverridesScreen() {
   if (null != stateFromStores) {
     tmp24 = str2;
   }
-  const obj12 = { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(18265).HashmarkIcon, {}) };
+  const obj12 = { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(18268).HashmarkIcon, {}) };
   const obj15 = {
     text: "Apply override",
     disabled: tmp22,

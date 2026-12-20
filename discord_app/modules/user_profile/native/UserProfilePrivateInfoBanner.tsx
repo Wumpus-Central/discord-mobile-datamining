@@ -1,6 +1,6 @@
-// === Module 16257: UserProfilePrivateInfoBanner ===
+// === Module 16260: UserProfilePrivateInfoBanner ===
 
-// Module 16257 (UserProfilePrivateInfoBanner)
+// Module 16260 (UserProfilePrivateInfoBanner)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,14 +1,14 @@
-// === Module 16939: EditProfileEffectSection ===
+// === Module 16942: EditProfileEffectSection ===
 
-// Module 16939 (EditProfileEffectSection)
+// Module 16942 (EditProfileEffectSection)
 import FastImageDefault from "FastImage" /* 6023 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import ProfileEffectDefault from "ProfileEffect" /* 8904 */;
 import useProfileEffectDefault from "useProfileEffect" /* 8911 */;
 import _modDef8939 from "module_8939" /* 8939 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 15123 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15124 */;
-import useProfileEffectSections from "useProfileEffectSections" /* 16938 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15126 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15127 */;
+import useProfileEffectSections from "useProfileEffectSections" /* 16941 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,9 +17,9 @@ const isProfileEffectRecord = fn(8428).isProfileEffectRecord;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5299);
-let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15123).GUTTER_SIZE }, rowSpacer: null, profileEffect: null, sampleProfile: null };
-let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15123).GUTTER_SIZE };
-obj.rowSpacer = { height: fn(15123).GUTTER_SIZE };
+let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15126).GUTTER_SIZE }, rowSpacer: null, profileEffect: null, sampleProfile: null };
+let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15126).GUTTER_SIZE };
+obj.rowSpacer = { height: fn(15126).GUTTER_SIZE };
 obj.profileEffect = { overflow: "hidden", width: "100%", height: "100%" };
 obj.sampleProfile = { aspectRatio: fn(8901).SAMPLE_PROFILE_ASPECT_RATIO, width: "100%" };
 let closure_9 = createStyles.createStyles(obj);

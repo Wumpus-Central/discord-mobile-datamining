@@ -1,11 +1,11 @@
-// === Module 19791: SearchFilterSuggestions ===
+// === Module 19793: SearchFilterSuggestions ===
 
-// Module 19791 (SearchFilterSuggestions)
+// Module 19793 (SearchFilterSuggestions)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import native from "native" /* 5332 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12224 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19792 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12226 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19794 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

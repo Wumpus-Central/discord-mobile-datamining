@@ -1,6 +1,6 @@
-// === Module 19771: AppChannel ===
+// === Module 19773: AppChannel ===
 
-// Module 19771 (AppChannel)
+// Module 19773 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
@@ -14,9 +14,10 @@ import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9191 
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11144 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 11215 */;
 import useChannelContentGate from "useChannelContentGate" /* 11943 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19438 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19780 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19782 */;
+import InsetFrame from "InsetFrame" /* 19366 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19440 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19782 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19784 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,99 +28,124 @@ function OpenAppChannel(applicationId) {
     headerVisible = true;
   }
   let top;
+  left = undefined;
+  let num2;
   let id;
-  const tmp3 = headerVisible(top[6])();
-  const channelDockHeight = applicationId(top[7]).useChannelDockHeight();
-  const obj = applicationId(top[7]);
-  const insets = headerVisible(top[8])().insets;
+  const tmp3 = headerVisible(top[8])();
+  const channelDockHeight = applicationId(top[9]).useChannelDockHeight();
+  const tmp6 = closure_12(Math.max(tmp3, channelDockHeight));
+  const insets = headerVisible(top[10])().insets;
   top = insets.top;
-  const left = insets.left;
+  ({ bottom, left } = insets);
   const right = insets.right;
-  let num = 0;
-  if (channelDockHeight <= 0) {
-    num = insets.bottom;
+  let bound = bottom;
+  if (channel.type === id.GUILD_APP) {
+    const _Math = Math;
+    bound = Math.max(0, bottom - PX_20);
   }
-  items = [top, num, left, right, headerVisible];
+  num2 = 0;
+  if (channelDockHeight <= 0) {
+    num2 = bound;
+  }
+  items = [top, num2, left, right, headerVisible];
   const memo = left.useMemo(() => {
-    const rect = { top, bottom: num, left, right };
+    const rect = { top, bottom: num2, left, right };
     return getInlineFramePresentationDefault(rect, headerVisible);
   }, items);
+  const obj = applicationId(top[9]);
   const obj2 = left;
-  const tmp6 = closure_9(Math.max(tmp3, channelDockHeight));
-  ({ frame, state } = headerVisible(top[10])({ applicationId, surface }));
-  headerVisible(top[11])(applicationId, surface);
-  const tmp8 = headerVisible(top[10])({ applicationId, surface });
-  headerVisible(top[12])(state === applicationId(top[10]).FrameLifecycleState.Launched);
-  const tmpResult = headerVisible(top[12]);
-  let tmp13 = null;
-  if (state === applicationId(top[10]).FrameLifecycleState.Launched) {
-    tmp13 = applicationId;
+  ({ frame, state } = headerVisible(top[12])({ applicationId, surface }));
+  headerVisible(top[13])(applicationId, surface);
+  const tmp11 = headerVisible(top[12])({ applicationId, surface });
+  headerVisible(top[14])(state === applicationId(top[12]).FrameLifecycleState.Launched);
+  const tmpResult = headerVisible(top[14]);
+  let tmp16 = null;
+  if (state === applicationId(top[12]).FrameLifecycleState.Launched) {
+    tmp16 = applicationId;
   }
-  headerVisible(top[13])(tmp13);
-  const tmpResult3 = headerVisible(top[13]);
+  headerVisible(top[15])(tmp16);
+  const tmpResult3 = headerVisible(top[15]);
   let id1;
-  const isConjureChannelCandidate = applicationId(top[14]).useIsConjureChannelCandidate(channel, "AppChannel");
+  const isConjureChannelCandidate = applicationId(top[16]).useIsConjureChannelCandidate(channel, "AppChannel");
   if (frame != null) {
     id1 = frame.id;
   }
   id = channel.id;
   const items1 = [id];
-  const tmp4Result = applicationId(top[14]);
+  const tmp4Result = applicationId(top[16]);
   const callback = obj2.useCallback((id) => {
     transitionToChannel.transitionToMessage(id, id.id);
   }, items1);
-  if (applicationId(top[10]).FrameLifecycleState.Launched === state) {
-    const obj3 = { style: tmp6.container, children: null };
-    const obj4 = { frameId: frame.id, level: tmp4(tmp2[17]).FrameStackLevel.WithinAppContent, presentation: memo };
-    const items2 = [id(tmp(tmp2[16]), obj4), , ];
-    let tmp27Result = null;
-    if (tmp16Result) {
-      const obj5 = {
+  if (applicationId(top[12]).FrameLifecycleState.Launched === state) {
+    const obj3 = { frameId: frame.id, level: tmp4(tmp2[19]).FrameStackLevel.WithinAppContent, presentation: memo };
+    const tmp30 = closure_7(tmp(tmp2[18]), obj3);
+    let tmp28Result = null;
+    if (tmp19Result) {
+      let framedUpdateBar;
+      if (tmp7) {
+        framedUpdateBar = tmp6.framedUpdateBar;
+      }
+      const obj4 = {
+        style: framedUpdateBar,
         onReload() {
               return ConjurePreviewActionCreators.reloadConjureAppFrames(applicationId, { refresh: true });
             }
       };
-      tmp27Result = tmp27(tmp4(tmp2[18]).ConjureFrameUpdateBarContent, obj5);
+      tmp28Result = closure_7(tmp4(tmp2[20]).ConjureFrameUpdateBarContent, obj4);
     }
-    items2[1] = tmp27Result;
-    let tmp27Result2 = null;
+    const obj5 = { style: tmp6.container, children: null };
+    if (tmp7) {
+      const obj6 = { style: tmp6.frameStage, children: null };
+      const items2 = [tmp28Result, ];
+      const obj7 = { children: tmp30 };
+      items2[1] = closure_7(tmp4(tmp2[7]).InsetFrameCard, obj7);
+      obj6.children = items2;
+      let tmp33Result = closure_8(tmp34, obj6);
+    } else {
+      const obj8 = { children: null };
+      const items3 = [tmp30, tmp28Result];
+      obj8.children = items3;
+      tmp33Result = closure_8(closure_9, obj8);
+    }
+    const items4 = [tmp33Result, ];
+    let tmp28Result2 = null;
     if (isConjureChannelCandidate) {
-      const obj6 = { channelId: id, onOpenChat: callback };
-      tmp27Result2 = tmp27(tmp(tmp2[20]), obj6);
+      const obj9 = { channelId: id, onOpenChat: callback };
+      tmp28Result2 = closure_7(tmp(tmp2[22]), obj9);
     }
-    items2[2] = tmp27Result2;
-    obj3.children = items2;
-    return closure_7(right, obj3);
-  } else if (tmp4(tmp2[10]).FrameLifecycleState.RenderingElsewhere === state) {
-    const obj7 = { description: null };
-    const intl5 = tmp4(tmp2[22]).intl;
-    obj7.description = intl5.string(tmp4(tmp2[22]).t["2KIDX+"]);
-    return id(tmp4(tmp2[21]).FrameSurfaceExplanation, obj7);
-  } else if (tmp4(tmp2[10]).FrameLifecycleState.NoApplication === state) {
-    const obj8 = { description: null };
-    const intl4 = tmp4(tmp2[22]).intl;
-    obj8.description = intl4.string(tmp4(tmp2[22]).t.izggZO);
-    return id(tmp4(tmp2[21]).FrameSurfaceExplanation, obj8);
-  } else if (tmp4(tmp2[10]).FrameLifecycleState.DoesNotSupportSurface === state) {
-    const obj9 = { description: null };
-    const intl3 = tmp4(tmp2[22]).intl;
-    obj9.description = intl3.string(tmp4(tmp2[22]).t["iUWcU/"]);
-    return id(tmp4(tmp2[21]).FrameSurfaceExplanation, obj9);
-  } else if (tmp4(tmp2[10]).FrameLifecycleState.Error === state) {
-    const obj10 = { heading: null, error: null };
-    const intl = tmp4(tmp2[22]).intl;
-    obj10.heading = intl.string(tmp4(tmp2[22]).t.VquUff);
-    const intl2 = tmp4(tmp2[22]).intl;
-    obj10.error = intl2.string(tmp4(tmp2[22]).t["Sd9D/R"]);
-    return id(tmp4(tmp2[21]).FrameSurfaceExplanation, obj10);
+    items4[1] = tmp28Result2;
+    obj5.children = items4;
+    return closure_8(right, obj5);
+  } else if (tmp4(tmp2[12]).FrameLifecycleState.RenderingElsewhere === state) {
+    const obj10 = { description: null };
+    const intl5 = tmp4(tmp2[24]).intl;
+    obj10.description = intl5.string(tmp4(tmp2[24]).t["2KIDX+"]);
+    return closure_7(tmp4(tmp2[23]).FrameSurfaceExplanation, obj10);
+  } else if (tmp4(tmp2[12]).FrameLifecycleState.NoApplication === state) {
+    const obj11 = { description: null };
+    const intl4 = tmp4(tmp2[24]).intl;
+    obj11.description = intl4.string(tmp4(tmp2[24]).t.izggZO);
+    return closure_7(tmp4(tmp2[23]).FrameSurfaceExplanation, obj11);
+  } else if (tmp4(tmp2[12]).FrameLifecycleState.DoesNotSupportSurface === state) {
+    const obj12 = { description: null };
+    const intl3 = tmp4(tmp2[24]).intl;
+    obj12.description = intl3.string(tmp4(tmp2[24]).t["iUWcU/"]);
+    return closure_7(tmp4(tmp2[23]).FrameSurfaceExplanation, obj12);
+  } else if (tmp4(tmp2[12]).FrameLifecycleState.Error === state) {
+    const obj13 = { heading: null, error: null };
+    const intl = tmp4(tmp2[24]).intl;
+    obj13.heading = intl.string(tmp4(tmp2[24]).t.VquUff);
+    const intl2 = tmp4(tmp2[24]).intl;
+    obj13.error = intl2.string(tmp4(tmp2[24]).t["Sd9D/R"]);
+    return closure_7(tmp4(tmp2[23]).FrameSurfaceExplanation, obj13);
   } else {
-    return id(tmp4(tmp2[21]).FrameSurfaceLoading, {});
+    return closure_7(tmp4(tmp2[23]).FrameSurfaceLoading, {});
   }
-  tmp16Result = num(id1);
+  tmp19Result = num2(id1);
 }
 function ClosedAppChannel(arg0) {
   ({ applicationId, onLaunch } = arg0);
-  const tmp = closure_8();
+  const tmp = closure_11();
   const data = ApplicationActionCreators.useApplication(applicationId).data;
   let icon;
   if (data != null) {
@@ -131,7 +157,7 @@ function ClosedAppChannel(arg0) {
     ({ id: obj6.id, icon: obj6.icon } = data);
     obj2.source = AvatarUtilsDefault.getApplicationIconSource({ id: null, icon: null, size: 64 });
     obj2.style = tmp.icon;
-    let tmp4Result = timestampProducer(tmp11, obj2);
+    let tmp4Result = metroImportDefault(tmp11, obj2);
     const obj4 = { id: null, icon: null, size: 64 };
   } else {
     let conjureProjectId;
@@ -142,8 +168,8 @@ function ClosedAppChannel(arg0) {
     if (null != conjureProjectId) {
       const obj7 = { style: tmp.icon, children: null };
       ({ id: obj3.applicationId, name: obj3.name } = data);
-      obj7.children = timestampProducer(ConjureAppIconTileDefault, { applicationId: null, name: null, size: 64 });
-      tmp4Result = timestampProducer(View, obj7);
+      obj7.children = metroImportDefault(ConjureAppIconTileDefault, { applicationId: null, name: null, size: 64 });
+      tmp4Result = metroImportDefault(View, obj7);
       const obj8 = { applicationId: null, name: null, size: 64 };
     }
   }
@@ -157,8 +183,8 @@ function ClosedAppChannel(arg0) {
   const intl = util.intl;
   obj15.text = intl.string(util.t.PPYvuv);
   obj15.onPress = onLaunch;
-  obj14.action = timestampProducer(components_Button_Button.Button, obj15);
-  return timestampProducer(FrameSurfaceState.FrameSurfaceExplanation, obj14);
+  obj14.action = metroImportDefault(components_Button_Button.Button, obj15);
+  return metroImportDefault(FrameSurfaceState.FrameSurfaceExplanation, obj14);
 }
 function AppChannel(arg0) {
   ({ applicationId, channel } = arg0);
@@ -167,27 +193,36 @@ function AppChannel(arg0) {
   const memo = noop.useMemo(() => ({ type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id }), items);
   if (tmp2.isClosed) {
     const obj2 = { applicationId, onLaunch: tmp3 };
-    let tmp4Result = closure_6(ClosedAppChannel, obj2);
+    let tmp4Result = closure_7(ClosedAppChannel, obj2);
   } else {
     const obj3 = {};
     const merged = Object.assign(arg0);
     obj3.surface = memo;
-    tmp4Result = closure_6(OpenAppChannel, obj3);
+    tmp4Result = closure_7(OpenAppChannel, obj3);
   }
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19772).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19774).useConjureFrameUpdateAvailable;
+const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
+const PX_20 = nativeDefault.space.PX_20;
 let createStyles = fn(5299);
 let obj2 = { icon: null };
 let size = { width: 64, height: 64, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj2.icon = size;
-let closure_8 = createStyles.createStyles(obj2);
+let closure_11 = createStyles.createStyles(obj2);
 createStyles = fn(5299);
-let closure_9 = createStyles.createStyles((paddingBottom) => {
-  const obj = { container: { flex: 1, paddingBottom } };
+let closure_12 = createStyles.createStyles((paddingBottom) => {
+  const obj = { container: { flex: 1, paddingBottom }, frameStage: null, framedUpdateBar: null };
+  const obj3 = {};
+  const merged = Object.assign(InsetFrame.insetFrameStage);
+  obj3.paddingTop = nativeDefault.space.PX_0;
+  obj3.paddingBottom = PX_20;
+  obj3.gap = nativeDefault.space.PX_8;
+  obj.frameStage = obj3;
+  obj.framedUpdateBar = { position: "relative", borderRadius: nativeDefault.radii.lg };
   return obj;
 });
 size = fn(2);
@@ -211,10 +246,10 @@ export default function ConnectedAppChannel(channel) {
     obj2.heading = intl.string(util.t.tU5fiM);
     const intl2 = util.intl;
     obj2.description = intl2.string(util.t.E94mJf);
-    result = timestampProducer(FrameSurfaceState.FrameSurfaceExplanation, obj2);
+    result = metroImportDefault(FrameSurfaceState.FrameSurfaceExplanation, obj2);
   } else {
     const obj3 = { applicationId: application_id, channel };
-    result = timestampProducer(AppChannel, obj3);
+    result = metroImportDefault(AppChannel, obj3);
   }
   return result;
 };

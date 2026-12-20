@@ -1,6 +1,6 @@
-// === Module 20632: setIncomingRingtone ===
+// === Module 20634: setIncomingRingtone ===
 
-// Module 20632 (setIncomingRingtone)
+// Module 20634 (setIncomingRingtone)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

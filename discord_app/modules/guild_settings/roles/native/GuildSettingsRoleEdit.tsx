@@ -1,6 +1,6 @@
-// === Module 20957: GuildSettingsRoleEdit ===
+// === Module 20959: GuildSettingsRoleEdit ===
 
-// Module 20957 (GuildSettingsRoleEdit)
+// Module 20959 (GuildSettingsRoleEdit)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -19,13 +19,13 @@ import HeaderActionButton from "HeaderActionButton" /* 7993 */;
 import InlineNotice from "InlineNotice" /* 8170 */;
 import Form from "Form" /* 8320 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12305 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20945 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20958 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20959 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20968 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20970 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20971 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12307 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20947 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20960 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20961 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20970 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20972 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20973 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -34,17 +34,17 @@ import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20941 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20943 */;
 
 require = fn;
 let closure_4 = ["guild"];
 const View = fn(17).View;
 const isEveryoneRole = fn(5207).isEveryoneRole;
-const RoleColorsStyle = fn(20941).RoleColorsStyle;
-const constants = fn(20936).GuildSettingsRoleEditSections;
+const RoleColorsStyle = fn(20943).RoleColorsStyle;
+const constants = fn(20938).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, DEFAULT_ROLE_COLOR: closure_19, GuildSettingsSections: closure_20 } = Constants);
-const HOLOGRAPHIC_ROLE_COLORS = fn(20943).HOLOGRAPHIC_ROLE_COLORS;
+const HOLOGRAPHIC_ROLE_COLORS = fn(20945).HOLOGRAPHIC_ROLE_COLORS;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
 const createStyles = fn(5299);
@@ -172,10 +172,10 @@ class GuildSettingsRoleEdit extends PureComponent {
           closure_2 = editedRoleConnectionConfigurationsMap.get(id);
         }
         function success() {
-          applyArgumentsResult(20958).commitSectionChanges(id, effectiveSection);
+          applyArgumentsResult(20960).commitSectionChanges(id, effectiveSection);
           navigation.pop();
           closure_2_0.setState({ submitting: false, formErrors: {} });
-          const obj = applyArgumentsResult(20958);
+          const obj = applyArgumentsResult(20960);
           const obj3 = { text: null, variant: "success" };
           const intl = applyArgumentsResult(1114).intl;
           obj3.text = intl.string(applyArgumentsResult(1114).t.ulZn1j);
@@ -205,15 +205,15 @@ class GuildSettingsRoleEdit extends PureComponent {
           }
           updateRoleResult.then(() => {
             if (null != closure_1_2) {
-              const result = closure_3_0(12305).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
+              const result = closure_3_0(12307).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
               result.then(success, failure);
-              const obj5 = closure_3_0(12305);
+              const obj5 = closure_3_0(12307);
             } else if (typeof success === "function") {
-              closure_3_0(20958).commitSectionChanges(closure_1_5, effectiveSection);
+              closure_3_0(20960).commitSectionChanges(closure_1_5, effectiveSection);
               navigation.pop();
               const obj2 = { submitting: false, formErrors: {} };
               closure_0.setState(obj2);
-              const obj = closure_3_0(20958);
+              const obj = closure_3_0(20960);
               obj4 = { text: null, variant: "success" };
               const intl = closure_3_0(1114).intl;
               obj4.text = intl.string(closure_3_0(1114).t.ulZn1j);
@@ -271,7 +271,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -293,7 +293,7 @@ class GuildSettingsRoleEdit extends PureComponent {
                 if (null === guild_connections) {
                   v1 = 1;
                   c2 = 1;
-                  const obj6 = { value: tmp4(12305).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
+                  const obj6 = { value: tmp4(12307).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
                   return obj6;
                 }
               }
@@ -308,7 +308,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             v1(6702).deleteRole(closure_128_1.id, closure_128_2.id);
             closure_128_3.pop();
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp18) {
             c2 = tmp;
             throw tmp18;
@@ -353,11 +353,11 @@ class GuildSettingsRoleEdit extends PureComponent {
             const id = closure_2_0.props.role.id;
             const effectiveSection = closure_2_0.getEffectiveSection();
             if (effectiveSection === constants.VERIFICATIONS) {
-              const result = applyArgumentsResult(20958).discardConnectionsChanges(id);
-              const obj2 = applyArgumentsResult(20958);
+              const result = applyArgumentsResult(20960).discardConnectionsChanges(id);
+              const obj2 = applyArgumentsResult(20960);
             } else {
-              const result1 = applyArgumentsResult(20958).discardSectionChanges(id, effectiveSection);
-              const obj = applyArgumentsResult(20958);
+              const result1 = applyArgumentsResult(20960).discardSectionChanges(id, effectiveSection);
+              const obj = applyArgumentsResult(20960);
             }
             closure_0(true);
           };

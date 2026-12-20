@@ -1,6 +1,6 @@
-// === Module 18368: CollectiblesShopV2 ===
+// === Module 18371: CollectiblesShopV2 ===
 
-// Module 18368 (CollectiblesShopV2)
+// Module 18371 (CollectiblesShopV2)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2195 */;
@@ -10,9 +10,9 @@ import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9
 import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9645 */;
 import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9659 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 10211 */;
-import takeWhileDefault from "takeWhile" /* 18375 */;
-import ShopCategory from "ShopCategory" /* 18379 */;
-import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18381 */;
+import takeWhileDefault from "takeWhile" /* 18378 */;
+import ShopCategory from "ShopCategory" /* 18382 */;
+import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18384 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5830 */;

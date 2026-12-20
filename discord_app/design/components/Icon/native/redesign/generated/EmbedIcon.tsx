@@ -1,9 +1,9 @@
-// === Module 15406: EmbedIcon ===
+// === Module 15409: EmbedIcon ===
 
-// Module 15406 (EmbedIcon)
+// Module 15409 (EmbedIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod15407 from "module_15407" /* 15407 */;
+import _mod15410 from "module_15410" /* 15410 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmbedIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15407, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15410, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 18705: MessagesItemEmptyState ===
+// === Module 18708: MessagesItemEmptyState ===
 
-// Module 18705 (MessagesItemEmptyState)
+// Module 18708 (MessagesItemEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;

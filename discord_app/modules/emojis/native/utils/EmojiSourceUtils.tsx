@@ -1,6 +1,6 @@
-// === Module 18688: EmojiSourceUtils ===
+// === Module 18691: EmojiSourceUtils ===
 
-// Module 18688 (EmojiSourceUtils)
+// Module 18691 (EmojiSourceUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_4 = async function _getEmojiSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

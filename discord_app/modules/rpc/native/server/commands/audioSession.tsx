@@ -1,6 +1,6 @@
-// === Module 16789: audioSession ===
+// === Module 16792: audioSession ===
 
-// Module 16789 (audioSession)
+// Module 16792 (audioSession)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -9,7 +9,7 @@ let Constants = fn(5985);
 Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16722);
+const CONTEXT_MENU_ICON_NAMES = fn(16725);
 let obj3 = {
   scope: null,
   handler(socket) {
@@ -26,7 +26,7 @@ let obj3 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

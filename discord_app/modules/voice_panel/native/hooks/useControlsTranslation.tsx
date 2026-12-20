@@ -1,6 +1,6 @@
-// === Module 20439: useControlsTranslation ===
+// === Module 20441: useControlsTranslation ===
 
-// Module 20439 (useControlsTranslation)
+// Module 20441 (useControlsTranslation)
 import _mod1661 from "module_1661" /* 1661 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;

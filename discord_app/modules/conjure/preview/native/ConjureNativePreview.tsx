@@ -1,6 +1,6 @@
-// === Module 19436: ConjureNativePreview ===
+// === Module 19438: ConjureNativePreview ===
 
-// Module 19436 (ConjureNativePreview)
+// Module 19438 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -17,12 +17,12 @@ import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7968 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8958 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import restartFrames from "restartFrames" /* 14955 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15277 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19437 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19438 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19444 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19445 */;
+import restartFrames from "restartFrames" /* 14956 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15280 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19439 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19440 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19446 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19447 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -621,7 +621,7 @@ function PreviewBot(projectId) {
     const items9 = [closure_24(tmp2(11942), obj9, stateFromStores.id), ];
     let tmp32Result = null;
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = closure_24(tmp4(19447).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = closure_24(tmp4(19449).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     obj7.children = items9;
@@ -632,7 +632,7 @@ function PreviewBot(projectId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19393);
+const conjureDesignFeedbackStore = fn(19396);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_18, AnalyticsObjectTypes: closure_19, AnalyticsSections: closure_20, AppStates: closure_21, ME: closure_22 } = Constants);

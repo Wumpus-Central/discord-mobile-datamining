@@ -1,6 +1,6 @@
-// === Module 13556: JumpToPresentButton ===
+// === Module 13557: JumpToPresentButton ===
 
-// Module 13556 (JumpToPresentButton)
+// Module 13557 (JumpToPresentButton)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5818 */;
 import noop from "module_19" /* 19 */;
@@ -82,11 +82,11 @@ export default function JumpToPresentButton(channelId) {
   const items3 = [tmp.container, tmp10];
   obj5.style = items3;
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13558), onPress: channelId.onJumpToPresent };
-    let tmp12Result = jsx(screenIndex(13557), { accessibilityLabel: stringResult, icon: screenIndex(13558), onPress: channelId.onJumpToPresent });
-    const tmp16 = screenIndex(13557);
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13559), onPress: channelId.onJumpToPresent };
+    let tmp12Result = jsx(screenIndex(13558), { accessibilityLabel: stringResult, icon: screenIndex(13559), onPress: channelId.onJumpToPresent });
+    const tmp16 = screenIndex(13558);
   } else {
-    tmp12Result = jsx(tmp3(13559).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = jsx(tmp3(13560).MemoedVoicePanelDismissChatButton, {});
   }
   obj5.children = tmp12Result;
   return <View style={null}>{null}</View>;

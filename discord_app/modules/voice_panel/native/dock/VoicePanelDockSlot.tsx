@@ -1,6 +1,6 @@
-// === Module 19079: VoicePanelDockSlot ===
+// === Module 19082: VoicePanelDockSlot ===
 
-// Module 19079 (VoicePanelDockSlot)
+// Module 19082 (VoicePanelDockSlot)
 import _mod1661 from "module_1661" /* 1661 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5450 */;
 import spring_spring from "spring/spring" /* 5838 */;
@@ -8,10 +8,10 @@ import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11984 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19080 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19166 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19083 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19169 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17540 */;
+import QuestDockStore from "QuestDockStore" /* 17543 */;
 
 const _modDef1661 = _mod1661;
 
@@ -142,7 +142,7 @@ function VoicePanelDockSlotDock(micLive) {
       const items12 = [StyleSheet.absoluteFill, animatedStyle];
       obj5.style = items12;
       obj5.onLayout = callback;
-      obj5.children = React5(tmp(19082), { isInSlot: true });
+      obj5.children = React5(tmp(19085), { isInSlot: true });
       items11[1] = React5(tmp(1661).View, obj5);
       const obj6 = { style: null, pointerEvents: "none", children: null };
       const items13 = [StyleSheet.absoluteFill, ];
@@ -316,7 +316,7 @@ function VoicePanelDockSlotContent(width) {
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
-const useVoicePanelDockState = fn(13698).useVoicePanelDockState;
+const useVoicePanelDockState = fn(13699).useVoicePanelDockState;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const slot = StyleSheet.create({ slot: { position: "absolute", left: 0, bottom: 0 } });
@@ -364,7 +364,7 @@ export default noop.memo(function VoicePanelDockSlot(placement) {
   const isMobileRTCV2Enabled = placement(11981).useIsMobileRTCV2Enabled("VoicePanelDockSlot");
   const tmp2 = useVoicePanelDockState();
   const obj = placement(11981);
-  const drawerWidth = placement(12183).useDrawerWidth({ whileSliding: "wider" });
+  const drawerWidth = placement(12185).useDrawerWidth({ whileSliding: "wider" });
   let width = useBaseAppContainerDimensionsDefault().width;
   placement(504);
   [][0] = placement;

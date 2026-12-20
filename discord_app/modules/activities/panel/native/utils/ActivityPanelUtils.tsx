@@ -1,6 +1,6 @@
-// === Module 20279: ActivityPanelUtils ===
+// === Module 20281: ActivityPanelUtils ===
 
-// Module 20279 (ActivityPanelUtils)
+// Module 20281 (ActivityPanelUtils)
 import initialize from "initialize" /* 504 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;

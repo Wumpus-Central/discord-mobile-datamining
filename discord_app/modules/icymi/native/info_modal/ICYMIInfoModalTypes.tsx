@@ -1,6 +1,6 @@
-// === Module 19233: ICYMIInfoModalTypes ===
+// === Module 19236: ICYMIInfoModalTypes ===
 
-// Module 19233 (ICYMIInfoModalTypes)
+// Module 19236 (ICYMIInfoModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/native/info_modal/ICYMIInfoModalTypes.tsx");

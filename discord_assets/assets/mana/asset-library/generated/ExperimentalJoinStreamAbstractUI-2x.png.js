@@ -1,6 +1,6 @@
-// === Module 14797: ? ===
+// === Module 14798: ? ===
 
-// Module 14797
+// Module 14798
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-2x.png.js");

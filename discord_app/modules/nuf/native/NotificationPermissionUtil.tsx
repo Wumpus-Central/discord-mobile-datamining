@@ -1,15 +1,15 @@
-// === Module 13669: NotificationPermissionUtil ===
+// === Module 13670: NotificationPermissionUtil ===
 
-// Module 13669 (NotificationPermissionUtil)
+// Module 13670 (NotificationPermissionUtil)
 import initialize from "initialize" /* 504 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6663 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13670 */;
-import RegionalTeenUtils from "RegionalTeenUtils" /* 13677 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13671 */;
+import RegionalTeenUtils from "RegionalTeenUtils" /* 13678 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13663 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13664 */;
 
 require = fn;
 let closure_13 = async function _requestAndroidNotificationPermission() {
@@ -23,7 +23,7 @@ let closure_13 = async function _requestAndroidNotificationPermission() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -63,7 +63,7 @@ let closure_13 = async function _requestAndroidNotificationPermission() {
           return obj8;
         } else {
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         const obj2 = closure_129_1(closure_129_2[11]);
       } else if (arg0 === 1) {
@@ -85,7 +85,7 @@ let closure_13 = async function _requestAndroidNotificationPermission() {
       }
       c3 = 0;
       c5 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp30) {
       closure_2 = tmp30;
       if (tmp4 === c3) {
@@ -108,7 +108,7 @@ let closure_14 = async function _requestPushNotificationPermission(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -194,7 +194,7 @@ let closure_15 = async function _enableProvisionalPushNotification() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -243,7 +243,7 @@ let closure_15 = async function _enableProvisionalPushNotification() {
           });
         }
         c3 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp13) {
       c3 = tmp;
@@ -253,7 +253,7 @@ let closure_15 = async function _enableProvisionalPushNotification() {
 };
 get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_6, Platform: metroImportDefault } = get_ActivityIndicator);
-const EventActionType = fn(13668).EventActionType;
+const EventActionType = fn(13669).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let closure_12 = fn(6649).NotificationAuthorizationStatus;
 const size = fn(2);
@@ -293,7 +293,7 @@ export function useShowReactivationPrompt() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -324,7 +324,7 @@ export function useShowReactivationPrompt() {
               tmp4(true);
             }
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c2 = tmp;

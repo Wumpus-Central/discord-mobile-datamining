@@ -1,6 +1,6 @@
-// === Module 21024: GuildTemplateSettingsUtils ===
+// === Module 21026: GuildTemplateSettingsUtils ===
 
-// Module 21024 (GuildTemplateSettingsUtils)
+// Module 21026 (GuildTemplateSettingsUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

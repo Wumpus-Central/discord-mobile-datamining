@@ -1,10 +1,10 @@
-// === Module 14971: HomeChannelHeader ===
+// === Module 14972: HomeChannelHeader ===
 
-// Module 14971 (HomeChannelHeader)
+// Module 14972 (HomeChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import HomeIcon from "HomeIcon" /* 14972 */;
+import HomeIcon from "HomeIcon" /* 14973 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

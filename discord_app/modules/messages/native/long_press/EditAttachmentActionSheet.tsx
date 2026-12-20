@@ -1,6 +1,6 @@
-// === Module 12411: EditAttachmentActionSheet ===
+// === Module 12413: EditAttachmentActionSheet ===
 
-// Module 12411 (EditAttachmentActionSheet)
+// Module 12413 (EditAttachmentActionSheet)
 import util from "util" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
@@ -52,7 +52,7 @@ export default function EditAttachmentActionSheet(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

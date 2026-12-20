@@ -1,6 +1,6 @@
-// === Module 13529: AppLauncherButtonIcon ===
+// === Module 13530: AppLauncherButtonIcon ===
 
-// Module 13529 (AppLauncherButtonIcon)
+// Module 13530 (AppLauncherButtonIcon)
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import AppsIcon from "AppsIcon" /* 6898 */;
 import PlusLargeIcon from "PlusLargeIcon" /* 10153 */;

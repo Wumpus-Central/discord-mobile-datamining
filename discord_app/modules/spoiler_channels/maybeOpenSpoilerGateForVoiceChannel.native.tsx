@@ -1,9 +1,9 @@
-// === Module 15375: maybeOpenSpoilerGateForVoiceChannel ===
+// === Module 15378: maybeOpenSpoilerGateForVoiceChannel ===
 
-// Module 15375 (maybeOpenSpoilerGateForVoiceChannel)
+// Module 15378 (maybeOpenSpoilerGateForVoiceChannel)
 import useAlertStore from "useAlertStore" /* 5749 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5998 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15376 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15379 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 
 const VoicePanelSpoilerAlertDefault = VoicePanelSpoilerAlert;

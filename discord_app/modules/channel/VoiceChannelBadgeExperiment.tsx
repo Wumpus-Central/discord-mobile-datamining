@@ -1,6 +1,6 @@
-// === Module 15137: VoiceChannelBadgeExperiment ===
+// === Module 15140: VoiceChannelBadgeExperiment ===
 
-// Module 15137 (VoiceChannelBadgeExperiment)
+// Module 15140 (VoiceChannelBadgeExperiment)
 import ExperimentConstants from "ExperimentConstants" /* 5726 */;
 import createExperiment from "module_5723" /* 5723 */;
 import size from "module_2" /* 2 */;

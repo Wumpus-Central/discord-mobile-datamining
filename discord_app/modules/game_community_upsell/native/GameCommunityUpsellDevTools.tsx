@@ -1,10 +1,10 @@
-// === Module 18126: GameCommunityUpsellDevTools ===
+// === Module 18129: GameCommunityUpsellDevTools ===
 
-// Module 18126 (GameCommunityUpsellDevTools)
+// Module 18129 (GameCommunityUpsellDevTools)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16008 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18127 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16011 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18130 */;
 
 const require = fn;
 function MultiGuildDevTools() {

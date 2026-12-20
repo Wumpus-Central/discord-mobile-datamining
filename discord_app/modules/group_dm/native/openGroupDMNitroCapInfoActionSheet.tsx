@@ -1,6 +1,6 @@
-// === Module 13488: openGroupDMNitroCapInfoActionSheet ===
+// === Module 13489: openGroupDMNitroCapInfoActionSheet ===
 
-// Module 13488 (openGroupDMNitroCapInfoActionSheet)
+// Module 13489 (openGroupDMNitroCapInfoActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import size from "module_2" /* 2 */;
@@ -8,5 +8,5 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/group_dm/native/openGroupDMNitroCapInfoActionSheet.tsx");
 
 export default function openGroupDMNitroCapInfoActionSheet() {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13489, dependencyMap.paths), "GroupDMNitroCapInfoActionSheet");
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13490, dependencyMap.paths), "GroupDMNitroCapInfoActionSheet");
 };

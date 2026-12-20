@@ -1,6 +1,6 @@
-// === Module 12670: ConjureRecipientFrame ===
+// === Module 12671: ConjureRecipientFrame ===
 
-// Module 12670 (ConjureRecipientFrame)
+// Module 12671 (ConjureRecipientFrame)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
@@ -8,12 +8,12 @@ import _modDef4434 from "module_4434" /* 4434 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
-import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12671 */;
-import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12674 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12676 */;
-import FrameStackLevel from "FrameStackLevel" /* 12680 */;
-import conjureShareIncludesDefault from "conjureShareIncludes" /* 12682 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12684 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12672 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12675 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12677 */;
+import FrameStackLevel from "FrameStackLevel" /* 12681 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 12683 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12685 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

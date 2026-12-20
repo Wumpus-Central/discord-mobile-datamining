@@ -1,6 +1,6 @@
-// === Module 15396: IntegrationTypeSelector ===
+// === Module 15399: IntegrationTypeSelector ===
 
-// Module 15396 (IntegrationTypeSelector)
+// Module 15399 (IntegrationTypeSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;

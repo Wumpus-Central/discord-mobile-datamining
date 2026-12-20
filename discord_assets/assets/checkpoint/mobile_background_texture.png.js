@@ -1,6 +1,6 @@
-// === Module 12947: ? ===
+// === Module 12948: ? ===
 
-// Module 12947
+// Module 12948
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/mobile_background_texture.png.js");

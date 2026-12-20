@@ -1,10 +1,10 @@
-// === Module 17140: AccountRemove2faSetting ===
+// === Module 17143: AccountRemove2faSetting ===
 
-// Module 17140 (AccountRemove2faSetting)
+// Module 17143 (AccountRemove2faSetting)
 import util from "util" /* 1114 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import account_MFAUtils from "account/MFAUtils" /* 17141 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 17142 */;
+import account_MFAUtils from "account/MFAUtils" /* 17144 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 17145 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -19,7 +19,7 @@ let closure_7 = async function _remove2FA() {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_7 = async function _remove2FA() {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -130,7 +130,7 @@ let closure_7 = async function _remove2FA() {
                 c3 = 0;
                 tmp3(tmp30[6]).batchUpdates(() => closure_1_6.setState({ isCheckingLastFactor: false }));
                 c5 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp30) {
               tmp32 = c3;
@@ -172,7 +172,7 @@ const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let obj3 = module_560.create(() => ({ isCheckingLastFactor: false }));
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
@@ -200,8 +200,8 @@ const pressable = SettingBuilders.createPressable({
     }
     return tmp;
   },
-  useDescription: fn(17141).use2FARemoveDisableReason,
-  usePredicate: fn(17053).useIsTOTPEnabled
+  useDescription: fn(17144).use2FARemoveDisableReason,
+  usePredicate: fn(17056).useIsTOTPEnabled
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountRemove2faSetting.tsx");

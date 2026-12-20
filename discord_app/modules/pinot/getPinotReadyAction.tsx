@@ -1,6 +1,6 @@
-// === Module 16063: getPinotReadyAction ===
+// === Module 16066: getPinotReadyAction ===
 
-// Module 16063 (getPinotReadyAction)
+// Module 16066 (getPinotReadyAction)
 import PinotMemberSettingStore from "PinotMemberSettingStore" /* 12072 */;
 import size from "module_2" /* 2 */;
 

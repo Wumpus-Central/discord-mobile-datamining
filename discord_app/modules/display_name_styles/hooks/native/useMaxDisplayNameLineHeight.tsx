@@ -1,6 +1,6 @@
-// === Module 15064: useMaxDisplayNameLineHeight ===
+// === Module 15067: useMaxDisplayNameLineHeight ===
 
-// Module 15064 (useMaxDisplayNameLineHeight)
+// Module 15067 (useMaxDisplayNameLineHeight)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import Text_Text from "Text/Text" /* 5827 */;

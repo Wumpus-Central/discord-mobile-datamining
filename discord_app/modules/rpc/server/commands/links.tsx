@@ -1,22 +1,22 @@
-// === Module 16750: links ===
+// === Module 16753: links ===
 
-// Module 16750 (links)
+// Module 16753 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5305 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import openUserSettings from "openUserSettings" /* 8341 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14581 */;
-import RPCHelpers from "RPCHelpers" /* 14584 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16713 */;
-import createSocketGateDefault from "createSocketGate" /* 16739 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16740 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16751 */;
-import internalDeepLinks from "internalDeepLinks" /* 16752 */;
-import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 16753 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16755 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 16758 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14582 */;
+import RPCHelpers from "RPCHelpers" /* 14585 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16716 */;
+import createSocketGateDefault from "createSocketGate" /* 16742 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16743 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16754 */;
+import internalDeepLinks from "internalDeepLinks" /* 16755 */;
+import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 16756 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16758 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 16761 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -55,7 +55,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -229,7 +229,7 @@ const items = [, ];
 const set = new Set(items);
 let closure_10 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16722);
+let CONTEXT_MENU_ICON_NAMES = fn(16725);
 let obj3 = {
   scope: null,
   handler(socket) {
@@ -246,7 +246,7 @@ let obj3 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -260,8 +260,8 @@ let obj3 = {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const result = v3(14584).validatePostMessageTransport(socket.transport);
-              const obj6 = v3(14584);
+              const result = v3(14585).validatePostMessageTransport(socket.transport);
+              const obj6 = v3(14585);
               const obj4 = { opened: false };
               if (obj7.isSocketFrameVisible(socket)) {
                 c1 = 1;
@@ -283,7 +283,7 @@ let obj3 = {
               } else {
                 let tmp5 = obj4;
               }
-              obj7 = v3(16740);
+              obj7 = v3(16743);
             }
           } else if (arg0 === 1) {
             v3 = 3;
@@ -334,15 +334,15 @@ let obj4 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE];
 obj4.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.NAVIGATE_TO_CONNECTIONS] = obj4;
-CONTEXT_MENU_ICON_NAMES = fn(16722);
+CONTEXT_MENU_ICON_NAMES = fn(16725);
 let obj6 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
     ({ custom_id: importDefault, message: dependencyMap, link_id: asyncGeneratorStep } = socket.args);
-    let result = socket(14584).validatePostMessageTransport(socket.transport);
-    let obj = socket(14584);
-    const validateApplicationResult = socket(14584).validateApplication(socket.application);
+    let result = socket(14585).validatePostMessageTransport(socket.transport);
+    let obj = socket(14585);
+    const validateApplicationResult = socket(14585).validateApplication(socket.application);
     c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
       const obj3 = { errorCode: constants.INVALID_COMMAND };
@@ -350,7 +350,7 @@ let obj6 = {
       throw tmp23;
     } else {
       if (tmpResult.isEmbeddedApplication(socket.application)) {
-        const result1 = tmp(16740).validateSocketFrameVisible(socket);
+        const result1 = tmp(16743).validateSocketFrameVisible(socket);
         const promise = new Promise((arg0) => {
           closure_0 = arg0;
           const obj2 = { applicationId, customId, linkId, channelId: null, message: null, onShare: null };
@@ -376,7 +376,7 @@ let obj6 = {
       }
       tmpResult = tmp(2159);
     }
-    let obj2 = socket(14584);
+    let obj2 = socket(14585);
   }
 };
 const items3 = [RPC_AUTHENTICATED_SCOPE];

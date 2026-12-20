@@ -28,7 +28,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ export default {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else if (3 === tmp8) {
             if (arg0 === 1) {
               c5 = 3;
@@ -122,7 +122,7 @@ export default {
               }
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             if (4 === tmp8) {
@@ -146,7 +146,7 @@ export default {
               return obj;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp38) {
           closure_2 = tmp38;

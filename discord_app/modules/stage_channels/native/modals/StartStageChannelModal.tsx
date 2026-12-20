@@ -1,6 +1,6 @@
-// === Module 14917: StartStageChannelModal ===
+// === Module 14918: StartStageChannelModal ===
 
-// Module 14917 (StartStageChannelModal)
+// Module 14918 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -153,7 +153,7 @@ export default function StartStageChannelModal(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

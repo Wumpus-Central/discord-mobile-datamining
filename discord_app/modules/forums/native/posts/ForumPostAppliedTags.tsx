@@ -1,6 +1,6 @@
-// === Module 12780: ForumPostAppliedTags ===
+// === Module 12781: ForumPostAppliedTags ===
 
-// Module 12780 (ForumPostAppliedTags)
+// Module 12781 (ForumPostAppliedTags)
 import nativeDefault from "native" /* 575 */;
 import AppliedForumTag from "AppliedForumTag" /* 11746 */;
 import noop from "module_19" /* 19 */;

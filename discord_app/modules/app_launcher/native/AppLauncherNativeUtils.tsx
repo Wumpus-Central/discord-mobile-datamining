@@ -1,6 +1,6 @@
-// === Module 13339: AppLauncherNativeUtils ===
+// === Module 13340: AppLauncherNativeUtils ===
 
-// Module 13339 (AppLauncherNativeUtils)
+// Module 13340 (AppLauncherNativeUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import _modDef2115 from "module_2115" /* 2115 */;
 import Server from "Server" /* 2125 */;
@@ -10,7 +10,7 @@ import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreator
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
-import FrecencySection from "FrecencySection" /* 13340 */;
+import FrecencySection from "FrecencySection" /* 13341 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import UserStore from "UserStore" /* 1391 */;

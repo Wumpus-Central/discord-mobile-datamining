@@ -1,6 +1,6 @@
-// === Module 15576: SteamFriendMatchingExperiment ===
+// === Module 15579: SteamFriendMatchingExperiment ===
 
-// Module 15576 (SteamFriendMatchingExperiment)
+// Module 15579 (SteamFriendMatchingExperiment)
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;

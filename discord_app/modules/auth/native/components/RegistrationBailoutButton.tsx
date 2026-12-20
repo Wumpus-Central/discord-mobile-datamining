@@ -1,6 +1,6 @@
-// === Module 18575: RegistrationBailoutButton ===
+// === Module 18578: RegistrationBailoutButton ===
 
-// Module 18575 (RegistrationBailoutButton)
+// Module 18578 (RegistrationBailoutButton)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;

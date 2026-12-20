@@ -1,7 +1,7 @@
-// === Module 12744: SelectMenuNativeComponent ===
+// === Module 12745: SelectMenuNativeComponent ===
 
-// Module 12744 (SelectMenuNativeComponent)
-import SelectActionComponentViewNativeComponentDefault from "SelectActionComponentViewNativeComponent" /* 12745 */;
+// Module 12745 (SelectMenuNativeComponent)
+import SelectActionComponentViewNativeComponentDefault from "SelectActionComponentViewNativeComponent" /* 12746 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

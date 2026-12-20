@@ -1,6 +1,6 @@
-// === Module 14937: VoiceChannelHeader ===
+// === Module 14938: VoiceChannelHeader ===
 
-// Module 14937 (VoiceChannelHeader)
+// Module 14938 (VoiceChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,11 +10,11 @@ import isRoleRequiredDefault from "isRoleRequired" /* 6854 */;
 import Pressables from "Pressables" /* 6933 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
 import _modDef11176 from "module_11176" /* 11176 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12477 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14677 */;
-import CallStateHooks from "CallStateHooks" /* 14938 */;
-import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14939 */;
-import OngoingCallTimerDefault from "OngoingCallTimer" /* 14940 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12479 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14678 */;
+import CallStateHooks from "CallStateHooks" /* 14939 */;
+import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14940 */;
+import OngoingCallTimerDefault from "OngoingCallTimer" /* 14941 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import GuildStore from "GuildStore" /* 5163 */;

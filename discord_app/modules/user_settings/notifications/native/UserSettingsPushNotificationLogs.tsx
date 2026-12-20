@@ -1,6 +1,6 @@
-// === Module 18073: UserSettingsPushNotificationLogs ===
+// === Module 18076: UserSettingsPushNotificationLogs ===
 
-// Module 18073 (UserSettingsPushNotificationLogs)
+// Module 18076 (UserSettingsPushNotificationLogs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -50,7 +50,7 @@ export default function UserSettingsPushNotificationLogs() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ export default function UserSettingsPushNotificationLogs() {
             closure_128_0 = value;
             v1(closure_128_0);
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c3 = tmp;
@@ -155,7 +155,7 @@ export default function UserSettingsPushNotificationLogs() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -187,7 +187,7 @@ export default function UserSettingsPushNotificationLogs() {
           const obj6 = { message: tmp5(11294)(closure_128_0, false) };
           tmp2(9090).showShareActionSheet(obj6, "push-notification-logs");
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = tmp;
@@ -195,7 +195,7 @@ export default function UserSettingsPushNotificationLogs() {
       }
     }
   });
-  obj3.children = closure_7(defaultValue(12705).ShareIcon, {});
+  obj3.children = closure_7(defaultValue(12706).ShareIcon, {});
   items1[1] = closure_7(defaultValue(6933).PressableOpacity, obj3);
   obj2.children = items1;
   let items2 = [closure_8(View, obj2), ];

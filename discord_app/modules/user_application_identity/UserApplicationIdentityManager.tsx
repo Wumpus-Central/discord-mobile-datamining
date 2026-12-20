@@ -1,6 +1,6 @@
-// === Module 21314: UserApplicationIdentityManager ===
+// === Module 21316: UserApplicationIdentityManager ===
 
-// Module 21314 (UserApplicationIdentityManager)
+// Module 21316 (UserApplicationIdentityManager)
 import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 7918 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 

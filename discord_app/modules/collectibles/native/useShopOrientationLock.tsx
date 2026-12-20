@@ -1,7 +1,7 @@
-// === Module 18367: useShopOrientationLock ===
+// === Module 18370: useShopOrientationLock ===
 
-// Module 18367 (useShopOrientationLock)
-import applyOrientationLock from "applyOrientationLock" /* 14848 */;
+// Module 18370 (useShopOrientationLock)
+import applyOrientationLock from "applyOrientationLock" /* 14849 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

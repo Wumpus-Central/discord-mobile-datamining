@@ -1,10 +1,10 @@
-// === Module 15682: EditableShareAttachments ===
+// === Module 15685: EditableShareAttachments ===
 
-// Module 15682 (EditableShareAttachments)
+// Module 15685 (EditableShareAttachments)
 import UploadDefault from "Upload" /* 6636 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10067 */;
-import ShareUtils from "ShareUtils" /* 15683 */;
+import ShareUtils from "ShareUtils" /* 15686 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -72,7 +72,7 @@ function EditableShareAttachmentTile(attachment) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

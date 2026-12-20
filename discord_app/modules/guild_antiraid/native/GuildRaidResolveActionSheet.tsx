@@ -1,6 +1,6 @@
-// === Module 12857: GuildRaidResolveActionSheet ===
+// === Module 12858: GuildRaidResolveActionSheet ===
 
-// Module 12857 (GuildRaidResolveActionSheet)
+// Module 12858 (GuildRaidResolveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -53,7 +53,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

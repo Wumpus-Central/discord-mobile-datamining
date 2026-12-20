@@ -1,13 +1,13 @@
-// === Module 12961: useCheckpointCompositeRevealStyle ===
+// === Module 12962: useCheckpointCompositeRevealStyle ===
 
-// Module 12961 (useCheckpointCompositeRevealStyle)
+// Module 12962 (useCheckpointCompositeRevealStyle)
 import timing_timing from "timing/timing" /* 5853 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const CheckpointTransitionConstants = fn(12951);
+const CheckpointTransitionConstants = fn(12952);
 ({ CHECKPOINT_COMPOSITE_REVEAL_DURATION_MS: c3, CHECKPOINT_COMPOSITE_REVEAL_EASING } = CheckpointTransitionConstants);
 const Easing = fn(1661).Easing;
 let items = [...CHECKPOINT_COMPOSITE_REVEAL_EASING];

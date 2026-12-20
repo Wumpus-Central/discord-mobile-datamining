@@ -1,6 +1,6 @@
-// === Module 17290: FamilyCenterSettingsControls ===
+// === Module 17293: FamilyCenterSettingsControls ===
 
-// Module 17290 (FamilyCenterSettingsControls)
+// Module 17293 (FamilyCenterSettingsControls)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import _modDef2870 from "module_2870" /* 2870 */;
@@ -11,7 +11,7 @@ import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 84
 import LayerActionCreators from "LayerActionCreators" /* 8466 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8480 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10381 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17298 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17301 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ function SpendingLimitRow(teenId) {
     flag = true;
   }
   const tmp = closure_10();
-  const spendingLimitDisplayState = teenId(17294).useSpendingLimitDisplayState(teenId.cap);
+  const spendingLimitDisplayState = teenId(17297).useSpendingLimitDisplayState(teenId.cap);
   const tmp6 = useSubscriptionParentalConsentEnabledDefault();
   const kind = spendingLimitDisplayState.kind;
   if ("off" === kind) {
@@ -116,7 +116,7 @@ function SpendingLimitRow(teenId) {
   let fn;
   if (null != teenId) {
     fn = () => {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17291, dependencyMap.paths), { teenId }, hasOwnProperty, { animation: "slide_from_right" });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17294, dependencyMap.paths), { teenId }, hasOwnProperty, { animation: "slide_from_right" });
     };
   }
   obj18.onPress = fn;
@@ -205,10 +205,10 @@ function FamilyCenterSettingsTeenControls() {
 }
 function FamilyCenterSettingsParentalControls() {
   const tmp = closure_10();
-  selectedTeenUser = selectedTeenUser(17277).useSelectedTeenUser();
-  let obj = selectedTeenUser(17277);
-  const shouldLoadSettingsForSelectedTeenUser = selectedTeenUser(17277).useShouldLoadSettingsForSelectedTeenUser();
-  const obj2 = selectedTeenUser(17277);
+  selectedTeenUser = selectedTeenUser(17280).useSelectedTeenUser();
+  let obj = selectedTeenUser(17280);
+  const shouldLoadSettingsForSelectedTeenUser = selectedTeenUser(17280).useShouldLoadSettingsForSelectedTeenUser();
+  const obj2 = selectedTeenUser(17280);
   dependencyMap = selectedTeenUser(1508).useNavigation();
   let rules;
   if (selectedTeenUser != null) {
@@ -220,7 +220,7 @@ function FamilyCenterSettingsParentalControls() {
   if (rules == null) {
     rules = [];
   }
-  const ParentalControlledSpendingLimit = tmp2(17198).ParentalControlledSpendingLimit;
+  const ParentalControlledSpendingLimit = tmp2(17201).ParentalControlledSpendingLimit;
   let id;
   if (selectedTeenUser != null) {
     id = selectedTeenUser.id;
@@ -231,14 +231,14 @@ function FamilyCenterSettingsParentalControls() {
   if (selectedTeenUser != null) {
     id1 = selectedTeenUser.id;
   }
-  const showSubscriptionPurchasesRow = selectedTeenUser(17297).useShowSubscriptionPurchasesRow(id1);
-  const tmp2Result = selectedTeenUser(17297);
+  const showSubscriptionPurchasesRow = selectedTeenUser(17300).useShowSubscriptionPurchasesRow(id1);
+  const tmp2Result = selectedTeenUser(17300);
   let id2;
   if (selectedTeenUser != null) {
     id2 = selectedTeenUser.id;
   }
   let id3;
-  const hasLoadedSettingsForTeen = selectedTeenUser(17277).useHasLoadedSettingsForTeen(id2);
+  const hasLoadedSettingsForTeen = selectedTeenUser(17280).useHasLoadedSettingsForTeen(id2);
   if (selectedTeenUser != null) {
     id3 = selectedTeenUser.id;
   }
@@ -253,8 +253,8 @@ function FamilyCenterSettingsParentalControls() {
     }
     tmp3 = null != id && shouldLoadSettingsForSelectedTeenUser;
   }, items);
-  const tmp2Result2 = selectedTeenUser(17277);
-  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(17296)(rules));
+  const tmp2Result2 = selectedTeenUser(17280);
+  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(17299)(rules));
   const obj4 = { style: tmp.parentalControlsContainer, children: null };
   const obj5 = { variant: "body-sm/semibold", children: null };
   const intl = tmp2(1114).intl;
@@ -296,7 +296,7 @@ function FamilyCenterSettingsParentalControls() {
   let tmp18Result3 = null != id5 && showSubscriptionPurchasesRow;
   if (tmp18Result3) {
     const obj11 = { teenId: selectedTeenUser.id };
-    tmp18Result3 = closure_8(tmp15(17297), obj11);
+    tmp18Result3 = closure_8(tmp15(17300), obj11);
   }
   items2[3] = tmp18Result3;
   let id6;

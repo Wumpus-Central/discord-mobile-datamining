@@ -1,9 +1,9 @@
-// === Module 20102: MessageRequestsPreviewScreen ===
+// === Module 20104: MessageRequestsPreviewScreen ===
 
-// Module 20102 (MessageRequestsPreviewScreen)
+// Module 20104 (MessageRequestsPreviewScreen)
 import MessageManagerDefault from "MessageManager" /* 9127 */;
 import ChatViewDefault from "ChatView" /* 11942 */;
-import RestrictedMessageRequestPreviewDefault from "RestrictedMessageRequestPreview" /* 20103 */;
+import RestrictedMessageRequestPreviewDefault from "RestrictedMessageRequestPreview" /* 20105 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5478 */;
 
@@ -17,7 +17,7 @@ export default function MessageRequestsScreen(route) {
   const channelId = route.route.params.channelId;
   const ref = noop.useRef(null);
   items = [channelId];
-  const isMessageRequestRestrictedViewer = channelId(13712).useIsMessageRequestRestrictedViewer();
+  const isMessageRequestRestrictedViewer = channelId(13713).useIsMessageRequestRestrictedViewer();
   const effect = noop.useEffect(() => {
     const obj = MessageManagerDefault;
     const messages = obj.fetchMessages({ channelId, messageId: ReadStateStore.lastMessageId(channelId) });

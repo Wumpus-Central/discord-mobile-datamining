@@ -1,6 +1,6 @@
-// === Module 13655: ApplicationCommandList ===
+// === Module 13656: ApplicationCommandList ===
 
-// Module 13655 (ApplicationCommandList)
+// Module 13656 (ApplicationCommandList)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

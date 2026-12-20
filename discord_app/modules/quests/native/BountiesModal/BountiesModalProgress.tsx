@@ -1,6 +1,6 @@
-// === Module 17432: BountiesModalProgress ===
+// === Module 17435: BountiesModalProgress ===
 
-// Module 17432 (BountiesModalProgress)
+// Module 17435 (BountiesModalProgress)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;

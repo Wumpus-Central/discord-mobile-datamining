@@ -1,6 +1,6 @@
-// === Module 19428: ConjurePublishReviewDetails ===
+// === Module 19430: ConjurePublishReviewDetails ===
 
-// Module 19428 (ConjurePublishReviewDetails)
+// Module 19430 (ConjurePublishReviewDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -9,12 +9,12 @@ import AppsLockIcon2 from "AppsLockIcon" /* 6897 */;
 import Badge from "Badge" /* 6940 */;
 import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 10980 */;
 import ShieldIcon from "ShieldIcon" /* 11173 */;
-import conjurePublishReview from "conjurePublishReview" /* 12683 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12684 */;
-import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19429 */;
-import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19430 */;
-import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19431 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19432 */;
+import conjurePublishReview from "conjurePublishReview" /* 12684 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12685 */;
+import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19431 */;
+import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19432 */;
+import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19433 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19434 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

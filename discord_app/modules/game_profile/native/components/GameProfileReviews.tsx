@@ -81,7 +81,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "t", topCriticRatingCount: "clearTimeout", tier: "slice" };
+    opencritic = { topCriticRating: "AnalyticEvents", topCriticRatingCount: "clearTimeout", tier: "name" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {

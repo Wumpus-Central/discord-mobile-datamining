@@ -1,14 +1,14 @@
-// === Module 17104: AgeGroupResetSetting ===
+// === Module 17107: AgeGroupResetSetting ===
 
-// Module 17104 (AgeGroupResetSetting)
+// Module 17107 (AgeGroupResetSetting)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
 import _modDef3654 from "module_3654" /* 3654 */;
 import useAlertStore from "useAlertStore" /* 5749 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17101 */;
-import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 17105 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17104 */;
+import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 17108 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

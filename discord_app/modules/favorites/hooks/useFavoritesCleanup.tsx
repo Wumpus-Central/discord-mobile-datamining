@@ -1,6 +1,6 @@
-// === Module 18747: useFavoritesCleanup ===
+// === Module 18750: useFavoritesCleanup ===
 
-// Module 18747 (useFavoritesCleanup)
+// Module 18750 (useFavoritesCleanup)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ export default function useFavoritesCleanup(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

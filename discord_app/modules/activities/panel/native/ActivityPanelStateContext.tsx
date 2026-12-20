@@ -1,6 +1,6 @@
-// === Module 20284: ActivityPanelStateContext ===
+// === Module 20286: ActivityPanelStateContext ===
 
-// Module 20284 (ActivityPanelStateContext)
+// Module 20286 (ActivityPanelStateContext)
 import noop from "module_19" /* 19 */;
 
 const obj = {

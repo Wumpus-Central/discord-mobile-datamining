@@ -1,15 +1,15 @@
-// === Module 15757: GameOrganizationInviteActionSheet ===
+// === Module 15760: GameOrganizationInviteActionSheet ===
 
-// Module 15757 (GameOrganizationInviteActionSheet)
+// Module 15760 (GameOrganizationInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef2706 from "module_2706" /* 2706 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10817 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15756 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15758 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15759 */;
-import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15760 */;
-import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15761 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15759 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15761 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15762 */;
+import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15763 */;
+import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15764 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
@@ -72,7 +72,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15753).useLinkedGameOrganization(guildId).data;
+  const data = guildId(15756).useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1114).intl;

@@ -1,18 +1,18 @@
-// === Module 18684: HappeningNowCardActivity ===
+// === Module 18687: HappeningNowCardActivity ===
 
-// Module 18684 (HappeningNowCardActivity)
+// Module 18687 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ColorUtils from "ColorUtils" /* 5296 */;
 import ActivityTypes from "ActivityTypes" /* 5689 */;
-import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14795 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14802 */;
-import useLiveStageData from "useLiveStageData" /* 18682 */;
-import _modDef18685 from "module_18685" /* 18685 */;
-import _modDef18686 from "module_18686" /* 18686 */;
-import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18693 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14796 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14803 */;
+import useLiveStageData from "useLiveStageData" /* 18685 */;
+import _modDef18688 from "module_18688" /* 18688 */;
+import _modDef18689 from "module_18689" /* 18689 */;
+import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18696 */;
 import noop from "module_19" /* 19 */;
 import StageInstanceStore from "StageInstanceStore" /* 5155 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -133,7 +133,7 @@ function IconOrPreview(arg0) {
       obj8.renderFallback = renderStreamPreviewFallback;
       const intl5 = tmp28(1114).intl;
       obj8.ctaText = intl5.string(tmp28(1114).t["7Xq/nV"]);
-      obj3.children = closure_11(tmp2(14799), obj8);
+      obj3.children = closure_11(tmp2(14800), obj8);
       return closure_11(closure_5, obj3);
     } else {
       if (tmp2(10727)(activity)) {
@@ -147,7 +147,7 @@ function IconOrPreview(arg0) {
         if (type === tmp28(5689).ActivityTypes.LISTENING) {
           const intl3 = tmp28(1114).intl;
           stringResult = intl3.string(tmp28(1114).t.kUEnxN);
-        } else if (tmp2(16054)(activity)) {
+        } else if (tmp2(16057)(activity)) {
           const intl2 = tmp28(1114).intl;
           stringResult = intl2.string(tmp28(1114).t.T0uYK9);
         } else {
@@ -179,7 +179,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18695);
+      tmp2Result4 = tmp2(18698);
     }
   }
 }
@@ -211,13 +211,13 @@ function StageStreamAvatars(stage) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17787);
+const HappeningNowConstants = fn(17790);
 ({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: closure_8, STATUS_CUTOUT_SMALL: closure_9, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18685, _modDef18686];
+let items = [_modDef18688, _modDef18689];
 const createStyles = fn(5299);
 let obj = { content: { flexShrink: 1, gap: 2 }, avatarStackContainer: { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 }, cardAvatar: { marginBottom: 2 }, cardImage: { height: HAPPENING_NOW_CONTENT_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, marginRight: 12, position: "relative" }, cardImageStream: { height: HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, position: "relative" }, cardImageAsset: null, cardImageAssetContainer: null, cardImageAssetBackground: null, cardImageStreamPreview: null, cardImageStreamLive: null, stageStreamLiveText: null, stagePreviewWrapper: null };
 let obj3 = { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 };

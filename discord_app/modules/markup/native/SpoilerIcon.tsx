@@ -1,6 +1,6 @@
-// === Module 12777: SpoilerIcon ===
+// === Module 12778: SpoilerIcon ===
 
-// Module 12777 (SpoilerIcon)
+// Module 12778 (SpoilerIcon)
 import inlineStyles from "inlineStyles" /* 8176 */;
 import noop from "module_19" /* 19 */;
 

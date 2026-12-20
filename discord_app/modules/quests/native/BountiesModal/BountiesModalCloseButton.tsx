@@ -1,6 +1,6 @@
-// === Module 17463: BountiesModalCloseButton ===
+// === Module 17466: BountiesModalCloseButton ===
 
-// Module 17463 (BountiesModalCloseButton)
+// Module 17466 (BountiesModalCloseButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Pressables from "Pressables" /* 6933 */;

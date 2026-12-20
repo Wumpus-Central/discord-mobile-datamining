@@ -1,8 +1,8 @@
-// === Module 14258: PhoenixEntrypoint ===
+// === Module 14259: PhoenixEntrypoint ===
 
-// Module 14258 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14259 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14260 */;
+// Module 14259 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14260 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14261 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9820 */;
 
@@ -43,7 +43,7 @@ let closure_7 = async function _getIsPhoenixEntrypointVisible(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

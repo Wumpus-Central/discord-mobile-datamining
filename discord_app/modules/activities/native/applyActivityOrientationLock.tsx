@@ -1,8 +1,8 @@
-// === Module 20281: applyActivityOrientationLock ===
+// === Module 20283: applyActivityOrientationLock ===
 
-// Module 20281 (applyActivityOrientationLock)
+// Module 20283 (applyActivityOrientationLock)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
-import applyOrientationLock from "applyOrientationLock" /* 14848 */;
+import applyOrientationLock from "applyOrientationLock" /* 14849 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/activities/native/applyActivityOrientationLock.tsx");

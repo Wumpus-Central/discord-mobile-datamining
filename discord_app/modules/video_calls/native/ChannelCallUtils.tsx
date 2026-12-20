@@ -1,6 +1,6 @@
-// === Module 20476: ChannelCallUtils ===
+// === Module 20478: ChannelCallUtils ===
 
-// Module 20476 (ChannelCallUtils)
+// Module 20478 (ChannelCallUtils)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
@@ -10,10 +10,10 @@ import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import _modDef8390 from "module_8390" /* 8390 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12477 */;
-import _modDef14728 from "module_14728" /* 14728 */;
-import _modDef20477 from "module_20477" /* 20477 */;
-import _modDef20478 from "module_20478" /* 20478 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12479 */;
+import _modDef14729 from "module_14729" /* 14729 */;
+import _modDef20479 from "module_20479" /* 20479 */;
+import _modDef20480 from "module_20480" /* 20480 */;
 import noop from "module_19" /* 19 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5884 */;
 
@@ -30,7 +30,7 @@ export function voiceSettings() {
   let obj = { label: null, icon: null, onPress: null };
   const intl = util.intl;
   obj.label = intl.string(util.t.dsXapM);
-  obj.icon = _modDef20477;
+  obj.icon = _modDef20479;
   obj.onPress = function onPress() {
     require("openUserSettings").openUserSettings({ screen: constants.VOICE });
     const obj = require("openUserSettings");
@@ -56,7 +56,7 @@ export function openHideSelfStreamAndVideoConfirmDialog(arg0, arg1) {
   importDefault = arg1;
   actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(20474, dependencyMap.paths).then((result) => {
+      return asyncRequireImpl(20476, dependencyMap.paths).then((result) => {
         closure_0 = result.default;
         return (arg0) => {
           const obj = {};
@@ -86,7 +86,7 @@ export function reportStreamIssue(stream) {
   let obj = { label: null, icon: null, onPress: null };
   const intl = require("util").intl;
   obj.label = intl.string(require("util").t.KHGhHf);
-  obj.icon = _modDef20478;
+  obj.icon = _modDef20480;
   obj.onPress = function onPress() {
     const encodeStreamKeyResult = StreamKeyUtils.encodeStreamKey(stream);
     let videoStats = StreamRTCConnectionStore.getVideoStats(encodeStreamKeyResult);
@@ -96,8 +96,8 @@ export function reportStreamIssue(stream) {
     const merged = Object.assign(videoStats);
     const obj3 = { media_session_id: StreamRTCConnectionStore.getMediaSessionId(encodeStreamKeyResult), rtc_connection_id: StreamRTCConnectionStore.getRtcConnectionId(encodeStreamKeyResult), stream_region: StreamRTCConnectionStore.getRegion(encodeStreamKeyResult), max_viewers: StreamRTCConnectionStore.getMaxViewers(encodeStreamKeyResult) };
     const obj5 = ActionSheetActionCreatorsDefault;
-    obj5.openLazy(asyncRequireImpl(20479, dependencyMap.paths), "StreamReportProblem" + stream.ownerId, { stream, analyticsData: obj3 });
-    const tmp6 = asyncRequireImpl(20479, dependencyMap.paths);
+    obj5.openLazy(asyncRequireImpl(20481, dependencyMap.paths), "StreamReportProblem" + stream.ownerId, { stream, analyticsData: obj3 });
+    const tmp6 = asyncRequireImpl(20481, dependencyMap.paths);
   };
   return obj;
 }
@@ -127,7 +127,7 @@ export function invite(dependencyMap, stream, targetApplicationId) {
   const obj = { label: null, icon: null, onPress: null };
   const intl = require("util").intl;
   obj.label = intl.string(require("util").t.VINpSK);
-  obj.icon = _modDef14728;
+  obj.icon = _modDef14729;
   obj.onPress = onPress;
   return obj;
 }

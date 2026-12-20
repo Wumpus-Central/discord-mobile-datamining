@@ -1,6 +1,6 @@
-// === Module 20335: usePanelOpenState ===
+// === Module 20337: usePanelOpenState ===
 
-// Module 20335 (usePanelOpenState)
+// Module 20337 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import CallTransferDockedCall from "CallTransferDockedCall" /* 11980 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -96,10 +96,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       ComponentDispatch2.unsubscribe(constants.VOICE_PANEL_CLOSE, componentActionClose);
     };
   }, items4);
-  [first, closure_5] = first.useState(() => _undefined2(14823).getHistory().location.pathname);
+  [first, closure_5] = first.useState(() => _undefined2(14824).getHistory().location.pathname);
   const items5 = [arg0, first];
   const effect1 = first.useEffect(() => {
-    closure_0 = _undefined2(14823).addRouteChangeListener((pathname) => {
+    closure_0 = _undefined2(14824).addRouteChangeListener((pathname) => {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj2 = { path: null };
@@ -118,7 +118,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
             c1(9991)();
           }
         }
-        obj3 = c0(14816);
+        obj3 = c0(14817);
       }
     });
     return () => {

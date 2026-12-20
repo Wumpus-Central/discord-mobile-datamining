@@ -1,6 +1,6 @@
-// === Module 15015: MediaViewerOverlayButtonFavoriteGIF ===
+// === Module 15018: MediaViewerOverlayButtonFavoriteGIF ===
 
-// Module 15015 (MediaViewerOverlayButtonFavoriteGIF)
+// Module 15018 (MediaViewerOverlayButtonFavoriteGIF)
 import util from "util" /* 1114 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;

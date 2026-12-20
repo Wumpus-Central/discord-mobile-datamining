@@ -1,6 +1,6 @@
-// === Module 12100: XSmallBoldIcon ===
+// === Module 12102: XSmallBoldIcon ===
 
-// Module 12100 (XSmallBoldIcon)
+// Module 12102 (XSmallBoldIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
 import _mod7781 from "module_7781" /* 7781 */;

@@ -1,6 +1,6 @@
-// === Module 20537: AgeVerificationManager ===
+// === Module 20539: AgeVerificationManager ===
 
-// Module 20537 (AgeVerificationManager)
+// Module 20539 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
@@ -10,7 +10,7 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6624 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8315 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8410 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12903 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12904 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8378 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

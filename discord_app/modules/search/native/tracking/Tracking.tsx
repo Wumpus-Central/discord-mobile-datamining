@@ -1,18 +1,18 @@
-// === Module 12246: Tracking ===
+// === Module 12248: Tracking ===
 
-// Module 12246 (Tracking)
+// Module 12248 (Tracking)
 import v1 from "v1" /* 1272 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import FavoritesUtils from "FavoritesUtils" /* 5502 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import SearchUtils from "SearchUtils" /* 12232 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12247 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12252 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12253 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12254 */;
+import SearchUtils from "SearchUtils" /* 12234 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12249 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12254 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12255 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12256 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import SearchQueryStore from "SearchQueryStore" /* 12239 */;
+import SearchQueryStore from "SearchQueryStore" /* 12241 */;
 
 require = fn;
 let closure_6 = fn(9187).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;

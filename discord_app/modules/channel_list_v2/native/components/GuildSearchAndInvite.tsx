@@ -1,6 +1,6 @@
-// === Module 13577: GuildSearchAndInvite ===
+// === Module 13578: GuildSearchAndInvite ===
 
-// Module 13577 (GuildSearchAndInvite)
+// Module 13578 (GuildSearchAndInvite)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useAlertStore from "useAlertStore" /* 5749 */;
@@ -10,9 +10,9 @@ import _modDef9356 from "module_9356" /* 9356 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10811 */;
 import _modDef11176 from "module_11176" /* 11176 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12224 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13579 */;
-import useEventsButtonPropsDefault from "useEventsButtonProps" /* 13622 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12226 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13580 */;
+import useEventsButtonPropsDefault from "useEventsButtonProps" /* 13623 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
@@ -150,8 +150,8 @@ export default noop.memo(function ConnectedGuildSearchAndInviteInner(guild) {
     const channels = GuildChannelStore.getChannels(guild.id);
     const result = instant_invite_InstantInviteUtils.handleOpenInviteActionsheet(guild, channelId, channels, constants2.GUILD_HEADER);
   });
-  const shouldShowInvitesDisabledNotif = guild(13619).useShouldShowInvitesDisabledNotif(guild);
-  const obj2 = guild(13619);
+  const shouldShowInvitesDisabledNotif = guild(13620).useShouldShowInvitesDisabledNotif(guild);
+  const obj2 = guild(13620);
   const tmp5 = useEventsButtonPropsDefault(guild);
   const obj3 = { guildId: guild.id, canInvite: stateFromStores, invitesDisabled: shouldShowInvitesDisabledNotif, onInvitePress: tmp2, onEventsPress: tmp5.handlePress, onEventsLongPress: tmp5.handleLongPress, hasUnreadEvents: tmp5.hasUnread, useEventsButton: null, useButtonComponent: null };
   if (flag2) {

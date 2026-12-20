@@ -1,13 +1,13 @@
-// === Module 19777: ConjureChannelChatToasts ===
+// === Module 19779: ConjureChannelChatToasts ===
 
-// Module 19777 (ConjureChannelChatToasts)
+// Module 19779 (ConjureChannelChatToasts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5499 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import Card from "Card" /* 6926 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19778 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19780 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ function ChatToast(message) {
     const obj2 = { style: tmp.opaque, children: null };
     const callback = noop.useCallback(() => onOpenChat(message), items);
     const obj3 = { variant: "primary", shadow: "high", border: "subtle", style: tmp.card, onPress: callback, children: null };
-    const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "t" };
+    const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "apply" };
     const items1 = [hasOwnProperty(native.Avatar, obj4), ];
     const obj5 = { style: tmp.body, children: null };
     const obj6 = { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, children: name };

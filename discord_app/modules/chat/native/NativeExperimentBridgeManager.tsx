@@ -1,6 +1,6 @@
-// === Module 21246: NativeExperimentBridgeManager ===
+// === Module 21248: NativeExperimentBridgeManager ===
 
-// Module 21246 (NativeExperimentBridgeManager)
+// Module 21248 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -8,7 +8,7 @@ import PlatformUtils from "PlatformUtils" /* 1382 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9914 */;
 import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9915 */;
 import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11918 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21247 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21249 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
@@ -44,7 +44,7 @@ let closure_11 = async function _initializeExperiments() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -75,7 +75,7 @@ let closure_11 = async function _initializeExperiments() {
         closure_128_9 = true;
         closure_128_10();
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp10) {
       c2 = tmp;

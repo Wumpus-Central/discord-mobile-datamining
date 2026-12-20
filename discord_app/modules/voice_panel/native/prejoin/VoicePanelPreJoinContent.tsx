@@ -1,6 +1,6 @@
-// === Module 20399: VoicePanelPreJoinContent ===
+// === Module 20401: VoicePanelPreJoinContent ===
 
-// Module 20399 (VoicePanelPreJoinContent)
+// Module 20401 (VoicePanelPreJoinContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -17,15 +17,15 @@ import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7740
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8077 */;
 import FormComponents from "FormComponents" /* 9393 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import StreamActionCreators from "StreamActionCreators" /* 12350 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20389 */;
+import StreamActionCreators from "StreamActionCreators" /* 12352 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20391 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import GameConsoleStore from "GameConsoleStore" /* 5489 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 16031 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 16034 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -166,7 +166,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ function ActivityInfo(activity) {
               if (null != inputApplication) {
                 const obj6 = { channelId, applicationId: inputApplication.id, launchId: v3.launchId, inputApplication, analyticsLocations: num3 };
                 v3 = num3;
-                const obj7 = { value: v3(14562).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14563).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
@@ -233,7 +233,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6778);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20387), obj10);
+    obj9.children = closure_25(tmp2(20389), obj10);
     const items7 = [closure_25(tmp2(6778), obj9), ];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6778);
@@ -516,7 +516,7 @@ const MODE_CHANGE_PHYSICS = fn(11954).MODE_CHANGE_PHYSICS;
 const EDGE_GUTTER = fn(11957).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(16035).VoiceChannelWarningSurfaces;
+const constants4 = fn(16038).VoiceChannelWarningSurfaces;
 const Features = fn(5503).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
@@ -712,7 +712,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
   const context = noop.useContext(guildId(11953));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(19163)(channelId);
+  const tmp2 = guildId(19166)(channelId);
   dependencyMap = tmp2;
   items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
   let items1 = [tmp2, channelId, guildId];
@@ -752,6 +752,6 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       };
       return obj;
     }
-  }, items1, channelId(20402).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(20404).areVoicePanelPreJoinContentPropsEqual);
   return closure_25(channelId(5332).TransitionItem, { item: stateFromStores, renderItem });
 });

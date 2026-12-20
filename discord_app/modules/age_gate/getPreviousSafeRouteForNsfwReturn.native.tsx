@@ -1,6 +1,6 @@
-// === Module 15438: getPreviousSafeRouteForNsfwReturn ===
+// === Module 15441: getPreviousSafeRouteForNsfwReturn ===
 
-// Module 15438 (getPreviousSafeRouteForNsfwReturn)
+// Module 15441 (getPreviousSafeRouteForNsfwReturn)
 import AgeGateUtils from "AgeGateUtils" /* 5970 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5998 */;
 import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11212 */;

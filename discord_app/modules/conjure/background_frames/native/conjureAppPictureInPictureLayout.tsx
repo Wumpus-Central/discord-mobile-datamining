@@ -1,6 +1,6 @@
-// === Module 20273: conjureAppPictureInPictureLayout ===
+// === Module 20275: conjureAppPictureInPictureLayout ===
 
-// Module 20273 (conjureAppPictureInPictureLayout)
+// Module 20275 (conjureAppPictureInPictureLayout)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 20110: Settings ===
+// === Module 20112: Settings ===
 
-// Module 20110 (Settings)
+// Module 20112 (Settings)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

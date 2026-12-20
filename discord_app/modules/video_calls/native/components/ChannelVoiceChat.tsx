@@ -115,10 +115,10 @@ export default noop.memo(function ChannelVoice(channel) {
   obj10.accessibilityLabel = intl.string(id(1114).t["13/7kX"]);
   obj10.style = tmp.chatHeaderBackIconContainer;
   const ref = noop.useRef(null);
-  obj10.children = closure_6(id(1189).Icon, { source: guild_id(12311), size: id(1189).Icon.Sizes.MEDIUM });
+  obj10.children = closure_6(id(1189).Icon, { source: guild_id(12313), size: id(1189).Icon.Sizes.MEDIUM });
   const items7 = [closure_6(id(6933).PressableOpacity, obj10), ];
-  const obj11 = { source: guild_id(12311), size: id(1189).Icon.Sizes.MEDIUM };
-  items7[1] = closure_6(View, { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14098).ChannelTitle, { guildId: guild_id, channelId: id }) });
+  const obj11 = { source: guild_id(12313), size: id(1189).Icon.Sizes.MEDIUM };
+  items7[1] = closure_6(View, { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14099).ChannelTitle, { guildId: guild_id, channelId: id }) });
   obj9.children = items7;
   items3[4] = closure_7(View, obj9);
   obj5.children = items3;

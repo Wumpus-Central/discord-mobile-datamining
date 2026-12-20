@@ -1,7 +1,7 @@
-// === Module 15609: useInterestPickerCatalog ===
+// === Module 15612: useInterestPickerCatalog ===
 
-// Module 15609 (useInterestPickerCatalog)
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 15610 */;
+// Module 15612 (useInterestPickerCatalog)
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 15613 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -9,7 +9,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestPickerCatalog.tsx");
 
 export default function useInterestPickerCatalog(InterestPickerStep) {
-  interestPickerGameList = interestPickerGameList(15575).useInterestPickerGameList(InterestPickerStep);
+  interestPickerGameList = interestPickerGameList(15578).useInterestPickerGameList(InterestPickerStep);
   items = [interestPickerGameList];
   return noop.useMemo(() => {
     let interestPickerCatalog = null;

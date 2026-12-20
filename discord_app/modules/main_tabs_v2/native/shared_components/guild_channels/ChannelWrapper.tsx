@@ -1,6 +1,6 @@
-// === Module 19203: ChannelWrapper ===
+// === Module 19206: ChannelWrapper ===
 
-// Module 19203 (ChannelWrapper)
+// Module 19206 (ChannelWrapper)
 import ChannelListLayout from "ChannelListLayout" /* 11245 */;
 import noop from "module_19" /* 19 */;
 

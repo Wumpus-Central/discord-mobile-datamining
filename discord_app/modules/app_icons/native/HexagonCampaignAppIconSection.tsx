@@ -1,10 +1,10 @@
-// === Module 18033: HexagonCampaignAppIconSection ===
+// === Module 18036: HexagonCampaignAppIconSection ===
 
-// Module 18033 (HexagonCampaignAppIconSection)
+// Module 18036 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
 import AppIconTypes from "AppIconTypes" /* 5325 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 17020 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 17023 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 20989: useLinkableChannels ===
+// === Module 20991: useLinkableChannels ===
 
-// Module 20989 (useLinkableChannels)
+// Module 20991 (useLinkableChannels)
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 

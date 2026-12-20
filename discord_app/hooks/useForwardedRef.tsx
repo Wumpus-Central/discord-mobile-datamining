@@ -1,6 +1,6 @@
-// === Module 18872: useForwardedRef ===
+// === Module 18875: useForwardedRef ===
 
-// Module 18872 (useForwardedRef)
+// Module 18875 (useForwardedRef)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

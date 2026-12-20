@@ -1,6 +1,6 @@
-// === Module 17368: PremiumSettingScreen ===
+// === Module 17371: PremiumSettingScreen ===
 
-// Module 17368 (PremiumSettingScreen)
+// Module 17371 (PremiumSettingScreen)
 import useNavigation from "useNavigation" /* 1508 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7428 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7431 */;

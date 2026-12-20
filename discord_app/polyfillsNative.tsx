@@ -1,14 +1,14 @@
-// === Module 16576: polyfillsNative ===
+// === Module 16579: polyfillsNative ===
 
-// Module 16576 (polyfillsNative)
+// Module 16579 (polyfillsNative)
 import q from "q" /* 1251 */;
 import Buffer from "Buffer" /* 1270 */;
-import _mod16671 from "module_16671" /* 16671 */;
+import _mod16674 from "module_16674" /* 16674 */;
 import Logger from "Logger" /* 3 */;
-import module_16577 from "module_16577" /* 16577 */;
-import get_ActivityIndicator from "module_16647" /* 16647 */;
-import _typeof from "module_16665" /* 16665 */;
-import GetOption from "module_16668" /* 16668 */;
+import module_16580 from "module_16580" /* 16580 */;
+import get_ActivityIndicator from "module_16650" /* 16650 */;
+import _typeof from "module_16668" /* 16668 */;
+import GetOption from "module_16671" /* 16671 */;
 import size from "module_2" /* 2 */;
 
 if (typeof process === "undefined") {
@@ -23,7 +23,7 @@ if (!global.self) {
   global.self = global;
 }
 if (null == window.crypto) {
-  const _module5 = _mod16671;
+  const _module5 = _mod16674;
   const _window = window;
   window.crypto = global.crypto;
 }

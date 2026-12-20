@@ -1,17 +1,17 @@
-// === Module 21188: AllChannelsSwitch ===
+// === Module 21190: AllChannelsSwitch ===
 
-// Module 21188 (AllChannelsSwitch)
+// Module 21190 (AllChannelsSwitch)
 import util from "util" /* 1114 */;
 import TableRow from "TableRow" /* 6924 */;
 import TableRadioGroup from "TableRadioGroup" /* 7013 */;
 import TableRadioRow from "TableRadioRow" /* 7016 */;
-import _modDef21189 from "module_21189" /* 21189 */;
-import _modDef21190 from "module_21190" /* 21190 */;
+import _modDef21191 from "module_21191" /* 21191 */;
+import _modDef21192 from "module_21192" /* 21192 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const AllChannelAccessOptions = fn(17711).AllChannelAccessOptions;
+const AllChannelAccessOptions = fn(17714).AllChannelAccessOptions;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const size = fn(2);
@@ -34,14 +34,14 @@ export default function AllChannelsSwitch(channelAccessFormat) {
     },
     children: null
   };
-  const obj3 = { value: AllChannelAccessOptions.SOME_CHANNELS_ACCESS, icon: hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef21189 }), label: null, disabled: null };
+  const obj3 = { value: AllChannelAccessOptions.SOME_CHANNELS_ACCESS, icon: hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef21191 }), label: null, disabled: null };
   const intl = util.intl;
   obj3.label = intl.string(util.t["vs2T+B"]);
   obj3.disabled = disabled;
   items = [hasOwnProperty(TableRadioRow.TableRadioRow, obj3), ];
   const obj5 = { value: AllChannelAccessOptions.ALL_CHANNELS_ACCESS, icon: null, label: null, disabled: null };
-  const obj4 = { source: _modDef21189 };
-  obj5.icon = hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef21190 });
+  const obj4 = { source: _modDef21191 };
+  obj5.icon = hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef21192 });
   const intl2 = util.intl;
   obj5.label = intl2.string(util.t.l4Tr7X);
   obj5.disabled = disabled;

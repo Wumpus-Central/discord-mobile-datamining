@@ -1,6 +1,6 @@
-// === Module 19108: useRingingOpacity ===
+// === Module 19111: useRingingOpacity ===
 
-// Module 19108 (useRingingOpacity)
+// Module 19111 (useRingingOpacity)
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import noop from "module_19" /* 19 */;

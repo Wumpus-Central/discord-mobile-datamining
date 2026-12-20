@@ -1,6 +1,6 @@
-// === Module 14179: ? ===
+// === Module 14180: ? ===
 
-// Module 14179
+// Module 14180
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/gifting/seasonal/gift_coffee.png.js");

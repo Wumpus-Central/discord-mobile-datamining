@@ -1,10 +1,10 @@
-// === Module 21235: NativeNotificationsManager ===
+// === Module 21237: NativeNotificationsManager ===
 
-// Module 21235 (NativeNotificationsManager)
+// Module 21237 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import PushNotificationDefault from "PushNotification" /* 13664 */;
-import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13666 */;
+import PushNotificationDefault from "PushNotification" /* 13665 */;
+import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13667 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
@@ -35,7 +35,7 @@ const prototype = function NativeNotificationsManager() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ const prototype = function NativeNotificationsManager() {
                 if (null == closure_133_3) {
                   c8 = 0;
                   c10 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } else {
                   const _Map = Map;
                   const map = new Map();

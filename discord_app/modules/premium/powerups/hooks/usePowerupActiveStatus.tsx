@@ -1,6 +1,6 @@
-// === Module 13788: usePowerupActiveStatus ===
+// === Module 13789: usePowerupActiveStatus ===
 
-// Module 13788 (usePowerupActiveStatus)
+// Module 13789 (usePowerupActiveStatus)
 import GuildStore from "GuildStore" /* 5163 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8597 */;
 
@@ -114,7 +114,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
     }
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "JSON" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "push" };
     let first = obj3;
   } else {
     first = mapped[0];

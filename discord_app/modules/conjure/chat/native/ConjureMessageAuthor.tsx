@@ -1,15 +1,15 @@
-// === Module 19537: ConjureMessageAuthor ===
+// === Module 19539: ConjureMessageAuthor ===
 
-// Module 19537 (ConjureMessageAuthor)
+// Module 19539 (ConjureMessageAuthor)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import Pressables from "Pressables" /* 6933 */;
-import ConjureMessageTime from "ConjureMessageTime" /* 19538 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19539 */;
-import _modDef19542 from "module_19542" /* 19542 */;
+import ConjureMessageTime from "ConjureMessageTime" /* 19540 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19541 */;
+import _modDef19544 from "module_19544" /* 19544 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -60,7 +60,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5299);
 let obj2 = { header: { flexDirection: "row", alignItems: "baseline", gap: nativeDefault.space.PX_8 }, name: { flexShrink: 1 }, time: { flexShrink: 0 }, agentAvatar: null };
-let size = { width: fn(19528).MESSAGE_AVATAR_SIZE, height: fn(19528).MESSAGE_AVATAR_SIZE, borderRadius: fn(19528).MESSAGE_AVATAR_SIZE / 2 };
+let size = { width: fn(19530).MESSAGE_AVATAR_SIZE, height: fn(19530).MESSAGE_AVATAR_SIZE, borderRadius: fn(19530).MESSAGE_AVATAR_SIZE / 2 };
 obj2.agentAvatar = size;
 const metroImportDefault = createStyles.createStyles(obj2);
 size = fn(2);
@@ -70,8 +70,8 @@ export { ConjureMessageHeader };
 export function ConjureUserHeader(arg0) {
   let messageAuthorUser;
   ({ userId, at } = arg0);
-  messageAuthorUser = messageAuthorUser(12199).useMessageAuthorUser(userId);
-  let obj = messageAuthorUser(12199);
+  messageAuthorUser = messageAuthorUser(12201).useMessageAuthorUser(userId);
+  let obj = messageAuthorUser(12201);
   const name = messageAuthorUser(5499).useName(messageAuthorUser);
   [][0] = messageAuthorUser;
   let tmp4 = null;
@@ -97,7 +97,7 @@ export function ConjureUserAvatar(size) {
     NORMAL = messageAuthorUser(1189).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
-  messageAuthorUser = messageAuthorUser(12199).useMessageAuthorUser(size.userId);
+  messageAuthorUser = messageAuthorUser(12201).useMessageAuthorUser(size.userId);
   items = [messageAuthorUser];
   const callback = noop.useCallback(() => {
     if (null != messageAuthorUser) {
@@ -109,7 +109,7 @@ export function ConjureUserAvatar(size) {
     const obj2 = { onPress: callback, onLongPress: callback, accessibilityRole: "button", accessibilityLabel: null, children: null };
     const intl = tmp3(1114).intl;
     obj2.accessibilityLabel = intl.string(tmp3(1114).t.iXAna6);
-    const obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "t" };
+    const obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "apply" };
     obj2.children = closure_5(tmp3(1189).Avatar, obj3);
     tmp7 = closure_5(tmp3(6933).PressableOpacity, obj2);
   }
@@ -118,7 +118,7 @@ export function ConjureUserAvatar(size) {
 export function ConjureAvatar() {
   const obj = { source: null, style: null };
   const tmp = closure_7();
-  obj.source = _modDef19542;
+  obj.source = _modDef19544;
   obj.style = tmp.agentAvatar;
   return hasOwnProperty(FastImageDefault, obj);
 }

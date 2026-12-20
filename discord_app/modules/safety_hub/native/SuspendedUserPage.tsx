@@ -1,6 +1,6 @@
-// === Module 20117: SuspendedUserPage ===
+// === Module 20119: SuspendedUserPage ===
 
-// Module 20117 (SuspendedUserPage)
+// Module 20119 (SuspendedUserPage)
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,7 +11,7 @@ import LinkingDefault from "Linking" /* 6015 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
 import _modDef7994 from "module_7994" /* 7994 */;
 import IconButton from "IconButton" /* 8173 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 17112 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 17115 */;
 import noop from "module_19" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8139 */;
 

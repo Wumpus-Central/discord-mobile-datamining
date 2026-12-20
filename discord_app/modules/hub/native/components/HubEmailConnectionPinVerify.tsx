@@ -1,9 +1,9 @@
-// === Module 14062: HubEmailConnectionPinVerify ===
+// === Module 14063: HubEmailConnectionPinVerify ===
 
-// Module 14062 (HubEmailConnectionPinVerify)
+// Module 14063 (HubEmailConnectionPinVerify)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import EnvelopeIcon from "EnvelopeIcon" /* 7518 */;
-import HubJoinManagerDefault from "HubJoinManager" /* 14063 */;
+import HubJoinManagerDefault from "HubJoinManager" /* 14064 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -58,7 +58,7 @@ export default function HubEmailConnectionPinVerify(email) {
       require("navigateToLastChannel")();
     });
     return () => {
-      closure_1_1(14063).terminate();
+      closure_1_1(14064).terminate();
     };
   }, items);
   const obj = require("apply");
@@ -96,7 +96,7 @@ export default function HubEmailConnectionPinVerify(email) {
   const obj4 = { source: null };
   const tmp5 = _slicedToArray(noop.useState(null), 2);
   const tmp7 = email;
-  obj4.source = require("module_14064");
+  obj4.source = require("module_14065");
   const items1 = [closure_8(require("FastImage"), obj4), , , , , ];
   const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   let intl = email(onClose[13]).intl;

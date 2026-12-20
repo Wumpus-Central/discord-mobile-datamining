@@ -1,13 +1,13 @@
-// === Module 19880: ChannelsScreen ===
+// === Module 19882: ChannelsScreen ===
 
-// Module 19880 (ChannelsScreen)
+// Module 19882 (ChannelsScreen)
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
-import TrackingDefault from "Tracking" /* 12246 */;
+import TrackingDefault from "Tracking" /* 12248 */;
 import noop from "module_19" /* 19 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12257 */;
-import SearchQueryStore from "SearchQueryStore" /* 12239 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12259 */;
+import SearchQueryStore from "SearchQueryStore" /* 12241 */;
 
 const require = globalThis.__r;
 

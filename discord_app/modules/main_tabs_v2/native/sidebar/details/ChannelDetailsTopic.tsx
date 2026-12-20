@@ -1,6 +1,6 @@
-// === Module 19923: ChannelDetailsTopic ===
+// === Module 19925: ChannelDetailsTopic ===
 
-// Module 19923 (ChannelDetailsTopic)
+// Module 19925 (ChannelDetailsTopic)
 import _modDef1661 from "module_1661" /* 1661 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import ChannelUtils from "ChannelUtils" /* 5915 */;

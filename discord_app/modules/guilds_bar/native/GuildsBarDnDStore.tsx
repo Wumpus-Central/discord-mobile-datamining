@@ -1,6 +1,6 @@
-// === Module 18948: GuildsBarDnDStore ===
+// === Module 18951: GuildsBarDnDStore ===
 
-// Module 18948 (GuildsBarDnDStore)
+// Module 18951 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod5215 from "module_5215" /* 5215 */;
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "kissing_heart", scrollPosition: "kissing", windowSize: "kissing_face", setStateShallow: "kissing_smiling_eyes", dropStart: null, dropComplete: null };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "kiss_woman_man_tone4", scrollPosition: "kiss_woman_man_medium_dark_skin_tone", windowSize: "slice", setStateShallow: "body", dropStart: "slice", dropComplete: "category" };
   let obj2 = require("module_1661");
   obj.gestureState = require("module_1661").makeMutable(obj);
   let obj3 = require("module_1661");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "push" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;

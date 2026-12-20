@@ -1,6 +1,6 @@
-// === Module 12428: EmojiRow ===
+// === Module 12430: EmojiRow ===
 
-// Module 12428 (EmojiRow)
+// Module 12430 (EmojiRow)
 import ReactionUtils from "ReactionUtils" /* 5243 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
@@ -9,9 +9,9 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8529 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11804 */;
 import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11818 */;
-import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12429 */;
-import EmojiReactionRowButton from "EmojiReactionRowButton" /* 12430 */;
-import DoubleTapEmojiEditNudge from "DoubleTapEmojiEditNudge" /* 12431 */;
+import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12431 */;
+import EmojiReactionRowButton from "EmojiReactionRowButton" /* 12432 */;
+import DoubleTapEmojiEditNudge from "DoubleTapEmojiEditNudge" /* 12433 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,16 +1,16 @@
-// === Module 19972: useConsoleConnectionCoachmark ===
+// === Module 19974: useConsoleConnectionCoachmark ===
 
-// Module 19972 (useConsoleConnectionCoachmark)
+// Module 19974 (useConsoleConnectionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef19976 from "module_19976" /* 19976 */;
+import _modDef19978 from "module_19978" /* 19978 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/native/useConsoleConnectionCoachmark.tsx");
 

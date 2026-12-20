@@ -1,9 +1,9 @@
-// === Module 15273: UserProfileWidgetContainer ===
+// === Module 15276: UserProfileWidgetContainer ===
 
-// Module 15273 (UserProfileWidgetContainer)
+// Module 15276 (UserProfileWidgetContainer)
 import nativeDefault from "native" /* 575 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7785 */;
-import UserProfileWidgetReportButtonDefault from "UserProfileWidgetReportButton" /* 15274 */;
+import UserProfileWidgetReportButtonDefault from "UserProfileWidgetReportButton" /* 15277 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

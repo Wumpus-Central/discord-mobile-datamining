@@ -1,6 +1,6 @@
-// === Module 20733: UserOfferManager ===
+// === Module 20735: UserOfferManager ===
 
-// Module 20733 (UserOfferManager)
+// Module 20735 (UserOfferManager)
 import UserStore from "UserStore" /* 1391 */;
 import UserOfferStore from "UserOfferStore" /* 6123 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

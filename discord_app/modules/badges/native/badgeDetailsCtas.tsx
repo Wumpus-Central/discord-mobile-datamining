@@ -1,6 +1,6 @@
-// === Module 14245: badgeDetailsCtas ===
+// === Module 14246: badgeDetailsCtas ===
 
-// Module 14245 (badgeDetailsCtas)
+// Module 14246 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import util from "util" /* 1114 */;

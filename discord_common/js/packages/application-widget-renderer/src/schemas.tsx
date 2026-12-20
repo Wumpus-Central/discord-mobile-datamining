@@ -1,47 +1,47 @@
-// === Module 15285: schemas ===
+// === Module 15288: schemas ===
 
-// Module 15285 (schemas)
+// Module 15288 (schemas)
 import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10970 */;
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15283 */;
-import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 15284 */;
-import _mod15286 from "module_15286" /* 15286 */;
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15286 */;
+import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 15287 */;
+import _mod15289 from "module_15289" /* 15289 */;
 import size from "module_2" /* 2 */;
 
-const z = _mod15286.z;
+const z = _mod15289.z;
 const obj = { value_type: null, presentation_type: null, value: null };
-const z2 = _mod15286.z;
+const z2 = _mod15289.z;
 obj.value_type = z2.enum(ApplicationWidgetFieldValueType.ApplicationWidgetFieldValueType);
-const z3 = _mod15286.z;
+const z3 = _mod15289.z;
 obj.presentation_type = z3.enum(ApplicationWidgetFieldPresentationType.ApplicationWidgetFieldPresentationType);
-const z4 = _mod15286.z;
+const z4 = _mod15289.z;
 obj.value = z4.string();
 const objectResult = z.object(obj);
-const z5 = _mod15286.z;
+const z5 = _mod15289.z;
 const obj2 = { value_type: null, presentation_type: null, value: null, fallback: null };
-const z6 = _mod15286.z;
+const z6 = _mod15289.z;
 obj2.value_type = z6.enum(ApplicationWidgetFieldValueType.ApplicationWidgetFieldValueType);
-const z7 = _mod15286.z;
+const z7 = _mod15289.z;
 obj2.presentation_type = z7.enum(ApplicationWidgetFieldPresentationType.ApplicationWidgetFieldPresentationType);
-const z8 = _mod15286.z;
+const z8 = _mod15289.z;
 obj2.value = z8.string();
 obj2.fallback = objectResult.nullish();
 const objectResult4 = z5.object(obj2);
-const z9 = _mod15286.z;
+const z9 = _mod15289.z;
 const obj3 = { fields: null };
-const z10 = _mod15286.z;
-const z11 = _mod15286.z;
+const z10 = _mod15289.z;
+const z11 = _mod15289.z;
 obj3.fields = z10.partialRecord(z11.string(), objectResult4);
 const objectResult5 = z9.object(obj3);
-const z12 = _mod15286.z;
+const z12 = _mod15289.z;
 const obj4 = { layout: null, components: null };
-const z13 = _mod15286.z;
+const z13 = _mod15289.z;
 obj4.layout = z13.string();
-const z14 = _mod15286.z;
-const z15 = _mod15286.z;
+const z14 = _mod15289.z;
+const z15 = _mod15289.z;
 obj4.components = z14.partialRecord(z15.string(), objectResult5);
 const objectResult6 = z12.object(obj4);
-const z16 = _mod15286.z;
-const z17 = _mod15286.z;
+const z16 = _mod15289.z;
+const z17 = _mod15289.z;
 const result = size.fileFinishedImporting("../discord_common/js/packages/application-widget-renderer/src/schemas.tsx");
 
 export const applicationWidgetStaticFieldConfigSchema = objectResult;

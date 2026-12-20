@@ -1,12 +1,12 @@
-// === Module 17172: AccountBlockedUsersSetting ===
+// === Module 17175: AccountBlockedUsersSetting ===
 
-// Module 17172 (AccountBlockedUsersSetting)
+// Module 17175 (AccountBlockedUsersSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 
 require = fn;
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

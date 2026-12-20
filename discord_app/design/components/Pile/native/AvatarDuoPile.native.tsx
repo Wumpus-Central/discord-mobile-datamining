@@ -1,10 +1,10 @@
-// === Module 15862: AvatarDuoPile ===
+// === Module 15865: AvatarDuoPile ===
 
-// Module 15862 (AvatarDuoPile)
+// Module 15865 (AvatarDuoPile)
 import ClipView from "ClipView" /* 8915 */;
-import Pile from "Pile" /* 13896 */;
-import ListUtils from "ListUtils" /* 13898 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15859 */;
+import Pile from "Pile" /* 13897 */;
+import ListUtils from "ListUtils" /* 13899 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15862 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

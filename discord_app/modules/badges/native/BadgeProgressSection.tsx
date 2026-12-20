@@ -1,11 +1,11 @@
-// === Module 14255: BadgeProgressSection ===
+// === Module 14256: BadgeProgressSection ===
 
-// Module 14255 (BadgeProgressSection)
+// Module 14256 (BadgeProgressSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14226 */;
-import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14235 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14227 */;
+import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14236 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

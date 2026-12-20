@@ -1,6 +1,6 @@
-// === Module 16717: ConjureVoiceGeometry ===
+// === Module 16720: ConjureVoiceGeometry ===
 
-// Module 16717 (ConjureVoiceGeometry)
+// Module 16720 (ConjureVoiceGeometry)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/voice/ConjureVoiceGeometry.tsx");

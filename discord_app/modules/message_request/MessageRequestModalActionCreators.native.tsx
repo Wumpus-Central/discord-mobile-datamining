@@ -1,6 +1,6 @@
-// === Module 13717: MessageRequestModalActionCreators ===
+// === Module 13718: MessageRequestModalActionCreators ===
 
-// Module 13717 (MessageRequestModalActionCreators)
+// Module 13718 (MessageRequestModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,7 +8,7 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import common_AlertDefault from "common/Alert" /* 5859 */;
-import MessageRequestConstants from "MessageRequestConstants" /* 13714 */;
+import MessageRequestConstants from "MessageRequestConstants" /* 13715 */;
 import size from "module_2" /* 2 */;
 
 const type = MessageRequestConstants.MESSAGE_REQUEST_ACCEPT_CONFIRMATION_MODAL;
@@ -35,5 +35,5 @@ export function openAcceptMessageRequestConfirmModal(arg0) {
 }
 export function onMarkAsNotSpamConfirmationModal(arg0) {
   ({ onConfirm, onCancel, channel } = arg0);
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13718, dependencyMap.paths), "SpamMessageHamActionSheet", { channel, onConfirm, onCancel });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13719, dependencyMap.paths), "SpamMessageHamActionSheet", { channel, onConfirm, onCancel });
 }

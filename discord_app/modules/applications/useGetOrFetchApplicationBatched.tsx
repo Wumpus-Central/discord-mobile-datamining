@@ -1,7 +1,7 @@
-// === Module 12293: useGetOrFetchApplicationBatched ===
+// === Module 12295: useGetOrFetchApplicationBatched ===
 
-// Module 12293 (useGetOrFetchApplicationBatched)
-import Timers from "Timers" /* 5146 */;
+// Module 12295 (useGetOrFetchApplicationBatched)
+import Timers from "Timers" /* 5147 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 
@@ -81,7 +81,7 @@ let closure_129_0 = obj2;
 obj2._lastFetchedAttempted = new Map();
 let map = new Map();
 obj2._pending = new Set();
-let delayedCall = new fn(5146).DelayedCall(32, () => obj._flush());
+let delayedCall = new fn(5147).DelayedCall(32, () => obj._flush());
 obj2._flushHandler = delayedCall;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/applications/useGetOrFetchApplicationBatched.tsx");

@@ -1,11 +1,11 @@
-// === Module 18029: SettingsItemAppIcon ===
+// === Module 18032: SettingsItemAppIcon ===
 
-// Module 18029 (SettingsItemAppIcon)
+// Module 18032 (SettingsItemAppIcon)
 import nativeDefault from "native" /* 575 */;
 import AppIconTypes from "AppIconTypes" /* 5325 */;
 import ClydeIcon from "ClydeIcon" /* 10649 */;
-import AppIconUtils from "AppIconUtils" /* 14322 */;
-import AppIconDefault from "AppIcon" /* 17849 */;
+import AppIconUtils from "AppIconUtils" /* 14323 */;
+import AppIconDefault from "AppIcon" /* 17852 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

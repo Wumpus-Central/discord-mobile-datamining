@@ -1,6 +1,6 @@
-// === Module 16106: AddFriendNicknameModal ===
+// === Module 16109: AddFriendNicknameModal ===
 
-// Module 16106 (AddFriendNicknameModal)
+// Module 16109 (AddFriendNicknameModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -40,7 +40,7 @@ export default function AddFriendNicknameModal(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

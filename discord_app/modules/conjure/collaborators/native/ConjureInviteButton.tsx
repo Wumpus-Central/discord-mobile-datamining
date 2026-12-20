@@ -1,9 +1,9 @@
-// === Module 19463: ConjureInviteButton ===
+// === Module 19465: ConjureInviteButton ===
 
-// Module 19463 (ConjureInviteButton)
+// Module 19465 (ConjureInviteButton)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19464 */;
+import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19466 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ export default function ConjureInviteButton(projectId) {
     const obj2 = { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
     obj.icon = jsx(projectId(6026).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
     obj.onPress = function onPress() {
-      return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19465, dependencyMap.paths), "ConjureInviteSheet", { projectId, guildId });
+      return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19467, dependencyMap.paths), "ConjureInviteSheet", { projectId, guildId });
     };
     const intl = projectId(1114).intl;
     obj.accessibilityLabel = intl.string(tmp(4434)["08CnFY"]);

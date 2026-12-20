@@ -1,6 +1,6 @@
-// === Module 12306: LegacyUserProfileConnections ===
+// === Module 12308: LegacyUserProfileConnections ===
 
-// Module 12306 (LegacyUserProfileConnections)
+// Module 12308 (LegacyUserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -498,8 +498,8 @@ export default function LegacyUserProfileConnections(user) {
         const intl = tmp(1114).intl;
         obj4.title = intl.string(tmp(1114).t.PHjkRE);
         obj4.children = mapped;
-        tmp10 = closure_14(stateFromStores(12314), obj4);
-        const tmp13 = stateFromStores(12314);
+        tmp10 = closure_14(stateFromStores(12316), obj4);
+        const tmp13 = stateFromStores(12316);
       }
       const obj5 = { children: null };
       const items6 = [tmp10, ];
@@ -507,10 +507,10 @@ export default function LegacyUserProfileConnections(user) {
       const intl2 = tmp(1114).intl;
       obj6.title = intl2.string(tmp(1114).t["3fe7U5"]);
       obj6.children = tmp8;
-      items6[1] = closure_14(stateFromStores(12314), obj6);
+      items6[1] = closure_14(stateFromStores(12316), obj6);
       obj5.children = items6;
       tmp17Result = closure_15(closure_16, obj5);
-      const tmp16 = stateFromStores(12314);
+      const tmp16 = stateFromStores(12316);
     }
   }
   return tmp17Result;

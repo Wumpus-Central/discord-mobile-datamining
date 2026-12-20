@@ -1,6 +1,6 @@
-// === Module 20532: AgeGateVerify ===
+// === Module 20534: AgeGateVerify ===
 
-// Module 20532 (AgeGateVerify)
+// Module 20534 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;

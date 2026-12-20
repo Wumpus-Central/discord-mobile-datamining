@@ -1,10 +1,10 @@
-// === Module 16267: CheckpointProfileEntrypoint ===
+// === Module 16270: CheckpointProfileEntrypoint ===
 
-// Module 16267 (CheckpointProfileEntrypoint)
+// Module 16270 (CheckpointProfileEntrypoint)
 import jsxProd from "jsxProd" /* 21 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import openCheckpoint from "openCheckpoint" /* 12945 */;
+import openCheckpoint from "openCheckpoint" /* 12946 */;
 import size from "module_2" /* 2 */;
 
 function CheckpointProfileEntrypointRow(source) {
@@ -16,14 +16,14 @@ function CheckpointProfileEntrypointRow(source) {
   const intl2 = source(1114).intl;
   obj2.subLabel = intl2.string(checkpointQAMode(3650).BFc4lY);
   const obj = source(6612);
-  obj2.icon = jsx(source(6924).TableRow.Icon, { IconComponent: source(15002).ExperimentalCheckpointIcon });
+  obj2.icon = jsx(source(6924).TableRow.Icon, { IconComponent: source(15005).ExperimentalCheckpointIcon });
   obj2.onPress = function onPress() {
     return openCheckpoint.openCheckpoint(source);
   };
   let fn;
   if ("off" !== checkpointQAMode) {
     fn = () => {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16268, dependencyMap.paths), "CheckpointTestingActionSheet", { mode: checkpointQAMode });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16271, dependencyMap.paths), "CheckpointTestingActionSheet", { mode: checkpointQAMode });
     };
   }
   obj2.onLongPress = fn;

@@ -1,6 +1,6 @@
-// === Module 17330: ConnectedAccount ===
+// === Module 17333: ConnectedAccount ===
 
-// Module 17330 (ConnectedAccount)
+// Module 17333 (ConnectedAccount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native2 from "native" /* 1189 */;
@@ -21,10 +21,10 @@ import authorizeConnectionDefault from "authorizeConnection" /* 7989 */;
 import InlineNotice from "InlineNotice" /* 8170 */;
 import IconButton from "IconButton" /* 8173 */;
 import XLargeBoldIcon from "XLargeBoldIcon" /* 9445 */;
-import InfoBoxDefault from "InfoBox" /* 12131 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17331 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17332 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17335 */;
+import InfoBoxDefault from "InfoBox" /* 12133 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17334 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17335 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17338 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -480,36 +480,36 @@ prototype["renderMetadata"] = function renderMetadata() {
     const createdAtDate = account(7758).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
     const type = account.type;
     if (constants2.REDDIT === type) {
-      let redditMetadataItems = tmp3(12307).generateRedditMetadataItems(metadata);
-      const tmp3Result = tmp3(12307);
+      let redditMetadataItems = tmp3(12309).generateRedditMetadataItems(metadata);
+      const tmp3Result = tmp3(12309);
     } else if (constants2.STEAM === type) {
-      redditMetadataItems = tmp3(12307).generateSteamMetadataItems(metadata);
-      const tmp3Result7 = tmp3(12307);
+      redditMetadataItems = tmp3(12309).generateSteamMetadataItems(metadata);
+      const tmp3Result7 = tmp3(12309);
     } else if (constants2.LETTERBOXD === type) {
-      redditMetadataItems = tmp3(12307).generateLetterboxdMetadataItems(metadata);
-      const tmp3Result8 = tmp3(12307);
+      redditMetadataItems = tmp3(12309).generateLetterboxdMetadataItems(metadata);
+      const tmp3Result8 = tmp3(12309);
     } else {
       if (constants2.BLUESKY !== type) {
         if (constants2.TWITTER !== type) {
           if (constants2.MASTODON !== type) {
             if (constants2.EBAY === type) {
-              redditMetadataItems = tmp3(12307).generateEbayMetadataItems(metadata);
-              const tmp3Result9 = tmp3(12307);
+              redditMetadataItems = tmp3(12309).generateEbayMetadataItems(metadata);
+              const tmp3Result9 = tmp3(12309);
             } else if (constants2.PAYPAL === type) {
-              redditMetadataItems = tmp3(12307).generatePaypalMetadataItems(metadata);
-              const tmp3Result10 = tmp3(12307);
+              redditMetadataItems = tmp3(12309).generatePaypalMetadataItems(metadata);
+              const tmp3Result10 = tmp3(12309);
             } else {
               redditMetadataItems = [];
               if (constants2.TIKTOK === type) {
-                redditMetadataItems = tmp3(12307).generateTikTokMetadataItems(metadata);
-                const tmp3Result11 = tmp3(12307);
+                redditMetadataItems = tmp3(12309).generateTikTokMetadataItems(metadata);
+                const tmp3Result11 = tmp3(12309);
               }
             }
           }
         }
       }
-      redditMetadataItems = tmp3(12307).generateTwitterMetadataItems(metadata);
-      const tmp3Result12 = tmp3(12307);
+      redditMetadataItems = tmp3(12309).generateTwitterMetadataItems(metadata);
+      const tmp3Result12 = tmp3(12309);
     }
     if (null !== createdAtDate) {
       let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
@@ -587,7 +587,7 @@ prototype["renderMetadata"] = function renderMetadata() {
       if (self.state.metadataAlreadyRefreshed) {
         let tmp20Result = closure_15(tmp3(8896).CheckmarkLargeBoldIcon, { size: "sm" });
       } else {
-        tmp20Result = closure_15(tmp3(12700).RefreshIcon, { size: "sm" });
+        tmp20Result = closure_15(tmp3(12701).RefreshIcon, { size: "sm" });
       }
       const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: null, onPress: null, disabled: null };
       const intl3 = tmp3(1114).intl;

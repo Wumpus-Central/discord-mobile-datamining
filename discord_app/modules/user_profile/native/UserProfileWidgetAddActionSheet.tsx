@@ -1,6 +1,6 @@
-// === Module 16236: UserProfileWidgetAddActionSheet ===
+// === Module 16239: UserProfileWidgetAddActionSheet ===
 
-// Module 16236 (UserProfileWidgetAddActionSheet)
+// Module 16239 (UserProfileWidgetAddActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -15,16 +15,16 @@ import SegmentedControlState from "SegmentedControlState" /* 9363 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9807 */;
 import UserWidgetLimits from "UserWidgetLimits" /* 10916 */;
 import Tabs_Tabs from "Tabs/Tabs" /* 11111 */;
-import SegmentedControlPages from "SegmentedControlPages" /* 13893 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 16211 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16216 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16221 */;
-import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 16223 */;
-import useAddProfileWidgetDefault from "useAddProfileWidget" /* 16232 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 16233 */;
-import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 16234 */;
-import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 16237 */;
-import UserProfileAddableWidgetCategories from "UserProfileAddableWidgetCategories" /* 16238 */;
+import SegmentedControlPages from "SegmentedControlPages" /* 13894 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 16214 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16219 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16224 */;
+import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 16226 */;
+import useAddProfileWidgetDefault from "useAddProfileWidget" /* 16235 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 16236 */;
+import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 16237 */;
+import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 16240 */;
+import UserProfileAddableWidgetCategories from "UserProfileAddableWidgetCategories" /* 16241 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -110,7 +110,7 @@ function ServerWidgetOptionRow(widget) {
   }
   const obj2 = { icon: null, label: null, subLabel: null, onPress: null };
   const obj = widget(7740);
-  obj2.icon = closure_6(widget(6924).TableRow.Icon, { IconComponent: widget(12265).CirclePlusIcon });
+  obj2.icon = closure_6(widget(6924).TableRow.Icon, { IconComponent: widget(12267).CirclePlusIcon });
   obj2.label = str;
   const intl = tmp(1114).intl;
   obj2.subLabel = intl.formatToPlainString(_modDef4434.ZZywee, { applicationName: str });

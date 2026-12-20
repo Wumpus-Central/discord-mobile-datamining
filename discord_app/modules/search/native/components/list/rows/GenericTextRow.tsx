@@ -1,8 +1,8 @@
-// === Module 19849: GenericTextRow ===
+// === Module 19851: GenericTextRow ===
 
-// Module 19849 (GenericTextRow)
+// Module 19851 (GenericTextRow)
 import Text_Text from "Text/Text" /* 5827 */;
-import SearchListRow from "SearchListRow" /* 19817 */;
+import SearchListRow from "SearchListRow" /* 19819 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -33,7 +33,7 @@ export default noop.memo(function GenericTextRow(text) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ export default noop.memo(function GenericTextRow(text) {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         c0 = tmp;

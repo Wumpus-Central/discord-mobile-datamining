@@ -1,6 +1,6 @@
-// === Module 20421: VoicePanelPIPContent ===
+// === Module 20423: VoicePanelPIPContent ===
 
-// Module 20421 (VoicePanelPIPContent)
+// Module 20423 (VoicePanelPIPContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import useWindowDimensions from "useWindowDimensions" /* 1502 */;
@@ -12,11 +12,11 @@ import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import NativeViewDefault from "NativeView" /* 6778 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import VoicePanelCardLayoutManager from "VoicePanelCardLayoutManager" /* 11956 */;
-import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14522 */;
-import useUserTileBackgroundDefault from "useUserTileBackground" /* 20264 */;
-import VideoActionCreators from "VideoActionCreators" /* 20265 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20267 */;
-import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20327 */;
+import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14523 */;
+import useUserTileBackgroundDefault from "useUserTileBackground" /* 20266 */;
+import VideoActionCreators from "VideoActionCreators" /* 20267 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20269 */;
+import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20329 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
@@ -510,7 +510,7 @@ function User(participantId) {
       tmp46Result2 = null;
       if (consumedRequestToRespondToSeriousThermalState) {
         const obj10 = { style: tmp.thermalAlertIconContainer, children: null };
-        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(12820), color: tmp.thermalAlertIcon.color };
+        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(12821), color: tmp.thermalAlertIcon.color };
         obj10.children = closure_21(tmp3(1189).Icon, obj11);
         tmp46Result2 = closure_21(tmp6(6778), obj10);
         const tmp6Result6 = tmp6(6778);
@@ -697,7 +697,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    let tmp23 = closure_21(tmp2(20422).StreamEnded, obj3);
+    let tmp23 = closure_21(tmp2(20424).StreamEnded, obj3);
   } else {
     tmp23 = null;
     if (stateFromStores !== tmp17.FAILED) {
@@ -753,7 +753,7 @@ function areParticipantsEqual(arg0, arg1) {
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const VoicePanelModes = fn(11954).VoicePanelModes;
-const VoicePanelPIPModes = fn(20268).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(20270).VoicePanelPIPModes;
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_16, ComponentActions: closure_17 } = Constants);
 const CallConstants = fn(5493);

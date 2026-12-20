@@ -1,9 +1,9 @@
-// === Module 15759: useLinkedGameOrganizationInviteSender ===
+// === Module 15762: useLinkedGameOrganizationInviteSender ===
 
-// Module 15759 (useLinkedGameOrganizationInviteSender)
-import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12510 */;
-import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12522 */;
-import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12525 */;
+// Module 15762 (useLinkedGameOrganizationInviteSender)
+import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12512 */;
+import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12524 */;
+import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12527 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 

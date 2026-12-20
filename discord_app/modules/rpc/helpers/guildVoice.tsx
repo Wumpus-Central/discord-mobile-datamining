@@ -1,6 +1,6 @@
-// === Module 16718: guildVoice ===
+// === Module 16721: guildVoice ===
 
-// Module 16718 (guildVoice)
+// Module 16721 (guildVoice)
 import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

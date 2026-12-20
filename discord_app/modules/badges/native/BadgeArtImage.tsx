@@ -1,6 +1,6 @@
-// === Module 14226: BadgeArtImage ===
+// === Module 14227: BadgeArtImage ===
 
-// Module 14226 (BadgeArtImage)
+// Module 14227 (BadgeArtImage)
 import DurationsDefault from "Durations" /* 1088 */;
 import TimeUtils from "TimeUtils" /* 5507 */;
 import FastImageDefault from "FastImage" /* 6023 */;
@@ -53,7 +53,7 @@ function SvgArt(url) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

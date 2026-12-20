@@ -1,6 +1,6 @@
-// === Module 19242: ICYMITopicsScreen ===
+// === Module 19245: ICYMITopicsScreen ===
 
-// Module 19242 (ICYMITopicsScreen)
+// Module 19245 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5333 */;
@@ -13,17 +13,17 @@ import MusicIcon from "MusicIcon" /* 10723 */;
 import FoodIcon from "FoodIcon" /* 11460 */;
 import BicycleIcon from "BicycleIcon" /* 11462 */;
 import PencilSparkleIcon from "PencilSparkleIcon" /* 11789 */;
-import RobotIcon from "RobotIcon" /* 12442 */;
-import MedalIcon from "MedalIcon" /* 12728 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12918 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16683 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17748 */;
-import ScienceIcon from "ScienceIcon" /* 19244 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 19245 */;
+import RobotIcon from "RobotIcon" /* 12444 */;
+import MedalIcon from "MedalIcon" /* 12729 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12919 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16686 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17751 */;
+import ScienceIcon from "ScienceIcon" /* 19247 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 19248 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19236 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19239 */;
 
 require = fn;
 function WordTopic(categoryid) {
@@ -78,7 +78,7 @@ function WordTopic(categoryid) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const GuildPrimaryCategory = fn(19243).GuildPrimaryCategory;
+const GuildPrimaryCategory = fn(19246).GuildPrimaryCategory;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5299);
@@ -119,7 +119,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,11 +1,11 @@
-// === Module 20627: HolidayEventsManager ===
+// === Module 20629: HolidayEventsManager ===
 
-// Module 20627 (HolidayEventsManager)
+// Module 20629 (HolidayEventsManager)
 import getSoundsForPackDefault from "getSoundsForPack" /* 11231 */;
-import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20628 */;
-import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20630 */;
-import SoundpackActions from "SoundpackActions" /* 20631 */;
-import setIncomingRingtone from "setIncomingRingtone" /* 20632 */;
+import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20630 */;
+import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20632 */;
+import SoundpackActions from "SoundpackActions" /* 20633 */;
+import setIncomingRingtone from "setIncomingRingtone" /* 20634 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import SoundpackStore from "SoundpackStore" /* 11229 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

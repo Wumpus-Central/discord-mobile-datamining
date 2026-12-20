@@ -1,6 +1,6 @@
-// === Module 21139: useCreateCreatorMonetizationEnableRequest ===
+// === Module 21141: useCreateCreatorMonetizationEnableRequest ===
 
-// Module 21139 (useCreateCreatorMonetizationEnableRequest)
+// Module 21141 (useCreateCreatorMonetizationEnableRequest)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -28,7 +28,7 @@ export default function useCreateCreatorMonetizationEnableRequest(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 18716: useFavoritesGuildCategoryFullNotice ===
+// === Module 18719: useFavoritesGuildCategoryFullNotice ===
 
-// Module 18716 (useFavoritesGuildCategoryFullNotice)
+// Module 18719 (useFavoritesGuildCategoryFullNotice)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef4012 from "module_4012" /* 4012 */;

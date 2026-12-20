@@ -1,17 +1,17 @@
-// === Module 20436: VoicePanelFloatingCTAContainer ===
+// === Module 20438: VoicePanelFloatingCTAContainer ===
 
-// Module 20436 (VoicePanelFloatingCTAContainer)
+// Module 20438 (VoicePanelFloatingCTAContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import native from "native" /* 5332 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import RowButton from "RowButton" /* 8322 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13487 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20319 */;
-import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20322 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20437 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13488 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20321 */;
+import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20324 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20439 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

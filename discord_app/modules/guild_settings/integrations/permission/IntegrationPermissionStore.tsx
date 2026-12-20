@@ -1,6 +1,6 @@
-// === Module 20903: IntegrationPermissionStore ===
+// === Module 20905: IntegrationPermissionStore ===
 
-// Module 20903 (IntegrationPermissionStore)
+// Module 20905 (IntegrationPermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;

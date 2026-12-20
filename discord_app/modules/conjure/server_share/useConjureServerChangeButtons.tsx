@@ -1,6 +1,6 @@
-// === Module 19671: useConjureServerChangeButtons ===
+// === Module 19673: useConjureServerChangeButtons ===
 
-// Module 19671 (useConjureServerChangeButtons)
+// Module 19673 (useConjureServerChangeButtons)
 import _modDef4434 from "module_4434" /* 4434 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import ConjureChatStore from "ConjureChatStore" /* 7877 */;

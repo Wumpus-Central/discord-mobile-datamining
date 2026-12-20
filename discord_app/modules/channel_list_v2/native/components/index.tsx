@@ -1,11 +1,11 @@
-// === Module 13571: renderChannelBadge ===
+// === Module 13572: renderChannelBadge ===
 
-// Module 13571 (renderChannelBadge)
-import components_ChannelBadge from "components/ChannelBadge" /* 13572 */;
-import VocalChannelJoinButtonDefault from "VocalChannelJoinButton" /* 13573 */;
-import Divider from "Divider" /* 13575 */;
-import NewBadgeDefault from "NewBadge" /* 13576 */;
-import GuildSearchAndInviteDefault from "GuildSearchAndInvite" /* 13577 */;
+// Module 13572 (renderChannelBadge)
+import components_ChannelBadge from "components/ChannelBadge" /* 13573 */;
+import VocalChannelJoinButtonDefault from "VocalChannelJoinButton" /* 13574 */;
+import Divider from "Divider" /* 13576 */;
+import NewBadgeDefault from "NewBadge" /* 13577 */;
+import GuildSearchAndInviteDefault from "GuildSearchAndInvite" /* 13578 */;
 import size from "module_2" /* 2 */;
 
 const DividerDefault = Divider;

@@ -1,6 +1,6 @@
-// === Module 14388: PremiumManagePlan ===
+// === Module 14389: PremiumManagePlan ===
 
-// Module 14388 (PremiumManagePlan)
+// Module 14389 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -26,9 +26,9 @@ import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10393 */;
 import PremiumManagementUtils from "PremiumManagementUtils" /* 10435 */;
 import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10439 */;
 import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10503 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 14337 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14367 */;
-import DuplicatePremiumSubscriptionsNoticeDefault from "DuplicatePremiumSubscriptionsNotice" /* 14391 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 14338 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14368 */;
+import DuplicatePremiumSubscriptionsNoticeDefault from "DuplicatePremiumSubscriptionsNotice" /* 14392 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -372,7 +372,7 @@ function SubscriptionAndBillingInfo(subscription) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -410,7 +410,7 @@ function SubscriptionAndBillingInfo(subscription) {
               c3 = 0;
               closure_128_8(false);
               c4 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp24) {
             if (tmp4 === c3) {
@@ -652,8 +652,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(14334).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(14334);
+  const youBarSettingsOutsideSafeAreaTop = navigation(14335).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(14335);
   navigation = navigation(1508).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -694,7 +694,7 @@ export default function PremiumManagePlan() {
   const obj6 = navigation(504);
   let isInReverseTrial = navigation(8704).useIsInReverseTrial();
   const obj8 = navigation(8704);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14337).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14338).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString = navigation(2182).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
     if (!tmp10.isPurchasedExternally) {

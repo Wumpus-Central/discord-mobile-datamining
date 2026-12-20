@@ -1,6 +1,6 @@
-// === Module 14951: IconActionButton ===
+// === Module 14952: IconActionButton ===
 
-// Module 14951 (IconActionButton)
+// Module 14952 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -51,14 +51,18 @@ const timestampProducer = createStyles.createStyles(() => {
   obj.countStyle = { position: "relative", marginLeft: nativeDefault.space.PX_8 };
   return obj;
 });
-let closure_7 = noop.memo(function IconComponent(color) {
-  ({ IconComponent, source } = color);
-  color = color.color;
+let closure_7 = noop.memo(function IconComponent(source) {
+  ({ IconComponent, iconSize } = source);
+  if (iconSize === undefined) {
+    iconSize = "sm";
+  }
+  source = source.source;
+  const color = source.color;
   const tmp = closure_6();
   dependencyMap = tmp;
   items = [tmp, color, source];
   if (null != IconComponent) {
-    let obj = { size: "sm", color: color(575).colors.ICON_SUBTLE };
+    let obj = { size: iconSize, color: color(575).colors.ICON_SUBTLE };
     let tmp2Result = closure_4(IconComponent, obj);
   } else {
     tmp2Result = tmp2();
@@ -70,7 +74,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_co
 
 export default function IconActionButton(variant) {
   let str = variant.variant;
-  ({ source, IconComponent } = variant);
+  ({ source, IconComponent, iconSize } = variant);
   if (str === undefined) {
     str = "filled";
   }
@@ -103,7 +107,7 @@ export default function IconActionButton(variant) {
   items[3] = withoutMargin;
   items[4] = style;
   obj.style = items;
-  const items1 = [React4(closure_7, { IconComponent, color, source }), , , ];
+  const items1 = [React4(closure_7, { IconComponent, iconSize, color, source }), , , ];
   if (tmp10Result) {
     const obj2 = { variant: "body-sm/semibold", color: buttonTextColor, style: tmp.actionText, children: buttonText };
     tmp10Result = React4(Text_Text.Text, obj2);

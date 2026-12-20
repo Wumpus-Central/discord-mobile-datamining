@@ -1,6 +1,6 @@
-// === Module 13653: ApplicationCommandLoadingItem ===
+// === Module 13654: ApplicationCommandLoadingItem ===
 
-// Module 13653 (ApplicationCommandLoadingItem)
+// Module 13654 (ApplicationCommandLoadingItem)
 import nativeDefault from "native" /* 575 */;
 import useFontScale from "useFontScale" /* 5848 */;
 import noop from "module_19" /* 19 */;

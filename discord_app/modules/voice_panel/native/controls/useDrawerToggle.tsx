@@ -1,7 +1,7 @@
-// === Module 20430: useDrawerToggle ===
+// === Module 20432: useDrawerToggle ===
 
-// Module 20430 (useDrawerToggle)
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19089 */;
+// Module 20432 (useDrawerToggle)
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19092 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

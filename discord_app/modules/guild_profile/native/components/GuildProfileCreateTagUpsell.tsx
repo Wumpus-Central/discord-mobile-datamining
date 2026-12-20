@@ -1,10 +1,10 @@
-// === Module 14896: GuildProfileCreateTagUpsell ===
+// === Module 14897: GuildProfileCreateTagUpsell ===
 
-// Module 14896 (GuildProfileCreateTagUpsell)
+// Module 14897 (GuildProfileCreateTagUpsell)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14900 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14901 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14901 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14902 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(14897).useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, creatableGuilds(14899));
+  const guildTagCreationUpsell = guildId(14898).useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, creatableGuilds(14900));
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {

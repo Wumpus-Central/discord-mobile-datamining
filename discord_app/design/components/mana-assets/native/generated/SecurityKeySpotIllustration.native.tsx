@@ -1,10 +1,10 @@
-// === Module 17162: SecurityKeySpotIllustration ===
+// === Module 17165: SecurityKeySpotIllustration ===
 
-// Module 17162 (SecurityKeySpotIllustration)
+// Module 17165 (SecurityKeySpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef17163 from "module_17163" /* 17163 */;
-import _modDef17164 from "module_17164" /* 17164 */;
-import _modDef17165 from "module_17165" /* 17165 */;
+import _modDef17166 from "module_17166" /* 17166 */;
+import _modDef17167 from "module_17167" /* 17167 */;
+import _modDef17168 from "module_17168" /* 17168 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class SecurityKeySpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17163 }, 3: null };
-let obj2 = { uri: _modDef17163 };
-obj[2] = { uri: _modDef17164 };
-const obj3 = { uri: _modDef17164 };
-obj[3] = { uri: _modDef17165 };
+let obj = { 1: null, 2: { uri: _modDef17166 }, 3: null };
+let obj2 = { uri: _modDef17166 };
+obj[2] = { uri: _modDef17167 };
+const obj3 = { uri: _modDef17167 };
+obj[3] = { uri: _modDef17168 };
 SecurityKeySpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SecurityKeySpotIllustration.native.tsx");

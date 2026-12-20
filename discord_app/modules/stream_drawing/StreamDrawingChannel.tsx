@@ -1,8 +1,8 @@
-// === Module 15925: StreamDrawingChannel ===
+// === Module 15928: StreamDrawingChannel ===
 
-// Module 15925 (StreamDrawingChannel)
+// Module 15928 (StreamDrawingChannel)
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15926 */;
+import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15929 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;

@@ -1,13 +1,13 @@
-// === Module 18660: ScreenAlignedThemedGradient ===
+// === Module 18663: ScreenAlignedThemedGradient ===
 
-// Module 18660 (ScreenAlignedThemedGradient)
+// Module 18663 (ScreenAlignedThemedGradient)
 import jsxProd from "jsxProd" /* 21 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import useActiveTheme from "useActiveTheme" /* 9184 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18631 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18634 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

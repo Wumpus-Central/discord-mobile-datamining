@@ -1,7 +1,7 @@
-// === Module 20468: useControlAccessoryHeight ===
+// === Module 20470: useControlAccessoryHeight ===
 
-// Module 20468 (useControlAccessoryHeight)
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20438 */;
+// Module 20470 (useControlAccessoryHeight)
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20440 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

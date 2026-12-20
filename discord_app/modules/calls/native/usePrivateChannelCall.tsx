@@ -1,6 +1,6 @@
-// === Module 16300: usePrivateChannelCall ===
+// === Module 16303: usePrivateChannelCall ===
 
-// Module 16300 (usePrivateChannelCall)
+// Module 16303 (usePrivateChannelCall)
 import util from "util" /* 1114 */;
 import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10705 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -62,7 +62,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
           closure_129_2();
         }
         c3 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp25) {
         c3 = tmp;
         throw tmp25;

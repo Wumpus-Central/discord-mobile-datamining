@@ -10,7 +10,7 @@ import ActivityTypes from "ActivityTypes" /* 5689 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5690 */;
 import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8471 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10727 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15433 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15436 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import SpotifyStore from "SpotifyStore" /* 7848 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

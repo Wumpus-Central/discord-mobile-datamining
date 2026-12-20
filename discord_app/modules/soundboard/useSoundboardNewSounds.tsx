@@ -1,6 +1,6 @@
-// === Module 19141: useSoundboardNewSounds ===
+// === Module 19144: useSoundboardNewSounds ===
 
-// Module 19141 (useSoundboardNewSounds)
+// Module 19144 (useSoundboardNewSounds)
 import dismissible_content from "dismissible_content" /* 5135 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -65,7 +65,7 @@ function getNewSoundsCutoffSnapshot() {
     return items;
   }));
 }
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const parsed = Date.parse("2026-11-01T00:00:00Z");
 let closure_10 = SnowflakeUtils.fromTimestamp(parsed);
 const size = fn(2);

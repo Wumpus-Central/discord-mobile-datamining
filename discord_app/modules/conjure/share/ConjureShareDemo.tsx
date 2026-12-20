@@ -17,7 +17,7 @@ let closure_3 = async function _requestDemo(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_3 = async function _requestDemo(arg0) {
         return obj;
       } else {
         c3 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp9) {
       c3 = tmp;

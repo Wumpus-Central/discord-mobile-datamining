@@ -1,9 +1,9 @@
-// === Module 19405: useConjureProjectServerChange ===
+// === Module 19408: useConjureProjectServerChange ===
 
-// Module 19405 (useConjureProjectServerChange)
+// Module 19408 (useConjureProjectServerChange)
 import conjureServerProject from "conjureServerProject" /* 5455 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureChangeRows from "conjureChangeRows" /* 19407 */;
+import conjureChangeRows from "conjureChangeRows" /* 19410 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -146,7 +146,7 @@ export default function useConjureProjectServerChange(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

@@ -1,6 +1,6 @@
-// === Module 21230: classifyClipsHardware ===
+// === Module 21232: classifyClipsHardware ===
 
-// Module 21230 (classifyClipsHardware)
+// Module 21232 (classifyClipsHardware)
 import ClipsConstants from "ClipsConstants" /* 6641 */;
 import size from "module_2" /* 2 */;
 

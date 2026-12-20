@@ -1,6 +1,6 @@
-// === Module 12933: getSoundboardEmojiUrl ===
+// === Module 12934: getSoundboardEmojiUrl ===
 
-// Module 12933 (getSoundboardEmojiUrl)
+// Module 12934 (getSoundboardEmojiUrl)
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import size from "module_2" /* 2 */;
 

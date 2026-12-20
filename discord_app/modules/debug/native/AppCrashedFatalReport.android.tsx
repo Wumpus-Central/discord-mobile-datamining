@@ -1,6 +1,6 @@
-// === Module 21361: AppCrashedFatalReport ===
+// === Module 21363: AppCrashedFatalReport ===
 
-// Module 21361 (AppCrashedFatalReport)
+// Module 21363 (AppCrashedFatalReport)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

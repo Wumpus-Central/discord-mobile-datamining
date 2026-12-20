@@ -1,6 +1,6 @@
-// === Module 15275: showReportModalForUserWidget ===
+// === Module 15278: showReportModalForUserWidget ===
 
-// Module 15275 (showReportModalForUserWidget)
+// Module 15278 (showReportModalForUserWidget)
 import ReportModals from "ReportModals" /* 8392 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 

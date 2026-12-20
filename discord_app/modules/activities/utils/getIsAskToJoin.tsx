@@ -1,6 +1,6 @@
-// === Module 12562: getIsAskToJoin ===
+// === Module 12564: getIsAskToJoin ===
 
-// Module 12562 (getIsAskToJoin)
+// Module 12564 (getIsAskToJoin)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 15172: GuildProfileInvite ===
+// === Module 15175: GuildProfileInvite ===
 
-// Module 15172 (GuildProfileInvite)
+// Module 15175 (GuildProfileInvite)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -15,7 +15,7 @@ import _slicedToArray from "module_32" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(13261).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13262).CodedLinkExtendedType;
 const GuildFeatures = fn(1071).GuildFeatures;
 const InviteTypes = fn(5939).InviteTypes;
 const size = fn(2);
@@ -126,24 +126,24 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let guildProfileCTAType = null;
   if (null != guildProfileFromInvite) {
-    guildProfileCTAType = tmp4(12658).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
-    const tmp4Result13 = tmp4(12658);
+    guildProfileCTAType = tmp4(12660).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
+    const tmp4Result13 = tmp4(12660);
   }
-  if (id(12658).CTATypes.IS_MEMBER === guildProfileCTAType) {
+  if (id(12660).CTATypes.IS_MEMBER === guildProfileCTAType) {
     const intl7 = tmp4(1114).intl;
     let stringResult = intl7.string(tmp4(1114).t.IRoQXr);
-  } else if (tmp4(12658).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
+  } else if (tmp4(12660).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
     const intl6 = tmp4(1114).intl;
     stringResult = intl6.string(tmp4(1114).t["4yfIDk"]);
-  } else if (tmp4(12658).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
+  } else if (tmp4(12660).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
     const intl5 = tmp4(1114).intl;
     stringResult = intl5.string(tmp4(1114).t["7XdMW2"]);
-  } else if (tmp4(12658).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
+  } else if (tmp4(12660).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
     const intl4 = tmp4(1114).intl;
     stringResult = intl4.string(tmp4(1114).t.MMlhsr);
   } else {
-    if (tmp4(12658).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
-      const JOIN_VIA_INVITE = tmp4(12658).CTATypes.JOIN_VIA_INVITE;
+    if (tmp4(12660).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
+      const JOIN_VIA_INVITE = tmp4(12660).CTATypes.JOIN_VIA_INVITE;
     }
     const intl3 = tmp4(1114).intl;
     stringResult = intl3.string(tmp4(1114).t.XpeFYr);

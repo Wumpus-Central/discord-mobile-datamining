@@ -1,6 +1,6 @@
-// === Module 16892: useUploadAvatar ===
+// === Module 16895: useUploadAvatar ===
 
-// Module 16892 (useUploadAvatar)
+// Module 16895 (useUploadAvatar)
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -41,7 +41,7 @@ export default function useUploadAvatar(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -100,7 +100,7 @@ export default function useUploadAvatar(guildId) {
           }
           const obj10 = { imageUri: base64, description: null, originalMd5: null };
           tmp22 = tmp2;
-          const obj2 = tmp2(15598);
+          const obj2 = tmp2(15601);
           obj10.description = tmp2(8798).generateAvatarDescription();
           obj10.originalMd5 = originalMd5;
           closure_128_4 = obj2.createPendingImage(obj10);

@@ -1,9 +1,9 @@
-// === Module 18719: FavoritesGuildCategoryActionSheet ===
+// === Module 18722: FavoritesGuildCategoryActionSheet ===
 
-// Module 18719 (FavoritesGuildCategoryActionSheet)
+// Module 18722 (FavoritesGuildCategoryActionSheet)
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18720 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18723 */;
 import noop from "module_19" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5497 */;
 
@@ -11,7 +11,7 @@ require = fn;
 function FavoritesGuildCategoryActionSheetConnected(category) {
   category = category.category;
   const onClose = category.onClose;
-  const tmp3 = onClose(14116)(category);
+  const tmp3 = onClose(14117)(category);
   dependencyMap = tmp3;
   const DeveloperMode = category(5127).DeveloperMode;
   const setting = DeveloperMode.useSetting();

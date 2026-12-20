@@ -1,6 +1,6 @@
-// === Module 21215: GuildRoleSubscriptionTierTemplateActionCreators ===
+// === Module 21217: GuildRoleSubscriptionTierTemplateActionCreators ===
 
-// Module 21215 (GuildRoleSubscriptionTierTemplateActionCreators)
+// Module 21217 (GuildRoleSubscriptionTierTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -17,7 +17,7 @@ let closure_5 = async function _getTemplates(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -57,7 +57,7 @@ let closure_5 = async function _getTemplates(arg0) {
           const obj = closure_130_1(closure_130_2[2]);
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp16) {
       c4 = tmp;

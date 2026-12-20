@@ -53,7 +53,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   const handleRoleSelectionChange = tmp4.handleRoleSelectionChange;
   const ensureAppInGuild = tmp4.ensureAppInGuild;
   let tmp5 = saving;
-  ({ iconURL, description, hostApproval, name, nameError, nameChanged, canChangeSharing, supportsCollaboration, supportsCollaboratorRoles, checkingAppInGuild, canSave, handleIconChange, handleNameChange, handleDescriptionChange, handleLiveReloadChange, handleRequireHostApprovalChange, submit } = tmp4);
+  ({ iconURL, coverURL, description, hostApproval, name, nameError, nameChanged, canChangeSharing, supportsCollaboration, supportsCollaboratorRoles, checkingAppInGuild, canSave, handleIconChange, handleIconRemove, handleCoverChange, handleCoverRemove, handleNameChange, handleDescriptionChange, handleLiveReloadChange, handleRequireHostApprovalChange, submit } = tmp4);
   if (!saving) {
     tmp5 = flag;
   }
@@ -127,7 +127,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp7) {
           sharingOptions = 0;
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
@@ -166,7 +166,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             v2(sharingOptions[17])(obj);
           } else {
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         }
         sharingOptions = 0;
@@ -196,7 +196,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     tmp17 = ensureAppInGuild(tmp2(tmp3[19]), obj7);
   }
   items5[1] = tmp17;
-  items5[2] = ensureAppInGuild(require("ConjureAppIdentity").ConjureAppIdentitySection, { iconURL, onIconChange: handleIconChange, name, nameError, onNameChange: handleNameChange, description, onDescriptionChange: handleDescriptionChange, disabled: tmp5 });
+  items5[2] = ensureAppInGuild(require("ConjureAppIdentity").ConjureAppIdentitySection, { iconURL, onIconChange: handleIconChange, onIconRemove: handleIconRemove, coverURL, onCoverChange: handleCoverChange, onCoverRemove: handleCoverRemove, name, nameError, onNameChange: handleNameChange, description, onDescriptionChange: handleDescriptionChange, disabled: tmp5 });
   let tmp19Result9 = null;
   if (supportsVisibility) {
     tmp19Result9 = null;

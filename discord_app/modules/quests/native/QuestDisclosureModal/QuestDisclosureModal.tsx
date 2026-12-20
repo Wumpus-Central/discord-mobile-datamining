@@ -1,6 +1,6 @@
-// === Module 17562: QuestDisclosureModal ===
+// === Module 17565: QuestDisclosureModal ===
 
-// Module 17562 (QuestDisclosureModal)
+// Module 17565 (QuestDisclosureModal)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5820 */;
@@ -8,8 +8,8 @@ import useMountEffect from "useMountEffect" /* 5836 */;
 import Navigator from "Navigator" /* 7436 */;
 import HeaderActionButton from "HeaderActionButton" /* 7993 */;
 import _modDef7994 from "module_7994" /* 7994 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17561 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17563 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17564 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17566 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {

@@ -1,6 +1,6 @@
-// === Module 12472: InvitableGameOrganizationStore ===
+// === Module 12474: InvitableGameOrganizationStore ===
 
-// Module 12472 (InvitableGameOrganizationStore)
+// Module 12474 (InvitableGameOrganizationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

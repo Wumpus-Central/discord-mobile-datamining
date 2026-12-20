@@ -1,6 +1,6 @@
-// === Module 16220: AvailableWidgetFooter ===
+// === Module 16223: AvailableWidgetFooter ===
 
-// Module 16220 (AvailableWidgetFooter)
+// Module 16223 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;

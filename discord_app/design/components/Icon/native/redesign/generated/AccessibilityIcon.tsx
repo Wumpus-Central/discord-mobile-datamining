@@ -1,9 +1,9 @@
-// === Module 17819: AccessibilityIcon ===
+// === Module 17822: AccessibilityIcon ===
 
-// Module 17819 (AccessibilityIcon)
+// Module 17822 (AccessibilityIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod17820 from "module_17820" /* 17820 */;
+import _mod17823 from "module_17823" /* 17823 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AccessibilityIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17820, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17823, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

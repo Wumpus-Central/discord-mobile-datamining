@@ -1,6 +1,6 @@
-// === Module 18003: UserSettingsCommunityNotifications ===
+// === Module 18006: UserSettingsCommunityNotifications ===
 
-// Module 18003 (UserSettingsCommunityNotifications)
+// Module 18006 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

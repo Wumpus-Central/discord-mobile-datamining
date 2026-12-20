@@ -1,6 +1,6 @@
-// === Module 13519: ChatInputImageCarousel ===
+// === Module 13520: ChatInputImageCarousel ===
 
-// Module 13519 (ChatInputImageCarousel)
+// Module 13520 (ChatInputImageCarousel)
 import noop from "module_19" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8377 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;

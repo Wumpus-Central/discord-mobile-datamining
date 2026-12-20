@@ -1,6 +1,6 @@
-// === Module 13208: ? ===
+// === Module 13209: ? ===
 
-// Module 13208
+// Module 13209
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/messages_loop_static.png.js");

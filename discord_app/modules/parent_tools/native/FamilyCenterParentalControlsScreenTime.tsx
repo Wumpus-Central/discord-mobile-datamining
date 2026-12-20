@@ -1,6 +1,6 @@
-// === Module 17322: FamilyCenterParentalControlsScreenTime ===
+// === Module 17325: FamilyCenterParentalControlsScreenTime ===
 
-// Module 17322 (FamilyCenterParentalControlsScreenTime)
+// Module 17325 (FamilyCenterParentalControlsScreenTime)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

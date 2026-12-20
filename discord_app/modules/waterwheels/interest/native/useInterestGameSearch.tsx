@@ -1,6 +1,6 @@
-// === Module 15628: useInterestGameSearch ===
+// === Module 15631: useInterestGameSearch ===
 
-// Module 15628 (useInterestGameSearch)
+// Module 15631 (useInterestGameSearch)
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6901 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -52,7 +52,7 @@ export default function useInterestGameSearch(arr3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -78,7 +78,7 @@ export default function useInterestGameSearch(arr3) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } else {
                   const results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;

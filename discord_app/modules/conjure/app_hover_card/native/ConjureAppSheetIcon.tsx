@@ -1,6 +1,6 @@
-// === Module 12666: ConjureAppSheetIcon ===
+// === Module 12085: ConjureAppSheetIcon ===
 
-// Module 12666 (ConjureAppSheetIcon)
+// Module 12085 (ConjureAppSheetIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import FastImageDefault from "FastImage" /* 6023 */;

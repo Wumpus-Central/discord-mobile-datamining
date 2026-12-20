@@ -1,6 +1,6 @@
-// === Module 14643: StageMusicManager ===
+// === Module 14644: StageMusicManager ===
 
-// Module 14643 (StageMusicManager)
+// Module 14644 (StageMusicManager)
 import StageChannelParticipants from "StageChannelParticipants" /* 6151 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -8,7 +8,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6147 */;
 import StageInstanceStore from "StageInstanceStore" /* 5155 */;
-import StageMusicStore from "StageMusicStore" /* 14641 */;
+import StageMusicStore from "StageMusicStore" /* 14642 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 const require = globalThis.__r;

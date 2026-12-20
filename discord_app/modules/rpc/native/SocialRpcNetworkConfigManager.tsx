@@ -1,6 +1,6 @@
-// === Module 21248: SocialRpcNetworkConfigManager ===
+// === Module 21250: SocialRpcNetworkConfigManager ===
 
-// Module 21248 (SocialRpcNetworkConfigManager)
+// Module 21250 (SocialRpcNetworkConfigManager)
 import _mod17 from "module_17" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

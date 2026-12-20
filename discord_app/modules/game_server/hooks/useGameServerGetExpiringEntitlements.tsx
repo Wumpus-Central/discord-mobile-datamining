@@ -1,7 +1,7 @@
-// === Module 13833: useGameServerGetExpiringEntitlements ===
+// === Module 13834: useGameServerGetExpiringEntitlements ===
 
-// Module 13833 (useGameServerGetExpiringEntitlements)
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13768 */;
+// Module 13834 (useGameServerGetExpiringEntitlements)
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13769 */;
 import noop from "module_19" /* 19 */;
 import GameServerStore from "GameServerStore" /* 8594 */;
 

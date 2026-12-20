@@ -1,10 +1,10 @@
-// === Module 13316: ChatInputContentCallbacks ===
+// === Module 13317: ChatInputContentCallbacks ===
 
-// Module 13316 (ChatInputContentCallbacks)
+// Module 13317 (ChatInputContentCallbacks)
 import applyDefault from "apply" /* 12 */;
 import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10061 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12465 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12466 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12467 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12468 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7871 */;
@@ -67,9 +67,9 @@ export function useHereMentionCallback(arg0, arg1, arg2) {
       if (!(arr.length < 5 || arr.length > closure_1_3)) {
         let flag = -1 !== arr.indexOf(memo);
         if (flag) {
-          closure_0(12465).subscribeChannel(closure_1_1, dependencyMap, closure_0(12466).DEFAULT_RANGES);
+          closure_0(12467).subscribeChannel(closure_1_1, dependencyMap, closure_0(12468).DEFAULT_RANGES);
           flag = true;
-          const obj = closure_0(12465);
+          const obj = closure_0(12467);
         }
         tmp9 = flag;
       }

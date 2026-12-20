@@ -1,10 +1,10 @@
-// === Module 14635: MicrophoneSpotIllustration ===
+// === Module 14636: MicrophoneSpotIllustration ===
 
-// Module 14635 (MicrophoneSpotIllustration)
+// Module 14636 (MicrophoneSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14636 from "module_14636" /* 14636 */;
 import _modDef14637 from "module_14637" /* 14637 */;
 import _modDef14638 from "module_14638" /* 14638 */;
+import _modDef14639 from "module_14639" /* 14639 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class MicrophoneSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14636 }, 3: null };
-let obj2 = { uri: _modDef14636 };
-obj[2] = { uri: _modDef14637 };
-const obj3 = { uri: _modDef14637 };
-obj[3] = { uri: _modDef14638 };
+let obj = { 1: null, 2: { uri: _modDef14637 }, 3: null };
+let obj2 = { uri: _modDef14637 };
+obj[2] = { uri: _modDef14638 };
+const obj3 = { uri: _modDef14638 };
+obj[3] = { uri: _modDef14639 };
 MicrophoneSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MicrophoneSpotIllustration.native.tsx");

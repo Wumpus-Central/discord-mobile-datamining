@@ -1,13 +1,13 @@
-// === Module 15802: AIShimmer ===
+// === Module 15805: AIShimmer ===
 
-// Module 15802 (AIShimmer)
+// Module 15805 (AIShimmer)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import AIGlyphText from "AIGlyphText" /* 15800 */;
-import AIShimmerTypes from "AIShimmerTypes" /* 15803 */;
-import waveTransition2 from "waveTransition" /* 15804 */;
-import createWaveTransition from "createWaveTransition" /* 15806 */;
+import AIGlyphText from "AIGlyphText" /* 15803 */;
+import AIShimmerTypes from "AIShimmerTypes" /* 15806 */;
+import waveTransition2 from "waveTransition" /* 15807 */;
+import createWaveTransition from "createWaveTransition" /* 15809 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

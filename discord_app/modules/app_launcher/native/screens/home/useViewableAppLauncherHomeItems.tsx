@@ -1,6 +1,6 @@
-// === Module 13378: useViewableAppLauncherHomeItems ===
+// === Module 13379: useViewableAppLauncherHomeItems ===
 
-// Module 13378 (useViewableAppLauncherHomeItems)
+// Module 13379 (useViewableAppLauncherHomeItems)
 import noop from "module_19" /* 19 */;
 import AppLauncherStore from "AppLauncherStore" /* 11042 */;
 

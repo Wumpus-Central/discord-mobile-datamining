@@ -1,6 +1,6 @@
-// === Module 20487: MediaPlaybackPanelUI ===
+// === Module 20489: MediaPlaybackPanelUI ===
 
-// Module 20487 (MediaPlaybackPanelUI)
+// Module 20489 (MediaPlaybackPanelUI)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -11,20 +11,20 @@ import timingPresets from "timingPresets" /* 6763 */;
 import LayerScope from "LayerScope" /* 7728 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10031 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 20287 */;
-import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20289 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20486 */;
-import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20488 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 20289 */;
+import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20291 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20488 */;
+import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20490 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14615 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14616 */;
 
 const _modDef1661 = _mod1661;
 const useMorphablePanelGestureDefault = useMorphablePanelGesture;
 
 require = fn;
 const useContext = fn(19).useContext;
-const MediaPlaybackPanelConstants = fn(16830);
+const MediaPlaybackPanelConstants = fn(16833);
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: closure_8 } = MediaPlaybackPanelConstants);
 const IS_IOS = fn(11955).IS_IOS;
 const BORDER_RADIUS_PHYSICS = fn(11954).BORDER_RADIUS_PHYSICS;

@@ -1,6 +1,6 @@
-// === Module 18452: PinotMemberSetting ===
+// === Module 18455: PinotMemberSetting ===
 
-// Module 18452 (PinotMemberSetting)
+// Module 18455 (PinotMemberSetting)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import PinotExperiment from "PinotExperiment" /* 9308 */;
 import PinotMemberSettingState from "PinotMemberSettingState" /* 12071 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 function PinotMemberSettingFooter() {

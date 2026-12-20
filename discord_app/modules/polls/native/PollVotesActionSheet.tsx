@@ -1,6 +1,6 @@
-// === Module 12415: PollVotesActionSheet ===
+// === Module 12417: PollVotesActionSheet ===
 
-// Module 12415 (PollVotesActionSheet)
+// Module 12417 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
@@ -14,9 +14,9 @@ import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
 import EmojiDefault from "Emoji" /* 7700 */;
 import PollsUtils from "PollsUtils" /* 8527 */;
 import PollTextUtils from "PollTextUtils" /* 8639 */;
-import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12416 */;
-import _modDef12423 from "module_12423" /* 12423 */;
-import _modDef12424 from "module_12424" /* 12424 */;
+import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12418 */;
+import _modDef12425 from "module_12425" /* 12425 */;
+import _modDef12426 from "module_12426" /* 12426 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -152,7 +152,7 @@ function PollVotesHeader(message) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ function PollVotesHeader(message) {
               }
               closure_129_6.current = true;
               v3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           }
           const current2 = closure_129_4.current;
@@ -396,9 +396,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef12423;
+    let tmp2Result = _modDef12425;
   } else {
-    tmp2Result = _modDef12424;
+    tmp2Result = _modDef12426;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), , ];

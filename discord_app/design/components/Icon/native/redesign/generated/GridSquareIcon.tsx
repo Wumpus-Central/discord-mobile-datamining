@@ -1,9 +1,9 @@
-// === Module 20018: GridSquareIcon ===
+// === Module 20020: GridSquareIcon ===
 
-// Module 20018 (GridSquareIcon)
+// Module 20020 (GridSquareIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod18310 from "module_18310" /* 18310 */;
+import _mod18313 from "module_18313" /* 18313 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GridSquareIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18310, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18313, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

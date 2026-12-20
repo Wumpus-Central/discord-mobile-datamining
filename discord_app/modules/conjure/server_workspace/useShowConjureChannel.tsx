@@ -1,6 +1,6 @@
-// === Module 18875: useShowConjureChannel ===
+// === Module 18878: useShowConjureChannel ===
 
-// Module 18875 (useShowConjureChannel)
+// Module 18878 (useShowConjureChannel)
 import ConjureUtils from "ConjureUtils" /* 7804 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;

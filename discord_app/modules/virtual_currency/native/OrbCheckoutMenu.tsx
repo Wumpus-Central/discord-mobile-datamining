@@ -1,6 +1,6 @@
-// === Module 18217: OrbCheckoutMenu ===
+// === Module 18220: OrbCheckoutMenu ===
 
-// Module 18217 (OrbCheckoutMenu)
+// Module 18220 (OrbCheckoutMenu)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -27,7 +27,7 @@ export default function OrbCheckoutMenu() {
             closure_1_1(closure_1_2[7]).open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
           }
       };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15098, dependencyMap.paths), obj2);
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15101, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: null };

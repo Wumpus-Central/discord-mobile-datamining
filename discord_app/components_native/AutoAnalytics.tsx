@@ -1,16 +1,16 @@
-// === Module 19929: AutoAnalytics ===
+// === Module 19931: AutoAnalytics ===
 
-// Module 19929 (AutoAnalytics)
+// Module 19931 (AutoAnalytics)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import FavoritesUtils from "FavoritesUtils" /* 5502 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
 import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8365 */;
 import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8369 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19930 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19931 */;
-import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 19932 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19933 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19932 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19933 */;
+import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 19934 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19935 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;

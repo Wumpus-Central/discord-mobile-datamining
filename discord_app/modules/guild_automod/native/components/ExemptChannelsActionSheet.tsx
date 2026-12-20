@@ -1,6 +1,6 @@
-// === Module 20808: ExemptChannelsActionSheet ===
+// === Module 20810: ExemptChannelsActionSheet ===
 
-// Module 20808 (ExemptChannelsActionSheet)
+// Module 20810 (ExemptChannelsActionSheet)
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
 import TableRow from "TableRow" /* 6924 */;
 import getFlattedChannelListDefault from "getFlattedChannelList" /* 7681 */;
@@ -65,5 +65,5 @@ export default function ExemptChannelsActionSheet(guildId) {
   obj3.renderLabel = getChannelOptionName;
   obj3.renderIcon = callback;
   obj3.onSave = onSave;
-  return jsx(stateFromStores(20807), { title: null, searchPlaceholder: null, listId: "automod-exempt-channels", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, renderIcon: null, onSave: null });
+  return jsx(stateFromStores(20809), { title: null, searchPlaceholder: null, listId: "automod-exempt-channels", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, renderIcon: null, onSave: null });
 };

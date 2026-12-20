@@ -1,6 +1,6 @@
-// === Module 19548: ConjureAttachmentPills ===
+// === Module 19550: ConjureAttachmentPills ===
 
-// Module 19548 (ConjureAttachmentPills)
+// Module 19550 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
 import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 10983 */;
 import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11024 */;

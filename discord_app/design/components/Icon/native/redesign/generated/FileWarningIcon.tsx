@@ -1,9 +1,9 @@
-// === Module 18080: FileWarningIcon ===
+// === Module 18083: FileWarningIcon ===
 
-// Module 18080 (FileWarningIcon)
+// Module 18083 (FileWarningIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod18081 from "module_18081" /* 18081 */;
+import _mod18084 from "module_18084" /* 18084 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FileWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18081, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18084, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

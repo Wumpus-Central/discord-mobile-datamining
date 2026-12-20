@@ -1,6 +1,6 @@
-// === Module 16252: useIsGameFriends ===
+// === Module 16255: useIsGameFriends ===
 
-// Module 16252 (useIsGameFriends)
+// Module 16255 (useIsGameFriends)
 import _slicedToArray from "module_32" /* 32 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
 

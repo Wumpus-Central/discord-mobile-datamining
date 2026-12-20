@@ -1,6 +1,6 @@
-// === Module 14838: QuestCopyHooks ===
+// === Module 14839: QuestCopyHooks ===
 
-// Module 14838 (QuestCopyHooks)
+// Module 14839 (QuestCopyHooks)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import NumberUtils from "NumberUtils" /* 2033 */;
@@ -15,9 +15,9 @@ import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
 import QuestType from "QuestType" /* 9828 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14560 */;
-import SponsoredQuestUtils from "SponsoredQuestUtils" /* 14839 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14840 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14561 */;
+import SponsoredQuestUtils from "SponsoredQuestUtils" /* 14840 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14841 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -793,7 +793,7 @@ export function useModalCtaConfig(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -833,7 +833,7 @@ export function useModalCtaConfig(quest) {
           obj6.sourceQuestContent = closure_128_4;
           tmp4(9955).openGameLinkDirectly(closure_128_0, obj6);
           dependencyMap = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         dependencyMap = tmp;

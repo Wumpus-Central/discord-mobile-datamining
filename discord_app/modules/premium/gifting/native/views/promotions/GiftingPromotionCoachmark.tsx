@@ -1,6 +1,6 @@
-// === Module 20152: GiftingPromotionCoachmark ===
+// === Module 20154: GiftingPromotionCoachmark ===
 
-// Module 20152 (GiftingPromotionCoachmark)
+// Module 20154 (GiftingPromotionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import usePreviousDefault from "usePrevious" /* 5968 */;
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsSections: metroImportDefault, AnalyticsObjects: closure_8, AnalyticsPages: closure_9 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5299);
@@ -97,7 +97,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       helpArticle = coachmarkComponent.helpArticle;
     }
   }
-  const helpArticleLinkProps = markAsDismissed(14265).getHelpArticleLinkProps(helpArticle, "");
+  const helpArticleLinkProps = markAsDismissed(14266).getHelpArticleLinkProps(helpArticle, "");
   url = undefined;
   if (helpArticleLinkProps != null) {
     url = helpArticleLinkProps.url;
@@ -151,7 +151,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     items4[2] = closure_13(closure_4, obj8);
     const obj13 = { grow: true, icon: null, text: null, onPress: null };
     const obj14 = { size: "sm", color: tmp11(575).colors.WHITE };
-    obj13.icon = closure_11(markAsDismissed(12917).GiftIcon, obj14);
+    obj13.icon = closure_11(markAsDismissed(12918).GiftIcon, obj14);
     const intl = markAsDismissed(1114).intl;
     obj13.text = intl.string(markAsDismissed(1114).t.Ve9Ge6);
     obj13.onPress = callback;

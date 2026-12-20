@@ -1,6 +1,6 @@
-// === Module 14160: SocialLayerStorefrontPoductPurchaseSuccessModal ===
+// === Module 14161: SocialLayerStorefrontPoductPurchaseSuccessModal ===
 
-// Module 14160 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 14161 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

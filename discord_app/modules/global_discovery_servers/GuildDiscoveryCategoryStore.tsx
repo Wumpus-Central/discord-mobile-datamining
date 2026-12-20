@@ -1,6 +1,6 @@
-// === Module 19236: GuildDiscoveryCategoryStore ===
+// === Module 19239: GuildDiscoveryCategoryStore ===
 
-// Module 19236 (GuildDiscoveryCategoryStore)
+// Module 19239 (GuildDiscoveryCategoryStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

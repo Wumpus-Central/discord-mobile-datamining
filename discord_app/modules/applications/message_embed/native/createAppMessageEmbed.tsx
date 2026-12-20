@@ -1,6 +1,6 @@
-// === Module 13260: createAppMessageEmbed ===
+// === Module 13261: createAppMessageEmbed ===
 
-// Module 13260 (createAppMessageEmbed)
+// Module 13261 (createAppMessageEmbed)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
@@ -17,12 +17,12 @@ import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 11034 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 11040 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
-import ApplicationUtils from "ApplicationUtils" /* 12719 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13262 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13263 */;
-import getPlayInContext from "getPlayInContext" /* 13264 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13266 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13267 */;
+import ApplicationUtils from "ApplicationUtils" /* 12720 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13263 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13264 */;
+import getPlayInContext from "getPlayInContext" /* 13265 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13267 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13268 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1391 */;
 import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7870 */;
@@ -31,7 +31,7 @@ import ApplicationStore from "ApplicationStore" /* 2173 */;
 require = fn;
 const FetchState = fn(7870).FetchState;
 const AppLauncherRouteName = fn(1507).AppLauncherRouteName;
-const CodedLinkExtendedType = fn(13261).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13262).CodedLinkExtendedType;
 let closure_10 = ["embedded_cover"];
 let c11 = 512;
 const size = fn(2);

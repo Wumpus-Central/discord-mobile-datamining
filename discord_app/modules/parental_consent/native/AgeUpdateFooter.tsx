@@ -1,6 +1,6 @@
-// === Module 21306: AgeUpdateFooter ===
+// === Module 21308: AgeUpdateFooter ===
 
-// Module 21306 (AgeUpdateFooter)
+// Module 21308 (AgeUpdateFooter)
 import util from "util" /* 1114 */;
 import _modDef3298 from "module_3298" /* 3298 */;
 import Text_Text from "Text/Text" /* 5827 */;

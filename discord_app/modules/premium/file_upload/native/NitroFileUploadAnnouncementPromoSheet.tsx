@@ -1,6 +1,6 @@
-// === Module 20173: NitroFileUploadAnnouncementPromoSheet ===
+// === Module 20175: NitroFileUploadAnnouncementPromoSheet ===
 
-// Module 20173 (NitroFileUploadAnnouncementPromoSheet)
+// Module 20175 (NitroFileUploadAnnouncementPromoSheet)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -8,7 +8,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let obj2 = { illustration: { paddingTop: nativeDefault.space.PX_12 } };

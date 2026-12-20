@@ -1,12 +1,12 @@
-// === Module 12537: MarkupReactCommandRule ===
+// === Module 12539: MarkupReactCommandRule ===
 
-// Module 12537 (MarkupReactCommandRule)
+// Module 12539 (MarkupReactCommandRule)
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12542 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12544 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 
@@ -135,7 +135,7 @@ let result = size.fileFinishedImporting("modules/markup/native/MarkupReactComman
 export default function MarkupReactCommandRule(node) {
   node = node.node;
   ({ output, state, style } = node);
-  closure_1 = null != noop.useContext(node(12540).AppLauncherContext);
+  closure_1 = null != noop.useContext(node(12542).AppLauncherContext);
   dependencyMap = closure_6();
   let obj = {
     style,

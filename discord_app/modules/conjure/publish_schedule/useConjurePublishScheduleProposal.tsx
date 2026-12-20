@@ -1,6 +1,6 @@
-// === Module 19669: useConjurePublishScheduleProposal ===
+// === Module 19671: useConjurePublishScheduleProposal ===
 
-// Module 19669 (useConjurePublishScheduleProposal)
+// Module 19671 (useConjurePublishScheduleProposal)
 import _modDef4434 from "module_4434" /* 4434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -42,7 +42,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -24,9 +24,9 @@ import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8645 */;
 import MarkupInlineChannelMentionRules2 from "MarkupInlineChannelMentionRules" /* 11255 */;
 import TimestampDefault from "Timestamp" /* 11256 */;
 import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11435 */;
-import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 12277 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12386 */;
-import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12537 */;
+import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 12279 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12388 */;
+import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12539 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -50,7 +50,7 @@ class MarkupText {
     tmp3 = closure_0;
     tmp4 = closure_2;
     if (closure_3.useContext(closure_0(closure_2[10]).SpoilerHiddenContext)) {
-      obj = { style: null, onPress: "getGuild", onLongPress: "value", accessibilityRole: "flags" };
+      obj = { style: null, onPress: "apply", onLongPress: "slice", accessibilityRole: "code" };
       items = [, ];
       items[0] = merged.style;
       tmp5 = closure_14;
@@ -107,7 +107,7 @@ function MarkupLink(arg0) {
               return LinkingDefault.openURL(formatResult);
             },
           trusted() {
-              return node(12343).isLinkTrusted(formatResult);
+              return node(12345).isLinkTrusted(formatResult);
             }
         };
         node(8054).handleClick(obj);
@@ -223,13 +223,13 @@ function MarkupMention(styles) {
           const obj5 = ActionSheetActionCreatorsDefault;
           const obj3 = { guildId: null, roleId: null, channelId: null };
           ({ guildId: obj6.guildId, roleId: obj6.roleId, channelId: obj6.channelId } = node);
-          obj5.openLazy(asyncRequireImpl(12463, dependencyMap.paths), "RoleMembersActionSheet", obj3, "stack");
+          obj5.openLazy(asyncRequireImpl(12465, dependencyMap.paths), "RoleMembersActionSheet", obj3, "stack");
         }
       }
       if ("@everyone" === node.roleName) {
         if (null != node.guildId) {
           const obj2 = ActionSheetActionCreatorsDefault;
-          const tmp12 = asyncRequireImpl(12463, dependencyMap.paths);
+          const tmp12 = asyncRequireImpl(12465, dependencyMap.paths);
           const obj8 = { guildId: node.guildId, roleId: SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(node.guildId), channelId: node.channelId };
           obj2.openLazy(tmp12, "RoleMembersActionSheet", obj8, "stack");
         }
@@ -587,7 +587,7 @@ function MarkupChannelMention(state) {
       size = fontScale < 2 ? { width: 12, height: 12 } : { width: 16, height: 16 };
     }
     obj6.style = size;
-    obj6.source = node(12295);
+    obj6.source = node(12297);
     obj6.size = tmp4(1189).Icon.Sizes.CUSTOM;
     closure_12(tmp4(1189).ThemedIcon, obj6);
   }
@@ -597,7 +597,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(16304).SignPostIcon;
+  let SignPostIcon = state(16307).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -608,7 +608,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(16306).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(16309).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -678,7 +678,7 @@ function MarkupStaticRouteLink(state) {
     }
     const tmp2Result = tmp2(6917);
   }
-  SignPostIcon = tmp2(16304).SignPostIcon;
+  SignPostIcon = tmp2(16307).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   state = state.state;
@@ -694,7 +694,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: null };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(16308), size: null };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(16311), size: null };
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {
     let SMALL = tmp3(1189).Icon.Sizes.EXTRA_SMALL_10;

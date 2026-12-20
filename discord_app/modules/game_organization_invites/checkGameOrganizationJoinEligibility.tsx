@@ -1,11 +1,11 @@
-// === Module 12609: checkGameOrganizationJoinEligibility ===
+// === Module 12611: checkGameOrganizationJoinEligibility ===
 
-// Module 12609 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12610 */;
+// Module 12611 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12612 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12475 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12477 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
 
 const require = fn;
@@ -20,7 +20,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

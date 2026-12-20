@@ -1,6 +1,6 @@
-// === Module 13360: ArraySearch ===
+// === Module 13361: ArraySearch ===
 
-// Module 13360 (ArraySearch)
+// Module 13361 (ArraySearch)
 import size from "module_2" /* 2 */;
 
 function sortGroup(arr, arg1) {

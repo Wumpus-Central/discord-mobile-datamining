@@ -1,9 +1,6 @@
-// === Module 17919: flags ===
+// === Module 17922: flags ===
 
-// Module 17919 (flags)
-import _mod17920 from "module_17920" /* 17920 */;
-import _mod17921 from "module_17921" /* 17921 */;
-import _mod17922 from "module_17922" /* 17922 */;
+// Module 17922 (flags)
 import _mod17923 from "module_17923" /* 17923 */;
 import _mod17924 from "module_17924" /* 17924 */;
 import _mod17925 from "module_17925" /* 17925 */;
@@ -32,8 +29,11 @@ import _mod17947 from "module_17947" /* 17947 */;
 import _mod17948 from "module_17948" /* 17948 */;
 import _mod17949 from "module_17949" /* 17949 */;
 import _mod17950 from "module_17950" /* 17950 */;
+import _mod17951 from "module_17951" /* 17951 */;
+import _mod17952 from "module_17952" /* 17952 */;
+import _mod17953 from "module_17953" /* 17953 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/images/flags.tsx");
 
-export const flags = { bg: _mod17920, cs: _mod17921, da: _mod17922, de: _mod17923, el: _mod17924, "en-GB": _mod17925, "en-US": _mod17926, "es-ES": _mod17927, "es-419": _mod17928, fi: _mod17929, fr: _mod17930, hi: _mod17931, hr: _mod17932, hu: _mod17933, it: _mod17934, ja: _mod17935, ko: _mod17936, lt: _mod17937, nl: _mod17938, no: _mod17939, pl: _mod17940, "pt-BR": _mod17941, ro: _mod17942, ru: _mod17943, "sv-SE": _mod17944, th: _mod17945, tr: _mod17946, uk: _mod17947, vi: _mod17948, "zh-CN": _mod17949, "zh-TW": _mod17950 };
+export const flags = { bg: _mod17923, cs: _mod17924, da: _mod17925, de: _mod17926, el: _mod17927, "en-GB": _mod17928, "en-US": _mod17929, "es-ES": _mod17930, "es-419": _mod17931, fi: _mod17932, fr: _mod17933, hi: _mod17934, hr: _mod17935, hu: _mod17936, it: _mod17937, ja: _mod17938, ko: _mod17939, lt: _mod17940, nl: _mod17941, no: _mod17942, pl: _mod17943, "pt-BR": _mod17944, ro: _mod17945, ru: _mod17946, "sv-SE": _mod17947, th: _mod17948, tr: _mod17949, uk: _mod17950, vi: _mod17951, "zh-CN": _mod17952, "zh-TW": _mod17953 };

@@ -1,9 +1,9 @@
-// === Module 16110: ShopThisLookMarketingCoachmark ===
+// === Module 16113: ShopThisLookMarketingCoachmark ===
 
-// Module 16110 (ShopThisLookMarketingCoachmark)
+// Module 16113 (ShopThisLookMarketingCoachmark)
 import util from "util" /* 1114 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16099 */;
-import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 16111 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16102 */;
+import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 16114 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,7 +11,7 @@ function ShopThisLookMarketingCoachmarkImage() {
   return <View style={closure_7().imageContainer}>{jsx(BumpingFistsSpotIllustration.BumpingFistsSpotIllustration, { width: 100, height: 56, resizeMode: "contain" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const UserProfileThemeTypes = fn(7786).UserProfileThemeTypes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);

@@ -1,6 +1,6 @@
-// === Module 19419: showConjurePublishSheet ===
+// === Module 19421: showConjurePublishSheet ===
 
-// Module 19419 (showConjurePublishSheet)
+// Module 19421 (showConjurePublishSheet)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
@@ -17,7 +17,7 @@ let closure_9 = async function _showConjurePublishSheet(arg0) {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

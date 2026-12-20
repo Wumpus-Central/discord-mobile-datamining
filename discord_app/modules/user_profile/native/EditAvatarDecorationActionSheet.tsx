@@ -2,7 +2,7 @@
 
 // Module 8787 (EditAvatarDecorationActionSheet)
 import useShopProductItems from "useShopProductItems" /* 8800 */;
-import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15122 */;
+import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15125 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;
@@ -136,7 +136,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   const obj3 = { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo, size: null };
   const tmp = closure_13();
   obj3.size = tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION;
-  const items1 = [closure_10(purchase(8974), obj3), closure_10(purchase(15129), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
+  const items1 = [closure_10(purchase(8974), obj3), closure_10(purchase(15132), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
   obj.children = items1;
   return closure_11(View, obj);
 }

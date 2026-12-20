@@ -1,6 +1,6 @@
-// === Module 12627: useGameOrganizationJoinOutcome ===
+// === Module 12629: useGameOrganizationJoinOutcome ===
 
-// Module 12627 (useGameOrganizationJoinOutcome)
+// Module 12629 (useGameOrganizationJoinOutcome)
 import transitionToGuild from "transitionToGuild" /* 9088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

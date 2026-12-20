@@ -1,6 +1,6 @@
-// === Module 20906: IntegrationPermissionActionCreators ===
+// === Module 20908: IntegrationPermissionActionCreators ===
 
-// Module 20906 (IntegrationPermissionActionCreators)
+// Module 20908 (IntegrationPermissionActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
@@ -61,7 +61,7 @@ let closure_8 = async function _updateApplicationCommandPermissions(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -138,7 +138,7 @@ let closure_8 = async function _updateApplicationCommandPermissions(arg0) {
         const obj7 = { type: "INTEGRATION_PERMISSION_SETTINGS_COMMAND_UPDATE", applicationId: closure_129_0, commandId: closure_129_1, guildId: closure_129_4, permissions: closure_129_7.body.permissions };
         closure_130_1(closure_130_3[2]).dispatch(obj7);
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp30) {
       c4 = tmp;

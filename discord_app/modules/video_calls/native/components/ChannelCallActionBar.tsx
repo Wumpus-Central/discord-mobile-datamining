@@ -1,6 +1,6 @@
-// === Module 14681: ChannelCallActionBar ===
+// === Module 14682: ChannelCallActionBar ===
 
-// Module 14681 (ChannelCallActionBar)
+// Module 14682 (ChannelCallActionBar)
 import util from "util" /* 1114 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
@@ -13,15 +13,15 @@ import CallBarActionAll from "CallBarAction" /* 10033 */;
 import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10036 */;
 import useIsRemoteDefault from "useIsRemote" /* 10041 */;
 import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10045 */;
-import StreamActionCreators from "StreamActionCreators" /* 12350 */;
-import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12572 */;
-import CameraLottie from "CameraLottie" /* 14682 */;
-import _modDef14685 from "module_14685" /* 14685 */;
+import StreamActionCreators from "StreamActionCreators" /* 12352 */;
+import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12574 */;
+import CameraLottie from "CameraLottie" /* 14683 */;
 import _modDef14686 from "module_14686" /* 14686 */;
 import _modDef14687 from "module_14687" /* 14687 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14689 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14729 */;
-import DisconnectRemoteButton from "DisconnectRemoteButton" /* 14753 */;
+import _modDef14688 from "module_14688" /* 14688 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14690 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14730 */;
+import DisconnectRemoteButton from "DisconnectRemoteButton" /* 14754 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -258,7 +258,7 @@ function LeaveActivityButton(isSmallSize) {
     obj2.applicationId = applicationId;
     const result = leaveEmbeddedActivity.leaveEmbeddedActivity(obj2);
   };
-  obj.source = _modDef14687;
+  obj.source = _modDef14688;
   obj.isSmallSize = isSmallSize.isSmallSize;
   return colors(CallBarActionAll.PrimaryActionButton, obj);
 }

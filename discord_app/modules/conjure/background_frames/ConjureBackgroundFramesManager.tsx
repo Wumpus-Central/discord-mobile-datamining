@@ -1,6 +1,6 @@
-// === Module 20567: ConjureBackgroundFramesManager ===
+// === Module 20569: ConjureBackgroundFramesManager ===
 
-// Module 20567 (ConjureBackgroundFramesManager)
+// Module 20569 (ConjureBackgroundFramesManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
@@ -26,7 +26,7 @@ let closure_5 = async function _handleFrameLaunchStart(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

@@ -1,13 +1,13 @@
-// === Module 20364: VoicePanelHeaderChatButton ===
+// === Module 20366: VoicePanelHeaderChatButton ===
 
-// Module 20364 (VoicePanelHeaderChatButton)
+// Module 20366 (VoicePanelHeaderChatButton)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
 import NativeViewDefault from "NativeView" /* 6778 */;
 import ChatIcon from "ChatIcon" /* 6863 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20303 */;
-import useChatBadgeDefault from "useChatBadge" /* 20365 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20305 */;
+import useChatBadgeDefault from "useChatBadge" /* 20367 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

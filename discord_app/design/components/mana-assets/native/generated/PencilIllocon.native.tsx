@@ -1,11 +1,11 @@
-// === Module 13990: PencilIllocon ===
+// === Module 13991: PencilIllocon ===
 
-// Module 13990 (PencilIllocon)
+// Module 13991 (PencilIllocon)
 import FastImageDefault from "FastImage" /* 6023 */;
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef13866 from "module_13866" /* 13866 */;
-import _modDef13991 from "module_13991" /* 13991 */;
+import _modDef13867 from "module_13867" /* 13867 */;
 import _modDef13992 from "module_13992" /* 13992 */;
+import _modDef13993 from "module_13993" /* 13993 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class PencilIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13991 }, 3: null };
-const obj2 = { uri: _modDef13991 };
-obj[2] = { uri: _modDef13866 };
-const obj3 = { uri: _modDef13866 };
-obj[3] = { uri: _modDef13992 };
+let obj = { 1: null, 2: { uri: _modDef13992 }, 3: null };
+const obj2 = { uri: _modDef13992 };
+obj[2] = { uri: _modDef13867 };
+const obj3 = { uri: _modDef13867 };
+obj[3] = { uri: _modDef13993 };
 PencilIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PencilIllocon.native.tsx");

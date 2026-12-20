@@ -18,10 +18,10 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const dependencyMap = { header: 20, title: 24, list: 32, card: 40, dialog: 48 };
+let obj = { header: 20, title: 24, list: 32, card: 40, progress: 44, dialog: 48 };
 let createStyles = fn(5299);
 let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
-  const obj = { frame: { width, height: width, borderRadius, overflow: "hidden", alignItems: "center", justifyContent: "center" }, image: { width, height: width }, border: null, glyph: null };
+  obj = { frame: { width, height: width, borderRadius, overflow: "hidden", alignItems: "center", justifyContent: "center" }, image: { width, height: width }, border: null, glyph: null };
   const obj2 = {};
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
   obj2.borderRadius = borderRadius;
@@ -33,7 +33,7 @@ let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
 });
 createStyles = fn(5299);
 let closure_9 = createStyles.createStyles((backgroundColor) => {
-  const obj = { tile: { backgroundColor } };
+  obj = { tile: { backgroundColor } };
   return obj;
 });
 const size = fn(2);
@@ -41,10 +41,10 @@ let result = size.fileFinishedImporting("modules/conjure/projects/native/Conjure
 
 export default function ConjureProjectIcon(project) {
   project = project.project;
-  const tmp4 = useConjureProjectIconDefault(project, dependencyMap[project.size]);
+  const tmp4 = useConjureProjectIconDefault(project, obj[project.size]);
   const url = tmp4.url;
-  const tmp5 = closure_8(dependencyMap[project.size], tmp4.radius, tmp4.glyphSize);
-  const obj = { style: tmp5.frame, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
+  const tmp5 = closure_8(obj[project.size], tmp4.radius, tmp4.glyphSize);
+  obj = { style: tmp5.frame, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   if (null != url) {
     const obj3 = { source: null, style: null };
     const tmp2Result = FastImageDefault;
@@ -63,9 +63,11 @@ export default function ConjureProjectIcon(project) {
   obj.children = items;
   return timestampProducer(React4, obj);
 };
+export const PROJECT_TITLE_ICON_SIZE = obj.title;
 export function ConjureNewProjectIcon(arg0) {
-  const result = useConjureProjectIcon.conjureProjectIconMetrics(tmp);
-  const tmp3 = closure_8(dependencyMap[arg0.size], result.radius, result.glyphSize);
+  obj = useConjureProjectIcon;
+  const result = obj.conjureProjectIconMetrics(tmp);
+  const tmp3 = closure_8(obj[arg0.size], result.radius, result.glyphSize);
   const token = useToken.useToken(nativeDefault.colors.BACKGROUND_BRAND);
   const obj3 = _modDef671(token);
   const obj4 = { style: null, children: null };

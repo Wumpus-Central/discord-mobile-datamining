@@ -1,6 +1,6 @@
-// === Module 15636: InterestGridReveal ===
+// === Module 15639: InterestGridReveal ===
 
-// Module 15636 (InterestGridReveal)
+// Module 15639 (InterestGridReveal)
 import _mod1661 from "module_1661" /* 1661 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -214,7 +214,7 @@ function GridReveal(games) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const TILE_ASPECT_RATIO = fn(15614).TILE_ASPECT_RATIO;
+const TILE_ASPECT_RATIO = fn(15617).TILE_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const context = noop.createContext(() => {

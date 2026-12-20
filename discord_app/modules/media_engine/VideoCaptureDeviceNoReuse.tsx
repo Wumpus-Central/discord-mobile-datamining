@@ -1,6 +1,6 @@
-// === Module 16414: VideoCaptureDeviceNoReuse ===
+// === Module 16417: VideoCaptureDeviceNoReuse ===
 
-// Module 16414 (VideoCaptureDeviceNoReuse)
+// Module 16417 (VideoCaptureDeviceNoReuse)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

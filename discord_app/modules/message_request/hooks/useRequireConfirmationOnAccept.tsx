@@ -1,7 +1,7 @@
-// === Module 13715: useRequireConfirmationOnAccept ===
+// === Module 13716: useRequireConfirmationOnAccept ===
 
-// Module 13715 (useRequireConfirmationOnAccept)
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13716 */;
+// Module 13716 (useRequireConfirmationOnAccept)
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13717 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useRequireConfirmationOnAccept.tsx");

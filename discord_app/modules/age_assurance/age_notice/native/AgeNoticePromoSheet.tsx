@@ -1,6 +1,6 @@
-// === Module 17091: AgeNoticePromoSheet ===
+// === Module 17094: AgeNoticePromoSheet ===
 
-// Module 17091 (AgeNoticePromoSheet)
+// Module 17094 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
 import _modDef3686 from "module_3686" /* 3686 */;
@@ -8,14 +8,14 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
 import openUserSettings from "openUserSettings" /* 8341 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17090 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17093 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const AGE_NOTICE_BLOG_URL = fn(5973).AGE_NOTICE_BLOG_URL;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5299);
@@ -32,7 +32,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   const tmp = closure_10();
   const isVerifiedTeen = dismissOnce(5954).useIsVerifiedTeen();
   let obj = dismissOnce(5954);
-  dismissOnce = dismissOnce(17092).useDismissOnce(markAsDismissed.markAsDismissed);
+  dismissOnce = dismissOnce(17095).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -82,8 +82,8 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(17092);
-  obj5.source = tmp14(17093);
+  let obj2 = dismissOnce(17095);
+  obj5.source = tmp14(17096);
   obj5.style = tmp.illustration;
   obj4.illustration = closure_8(tmp14(6023), obj5);
   const intl2 = tmp2(1114).intl;

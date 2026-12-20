@@ -1,6 +1,6 @@
-// === Module 13372: AppLauncherNavigator ===
+// === Module 13373: AppLauncherNavigator ===
 
-// Module 13372 (AppLauncherNavigator)
+// Module 13373 (AppLauncherNavigator)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;

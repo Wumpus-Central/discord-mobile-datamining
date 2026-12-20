@@ -1,6 +1,6 @@
-// === Module 16137: TrendingType ===
+// === Module 16140: TrendingType ===
 
-// Module 16137 (TrendingType)
+// Module 16140 (TrendingType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/TrendingType.tsx");

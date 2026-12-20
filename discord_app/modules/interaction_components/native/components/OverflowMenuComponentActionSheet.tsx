@@ -1,10 +1,10 @@
-// === Module 12739: OverflowMenuComponentActionSheet ===
+// === Module 12740: OverflowMenuComponentActionSheet ===
 
-// Module 12739 (OverflowMenuComponentActionSheet)
+// Module 12740 (OverflowMenuComponentActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
 import ComponentStateContext from "ComponentStateContext" /* 8756 */;
-import renderComponents from "renderComponents" /* 12741 */;
+import renderComponents from "renderComponents" /* 12742 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,7 +29,7 @@ function OverflowMenuSheetContent(component) {
     return items;
   }, items1);
   const obj2 = component(8756);
-  const isComponentTreeLoading = component(12740).useIsComponentTreeLoading(memo, callback);
+  const isComponentTreeLoading = component(12741).useIsComponentTreeLoading(memo, callback);
   const obj4 = { children: null };
   const groups1 = component.groups;
   obj4.children = groups1.map((label, index) => {

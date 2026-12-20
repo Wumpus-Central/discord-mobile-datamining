@@ -1,6 +1,6 @@
-// === Module 18421: CollectiblesShopSearchResultTile ===
+// === Module 18424: CollectiblesShopSearchResultTile ===
 
-// Module 18421 (CollectiblesShopSearchResultTile)
+// Module 18424 (CollectiblesShopSearchResultTile)
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1272 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;

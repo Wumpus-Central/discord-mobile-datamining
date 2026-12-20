@@ -22,10 +22,10 @@ import isOptInEnabled from "isOptInEnabled" /* 9175 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
 import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11210 */;
 import isChannelFocused from "isChannelFocused" /* 11211 */;
-import OverlaySupported from "OverlaySupported" /* 16313 */;
-import OverlayVisibility from "OverlayVisibility" /* 16314 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16315 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16317 */;
+import OverlaySupported from "OverlaySupported" /* 16316 */;
+import OverlayVisibility from "OverlayVisibility" /* 16317 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16318 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16320 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
@@ -124,7 +124,7 @@ let closure_81 = async function _processBulkAckQueue(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -172,7 +172,7 @@ let closure_81 = async function _processBulkAckQueue(arg0) {
         closure_130_68.length = 0;
         closure_130_69 = false;
         c6 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } else if (2 === tmp7) {
         if (arg0 === 1) {
           c6 = 3;
@@ -184,7 +184,7 @@ let closure_81 = async function _processBulkAckQueue(arg0) {
         } else {
           closure_130_80(closure_129_0);
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else if (arg0 === 1) {
         c6 = 3;
@@ -1939,14 +1939,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(16316, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(16319, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(16316, dependencyMap.paths);
+          const promise = asyncRequireImpl(16319, dependencyMap.paths);
         }
       }
     });
@@ -3274,7 +3274,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "Nitro status", isExplicitUserAction: null, trackAnalytics: "VENMO_CUSTOMER_CANCELED" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "xxs", isExplicitUserAction: null, trackAnalytics: false });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3661,7 +3661,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "deaf_man_tone4", trackAnalytics: "deaf_man_medium_dark_skin_tone" });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "pipe", trackAnalytics: null });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

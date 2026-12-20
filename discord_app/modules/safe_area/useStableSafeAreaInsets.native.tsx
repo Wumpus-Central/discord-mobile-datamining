@@ -1,6 +1,6 @@
-// === Module 14595: useStableSafeAreaInsets ===
+// === Module 14596: useStableSafeAreaInsets ===
 
-// Module 14595 (useStableSafeAreaInsets)
+// Module 14596 (useStableSafeAreaInsets)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
 import useSafeAreaInsets from "useSafeAreaInsets" /* 1636 */;
 import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1648 */;

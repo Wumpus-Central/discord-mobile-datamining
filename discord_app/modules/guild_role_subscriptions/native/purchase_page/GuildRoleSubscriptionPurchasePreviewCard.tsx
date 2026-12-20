@@ -1,14 +1,14 @@
-// === Module 19319: GuildRoleSubscriptionPurchasePreviewCard ===
+// === Module 19322: GuildRoleSubscriptionPurchasePreviewCard ===
 
-// Module 19319 (GuildRoleSubscriptionPurchasePreviewCard)
+// Module 19322 (GuildRoleSubscriptionPurchasePreviewCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17710 */;
-import EmojiIconDefault from "EmojiIcon" /* 17725 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17713 */;
+import EmojiIconDefault from "EmojiIcon" /* 17728 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -135,8 +135,8 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
   const size = first.size;
   const obj7 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.header, children: null };
-  const formattedSubscriptionPlan = listingId(19315).useFormattedSubscriptionPlan(listingId);
-  const obj6 = listingId(19315);
+  const formattedSubscriptionPlan = listingId(19318).useFormattedSubscriptionPlan(listingId);
+  const obj6 = listingId(19318);
   const tmp11 = guildId;
   if (str == null) {
     str = "";
@@ -147,7 +147,7 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
   obj10.children = items1;
   items[1] = closure_9(closure_6, obj10);
   obj8.children = items;
-  const items2 = [closure_9(closure_6, obj8), closure_8(listingId(1189).Spacer, { size: 16 }), closure_8(tmp11(19321), { listingId }), ];
+  const items2 = [closure_9(closure_6, obj8), closure_8(listingId(1189).Spacer, { size: 16 }), closure_8(tmp11(19324), { listingId }), ];
   let tmp8Result6 = length > 0 || size > 0 || length2 > 0;
   if (tmp8Result6) {
     const items3 = [closure_8(tmp4(1189).Spacer, { size: 24 }), , ];
@@ -208,12 +208,12 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
     const obj44 = { children: null };
     items6[2] = tmp8Result5;
     obj12.children = items6;
-    obj11.children = closure_9(tmp4(17721).SeparatedList, obj12);
+    obj11.children = closure_9(tmp4(17724).SeparatedList, obj12);
     items3[1] = closure_8(closure_6, obj11);
     const obj45 = {
       onPress: function handleShowAllPerks() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(19320, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
+          obj.openLazy(asyncRequireImpl(19323, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
         }
     };
     items3[2] = closure_8(ShowAllButton, obj45);

@@ -1,7 +1,7 @@
-// === Module 17730: PremiumRestorationAlert ===
+// === Module 17733: PremiumRestorationAlert ===
 
-// Module 17730 (PremiumRestorationAlert)
-import UntouchableAlertDefault from "UntouchableAlert" /* 17731 */;
+// Module 17733 (PremiumRestorationAlert)
+import UntouchableAlertDefault from "UntouchableAlert" /* 17734 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6106 */;
 import initialize from "initialize" /* 504 */;

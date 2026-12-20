@@ -1,6 +1,6 @@
-// === Module 12590: AcceptGuildTemplate ===
+// === Module 12592: AcceptGuildTemplate ===
 
-// Module 12590 (AcceptGuildTemplate)
+// Module 12592 (AcceptGuildTemplate)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,10 +13,10 @@ import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndic
 import FormDividerDefault from "FormDivider" /* 8326 */;
 import _modDef9258 from "module_9258" /* 9258 */;
 import RolePillDefault from "RolePill" /* 10876 */;
-import InvalidLink from "InvalidLink" /* 12591 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12593 */;
-import _modDef12598 from "module_12598" /* 12598 */;
-import _modDef12599 from "module_12599" /* 12599 */;
+import InvalidLink from "InvalidLink" /* 12593 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12595 */;
+import _modDef12600 from "module_12600" /* 12600 */;
+import _modDef12601 from "module_12601" /* 12601 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 5912 */;
 
@@ -143,9 +143,9 @@ function Channels(channels) {
       if (isGuildVocalChannelType(type)) {
         let tmp10Result = _modDef9258;
       } else if (type === constants2.GUILD_CATEGORY) {
-        tmp10Result = _modDef12598;
+        tmp10Result = _modDef12600;
       } else {
-        tmp10Result = _modDef12599;
+        tmp10Result = _modDef12601;
       }
       obj2.source = tmp10Result;
       const items1 = [closure_2_11(native.Icon, obj2), ];

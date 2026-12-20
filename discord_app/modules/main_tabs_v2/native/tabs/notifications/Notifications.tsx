@@ -1,6 +1,6 @@
-// === Module 19167: notifications/Notifications ===
+// === Module 19170: notifications/Notifications ===
 
-// Module 19167 (notifications/Notifications)
+// Module 19170 (notifications/Notifications)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import native from "native" /* 5332 */;
@@ -12,15 +12,15 @@ import LayerScope from "LayerScope" /* 7728 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7734 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import useAppFrameDefault from "useAppFrame" /* 12324 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12534 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14082 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18622 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19168 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19169 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19170 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19174 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 19175 */;
+import useAppFrameDefault from "useAppFrame" /* 12326 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12536 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14083 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18625 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19171 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19172 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19173 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19177 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 19178 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -146,7 +146,7 @@ class ThemedNotifications {
 }
 const View = fn(17).View;
 const YouBarNavigatorScreens = fn(10520).YouBarNavigatorScreens;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5299);
@@ -183,7 +183,7 @@ let closure_11 = noop.memo(function HeaderInner(nestedInLaunchPad) {
     const intl = tmp11(1114).intl;
     obj3.accessibilityLabel = intl.string(tmp11(1114).t["13/7kX"]);
     obj3.onPress = goBack;
-    obj3.children = closure_7(tmp11(16912).LeftBackIconWithBadge, {});
+    obj3.children = closure_7(tmp11(16915).LeftBackIconWithBadge, {});
     const items1 = [closure_7(tmp11(6933).PressableOpacity, obj3), , ];
     const obj4 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", style: tmp.headerText, maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: null };
     const intl2 = tmp11(1114).intl;

@@ -1,20 +1,20 @@
-// === Module 20790: GuildSettingsAutomodRule ===
+// === Module 20792: GuildSettingsAutomodRule ===
 
-// Module 20790 (GuildSettingsAutomodRule)
+// Module 20792 (GuildSettingsAutomodRule)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20775 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20777 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useAutomodRulesList = fn(20772).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20774);
+const useAutomodRulesList = fn(20774).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20776);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } = GuildSettingsAutomodRuleStore);
-const MAX_RULE_NAME_LENGTH = fn(12859).MAX_RULE_NAME_LENGTH;
+const MAX_RULE_NAME_LENGTH = fn(12860).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = "automod-delete-rule";
@@ -95,7 +95,7 @@ export default function GuildSettingsAutomodRule(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -133,7 +133,7 @@ export default function GuildSettingsAutomodRule(guildId) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp20) {
         c3 = tmp;
@@ -305,7 +305,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -324,7 +324,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                         let v0 = 1;
                         c5 = 2;
                         c6 = 1;
-                        const obj6 = { value: closure_0(12864).deleteAutomodRule(id, closure_0), done: false };
+                        const obj6 = { value: closure_0(12865).deleteAutomodRule(id, closure_0), done: false };
                         return obj6;
                       }
                     } else if (1 === tmp7) {
@@ -352,7 +352,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                       v0(closure_130_1, closure_0);
                       closure_1.pop();
                       c6 = 3;
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp41) {
                     closure_3 = tmp41;

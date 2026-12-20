@@ -1,10 +1,10 @@
-// === Module 14562: handlePressJoinActivity ===
+// === Module 14563: handlePressJoinActivity ===
 
-// Module 14562 (handlePressJoinActivity)
+// Module 14563 (handlePressJoinActivity)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14498 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14559 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14499 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14560 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -145,7 +145,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -174,7 +174,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp13) {
           c0 = tmp;
           throw tmp13;

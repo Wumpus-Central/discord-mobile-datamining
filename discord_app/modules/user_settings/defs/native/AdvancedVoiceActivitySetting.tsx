@@ -1,13 +1,13 @@
-// === Module 17746: AdvancedVoiceActivitySetting ===
+// === Module 17749: AdvancedVoiceActivitySetting ===
 
-// Module 17746 (AdvancedVoiceActivitySetting)
+// Module 17749 (AdvancedVoiceActivitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 
 require = fn;
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

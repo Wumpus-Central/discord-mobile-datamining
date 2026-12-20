@@ -1,13 +1,13 @@
-// === Module 19676: ConjureDiscordAccessCard ===
+// === Module 19678: ConjureDiscordAccessCard ===
 
-// Module 19676 (ConjureDiscordAccessCard)
+// Module 19678 (ConjureDiscordAccessCard)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 10999 */;
-import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19677 */;
+import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19679 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

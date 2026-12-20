@@ -1,6 +1,6 @@
-// === Module 18326: UserSettingsDesignSystemModal ===
+// === Module 18329: UserSettingsDesignSystemModal ===
 
-// Module 18326 (UserSettingsDesignSystemModal)
+// Module 18329 (UserSettingsDesignSystemModal)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
@@ -9,11 +9,11 @@ import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import Navigator from "Navigator" /* 7436 */;
 import ModalScreen from "ModalScreen" /* 8115 */;
 import ModalContent from "ModalContent" /* 8117 */;
-import Modal from "Modal" /* 12462 */;
-import ModalFooter from "ModalFooter" /* 12623 */;
-import StepModal from "StepModal" /* 12651 */;
-import ModalActionButton from "ModalActionButton" /* 14132 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15857 */;
+import Modal from "Modal" /* 12464 */;
+import ModalFooter from "ModalFooter" /* 12625 */;
+import StepModal from "StepModal" /* 12653 */;
+import ModalActionButton from "ModalActionButton" /* 14133 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15860 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -516,7 +516,7 @@ function SwitchesScreen(onAction) {
   [arr2, c1] = noop.useState(parts.map(() => false));
   const obj = { title: "Everybody come on fhqwhgads.", emoji: "\u{1F44F}", footer: null, children: null };
   const tmp2 = _slicedToArray(noop.useState(parts.map(() => false)), 2);
-  obj.footer = closure_7(parts(14131).ModalFloatingAction, { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction });
+  obj.footer = closure_7(parts(14132).ModalFloatingAction, { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction });
   const obj3 = { style: tmp.tableRows, children: null };
   const obj2 = { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction };
   obj3.children = closure_7(parts(7015).TableRowGroup, {
@@ -539,7 +539,7 @@ function SwitchesScreen(onAction) {
       }, index);
     })
   });
-  items = [closure_7(closure_5, obj3), closure_7(parts(14131).ModalFloatingActionSpacer, {})];
+  items = [closure_7(closure_5, obj3), closure_7(parts(14132).ModalFloatingActionSpacer, {})];
   obj.children = items;
   return closure_8(DemoScreen, obj);
 }

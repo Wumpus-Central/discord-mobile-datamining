@@ -1,6 +1,6 @@
-// === Module 15344: InAppReportsChannelPreview ===
+// === Module 15347: InAppReportsChannelPreview ===
 
-// Module 15344 (InAppReportsChannelPreview)
+// Module 15347 (InAppReportsChannelPreview)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;

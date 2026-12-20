@@ -1,6 +1,6 @@
-// === Module 19482: conjureQueuedMessage ===
+// === Module 19484: conjureQueuedMessage ===
 
-// Module 19482 (conjureQueuedMessage)
+// Module 19484 (conjureQueuedMessage)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import conjureChatConnection from "conjureChatConnection" /* 7953 */;

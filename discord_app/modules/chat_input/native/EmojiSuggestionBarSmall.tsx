@@ -1,11 +1,11 @@
-// === Module 13703: EmojiSuggestionBarSmall ===
+// === Module 13704: EmojiSuggestionBarSmall ===
 
-// Module 13703 (EmojiSuggestionBarSmall)
+// Module 13704 (EmojiSuggestionBarSmall)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import EmojiPickerListRow from "EmojiPickerListRow" /* 11412 */;
 import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11434 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13684 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13685 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

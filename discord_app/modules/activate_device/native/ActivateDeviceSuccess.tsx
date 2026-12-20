@@ -1,13 +1,13 @@
-// === Module 15664: ActivateDeviceSuccess ===
+// === Module 15667: ActivateDeviceSuccess ===
 
-// Module 15664 (ActivateDeviceSuccess)
+// Module 15667 (ActivateDeviceSuccess)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import scopes2 from "scopes" /* 5943 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15663 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15666 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

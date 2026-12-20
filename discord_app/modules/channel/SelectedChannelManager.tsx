@@ -1,6 +1,6 @@
-// === Module 20709: SelectedChannelManager ===
+// === Module 20711: SelectedChannelManager ===
 
-// Module 20709 (SelectedChannelManager)
+// Module 20711 (SelectedChannelManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;

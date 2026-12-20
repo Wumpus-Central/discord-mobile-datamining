@@ -1,6 +1,6 @@
-// === Module 19003: useChannelUnreadBadgeState ===
+// === Module 19006: useChannelUnreadBadgeState ===
 
-// Module 19003 (useChannelUnreadBadgeState)
+// Module 19006 (useChannelUnreadBadgeState)
 import NewChannelsStore from "NewChannelsStore" /* 9878 */;
 import ReadStateStore from "ReadStateStore" /* 5478 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;

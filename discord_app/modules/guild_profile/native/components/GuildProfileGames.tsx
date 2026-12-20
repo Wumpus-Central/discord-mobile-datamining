@@ -7,7 +7,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import Text_Text from "Text/Text" /* 5827 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9481 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import components_GameIconDefault from "components/GameIcon" /* 14888 */;
+import components_GameIconDefault from "components/GameIcon" /* 14889 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

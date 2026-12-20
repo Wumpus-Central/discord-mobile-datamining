@@ -1,6 +1,6 @@
-// === Module 18676: isActivityTemporaryCustomStatus ===
+// === Module 18679: isActivityTemporaryCustomStatus ===
 
-// Module 18676 (isActivityTemporaryCustomStatus)
+// Module 18679 (isActivityTemporaryCustomStatus)
 import ActivityTypes from "ActivityTypes" /* 5689 */;
 import size from "module_2" /* 2 */;
 

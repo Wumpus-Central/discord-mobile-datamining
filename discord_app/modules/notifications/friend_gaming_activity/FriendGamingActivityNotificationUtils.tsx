@@ -1,6 +1,6 @@
-// === Module 18017: FriendGamingActivityNotificationUtils ===
+// === Module 18020: FriendGamingActivityNotificationUtils ===
 
-// Module 18017 (FriendGamingActivityNotificationUtils)
+// Module 18020 (FriendGamingActivityNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5127 */;

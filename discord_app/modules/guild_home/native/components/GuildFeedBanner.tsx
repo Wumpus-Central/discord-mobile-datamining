@@ -1,14 +1,14 @@
-// === Module 19326: GuildFeedBanner ===
+// === Module 19329: GuildFeedBanner ===
 
-// Module 19326 (GuildFeedBanner)
+// Module 19329 (GuildFeedBanner)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import timingPresets from "timingPresets" /* 6763 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15770 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15773 */;
 import noop from "module_19" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15769 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15772 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
 require = fn;
@@ -180,16 +180,16 @@ function GuildFeedBanner(guild) {
     return closure_10(View, obj3);
   } else {
     if (tmp2Result4.isThemeDark(tmp10)) {
-      let tmp8Result2 = tmp8(19329);
+      let tmp8Result2 = tmp8(19332);
     } else {
-      tmp8Result2 = tmp8(19330);
+      tmp8Result2 = tmp8(19333);
     }
     tmp2Result4 = tmp2(5306);
   }
-  tmp15 = sharedValue(19328)();
+  tmp15 = sharedValue(19331)();
 }
 const View = fn(17).View;
-const GuildFeedConstants = fn(19327);
+const GuildFeedConstants = fn(19330);
 ({ GUILD_FEED_MIN_BANNER_HEIGHT: metroImportDefault, GUILD_FEED_CARD_MARGIN_HORIZONTAL } = GuildFeedConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 18291: UserSettingsDesignSystemLegacyButton ===
+// === Module 18294: UserSettingsDesignSystemLegacyButton ===
 
-// Module 18291 (UserSettingsDesignSystemLegacyButton)
+// Module 18294 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;

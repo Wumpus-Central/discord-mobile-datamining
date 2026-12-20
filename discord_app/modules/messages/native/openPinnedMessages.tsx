@@ -1,6 +1,6 @@
-// === Module 12354: openPinnedMessages ===
+// === Module 12356: openPinnedMessages ===
 
-// Module 12354 (openPinnedMessages)
+// Module 12356 (openPinnedMessages)
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10765 */;
 import size from "module_2" /* 2 */;

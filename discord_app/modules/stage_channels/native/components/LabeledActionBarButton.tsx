@@ -1,6 +1,6 @@
-// === Module 14751: LabeledActionBarButton ===
+// === Module 14752: LabeledActionBarButton ===
 
-// Module 14751 (LabeledActionBarButton)
+// Module 14752 (LabeledActionBarButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import FastImageDefault from "FastImage" /* 6023 */;

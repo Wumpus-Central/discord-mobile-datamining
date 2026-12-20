@@ -1,6 +1,6 @@
-// === Module 14913: StartEventModal ===
+// === Module 14914: StartEventModal ===
 
-// Module 14913 (StartEventModal)
+// Module 14914 (StartEventModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import Pressables from "Pressables" /* 6933 */;
 import _modDef7526 from "module_7526" /* 7526 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14912 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14913 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -97,7 +97,7 @@ export default function StartEventModal(event) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ export default function StartEventModal(event) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp11) {
         c0 = tmp;
         throw tmp11;

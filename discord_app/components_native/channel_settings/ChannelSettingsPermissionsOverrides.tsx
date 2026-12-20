@@ -1,16 +1,16 @@
-// === Module 20032: ChannelSettingsPermissionsOverrides ===
+// === Module 20034: ChannelSettingsPermissionsOverrides ===
 
-// Module 20032 (ChannelSettingsPermissionsOverrides)
+// Module 20034 (ChannelSettingsPermissionsOverrides)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5158 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12501 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19637 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12503 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19639 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20033 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20035 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -82,7 +82,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   let obj2 = channelId(504);
   const appChannelApplication = channelId(7805).useAppChannelApplication(stateFromStores);
   let obj3 = channelId(7805);
-  const appChannelBotUserId = channelId(12501).useAppChannelBotUserId(stateFromStores);
+  const appChannelBotUserId = channelId(12503).useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
     tmp9 = appChannelApplication;
@@ -115,7 +115,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -282,7 +282,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
     }
   }, items3);
   let obj5 = { variant: "body-md/medium", color: "text-muted", children: null };
-  let obj4 = channelId(12501);
+  let obj4 = channelId(12503);
   obj5.children = channelId(5924).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
   const tmp12 = closure_20(channelId(5827).Text, obj5);
   if (channelId.type === constants.MEMBER) {
@@ -328,7 +328,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
       children: permissions.map((description, index) => {
         ({ title, flag } = description);
         const tmp = closure_1_8(flag);
-        const obj = { variant: "body-xs/medium", color: "text-subtle", children: channelId(19641).renderDescription(description.description) };
+        const obj = { variant: "body-xs/medium", color: "text-subtle", children: channelId(19643).renderDescription(description.description) };
         items = [closure_2_20(channelId(5827).Text, obj), ];
         let tmp5Result = null;
         if (false !== tmp) {
@@ -339,13 +339,13 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           }
         }
         items[1] = tmp5Result;
-        const obj2 = channelId(19641);
+        const obj2 = channelId(19643);
         const tmp3Result = closure_2_22(closure_2_21, { children: items });
         const tmp6Result = channelId(1382);
         const obj4 = { accessible: channelId(1382).isAndroid() || undefined, disabled: false !== tmp, label: title, subLabel: tmp3Result, trailing: null };
         const obj5 = { channelId, overwriteId, flag, permissionTitle: title, savedValue: null, disabled: null, onValueChange: null };
         const tmp10 = channelId(1382).isAndroid() || undefined;
-        obj5.savedValue = channelId(20034).getChannelPermissionOverwriteValue(permissionOverwrites.permissionOverwrites[overwriteId], flag);
+        obj5.savedValue = channelId(20036).getChannelPermissionOverwriteValue(permissionOverwrites.permissionOverwrites[overwriteId], flag);
         obj5.disabled = false !== tmp;
         obj5.onValueChange = onValueChange;
         obj4.trailing = closure_2_20(closure_2_24, obj5);

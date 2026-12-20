@@ -1,6 +1,6 @@
-// === Module 19401: conjureArchiveRequests ===
+// === Module 19404: conjureArchiveRequests ===
 
-// Module 19401 (conjureArchiveRequests)
+// Module 19404 (conjureArchiveRequests)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
@@ -38,7 +38,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
           return obj;
         } else {
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c6 = tmp;

@@ -1,10 +1,10 @@
-// === Module 14027: HelloWumpusSpotIllustration ===
+// === Module 14028: HelloWumpusSpotIllustration ===
 
-// Module 14027 (HelloWumpusSpotIllustration)
+// Module 14028 (HelloWumpusSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14028 from "module_14028" /* 14028 */;
 import _modDef14029 from "module_14029" /* 14029 */;
 import _modDef14030 from "module_14030" /* 14030 */;
+import _modDef14031 from "module_14031" /* 14031 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class HelloWumpusSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14028 }, 3: null };
-let obj2 = { uri: _modDef14028 };
-obj[2] = { uri: _modDef14029 };
-const obj3 = { uri: _modDef14029 };
-obj[3] = { uri: _modDef14030 };
+let obj = { 1: null, 2: { uri: _modDef14029 }, 3: null };
+let obj2 = { uri: _modDef14029 };
+obj[2] = { uri: _modDef14030 };
+const obj3 = { uri: _modDef14030 };
+obj[3] = { uri: _modDef14031 };
 HelloWumpusSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HelloWumpusSpotIllustration.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 12841: conjureServerAppRemoval ===
+// === Module 12842: conjureServerAppRemoval ===
 
-// Module 12841 (conjureServerAppRemoval)
+// Module 12842 (conjureServerAppRemoval)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7735 */;
 import ConjureUtils from "ConjureUtils" /* 7804 */;
@@ -259,7 +259,7 @@ let closure_22 = async function _loadMissingApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -293,7 +293,7 @@ let closure_22 = async function _loadMissingApplication(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp7) {
       c1 = tmp;
       throw tmp7;

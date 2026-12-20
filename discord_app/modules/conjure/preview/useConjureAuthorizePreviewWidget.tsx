@@ -1,6 +1,6 @@
-// === Module 19444: useConjureAuthorizePreviewWidget ===
+// === Module 19446: useConjureAuthorizePreviewWidget ===
 
-// Module 19444 (useConjureAuthorizePreviewWidget)
+// Module 19446 (useConjureAuthorizePreviewWidget)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -37,7 +37,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -90,10 +90,10 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
             return obj7;
           } else {
             dependencyMap = 0;
-            closure_0 = tmp3(15336);
+            closure_0 = tmp3(15339);
             c3 = 2;
             c4 = 1;
-            const obj8 = { value: closure_0(15335).refreshApplicationWidget(closure_129_1), done: false };
+            const obj8 = { value: closure_0(15338).refreshApplicationWidget(closure_129_1), done: false };
             return obj8;
           }
           c4 = 3;

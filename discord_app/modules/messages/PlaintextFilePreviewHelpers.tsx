@@ -1,6 +1,6 @@
-// === Module 12461: PlaintextFilePreviewHelpers ===
+// === Module 12463: PlaintextFilePreviewHelpers ===
 
-// Module 12461 (PlaintextFilePreviewHelpers)
+// Module 12463 (PlaintextFilePreviewHelpers)
 import AttachmentConstants from "AttachmentConstants" /* 11793 */;
 import size from "module_2" /* 2 */;
 

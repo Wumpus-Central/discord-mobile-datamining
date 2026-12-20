@@ -1,6 +1,6 @@
-// === Module 20336: useExternalPIPModeRestore ===
+// === Module 20338: useExternalPIPModeRestore ===
 
-// Module 20336 (useExternalPIPModeRestore)
+// Module 20338 (useExternalPIPModeRestore)
 import noop from "module_19" /* 19 */;
 
 const VoicePanelModes = fn(11954).VoicePanelModes;

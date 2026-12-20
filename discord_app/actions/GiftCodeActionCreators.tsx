@@ -1,10 +1,10 @@
-// === Module 12112: GiftCodeActionCreators ===
+// === Module 12114: GiftCodeActionCreators ===
 
-// Module 12112 (GiftCodeActionCreators)
+// Module 12114 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5123 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12113 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12115 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
@@ -31,7 +31,7 @@ let closure_11 = async function _resolveGiftCode(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -211,7 +211,7 @@ let closure_6 = fn(8430).isUnknownCollectiblesItemRecord;
 const Constants = fn(1071);
 ({ COLLECTIBLES_APPLICATION_ID: metroImportDefault, Endpoints: closure_8, RPCCommands: closure_9 } = Constants);
 let closure_10 = fn(1393).PREMIUM_SUBSCRIPTION_APPLICATION;
-const merged = Object.assign(fn(12114).default);
+const merged = Object.assign(fn(12116).default);
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GiftCodeActionCreators.tsx");
 

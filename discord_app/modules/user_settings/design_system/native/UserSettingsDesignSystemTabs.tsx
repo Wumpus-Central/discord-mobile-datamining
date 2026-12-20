@@ -1,6 +1,6 @@
-// === Module 18307: UserSettingsDesignSystemTabs ===
+// === Module 18310: UserSettingsDesignSystemTabs ===
 
-// Module 18307 (UserSettingsDesignSystemTabs)
+// Module 18310 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
@@ -81,12 +81,12 @@ export default function UserSettingsDesignSystemTabs() {
   let tmp19Result = first2;
   if (first2) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp19Result = closure_8(tmp(14084), obj5);
+    tmp19Result = closure_8(tmp(14085), obj5);
   }
   const obj6 = { children: null };
   const obj7 = { spacing: 24, children: null };
   items2[1] = tmp19Result;
-  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13893).SegmentedControlPages, { state: segmentedControlState }), , ];
+  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13894).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: null };
   const items4 = [
     closure_8(first(5841).Button, {

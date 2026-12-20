@@ -1,14 +1,14 @@
-// === Module 19002: HomeDrawerDM ===
+// === Module 19005: HomeDrawerDM ===
 
-// Module 19002 (HomeDrawerDM)
+// Module 19005 (HomeDrawerDM)
 import Text_Text from "Text/Text" /* 5827 */;
 import useChannelName from "useChannelName" /* 5924 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
 import BellSlashIcon2 from "BellSlashIcon" /* 11190 */;
 import ChannelRowPreview from "ChannelRowPreview" /* 11240 */;
 import BellZIcon from "BellZIcon" /* 11894 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16318 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17809 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16321 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17812 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
@@ -37,9 +37,9 @@ function HomeDrawerDMExpandedChildren(channel) {
     return tmp2;
   });
   let obj2 = channel(504);
-  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(19003).useBaseChannelUnreadBadgeState(channel, false).unread });
+  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(19006).useBaseChannelUnreadBadgeState(channel, false).unread });
   closure_4 = tmp3;
-  const obj3 = channel(19003);
+  const obj3 = channel(19006);
   const items2 = [UserGuildSettingsStore];
   const stateFromStores1 = channel(504).useStateFromStores(items2, () => UserGuildSettingsStore.getChannelMuteConfig(channel.guild_id, channel.id));
   const items3 = [stateFromStores1];
@@ -95,7 +95,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18969).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18972).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = fn(17).View;
 const isMultiUserDM = fn(5154).isMultiUserDM;

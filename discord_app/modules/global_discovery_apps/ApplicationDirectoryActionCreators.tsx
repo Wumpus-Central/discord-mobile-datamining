@@ -1,16 +1,16 @@
-// === Module 13361: ApplicationDirectoryActionCreators ===
+// === Module 13362: ApplicationDirectoryActionCreators ===
 
-// Module 13361 (ApplicationDirectoryActionCreators)
+// Module 13362 (ApplicationDirectoryActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DevSettingsStore from "DevSettingsStore" /* 5830 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
 import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7736 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13362 */;
-import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 13363 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13358 */;
-import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 13364 */;
-import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 13365 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13363 */;
+import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 13364 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13359 */;
+import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 13365 */;
+import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 13366 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ let closure_22 = async function _getApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -141,7 +141,7 @@ let closure_23 = async function _getCategories() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -205,7 +205,7 @@ let closure_24 = async function _getSimilarApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -319,7 +319,7 @@ let closure_25 = async function _search(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -469,7 +469,7 @@ let closure_26 = async function _fetchCollections() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -613,7 +613,7 @@ let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -699,10 +699,10 @@ let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
   }
 };
 fn(7736).FetchState;
-fn(13363).FetchState;
-fn(13358).FetchState;
 fn(13364).FetchState;
-const FetchState = fn(13365).FetchState;
+fn(13359).FetchState;
+fn(13365).FetchState;
+const FetchState = fn(13366).FetchState;
 const Endpoints = fn(1071).Endpoints;
 let c18 = 600000;
 const map = new Map();
@@ -744,7 +744,7 @@ export function getEmbedApplication(applicationId) {
               let obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -779,7 +779,7 @@ export function getEmbedApplication(applicationId) {
                 closure_128_3 = tmp45;
                 if (closure_129_3 !== closure_1_20) {
                   c5 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } else {
                   let status;
                   if (tmp45 != null) {
@@ -833,7 +833,7 @@ export function getEmbedApplication(applicationId) {
                                       let obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "JSON", done: "+95" };
+                                      return { value: "JSON", done: null };
                                     }
                                   } else {
                                     try {
@@ -868,7 +868,7 @@ export function getEmbedApplication(applicationId) {
                                         closure_128_3 = tmp45;
                                         if (closure_129_3 !== closure_1_20) {
                                           c5 = 3;
-                                          return { value: "JSON", done: "+95" };
+                                          return { value: "JSON", done: null };
                                         } else {
                                           let status;
                                           if (tmp45 != null) {
@@ -910,7 +910,7 @@ export function getEmbedApplication(applicationId) {
                                       }
                                       c3 = 0;
                                       c5 = 3;
-                                      return { value: "JSON", done: "+95" };
+                                      return { value: "JSON", done: null };
                                     } catch (tmp45) {
                                       if (tmp4 === c3) {
                                         c5 = tmp2;
@@ -950,7 +950,7 @@ export function getEmbedApplication(applicationId) {
               }
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } catch (tmp45) {
               if (tmp4 === c3) {
                 c5 = tmp2;

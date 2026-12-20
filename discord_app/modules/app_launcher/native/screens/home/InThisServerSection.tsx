@@ -1,13 +1,13 @@
-// === Module 13401: InThisServerSection ===
+// === Module 13402: InThisServerSection ===
 
-// Module 13401 (InThisServerSection)
+// Module 13402 (InThisServerSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import Pressables from "Pressables" /* 6933 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11043 */;
-import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13379 */;
+import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13380 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function AppInThisServer(onAppSelected) {
   onAppSelected = onAppSelected.onAppSelected;
   const tmp = closure_7();
   const application = onAppSelected.appItem.application;
-  const appLauncherIconSource = onAppSelected(13339).getAppLauncherIconSource(application);
+  const appLauncherIconSource = onAppSelected(13340).getAppLauncherIconSource(application);
   const obj2 = {
     accessible: true,
     accessibilityLabel: application.name,
@@ -36,7 +36,7 @@ function AppInThisServer(onAppSelected) {
   let tmp6 = null;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(13344), obj3);
+    tmp6 = closure_5(application(13345), obj3);
   }
   items = [tmp6, closure_5(onAppSelected(5827).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: application.name })];
   obj2.children = items;

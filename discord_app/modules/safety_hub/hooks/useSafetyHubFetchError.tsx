@@ -1,6 +1,6 @@
-// === Module 17109: useSafetyHubFetchError ===
+// === Module 17112: useSafetyHubFetchError ===
 
-// Module 17109 (useSafetyHubFetchError)
+// Module 17112 (useSafetyHubFetchError)
 import initialize from "initialize" /* 504 */;
 import SafetyHubStore from "SafetyHubStore" /* 8139 */;
 

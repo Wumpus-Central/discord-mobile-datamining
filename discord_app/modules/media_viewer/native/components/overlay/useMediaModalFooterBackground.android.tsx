@@ -1,6 +1,6 @@
-// === Module 15021: useMediaModalFooterBackground ===
+// === Module 15024: useMediaModalFooterBackground ===
 
-// Module 15021 (useMediaModalFooterBackground)
+// Module 15024 (useMediaModalFooterBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useToken from "useToken" /* 5818 */;

@@ -1,19 +1,19 @@
-// === Module 13727: ChatInputGuardGuildMemberVerification ===
+// === Module 13728: ChatInputGuardGuildMemberVerification ===
 
-// Module 13727 (ChatInputGuardGuildMemberVerification)
+// Module 13728 (ChatInputGuardGuildMemberVerification)
 import util from "util" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6708 */;
 import LottieAnimationViewDefault from "LottieAnimationView" /* 6710 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6752 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13719 */;
-import _modDef13728 from "module_13728" /* 13728 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13720 */;
 import _modDef13729 from "module_13729" /* 13729 */;
+import _modDef13730 from "module_13730" /* 13730 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 
 require = fn;
-const TextAreaCta = fn(13285).TextAreaCta;
+const TextAreaCta = fn(13286).TextAreaCta;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
@@ -30,7 +30,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
   if (guildId(5672).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
-    let tmp8 = _modDef13728;
+    let tmp8 = _modDef13729;
     const intl2 = tmp2(1114).intl;
     let stringResult = intl2.string(tmp2(1114).t.lk30cY);
     class I {
@@ -45,7 +45,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
       }
     }
   } else if (tmp2(5672).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
-    tmp8 = _modDef13729;
+    tmp8 = _modDef13730;
     class I {
       constructor() {
         obj = closure_1(closure_2[10]);

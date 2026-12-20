@@ -1,12 +1,12 @@
-// === Module 16117: AddOrOpenAppButton ===
+// === Module 16120: AddOrOpenAppButton ===
 
-// Module 16117 (AddOrOpenAppButton)
+// Module 16120 (AddOrOpenAppButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import ApplicationUtils from "ApplicationUtils" /* 12719 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13424 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13439 */;
+import ApplicationUtils from "ApplicationUtils" /* 12720 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13425 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12807).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(12808).LinkExternalSmallIcon;
       let tmp6 = application;
     }
     const items1 = [application];
@@ -77,7 +77,7 @@ function OpenAppButton(profileApplication) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

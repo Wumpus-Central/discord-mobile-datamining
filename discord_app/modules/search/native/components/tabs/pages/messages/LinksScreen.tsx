@@ -1,8 +1,8 @@
-// === Module 19892: LinksScreen ===
+// === Module 19894: LinksScreen ===
 
-// Module 19892 (LinksScreen)
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12224 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19884 */;
+// Module 19894 (LinksScreen)
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12226 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19886 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

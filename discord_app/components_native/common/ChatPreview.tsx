@@ -1,6 +1,6 @@
-// === Module 12340: ChatPreview ===
+// === Module 12342: ChatPreview ===
 
-// Module 12340 (ChatPreview)
+// Module 12342 (ChatPreview)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -20,17 +20,17 @@ import computeScrollDataDefault from "computeScrollData" /* 11845 */;
 import NativeChatUtils from "NativeChatUtils" /* 11846 */;
 import GuildNSFWDefault from "GuildNSFW" /* 11949 */;
 import ChannelSpoilerDefault from "ChannelSpoiler" /* 11951 */;
-import ChatManagerDefault from "ChatManager" /* 12209 */;
-import handleMessagesTapImage from "handleMessagesTapImage" /* 12219 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12275 */;
-import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12276 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 12341 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12342 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12386 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12388 */;
-import handleMessagesLongPressChannel from "handleMessagesLongPressChannel" /* 12444 */;
-import contentHandlers2 from "contentHandlers" /* 12445 */;
-import ChatDefault from "Chat" /* 12526 */;
+import ChatManagerDefault from "ChatManager" /* 12211 */;
+import handleMessagesTapImage from "handleMessagesTapImage" /* 12221 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12277 */;
+import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12278 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 12343 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12344 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12388 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12390 */;
+import handleMessagesLongPressChannel from "handleMessagesLongPressChannel" /* 12446 */;
+import contentHandlers2 from "contentHandlers" /* 12447 */;
+import ChatDefault from "Chat" /* 12528 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
@@ -222,7 +222,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = applyArgumentsResult.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "2026-06-quest-home-layout-visual-tweaks", scrollPosition: "user", focusTargetId: null };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "row", scrollPosition: "center", focusTargetId: "wrap" };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (applyArgumentsResult.didPositionInitialScroll) {
@@ -253,8 +253,8 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12317).setSelectedConversation(closure_1_0, roleStyle, { cacheType: "preview", shouldJump: false });
-          const obj = applyArgumentsResult(12317);
+          const result = applyArgumentsResult(12319).setSelectedConversation(closure_1_0, roleStyle, { cacheType: "preview", shouldJump: false });
+          const obj = applyArgumentsResult(12319);
           applyArgumentsResult(5867).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
@@ -292,8 +292,8 @@ class ChatPreviewBase extends PureComponent {
         },
         message: applyArgumentsResult.getMessage(data.messageId),
         messageChannel: "&Agrave;",
-        selectedChannelId: 170,
-        tapLinkData: 130
+        selectedChannelId: "absolute",
+        tapLinkData: null
       };
       channel = applyArgumentsResult.props.channel;
       obj2.messageChannel = channel;

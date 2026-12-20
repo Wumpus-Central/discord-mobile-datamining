@@ -1,6 +1,6 @@
-// === Module 14036: InviteDetails ===
+// === Module 14037: InviteDetails ===
 
-// Module 14036 (InviteDetails)
+// Module 14037 (InviteDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,11 +10,11 @@ import UserUtilsDefault from "UserUtils" /* 5499 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5937 */;
 import GuildBadgeDefault from "GuildBadge" /* 6779 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13942 */;
-import InviteRolesListDefault from "InviteRolesList" /* 14038 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13943 */;
+import InviteRolesListDefault from "InviteRolesList" /* 14039 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13671 */;
+import MultiAccountStore from "MultiAccountStore" /* 13672 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -283,7 +283,7 @@ function InviteMemberCounts(invite) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, InviteStates: closure_10 } = Constants);
-let closure_11 = fn(14037).INVITE_ROUTING_HUB_GUILD_ID;
+let closure_11 = fn(14038).INVITE_ROUTING_HUB_GUILD_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
 const createStyles = fn(5299);

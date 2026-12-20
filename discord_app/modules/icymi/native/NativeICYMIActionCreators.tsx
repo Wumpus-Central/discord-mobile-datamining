@@ -1,6 +1,6 @@
-// === Module 19229: NativeICYMIActionCreators ===
+// === Module 19232: NativeICYMIActionCreators ===
 
-// Module 19229 (NativeICYMIActionCreators)
+// Module 19232 (NativeICYMIActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -22,7 +22,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

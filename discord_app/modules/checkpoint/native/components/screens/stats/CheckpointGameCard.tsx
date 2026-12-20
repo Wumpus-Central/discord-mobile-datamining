@@ -1,11 +1,11 @@
-// === Module 13222: CheckpointGameCard ===
+// === Module 13223: CheckpointGameCard ===
 
-// Module 13222 (CheckpointGameCard)
+// Module 13223 (CheckpointGameCard)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import CheckpointTextDefault from "CheckpointText" /* 13175 */;
+import CheckpointTextDefault from "CheckpointText" /* 13176 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2148 */;
 
