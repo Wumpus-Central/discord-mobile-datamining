@@ -26,7 +26,7 @@ export default function TwoFASetupScan(totpSecret) {
     closure_1(true);
     ClipboardUtils.copy(totpSecret.replace(/[^a-zA-Z0-9]/g, ""));
   }, items);
-  const twoFASetupStyles = totpSecret(17132).useTwoFASetupStyles();
+  const twoFASetupStyles = totpSecret(17135).useTwoFASetupStyles();
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { style: null, children: null };
   const items1 = [,];
@@ -63,5 +63,5 @@ export default function TwoFASetupScan(totpSecret) {
   items2[3] = closure_4(totpSecret(6933).PressableOpacity, obj5);
   obj2.children = items2;
   obj7.children = closure_5(totpSecret(7692).SafeAreaPaddingView, obj2);
-  return closure_4(totpSecret(17128).TwoFASetupModalScreen, obj7);
+  return closure_4(totpSecret(17131).TwoFASetupModalScreen, obj7);
 }

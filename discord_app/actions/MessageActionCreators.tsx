@@ -519,7 +519,7 @@ let obj17 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -561,7 +561,7 @@ let obj17 = {
               return obj7;
             } else {
               dependencyMap = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           }
         } catch (tmp11) {
@@ -754,7 +754,7 @@ let obj17 = {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -854,7 +854,7 @@ let obj17 = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1065,7 +1065,7 @@ let obj17 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1090,7 +1090,7 @@ let obj17 = {
               } else {
                 dependencyMap = 1;
                 c4 = 1;
-                const obj6 = { value: tmp2(15521)(closure_0), done: false };
+                const obj6 = { value: tmp2(15524)(closure_0), done: false };
                 return obj6;
               }
             }
@@ -1316,7 +1316,7 @@ let obj17 = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1669,14 +1669,14 @@ let obj17 = {
               if (null == closure_132_18) {
                 c7 = 0;
                 c9 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 attachments2 = closure_132_18.attachments;
                 uploader = closure_132_18.uploader;
                 if (closure_132_11) {
                   c7 = 0;
                   c9 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
                 if (null != attachments2) {
                   closure_132_17.message.attachments = attachments2.map((item, index) => channelId(inviteAnalyticsMetadata[47]).getAttachmentPayload(item, index));
@@ -1771,16 +1771,16 @@ let obj17 = {
                       num4 = 0;
                     }
                     obj4.hasStickers = num4 > 0;
-                    let result = closure_0(15528).fireMessageSendSurvey(obj4);
-                    const obj15 = closure_0(15528);
+                    let result = closure_0(15531).fireMessageSendSurvey(obj4);
+                    const obj15 = closure_0(15531);
                   }
-                  id(15522).donateSentMessage(content, channelId);
+                  id(15525).donateSentMessage(content, channelId);
                   let obj5 = { sendAnalytics: null, poll: null };
                   let obj7 = { duration: tmp, queueSize: length };
                   obj5.sendAnalytics = obj7;
                   obj5.poll = poll;
                   obj17.receiveMessage(channelId, ok.body, true, obj5);
-                  const obj18 = id(15522);
+                  const obj18 = id(15525);
                   request = request.getRequest(id(11).cast(channelId));
                   if (null != request) {
                     ({ guildId, userId, applicationStatus } = request);
@@ -2060,7 +2060,7 @@ let obj17 = {
                           let someResult = overrideProperties.state === constants.LOADED;
                           if (someResult) {
                             const attachments = overrideProperties.message.attachments;
-                            someResult = attachments.some(/* F148993 */ function() { ... });
+                            someResult = attachments.some(/* F149026 */ function() { ... });
                           }
                           const obj5 = {};
                           const obj = id(length[38]);
@@ -2273,7 +2273,7 @@ let obj17 = {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2427,7 +2427,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2467,7 +2467,7 @@ let obj17 = {
               const obj9 = tmp2(1288);
             }
             dependencyMap = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           dependencyMap = tmp;
@@ -2491,7 +2491,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2531,7 +2531,7 @@ let obj17 = {
               const obj9 = tmp2(1288);
             }
             dependencyMap = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           dependencyMap = tmp;
@@ -2569,7 +2569,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2655,7 +2655,7 @@ let obj17 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

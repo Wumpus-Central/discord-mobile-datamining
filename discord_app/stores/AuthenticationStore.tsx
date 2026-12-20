@@ -75,7 +75,7 @@ function fetchFingerprint(arg0) {
               headers,
               context: { location: withGuildExperiments(1100).getFingerprintLocation() },
             };
-            await closure_0(16473).fetchExperiments(obj5);
+            await closure_0(16476).fetchExperiments(obj5);
             if (2 === tmp7) {
               if (arg0 === 1) {
                 c4 = 3;
@@ -109,7 +109,7 @@ function fetchFingerprint(arg0) {
                   });
                   c35 = null;
                   tmp3(572);
-                  withGuildExperiments(16474).onExperimentsLoaded();
+                  withGuildExperiments(16477).onExperimentsLoaded();
                   let tmp38 = null != closure_129_2;
                   if (tmp38) {
                     tmp38 = typeof installation === "string";
@@ -125,7 +125,7 @@ function fetchFingerprint(arg0) {
                     c4 = 1;
                     return { value: refreshInstallationExperiments(), done: false };
                   }
-                  withGuildExperiments(16474);
+                  withGuildExperiments(16477);
                 } else {
                   let obj17 = { type: "INSTALLATION_ID", installation };
                   if (null != closure_129_2) {
@@ -225,7 +225,7 @@ let closure_43 = async function _fetchInitialInstallationExperiments() {
       return { value, done: true };
     } else {
       c5 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
     return value;
   })();
@@ -251,7 +251,7 @@ let closure_45 = async function _refreshInstallationExperiments() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -296,7 +296,7 @@ let closure_45 = async function _refreshInstallationExperiments() {
         return obj;
       } else {
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp11) {
       c2 = tmp;
@@ -1021,7 +1021,7 @@ const authenticationStore = new AuthenticationStore(
           headers,
           context: { location: withGuildExperiments(1100).getFingerprintLocation() },
         };
-        await closure_0(16473).fetchExperiments(obj5);
+        await closure_0(16476).fetchExperiments(obj5);
         if (2 === tmp7) {
           if (arg0 === 1) {
             c4 = 3;
@@ -1055,7 +1055,7 @@ const authenticationStore = new AuthenticationStore(
               });
               c35 = null;
               tmp3(572);
-              withGuildExperiments(16474).onExperimentsLoaded();
+              withGuildExperiments(16477).onExperimentsLoaded();
               let tmp38 = null != closure_129_2;
               if (tmp38) {
                 tmp38 = typeof installation === "string";
@@ -1071,7 +1071,7 @@ const authenticationStore = new AuthenticationStore(
                 c4 = 1;
                 return { value: refreshInstallationExperiments(), done: false };
               }
-              withGuildExperiments(16474);
+              withGuildExperiments(16477);
             } else {
               let obj17 = { type: "INSTALLATION_ID", installation };
               if (null != closure_129_2) {

@@ -128,7 +128,7 @@ let closure_21 = async function _jumpToMessageOrToast() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -162,7 +162,7 @@ let closure_21 = async function _jumpToMessageOrToast() {
             const obj = closure_131_0(closure_131_2[42]);
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         c5 = tmp;
@@ -450,7 +450,7 @@ export function handleMessagesTapLink(tapLinkData) {
                   constants.MESSAGE_EMBED,
                 );
               } else {
-                const tmp104 = asyncRequireImpl(12383, dependencyMap.paths);
+                const tmp104 = asyncRequireImpl(12385, dependencyMap.paths);
                 const obj45 = { location: constants.MESSAGE_EMBED, messageId: data.message.id, notificationType: null };
                 let TOP_MESSAGE_PUSH = data.notificationType;
                 if (TOP_MESSAGE_PUSH == null) {

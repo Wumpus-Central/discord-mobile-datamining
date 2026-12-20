@@ -67,7 +67,7 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   obj6.children = items2;
   return closure_6(ModalScreen.ModalScreen, obj6);
 }
-let closure_4 = fn(20983).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
+let closure_4 = fn(20985).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const constants = { SUCCESS: "SUCCESS" };

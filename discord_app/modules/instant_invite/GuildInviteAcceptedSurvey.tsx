@@ -15,7 +15,7 @@ let closure_6 = async function _fireGuildInviteAcceptedSurvey(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -139,7 +139,7 @@ let closure_6 = async function _fireGuildInviteAcceptedSurvey(arg0) {
                 const _clearTimeout = clearTimeout;
                 clearTimeout(closure_130_4);
                 c7 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else if (arg0 === 1) {
               c7 = 3;

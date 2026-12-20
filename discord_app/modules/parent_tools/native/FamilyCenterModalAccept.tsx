@@ -15,7 +15,7 @@ function FamilyCenterModalAcceptScreen(otherUser) {
     const intl = otherUser(1114).intl;
     otherUser(6017).presentFailedToast(intl.string(otherUser(1114).t.R0RpRX));
   }, []);
-  const familyCenterActions = otherUser(12910).useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
+  const familyCenterActions = otherUser(12911).useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   const acceptLinkRequest = familyCenterActions.acceptLinkRequest;
   const isAcceptLoading = familyCenterActions.isAcceptLoading;
   items = [acceptLinkRequest, otherUser.id];
@@ -26,17 +26,17 @@ function FamilyCenterModalAcceptScreen(otherUser) {
   const obj3 = { children: null };
   const obj4 = { style: tmp.header, children: null };
   const obj5 = { otherUser, iconSrc: null, iconStyles: null };
-  const obj = otherUser(12910);
+  const obj = otherUser(12911);
   obj5.iconSrc = acceptLinkRequest(6033);
   obj5.iconStyles = tmp.icon;
-  const items1 = [closure_5(acceptLinkRequest(17311), obj5), ,];
+  const items1 = [closure_5(acceptLinkRequest(17314), obj5), ,];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: null };
   let intl = otherUser(1114).intl;
   obj6.children = intl.string(acceptLinkRequest(2870).rlNJwZ);
   items1[1] = closure_5(otherUser(5827).Text, obj6);
-  items1[2] = closure_5(acceptLinkRequest(17276), { user: otherUser });
+  items1[2] = closure_5(acceptLinkRequest(17279), { user: otherUser });
   obj4.children = items1;
-  const items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(12912), {})];
+  const items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(12913), {})];
   const obj7 = { style: tmp.disclaimer, variant: "body-xs/normal", color: "text-default", children: null };
   const intl2 = otherUser(1114).intl;
   obj7.children = intl2.format(acceptLinkRequest(2870).snlFqR, { username: otherUser.username });
@@ -57,7 +57,7 @@ function FamilyCenterModalAcceptScreen(otherUser) {
   items4[1] = closure_5(otherUser(5841).Button, obj12);
   obj10.children = items4;
   obj9.children = closure_6(otherUser(6159).ButtonGroup, obj10);
-  items3[1] = closure_5(otherUser(12623).ModalFooter, obj9);
+  items3[1] = closure_5(otherUser(12625).ModalFooter, obj9);
   obj2.children = items3;
   return closure_6(otherUser(8115).ModalScreen, obj2);
 }
@@ -104,5 +104,5 @@ export default function FamilyCenterModalAccept(otherUser) {
   let obj = { initialRouteName: "ACCEPT", screens: memo, headerBackTitle: null };
   const intl = otherUser(1114).intl;
   obj.headerBackTitle = intl.string(otherUser(1114).t["13/7kX"]);
-  return closure_5(otherUser(12462).Modal, obj);
+  return closure_5(otherUser(12464).Modal, obj);
 }

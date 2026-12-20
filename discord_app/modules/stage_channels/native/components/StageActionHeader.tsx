@@ -22,9 +22,9 @@ import StatusBarDefault from "../../../status_bar/native/components/StatusBar.an
 import instant_invite_InstantInviteUtils from "../../../instant_invite/native/InstantInviteUtils.tsx";
 import StageMusicActionCreators from "../../StageMusicActionCreators.tsx";
 import ChannelCallNavigatorIconDefault from "../../../video_calls/native/components/ChannelCallNavigatorIcon.tsx";
-import _modDef14769 from "../../../../../_runtime/metro/14769__.js";
 import _modDef14770 from "../../../../../_runtime/metro/14770__.js";
 import _modDef14771 from "../../../../../_runtime/metro/14771__.js";
+import _modDef14772 from "../../../../../_runtime/metro/14772__.js";
 import useMyCurrentStageChannelRoleDefault from "../../useMyCurrentStageChannelRole.tsx";
 import ChannelCallHeaderButtons from "../../../video_calls/native/components/ChannelCallHeaderButtons.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -50,7 +50,7 @@ function HideStageChannelCallIcon(channel) {
     children: null,
   };
   let obj = channel(504);
-  obj2.source = _modDef14769;
+  obj2.source = _modDef14770;
   const intl = channel(1114).intl;
   obj2.accessibilityLabel = intl.string(channel(1114).t.cpT0Cq);
   obj2.onPress = function handleClose() {
@@ -92,7 +92,7 @@ function StageParticipantCounts(channelId) {
     ,
   ];
   const obj4 = { source: _modDef8317, size: native.Icon.Sizes.SMALL, style: tmp.icon };
-  items[2] = state(native.Icon, { source: _modDef14770, size: native.Icon.Sizes.SMALL, style: tmp.icon });
+  items[2] = state(native.Icon, { source: _modDef14771, size: native.Icon.Sizes.SMALL, style: tmp.icon });
   items[3] = state(Text_Text.Text, { variant: "body-xs/normal", children: stageParticipantsCount });
   obj3.children = items;
   return gesture(React4, obj3);

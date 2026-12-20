@@ -54,7 +54,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -82,7 +82,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp6) {
           c0 = tmp;
@@ -105,7 +105,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -137,13 +137,13 @@ export default function ConjurePrivateLinkSection(isOwner) {
               const obj6 = { text: null, icon: null };
               const intl2 = tmp4(1114).intl;
               obj6.text = intl2.string(v1(4434).HzpEcv);
-              obj6.icon = tmp4(12700).RefreshIcon;
+              obj6.icon = tmp4(12701).RefreshIcon;
               open("CONJURE_PRIVATE_LINK_RESET", obj6);
             } else {
               const obj = { text: null, icon: null, iconColor: "icon-feedback-critical" };
               const intl = tmp4(1114).intl;
               obj.text = intl.string(v1(4434).NAlaya);
-              obj.icon = tmp4(12700).RefreshIcon;
+              obj.icon = tmp4(12701).RefreshIcon;
               open("CONJURE_PRIVATE_LINK_RESET", obj);
             }
             dependencyMap = 3;
@@ -166,14 +166,14 @@ export default function ConjurePrivateLinkSection(isOwner) {
     obj2.title = intl.string(_modDef4434.eMlOXz);
     const prop = conjureShareLinkMaxAges.CONJURE_SHARE_LINK_MAX_AGES;
     obj2.options = prop.map((value) => {
-      const obj = { value, label: readyLink(12696).conjureShareLinkMaxAgeLabel(value) };
+      const obj = { value, label: readyLink(12697).conjureShareLinkMaxAgeLabel(value) };
       return obj;
     });
     obj2.value = maxAge;
     obj2.onChange = function onChange(arg0) {
       return dependencyMap(arg0);
     };
-    obj.openLazy(asyncRequireImpl(12702, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
+    obj.openLazy(asyncRequireImpl(12703, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
   }, items2);
   const items4 = [readyLink];
   const callback3 = revokeLinks.useCallback(() => {

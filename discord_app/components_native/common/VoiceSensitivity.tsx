@@ -116,7 +116,7 @@ export default function VoiceSensitivity(auto) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -156,7 +156,7 @@ export default function VoiceSensitivity(auto) {
               mediaEngine.on(auto(5524).MediaEngineEvent.VoiceActivity, callback);
             }
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c2 = tmp;

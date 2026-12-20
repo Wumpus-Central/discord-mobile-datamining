@@ -96,7 +96,7 @@ let closure_23 = async function _findMatchingPrivateChannelId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -259,7 +259,7 @@ function ChatPreview(channelId) {
     secondaryTextFieldRef: channelId.tagListInputRef,
   };
   obj4.portal = channelId(1382).isAndroid();
-  items2[1] = closure_17(channelId(19447).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(19449).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
@@ -399,7 +399,7 @@ export default function NewMessageScreen(navigation) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -505,7 +505,7 @@ export default function NewMessageScreen(navigation) {
         return () => {
           const obj2 = { type: "CHANNEL_DELETE", channel: null };
           const obj = source_page(572);
-          obj2.channel = { id: navigation(8532).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "JSON" };
+          obj2.channel = { id: navigation(8532).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "push" };
           obj.dispatch(obj2);
         };
       }
@@ -544,8 +544,8 @@ export default function NewMessageScreen(navigation) {
   require("GroupDMNitroUpsellModel");
   enabled = config.enabled;
   if (enabled) {
-    enabled = tmp13(12478).isGroupDMNitroUpsellAudience(tmp23);
-    const tmp13Result = tmp13(12478);
+    enabled = tmp13(12480).isGroupDMNitroUpsellAudience(tmp23);
+    const tmp13Result = tmp13(12480);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -589,7 +589,7 @@ export default function NewMessageScreen(navigation) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -14,10 +14,10 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getStreamEndedSource(theme) {
   return _mod9321.getIllustrationSource(theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/20423__.js");
+      return require("../../../../../../../_runtime/metro/20425__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20424__.js");
+      return require("../../../../../../../_runtime/metro/20426__.js");
     },
   });
 }
@@ -25,10 +25,10 @@ export function useStreamEndedSource() {
   const obj = shared;
   return _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/20423__.js");
+      return require("../../../../../../../_runtime/metro/20425__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20424__.js");
+      return require("../../../../../../../_runtime/metro/20426__.js");
     },
   });
 }
@@ -36,19 +36,19 @@ export function StreamEnded(arg0) {
   const obj = shared;
   const illustrationSource = _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/20423__.js");
+      return require("../../../../../../../_runtime/metro/20425__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20424__.js");
+      return require("../../../../../../../_runtime/metro/20426__.js");
     },
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("../../../../../../../_runtime/metro/20423__.js");
+      return require("../../../../../../../_runtime/metro/20425__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20424__.js");
+      return require("../../../../../../../_runtime/metro/20426__.js");
     },
   };
   const merged = Object.assign(arg0);

@@ -45,7 +45,7 @@ export default function SmsScreen(mfaChallenge) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ export default function SmsScreen(mfaChallenge) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -207,10 +207,10 @@ export default function SmsScreen(mfaChallenge) {
     }
   };
   const tmp2 = finish(7392)();
-  const screenStyles = finish(18182).useScreenStyles(tmp2);
+  const screenStyles = finish(18185).useScreenStyles(tmp2);
   const tmp4 = first(noop.useState(null), 2);
   dependencyMap = tmp4[1];
-  let obj = finish(18182);
+  let obj = finish(18185);
   [tmp6, c3] = first(noop.useState(false), 2);
   const tmp7 = first(noop.useState(""), 2);
   first = tmp7[0];
@@ -260,7 +260,7 @@ export default function SmsScreen(mfaChallenge) {
   let obj4 = {
     autoFocus: true,
     autoCapitalize: "characters",
-    maxLength: mfaChallenge(18186).SMS_CODE_LENGTH,
+    maxLength: mfaChallenge(18189).SMS_CODE_LENGTH,
     autoComplete: "sms-otp",
     textContentType: "oneTimeCode",
     keyboardType: "number-pad",
@@ -292,7 +292,7 @@ export default function SmsScreen(mfaChallenge) {
   obj3.children = items1;
   obj2.input = closure_9(c6, obj3);
   let obj6 = { variant: "primary", text: null, loading: null, onPress: null, disabled: null };
-  const tmp15 = finish(18181);
+  const tmp15 = finish(18184);
   const intl6 = mfaChallenge(1114).intl;
   obj6.text = intl6.string(mfaChallenge(1114).t.geKm7t);
   let tmp17 = tmp6;
@@ -307,10 +307,10 @@ export default function SmsScreen(mfaChallenge) {
     tmp6 = tmp12;
   }
   if (!tmp6) {
-    tmp6 = first.length !== tmp8(18186).SMS_CODE_LENGTH;
+    tmp6 = first.length !== tmp8(18189).SMS_CODE_LENGTH;
   }
   obj6.disabled = tmp6;
-  obj2.submit = handleChange(finish(18184), obj6);
+  obj2.submit = handleChange(finish(18187), obj6);
   obj2.screenProps = { mfaChallenge, finish };
   return handleChange(tmp15, obj2);
 }

@@ -103,7 +103,7 @@ export default function ActivityShareLinkModal(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -136,7 +136,7 @@ export default function ActivityShareLinkModal(applicationId) {
             throw value;
           } else if (arg0 !== 2) {
             closure_128_0 = value.filter(tmp2(1258).isNotNullish);
-            closure_128_1 = tmp2(16757).resolveActivityShareMessageContent(
+            closure_128_1 = tmp2(16760).resolveActivityShareMessageContent(
               closure_129_4,
               closure_129_15,
               closure_129_13,
@@ -155,7 +155,7 @@ export default function ActivityShareLinkModal(applicationId) {
                       const obj4 = { value, done: true };
                       return obj4;
                     } else {
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -191,7 +191,7 @@ export default function ActivityShareLinkModal(applicationId) {
                         return obj;
                       }
                       c1 = 3;
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     } catch (tmp12) {
                       c1 = tmp;
                       throw tmp12;
@@ -210,7 +210,7 @@ export default function ActivityShareLinkModal(applicationId) {
                 };
               })(),
             );
-            let obj5 = tmp2(16757);
+            let obj5 = tmp2(16760);
             let obj7 = { text: null };
             const intl = tmp2(1114).intl;
             const obj8 = { applicationName: closure_129_15.name };
@@ -218,8 +218,8 @@ export default function ActivityShareLinkModal(applicationId) {
             tmp3(6018).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
             closure_129_5(true, closure_129_8);
             let obj6 = tmp3(6018);
-            const result = tmp2(16755).closeActivityShareLinkModal();
-            const obj9 = tmp2(16755);
+            const result = tmp2(16758).closeActivityShareLinkModal();
+            const obj9 = tmp2(16758);
           }
           c3 = 3;
           let obj = { value, done: true };

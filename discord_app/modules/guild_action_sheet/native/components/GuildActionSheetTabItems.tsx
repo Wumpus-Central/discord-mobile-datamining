@@ -28,9 +28,9 @@ let result = size.fileFinishedImporting("modules/guild_action_sheet/native/compo
 
 export default function GuildActionSheetTabItems(guild) {
   guild = guild.guild;
-  let canAccessSettings = guild(15752).useGuildActionSheetPermissions(guild).canAccessSettings;
+  let canAccessSettings = guild(15755).useGuildActionSheetPermissions(guild).canAccessSettings;
   const total = canAccessSettings(8593)(guild.id).total;
-  let obj = guild(15752);
+  let obj = guild(15755);
   items = [GuildChannelStore];
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
   let obj2 = guild(504);
@@ -147,7 +147,7 @@ export default function GuildActionSheetTabItems(guild) {
     canAccessSettings = closure_12(tmp(8173).IconButton, obj10);
   }
   items2[3] = canAccessSettings;
-  items2[4] = closure_12(canAccessSettings(15777), { guild });
+  items2[4] = closure_12(canAccessSettings(15780), { guild });
   obj4.children = items2;
   return closure_13(guild(6159).ButtonGroup, obj4);
 }

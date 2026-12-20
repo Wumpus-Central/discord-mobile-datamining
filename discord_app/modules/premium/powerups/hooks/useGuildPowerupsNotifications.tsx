@@ -82,7 +82,7 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
         )
       ) {
         let obj = {
-          type: tmp4(13770).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13771).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -105,7 +105,7 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
         )
       ) {
         const obj2 = {
-          type: tmp4(13770).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13771).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -118,7 +118,7 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
         };
         tmp6 = obj2;
       }
-      tmp4Result2 = tmp4(13769);
+      tmp4Result2 = tmp4(13770);
     }
     obj = tmp6;
   }
@@ -375,7 +375,7 @@ function useGuildPowerupsChannelListPopout(guildId, stateFromStores1) {
                         type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType.LEVEL_REACHED,
                         powerup: tmp14,
                         markAsDismissed(AUTO_DISMISS) {
-                          const result = closure_0(13769).markContentAsDismissed(
+                          const result = closure_0(13770).markContentAsDismissed(
                             dependencyMap,
                             closure_0,
                             true,
@@ -412,7 +412,7 @@ function useGuildPowerupsChannelListPopout(guildId, stateFromStores1) {
                               type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType
                                 .GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
                               markAsDismissed(AUTO_DISMISS) {
-                                const result = closure_0(13769).markContentAsDismissed(
+                                const result = closure_0(13770).markContentAsDismissed(
                                   closure_0(5135).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK,
                                   closure_0,
                                   true,
@@ -537,7 +537,7 @@ const GuildPowerupsConstants = fn(8598);
 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ BoostedGuildTiers: closure_16, GuildFeatures: closure_17 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupsNotifications.tsx");
 
@@ -589,16 +589,16 @@ export function maybeGetLevelUnlockedPopoutDCF(guildId, arg1) {
         }
         if (null != tmp6) {
           const obj = {
-            type: tmp(13770).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
+            type: tmp(13771).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
             powerup: tmp6,
             markAsDismissed(AUTO_DISMISS) {
-              const result = closure_0(13769).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
+              const result = closure_0(13770).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
             },
           };
           return obj;
         }
       }
-      tmpResult = tmp(13769);
+      tmpResult = tmp(13770);
     }
   }
 }
@@ -616,9 +616,9 @@ export function maybeGetGameServerHostingGuildEligiblePopoutDCF(guildId, arg1, a
             )
           ) {
             const obj2 = {
-              type: tmp(13770).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
+              type: tmp(13771).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
               markAsDismissed(AUTO_DISMISS) {
-                const result = closure_0(13769).markContentAsDismissed(
+                const result = closure_0(13770).markContentAsDismissed(
                   closure_0(5135).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK,
                   closure_0,
                   true,
@@ -628,7 +628,7 @@ export function maybeGetGameServerHostingGuildEligiblePopoutDCF(guildId, arg1, a
             };
             return obj2;
           }
-          tmpResult = tmp(13769);
+          tmpResult = tmp(13770);
         }
       }
     }

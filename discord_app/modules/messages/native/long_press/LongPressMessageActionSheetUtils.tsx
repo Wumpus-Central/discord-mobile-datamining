@@ -375,7 +375,7 @@ export function longPressMessageOptionHandler(arg0) {
                         if ("attachment" === sourceType) {
                           let obj4 = { message, attachment: selectedMedia.source };
                           tmp152(5736).openLazy(
-                            channel(2127)(12411, dependencyMap.paths),
+                            channel(2127)(12413, dependencyMap.paths),
                             "EditAttachmentActionSheet",
                             obj4,
                           );
@@ -402,7 +402,7 @@ export function longPressMessageOptionHandler(arg0) {
                           const intl28 = channel(1114).intl;
                           obj5.title = intl28.string(channel(1114).t.aIz1oV);
                           const obj6 = { channelId: id };
-                          obj5.children = jsx(tmp152(12399), { channelId: id });
+                          obj5.children = jsx(tmp152(12401), { channelId: id });
                           const intl29 = channel(1114).intl;
                           obj5.cancelText = intl29.string(channel(1114).t["ETE/oC"]);
                           const intl30 = channel(1114).intl;
@@ -436,7 +436,7 @@ export function longPressMessageOptionHandler(arg0) {
                             const intl25 = channel(1114).intl;
                             obj7.body = intl25.string(channel(1114).t.WG5dyo);
                             const obj8 = { message };
-                            obj7.children = jsx(tmp152(12402), { message });
+                            obj7.children = jsx(tmp152(12404), { message });
                             const intl26 = channel(1114).intl;
                             obj7.cancelText = intl26.string(channel(1114).t.gm1Vej);
                             const intl27 = channel(1114).intl;
@@ -473,7 +473,7 @@ export function longPressMessageOptionHandler(arg0) {
                               const intl21 = channel(1114).intl;
                               obj9.body = intl21.string(channel(1114).t.NjEPp7);
                               const obj10 = { message };
-                              obj9.children = jsx(tmp152(12402), { message });
+                              obj9.children = jsx(tmp152(12404), { message });
                               const intl22 = channel(1114).intl;
                               obj9.cancelText = intl22.string(channel(1114).t.gm1Vej);
                               const intl23 = channel(1114).intl;
@@ -526,7 +526,7 @@ export function longPressMessageOptionHandler(arg0) {
                                       const intl17 = channel(1114).intl;
                                       obj12.body = intl17.string(channel(1114).t.AMvpS4);
                                       const obj13 = { message };
-                                      obj12.children = jsx(tmp152(12402), { message });
+                                      obj12.children = jsx(tmp152(12404), { message });
                                       const intl18 = channel(1114).intl;
                                       obj12.cancelText = intl18.string(channel(1114).t.gm1Vej);
                                       const intl19 = channel(1114).intl;
@@ -558,13 +558,13 @@ export function longPressMessageOptionHandler(arg0) {
                                       if (uploaderFileForMessageId != null) {
                                         items = uploaderFileForMessageId.items;
                                       }
-                                      tmp152(12405)(
+                                      tmp152(12407)(
                                         channel,
                                         message,
                                         items,
                                         SendMessageOptionsStore.getOptions(message.id),
                                       );
-                                      const tmp152Result40 = tmp152(12405);
+                                      const tmp152Result40 = tmp152(12407);
                                       const obj17 = {
                                         channel_id: id,
                                         guild_id,
@@ -834,7 +834,7 @@ export function longPressMessageOptionHandler(arg0) {
                                                                   chatInputRef,
                                                                   actionSource: "action_sheet",
                                                                 };
-                                                                tmp152(12412)(obj23);
+                                                                tmp152(12414)(obj23);
                                                                 if ("Preview" === actionSheetSource) {
                                                                   channel(5867).transitionToMessage(
                                                                     channel.id,
@@ -1087,7 +1087,7 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                       obj30.embedId = id3;
                                                                                       tmp152(5736).openLazy(
                                                                                         channel(2127)(
-                                                                                          12406,
+                                                                                          12408,
                                                                                           dependencyMap.paths,
                                                                                         ),
                                                                                         closure_21,
@@ -1108,7 +1108,7 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                       channel_id: obj11.channelId,
                                                                                       id: obj11.messageId,
                                                                                     } = message);
-                                                                                    tmp152(12413).endPollEarly({
+                                                                                    tmp152(12415).endPollEarly({
                                                                                       channelId: null,
                                                                                       messageId: null,
                                                                                     });
@@ -1117,7 +1117,7 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                       messageId: null,
                                                                                     };
                                                                                     const tmp152Result51 =
-                                                                                      tmp152(12413);
+                                                                                      tmp152(12415);
                                                                                   } else {
                                                                                     const intl73 = channel(1114).intl;
                                                                                     if (
@@ -1132,7 +1132,7 @@ export function longPressMessageOptionHandler(arg0) {
                                                                                       };
                                                                                       tmp152(5736).openLazy(
                                                                                         channel(2127)(
-                                                                                          12426,
+                                                                                          12428,
                                                                                           dependencyMap.paths,
                                                                                         ),
                                                                                         "AppInteractionInfoActionSheet",
@@ -1323,7 +1323,7 @@ export function longPressMessageOptionHandler(arg0) {
                                                           } else {
                                                             if (null != announceAsyncCompletion) {
                                                               tmp152(5736).hideActionSheet(
-                                                                channel(12388).ACTION_SHEET_KEY,
+                                                                channel(12390).ACTION_SHEET_KEY,
                                                               );
                                                               const tmp152Result55 = tmp152(5736);
                                                             }

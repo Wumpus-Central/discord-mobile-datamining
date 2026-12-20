@@ -25,12 +25,12 @@ import _modDef12013 from "../../../../../_runtime/metro/12013__.js";
 import SoundboardIcon from "../../../../design/components/Icon/native/redesign/generated/SoundboardIcon.tsx";
 import ChannelCallConnectingScreen from "../../../video_calls/native/components/ChannelCallConnectingScreen.tsx";
 import VolumeSliderDefault from "../../../../components_native/common/VolumeSlider.tsx";
-import _modDef14728 from "../../../../../_runtime/metro/14728__.js";
+import _modDef14729 from "../../../../../_runtime/metro/14729__.js";
 import useMuteAwareLocalVolumeDefault from "../../../media_engine/useMuteAwareLocalVolume.tsx";
 import useCanInviteMembers from "../hooks/useCanInviteMembers.tsx";
 import useInviteMembersCallback from "../hooks/useInviteMembersCallback.tsx";
-import _modDef19101 from "../../../../../_runtime/metro/19101__.js";
-import _modDef19102 from "../../../../../_runtime/metro/19102__.js";
+import _modDef19104 from "../../../../../_runtime/metro/19104__.js";
+import _modDef19105 from "../../../../../_runtime/metro/19105__.js";
 import useSoundboardConfigDefault from "../hooks/useSoundboardConfig.tsx";
 import useHideSelfVideoDefault from "../../../calls/useHideSelfVideo.tsx";
 import ChannelCallUtils from "../../../video_calls/native/ChannelCallUtils.tsx";
@@ -220,7 +220,7 @@ function toggleDeaf() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, PlatformTypes: closure_15 } = Constants);
-let closure_16 = fn(20473).SelfStreamAndVideoAlertType;
+let closure_16 = fn(20475).SelfStreamAndVideoAlertType;
 const MediaEngineContextTypes = fn(5503).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
@@ -230,7 +230,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/controls/Voi
 export function GameConsoles(channel) {
   channel = channel.channel;
   const connected = channel.connected;
-  const arr = connected(14733)();
+  const arr = connected(14734)();
   let tmp2 = null;
   if (!channel.isGuildStageVoice()) {
     let tmp3 = null;
@@ -328,7 +328,7 @@ export function DeafenSwitch() {
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null, subLabel: null };
   obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, {
     IconComponent: HeadphonesSlashIcon.HeadphonesSlashIcon,
-    source: _modDef19102,
+    source: _modDef19105,
   });
   const intl = util.intl;
   obj2.accessibilityHint = intl.string(util.t.wjcRFX);
@@ -366,7 +366,7 @@ export function InviteButton(channel) {
       tmp8 = null;
       if (channel.connected) {
         const obj2 = { onPress: tmp7, icon: null, label: null, trailing: null };
-        const obj3 = { IconComponent: GroupPlusIcon.GroupPlusIcon, source: _modDef14728 };
+        const obj3 = { IconComponent: GroupPlusIcon.GroupPlusIcon, source: _modDef14729 };
         obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, obj3);
         const intl = util.intl;
         obj2.label = intl.string(util.t["f1+QIK"]);
@@ -391,7 +391,7 @@ export function HideNonVideoParticipants(channelId) {
   const obj = channelId(504);
   obj2.icon = closure_18(channelId(6936).TableRowIcon, {
     IconComponent: channelId(11241).VideoIcon,
-    source: stateFromStores(14684),
+    source: stateFromStores(14685),
   });
   const intl = channelId(1114).intl;
   obj2.accessibilityHint = intl.string(channelId(1114).t.ZMTRyc);
@@ -422,7 +422,7 @@ export function HideSelfVideo() {
       if (!paths) {
         if (!VIDEO) {
           VIDEO = constants.VIDEO;
-          const f140446 = () => f140446(!VIDEO);
+          const f140477 = () => f140477(!VIDEO);
           const obj2 = {
             importer() {
               return VIDEO(paths[17])(paths[16], paths.paths).then((result) => {
@@ -507,7 +507,7 @@ export function VoiceSettingsButton(guildId) {
   }, items);
   const obj = {
     onPress: callback,
-    icon: closure_18(guildId(6936).TableRowIcon, { IconComponent: guildId(10830).SettingsIcon, source: _modDef19101 }),
+    icon: closure_18(guildId(6936).TableRowIcon, { IconComponent: guildId(10830).SettingsIcon, source: _modDef19104 }),
     label: null,
     subLabel: null,
     trailing: null,
@@ -544,7 +544,7 @@ export function RTCDebugPanelButton() {
 export function StageButtons(channel) {
   channel = channel.channel;
   const tmp2 = useCanSpeakInChannelDefault(channel.id);
-  const obj = channel(14620);
+  const obj = channel(14621);
   items = [PermissionStore];
   const stateFromStores = channel(504).useStateFromStores(items, () =>
     PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, channel),
@@ -561,7 +561,7 @@ export function StageButtons(channel) {
       tmp8 = null;
       if (!isStageSpeakingDisabledForCurrentUser) {
         const obj5 = { icon: null, label: null, onPress: null };
-        const obj6 = { IconComponent: tmp3(14654).MicrophoneArrowRightIcon };
+        const obj6 = { IconComponent: tmp3(14655).MicrophoneArrowRightIcon };
         obj5.icon = closure_18(tmp3(6936).TableRowIcon, obj6);
         const intl = tmp3(1114).intl;
         obj5.label = intl.string(tmp3(1114).t["8Joh+p"]);

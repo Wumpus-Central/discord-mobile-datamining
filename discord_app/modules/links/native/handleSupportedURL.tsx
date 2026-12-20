@@ -56,10 +56,10 @@ const Constants = fn(1071);
 const StaticChannelRoute = fn(5157).StaticChannelRoute;
 const StreamTypes = fn(5885).StreamTypes;
 const NativePermissionTypes = fn(6649).NativePermissionTypes;
-let closure_22 = fn(12675).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_22 = fn(12676).OAUTH2_AUTHORIZE_MODAL_KEY;
 let closure_23 = fn(8417).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_24 = fn(6053).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15539).SHARE_SCREEN_MODAL_KEY;
+const SHARE_SCREEN_MODAL_KEY = fn(15542).SHARE_SCREEN_MODAL_KEY;
 const MobileUserSettings = fn(8558).MobileUserSettings;
 let closure_27 = new LoggerDefault("SteamContactSync");
 const size = fn(2);
@@ -258,7 +258,7 @@ export default function handleSupportedURL(payload) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -407,7 +407,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15550, dependencyMap.paths),
+                    asyncRequireImpl(15553, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -479,7 +479,7 @@ export default function handleSupportedURL(payload) {
                   const obj4 = { value, done: true };
                   return obj4;
                 } else {
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -548,7 +548,7 @@ export default function handleSupportedURL(payload) {
                       const obj3 = closure_0(paths[56]);
                     }
                     c4 = 3;
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp35) {
                   c4 = tmp;
@@ -582,7 +582,7 @@ export default function handleSupportedURL(payload) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -641,7 +641,7 @@ export default function handleSupportedURL(payload) {
                     const obj4 = tmp4(paths[59]);
                   }
                   c2 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } catch (tmp37) {
                   c2 = tmp;
                   throw tmp37;
@@ -719,7 +719,7 @@ export default function handleSupportedURL(payload) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -834,7 +834,7 @@ export default function handleSupportedURL(payload) {
                           return obj11;
                         } else if (closure_134_0.userId !== gameId.getId()) {
                           c10 = 3;
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         } else {
                           closure_134_7.friend_sync = true;
                           c8 = 1;
@@ -903,7 +903,7 @@ export default function handleSupportedURL(payload) {
                     } else if (closure_134_0.userId !== gameId.getId()) {
                       c8 = 0;
                       c10 = 3;
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     } else {
                       c8 = 0;
                       const result = userId(inviteCode[65]).setSteamContactSyncConnectionLinked(
@@ -1059,7 +1059,7 @@ export default function handleSupportedURL(payload) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -1231,7 +1231,7 @@ export default function handleSupportedURL(payload) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "+95" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {

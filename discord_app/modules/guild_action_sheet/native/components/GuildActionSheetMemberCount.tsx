@@ -86,3 +86,6 @@ export default noop.memo(function MemberCount(arg0) {
     return React4(View, obj2);
   }
 });
+export function useMemberCountTextStyle() {
+  return closure_5().refreshText;
+}

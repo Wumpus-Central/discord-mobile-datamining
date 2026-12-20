@@ -8,5 +8,5 @@ let closure_3 = GameOrganizationsConstants.LINK_GAME_ORGANIZATION_SUCCESS_MODAL_
 const result = size.fileFinishedImporting("modules/game_organizations/native/openLinkGameOrganizationSuccessModal.tsx");
 
 export default function openLinkGameOrganizationSuccessModal(merged) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(21006, dependencyMap.paths), merged, closure_3);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(21008, dependencyMap.paths), merged, closure_3);
 }

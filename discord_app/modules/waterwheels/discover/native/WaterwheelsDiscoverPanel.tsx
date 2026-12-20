@@ -84,7 +84,7 @@ function WaterwheelsDiscoverFeed(enabled) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -116,7 +116,7 @@ function WaterwheelsDiscoverFeed(enabled) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           try {
@@ -400,7 +400,7 @@ function WaterwheelsDiscoverFeed(enabled) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -467,7 +467,7 @@ function WaterwheelsDiscoverFeed(enabled) {
             closure_131_2.dispose();
           }
           c8 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         c6 = 3;
         if (closure_131_1.type === closure_0(waterwheelsActions[16]).WaterwheelsActionType.OPEN_GAME) {
@@ -532,7 +532,7 @@ function WaterwheelsDiscoverFeed(enabled) {
         const obj2 = { key: text, content: null };
         const obj3 = { guildId: guildId.guildId, guildName: guildId.name, footerAction: null };
         let obj = dependencyMap(5736);
-        obj3.footerAction = closure_15(dependencyMap(18895).ServerActionButton, {
+        obj3.footerAction = closure_15(dependencyMap(18898).ServerActionButton, {
           server: guildId,
           fullWidth: true,
           onAction: function handleSheetAction(type, arg1) {
@@ -543,7 +543,7 @@ function WaterwheelsDiscoverFeed(enabled) {
             closure_0(type, arg1);
           },
         });
-        obj2.content = closure_15(closure_1(15618), obj3);
+        obj2.content = closure_15(closure_1(15621), obj3);
         obj.showActionSheet(obj2);
       })(guildId, (arg0, arg1) => callback2(closure_0, arg0, arg1));
     } catch (err) {}
@@ -758,7 +758,7 @@ export default function WaterwheelsDiscoverPanel(style) {
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: null };
     const obj5 = {
-      onReset: tmp2(18910).retryWaterwheelsDiscover,
+      onReset: tmp2(18913).retryWaterwheelsDiscover,
       onError(arg0) {
         return gateReady(dependencyMap[38]).captureException(arg0, { tags: { feature: "waterwheels_discover" } });
       },
@@ -769,9 +769,9 @@ export default function WaterwheelsDiscoverPanel(style) {
     };
     const obj6 = { enabled: waterwheelsDiscoverEnabled };
     obj5.children = closure_15(WaterwheelsDiscoverFeed, obj6);
-    obj4.children = closure_15(tmp2(12452).ErrorBoundary, obj5, stateFromStoresObject.userId);
+    obj4.children = closure_15(tmp2(12454).ErrorBoundary, obj5, stateFromStoresObject.userId);
     tmp7Result = closure_15(closure_7, obj4);
   }
   obj3.children = tmp7Result;
-  return closure_15(gateReady(18659), obj3);
+  return closure_15(gateReady(18662), obj3);
 }

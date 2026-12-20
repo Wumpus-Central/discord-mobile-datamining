@@ -6,7 +6,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const VoicePanelModes = fn(11954).VoicePanelModes;
-const VoicePanelPIPModes = fn(20268).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(20270).VoicePanelPIPModes;
 const jsx = fn(21).jsx;
 let closure_7 = noop.memo(fn(5807).AccessibilityViewAnimated);
 const size = fn(2);

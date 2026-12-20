@@ -21,8 +21,8 @@ const require = globalThis.__r;
 require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
-const KEYBOARD_ANIMATION_CONFIG = fn(13324).KEYBOARD_ANIMATION_CONFIG;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const KEYBOARD_ANIMATION_CONFIG = fn(13325).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5299);
@@ -198,11 +198,11 @@ export default noop.memo(function AppLauncherKeyboard(context) {
         let trackWithMetadata = require;
         let APP_LAUNCHER_EXPANDED = dependencyMap;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          let current = trackWithMetadata(12540).AppLauncherBottomSheetExpandReason.KEYBOARD;
+          let current = trackWithMetadata(12542).AppLauncherBottomSheetExpandReason.KEYBOARD;
         } else if (arg2 === trackWithMetadata(7063).ANIMATION_SOURCE.GESTURE) {
-          current = trackWithMetadata(12540).AppLauncherBottomSheetExpandReason.GESTURE;
+          current = trackWithMetadata(12542).AppLauncherBottomSheetExpandReason.GESTURE;
         } else if (arg2 !== trackWithMetadata(7063).ANIMATION_SOURCE.USER) {
-          current = trackWithMetadata(12540).AppLauncherBottomSheetExpandReason.OTHER;
+          current = trackWithMetadata(12542).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }

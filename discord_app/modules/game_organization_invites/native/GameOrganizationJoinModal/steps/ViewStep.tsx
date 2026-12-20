@@ -6,7 +6,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const constants = fn(11852).GameOrganizationInviteJoinImpressionSteps;
-let closure_6 = fn(12618).GameOrganizationJoinScenes;
+let closure_6 = fn(12620).GameOrganizationJoinScenes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);

@@ -48,7 +48,7 @@ let closure_12 = async function _runAutoPublish(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -149,13 +149,13 @@ let closure_12 = async function _runAutoPublish(arg0) {
           c8 = 0;
           if (closure_134_6.get(closure_133_0.callerProjectId) !== closure_133_0) {
             c10 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else {
             closure_133_0.publishInFlight = false;
             closure_133_0.phase = "publish_failed";
             let tmp77 = closure_134_9();
             c10 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (2 === tmp4) {
           if (arg0 === 1) {
@@ -218,7 +218,7 @@ let closure_12 = async function _runAutoPublish(arg0) {
                 closure_133_0.phase = "publish_failed";
                 let tmp38 = closure_134_9();
                 c10 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else if (!closure_133_0.callerSettledAfterBuild) {
                 closure_133_0.phase = "connecting";
                 let tmp31 = closure_134_9();

@@ -592,7 +592,7 @@ let closure_21 = async function _loadApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -695,7 +695,7 @@ let closure_24 = async function _hydrateConjurePublishApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -732,7 +732,7 @@ let closure_24 = async function _hydrateConjurePublishApplications(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp10) {
       c1 = tmp;
       throw tmp10;
@@ -1001,8 +1001,8 @@ export function useConjurePublishChanges(id) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "AnalyticEvents",
-          removedBotPermissions: "BG",
+          previewCoverImage: "clearTimeout",
+          removedBotPermissions: "__bundleData",
         };
       }
       return obj;

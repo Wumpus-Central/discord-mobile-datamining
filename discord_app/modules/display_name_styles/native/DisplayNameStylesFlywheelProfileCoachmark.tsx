@@ -12,7 +12,7 @@ function CoachmarkImage() {
   );
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_8 = createStyles.createStyles({

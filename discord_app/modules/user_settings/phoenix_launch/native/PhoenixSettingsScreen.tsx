@@ -48,11 +48,11 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(14264).useConfig(
+  const requiresNitro = bottom(14265).useConfig(
     { location: "PhoenixSettingsScreen" },
     { autoTrackExposure: false },
   ).requiresNitro;
-  let obj2 = bottom(14264);
+  let obj2 = bottom(14265);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () =>
     closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2),
@@ -74,7 +74,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           v2(false);
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -164,7 +164,7 @@ export default function PhoenixSettingsScreen() {
     } else {
       obj8 = { variant: "primary", icon: null, text: null, loading: null, onPress: null };
       const obj9 = { size: "sm", color: tmp2(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      obj8.icon = closure_10(tmp5(14890).FireIcon, obj9);
+      obj8.icon = closure_10(tmp5(14891).FireIcon, obj9);
       const intl5 = tmp5(1114).intl;
       obj8.text = intl5.string(tmp2(4914).vVxb4Y);
       obj8.loading = tmp10;

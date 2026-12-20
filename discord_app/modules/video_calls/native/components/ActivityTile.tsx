@@ -40,7 +40,7 @@ function ActivityTileInner(participant) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -77,8 +77,8 @@ function ActivityTileInner(participant) {
           dependencyMap = 3;
           throw value;
         } else if (arg0 !== 2) {
-          const result = tmp2(14561).setOrientationLockState(closure_128_3);
-          const obj = tmp2(14561);
+          const result = tmp2(14562).setOrientationLockState(closure_128_3);
+          const obj = tmp2(14562);
         }
         dependencyMap = 3;
         const obj6 = { value, done: true };

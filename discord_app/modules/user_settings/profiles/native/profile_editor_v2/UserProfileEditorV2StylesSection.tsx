@@ -7,13 +7,13 @@ import EditableTileGroup2 from "../../../../user_profile/native/EditableTileGrou
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../../stores/UserStore.tsx";
 
-const UserProfileEditableTileNameplateButtonDefault = tmp5(16919);
-const UserProfileEditableTileAvatarButtonDefault = tmp5(16926);
-const UserProfileEditableTileAvatarDecorationButtonDefault = tmp5(16929);
-const UserProfileEditableTileDisplayNameStyleButtonDefault = tmp5(16930);
-const UserProfileEditableTileBannerImageButtonDefault = tmp5(16932);
-const UserProfileEditableTileBannerColorButtonDefault = tmp5(16935);
-const UserProfileEditableTileProfileEffectButtonDefault = tmp5(16936);
+const UserProfileEditableTileNameplateButtonDefault = tmp5(16922);
+const UserProfileEditableTileAvatarButtonDefault = tmp5(16929);
+const UserProfileEditableTileAvatarDecorationButtonDefault = tmp5(16932);
+const UserProfileEditableTileDisplayNameStyleButtonDefault = tmp5(16933);
+const UserProfileEditableTileBannerImageButtonDefault = tmp5(16935);
+const UserProfileEditableTileBannerColorButtonDefault = tmp5(16938);
+const UserProfileEditableTileProfileEffectButtonDefault = tmp5(16939);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);

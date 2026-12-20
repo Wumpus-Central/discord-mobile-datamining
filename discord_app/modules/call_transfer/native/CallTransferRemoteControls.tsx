@@ -88,20 +88,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(19118).useTransferDevice(sessionId).name;
+  name = sessionId(19121).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(19118);
-  const canInviteMembers = sessionId(19084).useCanInviteMembers(id);
+  const tmp4Result = sessionId(19121);
+  const canInviteMembers = sessionId(19087).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(19084);
-  const inviteMembersCallback = sessionId(19085).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(19087);
+  const inviteMembersCallback = sessionId(19088).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {
@@ -246,7 +246,7 @@ function CallTransferRemoteMuteButton(arg0) {
           color: require("native").colors.ICON_VOICE_MUTED,
         });
       } else {
-        tmp7Result = require("../../../../_runtime/metro/12966__.js");
+        tmp7Result = require("../../../../_runtime/metro/12967__.js");
       }
       obj3.icon = tmp7Result;
       obj3.onPress = handlePress;

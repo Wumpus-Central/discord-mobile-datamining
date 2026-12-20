@@ -83,7 +83,7 @@ const secondaryIndexMap = new fn(5227).SecondaryIndexMap(
 let values = [];
 let values2 = [];
 let closure_18 = [];
-const f35523 = () => {};
+const f35526 = () => {};
 const Store = initializeDefault.Store;
 class PrivateChannelSortStore extends Store {}
 const prototype = PrivateChannelSortStore.prototype;
@@ -101,7 +101,7 @@ prototype["initialize"] = function initialize() {
   this.syncWith(items, handleConnectionOpen);
 };
 prototype["getPrivateChannelIds"] = function getPrivateChannelIds() {
-  if (typeof f35523 === "function") {
+  if (typeof f35526 === "function") {
     values = secondaryIndexMap.values(constants.FAVORITE);
     values2 = secondaryIndexMap.values(constants.DEFAULT);
     let tmp4 = values === values;

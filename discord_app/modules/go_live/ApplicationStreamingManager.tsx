@@ -34,7 +34,7 @@ let Constants = fn(5885);
 Constants = fn(1071);
 ({ ApplicationStreamDeleteReasons: closure_10, ApplicationStreamStates: closure_11 } = Constants);
 const apply = fn(12);
-apply.debounce(fn(12350).notifyStreamStart, 1000);
+apply.debounce(fn(12352).notifyStreamStart, 1000);
 let closure_12 = {};
 let closure_13 = {};
 let closure_14 = 3 * DurationsDefault.Millis.MINUTE;
@@ -67,8 +67,8 @@ const prototype = function BaseApplicationStreamingManager() {
             tmp4 = encodeStreamKeyResult !== streamKey;
           }
           if (tmp4) {
-            applyArgumentsResult(12350).stopStream(encodeStreamKeyResult, false);
-            const tmpResult = applyArgumentsResult(12350);
+            applyArgumentsResult(12352).stopStream(encodeStreamKeyResult, false);
+            const tmpResult = applyArgumentsResult(12352);
           }
           const obj = applyArgumentsResult(5889);
         });
@@ -76,7 +76,7 @@ const prototype = function BaseApplicationStreamingManager() {
     } else {
       let timeout = dependencyMap3[streamKey];
       if (timeout == null) {
-        timeout = new tmp3(5146).Timeout();
+        timeout = new tmp3(5147).Timeout();
       }
       dependencyMap3[streamKey] = timeout;
       timeout.start(isGuildStageVoiceResult ? closure_16 : closure_15, () => {
@@ -216,8 +216,8 @@ const prototype = function BaseApplicationStreamingManager() {
                     const isStreamMarkedFullResult = authStore.isStreamMarkedFull(encodeStreamKeyResult);
                     if (!isStreamMarkedFullResult) {
                       c17 = encodeStreamKeyResult;
-                      applyArgumentsResult(12350).watchStream(streamForUser, { noFocus: true });
-                      const tmp2Result = applyArgumentsResult(12350);
+                      applyArgumentsResult(12352).watchStream(streamForUser, { noFocus: true });
+                      const tmp2Result = applyArgumentsResult(12352);
                     }
                   }
                   let obj = applyArgumentsResult(5889);
@@ -265,9 +265,9 @@ const prototype = function BaseApplicationStreamingManager() {
                         let flag2 = !isStreamMarkedFullResult;
                         if (!isStreamMarkedFullResult) {
                           c17 = encodeStreamKeyResult;
-                          applyArgumentsResult(12350).watchStream(streamForUser, { noFocus: true });
+                          applyArgumentsResult(12352).watchStream(streamForUser, { noFocus: true });
                           flag2 = true;
-                          const tmp12Result = applyArgumentsResult(12350);
+                          const tmp12Result = applyArgumentsResult(12352);
                         }
                         tmp16 = flag2;
                       }
@@ -286,7 +286,7 @@ const prototype = function BaseApplicationStreamingManager() {
                   const encodeStreamKeyResult1 = applyArgumentsResult(5889).encodeStreamKey(activeStreamForUser);
                   let timeout = dependencyMap2[encodeStreamKeyResult1];
                   if (timeout == null) {
-                    timeout = new applyArgumentsResult(5146).Timeout();
+                    timeout = new applyArgumentsResult(5147).Timeout();
                   }
                   timeout.start(closure_2_14, () =>
                     closure_2_0(dependencyMap[11]).closeStream(encodeStreamKeyResult1, false),
@@ -306,8 +306,8 @@ const prototype = function BaseApplicationStreamingManager() {
                   const streamForUser1 = authStore.getStreamForUser(userId, guildId);
                   if (null != streamForUser1) {
                     if (!authStore.isStreamMarkedFull(tmp34Result.encodeStreamKey(streamForUser1))) {
-                      applyArgumentsResult(12350).watchStream(streamForUser1);
-                      const tmp34Result2 = applyArgumentsResult(12350);
+                      applyArgumentsResult(12352).watchStream(streamForUser1);
+                      const tmp34Result2 = applyArgumentsResult(12352);
                     }
                     tmp34Result = applyArgumentsResult(5889);
                   }
@@ -336,8 +336,8 @@ const prototype = function BaseApplicationStreamingManager() {
         tmp7 = region !== RTCRegionStore.getRegion(StreamRTCConnectionStore.getHostname(encodeStreamKeyResult));
       }
       if (tmp7) {
-        applyArgumentsResult(12350).changeStreamRegion(encodeStreamKeyResult, region);
-        const tmp3Result = applyArgumentsResult(12350);
+        applyArgumentsResult(12352).changeStreamRegion(encodeStreamKeyResult, region);
+        const tmp3Result = applyArgumentsResult(12352);
       }
       const obj = applyArgumentsResult(5889);
     }

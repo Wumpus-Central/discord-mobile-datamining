@@ -8,7 +8,7 @@ const _modDef1661 = _mod1661;
 
 require = fn;
 const QuestDockMode = fn(6173).QuestDockMode;
-let closure_5 = fn(17542).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_5 = fn(17545).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let obj = { questDockContentCollapsed: null };

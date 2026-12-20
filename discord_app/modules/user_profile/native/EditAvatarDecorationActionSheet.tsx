@@ -158,7 +158,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   obj3.size = tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION;
   const items1 = [
     closure_10(purchase(8974), obj3),
-    closure_10(purchase(15129), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo }),
+    closure_10(purchase(15132), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo }),
   ];
   obj.children = items1;
   return closure_11(View, obj);

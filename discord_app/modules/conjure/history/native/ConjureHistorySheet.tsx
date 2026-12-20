@@ -8,13 +8,10 @@ import Stack_Stack from "../../../../design/components/Stack/native/Stack.native
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
-import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
-import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import _modDef7988 from "../../../../../_runtime/metro/07988__.js";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
 import useMeasuredLayoutDefault from "../../../screen/native/useMeasuredLayout.tsx";
-import ContextMenu from "../../../../design/components/ContextMenu/native/ContextMenu.native.tsx";
 import ConjureHistoryFormat from "../ConjureHistoryFormat.tsx";
 import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm.tsx";
 import conjureHistoryRequests from "../conjureHistoryRequests.tsx";
@@ -182,134 +179,150 @@ function VersionsPanel(onRetry) {
     return tmp3;
   }
 }
-function DatabaseSection(sharedDatabase) {
-  ({ database, versionTitles: require, busy } = sharedDatabase);
-  ({ onRestoreBackup: dependencyMap, onRewindToTime: asyncGeneratorStep, onSaveBackup: _slicedToArray } = sharedDatabase);
-  noop = undefined;
-  c8 = undefined;
+function DatabaseSection(arg0) {
+  ({ database, sharedDatabase } = arg0);
+  ({ versionTitles: importDefault, busy } = arg0);
+  ({ onRestoreBackup: asyncGeneratorStep, onRewindToTime: _slicedToArray, onSaveBackup: noop } = arg0);
+  c6 = undefined;
+  c10 = undefined;
   const tmp = closure_11(0);
-  [tmp3, c5] = noop.useState(false);
+  [tmp3, c6] = noop.useState(false);
   const environment = database.environment;
   const backups = database.backups;
   const tmp2 = _slicedToArray(noop.useState(false), 2);
-  const historyDatabaseTitleResult = ConjureHistoryFormat.historyDatabaseTitle(environment, sharedDatabase.sharedDatabase);
+  const historyDatabaseTitleResult = sharedDatabase(busy[13]).historyDatabaseTitle(environment, sharedDatabase);
   state = backups.state;
   let _window = null;
   if ("loaded" === state.status) {
     _window = state.data.window;
   }
   if ("loading" === state.status) {
-    let tmp24Result = _window(HistoryLoading, {});
-    let tmp13 = _window;
+    let tmp25Result = environment(HistoryLoading, {});
+    let tmp14 = environment;
   } else if ("failed" === state.status) {
-    let obj2 = { title: null, body: null, onRetry: null };
-    let intl3 = util.intl;
-    obj2.title = intl3.string(busy(4434).Xduqn2);
-    const intl4 = util.intl;
-    obj2.body = intl4.string(busy(4434)["VGh9H+"]);
+    const obj2 = { title: null, body: null, onRetry: null };
+    let intl3 = sharedDatabase(busy[10]).intl;
+    obj2.title = intl3.string(require("../../intl/ConjureUntranslated.messages.js").Xduqn2);
+    let intl4 = sharedDatabase(busy[10]).intl;
+    obj2.body = intl4.string(require("../../intl/ConjureUntranslated.messages.js")["VGh9H+"]);
     obj2.onRetry = backups.retry;
-    tmp24Result = _window(HistoryMessage, obj2);
-    tmp13 = _window;
+    tmp25Result = environment(HistoryMessage, obj2);
+    tmp14 = environment;
   } else if (0 === state.data.points.length) {
     let obj3 = { hasIcons: false, children: null };
-    let obj4 = { label: null, disabled: true };
-    let intl2 = util.intl;
-    obj4.label = intl2.string(busy(4434).G2DTWl);
-    obj3.children = _window(TableRow.TableRow, obj4);
-    tmp24Result = _window(TableRowGroup.TableRowGroup, obj3);
-    tmp13 = _window;
+    const obj4 = { label: null, disabled: true };
+    let intl2 = sharedDatabase(busy[10]).intl;
+    obj4.label = intl2.string(require("../../intl/ConjureUntranslated.messages.js").G2DTWl);
+    obj3.children = environment(sharedDatabase(busy[15]).TableRow, obj4);
+    tmp25Result = environment(sharedDatabase(busy[14]).TableRowGroup, obj3);
+    tmp14 = environment;
   } else {
-    const visibleBackupsResult = ConjureHistoryFormat.visibleBackups(state.data.points, tmp3);
+    const visibleBackupsResult = sharedDatabase(busy[13]).visibleBackups(state.data.points, tmp3);
     const shown = visibleBackupsResult.shown;
-    const obj5 = {
+    let obj5 = {
       hasIcons: false,
       children: shown.map((id) => {
-          closure_0 = id;
-          const backupRowResult = require("ConjureHistoryFormat").backupRow(id, closure_0);
-          const restoreToMs = backupRowResult.restoreToMs;
-          const obj2 = { label: backupRowResult.title, subLabel: null, disabled: null, trailing: null };
+          sharedDatabase = id;
+          const backupRowResult = sharedDatabase(busy[13]).backupRow(id, restoreToMs, { nowMs: state.nowMs, sharedDatabase });
+          restoreToMs = backupRowResult.restoreToMs;
+          if (null != backupRowResult.time) {
+            const intl2 = tmp(busy[10]).intl;
+            ({ title: obj4.title, time: obj4.time } = backupRowResult);
+            let formatToPlainStringResult = intl2.formatToPlainString(require("../../intl/ConjureUntranslated.messages.js")["3+BkxD"], { title: null, time: null });
+            let tmp6 = importDefault;
+            const obj3 = { title: null, time: null };
+          } else {
+            const intl = tmp(busy[10]).intl;
+            const obj5 = { title: backupRowResult.title };
+            formatToPlainStringResult = intl.formatToPlainString(require("../../intl/ConjureUntranslated.messages.js")["hXP0m/"], obj5);
+            tmp6 = importDefault;
+          }
+          const obj6 = { label: backupRowResult.title, subLabel: null, disabled: null, trailing: null };
           if (null != restoreToMs) {
             let detail = backupRowResult.detail;
           } else {
             items = [backupRowResult.detail, ];
-            const intl = require("util").intl;
-            items[1] = intl.string(busy(4434).zPhIa9);
+            const intl3 = tmp(busy[10]).intl;
+            items[1] = intl3.string(tmp6(busy[11]).zPhIa9);
             const found = items.filter((item) => "" !== item);
             detail = found.join(" \u00B7 ");
           }
-          obj2.subLabel = detail;
-          obj2.disabled = null == restoreToMs;
-          let tmp4Result;
+          obj6.subLabel = detail;
+          obj6.disabled = null == restoreToMs;
+          let tmp8Result;
           if (null != restoreToMs) {
-            const obj3 = { variant: "secondary", size: "sm", text: null, accessibilityLabel: null, disabled: null, onPress: null };
-            const intl2 = require("util").intl;
-            obj3.text = intl2.string(busy(4434).K3Q49G);
-            const intl3 = require("util").intl;
-            const obj4 = { title: backupRowResult.title };
-            obj3.accessibilityLabel = intl3.formatToPlainString(busy(4434)["hXP0m/"], obj4);
-            obj3.disabled = restoreToMs;
-            obj3.onPress = function onPress() {
-              return dependencyMap(closure_0, restoreToMs);
+            const obj7 = { variant: "secondary", size: "sm", text: null, accessibilityLabel: null, disabled: null, onPress: null };
+            const intl4 = tmp(busy[10]).intl;
+            obj7.text = intl4.string(tmp6(busy[11]).K3Q49G);
+            obj7.accessibilityLabel = formatToPlainStringResult;
+            obj7.disabled = busy;
+            obj7.onPress = function onPress() {
+              return asyncGeneratorStep(closure_0, restoreToMs);
             };
-            tmp4Result = _window(require("components/Button/Button").Button, obj3);
+            tmp8Result = environment(tmp(busy[9]).Button, obj7);
           }
-          obj2.trailing = tmp4Result;
-          return _window(require("TableRow").TableRow, obj2, id.id);
+          obj6.trailing = tmp8Result;
+          return environment(sharedDatabase(busy[15]).TableRow, obj6, id.id);
         })
     };
-    items = [_window(TableRowGroup.TableRowGroup, obj5), ];
+    items = [environment(sharedDatabase(busy[14]).TableRowGroup, obj5), ];
     if (!visibleBackupsResult.collapsible) {
-      const obj6 = { children: null };
+      let obj6 = { children: null };
       items[1] = null;
       obj6.children = items;
-      tmp24Result = tmp24(closure_9, obj6);
-      tmp13 = tmp26;
+      tmp25Result = tmp25(tmp26, obj6);
+      tmp14 = tmp27;
     } else {
-      const obj7 = { style: tmp.showAll, children: null };
-      let intl = util.intl;
-      let tmp26Result = busy(4434);
-      const obj8 = {
+      let obj7 = { style: tmp.showAll, children: null };
+      let intl = sharedDatabase(busy[10]).intl;
+      if (tmp3) {
+        let stringResult = intl.string(require("../../intl/ConjureUntranslated.messages.js").GgleNC);
+      } else {
+        const obj8 = { count: state.data.points.length };
+        stringResult = intl.formatToPlainString(require("../../intl/ConjureUntranslated.messages.js")["9nHcoi"], obj8);
+      }
+      const obj9 = {
         variant: "tertiary",
         size: "sm",
-        text: intl.string(tmp3 ? tmp26Result.GgleNC : tmp26Result.qCWKAE),
+        text: stringResult,
         onPress() {
               return _undefined((arg0) => !arg0);
             }
       };
-      tmp26Result = tmp26(components_Button_Button.Button, obj8);
-      obj7.children = tmp26Result;
-      tmp26(environment, obj7);
+      obj7.children = tmp27(sharedDatabase(busy[9]).Button, obj9);
+      tmp27(c6, obj7);
     }
-    tmp24 = c8;
-    let tmp4Result = ConjureHistoryFormat;
+    tmp25 = state;
+    tmp26 = _window;
+    const tmp4Result = sharedDatabase(busy[13]);
   }
-  const intl5 = util.intl;
-  const formatToPlainStringResult = intl5.formatToPlainString(busy(4434).tmSDLN, { database: historyDatabaseTitleResult });
-  c8 = formatToPlainStringResult;
-  const obj9 = { label: null, disabled: null, action: null };
-  const intl6 = util.intl;
-  obj9.label = intl6.string(busy(4434).uNd2Je);
-  obj9.disabled = "failed" === state.status || busy;
-  obj9.action = function action() {
-    return _slicedToArray(environment);
-  };
-  const items1 = [obj9, ];
+  const intl5 = sharedDatabase(busy[10]).intl;
+  let formatToPlainStringResult = intl5.formatToPlainString(require("../../intl/ConjureUntranslated.messages.js").tmSDLN, { database: historyDatabaseTitleResult });
+  c10 = formatToPlainStringResult;
   const obj10 = { label: null, disabled: null, action: null };
-  const intl7 = util.intl;
-  obj10.label = intl7.string(busy(4434).Xi6pDt);
-  obj10.disabled = null == _window || busy;
+  const intl6 = sharedDatabase(busy[10]).intl;
+  obj10.label = intl6.string(require("../../intl/ConjureUntranslated.messages.js").uNd2Je);
+  obj10.disabled = "failed" === state.status || busy;
   obj10.action = function action() {
+    return noop(environment);
+  };
+  const items1 = [obj10, ];
+  const obj11 = { label: null, disabled: null, action: null };
+  const intl7 = sharedDatabase(busy[10]).intl;
+  obj11.label = intl7.string(require("../../intl/ConjureUntranslated.messages.js").Xi6pDt);
+  obj11.disabled = null == _window || busy;
+  obj11.action = function action() {
     if (null != _window) {
-      asyncGeneratorStep(environment, tmp.earliestRestoreTimestampMs);
+      _slicedToArray(environment, tmp.earliestRestoreTimestampMs);
     }
   };
-  items1[1] = obj10;
-  const obj11 = { start: true, end: true, variant: "secondary", border: "subtle", children: null };
-  const obj12 = { spacing: 12, children: null };
-  const obj13 = { style: tmp.sectionHeader, children: null };
+  items1[1] = obj11;
+  const obj12 = { start: true, end: true, variant: "secondary", border: "subtle", children: null };
+  const obj13 = { spacing: 12, children: null };
+  const obj14 = { style: tmp.sectionHeader, children: null };
   const items2 = [
-    tmp13(Text_Text.Heading, { variant: "heading-lg/semibold", children: historyDatabaseTitleResult }),
-    tmp13(ContextMenu.ContextMenu, {
+    tmp14(sharedDatabase(busy[8]).Heading, { variant: "heading-md/semibold", children: historyDatabaseTitleResult }),
+    tmp14(sharedDatabase(busy[19]).ContextMenu, {
       items: items1,
       title: formatToPlainStringResult,
       align: "below",
@@ -319,11 +332,11 @@ function DatabaseSection(sharedDatabase) {
       }
     })
   ];
-  obj13.children = items2;
-  const items3 = [c8(environment, obj13), tmp24Result];
-  obj12.children = items3;
-  obj11.children = c8(Stack_Stack.Stack, obj12);
-  return tmp13(Card.Card, obj11);
+  obj14.children = items2;
+  const items3 = [state(c6, obj14), tmp25Result];
+  obj13.children = items3;
+  obj12.children = state(sharedDatabase(busy[7]).Stack, obj13);
+  return tmp14(sharedDatabase(busy[18]).Card, obj12);
 }
 function HistoryTabs(onChange) {
   onChange = onChange.onChange;
@@ -424,7 +437,7 @@ export default function ConjureHistorySheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -515,7 +528,7 @@ export default function ConjureHistorySheet(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -618,7 +631,7 @@ export default function ConjureHistorySheet(projectId) {
         [obj2.minimumDate, obj2.maximumDate] = items;
         obj3.onSubmit = (arg0) => {
           const bound = Math.min(closure_1_1, Math.max(closure_1_0, arg0.valueOf()));
-          closure_1_8(bound, bound, /* F144118 */ function() { ... });
+          closure_1_8(bound, bound, /* F144149 */ function() { ... });
         };
         obj.openLazy(closure_0(paths[27])(paths[26], paths.paths), "ConjureHistoryRewindTime", obj3, "stack");
       }, 0);

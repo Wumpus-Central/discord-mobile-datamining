@@ -10,12 +10,12 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const diff = fn(19528).MESSAGE_EDGE_INSET + fn(19528).MESSAGE_AVATAR_SIZE / 2 - 1;
-const diff1 = fn(19528).MESSAGE_CONTENT_INSET - 4 - diff;
+const diff = fn(19530).MESSAGE_EDGE_INSET + fn(19530).MESSAGE_AVATAR_SIZE / 2 - 1;
+const diff1 = fn(19530).MESSAGE_CONTENT_INSET - 4 - diff;
 const createStyles = fn(5299);
 let obj2 = {
   root: {
-    marginLeft: diff - fn(19528).MESSAGE_CONTENT_INSET,
+    marginLeft: diff - fn(19530).MESSAGE_CONTENT_INSET,
     paddingLeft: diff1 + 4,
     height: 20,
     flexDirection: "row",
@@ -49,8 +49,8 @@ export default function ConjureRepliedMessage(replied) {
   replied = replied.replied;
   const onJump = replied.onJump;
   const tmp = closure_8();
-  const messageAuthorUser = replied(12199).useMessageAuthorUser(replied.userId);
-  const obj = replied(12199);
+  const messageAuthorUser = replied(12201).useMessageAuthorUser(replied.userId);
+  const obj = replied(12201);
   let str = replied(5499).useName(messageAuthorUser);
   if (str == null) {
     str = "";
@@ -58,6 +58,7 @@ export default function ConjureRepliedMessage(replied) {
   items = [replied.content];
   const memo = noop.useMemo(() => ConjureDesignFeedback.parseConjureDesignRemark(replied.content), items);
   const obj2 = replied(5499);
+  const tmp2Result = replied(19459);
   let body;
   if (memo != null) {
     body = memo.body;
@@ -65,8 +66,11 @@ export default function ConjureRepliedMessage(replied) {
   if (body == null) {
     body = replied.content;
   }
-  const tmp2Result = replied(19457);
-  const conjureMentionNames = tmp2Result.useConjureMentionNames(body.replace(/\s+/g, " ").trim());
+  const tmp2Result2 = replied(11014);
+  const str2 = replied(11014).stripConjureDeepLinks(body);
+  const conjureMentionNames = tmp2Result.useConjureMentionNames(
+    replied(11014).stripConjureDeepLinks(body).replace(/\s+/g, " ").trim(),
+  );
   const obj3 = {
     style: tmp.root,
     onPress: onJump,
@@ -82,7 +86,7 @@ export default function ConjureRepliedMessage(replied) {
   if (null != messageAuthorUser) {
     const obj5 = { style: tmp.avatar, children: null };
     const obj6 = { userId: replied.userId, size: tmp2(1189).AvatarSizes.SIZE_16 };
-    obj5.children = closure_6(tmp2(19537).ConjureUserAvatar, obj6);
+    obj5.children = closure_6(tmp2(19539).ConjureUserAvatar, obj6);
     tmp11Result = closure_6(closure_5, obj5);
   }
   items1[1] = tmp11Result;
@@ -106,14 +110,14 @@ export default function ConjureRepliedMessage(replied) {
     tmp11Result2 = closure_6(ConjureSelectedMentionDefault, obj9);
   }
   const items2 = [tmp11Result2, ,];
-  let str3 = null;
+  let str4 = null;
   if (null != memo) {
-    str3 = null;
+    str4 = null;
     if ("" !== conjureMentionNames) {
-      str3 = " ";
+      str4 = " ";
     }
   }
-  items2[1] = str3;
+  items2[1] = str4;
   items2[2] = conjureMentionNames;
   obj8.children = items2;
   items1[3] = closure_7(replied(5827).Text, obj8);

@@ -16,9 +16,9 @@ obj[RPCCommands.SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(R
     ({ title: dependencyMap, body: closure_2, confirm_text: closure_3, cancel_text: closure_4 } = args);
     c5 = undefined;
     c6 = undefined;
-    const result = type(16713).validateEmbeddedAppFeedbackFrame(socket);
+    const result = type(16716).validateEmbeddedAppFeedbackFrame(socket);
     ({ iframeId: c5, frame } = result);
-    let obj = type(16713);
+    let obj = type(16716);
     if (obj2.isEmbeddedAppFrameVisible(frame)) {
       const tryAcquireResult = body.tryAcquire(socket);
       c6 = tryAcquireResult;
@@ -62,7 +62,7 @@ obj[RPCCommands.SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(R
     } else {
       return "confirm" === type ? { confirmed: false } : { acknowledged: false };
     }
-    obj2 = type(16740);
+    obj2 = type(16743);
   },
 });
 let result = size.fileFinishedImporting("modules/rpc/server/commands/confirmModal.tsx");

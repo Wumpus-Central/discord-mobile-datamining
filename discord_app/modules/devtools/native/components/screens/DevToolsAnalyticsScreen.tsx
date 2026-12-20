@@ -222,14 +222,14 @@ export default function DevToolsAnalyticsScreen() {
   const str2 = str.toLowerCase();
   const items2 = [
     closure_8(trimmed(7779).TableSwitchRow, {
-      icon: closure_8(trimmed(13447).ArrowsUpDownIcon, {}),
+      icon: closure_8(trimmed(13448).ArrowsUpDownIcon, {}),
       label: "Reverse Events",
       value: first,
       onValueChange: tmp5[1],
     }),
   ];
   const obj4 = {
-    icon: closure_8(trimmed(13447).ArrowsUpDownIcon, {}),
+    icon: closure_8(trimmed(13448).ArrowsUpDownIcon, {}),
     label: "Reverse Events",
     value: first,
     onValueChange: tmp5[1],
@@ -239,7 +239,7 @@ export default function DevToolsAnalyticsScreen() {
     variant: "danger",
     icon: closure_8(trimmed(6043).TrashIcon, { color: "text-feedback-critical" }),
     label: "Clear Analytics Log",
-    onPress: trimmed(18083).clearAnalyticsLog,
+    onPress: trimmed(18086).clearAnalyticsLog,
   });
   obj3.children = items2;
   const items3 = [closure_9(trimmed(7015).TableRowGroup, obj3), ,];
@@ -248,7 +248,7 @@ export default function DevToolsAnalyticsScreen() {
     variant: "danger",
     icon: closure_8(trimmed(6043).TrashIcon, { color: "text-feedback-critical" }),
     label: "Clear Analytics Log",
-    onPress: trimmed(18083).clearAnalyticsLog,
+    onPress: trimmed(18086).clearAnalyticsLog,
   };
   items3[1] = closure_8(View, {
     style: tmp.searchFieldContainer,

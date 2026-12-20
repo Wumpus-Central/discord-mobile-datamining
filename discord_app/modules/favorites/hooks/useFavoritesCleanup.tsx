@@ -23,7 +23,7 @@ export default function useFavoritesCleanup(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

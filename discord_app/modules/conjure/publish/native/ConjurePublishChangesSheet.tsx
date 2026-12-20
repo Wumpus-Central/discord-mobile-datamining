@@ -52,11 +52,11 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(12684).INCLUDE_ICONS);
+const merged = Object.assign(fn(12685).INCLUDE_ICONS);
 obj.name = fn(8947).TagIcon;
 obj.description = fn(6040).CircleInformationIcon;
 obj.icon = fn(6879).ImageIcon;
-obj.cover = fn(17952).ImageTextIcon;
+obj.cover = fn(17955).ImageTextIcon;
 obj.permission = fn(11173).ShieldIcon;
 let items = [
   {
@@ -156,7 +156,7 @@ export default function ConjurePublishChangesSheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -94,7 +94,7 @@ export default function BadgeTierGrid(badge) {
           if (complex_icon_static_url == null) {
             complex_icon_static_url = owned.complex_icon_static_url;
           }
-          const tierRowSubtitle = badge(14227).getTierRowSubtitle({
+          const tierRowSubtitle = badge(14228).getTierRowSubtitle({
             tier: owned,
             isUnlocked: owned,
             isViewingOtherUser,
@@ -126,8 +126,8 @@ export default function BadgeTierGrid(badge) {
             }
             items2[1] = dimmedIcon;
             obj4.style = items2;
-            tmp9Result = hasItem(isViewingOtherUser(14226), obj4);
-            const tmp11 = isViewingOtherUser(14226);
+            tmp9Result = hasItem(isViewingOtherUser(14227), obj4);
+            const tmp11 = isViewingOtherUser(14227);
           }
           const items3 = [tmp9Result, ,];
           let tmp13Result = null != owned.name;

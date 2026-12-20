@@ -290,7 +290,7 @@ export function useThrottledStageAudience(id) {
   }, items2);
   const obj = stageParticipantsCount(504);
   stageParticipantsCount = undefined;
-  const obj2 = stageParticipantsCount(14660);
+  const obj2 = stageParticipantsCount(14661);
   stageParticipantsCount = stageParticipantsCount(6157).useStageParticipantsCount(
     id,
     stageParticipantsCount(6151).StageChannelParticipantNamedIndex.AUDIENCE,

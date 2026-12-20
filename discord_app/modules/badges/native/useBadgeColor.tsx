@@ -30,7 +30,7 @@ export function useBadgeColor(rasterUrl) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -56,7 +56,7 @@ export function useBadgeColor(rasterUrl) {
                   uri,
                   asyncGeneratorStep(async () => {
                     closure_3 = tmp2;
-                    const tmp14 = value(14249);
+                    const tmp14 = value(14250);
                     const pickBadgeColor = tmp14.pickBadgeColor;
                     await pickBadgeColor(2031).getDominantColors({ uri });
                     const tmp8 = pickBadgeColor(value);
@@ -91,7 +91,7 @@ export function useBadgeColor(rasterUrl) {
               closure_1(closure_129_0);
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp23) {
           if (tmp4 === c3) {

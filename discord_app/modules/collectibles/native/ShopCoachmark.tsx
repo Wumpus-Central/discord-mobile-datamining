@@ -15,7 +15,7 @@ function CoachmarkImg(arg0) {
     size: native.AvatarSizes.XXLARGE,
   });
 }
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let closure_6 = createStyles.createStyles({ image: { marginTop: 12 } });

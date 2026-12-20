@@ -12,7 +12,7 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const StageChannelListStore = fn(14782);
+const StageChannelListStore = fn(14783);
 ({ useActiveSpeakerPillScrollHandler: hasOwnProperty, useActiveSpeakerPillState: closure_6 } = StageChannelListStore);
 const MAX_AUDIENCE_ROW_LIMIT = fn(6144).MAX_AUDIENCE_ROW_LIMIT;
 const jsxProd = fn(21);
@@ -299,9 +299,9 @@ export default function StageChannelCallList(channel) {
   channel = channel.channel;
   let width;
   let isScreenLandscape;
-  const throttleDurationForChannel = width(14659).useThrottleDurationForChannel(channel.id);
+  const throttleDurationForChannel = width(14660).useThrottleDurationForChannel(channel.id);
   width = isScreenLandscape(1502)().width;
-  let obj = width(14659);
+  let obj = width(14660);
   isScreenLandscape = width(10043).useIsScreenLandscape();
   items = [width, isScreenLandscape];
   const memo = noop.useMemo(() => {
@@ -318,7 +318,7 @@ export default function StageChannelCallList(channel) {
   }, items);
   const obj2 = width(10043);
   const tmp4 = _slicedToArray(
-    width(14659).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true),
+    width(14660).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true),
     2,
   );
   return closure_8(closure_12, { channel, listSections: tmp4[0], rowsBySection: tmp4[1] });

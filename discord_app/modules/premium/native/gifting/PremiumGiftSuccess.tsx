@@ -11,7 +11,7 @@ import PromotionsStore from "../../promotions/PromotionsStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5299);
@@ -86,12 +86,12 @@ export default function PremiumGiftSuccess() {
   }
   obj4.hasOrbsReward = someResult;
   const isEligibleForGiftingPostPurchaseStep =
-    selectedGiftingPromotionReward(14201).useIsEligibleForGiftingPostPurchaseStep(obj4);
+    selectedGiftingPromotionReward(14202).useIsEligibleForGiftingPostPurchaseStep(obj4);
   const tmp10 = useGiftingPromotionConfigDefault();
   importDefault = tmp10;
   const tmp11 = useShouldShowGiftingPromotionDecoDefault();
   dependencyMap = tmp11;
-  const obj3 = selectedGiftingPromotionReward(14201);
+  const obj3 = selectedGiftingPromotionReward(14202);
   const getOrFetchPurchase = selectedGiftingPromotionReward(10578).useGetOrFetchPurchase(
     selectedGiftingPromotionReward,
     false,
@@ -123,7 +123,7 @@ export default function PremiumGiftSuccess() {
   }, items2);
   if (isEligibleForGiftingPostPurchaseStep) {
     const obj5 = { planId: null, selectedRewardSkuIds: null, prePurchaseGiftingBadgeProgress: null, quantity: 1 };
-    const tmpResult = tmp(14204);
+    const tmpResult = tmp(14205);
     obj5.planId = selectedGiftingPromotionReward(2182).getPlanIdForPremiumType(premiumType, planInterval);
     obj5.selectedRewardSkuIds = memo;
     obj5.prePurchaseGiftingBadgeProgress = prePurchaseGiftingBadgeProgress;
@@ -131,20 +131,20 @@ export default function PremiumGiftSuccess() {
   } else {
     if (null == recipientUser) {
       const obj6 = { giftCodeRecord };
-      let tmp17 = closure_7(tmp(14218), obj6);
+      let tmp17 = closure_7(tmp(14219), obj6);
       let tmp16 = closure_7;
     } else {
       tmp16 = closure_7;
-      tmp17 = closure_7(tmp(14219), {});
+      tmp17 = closure_7(tmp(14220), {});
     }
     if (null != getOrFetchPurchase) {
       const obj7 = { purchase: getOrFetchPurchase };
-      let tmp16Result = tmp16(tmp(14220), obj7);
+      let tmp16Result = tmp16(tmp(14221), obj7);
     } else if (null == recipientUser) {
       const obj8 = { giftCodeRecord };
-      tmp16Result = tmp16(selectedGiftingPromotionReward(14218).PremiumGiftSuccessActions, obj8);
+      tmp16Result = tmp16(selectedGiftingPromotionReward(14219).PremiumGiftSuccessActions, obj8);
     } else {
-      tmp16Result = tmp16(selectedGiftingPromotionReward(14219).PremiumGiftDMSuccessActions, {});
+      tmp16Result = tmp16(selectedGiftingPromotionReward(14220).PremiumGiftDMSuccessActions, {});
     }
     const obj9 = { children: null };
     const obj10 = { style: tmp3.bodyContainer, children: tmp17 };

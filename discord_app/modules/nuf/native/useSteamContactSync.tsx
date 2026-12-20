@@ -54,7 +54,7 @@ export default function useSteamContactSync(current) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {
@@ -105,7 +105,7 @@ export default function useSteamContactSync(current) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -138,7 +138,7 @@ export default function useSteamContactSync(current) {
                                   }
                                 }
                                 set.delete(userId);
-                                v2(/* F148946 */ function() { ... });
+                                v2(/* F148979 */ function() { ... });
                                 c5 = 3;
                                 return { value: 0, done: true };
                               } else {
@@ -170,7 +170,7 @@ export default function useSteamContactSync(current) {
                                 const _Set = Set;
                                 set = new Set(closure_130_0.sentIds);
                                 closure_1_6(set);
-                                v2(/* F148947 */ function() { ... });
+                                v2(/* F148980 */ function() { ... });
                                 c3 = 0;
                               } else {
                                 c3 = 0;
@@ -235,7 +235,7 @@ export default function useSteamContactSync(current) {
                 }
               }
               c14 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else if (1 === tmp5) {
             constants = 0;
@@ -453,7 +453,7 @@ export default function useSteamContactSync(current) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -487,7 +487,7 @@ export default function useSteamContactSync(current) {
                   } else {
                     c3 = 0;
                     c4 = 3;
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 }
               } else {
@@ -585,7 +585,7 @@ export default function useSteamContactSync(current) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -617,7 +617,7 @@ export default function useSteamContactSync(current) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           try {
@@ -631,7 +631,7 @@ export default function useSteamContactSync(current) {
                               return obj;
                             } else {
                               c0 = 3;
-                              return { value: "JSON", done: "+95" };
+                              return { value: "JSON", done: null };
                             }
                           } catch (tmp4) {
                             c0 = tmp;
@@ -674,7 +674,7 @@ export default function useSteamContactSync(current) {
             return obj;
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp23) {
         c5 = tmp;
@@ -734,7 +734,7 @@ export default function useSteamContactSync(current) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -874,7 +874,7 @@ export default function useSteamContactSync(current) {
                                             const obj2 = { value, done: true };
                                             return obj2;
                                           } else {
-                                            return { value: "JSON", done: "+95" };
+                                            return { value: "JSON", done: null };
                                           }
                                         } else {
                                           try {
@@ -888,7 +888,7 @@ export default function useSteamContactSync(current) {
                                               return obj;
                                             } else {
                                               c0 = 3;
-                                              return { value: "JSON", done: "+95" };
+                                              return { value: "JSON", done: null };
                                             }
                                           } catch (tmp4) {
                                             c0 = tmp;
@@ -955,7 +955,7 @@ export default function useSteamContactSync(current) {
                   closure_131_0.busy = false;
                 }
                 c8 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (5 === tmp9) {
@@ -989,7 +989,7 @@ export default function useSteamContactSync(current) {
                   closure_131_0.busy = false;
                 }
                 c8 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             }
           } else {
@@ -1025,7 +1025,7 @@ export default function useSteamContactSync(current) {
                   closure_131_0.busy = false;
                 }
                 c8 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else if (arg0 === 1) {
               c8 = 3;
@@ -1134,7 +1134,7 @@ export default function useSteamContactSync(current) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1342,7 +1342,7 @@ export default function useSteamContactSync(current) {
                   let obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -1415,7 +1415,7 @@ export default function useSteamContactSync(current) {
                                                   const obj3 = { value, done: true };
                                                   return obj3;
                                                 } else {
-                                                  return { value: "JSON", done: "+95" };
+                                                  return { value: "JSON", done: null };
                                                 }
                                               } else {
                                                 try {
@@ -1440,7 +1440,7 @@ export default function useSteamContactSync(current) {
                                                           if (null != userId) {
                                                             tmp4.linkStatus = "linked";
                                                             tmp4.needsLinkSettingsSave = true;
-                                                            const result = tmp4(15564).setSteamContactSyncConnectionLinked(userId, true);
+                                                            const result = tmp4(15567).setSteamContactSyncConnectionLinked(userId, true);
                                                             logger.info("Steam connection confirmed after browser return");
                                                             const browserConnectionState = tmp4.browserConnectionState;
                                                             c0 = browserConnectionState;
@@ -1467,7 +1467,7 @@ export default function useSteamContactSync(current) {
                                                     } else if (!value) {
                                                       c3 = 2;
                                                       c4 = 1;
-                                                      const obj8 = { value: tmp4(15565).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
+                                                      const obj8 = { value: tmp4(15568).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
                                                       return obj8;
                                                     }
                                                   } else if (arg0 === 1) {
@@ -1479,7 +1479,7 @@ export default function useSteamContactSync(current) {
                                                     return obj;
                                                   }
                                                   c4 = 3;
-                                                  return { value: "JSON", done: "+95" };
+                                                  return { value: "JSON", done: null };
                                                 } catch (tmp21) {
                                                   c4 = tmp;
                                                   throw tmp21;
@@ -1495,7 +1495,7 @@ export default function useSteamContactSync(current) {
                         closure_129_0.browserConnectionChecking = false;
                         scheduleBrowserConnectionCheck();
                         c5 = 3;
-                        return { value: "JSON", done: "+95" };
+                        return { value: "JSON", done: null };
                       }
                     } else if (arg0 === 1) {
                       c5 = 3;
@@ -1550,7 +1550,7 @@ export default function useSteamContactSync(current) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1692,7 +1692,7 @@ export default function useSteamContactSync(current) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           try {
@@ -1781,7 +1781,7 @@ export default function useSteamContactSync(current) {
               } else {
                 c5 = 0;
                 c7 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (3 === tmp9) {

@@ -740,7 +740,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -758,7 +758,7 @@ export default function ConjureNativeComposer(projectId) {
               c1 = 1;
               dependencyMap = 1;
               const obj5 = {
-                value: projectId(19654).pickConjurePhotos(
+                value: projectId(19656).pickConjurePhotos(
                   "mixed",
                   projectId(10983).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE,
                 ),
@@ -776,7 +776,7 @@ export default function ConjureNativeComposer(projectId) {
           } else {
             projectId(value);
             dependencyMap = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           dependencyMap = tmp;
@@ -813,7 +813,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -869,7 +869,7 @@ export default function ConjureNativeComposer(projectId) {
               );
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c4 = tmp;
@@ -1023,7 +1023,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1038,13 +1038,13 @@ export default function ConjureNativeComposer(projectId) {
               return obj3;
             } else {
               closure_0 = tmp4;
-              const obj6 = commitSend(19457);
+              const obj6 = commitSend(19459);
               const conjureTypedMentions = obj6.resolveConjureTypedMentions(
-                commitSend(19692).encodeConjurePills(str, ref.current),
+                commitSend(19694).encodeConjurePills(str, ref.current),
                 closure_1_37,
               );
               if (null == onSendFiles) {
-                const result = commitSend(19495).takeConjureAttachmentRefs(closure_0, "chat");
+                const result = commitSend(19497).takeConjureAttachmentRefs(closure_0, "chat");
                 if (c2 != null) {
                   let tmp13;
                   if (result.length > 0) {
@@ -1054,7 +1054,7 @@ export default function ConjureNativeComposer(projectId) {
                 }
                 callback11();
                 c2 = 3;
-                const tmp22Result = commitSend(19495);
+                const tmp22Result = commitSend(19497);
               } else {
                 c1 = 1;
                 c2 = 1;
@@ -1067,7 +1067,7 @@ export default function ConjureNativeComposer(projectId) {
                 };
                 return obj4;
               }
-              const obj7 = commitSend(19692);
+              const obj7 = commitSend(19694);
             }
           } else if (arg0 === 1) {
             c2 = 3;

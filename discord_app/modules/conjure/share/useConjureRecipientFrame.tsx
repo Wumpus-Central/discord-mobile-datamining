@@ -110,7 +110,7 @@ export default function useConjureRecipientFrame(channelId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -153,7 +153,7 @@ export default function useConjureRecipientFrame(channelId) {
               closure_129_0 = tmp40;
               if (closure_130_0) {
                 applicationId = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 if (!closure_1_14) {
                   if (closure_129_0 instanceof guildId(1288).HTTPResponseError) {

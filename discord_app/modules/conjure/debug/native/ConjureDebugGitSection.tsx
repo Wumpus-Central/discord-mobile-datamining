@@ -32,13 +32,13 @@ let closure_9 = createStyles.createStyles(obj2);
 let obj5 = {
   checkout: fn(6866).FolderIcon,
   edit: fn(10130).PencilIcon,
-  remote: fn(14853).CloudIcon,
-  commits: fn(19760).ListNumberedIcon,
+  remote: fn(14854).CloudIcon,
+  commits: fn(19762).ListNumberedIcon,
   calendar: fn(9355).CalendarIcon,
-  save: fn(19762).SaveIcon,
+  save: fn(19764).SaveIcon,
   objects: fn(10880).ServerIcon,
-  download: fn(19764).CloudDownloadIcon,
-  size: fn(12579).SpeedometerIcon,
+  download: fn(19766).CloudDownloadIcon,
+  size: fn(12581).SpeedometerIcon,
   file: fn(11026).FileIcon,
 };
 let obj6 = { ok: null, warning: null, error: null, ahead: null, behind: null };
@@ -48,9 +48,9 @@ let items1 = [fn(8171).WarningIcon, nativeDefault.colors.ICON_FEEDBACK_WARNING];
 obj6.warning = items1;
 let items2 = [fn(7047).CircleXIcon, nativeDefault.colors.ICON_FEEDBACK_CRITICAL];
 obj6.error = items2;
-let items3 = [fn(18275).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
+let items3 = [fn(18278).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
 obj6.ahead = items3;
-let items4 = [fn(18277).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
+let items4 = [fn(18280).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
 obj6.behind = items4;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/debug/native/ConjureDebugGitSection.tsx");

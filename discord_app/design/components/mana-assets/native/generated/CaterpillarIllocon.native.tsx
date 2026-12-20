@@ -1,9 +1,9 @@
 // discord_app/design/components/mana-assets/native/generated/CaterpillarIllocon.native.tsx
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef19588 from "../../../../../../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-1x.png.js";
-import _modDef19589 from "../../../../../../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-2x.png.js";
-import _modDef19590 from "../../../../../../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-3x.png.js";
+import _modDef19590 from "../../../../../../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-1x.png.js";
+import _modDef19591 from "../../../../../../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-2x.png.js";
+import _modDef19592 from "../../../../../../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -33,11 +33,11 @@ class CaterpillarIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19588 }, 3: null };
-const obj2 = { uri: _modDef19588 };
-obj[2] = { uri: _modDef19589 };
-const obj3 = { uri: _modDef19589 };
-obj[3] = { uri: _modDef19590 };
+let obj = { 1: null, 2: { uri: _modDef19590 }, 3: null };
+const obj2 = { uri: _modDef19590 };
+obj[2] = { uri: _modDef19591 };
+const obj3 = { uri: _modDef19591 };
+obj[3] = { uri: _modDef19592 };
 CaterpillarIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

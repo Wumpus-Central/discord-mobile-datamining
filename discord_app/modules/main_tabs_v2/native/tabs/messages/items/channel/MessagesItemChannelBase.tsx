@@ -107,7 +107,7 @@ export default noop.memo(function MessagesItemChannelBase(channel) {
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       let obj3 = obj2;
     } else {
-      obj3 = { status: "t", activities: "formatToPlainString" };
+      obj3 = { status: "fill", activities: "AnalyticEvents" };
     }
     return obj3;
   });

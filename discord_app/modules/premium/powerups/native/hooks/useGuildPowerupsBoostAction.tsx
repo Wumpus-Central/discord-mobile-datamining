@@ -43,7 +43,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -120,8 +120,8 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               }
               const obj = guildId(dependencyMap[9]);
             };
-            const result = tmp3(13812).launchGuildBoostFlowOrAlert(obj10);
-            const obj6 = tmp3(13812);
+            const result = tmp3(13813).launchGuildBoostFlowOrAlert(obj10);
+            const obj6 = tmp3(13813);
           }
           const obj5 = tmp3(8587);
         } catch (tmp50) {

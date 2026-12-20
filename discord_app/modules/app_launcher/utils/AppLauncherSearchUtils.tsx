@@ -141,7 +141,7 @@ const ApplicationCommandIndexStore = fn(10048);
   useContextIndexState: closure_9,
   useUserIndexState: closure_10,
 } = ApplicationCommandIndexStore);
-const FetchState = fn(13358).FetchState;
+const FetchState = fn(13359).FetchState;
 const BuiltInSectionId = fn(6797).BuiltInSectionId;
 const COMMAND_SENTINEL = fn(6798).COMMAND_SENTINEL;
 const size = fn(2);

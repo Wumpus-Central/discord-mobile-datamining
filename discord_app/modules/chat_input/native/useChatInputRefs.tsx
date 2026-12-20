@@ -571,7 +571,7 @@ export default function useChatInputRefs(chatInputProps) {
           ref4.current.sending = true;
           dependencyMap.cancel();
           if (null != threadCreationCallback) {
-            const text = chatInputTextFieldHeight(13311).getText(channelOnCooldown.current, ref.current, (text) => {
+            const text = chatInputTextFieldHeight(13312).getText(channelOnCooldown.current, ref.current, (text) => {
               const current = chatInputRef.current;
               let result;
               if (current != null) {
@@ -602,7 +602,7 @@ export default function useChatInputRefs(chatInputProps) {
               }
             });
             ref4.current.sending = false;
-            let obj2 = chatInputTextFieldHeight(13311);
+            let obj2 = chatInputTextFieldHeight(13312);
           } else {
             let current = chatInputRef.current;
             let applicationCommandManager = current.getApplicationCommandManager();
@@ -617,12 +617,12 @@ export default function useChatInputRefs(chatInputProps) {
                   const merged = Object.assign(ref.current);
                   obj4.chatInputRef = chatInputRef;
                   obj2.params = obj4;
-                  const result = threadCreationCallback(12758).chatInputSendApplicationCommand(obj2);
+                  const result = threadCreationCallback(12759).chatInputSendApplicationCommand(obj2);
                 },
               );
             }
             if (!sendCommandResult) {
-              const text1 = chatInputTextFieldHeight(13311).getText(channelOnCooldown.current, ref.current, (text) => {
+              const text1 = chatInputTextFieldHeight(13312).getText(channelOnCooldown.current, ref.current, (text) => {
                 if (null != props.current.pendingEdit) {
                   closure_1_8.cancel();
                   const current = chatInputRef.current;
@@ -645,8 +645,8 @@ export default function useChatInputRefs(chatInputProps) {
                     const merged = Object.assign(tmp.current);
                     obj4.chatInputRef = chatInputRef;
                     obj.params = obj4;
-                    const result1 = chatInputProps(12758).chatInputHandleSendText(obj);
-                    const obj3 = chatInputProps(12758);
+                    const result1 = chatInputProps(12759).chatInputHandleSendText(obj);
+                    const obj3 = chatInputProps(12759);
                   }
                 }
                 const keyboardType = chatInputProps(5895).getKeyboardType();
@@ -656,7 +656,7 @@ export default function useChatInputRefs(chatInputProps) {
                 }
                 const obj2 = chatInputProps(5895);
               });
-              let obj = chatInputTextFieldHeight(13311);
+              let obj = chatInputTextFieldHeight(13312);
             }
             ref4.current.sending = false;
           }

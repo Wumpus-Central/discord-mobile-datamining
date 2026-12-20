@@ -19,7 +19,7 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19425);
+const useConjureViewPlacementDefault = tmp(19427);
 require = fn;
 const isProjectOwner = fn(5453).isProjectOwner;
 const Constants = fn(1071);
@@ -263,8 +263,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19417).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19417);
+    length = tmp4(19419).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19419);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;

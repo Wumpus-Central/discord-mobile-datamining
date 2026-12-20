@@ -1160,7 +1160,7 @@ class MessagesConnected {
     return tmp132(tmp26Result, obj1);
   }
 }
-const PollsInteractionStore = fn(12107);
+const PollsInteractionStore = fn(12109);
 ({ useChannelPollInteractions: closure_30, useMessagePollInteractions: closure_31 } = PollsInteractionStore);
 const Constants = fn(1071);
 ({

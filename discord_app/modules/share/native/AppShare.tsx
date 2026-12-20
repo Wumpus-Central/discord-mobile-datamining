@@ -21,9 +21,9 @@ const require = globalThis.__r;
 require = fn;
 fn(17).BackHandler;
 const AnalyticsTrackingStore = fn(6138);
-const ShareStore = fn(16679);
+const ShareStore = fn(16682);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13672).MultiAccountSwitchLocation;
+let closure_8 = fn(13673).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -60,8 +60,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13675);
-        closure_0(13675)
+        const obj = closure_0(13676);
+        closure_0(13676)
           .switchAccount(targetUserId, false, constants.SHARE_EXTENSION)
           .then(() => {
             closure_1_3(true);

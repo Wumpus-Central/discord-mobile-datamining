@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(15789).BACKDROP_OPAQUE_MAX_OPACITY;
+let closure_4 = fn(15792).BACKDROP_OPAQUE_MAX_OPACITY;
 const VoicePanelConstants = fn(11954);
 ({ PANEL_CONTROLS_HEIGHT_PHYSICS: hasOwnProperty, VoicePanelModes: closure_6 } = VoicePanelConstants);
 let VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;

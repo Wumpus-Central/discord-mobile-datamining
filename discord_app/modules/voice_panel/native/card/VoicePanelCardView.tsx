@@ -399,7 +399,7 @@ const VoicePanelConstants = fn(11954);
   VOICE_PANEL_CHUNK_DIVISOR,
 } = VoicePanelConstants);
 let VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20268).VoicePanelPIPModes;
+let VoicePanelPIPModes = fn(20270).VoicePanelPIPModes;
 const EDGE_GUTTER = fn(11957).EDGE_GUTTER;
 const isUserParticipant = fn(5493).isUserParticipant;
 const jsx = fn(21).jsx;

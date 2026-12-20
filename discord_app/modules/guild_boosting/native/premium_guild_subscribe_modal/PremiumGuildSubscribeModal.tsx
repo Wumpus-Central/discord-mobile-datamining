@@ -46,9 +46,9 @@ export default function PremiumGuildSubscribeModal(arg0) {
           headerLeft: NavigatorHeader.getHeaderCloseButton(BoostingActionCreators.closeApplyBoostModal),
           headerRight: function renderSettingsButton() {
             if (obj.isThemeDark(theme.theme)) {
-              let tmp4Result = guildBoostSlots(15442);
+              let tmp4Result = guildBoostSlots(15445);
             } else {
-              tmp4Result = guildBoostSlots(15443);
+              tmp4Result = guildBoostSlots(15446);
             }
             let obj2 = {
               source: tmp4Result,
@@ -88,7 +88,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
           },
           render(arg0) {
             const merged = Object.assign(arg0);
-            return closure_1_8(guildBoostSlots(15444), {});
+            return closure_1_8(guildBoostSlots(15447), {});
           },
         };
         obj5[constants.OVERVIEW] = obj7;
@@ -98,7 +98,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
         obj8.headerTitle = intl.string(util.t.VJEVbu);
         obj8.render = function render(arg0) {
           const merged = Object.assign(arg0);
-          return closure_1_8(guildBoostSlots(15479), {});
+          return closure_1_8(guildBoostSlots(15482), {});
         };
         obj5[constants.CONFIRMATION] = obj8;
         obj4.screens = obj5;

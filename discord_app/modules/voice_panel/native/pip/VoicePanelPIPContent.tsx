@@ -555,7 +555,7 @@ function User(participantId) {
       tmp46Result2 = null;
       if (consumedRequestToRespondToSeriousThermalState) {
         const obj10 = { style: tmp.thermalAlertIconContainer, children: null };
-        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(12820), color: tmp.thermalAlertIcon.color };
+        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(12821), color: tmp.thermalAlertIcon.color };
         obj10.children = closure_21(tmp3(1189).Icon, obj11);
         tmp46Result2 = closure_21(tmp6(6778), obj10);
         const tmp6Result6 = tmp6(6778);
@@ -748,7 +748,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    let tmp23 = closure_21(tmp2(20422).StreamEnded, obj3);
+    let tmp23 = closure_21(tmp2(20424).StreamEnded, obj3);
   } else {
     tmp23 = null;
     if (stateFromStores !== tmp17.FAILED) {
@@ -811,7 +811,7 @@ function areParticipantsEqual(arg0, arg1) {
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const VoicePanelModes = fn(11954).VoicePanelModes;
-const VoicePanelPIPModes = fn(20268).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(20270).VoicePanelPIPModes;
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_16, ComponentActions: closure_17 } = Constants);
 const CallConstants = fn(5493);

@@ -12,9 +12,9 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = {
-  bots: fn(12442).RobotIcon,
+  bots: fn(12444).RobotIcon,
   channels: fn(6898).AppsIcon,
-  test_app: fn(18090).BeakerIcon,
+  test_app: fn(18093).BeakerIcon,
   profile_widget: fn(8152).IdCardIcon,
   overlay: fn(7998).GameControllerIcon,
   automod: fn(11173).ShieldIcon,

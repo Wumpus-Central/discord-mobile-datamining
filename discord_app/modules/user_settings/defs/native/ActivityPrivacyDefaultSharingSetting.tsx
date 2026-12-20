@@ -8,7 +8,7 @@ import ActivityPrivacyUpsellUtils from "../../../activity_privacy/ActivityPrivac
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
@@ -65,7 +65,7 @@ const radio = SettingBuilders.createRadio({
       ({ direction: obj4.direction, affectedGuildIds: obj4.affectedGuildIds } = affectedGuilds);
       obj2.settingName = activityRestrictionSettingName;
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(18503, dependencyMap.paths),
+        asyncRequireImpl(18506, dependencyMap.paths),
         "ActivityPrivacyUpsellActionSheet",
         obj2,
       );

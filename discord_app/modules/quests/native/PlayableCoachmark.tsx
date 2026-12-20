@@ -6,7 +6,7 @@ import util from "../../../intl/index.native.tsx";
 import _modDef4882 from "PlayableReward.messages.js";
 import PlayableTypes from "../../ads/PlayableTypes.tsx";
 import FramePoolManagerDefault from "../../frames/native/FramePoolManager.tsx";
-import _modDef20127 from "../../../../discord_assets/assets/mana/asset-library/generated/GameplayAbstractUI-3x.png.js";
+import _modDef20129 from "../../../../discord_assets/assets/mana/asset-library/generated/GameplayAbstractUI-3x.png.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AppStateStore from "../../../stores/native/AppStateStore.tsx";
@@ -63,7 +63,7 @@ function SelectedCoachmark(frameId) {
     obj.buttonLabel = intl3.string(_modDef4882.sf26RQ);
     obj.onButtonPress = onDismiss;
     obj.onDismiss = onDismiss;
-    const obj2 = { type: "image", src: { uri: _modDef20127 }, aspectRatio: "16/9" };
+    const obj2 = { type: "image", src: { uri: _modDef20129 }, aspectRatio: "16/9" };
     obj.graphic = obj2;
     return obj;
   }, items2);
@@ -74,7 +74,7 @@ function SelectedCoachmark(frameId) {
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
 const NOOP = fn(1071).NOOP;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5299);

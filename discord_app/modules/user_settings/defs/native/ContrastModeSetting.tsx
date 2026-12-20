@@ -9,7 +9,7 @@ import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;

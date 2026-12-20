@@ -12,7 +12,7 @@ function formatToastDuration(seconds) {
 }
 const Accessibility = fn(1071).Accessibility;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12146);
+const SettingBuilders = fn(12148);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;

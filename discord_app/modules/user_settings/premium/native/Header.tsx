@@ -3,8 +3,8 @@ import util from "../../../../intl/index.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import _modDef14347 from "../../../../../_runtime/metro/14347__.js";
 import _modDef14348 from "../../../../../_runtime/metro/14348__.js";
+import _modDef14349 from "../../../../../_runtime/metro/14349__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -30,9 +30,9 @@ export default function Header(style) {
   obj2.accessibilityLabel = intl.string(util.t.lpNrPu);
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef14347;
+    let tmp2Result = _modDef14348;
   } else {
-    tmp2Result = _modDef14348;
+    tmp2Result = _modDef14349;
   }
   obj2.source = tmp2Result;
   const items1 = [React4(tmp8, obj2)];

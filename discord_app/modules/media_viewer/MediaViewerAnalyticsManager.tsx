@@ -27,8 +27,8 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "clearTimeout",
-  source: "LATEST_SNAPSHOT_VERSION",
-  incrementableActions: "getWasMoved",
+  source: false,
+  incrementableActions: false,
 };
 const values = Object.values(obj);
 obj2.incrementableActions = Object.fromEntries(

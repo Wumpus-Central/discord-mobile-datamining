@@ -75,7 +75,7 @@ function ChannelLinkChoiceField(linkableChannels) {
   }
   const obj3 = { spacing: linkableChannels(575).space.PX_8, children: null };
   items = [
-    tmp12(linkableChannels(16948), {
+    tmp12(linkableChannels(16951), {
       label: name,
       onPress: function handlePress() {
         const obj = {
@@ -128,9 +128,9 @@ function ChannelLinkChoiceField(linkableChannels) {
   obj3.children = items;
   return closure_10(choice(5826).Stack, obj3);
 }
-const GameOrganizationsConstants = fn(20983);
+const GameOrganizationsConstants = fn(20985);
 ({ GameOrganizationChannelLinkType: closure_4, LinkGameOrganizationStep: hasOwnProperty } = GameOrganizationsConstants);
-const onPress = fn(20986).closeLinkGameOrganizationModal;
+const onPress = fn(20988).closeLinkGameOrganizationModal;
 const MAX_CHANNEL_NAME_LENGTH = fn(1071).MAX_CHANNEL_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);

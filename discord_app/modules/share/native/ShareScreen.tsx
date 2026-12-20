@@ -216,7 +216,7 @@ function ShareScreenContent(appEntryKey) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -309,7 +309,7 @@ function ShareScreenContent(appEntryKey) {
                               const obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "JSON", done: "+95" };
+                              return { value: "JSON", done: null };
                             }
                           } else {
                             try {
@@ -481,7 +481,7 @@ function ShareScreenContent(appEntryKey) {
               closure_129_12(false);
               closure_129_13.current = false;
               React = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             React = 3;
@@ -577,7 +577,7 @@ function ShareScreenContent(appEntryKey) {
         obj.children = closure_2_19(native.Avatar, {
           user: stateFromStores,
           size: native.AvatarSizes.XSMALL,
-          guildId: "t",
+          guildId: "apply",
         });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };

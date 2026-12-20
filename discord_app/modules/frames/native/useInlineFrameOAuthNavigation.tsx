@@ -8,7 +8,7 @@ import FramesStore from "../FramesStore.tsx";
 require = fn;
 const isLaunched = fn(5481).isLaunched;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_8 = fn(12675).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_8 = fn(12676).OAUTH2_AUTHORIZE_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/useInlineFrameOAuthNavigation.tsx");
 
@@ -46,7 +46,7 @@ export default function useInlineFrameOAuthNavigation(id) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

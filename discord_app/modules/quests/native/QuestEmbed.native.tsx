@@ -12,8 +12,8 @@ import utils_QuestUtils from "../utils/QuestUtils.tsx";
 import QuestTaskUtils from "../utils/QuestTaskUtils.tsx";
 import AssetUtils from "../lib/AssetUtils.tsx";
 import QuestCopyHooks from "../hooks/QuestCopyHooks.tsx";
-import _modDef15183 from "../../../../discord_assets/assets/images/native/quests/quests_embed_mobile_missing-2x.png.js";
-import _modDef15184 from "../../../../discord_assets/assets/images/native/quests/quests_embed_mobile_missing-3x.png.js";
+import _modDef15186 from "../../../../discord_assets/assets/images/native/quests/quests_embed_mobile_missing-2x.png.js";
+import _modDef15187 from "../../../../discord_assets/assets/images/native/quests/quests_embed_mobile_missing-3x.png.js";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
 import QuestStore from "../QuestStore.tsx";
 
@@ -22,11 +22,11 @@ const QuestConstants = fn(6173);
 ({ QuestsExperimentLocations: hasOwnProperty, QuestEmbedFallbackReason: closure_6 } = QuestConstants);
 const ThemeTypes = fn(1071).ThemeTypes;
 const InviteTypes = fn(5939).InviteTypes;
-let obj = { 1: null, 2: { uri: _modDef15183 }, 3: null };
-let obj2 = { uri: _modDef15183 };
-obj[2] = { uri: _modDef15183 };
-let obj3 = { uri: _modDef15183 };
-obj[3] = { uri: _modDef15184 };
+let obj = { 1: null, 2: { uri: _modDef15186 }, 3: null };
+let obj2 = { uri: _modDef15186 };
+obj[2] = { uri: _modDef15186 };
+let obj3 = { uri: _modDef15186 };
+obj[3] = { uri: _modDef15187 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 

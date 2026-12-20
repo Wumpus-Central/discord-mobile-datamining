@@ -14,7 +14,7 @@ let closure_4 = async function _openPhoenixSettings() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -55,7 +55,7 @@ let closure_4 = async function _openPhoenixSettings() {
         }
         closure_129_0(closure_129_1[3]).openUserSettings(tmp10);
         c3 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp17) {
       c3 = tmp;

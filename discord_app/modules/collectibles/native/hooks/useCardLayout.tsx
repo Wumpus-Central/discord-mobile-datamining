@@ -42,7 +42,7 @@ export function useCardLayout() {
     num = 2;
   }
   if (num < 2) {
-    const obj2 = { columns: num, cardWidth: "isArray", rowWidth: "unicodeVersion", ref: callback, onLayout: callback1 };
+    const obj2 = { columns: num, cardWidth: "isArray", rowWidth: "clearTimeout", ref: callback, onLayout: callback1 };
     return obj2;
   } else {
     let num2 = 2;

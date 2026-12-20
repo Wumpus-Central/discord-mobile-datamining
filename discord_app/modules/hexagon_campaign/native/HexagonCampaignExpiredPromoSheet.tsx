@@ -8,7 +8,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignExpiredPromoSheet.tsx");
@@ -39,7 +39,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -136,7 +136,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -190,7 +190,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items2);
   noop = noop.useCallback(() => {
-    const obj = closure_0(16903);
+    const obj = closure_0(16906);
     const result = obj.trackHexagonCampaignContentClicked({
       content: closure_0(6176).QuestContent.AD_PERK_MODAL,
       questContentCTA: closure_0(9829).QuestContentCTA.LEARN_MORE,
@@ -199,7 +199,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
       content: closure_0(6176).QuestContent.AD_PERK_MODAL,
       questContentCTA: closure_0(9829).QuestContentCTA.LEARN_MORE,
     };
-    const result1 = closure_0(17020).openHexagonCampaignLearnMore();
+    const result1 = closure_0(17023).openHexagonCampaignLearnMore();
   }, []);
   let obj3 = {
     illustration: jsx(require("BundleAbstractUI").BundleAbstractUI, { accessible: false }),

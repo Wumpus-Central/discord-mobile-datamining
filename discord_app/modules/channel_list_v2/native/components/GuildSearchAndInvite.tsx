@@ -195,8 +195,8 @@ export default noop.memo(function ConnectedGuildSearchAndInviteInner(guild) {
       constants2.GUILD_HEADER,
     );
   });
-  const shouldShowInvitesDisabledNotif = guild(13619).useShouldShowInvitesDisabledNotif(guild);
-  const obj2 = guild(13619);
+  const shouldShowInvitesDisabledNotif = guild(13620).useShouldShowInvitesDisabledNotif(guild);
+  const obj2 = guild(13620);
   const tmp5 = useEventsButtonPropsDefault(guild);
   const obj3 = {
     guildId: guild.id,

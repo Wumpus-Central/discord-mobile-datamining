@@ -14,7 +14,7 @@ export default function SingleStream(channel) {
   channel = channel.channel;
   const obj = {
     gestureEnabled: true,
-    resizeMode: channel(14513).ResizeMode.CONTAIN,
+    resizeMode: channel(14514).ResizeMode.CONTAIN,
     onSingleTap() {
       closure_1_3();
     },
@@ -27,7 +27,7 @@ export default function SingleStream(channel) {
   };
   return jsx(StreamTileDefault, {
     gestureEnabled: true,
-    resizeMode: channel(14513).ResizeMode.CONTAIN,
+    resizeMode: channel(14514).ResizeMode.CONTAIN,
     onSingleTap() {
       closure_1_3();
     },

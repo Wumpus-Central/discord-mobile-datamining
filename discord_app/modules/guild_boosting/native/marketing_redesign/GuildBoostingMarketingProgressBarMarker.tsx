@@ -2,9 +2,9 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import _modDef15455 from "../../../../../_runtime/metro/15455__.js";
-import _modDef15456 from "../../../../../_runtime/metro/15456__.js";
-import _modDef15457 from "../../../../../_runtime/metro/15457__.js";
+import _modDef15458 from "../../../../../_runtime/metro/15458__.js";
+import _modDef15459 from "../../../../../_runtime/metro/15459__.js";
+import _modDef15460 from "../../../../../_runtime/metro/15460__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -85,7 +85,7 @@ function ProgressBarMarkerInnerContent(arg0) {
     }
     return tmp18;
   } else if (isDisabled) {
-    BoostGemSlashIcon = BoostGemSlashIcon(13858).BoostGemSlashIcon;
+    BoostGemSlashIcon = BoostGemSlashIcon(13859).BoostGemSlashIcon;
     let tmp22Result = closure_6(BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
   } else {
     const obj4 = { source: obj2[tier], style: null };
@@ -111,7 +111,7 @@ const TierMarkerPositions = {
   [BoostedGuildTiers.TIER_2]: 0.6666666666666666,
   [BoostedGuildTiers.TIER_3]: 1,
 };
-let obj2 = { [TIER_1]: _modDef15455, [TIER_2]: _modDef15456, [TIER_3]: _modDef15457 };
+let obj2 = { [TIER_1]: _modDef15458, [TIER_2]: _modDef15459, [TIER_3]: _modDef15460 };
 ({ TIER_1, TIER_2, TIER_3 } = BoostedGuildTiers);
 let createStyles = fn(5299);
 let obj4 = {
@@ -275,7 +275,7 @@ export default function ProgressBarMarker(arg0) {
       tmp25Result = tier !== BoostedGuildTiers.NONE;
     }
     if (tmp25Result) {
-      const obj7 = { source: tmp2(12294), style: tmp.progressBarMarkerUnlockedIcon };
+      const obj7 = { source: tmp2(12296), style: tmp.progressBarMarkerUnlockedIcon };
       tmp25Result = closure_6(tmp2(6023), obj7);
       const tmp2Result = tmp2(6023);
     }

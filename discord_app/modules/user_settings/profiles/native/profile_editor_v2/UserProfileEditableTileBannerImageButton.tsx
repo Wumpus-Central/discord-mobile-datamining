@@ -53,29 +53,29 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     }
   }
   if (null === pendingBanner) {
-    const bannerAccessibleValue = guildId(16924).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
+    const bannerAccessibleValue = guildId(16927).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = {
       user,
       guildId,
       analyticsLocations: tmp3(id(7761).EDIT_BANNER).analyticsLocations,
       showRemoveBanner: null,
     };
-    const tmp4Result = guildId(16924);
-    const tmpResult = tmp(16878);
+    const tmp4Result = guildId(16927);
+    const tmpResult = tmp(16881);
     obj3.showRemoveBanner = guildId(8795).showRemoveBanner(pendingBanner, currentProfileBanner);
     const tmp4Result2 = guildId(8795);
     const obj4 = {
       displayProfile: obj,
       bannerChange: pendingBanner,
-      bannerColor: id(16933)(user, obj, guildId).bannerColor,
+      bannerColor: id(16936)(user, obj, guildId).bannerColor,
       accessibilityValue: bannerAccessibleValue,
       onPress: tmpResult(obj3),
       disabled: disabled.disabled,
     };
-    return jsx(tmp(16934), {
+    return jsx(tmp(16937), {
       displayProfile: obj,
       bannerChange: pendingBanner,
-      bannerColor: id(16933)(user, obj, guildId).bannerColor,
+      bannerColor: id(16936)(user, obj, guildId).bannerColor,
       accessibilityValue: bannerAccessibleValue,
       onPress: tmpResult(obj3),
       disabled: disabled.disabled,

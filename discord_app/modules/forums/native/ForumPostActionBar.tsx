@@ -106,7 +106,7 @@ export default function ForumPostActionBar(channel) {
   if (tmp9) {
     const obj7 = { style: tmp.reactionRow, children: null };
     const obj8 = { thread: channel, parentChannel: stateFromStores, firstMessage };
-    obj7.children = closure_8(tmp2(12090).ForumPostActionBarReactions, obj8);
+    obj7.children = closure_8(tmp2(12092).ForumPostActionBarReactions, obj8);
     tmp9 = closure_8(View, obj7);
   }
   const items4 = [tmp9];
@@ -142,7 +142,7 @@ export default function ForumPostActionBar(channel) {
       obj2.jumpType = Client.JumpType.ANIMATED;
       obj.jumpToMessage(obj2);
     };
-    obj11.children = closure_8(tmp2(12091).ArrowLargeUpIcon, { size: "xs" });
+    obj11.children = closure_8(tmp2(12093).ArrowLargeUpIcon, { size: "xs" });
     items6[2] = closure_8(tmp2(6933).PressableOpacity, obj11);
     obj9.children = items6;
     items4[1] = closure_9(View, obj9);

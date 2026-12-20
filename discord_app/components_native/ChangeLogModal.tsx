@@ -10,7 +10,7 @@ import openMediaModal from "../modules/media_viewer/native/components/openMediaM
 import common_VideoDefault from "common/Video.tsx";
 import _modDef11511 from "../../_runtime/metro/11511__.js";
 import TouchableHitBoxDefault from "../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
-import _modDef18048 from "../../_runtime/metro/18048__.js";
+import _modDef18051 from "../../_runtime/metro/18051__.js";
 import noop from "../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -308,7 +308,7 @@ prototype["renderVideo"] = function renderVideo() {
         },
         useLocalHTML: true,
       };
-      items = [closure_7(_modDef18048, obj4)];
+      items = [closure_7(_modDef18051, obj4)];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };

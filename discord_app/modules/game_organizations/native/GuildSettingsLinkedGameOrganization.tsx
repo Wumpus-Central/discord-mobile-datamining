@@ -48,7 +48,7 @@ function LinkableGameCard(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -245,7 +245,7 @@ function LinkGameOrganizationOptions(displayNoun) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const GameOrganizationsConstants = fn(20983);
+const GameOrganizationsConstants = fn(20985);
 ({
   GAME_IDS_FOR_SETTINGS_PAGE: closure_11,
   GAME_ORGANIZATION_LINK_ACCOUNT_ACTION_SHEET_KEY: closure_12,

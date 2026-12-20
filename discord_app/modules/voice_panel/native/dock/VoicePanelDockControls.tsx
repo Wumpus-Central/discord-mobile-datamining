@@ -7,7 +7,7 @@ import IconButton from "../../../../design/components/Button/native/IconButton.n
 import _modDef9195 from "../../../../../_runtime/metro/09195__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
-import _modDef13800 from "../../../../../_runtime/metro/13800__.js";
+import _modDef13801 from "../../../../../_runtime/metro/13801__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import SoundboardNewSoundsBadgeMobileExperiment from "../../../soundboard/native/SoundboardNewSoundsBadgeMobileExperiment.tsx";
 import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
@@ -126,7 +126,7 @@ function DockSoundboardButton(disabled) {
     const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
   } else {
-    tmp5Result = _modDef13800;
+    tmp5Result = _modDef13801;
   }
   obj3.icon = tmp5Result;
   obj3.onPress = onPress;

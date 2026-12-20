@@ -161,9 +161,9 @@ export default function DisconnectCancelButton(props) {
     }
   }, items4);
   if (first === constants.ACTIVITY) {
-    PhoneHangUpIcon = tmp8(14109).DoorExitIcon;
+    PhoneHangUpIcon = tmp8(14110).DoorExitIcon;
   } else if (first === constants.STREAM) {
-    PhoneHangUpIcon = tmp8(20449).ScreenXIcon;
+    PhoneHangUpIcon = tmp8(20451).ScreenXIcon;
   } else {
     PhoneHangUpIcon = tmp8(9194).PhoneHangUpIcon;
   }

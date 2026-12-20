@@ -378,16 +378,16 @@ export default function QuestBottomSheetFooter(quest) {
     items,
   );
   const obj4 = quest(9812);
-  const hasWatchVideoOnMobileTasks = quest(17536).useHasWatchVideoOnMobileTasks(quest.config);
-  const obj5 = quest(17536);
-  const mobileActivityQuest = quest(17536).useMobileActivityQuest(quest);
+  const hasWatchVideoOnMobileTasks = quest(17539).useHasWatchVideoOnMobileTasks(quest.config);
+  const obj5 = quest(17539);
+  const mobileActivityQuest = quest(17539).useMobileActivityQuest(quest);
   ({ isMobileActivityQuest, launchMobileActivity, questApplication } = mobileActivityQuest);
-  const obj6 = quest(17536);
-  const primaryCtaCopy = quest(14838).usePrimaryCtaCopy({ quest, application: questApplication });
-  const obj7 = quest(14838);
+  const obj6 = quest(17539);
+  const primaryCtaCopy = quest(14839).usePrimaryCtaCopy({ quest, application: questApplication });
+  const obj7 = quest(14839);
   const userStatus = quest.userStatus;
   let completedAt;
-  const obj8 = quest(17578);
+  const obj8 = quest(17581);
   const obj9 = { questId: quest.id, sourceQuestContent, launchMobileActivity };
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
@@ -397,23 +397,23 @@ export default function QuestBottomSheetFooter(quest) {
   if (userStatus2 != null) {
     claimedAt = userStatus2.claimedAt;
   }
-  const mobileActivityPressHandler = quest(17578).useMobileActivityPressHandler({
+  const mobileActivityPressHandler = quest(17581).useMobileActivityPressHandler({
     questId: quest.id,
     sourceQuestContent,
     launchMobileActivity,
   });
   const tmp11 = null != completedAt;
   const isQuestAccessSuspended = quest(9812).useIsQuestAccessSuspended();
-  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17570) };
+  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17573) };
   let tmp40Result6 = null;
-  if (step !== quest(17572).QuestBottomSheetStep.TASK_SELECT) {
+  if (step !== quest(17575).QuestBottomSheetStep.TASK_SELECT) {
     const obj11 = { onLayout: quest.onLayout, ctaButton: null, backButton: null, style: null, withSafeArea: null };
-    if (tmp2(17572).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
+    if (tmp2(17575).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
       const obj12 = { onPress: onConnectConsoleNext, disabled: 0 === memo.length };
       let tmp40Result = closure_10(NextButton, obj12);
     } else {
       tmp40Result = null;
-      if (tmp2(17572).QuestBottomSheetStep.TASK_STATUS === step) {
+      if (tmp2(17575).QuestBottomSheetStep.TASK_STATUS === step) {
         if (tmp11) {
           const obj13 = {
             questId: quest.id,

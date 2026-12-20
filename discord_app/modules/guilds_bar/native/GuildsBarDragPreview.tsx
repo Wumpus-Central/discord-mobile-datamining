@@ -184,9 +184,9 @@ function PreviewItem(overState) {
           id: -1,
           parentId: "formatToPlainString",
           name: "t",
-          color: "size",
-          expanded: true,
-          children: true,
+          color: "apply",
+          expanded: null,
+          children: null,
         };
         items = [tmp2];
         element.children = items;
@@ -398,7 +398,7 @@ function AnimatedItemPreview(cleanUp) {
     };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(18956), obj5);
+    let tmp22Result = tmp22(tmp4(18959), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
@@ -406,14 +406,14 @@ function AnimatedItemPreview(cleanUp) {
       tmp25 = transitionState === tmp2(5332).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(18977), obj6);
-    const tmp4Result = tmp4(18977);
+    tmp22Result = tmp22(tmp4(18980), obj6);
+    const tmp4Result = tmp4(18980);
   }
   obj4.children = tmp22Result;
   return jsx(_modDef1661.View, obj4);
 }
 let GuildsNodeType = fn(6164).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(18945).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(18948).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
 let createStyles = fn(5299);
 let closure_8 = createStyles.createStyles({
@@ -507,10 +507,10 @@ export default noop.memo(function GuildsBarDragPreview() {
             dropPosition: "Button",
             gestureState: true,
             scrollPosition: "/assets/images/platforms",
-            dragRegion: 255,
-            windowSize: 255,
+            dragRegion: 24,
+            windowSize: 24,
             dropComplete: null,
-            listInsets: "353a91a70e129c6496d346cd0dd42f3d",
+            listInsets: "07d32c275cec4eea23627ed6a4c37375",
           };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;

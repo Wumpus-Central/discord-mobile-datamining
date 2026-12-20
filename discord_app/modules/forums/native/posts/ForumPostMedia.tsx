@@ -83,9 +83,9 @@ function ForumPostMedia(obscureReason) {
   if (obscureReason.isMediaPost) {
     const obj2 = {};
     const merged = Object.assign(obscureReason);
-    let tmp6Result = closure_9(ref(12778), obj2);
+    let tmp6Result = closure_9(ref(12779), obj2);
     let tmp12 = closure_9;
-    const tmp19 = ref(12778);
+    const tmp19 = ref(12779);
   } else {
     if (tmp3Result.isAndroid()) {
       const obj3 = {};

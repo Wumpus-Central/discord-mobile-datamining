@@ -164,7 +164,7 @@ function InitialPinsScreen(searchContext) {
     ItemSeparatorComponent: null,
   });
 }
-const FetchState = fn(12404).FetchState;
+const FetchState = fn(12406).FetchState;
 const SearchConstants = fn(9188);
 ({
   MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_8,

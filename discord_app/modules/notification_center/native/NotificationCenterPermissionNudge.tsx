@@ -38,12 +38,12 @@ function NotificationCenterBannerImpl(onDismiss) {
   const intl3 = onDismiss(1114).intl;
   obj9.text = intl3.string(onDismiss(1114).t.a4bgO0);
   obj9.onPress = function handlePress() {
-    const pushNotificationPermission = onDismiss(13669).requestPushNotificationPermission(
+    const pushNotificationPermission = onDismiss(13670).requestPushNotificationPermission(
       constants2.ALLOW_TO_REQUEST,
       constants3.NOTIFICATION_CENTER,
       closure_1_8,
     );
-    const obj = onDismiss(13669);
+    const obj = onDismiss(13670);
     AnalyticsUtilsDefault.track(constants.CONTEXTUAL_REMINDER_ACTION, {
       action: constants4.ACCEPT,
       prompt_type: constants5.NOTIFICATION_CENTER_BANNER,
@@ -78,8 +78,8 @@ const noop = fn(19);
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, NOOP: closure_8 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
-const NotificationPermissionConstants = fn(13668);
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const NotificationPermissionConstants = fn(13669);
 ({
   EventActionType: closure_10,
   EventActionLocation: closure_11,

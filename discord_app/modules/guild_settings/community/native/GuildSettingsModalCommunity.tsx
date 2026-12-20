@@ -15,7 +15,7 @@ import GuildSettingsStore from "../../GuildSettingsStore.tsx";
 
 require = fn;
 let closure_6 = fn(5230).GUILD_SELECTABLE_CHANNELS_KEY;
-const calculateLocaleOptions = fn(19243).calculateLocaleOptions;
+const calculateLocaleOptions = fn(19246).calculateLocaleOptions;
 const Constants = fn(1071);
 ({
   ChannelTypes: closure_12,

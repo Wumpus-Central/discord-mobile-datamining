@@ -4,11 +4,11 @@ import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import NotificationPermissionUtil from "../../NotificationPermissionUtil.tsx";
-import _modDef20675 from "../../../../../../_runtime/metro/20675__.js";
+import _modDef20677 from "../../../../../../_runtime/metro/20677__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const EventActionType = fn(13668).EventActionType;
+const EventActionType = fn(13669).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -38,15 +38,15 @@ export default function NotificationReactivationActionSheet(location) {
     AnalyticsUtilsDefault.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, {
       action_type: EventActionType.SKIP_STEP,
       action_location: _location,
-      permission_granted: "t",
+      permission_granted: "apply",
     });
-    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" };
+    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "apply" };
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items1);
   let obj = { illustration: null, title: null, description: null, actions: null };
   let obj2 = {
     style: tmp.image,
-    source: _modDef20675,
+    source: _modDef20677,
     resizeMode: "contain",
     accessible: false,
     importantForAccessibility: "no-hide-descendants",

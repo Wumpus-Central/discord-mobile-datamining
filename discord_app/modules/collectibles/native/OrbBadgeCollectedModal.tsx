@@ -25,7 +25,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   }, items2);
   if (stateFromStores) {
     const obj3 = { source: null, style: null };
-    const obj4 = { uri: onPressViewBadge(14850) };
+    const obj4 = { uri: onPressViewBadge(14851) };
     obj3.source = obj4;
     obj3.style = tmp.background;
     let tmp9Result = closure_6(onPressViewBadge(6023), obj3);
@@ -42,9 +42,9 @@ function OrbBadgeCollectedRootScreen(modalKey) {
       pauseWhileAppInactive: true,
       paused: false,
     };
-    const obj6 = { uri: onPressViewBadge(14851) };
+    const obj6 = { uri: onPressViewBadge(14852) };
     obj5.source = obj6;
-    obj5.poster = onPressViewBadge(14850);
+    obj5.poster = onPressViewBadge(14851);
     obj5.style = tmp.background;
     tmp9Result = closure_6(tmp2(9026).VideoComponent, obj5);
     tmp12 = onPressViewBadge;

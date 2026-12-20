@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/ExperimentalBrowserTransferIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod19111 from "../../../../../../../_runtime/metro/19111__.js";
+import _mod19114 from "../../../../../../../_runtime/metro/19114__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalBrowserTransferIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19111, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19114, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

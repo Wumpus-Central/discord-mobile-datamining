@@ -180,6 +180,8 @@ function splitsCharacter(target, sum) {
   return false;
 }
 const set = new Set(["*", "_", "~", "`", "[", "]", "(", ")"]);
+const re1 =
+  /\[(?:[^[\]\n]|\[[^[\]\n]*\])+\]\([^\s)]+\)|<conjure:\/\/[A-Za-z0-9][^\s`>)]*>|conjure:\/\/[A-Za-z0-9](?:[^\s<>()[\]`"']*[^\s<>()[\]`"'.,!?;:])?/g;
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureStreamReveal.tsx");
 
 export const REVEAL_MIN_CHARS_PER_SECOND = 160;
@@ -213,6 +215,44 @@ export function wholeCharacterBoundary(target, sum) {
     }
   }
   return tmp;
+}
+export function wholeMarkdownLinkBoundary(arr, arg1) {
+  if (arg1 > 0) {
+    if (arg1 < arr.length) {
+      const _Math = Math;
+      const bound = Math.max(0, arg1 - 200);
+      const _Math2 = Math;
+      const substr = arr.slice(bound, Math.min(arr.length, arg1 + 200));
+      if (-1 === substr.indexOf("[")) {
+        if (-1 === substr.indexOf("conjure://")) {
+          return arg1;
+        }
+      }
+      const diff = arg1 - bound;
+      re1.lastIndex = 0;
+      let match = re1.exec(substr);
+      if (null != match) {
+        const index = match.index;
+        const sum = index + match[0].length;
+        while (index < diff) {
+          if (diff < sum) {
+            if (sum - index <= 200) {
+              return bound + sum;
+            }
+          }
+          match = re1.exec(substr);
+          if (null != match) {
+            continue;
+          } else {
+            break;
+          }
+          break;
+        }
+      }
+      return arg1;
+    }
+  }
+  return arg1;
 }
 export function safeRevealBoundary(str, arg1, arg2) {
   if (arg2 >= str.length) {
@@ -348,23 +388,63 @@ export function nextRevealLength(target) {
       }
       tmp9 = tmp3;
     }
-    let tmp10 = tmp9;
-    if (tmp9 < target.length) {
-      tmp10 = tmp9;
-      if (tmp9 - tmp9 < 32) {
-        let tmp12 = tmp9;
-        tmp10 = tmp9;
-        if (splitsCharacter(target, tmp9)) {
-          const sum = tmp12 + 1;
-          tmp10 = sum;
-          while (sum < target.length) {
-            tmp10 = sum;
-            if (sum - tmp9 >= 32) {
+    let sum1 = tmp9;
+    if (tmp9 > 0) {
+      sum1 = tmp9;
+      if (tmp9 < target.length) {
+        const _Math7 = Math;
+        const bound3 = Math.max(0, tmp9 - 200);
+        const _Math8 = Math;
+        const substr = target.slice(bound3, Math.min(target.length, tmp9 + 200));
+        if (-1 !== substr.indexOf("[")) {
+          const diff2 = tmp9 - bound3;
+          re1.lastIndex = 0;
+          let match = re1.exec(substr);
+          sum1 = tmp9;
+          if (null != match) {
+            const index = match.index;
+            const sum = index + match[0].length;
+            sum1 = tmp9;
+            while (index < diff2) {
+              if (diff2 < sum) {
+                if (sum - index <= 200) {
+                  sum1 = bound3 + sum;
+                  break;
+                }
+                break;
+              }
+              match = re1.exec(substr);
+              sum1 = tmp9;
+              if (null != match) {
+                continue;
+              } else {
+                break;
+              }
+              break;
+            }
+          }
+        } else {
+          sum1 = tmp9;
+        }
+      }
+    }
+    let tmp17 = sum1;
+    if (sum1 < target.length) {
+      tmp17 = sum1;
+      if (sum1 - sum1 < 32) {
+        let tmp19 = sum1;
+        tmp17 = sum1;
+        if (splitsCharacter(target, sum1)) {
+          const sum2 = tmp19 + 1;
+          tmp17 = sum2;
+          while (sum2 < target.length) {
+            tmp17 = sum2;
+            if (sum2 - sum1 >= 32) {
               break;
             } else {
-              tmp12 = sum;
-              tmp10 = sum;
-              if (!splitsCharacter(target, sum)) {
+              tmp19 = sum2;
+              tmp17 = sum2;
+              if (!splitsCharacter(target, sum2)) {
                 break;
               }
             }
@@ -372,6 +452,6 @@ export function nextRevealLength(target) {
         }
       }
     }
-    return tmp10;
+    return tmp17;
   }
 }

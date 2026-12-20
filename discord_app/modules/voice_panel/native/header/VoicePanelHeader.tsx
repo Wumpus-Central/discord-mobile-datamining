@@ -9,7 +9,7 @@ import useChannelName from "../../../channel/useChannelName.tsx";
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs.tsx";
-import _modDef13256 from "../../../../../_runtime/metro/13256__.js";
+import _modDef13257 from "../../../../../_runtime/metro/13257__.js";
 import StageMusicActionCreators from "../../../stage_channels/StageMusicActionCreators.tsx";
 import useMyCurrentStageChannelRoleDefault from "../../../stage_channels/useMyCurrentStageChannelRole.tsx";
 import useIsConnectedToVoiceChannelDefault from "../hooks/useIsConnectedToVoiceChannel.tsx";
@@ -39,15 +39,15 @@ require = fn;
 function MusicMuteButton(channelId) {
   channelId = channelId.channelId;
   let stateFromStores;
-  const tmp3 = stateFromStores(14772)(channelId);
+  const tmp3 = stateFromStores(14773)(channelId);
   if (tmp3 != null) {
     const speaker = tmp3.speaker;
   }
   items = [StageMusicStore];
   stateFromStores = channelId(504).useStateFromStores(items, () => muted.isMuted());
   const obj = channelId(504);
-  const showStageMusicMuteButton = channelId(14643).useShowStageMusicMuteButton(channelId);
-  const obj2 = channelId(14643);
+  const showStageMusicMuteButton = channelId(14644).useShowStageMusicMuteButton(channelId);
+  const obj2 = channelId(14644);
   const items1 = [ChannelStore];
   const items2 = [channelId];
   const stateFromStores1 = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId), items2);
@@ -67,13 +67,13 @@ function MusicMuteButton(channelId) {
     }
     const obj4 = {
       accessibilityLabel: stringResult,
-      icon: tmp(stateFromStores ? 14647 : 8736),
+      icon: tmp(stateFromStores ? 14648 : 8736),
       onPress() {
         return StageMusicActionCreators.updateStageMusicMuted(!stateFromStores);
       },
     };
-    closure_24(tmp(20303), obj4);
-    const tmpResult = tmp(20303);
+    closure_24(tmp(20305), obj4);
+    const tmpResult = tmp(20305);
   }
   return tmp10;
 }
@@ -858,7 +858,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   if (channelType !== require("ChannelTypes").ChannelTypes.GUILD_STAGE_VOICE) {
     flag =
       obj4.useConfig({ location: "VoicePanelHeader" }).treatment ===
-      tmp5(20346).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
+      tmp5(20348).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
   }
   const tmp5Result21 = require("../../../../../_runtime/metro/01661__.js");
   let canInviteMembers = require("useCanInviteMembers").useCanInviteMembers(channelId);
@@ -1011,8 +1011,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
     tmp108Result = null;
     if (!isDockEnabled) {
       const obj10 = { baseColor: tmp2(575).colors.BLACK, minHeight: 0 };
-      tmp108Result = closure_24(tmp2(19293), obj10);
-      const tmp2Result7 = tmp2(19293);
+      tmp108Result = closure_24(tmp2(19296), obj10);
+      const tmp2Result7 = tmp2(19296);
     }
   }
   items28[1] = tmp108Result;
@@ -1020,7 +1020,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   let tmp108Result7 = null;
   if (tmp13 === ParticipantTypes.USER) {
     const obj12 = { isHeaderHidden: derivedValue2 };
-    tmp108Result7 = closure_24(tmp2(20349), obj12);
+    tmp108Result7 = closure_24(tmp2(20351), obj12);
   }
   const items29 = [tmp108Result7];
   const obj13 = { style: null, animatedProps, children: null };
@@ -1030,7 +1030,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   const tmp5Result28 = require("useIsSecureFramesVerified");
   const obj15 = { icon: null, accessibilityLabel: null, onPress: null, style: null };
   const tmp2Result8 = NativeViewDefault;
-  obj15.icon = _modDef13256;
+  obj15.icon = _modDef13257;
   obj15.accessibilityLabel = stringResult;
   obj15.onPress = tmp93;
   obj15.style = memo;
@@ -1043,7 +1043,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
     tmp108Result8 = null;
     if (flag2) {
       const obj17 = { size: "xs", color: tmp2(575).colors.TEXT_SUBTLE, style: tmp.shieldIconMargin };
-      tmp108Result8 = closure_24(tmp5(14905).ShieldLockIcon, obj17);
+      tmp108Result8 = closure_24(tmp5(14906).ShieldLockIcon, obj17);
     }
   }
   items32[1] = tmp108Result8;
@@ -1063,7 +1063,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   let tmp108Result10 = null;
   if (null != stateFromStores) {
     const obj20 = { channel: stateFromStores, inCall: tmp108Result12 };
-    tmp108Result10 = closure_24(tmp2(20361), obj20);
+    tmp108Result10 = closure_24(tmp2(20363), obj20);
   }
   items34[3] = tmp108Result10;
   if (canInviteMembers) {
@@ -1072,15 +1072,15 @@ export default noop.memo(function VoicePanelHeader(layout) {
     const obj22 = { channelName: stateFromStores1 };
     obj21.accessibilityLabel = intl3.formatToPlainString(tmp5(1114).t["dHHb/2"], obj22);
     obj21.onPress = inviteMembersCallback;
-    canInviteMembers = closure_24(tmp2(20303), obj21);
-    const tmp2Result11 = tmp2(20303);
+    canInviteMembers = closure_24(tmp2(20305), obj21);
+    const tmp2Result11 = tmp2(20305);
   }
   items34[4] = canInviteMembers;
   let tmp108Result11 = null;
   if (null != stateFromStores2) {
-    const obj23 = { icon: tmp2(20363), onPress: callback1, accessibilityLabel: stateFromStores2 };
-    tmp108Result11 = closure_24(tmp2(20303), obj23);
-    const tmp2Result12 = tmp2(20303);
+    const obj23 = { icon: tmp2(20365), onPress: callback1, accessibilityLabel: stateFromStores2 };
+    tmp108Result11 = closure_24(tmp2(20305), obj23);
+    const tmp2Result12 = tmp2(20305);
   }
   items34[5] = tmp108Result11;
   if (tmp108Result12) {
@@ -1088,7 +1088,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   }
   if (tmp108Result12) {
     const obj24 = { channelId };
-    tmp108Result12 = closure_24(tmp2(20364), obj24);
+    tmp108Result12 = closure_24(tmp2(20366), obj24);
   }
   items34[6] = tmp108Result12;
   obj18.children = items34;

@@ -75,8 +75,8 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(14613).terminate();
-        const obj = closure_1_1(14613);
+        closure_1_1(14614).terminate();
+        const obj = closure_1_1(14614);
         closure_1_1(10017).setHidden(false);
         const obj2 = closure_1_1(10017);
         if (!obj3.isModalOpen(closure_1_31)) {

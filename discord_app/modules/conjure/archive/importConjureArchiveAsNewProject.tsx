@@ -29,7 +29,7 @@ export default function importConjureArchiveAsNewProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -76,7 +76,7 @@ export default function importConjureArchiveAsNewProject(arg0) {
             } else {
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c6 = 3;

@@ -235,7 +235,7 @@ export default function QuestServerBlock(profile) {
   dependencyMap = undefined;
   items = [profile];
   const memo = noop.useMemo(() => GuildRecordUtils.fromGuildProfile(profile), items);
-  const QuestJoinServerBannerExperiment = profile(17615).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17618).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({
     location: "quest_join_server_mobile_sheet",
   }).showBanner;

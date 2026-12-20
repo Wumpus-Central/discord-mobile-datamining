@@ -144,7 +144,7 @@ class ThemedNotifications {
 }
 const View = fn(17).View;
 const YouBarNavigatorScreens = fn(10520).YouBarNavigatorScreens;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5299);
@@ -208,7 +208,7 @@ let closure_11 = noop.memo(function HeaderInner(nestedInLaunchPad) {
     const intl = tmp11(1114).intl;
     obj3.accessibilityLabel = intl.string(tmp11(1114).t["13/7kX"]);
     obj3.onPress = goBack;
-    obj3.children = closure_7(tmp11(16912).LeftBackIconWithBadge, {});
+    obj3.children = closure_7(tmp11(16915).LeftBackIconWithBadge, {});
     const items1 = [closure_7(tmp11(6933).PressableOpacity, obj3), ,];
     const obj4 = {
       color: "mobile-text-heading-primary",

@@ -38,7 +38,7 @@ function QuestActivityUnenrolledModalInner(quest) {
   const obj5 = quest(9826);
   const questTaskDetails = quest(9812).useQuestTaskDetails(quest);
   let obj6 = quest(9812);
-  const obj7 = quest(14838);
+  const obj7 = quest(14839);
   const items1 = [getOrFetchApplication];
   const questsInstructionsToWinReward = obj7.useQuestsInstructionsToWinReward({
     quest,
@@ -68,7 +68,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           } else {
             v1(5875).pop();
             dependencyMap = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           dependencyMap = tmp;
@@ -123,7 +123,7 @@ function QuestActivityUnenrolledModalInner(quest) {
   const obj9 = quest(5333);
   const isQuestAccessSuspended = quest(9812).useIsQuestAccessSuspended();
   const obj10 = quest(9812);
-  trackQuestContentClickedWithImpression = quest(17488).useTrackQuestContentClickedWithImpression();
+  trackQuestContentClickedWithImpression = quest(17491).useTrackQuestContentClickedWithImpression();
   const items3 = [quest.id, trackQuestContentClickedWithImpression];
   const callback1 = noop.useCallback(() => {
     trackQuestContentClickedWithImpression({
@@ -148,7 +148,7 @@ function QuestActivityUnenrolledModalInner(quest) {
   const items4 = [tmp18Result];
   const obj18 = { style: tmp4.rewardTileContainer, children: null };
   const size = { quest, height: 87, width: 87, style: tmp4.questRewardTile };
-  obj18.children = closure_11(checked(14834), size);
+  obj18.children = closure_11(checked(14835), size);
   items4[1] = closure_11(closure_7, obj18);
   obj15.children = items4;
   obj14.children = closure_12(closure_7, obj15);
@@ -393,7 +393,7 @@ export default function QuestActivityUnenrolledModal(questId) {
     };
     obj2[constants.MAIN] = obj3;
     const obj4 = { screens: obj2, initialRouteName: constants.MAIN };
-    return closure_11(tmp(12462).Modal, obj4);
+    return closure_11(tmp(12464).Modal, obj4);
   }
   let obj = questId(504);
   tmp = questId;

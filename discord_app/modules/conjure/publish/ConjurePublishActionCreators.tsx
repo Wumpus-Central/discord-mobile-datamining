@@ -33,7 +33,7 @@ let closure_11 = async function _unpublishProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -127,7 +127,7 @@ let closure_12 = async function _unpublishLiveApp(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -238,7 +238,7 @@ let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -413,7 +413,7 @@ let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
             return obj;
           }
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp96) {
         c6 = tmp;
@@ -450,7 +450,7 @@ let closure_15 = async function _refreshPublishedApplication() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -520,7 +520,7 @@ let closure_15 = async function _refreshPublishedApplication() {
             })(closure_131_3);
           }
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp29) {
         c6 = tmp;

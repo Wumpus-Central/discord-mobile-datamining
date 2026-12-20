@@ -42,8 +42,8 @@ const require = globalThis.__r;
 const util = LeftBackIconWithBadge(1114);
 const Pressables = LeftBackIconWithBadge(6933);
 const XSmallIcon = LeftBackIconWithBadge(7008);
-const BackIconWithBadge = LeftBackIconWithBadge(16912);
-const notifications_Notifications = LeftBackIconWithBadge(19167);
+const BackIconWithBadge = LeftBackIconWithBadge(16915);
+const notifications_Notifications = LeftBackIconWithBadge(19170);
 require = fn;
 function SettingsButton() {
   return gesture(IconButton.IconButton, {
@@ -185,7 +185,7 @@ function ICYMI(inNestedNavigator) {
       hasOpenedEnoughTimesResult = ICYMIStore.hasOpenedEnoughTimes();
     }
     if (hasOpenedEnoughTimesResult) {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19241, dependencyMap.paths), "ICYMIFeedbackSheet", {});
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19244, dependencyMap.paths), "ICYMIFeedbackSheet", {});
     }
   }, items6);
   const ref = handleOnRefresh.useRef(null);
@@ -421,8 +421,8 @@ function keyExtractor(id) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, RefreshControl: closure_6 } = get_ActivityIndicator);
-let closure_12 = fn(19217).NUM_GUILDS_EXTENDED_ONBOARDING;
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+let closure_12 = fn(19220).NUM_GUILDS_EXTENDED_ONBOARDING;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
 const createStyles = fn(5299);
@@ -438,7 +438,7 @@ let closure_17 = createStyles.createStyles((paddingTop) => {
   };
   return obj;
 });
-const createICYMIStyles = fn(19218);
+const createICYMIStyles = fn(19221);
 let closure_18 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = {
     container: { flex: 1, flexShrink: 1, flexGrow: 1 },

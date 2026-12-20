@@ -181,7 +181,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -205,7 +205,7 @@ function ActivityInfo(activity) {
                   analyticsLocations: num3,
                 };
                 v3 = num3;
-                const obj7 = { value: v3(14562).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14563).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
@@ -260,7 +260,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6778);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20387), obj10);
+    obj9.children = closure_25(tmp2(20389), obj10);
     const items7 = [closure_25(tmp2(6778), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6778);
@@ -566,7 +566,7 @@ const MODE_CHANGE_PHYSICS = fn(11954).MODE_CHANGE_PHYSICS;
 const EDGE_GUTTER = fn(11957).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(16035).VoiceChannelWarningSurfaces;
+const constants4 = fn(16038).VoiceChannelWarningSurfaces;
 const Features = fn(5503).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
@@ -861,7 +861,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
   const context = noop.useContext(guildId(11953));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(19163)(channelId);
+  const tmp2 = guildId(19166)(channelId);
   dependencyMap = tmp2;
   items = [
     SortedVoiceStateStore,
@@ -911,7 +911,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       }
     },
     items1,
-    channelId(20402).areVoicePanelPreJoinContentPropsEqual,
+    channelId(20404).areVoicePanelPreJoinContentPropsEqual,
   );
   return closure_25(channelId(5332).TransitionItem, { item: stateFromStores, renderItem });
 });

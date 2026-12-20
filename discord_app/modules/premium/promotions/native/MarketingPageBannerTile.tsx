@@ -110,11 +110,11 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14265).useFormatStringWithCommonPremiumParams(
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14266).useFormatStringWithCommonPremiumParams(
     bannerFields.body,
   );
-  const tmp4Result = helpArticleLinkProps(14265);
-  helpArticleLinkProps = helpArticleLinkProps(14265).getHelpArticleLinkProps(
+  const tmp4Result = helpArticleLinkProps(14266);
+  helpArticleLinkProps = helpArticleLinkProps(14266).getHelpArticleLinkProps(
     bannerFields.helpArticle,
     bannerFields.helpArticleId,
   );

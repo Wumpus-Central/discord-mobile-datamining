@@ -65,7 +65,7 @@ export function TwoWayLinkPreConnect(platformType) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ export function TwoWayLinkPreConnect(platformType) {
               return obj7;
             } else {
               c5 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
             const obj3 = tmp3(tmp56[12]);
           } else if (arg0 === 1) {
@@ -146,7 +146,7 @@ export function TwoWayLinkPreConnect(platformType) {
             c3 = 0;
             if (!closure_129_7.current) {
               c5 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } else {
               let tmp12 = tmp3(tmp56[13]);
               let getCallbackParamsFromURL = tmp12.openURL;

@@ -98,15 +98,15 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 export default function FamilyCenterActivitySection(displayType) {
   displayType = displayType.displayType;
   let loadMoreButton = closure_13();
-  const actionsForDisplayType = displayType(17278).useActionsForDisplayType(displayType);
-  const obj = displayType(17278);
-  const actionTotalsForDisplayType = displayType(17278).useActionTotalsForDisplayType(displayType);
+  const actionsForDisplayType = displayType(17281).useActionsForDisplayType(displayType);
+  const obj = displayType(17281);
+  const actionTotalsForDisplayType = displayType(17281).useActionTotalsForDisplayType(displayType);
   const callback = noop.useCallback(() => {
     const intl = displayType(1114).intl;
     displayType(6017).presentFailedToast(intl.string(loadMore(2870).Wu8BK2));
   }, []);
-  const obj2 = displayType(17278);
-  const familyCenterActions = displayType(12910).useFamilyCenterActions({ onError: callback });
+  const obj2 = displayType(17281);
+  const familyCenterActions = displayType(12911).useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const tmp7 = _slicedToArray(noop.useState(closure_7), 2);
   dependencyMap = tmp7[1];
@@ -124,7 +124,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const obj6 = { displayType };
     const items1 = [
       closure_9(FamilyCenterActivitySectionHeader, obj6),
-      substr.map((action) => closure_1_9(loadMore(17284), { action }, action.event_id)),
+      substr.map((action) => closure_1_9(loadMore(17287), { action }, action.event_id)),
     ];
     if (substr.length >= actionTotalsForDisplayType) {
       items1[2] = null;
@@ -160,5 +160,5 @@ export default function FamilyCenterActivitySection(displayType) {
       closure_9(closure_6, obj7);
     }
   }
-  const obj3 = displayType(12910);
+  const obj3 = displayType(12911);
 }

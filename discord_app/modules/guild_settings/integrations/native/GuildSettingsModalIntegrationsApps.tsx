@@ -46,10 +46,10 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
     children: apps.map((integrationId) => {
       closure_0 = integrationId;
       ({ application, integration } = integrationId);
-      const integrationHasBotResult = guildId(20839).integrationHasBot(application, integration);
+      const integrationHasBotResult = guildId(20841).integrationHasBot(application, integration);
       const hasItem = set.has(application.id);
-      const obj = guildId(20839);
-      const result = guildId(20839).integrationHasCommands(application, integration, closure_2);
+      const obj = guildId(20841);
+      const result = guildId(20841).integrationHasCommands(application, integration, closure_2);
       let tmp6;
       if (closure_5 != null) {
         tmp6 = closure_5(application);
@@ -63,15 +63,15 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
         const obj5 = { variant, color, lineClamp: 1, style: name.name, children: application.name };
         items = [closure_1_4(guildId(5827).Text, obj5)];
         const obj6 = { size: "xs", color: apps(575).colors.ICON_SUBTLE };
-        items[1] = closure_1_4(guildId(17691).TicketIcon, obj6);
+        items[1] = closure_1_4(guildId(17694).TicketIcon, obj6);
         obj4.children = items;
         name = closure_1_5(guildId(5826).Stack, obj4);
       } else {
         name = application.name;
       }
       const obj7 = { label: name, subLabel: null, icon: null, trailing: null, arrow: true, onPress: null };
-      const obj2 = guildId(20839);
-      obj7.subLabel = guildId(20839).getIntegrationAddedLabel(integration);
+      const obj2 = guildId(20841);
+      obj7.subLabel = guildId(20841).getIntegrationAddedLabel(integration);
       obj7.icon = tmp6;
       if (!integrationHasBotResult) {
         obj7.trailing = tmp16Result;
@@ -84,23 +84,23 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       let tmp9Result = null;
       if (integrationHasBotResult) {
         const obj9 = { size: "sm", color: apps(575).colors.ICON_SUBTLE };
-        tmp9Result = closure_1_4(guildId(12442).RobotIcon, obj9);
+        tmp9Result = closure_1_4(guildId(12444).RobotIcon, obj9);
       }
       const items1 = [tmp9Result, ,];
       let tmp9Result3 = null;
       if (hasItem) {
         const obj10 = { size: "sm", color: apps(575).colors.ICON_SUBTLE };
-        tmp9Result3 = closure_1_4(guildId(19916).WebhookIcon, obj10);
+        tmp9Result3 = closure_1_4(guildId(19918).WebhookIcon, obj10);
       }
       items1[1] = tmp9Result3;
       let tmp9Result4 = null;
       if (result) {
         const obj11 = { size: "sm", color: apps(575).colors.ICON_SUBTLE };
-        tmp9Result4 = closure_1_4(guildId(12538).SlashBoxIcon, obj11);
+        tmp9Result4 = closure_1_4(guildId(12540).SlashBoxIcon, obj11);
       }
       items1[2] = tmp9Result4;
       obj8.children = items1;
-      const tmpResult = guildId(20839);
+      const tmpResult = guildId(20841);
       tmp16Result = closure_1_5(guildId(5826).Stack, obj8);
     }),
   });

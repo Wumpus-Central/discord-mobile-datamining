@@ -133,7 +133,7 @@ function YouBarAnimatedBackground(arg0) {
   return timestampProducer(_modDef1661.View, obj3);
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17545);
+const YouBarConstants = fn(17548);
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const jsxProd = fn(21);

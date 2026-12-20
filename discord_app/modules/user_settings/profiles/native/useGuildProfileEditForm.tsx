@@ -137,7 +137,7 @@ export default function useGuildProfileEditForm() {
             const obj = { value, done: true };
             return obj;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -247,7 +247,7 @@ export default function useGuildProfileEditForm() {
                   }
                 }
                 c6 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else if (1 === tmp6) {
               if (arg0 === 1) {
@@ -281,9 +281,9 @@ export default function useGuildProfileEditForm() {
                     items = [constants.DISPLAY_NAME_STYLE];
                     obj17.perks = items;
                     obj17.content = stateFromStores(6176).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
-                    obj17.contentSurface = stateFromStores(16903).HexagonCampaignContentSurface.GUILD_PROFILE;
-                    const result2 = stateFromStores(16903).trackHexagonCampaignPerkAction(obj17);
-                    const obj6 = stateFromStores(16903);
+                    obj17.contentSurface = stateFromStores(16906).HexagonCampaignContentSurface.GUILD_PROFILE;
+                    const result2 = stateFromStores(16906).trackHexagonCampaignPerkAction(obj17);
+                    const obj6 = stateFromStores(16906);
                   }
                 } else {
                   let avatar;
@@ -301,9 +301,9 @@ export default function useGuildProfileEditForm() {
                       const intl = stateFromStores(1114).intl;
                       stateFromStores = intl.string(stateFromStores(1114).t.s35OuK);
                     }
-                    const result3 = stateFromStores(16904).showGenericGuildProfileUpdateFailureToast(stateFromStores);
+                    const result3 = stateFromStores(16907).showGenericGuildProfileUpdateFailureToast(stateFromStores);
                     closure_131_4 = true;
-                    const obj19 = stateFromStores(16904);
+                    const obj19 = stateFromStores(16907);
                   }
                 }
                 let tmp61 = closure_131_3;
@@ -338,9 +338,9 @@ export default function useGuildProfileEditForm() {
                 firstFieldErrorMessage2 = aPIError1.getFirstFieldErrorMessage("banner");
                 if (null != firstFieldErrorMessage2) {
                   const result4 =
-                    stateFromStores(16904).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
+                    stateFromStores(16907).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
                   closure_131_4 = true;
-                  const obj2 = stateFromStores(16904);
+                  const obj2 = stateFromStores(16907);
                 }
               }
               let tmp24 = closure_131_3;
@@ -363,10 +363,10 @@ export default function useGuildProfileEditForm() {
             }
             if (!tmp82) {
               const intl2 = stateFromStores(1114).intl;
-              const result5 = stateFromStores(16904).showGenericGuildProfileUpdateFailureToast(
+              const result5 = stateFromStores(16907).showGenericGuildProfileUpdateFailureToast(
                 intl2.string(stateFromStores(1114).t.s35OuK),
               );
-              const obj11 = stateFromStores(16904);
+              const obj11 = stateFromStores(16907);
             }
             if (closure_131_3) {
               closure_132_13.delay();

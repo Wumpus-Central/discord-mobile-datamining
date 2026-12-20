@@ -8,9 +8,9 @@ import useThemeDefault from "../../../../../hooks/useTheme.tsx";
 import AppLauncherTypes from "../../../AppLauncherTypes.tsx";
 import AppLauncherNativeUtils from "../../AppLauncherNativeUtils.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
-import "module_13404";
+import "module_13405";
 import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_dark-3x.png.js";
-import "module_13406";
+import "module_13407";
 import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_light-3x.png.js";
 
 require = fn;

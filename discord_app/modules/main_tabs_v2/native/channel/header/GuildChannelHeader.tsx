@@ -146,7 +146,7 @@ const View = fn(17).View;
 const THREAD_CHANNEL_TYPES = fn(5154).THREAD_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_15, HelpdeskArticles: closure_16, StatusTypes: closure_17 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const size = fn(2);
@@ -168,7 +168,7 @@ export default noop.memo(function GuildChannelHeader(channelId) {
   const stateFromStores1 = channelId(guildId[17]).useStateFromStores(items1, () =>
     GatewayConnectionStore.isConnected(),
   );
-  let parentChannelId = screenIndex(guildId[31])(channelId);
+  let parentChannelId = screenIndex(guildId[33])(channelId);
   const obj4 = channelId(guildId[17]);
   const items2 = [ChannelStore];
   const stateFromStores2 = channelId(guildId[17]).useStateFromStores(items2, () => {
@@ -199,58 +199,46 @@ export default noop.memo(function GuildChannelHeader(channelId) {
   const obj5 = channelId(guildId[17]);
   const items3 = [GuildStore];
   const stateFromStores3 = channelId(guildId[17]).useStateFromStores(items3, () => GuildStore.getGuild(guildId));
-  let renderChannelIconResult = null;
-  if (null != stateFromStores) {
-    renderChannelIconResult = null;
-    if (!showCreateThread) {
-      renderChannelIconResult = tmp2(tmp3[18]).renderChannelIcon(stateFromStores, stateFromStores3);
-      const tmp2Result15 = tmp2(tmp3[18]);
-    }
-  }
   let type;
   if (stateFromStores != null) {
     type = stateFromStores.type;
   }
-  let tmp12 = type === constants.GUILD_APP && !showCreateThread;
-  if (tmp12) {
-    tmp12 = "channel-secondary-view-chat" !== screenIndex;
+  let tmp11 = type === constants.GUILD_APP && !showCreateThread;
+  if (tmp11) {
+    tmp11 = "channel-secondary-view-chat" !== screenIndex;
+  }
+  let renderChannelIconResult = null;
+  if (null != stateFromStores) {
+    renderChannelIconResult = null;
+    if (!showCreateThread) {
+      renderChannelIconResult = null;
+      if (!tmp11) {
+        renderChannelIconResult = tmp2(tmp3[18]).renderChannelIcon(stateFromStores, stateFromStores3);
+        const tmp2Result14 = tmp2(tmp3[18]);
+      }
+    }
   }
   const tmp2Result = channelId(guildId[17]);
-  let tmp13 = null;
-  if (tmp12) {
-    tmp13 = stateFromStores;
-  }
-  const appChannelApplication = channelId(guildId[32]).useAppChannelApplication(tmp13);
-  const tmp2Result16 = channelId(guildId[32]);
   let type1;
   if (stateFromStores != null) {
     type1 = stateFromStores.type;
   }
-  let tmp16 = null;
+  let tmp14 = null;
   if (type1 === constants.GUILD_APP) {
-    tmp16 = null;
+    tmp14 = null;
     if (!showCreateThread) {
-      tmp16 = stateFromStores;
+      tmp14 = stateFromStores;
     }
   }
-  isConjureChannelCandidate = channelId(guildId[33]).useIsConjureChannelCandidate(tmp16, "GuildChannelHeader");
-  let renderAppSubTitleResult;
-  if (tmp12) {
-    renderAppSubTitleResult = tmp2(tmp3[18]).renderAppSubTitle(
-      appChannelApplication,
-      null != stateFromStores.application_id,
-    );
-    const tmp2Result18 = tmp2(tmp3[18]);
-  }
+  isConjureChannelCandidate = channelId(guildId[34]).useIsConjureChannelCandidate(tmp14, "GuildChannelHeader");
   closure_129_0 = guildId;
-  const tmp19 = !pressable;
-  const tmp20 = !isGuildMemberCountVisible;
-  const tmp2Result17 = channelId(guildId[33]);
+  const tmp17 = !isGuildMemberCountVisible;
+  const tmp2Result15 = channelId(guildId[34]);
   const token = channelId(guildId[15]).useToken(tmp6(tmp3[16]).modules.mobile.CHANNEL_HEADER_ICON_SIZE);
-  const tmp2Result19 = channelId(guildId[15]);
+  const tmp2Result16 = channelId(guildId[15]);
   const items4 = [GatewayConnectionStore];
-  const tmp2Result20 = channelId(guildId[17]);
-  const tmp23 = computeVisibleChannelName({
+  const tmp2Result17 = channelId(guildId[17]);
+  const tmp20 = computeVisibleChannelName({
     channel: stateFromStores,
     guildId,
     showCreateThread,
@@ -263,34 +251,34 @@ export default noop.memo(function GuildChannelHeader(channelId) {
     isConnected: channelId(guildId[17]).useStateFromStores(items4, () => GatewayConnectionStore.isConnected()),
   };
   const shouldNSFWGateGuildResult = channelId(guildId[20]).shouldNSFWGateGuild(guildId);
-  let tmp25 = !shouldNSFWGateGuildResult;
+  let tmp22 = !shouldNSFWGateGuildResult;
   if (!shouldNSFWGateGuildResult) {
-    let tmp26 = showCreateThread;
+    let tmp23 = showCreateThread;
     if (!showCreateThread) {
       let isThreadResult;
       if (stateFromStores != null) {
         isThreadResult = stateFromStores.isThread();
       }
-      tmp26 = isThreadResult;
+      tmp23 = isThreadResult;
     }
-    tmp25 = tmp26;
+    tmp22 = tmp23;
   }
   const intl = tmp2(tmp3[21]).intl;
   const t = tmp2(tmp3[21]).t;
-  const tmp2Result21 = channelId(guildId[20]);
-  if (tmp25) {
+  const formatToPlainStringResult = intl.formatToPlainString(tmp22 ? t["OkzL+Q"] : t.UbNmGc, { channelName: tmp20 });
+  if (tmp22) {
     if (null != stateFromStores2) {
       let result = tmp2(tmp3[18]).renderParentChannelSubTitle(stateFromStores2);
-      const tmp2Result22 = tmp2(tmp3[18]);
+      const tmp2Result19 = tmp2(tmp3[18]);
     }
   }
-  const formatToPlainStringResult = intl.formatToPlainString(tmp25 ? t["OkzL+Q"] : t.UbNmGc, { channelName: tmp23 });
+  const tmp2Result18 = channelId(guildId[20]);
   const items5 = [GuildMemberCountStore];
   let num = channelId(guildId[17]).useStateFromStores(items5, () => GuildMemberCountStore.getMemberCount(channelId));
   if (num == null) {
     num = 0;
   }
-  const tmp2Result23 = channelId(guildId[17]);
+  const tmp2Result20 = channelId(guildId[17]);
   let id;
   if (stateFromStores != null) {
     id = stateFromStores.id;
@@ -300,159 +288,192 @@ export default noop.memo(function GuildChannelHeader(channelId) {
   if (stateFromStores != null) {
     isForumLikeChannelResult = stateFromStores.isForumLikeChannel();
   }
-  let tmp33 = !isForumLikeChannelResult;
+  let tmp30 = !isForumLikeChannelResult;
   if (!isForumLikeChannelResult) {
-    tmp33 = shouldChannelShowLoadingIndicator;
+    tmp30 = shouldChannelShowLoadingIndicator;
   }
-  const tmp2Result24 = channelId(guildId[23]);
-  let tmp34 = null;
+  const tmp2Result21 = channelId(guildId[23]);
+  let tmp31 = null;
   if (!showCreateThread) {
-    tmp34 = stateFromStores;
+    tmp31 = null;
+    if (!tmp11) {
+      tmp31 = stateFromStores;
+    }
   }
-  const tmp35 =
-    channelId(guildId[24]).useIsPinotChannelLabelVisible(tmp34, "mobile_channel_header_label") &&
-    null == renderAppSubTitleResult &&
-    !tmp33;
-  let tmp36 = !tmp20;
-  if (isGuildMemberCountVisible) {
-    tmp36 = !tmp35;
+  let isPinotChannelLabelVisible = channelId(guildId[24]).useIsPinotChannelLabelVisible(
+    tmp31,
+    "mobile_channel_header_label",
+  );
+  const tmp2Result22 = channelId(guildId[24]);
+  let tmp33 = null;
+  if (tmp11) {
+    tmp33 = stateFromStores;
   }
-  if (tmp36) {
-    tmp36 = num < 500;
-  }
-  if (tmp36) {
-    tmp36 = null != stateFromStores;
-  }
-  if (tmp36) {
-    tmp36 = !stateFromStores.isThread();
-  }
-  if (tmp36) {
-    const items6 = [,];
-    ({ GUILD_DIRECTORY: arr7[0], GUILD_FORUM: arr7[1] } = constants);
-    tmp36 = !items6.includes(stateFromStores.type);
-  }
-  if (tmp36) {
-    tmp36 = !showCreateThread;
-  }
-  if (tmp36) {
-    tmp36 = null == renderAppSubTitleResult;
-  }
-  if (null != renderAppSubTitleResult) {
-    const obj6 = {
+  const appChannelApplication = channelId(guildId[25]).useAppChannelApplication(tmp33);
+  if (tmp11) {
+    let name;
+    if (appChannelApplication != null) {
+      name = appChannelApplication.name;
+    }
+    let tmp49;
+    if (null != name) {
+      if (tmp6(tmp3[26])(name) !== tmp20) {
+        tmp49 = name;
+      }
+    }
+    const obj6 = { node: null, hasSubtitle: null, accessibilitySubtitle: null };
+    const obj7 = {
+      application: appChannelApplication,
+      title: tmp20,
       accessibleTitle: formatToPlainStringResult,
-      subtitle: renderAppSubTitleResult,
-      disableArrow: tmp19,
+      subtitle: tmp49,
+      disableArrow: tmp16,
+    };
+    obj6.node = closure_19(tmp2(tmp3[18]).AppChannelTitle, obj7);
+    obj6.hasSubtitle = null != tmp49;
+    obj6.accessibilitySubtitle = tmp49;
+    let obj11 = obj6;
+  } else {
+    if (isPinotChannelLabelVisible) {
+      isPinotChannelLabelVisible = !tmp30;
+    }
+    let tmp35 = !tmp17;
+    if (isGuildMemberCountVisible) {
+      tmp35 = !isPinotChannelLabelVisible;
+    }
+    if (tmp35) {
+      tmp35 = num < 500;
+    }
+    if (tmp35) {
+      tmp35 = null != stateFromStores;
+    }
+    if (tmp35) {
+      tmp35 = !stateFromStores.isThread();
+    }
+    if (tmp35) {
+      const items6 = [,];
+      ({ GUILD_DIRECTORY: arr7[0], GUILD_FORUM: arr7[1] } = constants);
+      tmp35 = !items6.includes(stateFromStores.type);
+    }
+    if (tmp35) {
+      tmp35 = !showCreateThread;
+    }
+    if (tmp30) {
+      let tmp36Result = closure_19(tmp2(tmp3[23]).ChannelHeaderLoadingIndicator, {});
+    } else {
+      let tmp38 = tmp35;
+      if (tmp35) {
+        const obj8 = { channel: stateFromStores, withSeparator: null != result };
+        tmp38 = closure_19(GuildChannelMemberCount, obj8);
+      }
+      const items7 = [tmp38, null != stateFromStores2 && result, ,];
+      let tmp41 = null;
+      if (isPinotChannelLabelVisible) {
+        tmp41 = null;
+        if (null != result) {
+          tmp41 = closure_19(tmp2(tmp3[27]).Text, {
+            variant: "body-sm/medium",
+            color: "text-subtle",
+            children: "\u2022",
+          });
+        }
+      }
+      items7[2] = tmp41;
+      let tmp44Result = null;
+      if (isPinotChannelLabelVisible) {
+        tmp44Result = null;
+        if (null != stateFromStores) {
+          const obj9 = { channel: stateFromStores, insetStart: null };
+          let num3 = 0;
+          if (null == result) {
+            num3 = tmp2(tmp3[19]).ICON_SIZE[token] + tmp6(tmp3[16]).space.PX_4;
+          }
+          obj9.insetStart = num3;
+          tmp44Result = closure_19(tmp2(tmp3[24]).PinotChannelLabel, obj9);
+        }
+      }
+      const obj10 = { children: null };
+      items7[3] = tmp44Result;
+      obj10.children = items7;
+      tmp36Result = closure_21(closure_20, obj10);
+    }
+    obj11 = { node: null, hasSubtitle: null, accessibilitySubtitle: null };
+    const obj12 = {
+      accessibleTitle: formatToPlainStringResult,
+      subtitle: tmp36Result,
+      disableArrow: tmp16,
       guildId,
       icon: renderChannelIconResult,
     };
-    let tmp50 = null != renderAppSubTitleResult;
-    const tmp2Result26 = tmp2(tmp3[18]);
-    if (!tmp50) {
-      tmp50 = tmp33;
+    obj11.node = tmp2(tmp3[18]).renderChannelTitle(tmp20, obj12);
+    if (!tmp30) {
+      tmp30 = tmp35;
     }
-    if (!tmp50) {
-      tmp50 = tmp36;
+    if (!tmp30) {
+      tmp30 = null != result;
     }
-    if (!tmp50) {
-      tmp50 = null != result;
+    if (!tmp30) {
+      tmp30 = isPinotChannelLabelVisible;
     }
-    if (!tmp50) {
-      tmp50 = tmp35;
-    }
-    const items7 = [channelId, screenIndex, isConjureChannelCandidate];
-    const callback = obj.useCallback(() => {
-      if (isConjureChannelCandidate) {
-        openConjureAppChannelSheetDefault(channelId);
-      } else {
-        const result = ChannelHeader.navigateToChannelDetails(channelId, screenIndex, "guild-channel-header-title");
-      }
-    }, items7);
-    let tmp54 = null;
-    if (null != stateFromStores3) {
-      let linkedLobby;
-      if (stateFromStores != null) {
-        linkedLobby = stateFromStores.linkedLobby;
-      }
-      tmp54 = null;
-      if (null != linkedLobby) {
-        const obj7 = { ref, children: null };
-        const obj8 = { iconRef: ref, guild: stateFromStores3, channel: stateFromStores };
-        obj7.children = closure_19(ChannelLinkedLobbyCoachmark, obj8);
-        tmp54 = closure_19(parentChannelId, obj7);
-      }
-    }
-    const obj9 = { children: null };
-    const items8 = [tmp54, tmp2(tmp3[18]).renderChannelTitle(tmp23, obj6)];
-    obj9.children = items8;
-    const tmp52Result = closure_21(closure_20, obj9);
-    let pinotChannelLabelText = null;
-    if (tmp35) {
+    obj11.hasSubtitle = tmp30;
+    let pinotChannelLabelText;
+    if (isPinotChannelLabelVisible) {
       pinotChannelLabelText = tmp2(tmp3[24]).getPinotChannelLabelText();
-      const tmp2Result27 = tmp2(tmp3[24]);
+      const tmp2Result25 = tmp2(tmp3[24]);
     }
-    if (null == stateFromStores) {
-      if (pressable) {
-        let num4 = 24;
-        if (tmp50) {
-          num4 = 44;
-        }
-        const obj10 = { children: null };
-        const tmp2Result28 = tmp2(tmp3[18]);
-        obj10.children = tmp2Result28.renderTitleWrapper(tmp52Result, callback, undefined, num4);
-        return closure_19(closure_20, obj10);
-      } else {
-        return tmp52Result;
-      }
-    } else {
-      const obj11 = { channel: stateFromStores, guildId, showCreateThread, isConnected: stateFromStores1 };
-      let items9 = [computeVisibleChannelName(obj11), pinotChannelLabelText];
-      const intl2 = tmp2(tmp3[21]).intl;
-      let join = intl2.string;
-      const t2 = tmp2(tmp3[21]).t;
-      items9[2] = join(isConjureChannelCandidate ? t2.OBr7Cw : t2.x87QCk);
-      items9 = items9.filter((item) => null != item);
-      join = items9.join;
-      const joined = join(", ");
-    }
-    const renderChannelTitleResult = tmp2(tmp3[18]).renderChannelTitle(tmp23, obj6);
-  } else if (tmp33) {
-    let tmp37Result = closure_19(tmp2(tmp3[23]).ChannelHeaderLoadingIndicator, {});
-  } else {
-    let tmp39 = tmp36;
-    if (tmp36) {
-      const obj12 = { channel: stateFromStores, withSeparator: null != result };
-      tmp39 = closure_19(GuildChannelMemberCount, obj12);
-    }
-    const items10 = [tmp39, null != stateFromStores2 && result, ,];
-    let tmp42 = null;
-    if (tmp35) {
-      tmp42 = null;
-      if (null != result) {
-        tmp42 = closure_19(tmp2(tmp3[25]).Text, {
-          variant: "body-sm/medium",
-          color: "text-subtle",
-          children: "\u2022",
-        });
-      }
-    }
-    items10[2] = tmp42;
-    let tmp45Result = null;
-    if (tmp35) {
-      tmp45Result = null;
-      if (null != stateFromStores) {
-        const obj13 = { channel: stateFromStores, insetStart: null };
-        let num3 = 0;
-        if (null == result) {
-          num3 = tmp2(tmp3[19]).ICON_SIZE[token] + tmp6(tmp3[16]).space.PX_4;
-        }
-        obj13.insetStart = num3;
-        tmp45Result = closure_19(tmp2(tmp3[24]).PinotChannelLabel, obj13);
-      }
-    }
-    const obj14 = { children: null };
-    items10[3] = tmp45Result;
-    obj14.children = items10;
-    tmp37Result = closure_21(closure_20, obj14);
+    obj11.accessibilitySubtitle = pinotChannelLabelText;
+    const tmp2Result24 = tmp2(tmp3[18]);
   }
-  const tmp2Result25 = channelId(guildId[24]);
+  const items8 = [channelId, screenIndex, isConjureChannelCandidate];
+  ({ node, hasSubtitle, accessibilitySubtitle } = obj11);
+  const callback = obj.useCallback(() => {
+    if (isConjureChannelCandidate) {
+      openConjureAppChannelSheetDefault(channelId);
+    } else {
+      const result = ChannelHeader.navigateToChannelDetails(channelId, screenIndex, "guild-channel-header-title");
+    }
+  }, items8);
+  let tmp54 = null;
+  if (null != stateFromStores3) {
+    let linkedLobby;
+    if (stateFromStores != null) {
+      linkedLobby = stateFromStores.linkedLobby;
+    }
+    tmp54 = null;
+    if (null != linkedLobby) {
+      const obj13 = { ref, children: null };
+      const obj14 = { iconRef: ref, guild: stateFromStores3, channel: stateFromStores };
+      obj13.children = closure_19(ChannelLinkedLobbyCoachmark, obj14);
+      tmp54 = closure_19(parentChannelId, obj13);
+    }
+  }
+  const obj15 = { children: null };
+  const items9 = [tmp54, node];
+  obj15.children = items9;
+  const tmp52Result = closure_21(closure_20, obj15);
+  if (null == stateFromStores) {
+    if (pressable) {
+      let num4 = 24;
+      if (hasSubtitle) {
+        num4 = 44;
+      }
+      const obj16 = { children: null };
+      const tmp2Result26 = tmp2(tmp3[18]);
+      obj16.children = tmp2Result26.renderTitleWrapper(tmp52Result, callback, undefined, num4);
+      return closure_19(closure_20, obj16);
+    } else {
+      return tmp52Result;
+    }
+  } else {
+    const obj17 = { channel: stateFromStores, guildId, showCreateThread, isConnected: stateFromStores1 };
+    let items10 = [computeVisibleChannelName(obj17), accessibilitySubtitle];
+    const intl2 = tmp2(tmp3[21]).intl;
+    let join = intl2.string;
+    const t2 = tmp2(tmp3[21]).t;
+    items10[2] = join(isConjureChannelCandidate ? t2.OBr7Cw : t2.x87QCk);
+    items10 = items10.filter((item) => null != item);
+    join = items10.join;
+    const joined = join(", ");
+  }
+  const tmp2Result23 = channelId(guildId[25]);
 });

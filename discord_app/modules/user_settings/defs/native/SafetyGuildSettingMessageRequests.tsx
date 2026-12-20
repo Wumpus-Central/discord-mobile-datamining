@@ -51,11 +51,11 @@ function showMessageRequestRestrictionModal(arg0) {
   };
   AlertActionCreatorsDefault.show(obj2);
 }
-const UserSettingsSafetySelectedGuildStore = fn(18463);
+const UserSettingsSafetySelectedGuildStore = fn(18466);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } =
   UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(12147).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(12146);
+let closure_6 = fn(12149).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(12148);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

@@ -1,10 +1,10 @@
 // discord_app/modules/guild_settings/community/native/IntroHeaderIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_21038";
-import "module_21039";
 import "module_21040";
 import "module_21041";
 import "module_21042";
+import "module_21043";
+import "module_21044";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/intro_header_light-3x.png.js";
 
 const ThemeTypes = fn(1071).ThemeTypes;

@@ -8,7 +8,7 @@ import getLinkGameOrganizationSteps from "../../../getLinkGameOrganizationSteps.
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const LinkGameOrganizationStep = fn(20983).LinkGameOrganizationStep;
+const LinkGameOrganizationStep = fn(20985).LinkGameOrganizationStep;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);
@@ -64,7 +64,7 @@ export function SelectOrganizationStep(arg0) {
     }
   };
   obj8.children = closure_4(selectedGameOrganization(5841).Button, obj9);
-  items1[1] = closure_4(selectedGameOrganization(12623).ModalFooter, obj8);
+  items1[1] = closure_4(selectedGameOrganization(12625).ModalFooter, obj8);
   obj6.children = items1;
   return closure_5(selectedGameOrganization(8115).ModalScreen, obj6);
 }

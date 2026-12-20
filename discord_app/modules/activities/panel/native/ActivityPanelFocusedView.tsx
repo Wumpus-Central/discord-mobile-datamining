@@ -390,7 +390,7 @@ const ActivityPanelConstants = fn(5483);
   ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_9,
   ActivityPanelModes: closure_10,
 } = ActivityPanelConstants);
-const ActivityPanelNativeConstants = fn(20129);
+const ActivityPanelNativeConstants = fn(20131);
 ({
   DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_11,
   DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_12,

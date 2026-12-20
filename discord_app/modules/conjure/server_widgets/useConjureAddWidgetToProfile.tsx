@@ -21,7 +21,7 @@ function useConjureWidgetAdd(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -167,7 +167,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                   c2 = 2;
                   c3 = 1;
                   const obj4 = {
-                    value: tmp2(16218).addOwnConjureWidgetToProfile(application_id, showToast.showToast),
+                    value: tmp2(16221).addOwnConjureWidgetToProfile(application_id, showToast.showToast),
                     done: false,
                   };
                   return obj4;
@@ -179,7 +179,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                   return obj6;
                 }
               }
-              obj9 = tmp2(16218);
+              obj9 = tmp2(16221);
             }
           } else {
             if (1 === tmp5) {

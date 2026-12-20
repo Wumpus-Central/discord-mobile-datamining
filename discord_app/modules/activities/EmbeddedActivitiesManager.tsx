@@ -510,11 +510,11 @@ class EmbeddedActivitiesManager extends tmp3 {
     applyArgumentsResult.handleActivityLaunchSuccess = function handleActivityLaunchSuccess(arg0) {
       ({ applicationId: closure_0, nonce: closure_1 } = arg0);
       const timerId = setTimeout(() => {
-        const tmp6 = applyArgumentsResult(16732).awaitingAnalyticsContext[closure_0];
+        const tmp6 = applyArgumentsResult(16735).awaitingAnalyticsContext[closure_0];
         let tmp7;
         if (null != tmp6) {
           if (tmp6.nonce === nonce) {
-            const awaitingAnalyticsContext = applyArgumentsResult(16732).awaitingAnalyticsContext;
+            const awaitingAnalyticsContext = applyArgumentsResult(16735).awaitingAnalyticsContext;
             delete tmp[tmp2];
             tmp7 = tmp6;
           }
@@ -602,10 +602,10 @@ class EmbeddedActivitiesManager extends tmp3 {
     };
     applyArgumentsResult.handleActivityLaunchCancel = function handleActivityLaunchCancel(arg0) {
       ({ nonce, applicationId } = arg0);
-      const tmp5 = applyArgumentsResult(16732).awaitingAnalyticsContext[applicationId];
+      const tmp5 = applyArgumentsResult(16735).awaitingAnalyticsContext[applicationId];
       if (null != tmp5) {
         if (tmp5.nonce === nonce) {
-          const awaitingAnalyticsContext = applyArgumentsResult(16732).awaitingAnalyticsContext;
+          const awaitingAnalyticsContext = applyArgumentsResult(16735).awaitingAnalyticsContext;
           delete tmp[tmp2];
         }
       }
@@ -669,7 +669,7 @@ class EmbeddedActivitiesManager extends tmp3 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -851,7 +851,7 @@ class EmbeddedActivitiesManager extends tmp3 {
                 obj19.inviterUserId = closure_131_4;
                 c5 = 6;
                 set = 1;
-                const obj21 = { value: applyArgumentsResult(14562).maybeJoinEmbeddedActivity(obj19), done: false };
+                const obj21 = { value: applyArgumentsResult(14563).maybeJoinEmbeddedActivity(obj19), done: false };
                 return obj21;
               } else {
                 const obj22 = {
@@ -891,7 +891,7 @@ class EmbeddedActivitiesManager extends tmp3 {
               getChannel(10000)(intl2.string(applyArgumentsResult(1114).t.uGDCcw));
               const tmp64 = getChannel(10000);
             }
-            tmp58 = getChannel(14560);
+            tmp58 = getChannel(14561);
           }
         } catch (tmp93) {
           set = tmp;
@@ -933,7 +933,7 @@ class EmbeddedActivitiesManager extends tmp3 {
     };
     applyArgumentsResult.handleInteractionQueue = function handleInteractionQueue(arg0) {
       ({ nonce, data } = arg0);
-      if (null == applyArgumentsResult(16732).awaitingAnalyticsContext[data.applicationId]) {
+      if (null == applyArgumentsResult(16735).awaitingAnalyticsContext[data.applicationId]) {
         if (data.interactionType === applyArgumentsResult(6244).InteractionTypes.APPLICATION_COMMAND) {
           items = [AnalyticsLocationDefault.INTERACTION_APPLICATION_COMMAND];
           let tmp3 = items;
@@ -953,7 +953,7 @@ class EmbeddedActivitiesManager extends tmp3 {
         }
         if (flag) {
           const obj2 = { nonce: nonce2, locations, source };
-          applyArgumentsResult(16732).awaitingAnalyticsContext[applicationId] = obj2;
+          applyArgumentsResult(16735).awaitingAnalyticsContext[applicationId] = obj2;
           flag = true;
         }
         if (flag) {
@@ -965,7 +965,7 @@ class EmbeddedActivitiesManager extends tmp3 {
       nonce = nonce.nonce;
       if (null != nonce) {
         if (null != dependencyMap2[nonce]) {
-          const tmp6 = applyArgumentsResult(16732).awaitingAnalyticsContext[tmp3];
+          const tmp6 = applyArgumentsResult(16735).awaitingAnalyticsContext[tmp3];
           if (null != tmp6) {
             tmp6.interactionId = tmp;
           }
@@ -980,11 +980,11 @@ class EmbeddedActivitiesManager extends tmp3 {
           closure_0 = tmp4;
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => {
-            const tmp6 = applyArgumentsResult(16732).awaitingAnalyticsContext[closure_0];
+            const tmp6 = applyArgumentsResult(16735).awaitingAnalyticsContext[closure_0];
             let tmp7;
             if (null != tmp6) {
               if (tmp6.nonce === nonce) {
-                const awaitingAnalyticsContext = applyArgumentsResult(16732).awaitingAnalyticsContext;
+                const awaitingAnalyticsContext = applyArgumentsResult(16735).awaitingAnalyticsContext;
                 delete tmp[tmp2];
                 tmp7 = tmp6;
               }
@@ -999,10 +999,10 @@ class EmbeddedActivitiesManager extends tmp3 {
       if (null != nonce) {
         if (null != dependencyMap2[nonce]) {
           delete tmp3[tmp4];
-          const tmp9 = applyArgumentsResult(16732).awaitingAnalyticsContext[tmp6];
+          const tmp9 = applyArgumentsResult(16735).awaitingAnalyticsContext[tmp6];
           if (null != tmp9) {
             if (tmp9.nonce === nonce) {
-              const awaitingAnalyticsContext = applyArgumentsResult(16732).awaitingAnalyticsContext;
+              const awaitingAnalyticsContext = applyArgumentsResult(16735).awaitingAnalyticsContext;
               delete tmp[tmp2];
             }
           }

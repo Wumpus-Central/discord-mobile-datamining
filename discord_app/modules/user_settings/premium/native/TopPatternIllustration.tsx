@@ -1,10 +1,10 @@
 // discord_app/modules/user_settings/premium/native/TopPatternIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_14415";
 import "module_14416";
 import "module_14417";
 import "module_14418";
 import "module_14419";
+import "module_14420";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/img_top_pattern_light-3x.png.js";
 
 const jsx = fn(21).jsx;

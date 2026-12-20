@@ -6,8 +6,8 @@ import GuildIconDefault from "../../../../../guild/native/GuildIcon.tsx";
 import CheckpointScreen from "../../CheckpointScreen.tsx";
 import CheckpointTextDefault from "../../CheckpointText.tsx";
 import CheckpointApngPlayerDefault from "../../CheckpointApngPlayer.tsx";
-import _modDef13178 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe.png.js";
-import _modDef13179 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe-static.png.js";
+import _modDef13179 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe.png.js";
+import _modDef13180 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe-static.png.js";
 import useIsCheckpointWideDefault from "../../../useIsCheckpointWide.tsx";
 import CheckpointDisplayTextDefault from "../../CheckpointDisplayText.tsx";
 import CheckpointGuildStatsDefault from "../../CheckpointGuildStats.tsx";
@@ -227,14 +227,14 @@ obj2.wideContainer = {
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(13183).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(13184).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 let obj14 = {
   flexDirection: "row",
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(13183).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(13184).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 obj2.wideHeader = { width: "50%", paddingRight: nativeDefault.space.PX_32 };
 obj2.wideGuildsScroll = { flexGrow: 0, width: "50%", alignSelf: "stretch" };
@@ -246,7 +246,7 @@ const obj16 = {
   paddingLeft: nativeDefault.space.PX_32,
   paddingRight: null,
 };
-const result = 2 * fn(12968).CHECKPOINT_HEADER_BUTTON_SIZE;
+const result = 2 * fn(12969).CHECKPOINT_HEADER_BUTTON_SIZE;
 let sum = result + nativeDefault.space.PX_12;
 obj16.paddingRight = sum + nativeDefault.space.PX_8;
 obj2.wideGuildsContent = obj16;
@@ -349,8 +349,8 @@ export default function CheckpointServersStatsScreen() {
   const obj12 = { style: tmp.globalHeading, children: null };
   const obj13 = { animatedUri: null, staticUri: null, style: null };
   let obj = require("initialize");
-  obj13.animatedUri = _modDef13178;
-  obj13.staticUri = _modDef13179;
+  obj13.animatedUri = _modDef13179;
+  obj13.staticUri = _modDef13180;
   obj13.style = tmp.globe;
   const items5 = [closure_9(CheckpointApngPlayerDefault, obj13)];
   const obj14 = { isStepHeading: true, children: null };

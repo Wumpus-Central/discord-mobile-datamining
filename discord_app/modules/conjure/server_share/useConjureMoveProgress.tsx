@@ -116,7 +116,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -239,7 +239,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           try {
@@ -304,7 +304,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                                 closure_1_8(2);
                               }
                               c2 = 3;
-                              return { value: "JSON", done: "+95" };
+                              return { value: "JSON", done: null };
                             }
                           } catch (tmp32) {
                             c2 = tmp;
@@ -339,7 +339,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           try {

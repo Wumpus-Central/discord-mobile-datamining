@@ -105,7 +105,7 @@ export default function GameOrganizationJoinOutcomeModal(code) {
     obj[constants.OUTCOME] = obj2;
     return obj;
   }, items);
-  return closure_6(code(12462).Modal, {
+  return closure_6(code(12464).Modal, {
     screens: navigatorScreens,
     initialRouteName: constants2.OUTCOME,
     gradientColor: "purple",

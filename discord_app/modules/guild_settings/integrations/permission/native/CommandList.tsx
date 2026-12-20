@@ -16,7 +16,7 @@ export default function CommandList(onPressCommand) {
   let TableRowGroup = onPressCommand;
   let obj = dependencyMap;
   const tmp = closure_5();
-  const integrationPermissionCommandSearch = onPressCommand(20924).useIntegrationPermissionCommandSearch();
+  const integrationPermissionCommandSearch = onPressCommand(20926).useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
     if (0 !== tmp4) {
@@ -38,9 +38,9 @@ export default function CommandList(onPressCommand) {
           children: results.map((type) => {
             closure_0 = type;
             if (type.type === onPressCommand(2125).ApplicationCommandType.CHAT) {
-              let PaperIcon = onPressCommand(12538).SlashBoxIcon;
+              let PaperIcon = onPressCommand(12540).SlashBoxIcon;
             } else {
-              PaperIcon = onPressCommand(14945).PaperIcon;
+              PaperIcon = onPressCommand(14946).PaperIcon;
             }
             const obj = {
               icon: closure_1_3(onPressCommand(6924).TableRow.Icon, { IconComponent: PaperIcon }),
@@ -80,7 +80,7 @@ export default function CommandList(onPressCommand) {
       closure_4(TableRowGroup(5826).Stack, obj3);
     }
   }
-  let obj2 = onPressCommand(20924);
+  let obj2 = onPressCommand(20926);
   let intl = TableRowGroup(1114).intl;
   const string = intl.string;
   const t = TableRowGroup(1114).t;

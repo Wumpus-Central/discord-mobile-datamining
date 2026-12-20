@@ -122,7 +122,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {
@@ -233,7 +233,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                   obj5.localSource = tmp77;
                   obj5.durationMs = first4;
                   obj5.trim = first5;
-                  ref.current = emojiId(20870).createSoundboardSound(obj5);
+                  ref.current = emojiId(20872).createSoundboardSound(obj5);
                   v4 = 3;
                   c7 = 1;
                   const obj8 = { value: ref.current, done: false };
@@ -299,7 +299,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                   obj9.emojiName = emojiName;
                   v4 = 4;
                   c7 = 1;
-                  const obj10 = { value: emojiId(12125).updateSound(obj9), done: false };
+                  const obj10 = { value: emojiId(12127).updateSound(obj9), done: false };
                   return obj10;
                 }
               }

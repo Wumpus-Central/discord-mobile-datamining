@@ -12,7 +12,7 @@ const GameOrganizationInviteConstants = fn(11852);
   GameOrganizationCharacterMode: closure_8,
   GameOrganizationInviteAcceptStatus: closure_9,
 } = GameOrganizationInviteConstants);
-const onPress = fn(12618).closeGameOrganizationJoinModal;
+const onPress = fn(12620).closeGameOrganizationJoinModal;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5299);
@@ -45,7 +45,7 @@ export function AcceptStep(code) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

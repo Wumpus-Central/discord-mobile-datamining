@@ -129,6 +129,14 @@ const items = [
   dismissible_content.DismissibleContent.CLIPS_PROFILE_WIDGET_NUX_BADGE,
 ];
 const set = new Set(items);
+const items1 = [
+  dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL,
+  dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL,
+  dismissible_content.DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
+  dismissible_content.DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
+  dismissible_content.DismissibleContent.AUTOCLIPPING_EARLY_ACCESS_LAUNCH_ANNOUNCEMENT,
+];
+const set1 = new Set(items1);
 const result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentFatigueConfig.tsx");
 
 export const CONTENT_TYPES_WITH_BYPASS_FATIGUE = set;
@@ -141,6 +149,22 @@ export function bypassesFatigue(content) {
       const tmp2Result = ShopMarketingFatigueExperiment;
     }
     hasItem = tmp4;
+  }
+  return hasItem;
+}
+export function isExclusiveBypassFatigue(content) {
+  let hasItem = set1.has(content);
+  if (hasItem) {
+    let hasItem1 = set.has(content);
+    if (hasItem1) {
+      let tmp6 = content !== dismissible_content.DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+      if (!tmp6) {
+        tmp6 = !ShopMarketingFatigueExperiment.getShopMarketingEnforcesFatigue();
+        const tmp4Result = ShopMarketingFatigueExperiment;
+      }
+      hasItem1 = tmp6;
+    }
+    hasItem = hasItem1;
   }
   return hasItem;
 }

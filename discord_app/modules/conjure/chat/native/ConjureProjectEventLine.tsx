@@ -42,7 +42,7 @@ export default function ConjureProjectEventLine(projectId) {
   [][0] = projectId;
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    let tmp16Result2 = closure_5(tmp(19553), obj2);
+    let tmp16Result2 = closure_5(tmp(19555), obj2);
   } else {
     if ("remixed" === event.type) {
       const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
@@ -53,7 +53,7 @@ export default function ConjureProjectEventLine(projectId) {
       }
       const obj4 = { spacing: 8, children: null };
       const obj5 = { spacing: 4, children: null };
-      const remixedEventBullets = tmp5(19551).getRemixedEventBullets(tmp12);
+      const remixedEventBullets = tmp5(19553).getRemixedEventBullets(tmp12);
       obj5.children = remixedEventBullets.map((children, index) => {
         const obj = { style: closure_1.bulletRow, children: null };
         items = [
@@ -72,7 +72,7 @@ export default function ConjureProjectEventLine(projectId) {
       obj4.children = items;
       let tmp16Result = closure_6(tmp5(5826).Stack, obj4);
       let tmp10 = closure_5;
-      const tmp5Result = tmp5(19551);
+      const tmp5Result = tmp5(19553);
     } else {
       let obj = { variant: "body-md/normal", color: "text-default", children: tmp3 };
       tmp16Result = closure_5(tmp5(5827).Text, obj);
@@ -88,7 +88,7 @@ export default function ConjureProjectEventLine(projectId) {
         askId,
         onInputFocusChange: projectId.onInputFocusChange,
       };
-      tmp10Result = tmp10(tmp(19555), obj6);
+      tmp10Result = tmp10(tmp(19557), obj6);
     }
     const obj7 = { children: null };
     items1[1] = tmp10Result;

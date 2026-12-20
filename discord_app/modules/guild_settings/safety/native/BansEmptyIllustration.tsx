@@ -1,10 +1,10 @@
 // discord_app/modules/guild_settings/safety/native/BansEmptyIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_21029";
-import "module_21030";
 import "module_21031";
 import "module_21032";
 import "module_21033";
+import "module_21034";
+import "module_21035";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/img_bans_empty_light-3x.png.js";
 
 const ThemeTypes = fn(1071).ThemeTypes;

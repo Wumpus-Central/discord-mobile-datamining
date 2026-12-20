@@ -90,6 +90,7 @@ function ChannelActionButtons(channel) {
     }
     const obj9 = {
       IconComponent: tmp5(tmp3[12]).ChatIcon,
+      iconSize: "md",
       onPress() {
         openChannelSecondaryViewChatDefault(channel.guild_id, channel.id);
       },
@@ -416,7 +417,7 @@ export default function ChannelActions(channelId) {
   const obj3 = { style: containerStyle, children: null };
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    let tmp4Result = closure_14(tmp(14963).ForumChannelCloseSearchButton, obj4);
+    let tmp4Result = closure_14(tmp(14964).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

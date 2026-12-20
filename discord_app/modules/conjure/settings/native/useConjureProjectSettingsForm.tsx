@@ -53,6 +53,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   let tmp5 = saving;
   ({
     iconURL,
+    coverURL,
     description,
     hostApproval,
     name,
@@ -64,6 +65,9 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     checkingAppInGuild,
     canSave,
     handleIconChange,
+    handleIconRemove,
+    handleCoverChange,
+    handleCoverRemove,
     handleNameChange,
     handleDescriptionChange,
     handleLiveReloadChange,
@@ -153,7 +157,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -181,7 +185,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
           } else if (1 === tmp7) {
             sharingOptions = 0;
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c3 = 3;
             throw value;
@@ -192,7 +196,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
               v2(sharingOptions[17])(obj);
             } else {
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           }
           sharingOptions = 0;
@@ -227,6 +231,10 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   items5[2] = ensureAppInGuild(require("ConjureAppIdentity").ConjureAppIdentitySection, {
     iconURL,
     onIconChange: handleIconChange,
+    onIconRemove: handleIconRemove,
+    coverURL,
+    onCoverChange: handleCoverChange,
+    onCoverRemove: handleCoverRemove,
     name,
     nameError,
     onNameChange: handleNameChange,

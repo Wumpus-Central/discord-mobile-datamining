@@ -78,7 +78,7 @@ class OrbsOnboardingMenuDismissibleContent {
             fromContent: QuestTypes.QuestContent.MOBILE_ORBS_ONBOARDING_DC,
           });
         };
-        obj.trailing = closure_11(closure_1(18215), {});
+        obj.trailing = closure_11(closure_1(18218), {});
         return closure_11(closure_12, obj);
       } else {
         return null;
@@ -91,7 +91,7 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
   let str;
   str = str(9633).useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
   let obj = str(9633);
-  const isOrbWalletEntrypointEnabled = str(17381).useIsOrbWalletEntrypointEnabled({
+  const isOrbWalletEntrypointEnabled = str(17384).useIsOrbWalletEntrypointEnabled({
     location: "MobileBalanceWidgetMenu",
   });
   items = [str, isOrbWalletEntrypointEnabled];
@@ -152,11 +152,11 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
     obj3.openCtaObject = AnalyticsLocationDefault.ORB_WALLET_OPEN_FROM_PROFILE;
     let result = useOrbBalanceEntrypoint.openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, obj3);
   }, items);
-  str(17381);
+  str(17384);
   if (isOrbWalletEntrypointEnabled) {
     let obj3 = { ref: orbWalletEntryRowRef.orbWalletEntryRowRef, collapsable: false, children: null };
     let obj4 = { balance: str, notificationType: tmp6, onPress: callback };
-    obj3.children = jsx(tmp(18216).OrbWalletEntryRow, { balance: str, notificationType: tmp6, onPress: callback });
+    obj3.children = jsx(tmp(18219).OrbWalletEntryRow, { balance: str, notificationType: tmp6, onPress: callback });
     let tmp7Result = (
       <View ref={orbWalletEntryRowRef.orbWalletEntryRowRef} collapsable={false}>
         {null}
@@ -185,7 +185,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsPages: closure_6 } = Constants);
 let closure_7 = fn(1073).CollectiblesMobileShopScreen;
-const DismissibleContentConstants = fn(5148);
+const DismissibleContentConstants = fn(5146);
 ({ ContentDismissActionType: closure_8, DismissibleContentGroupName: closure_9 } = DismissibleContentConstants);
 const RewardFilterTypes = fn(6173).RewardFilterTypes;
 const jsx = fn(21).jsx;
@@ -221,11 +221,11 @@ export { OrbsOnboardingMenuDismissibleContent };
 export function useOpenOrbWalletFromYouScreen() {
   balance = balance(9633).useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
   const obj = balance(9633);
-  const isOrbWalletEntrypointEnabled = balance(17381).useIsOrbWalletEntrypointEnabled({
+  const isOrbWalletEntrypointEnabled = balance(17384).useIsOrbWalletEntrypointEnabled({
     location: "MobileBalanceWidgetMenu",
   });
   items = [balance, isOrbWalletEntrypointEnabled];
-  const obj2 = balance(17381);
+  const obj2 = balance(17384);
   return {
     balance,
     isOrbchievementsEnabled: isOrbWalletEntrypointEnabled,

@@ -39,7 +39,7 @@ function GuildChannelsList(shouldRender) {
   const merged = Object.assign(shouldRender, Object.assign({ shouldRender: 0 }));
   let found1;
   dependencyMap = undefined;
-  const found = found1(18874)(merged.guild).filter(merged(18793).isMobileGuildActionRow);
+  const found = found1(18877)(merged.guild).filter(merged(18796).isMobileGuildActionRow);
   const hasItem = found.includes(ChannelListGuildActionRow.GUILD_CONJURE);
   merged(9807);
   found1 = found;
@@ -49,7 +49,7 @@ function GuildChannelsList(shouldRender) {
       found1 = found.filter((item) => item !== constants.GUILD_CONJURE);
     }
   }
-  const arr = found1(18874)(merged.guild);
+  const arr = found1(18877)(merged.guild);
   const tmp4 = merged;
   ({
     rows: c2,
@@ -57,8 +57,8 @@ function GuildChannelsList(shouldRender) {
     applicationAccountLinkMarkAsDismissed,
     startApplicationAccountLinkAuthorization,
     accountLinkApplication,
-  } = found1(18877)(merged.guild));
-  const tmp9 = found1(18877)(merged.guild);
+  } = found1(18880)(merged.guild));
+  const tmp9 = found1(18880)(merged.guild);
   items = [ChannelListStore];
   const stateFromStoresObject = tmp4(504).useStateFromStoresObject(items, () =>
     ChannelListStore.getGuild(merged.guild.id, { guildActionRows: found1, channelNoticeRows }),
@@ -101,7 +101,7 @@ function ChannelsWrapper(selectedGuildId) {
           obj5.guild = stateFromStores;
           obj5.selectedChannelId = selectedChannelId;
           obj5.selectedVoiceChannelId = stateFromStores1;
-          return closure_16(tmp2(18933).default, obj5);
+          return closure_16(tmp2(18936).default, obj5);
         } else {
           if (tmp2Result2.shouldNSFWGateGuild(selectedGuildId)) {
             const obj6 = { style: merged.style, guildId: selectedGuildId };

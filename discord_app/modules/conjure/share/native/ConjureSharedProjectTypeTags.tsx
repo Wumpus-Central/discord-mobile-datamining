@@ -10,9 +10,9 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = {
   app: fn(6898).AppsIcon,
-  overlay: fn(12668).WindowTopIcon,
+  overlay: fn(12669).WindowTopIcon,
   profile_widget: fn(10766).UserCircleIcon,
-  bot: fn(12442).RobotIcon,
+  bot: fn(12444).RobotIcon,
   automod: fn(11173).ShieldIcon,
 };
 const createStyles = fn(5299);

@@ -45,7 +45,7 @@ export default noop.memo(function BuildOverridesScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ export default noop.memo(function BuildOverridesScreen() {
           c4 = 0;
           closure_129_5(false);
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -108,7 +108,7 @@ export default noop.memo(function BuildOverridesScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -215,7 +215,7 @@ export default noop.memo(function BuildOverridesScreen() {
     const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
     let tmp;
     if (overrides != null) {
-      tmp = overrides[stateFromStores(undefined, 12601).DEVICE_FIELD];
+      tmp = overrides[stateFromStores(undefined, 12603).DEVICE_FIELD];
     }
     return tmp;
   });
@@ -224,17 +224,17 @@ export default noop.memo(function BuildOverridesScreen() {
   dependencyMap = tmp5[1];
   let obj = stateFromStores(504);
   let obj2 = noop;
-  [arr2, asyncGeneratorStep] = first1(noop.useState(stateFromStores(12603).getRecentDeviceBuildOverrides), 2);
+  [arr2, asyncGeneratorStep] = first1(noop.useState(stateFromStores(12605).getRecentDeviceBuildOverrides), 2);
   const tmp8 = first1(noop.useState(false), 2);
   first1 = tmp8[0];
   noop = tmp8[1];
-  const tmp7 = first1(noop.useState(stateFromStores(12603).getRecentDeviceBuildOverrides), 2);
+  const tmp7 = first1(noop.useState(stateFromStores(12605).getRecentDeviceBuildOverrides), 2);
   [tmp11, ScrollView] = first1(noop.useState(false), 2);
   const tmp10 = first1(noop.useState(false), 2);
   [tmp13, BuildOverrideStore] = first1(noop.useState(), 2);
   const trimmed = first.id.trim();
   let str2 = "Discord Android";
-  if ("discord_ios" === stateFromStores(12601).DEVICE_FIELD) {
+  if ("discord_ios" === stateFromStores(12603).DEVICE_FIELD) {
     str2 = "Discord iOS";
   }
   const items1 = [stateFromStores];
@@ -283,9 +283,9 @@ export default noop.memo(function BuildOverridesScreen() {
   if (tmp18Result) {
     let obj5 = { children: null };
     let obj6 = {
-      icon: tmp16(tmp3(12700).RefreshIcon, {}),
+      icon: tmp16(tmp3(12701).RefreshIcon, {}),
       label: "Refresh override",
-      onPress: tmp3(12601).refreshBuildOverride,
+      onPress: tmp3(12603).refreshBuildOverride,
       arrow: true,
     };
     const items3 = [tmp16(tmp3(6924).TableRow, obj6)];
@@ -344,14 +344,14 @@ export default noop.memo(function BuildOverridesScreen() {
   items6[1] = trimmed(stateFromStores(7016).TableRadioRow, {
     value: "id",
     label: "Commit SHA",
-    icon: trimmed(stateFromStores(18265).HashmarkIcon, {}),
+    icon: trimmed(stateFromStores(18268).HashmarkIcon, {}),
   });
   obj10.children = items6;
   items5[1] = closure_10(stateFromStores(7013).TableRadioGroup, obj10);
   if ("branch" === first.type) {
     let HashmarkIcon = tmp3(8947).TagIcon;
   } else {
-    HashmarkIcon = tmp3(18265).HashmarkIcon;
+    HashmarkIcon = tmp3(18268).HashmarkIcon;
   }
   const obj13 = {
     leadingIcon: HashmarkIcon,
@@ -403,7 +403,7 @@ export default noop.memo(function BuildOverridesScreen() {
   items4[1] = closure_10(stateFromStores(5826).Stack, obj14);
   if (0 === arr2.length) {
     const obj16 = {
-      icon: tmp16(tmp3(12700).RefreshIcon, {}),
+      icon: tmp16(tmp3(12701).RefreshIcon, {}),
       label: "No recent builds",
       subLabel: "Your recent builds will appear here after you apply an override.",
     };
@@ -419,7 +419,7 @@ export default noop.memo(function BuildOverridesScreen() {
       if ("branch" === id.type) {
         let tmp4Result = trimmed(stateFromStores(8947).TagIcon, {});
       } else {
-        tmp4Result = trimmed(stateFromStores(18265).HashmarkIcon, {});
+        tmp4Result = trimmed(stateFromStores(18268).HashmarkIcon, {});
       }
       const obj = { icon: tmp4Result, arrow: !tmp3, label: id.id, subLabel: null, disabled: null, onPress: null };
       let str = "Active";
@@ -457,7 +457,7 @@ export default noop.memo(function BuildOverridesScreen() {
   if (null != stateFromStores) {
     tmp24 = str2;
   }
-  const obj12 = { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(18265).HashmarkIcon, {}) };
+  const obj12 = { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(18268).HashmarkIcon, {}) };
   const obj15 = {
     text: "Apply override",
     disabled: tmp22,

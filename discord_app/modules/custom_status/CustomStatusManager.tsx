@@ -6,9 +6,9 @@ import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 let require = fn;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_4, StatusTypes: hasOwnProperty } = Constants);
-const timeout = new fn(5146).Timeout();
-const timeout1 = new fn(5146).Timeout();
-const timeout2 = new fn(5146).Timeout();
+const timeout = new fn(5147).Timeout();
+const timeout1 = new fn(5147).Timeout();
+const timeout2 = new fn(5147).Timeout();
 const prototype = function CustomStatusManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;

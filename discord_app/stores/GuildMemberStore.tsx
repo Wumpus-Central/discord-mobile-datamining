@@ -92,7 +92,7 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
       colorStrings: null,
       colorRoleId: "JSON",
       hoistRoleId: "clearTimeout",
-      iconRoleId: "next",
+      iconRoleId: "useMemo",
       highestRoleId: "flexDirection",
     };
   } else {

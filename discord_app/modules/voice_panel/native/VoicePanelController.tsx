@@ -298,14 +298,14 @@ export default function VoicePanelController(channelId) {
   sharedValue3 = tmp(1661).useSharedValue({});
   let obj4 = {};
   const tmpResult45 = tmp(1661);
-  const maxPanelWidth = tmp(20323).getMaxPanelWidth({
+  const maxPanelWidth = tmp(20325).getMaxPanelWidth({
     windowWidth: size.width,
     connected: isConnected,
     safeAreaLeft: rect.left,
     safeAreaRight: rect.right,
   });
   let obj5 = { windowWidth: size.width, connected: isConnected, safeAreaLeft: rect.left, safeAreaRight: rect.right };
-  const tmpResult46 = tmp(20323);
+  const tmpResult46 = tmp(20325);
   if (first3) {
     let obj6 = {
       drawerHeight: null,
@@ -324,14 +324,14 @@ export default function VoicePanelController(channelId) {
     obj7 = {
       drawerHeight: size.height,
       drawerWidth: maxPanelWidth,
-      drawerX: tmp(20323).getPanelX(size.width, maxPanelWidth),
+      drawerX: tmp(20325).getPanelX(size.width, maxPanelWidth),
       drawerY: size.height,
       pipX: -1,
       pipY: -1,
       animated: true,
       mode: tmp19.PANEL,
     };
-    const tmpResult48 = tmp(20323);
+    const tmpResult48 = tmp(20325);
   }
   sharedValue4 = tmp(1661).useSharedValue(obj7);
   const tmpResult47 = tmp(1661);
@@ -958,7 +958,7 @@ export default function VoicePanelController(channelId) {
       obj2 = cheapWorkletShallowEqual;
       tmp6 = tmp2;
     }, items42);
-    const tmp133 = tmp8(20326)(guildId, channelId, stateFromStores1);
+    const tmp133 = tmp8(20328)(guildId, channelId, stateFromStores1);
     closure_134_7 = tmp133;
     const items43 = [stateFromStores1, tmp133, callback8];
     const effect4 = obj2.useEffect(() => {
@@ -1565,7 +1565,7 @@ export default function VoicePanelController(channelId) {
       windowDimensions: sharedValue2,
       dockHeight: derivedValue1,
     };
-    const tmp199 = tmp8(20329)(obj11);
+    const tmp199 = tmp8(20331)(obj11);
     pipAvoidanceSpecs = tmp199;
     const tmpResult72 = tmp(1661);
     const obj12 = {
@@ -1578,7 +1578,7 @@ export default function VoicePanelController(channelId) {
       pipAvoidanceSpecs: tmp199,
       safeArea: sharedValue3,
     };
-    const controllerPIPState = tmp(20330).useControllerPIPState(obj12);
+    const controllerPIPState = tmp(20332).useControllerPIPState(obj12);
     closure_140_0 = channelId;
     closure_140_1 = first6;
     closure_140_2 = obj2.useRef(null);
@@ -1673,7 +1673,7 @@ export default function VoicePanelController(channelId) {
       batchedStoreListener.attach("thermal-state-reactions-" + batchedStoreListener);
       return () => batchedStoreListener.detach();
     }, items66);
-    const tmpResult73 = tmp(20330);
+    const tmpResult73 = tmp(20332);
     const items67 = [callback13, sharedValue7, controllerPIPState.id];
     _require = undefined;
     importDefault = undefined;
@@ -1801,7 +1801,7 @@ export default function VoicePanelController(channelId) {
       channelId({ mode: constants2.FLOATING_DEFAULT });
     }, items76);
     const obj13 = { onTransition: callback12 };
-    tmp8(20316)(obj13);
+    tmp8(20318)(obj13);
     closure_146_0 = callback5;
     closure_146_1 = obj2.useRef(false);
     closure_146_2 = obj2.useRef(0);
@@ -1878,9 +1878,9 @@ export default function VoicePanelController(channelId) {
         }
       }
     }, items82);
-    tmp8(20335)(channelId, sharedValue1, callback7, sharedValue);
-    tmp8(20336)(first2, sharedValue1, callback7);
-    tmp8(20283)();
+    tmp8(20337)(channelId, sharedValue1, callback7, sharedValue);
+    tmp8(20338)(first2, sharedValue1, callback7);
+    tmp8(20285)();
     closure_147_0 = isConnected;
     closure_147_1 = first6;
     closure_147_2 = stateFromStores1;
@@ -2093,9 +2093,9 @@ export default function VoicePanelController(channelId) {
     }
     const obj16 = { value: tmp260, children: null };
     const obj17 = { channelId };
-    const items87 = [dismissPanel(tmp(19109).CallTransferAnnouncer, obj17), channelId.children];
+    const items87 = [dismissPanel(tmp(19112).CallTransferAnnouncer, obj17), channelId.children];
     obj16.children = items87;
-    obj15.children = callback8(tmp8(14105).Provider, obj16);
+    obj15.children = callback8(tmp8(14106).Provider, obj16);
     obj14.children = dismissPanel(tmp(11964).VoicePanelPIPStateContext.Provider, obj15);
     return dismissPanel(tmp8(11953).Provider, obj14);
   }

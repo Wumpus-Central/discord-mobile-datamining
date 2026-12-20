@@ -5,7 +5,7 @@ import _modDef3330 from "../../../notifications/NotificationSettings.messages.js
 import GuildIncidentsStore from "../../../guild_antiraid/GuildIncidentsStore.tsx";
 
 require = fn;
-let SettingBuilders = fn(12146);
+let SettingBuilders = fn(12148);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
@@ -30,7 +30,7 @@ const route = SettingBuilders.createRoute({
     },
   },
 });
-SettingBuilders = fn(12146);
+SettingBuilders = fn(12148);
 const obj4 = {};
 const merged = Object.assign(route);
 obj4.useTitle = function useTitle() {
@@ -41,7 +41,7 @@ obj4.useDescription = function useDescription() {
   const intl = util.intl;
   return intl.string(_modDef3330["5g09KR"]);
 };
-obj4.parent = fn(17984).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
+obj4.parent = fn(17987).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/CommunityActivityAlertsSetting.tsx");

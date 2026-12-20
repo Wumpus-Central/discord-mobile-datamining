@@ -21,12 +21,12 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragRegion: require("../../../../_runtime/metro/01661__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "kissing_heart",
-    scrollPosition: "kissing",
-    windowSize: "kissing_face",
-    setStateShallow: "kissing_smiling_eyes",
-    dropStart: null,
-    dropComplete: null,
+    listInsets: "kiss_woman_man_tone4",
+    scrollPosition: "kiss_woman_man_medium_dark_skin_tone",
+    windowSize: "slice",
+    setStateShallow: "body",
+    dropStart: "slice",
+    dropComplete: "category",
   };
   let obj2 = require("../../../../_runtime/metro/01661__.js");
   obj.gestureState = require("../../../../_runtime/metro/01661__.js").makeMutable(obj);
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "push" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;

@@ -218,7 +218,7 @@ export default function ActivityInviteSheet(activity) {
         onInviteSent: callback2,
         onPressAvatar: callback1,
       };
-      tmp17Result2 = closure_12(tmp2(20296), obj10);
+      tmp17Result2 = closure_12(tmp2(20298), obj10);
     }
     const obj11 = { children: null };
     items4[1] = tmp17Result2;

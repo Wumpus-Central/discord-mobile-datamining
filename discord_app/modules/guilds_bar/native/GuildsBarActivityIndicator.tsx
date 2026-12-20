@@ -13,9 +13,9 @@ import CalendarIcon from "../../../design/components/Icon/native/redesign/genera
 import ScreenIcon from "../../../design/components/Icon/native/redesign/generated/ScreenIcon.tsx";
 import VideoIcon from "../../../design/components/Icon/native/redesign/generated/VideoIcon.tsx";
 import useGuildsBarGuildMediaStateDefault from "../useGuildsBarGuildMediaState.tsx";
-import _modDef18993 from "../../../../_runtime/metro/18993__.js";
-import _modDef18994 from "../../../../_runtime/metro/18994__.js";
-import _modDef18995 from "../../../../_runtime/metro/18995__.js";
+import _modDef18996 from "../../../../_runtime/metro/18996__.js";
+import _modDef18997 from "../../../../_runtime/metro/18997__.js";
+import _modDef18998 from "../../../../_runtime/metro/18998__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -27,13 +27,13 @@ function getMediaIcon(activeEvent) {
     const obj3 = { icon: StageIcon.StageIcon, source: _modDef8339 };
     tmp6 = obj3;
   } else if (tmp3) {
-    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18993 };
+    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18996 };
     tmp6 = obj4;
   } else if (tmp2) {
-    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18994 };
+    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18997 };
     tmp6 = obj5;
   } else if (tmp) {
-    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18995 };
+    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18998 };
     tmp6 = obj6;
   } else {
     tmp6 = null;

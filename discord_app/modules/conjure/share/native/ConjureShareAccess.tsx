@@ -41,7 +41,7 @@ function PublicLinkRows(link) {
   const items2 = [closure_5(link(6924).TableRow, obj2)];
   const obj4 = { icon: null, label: null, disabled: null, onPress: null };
   const obj3 = { IconComponent: link(6032).LinkIcon };
-  obj4.icon = closure_5(link(6936).TableRowIcon, { IconComponent: link(12705).ShareIcon });
+  obj4.icon = closure_5(link(6936).TableRowIcon, { IconComponent: link(12706).ShareIcon });
   const intl3 = link(1114).intl;
   obj4.label = intl3.string(link(1114).t.RDE0Sc);
   obj4.disabled = disabled;

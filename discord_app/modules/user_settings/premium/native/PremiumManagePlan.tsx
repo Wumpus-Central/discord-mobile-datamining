@@ -427,7 +427,7 @@ function SubscriptionAndBillingInfo(subscription) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -465,7 +465,7 @@ function SubscriptionAndBillingInfo(subscription) {
               c3 = 0;
               closure_128_8(false);
               c4 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp24) {
             if (tmp4 === c3) {
@@ -874,8 +874,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(14334).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(14334);
+  const youBarSettingsOutsideSafeAreaTop = navigation(14335).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(14335);
   navigation = navigation(1508).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -921,7 +921,7 @@ export default function PremiumManagePlan() {
   const obj6 = navigation(504);
   let isInReverseTrial = navigation(8704).useIsInReverseTrial();
   const obj8 = navigation(8704);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14337).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14338).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString =
     navigation(2182).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {

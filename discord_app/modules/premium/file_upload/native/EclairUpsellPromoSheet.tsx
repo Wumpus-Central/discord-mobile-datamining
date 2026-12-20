@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
-const ContentDismissActionType = fn(5148).ContentDismissActionType;
+const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5299);
@@ -70,14 +70,14 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items4);
   const tmp6Result = analyticsLocations(10155)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
-  const eclairAnnouncementCopy = markAsDismissed(20180).getEclairAnnouncementCopy(
-    markAsDismissed(20181).EclairAnnouncementVariant.UPSELL,
+  const eclairAnnouncementCopy = markAsDismissed(20182).getEclairAnnouncementCopy(
+    markAsDismissed(20183).EclairAnnouncementVariant.UPSELL,
   );
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
   const items5 = [
-    closure_8(markAsDismissed(20174).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
+    closure_8(markAsDismissed(20176).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
     closure_8(markAsDismissed(6940).Badge, { type: "beta", variant: "primary" }),
   ];
   obj4.children = items5;

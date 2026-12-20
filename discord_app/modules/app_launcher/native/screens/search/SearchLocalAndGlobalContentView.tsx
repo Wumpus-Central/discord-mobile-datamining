@@ -37,14 +37,14 @@ function CommandRow(arg0) {
   let hasOptions;
   let onPressSend;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  const appLauncherIconSource = hasOptions(13339).getAppLauncherIconSource(application);
+  const appLauncherIconSource = hasOptions(13340).getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13344), obj2);
+    tmp4 = closure_10(onPressSend(13345), obj2);
   }
-  obj = hasOptions(13339);
-  const tmpResult = hasOptions(13396);
+  obj = hasOptions(13340);
+  const tmpResult = hasOptions(13397);
   const commandRowSend = tmpResult.useCommandRowSend({
     command,
     context,
@@ -97,7 +97,7 @@ function CommandRow(arg0) {
   obj4.onPress = onPress;
   obj4.accessibilityActions = memo;
   obj4.onAccessibilityAction = callback;
-  obj4.trailing = closure_10(onPressSend(13396), { hasOptions, sending: commandRowSend.sending, onPressSend });
+  obj4.trailing = closure_10(onPressSend(13397), { hasOptions, sending: commandRowSend.sending, onPressSend });
   return closure_10(hasOptions(6924).TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {
@@ -189,7 +189,7 @@ function CommandsExpandableList(expandedOverride) {
 }
 const View = fn(17).View;
 const getSection = fn(10048).getSection;
-const FetchState = fn(13358).FetchState;
+const FetchState = fn(13359).FetchState;
 const AppLauncherNativeConstants = fn(1507);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;

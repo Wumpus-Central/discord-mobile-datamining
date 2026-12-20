@@ -89,7 +89,7 @@ export default function useActivityWebViewLockManager() {
         return () => {
           if (null == closure_0) {
             const resolved = Promise.resolve();
-            closure_0 = resolved.then(/* F146114 */ function() { ... });
+            closure_0 = resolved.then(/* F146147 */ function() { ... });
           }
         };
       }, items1);

@@ -155,7 +155,7 @@ export function VoicePanelStreamPreview(stream) {
         if (!stateFromStores) {
           const obj5 = {
             style: closure_5.absoluteFill,
-            children: closure_9(tmp12(14795).ExperimentalJoinStreamAbstractUI, {
+            children: closure_9(tmp12(14796).ExperimentalJoinStreamAbstractUI, {
               width: "100%",
               height: "100%",
               resizeMode: "cover",

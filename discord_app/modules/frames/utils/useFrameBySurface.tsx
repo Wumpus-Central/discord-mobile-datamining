@@ -7,11 +7,11 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/utils/useFrameBySurface.tsx");
 
-export default function useFrameBySurface(arg0, arg1) {
-  _require = arg0;
-  dependencyMap = arg1;
+export default function useFrameBySurface(application_id, memo) {
+  _require = application_id;
+  dependencyMap = memo;
   items = [FramesStore];
-  const items1 = [arg0, arg1];
+  const items1 = [application_id, memo];
   return require("initialize").useStateFromStores(
     items,
     () => {

@@ -53,14 +53,14 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17502).trackOrbsArcadeCtaClicked(
+      const result = game(17505).trackOrbsArcadeCtaClicked(
         id,
-        game(17502).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
-        game(17502).OrbsArcadeCtaLocation.GAME_TILE,
+        game(17505).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
+        game(17505).OrbsArcadeCtaLocation.GAME_TILE,
         surface,
       );
-      const obj = game(17502);
-      const result1 = game(17503).openOrbsArcadeInfoSheet(id.id, surface);
+      const obj = game(17505);
+      const result1 = game(17506).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;

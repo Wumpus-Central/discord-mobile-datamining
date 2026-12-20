@@ -73,7 +73,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     startExpanded: true,
     header: closure_5(View, {
       style: tmp.titleImage,
-      children: closure_5(onClick(12493).ChatGDMUpsellImage, { resizeMode: "contain" }),
+      children: closure_5(onClick(12495).ChatGDMUpsellImage, { resizeMode: "contain" }),
     }),
     footer: null,
     children: null,
@@ -82,7 +82,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const items1 = [tmp.footer];
   const obj2 = {
     style: tmp.titleImage,
-    children: closure_5(onClick(12493).ChatGDMUpsellImage, { resizeMode: "contain" }),
+    children: closure_5(onClick(12495).ChatGDMUpsellImage, { resizeMode: "contain" }),
   };
   items1[1] = { padding: 16, paddingBottom: useSafeAreaInsetsDefault().bottom + 16 };
   obj3.style = items1;
@@ -114,7 +114,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const obj11 = { style: tmp.noticeContainer, children: null };
   const obj12 = { style: tmp.innerContainer, children: null };
   const obj4 = { padding: 16, paddingBottom: useSafeAreaInsetsDefault().bottom + 16 };
-  const items4 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(12496).TimerIcon, { size: "sm" }) })];
+  const items4 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(12498).TimerIcon, { size: "sm" }) })];
   const obj14 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null };
   const intl5 = onClick(1114).intl;
   obj14.children = intl5.string(onClick(1114).t.Fq3DJb);
@@ -122,7 +122,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   obj12.children = items4;
   const items5 = [closure_6(View, obj12)];
   const obj15 = { style: tmp.secondInnerContainer, children: null };
-  const obj13 = { style: tmp.item, children: closure_5(onClick(12496).TimerIcon, { size: "sm" }) };
+  const obj13 = { style: tmp.item, children: closure_5(onClick(12498).TimerIcon, { size: "sm" }) };
   const items6 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(6032).LinkIcon, { size: "sm" }) })];
   const obj17 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null };
   const intl6 = onClick(1114).intl;

@@ -87,7 +87,7 @@ function ServerWidgetUpsellCard(arg0) {
   ({ userId, widget } = arg0);
   let onDismiss;
   ({ guildId, cardStyle } = arg0);
-  const conjureServerWidgetUpsellDetails = widget(16210).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
+  const conjureServerWidgetUpsellDetails = widget(16213).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
   } else {
@@ -105,13 +105,13 @@ function ServerWidgetUpsellCard(arg0) {
       },
       children: null,
     };
-    const tmp6 = onDismiss(15277);
+    const tmp6 = onDismiss(15280);
     const obj5 = { guild, creator };
-    obj4.children = closure_4(widget(16220).ServerWidgetAttribution, obj5);
-    obj2.footer = closure_4(onDismiss(16220), obj4);
+    obj4.children = closure_4(widget(16223).ServerWidgetAttribution, obj5);
+    obj2.footer = closure_4(onDismiss(16223), obj4);
     return closure_4(tmp6, obj2);
   }
-  const obj = widget(16210);
+  const obj = widget(16213);
 }
 const View = fn(17).View;
 const CARD_PADDING = fn(7786).CARD_PADDING;

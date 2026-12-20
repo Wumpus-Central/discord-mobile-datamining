@@ -892,14 +892,14 @@ export default noop.memo(function LaunchPad(arg0) {
       guildHistory: memo,
       visible,
     };
-    tmp59Result = closure_27(tmp43(20225), obj9);
+    tmp59Result = closure_27(tmp43(20227), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(20232).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(20234).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -932,13 +932,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(20232).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(20234).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(18273), {});
+    tmp59Result2 = closure_27(tmp43(18276), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(20245), {});
+    tmp59Result2 = closure_27(tmp43(20247), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(20246), {});
+    tmp59Result2 = closure_27(tmp43(20248), {});
   }
   tmp56 = str.trim().length > 0;
 });

@@ -8,7 +8,7 @@ import safeTransitionToDefault from "../../links/safeTransitionTo.native.tsx";
 import PlayIcon2 from "../../../design/components/Icon/native/redesign/generated/PlayIcon.tsx";
 import PauseIcon from "../../../design/components/Icon/native/redesign/generated/PauseIcon.tsx";
 import MediaPlayerManagerDefault from "../../media/native/MediaPlayerManager.tsx";
-import CircularProgress from "../../../../_runtime/20489_CircularProgress.js";
+import CircularProgress from "../../../../_runtime/20491_CircularProgress.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -119,7 +119,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: null };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          const items3 = [closure_15(tmp2(20492).Marquee, obj7)];
+          const items3 = [closure_15(tmp2(20494).Marquee, obj7)];
           const obj8 = {
             start: { x: 0, y: 0 },
             end: { x: 1, y: 0 },
@@ -248,7 +248,7 @@ get_ActivityIndicator = fn(17);
 ({ Easing: hasOwnProperty, StyleSheet, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, MessageFlags: map1, Routes: closure_14 } = Constants);
-const SquarePIPReferenceDimensions = fn(20268).SquarePIPReferenceDimensions;
+const SquarePIPReferenceDimensions = fn(20270).SquarePIPReferenceDimensions;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
 const createStyles = fn(5299);

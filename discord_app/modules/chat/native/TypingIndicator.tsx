@@ -246,7 +246,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(13301), obj6);
+    let tmp32Result = closure_12(tmp4(13302), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -273,7 +273,7 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: analyticsLocations.SendMessage };
-    tmp31Result4 = closure_12(tmp4(13305), obj9);
+    tmp31Result4 = closure_12(tmp4(13306), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;

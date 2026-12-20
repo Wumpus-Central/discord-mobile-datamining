@@ -97,8 +97,8 @@ export default function _default(onTrackPress) {
     obj2.title = intl.string(util.t.XcOMLu);
     const intl2 = util.intl;
     obj2.description = intl2.string(util.t.JhE8nA);
-    obj.openLazy(asyncRequireImpl(15090, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
-    const tmp4 = asyncRequireImpl(15090, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(15093, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
+    const tmp4 = asyncRequireImpl(15093, dependencyMap.paths);
   }, items);
   const callback1 = noop.useCallback(
     (children, id) =>

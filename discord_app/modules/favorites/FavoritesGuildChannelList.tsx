@@ -653,7 +653,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
 }
 const ChannelRecord = fn(5154);
 ({ THREAD_CHANNEL_TYPES: closure_8, isGuildReadableType: closure_9, isVoiceChannel: closure_10 } = ChannelRecord);
-let closure_19 = fn(18935).createFavoritesGuildChannelRecord;
+let closure_19 = fn(18938).createFavoritesGuildChannelRecord;
 const FavoritesConstants = fn(5498);
 ({ FAVORITES_RAW_GUILD_ID: closure_20, MAX_FAVORITE_CHANNELS: closure_21 } = FavoritesConstants);
 const constants = fn(9880).ChannelListChannelNoticeRow;

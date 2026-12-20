@@ -16,7 +16,7 @@ require = fn;
 const ChannelCallConstants = fn(10003);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
 const ParticipantTypes = fn(5493).ParticipantTypes;
-const timeout = new fn(5146).Timeout();
+const timeout = new fn(5147).Timeout();
 let obj = {
   focus: true,
   pipFocus: false,

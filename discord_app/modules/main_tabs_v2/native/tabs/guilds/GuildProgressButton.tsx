@@ -13,7 +13,7 @@ let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds
 
 export default function GuildProgressButton(guild) {
   guild = guild.guild;
-  const guildProgressStep = guild(13746).useGuildProgressStep(guild);
+  const guildProgressStep = guild(13747).useGuildProgressStep(guild);
   const completed = guildProgressStep.completed;
   items = [completed, guild.id];
   ({ percentComplete, subtitle } = guildProgressStep);
@@ -30,13 +30,13 @@ export default function GuildProgressButton(guild) {
     GuildProgressUtils.openActionSheet(guild);
   }, items1);
   let obj2 = { icon: null, label: null, subLabel: null, onPress: null, trailing: null };
-  let obj = guild(13746);
-  obj2.icon = jsx(guild(8322).RowButton.Icon, { source: completed(18802) });
+  let obj = guild(13747);
+  obj2.icon = jsx(guild(8322).RowButton.Icon, { source: completed(18805) });
   const intl = guild(1114).intl;
   obj2.label = intl.string(guild(1114).t.o3HK3d);
   obj2.subLabel = subtitle;
   obj2.onPress = callback;
-  obj2.trailing = jsx(completed(13867), { percent: percentComplete });
+  obj2.trailing = jsx(completed(13868), { percent: percentComplete });
   return jsx(guild(8322).RowButton, { icon: null, label: null, subLabel: null, onPress: null, trailing: null });
 }
 export function getScaledGuildProgressButtonHeight(fontScale) {

@@ -18,7 +18,7 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -72,7 +72,7 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
               closure_130_9 = null;
             }
             c6 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else {
             const obj7 = { type: "CONJURE_MODEL_CATALOG_SET", catalog: body };
             closure_130_1(closure_130_2[6]).dispatch(obj7);
@@ -85,7 +85,7 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
           closure_130_9 = null;
         }
         c6 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp37) {
       closure_3 = tmp37;
