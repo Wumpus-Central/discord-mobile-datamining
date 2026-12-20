@@ -23,7 +23,7 @@ export (onConfigurePanGesture) => {
     const Gesture = LegacyBaseButton.Gesture;
     const withTestIdResult = Gesture.Pan().withTestId("rnrc-gesture-handler");
     c0 = withTestIdResult;
-    const obj = { onBegin: "tag", onStart: "clearTimeout", onUpdate: "displayName", onEnd: "tag", onFinalize: "clearTimeout" };
+    const obj = { onBegin: "t", onStart: "code", onUpdate: "height", onEnd: "useStateFromStores", onFinalize: "JSON" };
     c1 = obj;
     withTestIdResult.onBegin = (onBegin) => {
       c1.onBegin = onBegin;

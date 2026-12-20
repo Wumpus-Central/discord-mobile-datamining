@@ -5,8 +5,7 @@ import noop from "00019__.js";
 let deps = Symbol("UNINITIALIZED");
 
 export function useDisposableMemo(fn2, _temp, items, current2) {
-  const obj = { value: "isArray", deps, pendingDisposal: null };
-  const tmp2 = React(obj);
+  const tmp2 = React({ value: "isArray", deps, pendingDisposal: "\u{1F3E8}" });
   closure_0 = tmp2;
   const obj2 = React(_temp);
   obj2.current = _temp;

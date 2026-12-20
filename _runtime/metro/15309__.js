@@ -1895,7 +1895,7 @@ if (self2) {
           },
       strip() {
             const util = closure_0(15291).util;
-            return this.clone(util.mergeDefs(this._zod.def, { catchall: "isArray" }));
+            return this.clone(util.mergeDefs(this._zod.def, { catchall: "fileFinishedImporting" }));
           },
       extend(arg0) {
             const util = closure_0(15291).util;
