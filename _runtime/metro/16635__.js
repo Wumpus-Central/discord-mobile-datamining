@@ -1,10 +1,14 @@
 // === Module 16635: ? ===
 
 // Module 16635
-import _mod16583 from "module_16583" /* 16583 */;
-import _mod16584 from "module_16584" /* 16584 */;
+import _mod16608 from "module_16608" /* 16608 */;
 
 
-export default _mod16583 && _mod16584(() => 42 !== Object.defineProperty(() => {
-
-}, "prototype", { value: 42, writable: false }).prototype);
+export default (arg0) => {
+  if (_mod16608(arg0)) {
+    return arg0;
+  } else {
+    const tmp5 = new TypeError(String(arg0) + " is not an object");
+    throw tmp5;
+  }
+};

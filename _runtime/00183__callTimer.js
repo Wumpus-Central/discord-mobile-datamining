@@ -138,9 +138,8 @@ let obj = {
     const timer = TimingDefault.createTimer(tmp, 1, timestamp, false);
     return +closure_12;
   },
-  requestIdleCallback(arg0, timeout) {
-    let fn = arg0;
-    closure_0 = arg0;
+  requestIdleCallback(fn, timeout) {
+    closure_0 = fn;
     if (0 === closure_10.length) {
       require("module_38")(TimingDefault, "NativeTiming is available");
       obj = TimingDefault;

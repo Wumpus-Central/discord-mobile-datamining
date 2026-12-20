@@ -1,13 +1,16 @@
 // === Module 16601: ? ===
 
 // Module 16601
-import _mod16580 from "module_16580" /* 16580 */;
+import prop_mod from "module_16602" /* 16602 */;
 
-const tmp = _mod16580.navigator && _mod16580.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
 }
 
-export default str;
+export default prop;

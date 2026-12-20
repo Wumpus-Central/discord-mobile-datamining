@@ -1,15 +1,9 @@
 // === Module 16581: ? ===
 
 // Module 16581
-import _mod16580 from "module_16580" /* 16580 */;
+import _mod16647 from "module_16647" /* 16647 */;
+import module_16582 from "module_16582" /* 16582 */;
 
-
-export default (arg0, value) => {
-  try {
-    const obj = { value, configurable: true, writable: true };
-    defineProperty(_mod16580, arg0, obj);
-    return value;
-  } catch (err) {
-    _mod16580[tmp2] = tmp;
-  }
-};
+const obj = { target: "Object", stat: true, arity: 2, forced: null };
+obj.forced = Object.assign !== _mod16647;
+module_16582(obj, { assign: _mod16647 });

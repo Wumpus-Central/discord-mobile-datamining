@@ -1,18 +1,34 @@
 // === Module 16390: ? ===
 
 // Module 16390
-import _mod16383 from "module_16383" /* 16383 */;
+import _mod16357 from "module_16357" /* 16357 */;
+
+const require = globalThis.__r;
 
 
-export default (arg0, arg1) => {
+export default (arr, arg1, arg2) => {
+  _require = arg2;
+  dependencyMap = null;
+  closure_2 = null;
+  regex = null;
   try {
-    const tmp8 = new _mod16383(arg0, arg1);
-    let str = tmp8.range;
-    if (!str) {
-      str = "*";
-    }
-    return str;
+    let tmp9 = new require("module_16386")(arg1, arg2);
+    regex = tmp9;
+    const item = arr.forEach((item) => {
+      if (regex.test(item)) {
+        let tmp = closure_1;
+        if (closure_1) {
+          tmp = -1 !== closure_2.compare(item);
+        }
+        if (!tmp) {
+          closure_1 = item;
+          const tmp9 = new _mod16357(closure_1, closure_0);
+          closure_2 = tmp9;
+        }
+      }
+    });
+    return dependencyMap;
   } catch (err) {
-    return null;
+    return tmp;
   }
 };

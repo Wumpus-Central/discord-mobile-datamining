@@ -1,21 +1,17 @@
 // === Module 16618: ? ===
 
 // Module 16618
-let propertyIsEnumerable = {}.propertyIsEnumerable;
+import _mod16587 from "module_16587" /* 16587 */;
+import element from "element" /* 16619 */;
+import getOwnPropertyDescriptor from "module_16586" /* 16586 */;
+
+let tmp2 = !getOwnPropertyDescriptor;
 if (!getOwnPropertyDescriptor) {
-  if (getOwnPropertyDescriptor) {
-    propertyIsEnumerable = function propertyIsEnumerable(ownPropertySymbols) {
-      const tmp = getOwnPropertyDescriptor(this, ownPropertySymbols);
-      return tmp && tmp.enumerable;
-    };
-  }
-  arg5.f = propertyIsEnumerable;
-} else {
-  const call = propertyIsEnumerable.call;
-  if (typeof call === "unknown") {
-    let propertyIsEnumerableResult = propertyIsEnumerable(1);
-  } else {
-    propertyIsEnumerableResult = call(obj, 1);
-  }
-  obj = { 1: 2 };
+  tmp2 = !_mod16587(() => 7 !== Object.defineProperty(element("div"), "a", {
+    get() {
+      return 7;
+    }
+  }).a);
 }
+
+export default tmp2;

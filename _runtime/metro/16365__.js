@@ -1,7 +1,23 @@
 // === Module 16365: ? ===
 
 // Module 16365
-import _mod16354 from "module_16354" /* 16354 */;
+import _mod16357 from "module_16357" /* 16357 */;
 
 
-export default (arg0, arg1) => new _mod16354(arg0, arg1).minor;
+export default (version, pre, major2, major2, major22) => {
+  let tmp = major22;
+  let tmp2 = major2;
+  if (typeof major2 === "string") {
+    tmp = major2;
+    tmp2 = major2;
+  }
+  try {
+    if (version instanceof _mod16357) {
+      version = version.version;
+    }
+    const tmp72 = new _mod16357(version, tmp3);
+    return tmp72.inc(pre, tmp2, tmp).version;
+  } catch (err) {
+    return null;
+  }
+};

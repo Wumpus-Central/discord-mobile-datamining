@@ -1,7 +1,15 @@
 // === Module 16364: ? ===
 
 // Module 16364
-import _mod16354 from "module_16354" /* 16354 */;
+import _mod16356 from "module_16356" /* 16356 */;
 
 
-export default (arg0, arg1) => new _mod16354(arg0, arg1).major;
+export default (str, arg1) => {
+  str = str.trim();
+  const tmpResult = _mod16356(str.replace(/^[=v]+/, ""), arg1);
+  let version = null;
+  if (tmpResult) {
+    version = tmpResult.version;
+  }
+  return version;
+};

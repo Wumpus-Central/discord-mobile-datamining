@@ -1,7 +1,17 @@
 // === Module 16646: ? ===
 
 // Module 16646
-import _mod16580 from "module_16580" /* 16580 */;
+import _mod16598 from "module_16598" /* 16598 */;
+import sum from "sum" /* 16605 */;
 
+let closure_2 = _mod16598("keys");
 
-export default _mod16580;
+export default (arg0) => {
+  let tmp2 = closure_2[arg0];
+  if (!tmp2) {
+    const tmp5 = sum(arg0);
+    tmp[arg0] = tmp5;
+    tmp2 = tmp5;
+  }
+  return tmp2;
+};

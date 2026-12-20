@@ -1,23 +1,14 @@
 // === Module 16608: ? ===
 
 // Module 16608
-import _mod16580 from "module_16580" /* 16580 */;
-import _mod16606 from "module_16606" /* 16606 */;
+import _mod16609 from "module_16609" /* 16609 */;
 
 
-export default (arg0, arg1) => {
-  if (arguments.length < 2) {
-    const tmp7 = _mod16580[arg0];
-    let tmp8;
-    if (_mod16606(tmp7)) {
-      tmp8 = tmp7;
-    }
-    let tmp3 = tmp8;
+export default (obj) => {
+  if (typeof obj === "object") {
+    let tmp2 = null !== obj;
   } else {
-    tmp3 = _mod16580[arg0];
-    if (tmp3) {
-      tmp3 = _mod16580[arg0][arg1];
-    }
+    tmp2 = _mod16609(obj);
   }
-  return tmp3;
+  return tmp2;
 };

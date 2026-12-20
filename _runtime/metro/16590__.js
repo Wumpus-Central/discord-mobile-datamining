@@ -1,14 +1,27 @@
 // === Module 16590: ? ===
 
 // Module 16590
-import _mod16591 from "module_16591" /* 16591 */;
+import module_16591_mod from "module_16591" /* 16591 */;
 
+const call = prototype.call;
+let module_16591 = module_16591_mod;
+if (module_16591) {
+  const bind = prototype.bind;
+  module_16591 = bind.bind(call, call);
+}
+if (!module_16591) {
+  module_16591 = (arg0) => {
+    closure_0 = arg0;
+    return () => {
+      const apply = call.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
+      } else {
+        applyArgumentsResult = apply(closure_0, arguments);
+      }
+      return applyArgumentsResult;
+    };
+  };
+}
 
-export default (arg0) => {
-  if (_mod16591(arg0)) {
-    const tmp4 = new TypeError("Can't call method on " + arg0);
-    throw tmp4;
-  } else {
-    return arg0;
-  }
-};
+export default module_16591;

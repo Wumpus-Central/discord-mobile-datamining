@@ -1,14 +1,13 @@
 // === Module 16642: ? ===
 
 // Module 16642
-import _mod16580 from "module_16580" /* 16580 */;
-import all from "module_16606" /* 16606 */;
+import _mod16590 from "module_16590" /* 16590 */;
+import _mod16599 from "module_16599" /* 16599 */;
+import all from "module_16609" /* 16609 */;
 
-let _moduleResult = all(_mod16580.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16580.WeakMap));
-  const obj = /native code/;
+let closure_0 = _mod16590(Function.toString);
+if (!all(_mod16599.inspectSource)) {
+  _mod16599.inspectSource = (arg0) => closure_0(arg0);
 }
 
-export default _moduleResult;
+export default _mod16599.inspectSource;

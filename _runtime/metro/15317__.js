@@ -1,8 +1,8 @@
 // === Module 15317: ? ===
 
 // Module 15317
-import _mod15288 from "module_15288" /* 15288 */;
-import _mod15306 from "module_15306" /* 15306 */;
+import _mod15309 from "module_15309" /* 15309 */;
+import _mod15318 from "module_15318" /* 15318 */;
 
 const self = this;
 let self2 = this;
@@ -55,23 +55,22 @@ if (self2) {
       };
     }
     const _Object3 = Object;
-    exports.string = function string(zodLazy) {
-      return closure_3._coercedString(closure_4.ZodString, zodLazy);
+    exports.deepPartial = function deepPartial(arg0) {
+      return _mod15318.visit(arg0, {
+        object(partial) {
+          return partial.partial();
+        },
+        union(_zod) {
+          let unionResult = _zod;
+          const def = _zod._zod.def;
+          if (undefined !== def.discriminator) {
+            unionResult = closure_1_5.union(def.options);
+          }
+          return unionResult;
+        }
+      });
     };
-    exports.number = function number(zodLazy) {
-      return closure_3._coercedNumber(closure_4.ZodNumber, zodLazy);
-    };
-    exports.boolean = function boolean(zodLazy) {
-      return closure_3._coercedBoolean(closure_4.ZodBoolean, zodLazy);
-    };
-    exports.bigint = function bigint(zodLazy) {
-      return closure_3._coercedBigint(closure_4.ZodBigInt, zodLazy);
-    };
-    exports.date = function date(zodLazy) {
-      return closure_3._coercedDate(closure_4.ZodDate, zodLazy);
-    };
-    let closure_3 = fn(_mod15288);
-    let closure_4 = fn(_mod15306);
+    let closure_5 = fn(_mod15309);
     (() => {
       let tmp = exports;
       const ownPropertyNames = Object.getOwnPropertyNames(exports);

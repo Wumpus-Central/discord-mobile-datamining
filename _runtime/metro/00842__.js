@@ -37,7 +37,7 @@ export function createLangChainCallbackHandler() {
     lc_namespace: ["langchain_core", "callbacks", "sentry"],
     lc_secrets: "isArray",
     lc_attributes: "apply",
-    lc_aliases: "join",
+    lc_aliases: "next",
     lc_serializable_keys: "httpServerLocation",
     lc_id: ["langchain_core", "callbacks", "sentry"],
     lc_kwargs: {},

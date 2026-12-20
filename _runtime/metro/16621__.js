@@ -1,20 +1,21 @@
 // === Module 16621: ? ===
 
 // Module 16621
-import _mod16587 from "module_16587" /* 16587 */;
-import _mod16608 from "module_16608" /* 16608 */;
-import f2 from "f" /* 16622 */;
-import _mod16632 from "module_16632" /* 16632 */;
-import _mod16633 from "module_16633" /* 16633 */;
-
-let closure_2 = _mod16587([].concat);
-
-export default _mod16608("Reflect", "ownKeys") || (function ownKeys(arg0) {
-  const fResult = f2.f(_mod16632(arg0));
-  const f = _mod16633.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
+let propertyIsEnumerable = {}.propertyIsEnumerable;
+if (!getOwnPropertyDescriptor) {
+  if (getOwnPropertyDescriptor) {
+    propertyIsEnumerable = function propertyIsEnumerable(ownPropertySymbols) {
+      const tmp = getOwnPropertyDescriptor(this, ownPropertySymbols);
+      return tmp && tmp.enumerable;
+    };
   }
-  return tmp2;
-});
+  arg5.f = propertyIsEnumerable;
+} else {
+  const call = propertyIsEnumerable.call;
+  if (typeof call === "unknown") {
+    let propertyIsEnumerableResult = propertyIsEnumerable(1);
+  } else {
+    propertyIsEnumerableResult = call(obj, 1);
+  }
+  obj = { 1: 2 };
+}
