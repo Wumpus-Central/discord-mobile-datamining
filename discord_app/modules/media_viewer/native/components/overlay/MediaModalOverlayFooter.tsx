@@ -22,7 +22,7 @@ const createStyles = fn(5299);
 let obj2 = {
   drawerContainer: { overflow: "hidden", backgroundColor: "__initData" },
   drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 },
-  drawerHeader: { backgroundColor: "isArray" },
+  drawerHeader: { backgroundColor: "fileFinishedImporting" },
   messagePreviewContainer: { marginLeft: 6 },
   thumbnailsContainer: { paddingTop: 8 },
 };

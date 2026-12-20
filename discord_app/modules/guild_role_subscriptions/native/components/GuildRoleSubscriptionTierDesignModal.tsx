@@ -83,7 +83,7 @@ function Content() {
   obj9.imageUploadSize = UPLOAD_SMALL_SIZE;
   obj9.previewShape = require("FormImagePicker").PreviewShape.SQUIRCLE;
   obj9.setImage = function setImage(icon) {
-    return closure_0({ icon: icon.uri, unicodeEmoji: "isArray" });
+    return closure_0({ icon: icon.uri, unicodeEmoji: "t" });
   };
   obj9.disabled = roleSubscriptionSettingsDisabled;
   items3[1] = closure_9(role(21163), obj9);

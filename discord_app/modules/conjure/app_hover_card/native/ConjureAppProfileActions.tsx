@@ -35,9 +35,9 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppProfileActions.tsx");
 
 export default function ConjureAppProfileActions(arg0) {
-  ({ guildId: require, linkRemix, onClose: importDefault } = arg0);
+  ({ guildId: require, onClose: importDefault } = arg0);
   let ownerProject;
-  ({ remixProject, editProject } = arg0);
+  ({ remixProject, editProject, linkRemix } = arg0);
   let tmp = closure_7();
   let stringResult = ownerProject;
   const tmp4 = require("useConjureAppProfileActions")(remixProject, editProject, linkRemix);
@@ -94,21 +94,12 @@ export default function ConjureAppProfileActions(arg0) {
       }
       const items1 = [tmp10];
       const obj11 = { style: tmp.action, children: null };
+      const obj12 = { variant: "secondary", size: "md", grow: true, text: null, onPress: null };
       const intl2 = require("util").intl;
-      if (null != linkRemix) {
-        let ORN9V2 = require("../../intl/ConjureUntranslated.messages.js")["wjP/aC"];
-      } else {
-        ORN9V2 = require("../../intl/ConjureUntranslated.messages.js").ORN9V2;
-      }
-      const obj12 = {
-        variant: "secondary",
-        size: "md",
-        grow: true,
-        text: intl2.string(ORN9V2),
-        onPress() {
-          closure_1_1();
-          openConjureMakeYourOwnDefault(require);
-        },
+      obj12.text = intl2.string(require("../../intl/ConjureUntranslated.messages.js")["wjP/aC"]);
+      obj12.onPress = function onPress() {
+        closure_1_1();
+        openConjureMakeYourOwnDefault(require);
       };
       obj11.children = copyTicket(require("components/Button/Button").Button, obj12);
       items1[1] = copyTicket(tmp8, obj11);

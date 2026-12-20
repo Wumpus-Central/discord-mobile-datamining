@@ -215,7 +215,8 @@ export default noop.memo(function HappeningNow(listRef) {
   const obj2 = {
     withoutUserCards: "JSON",
     guildId: "t",
-    showMultipleActivitiesPerChannel: true,
+    showMultipleActivitiesPerChannel:
+      "(function ShareAttachmentsTsx1(){let[withTiming,contentOffset,GRADIENT_EASING_CONFIG]=this.__closure;return{opacity:withTiming(contentOffset.get()<=0?0:1,GRADIENT_EASING_CONFIG)};})",
     isFocused: isFocused1,
   };
   const tmp7 = _slicedToArray(isFocused1(children[15])(listRef.cards, obj2), 2);

@@ -87,7 +87,7 @@ class FacepileGroupDMAvatar {
       style: tmp.secondFace,
       size: pileSizeOverride,
       guildId: "t",
-      animate: 8,
+      animate: "@Everyone Warning",
     };
     obj12.animate = animate;
     if (null == users) {

@@ -1830,7 +1830,7 @@ let closure_50 = {
 let closure_51 = {
   code: "(function VoicePanelCardTsx13(props,previous){let[cheapWorkletShallowEqual,workletVoicePanelModesPip,workletTransitionStatesYeeted,sharedVisible,isScrollVisible,scheduleOnRN,cleanUp,id]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:mode,focused:focused,transitionState:transitionState}=props;const isPIPMode=mode===workletVoicePanelModesPip;const manuallyFocusedId=focused===null||focused===void 0?void 0:focused.id;if(previous==null&&transitionState!==workletTransitionStatesYeeted){sharedVisible.set(1);}else if(transitionState===workletTransitionStatesYeeted){if(sharedVisible.get()===1&&isScrollVisible.get()){sharedVisible.set(0);}else{scheduleOnRN(cleanUp);}}else if((previous===null||previous===void 0?void 0:previous.transitionState)===workletTransitionStatesYeeted){sharedVisible.set(1);}else if(!isPIPMode){if(manuallyFocusedId==null){sharedVisible.set(1);}else{if(manuallyFocusedId!==id){sharedVisible.set(0);}else{sharedVisible.set(1);}}}})",
 };
-let closure_52 = { isSelf: false, hasVideo: false, user: { id: "isArray" } };
+let closure_52 = { isSelf: false, hasVideo: false, user: { id: "fileFinishedImporting" } };
 let items = [
   {
     code: "(function layoutTransitionFunction_VoicePanelCardTsx14(values,physics,disableAnimation=false){let[withSpring]=this.__closure;const shouldAnimate=!disableAnimation?'respect-motion-settings':'animate-never';return{animations:{originX:withSpring(values.targetOriginX,physics,shouldAnimate),originY:withSpring(values.targetOriginY,physics,shouldAnimate),width:withSpring(values.targetWidth,physics,shouldAnimate),height:withSpring(values.targetHeight,physics,shouldAnimate)},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})",
@@ -2202,7 +2202,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
   const obj13 = {
     isRinging: tmp9,
     avatarURI: "Array",
-    avatarDecoration: "AnalyticEvents",
+    avatarDecoration: "backgroundColor",
     layout: callback,
     layoutPhysics: memo,
     channelId,

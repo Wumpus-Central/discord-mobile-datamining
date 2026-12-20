@@ -140,7 +140,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
                           const merged = Object.assign(value);
                           obj8.accessoryType = "embed";
                           obj8.description = closure_131_1;
-                          obj8.disableDownload = true;
+                          obj8.disableDownload = false;
                           c6 = 3;
                           const obj = { value: obj8, done: true };
                           return obj;
@@ -187,8 +187,8 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
           initialSources: closure_131_2,
           initialIndex: null,
           analyticsSource: "ConjureChat",
-          shareable: false,
-          disableDownload: true,
+          shareable: true,
+          disableDownload: false,
           disableMediaOverlayButton: true,
           disableMediaOverlayFooter: true,
         };

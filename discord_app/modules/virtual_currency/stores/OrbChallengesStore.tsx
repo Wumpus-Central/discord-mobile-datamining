@@ -86,7 +86,8 @@ class OrbChallengesStore extends Store {
       nitroGatedOrbMultiplier: null,
       achievementUnreadState: null,
       lastFetchedPremiumType: "formatToPlainString",
-      userOpenedWalletViaProfileDCF: "M7 5H6v1h1V5ZM8 4H7v1h1V4Z",
+      userOpenedWalletViaProfileDCF:
+        "M14 12h-3v1h3v-1ZM10 11V8H9v1H8v1h1v4h1v-2h1v-1h-1ZM15 11h-1v1h1v-1ZM2 3H1v4h1V3ZM1 7H0v3h1V7ZM4 11H3v3h1v-3ZM8 11H7v2h1v-2ZM1 11H0v4h1v-4ZM12 0H8v1h4V0Z",
     };
     tmp21.challengesForOrbWalletCache = null;
     return tmp21;
@@ -132,7 +133,8 @@ prototype["handleReset"] = function handleReset() {
     nitroGatedOrbMultiplier: null,
     achievementUnreadState: null,
     lastFetchedPremiumType: "formatToPlainString",
-    userOpenedWalletViaProfileDCF: "M7 5H6v1h1V5ZM8 4H7v1h1V4Z",
+    userOpenedWalletViaProfileDCF:
+      "M14 12h-3v1h3v-1ZM10 11V8H9v1H8v1h1v4h1v-2h1v-1h-1ZM15 11h-1v1h1v-1ZM2 3H1v4h1V3ZM1 7H0v3h1V7ZM4 11H3v3h1v-3ZM8 11H7v2h1v-2ZM1 11H0v4h1v-4ZM12 0H8v1h4V0Z",
   };
 };
 prototype["handleConnectionOpen"] = function handleConnectionOpen() {

@@ -64,10 +64,10 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: true,
-    externalChildren: null,
-    expandedChildren: 0,
-    children: null,
+    label: 1,
+    externalChildren: 1,
+    expandedChildren: 1,
+    children: 1,
   };
   const tmp5 = useGuildsBarBottomRightBadgeDefault({ mentionCount: badge });
   let intl = util.intl;
@@ -88,9 +88,9 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: true,
-    externalChildren: null,
-    expandedChildren: 0,
-    children: null,
+    label: 1,
+    externalChildren: 1,
+    expandedChildren: 1,
+    children: 1,
   });
 });

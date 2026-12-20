@@ -63,7 +63,7 @@ let closure_9 = {
   selectedParticipantId: "defineProperty",
   selectedParticipantSpeaking: 0,
   selectedParticipantStreamId: null,
-  selectedParticipantUserId: "handleGoToUndetermined",
+  selectedParticipantUserId: 168550,
 };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);

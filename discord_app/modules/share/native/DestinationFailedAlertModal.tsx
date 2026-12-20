@@ -60,7 +60,7 @@ function FailedUserRow(user) {
       isVROnline: null,
       size: "updateConnectionMuteDeaf",
       avatarDecoration: "updateVideo",
-      autoStatusCutout: "MEDIA_ENGINE_VIDEO_FILTER_ERROR",
+      autoStatusCutout: "MediaEngineStore go live",
     };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {

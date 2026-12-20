@@ -27,7 +27,7 @@ export default function MessageRequestInAppNotification(notification) {
     }
   }, []);
   let obj = {
-    icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "apply" }),
+    icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "t" }),
     header: memo,
     children: null,
     onPress: null,
@@ -40,7 +40,7 @@ export default function MessageRequestInAppNotification(notification) {
   obj.onPress = callback;
   obj.notification = notification;
   return jsx(author(11274).NotificationPressable, {
-    icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "apply" }),
+    icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "t" }),
     header: memo,
     children: null,
     onPress: null,

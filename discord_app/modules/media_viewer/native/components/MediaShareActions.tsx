@@ -147,7 +147,7 @@ function useMediaShareActions(source) {
             message: stateFromStores,
             source: "media-viewer",
             initialSelectedDestinations: "t",
-            forwardOptions: "Measure mount + layout",
+            forwardOptions: "time_recurring",
           };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
@@ -160,7 +160,7 @@ function useMediaShareActions(source) {
           message: stateFromStores,
           source: "media-viewer",
           initialSelectedDestinations: "t",
-          forwardOptions: "Measure mount + layout",
+          forwardOptions: "time_recurring",
         };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];

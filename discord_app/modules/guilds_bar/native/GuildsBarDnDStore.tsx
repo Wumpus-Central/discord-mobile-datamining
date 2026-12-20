@@ -21,12 +21,12 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragRegion: require("../../../../_runtime/metro/01661__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "kiss_woman_man_tone4",
-    scrollPosition: "kiss_woman_man_medium_dark_skin_tone",
-    windowSize: "slice",
-    setStateShallow: "body",
-    dropStart: "slice",
-    dropComplete: "category",
+    listInsets: 5,
+    scrollPosition: 10,
+    windowSize: "context-not-initialized",
+    setStateShallow: "getGuild",
+    dropStart: true,
+    dropComplete: true,
   };
   let obj2 = require("../../../../_runtime/metro/01661__.js");
   obj.gestureState = require("../../../../_runtime/metro/01661__.js").makeMutable(obj);
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "push" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -93,7 +93,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {

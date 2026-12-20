@@ -48,7 +48,7 @@ class MarkupText {
     tmp3 = closure_0;
     tmp4 = closure_2;
     if (closure_3.useContext(closure_0(closure_2[10]).SpoilerHiddenContext)) {
-      obj = { style: null, onPress: "apply", onLongPress: "slice", accessibilityRole: "code" };
+      obj = { style: null, onPress: "code", onLongPress: "pos", accessibilityRole: "match" };
       items = [,];
       items[0] = merged.style;
       tmp5 = closure_14;
@@ -806,7 +806,7 @@ style.listItem = { paddingTop: 4 };
 style.bullet = { fontFamily: Fonts.CODE_BOLD };
 style.strong = { fontFamily: Fonts.PRIMARY_BOLD };
 let obj3 = { translateY: nativeDefault.space.PX_4 };
-style.spoilerHiddenText = { color: fn(5863).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "isArray" };
+style.spoilerHiddenText = { color: fn(5863).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "t" };
 const createStyles = fn(5299);
 let obj6 = {
   link: null,
@@ -817,7 +817,7 @@ let obj6 = {
   codeBlock: null,
   blockQuote: null,
 };
-let obj4 = { color: fn(5863).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "isArray" };
+let obj4 = { color: fn(5863).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "t" };
 obj6.link = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.TEXT_LINK };
 let obj7 = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.TEXT_LINK };
 obj6.channelMention = {

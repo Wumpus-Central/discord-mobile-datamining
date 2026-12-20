@@ -201,7 +201,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult3 = null;
         if (true === canMakeYourOwn) {
           const intl4 = util.intl;
-          stringResult3 = intl4.string(_modDef4434.ORN9V2);
+          stringResult3 = intl4.string(_modDef4434["wjP/aC"]);
         }
         obj4.remixLabel = stringResult3;
         obj4.accessibilityLabel = application.name;

@@ -77,7 +77,7 @@ let closure_20 = async function _openInviteModal() {
               type: "DISPLAYED_INVITE_SHOW",
               code,
               username: "t",
-              deeplinkAttemptId: "apply",
+              deeplinkAttemptId: "backgroundColor",
               invite_instance_id,
             };
             c3 = 1;
@@ -325,7 +325,7 @@ export default function getOnClick(url) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "fill", skuId: "AnalyticEvents" };
+            result = { applicationId: "hasDiversityParent", skuId: "find" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -343,7 +343,7 @@ export default function getOnClick(url) {
         openURLDefault(closure_0);
         return true;
       }
-      result = { applicationId: code, skuId: "isArray" };
+      result = { applicationId: code, skuId: "t" };
     };
   }
   if (null != findCodedLinkResult) {

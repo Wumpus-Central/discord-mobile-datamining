@@ -698,7 +698,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     optimisticId = optimisticId.optimisticId;
     let num5;
     c3 = undefined;
-    ({ userId, timestamp, attachments } = optimisticId);
+    ({ userId, timestamp, inReplyTo, attachments } = optimisticId);
     let items2 = map.get(projectId);
     if (items2 == null) {
       items2 = [];
@@ -710,7 +710,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         someResult = value2.some((id) => id.id === id);
       }
       if (true !== someResult) {
-        const obj2 = { ts: timestamp, id, userId, attachments };
+        const obj2 = { ts: timestamp, id, userId, inReplyTo, attachments };
         const newMessageResult = conjureChatHistory.newMessage("user", content, obj2);
         let num = -1;
         if (null != optimisticId) {

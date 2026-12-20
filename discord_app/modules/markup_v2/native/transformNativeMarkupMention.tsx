@@ -19,19 +19,19 @@ export function transformNativeMention(value, allowGameMentions) {
   const type = value.type;
   if ("user" === type) {
     const str1 = value.value.toString();
-    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "apply" };
+    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "t" };
     const _HermesInternal2 = HermesInternal;
     obj5.fullMatch = "<@" + str1 + ">";
     obj5.id = str1;
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     return MarkupRules.hydrateUserMention(
-      { fullMatch: "@everyone", id: "apply", everyoneOrHere: "<string:1090519492>" },
+      { fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: true },
       allowGameMentions,
     );
   } else if ("here" === type) {
     return MarkupRules.hydrateUserMention(
-      { fullMatch: "@here", id: "apply", everyoneOrHere: "<string:1090519492>" },
+      { fullMatch: "@here", id: "backgroundColor", everyoneOrHere: true },
       allowGameMentions,
     );
   } else if ("role" === type) {

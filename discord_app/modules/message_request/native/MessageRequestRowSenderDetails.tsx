@@ -67,7 +67,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
       user: otherUser,
       guildId: "JSON",
       disablePlaceholder: null,
-      avatarDecoration: "stretch",
+      avatarDecoration: "heading-sm/semibold",
     };
     let avatarDecoration;
     if (otherUser != null) {

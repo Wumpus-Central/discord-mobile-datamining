@@ -63,9 +63,9 @@ const obj = {
   sheetExitProgress: null,
   showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101",
   showFloatingCTA: null,
-  streamOutputSinkStack: "\u{1F995}",
-  windowDimensions: 10,
-  wrapperDimensions: 305,
+  streamOutputSinkStack: "\u{1F980}",
+  windowDimensions: 8,
+  wrapperDimensions: 311,
   useReducedMotion: "/developers",
   wrapperOffset: null,
   pipHandoff: "/developers/teams",
@@ -118,7 +118,7 @@ obj.dockPressProgress = ReanimatedHelperTypes.createFakeSharedValue(0);
 ReanimatedHelperTypes = fn(7511);
 obj.dockPressed = ReanimatedHelperTypes.createFakeSharedValue(false);
 obj.dockPTTMeasureHostRef = { current: null };
-obj.dismissToPIPGestureRef = { current: "isArray" };
+obj.dismissToPIPGestureRef = { current: "fileFinishedImporting" };
 ReanimatedHelperTypes = fn(7511);
 obj.dragScrolling = ReanimatedHelperTypes.createFakeSharedValue(false);
 ReanimatedHelperTypes = fn(7511);

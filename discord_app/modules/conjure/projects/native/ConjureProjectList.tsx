@@ -919,7 +919,7 @@ export default function ConjureProjectList(guildId) {
         const obj32 = { style: tmp8.composerAccessory, children: null };
         const obj33 = { IconComponent: null, onPress: null, disabled: null, accessibilityLabel: null };
         const tmp96 = first1;
-        const tmp9Result3 = tmp9(19693);
+        const tmp9Result3 = tmp9(19692);
         obj33.IconComponent = tmp(17406).FiltersHorizontalIcon;
         obj33.onPress = callback12;
         obj33.disabled = sending;

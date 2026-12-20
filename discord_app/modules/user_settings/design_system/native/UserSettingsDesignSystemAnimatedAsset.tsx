@@ -313,7 +313,7 @@ let closure_13 = {
   "300 × 300": { width: 300, height: 300 },
   "340 × 120": { width: 340, height: 120 },
 };
-let closure_14 = { "Asset's own": "color", "1/1": false, "16/9": false, "4/3": false, "9/16": false };
+let closure_14 = { "Asset's own": "color", "1/1": null, "16/9": null, "4/3": null, "9/16": null };
 let items = [
   "Asset default",
   "center",
@@ -328,10 +328,10 @@ let items = [
 ];
 let obj = {
   "Asset default": "color",
-  Transparent: "#5865f2",
-  "Opaque #5865f2": "SERVER_DRAWER_INTERACT",
-  "Translucent #5865f280": "ZodPromise",
-  "Translucent red #ff000080": "warnUnimplementedFilter",
+  Transparent: null,
+  "Opaque #5865f2": null,
+  "Translucent #5865f280": null,
+  "Translucent red #ff000080": null,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5299);

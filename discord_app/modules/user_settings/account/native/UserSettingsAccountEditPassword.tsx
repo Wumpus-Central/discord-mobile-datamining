@@ -28,7 +28,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, LoginRequiredActions: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const state = { newPassword: "clearTimeout", password: 114 };
+const state = { newPassword: "code", password: 114 };
 const createStyles = fn(5299);
 let obj2 = {
   onePass: { width: 20, height: 20 },

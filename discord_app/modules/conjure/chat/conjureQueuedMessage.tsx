@@ -88,8 +88,8 @@ export function useConjureQueuedSteerable(projectId) {
   const items1 = [projectId];
   return require("initialize").useStateFromStores(items, () => !ConjureChatStore.isSaving(closure_0), items1);
 }
-export function queuedPreview(conjureQueuedMessages) {
-  if (null != conjureQueuedMessages[conjureQueuedMessages.length - 1]) {
+export function queuedPreview(arg0) {
+  if (null != arg0[arg0.length - 1]) {
     if ("" !== tmp.content) {
       let content = tmp.content;
     } else {

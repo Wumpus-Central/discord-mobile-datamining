@@ -6,13 +6,10 @@ import ConjurePublishTypes from "../../publish/ConjurePublishTypes.tsx";
 import useConjureRetryCountdownDefault from "../useConjureRetryCountdown.tsx";
 import ConjureStatusLabels from "../ConjureStatusLabels.tsx";
 import ConjureUsageSheet from "../../usage/native/ConjureUsageSheet.tsx";
-import ConjureQueuedSheet from "../../chat/native/ConjureQueuedSheet.tsx";
 import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ConjurePublishStatusStore from "../../publish/ConjurePublishStatusStore.tsx";
-
-const ConjureUsageSheetDefault = ConjureUsageSheet;
 
 require = fn;
 function ThinkingIndicator(line) {
@@ -158,8 +155,6 @@ let obj2 = {
   indicator: null,
   label: null,
   chip: null,
-  queuedChip: null,
-  queuedPreview: null,
 };
 let obj3 = {
   flexDirection: "row",
@@ -196,8 +191,6 @@ obj2.chip = {
   borderRadius: nativeDefault.radii.sm,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
-obj2.queuedChip = { flexShrink: 1, minWidth: 0 };
-obj2.queuedPreview = { flexShrink: 1 };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/native/ConjureNativeStatusStrip.tsx");
@@ -217,12 +210,8 @@ export default function ConjureNativeStatusStrip(projectId) {
   if (flag2 === undefined) {
     flag2 = false;
   }
-  ({ activity, projectUsage, connLabel, controlling, thinkingOpen, queuedCount, connFailed, onToggleThinking } =
-    projectId);
-  if (queuedCount === undefined) {
-    queuedCount = 0;
-  }
-  const queuedPreview = projectId.queuedPreview;
+  ({ activity, projectUsage, connLabel, controlling, thinkingOpen } = projectId);
+  ({ connFailed, onToggleThinking } = projectId);
   const tmp = closure_10();
   items = [ConjurePublishStatusStore];
   const items1 = [projectId];
@@ -305,107 +294,68 @@ export default function ConjureNativeStatusStrip(projectId) {
     }
     thinking = tmp15;
   }
-  const items4 = [projectId];
   [][0] = projectId;
-  const callback = noop.useCallback(() => {
-    const obj2 = {
-      content: React5(ConjureUsageSheetDefault, { projectId }),
-      key: ConjureUsageSheet.CONJURE_USAGE_SHEET_KEY,
-    };
-    ActionSheetActionCreators.showActionSheet(obj2);
-  }, items4);
   const obj4 = { style: tmp.row, children: null };
   const obj5 = { style: tmp.activity, children: null };
   const obj6 = { style: tmp.live, accessibilityRole: "none", accessibilityLiveRegion: "polite", children: null };
   if (!tmp8) {
     if (!flag2) {
       if (!controlling) {
-        let tmp20Result6 = null;
+        let tmp19Result4 = null;
       }
-      obj6.children = tmp20Result6;
-      const items5 = [closure_8(View, obj6)];
-      let tmp20Result = null;
+      obj6.children = tmp19Result4;
+      const items4 = [closure_8(View, obj6)];
+      let tmp19Result = null;
       if (null != remixStartedAt) {
         const obj7 = { startedAt: remixStartedAt, variant: "body-xs/medium" };
-        tmp20Result = closure_8(ConjureNativeTurnTimerDefault, obj7);
+        tmp19Result = closure_8(ConjureNativeTurnTimerDefault, obj7);
       }
-      items5[1] = tmp20Result;
-      obj5.children = items5;
-      const items6 = [closure_9(View, obj5), , ,];
-      let tmp20Result4 = null;
+      items4[1] = tmp19Result;
+      obj5.children = items4;
+      const items5 = [closure_9(View, obj5), ,];
+      let tmp19Result3 = null;
       if (null != connLabel) {
         let str3 = "text-muted";
         if (connFailed) {
           str3 = "text-feedback-critical";
         }
         const obj8 = { variant: "body-xs/medium", color: str3, children: connLabel };
-        tmp20Result4 = closure_8(tmp2(5827).Text, obj8);
+        tmp19Result3 = closure_8(tmp2(5827).Text, obj8);
       }
-      items6[1] = tmp20Result4;
-      let tmp18Result = null;
-      if (queuedCount > 0) {
-        const obj9 = { accessibilityRole: "button", hitSlop: 8, style: null, onPress: null, children: null };
-        const items7 = [,];
-        ({ chip: arr8[0], queuedChip: arr8[1] } = tmp);
-        obj9.style = items7;
-        obj9.onPress = tmp17;
-        const obj10 = { variant: "body-xs/medium", color: "text-muted", children: null };
-        const intl2 = tmp2(1114).intl;
-        const obj11 = { count: queuedCount };
-        obj10.children = intl2.formatToPlainString(_modDef4434.REnNUn, obj11);
-        const items8 = [closure_8(tmp2(5827).Text, obj10)];
-        let tmp20Result5 = null;
-        if (null != queuedPreview) {
-          tmp20Result5 = null;
-          if ("" !== queuedPreview) {
-            const obj12 = {
-              variant: "body-xs/normal",
-              color: "text-default",
-              lineClamp: 1,
-              style: tmp.queuedPreview,
-              children: queuedPreview,
-            };
-            tmp20Result5 = closure_8(tmp2(5827).Text, obj12);
-          }
-        }
-        items8[1] = tmp20Result5;
-        obj9.children = items8;
-        tmp18Result = closure_9(tmp2(6933).PressableOpacity, obj9);
-      }
-      items6[2] = tmp18Result;
-      let tmp18Result2 = null;
+      items5[1] = tmp19Result3;
+      let tmp17Result = null;
       if (null != runesUsedLabelsResult) {
-        const obj13 = {
+        const obj9 = {
           accessibilityRole: "button",
           accessibilityLabel: runesUsedLabelsResult.aria,
           hitSlop: 8,
           style: tmp.chip,
-          onPress: callback,
+          onPress: tmp16,
           children: null,
         };
-        const obj14 = { variant: "body-xs/medium", color: "text-muted", children: runesUsedLabelsResult.text };
-        const items9 = [closure_8(tmp2(5827).Text, obj14)];
-        const obj15 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        items9[1] = closure_8(tmp2(6040).CircleInformationIcon, obj15);
-        obj13.children = items9;
-        tmp18Result2 = closure_9(tmp2(6933).PressableOpacity, obj13);
+        const obj10 = { variant: "body-xs/medium", color: "text-muted", children: runesUsedLabelsResult.text };
+        const items6 = [closure_8(tmp2(5827).Text, obj10)];
+        const obj11 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
+        items6[1] = closure_8(tmp2(6040).CircleInformationIcon, obj11);
+        obj9.children = items6;
+        tmp17Result = closure_9(tmp2(6933).PressableOpacity, obj9);
       }
-      items6[3] = tmp18Result2;
-      obj4.children = items6;
+      items5[2] = tmp17Result;
+      obj4.children = items5;
       return closure_9(View, obj4);
     }
   }
-  const tmp22 = thinkingLabelResult === projectId(19476).RECALLING_LINES[0];
-  let tmp23 = thinking;
+  const tmp21 = thinkingLabelResult === projectId(19476).RECALLING_LINES[0];
+  let tmp22 = thinking;
   if (!thinking) {
-    tmp23 = tmp22;
+    tmp22 = tmp21;
   }
-  const tmp24 = thinkingLabelResult === _modDef4434.rOmyii;
-  if (!tmp23) {
-    tmp23 = tmp24;
+  const tmp23 = thinkingLabelResult === _modDef4434.rOmyii;
+  if (!tmp22) {
+    tmp22 = tmp23;
   }
-  const obj16 = {
-    accessible: tmp23,
+  const obj12 = {
+    accessible: tmp22,
     accessibilityRole: null,
     accessibilityState: null,
     accessibilityLabel: null,
@@ -419,30 +369,30 @@ export default function ConjureNativeStatusStrip(projectId) {
   if (thinking) {
     str2 = "button";
   }
-  obj16.accessibilityRole = str2;
-  let tmp25;
+  obj12.accessibilityRole = str2;
+  let tmp24;
   if (thinking) {
-    const obj17 = { expanded: thinkingOpen };
-    tmp25 = obj17;
+    const obj13 = { expanded: thinkingOpen };
+    tmp24 = obj13;
   }
-  obj16.accessibilityState = tmp25;
-  if (tmp24) {
+  obj12.accessibilityState = tmp24;
+  if (tmp23) {
     if (null != retry) {
       let retrySpokenLineResult = tmp2(19476).retrySpokenLine(retry);
       const tmp2Result6 = tmp2(19476);
     }
-    obj16.accessibilityLabel = retrySpokenLineResult;
+    obj12.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
     if (thinking) {
       const intl = tmp2(1114).intl;
       stringResult = intl.string(_modDef4434["0Kemnh"]);
     }
-    obj16.accessibilityHint = stringResult;
-    obj16.disabled = !thinking;
-    obj16.onPress = onToggleThinking;
-    const obj18 = { line: thinkingLabelTextResult, rotating: tmp22, immediate: flag, retrying: tmp24 };
-    obj16.children = closure_8(ThinkingIndicator, obj18);
-    tmp20Result6 = closure_8(tmp2(6933).PressableOpacity, obj16);
+    obj12.accessibilityHint = stringResult;
+    obj12.disabled = !thinking;
+    obj12.onPress = onToggleThinking;
+    const obj14 = { line: thinkingLabelTextResult, rotating: tmp21, immediate: flag, retrying: tmp23 };
+    obj12.children = closure_8(ThinkingIndicator, obj14);
+    tmp19Result4 = closure_8(tmp2(6933).PressableOpacity, obj12);
   }
   if (thinking) {
     retrySpokenLineResult = thinkingLabelTextResult;

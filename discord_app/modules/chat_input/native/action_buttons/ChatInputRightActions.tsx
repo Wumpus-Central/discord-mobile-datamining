@@ -121,7 +121,7 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "Control Bucket",
+    shouldShowThread: "auto",
   });
   return metroImportDefault(_modDef1661.View, obj2);
 }

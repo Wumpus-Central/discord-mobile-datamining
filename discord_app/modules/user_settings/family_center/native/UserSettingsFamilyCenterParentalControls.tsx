@@ -103,7 +103,7 @@ export default function FamilyCenterParentalControlsSettings() {
         stackNavigation.setOptions(obj);
       }
     }
-    stackNavigation.setOptions({ title: "fill", headerRight: "AnalyticEvents" });
+    stackNavigation.setOptions({ title: "hasDiversityParent", headerRight: "find" });
   }, items1);
   const obj2 = { label: null, id: null, page: null };
   let intl = tmp2(1114).intl;

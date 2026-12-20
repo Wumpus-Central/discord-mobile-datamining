@@ -707,7 +707,7 @@ let closure_19 = module_1661.createAnimatedComponent(ScrollView);
 const createStyles = fn(5299);
 let obj = { stickyHeader: { zIndex: 2 }, tabsAnchor: { marginTop: nativeDefault.space.PX_12 } };
 let closure_20 = createStyles.createStyles(obj);
-let obj4 = { assetOrigin: fn(7427).AssetOriginTypes.NEW_ASSET, imageUri: _modDef17011, staticImageUri: _modDef17011, description: "", originalAsset: "apply" };
+let obj4 = { assetOrigin: fn(7427).AssetOriginTypes.NEW_ASSET, imageUri: _modDef17011, staticImageUri: _modDef17011, description: "", originalAsset: "backgroundColor" };
 let closure_25 = { code: "(function UserProfileEditFormTsx1(){let[isBoardTabOnScreen,isTryItOutMobileRefreshEnabled,isScrolledAboveTryItOutSection]=this.__closure;if(isBoardTabOnScreen.get()){return false;}if(isTryItOutMobileRefreshEnabled){return isScrolledAboveTryItOutSection.get();}return true;})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditForm.tsx");

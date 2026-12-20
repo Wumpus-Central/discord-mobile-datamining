@@ -1959,9 +1959,9 @@ const inputDevices = {
     index: 0,
     name: "No Input Devices",
     disabled: true,
-    guid: "Boolean",
-    hardwareId: "fileBytes",
-    containerId: "AnalyticEvents",
+    guid: "code",
+    hardwareId: "space",
+    containerId: "bottom",
   },
 };
 const outputDevices = {
@@ -1971,9 +1971,9 @@ const outputDevices = {
     index: 0,
     name: "No Output Devices",
     disabled: true,
-    guid: "clearTimeout",
-    hardwareId: "httpServerLocation",
-    containerId: "IconComponent",
+    guid: "color",
+    hardwareId: "call",
+    containerId: "t",
   },
 };
 let dependencyMap = {
@@ -1983,7 +1983,7 @@ let dependencyMap = {
     index: 0,
     name: "No Video Devices",
     disabled: true,
-    guid: "clearTimeout",
+    guid: "code",
     hardwareId: "width",
     containerId: "AnalyticEvents",
   },
@@ -6851,9 +6851,9 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         index: 0,
         name: tmp5,
         disabled: true,
-        guid: "fill",
-        hardwareId: "y",
-        containerId: "AnalyticEvents",
+        guid: "backgroundColor",
+        hardwareId: "enumerable",
+        containerId: "paddingTop",
       };
       obj2 = {};
       obj2[obj.id] = obj;
@@ -7043,9 +7043,9 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         index: 0,
         name: tmp21,
         disabled: true,
-        guid: "fill",
-        hardwareId: "y",
-        containerId: "AnalyticEvents",
+        guid: "backgroundColor",
+        hardwareId: "enumerable",
+        containerId: "paddingTop",
       };
       const obj6 = {};
       obj6[obj3.id] = obj3;
@@ -7258,9 +7258,9 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         index: 0,
         name: tmp38,
         disabled: true,
-        guid: "fill",
-        hardwareId: "y",
-        containerId: "AnalyticEvents",
+        guid: "backgroundColor",
+        hardwareId: "enumerable",
+        containerId: "paddingTop",
       };
       const obj8 = {};
       obj8[obj7.id] = obj7;

@@ -54,9 +54,9 @@ const guildHeaderCountsStore = new GuildHeaderCountsStore(DispatcherDefault, {
     guildId = guildId.guildId;
     if (null == dependencyMap[guildId]) {
       dependencyMap[guildId] = {
-        activeChannelsCount: "AnalyticEvents",
-        onlineCount: "clearTimeout",
-        memberCount: "name",
+        activeChannelsCount: "fileBytes",
+        onlineCount: "AnalyticEvents",
+        memberCount: "AnalyticEvents",
       };
     }
     dependencyMap[guildId].memberCount = guildId.count;
@@ -65,9 +65,9 @@ const guildHeaderCountsStore = new GuildHeaderCountsStore(DispatcherDefault, {
     guildId = guildId.guildId;
     if (null == dependencyMap[guildId]) {
       dependencyMap[guildId] = {
-        activeChannelsCount: "AnalyticEvents",
-        onlineCount: "clearTimeout",
-        memberCount: "name",
+        activeChannelsCount: "fileBytes",
+        onlineCount: "AnalyticEvents",
+        memberCount: "AnalyticEvents",
       };
     }
     dependencyMap[guildId].onlineCount = guildId.count;
@@ -76,9 +76,9 @@ const guildHeaderCountsStore = new GuildHeaderCountsStore(DispatcherDefault, {
     guildId = guildId.guildId;
     if (null == dependencyMap[guildId]) {
       dependencyMap[guildId] = {
-        activeChannelsCount: "AnalyticEvents",
-        onlineCount: "clearTimeout",
-        memberCount: "name",
+        activeChannelsCount: "fileBytes",
+        onlineCount: "AnalyticEvents",
+        memberCount: "AnalyticEvents",
       };
     }
     dependencyMap[guildId].activeChannelsCount = guildId.count;

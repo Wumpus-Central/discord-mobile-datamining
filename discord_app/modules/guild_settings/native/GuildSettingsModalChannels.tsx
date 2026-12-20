@@ -492,7 +492,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                                   if (closure_2_0.pendingFocusId === closure_1_0) {
                                     if (0 < diff) {
                                       let _setTimeout = setTimeout;
-                                      closure_2_0.focusTimer = setTimeout(/* F148100 */ function() { ... }, 100);
+                                      closure_2_0.focusTimer = setTimeout(/* F148126 */ function() { ... }, 100);
                                     }
                                     closure_2_0.revealPendingRow();
                                   }

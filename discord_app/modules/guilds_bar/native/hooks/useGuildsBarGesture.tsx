@@ -644,7 +644,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    state1.setStateShallow({ dragSpecs: "fill", overSpecs: "AnalyticEvents" });
+    state1.setStateShallow({ dragSpecs: "hasDiversityParent", overSpecs: "find" });
     value = gestureState.get();
     if (null != value.mode) {
       const obj11 = {};

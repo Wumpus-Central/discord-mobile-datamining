@@ -137,7 +137,7 @@ export default function OrbsArcadePlayButton(game) {
       text: null,
       loading: null,
       disabled: true,
-      onPress: "Array",
+      onPress: "t",
     };
     const kind = str.kind;
     if ("enrollmentClosed" === kind) {

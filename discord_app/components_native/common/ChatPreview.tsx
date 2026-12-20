@@ -285,9 +285,9 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "String",
           shouldInitialScroll: "t",
-          animated: "row",
-          scrollPosition: "center",
-          focusTargetId: "wrap",
+          animated: "body-sm/semibold",
+          scrollPosition: "text-muted",
+          focusTargetId: true,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {

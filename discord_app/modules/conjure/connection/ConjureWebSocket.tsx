@@ -105,6 +105,7 @@ prototype["sendUserMessage"] = function sendUserMessage(content, nonce, attachme
         queue_behind_turn: tmp3,
         clarification_answers: tmp4,
         link_embeds: tmp5,
+        in_reply_to: tmp6,
         theme: null,
       };
       let str = "light";

@@ -935,7 +935,7 @@ function applyProjectRead(projectId, project, applied, arg3) {
         type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
         projectId,
         integrationStatus: obj,
-        staleBotPermissions: "clearTimeout",
+        staleBotPermissions: "code",
       };
       DispatcherDefault.dispatch(obj3);
       const tmp9Result = DispatcherDefault;
@@ -2153,13 +2153,13 @@ export function applyRemixPreview(id, remix_preview) {
     type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
     projectId: id,
     integrationStatus: obj3,
-    staleBotPermissions: "clearTimeout",
+    staleBotPermissions: "code",
   });
   const obj5 = {
     type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
     projectId: id,
     integrationStatus: obj3,
-    staleBotPermissions: "clearTimeout",
+    staleBotPermissions: "code",
   };
   const obj7 = {
     type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE",

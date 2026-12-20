@@ -338,7 +338,7 @@ let createStyles = fn(5299);
 let obj2 = {
   container: { flex: 1 },
   body: { marginVertical: 24, marginHorizontal: 16 },
-  heroImage: { width: "100%", height: "unicodeVersion", aspectRatio: "<string:2353406737>" },
+  heroImage: { width: "100%", height: "_desired", aspectRatio: "<string:2353406737>" },
   footer: { borderTopColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, borderTopWidth: 1, padding: 16 },
 };
 let closure_13 = createStyles.createStyles(obj2);

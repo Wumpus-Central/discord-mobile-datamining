@@ -196,9 +196,9 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     styles: memo,
     overState: "y",
     config: memo1,
-    label: null,
-    expandedChildren: "gif",
-    children: "Gif",
+    label: "light",
+    expandedChildren: "midnight",
+    children: "darker",
   };
   const tmpResult2 = require("useCoachmark");
   let intl = tmp(1114).intl;

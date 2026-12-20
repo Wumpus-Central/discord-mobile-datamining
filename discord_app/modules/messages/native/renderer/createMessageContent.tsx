@@ -1486,8 +1486,8 @@ function createMessageContent(message) {
     }
     parseMessageMarkupResult = {
       content: "String",
-      hasSpoilerEmbeds: "installation",
-      hasBailedAst: "2026-11-apex-launch-latch",
+      hasSpoilerEmbeds: "love_hotel",
+      hasBailedAst: "classical_building",
     };
     const tmp14Result70 = tmp14(tmp5[45]);
   }

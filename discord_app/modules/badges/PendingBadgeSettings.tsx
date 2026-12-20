@@ -221,8 +221,8 @@ export function setPendingBadgeVisibility(badgeId) {
 export function resetPendingBadgeSettings() {
   DispatcherDefault.dispatch({
     type: "USER_PROFILE_SETTINGS_SET_PENDING_CHANGES",
-    pendingBadgeDisplayOrder: "apply",
-    pendingBadgeHiddenBadges: "toLowerCase",
+    pendingBadgeDisplayOrder: "backgroundColor",
+    pendingBadgeHiddenBadges: "diversity",
   });
 }
 export function hasPendingBadgeSettings(pendingBadgeDisplayOrder) {

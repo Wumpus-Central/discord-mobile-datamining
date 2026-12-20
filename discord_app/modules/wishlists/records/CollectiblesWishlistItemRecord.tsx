@@ -84,18 +84,18 @@ prototype["fromSKU"] = function fromSKU(id) {
       sku: id,
       skipValidation: true,
     };
-    const tmp8 = new prototype(obj);
+    const tmp6 = new prototype(obj);
     let item;
     if ("single" === tmp.type) {
       item = tmp.item;
     }
-    tmp8.collectiblesItem = item;
+    tmp6.collectiblesItem = item;
     items = undefined;
     if ("bundle" === tmp.type) {
       items = tmp.items;
     }
-    tmp8.bundleItems = items;
-    return tmp8;
+    tmp6.bundleItems = items;
+    return tmp6;
   }
 };
 const size = fn(2);

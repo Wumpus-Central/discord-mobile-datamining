@@ -23,8 +23,8 @@ let obj = {
   selectedRoleIds: new Set(),
   selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-  selectedJoinSourceType: "clearTimeout",
-  selectedSourceInviteCode: "diversity",
+  selectedJoinSourceType: "code",
+  selectedSourceInviteCode: "loadJsonAsset",
   selectedSort: "WireType",
 };
 let closure_4 = Object.freeze(obj);
@@ -43,8 +43,8 @@ class GuildMemberSafetySearch {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "clearTimeout",
-      selectedSourceInviteCode: "diversity",
+      selectedJoinSourceType: "code",
+      selectedSourceInviteCode: "loadJsonAsset",
       selectedSort: "WireType",
     };
     set = new Set();
@@ -73,8 +73,8 @@ prototype["reset"] = function reset() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "clearTimeout",
-    selectedSourceInviteCode: "diversity",
+    selectedJoinSourceType: "code",
+    selectedSourceInviteCode: "loadJsonAsset",
     selectedSort: "WireType",
   };
   this._searchState = obj;
@@ -101,8 +101,8 @@ prototype["resetSearchState"] = function resetSearchState() {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "clearTimeout",
-      selectedSourceInviteCode: "diversity",
+      selectedJoinSourceType: "code",
+      selectedSourceInviteCode: "loadJsonAsset",
       selectedSort: "WireType",
     };
     const _Set = Set;
@@ -299,8 +299,8 @@ export function getDefaultSearchState() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "clearTimeout",
-    selectedSourceInviteCode: "diversity",
+    selectedJoinSourceType: "code",
+    selectedSourceInviteCode: "loadJsonAsset",
     selectedSort: "WireType",
   };
   return obj;

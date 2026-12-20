@@ -115,12 +115,12 @@ function UserResult(user) {
     isMobileOnline,
     isVROnline,
     status: null,
-    streaming: "23463b2d1ae31377b76481ec649bbaab",
-    style: "no.messages.23463b2d1ae31377b76481ec649bbaab.compiled.messages",
+    streaming: "f349653d29e9417a52d3f5c9b8251677",
+    style: "hi.messages.f349653d29e9417a52d3f5c9b8251677.compiled.messages",
     size: "jsona",
-    animate: "blocksExternalGesture",
+    animate: "set",
     typing: null,
-    autoStatusCutout: null,
+    autoStatusCutout: "None Yearly",
   };
   let tmp19 = null;
   if (!user.isSystemUser()) {

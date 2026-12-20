@@ -518,13 +518,13 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     obj10.footerLabel = remoteJoinFooterLabel;
                     let obj16 = obj10;
                   } else if (canSendInvite) {
-                    const obj11 = { label: null, disabled: null, footerLabel: "apply" };
+                    const obj11 = { label: null, disabled: null, footerLabel: "t" };
                     const intl11 = tmp4(1114).intl;
                     obj11.label = intl11.string(tmp4(1114).t["hC/Zey"]);
                     obj11.disabled = message.author.id === id1;
                     obj16 = obj11;
                   } else if (isInParty) {
-                    const obj12 = { label: null, disabled: true, footerLabel: "Boolean" };
+                    const obj12 = { label: null, disabled: true, footerLabel: "Array" };
                     const intl10 = tmp4(1114).intl;
                     obj12.label = intl10.string(tmp4(1114).t.KC26NR);
                     obj16 = obj12;
@@ -720,14 +720,14 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
             gradientColors: 0,
             iconSrc: null,
             isPlatformSupported: "t",
-            isSpotifyParty: "apply",
-            maxPartySize: "slice",
-            partyMemberAvatarURIs: "code",
-            partySizeText: null,
-            platformIconKeys: null,
-            coverImageUrl: null,
-            detailsText: null,
-            title: "y",
+            isSpotifyParty: "code",
+            maxPartySize: "pos",
+            partyMemberAvatarURIs: "match",
+            partySizeText: 1,
+            platformIconKeys: "max_size",
+            coverImageUrl: "scalar",
+            detailsText: 4,
+            title: "auto_broadcast",
           };
           const intl = tmp4(1114).intl;
           obj20.headerText = intl.string(tmp4(1114).t.pkq6Vq);

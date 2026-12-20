@@ -71,10 +71,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping: "older_adult",
-    config: "older_person",
-    externalChildren: "t",
-    children: "",
+    preventClipping: "Take Screenshot",
+    config: "",
+    externalChildren: "CIColorInvert",
+    children: "CIColorMonochrome",
   };
   const obj3 = id(1661);
   obj4.id = "" + id;
@@ -105,9 +105,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping: "older_adult",
-    config: "older_person",
-    externalChildren: "t",
-    children: "",
+    preventClipping: "Take Screenshot",
+    config: "",
+    externalChildren: "CIColorInvert",
+    children: "CIColorMonochrome",
   });
 });

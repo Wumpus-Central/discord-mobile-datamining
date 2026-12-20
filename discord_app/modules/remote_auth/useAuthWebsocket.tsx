@@ -189,12 +189,12 @@ export function useAuthWebsocket(callback, arg1) {
                     request.body = obj8;
                     const postResult = HTTP.post(request);
                     HTTP.post(request).then((() => {
-                      closure_0 = closure_1_3(/* F148993 */ function() { ... });
-                      return /* F148994 */ function() { ... };
+                      closure_0 = closure_1_3(/* F149019 */ function() { ... });
+                      return /* F149020 */ function() { ... };
                     })()).catch(() => closure_1_11());
                     const nextPromise = HTTP.post(request).then((() => {
-                      closure_0 = closure_1_3(/* F148993 */ function() { ... });
-                      return /* F148994 */ function() { ... };
+                      closure_0 = closure_1_3(/* F149019 */ function() { ... });
+                      return /* F149020 */ function() { ... };
                     })());
                   }
                   c4 = 3;

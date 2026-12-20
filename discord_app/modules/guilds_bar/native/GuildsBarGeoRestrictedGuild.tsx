@@ -84,9 +84,9 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     config: memo,
     cutouts: items,
     overState: "Array",
-    externalChildren: "absolute",
-    expandedChildren: 0,
-    children: 0,
+    externalChildren: "onLoad",
+    expandedChildren: "onLoadEnd",
+    children: "CATEGORY_COLLAPSE",
   };
   const guildsBarAnimatedWrapperStyles = restrictedGuild(18960).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
@@ -130,8 +130,8 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     config: memo,
     cutouts: items,
     overState: "Array",
-    externalChildren: "absolute",
-    expandedChildren: 0,
-    children: 0,
+    externalChildren: "onLoad",
+    expandedChildren: "onLoadEnd",
+    children: "CATEGORY_COLLAPSE",
   });
 });

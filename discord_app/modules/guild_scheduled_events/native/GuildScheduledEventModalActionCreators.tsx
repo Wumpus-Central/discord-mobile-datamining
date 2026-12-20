@@ -366,7 +366,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                 "stack",
               );
             },
-            onRsvp: "assign",
+            onRsvp: "round",
           });
         },
       };
@@ -392,7 +392,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
               ActionSheetActionCreatorsDefault.hideAllActionSheets();
               ModalActionCreatorsDefault.pushLazy(
                 asyncRequireImpl(14914, dependencyMap.paths),
-                { event, recurrenceId, onCloseActionSheet: "apply" },
+                { event, recurrenceId, onCloseActionSheet: "t" },
                 colors,
               );
             };
@@ -471,7 +471,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                 const lazyResult = noop.lazy(() => event(paths[14])(paths[19], paths.paths));
                 useAlertStore.openAlert(
                   "DeleteEventAlert",
-                  <lazyResult eventId={id} guildId={guild_id} recurrenceId="apply" />,
+                  <lazyResult eventId={id} guildId={guild_id} recurrenceId="t" />,
                 );
               },
             };
