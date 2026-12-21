@@ -28,11 +28,11 @@ function handleSetActiveCommand() {
 }
 const obj = {
   show: false,
-  entrypoint: fn(11043).AppLauncherEntrypoint.NONE,
-  lastShownEntrypoint: fn(11043).AppLauncherEntrypoint.NONE,
+  entrypoint: fn(11086).AppLauncherEntrypoint.NONE,
+  lastShownEntrypoint: fn(11086).AppLauncherEntrypoint.NONE,
   activeViewType: null,
   activeChannelId: null,
-  closeReason: fn(11043).AppLauncherCloseReason.DISMISSED,
+  closeReason: fn(11086).AppLauncherCloseReason.DISMISSED,
   initialState: "round",
 };
 const Store = initializeDefault.Store;

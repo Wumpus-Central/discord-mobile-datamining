@@ -45,7 +45,7 @@ export default function ShareUserProfileModal(userId) {
   const callback = height.useCallback(
     first(function* () {
       dependencyMap(true);
-      yield tmp2(16108).resolveUserProfileShareDestinations(first);
+      yield tmp2(16113).resolveUserProfileShareDestinations(first);
       if (1 === tmp5) {
         if (arg0 === 1) {
           c3 = 3;
@@ -57,17 +57,17 @@ export default function ShareUserProfileModal(userId) {
           closure_128_0 = value;
           const mapped = closure_128_0.map((channelId) => channelId.channelId);
           closure_128_1 = mapped.filter(tmp2(1258).isNotNullish);
-          const result = tmp2(16105).closeShareUserProfileModal();
+          const result = tmp2(16110).closeShareUserProfileModal();
           if (1 === closure_128_1.length) {
             dependencyMap = 2;
             c3 = 1;
             return { value: memo(9127).fetchMessages({ channelId: closure_128_1[0] }), done: false };
           } else {
-            memo(16108)(closure_128_0, closure_129_1);
+            memo(16113)(closure_128_0, closure_129_1);
             dependencyMap = 3;
             c3 = 1;
           }
-          tmp2(16105);
+          tmp2(16110);
         }
       } else if (2 === tmp5) {
         if (arg0 === 1) {
@@ -99,7 +99,7 @@ export default function ShareUserProfileModal(userId) {
             obj2.content = intl2.formatToPlainString(userId(1114).t.thm88D, { count: count.length });
             obj2.failedDestinations = count;
             obj2.onRetry = function onRetry() {
-              return closure_2_0(16105).openShareUserProfileModal({ userId, initialSelectedDestinations });
+              return closure_2_0(16110).openShareUserProfileModal({ userId, initialSelectedDestinations });
             };
             userId(5749).openAlert("share-user-profile-failed-alert-modal", closure_9(lazyResult, obj2));
           })(closure_129_0, failedDestinations);
@@ -151,12 +151,12 @@ export default function ShareUserProfileModal(userId) {
     obj.IconComponent = LinkIcon.LinkIcon;
     return React6(HeaderActionButton.HeaderActionButton, obj);
   };
-  obj2.onClose = userId(16105).closeShareUserProfileModal;
+  obj2.onClose = userId(16110).closeShareUserProfileModal;
   const items4 = [closure_9(memo(9165), obj2)];
   const obj4 = { style: tmp.container, children: null };
   const items5 = [
     closure_9(memo(10701), { absolute: true }),
-    closure_9(memo(14122), {
+    closure_9(memo(14167), {
       disableGradient: true,
       disableStickySections: true,
       initialSelectedDestinations,
@@ -188,7 +188,7 @@ export default function ShareUserProfileModal(userId) {
     stringResult = intl3.formatToPlainString(tmp15(1114).t.jWtYUm, obj7);
   }
   obj6.text = stringResult;
-  items5[2] = closure_9(userId(14132).ModalFloatingAction, obj6);
+  items5[2] = closure_9(userId(14177).ModalFloatingAction, obj6);
   obj4.children = items5;
   items4[1] = closure_10(View, obj4);
   obj.children = items4;

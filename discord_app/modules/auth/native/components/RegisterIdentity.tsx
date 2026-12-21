@@ -55,7 +55,7 @@ function RegisterIdentityBase(inputMode) {
             obj4.actionType = constants2.SUBMITTED;
             React6(obj4);
             if (inputMode === tmp3(tmp31[18]).PhoneOrEmailSelectorForceMode.EMAIL) {
-              const obj5 = { email, phoneToken: "t" };
+              const obj5 = { email, phoneToken: "isArray" };
               closure_1_10(obj5);
               const tmp26 = metroImportDefault();
               if (null != tmp26) {
@@ -128,7 +128,7 @@ function RegisterIdentityBase(inputMode) {
   const tmp5 = closure_11((errors) => errors.errors);
   let message = tmp5;
   let obj2 = inputMode(1508);
-  const identityRegistrationStep = inputMode(18560).useIdentityRegistrationStep(
+  const identityRegistrationStep = inputMode(18565).useIdentityRegistrationStep(
     inputMode(1091).AuthStates.REGISTER_IDENTITY,
     inputMode,
   );
@@ -136,9 +136,9 @@ function RegisterIdentityBase(inputMode) {
   const identityErrorMessage = identityRegistrationStep.identityErrorMessage;
   ({ registerAndVerifyPhone: c6, validateEmail: c7 } = identityRegistrationStep);
   ({ setLoginEmail, loginPhone, updateLoginPhone, preventSubmitIdentity, identityError } = identityRegistrationStep);
-  let obj3 = inputMode(18560);
+  let obj3 = inputMode(18565);
   [tmp8, c8] = loginEmail(identityErrorMessage.useState(false), 2);
-  closure_9 = identityErrorMessage.useContext(inputMode(18548).TrackRegistrationContext);
+  closure_9 = identityErrorMessage.useContext(inputMode(18553).TrackRegistrationContext);
   items = [tmp5.message, identityErrorMessage];
   const memo = identityErrorMessage.useMemo(() => {
     message = identityErrorMessage;
@@ -148,10 +148,10 @@ function RegisterIdentityBase(inputMode) {
     return message;
   }, items);
   const tmp7 = loginEmail(identityErrorMessage.useState(false), 2);
-  setInputMode(18565)(inputMode(1091).AuthStates.REGISTER_IDENTITY);
-  const tmp10 = setInputMode(18565);
-  const tmp12 = setInputMode(18566);
-  tmp12(inputMode(18550).getPreviousRegistrationTransitionStep(inputMode(1091).AuthStates.REGISTER_IDENTITY));
+  setInputMode(18570)(inputMode(1091).AuthStates.REGISTER_IDENTITY);
+  const tmp10 = setInputMode(18570);
+  const tmp12 = setInputMode(18571);
+  tmp12(inputMode(18555).getPreviousRegistrationTransitionStep(inputMode(1091).AuthStates.REGISTER_IDENTITY));
   setInputMode(5836)(() => {
     closure_9({ step: constants.ACCOUNT_IDENTITY, actionType: constants2.VIEWED });
   });
@@ -163,8 +163,8 @@ function RegisterIdentityBase(inputMode) {
     children: null,
   };
   const items1 = [controlComponent, , ,];
-  let obj4 = inputMode(18550);
-  items1[1] = closure_14(inputMode(18567).RegisterPhoneOrEmailInput, {
+  let obj4 = inputMode(18555);
+  items1[1] = closure_14(inputMode(18572).RegisterPhoneOrEmailInput, {
     loginPhone,
     loginEmail,
     setLoginPhone: updateLoginPhone,
@@ -203,14 +203,14 @@ function RegisterIdentityBase(inputMode) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const RegistrationUIStore = fn(18551);
+const RegistrationUIStore = fn(18556);
 ({
   clearRegistrationErrorMessage: closure_8,
   setRegistrationErrors: closure_9,
   updateRegistrationOptions: closure_10,
   useRegistrationUIStore: closure_11,
 } = RegistrationUIStore);
-const RegistrationConstants = fn(18552);
+const RegistrationConstants = fn(18557);
 ({ RegisterTransitionSteps: closure_12, RegistrationTransitionActionTypes: map1 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
@@ -232,10 +232,10 @@ let result = size.fileFinishedImporting("modules/auth/native/components/Register
 export function RegisterIdentity() {
   let obj = hasItem(5848);
   const tmp3 = closure_16(45 * Math.min(2, hasItem(5848).useFontScale()));
-  const deviceCountry = hasItem(18568).getDeviceCountry();
+  const deviceCountry = hasItem(18573).getDeviceCountry();
   hasItem = null != deviceCountry;
   if (hasItem) {
-    const EMAIL_FIRST_COUNTRIES = tmp(18569).EMAIL_FIRST_COUNTRIES;
+    const EMAIL_FIRST_COUNTRIES = tmp(18574).EMAIL_FIRST_COUNTRIES;
     hasItem = EMAIL_FIRST_COUNTRIES.has(deviceCountry);
   }
   items = [hasItem];
@@ -265,7 +265,7 @@ export function RegisterIdentity() {
     React5();
     dependencyMap(memo[arg0].mode);
   }, items1);
-  let obj2 = hasItem(18568);
+  let obj2 = hasItem(18573);
   const tmpResult = hasItem(9363);
   const segmentedControlState = tmpResult.useSegmentedControlState({
     pageWidth: 0,

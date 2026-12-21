@@ -317,7 +317,7 @@ export default function ConjureAddToServerScene(projectId) {
   );
   const obj3 = { guildId, platform: null };
   const obj2 = projectId(504);
-  obj3.platform = projectId(19380).CONJURE_NATIVE_PUBLISH_PLATFORM;
+  obj3.platform = projectId(19385).CONJURE_NATIVE_PUBLISH_PLATFORM;
   const tmp3Result = navigation(10955)(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];

@@ -7,7 +7,7 @@ import IconButton from "../../../../design/components/Button/native/IconButton.n
 import _modDef9195 from "../../../../../_runtime/metro/09195__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
-import _modDef13801 from "../../../../../_runtime/metro/13801__.js";
+import _modDef13846 from "../../../../../_runtime/metro/13846__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import SoundboardNewSoundsBadgeMobileExperiment from "../../../soundboard/native/SoundboardNewSoundsBadgeMobileExperiment.tsx";
 import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
@@ -126,7 +126,7 @@ function DockSoundboardButton(disabled) {
     const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
   } else {
-    tmp5Result = _modDef13801;
+    tmp5Result = _modDef13846;
   }
   obj3.icon = tmp5Result;
   obj3.onPress = onPress;
@@ -141,7 +141,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5299);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(11978).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(12021).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
   soundboardButton: { justifyContent: "center", alignItems: "center" },
 };

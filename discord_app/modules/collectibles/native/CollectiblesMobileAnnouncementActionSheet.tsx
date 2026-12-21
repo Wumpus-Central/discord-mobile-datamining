@@ -8,8 +8,8 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import BottomSheetModal from "../../../../_runtime/07063_BottomSheetModal.js";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import CollectiblesActionCreators from "../CollectiblesActionCreators.tsx";
-import _modDef20169 from "../../../../discord_assets/assets/collectibles/frames/announcement_sheet_frame.png.js";
-import _modDef20170 from "../../../../discord_assets/assets/collectibles/frames/ea/announcement_key_1.png.js";
+import _modDef20175 from "../../../../discord_assets/assets/collectibles/frames/announcement_sheet_frame.png.js";
+import _modDef20176 from "../../../../discord_assets/assets/collectibles/frames/ea/announcement_key_1.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const _modDef1661 = _mod1661;
@@ -58,7 +58,7 @@ function CatEarsBackdrop() {
     importantForAccessibility: "no-hide-descendants",
   };
   const obj6 = { uri: null };
-  obj6.uri = _modDef20169;
+  obj6.uri = _modDef20175;
   obj5.source = obj6;
   obj5.style = tmp.mascotImage;
   obj4.children = React5(FastImageDefault, obj5);
@@ -168,7 +168,7 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
   };
-  const obj4 = { uri: _modDef20170 };
+  const obj4 = { uri: _modDef20176 };
   obj3.source = obj4;
   obj3.style = tmp.framePreviewImage;
   const items3 = [closure_8(FastImageDefault, obj3), , ,];
@@ -183,15 +183,15 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   obj5.children = intl.string(markAsDismissed(1114).t.vRCvqo);
   items3[1] = closure_8(markAsDismissed(5827).Text, obj5);
   const obj6 = { style: tmp.featureRows, children: null };
-  const obj7 = { icon: closure_8(markAsDismissed(14010).PaintIllocon, { size: 32 }), text: null };
+  const obj7 = { icon: closure_8(markAsDismissed(14055).PaintIllocon, { size: 32 }), text: null };
   const intl2 = markAsDismissed(1114).intl;
   obj7.text = intl2.string(markAsDismissed(1114).t["6ZWB0C"]);
   const items4 = [closure_8(FeatureRow, obj7), ,];
-  const obj8 = { icon: closure_8(markAsDismissed(13998).HeartIllocon, { size: 32 }), text: null };
+  const obj8 = { icon: closure_8(markAsDismissed(14043).HeartIllocon, { size: 32 }), text: null };
   const intl3 = markAsDismissed(1114).intl;
   obj8.text = intl3.string(markAsDismissed(1114).t.MkVbBY);
   items4[1] = closure_8(FeatureRow, obj8);
-  const obj9 = { icon: closure_8(markAsDismissed(20171).ShopIllocon, { size: 32 }), text: null };
+  const obj9 = { icon: closure_8(markAsDismissed(20177).ShopIllocon, { size: 32 }), text: null };
   const intl4 = markAsDismissed(1114).intl;
   obj9.text = intl4.string(markAsDismissed(1114).t["/4bQuG"]);
   items4[2] = closure_8(FeatureRow, obj9);

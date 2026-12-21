@@ -6,7 +6,7 @@ import asyncRequireImpl from "../../../../../../../_runtime/02127_asyncRequireIm
 import UserUtilsDefault from "../../../../../../utils/UserUtils.tsx";
 import useScaledTextLineHeight from "../../../../../screen/native/useScaledTextLineHeight.android.tsx";
 import _mod7694 from "../../../../../../../discord_common/js/packages/flash-list/index.js";
-import _mod14157 from "../../../../../../../_runtime/metro/14157__.js";
+import _mod14202 from "../../../../../../../_runtime/metro/14202__.js";
 import FriendSuggestionUtils from "../../../../../friend_suggestions/FriendSuggestionUtils.tsx";
 import AddFriendsScreenUtils from "../../../friends/components/AddFriendsScreenUtils.tsx";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
@@ -33,7 +33,7 @@ obj.pressable = {
   alignItems: "center",
   padding: nativeDefault.space.PX_8,
 };
-let obj4 = {
+const obj4 = {
   borderRadius: nativeDefault.radii.md,
   flexDirection: "row",
   alignItems: "center",
@@ -138,13 +138,16 @@ let closure_12 = noop.memo(function MessagesItemSuggestedFriendView(height) {
     setAddedPressed(true);
   }, items4);
   let obj3 = { accessibilityRole: "button", style: memo, onPress: callback, collapsable: false, children: null };
-  const obj4 = {
-    style: tmp.avatar,
-    user: suggestedFriend.user,
-    guildId: "t",
-    size: height(suggestedFriend[18]).AvatarSizes.REFRESH_MEDIUM_32,
-  };
-  const items5 = [closure_9(height(suggestedFriend[18]).Avatar, obj4), ,];
+  obj2 = height(suggestedFriend[11]);
+  const items5 = [
+    closure_9(height(suggestedFriend[18]).Avatar, {
+      style: tmp.avatar,
+      user: suggestedFriend.user,
+      guildId: "t",
+      size: height(suggestedFriend[18]).AvatarSizes.REFRESH_MEDIUM_32,
+    }),
+    ,
+  ];
   let obj5 = { style: tmp.textContainer, children: null };
   const items6 = [
     closure_9(height(suggestedFriend[19]).Text, {
@@ -214,7 +217,7 @@ export const MessagesItemSuggestedFriendFast = memoResult;
 export const MessagesItemSuggestedFriendFlash = memoResult1;
 export const MessagesItemSuggestedFriendLegend = noop.memo(function MessagesItemSuggestedFriendLegend(arg0) {
   const obj2 = {};
-  [tmp2, tmp3] = _mod14157.useRecyclingState(false);
+  [tmp2, tmp3] = _mod14202.useRecyclingState(false);
   const merged = Object.assign(arg0);
   obj2.addedPressed = tmp2;
   obj2.setAddedPressed = tmp3;

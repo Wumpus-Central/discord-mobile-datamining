@@ -243,7 +243,7 @@ export default function ConjureNativeMarkdownTable(table) {
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: null };
       const obj4 = {
-        icon: closure_7(table(11129).MaximizeIcon, { size: "xs" }),
+        icon: closure_7(table(11172).MaximizeIcon, { size: "xs" }),
         size: "sm",
         variant: "secondary-overlay",
         onPress: callback2,

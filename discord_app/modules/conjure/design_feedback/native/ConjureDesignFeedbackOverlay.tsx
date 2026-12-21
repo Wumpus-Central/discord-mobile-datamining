@@ -90,7 +90,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     return () => {
       closure_1_9.current = false;
       if (ref.current) {
-        size(5736).hideActionSheet(projectId(19444).CONJURE_DESIGN_REMARK_SHEET_KEY);
+        size(5736).hideActionSheet(projectId(19450).CONJURE_DESIGN_REMARK_SHEET_KEY);
         const obj = size(5736);
       }
     };
@@ -100,7 +100,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     () => () => {
       const result = projectId(7968).inspectConjurePreviewPoint(
         closure_1_0,
-        projectId(15414).CONJURE_INSPECT_CLEAR_POINT,
+        projectId(15419).CONJURE_INSPECT_CLEAR_POINT,
       );
     },
     items1,

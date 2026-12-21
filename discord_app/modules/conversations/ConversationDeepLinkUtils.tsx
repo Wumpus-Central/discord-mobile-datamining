@@ -173,7 +173,7 @@ export function consumeConversationFocusParam(state) {
                         channelId = tmp4;
                         v2 = 1;
                         dependencyMap = 1;
-                        const obj4 = { value: v2(12323)(guildId), done: false };
+                        const obj4 = { value: v2(12366)(guildId), done: false };
                         return obj4;
                       }
                     } else if (1 === tmp4) {
@@ -204,8 +204,8 @@ export function consumeConversationFocusParam(state) {
                       return obj8;
                     } else {
                       if (value) {
-                        const conversationFocus = channelId(12319).requestConversationFocus();
-                        const obj = channelId(12319);
+                        const conversationFocus = channelId(12362).requestConversationFocus();
+                        const obj = channelId(12362);
                       }
                       dependencyMap = 3;
                       return { value: "JSON", done: null };

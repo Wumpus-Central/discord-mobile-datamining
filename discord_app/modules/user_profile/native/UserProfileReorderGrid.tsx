@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 const _modDef1661 = _mod1661;
 
-const useReorderAutoScrollDefault = tmp6(15261);
+const useReorderAutoScrollDefault = tmp6(15306);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);

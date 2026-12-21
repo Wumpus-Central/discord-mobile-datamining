@@ -10,7 +10,7 @@ require = fn;
 function closeModal() {
   TransferOwnershipModalActionCreatorsDefault.close();
 }
-const TransferOwnershipConstants = fn(12838);
+const TransferOwnershipConstants = fn(12883);
 ({ TransferOwnershipModalScenes: hasOwnProperty, TransferOwnershipVerificationTypes: closure_6 } =
   TransferOwnershipConstants);
 const jsx = fn(21).jsx;
@@ -62,8 +62,8 @@ export default function TransferOwnershipModal(guild) {
         return applyArgumentsResult;
       };
       obj.onSuccess = function onSuccess() {
-        toUser(12836).close();
-        const obj = toUser(12836);
+        toUser(12881).close();
+        const obj = toUser(12881);
         toUser(9328).close();
         const obj2 = toUser(9328);
         const result = closure_0(6017).showTransferOwnershipSuccess();

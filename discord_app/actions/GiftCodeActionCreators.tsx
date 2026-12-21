@@ -225,7 +225,7 @@ let closure_6 = fn(8430).isUnknownCollectiblesItemRecord;
 const Constants = fn(1071);
 ({ COLLECTIBLES_APPLICATION_ID: metroImportDefault, Endpoints: closure_8, RPCCommands: closure_9 } = Constants);
 let closure_10 = fn(1393).PREMIUM_SUBSCRIPTION_APPLICATION;
-const merged = Object.assign(fn(12116).default);
+const merged = Object.assign(fn(12159).default);
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GiftCodeActionCreators.tsx");
 

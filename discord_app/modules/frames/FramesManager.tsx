@@ -22,22 +22,22 @@ const prototype = function FramesManager() {
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16735).trackFrameSessionStart(applicationId, analyticsContext);
-        const obj = applyArgumentsResult(16735);
+        const result = applyArgumentsResult(16740).trackFrameSessionStart(applicationId, analyticsContext);
+        const obj = applyArgumentsResult(16740);
       }
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16735).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
-        const obj = applyArgumentsResult(16735);
+        const result = applyArgumentsResult(16740).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        const obj = applyArgumentsResult(16740);
       }
     },
     FRAME_STOP(arg0) {
       ({ applicationId, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        applyArgumentsResult(16735).trackFrameSessionEnd(applicationId);
-        const obj = applyArgumentsResult(16735);
+        applyArgumentsResult(16740).trackFrameSessionEnd(applicationId);
+        const obj = applyArgumentsResult(16740);
       }
     },
     VOICE_CHANNEL_SELECT(arg0) {

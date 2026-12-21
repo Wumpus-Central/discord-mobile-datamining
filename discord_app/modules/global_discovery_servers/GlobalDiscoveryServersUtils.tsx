@@ -217,8 +217,8 @@ export function fromDiscoverableGuildSearchResult(id) {
     memberCount: null,
     premiumSubscriptionCount: "isArray",
     preferredLocale: "color",
-    discoverySplash: false,
-    emojis: false,
+    discoverySplash: "deactivateAndFlush",
+    emojis: "GuildEventSimpleLocation",
   };
   ({
     approximate_presence_count: obj.presenceCount,

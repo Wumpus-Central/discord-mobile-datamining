@@ -137,7 +137,7 @@ function VoicePanelVoiceChannelAppForChannel(channel) {
   }
   return tmp5;
 }
-const VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let obj2 = { layer: null };

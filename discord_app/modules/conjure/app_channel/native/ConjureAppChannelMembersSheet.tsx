@@ -41,7 +41,7 @@ export default noop.memo(function ConjureAppChannelMembersSheet(channelId) {
       disableThemedGradient: true,
       listStyleOverride: tmp.list,
     };
-    obj2.children = jsx(guild_id(12466), {
+    obj2.children = jsx(guild_id(12509), {
       channelId,
       guildId: guild_id,
       headerShown: false,

@@ -109,7 +109,7 @@ export default function useScreenshareUtils(arg0) {
         if (tmp11) {
           if (flag) {
             let fn = function l() {
-              return closure_0(12575).showMobileGoLiveActionSheet(closure_1);
+              return closure_0(12618).showMobileGoLiveActionSheet(closure_1);
             };
           } else {
             fn = tmp14;
@@ -130,12 +130,12 @@ export default function useScreenshareUtils(arg0) {
       }
       obj.onPress = fn;
       if (obj2.isMetaQuest()) {
-        importDefault(tmp ? 12585 : 12586);
+        importDefault(tmp ? 12628 : 12629);
       } else {
         if (showMobileGoLiveUpsell) {
-          let tmp20 = 12587;
+          let tmp20 = 12630;
         } else {
-          tmp20 = tmp ? 12588 : 12587;
+          tmp20 = tmp ? 12631 : 12630;
         }
         obj.imgSource = importDefault(tmp20);
         return obj;
@@ -171,7 +171,7 @@ export function getStreamPressHandler(analyticsLocations) {
     if (hasPermission) {
       if (showMobileGoLiveUpsell) {
         let fn = function l() {
-          return closure_0(12575).showMobileGoLiveActionSheet(closure_1);
+          return closure_0(12618).showMobileGoLiveActionSheet(closure_1);
         };
       } else {
         fn = tmp;

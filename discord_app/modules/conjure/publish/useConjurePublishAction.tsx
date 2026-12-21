@@ -1092,15 +1092,15 @@ let closure_33 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f144108 = requestConsent;
+                f144160 = requestConsent;
                 if (requestConsent == null) {
-                  f144108 = (arg0) => closure_2_22(arg0, closure_1_4);
+                  f144160 = (arg0) => closure_2_22(arg0, closure_1_4);
                 }
                 setPreparingPublish(closure_0, true);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f144108(closure_0), done: false };
+                const obj4 = { value: f144160(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_21(closure_133_0, closure_133_4);

@@ -5,7 +5,7 @@ import EmailVerificationModalActionCreatorsDefault from "../../../../actions/nat
 import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

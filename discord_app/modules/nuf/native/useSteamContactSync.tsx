@@ -138,12 +138,12 @@ export default function useSteamContactSync(current) {
                                   }
                                 }
                                 set.delete(userId);
-                                v2(/* F149005 */ function() { ... });
+                                v2(/* F149057 */ function() { ... });
                                 c5 = 3;
                                 return { value: 0, done: true };
                               } else {
                                 c5 = 3;
-                                const obj7 = { value: { v: "fileFinishedImporting" }, done: true };
+                                const obj7 = { value: { v: "isArray" }, done: true };
                                 return obj7;
                               }
                             }
@@ -155,7 +155,7 @@ export default function useSteamContactSync(current) {
                                 c5 = 3;
                               } else {
                                 c5 = 3;
-                                const obj9 = { value: { v: "fileFinishedImporting" }, done: true };
+                                const obj9 = { value: { v: "isArray" }, done: true };
                                 return obj9;
                               }
                             } else if (arg0 === 1) {
@@ -170,12 +170,12 @@ export default function useSteamContactSync(current) {
                                 const _Set = Set;
                                 set = new Set(closure_130_0.sentIds);
                                 closure_1_6(set);
-                                v2(/* F149006 */ function() { ... });
+                                v2(/* F149058 */ function() { ... });
                                 c3 = 0;
                               } else {
                                 c3 = 0;
                                 c5 = 3;
-                                const obj = { value: { v: "fileFinishedImporting" }, done: true };
+                                const obj = { value: { v: "isArray" }, done: true };
                                 return obj;
                               }
                             }
@@ -1440,7 +1440,7 @@ export default function useSteamContactSync(current) {
                                                           if (null != userId) {
                                                             tmp4.linkStatus = "linked";
                                                             tmp4.needsLinkSettingsSave = true;
-                                                            const result = tmp4(15567).setSteamContactSyncConnectionLinked(userId, true);
+                                                            const result = tmp4(15572).setSteamContactSyncConnectionLinked(userId, true);
                                                             logger.info("Steam connection confirmed after browser return");
                                                             const browserConnectionState = tmp4.browserConnectionState;
                                                             c0 = browserConnectionState;
@@ -1467,7 +1467,7 @@ export default function useSteamContactSync(current) {
                                                     } else if (!value) {
                                                       c3 = 2;
                                                       c4 = 1;
-                                                      const obj8 = { value: tmp4(15568).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
+                                                      const obj8 = { value: tmp4(15573).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
                                                       return obj8;
                                                     }
                                                   } else if (arg0 === 1) {

@@ -11,7 +11,7 @@ const SearchConstants = fn(9188);
   SEARCH_QUERY_DEFAULT_FILTERS: closure_6,
 } = SearchConstants);
 const SearchTypes = fn(1071).SearchTypes;
-const AbstractSearchFetchManager = fn(12272).AbstractSearchFetchManager;
+const AbstractSearchFetchManager = fn(12315).AbstractSearchFetchManager;
 class SearchTabsFetchManager extends AbstractSearchFetchManager {}
 const prototype = SearchTabsFetchManager.prototype;
 prototype["createRequestPayload"] = function createRequestPayload(trackExactTotalHits) {

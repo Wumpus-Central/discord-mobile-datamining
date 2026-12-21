@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/color_picker/native/showCusto
 
 export default function showCustomColorPickerActionSheet(arg0, stack) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(12812, dependencyMap.paths),
+    asyncRequireImpl(12857, dependencyMap.paths),
     CustomColorPicker,
     arg0,
     stack,

@@ -8,7 +8,7 @@ let size = {
   height: null,
   containerHeight: "isArray",
   showSecondaryPIP: "backgroundColor",
-  scale: "includes",
+  scale: "accessible",
 };
 const ReanimatedHelperTypes = fn(7511);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);

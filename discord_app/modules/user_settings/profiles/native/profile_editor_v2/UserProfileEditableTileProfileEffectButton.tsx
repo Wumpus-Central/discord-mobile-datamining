@@ -95,7 +95,7 @@ export default function UserProfileEditableTileProfileEffectButton(disabled) {
   }
   items = [user, tmp8, guildId];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16940, dependencyMap.paths), "Profile Effect", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16945, dependencyMap.paths), "Profile Effect", {
       user,
       currentProfileEffect: pendingProfileEffect,
       guildId,

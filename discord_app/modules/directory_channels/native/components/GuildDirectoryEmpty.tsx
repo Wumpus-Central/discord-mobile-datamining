@@ -53,13 +53,13 @@ export default function GuildDirectoryEmpty(guild) {
   const obj = guild(504);
   const obj3 = { contentContainerStyle: null, children: null };
   const items1 = [tmp.container];
-  const obj2 = guild(13587);
+  const obj2 = guild(13632);
   items1[1] = { paddingBottom: channel(1636)().bottom + 16 };
   obj3.contentContainerStyle = items1;
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
   const obj5 = { source: null, style: null };
   const obj4 = { paddingBottom: channel(1636)().bottom + 16 };
-  obj5.source = channel(14080);
+  obj5.source = channel(14125);
   obj5.style = tmp.header;
   const items2 = [closure_6(channel(6023), obj5), , , ,];
   const obj6 = { style: tmp.title, accessibilityRole: "header", children: null };
@@ -81,7 +81,7 @@ export default function GuildDirectoryEmpty(guild) {
           directoryChannelId: channel.id,
         });
       },
-      iconSource: tmp2(14081),
+      iconSource: tmp2(14126),
       title: null,
     };
     const intl3 = tmp4(1114).intl;
@@ -99,7 +99,7 @@ export default function GuildDirectoryEmpty(guild) {
         constants.HUB_EMPTY_STATE,
       );
     },
-    iconSource: channel(14082),
+    iconSource: channel(14127),
     title: null,
   };
   const intl4 = tmp4(1114).intl;

@@ -127,7 +127,7 @@ const ChannelRecord = fn(5154);
   GUILD_WEBHOOK_CHANNEL_TYPES: closure_14,
 } = ChannelRecord);
 const isGuildNSFW = fn(5169).isGuildNSFW;
-let closure_25 = fn(20006).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(20012).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_26,
@@ -532,7 +532,7 @@ class ChannelSettingsOverview extends PureComponent {
                 closure_128_6 = tmp2(7804).conjureChannelAppId(closure_128_1);
                 if (tmp65 != guild2) {
                   if (tmp65 != closure_128_6) {
-                    const conjureServerApp = tmp2(12842).loadConjureServerApp(guild2.id, closure_128_6);
+                    const conjureServerApp = tmp2(12887).loadConjureServerApp(guild2.id, closure_128_6);
                     tmp65 = closure_128_5;
                     conjureServerApp.then((app) => {
                       if (null == app) {
@@ -545,7 +545,7 @@ class ChannelSettingsOverview extends PureComponent {
                       }
                       return tmp6;
                     }, closure_128_5);
-                    const obj9 = tmp2(12842);
+                    const obj9 = tmp2(12887);
                   }
                 }
                 closure_128_5();
@@ -900,7 +900,7 @@ prototype["renderSlowmode"] = function renderSlowmode() {
       obj2.maxValue = length.length - 1;
       obj2.onChange = self.handleSlowmodeChange;
       obj2.formatValue = formatSlowmodeCooldown;
-      obj.children = closure_1_47(tmp8(15844).TableSliderRow, obj2);
+      obj.children = closure_1_47(tmp8(15849).TableSliderRow, obj2);
       items.push(closure_1_47(tmp8(7015).TableRowGroup, obj, "slowmode-section"));
       return items;
     } else {
@@ -941,7 +941,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(20012).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(20018).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1405,7 +1405,7 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
     const obj4 = { text: stringResult };
     obj3.trailing = closure_47(self(6924).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(5160).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(20020).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(20026).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {
@@ -1768,7 +1768,7 @@ prototype["renderCategory"] = function renderCategory() {
         const obj = self(5924);
       }
       const obj2 = {
-        icon: closure_47(tmp7(18764).FolderPlusIcon, {}),
+        icon: closure_47(tmp7(18769).FolderPlusIcon, {}),
         label: null,
         trailing: null,
         arrow: null,

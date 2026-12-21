@@ -98,11 +98,11 @@ function FailedChannelRow(channel) {
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
   const items1 = [
-    closure_10(channel(14115).GuildIconWithChannelType, {
+    closure_10(channel(14160).GuildIconWithChannelType, {
       "aria-label": "",
       guild: stateFromStores,
       channel,
-      size: channel(14115).GuildIconWithChannelTypeSizes.SMALL_32,
+      size: channel(14160).GuildIconWithChannelTypeSizes.SMALL_32,
     }),
     closure_10(channel(5827).Text, {
       style: tmp.label,

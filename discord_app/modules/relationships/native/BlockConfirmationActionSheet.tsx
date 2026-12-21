@@ -12,7 +12,7 @@ import TableRowGroup from "../../../design/components/TableRow/native/TableRowGr
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import RelationshipActionCreatorsDefault from "../../../actions/RelationshipActionCreators.tsx";
-import _modDef12029 from "../../../../_runtime/metro/12029__.js";
+import _modDef12072 from "../../../../_runtime/metro/12072__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -40,7 +40,7 @@ function BlockedInformationTable() {
 }
 const View = fn(17).View;
 const UserRemediationAction = fn(8095).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(12027);
+const RestrictionConfirmationConstants = fn(12070);
 ({
   BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_11,
   IGNORE_CONFIRMATION_ACTION_SHEET_KEY: closure_12,
@@ -89,7 +89,7 @@ let closure_20 = createStyles.createStyles(obj);
 let obj8 = { textAlign: "center", marginTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4 };
 let items = [
   {
-    icon: _modDef12029,
+    icon: _modDef12072,
     text() {
       const intl = util.intl;
       return intl.string(util.t.fjFJFV);
@@ -106,7 +106,7 @@ let items = [
   ,
 ];
 let obj9 = {
-  icon: _modDef12029,
+  icon: _modDef12072,
   text() {
     const intl = util.intl;
     return intl.string(util.t.fjFJFV);
@@ -121,7 +121,7 @@ let obj9 = {
   },
 };
 items[1] = {
-  icon: _modDef12029,
+  icon: _modDef12072,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -136,7 +136,7 @@ items[1] = {
   },
 };
 let obj10 = {
-  icon: _modDef12029,
+  icon: _modDef12072,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -259,7 +259,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     };
     const items8 = [closure_18(tmp7(1189).Avatar, obj9)];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12030) };
+    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12073) };
     obj10.children = closure_18(tmp7(1189).Icon, obj11);
     items8[1] = closure_18(closure_6, obj10);
     obj8.children = items8;
@@ -311,7 +311,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
         });
         const obj2 = { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" };
         const obj3 = ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequireImpl(12031, dependencyMap.paths);
+        const tmp2 = asyncRequireImpl(12074, dependencyMap.paths);
         obj3.openLazy(
           tmp2,
           application_id,

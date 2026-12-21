@@ -1244,7 +1244,7 @@ function AnimatedWrapper(arg0) {
       }
     };
   } else if (isSelf) {
-    const tmp6Result21 = tmp6(20350);
+    const tmp6Result21 = tmp6(20356);
   }
   obj4.onDoubleTap = fn;
   let fn2;
@@ -1370,9 +1370,9 @@ function AnimatedWrapper(arg0) {
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const Pressable = get_ActivityIndicator.Pressable;
-const StreamVolumeMovedStore = fn(16171);
+const StreamVolumeMovedStore = fn(16176);
 ({ clearStreamVolumeMovedHint: closure_11, consumeStreamVolumeMovedHint: closure_12 } = StreamVolumeMovedStore);
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({
   VoicePanelCTACard: map1,
   VoicePanelModes: closure_14,
@@ -1380,12 +1380,12 @@ const VoicePanelConstants = fn(11954);
   SPEAKING_PHYSICS: closure_16,
   VoicePanelCardItemType: closure_17,
 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20270).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11957).EDGE_GUTTER;
+const VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20276).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(12000).EDGE_GUTTER;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
 const ParticipantTypes = fn(5493).ParticipantTypes;
-const SCALE_PHYSICS = fn(11955).SCALE_PHYSICS;
+const SCALE_PHYSICS = fn(11998).SCALE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_24, Fragment: closure_25, jsxs: closure_26 } = jsxProd);
 let module_1661 = module_1661_mod;
@@ -1830,7 +1830,7 @@ let closure_50 = {
 let closure_51 = {
   code: "(function VoicePanelCardTsx13(props,previous){let[cheapWorkletShallowEqual,workletVoicePanelModesPip,workletTransitionStatesYeeted,sharedVisible,isScrollVisible,scheduleOnRN,cleanUp,id]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:mode,focused:focused,transitionState:transitionState}=props;const isPIPMode=mode===workletVoicePanelModesPip;const manuallyFocusedId=focused===null||focused===void 0?void 0:focused.id;if(previous==null&&transitionState!==workletTransitionStatesYeeted){sharedVisible.set(1);}else if(transitionState===workletTransitionStatesYeeted){if(sharedVisible.get()===1&&isScrollVisible.get()){sharedVisible.set(0);}else{scheduleOnRN(cleanUp);}}else if((previous===null||previous===void 0?void 0:previous.transitionState)===workletTransitionStatesYeeted){sharedVisible.set(1);}else if(!isPIPMode){if(manuallyFocusedId==null){sharedVisible.set(1);}else{if(manuallyFocusedId!==id){sharedVisible.set(0);}else{sharedVisible.set(1);}}}})",
 };
-let closure_52 = { isSelf: false, hasVideo: false, user: { id: "fileFinishedImporting" } };
+let closure_52 = { isSelf: false, hasVideo: false, user: { id: "isArray" } };
 let items = [
   {
     code: "(function layoutTransitionFunction_VoicePanelCardTsx14(values,physics,disableAnimation=false){let[withSpring]=this.__closure;const shouldAnimate=!disableAnimation?'respect-motion-settings':'animate-never';return{animations:{originX:withSpring(values.targetOriginX,physics,shouldAnimate),originY:withSpring(values.targetOriginY,physics,shouldAnimate),width:withSpring(values.targetWidth,physics,shouldAnimate),height:withSpring(values.targetHeight,physics,shouldAnimate)},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})",
@@ -2064,13 +2064,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
   if (item.type === closure_17.CTA) {
     const id3 = item.id;
     if (closure_13.NO_VIDEO_PARTICIPANTS === id3) {
-      let tmp41Result = isSelf(tmp(20380), {});
+      let tmp41Result = isSelf(tmp(20386), {});
       let tmp39 = isSelf;
     } else if (closure_13.CALLER_DISCONNECTED === id3) {
-      tmp41Result = isSelf(tmp(20381), {});
+      tmp41Result = isSelf(tmp(20387), {});
       tmp39 = isSelf;
     } else if (closure_13.NO_STAGE_SPEAKERS === id3) {
-      tmp41Result = isSelf(tmp(20382), {});
+      tmp41Result = isSelf(tmp(20388), {});
       tmp39 = isSelf;
     }
     const obj4 = {
@@ -2089,7 +2089,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
     let tmp39Result = null != tmp6;
     if (tmp39Result) {
       const obj5 = { isRinging: tmp9, participant: tmp6, label: null, layout: null };
-      const tmpResult3 = tmp(20394);
+      const tmpResult3 = tmp(20400);
       let userNick;
       if (tmp4Result13.isStableParticipantWithUser(tmp6)) {
         userNick = tmp6.userNick;
@@ -2097,10 +2097,10 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       obj5.label = userNick;
       obj5.layout = callback;
       tmp39Result = tmp39(tmpResult3, obj5);
-      tmp4Result13 = tmp4(20350);
+      tmp4Result13 = tmp4(20356);
     }
     items7[1] = tmp39Result;
-    let result = tmp4(20350).isStableParticipantWithUser(tmp6);
+    let result = tmp4(20356).isStableParticipantWithUser(tmp6);
     if (result) {
       const obj6 = { speakingOrPlayingSoundboard: sharedValue2, id, userId: tmp6.user.id, isSelf, layout: callback };
       result = tmp39(closure_47, obj6);
@@ -2134,7 +2134,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
               }
               obj7.streamId = streamId;
               obj7.isScrollVisible = derivedValue;
-              const VideoSpinnerContext = tmp4(14516).VideoSpinnerContext;
+              const VideoSpinnerContext = tmp4(14561).VideoSpinnerContext;
               obj7.videoSpinnerContext = isSelf ? VideoSpinnerContext.SELF_VIDEO : VideoSpinnerContext.REMOTE_VIDEO;
               obj7.sharedCoords = cardLayoutCoordsSubscription;
               if (isCall) {
@@ -2142,13 +2142,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
               }
               obj7.focusOnReady = isCall;
               obj7.layout = callback;
-              let tmp43Result = tmp43(tmp(20370), obj7);
-              const tmpResult4 = tmp(20370);
+              let tmp43Result = tmp43(tmp(20376), obj7);
+              const tmpResult4 = tmp(20376);
             }
             const obj8 = { avError: tmpResultResult, userId: user.id, style: null };
             user = StyleSheet.absoluteFill;
             obj8.style = user;
-            tmp43Result = isSelf(tmp(20383), obj8);
+            tmp43Result = isSelf(tmp(20389), obj8);
             tmp43 = isSelf;
           }
         }
@@ -2195,14 +2195,14 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       tmp39 = isSelf;
     } else if (ParticipantTypes.ACTIVITY === type2) {
       const obj12 = { sharedVisible: sharedValue1, applicationId: tmp6.applicationId, layout: callback };
-      tmp41Result = isSelf(tmp(20384), obj12, tmp6.id);
+      tmp41Result = isSelf(tmp(20390), obj12, tmp6.id);
       tmp39 = isSelf;
     }
   }
   const obj13 = {
     isRinging: tmp9,
     avatarURI: "Array",
-    avatarDecoration: "backgroundColor",
+    avatarDecoration: "code",
     layout: callback,
     layoutPhysics: memo,
     channelId,

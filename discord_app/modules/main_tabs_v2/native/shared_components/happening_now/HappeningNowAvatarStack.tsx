@@ -14,7 +14,7 @@ const ClipViewDefault = ClipView;
 
 require = fn;
 const View = fn(17).View;
-const CHANNEL_SPRING_CONFIG = fn(15863).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15868).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { damping: 17, stiffness: 320, mass: 0.5 };
@@ -348,7 +348,7 @@ export function HappeningNowAvatarStack(userLimit) {
       const items14 = [tmp3.ellipsisWrapper, animatedStyle];
       obj10.style = items14;
       const obj11 = { style: tmp3.ellipsisBorder };
-      obj10.children = tmp30(tmp6(18697).TypingIndicator, obj11);
+      obj10.children = tmp30(tmp6(18702).TypingIndicator, obj11);
       tmp30Result2 = tmp30(tmp29(1661).View, obj10);
     }
     items13[1] = tmp30Result2;

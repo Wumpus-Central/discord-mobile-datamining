@@ -97,7 +97,7 @@ let closure_11 = noop.memo(function Item(item) {
   } else {
     tmp10Result = null;
     if (showNoneIcon) {
-      const obj5 = { IconComponent: tmp7(12033).DenyIcon };
+      const obj5 = { IconComponent: tmp7(12076).DenyIcon };
       tmp10Result = closure_7(tmp7(6924).TableRow.Icon, obj5);
     }
   }
@@ -167,7 +167,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const tmp7 = isUserProfileEditingRefresh(noop.useState(""), 2);
   first = tmp7[0];
   ref = noop.useRef(null);
-  const guildTagCreationUpsell = tmp6(14898).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
+  const guildTagCreationUpsell = tmp6(14943).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   items = [availableGuilds];
   memo = noop.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
@@ -245,7 +245,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   obj5.onChange = tmp7[1];
   const tmp16 = c7(tmp6(7488).SearchBar, obj5);
   const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: null, children: null };
-  const tmp6Result = tmp6(14898);
+  const tmp6Result = tmp6(14943);
   const items5 = [
     c7(first, {
       style: tmp.titleContainer,

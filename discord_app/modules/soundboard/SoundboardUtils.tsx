@@ -213,9 +213,9 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
                   })(closure_129_1)
                 ) {
                   (function playCustomJoinSound(sound, id) {
-                    closure_1_0(12127).playSoundLocally(id, sound);
-                    const obj = closure_1_0(12127);
-                    const result = closure_1_0(14706).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                    closure_1_0(12170).playSoundLocally(id, sound);
+                    const obj = closure_1_0(12170);
+                    const result = closure_1_0(14751).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                   })(closure_129_4, closure_129_1.id);
                 }
               }

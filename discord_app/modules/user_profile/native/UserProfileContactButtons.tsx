@@ -52,8 +52,8 @@ function FriendRequestButton(user) {
   dependencyMap = { location: newestAnalyticsLocation };
   let obj = user(8977);
   const tmp = trackUserProfileAction;
-  const gameFriendsForUser = user(16190).useGameFriendsForUser(user.id);
-  const tmp3Result = user(16190);
+  const gameFriendsForUser = user(16195).useGameFriendsForUser(user.id);
+  const tmp3Result = user(16195);
   items = [RelationshipStore];
   stateFromStores = user(504).useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
   const tmp3Result2 = user(504);
@@ -66,7 +66,7 @@ function FriendRequestButton(user) {
         return null;
       } else {
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          let UserPlusIcon = tmp3(16301).UserClockIcon;
+          let UserPlusIcon = tmp3(16306).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(6026).UserPlusIcon;
         }

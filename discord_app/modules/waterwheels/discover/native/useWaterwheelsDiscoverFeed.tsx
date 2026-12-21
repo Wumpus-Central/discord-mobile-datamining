@@ -118,8 +118,8 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
   obj3.announcementSlot = tmp18;
   obj3.entries = arr3;
   if (tmp7) {
-    let str2 = tmp(18917).getWaterwheelsDiscoverFeedStatus(tmp14, arr3.length);
-    const tmpResult = tmp(18917);
+    let str2 = tmp(18922).getWaterwheelsDiscoverFeedStatus(tmp14, arr3.length);
+    const tmpResult = tmp(18922);
   } else {
     str2 = "loading";
     if (null != first) {
@@ -202,7 +202,7 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
                 hasRequestInFlight: null,
                 isPickerOpen: null,
               };
-              const obj = enabled(18917);
+              const obj = enabled(18922);
               obj2.hasRequestInFlight = visible(9071).hasDiscoverRequestInFlight();
               obj2.isPickerOpen = InterestPickerSessionStore.isPickerOpen();
               if (obj.shouldRequestWaterwheelsDiscover(obj2)) {

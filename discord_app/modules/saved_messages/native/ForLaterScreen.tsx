@@ -30,10 +30,10 @@ function ForLaterPage(type) {
     bookmarkCount: SavedMessagesStore.getBookmarkCount(),
   }));
   ({ overdueReminderCount, bookmarkCount } = stateFromStoresObject);
-  if (type !== throttledNow(11872).SavedMessageSortTypes.BOOKMARK) {
+  if (type !== throttledNow(11915).SavedMessageSortTypes.BOOKMARK) {
     bookmarkCount = savedMessages.length;
   }
-  const tmp6 = fetchState === throttledNow(11872).BookmarksFetchState.LOADING;
+  const tmp6 = fetchState === throttledNow(11915).BookmarksFetchState.LOADING;
   const obj = throttledNow(504);
   const analyticsLocations = useAnalyticsLocationsDefault(tmp(7761).FOR_LATER_POPOUT).analyticsLocations;
   const obj2 = { type: null, name: null, properties: null };
@@ -54,10 +54,10 @@ function ForLaterPage(type) {
   [][0] = throttledNow;
   if (0 === savedMessages.length) {
     if (!tmp6) {
-      if (fetchState !== tmp4(11872).BookmarksFetchState.LOADED_HAS_MORE) {
+      if (fetchState !== tmp4(11915).BookmarksFetchState.LOADED_HAS_MORE) {
         const obj3 = { value: analyticsLocations, children: null };
         const obj4 = { type };
-        obj3.children = closure_8(tmp(11897), obj4);
+        obj3.children = closure_8(tmp(11940), obj4);
         let tmp18 = closure_8(tmp4(7734).AnalyticsLocationProvider, obj3);
       }
     }

@@ -58,7 +58,7 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(17554, dependencyMap.paths),
+      asyncRequireImpl(17559, dependencyMap.paths),
       "QuestDockContextMenuActionSheet",
       { creative, impressionId: questImpressionId, onClose, onNavigateAway },
       closure_1,
@@ -67,7 +67,7 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
 }
 const QuestConstants = fn(6173);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
-const QuestDockConstants = fn(17545);
+const QuestDockConstants = fn(17550);
 ({
   QUEST_DOCK_CLOSED_HEIGHT: closure_8,
   QUEST_DOCK_COLLAPSED_HEIGHT: closure_9,

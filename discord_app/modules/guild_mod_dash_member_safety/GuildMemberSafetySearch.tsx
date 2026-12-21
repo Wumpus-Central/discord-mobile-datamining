@@ -24,7 +24,7 @@ let obj = {
   selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedJoinSourceType: "code",
-  selectedSourceInviteCode: "loadJsonAsset",
+  selectedSourceInviteCode: "label",
   selectedSort: "WireType",
 };
 let closure_4 = Object.freeze(obj);
@@ -44,7 +44,7 @@ class GuildMemberSafetySearch {
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
       selectedJoinSourceType: "code",
-      selectedSourceInviteCode: "loadJsonAsset",
+      selectedSourceInviteCode: "label",
       selectedSort: "WireType",
     };
     set = new Set();
@@ -74,7 +74,7 @@ prototype["reset"] = function reset() {
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedJoinSourceType: "code",
-    selectedSourceInviteCode: "loadJsonAsset",
+    selectedSourceInviteCode: "label",
     selectedSort: "WireType",
   };
   this._searchState = obj;
@@ -102,7 +102,7 @@ prototype["resetSearchState"] = function resetSearchState() {
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
       selectedJoinSourceType: "code",
-      selectedSourceInviteCode: "loadJsonAsset",
+      selectedSourceInviteCode: "label",
       selectedSort: "WireType",
     };
     const _Set = Set;
@@ -300,7 +300,7 @@ export function getDefaultSearchState() {
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedJoinSourceType: "code",
-    selectedSourceInviteCode: "loadJsonAsset",
+    selectedSourceInviteCode: "label",
     selectedSort: "WireType",
   };
   return obj;

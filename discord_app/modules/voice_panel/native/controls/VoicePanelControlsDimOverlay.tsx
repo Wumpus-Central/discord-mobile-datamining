@@ -5,10 +5,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(15792).BACKDROP_OPAQUE_MAX_OPACITY;
-const VoicePanelConstants = fn(11954);
+let closure_4 = fn(15797).BACKDROP_OPAQUE_MAX_OPACITY;
+const VoicePanelConstants = fn(11997);
 ({ PANEL_CONTROLS_HEIGHT_PHYSICS: hasOwnProperty, VoicePanelModes: closure_6 } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
+let VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
 let jsx = fn(21).jsx;
 let closure_9 = {
   code: "(function VoicePanelControlsDimOverlayTsx1(){let[windowDimensions,getDrawerSpec,safeArea,controlsSpecs,workletVoicePanelControlsModesDrawer,mode,workletVoicePanelModesPanel,interpolate,wrapperSpecs,BACKDROP_OPAQUE_MAX_OPACITY]=this.__closure;const{height:height}=windowDimensions.get();const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(height,safeArea.get().top);if(controlsSpecs.get().mode!==workletVoicePanelControlsModesDrawer||mode.get()!==workletVoicePanelModesPanel){return 0;}return interpolate(wrapperSpecs.get().height,[minHeight,maxHeight],[0,BACKDROP_OPAQUE_MAX_OPACITY],'clamp');})",

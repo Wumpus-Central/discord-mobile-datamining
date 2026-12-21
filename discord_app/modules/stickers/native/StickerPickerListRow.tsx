@@ -23,7 +23,7 @@ function StickerItemLockedOverlay() {
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
 const StickerAnimationSettings = fn(5130).StickerAnimationSettings;
-const StickerPickerConstants = fn(11377);
+const StickerPickerConstants = fn(11420);
 const STICKER_SIZE = StickerPickerConstants.STICKER_SIZE;
 const PADDING_VERTICAL = fn(1230).PADDING_VERTICAL;
 const jsxProd = fn(21);
@@ -136,7 +136,7 @@ export default function StickerPickerListRow(stickers) {
           };
           ({ id: obj4.stickerId, name: obj4.stickerName, format_type: obj4.stickerType } = tmp12);
           ({ isOpaque, isDisabled, isLocked } = rowTraitsResult);
-          let obj5 = stickers(11280);
+          let obj5 = stickers(11323);
           obj2.stickerUrl = obj5.getStickerAssetUrl(tmp12, STICKER_SIZE, isAnimated);
           obj2.stickerAnimated = isAnimated;
           obj2.stickerDisabled = isDisabled;
@@ -181,7 +181,7 @@ export default function StickerPickerListRow(stickers) {
           handleOnLongPressSticker(found);
         }
       };
-      return closure_8(isSectionNitroLocked(11516), obj6);
+      return closure_8(isSectionNitroLocked(11559), obj6);
     } catch (tmp26) {
       const obj9 = { message: "Error in StickerPickerListRowNativeComponent", category: "sticker", data: null };
       const obj10 = { itemLength: arr.length, items: null };
@@ -219,8 +219,8 @@ export default function StickerPickerListRow(stickers) {
               isSendableStickerResult = null == closure_6;
             }
             if (!isSendableStickerResult) {
-              isSendableStickerResult = tmp25(11501).isSendableSticker(tmp2, currentUser.getCurrentUser(), closure_6);
-              const tmp25Result = tmp25(11501);
+              isSendableStickerResult = tmp25(11544).isSendableSticker(tmp2, currentUser.getCurrentUser(), closure_6);
+              const tmp25Result = tmp25(11544);
             }
             let disabledOverlay = !isSendableStickerResult;
             const obj2 = {
@@ -255,7 +255,7 @@ export default function StickerPickerListRow(stickers) {
               animated: stickers(6622).shouldAnimateSticker(closure_8, tmp2.id === id),
               opaque: isSendableStickerResult,
             };
-            const items1 = [closure_8(isSectionNitroLocked(11280), obj3, c11)];
+            const items1 = [closure_8(isSectionNitroLocked(11323), obj3, c11)];
             let tmp16 = null;
             if (!isSendableStickerResult) {
               tmp16 = closure_8(c11, {});

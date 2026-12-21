@@ -10,16 +10,16 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotMemberCoachmark.tsx");
 
 export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
-  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12070).useIsPinotMemberCoachmarkEligible(
+  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12113).useIsPinotMemberCoachmarkEligible(
     channel,
     mobile_member_coachmark,
   );
-  let obj = pinotPromotableChannelId(12070);
-  pinotPromotableChannelId = pinotPromotableChannelId(12065).usePinotPromotableChannelId(
+  let obj = pinotPromotableChannelId(12113);
+  pinotPromotableChannelId = pinotPromotableChannelId(12108).usePinotPromotableChannelId(
     channel,
     mobile_member_coachmark,
   );
-  const obj2 = pinotPromotableChannelId(12065);
+  const obj2 = pinotPromotableChannelId(12108);
   if (isPinotMemberCoachmarkEligible) {
     items = [tmp(5135).DismissibleContent.PINOT_MEMBER_COACHMARK];
     let items1 = items;

@@ -874,8 +874,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(14335).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(14335);
+  const youBarSettingsOutsideSafeAreaTop = navigation(14380).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(14380);
   navigation = navigation(1508).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -921,7 +921,7 @@ export default function PremiumManagePlan() {
   const obj6 = navigation(504);
   let isInReverseTrial = navigation(8704).useIsInReverseTrial();
   const obj8 = navigation(8704);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14338).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14383).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString =
     navigation(2182).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {

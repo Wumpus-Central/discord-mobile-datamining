@@ -36,11 +36,11 @@ export default function LinkedGameOrganizationOverflowMenu(guildId) {
     obj3.confirmText = formatToPlainStringResult;
     displayNoun = asyncGeneratorStep(async () => {
       const gameOrganizationId = tmp3;
-      await closure_0(15758).unlinkGameOrganization({ gameOrganizationId, applicationId });
+      await closure_0(15763).unlinkGameOrganization({ gameOrganizationId, applicationId });
       if (1 === tmp7) {
         c3 = 0;
         closure_128_0 = applicationId;
-        _undefined(21009)({ error: closure_128_0 });
+        _undefined(21015)({ error: closure_128_0 });
         c5 = 3;
       } else if (arg0 === 1) {
         c5 = 3;

@@ -129,7 +129,7 @@ let closure_11 = async function _startConjurePublish() {
                   project.getIntegrationStatus(id),
                 );
                 const obj3 = projectId(7924);
-                let tmp13 = null != projectId(12684).conjurePublishReviewReason(project, publishStatus, result);
+                let tmp13 = null != projectId(12731).conjurePublishReviewReason(project, publishStatus, result);
                 if (!tmp13) {
                   let safetyHold;
                   if (publishStatus != null) {
@@ -141,22 +141,22 @@ let closure_11 = async function _startConjurePublish() {
                     if (publishStatus != null) {
                       views = publishStatus.views;
                     }
-                    let result1 = projectId(19419).conjureViewPlacementNeeded(views);
+                    let result1 = projectId(19425).conjureViewPlacementNeeded(views);
                     if (!result1) {
                       let views1;
                       if (publishStatus != null) {
                         views1 = publishStatus.views;
                       }
                       const obj4 = { personal: "user" === project.install_scope };
-                      result1 = projectId(19418).conjurePendingViewPlacementDiffers(
+                      result1 = projectId(19424).conjurePendingViewPlacementDiffers(
                         views1,
                         pending.getPending(id),
                         obj4,
                       );
-                      const tmp8Result4 = projectId(19418);
+                      const tmp8Result4 = projectId(19424);
                     }
                     tmp15 = result1;
-                    const tmp8Result3 = projectId(19419);
+                    const tmp8Result3 = projectId(19425);
                   }
                   tmp13 = tmp15;
                 }

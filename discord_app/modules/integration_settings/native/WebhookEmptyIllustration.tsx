@@ -1,10 +1,10 @@
 // discord_app/modules/integration_settings/native/WebhookEmptyIllustration.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
-import "module_20050";
-import "module_20051";
-import "module_20052";
-import "module_20053";
-import "module_20054";
+import "module_20056";
+import "module_20057";
+import "module_20058";
+import "module_20059";
+import "module_20060";
 import metadata from "../../../../discord_assets/assets/images/native/illustrations/webhook_empty_light-3x.png.js";
 
 const jsx = fn(21).jsx;

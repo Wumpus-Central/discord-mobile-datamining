@@ -13,9 +13,9 @@ import PIPSpeakerStore from "PIPSpeakerStore.tsx";
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20336);
+const useExternalPipSelectedTileDefault = tmp6(20342);
 require = fn;
-const VoicePanelModes = fn(11954).VoicePanelModes;
+const VoicePanelModes = fn(11997).VoicePanelModes;
 const ActivityPanelModes = fn(5483).ActivityPanelModes;
 const asLaunched = fn(5481).asLaunched;
 let closure_12 = {

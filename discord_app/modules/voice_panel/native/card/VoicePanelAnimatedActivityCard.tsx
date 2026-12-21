@@ -473,21 +473,21 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       obj6.activityName = name;
       obj6.isActivityFocused = first1;
       const obj7 = { channel: stateFromStores, layoutMode: tmp76 };
-      obj6.children = closure_14(tmp4(14564), obj7, tmp3[0]);
-      const items27 = [closure_14(tmp4(20386), obj6)];
+      obj6.children = closure_14(tmp4(14609), obj7, tmp3[0]);
+      const items27 = [closure_14(tmp4(20392), obj6)];
       let tmp80Result = null;
       if (stateFromStores2) {
-        tmp80Result = closure_14(tmp4(20387), {});
+        tmp80Result = closure_14(tmp4(20393), {});
       }
       items27[1] = tmp80Result;
       obj5.children = items27;
       obj4.children = closure_15(tmp4(1661).View, obj5);
       let tmp80Result2 = closure_14(tmp8(7091).GestureDetector, obj4);
       let tmp77 = closure_14;
-      const tmp4Result2 = tmp4(20386);
+      const tmp4Result2 = tmp4(20392);
     } else if (null == activityShelfItemData) {
       const obj8 = { activity: stateFromStores1, application: first };
-      tmp80Result2 = closure_14(tmp4(20388), obj8);
+      tmp80Result2 = closure_14(tmp4(20394), obj8);
       tmp77 = closure_14;
     } else {
       tmp77 = closure_14;
@@ -500,7 +500,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
         itemDimensions: tmp2Result2[0],
         disableBadges: true,
       };
-      obj10.children = closure_14(tmp4(20392), obj11);
+      obj10.children = closure_14(tmp4(20398), obj11);
       tmp80Result2 = closure_14(tmp8(7091).GestureDetector, obj10);
     }
     const obj12 = { value: tmp4Result(tmp4(7761).ACTIVITY_TILE).analyticsLocations, children: tmp80Result2 };
@@ -508,12 +508,12 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   }
   const tmp8Result18 = require("initialize");
 }
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({ IS_IOS: closure_8, VoicePanelModes: closure_9 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
 const ThemeTypes = fn(1071).ThemeTypes;
 let closure_12 = fn(2152).ACTIVITY_LOCKED_ASPECT_RATIO;
-const ActivityLayoutMode = fn(11035).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11078).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5299);

@@ -41,7 +41,7 @@ export function conjureProjectMoreSections(project) {
     const obj2 = { kind: "action", key: "share", label: null, IconComponent: null, onPress: null };
     const intl2 = project(1114).intl;
     obj2.label = intl2.string(removeTarget(4434).lONy24);
-    obj2.IconComponent = project(12706).ShareIcon;
+    obj2.IconComponent = project(12751).ShareIcon;
     obj2.onPress = onShare;
     items.push(obj2);
   }
@@ -76,7 +76,7 @@ export function conjureProjectMoreSections(project) {
     };
     const intl19 = tmp10(1114).intl;
     entry1.label = intl19.string(removeTarget(4434)["XWU+XF"]);
-    entry1.IconComponent = tmp10(19400).ExperimentalDirectSelectIcon;
+    entry1.IconComponent = tmp10(19405).ExperimentalDirectSelectIcon;
     ({ active: obj20.value, busy: obj20.disabled } = annotate);
     let stringResult;
     if (annotate.busy) {
@@ -92,7 +92,7 @@ export function conjureProjectMoreSections(project) {
     const obj3 = { kind: "action", key: "refresh", label: null, IconComponent: null, onPress: null };
     const intl5 = tmp10(1114).intl;
     obj3.label = intl5.string(removeTarget(4434).FZIHQN);
-    obj3.IconComponent = tmp10(12701).RefreshIcon;
+    obj3.IconComponent = tmp10(12722).RefreshIcon;
     obj3.onPress = onRefresh;
     items1.push(obj3);
   }
@@ -121,7 +121,7 @@ export function conjureProjectMoreSections(project) {
       onPress: null,
     };
     if ("refresh" === kind.kind) {
-      let KeyIcon = project(11282).RetryIcon;
+      let KeyIcon = project(11325).RetryIcon;
     } else {
       KeyIcon = project(7406).KeyIcon;
     }
@@ -172,7 +172,7 @@ export function conjureProjectMoreSections(project) {
     const obj9 = { kind: "action", key: "import", label: null, IconComponent: null, onPress: null };
     const intl11 = tmp10(1114).intl;
     obj9.label = intl11.string(tmp24(4434).rWGY3e);
-    obj9.IconComponent = tmp10(12755).FileUpIcon;
+    obj9.IconComponent = tmp10(12800).FileUpIcon;
     obj9.onPress = function onPress() {
       return conjureProjectActions.importConjureProject(project, dependencyMap);
     };
@@ -182,14 +182,14 @@ export function conjureProjectMoreSections(project) {
     const obj10 = { kind: "action", key: "debug", label: null, IconComponent: null, onPress: null };
     const intl12 = tmp10(1114).intl;
     obj10.label = intl12.string(tmp24(4434)["Q4FN+H"]);
-    obj10.IconComponent = tmp10(18271).BugIcon;
+    obj10.IconComponent = tmp10(18276).BugIcon;
     obj10.onPress = onDebug;
     items3.push(obj10);
   }
   const obj11 = { kind: "action", key: "copy-project-id", label: null, IconComponent: null, onPress: null };
   const intl13 = tmp10(1114).intl;
   obj11.label = intl13.string(removeTarget(4434)["nm/zuU"]);
-  obj11.IconComponent = project(11748).IdIcon;
+  obj11.IconComponent = project(11791).IdIcon;
   obj11.onPress = function onPress() {
     return conjureProjectActions.copyConjureProjectId(project);
   };
@@ -212,8 +212,8 @@ export function conjureProjectMoreSections(project) {
     };
     items4.push(obj12);
   }
-  tmp10Result = project(19402);
-  const result = project(19398).conjureAdminUnpublishTarget(project, removeTarget);
+  tmp10Result = project(19407);
+  const result = project(19403).conjureAdminUnpublishTarget(project, removeTarget);
   c5 = result;
   if (null != result) {
     const obj13 = {

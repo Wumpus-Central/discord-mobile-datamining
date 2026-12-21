@@ -38,7 +38,7 @@ function StreamVolumeSlider(stacked) {
     (arg0) => handleVolumeChange(PerceptualVolumeUtils.perceptualToAmplitude(arg0)),
     items,
   );
-  obj.Icon = handleVolumeChange(20416).VoiceLowIcon;
+  obj.Icon = handleVolumeChange(20422).VoiceLowIcon;
   const tmp9 = closure_9(VolumeIcon, obj);
   const tmp10 = closure_9(VolumeIcon, { Icon: handleVolumeChange(6893).VoiceNormalIcon });
   const obj3 = { style: stacked ? tmp.stackedSlider : tmp.slider, children: null };
@@ -53,7 +53,7 @@ function StreamVolumeSlider(stacked) {
   };
   const intl = tmp5(1114).intl;
   obj4.accessibilityLabel = intl.string(handleVolumeChange(1114).t.pEAl4b);
-  obj3.children = closure_9(handleVolumeChange(14701).Slider, obj4);
+  obj3.children = closure_9(handleVolumeChange(14746).Slider, obj4);
   const tmp8Result = closure_9(tmp11, obj3);
   if (stacked) {
     const obj5 = { children: null };
@@ -314,7 +314,7 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
       const items10 = [closure_9(tmp2(6778), obj9)];
       const obj10 = { icon: null, onPress: null, accessibilityLabel: null };
       const tmp2Result8 = tmp2(6778);
-      obj10.icon = tmp2(tmp24 ? 7009 : 12585);
+      obj10.icon = tmp2(tmp24 ? 7009 : 12628);
       obj10.onPress = onStopWatching;
       const intl = tmp12(1114).intl;
       const string = intl.string;
@@ -325,13 +325,13 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
         stringResult = string(t.q3O3J8);
       }
       obj10.accessibilityLabel = stringResult;
-      items10[1] = closure_9(tmp2(20305), obj10);
+      items10[1] = closure_9(tmp2(20311), obj10);
       obj7.children = items10;
       const items11 = [closure_10(tmp2Result7, obj7)];
       const items12 = [, ,];
       ({ row: arr13[0], bottomRow: arr13[1] } = tmp);
       let rowEnd = null;
-      const tmp2Result9 = tmp2(20305);
+      const tmp2Result9 = tmp2(20311);
       if (tmp24) {
         rowEnd = tmp.rowEnd;
       }
@@ -343,23 +343,23 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
         const obj12 = { icon: tmp2(6832), onPress: onToggleVolume, accessibilityLabel: null };
         const intl2 = tmp12(1114).intl;
         obj12.accessibilityLabel = intl2.string(tmp12(1114).t.pEAl4b);
-        tmp29Result5 = closure_9(tmp2(20305), obj12);
-        const tmp2Result11 = tmp2(20305);
+        tmp29Result5 = closure_9(tmp2(20311), obj12);
+        const tmp2Result11 = tmp2(20311);
       }
       const obj13 = { children: null };
       const items13 = [tmp29Result5];
       const obj14 = { icon: null, onPress: null, accessibilityLabel: null };
       const tmp2Result10 = tmp2(6778);
-      obj14.icon = tmp2(17448);
+      obj14.icon = tmp2(17453);
       obj14.onPress = onOpenCall;
       const intl3 = tmp12(1114).intl;
       obj14.accessibilityLabel = intl3.string(tmp2(3554).MPtef8);
-      items13[1] = closure_9(tmp2(20305), obj14);
+      items13[1] = closure_9(tmp2(20311), obj14);
       obj11.children = items13;
       items11[1] = closure_10(tmp2Result10, obj11);
       obj13.children = items11;
       tmp44Result = closure_10(closure_11, obj13);
-      const tmp2Result12 = tmp2(20305);
+      const tmp2Result12 = tmp2(20311);
     }
     obj5.children = tmp44Result;
     let str2 = "controls";

@@ -1937,14 +1937,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(16319, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(16324, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(16319, dependencyMap.paths);
+          const promise = asyncRequireImpl(16324, dependencyMap.paths);
         }
       }
     });
@@ -3272,7 +3272,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "rate_limited", isExplicitUserAction: null, trackAnalytics: "windowSize" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "stack", isExplicitUserAction: null, trackAnalytics: 0 });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3659,7 +3659,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "meta", trackAnalytics: "pipe" });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "{0} \u0E2B\u0E23\u0E37\u0E2D {1}", trackAnalytics: "{0}, {1}" });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

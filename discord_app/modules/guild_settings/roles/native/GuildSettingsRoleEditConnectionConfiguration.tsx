@@ -35,7 +35,7 @@ function Header(arg0) {
     application2 = integration.application;
   }
   if (null != application2) {
-    const obj2 = { size: native.AvatarSizes.XSMALL, user: null, guildId: "t" };
+    const obj2 = { size: native.AvatarSizes.XSMALL, user: null, guildId: "backgroundColor" };
     let bot;
     if (integration != null) {
       const application = integration.application;
@@ -56,7 +56,11 @@ function Header(arg0) {
       }
       let tmp11;
       if (null != bot1) {
-        const obj3 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "t" };
+        const obj3 = {
+          size: native.AvatarSizes.XSMALL,
+          user: getOrFetchApplicationBatched.bot,
+          guildId: "backgroundColor",
+        };
         tmp11 = application_id(native.Avatar, obj3);
       }
       let name1;
@@ -187,7 +191,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   if (num == null) {
     num = -1;
   }
-  const realizedOperatorForResult = metadataField(20975).realizedOperatorFor(existingPendingConfiguration.operator);
+  const realizedOperatorForResult = metadataField(20981).realizedOperatorFor(existingPendingConfiguration.operator);
   c7 = realizedOperatorForResult;
   value = undefined;
   if (existingPendingConfiguration != null) {
@@ -195,9 +199,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  let obj = metadataField(20975);
-  const tmpResult = metadataField(20975);
-  str1 = metadataField(20975).displayedValueFor(value, realizedOperatorForResult).toString();
+  let obj = metadataField(20981);
+  const tmpResult = metadataField(20981);
+  str1 = metadataField(20981).displayedValueFor(value, realizedOperatorForResult).toString();
   let mapped = noop;
   [value] = noop.useState(str1);
   closure_10 = tmp9;
@@ -330,7 +334,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     };
     return onInputValueChange(metadataField(7779).TableSwitchRow, obj8, metadataField);
   }
-  const str = metadataField(20975).displayedValueFor(value, realizedOperatorForResult);
+  const str = metadataField(20981).displayedValueFor(value, realizedOperatorForResult);
 }
 function BlueskyMetadataRules(arg0) {
   ({ configMetadataMap, onConfigurationChange, locked } = arg0);

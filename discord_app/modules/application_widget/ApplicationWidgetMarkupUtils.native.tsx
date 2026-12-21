@@ -21,11 +21,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_widget/ApplicationWidgetMarkupUtils.native.tsx");
 
 export const APPLICATION_WIDGET_TEXT_RULE_KEYS = items;
-export function parseApplicationWidgetText(text, arg1) {
+export function parseApplicationWidgetText(formatResult, arg1) {
   const merged = Object.assign(arg1);
-  return closure_0(text, true, { allowLinks: true });
+  return closure_0(formatResult, true, { allowLinks: true });
 }
-export function parseApplicationWidgetTextToAST(text, arg1) {
+export function parseApplicationWidgetTextToAST(formatResult, arg1) {
   const merged = Object.assign(arg1);
-  return closure_1(text, true, { allowLinks: true });
+  return closure_1(formatResult, true, { allowLinks: true });
 }

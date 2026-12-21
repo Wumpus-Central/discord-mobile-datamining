@@ -21,12 +21,12 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragRegion: require("../../../../_runtime/metro/01661__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: 5,
-    scrollPosition: 10,
-    windowSize: "context-not-initialized",
-    setStateShallow: "getGuild",
-    dropStart: true,
-    dropComplete: true,
+    listInsets: "apple",
+    scrollPosition: "red_apple",
+    windowSize: "CARD_SECONDARY_BACKGROUND_DEFAULT",
+    setStateShallow: "seh",
+    dropStart: "Cache",
+    dropComplete: false,
   };
   let obj2 = require("../../../../_runtime/metro/01661__.js");
   obj.gestureState = require("../../../../_runtime/metro/01661__.js").makeMutable(obj);
@@ -93,7 +93,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {

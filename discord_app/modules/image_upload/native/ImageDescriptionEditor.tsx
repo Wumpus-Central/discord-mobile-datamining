@@ -114,7 +114,7 @@ class ImageDescriptionEditor {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const React5 = fn(11793).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+const React5 = fn(11836).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5299);

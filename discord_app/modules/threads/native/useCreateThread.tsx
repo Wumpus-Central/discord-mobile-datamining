@@ -66,7 +66,7 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11350)();
+      const obj7 = new analyticsLocations(11393)();
       closure_129_1 = obj7;
       const maxFileSizeResult = guildId(6644).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;

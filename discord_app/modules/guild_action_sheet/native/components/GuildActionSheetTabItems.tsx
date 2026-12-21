@@ -28,9 +28,9 @@ let result = size.fileFinishedImporting("modules/guild_action_sheet/native/compo
 
 export default function GuildActionSheetTabItems(guild) {
   guild = guild.guild;
-  let canAccessSettings = guild(15755).useGuildActionSheetPermissions(guild).canAccessSettings;
+  let canAccessSettings = guild(15760).useGuildActionSheetPermissions(guild).canAccessSettings;
   const total = canAccessSettings(8593)(guild.id).total;
-  let obj = guild(15755);
+  let obj = guild(15760);
   items = [GuildChannelStore];
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
   let obj2 = guild(504);
@@ -85,7 +85,7 @@ export default function GuildActionSheetTabItems(guild) {
     const obj8 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl3 = tmp(1114).intl;
     obj8.label = intl3.string(tmp(1114).t.VINpSK);
-    obj8.icon = tmp3(11176);
+    obj8.icon = tmp3(11219);
     obj8.onPress = function onPress() {
       const obj = GuildActionSheetAnalyticsUtils;
       const result = obj.trackGuildActionSheetOptionPressed({
@@ -147,7 +147,7 @@ export default function GuildActionSheetTabItems(guild) {
     canAccessSettings = closure_12(tmp(8173).IconButton, obj10);
   }
   items2[3] = canAccessSettings;
-  items2[4] = closure_12(canAccessSettings(15780), { guild });
+  items2[4] = closure_12(canAccessSettings(15785), { guild });
   obj4.children = items2;
   return closure_13(guild(6159).ButtonGroup, obj4);
 }

@@ -80,7 +80,7 @@ function updateCombo(userId) {
     }
   }
 }
-const PoggermodeConstants = fn(15516);
+const PoggermodeConstants = fn(15521);
 ({ ShakeLevel: hasOwnProperty, ShakeLocation: closure_6 } = PoggermodeConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const set = new Set();

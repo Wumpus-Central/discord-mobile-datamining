@@ -134,7 +134,7 @@ export function closeGuildEventListActionSheet() {
 export function openStartGuildEventModal(event, recurrenceId, onCloseActionSheet) {
   ActionSheetActionCreatorsDefault.hideAllActionSheets();
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(14914, dependencyMap.paths),
+    asyncRequireImpl(14959, dependencyMap.paths),
     { event, recurrenceId, onCloseActionSheet },
     colors,
   );
@@ -391,8 +391,8 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
             obj2.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideAllActionSheets();
               ModalActionCreatorsDefault.pushLazy(
-                asyncRequireImpl(14914, dependencyMap.paths),
-                { event, recurrenceId, onCloseActionSheet: "t" },
+                asyncRequireImpl(14959, dependencyMap.paths),
+                { event, recurrenceId, onCloseActionSheet: "backgroundColor" },
                 colors,
               );
             };
@@ -471,7 +471,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                 const lazyResult = noop.lazy(() => event(paths[14])(paths[19], paths.paths));
                 useAlertStore.openAlert(
                   "DeleteEventAlert",
-                  <lazyResult eventId={id} guildId={guild_id} recurrenceId="t" />,
+                  <lazyResult eventId={id} guildId={guild_id} recurrenceId="backgroundColor" />,
                 );
               },
             };

@@ -7,6 +7,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import showUserProfileActionSheetDefault from "../../../user_profile/native/showUserProfileActionSheet.tsx";
 import transitionToGuild from "../../../routing/transitionToGuild.native.tsx";
+import PlusSmallIcon from "../../../../design/components/Icon/native/redesign/generated/PlusSmallIcon.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 import GuildChannelStore from "../../../../stores/GuildChannelStore.tsx";
@@ -103,8 +104,11 @@ let obj2 = {
     marginBottom: -CARD_PADDING,
     marginTop: CARD_PADDING,
     paddingHorizontal: CARD_PADDING,
+    paddingVertical: nativeDefault.space.PX_12,
+    backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
     borderTopWidth: 1,
-    borderTopColor: nativeDefault.colors.BORDER_MUTED,
+    borderStyle: "dashed",
+    borderTopColor: nativeDefault.colors.BORDER_SUBTLE,
   },
   server: null,
   copy: null,
@@ -120,13 +124,16 @@ let obj3 = {
   marginBottom: -CARD_PADDING,
   marginTop: CARD_PADDING,
   paddingHorizontal: CARD_PADDING,
+  paddingVertical: nativeDefault.space.PX_12,
+  backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
   borderTopWidth: 1,
-  borderTopColor: nativeDefault.colors.BORDER_MUTED,
+  borderStyle: "dashed",
+  borderTopColor: nativeDefault.colors.BORDER_SUBTLE,
 };
-obj2.server = { minHeight: nativeDefault.space.PX_64 };
-let obj4 = { minHeight: nativeDefault.space.PX_64 };
-obj2.copy = { paddingVertical: nativeDefault.space.PX_8 };
-let obj5 = { paddingVertical: nativeDefault.space.PX_8 };
+obj2.server = { minHeight: nativeDefault.space.PX_48 };
+let obj4 = { minHeight: nativeDefault.space.PX_48 };
+obj2.copy = { minHeight: nativeDefault.space.PX_48 };
+let obj5 = { minHeight: nativeDefault.space.PX_48 };
 obj2.attribution = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 let size = {
   width: nativeDefault.space.PX_32,
@@ -155,7 +162,15 @@ export default function AvailableWidgetFooter(arg0) {
   items = [tmp.footer, tmp[variant]];
   obj.style = items;
   const items1 = [metroImportDefault(View, { style: tmp.lines, children })];
-  const obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
+  const obj3 = {
+    variant: "primary",
+    size: "sm",
+    icon: metroImportDefault(PlusSmallIcon.PlusSmallIcon, { size: "xs" }),
+    text: null,
+    loading: null,
+    disabled: null,
+    onPress: null,
+  };
   const intl = util.intl;
   obj3.text = intl.string(_modDef4434.j6ztO0);
   obj3.loading = adding;

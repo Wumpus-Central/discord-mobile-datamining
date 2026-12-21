@@ -8,7 +8,7 @@ import ApplicationStore from "../../applications/ApplicationStore.tsx";
 
 const require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-const GameOrganizationInviteConstants = fn(11852);
+const GameOrganizationInviteConstants = fn(11895);
 ({ GameOrganizationInviteJoinImpressionSteps: closure_6, GAME_ORGANIZATION_JOIN_ACTION_SHEET_KEY: metroImportDefault } =
   GameOrganizationInviteConstants);
 const jsx = fn(21).jsx;

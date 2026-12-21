@@ -167,7 +167,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                   c2 = 2;
                   c3 = 1;
                   const obj4 = {
-                    value: tmp2(16221).addOwnConjureWidgetToProfile(application_id, showToast.showToast),
+                    value: tmp2(16226).addOwnConjureWidgetToProfile(application_id, showToast.showToast),
                     done: false,
                   };
                   return obj4;
@@ -179,7 +179,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                   return obj6;
                 }
               }
-              obj9 = tmp2(16221);
+              obj9 = tmp2(16226);
             }
           } else {
             if (1 === tmp5) {

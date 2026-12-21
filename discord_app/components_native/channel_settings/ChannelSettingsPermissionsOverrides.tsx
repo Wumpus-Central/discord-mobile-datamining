@@ -96,7 +96,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   let obj2 = channelId(504);
   const appChannelApplication = channelId(7805).useAppChannelApplication(stateFromStores);
   let obj3 = channelId(7805);
-  const appChannelBotUserId = channelId(12503).useAppChannelBotUserId(stateFromStores);
+  const appChannelBotUserId = channelId(12546).useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
     tmp9 = appChannelApplication;
@@ -308,7 +308,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
     }
   }, items3);
   let obj5 = { variant: "body-md/medium", color: "text-muted", children: null };
-  let obj4 = channelId(12503);
+  let obj4 = channelId(12546);
   obj5.children = channelId(5924).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
   const tmp12 = closure_20(channelId(5827).Text, obj5);
   if (channelId.type === constants.MEMBER) {
@@ -357,7 +357,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
         const obj = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: channelId(19643).renderDescription(description.description),
+          children: channelId(19649).renderDescription(description.description),
         };
         items = [closure_2_20(channelId(5827).Text, obj)];
         let tmp5Result = null;
@@ -369,7 +369,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           }
         }
         items[1] = tmp5Result;
-        const obj2 = channelId(19643);
+        const obj2 = channelId(19649);
         const tmp3Result = closure_2_22(closure_2_21, { children: items });
         const tmp6Result = channelId(1382);
         const obj4 = {
@@ -389,7 +389,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           onValueChange: null,
         };
         const tmp10 = channelId(1382).isAndroid() || undefined;
-        obj5.savedValue = channelId(20036).getChannelPermissionOverwriteValue(
+        obj5.savedValue = channelId(20042).getChannelPermissionOverwriteValue(
           permissionOverwrites.permissionOverwrites[overwriteId],
           flag,
         );

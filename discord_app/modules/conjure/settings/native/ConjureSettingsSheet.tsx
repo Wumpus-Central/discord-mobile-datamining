@@ -222,7 +222,7 @@ class ConjureSettingsSheet {
     callback1 = obj.useCallback(() => {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSettingsSheet);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequireImpl(11108, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
+      obj2.openLazy(asyncRequireImpl(11151, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
         projectId,
         initialTab: "database",
       });

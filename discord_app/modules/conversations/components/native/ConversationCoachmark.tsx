@@ -72,7 +72,7 @@ export function ConversationCoachmark(arg0) {
     return obj;
   }, items);
   let obj = first(9797);
-  const coachmark = first(11822).useCoachmark(ref, memo);
+  const coachmark = first(11865).useCoachmark(ref, memo);
   const items1 = [tmp3[1]];
   let coachmarkWrapper;
   const callback = noop.useCallback(() => {
@@ -82,7 +82,7 @@ export function ConversationCoachmark(arg0) {
     coachmarkWrapper = tmp.coachmarkWrapper;
   }
   const obj3 = { style: coachmarkWrapper, children: null };
-  const obj2 = first(11822);
+  const obj2 = first(11865);
   obj3.children = <View ref={ref}>{children(callback)}</View>;
   return <View style={coachmarkWrapper}>{null}</View>;
 }

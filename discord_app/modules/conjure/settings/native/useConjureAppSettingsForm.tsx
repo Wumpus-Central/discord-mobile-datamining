@@ -63,7 +63,7 @@ function ConjureChannelSettingRow(def) {
   const items4 = [value];
   const memo = noop.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items4);
   let obj2 = guildId(504);
-  const conjureChannelBotAccessWarning = guildId(11002).useConjureChannelBotAccessWarning(
+  const conjureChannelBotAccessWarning = guildId(11045).useConjureChannelBotAccessWarning(
     projectId,
     guildId,
     isPreview,
@@ -85,10 +85,10 @@ function ConjureChannelSettingRow(def) {
         const obj6 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(11012).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(11055).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
         tmp11Result = closure_13(guildId(5827).Text, obj6);
-        const tmp2Result3 = guildId(11012);
+        const tmp2Result3 = guildId(11055);
       }
       obj5.subLabel = tmp11Result;
       obj5.disabled = disabled;
@@ -161,7 +161,7 @@ function ConjurePickerSettingRow(def) {
   noop = undefined;
   closure_6 = undefined;
   ({ shortLinks, disabled, fallback } = def);
-  let tmp4 = def(11002)(guildId, def);
+  let tmp4 = def(11045)(guildId, def);
   items = [value];
   const memo = noop.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items);
   const tmp = closure_17();
@@ -173,21 +173,21 @@ function ConjurePickerSettingRow(def) {
   if ("channel" !== def.type) {
     tmp7 = closure_16;
   }
-  const conjureChannelBotAccessWarning = guildId(11002).useConjureChannelBotAccessWarning(
+  const conjureChannelBotAccessWarning = guildId(11045).useConjureChannelBotAccessWarning(
     projectId,
     tmp6,
     isPreview,
     tmp7,
   );
-  let obj = guildId(11002);
+  let obj = guildId(11045);
   let tmp9 = null;
   if ("user" === def.type) {
     tmp9 = guildId;
   }
-  const conjureMemberRequests = guildId(10978).useConjureMemberRequests(tmp9, memo);
+  const conjureMemberRequests = guildId(11021).useConjureMemberRequests(tmp9, memo);
   if (null != guildId) {
     if (null != tmp4) {
-      const withSavedPicksResult = guildId(11002).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
+      const withSavedPicksResult = guildId(11045).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
       noop = withSavedPicksResult;
       closure_6 = tmp18;
       if (true === def.multiple) {
@@ -212,10 +212,10 @@ function ConjurePickerSettingRow(def) {
         const obj5 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(11012).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(11055).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
         tmp15Result = closure_13(guildId(5827).Text, obj5);
-        const tmp5Result4 = guildId(11012);
+        const tmp5Result4 = guildId(11055);
       }
       const obj6 = { hasIcons: false, children: null };
       obj4.subLabel = tmp15Result;
@@ -1433,7 +1433,7 @@ export default function useConjureAppSettingsForm(projectId) {
                 return { value: false, done: true };
               } else if (null != key) {
                 _undefined(true);
-                _undefined2(tmp42);
+                _undefined2(tmp41);
                 c5 = 3;
                 return { value: false, done: true };
               } else {
@@ -1444,7 +1444,7 @@ export default function useConjureAppSettingsForm(projectId) {
                     c3 = 2;
                     c4 = 3;
                     c5 = 1;
-                    const obj4 = { value: projectId(tmp56[21]).submitProjectSettings(projectId, memo2), done: false };
+                    const obj4 = { value: projectId(tmp55[21]).submitProjectSettings(projectId, memo2), done: false };
                     return obj4;
                   }
                 }
@@ -1455,11 +1455,11 @@ export default function useConjureAppSettingsForm(projectId) {
           } else if (1 === tmp8) {
             c3 = 0;
             closure_129_16(false);
-            throw tmp56;
+            throw tmp55;
           } else if (2 === tmp8) {
             c3 = 1;
-            closure_128_2 = tmp56;
-            closure_129_18(projectId(tmp56[24]).parseConjureSettingsSaveError(closure_128_2, closure_129_28));
+            closure_128_2 = tmp55;
+            closure_129_18(projectId(tmp55[24]).parseConjureSettingsSaveError(closure_128_2, closure_129_28));
             c3 = 0;
             closure_129_16(false);
             c5 = 3;
@@ -1477,7 +1477,7 @@ export default function useConjureAppSettingsForm(projectId) {
             rebuildRequired = value.rebuildRequired;
             closure_128_1 = "" !== closure_129_37;
             const obj8 = { rebuildRequired, notifyAgent: closure_129_1, incomplete: closure_128_1 };
-            const result = projectId(tmp56[22]).settleProjectSettingsSave(closure_129_0, obj8);
+            const result = projectId(tmp55[22]).settleProjectSettingsSave(closure_129_0, obj8);
             closure_129_10({});
             closure_129_12({});
             closure_129_14({});
@@ -1485,24 +1485,24 @@ export default function useConjureAppSettingsForm(projectId) {
             closure_129_22(false);
             if (closure_128_1) {
               const obj9 = { text: null, variant: "success" };
-              const intl = projectId(tmp56[17]).intl;
+              const intl = projectId(tmp55[17]).intl;
               const obj11 = { items: closure_129_37 };
-              obj9.text = intl.formatToPlainString(tmp4(tmp56[18])["xfz7+k"], obj11);
-              projectId(tmp56[23]).showToast(obj9);
-              const obj = projectId(tmp56[23]);
+              obj9.text = intl.formatToPlainString(tmp4(tmp55[18])["xfz7+k"], obj11);
+              projectId(tmp55[23]).showToast(obj9);
+              const obj = projectId(tmp55[23]);
             } else if (closure_129_2 != null) {
               closure_129_2();
             }
             c3 = 0;
             closure_129_16(false);
             c5 = 3;
-            const obj10 = projectId(tmp56[22]);
+            const obj10 = projectId(tmp55[22]);
           }
-        } catch (tmp56) {
+        } catch (tmp55) {
           if (tmp5 === c3) {
             c5 = tmp3;
-            throw tmp56;
-          } else if (tmp2 === tmp58) {
+            throw tmp55;
+          } else if (tmp2 === tmp57) {
             c4 = tmp2;
           } else {
             c4 = tmp;

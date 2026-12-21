@@ -20,8 +20,8 @@ function ConnectGuardianShareScreen() {
     ModalActionCreatorsDefault.pop();
   }, []);
   let obj = getLinkCode(1114);
-  getLinkCode = getLinkCode(12911).useFamilyCenterActions({ onError: callback }).getLinkCode;
-  const obj2 = getLinkCode(12911);
+  getLinkCode = getLinkCode(12956).useFamilyCenterActions({ onError: callback }).getLinkCode;
+  const obj2 = getLinkCode(12956);
   items = [FamilyCenterStore];
   const stateFromStores = getLinkCode(563).useStateFromStores(items, () => FamilyCenterStore.getLinkCode());
   const obj3 = getLinkCode(563);
@@ -68,7 +68,7 @@ function ConnectGuardianShareScreen() {
         expiresAt: stateFromStores1,
         onRefresh: getLinkCode,
       };
-      let tmp11Result = closure_6(tmp2(15652).ConnectGuardianCard, obj11);
+      let tmp11Result = closure_6(tmp2(15657).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: null };
     const obj13 = { children: null };

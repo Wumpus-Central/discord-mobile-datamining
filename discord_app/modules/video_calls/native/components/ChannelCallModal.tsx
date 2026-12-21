@@ -75,8 +75,8 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(14614).terminate();
-        const obj = closure_1_1(14614);
+        closure_1_1(14659).terminate();
+        const obj = closure_1_1(14659);
         closure_1_1(10017).setHidden(false);
         const obj2 = closure_1_1(10017);
         if (!obj3.isModalOpen(closure_1_31)) {
@@ -540,7 +540,7 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const obj15 = { channel: stateFromStores };
     items23[1] = closure_15(ChannelCallCameraPreview, obj15);
     obj12.children = items23;
-    obj11.children = closure_16(tmp(11198).VoiceChatNavigationContext.Provider, obj12);
+    obj11.children = closure_16(tmp(11241).VoiceChatNavigationContext.Provider, obj12);
     obj10.children = closure_15(tmp12(1661).View, obj11);
     obj9.children = closure_15(tmp(7091).GestureDetector, obj10);
     tmp66 = closure_15(tmp(7734).AnalyticsLocationProvider, obj9);

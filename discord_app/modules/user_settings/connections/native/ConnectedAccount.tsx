@@ -607,36 +607,36 @@ prototype["renderMetadata"] = function renderMetadata() {
     const createdAtDate = account(7758).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
     const type = account.type;
     if (constants2.REDDIT === type) {
-      let redditMetadataItems = tmp3(12309).generateRedditMetadataItems(metadata);
-      const tmp3Result = tmp3(12309);
+      let redditMetadataItems = tmp3(12352).generateRedditMetadataItems(metadata);
+      const tmp3Result = tmp3(12352);
     } else if (constants2.STEAM === type) {
-      redditMetadataItems = tmp3(12309).generateSteamMetadataItems(metadata);
-      const tmp3Result7 = tmp3(12309);
+      redditMetadataItems = tmp3(12352).generateSteamMetadataItems(metadata);
+      const tmp3Result7 = tmp3(12352);
     } else if (constants2.LETTERBOXD === type) {
-      redditMetadataItems = tmp3(12309).generateLetterboxdMetadataItems(metadata);
-      const tmp3Result8 = tmp3(12309);
+      redditMetadataItems = tmp3(12352).generateLetterboxdMetadataItems(metadata);
+      const tmp3Result8 = tmp3(12352);
     } else {
       if (constants2.BLUESKY !== type) {
         if (constants2.TWITTER !== type) {
           if (constants2.MASTODON !== type) {
             if (constants2.EBAY === type) {
-              redditMetadataItems = tmp3(12309).generateEbayMetadataItems(metadata);
-              const tmp3Result9 = tmp3(12309);
+              redditMetadataItems = tmp3(12352).generateEbayMetadataItems(metadata);
+              const tmp3Result9 = tmp3(12352);
             } else if (constants2.PAYPAL === type) {
-              redditMetadataItems = tmp3(12309).generatePaypalMetadataItems(metadata);
-              const tmp3Result10 = tmp3(12309);
+              redditMetadataItems = tmp3(12352).generatePaypalMetadataItems(metadata);
+              const tmp3Result10 = tmp3(12352);
             } else {
               redditMetadataItems = [];
               if (constants2.TIKTOK === type) {
-                redditMetadataItems = tmp3(12309).generateTikTokMetadataItems(metadata);
-                const tmp3Result11 = tmp3(12309);
+                redditMetadataItems = tmp3(12352).generateTikTokMetadataItems(metadata);
+                const tmp3Result11 = tmp3(12352);
               }
             }
           }
         }
       }
-      redditMetadataItems = tmp3(12309).generateTwitterMetadataItems(metadata);
-      const tmp3Result12 = tmp3(12309);
+      redditMetadataItems = tmp3(12352).generateTwitterMetadataItems(metadata);
+      const tmp3Result12 = tmp3(12352);
     }
     if (null !== createdAtDate) {
       let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
@@ -714,7 +714,7 @@ prototype["renderMetadata"] = function renderMetadata() {
       if (self.state.metadataAlreadyRefreshed) {
         let tmp20Result = closure_15(tmp3(8896).CheckmarkLargeBoldIcon, { size: "sm" });
       } else {
-        tmp20Result = closure_15(tmp3(12701).RefreshIcon, { size: "sm" });
+        tmp20Result = closure_15(tmp3(12722).RefreshIcon, { size: "sm" });
       }
       const obj12 = {
         size: "sm",

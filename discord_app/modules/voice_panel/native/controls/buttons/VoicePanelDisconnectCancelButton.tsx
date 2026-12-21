@@ -19,7 +19,7 @@ import VoicePanelStore from "../../../VoicePanelStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11954).VoicePanelModes;
+const VoicePanelModes = fn(11997).VoicePanelModes;
 const jsx = fn(21).jsx;
 const constants = { USER: 0, [0]: "USER", STREAM: 1, [1]: "STREAM", ACTIVITY: 2, [2]: "ACTIVITY" };
 const createStyles = fn(5299);
@@ -161,9 +161,9 @@ export default function DisconnectCancelButton(props) {
     }
   }, items4);
   if (first === constants.ACTIVITY) {
-    PhoneHangUpIcon = tmp8(14110).DoorExitIcon;
+    PhoneHangUpIcon = tmp8(14155).DoorExitIcon;
   } else if (first === constants.STREAM) {
-    PhoneHangUpIcon = tmp8(20451).ScreenXIcon;
+    PhoneHangUpIcon = tmp8(20457).ScreenXIcon;
   } else {
     PhoneHangUpIcon = tmp8(9194).PhoneHangUpIcon;
   }

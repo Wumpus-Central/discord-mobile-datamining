@@ -56,21 +56,21 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
           chatInputRef,
           onClose: cleanUp,
           transitionState: state,
-          entrypoint: tmp(11043).AppLauncherEntrypoint.TEXT,
+          entrypoint: tmp(11086).AppLauncherEntrypoint.TEXT,
         };
-        return jsx(chatInputRef(13324), {
+        return jsx(chatInputRef(13369), {
           context: memo1,
           chatInputRef,
           onClose: cleanUp,
           transitionState: state,
-          entrypoint: tmp(11043).AppLauncherEntrypoint.TEXT,
+          entrypoint: tmp(11086).AppLauncherEntrypoint.TEXT,
         });
       } else if (tmp(1634).KeyboardTypes.MEDIA === type) {
         const obj3 = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19451), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19457), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1634).KeyboardTypes.EXPRESSION === type) {
         let obj = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19457), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19463), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

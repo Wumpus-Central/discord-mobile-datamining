@@ -89,10 +89,10 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
               return obj7;
             } else {
               dependencyMap = 0;
-              closure_0 = tmp3(15339);
+              closure_0 = tmp3(15344);
               c3 = 2;
               c4 = 1;
-              const obj8 = { value: closure_0(15338).refreshApplicationWidget(closure_129_1), done: false };
+              const obj8 = { value: closure_0(15343).refreshApplicationWidget(closure_129_1), done: false };
               return obj8;
             }
             c4 = 3;

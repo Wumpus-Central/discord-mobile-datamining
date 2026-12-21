@@ -31,12 +31,12 @@ function OpenInterviewButton(arg0) {
     items1,
   );
   const obj = interviewChannelId(504);
-  const joinRequestButtonActions = interviewChannelId(13915).useJoinRequestButtonActions(
+  const joinRequestButtonActions = interviewChannelId(13960).useJoinRequestButtonActions(
     joinRequest,
     interviewChannelId,
   );
   ({ handleOpenInterview, submitting } = joinRequestButtonActions);
-  const obj2 = interviewChannelId(13915);
+  const obj2 = interviewChannelId(13960);
   if (!obj3.isActionedApplicationStatus(joinRequest.applicationStatus)) {
     const obj4 = { variant: "secondary", size: "md", icon: null, text: null, onPress: null, disabled: null };
     const obj5 = { color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT, size: "sm" };
@@ -148,7 +148,7 @@ let closure_12 = noop.memo(function JoinRequestActionSheetHeader(user) {
   user = user.user;
   ({ displayProfile, joinRequest } = user);
   const tmp3 = joinRequest(8958)();
-  const tmp4 = joinRequest(16077)(ACTION_SHEET_MAX_WIDTH);
+  const tmp4 = joinRequest(16082)(ACTION_SHEET_MAX_WIDTH);
   ({ primaryColor, secondaryColor, theme } = joinRequest(8956)({ user, displayProfile }));
   const tmp5 = joinRequest(8956)({ user, displayProfile });
   const tmp6 = user;
@@ -180,17 +180,17 @@ let closure_12 = noop.memo(function JoinRequestActionSheetHeader(user) {
     obj7.containerStyle = items3;
     const obj9 = { style: tmp3.primaryInfo, children: null };
     const obj10 = { user, displayProfile, badgeContainerBackground: containerBackground, isPreviewingChanges: false };
-    const items4 = [closure_8(tmp6(16186).PrimaryInfo, obj10)];
+    const items4 = [closure_8(tmp6(16191).PrimaryInfo, obj10)];
     const obj11 = { user };
-    items4[1] = closure_8(joinRequest(16293), obj11);
+    items4[1] = closure_8(joinRequest(16298), obj11);
     obj9.children = items4;
     obj7.children = closure_9(View, obj9);
-    items2[1] = closure_8(joinRequest(15051), obj7);
+    items2[1] = closure_8(joinRequest(15096), obj7);
     obj4.children = items2;
     items1[1] = closure_9(View, obj4);
     obj2.children = items1;
     tmp9 = closure_9(closure_10, obj2);
-    const tmpResult = joinRequest(15051);
+    const tmpResult = joinRequest(15096);
   }
   return tmp9;
 });
@@ -339,14 +339,14 @@ let closure_15 = noop.memo(function JoinRequestActionSheetApplicationActions(joi
   const callback = noop.useCallback(() => {
     openJoinRequestActionSheetDefault(joinRequest);
   }, items);
-  const joinRequestButtonActions = joinRequest(13915).useJoinRequestButtonActions(
+  const joinRequestButtonActions = joinRequest(13960).useJoinRequestButtonActions(
     joinRequest,
     joinRequest.interviewChannelId,
     callback,
   );
   ({ submitting, approveRequest, rejectRequest, handleOpenInterview } = joinRequestButtonActions);
   const obj2 = { variant: "primary", icon: null, label: null, onPress: null, disabled: null };
-  const obj = joinRequest(13915);
+  const obj = joinRequest(13960);
   obj2.icon = closure_8(joinRequest(6947).CheckmarkLargeIcon, { color: nativeDefault.colors.WHITE, size: "lg" });
   const intl = joinRequest(1114).intl;
   obj2.label = intl.string(joinRequest(1114).t.BzjDQJ);
@@ -544,7 +544,7 @@ export default noop.memo(function JoinRequestActionSheetContent(displayProfile) 
   obj6.children = mapped;
   items1[2] = closure_8(View, obj6);
   items1[3] = closure_8(closure_17, { joinRequest, user });
-  items1[4] = closure_8(memo(19360), {
+  items1[4] = closure_8(memo(19365), {
     guildId: joinRequest.guildId,
     userId: joinRequest.userId,
     selectedJoinRequestId: joinRequest.joinRequestId,

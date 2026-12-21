@@ -1486,8 +1486,8 @@ function createMessageContent(message) {
     }
     parseMessageMarkupResult = {
       content: "String",
-      hasSpoilerEmbeds: "love_hotel",
-      hasBailedAst: "classical_building",
+      hasSpoilerEmbeds: "arrow_upper_left",
+      hasBailedAst: "up_left_arrow",
     };
     const tmp14Result70 = tmp14(tmp5[45]);
   }

@@ -250,6 +250,7 @@ export default function useConjureRecipientFrame(channelId) {
   let obj3 = {
     frameId: tmp16,
     demo: tmp17,
+    attempt,
     retry() {
       let num = 0;
       if (null != stateFromStores) {
@@ -260,6 +261,9 @@ export default function useConjureRecipientFrame(channelId) {
       }
       closure_10({ attempt: attempt + 1, startAt: num });
       const obj = { attempt: attempt + 1, startAt: num };
+    },
+    reset() {
+      closure_10({ attempt: attempt + 1, startAt: 0 });
     },
     state: null,
   };

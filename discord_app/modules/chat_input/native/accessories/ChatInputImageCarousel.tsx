@@ -38,7 +38,7 @@ export default noop.memo(function ChatInputImageCarousel(canUpload) {
   let tmp4 = null;
   if (null != stateFromStores) {
     const obj2 = { attachments: stateFromStores, channelId };
-    tmp4 = jsx(channelId(11750), { attachments: stateFromStores, channelId });
+    tmp4 = jsx(channelId(11793), { attachments: stateFromStores, channelId });
   }
   return tmp4;
 });

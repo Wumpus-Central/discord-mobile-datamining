@@ -144,7 +144,7 @@ function GuildFeedBanner(guild) {
             const obj2 = { text: null, icon: null };
             const intl = _undefined(1114).intl;
             obj2.text = intl.string(_undefined(1114).t.O8lDI2);
-            obj2.icon = _undefined(12077).ExperimentalWebIcon;
+            obj2.icon = _undefined(12120).ExperimentalWebIcon;
             sharedValue(6018).open("DISCOVERABLE_GUILD_HEADER_PUBLIC_INFO", obj2);
           },
           children: null,
@@ -193,16 +193,16 @@ function GuildFeedBanner(guild) {
     return closure_10(View, obj3);
   } else {
     if (tmp2Result4.isThemeDark(tmp10)) {
-      let tmp8Result2 = tmp8(19332);
+      let tmp8Result2 = tmp8(19337);
     } else {
-      tmp8Result2 = tmp8(19333);
+      tmp8Result2 = tmp8(19338);
     }
     tmp2Result4 = tmp2(5306);
   }
-  tmp15 = sharedValue(19331)();
+  tmp15 = sharedValue(19336)();
 }
 const View = fn(17).View;
-const GuildFeedConstants = fn(19330);
+const GuildFeedConstants = fn(19335);
 ({ GUILD_FEED_MIN_BANNER_HEIGHT: metroImportDefault, GUILD_FEED_CARD_MARGIN_HORIZONTAL } = GuildFeedConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);

@@ -34,14 +34,14 @@ export default function MessagePreviewReactions(messageId) {
   };
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji, reactions: stateFromStores };
-    let tmp4Result = jsx(tmp(11826).MessageReactionsContent, {
+    let tmp4Result = jsx(tmp(11869).MessageReactionsContent, {
       channelId,
       messageId,
       emoji,
       reactions: stateFromStores,
     });
   } else {
-    tmp4Result = jsx(tmp(11826).MessageReactionsEmpty, {});
+    tmp4Result = jsx(tmp(11869).MessageReactionsEmpty, {});
   }
   obj2.children = tmp4Result;
   return jsx(messageId(7734).AnalyticsLocationProvider, {

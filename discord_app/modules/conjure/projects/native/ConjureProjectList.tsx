@@ -754,7 +754,7 @@ export default function ConjureProjectList(guildId) {
         let tmp81Result = tmp81(tmp9(10701), { absolute: true, mix: true });
         let tmp83 = tmp81;
       } else {
-        tmp81Result = tmp81(tmp9(19731), {});
+        tmp81Result = tmp81(tmp9(19737), {});
         tmp83 = tmp81;
       }
       const items22 = [tmp81Result, , , ,];
@@ -801,7 +801,7 @@ export default function ConjureProjectList(guildId) {
       obj11.children = items25;
       const items26 = [ref1(sharedValue, obj11), , , ,];
       const obj16 = {
-        title: tmp(19728).conjureHomeYourProjectsTitle(guildId, stateFromStores),
+        title: tmp(19734).conjureHomeYourProjectsTitle(guildId, stateFromStores),
         titleLineClamp: 1,
         projects: memo,
         onOpen: callback7,
@@ -832,12 +832,12 @@ export default function ConjureProjectList(guildId) {
       const obj20 = { inspirations: memo3, onCopyPrompt: null };
       let tmp90;
       const tmp84 = shared;
-      const tmpResult18 = tmp(19728);
+      const tmpResult18 = tmp(19734);
       if (result) {
         tmp90 = callback10;
       }
       obj20.onCopyPrompt = tmp90;
-      items27[1] = tmp83(tmp9(19732), obj20);
+      items27[1] = tmp83(tmp9(19738), obj20);
       obj18.children = items27;
       items26[4] = ref1(sharedValue, obj18);
       obj9.children = items26;
@@ -858,7 +858,7 @@ export default function ConjureProjectList(guildId) {
       const items29 = [tmp8.bottomStack, animatedStyle1];
       obj23.style = items29;
       const obj24 = { scrimBase: gradientValue };
-      const items30 = [tmp83(tmp(13552).ChatInputScrimGradient, obj24)];
+      const items30 = [tmp83(tmp(13597).ChatInputScrimGradient, obj24)];
       class ConjureProjectListTsx3 {
         constructor() {
           obj = { paddingBottom: Math.max(closure_0.get(), closure_1 + closure_2) };
@@ -904,7 +904,7 @@ export default function ConjureProjectList(guildId) {
         const obj30 = { children: null };
         const items32 = [tmp83Result7];
         const obj31 = {
-          projectId: tmp(19716).CONJURE_HOME_DRAFT_KEY,
+          projectId: tmp(19722).CONJURE_HOME_DRAFT_KEY,
           canSend: true,
           running: false,
           onSendFiles: handleSend,
@@ -919,18 +919,18 @@ export default function ConjureProjectList(guildId) {
         const obj32 = { style: tmp8.composerAccessory, children: null };
         const obj33 = { IconComponent: null, onPress: null, disabled: null, accessibilityLabel: null };
         const tmp96 = first1;
-        const tmp9Result3 = tmp9(19692);
-        obj33.IconComponent = tmp(17406).FiltersHorizontalIcon;
+        const tmp9Result3 = tmp9(19698);
+        obj33.IconComponent = tmp(17411).FiltersHorizontalIcon;
         obj33.onPress = callback12;
         obj33.disabled = sending;
         const intl8 = tmp(1114).intl;
         obj33.accessibilityLabel = intl8.string(tmp9(4434)["k2JN/p"]);
-        obj32.children = tmp83(tmp9(13525), obj33);
+        obj32.children = tmp83(tmp9(13570), obj33);
         obj31.stackedAccessory = tmp83(tmp80, obj32);
         items32[1] = tmp83(tmp9Result3, obj31);
         obj30.children = items32;
         tmp79Result = tmp79(tmp96, obj30);
-        const tmp9Result4 = tmp9(13525);
+        const tmp9Result4 = tmp9(13570);
       }
       obj28.children = tmp79Result;
       const items33 = [tmp83(sharedValue, obj28)];

@@ -55,7 +55,7 @@ export default function ContextMenuCommandNavigator() {
   obj5.title = intl.string(require("util").t.PHjkRE);
   obj4.options = obj5;
   obj4.getComponent = function getComponent() {
-    return closure_0(20075).default;
+    return closure_0(20081).default;
   };
   items = [
     closure_4(Screen, obj4),
@@ -70,7 +70,7 @@ export default function ContextMenuCommandNavigator() {
         return { title };
       },
       getComponent() {
-        return closure_0(20077).default;
+        return closure_0(20083).default;
       },
     }),
   ];

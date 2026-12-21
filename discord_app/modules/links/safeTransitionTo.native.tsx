@@ -149,7 +149,7 @@ let closure_7 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "fileFinishedImporting" };
+        closure_2 = { guildId: "isArray" };
       }
       c5 = 2;
       c6 = 1;

@@ -105,7 +105,7 @@ function useApplicationsInContext(allowFetch) {
     includeBuiltIn = allowFetch.includeBuiltIn;
   }
   if (includeBuiltIn) {
-    items2.push(onlyWithCommands(11041).FAKE_BUILT_IN_APP);
+    items2.push(onlyWithCommands(11084).FAKE_BUILT_IN_APP);
   }
   let obj2 = { apps: items2, loading: null };
   let fetching;
@@ -141,7 +141,7 @@ const ApplicationCommandIndexStore = fn(10048);
   useContextIndexState: closure_9,
   useUserIndexState: closure_10,
 } = ApplicationCommandIndexStore);
-const FetchState = fn(13359).FetchState;
+const FetchState = fn(13404).FetchState;
 const BuiltInSectionId = fn(6797).BuiltInSectionId;
 const COMMAND_SENTINEL = fn(6798).COMMAND_SENTINEL;
 const size = fn(2);
@@ -236,7 +236,7 @@ export function filterApplicationAllowed(type) {
     }
     let allowedForUser = null;
     if (null != guild_id) {
-      let obj = commandLimit(11053);
+      let obj = commandLimit(11096);
       let permissions;
       if (descriptor != null) {
         permissions = descriptor.permissions;
@@ -253,8 +253,8 @@ export function filterApplicationAllowed(type) {
       if (descriptor != null) {
         permissions1 = descriptor.permissions;
       }
-      allowedForChannel = commandLimit(11053).computeAllowedForChannel(permissions1, context, context.guild_id);
-      let obj2 = commandLimit(11053);
+      allowedForChannel = commandLimit(11096).computeAllowedForChannel(permissions1, context, context.guild_id);
+      let obj2 = commandLimit(11096);
     }
     let tmp17 = null != sectionCommands;
     if (tmp17) {
@@ -1157,7 +1157,7 @@ export function useLocalSearchResults(context) {
         }
         let allowedForUser = null;
         if (null != guild_id) {
-          let obj = commandLimit(11053);
+          let obj = commandLimit(11096);
           let permissions;
           if (descriptor != null) {
             permissions = descriptor.permissions;
@@ -1174,8 +1174,8 @@ export function useLocalSearchResults(context) {
           if (descriptor != null) {
             permissions1 = descriptor.permissions;
           }
-          allowedForChannel = commandLimit(11053).computeAllowedForChannel(permissions1, context, context.guild_id);
-          let obj2 = commandLimit(11053);
+          allowedForChannel = commandLimit(11096).computeAllowedForChannel(permissions1, context, context.guild_id);
+          let obj2 = commandLimit(11096);
         }
         let tmp17 = null != sectionCommands;
         if (tmp17) {
@@ -1303,7 +1303,7 @@ export function useGlobalSearchResults(fetches) {
     substr = query.substring(1);
     tmp = substr;
   }
-  const tmp5 = fetches.entrypoint === substr(11043).AppLauncherEntrypoint.VOICE;
+  const tmp5 = fetches.entrypoint === substr(11086).AppLauncherEntrypoint.VOICE;
   dependencyMap = tmp5;
   guild_id = undefined;
   if ("channel" === context.type) {

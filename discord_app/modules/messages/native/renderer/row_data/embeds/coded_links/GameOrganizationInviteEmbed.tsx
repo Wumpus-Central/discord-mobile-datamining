@@ -12,15 +12,15 @@ import getGameOrganizationInviteCtaStateDefault from "../../../../../../game_org
 import canGoToGameOrganizationGuildDefault from "../../../../../../game_organization_invites/canGoToGameOrganizationGuild.tsx";
 import isGameOrganizationFullDefault from "../../../../../../game_organizations/isGameOrganizationFull.tsx";
 import getGameOrganizationGameDisplay from "../../../../../../game_organizations/getGameOrganizationGameDisplay.tsx";
-import _modDef12516 from "../../../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
+import _modDef12559 from "../../../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
 import GameOrganizationInviteStore from "../../../../../../game_organization_invites/GameOrganizationInviteStore.tsx";
 import GameOrganizationApplicationConfigStore from "../../../../../../game_organizations/GameOrganizationApplicationConfigStore.tsx";
 import GameOrganizationGameStore from "../../../../../../game_organizations/GameOrganizationGameStore.tsx";
 import GuildStore from "../../../../../../../stores/GuildStore.tsx";
 
 require = fn;
-const CodedLinkExtendedType = fn(13262).CodedLinkExtendedType;
-const GameOrganizationInviteConstants = fn(11852);
+const CodedLinkExtendedType = fn(13307).CodedLinkExtendedType;
+const GameOrganizationInviteConstants = fn(11895);
 ({ GameOrganizationDisplayNouns: closure_8, GameOrganizationInviteStates: closure_9 } =
   GameOrganizationInviteConstants);
 const InviteTypes = fn(5939).InviteTypes;
@@ -89,7 +89,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         obj8.headerText = intl6.formatToPlainString(_modDef2706["jKi+kc"], obj9);
         ({ name: obj16.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = _modDef12516;
+          iconUrl = _modDef12559;
         }
         obj8.thumbnailUrl = iconUrl;
         obj8.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

@@ -6,7 +6,7 @@ const obj = {
   gap: 0,
   gestureState: "y",
   dragRegion: "code",
-  dragSource: "defineProperty",
+  dragSource: "start",
   dropTarget: "hasDiversityParent",
   isScrolling: "t",
   scrollPosition: "find",

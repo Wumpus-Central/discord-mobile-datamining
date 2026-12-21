@@ -7,14 +7,14 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration.tsx";
 import _modDef10376 from "../../../../_runtime/metro/10376__.js";
 import _modDef10377 from "../../../../_runtime/metro/10377__.js";
-import _modDef15110 from "../../../../_runtime/metro/15110__.js";
+import _modDef15155 from "../../../../_runtime/metro/15155__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 function NitroAcquiredHeader(skuId) {
   const tmp = closure_12();
   const obj = { style: tmp.header, children: null };
-  const obj2 = { source: _modDef15110 };
+  const obj2 = { source: _modDef15155 };
   items = [React6(FastImageDefault, obj2)];
   const obj3 = { style: tmp.fractionNitroIcon, children: null };
   const size = {

@@ -50,7 +50,7 @@ function QuestDockPreviewTools(quest) {
   items = [closure_7(quest(7778).ActionSheetRow, obj3), , , , , , ];
   const obj6 = { icon: null, label: null, onPress: null };
   let obj4 = { IconComponent: quest(9528).TrophyIcon };
-  obj6.icon = closure_7(quest(7778).ActionSheetRow.Icon, { IconComponent: quest(17558).RedoIcon });
+  obj6.icon = closure_7(quest(7778).ActionSheetRow.Icon, { IconComponent: quest(17563).RedoIcon });
   const obj8 = { text: null };
   const intl3 = quest(1114).intl;
   obj8.text = intl3.string(quest(1114).t.cKSLr4);
@@ -61,8 +61,8 @@ function QuestDockPreviewTools(quest) {
   };
   items[1] = closure_7(quest(7778).ActionSheetRow, obj6);
   const obj9 = { icon: null, label: null, onPress: null };
-  const obj7 = { IconComponent: quest(17558).RedoIcon };
-  obj9.icon = closure_7(quest(7778).ActionSheetRow.Icon, { IconComponent: quest(17560).UndoIcon });
+  const obj7 = { IconComponent: quest(17563).RedoIcon };
+  obj9.icon = closure_7(quest(7778).ActionSheetRow.Icon, { IconComponent: quest(17565).UndoIcon });
   const obj11 = { text: null };
   const intl4 = quest(1114).intl;
   obj11.text = intl4.string(quest(1114).t.taqkwK);
@@ -73,8 +73,8 @@ function QuestDockPreviewTools(quest) {
   };
   items[2] = closure_7(quest(7778).ActionSheetRow, obj9);
   const obj12 = { icon: null, label: null, onPress: null };
-  const obj10 = { IconComponent: quest(17560).UndoIcon };
-  obj12.icon = closure_7(quest(7778).ActionSheetRow.Icon, { IconComponent: quest(17562).UnsendIcon });
+  const obj10 = { IconComponent: quest(17565).UndoIcon };
+  obj12.icon = closure_7(quest(7778).ActionSheetRow.Icon, { IconComponent: quest(17567).UnsendIcon });
   const obj14 = { text: null };
   const intl5 = quest(1114).intl;
   obj14.text = intl5.string(quest(1114).t.JF6W66);
@@ -85,7 +85,7 @@ function QuestDockPreviewTools(quest) {
   };
   items[3] = closure_7(quest(7778).ActionSheetRow, obj12);
   const obj15 = { icon: null, label: null, onPress: null };
-  const obj13 = { IconComponent: quest(17562).UnsendIcon };
+  const obj13 = { IconComponent: quest(17567).UnsendIcon };
   obj15.icon = closure_7(quest(7778).ActionSheetRow.Icon, { IconComponent: quest(7053).EyeIcon });
   const obj17 = { text: null };
   const intl6 = quest(1114).intl;
@@ -343,11 +343,11 @@ export default function QuestDockContextMenuActionSheet(creative) {
                   dependencyMap = 3;
                 }
               }
-              const obj4 = tmp2(14832);
+              const obj4 = tmp2(14877);
               closeQuestSheets();
               c1 = 2;
               dependencyMap = 1;
-              const obj8 = { value: tmp2(14832).dismissAdContent(closure_5, tmp2(6176).QuestContent.QUEST_BAR_MOBILE), done: false };
+              const obj8 = { value: tmp2(14877).dismissAdContent(closure_5, tmp2(6176).QuestContent.QUEST_BAR_MOBILE), done: false };
               return obj8;
             }
           }
@@ -356,8 +356,8 @@ export default function QuestDockContextMenuActionSheet(creative) {
             dependencyMap = 3;
             throw value;
           } else if (arg0 !== 2) {
-            const result = tmp2(17557).displayQuestDismissalToast();
-            const obj2 = tmp2(17557);
+            const result = tmp2(17562).displayQuestDismissalToast();
+            const obj2 = tmp2(17562);
           }
         } else if (arg0 === 1) {
           dependencyMap = 3;

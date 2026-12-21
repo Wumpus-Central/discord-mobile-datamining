@@ -1,8 +1,8 @@
 // discord_app/components_native/warnings/Suppressed.tsx
 import util from "../../intl/index.native.tsx";
 import PermissionActionCreatorsDefault from "../../actions/PermissionActionCreators.tsx";
-import _modDef20145 from "../../../_runtime/metro/20145__.js";
-import _modDef20146 from "../../../_runtime/metro/20146__.js";
+import _modDef20151 from "../../../_runtime/metro/20151__.js";
+import _modDef20152 from "../../../_runtime/metro/20152__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import PermissionSpeakStore from "../../stores/PermissionSpeakStore.tsx";
 
@@ -26,14 +26,14 @@ Suppressed.prototype["render"] = function render() {
     let stringResult = string(t.KuYcnU);
     const intl3 = util.intl;
     let stringResult1 = intl3.string(util.t["RaFZ3+"]);
-    let tmp7 = _modDef20145;
+    let tmp7 = _modDef20151;
     let tmp6 = importDefault;
   } else {
     stringResult = string(t.FJSZVM);
     const intl2 = util.intl;
     stringResult1 = intl2.string(util.t.etJjgW);
     tmp6 = importDefault;
-    tmp7 = _modDef20146;
+    tmp7 = _modDef20152;
   }
   return jsx(tmp6(5859), { title: stringResult, body: stringResult1, iconSource: tmp7, onConfirm: this.close });
 };

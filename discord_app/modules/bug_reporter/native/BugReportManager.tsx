@@ -127,8 +127,8 @@ function showNotification(uri) {
               }
               closure_128_0 = tmp7;
               BUG_REPORTER = constants.BUG_REPORTER;
-              notificationDuration = tmp2(11220).getNotificationDuration(BUG_REPORTER);
-              const obj5 = tmp2(11220);
+              notificationDuration = tmp2(11263).getNotificationDuration(BUG_REPORTER);
+              const obj5 = tmp2(11263);
               const obj11 = {
                 type: BUG_REPORTER,
                 duration: notificationDuration,
@@ -138,7 +138,7 @@ function showNotification(uri) {
                 onDismiss: null,
                 inAppNotificationId: null,
               };
-              const obj6 = tmp3(11222);
+              const obj6 = tmp3(11265);
               obj11.key = tmp2(1272).v4();
               obj11.image = closure_128_0;
               uri = undefined;

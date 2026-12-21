@@ -313,7 +313,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11759).hideMediaKeyboardActionSheet();
+        return InteractionModal(11802).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -367,9 +367,9 @@ export default function FileUploadActionComponent(maxValues) {
           obj.handleViewAllDialog(obj2);
         },
         onManageLimited() {
-          obj = InteractionModal(11758);
+          obj = InteractionModal(11801);
           const result = obj.handleLimitedPickerDialog({
-            onDismissKeyboard: InteractionModal(11759).hideMediaKeyboardActionSheet,
+            onDismissKeyboard: InteractionModal(11802).hideMediaKeyboardActionSheet,
             onRestoreKeyboard,
           });
         },

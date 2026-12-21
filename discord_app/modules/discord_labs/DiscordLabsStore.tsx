@@ -167,7 +167,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
           return tmp !== labId;
         }),
       );
-      const f112511 = (arg0) => {
+      const f112556 = (arg0) => {
         currentUser = currentUser.getCurrentUser();
         let enabled;
         if (currentUser != null) {
@@ -185,7 +185,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
       const found = keys.filter((item) => {
         let tmp2 = !tmp;
         if (null == closure_12[item]) {
-          tmp2 = f112512(item);
+          tmp2 = f112557(item);
         }
         return tmp2;
       });
@@ -241,7 +241,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
       tmp3 = !_modDef1414(fromEntriesResult, c14);
     }
     c14 = fromEntriesResult;
-    const f112511 = (arg0) => {
+    const f112556 = (arg0) => {
       currentUser = currentUser.getCurrentUser();
       let enabled;
       if (currentUser != null) {
@@ -258,7 +258,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
     const found = keys.filter((item) => {
       let tmp2 = !tmp;
       if (null == closure_12[item]) {
-        tmp2 = f112512(item);
+        tmp2 = f112557(item);
       }
       return tmp2;
     });
@@ -294,12 +294,12 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
       tmp3 = !_modDef1414(fromEntriesResult, c14);
     }
     c14 = fromEntriesResult;
-    const f112512 = () => true;
+    const f112557 = () => true;
     const keys = Object.keys(closure_13);
     const found = keys.filter((item) => {
       let tmp2 = !tmp;
       if (null == closure_12[item]) {
-        tmp2 = f112512(item);
+        tmp2 = f112557(item);
       }
       return tmp2;
     });

@@ -8,7 +8,7 @@ import WebAuthnStore from "../../../webauthn/WebAuthnStore.tsx";
 import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

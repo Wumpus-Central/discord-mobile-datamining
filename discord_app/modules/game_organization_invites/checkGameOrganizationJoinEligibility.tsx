@@ -93,7 +93,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
     }
   }
 };
-const GameOrganizationInviteConstants = fn(11852);
+const GameOrganizationInviteConstants = fn(11895);
 ({
   GameOrganizationCharacterMode: closure_8,
   GameOrganizationCantJoinReasons: closure_9,

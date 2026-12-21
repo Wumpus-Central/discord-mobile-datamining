@@ -7,25 +7,25 @@ import useFontScale from "../../screen/native/useFontScale.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const UserProfileApplicationWidgetSkeletons = TextSkeleton(15325);
-const ApplicationWidgetMarkupUtils = TextSkeleton(15326);
+const UserProfileApplicationWidgetSkeletons = TextSkeleton(15328);
+const ApplicationWidgetMarkupUtils = TextSkeleton(15329);
 require = fn;
-function getPlainText(content) {
-  if (Array.isArray(content)) {
-    const mapped = content.map(getPlainText);
+function getPlainText(surrogate) {
+  if (Array.isArray(surrogate)) {
+    const mapped = surrogate.map(getPlainText);
     let str = mapped.join("");
   } else {
-    if (typeof content.surrogate === "string") {
-      if ("" !== content.surrogate) {
-        str = content.surrogate;
+    if (typeof surrogate.surrogate === "string") {
+      if ("" !== surrogate.surrogate) {
+        str = surrogate.surrogate;
       }
     }
-    if (typeof content.content === "string") {
-      str = content.content;
+    if (typeof surrogate.content === "string") {
+      str = surrogate.content;
     } else {
       str = "";
-      if (null != content.content) {
-        str = getPlainText(content.content);
+      if (null != surrogate.content) {
+        str = getPlainText(surrogate.content);
       }
     }
   }

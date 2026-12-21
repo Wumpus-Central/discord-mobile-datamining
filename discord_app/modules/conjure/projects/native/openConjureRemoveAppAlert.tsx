@@ -95,7 +95,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result = null;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = closure_6(tmp(12844), obj5);
+    tmp5Result = closure_6(tmp(12889), obj5);
   }
   items = [
     tmp5Result,
@@ -401,7 +401,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  conjureServerApp = conjureServerApp(12842).useConjureServerApp(app.guildId, applicationId);
+  conjureServerApp = conjureServerApp(12887).useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;
   }

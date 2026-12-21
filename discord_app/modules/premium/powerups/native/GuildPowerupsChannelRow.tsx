@@ -63,7 +63,7 @@ export default function GuildPowerupsChannelRow(guildId) {
   guildId = guildId.guildId;
   let dismissNewBadgeIfShown;
   const ref = noop.useRef(null);
-  const tmp5 = dismissNewBadgeIfShown(13767)(guildId);
+  const tmp5 = dismissNewBadgeIfShown(13812)(guildId);
   let indicator;
   const tmp = closure_8();
   if (tmp5 != null) {
@@ -77,13 +77,13 @@ export default function GuildPowerupsChannelRow(guildId) {
     }
     tmp8 = null != popout;
   }
-  const tmp6Result = dismissNewBadgeIfShown(13780)(guildId, tmp8);
+  const tmp6Result = dismissNewBadgeIfShown(13825)(guildId, tmp8);
   dismissNewBadgeIfShown = tmp6Result.dismissNewBadgeIfShown;
   let showUnread;
   if (tmp5 != null) {
     showUnread = tmp5.showUnread;
   }
-  const ChannelModes = guildId(13628).ChannelModes;
+  const ChannelModes = guildId(13673).ChannelModes;
   if (true === showUnread) {
     let DEFAULT = ChannelModes.UNREAD_IMPORTANT;
     let tmp14 = tmp13;
@@ -117,7 +117,7 @@ export default function GuildPowerupsChannelRow(guildId) {
     icon: null,
     channelInfo: null,
   };
-  const tmp6 = dismissNewBadgeIfShown(13780);
+  const tmp6 = dismissNewBadgeIfShown(13825);
   const intl = tmp14(1114).intl;
   obj4.accessibilityLabel = intl.string(dismissNewBadgeIfShown(2902).yv3DJJ);
   obj4.accessibilityState = { selected: false };
@@ -125,11 +125,11 @@ export default function GuildPowerupsChannelRow(guildId) {
   const intl2 = tmp14(1114).intl;
   obj5.name = intl2.string(dismissNewBadgeIfShown(2902).yv3DJJ);
   obj5.mode = DEFAULT;
-  obj4.name = closure_5(tmp14(13628).BaseChannelName, obj5);
-  const tmp3Result = dismissNewBadgeIfShown(13628);
-  obj4.icon = closure_5(tmp14(13628).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18827).BoostTier2Icon });
+  obj4.name = closure_5(tmp14(13673).BaseChannelName, obj5);
+  const tmp3Result = dismissNewBadgeIfShown(13673);
+  obj4.icon = closure_5(tmp14(13673).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18832).BoostTier2Icon });
   if (tmp6Result.showNewBadgeOnRow) {
-    let tmp16Result = closure_5(tmp14(13572).NewBadge, {});
+    let tmp16Result = closure_5(tmp14(13617).NewBadge, {});
   } else {
     let indicator1;
     if (tmp5 != null) {

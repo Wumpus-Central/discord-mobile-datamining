@@ -286,18 +286,18 @@ class ApplicationCommandManager {
           return style;
         } else {
           const type = style.type;
-          if (obj(12762).ChatInputNodeType.COMMAND_OPTION !== type) {
-            if (tmp30(12762).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE !== type) {
-              if (tmp30(12762).ChatInputNodeType.GAME_HIGHLIGHT === type) {
+          if (obj(12807).ChatInputNodeType.COMMAND_OPTION !== type) {
+            if (tmp30(12807).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE !== type) {
+              if (tmp30(12807).ChatInputNodeType.GAME_HIGHLIGHT === type) {
                 const obj2 = {};
                 const merged = Object.assign(style);
                 const styles3 = closure_1_0.styles;
                 obj2.style = styles3.gameMention();
                 return obj2;
               } else {
-                if (tmp30(12762).ChatInputNodeType.GAME_MENTION_INPUT !== type) {
-                  if (tmp30(12762).ChatInputNodeType.TIMESTAMP_MENTION_INPUT !== type) {
-                    if (tmp30(12762).ChatInputNodeType.ROLE_HIGHLIGHT === type) {
+                if (tmp30(12807).ChatInputNodeType.GAME_MENTION_INPUT !== type) {
+                  if (tmp30(12807).ChatInputNodeType.TIMESTAMP_MENTION_INPUT !== type) {
+                    if (tmp30(12807).ChatInputNodeType.ROLE_HIGHLIGHT === type) {
                       const data = style.data;
                       let color;
                       if (data != null) {
@@ -309,10 +309,10 @@ class ApplicationCommandManager {
                       obj3.style = styles2.autocomplete(color);
                       return obj3;
                     } else {
-                      if (tmp30(12762).ChatInputNodeType.EMOJI_HIGHLIGHT !== type) {
-                        if (tmp30(12762).ChatInputNodeType.USER_HIGHLIGHT !== type) {
-                          if (tmp30(12762).ChatInputNodeType.CHANNEL_HIGHLIGHT !== type) {
-                            if (tmp30(12762).ChatInputNodeType.SILENT_HIGHLIGHT !== type) {
+                      if (tmp30(12807).ChatInputNodeType.EMOJI_HIGHLIGHT !== type) {
+                        if (tmp30(12807).ChatInputNodeType.USER_HIGHLIGHT !== type) {
+                          if (tmp30(12807).ChatInputNodeType.CHANNEL_HIGHLIGHT !== type) {
+                            if (tmp30(12807).ChatInputNodeType.SILENT_HIGHLIGHT !== type) {
                               return style;
                             }
                           }
@@ -377,7 +377,7 @@ class ApplicationCommandManager {
         ruleId: "commandOptionParserRuleId",
         type: ChatInputParser.ChatInputNodeType.COMMAND_OPTION,
         matchFunction(c22, activeCommand) {
-          return obj(12761).getMatchedOptions(c22, activeCommand);
+          return obj(12806).getMatchedOptions(c22, activeCommand);
         },
         style() {
           const styles = obj.styles;
@@ -392,7 +392,7 @@ class ApplicationCommandManager {
         ruleId: "commandOptionValueParserRuleId",
         type: ChatInputParser.ChatInputNodeType.COMMAND_OPTION_WITH_VALUE,
         matchFunction(arg0, activeCommand) {
-          return obj(12761).getMatchedOptionsWithValue(arg0, activeCommand);
+          return obj(12806).getMatchedOptionsWithValue(arg0, activeCommand);
         },
         style() {
           const styles = obj.styles;
@@ -412,7 +412,7 @@ class ApplicationCommandManager {
         ruleId: "commandOptionValueParserRuleId",
         type: ChatInputParser.ChatInputNodeType.COMMAND_OPTION_WITH_VALUE,
         matchFunction(arg0, activeCommand) {
-          return obj(12761).getMatchedOptionsWithValue(arg0, activeCommand);
+          return obj(12806).getMatchedOptionsWithValue(arg0, activeCommand);
         },
         style() {
           const styles = obj.styles;
@@ -431,7 +431,7 @@ class ApplicationCommandManager {
         ruleId: "emojiHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.EMOJI_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getEmojiHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -447,7 +447,7 @@ class ApplicationCommandManager {
         ruleId: "emojiHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.EMOJI_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getEmojiHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -462,7 +462,7 @@ class ApplicationCommandManager {
         ruleId: "roleHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.ROLE_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getRoleHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style(data) {
@@ -483,7 +483,7 @@ class ApplicationCommandManager {
         ruleId: "roleHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.ROLE_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getRoleHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style(data) {
@@ -503,7 +503,7 @@ class ApplicationCommandManager {
         ruleId: "userHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.USER_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getUsernameHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -519,7 +519,7 @@ class ApplicationCommandManager {
         ruleId: "userHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.USER_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getUsernameHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -534,7 +534,7 @@ class ApplicationCommandManager {
         ruleId: "channelHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.CHANNEL_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getChannelHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -550,7 +550,7 @@ class ApplicationCommandManager {
         ruleId: "channelHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.CHANNEL_HIGHLIGHT,
         matchFunction(arg0) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getChannelHighlightNodes(closure_1_0.props.channel, arg0);
         },
         style() {
@@ -565,7 +565,7 @@ class ApplicationCommandManager {
         ruleId: "silentHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.SILENT_HIGHLIGHT,
         matchFunction(arg0) {
-          return obj(12761).getSilentHighlightNodes(arg0);
+          return obj(12806).getSilentHighlightNodes(arg0);
         },
         style() {
           const styles = obj.styles;
@@ -580,7 +580,7 @@ class ApplicationCommandManager {
         ruleId: "silentHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.SILENT_HIGHLIGHT,
         matchFunction(arg0) {
-          return obj(12761).getSilentHighlightNodes(arg0);
+          return obj(12806).getSilentHighlightNodes(arg0);
         },
         style() {
           const styles = obj.styles;
@@ -594,7 +594,7 @@ class ApplicationCommandManager {
         ruleId: "gameHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.GAME_HIGHLIGHT,
         matchFunction(text) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getGameHighlightNodes(closure_1_0.mentionGames, text);
         },
         style() {
@@ -611,7 +611,7 @@ class ApplicationCommandManager {
         ruleId: "gameHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.GAME_HIGHLIGHT,
         matchFunction(text) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getGameHighlightNodes(closure_1_0.mentionGames, text);
         },
         style() {
@@ -627,7 +627,7 @@ class ApplicationCommandManager {
         ruleId: "gameMentionInputRuleId",
         type: ChatInputParser.ChatInputNodeType.GAME_MENTION_INPUT,
         matchFunction(arr) {
-          return obj(12761).getGameMentionInputNodes(arr);
+          return obj(12806).getGameMentionInputNodes(arr);
         },
         style(location) {
           return obj.mentionInputStyle(location.location);
@@ -642,7 +642,7 @@ class ApplicationCommandManager {
         ruleId: "gameMentionInputRuleId",
         type: ChatInputParser.ChatInputNodeType.GAME_MENTION_INPUT,
         matchFunction(arr) {
-          return obj(12761).getGameMentionInputNodes(arr);
+          return obj(12806).getGameMentionInputNodes(arr);
         },
         style(location) {
           return obj.mentionInputStyle(location.location);
@@ -656,7 +656,7 @@ class ApplicationCommandManager {
         ruleId: "timestampHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.TIMESTAMP_HIGHLIGHT,
         matchFunction(arr) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getTimestampHighlightNodes(closure_1_0.mentionTimestamps, arr);
         },
         style() {
@@ -673,7 +673,7 @@ class ApplicationCommandManager {
         ruleId: "timestampHighlightRuleId",
         type: ChatInputParser.ChatInputNodeType.TIMESTAMP_HIGHLIGHT,
         matchFunction(arr) {
-          obj = obj(12761);
+          obj = obj(12806);
           return obj.getTimestampHighlightNodes(closure_1_0.mentionTimestamps, arr);
         },
         style() {
@@ -689,7 +689,7 @@ class ApplicationCommandManager {
         ruleId: "timestampMentionInputRuleId",
         type: ChatInputParser.ChatInputNodeType.TIMESTAMP_MENTION_INPUT,
         matchFunction(arr) {
-          return obj(12761).getTimestampMentionInputNodes(arr);
+          return obj(12806).getTimestampMentionInputNodes(arr);
         },
         style(location) {
           return obj.mentionInputStyle(location.location);

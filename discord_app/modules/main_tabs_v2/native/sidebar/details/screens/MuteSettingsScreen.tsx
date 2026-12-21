@@ -24,11 +24,11 @@ function UnmuteOptions(channel) {
   }, items);
   const obj2 = { icon: null, label: null, onPress: null, start: true, end: true };
   const tmp = closure_13();
-  obj2.icon = closure_10(channel(1189).Icon, { disableColor: true, source: navigation(11271) });
+  obj2.icon = closure_10(channel(1189).Icon, { disableColor: true, source: navigation(11314) });
   const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = channel(1114).intl;
   const obj5 = { name: null };
-  const obj3 = { disableColor: true, source: navigation(11271) };
+  const obj3 = { disableColor: true, source: navigation(11314) };
   obj5.name = channel(5924).computeChannelName(channel, UserStore, RelationshipStore, true);
   obj4.children = intl.format(channel(1114).t["eC+9rj"], obj5);
   obj2.label = closure_10(channel(5827).Text, obj4);
@@ -36,8 +36,8 @@ function UnmuteOptions(channel) {
   const items1 = [closure_10(channel(6924).TableRow, obj2)];
   const obj7 = { muteConfig: channel.muteConfig, type: null };
   const obj6 = channel(5924);
-  const tmp6 = navigation(11272);
-  const MuteSettingType = channel(11272).MuteSettingType;
+  const tmp6 = navigation(11315);
+  const MuteSettingType = channel(11315).MuteSettingType;
   obj7.type = channel.isPrivate() ? MuteSettingType.DM : MuteSettingType.CHANNEL;
   items1[1] = closure_10(tmp6, obj7);
   obj.children = items1;

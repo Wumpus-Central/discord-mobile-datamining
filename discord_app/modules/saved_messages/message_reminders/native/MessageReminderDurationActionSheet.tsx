@@ -48,8 +48,8 @@ export default function MessageReminderDurationActionSheet(createReminder) {
   if (stateFromStores != null) {
     dueAt = stateFromStores.saveData.dueAt;
   }
-  let obj3 = createReminder(11886);
-  const dueInString = obj3.useDueInString({ dueAt, now: tmp7, type: createReminder(11886).DueInStringTypes.SHORT });
+  let obj3 = createReminder(11929);
+  const dueInString = obj3.useDueInString({ dueAt, now: tmp7, type: createReminder(11929).DueInStringTypes.SHORT });
   dueInText = dueInString.dueInText;
   isOverdue = dueInString.isOverdue;
   const items1 = [onBack, dueInText, isOverdue];

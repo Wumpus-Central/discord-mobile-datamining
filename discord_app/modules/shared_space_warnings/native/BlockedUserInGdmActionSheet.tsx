@@ -111,7 +111,7 @@ function UserCalloutAvatars(userIds) {
       obj3.size = REFRESH_MEDIUM_32;
       let tmp6 = closure_10(tmp(1189).Avatar, obj3);
     } else {
-      tmp6 = closure_10(tmp(11099).UserIcon, {});
+      tmp6 = closure_10(tmp(11142).UserIcon, {});
     }
   } else {
     const obj4 = { users: found, size: tmp(1189).AvatarSizes.REFRESH_MEDIUM_32 };
@@ -157,7 +157,7 @@ function BlockedUserInGDMDescription(arg0) {
   }
 }
 const View = fn(17).View;
-const SharedSpaceWarningConstants = fn(16038);
+const SharedSpaceWarningConstants = fn(16043);
 ({ BlockWarningEngagements: metroImportDefault, GdmWarningMedium: closure_8 } = SharedSpaceWarningConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

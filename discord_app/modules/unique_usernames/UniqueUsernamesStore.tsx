@@ -10,8 +10,8 @@ let obj = {
   currentUsernameInvalid: false,
   retryAfterTime: null,
   suggestions: {
-    migration: { suggestion: { username: "fileFinishedImporting" }, fetched: false, usernameSuggestionLoading: false },
-    registration: { suggestion: { username: "fileFinishedImporting" }, source: "formatToPlainString", fetched: null },
+    migration: { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false },
+    registration: { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null },
   },
 };
 const Store = initializeDefault.Store;
@@ -86,12 +86,12 @@ const uniqueUsernamesStore = new UniqueUsernamesStore(DispatcherDefault, {
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
     obj.suggestions.migration = {
-      suggestion: { username: "fileFinishedImporting" },
+      suggestion: { username: "isArray" },
       fetched: false,
       usernameSuggestionLoading: false,
     };
     obj.suggestions.registration = {
-      suggestion: { username: "fileFinishedImporting" },
+      suggestion: { username: "isArray" },
       source: "formatToPlainString",
       fetched: null,
     };

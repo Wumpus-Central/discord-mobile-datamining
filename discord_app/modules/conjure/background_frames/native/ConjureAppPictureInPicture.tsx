@@ -193,7 +193,7 @@ const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
 const FramesConstants = fn(5481);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(11955).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(11998).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let DeviceUtils = fn(5256);
@@ -208,7 +208,7 @@ let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
 let closure_16 = {
   layoutMode: FrameLayoutModes.PIP,
-  portraitSafeAreasConfig: fn(20131).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
+  portraitSafeAreasConfig: fn(20137).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
 };
 const createStyles = fn(5299);
 let obj3 = {
@@ -243,7 +243,7 @@ obj3.interactiveMask = {
 };
 let obj6 = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none };
 obj3.handle = {
-  height: fn(20275).INTERACTIVE_HANDLE_HEIGHT,
+  height: fn(20281).INTERACTIVE_HANDLE_HEIGHT,
   alignItems: "center",
   justifyContent: "center",
   borderTopLeftRadius: nativeDefault.radii.lg,
@@ -271,7 +271,7 @@ const rect1 = {
 };
 obj3.card = rect1;
 let obj7 = {
-  height: fn(20275).INTERACTIVE_HANDLE_HEIGHT,
+  height: fn(20281).INTERACTIVE_HANDLE_HEIGHT,
   alignItems: "center",
   justifyContent: "center",
   borderTopLeftRadius: nativeDefault.radii.lg,
@@ -300,8 +300,8 @@ let obj8 = {
 };
 obj3.soundButton = { left: nativeDefault.space.PX_0, borderTopLeftRadius: nativeDefault.radii.lg };
 let obj9 = { left: nativeDefault.space.PX_0, borderTopLeftRadius: nativeDefault.radii.lg };
-obj3.interactiveSoundButton = { top: fn(20275).INTERACTIVE_HANDLE_HEIGHT };
-let obj10 = { top: fn(20275).INTERACTIVE_HANDLE_HEIGHT };
+obj3.interactiveSoundButton = { top: fn(20281).INTERACTIVE_HANDLE_HEIGHT };
+let obj10 = { top: fn(20281).INTERACTIVE_HANDLE_HEIGHT };
 obj3.closeButton = { right: nativeDefault.space.PX_0, borderTopRightRadius: nativeDefault.radii.lg };
 let closure_17 = createStyles.createStyles(obj3);
 let closure_19 = {
@@ -953,7 +953,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       str2 = "auto";
     }
     obj13.pointerEvents = str2;
-    const obj14 = { frameId, level: tmp2(12681).FrameStackLevel.AboveAppContent, presentation: sharedValue4 };
+    const obj14 = { frameId, level: tmp2(12728).FrameStackLevel.AboveAppContent, presentation: sharedValue4 };
     const items20 = [c10(FrameRenderTargetDefault, obj14)];
     let tmp69Result2 = null;
     if (tmp8) {

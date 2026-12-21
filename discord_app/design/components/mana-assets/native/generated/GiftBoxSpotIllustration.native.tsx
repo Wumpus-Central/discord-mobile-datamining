@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/GiftBoxSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef14210 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-1x.png.js";
-import _modDef14211 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-2x.png.js";
-import _modDef14212 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-3x.png.js";
+import _modDef14255 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-1x.png.js";
+import _modDef14256 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-2x.png.js";
+import _modDef14257 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class GiftBoxSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14210 }, 3: null };
-let obj2 = { uri: _modDef14210 };
-obj[2] = { uri: _modDef14211 };
-const obj3 = { uri: _modDef14211 };
-obj[3] = { uri: _modDef14212 };
+let obj = { 1: null, 2: { uri: _modDef14255 }, 3: null };
+let obj2 = { uri: _modDef14255 };
+obj[2] = { uri: _modDef14256 };
+const obj3 = { uri: _modDef14256 };
+obj[3] = { uri: _modDef14257 };
 GiftBoxSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

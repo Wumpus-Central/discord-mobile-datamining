@@ -49,7 +49,7 @@ function GameSection(arg0) {
   return closure_6(Stack_Stack.Stack, obj2);
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const days = fn(11852).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11895).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5299);

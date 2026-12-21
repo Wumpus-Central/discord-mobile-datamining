@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const _modDef1661 = _mod1661;
 
 require = fn;
-const InAppNotificationConstants = fn(11221);
+const InAppNotificationConstants = fn(11264);
 ({
   MIN_SWIPE_VELOCITY: closure_4,
   STARTED_SWIPE_THRESHOLD: hasOwnProperty,

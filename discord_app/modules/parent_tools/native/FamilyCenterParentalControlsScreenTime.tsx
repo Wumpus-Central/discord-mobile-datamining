@@ -15,12 +15,12 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  const scheduleRuleDateRange = rule(11205).getScheduleRuleDateRange(rule);
-  let obj = rule(11205);
-  const obj2 = rule(11205);
+  const scheduleRuleDateRange = rule(11248).getScheduleRuleDateRange(rule);
+  let obj = rule(11248);
+  const obj2 = rule(11248);
   const obj3 = {
     label: scheduleRuleDateRange,
-    subLabel: rule(11205).formatDays(rule.days),
+    subLabel: rule(11248).formatDays(rule.days),
     trailing: null,
     arrow: null,
     onPress: null,

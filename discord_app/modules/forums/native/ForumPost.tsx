@@ -138,7 +138,7 @@ function ConnectedForumPost(arg0) {
   }
   const obj8 = require("initialize");
 }
-const useForumChannelStore = fn(12769).useForumChannelStore;
+const useForumChannelStore = fn(12814).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
@@ -173,7 +173,7 @@ export function ForumPostListDisabled(threadId) {
     ChannelStore.getChannel(stateFromStores.parent_id),
   );
   const obj2 = threadId(504);
-  const firstForumPostMessage = threadId(11863).useFirstForumPostMessage(stateFromStores);
+  const firstForumPostMessage = threadId(11906).useFirstForumPostMessage(stateFromStores);
   ({ firstMessage, loaded } = firstForumPostMessage);
   threadId(9197);
   if (loaded) {
@@ -189,8 +189,8 @@ export function ForumPostListDisabled(threadId) {
       firstMessageLoaded: loaded,
       isLocalDeviceMedia: true,
     };
-    obj4.children = closure_6(tmp4(12792), obj5);
-    tmp5 = closure_6(tmp(12791).ForumPostDisabledContainer, obj4);
+    obj4.children = closure_6(tmp4(12837), obj5);
+    tmp5 = closure_6(tmp(12836).ForumPostDisabledContainer, obj4);
   }
   return tmp5;
 }

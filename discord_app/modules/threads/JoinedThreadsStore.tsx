@@ -306,7 +306,7 @@ obj = {
           guildId,
           flags: 0,
           muted: true,
-          muteConfig: { end_time: "fileFinishedImporting" },
+          muteConfig: { end_time: "isArray" },
           joinTimestamp: null,
         };
         const _Date = Date;

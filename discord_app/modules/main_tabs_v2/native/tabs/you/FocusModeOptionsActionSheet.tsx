@@ -88,7 +88,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/
 
 export default function FocusModeOptionsActionSheet(onSelect) {
   onSelect = onSelect.onSelect;
-  const focusModeEnabled = onSelect(11216).useFocusModeEnabled();
+  const focusModeEnabled = onSelect(11259).useFocusModeEnabled();
   const obj2 = { title: null, hasIcons: false, children: null };
   const intl = onSelect(1114).intl;
   obj2.title = intl.string(onSelect(1114).t["sNX1E+"]);

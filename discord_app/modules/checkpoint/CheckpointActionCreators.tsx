@@ -64,7 +64,7 @@ let closure_8 = async function _fetchCheckpointData(arg0) {
               };
               ({ character: obj2.character, compact_assets: obj2.compactAssets, availability } = body);
               if (availability == null) {
-                availability = closure_1_0(12942).CheckpointAvailability.FULL;
+                availability = closure_1_0(12987).CheckpointAvailability.FULL;
               }
               obj4.availability = availability;
               return obj4;
@@ -434,7 +434,7 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
     }
   }
 };
-const CheckpointFetchStates = fn(12941).CheckpointFetchStates;
+const CheckpointFetchStates = fn(12986).CheckpointFetchStates;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/CheckpointActionCreators.tsx");

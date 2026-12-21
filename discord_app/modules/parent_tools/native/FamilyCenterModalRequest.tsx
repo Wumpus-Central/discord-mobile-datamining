@@ -16,7 +16,7 @@ import _modDef7994 from "../../../../_runtime/metro/07994__.js";
 import ModalScreen from "../../../design/components/Modal/native/ModalScreen.native.tsx";
 import ModalContent from "../../../design/components/Modal/native/ModalContent.native.tsx";
 import FamilyCenterActionCreatorsDefault from "../FamilyCenterActionCreators.tsx";
-import _modDef12296 from "../../../../_runtime/metro/12296__.js";
+import _modDef12339 from "../../../../_runtime/metro/12339__.js";
 import ModalFooter from "../../../design/components/Modal/native/ModalFooter.native.tsx";
 import FamilyCenterModalRequestRouting from "../FamilyCenterModalRequestRouting.tsx";
 import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
@@ -523,7 +523,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   const obj4 = { style: tmp.content, children: null };
   const obj3 = navigation(1114);
   const items2 = [
-    closure_11(View, { style: tmp.art, children: closure_11(navigation(12925).FamilyShieldSpotIllustration, {}) }),
+    closure_11(View, { style: tmp.art, children: closure_11(navigation(12970).FamilyShieldSpotIllustration, {}) }),
     ,
   ];
   const obj6 = {
@@ -574,7 +574,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   items4[1] = closure_11(navigation(5841).Button, obj12);
   obj10.children = items4;
   obj9.children = closure_12(navigation(6159).ButtonGroup, obj10);
-  items3[1] = closure_11(navigation(12625).ModalFooter, obj9);
+  items3[1] = closure_11(navigation(12668).ModalFooter, obj9);
   obj7.children = items3;
   return closure_12(navigation(8115).ModalScreen, obj7);
 }
@@ -927,13 +927,13 @@ export default function FamilyCenterRequestModal(userId) {
     return obj;
   }, items);
   let obj = {
-    initialRouteName: userId(12910).FamilyCenterModalRequestSections.PREREQ_LOADING,
+    initialRouteName: userId(12955).FamilyCenterModalRequestSections.PREREQ_LOADING,
     screens: memo,
     headerBackTitle: null,
   };
   const intl = userId(1114).intl;
   obj.headerBackTitle = intl.string(userId(1114).t["13/7kX"]);
-  return closure_11(userId(12464).Modal, obj);
+  return closure_11(userId(12507).Modal, obj);
 }
 export { FamilyCenterModalRequestConfirm };
 export { FamilyCenterModalRequestSuccess };

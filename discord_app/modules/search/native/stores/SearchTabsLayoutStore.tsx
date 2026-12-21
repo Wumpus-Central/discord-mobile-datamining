@@ -152,12 +152,12 @@ function computeLayoutForState(value) {
         }
         tmp15 = 0 === reduced[constants.MESSAGES] && found1.includes(constants.MESSAGES);
         contextualProperties = SearchMessageStore.getContextualProperties(
-          tmp6(12234).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery),
+          tmp6(12277).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery),
         );
         flag2 = false;
         visibleTabCounts = reduced;
         visibleTabs = found1;
-        const tmp6Result4 = tmp6(12234);
+        const tmp6Result4 = tmp6(12277);
       } else {
         ({ visibleTabs, visibleTabCounts } = value);
         flag2 = tmp12;

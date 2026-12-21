@@ -308,8 +308,8 @@ class GuildRoleSubscriptionGroupSetupModal {
     return closure_11(tmp3(tmp4[13]).EditStateContextProvider, obj1);
   }
 }
-const useRoleTierEditStore = fn(21161).useRoleTierEditStore;
-const GuildRoleSubscriptionsConstants = fn(17692);
+const useRoleTierEditStore = fn(21167).useRoleTierEditStore;
+const GuildRoleSubscriptionsConstants = fn(17697);
 ({ GuildRoleSubscriptionsTierScenes: closure_8, GUILD_ROLE_SUBSCRIPTION_GROUP_SETUP_KEY: closure_9 } =
   GuildRoleSubscriptionsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;

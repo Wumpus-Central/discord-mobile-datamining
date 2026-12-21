@@ -25,7 +25,7 @@ require = fn;
 const ChannelDetailsStore = fn(9186);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: closure_8 } = ChannelDetailsStore);
 const isTextChannel = fn(5154).isTextChannel;
-let closure_16 = fn(14843).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+let closure_16 = fn(14888).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const MessageStates = fn(1071).MessageStates;
 function log() {
   if (questLogger == null) {
@@ -215,7 +215,7 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       return { channelId: tmp[0], messageId: tmp[1], questId: tmp[2] };
     };
     applyArgumentsResult.isOnChannelNavigationRoute = function isOnChannelNavigationRoute() {
-      let isChannelFocusedResult = applyArgumentsResult(11211).isChannelFocused();
+      let isChannelFocusedResult = applyArgumentsResult(11254).isChannelFocused();
       applyArgumentsResult(5444);
       if (isChannelFocusedResult) {
         isChannelFocusedResult = "channel" === tmp3;

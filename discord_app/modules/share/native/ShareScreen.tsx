@@ -577,7 +577,7 @@ function ShareScreenContent(appEntryKey) {
         obj.children = closure_2_19(native.Avatar, {
           user: stateFromStores,
           size: native.AvatarSizes.XSMALL,
-          guildId: "t",
+          guildId: "backgroundColor",
         });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };

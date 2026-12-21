@@ -82,7 +82,7 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
         )
       ) {
         let obj = {
-          type: tmp4(13771).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13816).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -105,7 +105,7 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
         )
       ) {
         const obj2 = {
-          type: tmp4(13771).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13816).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -118,7 +118,7 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
         };
         tmp6 = obj2;
       }
-      tmp4Result2 = tmp4(13770);
+      tmp4Result2 = tmp4(13815);
     }
     obj = tmp6;
   }
@@ -375,7 +375,7 @@ function useGuildPowerupsChannelListPopout(guildId, stateFromStores1) {
                         type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType.LEVEL_REACHED,
                         powerup: tmp14,
                         markAsDismissed(AUTO_DISMISS) {
-                          const result = closure_0(13770).markContentAsDismissed(
+                          const result = closure_0(13815).markContentAsDismissed(
                             dependencyMap,
                             closure_0,
                             true,
@@ -412,7 +412,7 @@ function useGuildPowerupsChannelListPopout(guildId, stateFromStores1) {
                               type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType
                                 .GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
                               markAsDismissed(AUTO_DISMISS) {
-                                const result = closure_0(13770).markContentAsDismissed(
+                                const result = closure_0(13815).markContentAsDismissed(
                                   closure_0(5135).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK,
                                   closure_0,
                                   true,
@@ -589,16 +589,16 @@ export function maybeGetLevelUnlockedPopoutDCF(guildId, arg1) {
         }
         if (null != tmp6) {
           const obj = {
-            type: tmp(13771).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
+            type: tmp(13816).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
             powerup: tmp6,
             markAsDismissed(AUTO_DISMISS) {
-              const result = closure_0(13770).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
+              const result = closure_0(13815).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
             },
           };
           return obj;
         }
       }
-      tmpResult = tmp(13770);
+      tmpResult = tmp(13815);
     }
   }
 }
@@ -616,9 +616,9 @@ export function maybeGetGameServerHostingGuildEligiblePopoutDCF(guildId, arg1, a
             )
           ) {
             const obj2 = {
-              type: tmp(13771).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
+              type: tmp(13816).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
               markAsDismissed(AUTO_DISMISS) {
-                const result = closure_0(13770).markContentAsDismissed(
+                const result = closure_0(13815).markContentAsDismissed(
                   closure_0(5135).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK,
                   closure_0,
                   true,
@@ -628,7 +628,7 @@ export function maybeGetGameServerHostingGuildEligiblePopoutDCF(guildId, arg1, a
             };
             return obj2;
           }
-          tmpResult = tmp(13770);
+          tmpResult = tmp(13815);
         }
       }
     }

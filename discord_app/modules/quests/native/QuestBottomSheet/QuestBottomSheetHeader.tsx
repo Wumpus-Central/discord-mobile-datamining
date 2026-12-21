@@ -52,9 +52,9 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   let isScreenReaderEnabled;
   let ref;
   let tmp = closure_9();
-  const questCreative = isScreenReaderEnabled(17579).useQuestCreative(quest);
-  let obj = isScreenReaderEnabled(17579);
-  let obj2 = isScreenReaderEnabled(17542);
+  const questCreative = isScreenReaderEnabled(17584).useQuestCreative(quest);
+  let obj = isScreenReaderEnabled(17584);
+  let obj2 = isScreenReaderEnabled(17547);
   closure_129_0 = quest;
   closure_129_1 = step;
   closure_129_2 = undefined;
@@ -70,7 +70,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   closure_129_12 = undefined;
   const userStatus = quest.userStatus;
   let completedAt;
-  ({ onPress, menuButtonRef } = isScreenReaderEnabled(17542).useActionSheetPressHandlerWithFocus(
+  ({ onPress, menuButtonRef } = isScreenReaderEnabled(17547).useActionSheetPressHandlerWithFocus(
     questCreative,
     undefined,
     { onNavigateAway: onNavigateAway.onNavigateAway },
@@ -81,7 +81,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   closure_129_2 = tmp7;
   const gameTitle = quest.config.messages.gameTitle;
   closure_129_3 = gameTitle;
-  const actionSheetPressHandlerWithFocus = isScreenReaderEnabled(17542).useActionSheetPressHandlerWithFocus(
+  const actionSheetPressHandlerWithFocus = isScreenReaderEnabled(17547).useActionSheetPressHandlerWithFocus(
     questCreative,
     undefined,
     { onNavigateAway: onNavigateAway.onNavigateAway },
@@ -102,9 +102,9 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   const memo = noop.useMemo(() => QuestTaskUtils.hasStreamOnDesktopTask({ quest: isScreenReaderEnabled }), items);
   closure_129_8 = memo;
   const tmp2Result12 = isScreenReaderEnabled(9812);
-  const hasWatchVideoOnMobileTasks = isScreenReaderEnabled(17539).useHasWatchVideoOnMobileTasks(quest.config);
+  const hasWatchVideoOnMobileTasks = isScreenReaderEnabled(17544).useHasWatchVideoOnMobileTasks(quest.config);
   closure_129_9 = hasWatchVideoOnMobileTasks;
-  const tmp2Result13 = isScreenReaderEnabled(17539);
+  const tmp2Result13 = isScreenReaderEnabled(17544);
   const items1 = [UserStore];
   const stateFromStores = isScreenReaderEnabled(504).useStateFromStores(items1, () => currentUser.getCurrentUser());
   const tmp2Result14 = isScreenReaderEnabled(504);
@@ -117,7 +117,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   const isSponsoredPlayQuestResult = isScreenReaderEnabled(9824).isSponsoredPlayQuest(quest);
   closure_129_11 = isSponsoredPlayQuestResult;
   const tmp2Result16 = isScreenReaderEnabled(9824);
-  const questJoinServerBarCopy = isScreenReaderEnabled(17620).useQuestJoinServerBarCopy(quest);
+  const questJoinServerBarCopy = isScreenReaderEnabled(17625).useQuestJoinServerBarCopy(quest);
   let title;
   if (questJoinServerBarCopy != null) {
     title = questJoinServerBarCopy.title;
@@ -188,7 +188,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
       return stringResult;
     }
   }, items2);
-  const tmp2Result17 = isScreenReaderEnabled(17620);
+  const tmp2Result17 = isScreenReaderEnabled(17625);
   isScreenReaderEnabled = isScreenReaderEnabled(5810).useIsScreenReaderEnabled();
   ref = noop.useRef(null);
   const items3 = [isScreenReaderEnabled];

@@ -10,7 +10,7 @@ import RTCConnectionStore from "../../../../stores/RTCConnectionStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const VoicePanelModes = fn(11954).VoicePanelModes;
+const VoicePanelModes = fn(11997).VoicePanelModes;
 const ParticipantTypes = fn(5493).ParticipantTypes;
 const map = new Map();
 let c12 = false;
@@ -196,7 +196,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F149100 */ function() { ... });
+                                              obj.measureInWindow(/* F149152 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

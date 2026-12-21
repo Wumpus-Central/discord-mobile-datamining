@@ -16,7 +16,7 @@ const useAnalyticsLocations = tmp4(7734);
 const ActionSheet = tmp4(7776);
 const Form = tmp4(8320);
 const NitroWheelIcon = tmp4(8837);
-const ProfileEditSheetNitroUpdatesExperiment = tmp4(16883);
+const ProfileEditSheetNitroUpdatesExperiment = tmp4(16888);
 require = fn;
 function ChangeBannerColorRow(arg0) {
   ({ user, showHexValue } = arg0);
@@ -82,7 +82,7 @@ function ChangeBannerColorRow(arg0) {
     obj8.label = closure_9(tmp2(8320).FormLabel, obj9);
     const obj10 = { style: tmp.selectedColor, children: null };
     const obj11 = { style: tmp.bannerColor, color: pendingAccentColor };
-    const items2 = [closure_9(tmp6(12813), obj11), ,];
+    const items2 = [closure_9(tmp6(12858), obj11), ,];
     const obj12 = {
       style: tmp.selectedColorHex,
       variant: "body-md/medium",
@@ -90,7 +90,7 @@ function ChangeBannerColorRow(arg0) {
       children: tmp2(1089).int2hex(pendingAccentColor),
     };
     items2[1] = closure_9(tmp2(5827).Text, obj12);
-    const obj13 = { style: tmp.rowArrow, size: tmp2(1189).Icon.Sizes.CUSTOM, source: tmp6(16887) };
+    const obj13 = { style: tmp.rowArrow, size: tmp2(1189).Icon.Sizes.CUSTOM, source: tmp6(16892) };
     items2[2] = closure_9(tmp2(1189).Icon, obj13);
     obj10.children = items2;
     obj8.trailing = closure_10(View, obj10);
@@ -102,7 +102,7 @@ function ChangeBannerColorRow(arg0) {
     const intl = tmp2(1114).intl;
     obj14.label = intl.string(tmp2(1114).t.xzNfPz);
     const obj15 = { style: tmp.bannerColor, color: pendingAccentColor };
-    obj14.trailing = closure_9(tmp6(12813), obj15);
+    obj14.trailing = closure_9(tmp6(12858), obj15);
     const obj16 = { text: tmp2(1089).int2hex(pendingAccentColor) };
     obj14.accessibilityValue = obj16;
     obj14.onPress = handleChangeColor;
@@ -224,8 +224,8 @@ export default function ChangeBannerActionSheet(isTryItOut) {
               originalAsset: "t",
               originalMd5,
             };
-            closure_129_0(tmp2(15601).createPendingImage(obj8));
-            const obj = tmp2(15601);
+            closure_129_0(tmp2(15606).createPendingImage(obj8));
+            const obj = tmp2(15606);
           }
           c3 = 3;
           return { value: "JSON", done: null };
@@ -267,7 +267,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       let obj = { text: null };
       const intl7 = util.intl;
       obj.text = intl7.string(util.t.TiLCgw);
-      const tmp9Result = closure_9(tmp2(16885), obj);
+      const tmp9Result = closure_9(tmp2(16890), obj);
       let obj2 = { value: analyticsLocations2, children: null };
       let obj3 = { title: null };
       const intl8 = util.intl;
@@ -330,10 +330,10 @@ export default function ChangeBannerActionSheet(isTryItOut) {
         t1.subLabel = string3(util.t.OFNrmu);
         t1.analyticsObject = constants.EDIT_PROFILE_BANNER;
         t1.skipRoadblock = tmp8;
-        closure_9(tmp2(16886), t1);
-        const tmp2Result4 = tmp2(16886);
+        closure_9(tmp2(16891), t1);
+        const tmp2Result4 = tmp2(16891);
       }
-      const tmp2Result3 = tmp2(16885);
+      const tmp2Result3 = tmp2(16890);
     } else {
       const obj11 = { value: analyticsLocations2, children: null };
       const obj12 = { title: null, trailing: null, titleWrapperStyle: null, titleContainerStyle: null };
@@ -387,7 +387,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       if (!flag) {
         const obj19 = { style: tmp.upsellButton, children: null };
         const obj20 = { analyticsObject: constants.EDIT_PROFILE_BANNER };
-        obj19.children = closure_9(tmp2(16884), obj20);
+        obj19.children = closure_9(tmp2(16889), obj20);
         tmp9Result16 = closure_9(View, obj19);
       }
       const obj21 = { children: null };

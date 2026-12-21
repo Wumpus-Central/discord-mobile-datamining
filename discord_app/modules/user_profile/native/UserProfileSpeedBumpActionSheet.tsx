@@ -6,7 +6,7 @@ import UserSettings from "../../user_settings/UserSettings.tsx";
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet.tsx";
 import TableRow from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
-import _modDef12029 from "../../../../_runtime/metro/12029__.js";
+import _modDef12072 from "../../../../_runtime/metro/12072__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -16,11 +16,11 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 function InformationTable(speedBumpType) {
   items = undefined;
-  let obj = { icon: _modDef12029, text: null };
+  let obj = { icon: _modDef12072, text: null };
   const intl = items(1114).intl;
   obj.text = intl.string(items(1114).t.kcuWva);
   items = [obj];
-  const obj2 = { icon: _modDef12029, text: null };
+  const obj2 = { icon: _modDef12072, text: null };
   if ("block" === speedBumpType.speedBumpType) {
     const intl3 = tmp2(1114).intl;
     let stringResult = intl3.string(tmp2(1114).t.QxrDY1);

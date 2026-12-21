@@ -6,9 +6,9 @@ import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import openPremiumModalDefault from "../../../premium/native/openPremiumModal.tsx";
-import _modDef11523 from "../../../../../_runtime/metro/11523__.js";
-import _modDef11524 from "../../../../../_runtime/metro/11524__.js";
-import _modDef11525 from "../../../../../_runtime/metro/11525__.js";
+import _modDef11566 from "../../../../../_runtime/metro/11566__.js";
+import _modDef11567 from "../../../../../_runtime/metro/11567__.js";
+import _modDef11568 from "../../../../../_runtime/metro/11568__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import IAPStore from "../../../../stores/native/IAPStore.android.tsx";
 
@@ -49,7 +49,7 @@ const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [
   {
-    icon: _modDef11523,
+    icon: _modDef11566,
     description() {
       const intl = util.intl;
       return intl.string(util.t.uAfKTe);
@@ -59,7 +59,7 @@ let items = [
   ,
 ];
 let obj = {
-  icon: _modDef11523,
+  icon: _modDef11566,
   description() {
     const intl = util.intl;
     return intl.string(util.t.uAfKTe);
@@ -67,21 +67,21 @@ let obj = {
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE,
 };
 items[1] = {
-  icon: _modDef11524,
+  icon: _modDef11567,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 let obj2 = {
-  icon: _modDef11524,
+  icon: _modDef11567,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 items[2] = {
-  icon: _modDef11525,
+  icon: _modDef11568,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -103,7 +103,7 @@ let obj5 = {
   imageHeader: null,
 };
 let obj3 = {
-  icon: _modDef11525,
+  icon: _modDef11568,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -208,7 +208,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
   };
   const obj6 = { source: null, style: null };
   const obj4 = { source: analyticsLocations(7994) };
-  obj6.source = analyticsLocations(11526);
+  obj6.source = analyticsLocations(11569);
   obj6.style = tmp.imageHeader;
   const items2 = [closure_13(analyticsLocations(6023), obj6), ,];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };

@@ -255,12 +255,12 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13984).NewUserTypes;
-const NotificationPermissionConstants = fn(13669);
+const NewUserTypes = fn(14029).NewUserTypes;
+const NotificationPermissionConstants = fn(13714);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13956).ContactPermissions;
+const ContactPermissions = fn(14001).ContactPermissions;
 let closure_14 = fn(6649).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
@@ -504,7 +504,7 @@ let items = [
       return tmp;
     },
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15579).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15584).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -561,7 +561,7 @@ let obj4 = {
     return tmp2;
   },
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15579).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15584).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
   shouldShowStep: fn(10808).hasDeferredInvite,

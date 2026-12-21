@@ -363,12 +363,12 @@ export default function _default(channelId) {
   gesture3 = undefined;
   disallowGesture2 = undefined;
   disallowGesture3 = undefined;
-  const context = obj.useContext(tmp2(11984));
+  const context = obj.useContext(tmp2(12027));
   const gesture2 = context.gesture;
   importDefault = gesture2;
   const disallowGesture = context.disallowGesture;
   dependencyMap = disallowGesture;
-  let context1 = obj.useContext(tmp12(11984).MainTabsChannelScreenStackContext);
+  let context1 = obj.useContext(tmp12(12027).MainTabsChannelScreenStackContext);
   if (context1 == null) {
     context1 = {};
   }
@@ -542,12 +542,12 @@ export default function _default(channelId) {
       position: translateX,
       openAt: 0,
       closedAt: maxWidth,
-      resolveOpenName: tmp12(18616).getBaseScreenName,
-      resolveClosedName: tmp12(18616).getBaseScreenName,
+      resolveOpenName: tmp12(18621).getBaseScreenName,
+      resolveClosedName: tmp12(18621).getBaseScreenName,
       onCoveringChange: callback2,
     };
-    tmp63 = navigation(tmp2(18619), obj4);
-    const tmp2Result = tmp2(18619);
+    tmp63 = navigation(tmp2(18624), obj4);
+    const tmp2Result = tmp2(18624);
   }
   const items30 = [tmp63];
   let obj5 = { gesture: memo2, children: null };

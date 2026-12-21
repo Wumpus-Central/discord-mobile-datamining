@@ -34,7 +34,7 @@ function GuildDirectoryEditDescription(entry) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const obj3 = tmp4(13596);
+            const obj3 = tmp4(13641);
             dependencyMap = 1;
             c4 = 1;
             const obj5 = {
@@ -51,7 +51,7 @@ function GuildDirectoryEditDescription(entry) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          closure_1(13594).close();
+          closure_1(13639).close();
           c4 = 3;
           return { value: "JSON", done: null };
         }

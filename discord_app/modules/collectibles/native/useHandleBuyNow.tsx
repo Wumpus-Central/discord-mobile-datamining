@@ -71,7 +71,7 @@ function useHandleBuyNow(product) {
   };
   ({ analyticsLocations, orderId } = product);
   [isBuying, _slicedToArray] = noop.useState(false);
-  const tmp3 = onBuySettled(14169)({
+  const tmp3 = onBuySettled(14214)({
     product,
     analyticsLocations,
     onPurchaseComplete() {

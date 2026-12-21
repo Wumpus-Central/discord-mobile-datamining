@@ -61,7 +61,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_137_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "fileFinishedImporting" };
+            obj7 = { offerId: "isArray" };
           }
           closure_137_2 = obj7;
           closure_137_3 = closure_3;

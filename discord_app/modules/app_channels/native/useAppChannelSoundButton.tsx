@@ -40,12 +40,12 @@ export default function useAppChannelSoundButton(application_id, arg1) {
     if (tmp7Result.showsFrameSoundToggle(tmp3Result)) {
       const obj2 = { iconSize: "md" };
       const merged = Object.assign(
-        tmp7(14109).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores),
+        tmp7(14154).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores),
       );
       tmp9 = obj2;
-      const tmp7Result2 = tmp7(14109);
+      const tmp7Result2 = tmp7(14154);
     }
-    tmp7Result = tmp7(14950);
+    tmp7Result = tmp7(14995);
   }
   return tmp9;
 }

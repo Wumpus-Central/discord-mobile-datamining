@@ -19,7 +19,7 @@ export default function useConjureActivityLine(arg0) {
     () => ConjureChatStore.getModelRetry(closure_0),
     items1,
   );
-  const tmp2 = stateFromStores(19474)(stateFromStores);
+  const tmp2 = stateFromStores(19480)(stateFromStores);
   dependencyMap = tmp2;
   const obj = require("initialize");
   const items2 = [ConjureChatStore];

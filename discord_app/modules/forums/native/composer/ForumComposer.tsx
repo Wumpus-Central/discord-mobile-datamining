@@ -161,12 +161,12 @@ function ActionBar(channel) {
             closure_1_7 !== channel(1634).KeyboardTypes.SYSTEM &&
             closure_1_7 !== channel(1634).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11799, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11842, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
       tmp10 = closure_29(tmp2(7993).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(11363).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(11406).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = {
         accessibilityLabel: null,
@@ -218,7 +218,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11797).KeyboardIcon;
+      let ImageIcon = tmp2(11840).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6879).ImageIcon;
     }

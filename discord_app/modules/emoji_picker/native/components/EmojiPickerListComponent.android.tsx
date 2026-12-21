@@ -12,7 +12,7 @@ const EmojiPickerNativeComponentDefault = EmojiPickerNativeComponent2;
 
 require = fn;
 const EmojiCategoryTypes = fn(6188).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(11394).IMAGE_SIZE;
+const IMAGE_SIZE = fn(11437).IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1230).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);

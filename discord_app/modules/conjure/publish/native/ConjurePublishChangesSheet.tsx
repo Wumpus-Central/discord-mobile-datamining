@@ -52,12 +52,12 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(12685).INCLUDE_ICONS);
+const merged = Object.assign(fn(12732).INCLUDE_ICONS);
 obj.name = fn(8947).TagIcon;
 obj.description = fn(6040).CircleInformationIcon;
 obj.icon = fn(6879).ImageIcon;
-obj.cover = fn(17955).ImageTextIcon;
-obj.permission = fn(11173).ShieldIcon;
+obj.cover = fn(17960).ImageTextIcon;
+obj.permission = fn(11216).ShieldIcon;
 let items = [
   {
     group: "added",

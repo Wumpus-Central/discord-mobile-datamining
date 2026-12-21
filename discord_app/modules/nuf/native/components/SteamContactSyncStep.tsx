@@ -17,7 +17,7 @@ import _mod7579 from "../../../../../_runtime/metro/07579__.js";
 import ClydeIcon from "../../../../design/components/Icon/native/redesign/generated/ClydeIcon.tsx";
 import SteamFriendMatchingExperimentDefault from "../SteamFriendMatchingExperiment.tsx";
 import LocalSvgDefault from "../../../svg/native/LocalSvg.tsx";
-import _mod15608 from "../../../../../_runtime/metro/15608__.js";
+import _mod15613 from "../../../../../_runtime/metro/15613__.js";
 import SteamContactSyncUtils from "../SteamContactSyncUtils.tsx";
 import useSteamContactSyncDefault from "../useSteamContactSync.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -66,7 +66,7 @@ function EclipseHero(landing) {
   };
   const obj2 = { style: tmp.eclipse, children: null };
   const obj3 = { style: tmp.discordMark, children: null };
-  const size = { asset: _mod15608, width: sum, height: sum };
+  const size = { asset: _mod15613, width: sum, height: sum };
   obj3.children = refs(LocalSvgDefault, size);
   items = [refs(timestampProducer, obj3)];
   items[1] = refs(timestampProducer, { style: tmp.steamMask, children: refs(SteamHeroMark, {}) });
@@ -600,7 +600,7 @@ export default function SteamContactSyncStep(navigation) {
   const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
   closure_11 = tmp15;
   const tmp6Result = navigation(504);
-  result1 = navigation(15609).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
+  result1 = navigation(15614).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
   let num = 0;
   if (!result1) {
     num = top;
@@ -748,7 +748,7 @@ export default function SteamContactSyncStep(navigation) {
               MagnifyingGlassIcon = tmp6(7047).CircleXIcon;
             }
           }
-          MagnifyingGlassIcon = tmp6(12701).RefreshIcon;
+          MagnifyingGlassIcon = tmp6(12722).RefreshIcon;
         }
       }
       const items19 = [isScreenReaderEnabled];

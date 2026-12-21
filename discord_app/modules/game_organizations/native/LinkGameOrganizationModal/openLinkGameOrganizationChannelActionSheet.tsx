@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting(
 );
 
 export default function openLinkGameOrganizationChannelActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(21000, dependencyMap.paths), closure_3, arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(21006, dependencyMap.paths), closure_3, arg0);
 }

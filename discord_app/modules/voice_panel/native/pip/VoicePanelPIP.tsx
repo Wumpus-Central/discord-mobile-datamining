@@ -529,7 +529,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F148847 */ function() { ... });
+          found = allTouches.filter(/* F148899 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1208,10 +1208,10 @@ function renderPIPWrapper(arg0, arg1, transitionState, transitionCleanUp) {
 }
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({ DRAWER_SPRING_PHYSICS: closure_9, VoicePanelModes: closure_10, SECONDARY_PIP_TOP_MARGIN } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
-const VoicePanelPIPConstants = fn(20270);
+let VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
+const VoicePanelPIPConstants = fn(20276);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
 const ActivityPanelModes = fn(5483).ActivityPanelModes;
 const isLaunched = fn(5481).isLaunched;
@@ -1305,12 +1305,12 @@ function usePIPTileHandoff() {
 let closure_41 = noop.memo(function PIPWrapper(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
-  const pipHandoff = noop.useContext(transitionCleanUp(11953)).pipHandoff;
-  const mode = transitionState(11964).usePIPState().mode;
-  const obj = transitionState(11964);
-  const pIPCardsSettled = transitionState(11962).usePIPCardsSettled(pipHandoff);
-  const obj2 = transitionState(11962);
-  const pIPPanelLayoutCommitted = transitionState(11962).usePIPPanelLayoutCommitted(pipHandoff);
+  const pipHandoff = noop.useContext(transitionCleanUp(11996)).pipHandoff;
+  const mode = transitionState(12007).usePIPState().mode;
+  const obj = transitionState(12007);
+  const pIPCardsSettled = transitionState(12005).usePIPCardsSettled(pipHandoff);
+  const obj2 = transitionState(12005);
+  const pIPPanelLayoutCommitted = transitionState(12005).usePIPPanelLayoutCommitted(pipHandoff);
   items = [transitionState, pIPPanelLayoutCommitted, transitionCleanUp];
   const effect = noop.useEffect(() => {
     if (tmp) {

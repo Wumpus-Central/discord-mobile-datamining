@@ -15,8 +15,8 @@ const result = size.fileFinishedImporting("modules/safety_flows/native/OverviewS
 
 export default function OverviewScreen() {
   let tmp = closure_6();
-  task = task(21297).useSafetyFlowTask().task;
-  let obj = task(21297);
+  task = task(21303).useSafetyFlowTask().task;
+  let obj = task(21303);
   const navigation = task(1508).useNavigation();
   items = [task, navigation];
   const callback = noop.useCallback(() => {
@@ -48,8 +48,8 @@ export default function OverviewScreen() {
     const tasks = flow_context.tasks;
     if (tasks != null) {
       mapped = tasks.map((task_type, index) => {
-        const obj = { tip: task(21293).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
-        return closure_1_4(navigation(12021), obj, task_type.task_type);
+        const obj = { tip: task(21299).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
+        return closure_1_4(navigation(12064), obj, task_type.task_type);
       });
     }
   }
@@ -66,14 +66,14 @@ export default function OverviewScreen() {
   obj8.children = closure_5(task(5826).Stack, obj3);
   const items3 = [closure_4(task(8117).ModalContent, obj8)];
   const obj10 = { children: null };
-  const items4 = [closure_4(navigation(21299), {})];
+  const items4 = [closure_4(navigation(21305), {})];
   const obj11 = { variant: "primary", text: null, onPress: null };
   const intl4 = tmp2(1114).intl;
   obj11.text = intl4.string(navigation(3298).Ks6opt);
   obj11.onPress = callback;
-  items4[1] = closure_4(task(14133).ModalActionButton, obj11);
+  items4[1] = closure_4(task(14178).ModalActionButton, obj11);
   obj10.children = items4;
-  items3[1] = closure_5(task(12625).ModalFooter, obj10);
+  items3[1] = closure_5(task(12668).ModalFooter, obj10);
   obj7.children = items3;
   return closure_5(task(8115).ModalScreen, obj7);
 }

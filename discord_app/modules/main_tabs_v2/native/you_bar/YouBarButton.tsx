@@ -96,7 +96,7 @@ class YouBarButtonIcon {
         top: size2 - badgeSize + num4,
         right: "JSON",
         bottom: "code",
-        padding: "right",
+        padding: "name",
         minWidth: "flexDirection",
       };
       return rect;
@@ -136,7 +136,7 @@ class YouBarButtonContainer {
   }
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17548);
+const YouBarConstants = fn(17553);
 ({ YOU_BAR_BUTTON_HIT_SLOP: hasOwnProperty, YOU_BAR_BUTTON_ICON_SIZE: closure_6 } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

@@ -63,7 +63,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(14078).PlusMediumIcon;
+    Icon = trailingAction(14123).PlusMediumIcon;
   }
   if (null == trailingAction) {
     const items1 = [tmp35Result, ,];
@@ -333,7 +333,7 @@ export function CategoryChannel(channel) {
   colors = nativeDefault.colors;
   const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj7.icon = closure_12(channel(13256).ChevronSmallDownIcon, {
+  obj7.icon = closure_12(channel(13301).ChevronSmallDownIcon, {
     size: "xxs",
     color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE,
     style: collapsed2 ? obj3 : obj4,
@@ -366,7 +366,7 @@ export function RecentlyActiveCategory(guildId) {
   colors = stateFromStores(575).colors;
   obj3 = {};
   const merged1 = Object.assign(merged);
-  obj3.icon = closure_12(tmp2(13256).ChevronSmallDownIcon, {
+  obj3.icon = closure_12(tmp2(13301).ChevronSmallDownIcon, {
     size: "xxs",
     color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE,
     style: collapsed ? obj3 : obj4,

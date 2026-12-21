@@ -4,7 +4,7 @@ import _modDef3586 from "../CallTransfer.messages.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import useDockBoxShadowDefault from "../../voice_panel/native/dock/useDockBoxShadow.tsx";
-import _modDef19120 from "../../../../_runtime/metro/19120__.js";
+import _modDef19125 from "../../../../_runtime/metro/19125__.js";
 import useGuardedVoiceJoinDefault from "../../voice_panel/native/hooks/useGuardedVoiceJoin.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -109,10 +109,10 @@ function useCallTransferStatus(channelId) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 let obj = {
-  browser: fn(19113).ExperimentalBrowserTransferIcon,
-  computer: fn(19115).ExperimentalScreenTransferIcon,
-  laptop: fn(19117).ExperimentalLaptopTransferIcon,
-  phone: fn(19119).ExperimentalMobilePhoneTransferIcon,
+  browser: fn(19118).ExperimentalBrowserTransferIcon,
+  computer: fn(19120).ExperimentalScreenTransferIcon,
+  laptop: fn(19122).ExperimentalLaptopTransferIcon,
+  phone: fn(19124).ExperimentalMobilePhoneTransferIcon,
 };
 const createStyles = fn(5299);
 let obj3 = { button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
@@ -224,7 +224,7 @@ export function CallTransferButton(arg0) {
   const obj3 = {
     variant: "active",
     size: "sm",
-    icon: _modDef19120,
+    icon: _modDef19125,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
@@ -242,7 +242,7 @@ export function CallTransferButton(arg0) {
   obj2.children = jsx(require("IconButton").IconButton, {
     variant: "active",
     size: "sm",
-    icon: _modDef19120,
+    icon: _modDef19125,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,

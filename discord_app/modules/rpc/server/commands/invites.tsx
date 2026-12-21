@@ -8,7 +8,7 @@ const InstantInviteSources = fn(1071).InstantInviteSources;
 const Constants = fn(1082);
 ({ RPCCommands, RPCErrors: closure_6 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16725);
+const CONTEXT_MENU_ICON_NAMES = fn(16730);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(5944).OAuth2Scopes.DM_CHANNELS_MESSAGES_WRITE, fn(5944).OAuth2Scopes.ACTIVITIES_INVITES_WRITE];
@@ -58,10 +58,10 @@ obj3.handler = function handler(arg0) {
                 throw rPCError1;
               } else {
                 const kind = connectedActivityLocation.kind;
-                if (tmp3(11066).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
-                  if (tmp3(11066).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
-                    if (tmp3(11066).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
-                      if (tmp3(11066).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
+                if (tmp3(11109).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
+                  if (tmp3(11109).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
+                    if (tmp3(11109).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
+                      if (tmp3(11109).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
                         const obj8 = { errorCode: constants2.NO_ELIGIBLE_ACTIVITY };
                         const rPCError2 = new tmp3(7862).RPCError(obj8, "Unsupported activity location");
                         throw rPCError2;
@@ -94,8 +94,8 @@ obj3.handler = function handler(arg0) {
                   const obj13 = { value: tmp3(10047).sendEmbeddedActivityInviteUser(obj11), done: false };
                   return obj13;
                 }
-                channel = tmp3(16752).validateOpenInviteDialog(tmp68).channel;
-                const obj5 = tmp3(16752);
+                channel = tmp3(16757).validateOpenInviteDialog(tmp68).channel;
+                const obj5 = tmp3(16757);
               }
             }
           }

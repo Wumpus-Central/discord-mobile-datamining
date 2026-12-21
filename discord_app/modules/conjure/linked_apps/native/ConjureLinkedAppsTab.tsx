@@ -40,7 +40,7 @@ function ConnectionSection(purpose) {
   const obj5 = { style: tmp.app, children: null };
   if (null != otherProject) {
     const obj6 = { project: otherProject, size: "header" };
-    let tmp15 = closure_5(otherName(11141), obj6);
+    let tmp15 = closure_5(otherName(11184), obj6);
     let tmp14 = closure_5;
   } else {
     tmp14 = closure_5;
