@@ -1,6 +1,6 @@
-// === Module 18287: UserSettingsDesignSystemText ===
+// === Module 18292: UserSettingsDesignSystemText ===
 
-// Module 18287 (UserSettingsDesignSystemText)
+// Module 18292 (UserSettingsDesignSystemText)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5818 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;

@@ -1,6 +1,6 @@
-// === Module 18510: NotifyFriendsOnCustomStatusUpdateUtils ===
+// === Module 18515: NotifyFriendsOnCustomStatusUpdateUtils ===
 
-// Module 18510 (NotifyFriendsOnCustomStatusUpdateUtils)
+// Module 18515 (NotifyFriendsOnCustomStatusUpdateUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5127 */;

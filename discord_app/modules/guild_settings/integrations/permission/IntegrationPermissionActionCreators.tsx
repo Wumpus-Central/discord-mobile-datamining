@@ -1,6 +1,6 @@
-// === Module 20908: IntegrationPermissionActionCreators ===
+// === Module 20914: IntegrationPermissionActionCreators ===
 
-// Module 20908 (IntegrationPermissionActionCreators)
+// Module 20914 (IntegrationPermissionActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;

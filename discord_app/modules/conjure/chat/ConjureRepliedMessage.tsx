@@ -1,6 +1,6 @@
-// === Module 19508: ConjureRepliedMessage ===
+// === Module 19514: ConjureRepliedMessage ===
 
-// Module 19508 (ConjureRepliedMessage)
+// Module 19514 (ConjureRepliedMessage)
 import conjureChatTurns from "conjureChatTurns" /* 7878 */;
 import conjureChatHistory from "conjureChatHistory" /* 7880 */;
 import size from "module_2" /* 2 */;

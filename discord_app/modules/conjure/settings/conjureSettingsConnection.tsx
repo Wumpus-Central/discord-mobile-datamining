@@ -1,10 +1,10 @@
-// === Module 11007: conjureSettingsConnection ===
+// === Module 11050: conjureSettingsConnection ===
 
-// Module 11007 (conjureSettingsConnection)
+// Module 11050 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7966 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11051 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 
@@ -426,8 +426,8 @@ const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsConnection.tsx");
 
-export const ConjureSettingsSaveError = fn(11010).ConjureSettingsSaveError;
-export const conjureSettingsSaveErrorMessage = fn(11010).conjureSettingsSaveErrorMessage;
+export const ConjureSettingsSaveError = fn(11053).ConjureSettingsSaveError;
+export const conjureSettingsSaveErrorMessage = fn(11053).conjureSettingsSaveErrorMessage;
 export const settingsFrameHandlers = {
   settings(schema, projectId) {
     projectId = projectId.projectId;

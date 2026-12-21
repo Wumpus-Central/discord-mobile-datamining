@@ -1,8 +1,8 @@
-// === Module 19023: useGuildsBarCreatePendingFolderNode ===
+// === Module 19028: useGuildsBarCreatePendingFolderNode ===
 
-// Module 19023 (useGuildsBarCreatePendingFolderNode)
+// Module 19028 (useGuildsBarCreatePendingFolderNode)
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6722 */;
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12661 */;
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12704 */;
 import noop from "module_19" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
 import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6165 */;
@@ -25,7 +25,7 @@ export default function useGuildsBarCreatePendingFolderNode() {
     }
   }, items2);
   if (arr2.length > 0) {
-    const obj3 = { folderId: tmp2(19024).SpecialGuildsNodeIds.PENDING_JOIN_REQUESTS_FOLDER, folderName: null, expanded: null, guildIds: null };
+    const obj3 = { folderId: tmp2(19029).SpecialGuildsNodeIds.PENDING_JOIN_REQUESTS_FOLDER, folderName: null, expanded: null, guildIds: null };
     const intl = tmp2(1114).intl;
     obj3.folderName = intl.string(tmp2(1114).t["scsU+l"]);
     obj3.expanded = stateFromStores1;

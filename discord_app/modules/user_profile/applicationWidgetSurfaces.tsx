@@ -1,15 +1,19 @@
 // === Module 10968: applicationWidgetSurfaces ===
 
 // Module 10968 (applicationWidgetSurfaces)
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10969 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10970 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10969 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 10970 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/applicationWidgetSurfaces.tsx");
 
-export function isConjureContent(arg0) {
-  return arg0 === ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID || arg0 === ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_DOUBLE_LINE_LIST || arg0 === ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
-}
+export const hasConjureLayout = resolvedValuesFromUserApplicationIdentityProfile.hasConjureLayout;
+export const isConjureContent = resolvedValuesFromUserApplicationIdentityProfile.isConjureBottomLayout;
 export function hasApplicationWidgetCard(data) {
-  return null != data[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != data[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_BOTTOM] || false;
+  let hasConjureLayoutResult = null != data[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != data[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
+  if (!hasConjureLayoutResult) {
+    hasConjureLayoutResult = resolvedValuesFromUserApplicationIdentityProfile.hasConjureLayout(data);
+    const tmpResult = resolvedValuesFromUserApplicationIdentityProfile;
+  }
+  return hasConjureLayoutResult;
 }

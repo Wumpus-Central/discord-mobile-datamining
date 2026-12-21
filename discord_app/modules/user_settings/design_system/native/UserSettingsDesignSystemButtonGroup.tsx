@@ -1,6 +1,6 @@
-// === Module 18296: UserSettingsDesignSystemButtonGroup ===
+// === Module 18301: UserSettingsDesignSystemButtonGroup ===
 
-// Module 18296 (UserSettingsDesignSystemButtonGroup)
+// Module 18301 (UserSettingsDesignSystemButtonGroup)
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;

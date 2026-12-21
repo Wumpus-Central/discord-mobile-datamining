@@ -1,6 +1,6 @@
-// === Module 12010: SafetyWarningUtils ===
+// === Module 12053: SafetyWarningUtils ===
 
-// Module 12010 (SafetyWarningUtils)
+// Module 12053 (SafetyWarningUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserStore from "UserStore" /* 1391 */;
 

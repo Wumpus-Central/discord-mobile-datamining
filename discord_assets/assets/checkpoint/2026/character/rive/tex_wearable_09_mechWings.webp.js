@@ -1,6 +1,6 @@
-// === Module 13153: ? ===
+// === Module 13198: ? ===
 
-// Module 13153
+// Module 13198
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_09_mechWings.webp.js");

@@ -1,10 +1,10 @@
-// === Module 15031: MediaModalWebEmbed ===
+// === Module 15076: MediaModalWebEmbed ===
 
-// Module 15031 (MediaModalWebEmbed)
+// Module 15076 (MediaModalWebEmbed)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9024 */;
-import escapeDefault from "escape" /* 15032 */;
-import EmbedIFrameConfig from "EmbedIFrameConfig" /* 15035 */;
+import escapeDefault from "escape" /* 15077 */;
+import EmbedIFrameConfig from "EmbedIFrameConfig" /* 15080 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ function WebEmbed(onLoad) {
   }, []);
   const obj = { style, source: null, baseURL: null, playerState: null, onDataReceived: null, onToggleOverlay: null, onError: null, onLoad: null, onLoadStart: null };
   const obj2 = { html: null, baseUrl: null };
-  obj2.html = "\n<html>\n  <head>\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n    <style>\n      * {\n        margin: 0;\n        padding: 0;\n        background-color: #000;\n      }\n      iframe {\n        width: 100%;\n        height: 100%;\n        border: 0;\n      }\n    </style>\n  </head>\n  <body>\n    <iframe src=\"" + escapeDefault(src) + "\" allow=\"autoplay\" sandbox=\"" + onLoad(15035).EMBED_IFRAME_SANDBOX + "\" scrolling=\"no\"></iframe>\n  </body>\n</html>\n";
+  obj2.html = "\n<html>\n  <head>\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n    <style>\n      * {\n        margin: 0;\n        padding: 0;\n        background-color: #000;\n      }\n      iframe {\n        width: 100%;\n        height: 100%;\n        border: 0;\n      }\n    </style>\n  </head>\n  <body>\n    <iframe src=\"" + escapeDefault(src) + "\" allow=\"autoplay\" sandbox=\"" + onLoad(15080).EMBED_IFRAME_SANDBOX + "\" scrolling=\"no\"></iframe>\n  </body>\n</html>\n";
   obj2.baseUrl = baseURL;
   obj.source = obj2;
   obj.baseURL = baseURL;

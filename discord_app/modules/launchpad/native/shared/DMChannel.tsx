@@ -1,6 +1,6 @@
-// === Module 20243: shared/DMChannel ===
+// === Module 20249: shared/DMChannel ===
 
-// Module 20243 (shared/DMChannel)
+// Module 20249 (shared/DMChannel)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5867 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
@@ -26,10 +26,10 @@ export default noop.memo(function DMChannel(navigationReplace) {
     flag = false;
   }
   const tmp = closure_6();
-  const tmp4 = flag(19830)();
-  const baseChannelUnreadBadgeState = channel(19006).useBaseChannelUnreadBadgeState(channel, muted);
+  const tmp4 = flag(19836)();
+  const baseChannelUnreadBadgeState = channel(19011).useBaseChannelUnreadBadgeState(channel, muted);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
-  const tmp7 = flag(17812)(channel, { unread });
+  const tmp7 = flag(17817)(channel, { unread });
   let extractTimestampResult;
   if (null != tmp7) {
     extractTimestampResult = tmp2(11).extractTimestamp(tmp7.id);
@@ -42,7 +42,7 @@ export default noop.memo(function DMChannel(navigationReplace) {
       str = "text-default";
     }
   }
-  const obj = channel(19006);
+  const obj = channel(19011);
   const fontScale = channel(5848).useFontScale();
   const tmp5Result = channel(5848);
   const obj2 = { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor };
@@ -57,17 +57,17 @@ export default noop.memo(function DMChannel(navigationReplace) {
   obj3.onLongPress = noop.useCallback(() => openChannelLongPressActionSheet.openChannelLongPressActionSheet(channel.id), items2);
   const merged = Object.assign(obj3);
   const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: null, latestMessageTimestamp: null, channelName: null, fontScale: null };
-  const tmp2Result3 = flag(20235);
-  obj4.unreadBadge = jsx(flag(20236), { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted });
+  const tmp2Result3 = flag(20241);
+  obj4.unreadBadge = jsx(flag(20242), { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted });
   let tmp11Result = null != tmp7;
   if (tmp11Result) {
     const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(9189).ChannelListLayoutTypes.COMPACT };
-    tmp11Result = jsx(channel(11240).ChannelRowPreview, { channel, message: tmp7, color: str, muted, layout: channel(9189).ChannelListLayoutTypes.COMPACT });
+    tmp11Result = jsx(channel(11283).ChannelRowPreview, { channel, message: tmp7, color: str, muted, layout: channel(9189).ChannelListLayoutTypes.COMPACT });
   }
   obj4.subtitle = tmp11Result;
   obj4.latestMessageTimestamp = extractTimestampResult;
   obj4.channelName = flag(5924)(channel);
   obj4.fontScale = fontScale;
-  obj2.children = flag(19829)(obj4);
+  obj2.children = flag(19835)(obj4);
   return tmp2Result3(jsx(channel(6933).PressableHighlight, { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor }));
 });

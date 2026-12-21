@@ -1,6 +1,6 @@
-// === Module 15696: MobileNativeUpdateUtils ===
+// === Module 15701: MobileNativeUpdateUtils ===
 
-// Module 15696 (MobileNativeUpdateUtils)
+// Module 15701 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

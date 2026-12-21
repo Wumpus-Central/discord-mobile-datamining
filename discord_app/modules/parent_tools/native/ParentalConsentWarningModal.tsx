@@ -1,6 +1,6 @@
-// === Module 20683: ParentalConsentWarningModal ===
+// === Module 20689: ParentalConsentWarningModal ===
 
-// Module 20683 (ParentalConsentWarningModal)
+// Module 20689 (ParentalConsentWarningModal)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -98,7 +98,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       ModalDispatchQueueDefault.enqueue(() => daysRemaining(callback[10]).openUserSettings({ screen: constants3.FAMILY_CENTER }));
       const tmp2Result3 = ModalDispatchQueueDefault;
     } else {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20684, dependencyMap.paths));
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20690, dependencyMap.paths));
       const tmp2Result4 = ModalActionCreatorsDefault;
     }
   }, items2);

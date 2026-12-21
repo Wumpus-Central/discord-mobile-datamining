@@ -1,6 +1,6 @@
-// === Module 18050: ChangeLogModal ===
+// === Module 18055: ChangeLogModal ===
 
-// Module 18050 (ChangeLogModal)
+// Module 18055 (ChangeLogModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
@@ -10,9 +10,9 @@ import Navigator from "Navigator" /* 7436 */;
 import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8651 */;
 import openMediaModal from "openMediaModal" /* 8987 */;
 import common_VideoDefault from "common/Video" /* 9026 */;
-import _modDef11511 from "module_11511" /* 11511 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
-import _modDef18051 from "module_18051" /* 18051 */;
+import _modDef11554 from "module_11554" /* 11554 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12922 */;
+import _modDef18056 from "module_18056" /* 18056 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -274,7 +274,7 @@ prototype["renderVideo"] = function renderVideo() {
             },
         useLocalHTML: true
       };
-      items = [closure_7(_modDef18051, obj4), ];
+      items = [closure_7(_modDef18056, obj4), ];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };
@@ -305,7 +305,7 @@ prototype["renderVideo"] = function renderVideo() {
   let tmp12Result = null;
   if (null != video) {
     const obj9 = { accessibilityLabel: "Play Video", accessibilityRole: "button", style: tmp.videoOverlay, onPress: self.playVideo, children: null };
-    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11511, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1189).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
+    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11554, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1189).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
     obj9.children = closure_7(TouchableHitBoxDefault, obj10);
     tmp12Result = closure_7(tmp18(6933).PressableOpacity, obj9);
     const tmp15Result = TouchableHitBoxDefault;

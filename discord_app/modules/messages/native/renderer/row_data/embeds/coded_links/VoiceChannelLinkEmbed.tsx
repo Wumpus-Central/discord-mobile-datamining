@@ -1,6 +1,6 @@
-// === Module 15180: VoiceChannelLinkEmbed ===
+// === Module 15225: VoiceChannelLinkEmbed ===
 
-// Module 15180 (VoiceChannelLinkEmbed)
+// Module 15225 (VoiceChannelLinkEmbed)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;

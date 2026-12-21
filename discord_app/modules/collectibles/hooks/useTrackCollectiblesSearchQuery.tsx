@@ -1,9 +1,9 @@
-// === Module 18422: useTrackCollectiblesSearchQuery ===
+// === Module 18427: useTrackCollectiblesSearchQuery ===
 
-// Module 18422 (useTrackCollectiblesSearchQuery)
+// Module 18427 (useTrackCollectiblesSearchQuery)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import useFilterState2 from "useFilterState" /* 18416 */;
-import usePageState3 from "usePageState" /* 18417 */;
+import useFilterState2 from "useFilterState" /* 18421 */;
+import usePageState3 from "usePageState" /* 18422 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

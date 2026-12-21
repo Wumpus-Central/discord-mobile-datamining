@@ -1,10 +1,10 @@
-// === Module 14590: PostMessageProxySocket ===
+// === Module 14635: PostMessageProxySocket ===
 
-// Module 14590 (PostMessageProxySocket)
+// Module 14635 (PostMessageProxySocket)
 import Constants from "Constants" /* 1071 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14579 */;
-import BaseSocket from "BaseSocket" /* 14591 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14624 */;
+import BaseSocket from "BaseSocket" /* 14636 */;
 import size from "module_2" /* 2 */;
 
 const RPCCloseCodes = Constants.RPCCloseCodes;

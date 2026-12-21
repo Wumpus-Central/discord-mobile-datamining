@@ -1,10 +1,10 @@
-// === Module 17045: UserSettingsEditGuildProfile ===
+// === Module 17050: UserSettingsEditGuildProfile ===
 
-// Module 17045 (UserSettingsEditGuildProfile)
+// Module 17050 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10528 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15062 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15107 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -37,7 +37,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
   const tmp4 = guild(7734);
   items = [UserStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(16909)();
+  const tmp7 = guild(16914)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj = stateFromStores(504);
@@ -90,13 +90,13 @@ export default function UserSettingsEditGuildProfile(arg0) {
       const obj7 = { currentUser: stateFromStores, header };
       const _HermesInternal = HermesInternal;
       tmp14 = closure_7(hasUnsavedChanges, obj3);
-      items3[1] = closure_7(tmp2(17049), obj7, "" + stateFromStores.id + "-" + guild.id);
+      items3[1] = closure_7(tmp2(17054), obj7, "" + stateFromStores.id + "-" + guild.id);
       obj6.children = items3;
       return closure_9(tmp5(7734).AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: null };
-  const items4 = [header, closure_7(guild(17046), {})];
+  const items4 = [header, closure_7(guild(17051), {})];
   obj8.children = items4;
   return closure_9(closure_8, obj8);
 };

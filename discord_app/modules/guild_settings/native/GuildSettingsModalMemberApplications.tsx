@@ -1,12 +1,12 @@
-// === Module 19356: GuildSettingsModalMemberApplications ===
+// === Module 19361: GuildSettingsModalMemberApplications ===
 
-// Module 19356 (GuildSettingsModalMemberApplications)
+// Module 19361 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19357 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19362 */;
 import noop from "module_19" /* 19 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6132 */;
 
@@ -73,12 +73,12 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  let obj = guildId(19362);
+  let obj = guildId(19367);
   const tmp2 = applicationStatus;
   const guildJoinRequests = obj.useSortedMemberApplications({ guildId, applicationStatus, sortOrder: guildId(5672).GuildJoinRequestSortOrders.TIMESTAMP_DESC }).guildJoinRequests;
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5672).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
-  const fetchNextPage = guildId(19363).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
-  const obj3 = guildId(19363);
+  const fetchNextPage = guildId(19368).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
+  const obj3 = guildId(19368);
   items = [onEndReached];
   const items1 = [guildId, applicationStatus];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildJoinRequestStore.isFetching(guildId, applicationStatus), items1);
@@ -134,7 +134,7 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
     };
     let tmp13Result = closure_7(tmp4(7694).FlashList, obj8);
   } else {
-    const obj10 = { Illustration: tmp4(11832).NoResults, body: stringResult };
+    const obj10 = { Illustration: tmp4(11875).NoResults, body: stringResult };
     tmp13Result = closure_7(tmp4(1189).EmptyState, obj10);
   }
   const obj11 = { children: null };

@@ -1,10 +1,10 @@
-// === Module 14788: SpeakerTileStatuses ===
+// === Module 14833: SpeakerTileStatuses ===
 
-// Module 14788 (SpeakerTileStatuses)
+// Module 14833 (SpeakerTileStatuses)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef7052 from "module_7052" /* 7052 */;
-import _modDef14790 from "module_14790" /* 14790 */;
+import _modDef14835 from "module_14835" /* 14835 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;
@@ -51,15 +51,15 @@ const memoResult = noop.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    let tmp6 = channelId(14732);
+    let tmp6 = channelId(14777);
     let flag3 = true;
   } else if (flag2) {
-    tmp6 = channelId(14554);
+    tmp6 = channelId(14599);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp6 = channelId(14555);
+      tmp6 = channelId(14600);
       flag3 = false;
     }
   }
@@ -86,7 +86,7 @@ export const ModeratorStatus = noop.memo(function ModeratorStatus(userId) {
   const items1 = [channelId, userId];
   let tmp4;
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(14789);
+    tmp4 = channelId(14834);
   }
   let tmp6 = null;
   if (null != tmp4) {
@@ -101,7 +101,7 @@ export const ModeratorStatus = noop.memo(function ModeratorStatus(userId) {
 });
 export function BlockedStatus() {
   const tmp = closure_8();
-  return jsx(native.Icon, { style: closure_8().restricted, source: _modDef14790, size: native.Icon.Sizes.EXTRA_SMALL, color: nativeDefault.unsafe_rawColors.RED_400 });
+  return jsx(native.Icon, { style: closure_8().restricted, source: _modDef14835, size: native.Icon.Sizes.EXTRA_SMALL, color: nativeDefault.unsafe_rawColors.RED_400 });
 }
 export function IgnoredStatus() {
   const tmp = closure_8();

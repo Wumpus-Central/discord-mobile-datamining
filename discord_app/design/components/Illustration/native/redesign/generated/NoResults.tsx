@@ -1,6 +1,6 @@
-// === Module 11832: generated/NoResults ===
+// === Module 11875: generated/NoResults ===
 
-// Module 11832 (generated/NoResults)
+// Module 11875 (generated/NoResults)
 import shared from "shared" /* 5306 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import _mod9321 from "module_9321" /* 9321 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getNoResultsSource(theme) {
   return _mod9321.getIllustrationSource(theme, {
     dark() {
-      return require("module_11833");
+      return require("module_11876");
     },
     darker() {
-      return require("module_11834");
+      return require("module_11877");
     },
     light() {
-      return require("module_11835");
+      return require("module_11878");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useNoResultsSource() {
   const obj = shared;
   return _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_11833");
+      return require("module_11876");
     },
     darker() {
-      return require("module_11834");
+      return require("module_11877");
     },
     light() {
-      return require("module_11835");
+      return require("module_11878");
     }
   });
 }
@@ -44,25 +44,25 @@ export function NoResults(arg0) {
   const obj = shared;
   const illustrationSource = _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_11833");
+      return require("module_11876");
     },
     darker() {
-      return require("module_11834");
+      return require("module_11877");
     },
     light() {
-      return require("module_11835");
+      return require("module_11878");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_11833");
+      return require("module_11876");
     },
     darker() {
-      return require("module_11834");
+      return require("module_11877");
     },
     light() {
-      return require("module_11835");
+      return require("module_11878");
     }
   };
   const merged = Object.assign(arg0);

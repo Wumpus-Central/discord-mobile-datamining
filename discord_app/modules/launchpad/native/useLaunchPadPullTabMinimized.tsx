@@ -1,6 +1,6 @@
-// === Module 20225: useLaunchPadPullTabMinimized ===
+// === Module 20231: useLaunchPadPullTabMinimized ===
 
-// Module 20225 (useLaunchPadPullTabMinimized)
+// Module 20231 (useLaunchPadPullTabMinimized)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

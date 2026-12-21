@@ -1,22 +1,22 @@
-// === Module 11817: EmojiPickerActionSheet ===
+// === Module 11860: EmojiPickerActionSheet ===
 
-// Module 11817 (EmojiPickerActionSheet)
+// Module 11860 (EmojiPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import Search_SearchBar from "Search/SearchBar" /* 7488 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 11390 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11816 */;
-import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11818 */;
-import BurstReactionToggleDefault from "BurstReactionToggle" /* 11820 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 11433 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11859 */;
+import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11861 */;
+import BurstReactionToggleDefault from "BurstReactionToggle" /* 11863 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
-const EmojiPickerSource = fn(11394).EmojiPickerSource;
+const EmojiPickerSource = fn(11437).EmojiPickerSource;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const EmojiIntention = fn(1394).EmojiIntention;
 const jsxProd = fn(21);

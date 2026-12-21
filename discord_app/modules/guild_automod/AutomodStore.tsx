@@ -1,8 +1,8 @@
-// === Module 20774: AutomodStore ===
+// === Module 20780: AutomodStore ===
 
-// Module 20774 (AutomodStore)
+// Module 20780 (AutomodStore)
 import _mod5215 from "module_5215" /* 5215 */;
-import SystemRulesUtils from "SystemRulesUtils" /* 20775 */;
+import SystemRulesUtils from "SystemRulesUtils" /* 20781 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const AutomodTriggerType = fn(12860).AutomodTriggerType;
+const AutomodTriggerType = fn(12905).AutomodTriggerType;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 let closure_7 = {};
 const identity = fn(1261);

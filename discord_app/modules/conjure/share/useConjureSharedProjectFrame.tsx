@@ -1,123 +1,163 @@
-// === Module 12673: useConjureSharedProjectFrame ===
+// === Module 12706: useConjureSharedProjectFrame ===
 
-// Module 12673 (useConjureSharedProjectFrame)
-import GuildRecord from "GuildRecord" /* 5169 */;
+// Module 12706 (useConjureSharedProjectFrame)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
+import useChannelName from "useChannelName" /* 5924 */;
 import openFrameDefault from "openFrame" /* 10922 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12674 */;
+import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12707 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
-import size from "module_2" /* 2 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
 
-function useSharedFrameDestination(project, application, channelId) {
-  _require = channelId;
-  const id = application.id;
-  let guild_id = null;
-  if ("guild" === project.install_scope) {
-    guild_id = project.guild_id;
+require = fn;
+function areDestinationsEqual(guildId, guildId2) {
+  guildId = undefined;
+  if (guildId != null) {
+    guildId = guildId.guildId;
   }
-  let tmp2 = id(guild_id[4])(project);
-  items = [GuildStore];
-  const items1 = [guild_id];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    const guild = GuildStore.getGuild(guild_id);
-    let tmp2 = null != guild;
-    if (tmp2) {
-      tmp2 = !isGuildLurker(guild);
+  let guildId1;
+  if (guildId2 != null) {
+    guildId1 = guildId2.guildId;
+  }
+  let tmp3 = guildId === guildId1;
+  if (tmp3) {
+    let channelId;
+    if (guildId != null) {
+      channelId = guildId.channelId;
     }
-    return tmp2;
-  }, items1);
-  const obj = require("initialize");
-  const frameSurfaces = require("getFrameSurfaces").getFrameSurfaces(application);
-  const supported_surfaces = project.supported_surfaces;
-  let hasItem;
-  if (supported_surfaces != null) {
-    hasItem = supported_surfaces.includes(tmp4(tmp[7]).ConjureSupportedSurface.ACTIVITY);
-  }
-  if (hasItem) {
-    hasItem = frameSurfaces.has(tmp4(tmp[8]).EmbeddedSurfaceType.MAIN);
-  }
-  let hasItem2 = !hasItem;
-  if (!hasItem) {
-    const supported_surfaces2 = project.supported_surfaces;
-    let hasItem1;
-    if (supported_surfaces2 != null) {
-      hasItem1 = supported_surfaces2.includes(tmp4(tmp[7]).ConjureSupportedSurface.APP_CHANNEL);
+    let channelId1;
+    if (guildId2 != null) {
+      channelId1 = guildId2.channelId;
     }
-    hasItem2 = hasItem1;
+    tmp3 = channelId === channelId1;
   }
-  if (hasItem2) {
-    hasItem2 = frameSurfaces.has(tmp4(tmp[8]).EmbeddedSurfaceType.APP_CHANNEL);
-  }
-  const obj2 = require("getFrameSurfaces");
-  const items2 = [hasItem2, PermissionStore];
-  const items3 = [hasItem2, stateFromStores, guild_id, id, channelId.channelId];
-  const stateFromStores1 = require("initialize").useStateFromStores(items2, () => {
-    let tmp = null;
-    if (hasItem2) {
-      tmp = null;
-      if (stateFromStores) {
-        tmp = null;
-        if (null != guild_id) {
-          const tmp8 = findLoadedAppChannelDefault(tmp3, id, channelId.channelId);
-          channelId = undefined;
-          if (tmp8 != null) {
-            channelId = tmp8.channelId;
-          }
-          if (channelId == null) {
-            channelId = null;
-          }
-          tmp = channelId;
-        }
-      }
-    }
-    return tmp;
-  }, items3);
-  let tmp10 = null;
-  if (tmp2) {
-    tmp10 = null;
-    if (stateFromStores) {
-      tmp10 = null;
-      if (null != guild_id) {
-        tmp10 = null;
-        if (project.application_id === id) {
-          if (hasItem) {
-            const obj3 = { guildId: guild_id, channelId: stateFromStores1 };
-            tmp10 = obj3;
-          } else {
-            tmp10 = null;
-          }
-        }
-      }
-    }
-  }
-  return tmp10;
+  return tmp3;
 }
-const isGuildLurker = GuildRecord.isGuildLurker;
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharedProjectFrame.tsx");
 
-export default function useConjureSharedProjectFrame(project, application, channelId) {
-  const tmp = useSharedFrameDestination(project, application, channelId);
-  if (null == tmp) {
+export default function useConjureSharedProjectFrame(arg0, arg1, guildId) {
+  _require = arg1;
+  closure_129_0 = arg0;
+  closure_129_1 = arg1;
+  guildId = guildId.guildId;
+  closure_129_2 = guildId;
+  let channelId = guildId.channelId;
+  closure_129_3 = channelId;
+  items = [ConjurePublishStatusStore, GuildStore, ChannelStore, PermissionStore];
+  const items1 = [arg0, arg1, guildId, channelId];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => getSharedFrameDestinationDefault(closure_0, closure_1, { guildId, channelId }), items1, areDestinationsEqual);
+  if (null == stateFromStores) {
     return null;
   } else {
-    ({ channelId: dependencyMap, guildId: isGuildLurker } = tmp);
+    ({ channelId: dependencyMap, guildId: ChannelStore } = stateFromStores);
     return () => {
-      const obj = { applicationId: application.id, channel: null, launch: null };
+      const obj = { applicationId: id.id, channel: null, launch: null };
       let tmp4 = null;
       if (null != dependencyMap) {
-        const obj2 = { guildId, channelId: tmp3 };
+        const obj2 = { guildId: guildId2, channelId: tmp3 };
         tmp4 = obj2;
       }
       obj.channel = tmp4;
-      channelId = channelId.channelId;
-      obj.launch = { entry: "share", sourceChannelId: channelId, sourceGuildId: channelId.guildId };
+      const channelId = guildId.channelId;
+      obj.launch = { entry: "share", sourceChannelId: channelId, sourceGuildId: guildId.guildId };
       const tmp2 = openFrameDefault;
       utils_FunctionUtils.ignoreErrors(tmp2(obj).launched);
     };
   }
+  let obj = require("initialize");
 };
-export { useSharedFrameDestination };
+export const getSharedFrameDestination = getSharedFrameDestinationDefault;
+export function openConjureSharedProjectFrame(arg0, id, channelId) {
+  const tmp3 = getSharedFrameDestinationDefault(arg0, id, channelId);
+  if (null == tmp3) {
+    return false;
+  } else {
+    ({ channelId: channelId2, guildId } = tmp3);
+    const obj2 = { applicationId: id.id, channel: null, launch: null };
+    let tmp4 = null;
+    if (null != channelId2) {
+      const obj = { guildId, channelId: channelId2 };
+      tmp4 = obj;
+    }
+    obj2.channel = tmp4;
+    channelId = channelId.channelId;
+    const obj4 = { entry: "share", sourceChannelId: channelId, sourceGuildId: channelId.guildId };
+    obj2.launch = obj4;
+    const tmpResult = openFrameDefault;
+    utils_FunctionUtils.ignoreErrors(tmpResult(obj2).launched);
+    return true;
+  }
+}
+export function useSharedFrameDestination(project, application, guildId) {
+  _require = project;
+  closure_1 = application;
+  guildId = guildId.guildId;
+  const channelId = guildId.channelId;
+  items = [ConjurePublishStatusStore, GuildStore, channelId, PermissionStore];
+  const items1 = [project, application, guildId, channelId];
+  return require("initialize").useStateFromStores(items, () => getSharedFrameDestinationDefault(closure_0, closure_1, { guildId, channelId }), items1, areDestinationsEqual);
+}
+export function useSharedFrameDestinationLabel(project, application, guildId) {
+  _require = project;
+  importDefault = application;
+  guildId = guildId.guildId;
+  const channelId = guildId.channelId;
+  items = [ConjurePublishStatusStore, GuildStore, channelId, PermissionStore];
+  const items1 = [project, application, guildId, channelId];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => getSharedFrameDestinationDefault(closure_0, closure_1, { guildId, channelId }), items1, areDestinationsEqual);
+  let channelId1;
+  if (stateFromStores != null) {
+    channelId1 = stateFromStores.channelId;
+  }
+  if (channelId1 == null) {
+    channelId1 = null;
+  }
+  closure_129_0 = channelId1;
+  let obj = require("initialize");
+  const tmp3 = channelId;
+  const items2 = [tmp3, UserStore, RelationshipStore];
+  const items3 = [channelId1];
+  const str = require("initialize").useStateFromStores(items2, () => {
+    if (null == closure_0) {
+      return null;
+    } else {
+      const channel = ChannelStore.getChannel(tmp);
+      let channelName = null;
+      if (null != channel) {
+        channelName = useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
+      }
+      return channelName;
+    }
+  }, items3);
+  if (null == stateFromStores) {
+    return null;
+  } else {
+    if (null != stateFromStores.channelId) {
+      if (null != str) {
+        if ("" !== str.trim()) {
+          let combined = str;
+          if (str.length > 20) {
+            const _HermesInternal = HermesInternal;
+            combined = "" + str.slice(0, 19) + "\u2026";
+          }
+          const intl2 = tmp(tmp2[11]).intl;
+          const obj2 = { channel: combined };
+          return intl2.formatToPlainString(require("module_4434").nGJWhR, obj2);
+        }
+      }
+    }
+    let stringResult = null;
+    if (null == stateFromStores.channelId) {
+      const intl = tmp(tmp2[11]).intl;
+      stringResult = intl.string(require("module_4434")["M+VBRg"]);
+    }
+    return stringResult;
+  }
+  const tmpResult = require("initialize");
+}

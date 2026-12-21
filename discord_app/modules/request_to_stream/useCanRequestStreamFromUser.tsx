@@ -1,6 +1,6 @@
-// === Module 16151: useCanRequestStreamFromUser ===
+// === Module 16156: useCanRequestStreamFromUser ===
 
-// Module 16151 (useCanRequestStreamFromUser)
+// Module 16156 (useCanRequestStreamFromUser)
 import applyDefault from "apply" /* 12 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

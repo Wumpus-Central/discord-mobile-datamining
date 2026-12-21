@@ -1,9 +1,9 @@
-// === Module 11039: _tryJoinAsFrame ===
+// === Module 11082: _tryJoinAsFrame ===
 
-// Module 11039 (_tryJoinAsFrame)
+// Module 11082 (_tryJoinAsFrame)
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 11036 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11040 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 11079 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11083 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;

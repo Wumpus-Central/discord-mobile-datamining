@@ -1,6 +1,6 @@
-// === Module 16973: ? ===
+// === Module 16978: ? ===
 
-// Module 16973
+// Module 16978
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/above_the_clouds_banner.png.js");

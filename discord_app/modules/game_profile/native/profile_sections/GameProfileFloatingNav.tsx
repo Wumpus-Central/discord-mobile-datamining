@@ -7,7 +7,7 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import native from "native" /* 9245 */;
 import YouBannerDecorations from "YouBannerDecorations" /* 9709 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14865 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14910 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -145,7 +145,7 @@ function FloatingNav(navigation) {
           }, tab);
         })
     };
-    items7[1] = closure_7(tmp4(14865).YouScreenNavIconMeasurer, obj11);
+    items7[1] = closure_7(tmp4(14910).YouScreenNavIconMeasurer, obj11);
     obj9.children = items7;
     items5[1] = closure_8(closure_5, obj9);
     obj7.children = items5;

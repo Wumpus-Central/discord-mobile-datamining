@@ -1,11 +1,11 @@
-// === Module 19414: ConjureProjectHeaderTitle ===
+// === Module 19420: ConjureProjectHeaderTitle ===
 
-// Module 19414 (ConjureProjectHeaderTitle)
+// Module 19420 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11141 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 14987 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11184 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

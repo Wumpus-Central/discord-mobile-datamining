@@ -1,6 +1,6 @@
-// === Module 16967: openPremiumTryItOutModal ===
+// === Module 16972: openPremiumTryItOutModal ===
 
-// Module 16967 (openPremiumTryItOutModal)
+// Module 16972 (openPremiumTryItOutModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
@@ -19,6 +19,6 @@ export function openPremiumTryItOutModal(avatar) {
   }
   const result = UserProfileAnalyticsUtils.trackUserProfileEditAction({ userId: id, action: constants.ENTER_TRY_OUT_PREMIUM_PREVIEW });
   const obj2 = { userId: id, action: constants.ENTER_TRY_OUT_PREMIUM_PREVIEW };
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16968, dependencyMap.paths), { initialTarget: avatar }, undefined, { presentation: "fullScreenModal", fullScreenGestureEnabled: true });
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16973, dependencyMap.paths), { initialTarget: avatar }, undefined, { presentation: "fullScreenModal", fullScreenGestureEnabled: true });
   const obj4 = { initialTarget: avatar };
 }

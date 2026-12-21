@@ -1,6 +1,6 @@
-// === Module 20229: useSimpleGuildDefaultColors ===
+// === Module 20235: useSimpleGuildDefaultColors ===
 
-// Module 20229 (useSimpleGuildDefaultColors)
+// Module 20235 (useSimpleGuildDefaultColors)
 import nativeDefault from "native" /* 575 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

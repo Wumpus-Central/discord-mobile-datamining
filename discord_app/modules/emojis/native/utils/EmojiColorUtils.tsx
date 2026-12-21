@@ -1,6 +1,6 @@
-// === Module 18692: utils/EmojiColorUtils ===
+// === Module 18697: utils/EmojiColorUtils ===
 
-// Module 18692 (utils/EmojiColorUtils)
+// Module 18697 (utils/EmojiColorUtils)
 import privDefault from "priv" /* 1459 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

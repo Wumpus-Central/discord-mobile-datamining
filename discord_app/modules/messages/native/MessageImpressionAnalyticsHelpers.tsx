@@ -1,16 +1,16 @@
-// === Module 11850: MessageImpressionAnalyticsHelpers ===
+// === Module 11893: MessageImpressionAnalyticsHelpers ===
 
-// Module 11850 (MessageImpressionAnalyticsHelpers)
+// Module 11893 (MessageImpressionAnalyticsHelpers)
 import InviteCodeUtils from "InviteCodeUtils" /* 5927 */;
 import CodedLink from "CodedLink" /* 5929 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5937 */;
-import MessageViewTrackingManager from "MessageViewTrackingManager" /* 11857 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11858 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11859 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11860 */;
+import MessageViewTrackingManager from "MessageViewTrackingManager" /* 11900 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11901 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11902 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11903 */;
 import noop from "module_19" /* 19 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11894 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11898 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import InviteStore from "InviteStore" /* 5926 */;
@@ -50,8 +50,8 @@ function shouldTrackVoiceInviteEmbed(state) {
 }
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, GuildFeatures: closure_11, InviteStates: closure_12, MessageFlags: map1 } = Constants);
-const LinkType = fn(11856).LinkType;
-let closure_15 = fn(11852).GameOrganizationInviteStates;
+const LinkType = fn(11899).LinkType;
+let closure_15 = fn(11895).GameOrganizationInviteStates;
 const InviteTypes = fn(5939).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
@@ -372,7 +372,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
         continue;
       }
     });
-    const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(items, tmp(11857).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
+    const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(items, tmp(11900).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
   }
   tmp = _require;
 }

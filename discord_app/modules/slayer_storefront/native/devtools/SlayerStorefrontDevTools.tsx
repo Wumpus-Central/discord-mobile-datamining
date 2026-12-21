@@ -1,6 +1,6 @@
-// === Module 18242: SlayerStorefrontDevTools ===
+// === Module 18247: SlayerStorefrontDevTools ===
 
-// Module 18242 (SlayerStorefrontDevTools)
+// Module 18247 (SlayerStorefrontDevTools)
 import nativeDefault from "native" /* 575 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 10212 */;
 import _slicedToArray from "module_32" /* 32 */;

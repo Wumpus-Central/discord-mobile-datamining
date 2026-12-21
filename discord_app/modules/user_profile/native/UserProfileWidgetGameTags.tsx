@@ -1,6 +1,6 @@
-// === Module 15251: UserProfileWidgetGameTags ===
+// === Module 15296: UserProfileWidgetGameTags ===
 
-// Module 15251 (UserProfileWidgetGameTags)
+// Module 15296 (UserProfileWidgetGameTags)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import XSmallIcon from "XSmallIcon" /* 7008 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
 import WidgetUtils from "WidgetUtils" /* 10914 */;
-import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 15252 */;
+import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 15297 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

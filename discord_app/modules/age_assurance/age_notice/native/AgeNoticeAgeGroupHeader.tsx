@@ -1,6 +1,6 @@
-// === Module 17100: AgeNoticeAgeGroupHeader ===
+// === Module 17105: AgeNoticeAgeGroupHeader ===
 
-// Module 17100 (AgeNoticeAgeGroupHeader)
+// Module 17105 (AgeNoticeAgeGroupHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3686 from "module_3686" /* 3686 */;
@@ -8,8 +8,8 @@ import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import AgeGroup from "AgeGroup" /* 5996 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17089 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17101 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17094 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17106 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

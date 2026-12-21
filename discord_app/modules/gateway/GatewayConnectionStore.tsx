@@ -7,10 +7,10 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15888 */;
-import ConnectionStateDefault from "ConnectionState" /* 15900 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15921 */;
-import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15931 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15893 */;
+import ConnectionStateDefault from "ConnectionState" /* 15905 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15926 */;
+import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15936 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PassTheControllerStore from "PassTheControllerStore" /* 5883 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -186,7 +186,7 @@ const Constants = fn(1071);
 ({ RTCConnectionStates: closure_17, AppStates: closure_18 } = Constants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const MediaEngineContextTypes = fn(5503).MediaEngineContextTypes;
-fn(15888).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
+fn(15893).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
 let closure_22 = new LoggerDefault("ConnectionStore");
 let closure_23 = 0;
 let c24 = null;
@@ -530,9 +530,9 @@ const gatewayConnectionStore = new GatewayConnectionStore(DispatcherDefault, {
         const allActiveStreamKeys1 = StreamRTCConnectionStore.getAllActiveStreamKeys();
         const found = allActiveStreamKeys1.filter((item) => item !== closure_0);
         const item = found.forEach((item) => {
-          const socket = closure_0(15888).socket;
+          const socket = closure_0(15893).socket;
           if (socket.isSessionEstablished()) {
-            const socket2 = closure_0(15888).socket;
+            const socket2 = closure_0(15893).socket;
             socket2.streamDelete(item);
           }
         });

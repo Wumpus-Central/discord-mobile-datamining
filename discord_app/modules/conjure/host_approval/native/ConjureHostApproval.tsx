@@ -1,6 +1,6 @@
-// === Module 10998: host_approval/ConjureHostApproval ===
+// === Module 11041: host_approval/ConjureHostApproval ===
 
-// Module 10998 (host_approval/ConjureHostApproval)
+// Module 11041 (host_approval/ConjureHostApproval)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -8,8 +8,8 @@ import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import ConjureHostApproval from "ConjureHostApproval" /* 7960 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 10999 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11000 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11042 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11043 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

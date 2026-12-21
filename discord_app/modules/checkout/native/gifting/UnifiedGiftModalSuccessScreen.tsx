@@ -1,6 +1,6 @@
-// === Module 14170: UnifiedGiftModalSuccessScreen ===
+// === Module 14215: UnifiedGiftModalSuccessScreen ===
 
-// Module 14170 (UnifiedGiftModalSuccessScreen)
+// Module 14215 (UnifiedGiftModalSuccessScreen)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
@@ -34,13 +34,13 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   dependencyMap = undefined;
   const tmp = closure_9();
   [tmp3, c2] = noop.useState(false);
-  const tmp6 = giftBadgeProgress(14171).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
+  const tmp6 = giftBadgeProgress(14216).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
   items = [giftBadgeProgress, onClose];
   const callback = noop.useCallback(() => {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14182, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14227, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
     }
   }, items);
   const items1 = [onClose];

@@ -1,6 +1,6 @@
-// === Module 17667: QuestBarStartQuestOnClickExperiment ===
+// === Module 17672: QuestBarStartQuestOnClickExperiment ===
 
-// Module 17667 (QuestBarStartQuestOnClickExperiment)
+// Module 17672 (QuestBarStartQuestOnClickExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

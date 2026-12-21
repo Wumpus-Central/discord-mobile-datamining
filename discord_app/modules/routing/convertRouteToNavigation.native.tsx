@@ -1,6 +1,6 @@
-// === Module 14826: convertRouteToNavigation ===
+// === Module 14871: convertRouteToNavigation ===
 
-// Module 14826 (convertRouteToNavigation)
+// Module 14871 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
@@ -10,7 +10,7 @@ import matchPathCompat from "matchPathCompat" /* 5458 */;
 import RouteUtils from "RouteUtils" /* 5471 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9191 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11107 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11150 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

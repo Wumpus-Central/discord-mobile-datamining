@@ -1,10 +1,10 @@
-// === Module 13849: GuildPowerupsGameServerCard ===
+// === Module 13894: GuildPowerupsGameServerCard ===
 
-// Module 13849 (GuildPowerupsGameServerCard)
+// Module 13894 (GuildPowerupsGameServerCard)
 import nativeDefault from "native" /* 575 */;
-import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 13846 */;
-import useGameServerPowerupStatusDefault from "useGameServerPowerupStatus" /* 13850 */;
-import useGameServerPerkDefault from "useGameServerPerk" /* 13851 */;
+import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 13891 */;
+import useGameServerPowerupStatusDefault from "useGameServerPowerupStatus" /* 13895 */;
+import useGameServerPerkDefault from "useGameServerPerk" /* 13896 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import GameServerStore from "GameServerStore" /* 8594 */;

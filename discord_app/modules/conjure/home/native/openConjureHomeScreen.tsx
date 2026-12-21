@@ -1,6 +1,6 @@
-// === Module 11107: openConjureHomeScreen ===
+// === Module 11150: openConjureHomeScreen ===
 
-// Module 11107 (openConjureHomeScreen)
+// Module 11150 (openConjureHomeScreen)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;

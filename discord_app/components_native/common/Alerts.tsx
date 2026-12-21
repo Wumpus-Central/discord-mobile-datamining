@@ -1,6 +1,6 @@
-// === Module 20141: Alerts ===
+// === Module 20147: Alerts ===
 
-// Module 20141 (Alerts)
+// Module 20147 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
@@ -9,12 +9,12 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import OverlayViewDefault from "OverlayView" /* 5754 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5821 */;
 import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6770 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20142 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20148 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 16058 */;
-import PermissionVADStore from "PermissionVADStore" /* 16683 */;
-import AlertStore from "AlertStore" /* 12220 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16063 */;
+import PermissionVADStore from "PermissionVADStore" /* 16688 */;
+import AlertStore from "AlertStore" /* 12263 */;
 
 const require = globalThis.__r;
 
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" });
+let closure_23 = Object.freeze({ renderAlert: "memo", renderKey: "code", props: "start" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" };
+        return { renderAlert: "memo", renderKey: "code", props: "start" };
       }
     }
   });

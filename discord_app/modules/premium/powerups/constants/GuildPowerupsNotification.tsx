@@ -1,6 +1,6 @@
-// === Module 13771: GuildPowerupsNotification ===
+// === Module 13816: GuildPowerupsNotification ===
 
-// Module 13771 (GuildPowerupsNotification)
+// Module 13816 (GuildPowerupsNotification)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/constants/GuildPowerupsNotification.tsx");

@@ -1,6 +1,6 @@
-// === Module 12413: EditAttachmentActionSheet ===
+// === Module 12456: EditAttachmentActionSheet ===
 
-// Module 12413 (EditAttachmentActionSheet)
+// Module 12456 (EditAttachmentActionSheet)
 import util from "util" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
@@ -20,7 +20,7 @@ import MessageStore from "MessageStore" /* 6235 */;
 require = fn;
 let closure_7 = fn(5304).LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
-let maxLength = fn(11793).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+let maxLength = fn(11836).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);

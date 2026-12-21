@@ -1,6 +1,6 @@
-// === Module 10976: ConjureSharingModeSheet ===
+// === Module 11019: ConjureSharingModeSheet ===
 
-// Module 10976 (ConjureSharingModeSheet)
+// Module 11019 (ConjureSharingModeSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import TableRadioGroup from "TableRadioGroup" /* 7013 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;

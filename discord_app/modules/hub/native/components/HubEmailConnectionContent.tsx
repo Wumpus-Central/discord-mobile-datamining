@@ -1,6 +1,6 @@
-// === Module 14052: HubEmailConnectionContent ===
+// === Module 14097: HubEmailConnectionContent ===
 
-// Module 14052 (HubEmailConnectionContent)
+// Module 14097 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
@@ -10,8 +10,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import TextInput from "TextInput" /* 7037 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 14048 */;
-import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 14055 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 14093 */;
+import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 14100 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -22,7 +22,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(14038);
+const HubConstants = fn(14083);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
@@ -51,7 +51,7 @@ export default function HubEmailConnectionContent(arg0) {
   c6 = undefined;
   let obj4;
   function handleLearnMore() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14053, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14098, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", {
       onClose() {
         return require("setAccessibilityFocus").setAccessibilityFocus({ ref, delay: 100 });
       }

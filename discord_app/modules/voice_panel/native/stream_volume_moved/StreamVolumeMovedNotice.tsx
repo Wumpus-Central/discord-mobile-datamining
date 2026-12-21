@@ -1,6 +1,6 @@
-// === Module 20484: StreamVolumeMovedNotice ===
+// === Module 20490: StreamVolumeMovedNotice ===
 
-// Module 20484 (StreamVolumeMovedNotice)
+// Module 20490 (StreamVolumeMovedNotice)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
@@ -8,7 +8,7 @@ import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
 import TableRow from "TableRow" /* 6924 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
@@ -17,8 +17,8 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 const require = globalThis.__r;
 
 require = fn;
-const showStreamVolumeMovedHint = fn(16171).showStreamVolumeMovedHint;
-const VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
+const showStreamVolumeMovedHint = fn(16176).showStreamVolumeMovedHint;
+const VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
 const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);

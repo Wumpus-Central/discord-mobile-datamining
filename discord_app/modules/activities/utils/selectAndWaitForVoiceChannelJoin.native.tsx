@@ -1,6 +1,6 @@
-// === Module 11073: selectAndWaitForVoiceChannelJoin ===
+// === Module 11116: selectAndWaitForVoiceChannelJoin ===
 
-// Module 11073 (selectAndWaitForVoiceChannelJoin)
+// Module 11116 (selectAndWaitForVoiceChannelJoin)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 

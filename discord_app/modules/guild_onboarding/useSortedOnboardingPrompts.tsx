@@ -1,6 +1,6 @@
-// === Module 12285: useSortedOnboardingPrompts ===
+// === Module 12328: useSortedOnboardingPrompts ===
 
-// Module 12285 (useSortedOnboardingPrompts)
+// Module 12328 (useSortedOnboardingPrompts)
 import noop from "module_19" /* 19 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7536 */;
 

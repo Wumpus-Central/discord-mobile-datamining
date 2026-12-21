@@ -1,6 +1,6 @@
-// === Module 19995: NitroBadgeUnhiddenCoachmark ===
+// === Module 20001: NitroBadgeUnhiddenCoachmark ===
 
-// Module 19995 (NitroBadgeUnhiddenCoachmark)
+// Module 20001 (NitroBadgeUnhiddenCoachmark)
 import util from "util" /* 1114 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/NitroBadg
 export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
   ({ targetRef, visible } = markAsDismissed);
   markAsDismissed = markAsDismissed.markAsDismissed;
-  const tmp = markAsDismissed(19992)(targetRef, visible);
+  const tmp = markAsDismissed(19998)(targetRef, visible);
   dependencyMap = tmp;
   items = [visible, tmp, markAsDismissed];
   const memo = noop.useMemo(() => {
@@ -36,6 +36,6 @@ export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
     };
     return obj;
   }, items);
-  const coachmark = visible(11822).useCoachmark(targetRef, memo);
+  const coachmark = visible(11865).useCoachmark(targetRef, memo);
   return null;
 };

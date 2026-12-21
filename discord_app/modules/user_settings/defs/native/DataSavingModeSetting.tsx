@@ -1,14 +1,14 @@
-// === Module 17963: DataSavingModeSetting ===
+// === Module 17968: DataSavingModeSetting ===
 
-// Module 17963 (DataSavingModeSetting)
+// Module 17968 (DataSavingModeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5127 */;
-import UserSettingsText from "UserSettingsText" /* 17961 */;
+import UserSettingsText from "UserSettingsText" /* 17966 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
 require = fn;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

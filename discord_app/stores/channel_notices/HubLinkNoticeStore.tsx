@@ -1,6 +1,6 @@
-// === Module 16064: HubLinkNoticeStore ===
+// === Module 16069: HubLinkNoticeStore ===
 
-// Module 16064 (HubLinkNoticeStore)
+// Module 16069 (HubLinkNoticeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HotspotStore from "hotspot/HotspotStore" /* 7792 */;

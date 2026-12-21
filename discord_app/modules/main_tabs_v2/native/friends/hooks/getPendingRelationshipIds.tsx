@@ -1,6 +1,6 @@
-// === Module 19967: getPendingRelationshipIds ===
+// === Module 19973: getPendingRelationshipIds ===
 
-// Module 19967 (getPendingRelationshipIds)
+// Module 19973 (getPendingRelationshipIds)
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 
 function filterFromPending(arg0) {

@@ -1,6 +1,6 @@
-// === Module 12021: SafetyTipsRow ===
+// === Module 12064: SafetyTipsRow ===
 
-// Module 12021 (SafetyTipsRow)
+// Module 12064 (SafetyTipsRow)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import noop from "module_19" /* 19 */;

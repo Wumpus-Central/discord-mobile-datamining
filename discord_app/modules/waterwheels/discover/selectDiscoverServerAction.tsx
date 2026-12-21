@@ -1,6 +1,6 @@
-// === Module 18900: selectDiscoverServerAction ===
+// === Module 18905: selectDiscoverServerAction ===
 
-// Module 18900 (selectDiscoverServerAction)
+// Module 18905 (selectDiscoverServerAction)
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;
 import size from "module_2" /* 2 */;
 

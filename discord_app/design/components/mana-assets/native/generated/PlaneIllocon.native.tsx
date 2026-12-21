@@ -1,11 +1,11 @@
-// === Module 21311: PlaneIllocon ===
+// === Module 21317: PlaneIllocon ===
 
-// Module 21311 (PlaneIllocon)
+// Module 21317 (PlaneIllocon)
 import FastImageDefault from "FastImage" /* 6023 */;
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef13754 from "module_13754" /* 13754 */;
-import _modDef21312 from "module_21312" /* 21312 */;
-import _modDef21313 from "module_21313" /* 21313 */;
+import _modDef13799 from "module_13799" /* 13799 */;
+import _modDef21318 from "module_21318" /* 21318 */;
+import _modDef21319 from "module_21319" /* 21319 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class PlaneIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21312 }, 3: null };
-const obj2 = { uri: _modDef21312 };
-obj[2] = { uri: _modDef13754 };
-const obj3 = { uri: _modDef13754 };
-obj[3] = { uri: _modDef21313 };
+let obj = { 1: null, 2: { uri: _modDef21318 }, 3: null };
+const obj2 = { uri: _modDef21318 };
+obj[2] = { uri: _modDef13799 };
+const obj3 = { uri: _modDef13799 };
+obj[3] = { uri: _modDef21319 };
 PlaneIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PlaneIllocon.native.tsx");

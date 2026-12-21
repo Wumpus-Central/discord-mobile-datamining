@@ -16,10 +16,10 @@ import safeTransitionTo from "safeTransitionTo" /* 7801 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8062 */;
 import QuestUtils from "QuestUtils" /* 9809 */;
 import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10635 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11034 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12450 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13268 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15389 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11077 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12493 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13313 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15394 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -311,7 +311,7 @@ export default function getOnClick(url) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "hasDiversityParent", skuId: "find" };
+            result = { applicationId: "fill", skuId: "AnalyticEvents" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -324,7 +324,7 @@ export default function getOnClick(url) {
         openURLDefault(closure_0);
         return true;
       }
-      result = { applicationId: code, skuId: "t" };
+      result = { applicationId: code, skuId: "isArray" };
     };
   }
   if (null != findCodedLinkResult) {
@@ -407,7 +407,7 @@ export default function getOnClick(url) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15388, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15393, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(url, analyticsLocations);
         });
         return true;

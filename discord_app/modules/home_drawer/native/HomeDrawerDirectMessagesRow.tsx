@@ -1,12 +1,12 @@
-// === Module 18976: HomeDrawerDirectMessagesRow ===
+// === Module 18981: HomeDrawerDirectMessagesRow ===
 
-// Module 18976 (HomeDrawerDirectMessagesRow)
+// Module 18981 (HomeDrawerDirectMessagesRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16321 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18972 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16326 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18977 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5688 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;

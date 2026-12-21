@@ -1,24 +1,24 @@
-// === Module 19805: RecentScreen ===
+// === Module 19811: RecentScreen ===
 
-// Module 19805 (RecentScreen)
+// Module 19811 (RecentScreen)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
 import Pressables from "Pressables" /* 6933 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12226 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 12229 */;
-import SearchUtils from "SearchUtils" /* 12234 */;
-import TrackingDefault from "Tracking" /* 12248 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12257 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17210 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12269 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12272 */;
+import SearchUtils from "SearchUtils" /* 12277 */;
+import TrackingDefault from "Tracking" /* 12291 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12300 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17215 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8379 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12259 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19806 */;
-import SearchQueryStore from "SearchQueryStore" /* 12241 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12302 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19812 */;
+import SearchQueryStore from "SearchQueryStore" /* 12284 */;
 
 require = fn;
 function ClearAllHistory(searchContext) {
@@ -60,7 +60,7 @@ function ViewAll(onJumpToMedia) {
 }
 const SearchConstants = fn(9188);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_10, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_11, SearchListItemTypes: closure_12, SearchTabs: map1 } = SearchConstants);
-const EMPTY_MEDIA_RESULTS = fn(12243).EMPTY_MEDIA_RESULTS;
+const EMPTY_MEDIA_RESULTS = fn(12286).EMPTY_MEDIA_RESULTS;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
 let closure_19 = noop.memo(function RecentScreen(searchContext) {

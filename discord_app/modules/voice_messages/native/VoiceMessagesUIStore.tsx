@@ -1,11 +1,11 @@
-// === Module 13284: VoiceMessagesUIStore ===
+// === Module 13329: VoiceMessagesUIStore ===
 
-// Module 13284 (VoiceMessagesUIStore)
+// Module 13329 (VoiceMessagesUIStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import springPresets from "springPresets" /* 5844 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13285 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13330 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 ({ VoiceMessageAnimationState: c2, WAVEFORM_WAVE_MAX_VALUE: c3 } = VoiceMessageConstants);
 let obj = module_560.create(() => {
-  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "String", showVoiceMessagesTooltip: "RTC_CONNECTION_SECURE_FRAMES_UPDATE", savedVoiceMessageUploadData: true, isVoiceMessageButtonMounted: true, isUsingHoldGesture: true };
+  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "String", showVoiceMessagesTooltip: "items", savedVoiceMessageUploadData: "country_code", isVoiceMessageButtonMounted: "subscription_items", isUsingHoldGesture: "sku_id" };
   items = [, ];
   ({ SENDING: arr[0], SENDING: arr[1] } = React2);
   obj.voiceMessageAnimationState = _mod1661.makeMutable(items);

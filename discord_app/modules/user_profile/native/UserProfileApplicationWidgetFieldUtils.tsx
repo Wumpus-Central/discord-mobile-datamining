@@ -1,6 +1,6 @@
-// === Module 15324: UserProfileApplicationWidgetFieldUtils ===
+// === Module 15327: UserProfileApplicationWidgetFieldUtils ===
 
-// Module 15324 (UserProfileApplicationWidgetFieldUtils)
+// Module 15327 (UserProfileApplicationWidgetFieldUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -9,25 +9,25 @@ import useFontScale from "useFontScale" /* 5848 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileApplicationWidgetSkeletons = TextSkeleton(15325);
-const ApplicationWidgetMarkupUtils = TextSkeleton(15326);
+const UserProfileApplicationWidgetSkeletons = TextSkeleton(15328);
+const ApplicationWidgetMarkupUtils = TextSkeleton(15329);
 require = fn;
-function getPlainText(content) {
-  if (Array.isArray(content)) {
-    const mapped = content.map(getPlainText);
+function getPlainText(surrogate) {
+  if (Array.isArray(surrogate)) {
+    const mapped = surrogate.map(getPlainText);
     let str = mapped.join("");
   } else {
-    if (typeof content.surrogate === "string") {
-      if ("" !== content.surrogate) {
-        str = content.surrogate;
+    if (typeof surrogate.surrogate === "string") {
+      if ("" !== surrogate.surrogate) {
+        str = surrogate.surrogate;
       }
     }
-    if (typeof content.content === "string") {
-      str = content.content;
+    if (typeof surrogate.content === "string") {
+      str = surrogate.content;
     } else {
       str = "";
-      if (null != content.content) {
-        str = getPlainText(content.content);
+      if (null != surrogate.content) {
+        str = getPlainText(surrogate.content);
       }
     }
   }

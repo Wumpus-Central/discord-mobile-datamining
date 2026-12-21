@@ -1,11 +1,11 @@
-// === Module 11094: ConjureNativeFieldHeading ===
+// === Module 11137: ConjureNativeFieldHeading ===
 
-// Module 11094 (ConjureNativeFieldHeading)
+// Module 11137 (ConjureNativeFieldHeading)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 11012 */;
+import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 11055 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

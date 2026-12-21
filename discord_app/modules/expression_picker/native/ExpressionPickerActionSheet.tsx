@@ -1,6 +1,6 @@
-// === Module 11376: ExpressionPickerActionSheet ===
+// === Module 11419: ExpressionPickerActionSheet ===
 
-// Module 11376 (ExpressionPickerActionSheet)
+// Module 11419 (ExpressionPickerActionSheet)
 import initialize from "initialize" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
@@ -11,15 +11,15 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import useKeyboardType from "useKeyboardType" /* 5895 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import KeyboardUtils from "KeyboardUtils" /* 11378 */;
-import PortalKeyboardFooterIOSDefault from "PortalKeyboardFooterIOS" /* 11379 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 11380 */;
+import KeyboardUtils from "KeyboardUtils" /* 11421 */;
+import PortalKeyboardFooterIOSDefault from "PortalKeyboardFooterIOS" /* 11422 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 11423 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 
 require = fn;
 let closure_5 = fn(7721).ACTION_SHEET_START_HEIGHT_RATIO;
-const STICKER_FORMATS = fn(11377).STICKER_FORMATS;
+const STICKER_FORMATS = fn(11420).STICKER_FORMATS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const size = fn(2);

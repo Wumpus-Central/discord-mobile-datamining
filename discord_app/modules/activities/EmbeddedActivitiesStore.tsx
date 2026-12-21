@@ -8,14 +8,14 @@ import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 522
 import getURLForApplicationDefault from "getURLForApplication" /* 5484 */;
 import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10014 */;
 import ContentClassificationReference from "ContentClassificationReference" /* 10015 */;
-import getPlatformDefault from "getPlatform" /* 11044 */;
+import getPlatformDefault from "getPlatform" /* 11087 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import UserStore from "UserStore" /* 1391 */;
 
-const isVoiceEmbeddedActivityDefault = combined(11072);
+const isVoiceEmbeddedActivityDefault = combined(11115);
 require = fn;
 function participantFromServer(userId) {
   return { userId: userId.user_id, sessionId: userId.session_id, nonce: userId.nonce };
@@ -225,7 +225,7 @@ function updateEmbeddedActivities(content_classification) {
                 const ComponentDispatch2 = application_id(1109).ComponentDispatch;
                 const obj8 = { location: _location, applicationId: application_id, isFirstActivityInChannel: 0 === arr2.length, isStart: tmp78, participants: mapped, embeddedActivity: obj7, inviterUserId };
                 ComponentDispatch2.dispatch(constants.OPEN_EMBEDDED_ACTIVITY, obj8);
-                application_id(11061);
+                application_id(11104);
                 if (true === renderInFramePool) {
                   let ACTIVITY_POPOUT_WINDOW = ActivityPanelModes.DISCONNECTED;
                   const _HermesInternal2 = HermesInternal;

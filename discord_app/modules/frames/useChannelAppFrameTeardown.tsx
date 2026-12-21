@@ -1,6 +1,6 @@
-// === Module 19784: useChannelAppFrameTeardown ===
+// === Module 19790: useChannelAppFrameTeardown ===
 
-// Module 19784 (useChannelAppFrameTeardown)
+// Module 19790 (useChannelAppFrameTeardown)
 import leaveFrame from "leaveFrame" /* 7923 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

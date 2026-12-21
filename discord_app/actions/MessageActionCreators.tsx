@@ -18,23 +18,23 @@ import MessageCacheStatsDefault from "MessageCacheStats" /* 9849 */;
 import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10581 */;
 import getInviteURLDefault from "getInviteURL" /* 10807 */;
 import createNonce from "createNonce" /* 10907 */;
-import createMessage from "createMessage" /* 11055 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15518 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15525 */;
+import createMessage from "createMessage" /* 11098 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15523 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15530 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6132 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6133 */;
 import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6136 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15515 */;
-import PendingReplyStore from "PendingReplyStore" /* 12111 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15520 */;
+import PendingReplyStore from "PendingReplyStore" /* 12154 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8511 */;
 import StickersStore from "StickersStore" /* 6226 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import EditMessageStore from "EditMessageStore" /* 12112 */;
+import EditMessageStore from "EditMessageStore" /* 12155 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import InviteStore from "InviteStore" /* 5926 */;
 import MessageStore from "MessageStore" /* 6235 */;
@@ -188,7 +188,7 @@ const SlowmodeType = fn(10063).SlowmodeType;
 const Constants = fn(1071);
 const AbortCodes = Constants.AbortCodes;
 ({ AnalyticEvents: closure_28, Endpoints: closure_29, Permissions, ChannelTypes: closure_30, LoggingInviteTypes: closure_31, SendTypes: closure_32, InviteStates: items, MessageFlags: closure_34, MAX_MESSAGES_FOR_JUMP: closure_35, MessageTypes: closure_36, AllowedMentionTypes: closure_37, HelpdeskArticles: closure_38, MarketingURLs: closure_39, MessageReferenceTypes: closure_40, LOCAL_BOT_ID: closure_41, NON_USER_BOT_DISCRIMINATOR: closure_42, MessageStates: closure_43, ActivityActionTypes: closure_44 } = Constants);
-const LinkType = fn(11856).LinkType;
+const LinkType = fn(11899).LinkType;
 const GuildTemplateStates = fn(6134).GuildTemplateStates;
 const MessageConstants = fn(5304);
 ({ FileUploadErrorTypes: closure_47, MessageSendLocation: closure_48 } = MessageConstants);
@@ -1092,7 +1092,7 @@ let obj17 = {
               } else {
                 dependencyMap = 1;
                 c4 = 1;
-                const obj6 = { value: tmp2(15524)(closure_0), done: false };
+                const obj6 = { value: tmp2(15529)(closure_0), done: false };
                 return obj6;
               }
             }
@@ -1121,7 +1121,7 @@ let obj17 = {
               const merged = Object.assign(closure_130_3);
               obj9.nonce = closure_129_1;
               closure_130_3 = obj9;
-              closure_129_2 = tmp2(11352).backgroundify(function _trySend() {
+              closure_129_2 = tmp2(11395).backgroundify(function _trySend() {
                 return closure_2_56._sendMessage(closure_1_0, closure_1_1, dependencyMap);
               }, undefined);
               if (null == closure_130_3.scheduledTimestamp) {
@@ -1147,7 +1147,7 @@ let obj17 = {
                 closure_129_2();
               }
               c4 = 3;
-              const obj3 = tmp2(11352);
+              const obj3 = tmp2(11395);
             }
           }
         } catch (tmp61) {
@@ -1773,16 +1773,16 @@ let obj17 = {
                       num4 = 0;
                     }
                     obj4.hasStickers = num4 > 0;
-                    let result = closure_0(15531).fireMessageSendSurvey(obj4);
-                    const obj15 = closure_0(15531);
+                    let result = closure_0(15536).fireMessageSendSurvey(obj4);
+                    const obj15 = closure_0(15536);
                   }
-                  id(15525).donateSentMessage(content, channelId);
+                  id(15530).donateSentMessage(content, channelId);
                   let obj5 = { sendAnalytics: null, poll: null };
                   let obj7 = { duration: tmp, queueSize: length };
                   obj5.sendAnalytics = obj7;
                   obj5.poll = poll;
                   obj17.receiveMessage(channelId, ok.body, true, obj5);
-                  const obj18 = id(15525);
+                  const obj18 = id(15530);
                   request = request.getRequest(id(11).cast(channelId));
                   if (null != request) {
                     ({ guildId, userId, applicationStatus } = request);
@@ -2062,7 +2062,7 @@ let obj17 = {
                           let someResult = overrideProperties.state === constants.LOADED;
                           if (someResult) {
                             const attachments = overrideProperties.message.attachments;
-                            someResult = attachments.some(/* F149052 */ function() { ... });
+                            someResult = attachments.some(/* F149104 */ function() { ... });
                           }
                           const obj5 = {};
                           const obj = id(length[38]);

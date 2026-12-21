@@ -1,6 +1,6 @@
-// === Module 16186: UserProfileContent ===
+// === Module 16191: UserProfileContent ===
 
-// Module 16186 (UserProfileContent)
+// Module 16191 (UserProfileContent)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -11,24 +11,24 @@ import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 80
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8958 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 9991 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13900 */;
-import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13908 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15078 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 16121 */;
-import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16177 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 16180 */;
-import WishlistUtils from "WishlistUtils" /* 16187 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16211 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16244 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16257 */;
-import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16260 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16261 */;
-import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16264 */;
-import UserProfileConnections from "UserProfileConnections" /* 16265 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16270 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16276 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16285 */;
-import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16294 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13945 */;
+import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13953 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15123 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 16126 */;
+import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16182 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 16185 */;
+import WishlistUtils from "WishlistUtils" /* 16192 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16216 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16249 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16262 */;
+import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16265 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16266 */;
+import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16269 */;
+import UserProfileConnections from "UserProfileConnections" /* 16270 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16275 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16281 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16290 */;
+import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16299 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
@@ -69,7 +69,7 @@ function CustomStatusBubble(guildId) {
   const items2 = [channelId, guildId, user];
   let tmp7 = null;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15064, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15109, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
   }, items2);
   if (null == customStatusActivity) {
     tmp7 = null;
@@ -130,7 +130,7 @@ function RemoveGameFriendIconButton(user) {
   const channelId = user.channelId;
   items = [channelId, guildId, user];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16189, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16194, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
   }, items);
   const obj = { size: "sm", variant: "secondary-overlay", icon: closure_19(user(channelId[33]).UserPlatformIcon, { size: "sm", color: "white" }), accessibilityLabel: null, onPress: null };
   const intl = user(channelId[30]).intl;
@@ -276,7 +276,7 @@ function EditSection(initialTab) {
   const obj3 = { style: tmp3.primaryButtons, maxWidth: ACTION_SHEET_MAX_WIDTH, primaryButton: null, secondaryButton: null };
   const obj2 = guildId(504);
   const obj4 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
-  const tmp7 = trackUserProfileAction(16119);
+  const tmp7 = trackUserProfileAction(16124);
   obj4.icon = closure_19(guildId(10130).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
   if (null != stateFromStores) {
     const intl2 = tmp4(1114).intl;

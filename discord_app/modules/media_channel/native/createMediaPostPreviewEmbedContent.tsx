@@ -1,6 +1,6 @@
-// === Module 15210: createMediaPostPreviewEmbedContent ===
+// === Module 15255: createMediaPostPreviewEmbedContent ===
 
-// Module 15210 (createMediaPostPreviewEmbedContent)
+// Module 15255 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import LinkUtils from "LinkUtils" /* 5872 */;
@@ -12,7 +12,7 @@ import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8544 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8546 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8745 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12107 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12150 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5830 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -92,7 +92,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
             if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
               const obj5 = {};
               const merged = Object.assign(mediaPostEmbedCommonData);
-              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15211)).uri;
+              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15256)).uri;
               obj5.footer = formatToPartsResult;
               obj5.ctaButtonColor = tmp11;
               return obj5;

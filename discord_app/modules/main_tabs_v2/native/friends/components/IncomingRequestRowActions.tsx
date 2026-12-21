@@ -1,10 +1,10 @@
-// === Module 19954: IncomingRequestRowActions ===
+// === Module 19960: IncomingRequestRowActions ===
 
-// Module 19954 (IncomingRequestRowActions)
+// Module 19960 (IncomingRequestRowActions)
 import _modDef1661 from "module_1661" /* 1661 */;
-import _modDef15171 from "module_15171" /* 15171 */;
-import _modDef17315 from "module_17315" /* 17315 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18655 */;
+import _modDef15216 from "module_15216" /* 15216 */;
+import _modDef17320 from "module_17320" /* 17320 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18660 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -248,9 +248,9 @@ export function IncomingRequestRowActions(user) {
   const tmp2Result6 = require("module_1661");
   const tmp39 = c6;
   const tmp40 = c4;
-  const items13 = [c5(require("IconButton").IconButton, { size: "sm", variant: "tertiary", icon: _modDef17315, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 }), ];
-  const obj9 = { size: "sm", variant: "tertiary", icon: _modDef17315, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 };
-  items13[1] = c5(require("IconButton").IconButton, { size: "sm", variant: "active", icon: _modDef15171, onPress: callback, accessibilityLabel: acceptRequestAccessibilityLabel, maxFontSizeMultiplier: 2 });
+  const items13 = [c5(require("IconButton").IconButton, { size: "sm", variant: "tertiary", icon: _modDef17320, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 }), ];
+  const obj9 = { size: "sm", variant: "tertiary", icon: _modDef17320, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 };
+  items13[1] = c5(require("IconButton").IconButton, { size: "sm", variant: "active", icon: _modDef15216, onPress: callback, accessibilityLabel: acceptRequestAccessibilityLabel, maxFontSizeMultiplier: 2 });
   obj8.children = items13;
   obj7.children = c6(require("Stack/Stack").Stack, obj8);
   const items14 = [c5(_modDef1661.View, obj7), ];
@@ -273,7 +273,7 @@ export function IncomingRequestRowActions(user) {
   if (animate) {
     tmp45 = animatedStyle3;
   }
-  const obj10 = { size: "sm", variant: "active", icon: _modDef15171, onPress: callback, accessibilityLabel: acceptRequestAccessibilityLabel, maxFontSizeMultiplier: 2 };
+  const obj10 = { size: "sm", variant: "active", icon: _modDef15216, onPress: callback, accessibilityLabel: acceptRequestAccessibilityLabel, maxFontSizeMultiplier: 2 };
   obj13.children = c5(_modDef1661.View, {
     style: tmp45,
     onLayout: function handleWaveLayout(nativeEvent) {

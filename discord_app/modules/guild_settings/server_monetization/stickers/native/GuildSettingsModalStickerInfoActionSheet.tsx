@@ -1,7 +1,7 @@
-// === Module 20870: GuildSettingsModalStickerInfoActionSheet ===
+// === Module 20876: GuildSettingsModalStickerInfoActionSheet ===
 
-// Module 20870 (GuildSettingsModalStickerInfoActionSheet)
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20862 */;
+// Module 20876 (GuildSettingsModalStickerInfoActionSheet)
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20868 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

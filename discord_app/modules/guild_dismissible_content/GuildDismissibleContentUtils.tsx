@@ -1,6 +1,6 @@
-// === Module 13770: GuildDismissibleContentUtils ===
+// === Module 13815: GuildDismissibleContentUtils ===
 
-// Module 13770 (GuildDismissibleContentUtils)
+// Module 13815 (GuildDismissibleContentUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5134 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

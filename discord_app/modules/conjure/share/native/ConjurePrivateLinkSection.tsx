@@ -1,6 +1,6 @@
-// === Module 12700: ConjurePrivateLinkSection ===
+// === Module 12747: ConjurePrivateLinkSection ===
 
-// Module 12700 (ConjurePrivateLinkSection)
+// Module 12747 (ConjurePrivateLinkSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
@@ -11,7 +11,7 @@ import AlertModal from "AlertModal" /* 5753 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import showShareActionSheet from "showShareActionSheet" /* 9090 */;
-import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 12697 */;
+import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 12744 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -135,13 +135,13 @@ export default function ConjurePrivateLinkSection(isOwner) {
             const obj6 = { text: null, icon: null };
             const intl2 = tmp4(1114).intl;
             obj6.text = intl2.string(v1(4434).HzpEcv);
-            obj6.icon = tmp4(12701).RefreshIcon;
+            obj6.icon = tmp4(12722).RefreshIcon;
             open("CONJURE_PRIVATE_LINK_RESET", obj6);
           } else {
             const obj = { text: null, icon: null, iconColor: "icon-feedback-critical" };
             const intl = tmp4(1114).intl;
             obj.text = intl.string(v1(4434).NAlaya);
-            obj.icon = tmp4(12701).RefreshIcon;
+            obj.icon = tmp4(12722).RefreshIcon;
             open("CONJURE_PRIVATE_LINK_RESET", obj);
           }
           dependencyMap = 3;
@@ -162,14 +162,14 @@ export default function ConjurePrivateLinkSection(isOwner) {
     obj2.title = intl.string(_modDef4434.eMlOXz);
     const prop = conjureShareLinkMaxAges.CONJURE_SHARE_LINK_MAX_AGES;
     obj2.options = prop.map((value) => {
-      const obj = { value, label: readyLink(12697).conjureShareLinkMaxAgeLabel(value) };
+      const obj = { value, label: readyLink(12744).conjureShareLinkMaxAgeLabel(value) };
       return obj;
     });
     obj2.value = maxAge;
     obj2.onChange = function onChange(arg0) {
       return dependencyMap(arg0);
     };
-    obj.openLazy(asyncRequireImpl(12703, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
+    obj.openLazy(asyncRequireImpl(12748, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
   }, items2);
   const items4 = [readyLink];
   const callback3 = revokeLinks.useCallback(() => {

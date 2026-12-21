@@ -1,6 +1,6 @@
-// === Module 21022: GuildSettingsModalInstantInvites ===
+// === Module 21028: GuildSettingsModalInstantInvites ===
 
-// Module 21022 (GuildSettingsModalInstantInvites)
+// Module 21028 (GuildSettingsModalInstantInvites)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,10 +13,10 @@ import TableRowIcon from "TableRowIcon" /* 6936 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8611 */;
 import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8613 */;
 import InstantInvite from "InstantInvite" /* 10791 */;
-import _modDef15483 from "module_15483" /* 15483 */;
+import _modDef15488 from "module_15488" /* 15488 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11202 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11245 */;
 import InviteRecord from "InviteRecord" /* 8064 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -149,7 +149,7 @@ function GuildSettingsModalInstantInvites(invites) {
       try {
         const obj = { source: GuildAntiRaidTypes.GuildIncidentActionSources.MESSAGE, alertType: GuildAntiRaidUtils.getIncidentAlertType(stateFromStores) };
         const obj4 = { guild, analyticsData: obj };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12819, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12864, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp17) {
         tmp2(false);

@@ -1,6 +1,6 @@
-// === Module 12918: GiftIcon ===
+// === Module 12963: GiftIcon ===
 
-// Module 12918 (GiftIcon)
+// Module 12963 (GiftIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
 import _mod8727 from "module_8727" /* 8727 */;

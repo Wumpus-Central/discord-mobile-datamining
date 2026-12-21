@@ -1,6 +1,6 @@
-// === Module 11080: ActivitiesActionCreators ===
+// === Module 11123: ActivitiesActionCreators ===
 
-// Module 11080 (ActivitiesActionCreators)
+// Module 11123 (ActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import ActivityTypes from "ActivityTypes" /* 5689 */;

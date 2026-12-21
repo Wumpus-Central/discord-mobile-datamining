@@ -1,11 +1,11 @@
-// === Module 17920: LanguageSetting ===
+// === Module 17925: LanguageSetting ===
 
-// Module 17920 (LanguageSetting)
+// Module 17925 (LanguageSetting)
 import util from "util" /* 1114 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 
 require = fn;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

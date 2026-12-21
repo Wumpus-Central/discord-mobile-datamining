@@ -1,6 +1,6 @@
-// === Module 13231: useCanDM ===
+// === Module 13276: useCanDM ===
 
-// Module 13231 (useCanDM)
+// Module 13276 (useCanDM)
 import UserSettings from "UserSettings" /* 5127 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
 import LurkingStore from "LurkingStore" /* 5232 */;

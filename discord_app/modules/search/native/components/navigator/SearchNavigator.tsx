@@ -1,16 +1,16 @@
-// === Module 20071: SearchNavigator ===
+// === Module 20077: SearchNavigator ===
 
-// Module 20071 (SearchNavigator)
+// Module 20077 (SearchNavigator)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import TrackingDefault from "Tracking" /* 12248 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12325 */;
-import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12328 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20066 */;
+import TrackingDefault from "Tracking" /* 12291 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12368 */;
+import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12371 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20072 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 let closure_4 = fn(9187).SearchEntrypointAnalyticsLocations;
-const SearchNavigatorScreens = fn(19808).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(19814).SearchNavigatorScreens;
 const SearchTypes = fn(1071).SearchTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -46,7 +46,7 @@ export default noop.memo(function SearchNavigator(route) {
       name: SearchNavigatorScreens.SEARCH_TABS,
       options: { headerShown: false, fullScreenGestureEnabled: true },
       getComponent() {
-        return searchContext(20072).default;
+        return searchContext(20078).default;
       }
     }),
     closure_7(closure_9.Screen, {
@@ -65,7 +65,7 @@ export default noop.memo(function SearchNavigator(route) {
         return obj;
       },
       getComponent() {
-        return searchContext(20067).default;
+        return searchContext(20073).default;
       }
     }),
 
@@ -75,7 +75,7 @@ export default noop.memo(function SearchNavigator(route) {
     name: SearchNavigatorScreens.SEARCH_TABS,
     options: { headerShown: false, fullScreenGestureEnabled: true },
     getComponent() {
-      return searchContext(20072).default;
+      return searchContext(20078).default;
     }
   };
   const obj6 = {
@@ -94,12 +94,12 @@ export default noop.memo(function SearchNavigator(route) {
       return obj;
     },
     getComponent() {
-      return searchContext(20067).default;
+      return searchContext(20073).default;
     }
   };
   const tmp3 = AppFrameContainerDefault;
   items1[2] = closure_7(closure_9.Screen, {
-    name: searchContext(12327).ConversationNavigatorScreens.FOCUS,
+    name: searchContext(12370).ConversationNavigatorScreens.FOCUS,
     options(arg0) {
       ({ route, navigation } = arg0);
       const obj = ConversationNavigatorHeader;
@@ -110,7 +110,7 @@ export default noop.memo(function SearchNavigator(route) {
       return obj.conversationNavigatorFocusHeaderOptions(route, navigation, { shouldHandleSafeArea });
     },
     getComponent() {
-      return searchContext(12340).default;
+      return searchContext(12383).default;
     }
   });
   obj3.children = items1;

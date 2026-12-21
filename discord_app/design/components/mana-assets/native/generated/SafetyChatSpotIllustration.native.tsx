@@ -1,10 +1,10 @@
-// === Module 18246: SafetyChatSpotIllustration ===
+// === Module 18251: SafetyChatSpotIllustration ===
 
-// Module 18246 (SafetyChatSpotIllustration)
+// Module 18251 (SafetyChatSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef18247 from "module_18247" /* 18247 */;
-import _modDef18248 from "module_18248" /* 18248 */;
-import _modDef18249 from "module_18249" /* 18249 */;
+import _modDef18252 from "module_18252" /* 18252 */;
+import _modDef18253 from "module_18253" /* 18253 */;
+import _modDef18254 from "module_18254" /* 18254 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class SafetyChatSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18247 }, 3: null };
-let obj2 = { uri: _modDef18247 };
-obj[2] = { uri: _modDef18248 };
-const obj3 = { uri: _modDef18248 };
-obj[3] = { uri: _modDef18249 };
+let obj = { 1: null, 2: { uri: _modDef18252 }, 3: null };
+let obj2 = { uri: _modDef18252 };
+obj[2] = { uri: _modDef18253 };
+const obj3 = { uri: _modDef18253 };
+obj[3] = { uri: _modDef18254 };
 SafetyChatSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SafetyChatSpotIllustration.native.tsx");

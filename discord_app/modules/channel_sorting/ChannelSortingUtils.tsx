@@ -1,8 +1,8 @@
-// === Module 14139: ChannelSortingUtils ===
+// === Module 14184: ChannelSortingUtils ===
 
-// Module 14139 (ChannelSortingUtils)
+// Module 14184 (ChannelSortingUtils)
 import getFlattedChannelListDefault from "getFlattedChannelList" /* 7681 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13675 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13720 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

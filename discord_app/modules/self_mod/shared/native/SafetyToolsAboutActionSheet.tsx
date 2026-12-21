@@ -1,17 +1,17 @@
-// === Module 12058: SafetyToolsAboutActionSheet ===
+// === Module 12101: SafetyToolsAboutActionSheet ===
 
-// Module 12058 (SafetyToolsAboutActionSheet)
+// Module 12101 (SafetyToolsAboutActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12010 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12011 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12053 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12054 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(11997).getSafetyToolsActionSheetKey;
+let closure_6 = fn(12040).getSafetyToolsActionSheetKey;
 let HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

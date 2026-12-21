@@ -1,6 +1,6 @@
-// === Module 14504: useParticipantTileTapGesture ===
+// === Module 14549: useParticipantTileTapGesture ===
 
-// Module 14504 (useParticipantTileTapGesture)
+// Module 14549 (useParticipantTileTapGesture)
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import size from "module_2" /* 2 */;
 

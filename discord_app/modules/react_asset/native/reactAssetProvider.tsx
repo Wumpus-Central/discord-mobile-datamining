@@ -1,9 +1,9 @@
-// === Module 21343: reactAssetProvider ===
+// === Module 21349: reactAssetProvider ===
 
-// Module 21343 (reactAssetProvider)
+// Module 21349 (reactAssetProvider)
 import _mod17 from "module_17" /* 17 */;
-import NativeReactAssetModuleDefault from "NativeReactAssetModule" /* 21344 */;
-import native_required_assets from "native_required_assets" /* 21345 */;
+import NativeReactAssetModuleDefault from "NativeReactAssetModule" /* 21350 */;
+import native_required_assets from "native_required_assets" /* 21351 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/react_asset/native/reactAsset
 export default function reactAssetProvider() {
   return new Promise((arg0) => {
     closure_0 = arg0;
-    closure_1(21344).keysRequest((arr) => {
+    closure_1(21350).keysRequest((arr) => {
       const NATIVE_REQUIRED_ASSETS = native_required_assets.NATIVE_REQUIRED_ASSETS;
       const mapped = arr.map((item) => {
         let str = "";

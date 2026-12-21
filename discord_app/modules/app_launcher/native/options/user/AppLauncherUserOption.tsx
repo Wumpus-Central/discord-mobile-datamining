@@ -1,14 +1,14 @@
-// === Module 13485: AppLauncherUserOption ===
+// === Module 13530: AppLauncherUserOption ===
 
-// Module 13485 (AppLauncherUserOption)
+// Module 13530 (AppLauncherUserOption)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13477 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13480 */;
-import UsernameTextDefault from "UsernameText" /* 13483 */;
-import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13486 */;
+import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13522 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13525 */;
+import UsernameTextDefault from "UsernameText" /* 13528 */;
+import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13531 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -67,7 +67,7 @@ export default function AppLauncherUserOption(option) {
     }
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequireImpl(13486, dependencyMap.paths), AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, {
+    obj2.openLazy(asyncRequireImpl(13531, dependencyMap.paths), AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, {
       option,
       channel,
       onUserPress(user) {

@@ -1,6 +1,6 @@
-// === Module 13474: components/BottomSheetTextInput ===
+// === Module 13519: components/BottomSheetTextInput ===
 
-// Module 13474 (components/BottomSheetTextInput)
+// Module 13519 (components/BottomSheetTextInput)
 import BottomSheetTextInput from "BottomSheetTextInput" /* 9316 */;
 import size from "module_2" /* 2 */;
 

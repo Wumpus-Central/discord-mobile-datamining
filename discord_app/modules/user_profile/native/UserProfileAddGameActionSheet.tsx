@@ -1,6 +1,6 @@
-// === Module 15227: UserProfileAddGameActionSheet ===
+// === Module 15272: UserProfileAddGameActionSheet ===
 
-// Module 15227 (UserProfileAddGameActionSheet)
+// Module 15272 (UserProfileAddGameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
@@ -14,8 +14,8 @@ import UnknownGameIcon from "UnknownGameIcon" /* 8290 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
 import _mod9763 from "module_9763" /* 9763 */;
 import WidgetUtils from "WidgetUtils" /* 10914 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13638 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15226 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13683 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15271 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

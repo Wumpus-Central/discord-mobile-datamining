@@ -1,6 +1,6 @@
-// === Module 20552: BlockedDomainManager ===
+// === Module 20558: BlockedDomainManager ===
 
-// Module 20552 (BlockedDomainManager)
+// Module 20558 (BlockedDomainManager)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import js_shim_shim from "js_shim/shim" /* 1368 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

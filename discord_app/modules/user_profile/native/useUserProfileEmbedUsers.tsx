@@ -1,9 +1,9 @@
-// === Module 12156: useUserProfileEmbedUsers ===
+// === Module 12199: useUserProfileEmbedUsers ===
 
-// Module 12156 (useUserProfileEmbedUsers)
+// Module 12199 (useUserProfileEmbedUsers)
 import NativeChatCapabilities from "NativeChatCapabilities" /* 8752 */;
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12157 */;
-import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12166 */;
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12200 */;
+import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12209 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;

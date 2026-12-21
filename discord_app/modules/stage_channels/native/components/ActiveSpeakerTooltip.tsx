@@ -1,15 +1,15 @@
-// === Module 14814: ActiveSpeakerTooltip ===
+// === Module 14859: ActiveSpeakerTooltip ===
 
-// Module 14814 (ActiveSpeakerTooltip)
+// Module 14859 (ActiveSpeakerTooltip)
 import nativeDefault from "native" /* 575 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12306 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12349 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 
 const require = fn;
 const View = fn(17).View;
-const StageChannelListStore = fn(14783);
+const StageChannelListStore = fn(14828);
 ({ useActiveSpeakerPillScrollHandler: closure_6, useActiveSpeakerPillState: metroImportDefault } = StageChannelListStore);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

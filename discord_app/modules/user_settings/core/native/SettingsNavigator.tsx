@@ -1,17 +1,17 @@
-// === Module 20113: SettingsNavigator ===
+// === Module 20119: SettingsNavigator ===
 
-// Module 20113 (SettingsNavigator)
+// Module 20119 (SettingsNavigator)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17065 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 20114 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17070 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 20120 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17063 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17068 */;
 
 require = fn;
 function SettingHeaderBadge(badge) {

@@ -1,16 +1,16 @@
-// === Module 16794: AuthCommandsFactory ===
+// === Module 16799: AuthCommandsFactory ===
 
-// Module 16794 (AuthCommandsFactory)
+// Module 16799 (AuthCommandsFactory)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16743 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16748 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 import UserStore from "UserStore" /* 1391 */;
-import LeakyBucket from "LeakyBucket" /* 14588 */;
+import LeakyBucket from "LeakyBucket" /* 14633 */;
 
 const require = globalThis.__r;
 
@@ -817,7 +817,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             const tmp36 = new closure_1(7861)(obj3, "Already authing");
             throw tmp36;
           } else {
-            let result = socket(16743).validateSocketFrameVisible(socket);
+            let result = socket(16748).validateSocketFrameVisible(socket);
             socket.authorization.authing = true;
             if ("token" === args.response_type) {
               socket.authorization.authing = false;
@@ -904,7 +904,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               }
               scope = args.scope;
             }
-            let obj = socket(16743);
+            let obj = socket(16748);
           }
         }
       }

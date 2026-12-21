@@ -1,6 +1,6 @@
-// === Module 15025: MediaMessagePreview ===
+// === Module 15070: MediaMessagePreview ===
 
-// Module 15025 (MediaMessagePreview)
+// Module 15070 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,10 +10,10 @@ import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import RowGeneratorDefault from "RowGenerator" /* 8488 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8529 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8770 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11803 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12277 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12344 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15027 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11846 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12320 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12387 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15072 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8351 */;

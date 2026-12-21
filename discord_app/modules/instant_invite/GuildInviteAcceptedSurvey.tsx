@@ -1,6 +1,6 @@
-// === Module 15380: GuildInviteAcceptedSurvey ===
+// === Module 15385: GuildInviteAcceptedSurvey ===
 
-// Module 15380 (GuildInviteAcceptedSurvey)
+// Module 15385 (GuildInviteAcceptedSurvey)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import UserStore from "UserStore" /* 1391 */;

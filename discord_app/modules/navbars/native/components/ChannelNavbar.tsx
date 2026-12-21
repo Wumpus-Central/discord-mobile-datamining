@@ -1,6 +1,6 @@
-// === Module 14099: ChannelNavbar ===
+// === Module 14144: ChannelNavbar ===
 
-// Module 14099 (ChannelNavbar)
+// Module 14144 (ChannelNavbar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -420,7 +420,7 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12877), obj), ];
+      const children1 = [closure_16(closure_1(12922), obj), ];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
@@ -440,8 +440,8 @@ export function ChannelButtons(buttons) {
           }
           return tmp2;
         };
-        tmp3Result = closure_16(closure_1(11744), obj2);
-        const tmp4Result = closure_1(11744);
+        tmp3Result = closure_16(closure_1(11787), obj2);
+        const tmp4Result = closure_1(11787);
       }
       children1[1] = tmp3Result;
       return closure_17(closure_4, { children: children1 }, index);

@@ -1,6 +1,6 @@
-// === Module 18898: WaterwheelsDiscoverCard ===
+// === Module 18903: WaterwheelsDiscoverCard ===
 
-// Module 18898 (WaterwheelsDiscoverCard)
+// Module 18903 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -18,9 +18,9 @@ import _mod7694 from "module_7694" /* 7694 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9471 */;
 import ServerIcon from "ServerIcon" /* 10880 */;
-import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18900 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18902 */;
-import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18903 */;
+import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18905 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18907 */;
+import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18908 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
@@ -371,7 +371,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return dependencyMap(entry, arg0);
         }
     };
-    return closure_12(onAction(18904), obj2);
+    return closure_12(onAction(18909), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_12(ServerRowCard, obj3);
@@ -392,7 +392,7 @@ function WaterwheelsDiscoverCardContent(entry) {
               return onConnectionOpen(entry, provider);
             }
       };
-      obj4.children = closure_12(onAction(18906), obj5);
+      obj4.children = closure_12(onAction(18911), obj5);
       return closure_12(closure_7, obj4);
     } else {
       const obj = { style: tmp.row, children: null };
@@ -404,7 +404,7 @@ function WaterwheelsDiscoverCardContent(entry) {
               return callback(arg0, "button");
             }
       };
-      obj.children = closure_12(onAction(18909), obj6);
+      obj.children = closure_12(onAction(18914), obj6);
       return closure_12(closure_7, obj);
     }
   } else if ("carousel" === type) {
@@ -414,7 +414,7 @@ function WaterwheelsDiscoverCardContent(entry) {
 get_ActivityIndicator = fn(17);
 const PixelRatio = get_ActivityIndicator.PixelRatio;
 ({ Platform, Pressable: closure_6, StyleSheet, View: metroImportDefault } = get_ActivityIndicator);
-const MAX_ART_REQUEST_WIDTH = fn(18899).MAX_ART_REQUEST_WIDTH;
+const MAX_ART_REQUEST_WIDTH = fn(18904).MAX_ART_REQUEST_WIDTH;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -481,6 +481,6 @@ export default function WaterwheelsDiscoverCard(entry) {
   obj.resetKeys = items;
   const merged = Object.assign(entry);
   obj.children = closure_12(WaterwheelsDiscoverCardContent, {});
-  return closure_12(require("module_12454").ErrorBoundary, obj);
+  return closure_12(require("module_12497").ErrorBoundary, obj);
 };
 export { ServerActionButton };

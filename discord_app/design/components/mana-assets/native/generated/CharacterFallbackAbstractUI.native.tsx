@@ -1,10 +1,10 @@
-// === Module 12518: CharacterFallbackAbstractUI ===
+// === Module 12561: CharacterFallbackAbstractUI ===
 
-// Module 12518 (CharacterFallbackAbstractUI)
+// Module 12561 (CharacterFallbackAbstractUI)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef12519 from "module_12519" /* 12519 */;
-import _modDef12520 from "module_12520" /* 12520 */;
-import _modDef12521 from "module_12521" /* 12521 */;
+import _modDef12562 from "module_12562" /* 12562 */;
+import _modDef12563 from "module_12563" /* 12563 */;
+import _modDef12564 from "module_12564" /* 12564 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class CharacterFallbackAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12519 }, 3: null };
-let obj2 = { uri: _modDef12519 };
-obj[2] = { uri: _modDef12520 };
-const obj3 = { uri: _modDef12520 };
-obj[3] = { uri: _modDef12521 };
+let obj = { 1: null, 2: { uri: _modDef12562 }, 3: null };
+let obj2 = { uri: _modDef12562 };
+obj[2] = { uri: _modDef12563 };
+const obj3 = { uri: _modDef12563 };
+obj[3] = { uri: _modDef12564 };
 CharacterFallbackAbstractUI.asset = { kind: "illustration", width: 144, height: 144 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CharacterFallbackAbstractUI.native.tsx");

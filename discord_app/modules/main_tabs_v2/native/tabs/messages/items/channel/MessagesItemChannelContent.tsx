@@ -1,6 +1,6 @@
-// === Module 18647: MessagesItemChannelContent ===
+// === Module 18652: MessagesItemChannelContent ===
 
-// Module 18647 (MessagesItemChannelContent)
+// Module 18652 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -13,12 +13,12 @@ import BotTagDefault from "BotTag" /* 9378 */;
 import GuildTagDefault from "GuildTag" /* 9459 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10550 */;
 import ActivityStatusDefault from "ActivityStatus" /* 10711 */;
-import _modDef11178 from "module_11178" /* 11178 */;
-import _modDef11271 from "module_11271" /* 11271 */;
-import _modDef12030 from "module_12030" /* 12030 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17812 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18649 */;
-import MessagesItemChannelWaveDefault from "MessagesItemChannelWave" /* 18651 */;
+import _modDef11221 from "module_11221" /* 11221 */;
+import _modDef11314 from "module_11314" /* 11314 */;
+import _modDef12073 from "module_12073" /* 12073 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17817 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18654 */;
+import MessagesItemChannelWaveDefault from "MessagesItemChannelWave" /* 18656 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5478 */;
 
@@ -27,7 +27,7 @@ function MessagesItemChannelContentIcon(selected) {
   ({ muted, favorite, ignored, blocked } = selected);
   const tmp = closure_11(selected.selected);
   if (blocked) {
-    const obj2 = { source: _modDef12030, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj2 = { source: _modDef12073, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     items = [, ];
     ({ channelIcon: arr4[0], channelMutedIcon: arr4[1] } = tmp);
     obj2.style = items;
@@ -39,7 +39,7 @@ function MessagesItemChannelContentIcon(selected) {
     obj3.style = items1;
     tmp2 = timestampProducer(native.Icon, obj3);
   } else if (muted) {
-    const obj4 = { source: _modDef11271, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj4 = { source: _modDef11314, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     const items2 = [, ];
     ({ channelIcon: arr2[0], channelMutedIcon: arr2[1] } = tmp);
     obj4.style = items2;
@@ -47,7 +47,7 @@ function MessagesItemChannelContentIcon(selected) {
   } else {
     tmp2 = null;
     if (favorite) {
-      const obj = { source: _modDef11178, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+      const obj = { source: _modDef11221, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
       const items3 = [, ];
       ({ channelIcon: arr[0], channelFavoriteIcon: arr[1] } = tmp);
       obj.style = items3;
@@ -139,7 +139,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
     tmp12 = !isChangelogChannelDefault(channel.id);
   }
   const tmpResult = channel(504);
-  const tmpResult3 = channel(18648);
+  const tmpResult3 = channel(18653);
   let id = stateFromStores;
   if (stateFromStores == null) {
     id = channel.id;
@@ -252,7 +252,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
       obj19.color = str7;
       obj19.layout = tmp(9189).ChannelListLayoutTypes.COZY_DRAWER_SMOL;
       obj19.muted = muted;
-      let tmp20Result7 = closure_6(tmp(11240).ChannelRowPreview, obj19);
+      let tmp20Result7 = closure_6(tmp(11283).ChannelRowPreview, obj19);
     } else if (channel.isDM()) {
       const obj20 = { textStyle: tmp9.channelText, userId: channel.getRecipientId(), guildId: null };
       let guild_id;

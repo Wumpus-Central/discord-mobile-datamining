@@ -1,6 +1,6 @@
-// === Module 19500: useConjureCopyBarState ===
+// === Module 19506: useConjureCopyBarState ===
 
-// Module 19500 (useConjureCopyBarState)
+// Module 19506 (useConjureCopyBarState)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 17281: useFamilyCenterActivities ===
+// === Module 17286: useFamilyCenterActivities ===
 
-// Module 17281 (useFamilyCenterActivities)
+// Module 17286 (useFamilyCenterActivities)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
 

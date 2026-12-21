@@ -1,9 +1,9 @@
-// === Module 19530: ConjureNativeStatusLine ===
+// === Module 19536: ConjureNativeStatusLine ===
 
-// Module 19530 (ConjureNativeStatusLine)
+// Module 19536 (ConjureNativeStatusLine)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import MagicWandIcon from "MagicWandIcon" /* 10984 */;
+import MagicWandIcon from "MagicWandIcon" /* 11027 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

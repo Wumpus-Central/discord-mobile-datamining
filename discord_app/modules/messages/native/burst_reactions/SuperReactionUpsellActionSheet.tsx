@@ -1,6 +1,6 @@
-// === Module 11805: SuperReactionUpsellActionSheet ===
+// === Module 11848: SuperReactionUpsellActionSheet ===
 
-// Module 11805 (SuperReactionUpsellActionSheet)
+// Module 11848 (SuperReactionUpsellActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import _mod5268 from "module_5268" /* 5268 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import SuperReactionLocalImageAnimationDefault from "SuperReactionLocalImageAnimation" /* 11813 */;
+import SuperReactionLocalImageAnimationDefault from "SuperReactionLocalImageAnimation" /* 11856 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -20,7 +20,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticsPages = fn(1071).AnalyticsPages;
 const jsx = fn(21).jsx;
 const dismissibleContent = fn(5135).DismissibleContent.SUPER_REACTIONS_COACHMARK_MOBILE;
-let items = [fn(11806), fn(11807), fn(11808), fn(11809), fn(11807), fn(11810), fn(11811), fn(11812)];
+let items = [fn(11849), fn(11850), fn(11851), fn(11852), fn(11850), fn(11853), fn(11854), fn(11855)];
 const createStyles = fn(5299);
 let obj2 = { fill: null, nitroIcon: null, description: null };
 let obj3 = {};

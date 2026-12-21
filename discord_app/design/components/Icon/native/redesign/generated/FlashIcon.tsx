@@ -1,9 +1,9 @@
-// === Module 16138: FlashIcon ===
+// === Module 16143: FlashIcon ===
 
-// Module 16138 (FlashIcon)
+// Module 16143 (FlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod16139 from "module_16139" /* 16139 */;
+import _mod16144 from "module_16144" /* 16144 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16139, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod16144, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

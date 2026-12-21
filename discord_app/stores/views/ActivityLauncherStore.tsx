@@ -1,6 +1,6 @@
-// === Module 12142: ActivityLauncherStore ===
+// === Module 12185: ActivityLauncherStore ===
 
-// Module 12142 (ActivityLauncherStore)
+// Module 12185 (ActivityLauncherStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LocalActivityStore from "LocalActivityStore" /* 7873 */;

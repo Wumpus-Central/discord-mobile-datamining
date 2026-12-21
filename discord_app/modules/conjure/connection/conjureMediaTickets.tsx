@@ -1,6 +1,6 @@
-// === Module 11009: conjureMediaTickets ===
+// === Module 11052: conjureMediaTickets ===
 
-// Module 11009 (conjureMediaTickets)
+// Module 11052 (conjureMediaTickets)
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
 import size from "module_2" /* 2 */;
 

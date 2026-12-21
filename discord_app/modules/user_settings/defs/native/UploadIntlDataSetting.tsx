@@ -1,6 +1,6 @@
-// === Module 18047: UploadIntlDataSetting ===
+// === Module 18052: UploadIntlDataSetting ===
 
-// Module 18047 (UploadIntlDataSetting)
+// Module 18052 (UploadIntlDataSetting)
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
 import _mod1153 from "module_1153" /* 1153 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -253,13 +253,13 @@ const Constants = fn(1071);
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let closure_9 = module_560.create(() => ({ isDisabled: false, isUploading: false }));
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "Upload i18n data";
   },
   parent: null,
-  IconComponent: fn(12755).FileUpIcon,
+  IconComponent: fn(12800).FileUpIcon,
   onPress: function handleUploadIntlDataSettingPress() {
     const self = this;
     const apply = closure_11.apply;
@@ -270,7 +270,7 @@ const pressable = SettingBuilders.createPressable({
     }
     return applyArgumentsResult;
   },
-  usePredicate: fn(14260).useStaffOrDeveloperSettingPredicate,
+  usePredicate: fn(14305).useStaffOrDeveloperSettingPredicate,
   useTrailing: function useUploadIntlDataTrailing() {
     let tmp = null;
     if (closure_9().isUploading) {

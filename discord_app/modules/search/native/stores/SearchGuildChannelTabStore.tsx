@@ -1,6 +1,6 @@
-// === Module 12259: SearchGuildChannelTabStore ===
+// === Module 12302: SearchGuildChannelTabStore ===
 
-// Module 12259 (SearchGuildChannelTabStore)
+// Module 12302 (SearchGuildChannelTabStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;

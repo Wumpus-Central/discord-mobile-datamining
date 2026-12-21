@@ -1,14 +1,14 @@
-// === Module 18839: ChannelInfo ===
+// === Module 18844: ChannelInfo ===
 
-// Module 18839 (ChannelInfo)
+// Module 18844 (ChannelInfo)
 import StageMediaHooks from "StageMediaHooks" /* 6146 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13349 */;
-import Badges from "Badges" /* 16135 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18730 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18840 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18841 */;
-import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18844 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18845 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13394 */;
+import Badges from "Badges" /* 16140 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18735 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18845 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18846 */;
+import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18849 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18850 */;
 import noop from "module_19" /* 19 */;
 import NewChannelsStore from "NewChannelsStore" /* 9878 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -46,7 +46,7 @@ function LimitAndDurationInfo(channel) {
     }
     obj3.video = hasVideo;
     obj3.channel = channel;
-    let tmp6Result = jsx(tmp(18731).ConnectedUserLimit, { userCount: voiceStatesCount, video: null, channel: null });
+    let tmp6Result = jsx(tmp(18736).ConnectedUserLimit, { userCount: voiceStatesCount, video: null, channel: null });
   } else {
     const obj4 = { channel };
     tmp6Result = <DurationInfo channel={channel} />;
@@ -115,7 +115,7 @@ export default function ChannelInfo(channel) {
           const obj4 = { embeddedApps: tmp5, muted };
           tmp11Result = jsx(ChannelItemEmbeddedActivitiesDefault, { embeddedApps: tmp5, muted });
         }
-        tmpResult2 = tmp(18843);
+        tmpResult2 = tmp(18848);
       }
     }
     if (null != isSubscriptionGated) {

@@ -1,11 +1,11 @@
-// === Module 20268: useExternalPipParticipant ===
+// === Module 20274: useExternalPipParticipant ===
 
-// Module 20268 (useExternalPipParticipant)
-import participantHasVideo from "participantHasVideo" /* 11959 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20269 */;
+// Module 20274 (useExternalPipParticipant)
+import participantHasVideo from "participantHasVideo" /* 12002 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20275 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16046 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16051 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -44,8 +44,8 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
   }
 }
 const ParticipantTypes = fn(5493).ParticipantTypes;
-const VoicePanelModes = fn(11954).VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: 168550 };
+const VoicePanelModes = fn(11997).VoicePanelModes;
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "en-BE" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");

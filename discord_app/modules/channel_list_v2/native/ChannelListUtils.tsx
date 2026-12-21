@@ -1,6 +1,6 @@
-// === Module 18790: channel_list_v2/ChannelListUtils ===
+// === Module 18795: channel_list_v2/ChannelListUtils ===
 
-// Module 18790 (channel_list_v2/ChannelListUtils)
+// Module 18795 (channel_list_v2/ChannelListUtils)
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import ChannelListState from "ChannelListState" /* 9874 */;

@@ -1,12 +1,12 @@
-// === Module 19416: useConjureStartPublish ===
+// === Module 19422: useConjureStartPublish ===
 
-// Module 19416 (useConjureStartPublish)
+// Module 19422 (useConjureStartPublish)
 import useConjurePublishAction from "useConjurePublishAction" /* 10955 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19417 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19423 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
@@ -126,7 +126,7 @@ let closure_11 = async function _startConjurePublish() {
               }
               const result = projectId(7924).conjureAllowableBotPermissions(project, guild, project.getIntegrationStatus(id));
               const obj3 = projectId(7924);
-              let tmp13 = null != projectId(12684).conjurePublishReviewReason(project, publishStatus, result);
+              let tmp13 = null != projectId(12731).conjurePublishReviewReason(project, publishStatus, result);
               if (!tmp13) {
                 let safetyHold;
                 if (publishStatus != null) {
@@ -138,18 +138,18 @@ let closure_11 = async function _startConjurePublish() {
                   if (publishStatus != null) {
                     views = publishStatus.views;
                   }
-                  let result1 = projectId(19419).conjureViewPlacementNeeded(views);
+                  let result1 = projectId(19425).conjureViewPlacementNeeded(views);
                   if (!result1) {
                     let views1;
                     if (publishStatus != null) {
                       views1 = publishStatus.views;
                     }
                     const obj4 = { personal: "user" === project.install_scope };
-                    result1 = projectId(19418).conjurePendingViewPlacementDiffers(views1, pending.getPending(id), obj4);
-                    const tmp8Result4 = projectId(19418);
+                    result1 = projectId(19424).conjurePendingViewPlacementDiffers(views1, pending.getPending(id), obj4);
+                    const tmp8Result4 = projectId(19424);
                   }
                   tmp15 = result1;
-                  const tmp8Result3 = projectId(19419);
+                  const tmp8Result3 = projectId(19425);
                 }
                 tmp13 = tmp15;
               }

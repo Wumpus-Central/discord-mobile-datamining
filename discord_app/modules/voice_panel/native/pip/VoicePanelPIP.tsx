@@ -1,6 +1,6 @@
-// === Module 20422: VoicePanelPIP ===
+// === Module 20428: VoicePanelPIP ===
 
-// Module 20422 (VoicePanelPIP)
+// Module 20428 (VoicePanelPIP)
 import util from "util" /* 1114 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
@@ -9,13 +9,13 @@ import ExternalPipDefault from "ExternalPip" /* 5611 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
 import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10047 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
-import VoicePanelPIPHandoff from "VoicePanelPIPHandoff" /* 11962 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11964 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20269 */;
-import VoicePanelPIPScaleCache from "VoicePanelPIPScaleCache" /* 20333 */;
-import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20341 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12001 */;
+import VoicePanelPIPHandoff from "VoicePanelPIPHandoff" /* 12005 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12007 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20275 */;
+import VoicePanelPIPScaleCache from "VoicePanelPIPScaleCache" /* 20339 */;
+import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20347 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import FramesStore from "FramesStore" /* 5480 */;
@@ -531,7 +531,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F148847 */ function() { ... });
+          found = allTouches.filter(/* F148899 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1210,10 +1210,10 @@ function renderPIPWrapper(arg0, arg1, transitionState, transitionCleanUp) {
 }
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({ DRAWER_SPRING_PHYSICS: closure_9, VoicePanelModes: closure_10, SECONDARY_PIP_TOP_MARGIN } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
-const VoicePanelPIPConstants = fn(20270);
+let VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
+const VoicePanelPIPConstants = fn(20276);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
 const ActivityPanelModes = fn(5483).ActivityPanelModes;
 const isLaunched = fn(5481).isLaunched;
@@ -1307,12 +1307,12 @@ function usePIPTileHandoff() {
 let closure_41 = noop.memo(function PIPWrapper(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
-  const pipHandoff = noop.useContext(transitionCleanUp(11953)).pipHandoff;
-  const mode = transitionState(11964).usePIPState().mode;
-  const obj = transitionState(11964);
-  const pIPCardsSettled = transitionState(11962).usePIPCardsSettled(pipHandoff);
-  const obj2 = transitionState(11962);
-  const pIPPanelLayoutCommitted = transitionState(11962).usePIPPanelLayoutCommitted(pipHandoff);
+  const pipHandoff = noop.useContext(transitionCleanUp(11996)).pipHandoff;
+  const mode = transitionState(12007).usePIPState().mode;
+  const obj = transitionState(12007);
+  const pIPCardsSettled = transitionState(12005).usePIPCardsSettled(pipHandoff);
+  const obj2 = transitionState(12005);
+  const pIPPanelLayoutCommitted = transitionState(12005).usePIPPanelLayoutCommitted(pipHandoff);
   items = [transitionState, pIPPanelLayoutCommitted, transitionCleanUp];
   const effect = noop.useEffect(() => {
     if (tmp) {

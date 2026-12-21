@@ -1,6 +1,6 @@
-// === Module 17676: ? ===
+// === Module 17681: ? ===
 
-// Module 17676
+// Module 17681
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/BG_Smoke_Baked_Android_Frame0.png.js");

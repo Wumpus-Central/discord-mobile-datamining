@@ -1,6 +1,6 @@
-// === Module 20298: ActivityInviteSheetList ===
+// === Module 20304: ActivityInviteSheetList ===
 
-// Module 20298 (ActivityInviteSheetList)
+// Module 20304 (ActivityInviteSheetList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import Pressables from "Pressables" /* 6933 */;
-import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20299 */;
+import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20305 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 5912 */;
 

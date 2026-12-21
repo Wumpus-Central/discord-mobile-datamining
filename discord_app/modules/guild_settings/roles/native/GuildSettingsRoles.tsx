@@ -1,6 +1,6 @@
-// === Module 20936: GuildSettingsRoles ===
+// === Module 20942: GuildSettingsRoles ===
 
-// Module 20936 (GuildSettingsRoles)
+// Module 20942 (GuildSettingsRoles)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -14,15 +14,15 @@ import Pressables from "Pressables" /* 6933 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
 import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7699 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13448 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18754 */;
-import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 20939 */;
-import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20940 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20947 */;
-import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20949 */;
-import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20950 */;
-import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20951 */;
-import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20955 */;
+import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13493 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18759 */;
+import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 20945 */;
+import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20946 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20953 */;
+import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20955 */;
+import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20956 */;
+import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20957 */;
+import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20961 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -31,7 +31,7 @@ import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7698 */;
-import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20937 */;
+import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20943 */;
 import TextStyles from "TextStyles" /* 5912 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
 const isEveryoneRole = fn(5207).isEveryoneRole;
-let closure_15 = fn(20938).GuildSettingsRoleEditSections;
+let closure_15 = fn(20944).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ GuildSettingsSections: closure_16, AnalyticEvents: closure_17, AnalyticsSections: closure_18, Permissions: closure_19, Fonts } = Constants);
 const jsxProd = fn(21);

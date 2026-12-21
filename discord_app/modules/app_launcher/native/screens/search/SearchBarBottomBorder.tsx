@@ -1,6 +1,6 @@
-// === Module 13389: SearchBarBottomBorder ===
+// === Module 13434: SearchBarBottomBorder ===
 
-// Module 13389 (SearchBarBottomBorder)
+// Module 13434 (SearchBarBottomBorder)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import spring_spring from "spring/spring" /* 5838 */;

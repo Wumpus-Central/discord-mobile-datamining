@@ -1,6 +1,6 @@
-// === Module 18865: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
+// === Module 18870: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
 
-// Module 18865 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 18870 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

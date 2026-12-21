@@ -1,6 +1,6 @@
-// === Module 15038: MediaModalLoadingOverlay ===
+// === Module 15083: MediaModalLoadingOverlay ===
 
-// Module 15038 (MediaModalLoadingOverlay)
+// Module 15083 (MediaModalLoadingOverlay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;

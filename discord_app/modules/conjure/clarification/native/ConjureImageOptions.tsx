@@ -1,6 +1,6 @@
-// === Module 19655: clarification/ConjureImageOptions ===
+// === Module 19661: clarification/ConjureImageOptions ===
 
-// Module 19655 (clarification/ConjureImageOptions)
+// Module 19661 (clarification/ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -14,9 +14,9 @@ import FormCheckbox from "FormCheckbox" /* 6943 */;
 import FormRadio from "FormRadio" /* 7017 */;
 import IconButton from "IconButton" /* 8173 */;
 import openMediaModal from "openMediaModal" /* 8987 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11028 */;
-import MaximizeIcon2 from "MaximizeIcon" /* 11129 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19653 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11071 */;
+import MaximizeIcon2 from "MaximizeIcon" /* 11172 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19659 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -420,7 +420,7 @@ export default function ConjureImageOptions(projectId) {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(19656).pickConjurePhotos("photo", 1), done: false };
+            const obj5 = { value: tmp2(19662).pickConjurePhotos("photo", 1), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -434,8 +434,8 @@ export default function ConjureImageOptions(projectId) {
           closure_128_0 = value;
           closure_128_1 = own(closure_128_0, 1)[0];
           if (null != closure_128_1) {
-            closure_129_4.onUpload(tmp2(19656).uploadConjurePickedFile(closure_129_0, closure_128_1));
-            const obj = tmp2(19656);
+            closure_129_4.onUpload(tmp2(19662).uploadConjurePickedFile(closure_129_0, closure_128_1));
+            const obj = tmp2(19662);
           }
           c3 = 3;
           return { value: "JSON", done: null };

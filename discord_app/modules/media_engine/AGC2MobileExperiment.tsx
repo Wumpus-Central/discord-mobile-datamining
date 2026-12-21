@@ -1,6 +1,6 @@
-// === Module 16347: AGC2MobileExperiment ===
+// === Module 16352: AGC2MobileExperiment ===
 
-// Module 16347 (AGC2MobileExperiment)
+// Module 16352 (AGC2MobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

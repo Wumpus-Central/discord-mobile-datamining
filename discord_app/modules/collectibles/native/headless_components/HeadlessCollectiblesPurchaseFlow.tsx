@@ -1,6 +1,6 @@
-// === Module 15116: HeadlessCollectiblesPurchaseFlow ===
+// === Module 15161: HeadlessCollectiblesPurchaseFlow ===
 
-// Module 15116 (HeadlessCollectiblesPurchaseFlow)
+// Module 15161 (HeadlessCollectiblesPurchaseFlow)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2195 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -9,8 +9,8 @@ import ACOMExperiments from "ACOMExperiments" /* 8808 */;
 import useProductPurchaseState from "useProductPurchaseState" /* 8944 */;
 import NativeCheckoutStoreProviderDefault from "NativeCheckoutStoreProvider" /* 10643 */;
 import NativePaymentContext from "NativePaymentContext" /* 10653 */;
-import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 14164 */;
-import HeadlessCollectiblesPurchaseRunner from "HeadlessCollectiblesPurchaseRunner" /* 15117 */;
+import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 14209 */;
+import HeadlessCollectiblesPurchaseRunner from "HeadlessCollectiblesPurchaseRunner" /* 15162 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

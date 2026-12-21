@@ -1,6 +1,6 @@
-// === Module 16726: definitions ===
+// === Module 16731: definitions ===
 
-// Module 16726 (definitions)
+// Module 16731 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2153 */;
@@ -11,12 +11,12 @@ import InviteTargetTypes from "InviteTargetTypes" /* 5940 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8010 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 10725 */;
-import ActivityPlatform from "ActivityPlatform" /* 14581 */;
-import ThermalStates from "ThermalStates" /* 16723 */;
-import SKUTypes from "SKUTypes" /* 16727 */;
-import discord_common_helpers from "discord_common/helpers" /* 16728 */;
-import contextMenuIcons from "contextMenuIcons" /* 16729 */;
-import Constants from "Constants" /* 11035 */;
+import ActivityPlatform from "ActivityPlatform" /* 14626 */;
+import ThermalStates from "ThermalStates" /* 16728 */;
+import SKUTypes from "SKUTypes" /* 16732 */;
+import discord_common_helpers from "discord_common/helpers" /* 16733 */;
+import contextMenuIcons from "contextMenuIcons" /* 16734 */;
+import Constants from "Constants" /* 11078 */;
 import size from "module_2" /* 2 */;
 
 function joiEnum(number, EmbeddedActivityOrientationLockState, arg2) {

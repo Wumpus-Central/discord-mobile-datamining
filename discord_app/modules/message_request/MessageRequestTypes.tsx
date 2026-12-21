@@ -1,6 +1,6 @@
-// === Module 11184: MessageRequestTypes ===
+// === Module 11227: MessageRequestTypes ===
 
-// Module 11184 (MessageRequestTypes)
+// Module 11227 (MessageRequestTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/MessageRequestTypes.tsx");

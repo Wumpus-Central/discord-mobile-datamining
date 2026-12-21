@@ -1,17 +1,17 @@
-// === Module 11875: ForLaterScreen ===
+// === Module 11918: ForLaterScreen ===
 
-// Module 11875 (ForLaterScreen)
+// Module 11918 (ForLaterScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import springPresets from "springPresets" /* 5844 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11877 */;
-import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11881 */;
+import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11920 */;
+import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11924 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
 
 const require = globalThis.__r;
 
@@ -29,10 +29,10 @@ function ForLaterPage(type) {
   items = [SavedMessagesStore];
   const stateFromStoresObject = throttledNow(504).useStateFromStoresObject(items, () => ({ overdueReminderCount: SavedMessagesStore.getOverdueMessageReminderCount(), bookmarkCount: SavedMessagesStore.getBookmarkCount() }));
   ({ overdueReminderCount, bookmarkCount } = stateFromStoresObject);
-  if (type !== throttledNow(11872).SavedMessageSortTypes.BOOKMARK) {
+  if (type !== throttledNow(11915).SavedMessageSortTypes.BOOKMARK) {
     bookmarkCount = savedMessages.length;
   }
-  const tmp6 = fetchState === throttledNow(11872).BookmarksFetchState.LOADING;
+  const tmp6 = fetchState === throttledNow(11915).BookmarksFetchState.LOADING;
   const obj = throttledNow(504);
   const analyticsLocations = useAnalyticsLocationsDefault(tmp(7761).FOR_LATER_POPOUT).analyticsLocations;
   const obj2 = { type: null, name: null, properties: null };
@@ -53,10 +53,10 @@ function ForLaterPage(type) {
   [][0] = throttledNow;
   if (0 === savedMessages.length) {
     if (!tmp6) {
-      if (fetchState !== tmp4(11872).BookmarksFetchState.LOADED_HAS_MORE) {
+      if (fetchState !== tmp4(11915).BookmarksFetchState.LOADED_HAS_MORE) {
         const obj3 = { value: analyticsLocations, children: null };
         const obj4 = { type };
-        obj3.children = closure_8(tmp(11897), obj4);
+        obj3.children = closure_8(tmp(11940), obj4);
         let tmp18 = closure_8(tmp4(7734).AnalyticsLocationProvider, obj3);
       }
     }

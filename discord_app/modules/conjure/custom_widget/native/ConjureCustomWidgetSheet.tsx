@@ -1,6 +1,6 @@
-// === Module 16238: ConjureCustomWidgetSheet ===
+// === Module 16243: ConjureCustomWidgetSheet ===
 
-// Module 16238 (ConjureCustomWidgetSheet)
+// Module 16243 (ConjureCustomWidgetSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -152,7 +152,7 @@ export default function ConjureCustomWidgetSheet() {
   obj4.errorMessage = tmp5;
   obj4.value = value;
   obj4.onChange = callback;
-  obj4.maxLength = value(16236).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH;
+  obj4.maxLength = value(16241).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH;
   obj4.disabled = tmp7;
   const items1 = [closure_9(value(7522).TextArea, obj4), ];
   let obj5 = { variant: "primary", text: null, onPress: null, loading: null, disabled: null };

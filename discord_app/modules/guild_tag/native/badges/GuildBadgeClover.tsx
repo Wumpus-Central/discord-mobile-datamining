@@ -1,8 +1,8 @@
-// === Module 15743: GuildBadgeClover ===
+// === Module 15748: GuildBadgeClover ===
 
-// Module 15743 (GuildBadgeClover)
+// Module 15748 (GuildBadgeClover)
 import inlineStyles from "inlineStyles" /* 8176 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15711 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15716 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

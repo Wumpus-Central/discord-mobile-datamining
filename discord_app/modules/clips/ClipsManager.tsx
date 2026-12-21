@@ -1,16 +1,16 @@
-// === Module 21231: clips/ClipsManager ===
+// === Module 21237: clips/ClipsManager ===
 
-// Module 21231 (clips/ClipsManager)
+// Module 21237 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import isClipsEnabled from "isClipsEnabled" /* 15870 */;
-import ClipsExperiment from "ClipsExperiment" /* 15871 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21233 */;
-import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 21234 */;
-import isVoiceRecordingAllowedForUser from "isVoiceRecordingAllowedForUser" /* 21235 */;
+import isClipsEnabled from "isClipsEnabled" /* 15875 */;
+import ClipsExperiment from "ClipsExperiment" /* 15876 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21239 */;
+import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 21240 */;
+import isVoiceRecordingAllowedForUser from "isVoiceRecordingAllowedForUser" /* 21241 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

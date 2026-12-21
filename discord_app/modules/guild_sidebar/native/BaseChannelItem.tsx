@@ -1,6 +1,6 @@
-// === Module 13628: BaseChannelItem ===
+// === Module 13673: BaseChannelItem ===
 
-// Module 13628 (BaseChannelItem)
+// Module 13673 (BaseChannelItem)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
@@ -130,7 +130,7 @@ export default function BaseChannelItem(mode) {
     items1[3] = channelInfo;
     obj.children = items1;
     if (flag) {
-      let AnimatedPressableHighlight = hideIcon(13630);
+      let AnimatedPressableHighlight = hideIcon(13675);
     } else {
       AnimatedPressableHighlight = mode(9245).AnimatedPressableHighlight;
     }
@@ -147,8 +147,8 @@ export default function BaseChannelItem(mode) {
       ALL_MESSAGES = UnreadSetting.ALL_MESSAGES;
     }
     obj3.resolvedUnreadSetting = ALL_MESSAGES;
-    closure_8(hideIcon(13629), obj3);
-    const tmp9 = hideIcon(13629);
+    closure_8(hideIcon(13674), obj3);
+    const tmp9 = hideIcon(13674);
   }
 };
 export const ChannelModes = obj2;

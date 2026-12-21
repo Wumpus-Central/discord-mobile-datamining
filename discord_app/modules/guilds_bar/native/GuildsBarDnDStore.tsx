@@ -1,6 +1,6 @@
-// === Module 18951: GuildsBarDnDStore ===
+// === Module 18956: GuildsBarDnDStore ===
 
-// Module 18951 (GuildsBarDnDStore)
+// Module 18956 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod5215 from "module_5215" /* 5215 */;
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 5, scrollPosition: 10, windowSize: "context-not-initialized", setStateShallow: "getGuild", dropStart: true, dropComplete: true };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "apple", scrollPosition: "red_apple", windowSize: "CARD_SECONDARY_BACKGROUND_DEFAULT", setStateShallow: "seh", dropStart: "Cache", dropComplete: false };
   let obj2 = require("module_1661");
   obj.gestureState = require("module_1661").makeMutable(obj);
   let obj3 = require("module_1661");
@@ -80,7 +80,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {

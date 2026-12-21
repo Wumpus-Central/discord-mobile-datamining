@@ -1,6 +1,6 @@
-// === Module 11445: CustomEmojiContent ===
+// === Module 11488: CustomEmojiContent ===
 
-// Module 11445 (CustomEmojiContent)
+// Module 11488 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,8 +13,8 @@ import openUserSettings from "openUserSettings" /* 8341 */;
 import StarOutlineIcon from "StarOutlineIcon" /* 9966 */;
 import StarIcon from "StarIcon" /* 9968 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11443 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11448 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11486 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11491 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5254 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
@@ -208,7 +208,7 @@ export default function CustomEmojiContent(emojiNode) {
     if (sourceType !== isFavoriteEmoji.PACK) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11447, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11490, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
       }
       const intl4 = tmp2(nonce[27]).intl;
       obj17.accessibilityLabel = intl4.string(tmp2(nonce[27]).t.PdRCRg);

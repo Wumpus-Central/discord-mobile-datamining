@@ -1,9 +1,9 @@
-// === Module 17909: ShowLinkDecorationsSetting ===
+// === Module 17914: ShowLinkDecorationsSetting ===
 
-// Module 17909 (ShowLinkDecorationsSetting)
+// Module 17914 (ShowLinkDecorationsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16691 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16696 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 
 require = fn;
@@ -14,7 +14,7 @@ function useShowLinkDecorationsSettingValue() {
 function onShowLinkDecorationsValueChange(alwaysShowLinkDecorations) {
   const result = AccessibilityActionCreators.setAlwaysShowLinkDecorations(alwaysShowLinkDecorations);
 }
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

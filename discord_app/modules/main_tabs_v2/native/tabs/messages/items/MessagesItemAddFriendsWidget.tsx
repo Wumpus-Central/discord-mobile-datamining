@@ -1,15 +1,15 @@
-// === Module 18711: MessagesItemAddFriendsWidget ===
+// === Module 18716: MessagesItemAddFriendsWidget ===
 
-// Module 18711 (MessagesItemAddFriendsWidget)
+// Module 18716 (MessagesItemAddFriendsWidget)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import Pressables from "Pressables" /* 6933 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8062 */;
-import IconActionButtonDefault from "IconActionButton" /* 14952 */;
-import _modDef15545 from "module_15545" /* 15545 */;
-import _modDef18712 from "module_18712" /* 18712 */;
+import IconActionButtonDefault from "IconActionButton" /* 14997 */;
+import _modDef15550 from "module_15550" /* 15550 */;
+import _modDef18717 from "module_18717" /* 18717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -222,7 +222,7 @@ const View = fn(17).View;
 const InstantInviteSources = fn(1071).InstantInviteSources;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const sum = fn(14952).ICON_ACTION_BUTTON_SIZE + nativeDefault.space.PX_16;
+const sum = fn(14997).ICON_ACTION_BUTTON_SIZE + nativeDefault.space.PX_16;
 const createStyles = fn(5299);
 let obj = { container: { height: sum, paddingHorizontal: nativeDefault.space.PX_8, justifyContent: "space-between", flexDirection: "row", alignItems: "center" }, title: null, actions: null, actionIcon: null };
 let obj3 = { height: sum, paddingHorizontal: nativeDefault.space.PX_8, justifyContent: "space-between", flexDirection: "row", alignItems: "center" };
@@ -260,12 +260,12 @@ export default noop.memo(function MessagesItemAddFriendsWidget() {
   obj2.children = metroImportDefault(Text_Text.Text, obj3);
   items = [metroImportDefault(Pressables.PressableHighlight, obj2), ];
   const obj4 = { style: tmp.actions, children: null };
-  const obj5 = { style: tmp.actionIcon, variant: "filled", source: _modDef15545, onPress: handleShare, accessibilityLabel: null };
+  const obj5 = { style: tmp.actionIcon, variant: "filled", source: _modDef15550, onPress: handleShare, accessibilityLabel: null };
   const intl3 = util.intl;
   obj5.accessibilityLabel = intl3.string(util.t.Ej3B3Y);
   const items1 = [metroImportDefault(IconActionButtonDefault, obj5), ];
   const obj6 = { style: tmp.actionIcon, variant: "filled", source: null, onPress: null, accessibilityLabel: null };
-  obj6.source = _modDef18712;
+  obj6.source = _modDef18717;
   obj6.onPress = handleLink;
   const intl4 = util.intl;
   obj6.accessibilityLabel = intl4.string(util.t.WqhZss);

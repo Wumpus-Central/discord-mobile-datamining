@@ -1,12 +1,12 @@
-// === Module 13855: useMaybeGetSortedBoosts ===
+// === Module 13900: useMaybeGetSortedBoosts ===
 
-// Module 13855 (useMaybeGetSortedBoosts)
+// Module 13900 (useMaybeGetSortedBoosts)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8590 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13837 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13882 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6152 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import GuildStore from "GuildStore" /* 5163 */;

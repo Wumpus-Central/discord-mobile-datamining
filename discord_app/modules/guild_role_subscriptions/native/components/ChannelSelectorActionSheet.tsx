@@ -1,6 +1,6 @@
-// === Module 21185: ChannelSelectorActionSheet ===
+// === Module 21191: ChannelSelectorActionSheet ===
 
-// Module 21185 (ChannelSelectorActionSheet)
+// Module 21191 (ChannelSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
@@ -25,7 +25,7 @@ function ChannelRow(channel) {
   ({ selected, guild, start, end } = channel);
   let str = onChannelSelected(5924)(channel);
   items = [onChannelSelected, channel];
-  const channelIconComponentOrDefault = channel(17731).getChannelIconComponentOrDefault(channel, guild);
+  const channelIconComponentOrDefault = channel(17736).getChannelIconComponentOrDefault(channel, guild);
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onChannelSelected(channel);
@@ -125,7 +125,7 @@ export default function ChannelSelectorActionSheet(guildId) {
   if (!hideCreateChannel) {
     const obj7 = { style: tmp.createChannelRow, children: null };
     const obj8 = { start: true, end: true, icon: null, label: null, onPress: null };
-    const obj9 = { IconComponent: tmp6(14078).PlusMediumIcon };
+    const obj9 = { IconComponent: tmp6(14123).PlusMediumIcon };
     obj8.icon = closure_13(tmp6(6924).TableRow.Icon, obj9);
     const intl3 = tmp6(1114).intl;
     obj8.label = intl3.string(tmp6(1114).t.d7AN7W);

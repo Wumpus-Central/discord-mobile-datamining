@@ -1,6 +1,6 @@
-// === Module 15433: ExternalStreamingStore ===
+// === Module 15438: ExternalStreamingStore ===
 
-// Module 15433 (ExternalStreamingStore)
+// Module 15438 (ExternalStreamingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

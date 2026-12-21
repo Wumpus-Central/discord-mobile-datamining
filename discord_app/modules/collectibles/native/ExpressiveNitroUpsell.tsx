@@ -1,6 +1,6 @@
-// === Module 15092: ExpressiveNitroUpsell ===
+// === Module 15137: ExpressiveNitroUpsell ===
 
-// Module 15092 (ExpressiveNitroUpsell)
+// Module 15137 (ExpressiveNitroUpsell)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -64,8 +64,8 @@ export default function _default(onTrackPress) {
     obj2.title = intl.string(util.t.XcOMLu);
     const intl2 = util.intl;
     obj2.description = intl2.string(util.t.JhE8nA);
-    obj.openLazy(asyncRequireImpl(15093, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
-    const tmp4 = asyncRequireImpl(15093, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(15138, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
+    const tmp4 = asyncRequireImpl(15138, dependencyMap.paths);
   }, items);
   const callback1 = noop.useCallback((children, id) => metroImportDefault(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", style: strikedPrice.strikedPrice, children }, id), items1);
   let obj2 = { onPress: callback, style: tmp.nitroUpsellPill, accessibilityRole: "button", children: null };

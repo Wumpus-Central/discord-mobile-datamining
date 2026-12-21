@@ -1,11 +1,11 @@
-// === Module 14898: useGuildTagCreationUpsell ===
+// === Module 14943: useGuildTagCreationUpsell ===
 
-// Module 14898 (useGuildTagCreationUpsell)
+// Module 14943 (useGuildTagCreationUpsell)
 import applyDefault from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6058 */;
-import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14899 */;
+import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14944 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;

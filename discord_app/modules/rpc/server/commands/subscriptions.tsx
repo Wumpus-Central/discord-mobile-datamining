@@ -1,6 +1,6 @@
-// === Module 16775: subscriptions ===
+// === Module 16780: subscriptions ===
 
-// Module 16775 (subscriptions)
+// Module 16780 (subscriptions)
 import applyDefault from "apply" /* 12 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

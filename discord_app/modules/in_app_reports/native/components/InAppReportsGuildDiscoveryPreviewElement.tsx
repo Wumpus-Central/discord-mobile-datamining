@@ -1,6 +1,6 @@
-// === Module 15350: InAppReportsGuildDiscoveryPreviewElement ===
+// === Module 15355: InAppReportsGuildDiscoveryPreviewElement ===
 
-// Module 15350 (InAppReportsGuildDiscoveryPreviewElement)
+// Module 15355 (InAppReportsGuildDiscoveryPreviewElement)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

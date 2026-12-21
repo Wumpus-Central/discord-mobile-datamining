@@ -1,25 +1,25 @@
-// === Module 20246: LaunchPadSearchResultUser ===
+// === Module 20252: LaunchPadSearchResultUser ===
 
-// Module 20246 (LaunchPadSearchResultUser)
+// Module 20252 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import isStreamingDefault from "isStreaming" /* 8976 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 19006 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19830 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19831 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19833 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20235 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20236 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20237 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 19011 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19836 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19837 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19839 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20241 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20242 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20243 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PresenceStore from "PresenceStore" /* 5688 */;
-import TypingStore from "TypingStore" /* 12787 */;
+import TypingStore from "TypingStore" /* 12832 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 
 require = fn;
@@ -98,7 +98,7 @@ function UserResult(user) {
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
   const items5 = [closure_13(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "f349653d29e9417a52d3f5c9b8251677", style: "hi.messages.f349653d29e9417a52d3f5c9b8251677.compiled.messages", size: "jsona", animate: "set", typing: null, autoStatusCutout: "None Yearly" };
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "d908a88043c538025668cbffc4a7b504", style: "pt-BR.messages.d908a88043c538025668cbffc4a7b504.compiled.messages", size: "jsona", animate: "bug", typing: "<string:16777533>", autoStatusCutout: "<string:27062081>" };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;
@@ -132,7 +132,7 @@ function UserResult(user) {
   if (null != lastMessage) {
     if (null != channel) {
       const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(9189).ChannelListLayoutTypes.COMPACT };
-      tmp14Result = closure_13(tmp6(11240).ChannelRowPreview, obj9);
+      tmp14Result = closure_13(tmp6(11283).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -159,7 +159,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17812)(channel, { unread });
+  obj4.lastMessage = channel(17817)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;

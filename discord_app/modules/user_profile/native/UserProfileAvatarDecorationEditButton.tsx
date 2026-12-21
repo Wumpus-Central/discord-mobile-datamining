@@ -1,6 +1,6 @@
-// === Module 17031: UserProfileAvatarDecorationEditButton ===
+// === Module 17036: UserProfileAvatarDecorationEditButton ===
 
-// Module 17031 (UserProfileAvatarDecorationEditButton)
+// Module 17036 (UserProfileAvatarDecorationEditButton)
 import nativeDefault from "native" /* 575 */;
 import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8786 */;
 import noop from "module_19" /* 19 */;

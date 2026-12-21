@@ -1,6 +1,6 @@
-// === Module 14326: OpenNitroTriggerPoint ===
+// === Module 14371: OpenNitroTriggerPoint ===
 
-// Module 14326 (OpenNitroTriggerPoint)
+// Module 14371 (OpenNitroTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5726 */;
 import Helpers from "Helpers" /* 10388 */;
 import size from "module_2" /* 2 */;

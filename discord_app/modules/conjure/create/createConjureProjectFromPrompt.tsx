@@ -1,10 +1,10 @@
-// === Module 19717: createConjureProjectFromPrompt ===
+// === Module 19723: createConjureProjectFromPrompt ===
 
-// Module 19717 (createConjureProjectFromPrompt)
+// Module 19723 (createConjureProjectFromPrompt)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19718 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19724 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

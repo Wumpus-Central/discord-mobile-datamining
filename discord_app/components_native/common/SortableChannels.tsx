@@ -1,6 +1,6 @@
-// === Module 18759: SortableChannels ===
+// === Module 18764: SortableChannels ===
 
-// Module 18759 (SortableChannels)
+// Module 18764 (SortableChannels)
 import noop from "module_19" /* 19 */;
 import apply from "apply" /* 12 */;
 

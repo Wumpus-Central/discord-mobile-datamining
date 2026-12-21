@@ -1,6 +1,6 @@
-// === Module 17859: CustomTypingIndicatorAnimationPickerSheet ===
+// === Module 17864: CustomTypingIndicatorAnimationPickerSheet ===
 
-// Module 17859 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 17864 (CustomTypingIndicatorAnimationPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -73,7 +73,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   const obj7 = { config: null, size: 54 };
   const obj8 = { emojis, animation, typingSuggestion: onChange(1404).TypingSuggestion.UNSPECIFIED };
   obj7.config = obj8;
-  obj6.children = closure_6(animation(13303), obj7);
+  obj6.children = closure_6(animation(13348), obj7);
   const items1 = [closure_6(View, obj6), ];
   const obj9 = { spacing: 8, children: null };
   const items2 = [items.slice(0, 2), items.slice(2, 4)];

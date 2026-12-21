@@ -1,6 +1,6 @@
-// === Module 11410: getEmojiPickerDataRowItemSlimEmoji ===
+// === Module 11453: getEmojiPickerDataRowItemSlimEmoji ===
 
-// Module 11410 (getEmojiPickerDataRowItemSlimEmoji)
+// Module 11453 (getEmojiPickerDataRowItemSlimEmoji)
 import EmojiTypes from "EmojiTypes" /* 5248 */;
 import size from "module_2" /* 2 */;
 

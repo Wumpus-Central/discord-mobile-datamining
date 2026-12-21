@@ -1,13 +1,13 @@
-// === Module 14385: Footer ===
+// === Module 14430: Footer ===
 
-// Module 14385 (Footer)
+// Module 14430 (Footer)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14386 */;
-import _modDef14387 from "module_14387" /* 14387 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14431 */;
+import _modDef14432 from "module_14432" /* 14432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,7 +46,7 @@ export default function Footer(showSubscribeButton) {
     easterEggSpacing = tmp.easterEggSpacing;
   }
   const tmp2Result = FastImageDefault;
-  items2[1] = React4(tmp2Result, { style: easterEggSpacing, source: _modDef14387 });
+  items2[1] = React4(tmp2Result, { style: easterEggSpacing, source: _modDef14432 });
   obj.children = items2;
   return timestampProducer(View, obj);
 };

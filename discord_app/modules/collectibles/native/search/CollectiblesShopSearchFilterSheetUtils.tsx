@@ -1,6 +1,6 @@
-// === Module 18418: CollectiblesShopSearchFilterSheetUtils ===
+// === Module 18423: CollectiblesShopSearchFilterSheetUtils ===
 
-// Module 18418 (CollectiblesShopSearchFilterSheetUtils)
+// Module 18423 (CollectiblesShopSearchFilterSheetUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

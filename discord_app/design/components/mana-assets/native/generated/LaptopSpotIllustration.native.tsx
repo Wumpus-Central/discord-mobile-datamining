@@ -1,10 +1,10 @@
-// === Module 14331: LaptopSpotIllustration ===
+// === Module 14376: LaptopSpotIllustration ===
 
-// Module 14331 (LaptopSpotIllustration)
+// Module 14376 (LaptopSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14332 from "module_14332" /* 14332 */;
-import _modDef14333 from "module_14333" /* 14333 */;
-import _modDef14334 from "module_14334" /* 14334 */;
+import _modDef14377 from "module_14377" /* 14377 */;
+import _modDef14378 from "module_14378" /* 14378 */;
+import _modDef14379 from "module_14379" /* 14379 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class LaptopSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14332 }, 3: null };
-let obj2 = { uri: _modDef14332 };
-obj[2] = { uri: _modDef14333 };
-const obj3 = { uri: _modDef14333 };
-obj[3] = { uri: _modDef14334 };
+let obj = { 1: null, 2: { uri: _modDef14377 }, 3: null };
+let obj2 = { uri: _modDef14377 };
+obj[2] = { uri: _modDef14378 };
+const obj3 = { uri: _modDef14378 };
+obj[3] = { uri: _modDef14379 };
 LaptopSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LaptopSpotIllustration.native.tsx");

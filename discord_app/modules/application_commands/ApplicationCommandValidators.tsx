@@ -1,13 +1,13 @@
-// === Module 13458: ApplicationCommandValidators ===
+// === Module 13503: ApplicationCommandValidators ===
 
-// Module 13458 (ApplicationCommandValidators)
+// Module 13503 (ApplicationCommandValidators)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import Server from "Server" /* 2125 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
-import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11047 */;
-import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11049 */;
-import PlaintextResolvers from "PlaintextResolvers" /* 11050 */;
+import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11090 */;
+import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11092 */;
+import PlaintextResolvers from "PlaintextResolvers" /* 11093 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
 

@@ -1,6 +1,6 @@
-// === Module 11154: ConjureModelLabels ===
+// === Module 11197: ConjureModelLabels ===
 
-// Module 11154 (ConjureModelLabels)
+// Module 11197 (ConjureModelLabels)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import size from "module_2" /* 2 */;

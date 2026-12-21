@@ -1,6 +1,6 @@
-// === Module 12766: AddMediaToOriginalForumPostActionSheet ===
+// === Module 12811: AddMediaToOriginalForumPostActionSheet ===
 
-// Module 12766 (AddMediaToOriginalForumPostActionSheet)
+// Module 12811 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;

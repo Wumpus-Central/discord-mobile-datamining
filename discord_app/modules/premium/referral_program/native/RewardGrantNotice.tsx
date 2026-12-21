@@ -1,12 +1,12 @@
-// === Module 14321: RewardGrantNotice ===
+// === Module 14366: RewardGrantNotice ===
 
-// Module 14321 (RewardGrantNotice)
+// Module 14366 (RewardGrantNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7703 */;
 import BalanceWidgetPill from "BalanceWidgetPill" /* 10529 */;
-import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14302 */;
+import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14347 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -36,7 +36,7 @@ function DiscountGrantNotice(nRewardsGranted) {
   return metroImportDefault(View, obj);
 }
 const View = fn(17).View;
-const Constants = fn(14300);
+const Constants = fn(14345);
 ({ REFERRAL_INCENTIVE_DISCOUNT_PERCENTAGE: closure_4, REFERRAL_INCENTIVE_ORBS_PER_CONVERSION: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);

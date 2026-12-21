@@ -1,6 +1,6 @@
-// === Module 11045: executeCommand ===
+// === Module 11088: executeCommand ===
 
-// Module 11045 (executeCommand)
+// Module 11088 (executeCommand)
 import MessageQueue from "MessageQueue" /* 6632 */;
 import UploadUtils from "UploadUtils" /* 6638 */;
 import FileUtils from "FileUtils" /* 6644 */;
@@ -8,10 +8,10 @@ import UploadLimits from "UploadLimits" /* 6673 */;
 import UserActionCreatorsAll from "UserActionCreators" /* 7935 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8760 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11052 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11095 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11046 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11089 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import ReadStateStore from "ReadStateStore" /* 5478 */;

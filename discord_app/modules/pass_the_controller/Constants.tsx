@@ -1,8 +1,8 @@
-// === Module 15874: Constants ===
+// === Module 15879: Constants ===
 
-// Module 15874 (Constants)
+// Module 15879 (Constants)
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15434 */;
+import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15439 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5884 */;
 

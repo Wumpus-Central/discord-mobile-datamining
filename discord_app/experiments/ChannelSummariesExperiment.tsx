@@ -1,6 +1,6 @@
-// === Module 11971: ChannelSummariesExperiment ===
+// === Module 12014: ChannelSummariesExperiment ===
 
-// Module 11971 (ChannelSummariesExperiment)
+// Module 12014 (ChannelSummariesExperiment)
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import GuildRecord from "GuildRecord" /* 5169 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;

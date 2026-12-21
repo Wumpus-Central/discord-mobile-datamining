@@ -1,6 +1,6 @@
-// === Module 11343: ForumComposer ===
+// === Module 11386: ForumComposer ===
 
-// Module 11343 (ForumComposer)
+// Module 11386 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -18,12 +18,12 @@ import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
 import MessageParser from "MessageParser" /* 8722 */;
 import TagIcon from "TagIcon" /* 8947 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
-import useFocusHandlers from "useFocusHandlers" /* 11363 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11371 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11375 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11745 */;
-import ImageCarouselDefault from "ImageCarousel" /* 11750 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
+import useFocusHandlers from "useFocusHandlers" /* 11406 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11414 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11418 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11788 */;
+import ImageCarouselDefault from "ImageCarousel" /* 11793 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11801 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -148,12 +148,12 @@ function ActionBar(channel) {
           }
           tmp4 = closure_1_7 !== channel(1634).KeyboardTypes.SYSTEM && closure_1_7 !== channel(1634).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11799, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11842, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
       tmp10 = closure_29(tmp2(7993).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(11363).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(11406).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = { accessibilityLabel: null, style: null, IconComponent: null, onPress: null, foregroundRipple: true };
       const intl3 = tmp2(1114).intl;
@@ -199,7 +199,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11797).KeyboardIcon;
+      let ImageIcon = tmp2(11840).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6879).ImageIcon;
     }

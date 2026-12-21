@@ -1,6 +1,6 @@
-// === Module 16939: UserProfileEditableTileProfileEffectButton ===
+// === Module 16944: UserProfileEditableTileProfileEffectButton ===
 
-// Module 16939 (UserProfileEditableTileProfileEffectButton)
+// Module 16944 (UserProfileEditableTileProfileEffectButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -62,7 +62,7 @@ export default function UserProfileEditableTileProfileEffectButton(disabled) {
   }
   items = [user, tmp8, guildId];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16940, dependencyMap.paths), "Profile Effect", { user, currentProfileEffect: pendingProfileEffect, guildId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16945, dependencyMap.paths), "Profile Effect", { user, currentProfileEffect: pendingProfileEffect, guildId });
   }, items);
   const obj4 = { onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
   const tmp2Result10 = user(pendingProfileEffect[10]);

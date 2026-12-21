@@ -1,8 +1,8 @@
-// === Module 21195: GuildPremiumRoleSubscribeButton ===
+// === Module 21201: GuildPremiumRoleSubscribeButton ===
 
-// Module 21195 (GuildPremiumRoleSubscribeButton)
+// Module 21201 (GuildPremiumRoleSubscribeButton)
 import util from "util" /* 1114 */;
-import CreatorRevenueButton from "CreatorRevenueButton" /* 11401 */;
+import CreatorRevenueButton from "CreatorRevenueButton" /* 11444 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

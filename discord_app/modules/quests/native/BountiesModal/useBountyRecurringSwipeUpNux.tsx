@@ -1,6 +1,6 @@
-// === Module 17417: useBountyRecurringSwipeUpNux ===
+// === Module 17422: useBountyRecurringSwipeUpNux ===
 
-// Module 17417 (useBountyRecurringSwipeUpNux)
+// Module 17422 (useBountyRecurringSwipeUpNux)
 import dismissible_content from "dismissible_content" /* 5135 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
 import _slicedToArray from "module_32" /* 32 */;

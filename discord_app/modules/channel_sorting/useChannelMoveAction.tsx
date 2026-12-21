@@ -1,8 +1,8 @@
-// === Module 14135: useChannelMoveAction ===
+// === Module 14180: useChannelMoveAction ===
 
-// Module 14135 (useChannelMoveAction)
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 14137 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 14139 */;
+// Module 14180 (useChannelMoveAction)
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 14182 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 14184 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7680 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
@@ -10,7 +10,7 @@ import RelationshipStore from "RelationshipStore" /* 5241 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
-import getChannelListRecord from "getChannelListRecord" /* 14136 */;
+import getChannelListRecord from "getChannelListRecord" /* 14181 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 11110: ConjureVersionRestoreConfirm ===
+// === Module 11153: ConjureVersionRestoreConfirm ===
 
-// Module 11110 (ConjureVersionRestoreConfirm)
+// Module 11153 (ConjureVersionRestoreConfirm)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import useAlertStore from "useAlertStore" /* 5749 */;

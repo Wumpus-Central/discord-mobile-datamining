@@ -1,17 +1,17 @@
-// === Module 20453: VoicePanelSoundboardButton ===
+// === Module 20459: VoicePanelSoundboardButton ===
 
-// Module 20453 (VoicePanelSoundboardButton)
+// Module 20459 (VoicePanelSoundboardButton)
 import nativeDefault from "native" /* 575 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import useSoundboardConfigDefault from "useSoundboardConfig" /* 19158 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import useSoundboardConfigDefault from "useSoundboardConfig" /* 19163 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 
 const NativeViewDefault = tmp(6778);
-const VoicePanelAnimatedButtonWrapperDefault = tmp(20446);
-const useSoundboardCoachmarkDefault = tmp(20454);
-const SoundboardButtonCoachmarkDefault = tmp(20455);
+const VoicePanelAnimatedButtonWrapperDefault = tmp(20452);
+const useSoundboardCoachmarkDefault = tmp(20460);
+const SoundboardButtonCoachmarkDefault = tmp(20461);
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
@@ -31,17 +31,17 @@ export default function SoundboardButton(wrapperSpecs) {
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_9();
   let tmp20Result = channelId;
-  const voicePanelButtonStyles = channelId(20445).useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(20445);
-  ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(channelId, channelId(19158).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
+  const voicePanelButtonStyles = channelId(20451).useVoicePanelButtonStyles(wrapperSpecs);
+  const obj2 = channelId(20451);
+  ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(channelId, channelId(19163).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
   if (disabled) {
     let color = nativeDefault.colors.ICON_MUTED;
   } else {
     color = voicePanelButtonStyles.iconFill.color;
   }
-  const tmp6Result = useSoundboardConfigDefault(channelId, channelId(19158).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
-  const tmp8 = tmp20Result(19145).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
-  const tmp20ResultResult = tmp20Result(19145);
+  const tmp6Result = useSoundboardConfigDefault(channelId, channelId(19163).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
+  const tmp8 = tmp20Result(19150).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
+  const tmp20ResultResult = tmp20Result(19150);
   items = [ChannelStore];
   const stateFromStores = tmp20Result(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const tmp20ResultResult1 = tmp20Result(504);
@@ -51,7 +51,7 @@ export default function SoundboardButton(wrapperSpecs) {
   if (visible) {
     tmp11 = derivedStateFromSharedValue;
   }
-  const soundboardMobileNUXConfig = tmp20Result(19159).useSoundboardMobileNUXConfig({ location: "VoicePanelSoundboardButton", trackExposure: tmp11 });
+  const soundboardMobileNUXConfig = tmp20Result(19164).useSoundboardMobileNUXConfig({ location: "VoicePanelSoundboardButton", trackExposure: tmp11 });
   const ref = noop.useRef(null);
   _slicedToArray(useSoundboardCoachmarkDefault(channelId, wrapperSpecs), 2);
   if (!visible) {
@@ -71,9 +71,9 @@ export default function SoundboardButton(wrapperSpecs) {
     const items2 = [closure_6(NativeViewDefault, obj3), ];
     let obj5 = { ref, style: tmp3.iconContainer, children: null };
     if (tmp8) {
-      let SoundboardIcon = tmp20Result(19161).SoundboardNewIcon;
+      let SoundboardIcon = tmp20Result(19166).SoundboardNewIcon;
     } else {
-      SoundboardIcon = tmp20Result(13800).SoundboardIcon;
+      SoundboardIcon = tmp20Result(13845).SoundboardIcon;
     }
     const obj6 = { children: null };
     const obj7 = { color };
@@ -92,5 +92,5 @@ export default function SoundboardButton(wrapperSpecs) {
     closure_7(closure_8, obj6);
     const tmpResult2 = NativeViewDefault;
   }
-  const tmp20ResultResult3 = tmp20Result(19159);
+  const tmp20ResultResult3 = tmp20Result(19164);
 };

@@ -1,6 +1,6 @@
-// === Module 13906: UserProfileConfirmThreadRemove ===
+// === Module 13951: UserProfileConfirmThreadRemove ===
 
-// Module 13906 (UserProfileConfirmThreadRemove)
+// Module 13951 (UserProfileConfirmThreadRemove)
 import util from "util" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import AlertModal from "AlertModal" /* 5753 */;

@@ -1,6 +1,6 @@
-// === Module 19632: ApplicationAssetType ===
+// === Module 19638: ApplicationAssetType ===
 
-// Module 19632 (ApplicationAssetType)
+// Module 19638 (ApplicationAssetType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationAssetType.tsx");

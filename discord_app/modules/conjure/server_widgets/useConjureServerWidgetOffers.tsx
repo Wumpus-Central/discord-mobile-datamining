@@ -1,11 +1,11 @@
-// === Module 16214: useConjureServerWidgetOffers ===
+// === Module 16219: useConjureServerWidgetOffers ===
 
-// Module 16214 (useConjureServerWidgetOffers)
+// Module 16219 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
 import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10919 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16215 */;
-import useAddableWidgets from "useAddableWidgets" /* 16216 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16220 */;
+import useAddableWidgets from "useAddableWidgets" /* 16221 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
@@ -91,7 +91,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                       closure_129_0 = undefined;
                       if (dependencyMap()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "fileFinishedImporting" }, done: true };
+                        const obj5 = { value: { v: "isArray" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -144,7 +144,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "fileFinishedImporting" }, done: true };
+                        const obj11 = { value: { v: "isArray" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;

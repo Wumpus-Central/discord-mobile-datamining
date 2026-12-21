@@ -1,6 +1,6 @@
-// === Module 14228: BadgeUtils ===
+// === Module 14273: BadgeUtils ===
 
-// Module 14228 (BadgeUtils)
+// Module 14273 (BadgeUtils)
 import util from "util" /* 1114 */;
 import StringUtils from "StringUtils" /* 2161 */;
 import Constants from "Constants" /* 8863 */;

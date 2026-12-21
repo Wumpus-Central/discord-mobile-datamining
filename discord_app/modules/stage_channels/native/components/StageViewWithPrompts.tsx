@@ -1,11 +1,11 @@
-// === Module 14622: StageViewWithPrompts ===
+// === Module 14667: StageViewWithPrompts ===
 
-// Module 14622 (StageViewWithPrompts)
+// Module 14667 (StageViewWithPrompts)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import FocusedControls from "FocusedControls" /* 14624 */;
-import MicrophoneSpotIllustration from "MicrophoneSpotIllustration" /* 14636 */;
+import FocusedControls from "FocusedControls" /* 14669 */;
+import MicrophoneSpotIllustration from "MicrophoneSpotIllustration" /* 14681 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let closure_7 = fn(14623).CALL_ACTION_BAR_HEIGHT + 8;
+let closure_7 = fn(14668).CALL_ACTION_BAR_HEIGHT + 8;
 const createStyles = fn(5299);
 let obj2 = { scrollView: { flex: 1 }, container: { paddingHorizontal: 16, alignItems: "center" }, illustration: { marginTop: nativeDefault.space.PX_48, marginBottom: nativeDefault.space.PX_16 }, title: { marginTop: 16, marginBottom: 8, textAlign: "center" }, body: { fontSize: 14, textAlign: "center" }, prompts: { marginTop: 24, display: "flex", flexDirection: "column", width: "100%" } };
 const styles = createStyles.createStyles(obj2);

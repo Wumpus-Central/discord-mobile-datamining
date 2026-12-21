@@ -1,6 +1,6 @@
-// === Module 17279: FamilyCenterUsernameHeader ===
+// === Module 17284: FamilyCenterUsernameHeader ===
 
-// Module 17279 (FamilyCenterUsernameHeader)
+// Module 17284 (FamilyCenterUsernameHeader)
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 11278: MediaPreviewRightAccessory ===
+// === Module 11321: MediaPreviewRightAccessory ===
 
-// Module 11278 (MediaPreviewRightAccessory)
+// Module 11321 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -19,9 +19,9 @@ import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8769 */;
 import ClipView from "ClipView" /* 8915 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8993 */;
 import common_VideoDefault from "common/Video" /* 9026 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11259 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 11279 */;
-import StickerDefault from "Sticker" /* 11280 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11302 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 11322 */;
+import StickerDefault from "Sticker" /* 11323 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 
@@ -281,7 +281,7 @@ createStyles = fn(5299);
 let closure_14 = createStyles.createStyles({ container: { overflow: "visible" } });
 createStyles = fn(5299);
 let obj11 = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, justifyContent: "center", alignItems: "center" };
-let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(11221).RIGHT_ACCESSORY_LEFT_MARGIN } });
+let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(11264).RIGHT_ACCESSORY_LEFT_MARGIN } });
 size = fn(2);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/MediaPreviewRightAccessory.tsx");
 

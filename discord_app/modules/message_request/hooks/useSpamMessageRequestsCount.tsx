@@ -1,6 +1,6 @@
-// === Module 20092: useSpamMessageRequestsCount ===
+// === Module 20098: useSpamMessageRequestsCount ===
 
-// Module 20092 (useSpamMessageRequestsCount)
+// Module 20098 (useSpamMessageRequestsCount)
 import initialize from "initialize" /* 504 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5477 */;
 

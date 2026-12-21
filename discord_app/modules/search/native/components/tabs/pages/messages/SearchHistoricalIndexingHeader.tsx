@@ -1,7 +1,7 @@
-// === Module 19889: SearchHistoricalIndexingHeader ===
+// === Module 19895: SearchHistoricalIndexingHeader ===
 
-// Module 19889 (SearchHistoricalIndexingHeader)
-import TrackingDefault from "Tracking" /* 12248 */;
+// Module 19895 (SearchHistoricalIndexingHeader)
+import TrackingDefault from "Tracking" /* 12291 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 

@@ -17,8 +17,8 @@ import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScor
 import GuildUtilsDefault from "GuildUtils" /* 6701 */;
 import isSoundValidDefault from "isSoundValid" /* 6811 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7834 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12281 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15443 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12324 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15448 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
 import SoundboardStore from "SoundboardStore" /* 5494 */;
@@ -1933,7 +1933,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11501);
+              obj2 = flag(11544);
             }
           });
         });

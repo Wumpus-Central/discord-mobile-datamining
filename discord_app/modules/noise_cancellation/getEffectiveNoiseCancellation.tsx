@@ -1,8 +1,8 @@
-// === Module 14719: getEffectiveNoiseCancellation ===
+// === Module 14764: getEffectiveNoiseCancellation ===
 
-// Module 14719 (getEffectiveNoiseCancellation)
+// Module 14764 (getEffectiveNoiseCancellation)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import WindowsEffectsExperiment from "WindowsEffectsExperiment" /* 14720 */;
+import WindowsEffectsExperiment from "WindowsEffectsExperiment" /* 14765 */;
 import size from "module_2" /* 2 */;
 
 const deep_noise_suppression = "deep_noise_suppression";

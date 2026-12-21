@@ -1,6 +1,6 @@
-// === Module 12568: getSupportsRemoteJoin ===
+// === Module 12611: getSupportsRemoteJoin ===
 
-// Module 12568 (getSupportsRemoteJoin)
+// Module 12611 (getSupportsRemoteJoin)
 import Constants from "Constants" /* 1071 */;
 import hasFlagDefault from "hasFlag" /* 9452 */;
 import size from "module_2" /* 2 */;

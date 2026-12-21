@@ -1,6 +1,6 @@
-// === Module 18341: UserSettingsDesignSystemSheets ===
+// === Module 18346: UserSettingsDesignSystemSheets ===
 
-// Module 18341 (UserSettingsDesignSystemSheets)
+// Module 18346 (UserSettingsDesignSystemSheets)
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
@@ -12,7 +12,7 @@ import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
 import ActionSheet from "ActionSheet" /* 7776 */;
 import ActionSheetRow from "ActionSheetRow" /* 7778 */;
 import PromoSheet from "PromoSheet" /* 10889 */;
-import _modDef18342 from "module_18342" /* 18342 */;
+import _modDef18347 from "module_18347" /* 18347 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -99,7 +99,7 @@ function DemoPromoSheet() {
   const obj2 = { graphic: null, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: null };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
   const tmp = metroImportDefault(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef18342 };
+  obj3.src = { uri: _modDef18347 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
   return metroImportDefault(PromoSheet.PromoSheet, obj2);

@@ -1,13 +1,13 @@
-// === Module 12634: GameOrganizationJoinOutcomeChecklist ===
+// === Module 12677: GameOrganizationJoinOutcomeChecklist ===
 
-// Module 12634 (GameOrganizationJoinOutcomeChecklist)
+// Module 12677 (GameOrganizationJoinOutcomeChecklist)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ClockIcon from "ClockIcon" /* 6045 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7041 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7750 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12629 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12672 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

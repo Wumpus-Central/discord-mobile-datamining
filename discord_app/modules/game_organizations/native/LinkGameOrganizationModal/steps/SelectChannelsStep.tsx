@@ -1,12 +1,12 @@
-// === Module 20998: SelectChannelsStep ===
+// === Module 21004: SelectChannelsStep ===
 
-// Module 20998 (SelectChannelsStep)
+// Module 21004 (SelectChannelsStep)
 import Text_Text from "Text/Text" /* 5827 */;
 import TextIcon from "TextIcon" /* 6872 */;
-import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 20999 */;
-import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21001 */;
-import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21002 */;
-import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21003 */;
+import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21005 */;
+import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21007 */;
+import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21008 */;
+import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21009 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 
@@ -70,7 +70,7 @@ function ChannelLinkChoiceField(linkableChannels) {
   }
   const obj3 = { spacing: linkableChannels(575).space.PX_8, children: null };
   items = [
-    tmp12(linkableChannels(16951), {
+    tmp12(linkableChannels(16956), {
       label: name,
       onPress: function handlePress() {
         const obj = { lobbyName: name, channels: getSelectableChannelsForLobbyDefault(c5, linkableChannels, dependencyMap), selectedValue: null, canCreateNewChannel: null, onSelect: null };
@@ -107,9 +107,9 @@ function ChannelLinkChoiceField(linkableChannels) {
   obj3.children = items;
   return closure_10(choice(5826).Stack, obj3);
 }
-const GameOrganizationsConstants = fn(20985);
+const GameOrganizationsConstants = fn(20991);
 ({ GameOrganizationChannelLinkType: closure_4, LinkGameOrganizationStep: hasOwnProperty } = GameOrganizationsConstants);
-const onPress = fn(20988).closeLinkGameOrganizationModal;
+const onPress = fn(20994).closeLinkGameOrganizationModal;
 const MAX_CHANNEL_NAME_LENGTH = fn(1071).MAX_CHANNEL_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);

@@ -1,6 +1,6 @@
-// === Module 12763: ApplicationCommandOptionValueParser ===
+// === Module 12808: ApplicationCommandOptionValueParser ===
 
-// Module 12763 (ApplicationCommandOptionValueParser)
+// Module 12808 (ApplicationCommandOptionValueParser)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2125 */;

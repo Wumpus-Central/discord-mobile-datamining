@@ -1,13 +1,13 @@
-// === Module 20368: VoicePanelCardView ===
+// === Module 20374: VoicePanelCardView ===
 
-// Module 20368 (VoicePanelCardView)
+// Module 20374 (VoicePanelCardView)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
 import native from "native" /* 5332 */;
 import Suspender from "Suspender" /* 5778 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20369 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20375 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -283,11 +283,11 @@ function CardContentFreezer(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({ LAYOUT_PHYSICS: closure_9, VoicePanelModes: closure_10, UI_SHOW_HIDE_PHYSICS, VOICE_PANEL_CHUNK_DIVISOR } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20270).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11957).EDGE_GUTTER;
+let VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20276).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(12000).EDGE_GUTTER;
 const isUserParticipant = fn(5493).isUserParticipant;
 const jsx = fn(21).jsx;
 let obj = {};

@@ -1,6 +1,6 @@
-// === Module 16832: MediaPlayerManager ===
+// === Module 16837: MediaPlayerManager ===
 
-// Module 16832 (MediaPlayerManager)
+// Module 16837 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -18,7 +18,7 @@ import ChannelStore from "ChannelStore" /* 5151 */;
 import MessageStore from "MessageStore" /* 6235 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16833 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16838 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
@@ -41,12 +41,12 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "auto",
+    showPip: "en-BI",
     closePip() {
       ReactBatchUpdates.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 300
+    currentlyDisplayedChannelId: 6
   };
   return obj;
 });

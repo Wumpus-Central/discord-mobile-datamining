@@ -1,9 +1,9 @@
-// === Module 14619: ModeratorStartStageView ===
+// === Module 14664: ModeratorStartStageView ===
 
-// Module 14619 (ModeratorStartStageView)
+// Module 14664 (ModeratorStartStageView)
 import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9359 */;
-import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14620 */;
-import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 14622 */;
+import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14665 */;
+import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 14667 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -26,8 +26,8 @@ export default function ModeratorStartStageView(channel) {
   const obj3 = guild_id(9228);
   const canManageGuildEventResult = guild_id(9228).useManageResourcePermissions(channel).canManageGuildEvent(first);
   const tmp7 = useCanCreateAnEventDefault(guild_id);
-  const isLive = guild_id(14621).useStageChannelStartEvent(channel.id).isLive;
-  const obj4 = guild_id(14621);
+  const isLive = guild_id(14666).useStageChannelStartEvent(channel.id).isLive;
+  const obj4 = guild_id(14666);
   const nextRecurrenceIdInEvent = guild_id(9223).getNextRecurrenceIdInEvent(first);
   let tmp10Result6 = null;
   if (null != stateFromStores) {
@@ -41,25 +41,25 @@ export default function ModeratorStartStageView(channel) {
       tmp10Result = null;
       if (null != first) {
         const obj7 = { channel, event: first, isLive, guild: stateFromStores, recurrenceId: nextRecurrenceIdInEvent };
-        tmp10Result = closure_5(tmp(14640).StartEventPrompt, obj7);
+        tmp10Result = closure_5(tmp(14685).StartEventPrompt, obj7);
       }
     }
     const items2 = [tmp10Result, , , ];
     let tmp10Result4 = null;
     if (useCurrentUserStageRolesDefault(channel.id, true).moderator) {
       const obj8 = { channel, isLive };
-      tmp10Result4 = closure_5(tmp(14641).StartStagePrompt, obj8);
+      tmp10Result4 = closure_5(tmp(14686).StartStagePrompt, obj8);
     }
     items2[1] = tmp10Result4;
     let tmp10Result5 = null;
     if (tmp7) {
       const obj9 = { channel, isLive, guild: stateFromStores };
-      tmp10Result5 = closure_5(tmp(14640).ScheduleEventPrompt, obj9);
+      tmp10Result5 = closure_5(tmp(14685).ScheduleEventPrompt, obj9);
     }
     const obj10 = { children: null };
     items2[2] = tmp10Result5;
     const obj11 = { onContinue: channel.onSkip };
-    items2[3] = closure_5(tmp(14641).ContinueToStagePrompt, obj11);
+    items2[3] = closure_5(tmp(14686).ContinueToStagePrompt, obj11);
     obj10.children = items2;
     obj6.children = closure_7(closure_6, obj10);
     tmp10Result6 = closure_5(StageViewWithPromptsDefault, obj6);

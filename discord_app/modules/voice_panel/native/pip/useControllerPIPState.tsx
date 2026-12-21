@@ -1,23 +1,23 @@
-// === Module 20332: useControllerPIPState ===
+// === Module 20338: useControllerPIPState ===
 
-// Module 20332 (useControllerPIPState)
+// Module 20338 (useControllerPIPState)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11074 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19166 */;
-import useSelfHasVideoDefault from "useSelfHasVideo" /* 20334 */;
-import calculatePIPStateDefault from "calculatePIPState" /* 20335 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11117 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19171 */;
+import useSelfHasVideoDefault from "useSelfHasVideo" /* 20340 */;
+import calculatePIPStateDefault from "calculatePIPState" /* 20341 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import FramesStore from "FramesStore" /* 5480 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16046 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16051 */;
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20336);
+const useExternalPipSelectedTileDefault = tmp6(20342);
 require = fn;
-const VoicePanelModes = fn(11954).VoicePanelModes;
+const VoicePanelModes = fn(11997).VoicePanelModes;
 const ActivityPanelModes = fn(5483).ActivityPanelModes;
 const asLaunched = fn(5481).asLaunched;
 let closure_12 = { code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})" };

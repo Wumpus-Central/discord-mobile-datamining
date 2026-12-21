@@ -1,6 +1,6 @@
-// === Module 10986: EditIcon ===
+// === Module 11029: EditIcon ===
 
-// Module 10986 (EditIcon)
+// Module 11029 (EditIcon)
 import nativeDefault from "native" /* 575 */;
 import PencilIcon from "PencilIcon" /* 10130 */;
 import noop from "module_19" /* 19 */;

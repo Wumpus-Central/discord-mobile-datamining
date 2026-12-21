@@ -1,17 +1,17 @@
-// === Module 19172: ForLaterOpenActionButton ===
+// === Module 19177: ForLaterOpenActionButton ===
 
-// Module 19172 (ForLaterOpenActionButton)
+// Module 19177 (ForLaterOpenActionButton)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5818 */;
 import ButtonHooks from "ButtonHooks" /* 5847 */;
 import ClockIcon from "ClockIcon" /* 6045 */;
 import useThemeDefault from "useTheme" /* 6116 */;
 import ClipViewDefault from "ClipView" /* 8915 */;
-import showForLaterModal from "showForLaterModal" /* 11871 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11872 */;
-import BookmarkIcon2 from "BookmarkIcon" /* 11884 */;
+import showForLaterModal from "showForLaterModal" /* 11914 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11915 */;
+import BookmarkIcon2 from "BookmarkIcon" /* 11927 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
 
 require = fn;
 function BadgedIcon(arg0) {
@@ -51,10 +51,10 @@ function BadgedIcon(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const point = { shape: fn(8915).CutoutShape.Circle, x: fn(14864).ICON_SIZE.sm - 7, y: fn(14864).ICON_SIZE.sm - 8, size: 10 };
+const point = { shape: fn(8915).CutoutShape.Circle, x: fn(14909).ICON_SIZE.sm - 7, y: fn(14909).ICON_SIZE.sm - 8, size: 10 };
 const createStyles = fn(5299);
 let obj = { container: { aspectRatio: 1, alignItems: "center", justifyContent: "center", position: "relative" }, iconAnchor: null, dot: null };
-let size = { width: fn(14864).ICON_SIZE.sm, height: fn(14864).ICON_SIZE.sm, position: "relative" };
+let size = { width: fn(14909).ICON_SIZE.sm, height: fn(14909).ICON_SIZE.sm, position: "relative" };
 obj.iconAnchor = size;
 const size1 = { position: "absolute", height: 6.5, width: 6.5, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION, borderRadius: nativeDefault.radii.lg, right: -2, bottom: -0.5 };
 obj.dot = size1;
@@ -65,7 +65,7 @@ const result = size.fileFinishedImporting("modules/saved_messages/native/ForLate
 export default function ForLaterActionButton(ref) {
   const type = ref.type;
   const onOpen = ref.onOpen;
-  const tmp3 = type === type(11872).SavedMessageSortTypes.REMINDER;
+  const tmp3 = type === type(11915).SavedMessageSortTypes.REMINDER;
   dependencyMap = tmp3;
   items = [SavedMessagesStore];
   const items1 = [tmp3];

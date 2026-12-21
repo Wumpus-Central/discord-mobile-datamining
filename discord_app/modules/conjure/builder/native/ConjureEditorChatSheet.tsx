@@ -1,6 +1,6 @@
-// === Module 19462: ConjureEditorChatSheet ===
+// === Module 19468: ConjureEditorChatSheet ===
 
-// Module 19462 (ConjureEditorChatSheet)
+// Module 19468 (ConjureEditorChatSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
@@ -18,8 +18,8 @@ import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7725 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9183 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import ConjureActiveUsersFacepileDefault from "ConjureActiveUsersFacepile" /* 19463 */;
-import ConjureInviteButtonDefault from "ConjureInviteButton" /* 19465 */;
+import ConjureActiveUsersFacepileDefault from "ConjureActiveUsersFacepile" /* 19469 */;
+import ConjureInviteButtonDefault from "ConjureInviteButton" /* 19471 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

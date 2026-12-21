@@ -1,11 +1,11 @@
-// === Module 12415: PollsActionCreators ===
+// === Module 12458: PollsActionCreators ===
 
-// Module 12415 (PollsActionCreators)
+// Module 12458 (PollsActionCreators)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6706 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12416 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12459 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LurkingStore from "LurkingStore" /* 5232 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8511 */;
@@ -707,7 +707,7 @@ let closure_28 = async function _createPoll(arg0) {
               tmp2 = items;
             }
             const obj2 = { attachment_ids: tmp2 };
-            if (closure_1_5 === guildId(12421).PollLayoutTypes.DEFAULT) {
+            if (closure_1_5 === guildId(12464).PollLayoutTypes.DEFAULT) {
               let trimmed;
               if (text.text != null) {
                 trimmed = str2.trim();
@@ -832,7 +832,7 @@ let closure_29 = async function _endPollEarly(arg0) {
   return "formatToPlainString";
 };
 const DraftType = fn(8349).DraftType;
-const PollsInteractionStore = fn(12109);
+const PollsInteractionStore = fn(12152);
 ({ getPollState: map1, updatePollState: closure_14 } = PollsInteractionStore);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, JoinGuildSources: closure_16 } = Constants);

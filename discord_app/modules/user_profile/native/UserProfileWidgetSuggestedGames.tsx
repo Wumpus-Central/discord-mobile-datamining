@@ -1,11 +1,11 @@
-// === Module 15279: UserProfileWidgetSuggestedGames ===
+// === Module 15324: UserProfileWidgetSuggestedGames ===
 
-// Module 15279 (UserProfileWidgetSuggestedGames)
+// Module 15324 (UserProfileWidgetSuggestedGames)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5820 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15242 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15244 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15287 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15289 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

@@ -1,6 +1,6 @@
-// === Module 15185: QuestEmbed ===
+// === Module 15230: QuestEmbed ===
 
-// Module 15185 (QuestEmbed)
+// Module 15230 (QuestEmbed)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
@@ -13,9 +13,9 @@ import QuestDataUtils from "QuestDataUtils" /* 9823 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 9824 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
 import AssetUtils from "AssetUtils" /* 9928 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14839 */;
-import _modDef15186 from "module_15186" /* 15186 */;
-import _modDef15187 from "module_15187" /* 15187 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14884 */;
+import _modDef15231 from "module_15231" /* 15231 */;
+import _modDef15232 from "module_15232" /* 15232 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import QuestStore from "QuestStore" /* 9779 */;
 
@@ -24,11 +24,11 @@ const QuestConstants = fn(6173);
 ({ QuestsExperimentLocations: hasOwnProperty, QuestEmbedFallbackReason: closure_6 } = QuestConstants);
 const ThemeTypes = fn(1071).ThemeTypes;
 const InviteTypes = fn(5939).InviteTypes;
-let obj = { 1: null, 2: { uri: _modDef15186 }, 3: null };
-let obj2 = { uri: _modDef15186 };
-obj[2] = { uri: _modDef15186 };
-let obj3 = { uri: _modDef15186 };
-obj[3] = { uri: _modDef15187 };
+let obj = { 1: null, 2: { uri: _modDef15231 }, 3: null };
+let obj2 = { uri: _modDef15231 };
+obj[2] = { uri: _modDef15231 };
+let obj3 = { uri: _modDef15231 };
+obj[3] = { uri: _modDef15232 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 

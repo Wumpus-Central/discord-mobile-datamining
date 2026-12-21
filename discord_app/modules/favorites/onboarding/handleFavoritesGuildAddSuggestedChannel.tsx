@@ -1,6 +1,6 @@
-// === Module 18811: handleFavoritesGuildAddSuggestedChannel ===
+// === Module 18816: handleFavoritesGuildAddSuggestedChannel ===
 
-// Module 18811 (handleFavoritesGuildAddSuggestedChannel)
+// Module 18816 (handleFavoritesGuildAddSuggestedChannel)
 import formatResults from "formatResults" /* 9105 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

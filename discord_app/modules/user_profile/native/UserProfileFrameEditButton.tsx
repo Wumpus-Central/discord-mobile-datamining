@@ -1,6 +1,6 @@
-// === Module 17033: UserProfileFrameEditButton ===
+// === Module 17038: UserProfileFrameEditButton ===
 
-// Module 17033 (UserProfileFrameEditButton)
+// Module 17038 (UserProfileFrameEditButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -56,7 +56,7 @@ export default function UserProfileFrameEditButton(arg0) {
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
-  const fetchCollectiblesProduct = user(12125).useFetchCollectiblesProduct(skuId);
+  const fetchCollectiblesProduct = user(12168).useFetchCollectiblesProduct(skuId);
   const product = fetchCollectiblesProduct.product;
   let type;
   if (product != null) {
@@ -68,7 +68,7 @@ export default function UserProfileFrameEditButton(arg0) {
   if (type === user(2120).CollectiblesItemType.PROFILE_FRAME) {
     const first1 = product.items[0];
   }
-  const tmp2Result = user(12125);
+  const tmp2Result = user(12168);
   userProfileFrame = user(8795).useUserProfileFrame({ user, guildId });
   if (undefined !== pendingProfileFrame) {
     userProfileFrame = pendingProfileFrame;
@@ -76,7 +76,7 @@ export default function UserProfileFrameEditButton(arg0) {
   const items1 = [userProfileFrame, guildId, user, tmp4[1]];
   let name;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17034, dependencyMap.paths), "Profile Frame", { user, currentProfileFrame: userProfileFrame, guildId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17039, dependencyMap.paths), "Profile Frame", { user, currentProfileFrame: userProfileFrame, guildId });
     closure_2(ContentDismissActionType.TAKE_ACTION);
   }, items1);
   if (product != null) {
@@ -109,7 +109,7 @@ export default function UserProfileFrameEditButton(arg0) {
     const intl3 = user(1114).intl;
     obj6.label = intl3.string(user(1114).t.GWrZOd);
     const obj7 = { showNewBadge: tmp4[0] === user(5135).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE };
-    obj6.labelTrailing = jsx(user(16952).UserProfileEditFormLabelBadges, { showNewBadge: tmp4[0] === user(5135).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE });
+    obj6.labelTrailing = jsx(user(16957).UserProfileEditFormLabelBadges, { showNewBadge: tmp4[0] === user(5135).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE });
     obj6.buttonText = formatToPlainStringResult;
     const obj8 = { text: formatToPlainStringResult };
     obj6.accessibilityValue = obj8;
@@ -121,10 +121,10 @@ export default function UserProfileFrameEditButton(arg0) {
       let tmp18Result = <View style={tmp.previewContainer}>{null}</View>;
       const tmp23 = guildId(8924);
     } else {
-      const obj11 = { source: guildId(15128), style: tmp.noneIcon };
-      tmp18Result = jsx(user(1189).Icon, { source: guildId(15128), style: tmp.noneIcon });
+      const obj11 = { source: guildId(15173), style: tmp.noneIcon };
+      tmp18Result = jsx(user(1189).Icon, { source: guildId(15173), style: tmp.noneIcon });
     }
     obj6.leading = tmp18Result;
   }
-  return jsx(user(16952).UserProfileEditFormButton, obj6);
+  return jsx(user(16957).UserProfileEditFormButton, obj6);
 };

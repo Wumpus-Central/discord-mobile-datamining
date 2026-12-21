@@ -1,6 +1,6 @@
-// === Module 13927: VoiceMessageOverlay ===
+// === Module 13972: VoiceMessageOverlay ===
 
-// Module 13927 (VoiceMessageOverlay)
+// Module 13972 (VoiceMessageOverlay)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -14,10 +14,10 @@ import _modDef6044 from "module_6044" /* 6044 */;
 import LegacyTokens from "LegacyTokens" /* 6170 */;
 import useRefValueDefault from "useRefValue" /* 6777 */;
 import inlineStyles from "inlineStyles" /* 8176 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13525 */;
-import useVoiceMessageBottomInsetDefault from "useVoiceMessageBottomInset" /* 13549 */;
-import _modDef13928 from "module_13928" /* 13928 */;
-import VoiceMessageChatDefault from "VoiceMessageChat" /* 13931 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13570 */;
+import useVoiceMessageBottomInsetDefault from "useVoiceMessageBottomInset" /* 13594 */;
+import _modDef13973 from "module_13973" /* 13973 */;
+import VoiceMessageChatDefault from "VoiceMessageChat" /* 13976 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -281,7 +281,7 @@ function LockPill(voiceMessageAnimationState) {
   VoiceMessageOverlayTsx13.__initData = tmp58;
   const animatedStyle3 = require("module_1661").useAnimatedStyle(VoiceMessageOverlayTsx13);
   const tmp5Result21 = require("module_1661");
-  const tmp15Result = importDefault(tmp3 ? 6860 : 11338);
+  const tmp15Result = importDefault(tmp3 ? 6860 : 11381);
   const items16 = [closure_38, initialAnimation, bottomInset, CHAT_INPUT_HEIGHT, 32, 8];
   _require = undefined;
   importDefault = undefined;
@@ -309,7 +309,7 @@ function LockPill(voiceMessageAnimationState) {
   const items19 = [tmp.lockContainer, animatedStyle1];
   obj3.style = items19;
   const items20 = [closure_13(closure_16, { style: animatedStyle2, source: tmp15Result }), ];
-  const obj4 = { style: null, source: _modDef13928 };
+  const obj4 = { style: null, source: _modDef13973 };
   const items21 = [tmp.chevon, animatedStyle3];
   obj4.style = items21;
   items20[1] = closure_13(closure_16, obj4);
@@ -319,10 +319,10 @@ function LockPill(voiceMessageAnimationState) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, AppState: closure_6 } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(13284).useVoiceMessagesUIStore;
-const VoiceMessageAnimationState = fn(13285).VoiceMessageAnimationState;
+const useVoiceMessagesUIStore = fn(13329).useVoiceMessagesUIStore;
+const VoiceMessageAnimationState = fn(13330).VoiceMessageAnimationState;
 const ComponentActionsKeyed = fn(1071).ComponentActionsKeyed;
-const CHAT_INPUT_HEIGHT = fn(13286).CHAT_INPUT_HEIGHT;
+const CHAT_INPUT_HEIGHT = fn(13331).CHAT_INPUT_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 let module_1661 = module_1661_mod;
@@ -469,9 +469,9 @@ let closure_43 = noop.memo(function VoiceMessageOverlay(channelId) {
   const bottomInset = useVoiceMessageBottomInsetDefault().bottomInset;
   let obj = require("useToken");
   if (obj2.useIsMobileRTCV2Enabled("VoiceMessageOverlay")) {
-    let SendMessageIcon = tmp(11260).WaveformIcon;
+    let SendMessageIcon = tmp(11303).WaveformIcon;
   } else {
-    SendMessageIcon = tmp(12966).MicrophoneIcon;
+    SendMessageIcon = tmp(13011).MicrophoneIcon;
   }
   obj2 = require("MobileRTCV2Experiment");
   const keyboardOpenPaddingStyle = require("FloatingChatInputContainer").useKeyboardOpenPaddingStyle();

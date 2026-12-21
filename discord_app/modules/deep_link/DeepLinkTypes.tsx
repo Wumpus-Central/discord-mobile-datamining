@@ -1,6 +1,6 @@
-// === Module 21330: DeepLinkTypes ===
+// === Module 21336: DeepLinkTypes ===
 
-// Module 21330 (DeepLinkTypes)
+// Module 21336 (DeepLinkTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/deep_link/DeepLinkTypes.tsx");

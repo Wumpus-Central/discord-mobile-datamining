@@ -1,6 +1,6 @@
-// === Module 15272: UserProfileGameWidgetEmptyStatePrompt ===
+// === Module 15317: UserProfileGameWidgetEmptyStatePrompt ===
 
-// Module 15272 (UserProfileGameWidgetEmptyStatePrompt)
+// Module 15317 (UserProfileGameWidgetEmptyStatePrompt)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import WidgetUtils from "WidgetUtils" /* 10914 */;

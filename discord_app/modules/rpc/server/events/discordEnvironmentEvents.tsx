@@ -1,6 +1,6 @@
-// === Module 16813: discordEnvironmentEvents ===
+// === Module 16818: discordEnvironmentEvents ===
 
-// Module 16813 (discordEnvironmentEvents)
+// Module 16818 (discordEnvironmentEvents)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 

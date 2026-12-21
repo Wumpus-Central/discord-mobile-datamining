@@ -1,13 +1,13 @@
-// === Module 19769: CreateThreadView ===
+// === Module 19775: CreateThreadView ===
 
-// Module 19769 (CreateThreadView)
+// Module 19775 (CreateThreadView)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
 import Types from "Types" /* 5877 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
-import useCreateThreadViewPropsDefault from "useCreateThreadViewProps" /* 11992 */;
+import useCreateThreadViewPropsDefault from "useCreateThreadViewProps" /* 12035 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -73,7 +73,7 @@ function CreateThreadViewInner(screenIndex) {
   }
   obj4.location = str;
   obj4.onThreadCreated = callback;
-  const tmp12Result = parentChannel(11349)(obj4);
+  const tmp12Result = parentChannel(11392)(obj4);
   closure_129_6 = tmp12Result;
   _require = asyncGeneratorStep(async (arg0, arg1) => {
     closure_0 = arg0;
@@ -114,8 +114,8 @@ function CreateThreadViewInner(screenIndex) {
                 current(null);
                 c5 = 1;
                 if (null == parentMessageId.parentMessageId) {
-                  current(closure_0(19771).makeEmptyTitleError());
-                  const obj8 = closure_0(19771);
+                  current(closure_0(19777).makeEmptyTitleError());
+                  const obj8 = closure_0(19777);
                   closure_0(5893).dismissKeyboard();
                   tmp60.current = false;
                   c5 = 0;
@@ -138,8 +138,8 @@ function CreateThreadViewInner(screenIndex) {
                 code = body.code;
               }
               if (code === constants.AUTOMOD_TITLE_BLOCKED) {
-                current(closure_0(19771).makeAutomodViolationError(closure_130_0.body, closure_0));
-                const obj5 = closure_0(19771);
+                current(closure_0(19777).makeAutomodViolationError(closure_130_0.body, closure_0));
+                const obj5 = closure_0(19777);
                 closure_0(5893).dismissKeyboard();
                 const obj6 = closure_0(5893);
               } else {
@@ -161,8 +161,8 @@ function CreateThreadViewInner(screenIndex) {
                   tmp23 = null != name;
                 }
                 if (tmp23) {
-                  current(closure_0(19771).makeApiNameRequiredError());
-                  const obj3 = closure_0(19771);
+                  current(closure_0(19777).makeApiNameRequiredError());
+                  const obj3 = closure_0(19777);
                   closure_0(5893).dismissKeyboard();
                   const obj4 = closure_0(5893);
                 }
@@ -209,7 +209,7 @@ function CreateThreadViewInner(screenIndex) {
     }
     return applyArgumentsResult;
   }, items2);
-  const tmp12 = parentChannel(11349);
+  const tmp12 = parentChannel(11392);
   const tmp11Result = parentChannel(7734);
   const tmp16 = parentChannel(1636)();
   const ref = noop.useRef(null);
@@ -226,7 +226,7 @@ function CreateThreadViewInner(screenIndex) {
   const isForumLikeChannelResult = parentChannel.isForumLikeChannel();
   let obj7 = { style: tmp.expander };
   const tmp20 = null != threadSettingsDraft.parentMessageId;
-  const items6 = [closure_13(closure_6, { style: tmp.threadIconContainer, children: closure_13(require("ThreadIcon").ThreadIcon, { size: "lg" }) }), closure_13(parentChannel(19770), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: tmp6[0], optional: tmp20 }), ];
+  const items6 = [closure_13(closure_6, { style: tmp.threadIconContainer, children: closure_13(require("ThreadIcon").ThreadIcon, { size: "lg" }) }), closure_13(parentChannel(19776), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: tmp6[0], optional: tmp20 }), ];
   let tmp22Result = null;
   if (!isForumLikeChannelResult) {
     tmp22Result = null;
@@ -262,7 +262,7 @@ function CreateThreadViewInner(screenIndex) {
     const obj15 = { style: tmp.border };
     const items8 = [closure_13(closure_6, obj15), ];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(tmp2(19772).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(tmp2(19778).ThreadCreationStarterMessage, obj16);
     obj14.children = items8;
     tmp21Result = closure_14(closure_6, obj14);
   }
@@ -275,13 +275,13 @@ function CreateThreadViewInner(screenIndex) {
     const obj17 = { children: null };
     const obj18 = { style: tmp.typingWrapper, children: null };
     const obj19 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
-    obj18.children = closure_13(tmp11(13306), obj19);
+    obj18.children = closure_13(tmp11(13351), obj19);
     obj17.children = closure_13(closure_6, obj18);
     tmp22Result2 = closure_13(tmp2(7728).LayerScope, obj17);
   }
   items5[2] = tmp22Result2;
-  items5[3] = closure_13(parentChannel(13282), { ref, channel: parentChannel, onJumpToPresent, screenIndex: screenIndex.screenIndex, secondaryTextFieldRef: ref1, threadCreationCallback: callback1 });
-  items5[4] = closure_13(parentChannel(13924), { channelId: parentChannel.id });
+  items5[3] = closure_13(parentChannel(13327), { ref, channel: parentChannel, onJumpToPresent, screenIndex: screenIndex.screenIndex, secondaryTextFieldRef: ref1, threadCreationCallback: callback1 });
+  items5[4] = closure_13(parentChannel(13969), { channelId: parentChannel.id });
   obj6.children = items5;
   items3[1] = closure_14(closure_6, obj6);
   obj5.children = items3;

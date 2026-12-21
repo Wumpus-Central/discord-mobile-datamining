@@ -1,11 +1,11 @@
-// === Module 12469: useMemberListAction ===
+// === Module 12512: useMemberListAction ===
 
-// Module 12469 (useMemberListAction)
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12470 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12479 */;
+// Module 12512 (useMemberListAction)
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12513 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12522 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11898 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
@@ -18,10 +18,10 @@ const View = fn(17).View;
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10699).USERS_LIST_PADDING_BETWEEN_SECTIONS;
 const Constants = fn(1071);
 ({ Permissions: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14 } = Constants);
-let closure_15 = fn(11852).GameOrganizationInviteSources;
+let closure_15 = fn(11895).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-let closure_18 = { listActionRenderer: "hasDiversityParent", listActionHeight: "find" };
+let closure_18 = { listActionRenderer: "fill", listActionHeight: "AnalyticEvents" };
 let closure_19 = [];
 const createStyles = fn(5299);
 let closure_20 = createStyles.createStyles({ wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } });

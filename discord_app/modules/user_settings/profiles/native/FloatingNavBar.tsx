@@ -1,6 +1,6 @@
-// === Module 17002: FloatingNavBar ===
+// === Module 17007: FloatingNavBar ===
 
-// Module 17002 (FloatingNavBar)
+// Module 17007 (FloatingNavBar)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import native from "native" /* 5332 */;

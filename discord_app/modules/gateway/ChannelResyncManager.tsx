@@ -1,6 +1,6 @@
-// === Module 20561: ChannelResyncManager ===
+// === Module 20567: ChannelResyncManager ===
 
-// Module 20561 (ChannelResyncManager)
+// Module 20567 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

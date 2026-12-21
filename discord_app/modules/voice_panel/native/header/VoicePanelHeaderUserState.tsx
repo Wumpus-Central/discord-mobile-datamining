@@ -1,13 +1,13 @@
-// === Module 20351: VoicePanelHeaderUserState ===
+// === Module 20357: VoicePanelHeaderUserState ===
 
-// Module 20351 (VoicePanelHeaderUserState)
+// Module 20357 (VoicePanelHeaderUserState)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6778 */;
 import native from "native" /* 9245 */;
 import VoiceStateIcons from "VoiceStateIcons" /* 9396 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import useStableParticipant from "useStableParticipant" /* 20350 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20352 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import useStableParticipant from "useStableParticipant" /* 20356 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20358 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import module_1661 from "module_1661" /* 1661 */;

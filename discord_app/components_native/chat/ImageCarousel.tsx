@@ -1,6 +1,6 @@
-// === Module 11750: ImageCarousel ===
+// === Module 11793: ImageCarousel ===
 
-// Module 11750 (ImageCarousel)
+// Module 11793 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -18,11 +18,11 @@ import _modDef7388 from "module_7388" /* 7388 */;
 import PlayIcon from "PlayIcon" /* 8040 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10857 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11312 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11752 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11757 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
-import _modDef11796 from "module_11796" /* 11796 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11355 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11795 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11800 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11801 */;
+import _modDef11839 from "module_11839" /* 11839 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
 
@@ -409,7 +409,7 @@ class ImageCarouselRow {
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const DraftType = fn(8349).DraftType;
-const ImageCarouselConstants = fn(11751);
+const ImageCarouselConstants = fn(11794);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

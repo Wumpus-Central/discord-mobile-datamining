@@ -1,8 +1,8 @@
-// === Module 18778: useGuildPowerupsBoostAction ===
+// === Module 18783: useGuildPowerupsBoostAction ===
 
-// Module 18778 (useGuildPowerupsBoostAction)
+// Module 18783 (useGuildPowerupsBoostAction)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13812 */;
+import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13857 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8588 */;
@@ -107,8 +107,8 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
             }
             const obj = guildId(dependencyMap[9]);
           };
-          const result = tmp3(13813).launchGuildBoostFlowOrAlert(obj10);
-          const obj6 = tmp3(13813);
+          const result = tmp3(13858).launchGuildBoostFlowOrAlert(obj10);
+          const obj6 = tmp3(13858);
         }
         const obj5 = tmp3(8587);
       } catch (tmp50) {

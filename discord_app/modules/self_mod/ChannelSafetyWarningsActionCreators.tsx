@@ -1,6 +1,6 @@
-// === Module 12011: ChannelSafetyWarningsActionCreators ===
+// === Module 12054: ChannelSafetyWarningsActionCreators ===
 
-// Module 12011 (ChannelSafetyWarningsActionCreators)
+// Module 12054 (ChannelSafetyWarningsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

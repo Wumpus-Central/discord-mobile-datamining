@@ -1,6 +1,6 @@
-// === Module 13335: completeAppLauncherOnboarding ===
+// === Module 13380: completeAppLauncherOnboarding ===
 
-// Module 13335 (completeAppLauncherOnboarding)
+// Module 13380 (completeAppLauncherOnboarding)
 import dismissible_content from "dismissible_content" /* 5135 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
 import size from "module_2" /* 2 */;

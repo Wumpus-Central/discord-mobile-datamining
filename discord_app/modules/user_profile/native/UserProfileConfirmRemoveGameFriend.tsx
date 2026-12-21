@@ -1,6 +1,6 @@
-// === Module 13903: UserProfileConfirmRemoveGameFriend ===
+// === Module 13948: UserProfileConfirmRemoveGameFriend ===
 
-// Module 13903 (UserProfileConfirmRemoveGameFriend)
+// Module 13948 (UserProfileConfirmRemoveGameFriend)
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10706 */;
 import noop from "module_19" /* 19 */;

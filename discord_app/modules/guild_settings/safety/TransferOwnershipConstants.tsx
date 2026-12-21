@@ -1,6 +1,6 @@
-// === Module 12838: TransferOwnershipConstants ===
+// === Module 12883: TransferOwnershipConstants ===
 
-// Module 12838 (TransferOwnershipConstants)
+// Module 12883 (TransferOwnershipConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/safety/TransferOwnershipConstants.tsx");

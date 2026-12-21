@@ -1,6 +1,6 @@
-// === Module 15270: UserProfileReorderGrid ===
+// === Module 15315: UserProfileReorderGrid ===
 
-// Module 15270 (UserProfileReorderGrid)
+// Module 15315 (UserProfileReorderGrid)
 import util from "util" /* 1114 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
@@ -12,7 +12,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 const _modDef1661 = _mod1661;
 
-const useReorderAutoScrollDefault = tmp6(15261);
+const useReorderAutoScrollDefault = tmp6(15306);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);

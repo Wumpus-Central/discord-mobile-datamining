@@ -1,6 +1,6 @@
-// === Module 18634: useHomeDrawerGesture ===
+// === Module 18639: useHomeDrawerGesture ===
 
-// Module 18634 (useHomeDrawerGesture)
+// Module 18639 (useHomeDrawerGesture)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
@@ -10,22 +10,22 @@ import useChatLayoutDefault from "useChatLayout" /* 5448 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 12145 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18629 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 12188 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18634 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18628 */;
-import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18635 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18633 */;
+import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18640 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let computeMaxX = fn(18628).computeMaxX;
+let computeMaxX = fn(18633).computeMaxX;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const GestureConstants = fn(11979);
+const GestureConstants = fn(12022);
 ({ FLING_MIN_DISTANCE: closure_9, FLING_MIN_VELOCITY: closure_10, PULL_GESTURE_ACTIVATION_DISTANCE: closure_11, PULL_GESTURE_RESISTANCE } = GestureConstants);
 ({ PULL_GESTURE_SNAP_TIMING: map1, PULL_GESTURE_UNSNAP_TIMING: closure_14 } = GestureConstants);
-const LaunchPadTypes = fn(12144).LaunchPadTypes;
+const LaunchPadTypes = fn(12187).LaunchPadTypes;
 let c16 = 144;
 let result = 144 * (1 - 1 / PULL_GESTURE_RESISTANCE);
 let closure_18 = 48 + result;

@@ -1,6 +1,6 @@
-// === Module 18953: GuildsBarFolderMenuItems ===
+// === Module 18958: GuildsBarFolderMenuItems ===
 
-// Module 18953 (GuildsBarFolderMenuItems)
+// Module 18958 (GuildsBarFolderMenuItems)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;
 

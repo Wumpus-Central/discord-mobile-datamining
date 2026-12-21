@@ -1,15 +1,15 @@
-// === Module 12320: ChannelConversationsStore ===
+// === Module 12363: ChannelConversationsStore ===
 
-// Module 12320 (ChannelConversationsStore)
+// Module 12363 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1459 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12181 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12224 */;
 import ConversationStore from "ConversationStore" /* 8512 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12180 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12223 */;
 
 const require = fn;
 function evictChannel(arg0) {

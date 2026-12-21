@@ -1,6 +1,6 @@
-// === Module 11800: AvailableForumTag ===
+// === Module 11843: AvailableForumTag ===
 
-// Module 11800 (AvailableForumTag)
+// Module 11843 (AvailableForumTag)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import Text_Text from "Text/Text" /* 5827 */;

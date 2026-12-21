@@ -1,8 +1,8 @@
-// === Module 12606: openUserProfileFromCodedLink ===
+// === Module 12649: openUserProfileFromCodedLink ===
 
-// Module 12606 (openUserProfileFromCodedLink)
+// Module 12649 (openUserProfileFromCodedLink)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12165 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12208 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;

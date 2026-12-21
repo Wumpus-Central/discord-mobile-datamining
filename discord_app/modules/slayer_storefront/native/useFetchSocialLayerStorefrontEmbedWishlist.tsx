@@ -1,6 +1,6 @@
-// === Module 12193: useFetchSocialLayerStorefrontEmbedWishlist ===
+// === Module 12236: useFetchSocialLayerStorefrontEmbedWishlist ===
 
-// Module 12193 (useFetchSocialLayerStorefrontEmbedWishlist)
+// Module 12236 (useFetchSocialLayerStorefrontEmbedWishlist)
 import WishlistFetchSource from "WishlistFetchSource" /* 8876 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8877 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;

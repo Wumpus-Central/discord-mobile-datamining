@@ -1,20 +1,20 @@
-// === Module 14863: YouScreenNavIcon ===
+// === Module 14908: YouScreenNavIcon ===
 
-// Module 14863 (YouScreenNavIcon)
+// Module 14908 (YouScreenNavIcon)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import mergeProps from "mergeProps" /* 5435 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ClipViewDefault from "ClipView" /* 8915 */;
 import native from "native" /* 9245 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14865 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14910 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const md = fn(14864).ICON_SIZE.md;
+const md = fn(14909).ICON_SIZE.md;
 const padding = (nativeDefault.space.PX_32 - md) / 2;
 const TEXT_DEFAULT = nativeDefault.colors.TEXT_DEFAULT;
 const point = { shape: fn(8915).CutoutShape.Circle, x: md - 8 - 4, y: -4, size: 16 };

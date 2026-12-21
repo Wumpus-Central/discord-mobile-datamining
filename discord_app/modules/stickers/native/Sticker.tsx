@@ -1,6 +1,6 @@
-// === Module 11280: Sticker ===
+// === Module 11323: Sticker ===
 
-// Module 11280 (Sticker)
+// Module 11323 (Sticker)
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import StickersTypes from "StickersTypes" /* 6228 */;

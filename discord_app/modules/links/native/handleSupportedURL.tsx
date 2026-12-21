@@ -23,16 +23,16 @@ import QuestUtils from "QuestUtils" /* 9809 */;
 import AnalyticsActions from "AnalyticsActions" /* 9818 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 9991 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12589 */;
-import ApplicationUtils from "ApplicationUtils" /* 12720 */;
-import authorizeCallbackDefault from "authorizeCallback" /* 12721 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12908 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13987 */;
-import BountyActionCreators from "BountyActionCreators" /* 14832 */;
-import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15389 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15549 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15670 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15788 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12632 */;
+import ApplicationUtils from "ApplicationUtils" /* 12765 */;
+import authorizeCallbackDefault from "authorizeCallback" /* 12766 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12953 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 14032 */;
+import BountyActionCreators from "BountyActionCreators" /* 14877 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15394 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15554 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15675 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15793 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
@@ -51,10 +51,10 @@ const Constants = fn(1071);
 const StaticChannelRoute = fn(5157).StaticChannelRoute;
 const StreamTypes = fn(5885).StreamTypes;
 const NativePermissionTypes = fn(6649).NativePermissionTypes;
-let closure_22 = fn(12676).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_22 = fn(12721).OAUTH2_AUTHORIZE_MODAL_KEY;
 let closure_23 = fn(8417).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_24 = fn(6053).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15542).SHARE_SCREEN_MODAL_KEY;
+const SHARE_SCREEN_MODAL_KEY = fn(15547).SHARE_SCREEN_MODAL_KEY;
 const MobileUserSettings = fn(8558).MobileUserSettings;
 let closure_27 = new LoggerDefault("SteamContactSync");
 const size = fn(2);
@@ -215,7 +215,7 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       require("DiceRollActionCreators").startDiceRoll(channelId2, diceCount, diceSides);
-      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
+      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: null };
       let obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[33])(obj25);
@@ -372,7 +372,7 @@ export default function handleSupportedURL(payload) {
         } else if (tmp.REMOTE_AUTH === type) {
           remoteAuthFingerprint = payload.remoteAuthFingerprint;
           pathname(null != remoteAuthFingerprint ? (() => {
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15553, dependencyMap.paths), { remoteAuthFingerprint }, "REMOTE_AUTH_MODAL");
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15558, dependencyMap.paths), { remoteAuthFingerprint }, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let obj = closure_0(inviteCode[48]);
             const tmp3 = closure_0(inviteCode[48]).isMetaQuest() ? NativePermissionTypes.HEADSET_CAMERA : NativePermissionTypes.CAMERA;

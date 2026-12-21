@@ -1,6 +1,6 @@
-// === Module 11002: useConjureSettingPickerOptions ===
+// === Module 11045: useConjureSettingPickerOptions ===
 
-// Module 11002 (useConjureSettingPickerOptions)
+// Module 11045 (useConjureSettingPickerOptions)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5236 */;

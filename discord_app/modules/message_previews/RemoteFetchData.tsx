@@ -1,6 +1,6 @@
-// === Module 17815: RemoteFetchData ===
+// === Module 17820: RemoteFetchData ===
 
-// Module 17815 (RemoteFetchData)
+// Module 17820 (RemoteFetchData)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const FetchStatus = { Pending: 0, [0]: "Pending", Fetching: 1, [1]: "Fetching" };

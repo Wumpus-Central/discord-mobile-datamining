@@ -1,6 +1,6 @@
-// === Module 15346: BoardWidgetUtils ===
+// === Module 15351: BoardWidgetUtils ===
 
-// Module 15346 (BoardWidgetUtils)
+// Module 15351 (BoardWidgetUtils)
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7927 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
 import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7930 */;

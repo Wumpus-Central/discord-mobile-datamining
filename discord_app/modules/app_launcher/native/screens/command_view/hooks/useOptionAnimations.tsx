@@ -1,6 +1,6 @@
-// === Module 13462: useOptionAnimations ===
+// === Module 13507: useOptionAnimations ===
 
-// Module 13462 (useOptionAnimations)
+// Module 13507 (useOptionAnimations)
 import Discord from "Discord" /* 0 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;

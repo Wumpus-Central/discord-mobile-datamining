@@ -1,6 +1,6 @@
-// === Module 20728: ThreadManager ===
+// === Module 20734: ThreadManager ===
 
-// Module 20728 (ThreadManager)
+// Module 20734 (ThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9200 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

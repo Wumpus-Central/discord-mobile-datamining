@@ -1,6 +1,6 @@
-// === Module 21008: LinkGameOrganizationSuccessModal ===
+// === Module 21014: LinkGameOrganizationSuccessModal ===
 
-// Module 21008 (LinkGameOrganizationSuccessModal)
+// Module 21014 (LinkGameOrganizationSuccessModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,9 +13,9 @@ import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import GameIcon from "GameIcon" /* 7744 */;
 import ModalScreen from "ModalScreen" /* 8115 */;
 import ModalContent from "ModalContent" /* 8117 */;
-import ModalFooter from "ModalFooter" /* 12625 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12659 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20990 */;
+import ModalFooter from "ModalFooter" /* 12668 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12702 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20996 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
@@ -69,7 +69,7 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   obj6.children = items2;
   return closure_6(ModalScreen.ModalScreen, obj6);
 }
-let closure_4 = fn(20985).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
+let closure_4 = fn(20991).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const constants = { SUCCESS: "SUCCESS" };

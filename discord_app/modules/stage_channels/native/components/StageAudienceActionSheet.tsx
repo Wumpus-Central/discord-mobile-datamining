@@ -1,6 +1,6 @@
-// === Module 14658: StageAudienceActionSheet ===
+// === Module 14703: StageAudienceActionSheet ===
 
-// Module 14658 (StageAudienceActionSheet)
+// Module 14703 (StageAudienceActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4564 from "module_4564" /* 4564 */;
@@ -11,8 +11,8 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import TableSwitchRow from "TableSwitchRow" /* 7779 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8083 */;
-import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14659 */;
-import useStageSummaryDefault from "useStageSummary" /* 14662 */;
+import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14704 */;
+import useStageSummaryDefault from "useStageSummary" /* 14707 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -72,7 +72,7 @@ function StageAudienceActionSheetContent(channel) {
   const sortedRequestToSpeakParticipants = channel(6157).useSortedRequestToSpeakParticipants(channel.id);
   closure_129_1 = sortedRequestToSpeakParticipants;
   let obj3 = channel(6157);
-  const throttledStageAudience = channel(14660).useThrottledStageAudience(channel.id);
+  const throttledStageAudience = channel(14705).useThrottledStageAudience(channel.id);
   closure_129_2 = throttledStageAudience;
   items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = noop.useMemo(() => {

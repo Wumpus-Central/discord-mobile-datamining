@@ -1,6 +1,6 @@
-// === Module 16717: isShareSurface ===
+// === Module 16722: isShareSurface ===
 
-// Module 16717 (isShareSurface)
+// Module 16722 (isShareSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 16030: useHasXboxMonthlyOrbsPerk ===
+// === Module 16035: useHasXboxMonthlyOrbsPerk ===
 
-// Module 16030 (useHasXboxMonthlyOrbsPerk)
+// Module 16035 (useHasXboxMonthlyOrbsPerk)
 import initialize from "initialize" /* 504 */;
 import PerksStateUtils from "PerksStateUtils" /* 1397 */;
 import user from "user" /* 1404 */;

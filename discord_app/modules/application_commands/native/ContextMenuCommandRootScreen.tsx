@@ -1,10 +1,10 @@
-// === Module 20075: ContextMenuCommandRootScreen ===
+// === Module 20081: ContextMenuCommandRootScreen ===
 
-// Module 20075 (ContextMenuCommandRootScreen)
+// Module 20081 (ContextMenuCommandRootScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import executeCommandDefault from "executeCommand" /* 11045 */;
+import executeCommandDefault from "executeCommand" /* 11088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;

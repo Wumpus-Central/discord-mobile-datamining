@@ -1,6 +1,6 @@
-// === Module 20944: GuildRoleConnectionsConfigurationStore ===
+// === Module 20950: GuildRoleConnectionsConfigurationStore ===
 
-// Module 20944 (GuildRoleConnectionsConfigurationStore)
+// Module 20950 (GuildRoleConnectionsConfigurationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildStore from "GuildStore" /* 5163 */;

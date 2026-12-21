@@ -1,6 +1,6 @@
-// === Module 15009: DestinationFailedAlertModal ===
+// === Module 15054: DestinationFailedAlertModal ===
 
-// Module 15009 (DestinationFailedAlertModal)
+// Module 15054 (DestinationFailedAlertModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -77,7 +77,7 @@ function FailedChannelRow(channel) {
   const obj2 = { style: tmp.row, children: null };
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
-  const items1 = [closure_10(channel(14115).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(14115).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5827).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
+  const items1 = [closure_10(channel(14160).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(14160).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5827).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
   obj2.children = items1;
   return closure_11(View, obj2);
 }

@@ -1,14 +1,14 @@
-// === Module 15645: RedesignDiscoverabilityLanding ===
+// === Module 15650: RedesignDiscoverabilityLanding ===
 
-// Module 15645 (RedesignDiscoverabilityLanding)
+// Module 15650 (RedesignDiscoverabilityLanding)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13958 */;
-import LanternSpotIllustration from "LanternSpotIllustration" /* 15646 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14003 */;
+import LanternSpotIllustration from "LanternSpotIllustration" /* 15651 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

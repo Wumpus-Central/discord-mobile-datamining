@@ -1,8 +1,8 @@
-// === Module 13420: AppLauncherApplicationViewScreen ===
+// === Module 13465: AppLauncherApplicationViewScreen ===
 
-// Module 13420 (AppLauncherApplicationViewScreen)
+// Module 13465 (AppLauncherApplicationViewScreen)
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
-import AppLauncherContext from "AppLauncherContext" /* 12542 */;
+import AppLauncherContext from "AppLauncherContext" /* 12585 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
 

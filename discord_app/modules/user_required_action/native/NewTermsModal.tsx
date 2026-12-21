@@ -1,6 +1,6 @@
-// === Module 20749: NewTermsModal ===
+// === Module 20755: NewTermsModal ===
 
-// Module 20749 (NewTermsModal)
+// Module 20755 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -184,10 +184,10 @@ export default function NewTermsModal() {
     obj21.onPress = handleMoreActions;
     const intl9 = tmp6(1114).intl;
     obj21.accessibilityLabel = intl9.string(tmp6(1114).t["UKOtz+"]);
-    items2[2] = closure_12(tmp2(12877), obj21);
+    items2[2] = closure_12(tmp2(12922), obj21);
     obj3.children = items2;
     tmp10 = closure_13(closure_6, obj3);
-    const tmp2Result = tmp2(12877);
+    const tmp2Result = tmp2(12922);
   }
   return tmp10;
 };

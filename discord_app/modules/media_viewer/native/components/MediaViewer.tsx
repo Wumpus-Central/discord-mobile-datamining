@@ -1,6 +1,6 @@
-// === Module 15041: MediaViewer ===
+// === Module 15086: MediaViewer ===
 
-// Module 15041 (MediaViewer)
+// Module 15086 (MediaViewer)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5821 */;
@@ -12,10 +12,10 @@ import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9021 
 import DeviceOrientation from "DeviceOrientation" /* 9056 */;
 import StatusBarDefault from "StatusBar" /* 10017 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10019 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15026 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15042 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15044 */;
-import MediaViewerPagerDefault from "MediaViewerPager" /* 15045 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15071 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15087 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15089 */;
+import MediaViewerPagerDefault from "MediaViewerPager" /* 15090 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

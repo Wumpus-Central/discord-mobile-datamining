@@ -1,9 +1,9 @@
-// === Module 15849: Toast ===
+// === Module 15854: Toast ===
 
-// Module 15849 (Toast)
+// Module 15854 (Toast)
 import nativeDefault from "native" /* 575 */;
-import _mod15850 from "module_15850" /* 15850 */;
-import ToastEntity from "ToastEntity" /* 15851 */;
+import _mod15855 from "module_15855" /* 15855 */;
+import ToastEntity from "ToastEntity" /* 15856 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -60,7 +60,7 @@ export function Toast(variant) {
   obj2.style = items1;
   const memo = secondaryIconColor.useMemo(() => {
     if (null == obj[str]) {
-      obj = _mod15850;
+      obj = _mod15855;
       if (obj.isToastEntity(icon)) {
         const obj3 = { entity: tmp4 };
         return timestampProducer(ToastEntity.ToastEntity, obj3);
@@ -77,7 +77,7 @@ export function Toast(variant) {
         tmp9 = tmp8;
       }
       icon = tmp9;
-      obj2 = _mod15850;
+      obj2 = _mod15855;
       tmp8 = icon;
     }
     if (null == icon) {

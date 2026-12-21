@@ -1,7 +1,7 @@
-// === Module 15057: getRandomCustomStatusPrompt ===
+// === Module 15102: getRandomCustomStatusPrompt ===
 
-// Module 15057 (getRandomCustomStatusPrompt)
-import Constants from "Constants" /* 15056 */;
+// Module 15102 (getRandomCustomStatusPrompt)
+import Constants from "Constants" /* 15101 */;
 import size from "module_2" /* 2 */;
 
 ({ CustomStatusPrompts: c2, CustomStatusPromptValues: c3 } = Constants);

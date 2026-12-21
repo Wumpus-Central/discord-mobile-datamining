@@ -1,6 +1,6 @@
-// === Module 17325: FamilyCenterParentalControlsScreenTime ===
+// === Module 17330: FamilyCenterParentalControlsScreenTime ===
 
-// Module 17325 (FamilyCenterParentalControlsScreenTime)
+// Module 17330 (FamilyCenterParentalControlsScreenTime)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,10 +17,10 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  const scheduleRuleDateRange = rule(11205).getScheduleRuleDateRange(rule);
-  let obj = rule(11205);
-  const obj2 = rule(11205);
-  const obj3 = { label: scheduleRuleDateRange, subLabel: rule(11205).formatDays(rule.days), trailing: null, arrow: null, onPress: null };
+  const scheduleRuleDateRange = rule(11248).getScheduleRuleDateRange(rule);
+  let obj = rule(11248);
+  const obj2 = rule(11248);
+  const obj3 = { label: scheduleRuleDateRange, subLabel: rule(11248).formatDays(rule.days), trailing: null, arrow: null, onPress: null };
   const intl = rule(1114).intl;
   const string = intl.string;
   const tmp4 = _modDef2870;

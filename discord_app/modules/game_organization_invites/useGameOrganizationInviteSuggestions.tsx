@@ -1,6 +1,6 @@
-// === Module 15761: useGameOrganizationInviteSuggestions ===
+// === Module 15766: useGameOrganizationInviteSuggestions ===
 
-// Module 15761 (useGameOrganizationInviteSuggestions)
+// Module 15766 (useGameOrganizationInviteSuggestions)
 import InstantInviteUtils from "InstantInviteUtils" /* 10810 */;
 import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

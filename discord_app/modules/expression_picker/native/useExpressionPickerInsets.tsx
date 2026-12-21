@@ -1,6 +1,6 @@
-// === Module 11388: useExpressionPickerInsets ===
+// === Module 11431: useExpressionPickerInsets ===
 
-// Module 11388 (useExpressionPickerInsets)
+// Module 11431 (useExpressionPickerInsets)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;

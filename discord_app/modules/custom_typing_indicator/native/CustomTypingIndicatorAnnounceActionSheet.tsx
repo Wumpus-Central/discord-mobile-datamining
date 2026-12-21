@@ -1,6 +1,6 @@
-// === Module 13293: CustomTypingIndicatorAnnounceActionSheet ===
+// === Module 13338: CustomTypingIndicatorAnnounceActionSheet ===
 
-// Module 13293 (CustomTypingIndicatorAnnounceActionSheet)
+// Module 13338 (CustomTypingIndicatorAnnounceActionSheet)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
 import dismissible_content from "dismissible_content" /* 5135 */;

@@ -1,6 +1,6 @@
-// === Module 14445: ? ===
+// === Module 14490: ? ===
 
-// Module 14445
+// Module 14490
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-2x.png.js");

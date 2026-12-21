@@ -1,10 +1,10 @@
-// === Module 14268: useTenureBadging ===
+// === Module 14313: useTenureBadging ===
 
-// Module 14268 (useTenureBadging)
+// Module 14313 (useTenureBadging)
 import _mod19 from "module_19" /* 19 */;
 import initialize from "initialize" /* 504 */;
 import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7931 */;
-import useTieredTenureBadgeForUser from "useTieredTenureBadgeForUser" /* 14269 */;
+import useTieredTenureBadgeForUser from "useTieredTenureBadgeForUser" /* 14314 */;
 import UserProfileStore from "UserProfileStore" /* 7925 */;
 import UserStore from "UserStore" /* 1391 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;

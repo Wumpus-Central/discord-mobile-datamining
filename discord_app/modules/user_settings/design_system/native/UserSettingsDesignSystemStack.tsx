@@ -1,6 +1,6 @@
-// === Module 18325: UserSettingsDesignSystemStack ===
+// === Module 18330: UserSettingsDesignSystemStack ===
 
-// Module 18325 (UserSettingsDesignSystemStack)
+// Module 18330 (UserSettingsDesignSystemStack)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;

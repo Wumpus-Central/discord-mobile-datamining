@@ -1,6 +1,6 @@
-// === Module 19324: SubscribeButton ===
+// === Module 19329: SubscribeButton ===
 
-// Module 19324 (SubscribeButton)
+// Module 19329 (SubscribeButton)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
@@ -20,7 +20,7 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(17713);
+  let obj = changeToListingId(17718);
   const obj3 = { children: null };
   const obj2 = activeListingId(2177)(activeSubscription.currentPeriodEnd);
   const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
@@ -33,9 +33,9 @@ function SwitchTiersButton(activeSubscription) {
   obj6.text = intl2.string(activeSubscription(1114).t.SACegK);
   obj6.onPress = function handleSwitchTiers() {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(19325, dependencyMap.paths), "ChangeSubscriptionCard:" + changeToListingId, { activeSubscription, activeListingId, changeToListingId });
+    obj.openLazy(asyncRequireImpl(19330, dependencyMap.paths), "ChangeSubscriptionCard:" + changeToListingId, { activeSubscription, activeListingId, changeToListingId });
   };
-  items[2] = closure_12(activeSubscription(19318).ArrowButton, obj6);
+  items[2] = closure_12(activeSubscription(19323).ArrowButton, obj6);
   obj3.children = items;
   return closure_13(View, obj3);
 }

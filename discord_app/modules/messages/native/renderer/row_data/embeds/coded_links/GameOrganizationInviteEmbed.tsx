@@ -1,6 +1,6 @@
-// === Module 15190: GameOrganizationInviteEmbed ===
+// === Module 15235: GameOrganizationInviteEmbed ===
 
-// Module 15190 (GameOrganizationInviteEmbed)
+// Module 15235 (GameOrganizationInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2706 from "module_2706" /* 2706 */;
@@ -10,19 +10,19 @@ import _modDef7519 from "module_7519" /* 7519 */;
 import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8492 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11858 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11859 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11860 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12510 */;
-import _modDef12516 from "module_12516" /* 12516 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12106 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11901 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11902 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11903 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12553 */;
+import _modDef12559 from "module_12559" /* 12559 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11894 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11898 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12149 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(13262).CodedLinkExtendedType;
-const GameOrganizationInviteConstants = fn(11852);
+const CodedLinkExtendedType = fn(13307).CodedLinkExtendedType;
+const GameOrganizationInviteConstants = fn(11895);
 ({ GameOrganizationDisplayNouns: closure_8, GameOrganizationInviteStates: closure_9 } = GameOrganizationInviteConstants);
 const InviteTypes = fn(5939).InviteTypes;
 const size = fn(2);
@@ -76,7 +76,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         obj8.headerText = intl6.formatToPlainString(_modDef2706["jKi+kc"], obj9);
         ({ name: obj16.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = _modDef12516;
+          iconUrl = _modDef12559;
         }
         obj8.thumbnailUrl = iconUrl;
         obj8.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

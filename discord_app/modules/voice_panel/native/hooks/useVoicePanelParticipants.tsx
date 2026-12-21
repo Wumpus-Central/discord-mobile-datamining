@@ -1,6 +1,6 @@
-// === Module 20330: useVoicePanelParticipants ===
+// === Module 20336: useVoicePanelParticipants ===
 
-// Module 20330 (useVoicePanelParticipants)
+// Module 20336 (useVoicePanelParticipants)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -23,7 +23,7 @@ function getMemoizedParticipant(item10013, get) {
   }
   return value;
 }
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({ VoicePanelCardItemType: closure_12, VoicePanelCTACard: map1 } = VoicePanelConstants);
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
 let closure_15 = [];

@@ -1,6 +1,6 @@
-// === Module 17016: DisplayNameStylesActionCreators ===
+// === Module 17021: DisplayNameStylesActionCreators ===
 
-// Module 17016 (DisplayNameStylesActionCreators)
+// Module 17021 (DisplayNameStylesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

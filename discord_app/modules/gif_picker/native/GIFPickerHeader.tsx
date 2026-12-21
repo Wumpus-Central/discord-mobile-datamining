@@ -1,6 +1,6 @@
-// === Module 11486: GIFPickerHeader ===
+// === Module 11529: GIFPickerHeader ===
 
-// Module 11486 (GIFPickerHeader)
+// Module 11529 (GIFPickerHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -8,8 +8,8 @@ import timing_timing from "timing/timing" /* 5853 */;
 import timingPresets from "timingPresets" /* 6763 */;
 import Pressables from "Pressables" /* 6933 */;
 import Search_SearchBar from "Search/SearchBar" /* 7488 */;
-import GifProvider from "GifProvider" /* 11477 */;
-import ChevronLargeLeftIcon from "ChevronLargeLeftIcon" /* 11487 */;
+import GifProvider from "GifProvider" /* 11520 */;
+import ChevronLargeLeftIcon from "ChevronLargeLeftIcon" /* 11530 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -138,8 +138,8 @@ const jsxProd = fn(21);
 const createStyles = fn(5299);
 let obj = { container: { paddingVertical: nativeDefault.space.PX_8 }, headerContainer: null, header: null, favoritesSearch: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_8 };
-obj.headerContainer = { flexDirection: "row", justifyContent: "space-between", gap: fn(11481).GIF_PICKER_GUTTER_SPACING };
-let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11481).GIF_PICKER_GUTTER_SPACING };
+obj.headerContainer = { flexDirection: "row", justifyContent: "space-between", gap: fn(11524).GIF_PICKER_GUTTER_SPACING };
+let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11524).GIF_PICKER_GUTTER_SPACING };
 obj.header = { borderWidth: 1, borderColor: "transparent", paddingHorizontal: nativeDefault.space.PX_8, height: fn(7058).InputHeights.MD, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj.favoritesSearch = { position: "absolute", top: 0, end: 0, overflow: "hidden" };
 let closure_10 = createStyles.createStyles(obj);

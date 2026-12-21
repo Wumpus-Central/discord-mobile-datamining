@@ -1,9 +1,9 @@
-// === Module 20296: InviteActivityButton ===
+// === Module 20302: InviteActivityButton ===
 
-// Module 20296 (InviteActivityButton)
+// Module 20302 (InviteActivityButton)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12567 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12610 */;
 import noop from "module_19" /* 19 */;
 import LocalActivityStore from "LocalActivityStore" /* 7873 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
@@ -23,9 +23,9 @@ export default noop.memo(function InviteActivityButton(applicationId) {
     const obj2 = {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(20297, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
+          obj.openLazy(asyncRequireImpl(20303, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
         },
-      icon: stateFromStores(11176),
+      icon: stateFromStores(11219),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",
@@ -40,9 +40,9 @@ export default noop.memo(function InviteActivityButton(applicationId) {
     tmp4 = jsx(tmp(5841).Button, {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(20297, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
+          obj.openLazy(asyncRequireImpl(20303, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
         },
-      icon: stateFromStores(11176),
+      icon: stateFromStores(11219),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",

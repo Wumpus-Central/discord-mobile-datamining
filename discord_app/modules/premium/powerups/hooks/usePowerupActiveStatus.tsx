@@ -1,6 +1,6 @@
-// === Module 13789: usePowerupActiveStatus ===
+// === Module 13834: usePowerupActiveStatus ===
 
-// Module 13789 (usePowerupActiveStatus)
+// Module 13834 (usePowerupActiveStatus)
 import GuildStore from "GuildStore" /* 5163 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8597 */;
 

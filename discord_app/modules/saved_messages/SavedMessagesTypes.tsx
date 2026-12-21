@@ -1,6 +1,6 @@
-// === Module 11872: SavedMessagesTypes ===
+// === Module 11915: SavedMessagesTypes ===
 
-// Module 11872 (SavedMessagesTypes)
+// Module 11915 (SavedMessagesTypes)
 import MessageRecordUtils from "MessageRecordUtils" /* 6237 */;
 import size from "module_2" /* 2 */;
 

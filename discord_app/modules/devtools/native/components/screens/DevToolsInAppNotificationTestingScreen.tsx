@@ -1,6 +1,6 @@
-// === Module 18252: DevToolsInAppNotificationTestingScreen ===
+// === Module 18257: DevToolsInAppNotificationTestingScreen ===
 
-// Module 18252 (DevToolsInAppNotificationTestingScreen)
+// Module 18257 (DevToolsInAppNotificationTestingScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -8,8 +8,8 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import StickersTypes from "StickersTypes" /* 6228 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11220 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11222 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11263 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11265 */;
 import noop from "module_19" /* 19 */;
 import StickersStore from "StickersStore" /* 6226 */;
 import MessageRecord from "MessageRecord" /* 5242 */;
@@ -498,7 +498,7 @@ export default function DevToolsInAppNotificationTestingScreen() {
         return closure_1_14(closure_1_0(6924).TableRow, {
           label: label.label,
           subLabel: label.subLabel,
-          icon: closure_1_14(closure_1_0(18093).BeakerIcon, {}),
+          icon: closure_1_14(closure_1_0(18098).BeakerIcon, {}),
           onPress() {
             return closure_2_0(closure_0);
           },
@@ -518,7 +518,7 @@ export default function DevToolsInAppNotificationTestingScreen() {
     children: items3.map((label) => closure_1_14(label(6924).TableRow, {
       label: label.label,
       subLabel: label.subLabel,
-      icon: closure_1_14(label(18093).BeakerIcon, {}),
+      icon: closure_1_14(label(18098).BeakerIcon, {}),
       onPress() {
         return label(label);
       },

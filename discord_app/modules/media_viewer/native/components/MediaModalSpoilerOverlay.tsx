@@ -1,6 +1,6 @@
-// === Module 15039: MediaModalSpoilerOverlay ===
+// === Module 15084: MediaModalSpoilerOverlay ===
 
-// Module 15039 (MediaModalSpoilerOverlay)
+// Module 15084 (MediaModalSpoilerOverlay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
@@ -9,7 +9,7 @@ import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
 import useToken from "useToken" /* 5818 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6873 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 15016 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 15061 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

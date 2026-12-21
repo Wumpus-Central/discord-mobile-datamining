@@ -1,6 +1,6 @@
-// === Module 15892: createWebSocket ===
+// === Module 15897: createWebSocket ===
 
-// Module 15892 (createWebSocket)
+// Module 15897 (createWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/createWebSocket.android.tsx");

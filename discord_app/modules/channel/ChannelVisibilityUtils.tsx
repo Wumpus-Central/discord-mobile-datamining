@@ -1,6 +1,6 @@
-// === Module 11209: ChannelVisibilityUtils ===
+// === Module 11252: ChannelVisibilityUtils ===
 
-// Module 11209 (ChannelVisibilityUtils)
+// Module 11252 (ChannelVisibilityUtils)
 import ChannelSectionStore from "ChannelSectionStore" /* 8378 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;

@@ -1,6 +1,6 @@
-// === Module 18755: GuildSettingsModalChannels ===
+// === Module 18760: GuildSettingsModalChannels ===
 
-// Module 18755 (GuildSettingsModalChannels)
+// Module 18760 (GuildSettingsModalChannels)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -22,21 +22,21 @@ import showSimpleActionSheet from "showSimpleActionSheet" /* 7773 */;
 import HeaderActionButton from "HeaderActionButton" /* 7993 */;
 import Form from "Form" /* 8320 */;
 import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8344 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12503 */;
-import _modDef12601 from "module_12601" /* 12601 */;
-import canManageChannelList from "canManageChannelList" /* 14138 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 14139 */;
-import _modDef17793 from "module_17793" /* 17793 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18754 */;
-import ChannelReorderActions from "ChannelReorderActions" /* 18756 */;
-import _modDef18760 from "module_18760" /* 18760 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12546 */;
+import _modDef12644 from "module_12644" /* 12644 */;
+import canManageChannelList from "canManageChannelList" /* 14183 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 14184 */;
+import _modDef17798 from "module_17798" /* 17798 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18759 */;
+import ChannelReorderActions from "ChannelReorderActions" /* 18761 */;
+import _modDef18765 from "module_18765" /* 18765 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18753 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18758 */;
 import TextStyles_mod from "TextStyles" /* 5912 */;
 
 const canManageChannelListDefault = canManageChannelList;
@@ -332,7 +332,7 @@ Category.prototype["render"] = function render() {
   } else {
     tmp3Result = null;
     if (null != sortHandlers) {
-      const obj7 = { source: tmp12(18758), style: actionIconStyle };
+      const obj7 = { source: tmp12(18763), style: actionIconStyle };
       tmp3Result = closure_1_16(native.Icon, obj7);
     }
   }
@@ -494,7 +494,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                                   if (closure_2_0.pendingFocusId === closure_1_0) {
                                     if (0 < diff) {
                                       let _setTimeout = setTimeout;
-                                      closure_2_0.focusTimer = setTimeout(/* F148126 */ function() { ... }, 100);
+                                      closure_2_0.focusTimer = setTimeout(/* F148178 */ function() { ... }, 100);
                                     }
                                     closure_2_0.revealPendingRow();
                                   }
@@ -721,26 +721,26 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj = { label: null, icon: null, onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t.ffgJrs);
-        obj.icon = _modDef18760;
+        obj.icon = _modDef18765;
         obj.onPress = function onPress() {
-          closure_1_1(18754).startReordering(constants.GUILD_CATEGORY);
+          closure_1_1(18759).startReordering(constants.GUILD_CATEGORY);
         };
         items.push(obj);
       }
       const obj2 = { label: null, icon: null, onPress: null };
       const intl2 = util.intl;
       obj2.label = intl2.string(util.t.nIfr0Y);
-      obj2.icon = _modDef12601;
+      obj2.icon = _modDef12644;
       obj2.onPress = function onPress() {
-        closure_1_1(18754).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
+        closure_1_1(18759).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
       };
       items.push(obj2);
       const obj3 = { label: null, icon: null, onPress: null };
       const intl3 = util.intl;
       obj3.label = intl3.string(util.t.CYnO4s);
-      obj3.icon = _modDef17793;
+      obj3.icon = _modDef17798;
       obj3.onPress = function onPress() {
-        closure_1_1(18754).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
+        closure_1_1(18759).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
       };
       items.push(obj3);
       const obj5 = { key: "GuildSettingsChannelsSort", header: null, options: null, hasIcons: true };
@@ -872,7 +872,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
         tmp = parent_id;
       }
       if (channel.canMove(tmp)) {
-        const reorderSiblings = applyArgumentsResult(14139).getReorderSiblings(channel, obj.props.channels);
+        const reorderSiblings = applyArgumentsResult(14184).getReorderSiblings(channel, obj.props.channels);
         const findIndexResult = reorderSiblings.findIndex((channel) => channel.channel.id === user.id);
         let fn;
         if (findIndexResult > 0) {
@@ -918,7 +918,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj2 = { key: null, name: null, title: null, returnRef: null, onClose: null, options: null };
         const _HermesInternal = HermesInternal;
         obj2.key = "ChannelReorderCategory-" + id;
-        let obj = applyArgumentsResult(18756);
+        let obj = applyArgumentsResult(18761);
         obj2.name = applyArgumentsResult(5924).computeChannelName(localChannel, UserStore, RelationshipStore);
         const intl = applyArgumentsResult(1114).intl;
         obj2.title = intl.string(_modDef5044.FINzph);

@@ -1,6 +1,6 @@
-// === Module 16262: UserProfilePrivacyNotice ===
+// === Module 16267: UserProfilePrivacyNotice ===
 
-// Module 16262 (UserProfilePrivacyNotice)
+// Module 16267 (UserProfilePrivacyNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;

@@ -1,6 +1,6 @@
-// === Module 12106: GameOrganizationGameStore ===
+// === Module 12149: GameOrganizationGameStore ===
 
-// Module 12106 (GameOrganizationGameStore)
+// Module 12149 (GameOrganizationGameStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

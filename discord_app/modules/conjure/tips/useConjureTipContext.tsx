@@ -1,12 +1,12 @@
-// === Module 19520: useConjureTipContext ===
+// === Module 19526: useConjureTipContext ===
 
-// Module 19520 (useConjureTipContext)
+// Module 19526 (useConjureTipContext)
 import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 10955 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19517 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19519 */;
-import conjureTipTurn from "conjureTipTurn" /* 19521 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19523 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19525 */;
+import conjureTipTurn from "conjureTipTurn" /* 19527 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -17,7 +17,7 @@ import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 
 const require = globalThis.__r;
 
-const useConjureRemixSettingsRequestDefault = tmp(19522);
+const useConjureRemixSettingsRequestDefault = tmp(19528);
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
@@ -38,8 +38,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const atResult = arr.at(-1);
   let entryActivityAtResult = null;
   if (null != atResult) {
-    entryActivityAtResult = tmp4(19521).entryActivityAt(atResult);
-    let tmp4Result = tmp4(19521);
+    entryActivityAtResult = tmp4(19527).entryActivityAt(atResult);
+    let tmp4Result = tmp4(19527);
   }
   let obj = require("initialize");
   const conjureChatVisitOpenedAt = require("conjurePublishEvalVisit").useConjureChatVisitOpenedAt(projectId);
@@ -152,7 +152,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
     if (!tmp4Result27.hasOpenAsk(newestSettledTurnResult)) {
       tmp22 = newestSettledTurnResult;
     }
-    tmp4Result27 = tmp4(19521);
+    tmp4Result27 = tmp4(19527);
   }
   let tmp23 = null;
   if (null != newestSettledTurnResult) {
@@ -163,7 +163,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
         tmp23 = newestSettledTurnResult;
       }
     }
-    tmp4Result28 = tmp4(19521);
+    tmp4Result28 = tmp4(19527);
   }
   let type;
   if (atResult != null) {
@@ -209,8 +209,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   if (!hasRunningTurnResult) {
     let hasOpenAskResult = null != newestSettledTurnResult;
     if (hasOpenAskResult) {
-      hasOpenAskResult = tmp4(19521).hasOpenAsk(newestSettledTurnResult);
-      const tmp4Result32 = tmp4(19521);
+      hasOpenAskResult = tmp4(19527).hasOpenAsk(newestSettledTurnResult);
+      const tmp4Result32 = tmp4(19527);
     }
     hasRunningTurnResult = hasOpenAskResult;
   }

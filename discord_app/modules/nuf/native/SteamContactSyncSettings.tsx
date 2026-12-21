@@ -1,6 +1,6 @@
-// === Module 15568: SteamContactSyncSettings ===
+// === Module 15573: SteamContactSyncSettings ===
 
-// Module 15568 (SteamContactSyncSettings)
+// Module 15573 (SteamContactSyncSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7757 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

@@ -1,14 +1,14 @@
-// === Module 18075: UserSettingsStartupTimings ===
+// === Module 18080: UserSettingsStartupTimings ===
 
-// Module 18075 (UserSettingsStartupTimings)
+// Module 18080 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 6923 */;
 import TableRow from "TableRow" /* 6924 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11295 */;
-import ShareIcon from "ShareIcon" /* 12706 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11338 */;
+import ShareIcon from "ShareIcon" /* 12751 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -105,7 +105,7 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(11295)(closure_128_0);
+          closure_128_1 = tmp5(11338)(closure_128_0);
           const obj7 = { message: closure_128_1 };
           tmp2(9090).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;

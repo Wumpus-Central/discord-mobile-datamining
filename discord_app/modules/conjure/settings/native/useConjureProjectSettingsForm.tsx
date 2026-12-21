@@ -7,7 +7,7 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 10976 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11019 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5206 */;
@@ -105,7 +105,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   const items3 = [handleSharingModeChange, sharingMode, sharingOptions];
   const callback = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(10976, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(11019, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
       options: sharingOptions,
       value: sharingMode,
       onChange(arg0) {

@@ -1,6 +1,6 @@
-// === Module 11345: ReportToModUtils ===
+// === Module 11388: ReportToModUtils ===
 
-// Module 11345 (ReportToModUtils)
+// Module 11388 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7839 */;
@@ -9,8 +9,8 @@ import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8739 */;
 import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8742 */;
 import SelfModUtils from "SelfModUtils" /* 8746 */;
 import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9881 */;
-import ReportUtils from "ReportUtils" /* 11347 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 11348 */;
+import ReportUtils from "ReportUtils" /* 11390 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 11391 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8351 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -18,7 +18,7 @@ import MessageStore from "MessageStore" /* 6235 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
-const ReportToModPermissions = fn(11346).ReportToModPermissions;
+const ReportToModPermissions = fn(11389).ReportToModPermissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/report_to_mod/ReportToModUtils.tsx");
 

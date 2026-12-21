@@ -1,8 +1,8 @@
-// === Module 16480: DerivedQosDataStorage ===
+// === Module 16485: DerivedQosDataStorage ===
 
-// Module 16480 (DerivedQosDataStorage)
+// Module 16485 (DerivedQosDataStorage)
 import LoggerDefault from "Logger" /* 3 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16479 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16484 */;
 
 const logger = new LoggerDefault("DerivedQosDataStorage");
 const size = fn(2);

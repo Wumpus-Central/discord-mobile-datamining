@@ -1,10 +1,10 @@
-// === Module 16261: UserProfileDismissibleUpsells ===
+// === Module 16266: UserProfileDismissibleUpsells ===
 
-// Module 16261 (UserProfileDismissibleUpsells)
+// Module 16266 (UserProfileDismissibleUpsells)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1509 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
-import UserProfilePrivacyNoticeDefault from "UserProfilePrivacyNotice" /* 16262 */;
+import UserProfilePrivacyNoticeDefault from "UserProfilePrivacyNotice" /* 16267 */;
 import noop from "module_19" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5138 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
@@ -90,8 +90,8 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let onPress;
   closure_12 = undefined;
   colors = undefined;
-  const dismissOnNavigation = navigateToPremium(16263).useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
-  let obj = navigateToPremium(16263);
+  const dismissOnNavigation = navigateToPremium(16268).useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
+  let obj = navigateToPremium(16268);
   let tmp = navigateToPremium;
   items = [shouldAutoDismissRef, didDismissRef];
   const stateFromStores = navigateToShop(504).useStateFromStores(items, () => shouldAutoDismissRef.hasLoaded(didDismissRef.getId()));
@@ -212,8 +212,8 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         const tmp17Result4 = onPress(dismissOnNavigation, obj9);
       }
     };
-    tmp8 = onPress(tmp(11744), obj4);
-    const tmpResult = tmp(11744);
+    tmp8 = onPress(tmp(11787), obj4);
+    const tmpResult = tmp(11787);
   }
   return tmp8;
 }

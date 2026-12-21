@@ -1,6 +1,6 @@
-// === Module 17261: FamilyCenterInlineWarningNotice ===
+// === Module 17266: FamilyCenterInlineWarningNotice ===
 
-// Module 17261 (FamilyCenterInlineWarningNotice)
+// Module 17266 (FamilyCenterInlineWarningNotice)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import WarningIcon from "WarningIcon" /* 8171 */;

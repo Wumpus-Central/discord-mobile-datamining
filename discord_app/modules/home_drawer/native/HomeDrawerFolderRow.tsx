@@ -1,9 +1,9 @@
-// === Module 18971: HomeDrawerFolderRow ===
+// === Module 18976: HomeDrawerFolderRow ===
 
-// Module 18971 (HomeDrawerFolderRow)
+// Module 18976 (HomeDrawerFolderRow)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11190 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11233 */;
 import noop from "module_19" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -221,7 +221,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(16321).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(16326).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

@@ -1,6 +1,6 @@
-// === Module 19721: ConjureHomeFeatureList ===
+// === Module 19727: ConjureHomeFeatureList ===
 
-// Module 19721 (ConjureHomeFeatureList)
+// Module 19727 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import _modDef4434 from "module_4434" /* 4434 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7750 */;
-import ShieldIcon from "ShieldIcon" /* 11173 */;
-import RobotIcon from "RobotIcon" /* 12444 */;
+import ShieldIcon from "ShieldIcon" /* 11216 */;
+import RobotIcon from "RobotIcon" /* 12487 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

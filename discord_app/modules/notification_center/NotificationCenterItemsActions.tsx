@@ -1,6 +1,6 @@
-// === Module 19181: NotificationCenterItemsActions ===
+// === Module 19186: NotificationCenterItemsActions ===
 
-// Module 19181 (NotificationCenterItemsActions)
+// Module 19186 (NotificationCenterItemsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

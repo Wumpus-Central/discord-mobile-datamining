@@ -1,6 +1,6 @@
-// === Module 18626: GuildsRenderExperiment ===
+// === Module 18631: GuildsRenderExperiment ===
 
-// Module 18626 (GuildsRenderExperiment)
+// Module 18631 (GuildsRenderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 20894: GuildSettingsServerTagColorGrid ===
+// === Module 20900: GuildSettingsServerTagColorGrid ===
 
-// Module 20894 (GuildSettingsServerTagColorGrid)
+// Module 20900 (GuildSettingsServerTagColorGrid)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

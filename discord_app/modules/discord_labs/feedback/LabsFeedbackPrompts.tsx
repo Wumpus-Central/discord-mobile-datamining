@@ -1,6 +1,6 @@
-// === Module 15973: LabsFeedbackPrompts ===
+// === Module 15978: LabsFeedbackPrompts ===
 
-// Module 15973 (LabsFeedbackPrompts)
+// Module 15978 (LabsFeedbackPrompts)
 import util from "util" /* 1114 */;
 import _modDef2241 from "module_2241" /* 2241 */;
 import size from "module_2" /* 2 */;

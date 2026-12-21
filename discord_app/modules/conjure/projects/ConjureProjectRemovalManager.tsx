@@ -1,6 +1,6 @@
-// === Module 20571: ConjureProjectRemovalManager ===
+// === Module 20577: ConjureProjectRemovalManager ===
 
-// Module 20571 (ConjureProjectRemovalManager)
+// Module 20577 (ConjureProjectRemovalManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 

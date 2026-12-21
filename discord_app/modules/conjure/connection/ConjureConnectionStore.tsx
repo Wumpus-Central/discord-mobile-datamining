@@ -9,11 +9,11 @@ import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7968 */;
 import createNonce from "createNonce" /* 10907 */;
 import conjurePublishConnection from "conjurePublishConnection" /* 10926 */;
 import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10964 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 11009 */;
-import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 11136 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15422 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15427 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15431 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 11052 */;
+import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 11179 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15427 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15432 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15436 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -553,7 +553,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp28(15429).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    const conjureSocketHeartbeat = new tmp28(15434).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       value = map.get(closure_0);
       if (null != value) {
         const ws = value.ws;
@@ -797,17 +797,17 @@ const merged7 = Object.assign(fn(7964).modelSettingsFrameHandlers);
 const merged8 = Object.assign(fn(7965).previewFrameHandlers);
 const merged9 = Object.assign(fn(10926).publishFrameHandlers);
 const merged10 = Object.assign(fn(10964).publishEvalFrameHandlers);
-const merged11 = Object.assign(fn(11136).publishScheduleFrameHandlers);
+const merged11 = Object.assign(fn(11179).publishScheduleFrameHandlers);
 const merged12 = Object.assign(fn(10906).remixFrameHandlers);
-const merged13 = Object.assign(fn(11007).settingsFrameHandlers);
+const merged13 = Object.assign(fn(11050).settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(fn(15424).appBuildRequestStepHandlers);
+const merged14 = Object.assign(fn(15429).appBuildRequestStepHandlers);
 const merged15 = Object.assign(fn(7953).chatStepHandlers);
 const merged16 = Object.assign(fn(7957).debugStepHandlers);
 const merged17 = Object.assign(fn(7965).previewStepHandlers);
-const merged18 = Object.assign(fn(15425).projectStepHandlers);
+const merged18 = Object.assign(fn(15430).projectStepHandlers);
 const merged19 = Object.assign(fn(10926).publishStepHandlers);
-const merged20 = Object.assign(fn(15426).usageStepHandlers);
+const merged20 = Object.assign(fn(15431).usageStepHandlers);
 const set2 = new Set(["hello", "preview_bot_ready", "history", "capture_preview", "control_preview", "control_claim", "control_abort", "capture_claim", "preview_operation", "request_upstream_ticket", "host_approvals", "active_users"]);
 const set3 = new Set(["smart_context", "context_switch", "preview_add_bot_prompt"]);
 const map3 = new Map();

@@ -1,11 +1,11 @@
-// === Module 13278: createConversationHeader ===
+// === Module 13323: createConversationHeader ===
 
-// Module 13278 (createConversationHeader)
+// Module 13323 (createConversationHeader)
 import util from "util" /* 1114 */;
 import _modDef4306 from "module_4306" /* 4306 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
-import _modDef11130 from "module_11130" /* 11130 */;
-import computeScrollData from "computeScrollData" /* 11845 */;
+import _modDef11173 from "module_11173" /* 11173 */;
+import computeScrollData from "computeScrollData" /* 11888 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8489 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/conversations/native/createConversationHeader.tsx");
 
 export default function createConversationHeader(conversationId) {
-  const obj = { conversationId: conversationId.id, channelId: conversationId.channelId, startMessageId: conversationId.startMessageId, title: conversationId.title, expandIconUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef11130), expandAccessibilityLabel: null };
+  const obj = { conversationId: conversationId.id, channelId: conversationId.channelId, startMessageId: conversationId.startMessageId, title: conversationId.title, expandIconUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef11173), expandAccessibilityLabel: null };
   const intl = util.intl;
   obj.expandAccessibilityLabel = intl.string(_modDef4306.pU5Dut);
   return obj;

@@ -1,6 +1,6 @@
-// === Module 16223: AvailableWidgetFooter ===
+// === Module 16228: AvailableWidgetFooter ===
 
-// Module 16223 (AvailableWidgetFooter)
+// Module 16228 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -9,6 +9,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
 import transitionToGuild from "transitionToGuild" /* 9088 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9648 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
@@ -91,12 +92,12 @@ const CARD_PADDING = fn(7786).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let createStyles = fn(5299);
-let obj2 = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED }, server: null, copy: null, attribution: null, avatar: null, lines: null };
-let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED };
-obj2.server = { minHeight: nativeDefault.space.PX_64 };
-let obj4 = { minHeight: nativeDefault.space.PX_64 };
-obj2.copy = { paddingVertical: nativeDefault.space.PX_8 };
-let obj5 = { paddingVertical: nativeDefault.space.PX_8 };
+let obj2 = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, paddingVertical: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderTopWidth: 1, borderStyle: "dashed", borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, server: null, copy: null, attribution: null, avatar: null, lines: null };
+let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, paddingVertical: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderTopWidth: 1, borderStyle: "dashed", borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
+obj2.server = { minHeight: nativeDefault.space.PX_48 };
+let obj4 = { minHeight: nativeDefault.space.PX_48 };
+obj2.copy = { minHeight: nativeDefault.space.PX_48 };
+let obj5 = { minHeight: nativeDefault.space.PX_48 };
 obj2.attribution = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 let size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, borderRadius: nativeDefault.radii.round, flexShrink: 0 };
 obj2.avatar = size;
@@ -120,7 +121,7 @@ export default function AvailableWidgetFooter(arg0) {
   items = [tmp.footer, tmp[variant]];
   obj.style = items;
   const items1 = [metroImportDefault(View, { style: tmp.lines, children }), ];
-  const obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
+  const obj3 = { variant: "primary", size: "sm", icon: metroImportDefault(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: null, loading: null, disabled: null, onPress: null };
   const intl = util.intl;
   obj3.text = intl.string(_modDef4434.j6ztO0);
   obj3.loading = adding;

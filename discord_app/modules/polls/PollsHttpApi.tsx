@@ -1,6 +1,6 @@
-// === Module 12427: PollsHttpApi ===
+// === Module 12470: PollsHttpApi ===
 
-// Module 12427 (PollsHttpApi)
+// Module 12470 (PollsHttpApi)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

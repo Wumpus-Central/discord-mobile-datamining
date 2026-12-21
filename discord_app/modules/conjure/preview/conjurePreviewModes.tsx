@@ -4,7 +4,7 @@
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7901 */;
 import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 10968 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10970 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10969 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

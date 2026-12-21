@@ -1,8 +1,8 @@
-// === Module 19522: useConjureRemixSettingsRequest ===
+// === Module 19528: useConjureRemixSettingsRequest ===
 
-// Module 19522 (useConjureRemixSettingsRequest)
-import conjureSetupAsk from "conjureSetupAsk" /* 19490 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19492 */;
+// Module 19528 (useConjureRemixSettingsRequest)
+import conjureSetupAsk from "conjureSetupAsk" /* 19496 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19498 */;
 import noop from "module_19" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 

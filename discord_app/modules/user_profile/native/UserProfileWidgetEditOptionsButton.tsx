@@ -1,7 +1,7 @@
-// === Module 15237: UserProfileWidgetEditOptionsButton ===
+// === Module 15282: UserProfileWidgetEditOptionsButton ===
 
-// Module 15237 (UserProfileWidgetEditOptionsButton)
-import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15238 */;
+// Module 15282 (UserProfileWidgetEditOptionsButton)
+import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15283 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

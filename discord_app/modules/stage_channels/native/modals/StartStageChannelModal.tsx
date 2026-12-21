@@ -1,6 +1,6 @@
-// === Module 14918: StartStageChannelModal ===
+// === Module 14963: StartStageChannelModal ===
 
-// Module 14918 (StartStageChannelModal)
+// Module 14963 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

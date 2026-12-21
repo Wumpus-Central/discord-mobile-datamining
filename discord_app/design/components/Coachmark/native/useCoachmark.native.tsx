@@ -1,7 +1,7 @@
-// === Module 11822: useCoachmark ===
+// === Module 11865: useCoachmark ===
 
-// Module 11822 (useCoachmark)
-import AnimatedCoachmark from "AnimatedCoachmark" /* 11823 */;
+// Module 11865 (useCoachmark)
+import AnimatedCoachmark from "AnimatedCoachmark" /* 11866 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

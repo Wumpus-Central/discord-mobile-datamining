@@ -1,6 +1,6 @@
-// === Module 19182: useGetOrFetchNotificationCenterItemApplications ===
+// === Module 19187: useGetOrFetchNotificationCenterItemApplications ===
 
-// Module 19182 (useGetOrFetchNotificationCenterItemApplications)
+// Module 19187 (useGetOrFetchNotificationCenterItemApplications)
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7740 */;
 import noop from "module_19" /* 19 */;
 

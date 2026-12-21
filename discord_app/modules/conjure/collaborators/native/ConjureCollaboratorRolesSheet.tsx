@@ -1,6 +1,6 @@
-// === Module 10977: ConjureCollaboratorRolesSheet ===
+// === Module 11020: ConjureCollaboratorRolesSheet ===
 
-// Module 10977 (ConjureCollaboratorRolesSheet)
+// Module 11020 (ConjureCollaboratorRolesSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
 import _slicedToArray from "module_32" /* 32 */;

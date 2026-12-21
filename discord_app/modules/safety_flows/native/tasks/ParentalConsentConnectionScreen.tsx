@@ -1,12 +1,12 @@
-// === Module 21306: ParentalConsentConnectionScreen ===
+// === Module 21312: ParentalConsentConnectionScreen ===
 
-// Module 21306 (ParentalConsentConnectionScreen)
+// Module 21312 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import _modDef3298 from "module_3298" /* 3298 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15654 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15659 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -194,7 +194,7 @@ export default function ParentalConsentConnectionScreen() {
     obj2.title = intl.string(_modDef3298.dMMSA0);
     const intl2 = util.intl;
     obj2.body = intl2.format(_modDef3298["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(17269, dependencyMap.paths), closure_9, obj2);
+    obj.openLazy(asyncRequireImpl(17274, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = { title: null, subtitle: null, subtitleColor: "text-muted", submitting: null, footer: null, children: null };
   const tmp14Result = tmp14(noop.useState(false), 2);

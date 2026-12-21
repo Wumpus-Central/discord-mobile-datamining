@@ -1,6 +1,6 @@
-// === Module 21177: FormTrialIntervalPicker ===
+// === Module 21183: FormTrialIntervalPicker ===
 
-// Module 21177 (FormTrialIntervalPicker)
+// Module 21183 (FormTrialIntervalPicker)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -26,8 +26,8 @@ export default function FormTrialIntervalPicker(interval) {
     const intl3 = tmp2(1114).intl;
     let stringResult = intl3.string(tmp2(1114).t.WZG1BU);
   } else {
-    stringResult = tmp2(17717).formatPlanIntervalDuration(interval);
-    const tmp2Result = tmp2(17717);
+    stringResult = tmp2(17722).formatPlanIntervalDuration(interval);
+    const tmp2Result = tmp2(17722);
   }
   obj.trailing = jsx(interval(6924).TableRow.TrailingText, { text: stringResult });
   obj.onPress = function handleSelectTrialInterval() {

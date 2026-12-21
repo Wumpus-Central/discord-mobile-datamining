@@ -1,13 +1,13 @@
-// === Module 17220: DirectMessageSpamFilterSetting ===
+// === Module 17225: DirectMessageSpamFilterSetting ===
 
-// Module 17220 (DirectMessageSpamFilterSetting)
+// Module 17225 (DirectMessageSpamFilterSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5127 */;
-import ModerationUtils from "ModerationUtils" /* 17221 */;
+import ModerationUtils from "ModerationUtils" /* 17226 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
@@ -20,7 +20,7 @@ const radio = SettingBuilders.createRadio({
       return dmSpamOptions.map((value) => ({ value: value.value, label: value.name, subLabel: value.desc }));
     }, []);
   },
-  useValue: fn(17223).useDerivedDmSpamFilterSettingValue,
+  useValue: fn(17228).useDerivedDmSpamFilterSettingValue,
   onValueChange: function onDmSpamFilterSettingValueChange(arg0) {
     const DmSpamFilterV2 = UserSettings.DmSpamFilterV2;
     DmSpamFilterV2.updateSetting(Number(arg0));

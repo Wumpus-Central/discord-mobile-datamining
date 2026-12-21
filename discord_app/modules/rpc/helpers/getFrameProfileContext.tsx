@@ -1,6 +1,6 @@
-// === Module 16778: getFrameProfileContext ===
+// === Module 16783: getFrameProfileContext ===
 
-// Module 16778 (getFrameProfileContext)
+// Module 16783 (getFrameProfileContext)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;

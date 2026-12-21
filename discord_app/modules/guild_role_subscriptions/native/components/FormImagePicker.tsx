@@ -1,11 +1,11 @@
-// === Module 21163: FormImagePicker ===
+// === Module 21169: FormImagePicker ===
 
-// Module 21163 (FormImagePicker)
+// Module 21169 (FormImagePicker)
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6648 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12922 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

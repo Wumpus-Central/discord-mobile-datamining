@@ -1,6 +1,6 @@
-// === Module 12031: IgnoreConfirmationActionSheet ===
+// === Module 12074: IgnoreConfirmationActionSheet ===
 
-// Module 12031 (IgnoreConfirmationActionSheet)
+// Module 12074 (IgnoreConfirmationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,7 +14,7 @@ import TableRowGroup from "TableRowGroup" /* 7015 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import UserActionCreators from "UserActionCreators" /* 7935 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
-import _modDef12029 from "module_12029" /* 12029 */;
+import _modDef12072 from "module_12072" /* 12072 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -32,7 +32,7 @@ function IgnoredInformationTable() {
 }
 const View = fn(17).View;
 const UserRemediationAction = fn(8095).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(12027);
+const RestrictionConfirmationConstants = fn(12070);
 ({ BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_9, RESTRICTION_CONFIRMATION_ACTION_SHEET_HEIGHT: closure_10 } = RestrictionConfirmationConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, HelpdeskArticles: closure_12 } = Constants);
@@ -60,7 +60,7 @@ let closure_15 = createStyles.createStyles(obj);
 let obj9 = { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
 let items = [
   {
-    icon: _modDef12029,
+    icon: _modDef12072,
     text() {
       const intl = util.intl;
       return intl.string(util.t.ruhGkg);
@@ -78,7 +78,7 @@ let items = [
 
 ];
 let obj10 = {
-  icon: _modDef12029,
+  icon: _modDef12072,
   text() {
     const intl = util.intl;
     return intl.string(util.t.ruhGkg);
@@ -93,7 +93,7 @@ let obj10 = {
   }
 };
 items[1] = {
-  icon: _modDef12029,
+  icon: _modDef12072,
   text() {
     const intl = util.intl;
     return intl.string(util.t.N9v3eq);
@@ -108,7 +108,7 @@ items[1] = {
   }
 };
 let obj11 = {
-  icon: _modDef12029,
+  icon: _modDef12072,
   text() {
     const intl = util.intl;
     return intl.string(util.t.N9v3eq);
@@ -228,7 +228,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
     const intl3 = tmp7(1114).intl;
     obj17.title = intl3.string(tmp7(1114).t["1v01gh"]);
     const obj18 = { icon: null, label: null, variant: "danger", subLabel: null, accessibilityLabel: null, onPress: null, arrow: true };
-    const obj19 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp4(12030), color: tmp.destructiveIcon.color };
+    const obj19 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp4(12073), color: tmp.destructiveIcon.color };
     obj18.icon = closure_13(tmp7(1189).Icon, obj19);
     const intl4 = tmp7(1114).intl;
     obj18.label = intl4.string(tmp7(1114).t.bwxY30);
@@ -242,7 +242,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
       AnalyticsUtilsDefault.track(constants.USER_REMEDIATION_ACTION, { action: UserRemediationAction.GOTO_BLOCK, location: "user-profile-context-menu" });
       const obj2 = { action: UserRemediationAction.GOTO_BLOCK, location: "user-profile-context-menu" };
       const obj3 = ActionSheetActionCreatorsDefault;
-      const tmp2 = asyncRequireImpl(12028, dependencyMap.paths);
+      const tmp2 = asyncRequireImpl(12071, dependencyMap.paths);
       obj3.openLazy(tmp2, React6, { userId, channelId, onBlock, onIgnore, onSuccess, impressionName: discord_common_AnalyticsUtils.ImpressionNames.BLOCK_USER_CONFIRMATION }, "replaceTopSheet");
     };
     obj17.children = closure_13(tmp7(6924).TableRow, obj18);

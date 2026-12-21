@@ -1,15 +1,15 @@
-// === Module 19293: NotificationNudgeBottomSheet ===
+// === Module 19298: NotificationNudgeBottomSheet ===
 
-// Module 19293 (NotificationNudgeBottomSheet)
+// Module 19298 (NotificationNudgeBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13670 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13715 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const NotificationPermissionConstants = fn(13669);
+const NotificationPermissionConstants = fn(13714);
 ({ EventActionType: hasOwnProperty, NotificationNudgeAnalyticsAction: closure_6 } = NotificationPermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const ContentDismissActionType = fn(5146).ContentDismissActionType;

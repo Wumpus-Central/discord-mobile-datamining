@@ -1,6 +1,6 @@
-// === Module 12654: ModalStepIndicator ===
+// === Module 12697: ModalStepIndicator ===
 
-// Module 12654 (ModalStepIndicator)
+// Module 12697 (ModalStepIndicator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1661 from "module_1661" /* 1661 */;

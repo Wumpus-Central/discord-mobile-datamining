@@ -1,6 +1,6 @@
-// === Module 17054: WebAuthnStore ===
+// === Module 17059: WebAuthnStore ===
 
-// Module 17054 (WebAuthnStore)
+// Module 17059 (WebAuthnStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2125 */;

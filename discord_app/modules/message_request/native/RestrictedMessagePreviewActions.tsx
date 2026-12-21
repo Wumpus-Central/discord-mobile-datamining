@@ -1,6 +1,6 @@
-// === Module 20107: RestrictedMessagePreviewActions ===
+// === Module 20113: RestrictedMessagePreviewActions ===
 
-// Module 20107 (RestrictedMessagePreviewActions)
+// Module 20113 (RestrictedMessagePreviewActions)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
 import ReportModals from "ReportModals" /* 8392 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10706 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13900 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13945 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_6, RelationshipTypes: metroImportDefault } = Constants);
-let closure_8 = fn(12027).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_8 = fn(12070).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5299);
@@ -65,7 +65,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   }, items5);
   const items7 = [user.id];
   const callback4 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12028, dependencyMap.paths), closure_8, { userId: user.id, channelId: channel.id });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12071, dependencyMap.paths), closure_8, { userId: user.id, channelId: channel.id });
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = noop.useCallback(() => {

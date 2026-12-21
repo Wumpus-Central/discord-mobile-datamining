@@ -1,6 +1,6 @@
-// === Module 14620: useCurrentUserStageRoles ===
+// === Module 14665: useCurrentUserStageRoles ===
 
-// Module 14620 (useCurrentUserStageRoles)
+// Module 14665 (useCurrentUserStageRoles)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6149 */;
 

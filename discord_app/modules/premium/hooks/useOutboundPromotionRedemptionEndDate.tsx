@@ -1,6 +1,6 @@
-// === Module 14465: useOutboundPromotionRedemptionEndDate ===
+// === Module 14510: useOutboundPromotionRedemptionEndDate ===
 
-// Module 14465 (useOutboundPromotionRedemptionEndDate)
+// Module 14510 (useOutboundPromotionRedemptionEndDate)
 import DateUtils from "DateUtils" /* 5124 */;
 import noop from "module_19" /* 19 */;
 import hooks from "module_2177" /* 2177 */;

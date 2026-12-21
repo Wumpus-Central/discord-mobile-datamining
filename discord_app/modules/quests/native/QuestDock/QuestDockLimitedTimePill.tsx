@@ -1,10 +1,10 @@
-// === Module 17682: QuestDockLimitedTimePill ===
+// === Module 17687: QuestDockLimitedTimePill ===
 
-// Module 17682 (QuestDockLimitedTimePill)
+// Module 17687 (QuestDockLimitedTimePill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import TimerIcon from "TimerIcon" /* 12498 */;
+import TimerIcon from "TimerIcon" /* 12541 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

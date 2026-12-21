@@ -1,6 +1,6 @@
-// === Module 14640: GuildScheduledEventPrompts ===
+// === Module 14685: GuildScheduledEventPrompts ===
 
-// Module 14640 (GuildScheduledEventPrompts)
+// Module 14685 (GuildScheduledEventPrompts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Form from "Form" /* 8320 */;

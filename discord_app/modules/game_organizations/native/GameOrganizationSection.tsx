@@ -1,11 +1,11 @@
-// === Module 21013: GameOrganizationSection ===
+// === Module 21019: GameOrganizationSection ===
 
-// Module 21013 (GameOrganizationSection)
+// Module 21019 (GameOrganizationSection)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import IconButton from "IconButton" /* 8173 */;
-import _modDef12266 from "module_12266" /* 12266 */;
+import _modDef12309 from "module_12309" /* 12309 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ export default function GameOrganizationSection(arg0) {
   const items1 = [React4(Stack_Stack.Stack, obj3), ];
   let tmp6Result = null;
   if (null != onPress) {
-    const obj4 = { icon: _modDef12266, accessibilityLabel: title, variant: "tertiary", size: "sm", onPress };
+    const obj4 = { icon: _modDef12309, accessibilityLabel: title, variant: "tertiary", size: "sm", onPress };
     tmp6Result = React3(IconButton.IconButton, obj4);
   }
   items1[1] = tmp6Result;

@@ -1,6 +1,6 @@
-// === Module 21258: GlobalDiscoveryServersLimits ===
+// === Module 21264: GlobalDiscoveryServersLimits ===
 
-// Module 21258 (GlobalDiscoveryServersLimits)
+// Module 21264 (GlobalDiscoveryServersLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GlobalDiscoveryServersLimits.tsx");

@@ -1,6 +1,6 @@
-// === Module 18716: useIsGameCommunityServerPreview ===
+// === Module 18721: useIsGameCommunityServerPreview ===
 
-// Module 18716 (useIsGameCommunityServerPreview)
+// Module 18721 (useIsGameCommunityServerPreview)
 import LurkingStore from "LurkingStore" /* 5232 */;
 
 const require = globalThis.__r;

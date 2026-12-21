@@ -1,10 +1,10 @@
-// === Module 21237: NativeNotificationsManager ===
+// === Module 21243: NativeNotificationsManager ===
 
-// Module 21237 (NativeNotificationsManager)
+// Module 21243 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import PushNotificationDefault from "PushNotification" /* 13665 */;
-import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13667 */;
+import PushNotificationDefault from "PushNotification" /* 13710 */;
+import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13712 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

@@ -1,10 +1,10 @@
-// === Module 12645: GuildChatAbstractUI ===
+// === Module 12688: GuildChatAbstractUI ===
 
-// Module 12645 (GuildChatAbstractUI)
+// Module 12688 (GuildChatAbstractUI)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef12646 from "module_12646" /* 12646 */;
-import _modDef12647 from "module_12647" /* 12647 */;
-import _modDef12648 from "module_12648" /* 12648 */;
+import _modDef12689 from "module_12689" /* 12689 */;
+import _modDef12690 from "module_12690" /* 12690 */;
+import _modDef12691 from "module_12691" /* 12691 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class GuildChatAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12646 }, 3: null };
-let obj2 = { uri: _modDef12646 };
-obj[2] = { uri: _modDef12647 };
-const obj3 = { uri: _modDef12647 };
-obj[3] = { uri: _modDef12648 };
+let obj = { 1: null, 2: { uri: _modDef12689 }, 3: null };
+let obj2 = { uri: _modDef12689 };
+obj[2] = { uri: _modDef12690 };
+const obj3 = { uri: _modDef12690 };
+obj[3] = { uri: _modDef12691 };
 GuildChatAbstractUI.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildChatAbstractUI.native.tsx");

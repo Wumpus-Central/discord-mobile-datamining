@@ -1,10 +1,10 @@
-// === Module 11006: conjureSetupForm ===
+// === Module 11049: conjureSetupForm ===
 
-// Module 11006 (conjureSetupForm)
+// Module 11049 (conjureSetupForm)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 11003 */;
-import conjureSettingValues from "conjureSettingValues" /* 11004 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 11046 */;
+import conjureSettingValues from "conjureSettingValues" /* 11047 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSetupForm.tsx");

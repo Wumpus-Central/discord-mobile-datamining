@@ -1,6 +1,6 @@
-// === Module 17043: UserProfileAnimatedFloatingUpsell ===
+// === Module 17048: UserProfileAnimatedFloatingUpsell ===
 
-// Module 17043 (UserProfileAnimatedFloatingUpsell)
+// Module 17048 (UserProfileAnimatedFloatingUpsell)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import spring_spring from "spring/spring" /* 5838 */;

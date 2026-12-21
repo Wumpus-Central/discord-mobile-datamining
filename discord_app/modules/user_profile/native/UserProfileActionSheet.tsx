@@ -1,6 +1,6 @@
-// === Module 16074: UserProfileActionSheet ===
+// === Module 16079: UserProfileActionSheet ===
 
-// Module 16074 (UserProfileActionSheet)
+// Module 16079 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import isChangelogUserDefault from "isChangelogUser" /* 5201 */;
@@ -13,7 +13,7 @@ import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 8925 */;
 import ProfileFrameDefault from "ProfileFrame" /* 8926 */;
 import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8931 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16078 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16083 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

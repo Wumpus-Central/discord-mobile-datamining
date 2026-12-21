@@ -1,6 +1,6 @@
-// === Module 15533: PremiumOfferReminderExperiment ===
+// === Module 15538: PremiumOfferReminderExperiment ===
 
-// Module 15533 (PremiumOfferReminderExperiment)
+// Module 15538 (PremiumOfferReminderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

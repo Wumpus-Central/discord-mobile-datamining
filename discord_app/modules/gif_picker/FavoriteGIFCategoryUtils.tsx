@@ -1,9 +1,9 @@
-// === Module 11479: FavoriteGIFCategoryUtils ===
+// === Module 11522: FavoriteGIFCategoryUtils ===
 
-// Module 11479 (FavoriteGIFCategoryUtils)
+// Module 11522 (FavoriteGIFCategoryUtils)
 import applyDefault from "apply" /* 12 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
-import GifPickerUtils from "GifPickerUtils" /* 11480 */;
+import GifPickerUtils from "GifPickerUtils" /* 11523 */;
 import size from "module_2" /* 2 */;
 
 function sortFavoriteGIFCategories(arr) {

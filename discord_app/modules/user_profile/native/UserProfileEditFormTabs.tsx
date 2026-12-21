@@ -1,16 +1,16 @@
-// === Module 17041: UserProfileEditFormTabs ===
+// === Module 17046: UserProfileEditFormTabs ===
 
-// Module 17041 (UserProfileEditFormTabs)
+// Module 17046 (UserProfileEditFormTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7927 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8958 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15221 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16225 */;
-import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 16961 */;
-import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 16963 */;
-import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 16965 */;
-import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17040 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15266 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16230 */;
+import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 16966 */;
+import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 16968 */;
+import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 16970 */;
+import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17045 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;
@@ -56,7 +56,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(15228)(userId);
+  arr = tmp2(15273)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);

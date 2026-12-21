@@ -1,12 +1,12 @@
-// === Module 17007: ProfileCustomizationSettingScreen ===
+// === Module 17012: ProfileCustomizationSettingScreen ===
 
-// Module 17007 (ProfileCustomizationSettingScreen)
+// Module 17012 (ProfileCustomizationSettingScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10528 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17008 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17045 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17013 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17050 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;

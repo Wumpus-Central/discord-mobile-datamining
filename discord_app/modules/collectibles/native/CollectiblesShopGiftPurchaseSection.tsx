@@ -1,6 +1,6 @@
-// === Module 14168: CollectiblesShopGiftPurchaseSection ===
+// === Module 14213: CollectiblesShopGiftPurchaseSection ===
 
-// Module 14168 (CollectiblesShopGiftPurchaseSection)
+// Module 14213 (CollectiblesShopGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

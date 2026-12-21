@@ -1,6 +1,6 @@
-// === Module 11277: NotificationProgress ===
+// === Module 11320: NotificationProgress ===
 
-// Module 11277 (NotificationProgress)
+// Module 11320 (NotificationProgress)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _slicedToArray from "module_32" /* 32 */;

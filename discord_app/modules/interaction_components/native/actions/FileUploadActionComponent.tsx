@@ -1,6 +1,6 @@
-// === Module 12754: FileUploadActionComponent ===
+// === Module 12799: FileUploadActionComponent ===
 
-// Module 12754 (FileUploadActionComponent)
+// Module 12799 (FileUploadActionComponent)
 import util from "util" /* 1114 */;
 import FileSizeUtils from "FileSizeUtils" /* 5986 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6239 */;
@@ -9,9 +9,9 @@ import XSmallIcon from "XSmallIcon" /* 7008 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7750 */;
 import IconButton from "IconButton" /* 8173 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import AttachmentPreview from "AttachmentPreview" /* 11312 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
-import FileUpIcon from "FileUpIcon" /* 12755 */;
+import AttachmentPreview from "AttachmentPreview" /* 11355 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11801 */;
+import FileUpIcon from "FileUpIcon" /* 12800 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11759).hideMediaKeyboardActionSheet();
+        return InteractionModal(11802).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11758);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11759).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11801);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11802).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

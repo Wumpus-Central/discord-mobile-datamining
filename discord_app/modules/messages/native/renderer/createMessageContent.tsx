@@ -1152,7 +1152,7 @@ function createMessageContent(message) {
       applicationIconSource = author.getAvatarSource(undefined);
       tmp14Result76 = tmp14(tmp5[55]);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "love_hotel", hasBailedAst: "classical_building" };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "arrow_upper_left", hasBailedAst: "up_left_arrow" };
     const tmp14Result70 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);

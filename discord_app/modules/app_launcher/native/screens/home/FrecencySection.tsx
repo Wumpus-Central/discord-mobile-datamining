@@ -1,21 +1,21 @@
-// === Module 13341: FrecencySection ===
+// === Module 13386: FrecencySection ===
 
-// Module 13341 (FrecencySection)
+// Module 13386 (FrecencySection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11043 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13256 */;
-import usePlaceholderSize from "usePlaceholderSize" /* 13343 */;
-import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13344 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11084 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11086 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13301 */;
+import usePlaceholderSize from "usePlaceholderSize" /* 13388 */;
+import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13389 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
-import FrecencySectionStore from "FrecencySectionStore" /* 13342 */;
+import FrecencySectionStore from "FrecencySectionStore" /* 13387 */;
 
 const require = globalThis.__r;
 
@@ -104,7 +104,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const appLauncherIconSource = app(13340).getAppLauncherIconSource(app.section.application);
+    const appLauncherIconSource = app(13385).getAppLauncherIconSource(app.section.application);
     let obj = { style: disabled ? tmp.appContainerDisabled : tmp.appContainer, disabled, accessible: true, accessibilityLabel: null, accessibilityRole: "button", onPress: null, children: null };
     const application = app.section.application;
     let name;
@@ -129,14 +129,14 @@ function FrecentApp(app) {
     }
     items = [tmp3, ];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(app(13352).SubmittingOverlay, obj3);
+    items[1] = closure_11(app(13397).SubmittingOverlay, obj3);
     obj.children = items;
     return closure_12(app(6933).PressableOpacity, obj, app.applicationId);
   }
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-let FrecencySectionSelection = fn(13342).FrecencySectionSelection;
+let FrecencySectionSelection = fn(13387).FrecencySectionSelection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

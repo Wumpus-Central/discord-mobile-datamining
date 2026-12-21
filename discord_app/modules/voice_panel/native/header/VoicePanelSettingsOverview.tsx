@@ -1,6 +1,6 @@
-// === Module 19099: VoicePanelSettingsOverview ===
+// === Module 19104: VoicePanelSettingsOverview ===
 
-// Module 19099 (VoicePanelSettingsOverview)
+// Module 19104 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -23,12 +23,12 @@ import FormComponents from "FormComponents" /* 9393 */;
 import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9407 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9430 */;
 import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9444 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11914 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14690 */;
-import ShieldLockIcon from "ShieldLockIcon" /* 14906 */;
-import WrenchIcon from "WrenchIcon" /* 18070 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19097 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19100 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11957 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14735 */;
+import ShieldLockIcon from "ShieldLockIcon" /* 14951 */;
+import WrenchIcon from "WrenchIcon" /* 18075 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19102 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19105 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -250,7 +250,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }, items9);
   const items11 = [channelId, stateFromStores4];
   const callback4 = stateFromStores1.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19101, dependencyMap.paths), closure_17, { channelId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19106, dependencyMap.paths), closure_17, { channelId });
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

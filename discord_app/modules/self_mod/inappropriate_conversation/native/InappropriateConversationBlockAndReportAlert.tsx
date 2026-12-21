@@ -1,7 +1,7 @@
-// === Module 12036: InappropriateConversationBlockAndReportAlert ===
+// === Module 12079: InappropriateConversationBlockAndReportAlert ===
 
-// Module 12036 (InappropriateConversationBlockAndReportAlert)
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12010 */;
+// Module 12079 (InappropriateConversationBlockAndReportAlert)
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12053 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

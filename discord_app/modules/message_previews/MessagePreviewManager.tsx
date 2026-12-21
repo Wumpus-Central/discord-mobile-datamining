@@ -1,15 +1,15 @@
-// === Module 17814: MessagePreviewManager ===
+// === Module 17819: MessagePreviewManager ===
 
-// Module 17814 (MessagePreviewManager)
+// Module 17819 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import RemoteFetchData from "RemoteFetchData" /* 17815 */;
+import RemoteFetchData from "RemoteFetchData" /* 17820 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16020 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16025 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 
 require = fn;

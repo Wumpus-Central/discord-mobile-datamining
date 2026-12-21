@@ -1,6 +1,6 @@
-// === Module 13907: UserProfileConfirmRemoveWidget ===
+// === Module 13952: UserProfileConfirmRemoveWidget ===
 
-// Module 13907 (UserProfileConfirmRemoveWidget)
+// Module 13952 (UserProfileConfirmRemoveWidget)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5753 */;
 import noop from "module_19" /* 19 */;

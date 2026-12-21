@@ -1,12 +1,12 @@
-// === Module 11052: ApplicationCommandQueryApi ===
+// === Module 11095: ApplicationCommandQueryApi ===
 
-// Module 11052 (ApplicationCommandQueryApi)
+// Module 11095 (ApplicationCommandQueryApi)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
 import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10056 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11053 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11096 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -188,7 +188,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "memo", command: "code", section: "start" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -235,7 +235,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "memo", command: "code", section: "start" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -540,7 +540,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "hasDiversityParent", application: "find" };
+    return { command: "fill", application: "AnalyticEvents" };
   }, items);
 }
 export { useCommandsForApplication };

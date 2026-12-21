@@ -1,14 +1,14 @@
-// === Module 17292: FamilyCenterActivityGiftRow ===
+// === Module 17297: FamilyCenterActivityGiftRow ===
 
-// Module 17292 (FamilyCenterActivityGiftRow)
+// Module 17297 (FamilyCenterActivityGiftRow)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import useCollectiblesDataDefault from "useCollectiblesData" /* 8802 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17280 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17289 */;
-import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 17290 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17291 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17285 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17294 */;
+import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 17295 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17296 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

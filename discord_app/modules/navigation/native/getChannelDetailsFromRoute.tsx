@@ -1,6 +1,6 @@
-// === Module 11213: getChannelDetailsFromRoute ===
+// === Module 11256: getChannelDetailsFromRoute ===
 
-// Module 11213 (getChannelDetailsFromRoute)
+// Module 11256 (getChannelDetailsFromRoute)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
 import size from "module_2" /* 2 */;
 

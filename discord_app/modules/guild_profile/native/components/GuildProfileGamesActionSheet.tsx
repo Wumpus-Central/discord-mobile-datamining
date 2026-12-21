@@ -1,12 +1,12 @@
-// === Module 14894: GuildProfileGamesActionSheet ===
+// === Module 14939: GuildProfileGamesActionSheet ===
 
-// Module 14894 (GuildProfileGamesActionSheet)
+// Module 14939 (GuildProfileGamesActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import TableRow from "TableRow" /* 6924 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9481 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import components_GameIconDefault from "components/GameIcon" /* 14889 */;
+import components_GameIconDefault from "components/GameIcon" /* 14934 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,8 +35,8 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  const allGuildProfileGames = id(14893).useAllGuildProfileGames(profile);
-  let obj = id(14893);
+  const allGuildProfileGames = id(14938).useAllGuildProfileGames(profile);
+  let obj = id(14938);
   const intl = id(1114).intl;
   const obj2 = id(8799);
   items = [id];

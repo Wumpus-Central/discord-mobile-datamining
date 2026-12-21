@@ -1,6 +1,6 @@
-// === Module 15199: isActivityJoinableOnCurrentPlatform ===
+// === Module 15244: isActivityJoinableOnCurrentPlatform ===
 
-// Module 15199 (isActivityJoinableOnCurrentPlatform)
+// Module 15244 (isActivityJoinableOnCurrentPlatform)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;

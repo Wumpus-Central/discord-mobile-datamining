@@ -1,14 +1,14 @@
-// === Module 20472: VoicePanelControlsDrawer ===
+// === Module 20478: VoicePanelControlsDrawer ===
 
-// Module 20472 (VoicePanelControlsDrawer)
+// Module 20478 (VoicePanelControlsDrawer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import Suspender from "Suspender" /* 5778 */;
 import useRefValueDefault from "useRefValue" /* 6777 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13560 */;
-import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20473 */;
-import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20485 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13605 */;
+import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20479 */;
+import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20491 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,7 +21,7 @@ function renderChat(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({ MODE_CHANGE_PHYSICS: metroImportDefault, VoicePanelModes: closure_8 } = VoicePanelConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -176,7 +176,7 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   let tmp32 = null;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj4 = { channelId, tab, wrapperSpecs, mode };
-    tmp32 = closure_9(tmp(20469), obj4);
+    tmp32 = closure_9(tmp(20475), obj4);
   }
   const items9 = [tmp32, , , ];
   let tmp36 = !tmp6;

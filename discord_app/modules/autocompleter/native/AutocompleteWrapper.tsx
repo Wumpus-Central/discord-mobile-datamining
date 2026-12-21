@@ -1,6 +1,6 @@
-// === Module 13635: AutocompleteWrapper ===
+// === Module 13680: AutocompleteWrapper ===
 
-// Module 13635 (AutocompleteWrapper)
+// Module 13680 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
@@ -14,12 +14,12 @@ import GameSearchSession from "GameSearchSession" /* 9115 */;
 import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9116 */;
 import GameSearchSurfaces from "GameSearchSurfaces" /* 9696 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11366 */;
-import AutocompleteOptions from "AutocompleteOptions" /* 11538 */;
-import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11540 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13517 */;
-import Autocomplete from "Autocomplete" /* 13636 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13647 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11409 */;
+import AutocompleteOptions from "AutocompleteOptions" /* 11581 */;
+import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11583 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13562 */;
+import Autocomplete from "Autocomplete" /* 13681 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13692 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8377 */;
@@ -75,11 +75,11 @@ get_ActivityIndicator = fn(17);
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_11, WHITESPACE_RE: closure_12, AnalyticEvents: map1, UpsellTypes: closure_14 } = Constants);
 const BOOLEAN_CHOICES = fn(6797).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(11367);
+const ApplicationCommandsConstants = fn(11410);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
 const ChannelAutocompleteConstants = fn(6798);
 ({ MENTION_SENTINEL: closure_18, CHANNEL_SENTINEL: closure_19, EMOJI_SENTINEL: closure_20, COMMAND_SENTINEL: closure_21, GAME_MENTION_INPUT_PREFIX: closure_22, TIMESTAMP_MENTION_INPUT_PREFIX: closure_23 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11539).AutocompleteTypes;
+const AutocompleteTypes = fn(11582).AutocompleteTypes;
 const EmojiInteractionPoint = fn(1394).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);

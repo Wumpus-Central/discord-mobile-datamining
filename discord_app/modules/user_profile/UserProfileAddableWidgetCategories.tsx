@@ -1,6 +1,6 @@
-// === Module 16241: UserProfileAddableWidgetCategories ===
+// === Module 16246: UserProfileAddableWidgetCategories ===
 
-// Module 16241 (UserProfileAddableWidgetCategories)
+// Module 16246 (UserProfileAddableWidgetCategories)
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
 import size from "module_2" /* 2 */;
 

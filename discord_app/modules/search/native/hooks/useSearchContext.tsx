@@ -1,6 +1,6 @@
-// === Module 12225: useSearchContext ===
+// === Module 12268: useSearchContext ===
 
-// Module 12225 (useSearchContext)
+// Module 12268 (useSearchContext)
 import _modDef38 from "module_38" /* 38 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

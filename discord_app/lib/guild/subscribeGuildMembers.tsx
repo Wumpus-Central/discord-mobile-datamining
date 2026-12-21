@@ -1,6 +1,6 @@
-// === Module 12795: subscribeGuildMembers ===
+// === Module 12840: subscribeGuildMembers ===
 
-// Module 12795 (subscribeGuildMembers)
+// Module 12840 (subscribeGuildMembers)
 import applyDefault from "apply" /* 12 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6152 */;
@@ -29,8 +29,8 @@ export function useSubscribeGuildMembers(memo, AddMembersActionSheet) {
         reason(1245).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
         const obj = reason(1245);
       }
-      closure_0(12467).subscribeMembers(guildId, userIds);
-      const obj4 = closure_0(12467);
+      closure_0(12510).subscribeMembers(guildId, userIds);
+      const obj4 = closure_0(12510);
     });
     return () => {
       const item = reason(12).forEach(guild_id, (userIds, guildId) => closure_1_0(closure_1_2[4]).unsubscribeMembers(guildId, userIds));
@@ -71,8 +71,8 @@ export function useEnsureHydratedGuildUsers(guild_id, items1) {
         reason(1245).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
         const obj = reason(1245);
       }
-      closure_0(12467).subscribeMembers(guildId, userIds);
-      const obj4 = closure_0(12467);
+      closure_0(12510).subscribeMembers(guildId, userIds);
+      const obj4 = closure_0(12510);
     });
     return () => {
       const item = reason(12).forEach(guild_id, (userIds, guildId) => closure_1_0(closure_1_2[4]).unsubscribeMembers(guildId, userIds));

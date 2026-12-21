@@ -1,6 +1,6 @@
-// === Module 20120: PlayableGameScreen ===
+// === Module 20126: PlayableGameScreen ===
 
-// Module 20120 (PlayableGameScreen)
+// Module 20126 (PlayableGameScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Link from "Link" /* 1509 */;
@@ -8,13 +8,13 @@ import native from "native" /* 5332 */;
 import useAlertStore from "useAlertStore" /* 5749 */;
 import AlertModal from "AlertModal" /* 5753 */;
 import leaveFrame from "leaveFrame" /* 7923 */;
-import PlayableGameHeader from "PlayableGameHeader" /* 20121 */;
-import PlayableFrameBanner from "PlayableFrameBanner" /* 20123 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20124 */;
+import PlayableGameHeader from "PlayableGameHeader" /* 20127 */;
+import PlayableFrameBanner from "PlayableFrameBanner" /* 20129 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20130 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5480 */;
-import PlayableStore from "PlayableStore" /* 17540 */;
+import PlayableStore from "PlayableStore" /* 17545 */;
 
 require = fn;
 function PlayableGameScreenBody(navigation) {

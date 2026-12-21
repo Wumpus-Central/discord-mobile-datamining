@@ -1,15 +1,15 @@
-// === Module 12935: ContentInventoryActionCreators ===
+// === Module 12980: ContentInventoryActionCreators ===
 
-// Module 12935 (ContentInventoryActionCreators)
+// Module 12980 (ContentInventoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import ContentInventoryPlatformActionCreatorsAll from "ContentInventoryPlatformActionCreators" /* 12937 */;
+import ContentInventoryPlatformActionCreatorsAll from "ContentInventoryPlatformActionCreators" /* 12982 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import UserStore from "UserStore" /* 1391 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12936 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12981 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 17602: useVideoQuestCaptions ===
+// === Module 17607: useVideoQuestCaptions ===
 
-// Module 17602 (useVideoQuestCaptions)
+// Module 17607 (useVideoQuestCaptions)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -28,9 +28,9 @@ export (quest) => {
       value = HTTP.get(obj);
       value.then((text) => {
         try {
-          closure_1_2(url(17603).parseVtt(text.text).cues);
+          closure_1_2(url(17608).parseVtt(text.text).cues);
           dependencyMap(constants.SUCCESS);
-          const obj = url(17603);
+          const obj = url(17608);
         } catch (err) {
           dependencyMap(constants.ERROR);
         }
@@ -39,9 +39,9 @@ export (quest) => {
       });
       const nextPromise = value.then((text) => {
         try {
-          closure_1_2(url(17603).parseVtt(text.text).cues);
+          closure_1_2(url(17608).parseVtt(text.text).cues);
           dependencyMap(constants.SUCCESS);
-          const obj = url(17603);
+          const obj = url(17608);
         } catch (err) {
           dependencyMap(constants.ERROR);
         }

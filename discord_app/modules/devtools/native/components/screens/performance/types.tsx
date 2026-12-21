@@ -1,6 +1,6 @@
-// === Module 18255: types ===
+// === Module 18260: types ===
 
-// Module 18255 (types)
+// Module 18260 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/devtools/native/components/screens/performance/types.tsx");

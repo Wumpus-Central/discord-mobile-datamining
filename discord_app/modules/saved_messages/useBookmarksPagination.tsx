@@ -1,10 +1,10 @@
-// === Module 11880: useBookmarksPagination ===
+// === Module 11923: useBookmarksPagination ===
 
-// Module 11880 (useBookmarksPagination)
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11872 */;
-import SavedMessagesActions from "SavedMessagesActions" /* 11879 */;
+// Module 11923 (useBookmarksPagination)
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11915 */;
+import SavedMessagesActions from "SavedMessagesActions" /* 11922 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
 
 require = fn;
 function loadMoreBookmarks() {

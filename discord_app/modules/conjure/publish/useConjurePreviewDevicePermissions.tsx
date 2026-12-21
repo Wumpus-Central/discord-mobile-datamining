@@ -1,6 +1,6 @@
-// === Module 19425: useConjurePreviewDevicePermissions ===
+// === Module 19431: useConjurePreviewDevicePermissions ===
 
-// Module 19425 (useConjurePreviewDevicePermissions)
+// Module 19431 (useConjurePreviewDevicePermissions)
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;

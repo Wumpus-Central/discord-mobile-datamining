@@ -1,6 +1,6 @@
-// === Module 11819: DoubleTapEmojiUpdatedToast ===
+// === Module 11862: DoubleTapEmojiUpdatedToast ===
 
-// Module 11819 (DoubleTapEmojiUpdatedToast)
+// Module 11862 (DoubleTapEmojiUpdatedToast)
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;

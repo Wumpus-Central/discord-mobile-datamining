@@ -1,14 +1,14 @@
-// === Module 13830: GuildPowerupsNotificationContainer ===
+// === Module 13875: GuildPowerupsNotificationContainer ===
 
-// Module 13830 (GuildPowerupsNotificationContainer)
+// Module 13875 (GuildPowerupsNotificationContainer)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2902 from "module_2902" /* 2902 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import useGuildPowerupTier3OverrideConfigDefault from "useGuildPowerupTier3OverrideConfig" /* 13831 */;
-import useGuildPowerupExpiringNotificationsConfigDefault from "useGuildPowerupExpiringNotificationsConfig" /* 13832 */;
-import GuildPowerupsWarningDefault from "GuildPowerupsWarning" /* 13835 */;
+import useGuildPowerupTier3OverrideConfigDefault from "useGuildPowerupTier3OverrideConfig" /* 13876 */;
+import useGuildPowerupExpiringNotificationsConfigDefault from "useGuildPowerupExpiringNotificationsConfig" /* 13877 */;
+import GuildPowerupsWarningDefault from "GuildPowerupsWarning" /* 13880 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

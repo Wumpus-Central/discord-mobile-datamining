@@ -1,6 +1,6 @@
-// === Module 14155: UsersLegendList ===
+// === Module 14200: UsersLegendList ===
 
-// Module 14155 (UsersLegendList)
+// Module 14200 (UsersLegendList)
 import BottomSheetModal from "BottomSheetModal" /* 7063 */;
 import FastestListItemTypeDefault from "FastestListItemType" /* 7502 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -284,5 +284,5 @@ export default noop.memo(function UsersLegendList(insetStart) {
   obj4.sharedValues = memo;
   obj4.stickyHeaderIndices = memo1.stickyHeaderIndices;
   obj4.style = style;
-  return renderListHeader(tmp3(14156).AnimatedLegendList, obj4);
+  return renderListHeader(tmp3(14201).AnimatedLegendList, obj4);
 });

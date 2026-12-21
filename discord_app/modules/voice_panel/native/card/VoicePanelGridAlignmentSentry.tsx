@@ -1,7 +1,7 @@
-// === Module 20377: VoicePanelGridAlignmentSentry ===
+// === Module 20383: VoicePanelGridAlignmentSentry ===
 
-// Module 20377 (VoicePanelGridAlignmentSentry)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
+// Module 20383 (VoicePanelGridAlignmentSentry)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
 import _toArray from "_toArray" /* 717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -12,7 +12,7 @@ import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 const require = globalThis.__r;
 
 const require = fn;
-const VoicePanelModes = fn(11954).VoicePanelModes;
+const VoicePanelModes = fn(11997).VoicePanelModes;
 const ParticipantTypes = fn(5493).ParticipantTypes;
 const map = new Map();
 let c12 = false;
@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F149100 */ function() { ... });
+                                              obj.measureInWindow(/* F149152 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

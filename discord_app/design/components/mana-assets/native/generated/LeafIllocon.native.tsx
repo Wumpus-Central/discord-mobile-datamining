@@ -1,11 +1,11 @@
-// === Module 14014: LeafIllocon ===
+// === Module 14059: LeafIllocon ===
 
-// Module 14014 (LeafIllocon)
+// Module 14059 (LeafIllocon)
 import FastImageDefault from "FastImage" /* 6023 */;
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14015 from "module_14015" /* 14015 */;
-import _modDef14016 from "module_14016" /* 14016 */;
-import _modDef14017 from "module_14017" /* 14017 */;
+import _modDef14060 from "module_14060" /* 14060 */;
+import _modDef14061 from "module_14061" /* 14061 */;
+import _modDef14062 from "module_14062" /* 14062 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class LeafIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14015 }, 3: null };
-const obj2 = { uri: _modDef14015 };
-obj[2] = { uri: _modDef14016 };
-const obj3 = { uri: _modDef14016 };
-obj[3] = { uri: _modDef14017 };
+let obj = { 1: null, 2: { uri: _modDef14060 }, 3: null };
+const obj2 = { uri: _modDef14060 };
+obj[2] = { uri: _modDef14061 };
+const obj3 = { uri: _modDef14061 };
+obj[3] = { uri: _modDef14062 };
 LeafIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LeafIllocon.native.tsx");

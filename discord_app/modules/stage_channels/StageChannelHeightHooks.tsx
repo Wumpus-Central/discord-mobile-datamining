@@ -1,6 +1,6 @@
-// === Module 14623: StageChannelHeightHooks ===
+// === Module 14668: StageChannelHeightHooks ===
 
-// Module 14623 (StageChannelHeightHooks)
+// Module 14668 (StageChannelHeightHooks)
 import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8318 */;
 import size from "module_2" /* 2 */;
 

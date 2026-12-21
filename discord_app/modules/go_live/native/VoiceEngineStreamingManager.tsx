@@ -1,6 +1,6 @@
-// === Module 15868: VoiceEngineStreamingManager ===
+// === Module 15873: VoiceEngineStreamingManager ===
 
-// Module 15868 (VoiceEngineStreamingManager)
+// Module 15873 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,10 +11,10 @@ import useWindowDimensions from "useWindowDimensions" /* 1502 */;
 import inject from "inject" /* 2141 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import StreamActionCreators from "StreamActionCreators" /* 12352 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12574 */;
-import PushNotificationDefault from "PushNotification" /* 13665 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15869 */;
+import StreamActionCreators from "StreamActionCreators" /* 12395 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12617 */;
+import PushNotificationDefault from "PushNotification" /* 13710 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15874 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -158,7 +158,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12352).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12395).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5871);
@@ -176,7 +176,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp9Result = tmp9(5889);
       }
-      obj2 = currentUserActiveStream(12352);
+      obj2 = currentUserActiveStream(12395);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1114).intl;

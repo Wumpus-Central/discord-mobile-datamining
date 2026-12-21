@@ -1,6 +1,6 @@
-// === Module 11963: VoicePanelPIPCardThaw ===
+// === Module 12006: VoicePanelPIPCardThaw ===
 
-// Module 11963 (VoicePanelPIPCardThaw)
+// Module 12006 (VoicePanelPIPCardThaw)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import noop from "module_19" /* 19 */;

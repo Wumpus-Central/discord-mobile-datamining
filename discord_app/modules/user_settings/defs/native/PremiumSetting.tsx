@@ -1,18 +1,18 @@
-// === Module 17367: PremiumSetting ===
+// === Module 17372: PremiumSetting ===
 
-// Module 17367 (PremiumSetting)
+// Module 17372 (PremiumSetting)
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10338 */;
 import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10367 */;
-import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17368 */;
+import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17373 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const route = SettingBuilders.createRoute({
   useTitle: function getPremiumSettingTitle() {
     const currentUser = UserStore.getCurrentUser();

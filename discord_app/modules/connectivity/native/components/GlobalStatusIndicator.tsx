@@ -1,12 +1,12 @@
-// === Module 14629: GlobalStatusIndicator ===
+// === Module 14674: GlobalStatusIndicator ===
 
-// Module 14629 (GlobalStatusIndicator)
+// Module 14674 (GlobalStatusIndicator)
 import _mod1661 from "module_1661" /* 1661 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import NativeMenuStore from "NativeMenuStore" /* 11236 */;
+import NativeMenuStore from "NativeMenuStore" /* 11279 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 

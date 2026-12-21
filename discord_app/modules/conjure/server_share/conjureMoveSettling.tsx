@@ -1,6 +1,6 @@
-// === Module 11164: conjureMoveSettling ===
+// === Module 11207: conjureMoveSettling ===
 
-// Module 11164 (conjureMoveSettling)
+// Module 11207 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
 import conjureChatTurns from "conjureChatTurns" /* 7878 */;
 import conjureChatHistory from "conjureChatHistory" /* 7880 */;

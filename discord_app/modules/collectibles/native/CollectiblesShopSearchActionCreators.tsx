@@ -1,6 +1,6 @@
-// === Module 18413: CollectiblesShopSearchActionCreators ===
+// === Module 18418: CollectiblesShopSearchActionCreators ===
 
-// Module 18413 (CollectiblesShopSearchActionCreators)
+// Module 18418 (CollectiblesShopSearchActionCreators)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

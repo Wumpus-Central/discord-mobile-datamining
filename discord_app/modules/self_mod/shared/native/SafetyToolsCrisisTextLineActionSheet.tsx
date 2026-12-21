@@ -1,15 +1,15 @@
-// === Module 12046: SafetyToolsCrisisTextLineActionSheet ===
+// === Module 12089: SafetyToolsCrisisTextLineActionSheet ===
 
-// Module 12046 (SafetyToolsCrisisTextLineActionSheet)
+// Module 12089 (SafetyToolsCrisisTextLineActionSheet)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 6015 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12010 */;
-import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 12047 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12053 */;
+import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 12090 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const Constants = fn(11997);
+const Constants = fn(12040);
 ({ CRISIS_TEXT_LINE_SMS_URI: closure_4, CRISIS_TEXT_LINE_URL: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);

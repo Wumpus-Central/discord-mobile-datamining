@@ -1,9 +1,9 @@
-// === Module 11753: ChannelUploadPreviewActionSheet ===
+// === Module 11796: ChannelUploadPreviewActionSheet ===
 
-// Module 11753 (ChannelUploadPreviewActionSheet)
+// Module 11796 (ChannelUploadPreviewActionSheet)
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11791 */;
+import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11834 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
 

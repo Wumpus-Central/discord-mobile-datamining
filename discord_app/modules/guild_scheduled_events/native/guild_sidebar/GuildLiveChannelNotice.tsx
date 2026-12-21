@@ -1,6 +1,6 @@
-// === Module 18795: GuildLiveChannelNotice ===
+// === Module 18800: GuildLiveChannelNotice ===
 
-// Module 18795 (GuildLiveChannelNotice)
+// Module 18800 (GuildLiveChannelNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -88,14 +88,14 @@ function UserSummaryRow(arg0) {
       const items2 = [, ];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       obj3.style = items2;
-      let obj4 = { size: "custom", style: max(11245).makeSizeStyle(14) };
-      const items3 = [closure_13(max(13802).HeadphonesIcon, obj4), ];
+      let obj4 = { size: "custom", style: max(11288).makeSizeStyle(14) };
+      const items3 = [closure_13(max(13847).HeadphonesIcon, obj4), ];
       let obj6 = { variant: "body-xs/semibold", style: { marginLeft: 4 }, maxFontSizeMultiplier: 1, children: audienceCount };
       items3[1] = closure_13(max(5827).Text, obj6);
       obj3.children = items3;
       obj2.children = closure_14(View, obj3);
       tmp8Result = closure_13(View, obj2);
-      let obj5 = max(11245);
+      let obj5 = max(11288);
       const tmp9 = users.length > 0 && { marginLeft: 4 };
     }
     items[1] = tmp8Result;
@@ -278,7 +278,7 @@ let obj = {};
 const merged = Object.assign(guildEventRules);
 let obj2 = {};
 const merged1 = Object.assign(guildEventRules.channelMention);
-obj2.react = fn(11255).inlineChannelMentionReact;
+obj2.react = fn(11298).inlineChannelMentionReact;
 obj.channelMention = obj2;
 obj.guild = {
   react(content, output, state) {
@@ -290,7 +290,7 @@ obj.guild = {
     return content;
   }
 };
-obj.channel = { react: fn(11255).inlineChannelReact };
+obj.channel = { react: fn(11298).inlineChannelReact };
 let closure_26 = MarkupUtils.reactParserFor(obj);
 let createStyles = fn(5299);
 let closure_27 = createStyles.createStyles((height) => {
@@ -381,7 +381,7 @@ let closure_31 = noop.memo(function GuildNoticeBody(arg0) {
   obj11.children = items2;
   return gesture(View, obj11);
 });
-let obj3 = { react: fn(11255).inlineChannelReact };
+let obj3 = { react: fn(11298).inlineChannelReact };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/guild_sidebar/GuildLiveChannelNotice.tsx");
 
@@ -390,8 +390,8 @@ export default noop.memo(function GuildLiveChannelNotice(guild) {
   let activeEventOrStageInstanceChannel;
   const tmp = closure_29();
   const tmp2 = activeEventOrStageInstanceChannel;
-  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18794).useActiveEventOrStageInstanceChannel(guild.id);
-  let obj = activeEventOrStageInstanceChannel(18794);
+  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18799).useActiveEventOrStageInstanceChannel(guild.id);
+  let obj = activeEventOrStageInstanceChannel(18799);
   const guildActiveEvent = activeEventOrStageInstanceChannel(9220).useGuildActiveEvent(guild.id);
   let obj2 = activeEventOrStageInstanceChannel(9220);
   items = [StageInstanceStore];

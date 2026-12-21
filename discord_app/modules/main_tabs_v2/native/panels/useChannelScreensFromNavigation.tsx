@@ -1,6 +1,6 @@
-// === Module 18607: useChannelScreensFromNavigation ===
+// === Module 18612: useChannelScreensFromNavigation ===
 
-// Module 18607 (useChannelScreensFromNavigation)
+// Module 18612 (useChannelScreensFromNavigation)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import useChatLayoutDefault from "useChatLayout" /* 5448 */;

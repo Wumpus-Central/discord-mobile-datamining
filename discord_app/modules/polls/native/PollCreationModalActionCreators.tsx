@@ -1,6 +1,6 @@
-// === Module 13496: PollCreationModalActionCreators ===
+// === Module 13541: PollCreationModalActionCreators ===
 
-// Module 13496 (PollCreationModalActionCreators)
+// Module 13541 (PollCreationModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import size from "module_2" /* 2 */;
@@ -9,7 +9,7 @@ let c3 = "create-poll-modal";
 const result = size.fileFinishedImporting("modules/polls/native/PollCreationModalActionCreators.tsx");
 
 export function openCreatePollModal(merged) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13497, dependencyMap.paths), merged, c3);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13542, dependencyMap.paths), merged, c3);
 }
 export function closeCreatePollModal() {
   ModalActionCreatorsDefault.popWithKey(c3);

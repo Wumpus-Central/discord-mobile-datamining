@@ -1,6 +1,6 @@
-// === Module 15853: ToastContainer ===
+// === Module 15858: ToastContainer ===
 
-// Module 15853 (ToastContainer)
+// Module 15858 (ToastContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5337 */;
@@ -165,7 +165,7 @@ function AnimatedToast(cleanUp) {
   let items4 = [tmp.toast, "top" === position ? tmp.toastTop : tmp.toastBottom, animatedStyle];
   obj6.style = items4;
   const merged = Object.assign(entry.toast);
-  obj6.children = jsx(tmp2(15849).Toast, {});
+  obj6.children = jsx(tmp2(15854).Toast, {});
   return jsx(_modDef1661.View, obj6);
 }
 function getItemKey(key) {

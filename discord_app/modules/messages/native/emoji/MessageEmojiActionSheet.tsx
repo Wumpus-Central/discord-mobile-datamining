@@ -1,9 +1,9 @@
-// === Module 11436: MessageEmojiActionSheet ===
+// === Module 11479: MessageEmojiActionSheet ===
 
-// Module 11436 (MessageEmojiActionSheet)
+// Module 11479 (MessageEmojiActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import StandardEmojiContentDefault from "StandardEmojiContent" /* 11437 */;
-import CustomEmojiContentDefault from "CustomEmojiContent" /* 11445 */;
+import StandardEmojiContentDefault from "StandardEmojiContent" /* 11480 */;
+import CustomEmojiContentDefault from "CustomEmojiContent" /* 11488 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

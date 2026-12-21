@@ -1,6 +1,6 @@
-// === Module 13671: PushNotificationActionCreators ===
+// === Module 13716: PushNotificationActionCreators ===
 
-// Module 13671 (PushNotificationActionCreators)
+// Module 13716 (PushNotificationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,7 +10,7 @@ import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13672 */;
+import MultiAccountStore from "MultiAccountStore" /* 13717 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -116,7 +116,7 @@ let closure_17 = async function _getOrRefreshPushSyncToken(arg0) {
 };
 const Constants = fn(1071);
 ({ DEVICE_TOKEN: metroImportDefault, DEVICE_VOIP_TOKEN: closure_8, Endpoints: closure_9 } = Constants);
-const MAX_PUSH_SYNC_ACCOUNTS = fn(13673).MAX_PUSH_SYNC_ACCOUNTS;
+const MAX_PUSH_SYNC_ACCOUNTS = fn(13718).MAX_PUSH_SYNC_ACCOUNTS;
 const PushNotificationConstants = fn(5979);
 ({ BUNDLE_ID: closure_11, DEVICE_PUSH_VOIP_PROVIDER: closure_12, getDevicePushProvider: map1, IS_QUEST_RELEASE: closure_14 } = PushNotificationConstants);
 const logger = new LoggerDefault("PushNotificationActionCreators");
@@ -218,8 +218,8 @@ export default {
       } else if (arg0 !== 2) {
         closure_128_2 = value;
         if (closure_128_2.body.invalid_push_sync_tokens.length > 0) {
-          const result = v2(13676).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
-          v2(13676);
+          const result = v2(13721).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
+          v2(13721);
         }
       }
       return value;

@@ -1,6 +1,6 @@
-// === Module 11128: ConjureNativeMarkdownTable ===
+// === Module 11171: ConjureNativeMarkdownTable ===
 
-// Module 11128 (ConjureNativeMarkdownTable)
+// Module 11171 (ConjureNativeMarkdownTable)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -8,8 +8,8 @@ import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
 import ActionSheet from "ActionSheet" /* 7776 */;
-import conjureMarkup from "conjureMarkup" /* 11013 */;
-import conjureMarkdownTables from "conjureMarkdownTables" /* 11127 */;
+import conjureMarkup from "conjureMarkup" /* 11056 */;
+import conjureMarkdownTables from "conjureMarkdownTables" /* 11170 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -162,7 +162,7 @@ export default function ConjureNativeMarkdownTable(table) {
     tmp11Result = null;
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: null };
-      const obj4 = { icon: closure_7(table(11129).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: null };
+      const obj4 = { icon: closure_7(table(11172).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: null };
       const intl = table(1114).intl;
       obj4.accessibilityLabel = intl.string(_modDef4434.y0gNwM);
       obj3.children = closure_7(table(8173).IconButton, obj4);

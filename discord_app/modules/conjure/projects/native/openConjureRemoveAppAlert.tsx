@@ -1,15 +1,15 @@
-// === Module 19405: openConjureRemoveAppAlert ===
+// === Module 19410: openConjureRemoveAppAlert ===
 
-// Module 19405 (openConjureRemoveAppAlert)
+// Module 19410 (openConjureRemoveAppAlert)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import useAlertStore from "useAlertStore" /* 5749 */;
 import AlertModal from "AlertModal" /* 5753 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 10997 */;
-import ConjureRemovedItems from "ConjureRemovedItems" /* 12844 */;
-import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12846 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 11040 */;
+import ConjureRemovedItems from "ConjureRemovedItems" /* 12889 */;
+import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12891 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -90,7 +90,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result = null;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = closure_6(tmp(12844), obj5);
+    tmp5Result = closure_6(tmp(12889), obj5);
   }
   items = [tmp5Result, notes.map((children) => closure_1_6(_undefined(dependencyMap[12]).Text, { variant: "body-sm/normal", color: "text-muted", children }, children)), ];
   let tmp5Result2 = null;
@@ -368,7 +368,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  conjureServerApp = conjureServerApp(12842).useConjureServerApp(app.guildId, applicationId);
+  conjureServerApp = conjureServerApp(12887).useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;
   }

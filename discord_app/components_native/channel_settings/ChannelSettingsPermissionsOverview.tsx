@@ -1,6 +1,6 @@
-// === Module 20030: ChannelSettingsPermissionsOverview ===
+// === Module 20036: ChannelSettingsPermissionsOverview ===
 
-// Module 20030 (ChannelSettingsPermissionsOverview)
+// Module 20036 (ChannelSettingsPermissionsOverview)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,9 +9,9 @@ import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
 import TableRow from "TableRow" /* 6924 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10803 */;
-import RoleLabel from "RoleLabel" /* 11374 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17807 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20031 */;
+import RoleLabel from "RoleLabel" /* 11417 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17812 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20037 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -69,9 +69,9 @@ function ChannelPermissionSyncModule(channel) {
               closure_128_0 = undefined;
               const guild_id = tmp5.guild_id;
               const obj8 = PermissionUtilsAll;
-              const syncedPermissionOverwrites = obj8.getSyncedPermissionOverwrites(tmp5, tmp2(12503).getAppChannelBotUserId(tmp2));
+              const syncedPermissionOverwrites = obj8.getSyncedPermissionOverwrites(tmp5, tmp2(12546).getAppChannelBotUserId(tmp2));
               closure_128_0 = syncedPermissionOverwrites;
-              const obj9 = tmp2(12503);
+              const obj9 = tmp2(12546);
               c2 = 1;
               c3 = 1;
               const obj5 = { value: tmp2(9284).checkChattableChannelThresholdMetAfterChannelPermissionDeny(tmp2, syncedPermissionOverwrites[guild_id].deny, syncedPermissionOverwrites[guild_id].allow), done: false };
@@ -127,7 +127,7 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   let obj5 = { title: formatToPlainStringResult, hasIcons: true, children: null };
-  let obj6 = { icon: closure_16(channel(12701).RefreshIcon, {}), label: null, onPress: null };
+  let obj6 = { icon: closure_16(channel(12722).RefreshIcon, {}), label: null, onPress: null };
   let intl2 = tmp3(1114).intl;
   obj6.label = intl2.string(channel(1114).t.NVwuHq);
   obj6.onPress = callback;

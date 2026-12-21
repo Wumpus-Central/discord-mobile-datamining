@@ -1,6 +1,6 @@
-// === Module 18487: DoubleTapEmojiSetting ===
+// === Module 18492: DoubleTapEmojiSetting ===
 
-// Module 18487 (DoubleTapEmojiSetting)
+// Module 18492 (DoubleTapEmojiSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
@@ -35,7 +35,7 @@ const jsx = fn(21).jsx;
 const createStyles = fn(5299);
 let obj2 = { textEmoji: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT } };
 let closure_7 = createStyles.createStyles(obj2);
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 const pressable = SettingBuilders.createPressable({
   useTitle() {

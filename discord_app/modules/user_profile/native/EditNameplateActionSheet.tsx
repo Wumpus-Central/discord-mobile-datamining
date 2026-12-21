@@ -1,10 +1,10 @@
-// === Module 16923: EditNameplateActionSheet ===
+// === Module 16928: EditNameplateActionSheet ===
 
-// Module 16923 (EditNameplateActionSheet)
+// Module 16928 (EditNameplateActionSheet)
 import nativeDefault from "native" /* 575 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8793 */;
 import useShopProductItems from "useShopProductItems" /* 8800 */;
-import EditNameplateSection from "EditNameplateSection" /* 16925 */;
+import EditNameplateSection from "EditNameplateSection" /* 16930 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;

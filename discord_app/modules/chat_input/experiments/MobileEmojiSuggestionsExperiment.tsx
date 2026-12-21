@@ -1,6 +1,6 @@
-// === Module 13287: MobileEmojiSuggestionsExperiment ===
+// === Module 13332: MobileEmojiSuggestionsExperiment ===
 
-// Module 13287 (MobileEmojiSuggestionsExperiment)
+// Module 13332 (MobileEmojiSuggestionsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

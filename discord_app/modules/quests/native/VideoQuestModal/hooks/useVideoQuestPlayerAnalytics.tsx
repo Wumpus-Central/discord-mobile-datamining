@@ -1,6 +1,6 @@
-// === Module 17591: useVideoQuestPlayerAnalytics ===
+// === Module 17596: useVideoQuestPlayerAnalytics ===
 
-// Module 17591 (useVideoQuestPlayerAnalytics)
+// Module 17596 (useVideoQuestPlayerAnalytics)
 import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
 import MetricEvents from "MetricEvents" /* 6068 */;
 import QuestTypes from "QuestTypes" /* 6176 */;
@@ -11,8 +11,8 @@ import AnalyticsActions from "AnalyticsActions" /* 9818 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
 import AdDataUtils from "AdDataUtils" /* 9830 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9983 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17421 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17433 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17426 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17438 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import NetworkStore from "NetworkStore" /* 5640 */;

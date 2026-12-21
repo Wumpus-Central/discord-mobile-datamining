@@ -1,6 +1,6 @@
-// === Module 18830: GuildBoostingProgressBarPersistedStore ===
+// === Module 18835: GuildBoostingProgressBarPersistedStore ===
 
-// Module 18830 (GuildBoostingProgressBarPersistedStore)
+// Module 18835 (GuildBoostingProgressBarPersistedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

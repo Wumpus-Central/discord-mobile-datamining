@@ -1,6 +1,6 @@
-// === Module 18691: EmojiSourceUtils ===
+// === Module 18696: EmojiSourceUtils ===
 
-// Module 18691 (EmojiSourceUtils)
+// Module 18696 (EmojiSourceUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

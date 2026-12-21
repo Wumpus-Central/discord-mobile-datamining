@@ -1,6 +1,6 @@
-// === Module 11861: threadActionSheets ===
+// === Module 11904: threadActionSheets ===
 
-// Module 11861 (threadActionSheets)
+// Module 11904 (threadActionSheets)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import size from "module_2" /* 2 */;
@@ -8,5 +8,5 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/threads/native/threadActionSheets.tsx");
 
 export function showThreadNotificationsBottomSheet(channel) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11862, dependencyMap.paths), "ThreadNotificationsBottomSheet", { channel });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11905, dependencyMap.paths), "ThreadNotificationsBottomSheet", { channel });
 }

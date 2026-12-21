@@ -1,6 +1,6 @@
-// === Module 17731: GuildRoleSubscriptionBenefitUtils ===
+// === Module 17736: GuildRoleSubscriptionBenefitUtils ===
 
-// Module 17731 (GuildRoleSubscriptionBenefitUtils)
+// Module 17736 (GuildRoleSubscriptionBenefitUtils)
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
 import TextIcon2 from "TextIcon" /* 6872 */;

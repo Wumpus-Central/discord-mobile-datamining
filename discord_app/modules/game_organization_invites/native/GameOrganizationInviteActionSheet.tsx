@@ -1,15 +1,15 @@
-// === Module 15760: GameOrganizationInviteActionSheet ===
+// === Module 15765: GameOrganizationInviteActionSheet ===
 
-// Module 15760 (GameOrganizationInviteActionSheet)
+// Module 15765 (GameOrganizationInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef2706 from "module_2706" /* 2706 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10817 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15759 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15761 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15762 */;
-import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15763 */;
-import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15764 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15764 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15766 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15767 */;
+import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15768 */;
+import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15769 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
@@ -25,7 +25,7 @@ function Loading() {
   return timestampProducer(View, { children });
 }
 const View = fn(17).View;
-const days = fn(11852).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11895).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5299);
@@ -72,7 +72,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15756).useLinkedGameOrganization(guildId).data;
+  const data = guildId(15761).useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1114).intl;

@@ -1,6 +1,6 @@
-// === Module 20864: GuildSettingsStickerCreate ===
+// === Module 20870: GuildSettingsStickerCreate ===
 
-// Module 20864 (GuildSettingsStickerCreate)
+// Module 20870 (GuildSettingsStickerCreate)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
@@ -8,9 +8,9 @@ import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
 import useInitialValueDefault from "useInitialValue" /* 6786 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
 import EmojiDefault from "Emoji" /* 7700 */;
-import StickerDefault from "Sticker" /* 11280 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11794 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11816 */;
+import StickerDefault from "Sticker" /* 11323 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11837 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11859 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -212,17 +212,17 @@ export default function GuildSettingsStickerCreate(stickerId) {
                   c4 = 0;
                   closure_1_18.current = false;
                   closure_1_19(false);
-                  const result = closure_2_0(20865).showGuildSettingsStickerError();
+                  const result = closure_2_0(20871).showGuildSettingsStickerError();
                   c5 = 3;
-                  closure_2_0(20865);
+                  closure_2_0(20871);
                 } else if (arg0 === 1) {
                   c5 = 3;
                   throw value;
                 } else if (arg0 !== 2) {
                   v2();
-                  const result1 = closure_2_0(20865).showGuildSettingsStickerSuccess();
+                  const result1 = closure_2_0(20871).showGuildSettingsStickerSuccess();
                   c4 = 0;
-                  closure_2_0(20865);
+                  closure_2_0(20871);
                 }
                 return value;
               });
@@ -258,7 +258,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
                       const obj4 = {
                         value: commitSave(() => {
                                             const obj2 = { name, tags: null, description: null };
-                                            const obj = stickerId(11500);
+                                            const obj = stickerId(11543);
                                             obj2.tags = stickerId(6622).getStickerTagForEmoji(closure_2);
                                             let str = closure_2_8;
                                             if (closure_2_8 == null) {
@@ -281,7 +281,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
                         const obj5 = {
                           value: commitSave(() => {
                                                 const obj2 = { guildId, name, tags: null, description: null, uri: null, mimeType: "image/png", platform: "mobile", originalMd5: null };
-                                                const obj = stickerId(11500);
+                                                const obj = stickerId(11543);
                                                 obj2.tags = stickerId(6622).getStickerTagForEmoji(closure_2);
                                                 let str = closure_2_8;
                                                 if (closure_2_8 == null) {
@@ -485,7 +485,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     obj18.style = tmp.stickerPreviewImage;
     tmp35Result = tmp35(first, obj18);
   } else {
-    tmp35Result = tmp35(tmp34(20866).StickerPlusIcon, { size: "lg" });
+    tmp35Result = tmp35(tmp34(20872).StickerPlusIcon, { size: "lg" });
   }
   obj16.children = tmp35Result;
   items4[1] = onPressEmoji(stickerId(6933).PressableHighlight, obj16);

@@ -1,6 +1,6 @@
-// === Module 12609: gameOrganizationAccountLinkStatus ===
+// === Module 12652: gameOrganizationAccountLinkStatus ===
 
-// Module 12609 (gameOrganizationAccountLinkStatus)
+// Module 12652 (gameOrganizationAccountLinkStatus)
 import useAuthorizationApp from "useAuthorizationApp" /* 7739 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7676 */;

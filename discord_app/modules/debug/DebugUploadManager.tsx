@@ -1,6 +1,6 @@
-// === Module 11290: DebugUploadManager ===
+// === Module 11333: DebugUploadManager ===
 
-// Module 11290 (DebugUploadManager)
+// Module 11333 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

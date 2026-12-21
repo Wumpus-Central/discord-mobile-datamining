@@ -1,13 +1,13 @@
-// === Module 17511: OrbsArcadeRewardPreview ===
+// === Module 17516: OrbsArcadeRewardPreview ===
 
-// Module 17511 (OrbsArcadeRewardPreview)
+// Module 17516 (OrbsArcadeRewardPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2114 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8912 */;
 import _modDef8913 from "module_8913" /* 8913 */;
 import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9620 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17498 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17503 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

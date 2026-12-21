@@ -1,6 +1,6 @@
-// === Module 18742: RedesignGuildHeader ===
+// === Module 18747: RedesignGuildHeader ===
 
-// Module 18742 (RedesignGuildHeader)
+// Module 18747 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
@@ -15,11 +15,11 @@ import useFontScale from "useFontScale" /* 5848 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9183 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15697 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18716 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18743 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18744 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13420 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15702 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18721 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18748 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18749 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
@@ -206,7 +206,7 @@ function ReanimatedGuildBanner(guild) {
     obj6.children = items9;
     const items11 = [closure_14(closure_6, obj6), ];
     if (tmp28Result) {
-      tmp28Result = closure_13(tmp(18784), {});
+      tmp28Result = closure_13(tmp(18789), {});
     }
     items11[1] = tmp28Result;
     obj5.children = items11;

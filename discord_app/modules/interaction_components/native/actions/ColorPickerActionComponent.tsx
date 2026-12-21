@@ -1,12 +1,12 @@
-// === Module 12810: ColorPickerActionComponent ===
+// === Module 12855: ColorPickerActionComponent ===
 
-// Module 12810 (ColorPickerActionComponent)
+// Module 12855 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
 import timing_timing from "timing/timing" /* 5853 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12811 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12856 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

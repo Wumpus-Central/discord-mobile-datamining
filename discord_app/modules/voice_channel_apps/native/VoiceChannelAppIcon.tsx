@@ -1,9 +1,9 @@
-// === Module 20018: VoiceChannelAppIcon ===
+// === Module 20024: VoiceChannelAppIcon ===
 
-// Module 20018 (VoiceChannelAppIcon)
+// Module 20024 (VoiceChannelAppIcon)
 import nativeDefault from "native" /* 575 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9293 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11144 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11187 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

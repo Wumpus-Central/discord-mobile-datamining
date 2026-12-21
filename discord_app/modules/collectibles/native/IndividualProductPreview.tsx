@@ -8,10 +8,10 @@ import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import useCurrentUser from "useCurrentUser" /* 8807 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8954 */;
 import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10548 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 15083 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 15084 */;
-import FractionalNitroPreview from "FractionalNitroPreview" /* 15085 */;
-import OrbBadgePreview from "OrbBadgePreview" /* 15088 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 15128 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 15129 */;
+import FractionalNitroPreview from "FractionalNitroPreview" /* 15130 */;
+import OrbBadgePreview from "OrbBadgePreview" /* 15133 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

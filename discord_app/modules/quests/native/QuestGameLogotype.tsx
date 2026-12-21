@@ -1,6 +1,6 @@
-// === Module 17607: QuestGameLogotype ===
+// === Module 17612: QuestGameLogotype ===
 
-// Module 17607 (QuestGameLogotype)
+// Module 17612 (QuestGameLogotype)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import FastImageDefault from "FastImage" /* 6023 */;

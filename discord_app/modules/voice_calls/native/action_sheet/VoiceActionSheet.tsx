@@ -8,8 +8,8 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9208 */;
 import NUFVoiceChannelsTemplateDefault from "NUFVoiceChannelsTemplate" /* 9216 */;
 import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9219 */;
-import VoiceEmptyStateDefault from "VoiceEmptyState" /* 14925 */;
-import VoiceMemberListDefault from "VoiceMemberList" /* 14928 */;
+import VoiceEmptyStateDefault from "VoiceEmptyState" /* 14970 */;
+import VoiceMemberListDefault from "VoiceMemberList" /* 14973 */;
 import noop from "module_19" /* 19 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
 

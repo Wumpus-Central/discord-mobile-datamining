@@ -1,13 +1,13 @@
-// === Module 21186: GuildRoleSubscriptionBenefitModalHeader ===
+// === Module 21192: GuildRoleSubscriptionBenefitModalHeader ===
 
-// Module 21186 (GuildRoleSubscriptionBenefitModalHeader)
+// Module 21192 (GuildRoleSubscriptionBenefitModalHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17713 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12922 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17718 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

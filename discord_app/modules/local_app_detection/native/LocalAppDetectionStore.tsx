@@ -1,10 +1,10 @@
-// === Module 16011: LocalAppDetectionStore ===
+// === Module 16016: LocalAppDetectionStore ===
 
-// Module 16011 (LocalAppDetectionStore)
+// Module 16016 (LocalAppDetectionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16012 */;
-import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 16013 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16017 */;
+import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 16018 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ConsentStore from "ConsentStore" /* 5978 */;
 

@@ -1,6 +1,6 @@
-// === Module 11163: ConjureWebSocket ===
+// === Module 11206: ConjureWebSocket ===
 
-// Module 11163 (ConjureWebSocket)
+// Module 11206 (ConjureWebSocket)
 import shared from "shared" /* 5306 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 

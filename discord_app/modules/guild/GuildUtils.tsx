@@ -1,6 +1,6 @@
-// === Module 11448: guild/GuildUtils ===
+// === Module 11491: guild/GuildUtils ===
 
-// Module 11448 (guild/GuildUtils)
+// Module 11491 (guild/GuildUtils)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import size from "module_2" /* 2 */;
 

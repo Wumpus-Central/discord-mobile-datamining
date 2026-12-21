@@ -1,7 +1,7 @@
-// === Module 13265: getPlayInContext ===
+// === Module 13310: getPlayInContext ===
 
-// Module 13265 (getPlayInContext)
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13266 */;
+// Module 13310 (getPlayInContext)
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13311 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 
@@ -97,7 +97,7 @@ export function getPlayInContext(id, channel_id) {
       tmp11 = compositeInstanceId1 === compositeInstanceId;
     }
     obj3.isCurrentlyInInstance = tmp11;
-    obj3.canLaunchInChannel = NO_CHANNEL === tmp3(13266).EmbeddedActivityLaunchability.CAN_LAUNCH;
+    obj3.canLaunchInChannel = NO_CHANNEL === tmp3(13311).EmbeddedActivityLaunchability.CAN_LAUNCH;
     return obj3;
   }
 }

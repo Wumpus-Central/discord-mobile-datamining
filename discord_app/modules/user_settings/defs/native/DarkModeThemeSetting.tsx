@@ -1,14 +1,14 @@
-// === Module 17802: DarkModeThemeSetting ===
+// === Module 17807: DarkModeThemeSetting ===
 
-// Module 17802 (DarkModeThemeSetting)
+// Module 17807 (DarkModeThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17800 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17805 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
 const SystemTheme = fn(1197).SystemTheme;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

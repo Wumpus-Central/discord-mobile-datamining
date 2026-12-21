@@ -1,6 +1,6 @@
-// === Module 13792: useGetGuildPowerupBannerImage ===
+// === Module 13837: useGetGuildPowerupBannerImage ===
 
-// Module 13792 (useGetGuildPowerupBannerImage)
+// Module 13837 (useGetGuildPowerupBannerImage)
 import initialize from "initialize" /* 504 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 

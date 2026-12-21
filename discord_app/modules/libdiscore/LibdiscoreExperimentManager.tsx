@@ -1,6 +1,6 @@
-// === Module 21286: LibdiscoreExperimentManager ===
+// === Module 21292: LibdiscoreExperimentManager ===
 
-// Module 21286 (LibdiscoreExperimentManager)
+// Module 21292 (LibdiscoreExperimentManager)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import js_shim_shim from "js_shim/shim" /* 1368 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;

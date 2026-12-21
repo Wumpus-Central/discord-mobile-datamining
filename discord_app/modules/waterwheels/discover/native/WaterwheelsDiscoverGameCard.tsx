@@ -1,6 +1,6 @@
-// === Module 18904: WaterwheelsDiscoverGameCard ===
+// === Module 18909: WaterwheelsDiscoverGameCard ===
 
-// Module 18904 (WaterwheelsDiscoverGameCard)
+// Module 18909 (WaterwheelsDiscoverGameCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
@@ -11,8 +11,8 @@ import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;
 import GameProfileRankPillDefault from "GameProfileRankPill" /* 9527 */;
 import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9674 */;
 import ServerIcon from "ServerIcon" /* 10880 */;
-import useCoverColorDefault from "useCoverColor" /* 15634 */;
-import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18905 */;
+import useCoverColorDefault from "useCoverColor" /* 15639 */;
+import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18910 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2148 */;
@@ -126,11 +126,11 @@ function GameMeta(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, Platform, Pressable: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
-const MAX_ART_REQUEST_WIDTH = fn(18899).MAX_ART_REQUEST_WIDTH;
+const MAX_ART_REQUEST_WIDTH = fn(18904).MAX_ART_REQUEST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const DiscoverShortWindowLayout = fn(18902);
-let closure_11 = DiscoverShortWindowLayout.anchorGradientStopsToBottom(fn(18902).GAME_GRADIENT_STOPS, fn(18902).DISCOVER_ART_HEIGHT, fn(18902).DISCOVER_SHORT_WINDOW_ART_HEIGHT);
+const DiscoverShortWindowLayout = fn(18907);
+let closure_11 = DiscoverShortWindowLayout.anchorGradientStopsToBottom(fn(18907).GAME_GRADIENT_STOPS, fn(18907).DISCOVER_ART_HEIGHT, fn(18907).DISCOVER_SHORT_WINDOW_ART_HEIGHT);
 let c12 = 100;
 let obj2 = {};
 obj2[fn(8888).PlatformType.DESKTOP] = fn(9667).ScreenIcon;
@@ -161,16 +161,16 @@ let obj10 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefau
 obj4.card = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };
 let PlatformUtils = fn(1382);
 if (PlatformUtils.isAndroid()) {
-  let DISCOVER_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(18902).DISCOVER_ART_HEIGHT);
+  let DISCOVER_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(18907).DISCOVER_ART_HEIGHT);
 } else {
-  DISCOVER_ART_HEIGHT = fn(18902).DISCOVER_ART_HEIGHT;
+  DISCOVER_ART_HEIGHT = fn(18907).DISCOVER_ART_HEIGHT;
 }
 obj4.art = { height: DISCOVER_ART_HEIGHT, width: "100%" };
 PlatformUtils = fn(1382);
 if (PlatformUtils.isAndroid()) {
-  let DISCOVER_SHORT_WINDOW_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(18902).DISCOVER_SHORT_WINDOW_ART_HEIGHT);
+  let DISCOVER_SHORT_WINDOW_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(18907).DISCOVER_SHORT_WINDOW_ART_HEIGHT);
 } else {
-  DISCOVER_SHORT_WINDOW_ART_HEIGHT = fn(18902).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
+  DISCOVER_SHORT_WINDOW_ART_HEIGHT = fn(18907).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
 }
 obj4.shortArt = { height: DISCOVER_SHORT_WINDOW_ART_HEIGHT };
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
@@ -217,8 +217,8 @@ export default function WaterwheelsDiscoverGameCard(game) {
   noop = undefined;
   c5 = undefined;
   let tmp = closure_14();
-  const discoverShortWindow = game(18902).useDiscoverShortWindow();
-  let obj = game(18902);
+  const discoverShortWindow = game(18907).useDiscoverShortWindow();
+  let obj = game(18907);
   [tmp6, c3] = noop.useState(0);
   const tmp5 = _slicedToArray(noop.useState(0), 2);
   [tmp8, c4] = noop.useState(null);
@@ -303,7 +303,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   if (discoverShortWindow) {
     let GAME_GRADIENT_STOPS = closure_11;
   } else {
-    GAME_GRADIENT_STOPS = tmp2(18902).GAME_GRADIENT_STOPS;
+    GAME_GRADIENT_STOPS = tmp2(18907).GAME_GRADIENT_STOPS;
   }
   let iconURL;
   if (stateFromStores != null) {
@@ -358,7 +358,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
     num5 = tmp10.height;
   }
   let num6 = 0;
-  const diff = sum - tmp2(18902).DISCOVER_SHORT_WINDOW_ART_DELTA;
+  const diff = sum - tmp2(18907).DISCOVER_SHORT_WINDOW_ART_DELTA;
   if (isIntegerResult) {
     const sum1 = nativeDefault.space.PX_12 + num5;
     const _Math = Math;

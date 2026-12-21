@@ -1,6 +1,6 @@
-// === Module 13109: ? ===
+// === Module 13154: ? ===
 
-// Module 13109
+// Module 13154
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_10_traveler_moss.webp.js");

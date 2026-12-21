@@ -1,9 +1,9 @@
-// === Module 12498: TimerIcon ===
+// === Module 12541: TimerIcon ===
 
-// Module 12498 (TimerIcon)
+// Module 12541 (TimerIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod12499 from "module_12499" /* 12499 */;
+import _mod12542 from "module_12542" /* 12542 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TimerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12499, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12542, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,12 +1,12 @@
-// === Module 11428: components/EmojiPickerListComponent ===
+// === Module 11471: components/EmojiPickerListComponent ===
 
-// Module 11428 (components/EmojiPickerListComponent)
+// Module 11471 (components/EmojiPickerListComponent)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const EmojiPickerListConstants = fn(11394);
+const EmojiPickerListConstants = fn(11437);
 ({ ROW_HEIGHT: closure_4, LABEL_HEIGHT: hasOwnProperty, LABEL_TOP_PADDING: closure_6, LABEL_BOTTOM_PADDING: metroImportDefault } = EmojiPickerListConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);

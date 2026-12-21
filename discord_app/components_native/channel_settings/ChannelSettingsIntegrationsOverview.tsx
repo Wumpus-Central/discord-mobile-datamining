@@ -1,6 +1,6 @@
-// === Module 20041: ChannelSettingsIntegrationsOverview ===
+// === Module 20047: ChannelSettingsIntegrationsOverview ===
 
-// Module 20041 (ChannelSettingsIntegrationsOverview)
+// Module 20047 (ChannelSettingsIntegrationsOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,8 +10,8 @@ import TableRow from "TableRow" /* 6924 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
 import Form from "Form" /* 8320 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9293 */;
-import WebhookIcon from "WebhookIcon" /* 19918 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20042 */;
+import WebhookIcon from "WebhookIcon" /* 19924 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20048 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 

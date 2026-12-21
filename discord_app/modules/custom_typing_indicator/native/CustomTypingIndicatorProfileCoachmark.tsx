@@ -1,13 +1,13 @@
-// === Module 19982: CustomTypingIndicatorProfileCoachmark ===
+// === Module 19988: CustomTypingIndicatorProfileCoachmark ===
 
-// Module 19982 (CustomTypingIndicatorProfileCoachmark)
+// Module 19988 (CustomTypingIndicatorProfileCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import user from "user" /* 1404 */;
 import _modDef4436 from "module_4436" /* 4436 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13294 */;
-import _modDef13297 from "module_13297" /* 13297 */;
-import _modDef13298 from "module_13298" /* 13298 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13339 */;
+import _modDef13342 from "module_13342" /* 13342 */;
+import _modDef13343 from "module_13343" /* 13343 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ function CoachmarkPreview() {
   obj2.name = intl.string(_modDef4436.B2ps3O);
   obj2.suggestion = user.TypingSuggestion.YAPPING;
   obj2.textStyle = tmp.typingText;
-  items = [_modDef13297, _modDef13298, _modDef13297];
+  items = [_modDef13342, _modDef13343, _modDef13342];
   obj2.emojiSource = items;
   obj.children = jsx(CustomTypingIndicatorDynamicAssetDefault, { name: null, suggestion: null, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: null, emojiSource: null });
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;

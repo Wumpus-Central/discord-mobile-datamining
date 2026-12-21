@@ -1,6 +1,6 @@
-// === Module 20276: ConjureAppPictureInPicture ===
+// === Module 20282: ConjureAppPictureInPicture ===
 
-// Module 20276 (ConjureAppPictureInPicture)
+// Module 20282 (ConjureAppPictureInPicture)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,13 +10,13 @@ import GuildIconDefault from "GuildIcon" /* 6775 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7865 */;
 import useAccessibilityPressDefault from "useAccessibilityPress" /* 9319 */;
-import XSmallBoldIcon from "XSmallBoldIcon" /* 12102 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12677 */;
-import getConjureAppSoundButton from "getConjureAppSoundButton" /* 14109 */;
-import conjureFrameSound from "conjureFrameSound" /* 14950 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16801 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20275 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20277 */;
+import XSmallBoldIcon from "XSmallBoldIcon" /* 12145 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12724 */;
+import getConjureAppSoundButton from "getConjureAppSoundButton" /* 14154 */;
+import conjureFrameSound from "conjureFrameSound" /* 14995 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16806 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20281 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20283 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5480 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -176,7 +176,7 @@ const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
 const FramesConstants = fn(5481);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(11955).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(11998).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let DeviceUtils = fn(5256);
@@ -189,7 +189,7 @@ let closure_13 = { mass: 0.25, damping: 40, stiffness: 300, overshootClamping: t
 const duration = { mass: 0.4, damping: 22, stiffness: 220 };
 let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
-let closure_16 = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20131).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
+let closure_16 = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20137).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
 const createStyles = fn(5299);
 let obj3 = { window: null, content: null, mask: null, interactiveMask: null, handle: null, grip: null, card: null, badge: null, badgeButton: null, soundButton: null, interactiveSoundButton: null, closeButton: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -200,20 +200,20 @@ obj3.mask = { flex: 1, overflow: "hidden", borderRadius: nativeDefault.radii.lg 
 let obj5 = { flex: 1, overflow: "hidden", borderRadius: nativeDefault.radii.lg };
 obj3.interactiveMask = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none };
 let obj6 = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none };
-obj3.handle = { height: fn(20275).INTERACTIVE_HANDLE_HEIGHT, alignItems: "center", justifyContent: "center", borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+obj3.handle = { height: fn(20281).INTERACTIVE_HANDLE_HEIGHT, alignItems: "center", justifyContent: "center", borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 let size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.ICON_MUTED };
 obj3.grip = size;
 const rect1 = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj3.card = rect1;
-let obj7 = { height: fn(20275).INTERACTIVE_HANDLE_HEIGHT, alignItems: "center", justifyContent: "center", borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+let obj7 = { height: fn(20281).INTERACTIVE_HANDLE_HEIGHT, alignItems: "center", justifyContent: "center", borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj3.badge = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST };
 const size1 = { position: "absolute", top: nativeDefault.space.PX_0, width: sum, height: sum, alignItems: "center", justifyContent: "center", overflow: "hidden" };
 obj3.badgeButton = size1;
 let obj8 = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST };
 obj3.soundButton = { left: nativeDefault.space.PX_0, borderTopLeftRadius: nativeDefault.radii.lg };
 let obj9 = { left: nativeDefault.space.PX_0, borderTopLeftRadius: nativeDefault.radii.lg };
-obj3.interactiveSoundButton = { top: fn(20275).INTERACTIVE_HANDLE_HEIGHT };
-let obj10 = { top: fn(20275).INTERACTIVE_HANDLE_HEIGHT };
+obj3.interactiveSoundButton = { top: fn(20281).INTERACTIVE_HANDLE_HEIGHT };
+let obj10 = { top: fn(20281).INTERACTIVE_HANDLE_HEIGHT };
 obj3.closeButton = { right: nativeDefault.space.PX_0, borderTopRightRadius: nativeDefault.radii.lg };
 let closure_17 = createStyles.createStyles(obj3);
 let closure_19 = { code: "(function ConjureAppPictureInPictureTsx1(){let[withTiming,pressed,timingFast]=this.__closure;return{opacity:withTiming(pressed.get()?0.5:1,timingFast)};})" };
@@ -684,7 +684,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       str2 = "auto";
     }
     obj13.pointerEvents = str2;
-    const obj14 = { frameId, level: tmp2(12681).FrameStackLevel.AboveAppContent, presentation: sharedValue4 };
+    const obj14 = { frameId, level: tmp2(12728).FrameStackLevel.AboveAppContent, presentation: sharedValue4 };
     const items20 = [c10(FrameRenderTargetDefault, obj14), ];
     let tmp69Result2 = null;
     if (tmp8) {

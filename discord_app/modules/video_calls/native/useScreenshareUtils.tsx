@@ -1,6 +1,6 @@
-// === Module 12574: useScreenshareUtils ===
+// === Module 12617: useScreenshareUtils ===
 
-// Module 12574 (useScreenshareUtils)
+// Module 12617 (useScreenshareUtils)
 import util from "util" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import inject from "inject" /* 2141 */;
@@ -8,10 +8,10 @@ import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
 import CallsUtils from "CallsUtils" /* 9382 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11353 */;
-import StreamActionCreators from "StreamActionCreators" /* 12352 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12573 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12580 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11396 */;
+import StreamActionCreators from "StreamActionCreators" /* 12395 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12616 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12623 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -97,7 +97,7 @@ export default function useScreenshareUtils(arg0) {
         if (tmp11) {
           if (flag) {
             let fn = function l() {
-              return closure_0(12575).showMobileGoLiveActionSheet(closure_1);
+              return closure_0(12618).showMobileGoLiveActionSheet(closure_1);
             };
           } else {
             fn = tmp14;
@@ -118,12 +118,12 @@ export default function useScreenshareUtils(arg0) {
       }
       obj.onPress = fn;
       if (obj2.isMetaQuest()) {
-        importDefault(tmp ? 12585 : 12586);
+        importDefault(tmp ? 12628 : 12629);
       } else {
         if (showMobileGoLiveUpsell) {
-          let tmp20 = 12587;
+          let tmp20 = 12630;
         } else {
-          tmp20 = tmp ? 12588 : 12587;
+          tmp20 = tmp ? 12631 : 12630;
         }
         obj.imgSource = importDefault(tmp20);
         return obj;
@@ -159,7 +159,7 @@ export function getStreamPressHandler(analyticsLocations) {
     if (hasPermission) {
       if (showMobileGoLiveUpsell) {
         let fn = function l() {
-          return closure_0(12575).showMobileGoLiveActionSheet(closure_1);
+          return closure_0(12618).showMobileGoLiveActionSheet(closure_1);
         };
       } else {
         fn = tmp;

@@ -1,6 +1,6 @@
-// === Module 11771: MediaKeyboardItem ===
+// === Module 11814: MediaKeyboardItem ===
 
-// Module 11771 (MediaKeyboardItem)
+// Module 11814 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,8 +10,8 @@ import Text_Text from "Text/Text" /* 5827 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import ImageIcon from "ImageIcon" /* 6879 */;
 import AttachmentIcon from "AttachmentIcon" /* 10143 */;
-import _modDef11511 from "module_11511" /* 11511 */;
-import CameraIcon from "CameraIcon" /* 11776 */;
+import _modDef11554 from "module_11554" /* 11554 */;
+import CameraIcon from "CameraIcon" /* 11819 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
 
@@ -24,7 +24,7 @@ function NewCaption(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.labelContainer, style];
   obj.style = items;
-  const items1 = [React6(native.Icon, { source: _modDef11511, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
+  const items1 = [React6(native.Icon, { source: _modDef11554, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
   obj.children = items1;
   return refs(React4, obj);
 }
@@ -333,7 +333,7 @@ function MediaKeyboardSpecialButton(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable } = get_ActivityIndicator);
-const DeviceConstants = fn(11772);
+const DeviceConstants = fn(11815);
 ({ ALAssetsType: metroImportDefault, DeviceMediaType: closure_8 } = DeviceConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);

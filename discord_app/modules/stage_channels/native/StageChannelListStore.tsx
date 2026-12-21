@@ -1,6 +1,6 @@
-// === Module 14783: StageChannelListStore ===
+// === Module 14828: StageChannelListStore ===
 
-// Module 14783 (StageChannelListStore)
+// Module 14828 (StageChannelListStore)
 import _mod5215 from "module_5215" /* 5215 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

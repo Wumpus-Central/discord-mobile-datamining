@@ -1,6 +1,6 @@
-// === Module 16940: EditProfileEffectActionSheet ===
+// === Module 16945: EditProfileEffectActionSheet ===
 
-// Module 16940 (EditProfileEffectActionSheet)
+// Module 16945 (EditProfileEffectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
@@ -8,7 +8,7 @@ import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators
 import UserProfileActionCreators from "UserProfileActionCreators" /* 8796 */;
 import useShopProductItems from "useShopProductItems" /* 8800 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
-import EditProfileEffectSection from "EditProfileEffectSection" /* 16942 */;
+import EditProfileEffectSection from "EditProfileEffectSection" /* 16947 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;

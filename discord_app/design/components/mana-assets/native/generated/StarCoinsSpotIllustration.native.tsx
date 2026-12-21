@@ -1,10 +1,10 @@
-// === Module 21133: StarCoinsSpotIllustration ===
+// === Module 21139: StarCoinsSpotIllustration ===
 
-// Module 21133 (StarCoinsSpotIllustration)
+// Module 21139 (StarCoinsSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef21134 from "module_21134" /* 21134 */;
-import _modDef21135 from "module_21135" /* 21135 */;
-import _modDef21136 from "module_21136" /* 21136 */;
+import _modDef21140 from "module_21140" /* 21140 */;
+import _modDef21141 from "module_21141" /* 21141 */;
+import _modDef21142 from "module_21142" /* 21142 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class StarCoinsSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21134 }, 3: null };
-let obj2 = { uri: _modDef21134 };
-obj[2] = { uri: _modDef21135 };
-const obj3 = { uri: _modDef21135 };
-obj[3] = { uri: _modDef21136 };
+let obj = { 1: null, 2: { uri: _modDef21140 }, 3: null };
+let obj2 = { uri: _modDef21140 };
+obj[2] = { uri: _modDef21141 };
+const obj3 = { uri: _modDef21141 };
+obj[3] = { uri: _modDef21142 };
 StarCoinsSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StarCoinsSpotIllustration.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 20339: VoicePanelUI ===
+// === Module 20345: VoicePanelUI ===
 
-// Module 20339 (VoicePanelUI)
+// Module 20345 (VoicePanelUI)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -14,19 +14,19 @@ import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10031 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11964 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13322 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14625 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20269 */;
-import PanelSizeUtils from "PanelSizeUtils" /* 20325 */;
-import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20341 */;
-import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20342 */;
-import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20344 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20345 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12001 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12007 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12033 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13367 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13420 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14670 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20275 */;
+import PanelSizeUtils from "PanelSizeUtils" /* 20331 */;
+import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20347 */;
+import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20348 */;
+import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20350 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20351 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -37,17 +37,17 @@ const require = globalThis.__r;
 const module_1661 = _mod1661;
 
 const closeVoicePanelsDefault = tmp2(9991);
-const calculateVoicePanelHeaderSpecsDefault = tmp2(11960);
-const useControlsLockDefault = tmp2(20340);
-const useControlsHoverGestureDefault = tmp2(20346);
-const VoicePanelHeaderDefault = tmp2(20347);
-const VoicePanelCardViewDefault = tmp2(20368);
-const VoicePanelPreJoinContentDefault = tmp2(20401);
-const VoicePanelVoiceChannelAppDefault = tmp2(20405);
-const VoicePanelSystemUIManagerDefault = tmp2(20408);
-const VoicePanelAccessibilityViewDefault = tmp2(20409);
-const VoicePanelDismissableContentDefault = tmp2(20410);
-const VoicePanelControlsDefault = tmp2(20431);
+const calculateVoicePanelHeaderSpecsDefault = tmp2(12003);
+const useControlsLockDefault = tmp2(20346);
+const useControlsHoverGestureDefault = tmp2(20352);
+const VoicePanelHeaderDefault = tmp2(20353);
+const VoicePanelCardViewDefault = tmp2(20374);
+const VoicePanelPreJoinContentDefault = tmp2(20407);
+const VoicePanelVoiceChannelAppDefault = tmp2(20411);
+const VoicePanelSystemUIManagerDefault = tmp2(20414);
+const VoicePanelAccessibilityViewDefault = tmp2(20415);
+const VoicePanelDismissableContentDefault = tmp2(20416);
+const VoicePanelControlsDefault = tmp2(20437);
 require = fn;
 function NOOP() {
 
@@ -640,13 +640,13 @@ function AnimatedWrapper(arg0) {
 get_ActivityIndicator = fn(17);
 let StyleSheet = get_ActivityIndicator.StyleSheet;
 ({ Pressable: closure_6, ScrollView } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11954);
+const VoicePanelConstants = fn(11997);
 ({ BORDER_RADIUS_PHYSICS: closure_10, DEFAULT_BORDER_RADIUS, DRAWER_SPRING_PHYSICS, IS_IOS: closure_11, MODE_CHANGE_PHYSICS, VOICE_PANEL_CHUNK_DIVISOR } = VoicePanelConstants);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ LAYOUT_PHYSICS, DRAWER_SPRING_PHYSICS_GESTURE_ACTIVE: closure_14, DEFAULT_BORDER_RADIUS_PIP } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11952).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11995).VoicePanelControlsModes;
 const isActivityParticipant = fn(5493).isActivityParticipant;
-const POP_RESISTANCE = fn(11955).POP_RESISTANCE;
+const POP_RESISTANCE = fn(11998).POP_RESISTANCE;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
 log = new LoggerDefault("VoicePanelUI");
@@ -2075,12 +2075,12 @@ export default noop.memo(function VoicePanelUI() {
     let tmp108Result = tmp110;
     if (isDockEnabled) {
       const obj23 = { children: tmp110 };
-      tmp108Result = closure_18(tmp13(20342).VoicePanelContentWithDock, obj23);
+      tmp108Result = closure_18(tmp13(20348).VoicePanelContentWithDock, obj23);
     }
     obj22.children = tmp108Result;
     items37[1] = closure_18(AnimatedWrapper, obj22);
     const obj24 = { children: null };
-    items37[2] = closure_18(tmp2(isDockEnabled ? 20412 : 20422), {});
+    items37[2] = closure_18(tmp2(isDockEnabled ? 20418 : 20428), {});
     tmp2 = VoicePanelControlsDefault;
     const obj25 = { gestureState: sharedValue4 };
     tmp108Result3 = closure_18(tmp2, obj25);

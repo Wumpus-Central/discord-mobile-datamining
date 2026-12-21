@@ -1,10 +1,10 @@
-// === Module 15558: QrSuccessSpotIllustration ===
+// === Module 15563: QrSuccessSpotIllustration ===
 
-// Module 15558 (QrSuccessSpotIllustration)
+// Module 15563 (QrSuccessSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef15559 from "module_15559" /* 15559 */;
-import _modDef15560 from "module_15560" /* 15560 */;
-import _modDef15561 from "module_15561" /* 15561 */;
+import _modDef15564 from "module_15564" /* 15564 */;
+import _modDef15565 from "module_15565" /* 15565 */;
+import _modDef15566 from "module_15566" /* 15566 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class QrSuccessSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef15559 }, 3: null };
-let obj2 = { uri: _modDef15559 };
-obj[2] = { uri: _modDef15560 };
-const obj3 = { uri: _modDef15560 };
-obj[3] = { uri: _modDef15561 };
+let obj = { 1: null, 2: { uri: _modDef15564 }, 3: null };
+let obj2 = { uri: _modDef15564 };
+obj[2] = { uri: _modDef15565 };
+const obj3 = { uri: _modDef15565 };
+obj[3] = { uri: _modDef15566 };
 QrSuccessSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/QrSuccessSpotIllustration.native.tsx");

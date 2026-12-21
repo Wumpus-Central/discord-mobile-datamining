@@ -1,6 +1,6 @@
-// === Module 13521: ChatInputActions ===
+// === Module 13566: ChatInputActions ===
 
-// Module 13521 (ChatInputActions)
+// Module 13566 (ChatInputActions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -10,11 +10,11 @@ import ImageIcon from "ImageIcon" /* 6879 */;
 import AppsIcon from "AppsIcon" /* 6898 */;
 import AttachmentIcon from "AttachmentIcon" /* 10143 */;
 import CalendarPlusIcon from "CalendarPlusIcon" /* 10146 */;
-import PollsIcon from "PollsIcon" /* 11761 */;
-import CameraIcon from "CameraIcon" /* 11776 */;
-import ThreadPlusIcon from "ThreadPlusIcon" /* 13523 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13525 */;
-import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13526 */;
+import PollsIcon from "PollsIcon" /* 11804 */;
+import CameraIcon from "CameraIcon" /* 11819 */;
+import ThreadPlusIcon from "ThreadPlusIcon" /* 13568 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13570 */;
+import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13571 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -316,7 +316,7 @@ class ChatInputActions {
     return onAttachPress(photosButtonExternalRef, obj9);
   }
 }
-const ChatInputConstants = fn(13286);
+const ChatInputConstants = fn(13331);
 ({ ChatInputActionType: hasOwnProperty, ChatInputOmniButtonActionType: closure_6 } = ChatInputConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

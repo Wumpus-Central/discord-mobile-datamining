@@ -1,9 +1,9 @@
-// === Module 17375: SubscriptionIcon ===
+// === Module 17380: SubscriptionIcon ===
 
-// Module 17375 (SubscriptionIcon)
+// Module 17380 (SubscriptionIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod17376 from "module_17376" /* 17376 */;
+import _mod17381 from "module_17381" /* 17381 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SubscriptionIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17376, color: ICON_STRONG, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17381, color: ICON_STRONG, style: color.style });
 }

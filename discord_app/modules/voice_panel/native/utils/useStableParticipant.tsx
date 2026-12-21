@@ -1,10 +1,10 @@
-// === Module 20350: useStableParticipant ===
+// === Module 20356: useStableParticipant ===
 
-// Module 20350 (useStableParticipant)
+// Module 20356 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import NicknameUtils from "NicknameUtils" /* 5923 */;
 import useAvatarDecoration from "useAvatarDecoration" /* 10016 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11959 */;
+import participantHasVideoDefault from "participantHasVideo" /* 12002 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -40,7 +40,7 @@ export default function useStableParticipant(id, channelId, guildId) {
       if (null == participant) {
         const user = UserStore.getUser(id);
         if (null != user) {
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "APPLE_PURCHASES_FETCH_START", isSelf: "M5 12H4v1h1v-1Z" };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "UPLOAD_ATTACHMENT_CLEAR_ALL_FILES", isSelf: null };
           id = AuthenticationStore.getId();
           obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);
           obj3.userAvatarDecoration = useAvatarDecoration.getAvatarDecoration(user, closure_2);

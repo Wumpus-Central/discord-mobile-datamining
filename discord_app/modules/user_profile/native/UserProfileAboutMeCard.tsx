@@ -1,6 +1,6 @@
-// === Module 15078: UserProfileAboutMeCard ===
+// === Module 15123: UserProfileAboutMeCard ===
 
-// Module 15078 (UserProfileAboutMeCard)
+// Module 15123 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,9 +13,9 @@ import GuildIconDefault from "GuildIcon" /* 6775 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7785 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8054 */;
 import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8977 */;
-import BioTextDefault from "BioText" /* 15079 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 15080 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15082 */;
+import BioTextDefault from "BioText" /* 15124 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 15125 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15127 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

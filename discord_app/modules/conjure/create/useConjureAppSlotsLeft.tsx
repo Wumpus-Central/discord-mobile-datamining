@@ -1,6 +1,6 @@
-// === Module 11169: useConjureAppSlotsLeft ===
+// === Module 11212: useConjureAppSlotsLeft ===
 
-// Module 11169 (useConjureAppSlotsLeft)
+// Module 11212 (useConjureAppSlotsLeft)
 import initialize from "initialize" /* 504 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import noop from "module_19" /* 19 */;

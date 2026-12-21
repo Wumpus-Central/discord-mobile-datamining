@@ -1,6 +1,6 @@
-// === Module 16221: conjureServerWidgetConsent ===
+// === Module 16226: conjureServerWidgetConsent ===
 
-// Module 16221 (conjureServerWidgetConsent)
+// Module 16226 (conjureServerWidgetConsent)
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import UserWidgetLimits from "UserWidgetLimits" /* 10916 */;

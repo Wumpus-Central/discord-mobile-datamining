@@ -1,6 +1,6 @@
-// === Module 18312: UserSettingsDesignSystemContextMenu ===
+// === Module 18317: UserSettingsDesignSystemContextMenu ===
 
-// Module 18312 (UserSettingsDesignSystemContextMenu)
+// Module 18317 (UserSettingsDesignSystemContextMenu)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -9,11 +9,11 @@ import _modDef6046 from "module_6046" /* 6046 */;
 import Card from "Card" /* 6926 */;
 import _modDef7531 from "module_7531" /* 7531 */;
 import _modDef8550 from "module_8550" /* 8550 */;
-import _modDef12296 from "module_12296" /* 12296 */;
-import _modDef12301 from "module_12301" /* 12301 */;
-import _modDef14098 from "module_14098" /* 14098 */;
-import _modDef18313 from "module_18313" /* 18313 */;
-import _modDef18314 from "module_18314" /* 18314 */;
+import _modDef12339 from "module_12339" /* 12339 */;
+import _modDef12344 from "module_12344" /* 12344 */;
+import _modDef14143 from "module_14143" /* 14143 */;
+import _modDef18318 from "module_18318" /* 18318 */;
+import _modDef18319 from "module_18319" /* 18319 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -103,7 +103,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [_modDef14098, _modDef7531, _modDef8550, _modDef12301, _modDef6046, _modDef18313, _modDef18314, _modDef12296];
+let items = [_modDef14143, _modDef7531, _modDef8550, _modDef12344, _modDef6046, _modDef18318, _modDef18319, _modDef12339];
 let closure_8 = ["Launch Probe!", "Activate Laser", "Teleport Widget", "Engage Hyperdrive", "Deploy Robots", "Initiate Time Warp", "Beam Up Snacks", "Hack Database", "Trigger Cosmic Boom", "Unleash Space Vortex", "Activate Cloaking Device"];
 const createStyles = fn(5299);
 let obj2 = { container: { flexDirection: "column", gap: 12, padding: 16 }, card: { gap: 12 }, divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 12 } };

@@ -1,6 +1,6 @@
-// === Module 18632: NativeFreezeScreens ===
+// === Module 18637: NativeFreezeScreens ===
 
-// Module 18632 (NativeFreezeScreens)
+// Module 18637 (NativeFreezeScreens)
 import enableScreens from "enableScreens" /* 5755 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

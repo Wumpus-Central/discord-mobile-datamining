@@ -1,11 +1,11 @@
-// === Module 19577: FrogIllocon ===
+// === Module 19583: FrogIllocon ===
 
-// Module 19577 (FrogIllocon)
+// Module 19583 (FrogIllocon)
 import FastImageDefault from "FastImage" /* 6023 */;
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef19578 from "module_19578" /* 19578 */;
-import _modDef19579 from "module_19579" /* 19579 */;
-import _modDef19580 from "module_19580" /* 19580 */;
+import _modDef19584 from "module_19584" /* 19584 */;
+import _modDef19585 from "module_19585" /* 19585 */;
+import _modDef19586 from "module_19586" /* 19586 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class FrogIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19578 }, 3: null };
-const obj2 = { uri: _modDef19578 };
-obj[2] = { uri: _modDef19579 };
-const obj3 = { uri: _modDef19579 };
-obj[3] = { uri: _modDef19580 };
+let obj = { 1: null, 2: { uri: _modDef19584 }, 3: null };
+const obj2 = { uri: _modDef19584 };
+obj[2] = { uri: _modDef19585 };
+const obj3 = { uri: _modDef19585 };
+obj[3] = { uri: _modDef19586 };
 FrogIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FrogIllocon.native.tsx");

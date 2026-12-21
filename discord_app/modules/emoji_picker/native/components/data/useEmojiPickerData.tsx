@@ -1,17 +1,17 @@
-// === Module 11405: useEmojiPickerData ===
+// === Module 11448: useEmojiPickerData ===
 
-// Module 11405 (useEmojiPickerData)
-import getEmojiPickerDataRowItemNativeSectionDefault from "getEmojiPickerDataRowItemNativeSection" /* 11406 */;
-import getEmojiPickerDataRowPremiumInlineRoadblockDefault from "getEmojiPickerDataRowPremiumInlineRoadblock" /* 11407 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11408 */;
-import getEmojiPickerDataRowItemSlimEmojiDefault from "getEmojiPickerDataRowItemSlimEmoji" /* 11410 */;
+// Module 11448 (useEmojiPickerData)
+import getEmojiPickerDataRowItemNativeSectionDefault from "getEmojiPickerDataRowItemNativeSection" /* 11449 */;
+import getEmojiPickerDataRowPremiumInlineRoadblockDefault from "getEmojiPickerDataRowPremiumInlineRoadblock" /* 11450 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11451 */;
+import getEmojiPickerDataRowItemSlimEmojiDefault from "getEmojiPickerDataRowItemSlimEmoji" /* 11453 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
 
 require = fn;
 const LoadState = fn(6185).LoadState;
 const EmojiCategoryTypes = fn(6188).EmojiCategoryTypes;
-let closure_7 = fn(11394).EmojiPickerRenderingDataType;
+let closure_7 = fn(11437).EmojiPickerRenderingDataType;
 const EmojiPickerItemType = { PLACEHOLDER: 0, [0]: "PLACEHOLDER", TITLE: 1, [1]: "TITLE", EMOJI_ROW: 2, [2]: "EMOJI_ROW", EMOJI_ROW_SLIM: 3, [3]: "EMOJI_ROW_SLIM", EMOJI_ROW_NSFW: 4, [4]: "EMOJI_ROW_NSFW", FOOTER_UPSELL: 5, [5]: "FOOTER_UPSELL", PREMIUM_INLINE_ROADBLOCK: 6, [6]: "PREMIUM_INLINE_ROADBLOCK", NATIVE_SECTION: 7, [7]: "NATIVE_SECTION" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/data/useEmojiPickerData.tsx");

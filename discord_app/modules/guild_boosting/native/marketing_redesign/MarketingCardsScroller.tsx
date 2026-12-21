@@ -1,6 +1,6 @@
-// === Module 13839: MarketingCardsScroller ===
+// === Module 13884: MarketingCardsScroller ===
 
-// Module 13839 (MarketingCardsScroller)
+// Module 13884 (MarketingCardsScroller)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _slicedToArray from "module_32" /* 32 */;

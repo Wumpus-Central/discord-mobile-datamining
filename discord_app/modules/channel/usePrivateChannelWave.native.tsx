@@ -1,6 +1,6 @@
-// === Module 18649: usePrivateChannelWave ===
+// === Module 18654: usePrivateChannelWave ===
 
-// Module 18649 (usePrivateChannelWave)
+// Module 18654 (usePrivateChannelWave)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

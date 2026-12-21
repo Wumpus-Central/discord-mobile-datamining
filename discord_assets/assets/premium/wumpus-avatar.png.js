@@ -1,6 +1,6 @@
-// === Module 11906: ? ===
+// === Module 11949: ? ===
 
-// Module 11906
+// Module 11949
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/wumpus-avatar.png.js");

@@ -1,18 +1,18 @@
-// === Module 15683: ShareScreen ===
+// === Module 15688: ShareScreen ===
 
-// Module 15683 (ShareScreen)
+// Module 15688 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 6933 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15685 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15687 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15691 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15690 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15692 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15696 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13672 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15684 */;
+import MultiAccountStore from "MultiAccountStore" /* 13717 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15689 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -527,7 +527,7 @@ function ShareScreenContent(appEntryKey) {
         };
         obj.androidRippleConfig = { borderless: true, foreground: true };
         const merged = Object.assign(arg0);
-        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "t" });
+        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "backgroundColor" });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };
     }

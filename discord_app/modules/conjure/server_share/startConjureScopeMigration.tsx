@@ -1,14 +1,14 @@
-// === Module 11160: startConjureScopeMigration ===
+// === Module 11203: startConjureScopeMigration ===
 
-// Module 11160 (startConjureScopeMigration)
+// Module 11203 (startConjureScopeMigration)
 import util from "util" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1494 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import createNonce from "createNonce" /* 10907 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11161 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 11164 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11165 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11204 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 11207 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11208 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
@@ -66,7 +66,7 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
           };
           c6 = 2;
           c7 = 1;
-          const obj5 = { value: retryAsyncDefault(() => closure_0(11162).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap), obj4), done: false };
+          const obj5 = { value: retryAsyncDefault(() => closure_0(11205).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap), obj4), done: false };
           return obj5;
         }
       } else if (1 === tmp7) {

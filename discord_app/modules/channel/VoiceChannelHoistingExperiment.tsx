@@ -1,6 +1,6 @@
-// === Module 20566: VoiceChannelHoistingExperiment ===
+// === Module 20572: VoiceChannelHoistingExperiment ===
 
-// Module 20566 (VoiceChannelHoistingExperiment)
+// Module 20572 (VoiceChannelHoistingExperiment)
 import ExperimentConstants from "ExperimentConstants" /* 5726 */;
 import createExperiment from "module_5723" /* 5723 */;
 import size from "module_2" /* 2 */;

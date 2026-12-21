@@ -1,6 +1,6 @@
-// === Module 15091: InlinePriceTag ===
+// === Module 15136: InlinePriceTag ===
 
-// Module 15091 (InlinePriceTag)
+// Module 15136 (InlinePriceTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -18,7 +18,7 @@ import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9
 import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9632 */;
 import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9643 */;
 import useProductDisableState from "useProductDisableState" /* 9650 */;
-import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 15092 */;
+import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 15137 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6106 */;
 

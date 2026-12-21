@@ -1,12 +1,12 @@
-// === Module 17737: InputModeSetting ===
+// === Module 17742: InputModeSetting ===
 
-// Module 17737 (InputModeSetting)
+// Module 17742 (InputModeSetting)
 import util from "util" /* 1114 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 
 require = fn;
 const InputModes = fn(5503).InputModes;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
@@ -24,7 +24,7 @@ const pressable = SettingBuilders.createPressable({
     }
     return stringResult;
   },
-  onPress: fn(14697).handleInputModePress,
+  onPress: fn(14742).handleInputModePress,
   useSearchTerms() {
     const intl = util.intl;
     items = [intl.string(util.t.nuFtHH)];

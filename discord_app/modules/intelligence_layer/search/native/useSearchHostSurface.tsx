@@ -1,10 +1,10 @@
-// === Module 19870: useSearchHostSurface ===
+// === Module 19876: useSearchHostSurface ===
 
-// Module 19870 (useSearchHostSurface)
+// Module 19876 (useSearchHostSurface)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1509 */;
 import useToken from "useToken" /* 5818 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19808 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19814 */;
 import size from "module_2" /* 2 */;
 
 const SearchNavigatorScreens = SearchNavigatorConstants.SearchNavigatorScreens;

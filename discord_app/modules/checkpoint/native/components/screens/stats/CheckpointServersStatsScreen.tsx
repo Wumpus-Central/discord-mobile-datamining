@@ -1,23 +1,23 @@
-// === Module 13210: CheckpointServersStatsScreen ===
+// === Module 13255: CheckpointServersStatsScreen ===
 
-// Module 13210 (CheckpointServersStatsScreen)
+// Module 13255 (CheckpointServersStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef3618 from "module_3618" /* 3618 */;
 import _modDef3650 from "module_3650" /* 3650 */;
 import GuildIconDefault from "GuildIcon" /* 6775 */;
-import CheckpointScreen from "CheckpointScreen" /* 13174 */;
-import CheckpointTextDefault from "CheckpointText" /* 13176 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13178 */;
-import _modDef13179 from "module_13179" /* 13179 */;
-import _modDef13180 from "module_13180" /* 13180 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13184 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13211 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13212 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 13213 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13215 */;
+import CheckpointScreen from "CheckpointScreen" /* 13219 */;
+import CheckpointTextDefault from "CheckpointText" /* 13221 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13223 */;
+import _modDef13224 from "module_13224" /* 13224 */;
+import _modDef13225 from "module_13225" /* 13225 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13229 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13256 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13257 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 13258 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13260 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12941 */;
+import CheckpointStore from "CheckpointStore" /* 12986 */;
 
 const require = globalThis.__r;
 const CheckpointScreenDefault = CheckpointScreen;
@@ -141,12 +141,12 @@ obj2.guildIcon = size1;
 const size2 = { alignSelf: "stretch", width: "auto", height: "auto", aspectRatio: 1, borderRadius: nativeDefault.radii.none };
 obj2.globalGuildIcon = size2;
 let obj13 = { gap: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_12 };
-obj2.wideContainer = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13184).CHECKPOINT_WIDE_MAX_WIDTH };
-let obj14 = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13184).CHECKPOINT_WIDE_MAX_WIDTH };
+obj2.wideContainer = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13229).CHECKPOINT_WIDE_MAX_WIDTH };
+let obj14 = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(13229).CHECKPOINT_WIDE_MAX_WIDTH };
 obj2.wideHeader = { width: "50%", paddingRight: nativeDefault.space.PX_32 };
 obj2.wideGuildsScroll = { flexGrow: 0, width: "50%", alignSelf: "stretch" };
 const obj16 = { flexGrow: 1, justifyContent: "center", paddingTop: CHECKPOINT_NAV_HEIGHT, paddingBottom: CHECKPOINT_CONTROL_SIZE + nativeDefault.space.PX_16, paddingLeft: nativeDefault.space.PX_32, paddingRight: null };
-const result = 2 * fn(12969).CHECKPOINT_HEADER_BUTTON_SIZE;
+const result = 2 * fn(13014).CHECKPOINT_HEADER_BUTTON_SIZE;
 let sum = result + nativeDefault.space.PX_12;
 obj16.paddingRight = sum + nativeDefault.space.PX_8;
 obj2.wideGuildsContent = obj16;
@@ -241,8 +241,8 @@ export default function CheckpointServersStatsScreen() {
   const obj12 = { style: tmp.globalHeading, children: null };
   const obj13 = { animatedUri: null, staticUri: null, style: null };
   let obj = require("initialize");
-  obj13.animatedUri = _modDef13179;
-  obj13.staticUri = _modDef13180;
+  obj13.animatedUri = _modDef13224;
+  obj13.staticUri = _modDef13225;
   obj13.style = tmp.globe;
   const items5 = [closure_9(CheckpointApngPlayerDefault, obj13), ];
   const obj14 = { isStepHeading: true, children: null };

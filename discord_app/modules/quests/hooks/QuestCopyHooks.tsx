@@ -1,6 +1,6 @@
-// === Module 14839: QuestCopyHooks ===
+// === Module 14884: QuestCopyHooks ===
 
-// Module 14839 (QuestCopyHooks)
+// Module 14884 (QuestCopyHooks)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import NumberUtils from "NumberUtils" /* 2033 */;
@@ -15,9 +15,9 @@ import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
 import QuestType from "QuestType" /* 9828 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14561 */;
-import SponsoredQuestUtils from "SponsoredQuestUtils" /* 14840 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14841 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14606 */;
+import SponsoredQuestUtils from "SponsoredQuestUtils" /* 14885 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14886 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 19068: YouBarFloatingShade ===
+// === Module 19073: YouBarFloatingShade ===
 
-// Module 19068 (YouBarFloatingShade)
+// Module 19073 (YouBarFloatingShade)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -9,14 +9,14 @@ import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /*
 import useChatLayoutDefault from "useChatLayout" /* 5448 */;
 import useToken from "useToken" /* 5818 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17551 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17556 */;
 import noop from "module_19" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(17548).YOU_BAR_GRADIENT_EXTRA_HEIGHT;
-const GUILD_LIST_WIDTH = fn(18948).GUILD_LIST_WIDTH;
+let closure_5 = fn(17553).YOU_BAR_GRADIENT_EXTRA_HEIGHT;
+const GUILD_LIST_WIDTH = fn(18953).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5299);

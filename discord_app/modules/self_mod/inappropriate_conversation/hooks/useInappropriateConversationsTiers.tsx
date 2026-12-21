@@ -1,9 +1,9 @@
-// === Module 14116: useInappropriateConversationsTiers ===
+// === Module 14161: useInappropriateConversationsTiers ===
 
-// Module 14116 (useInappropriateConversationsTiers)
+// Module 14161 (useInappropriateConversationsTiers)
 import initialize from "initialize" /* 504 */;
-import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 12003 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12004 */;
+import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 12046 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12047 */;
 import UserStore from "UserStore" /* 1391 */;
 
 require = fn;

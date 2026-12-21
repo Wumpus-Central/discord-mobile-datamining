@@ -1,6 +1,6 @@
-// === Module 16247: ContentInventoryHttpApi ===
+// === Module 16252: ContentInventoryHttpApi ===
 
-// Module 16247 (ContentInventoryHttpApi)
+// Module 16252 (ContentInventoryHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

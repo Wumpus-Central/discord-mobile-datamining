@@ -1,6 +1,6 @@
-// === Module 11053: CommandPermissionUtils ===
+// === Module 11096: CommandPermissionUtils ===
 
-// Module 11053 (CommandPermissionUtils)
+// Module 11096 (CommandPermissionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;

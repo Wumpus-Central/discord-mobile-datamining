@@ -1,8 +1,8 @@
-// === Module 11344: ForumTagHooks ===
+// === Module 11387: ForumTagHooks ===
 
-// Module 11344 (ForumTagHooks)
+// Module 11387 (ForumTagHooks)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ReportToModUtils from "ReportToModUtils" /* 11345 */;
+import ReportToModUtils from "ReportToModUtils" /* 11388 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;

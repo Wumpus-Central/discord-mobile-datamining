@@ -1,9 +1,9 @@
-// === Module 15326: ApplicationWidgetMarkupUtils ===
+// === Module 15329: ApplicationWidgetMarkupUtils ===
 
-// Module 15326 (ApplicationWidgetMarkupUtils)
+// Module 15329 (ApplicationWidgetMarkupUtils)
 import MarkupReactRulesDefault from "MarkupReactRules" /* 5862 */;
 import MarkupRulesDefault from "MarkupRules" /* 6796 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15327 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15330 */;
 import combineMarkupRules from "combineMarkupRules" /* 6795 */;
 import apply from "apply" /* 12 */;
 import MarkupParser_mod from "markup/MarkupParser" /* 6918 */;
@@ -19,11 +19,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_widget/ApplicationWidgetMarkupUtils.native.tsx");
 
 export const APPLICATION_WIDGET_TEXT_RULE_KEYS = items;
-export function parseApplicationWidgetText(text, arg1) {
+export function parseApplicationWidgetText(formatResult, arg1) {
   const merged = Object.assign(arg1);
-  return closure_0(text, true, { allowLinks: true });
+  return closure_0(formatResult, true, { allowLinks: true });
 }
-export function parseApplicationWidgetTextToAST(text, arg1) {
+export function parseApplicationWidgetTextToAST(formatResult, arg1) {
   const merged = Object.assign(arg1);
-  return closure_1(text, true, { allowLinks: true });
+  return closure_1(formatResult, true, { allowLinks: true });
 }

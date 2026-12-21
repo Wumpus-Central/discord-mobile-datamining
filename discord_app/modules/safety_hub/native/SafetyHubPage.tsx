@@ -1,6 +1,6 @@
-// === Module 17115: SafetyHubPage ===
+// === Module 17120: SafetyHubPage ===
 
-// Module 17115 (SafetyHubPage)
+// Module 17120 (SafetyHubPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -14,10 +14,10 @@ import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
 import MetricEvents from "MetricEvents" /* 6068 */;
 import InlineNotice from "InlineNotice" /* 8170 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8315 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12879 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12881 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 17116 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 17117 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12924 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12926 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 17121 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 17122 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SafetyHubStore from "SafetyHubStore" /* 8139 */;
@@ -212,7 +212,7 @@ export default function SafetyHubPage(visible) {
   const effect = noop.useEffect(() => {
     if (visible) {
       if (null != safetyHubFetchError) {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17119, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17124, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     ActionSheetActionCreatorsDefault.hideActionSheet("SafetyHubErrorActionSheet");

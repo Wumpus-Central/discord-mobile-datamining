@@ -1,6 +1,6 @@
-// === Module 19338: HomeWelcomeMessage ===
+// === Module 19343: HomeWelcomeMessage ===
 
-// Module 19338 (HomeWelcomeMessage)
+// Module 19343 (HomeWelcomeMessage)
 import nativeDefault from "native" /* 575 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
 import noop from "module_19" /* 19 */;

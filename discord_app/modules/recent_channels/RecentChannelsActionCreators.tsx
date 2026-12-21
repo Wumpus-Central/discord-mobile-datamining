@@ -1,6 +1,6 @@
-// === Module 12292: RecentChannelsActionCreators ===
+// === Module 12335: RecentChannelsActionCreators ===
 
-// Module 12292 (RecentChannelsActionCreators)
+// Module 12335 (RecentChannelsActionCreators)
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

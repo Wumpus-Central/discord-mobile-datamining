@@ -1,10 +1,10 @@
-// === Module 19415: ConjurePublishHeaderButton ===
+// === Module 19421: ConjurePublishHeaderButton ===
 
-// Module 19415 (ConjurePublishHeaderButton)
+// Module 19421 (ConjurePublishHeaderButton)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19416 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19422 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 
@@ -33,10 +33,10 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const publishReviewStatus = project(19421).usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj = project(19421);
-  const conjurePublishChanges = project(19436).useConjurePublishChanges(project.id);
-  const obj2 = project(19436);
+  const publishReviewStatus = project(19427).usePublishReviewStatus((arg0) => arg0[project.id]);
+  const obj = project(19427);
+  const conjurePublishChanges = project(19442).useConjurePublishChanges(project.id);
+  const obj2 = project(19442);
   items = [ActionSheetStore];
   const stateFromStores = project(504).useStateFromStores(items, () => {
     key = key.getKey();
@@ -62,8 +62,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let listed = conjurePublishChanges.listed;
     if (listed) {
-      listed = tmp3(19421).hasReviewableChanges(conjurePublishChanges);
-      const tmp3Result = tmp3(19421);
+      listed = tmp3(19427).hasReviewableChanges(conjurePublishChanges);
+      const tmp3Result = tmp3(19427);
     }
     let tmp14 = "primary" === variant || listed;
     if ("guild" !== project.install_scope) {
@@ -102,8 +102,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp19 = "guild" === project.install_scope;
     if (tmp19) {
-      tmp19 = "first_publish" === tmp3(12684).conjurePublishReviewReason(project, publish.status, null);
-      const tmp3Result5 = tmp3(12684);
+      tmp19 = "first_publish" === tmp3(12731).conjurePublishReviewReason(project, publish.status, null);
+      const tmp3Result5 = tmp3(12731);
     }
     let tmp20 = tmp19;
     if (tmp19) {

@@ -1,12 +1,12 @@
-// === Module 17819: FavoritesGuildToggleSetting ===
+// === Module 17824: FavoritesGuildToggleSetting ===
 
-// Module 17819 (FavoritesGuildToggleSetting)
+// Module 17824 (FavoritesGuildToggleSetting)
 import util from "util" /* 1114 */;
 import _modDef4012 from "module_4012" /* 4012 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10883 */;
-import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17820 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
+import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17825 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

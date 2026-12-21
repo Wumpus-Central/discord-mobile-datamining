@@ -1,6 +1,6 @@
-// === Module 14489: GiftPurchaseButton ===
+// === Module 14534: GiftPurchaseButton ===
 
-// Module 14489 (GiftPurchaseButton)
+// Module 14534 (GiftPurchaseButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;

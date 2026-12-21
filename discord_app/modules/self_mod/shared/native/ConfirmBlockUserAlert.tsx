@@ -1,6 +1,6 @@
-// === Module 12037: ConfirmBlockUserAlert ===
+// === Module 12080: ConfirmBlockUserAlert ===
 
-// Module 12037 (ConfirmBlockUserAlert)
+// Module 12080 (ConfirmBlockUserAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
@@ -11,7 +11,7 @@ import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const View = fn(17).View;
-const LOCATION_CONTEXT_MOBILE = fn(11997).LOCATION_CONTEXT_MOBILE;
+const LOCATION_CONTEXT_MOBILE = fn(12040).LOCATION_CONTEXT_MOBILE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5299);

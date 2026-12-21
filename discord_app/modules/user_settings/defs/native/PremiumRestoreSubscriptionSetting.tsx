@@ -1,6 +1,6 @@
-// === Module 17732: PremiumRestoreSubscriptionSetting ===
+// === Module 17737: PremiumRestoreSubscriptionSetting ===
 
-// Module 17732 (PremiumRestoreSubscriptionSetting)
+// Module 17737 (PremiumRestoreSubscriptionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -10,7 +10,7 @@ import UserStore from "UserStore" /* 1391 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

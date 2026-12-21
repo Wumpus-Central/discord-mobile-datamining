@@ -1,11 +1,11 @@
-// === Module 14019: ChairIllocon ===
+// === Module 14064: ChairIllocon ===
 
-// Module 14019 (ChairIllocon)
+// Module 14064 (ChairIllocon)
 import FastImageDefault from "FastImage" /* 6023 */;
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14020 from "module_14020" /* 14020 */;
-import _modDef14021 from "module_14021" /* 14021 */;
-import _modDef14022 from "module_14022" /* 14022 */;
+import _modDef14065 from "module_14065" /* 14065 */;
+import _modDef14066 from "module_14066" /* 14066 */;
+import _modDef14067 from "module_14067" /* 14067 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class ChairIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14020 }, 3: null };
-const obj2 = { uri: _modDef14020 };
-obj[2] = { uri: _modDef14021 };
-const obj3 = { uri: _modDef14021 };
-obj[3] = { uri: _modDef14022 };
+let obj = { 1: null, 2: { uri: _modDef14065 }, 3: null };
+const obj2 = { uri: _modDef14065 };
+obj[2] = { uri: _modDef14066 };
+const obj3 = { uri: _modDef14066 };
+obj[3] = { uri: _modDef14067 };
 ChairIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChairIllocon.native.tsx");

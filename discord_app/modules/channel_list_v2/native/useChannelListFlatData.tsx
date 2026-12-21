@@ -1,6 +1,6 @@
-// === Module 18873: useChannelListFlatData ===
+// === Module 18878: useChannelListFlatData ===
 
-// Module 18873 (useChannelListFlatData)
+// Module 18878 (useChannelListFlatData)
 import FastList from "FastList" /* 7510 */;
 import noop from "module_19" /* 19 */;
 

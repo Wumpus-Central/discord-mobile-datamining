@@ -1,6 +1,6 @@
-// === Module 20060: ChannelSettingsChangeRTCRegion ===
+// === Module 20066: ChannelSettingsChangeRTCRegion ===
 
-// Module 20060 (ChannelSettingsChangeRTCRegion)
+// Module 20066 (ChannelSettingsChangeRTCRegion)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,7 +11,7 @@ import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators"
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import RegionStore from "RegionStore" /* 20005 */;
+import RegionStore from "RegionStore" /* 20011 */;
 
 require = fn;
 const jsx = fn(21).jsx;

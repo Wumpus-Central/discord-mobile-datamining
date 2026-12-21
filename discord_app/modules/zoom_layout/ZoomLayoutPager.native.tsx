@@ -1,6 +1,6 @@
-// === Module 15050: ZoomLayoutPager ===
+// === Module 15095: ZoomLayoutPager ===
 
-// Module 15050 (ZoomLayoutPager)
+// Module 15095 (ZoomLayoutPager)
 import _modDef1661 from "module_1661" /* 1661 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import _slicedToArray from "module_32" /* 32 */;

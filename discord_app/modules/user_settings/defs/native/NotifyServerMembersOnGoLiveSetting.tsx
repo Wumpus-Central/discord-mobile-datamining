@@ -1,12 +1,12 @@
-// === Module 18514: NotifyServerMembersOnGoLiveSetting ===
+// === Module 18519: NotifyServerMembersOnGoLiveSetting ===
 
-// Module 18514 (NotifyServerMembersOnGoLiveSetting)
+// Module 18519 (NotifyServerMembersOnGoLiveSetting)
 import util from "util" /* 1114 */;
 import _modDef3170 from "module_3170" /* 3170 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18515 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
+import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18520 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

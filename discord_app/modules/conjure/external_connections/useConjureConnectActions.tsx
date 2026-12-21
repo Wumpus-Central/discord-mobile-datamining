@@ -1,7 +1,7 @@
-// === Module 19391: useConjureConnectActions ===
+// === Module 19396: useConjureConnectActions ===
 
-// Module 19391 (useConjureConnectActions)
-import conjureExternalConnections from "conjureExternalConnections" /* 19392 */;
+// Module 19396 (useConjureConnectActions)
+import conjureExternalConnections from "conjureExternalConnections" /* 19397 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -54,7 +54,7 @@ export function useConjureConnectActions(projectId, presentError) {
                 closure_128_0 = undefined;
                 c2 = 1;
                 c3 = 1;
-                const obj6 = { value: type(19393).requestExternalAuthorizeUrl(closure_0, type.type), done: false };
+                const obj6 = { value: type(19398).requestExternalAuthorizeUrl(closure_0, type.type), done: false };
                 return obj6;
               }
             } else if (arg0 === 1) {
@@ -81,7 +81,7 @@ export function useConjureConnectActions(projectId, presentError) {
                 stringResult = intl.string(presentError(4434).POxkSh);
               }
               closure_1(stringResult);
-              obj3 = type(19392);
+              obj3 = type(19397);
             }
           } catch (tmp34) {
             c3 = tmp;
@@ -90,7 +90,7 @@ export function useConjureConnectActions(projectId, presentError) {
         }
       };
       if (null != projectId) {
-        const result = projectId(19392).beginExternalAuthorization(ref.current, type.type);
+        const result = projectId(19397).beginExternalAuthorization(ref.current, type.type);
         if (null != result) {
           ref.current = result;
           dependencyMap(result);
@@ -115,7 +115,7 @@ export function useConjureConnectActions(projectId, presentError) {
             return applyArgumentsResult;
           })();
         }
-        let obj = projectId(19392);
+        let obj = projectId(19397);
       }
     }, items)
   };

@@ -1,8 +1,8 @@
-// === Module 14097: useCreateGameInvitePost ===
+// === Module 14142: useCreateGameInvitePost ===
 
-// Module 14097 (useCreateGameInvitePost)
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12567 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12794 */;
+// Module 14142 (useCreateGameInvitePost)
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12610 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12839 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 20403: useVoiceChannelGames ===
+// === Module 20409: useVoiceChannelGames ===
 
-// Module 20403 (useVoiceChannelGames)
+// Module 20409 (useVoiceChannelGames)
 import useGameProfileObscured from "useGameProfileObscured" /* 6903 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

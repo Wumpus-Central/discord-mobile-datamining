@@ -1,6 +1,6 @@
-// === Module 21246: QuestMobileEmbedVisibilityManager ===
+// === Module 21252: QuestMobileEmbedVisibilityManager ===
 
-// Module 21246 (QuestMobileEmbedVisibilityManager)
+// Module 21252 (QuestMobileEmbedVisibilityManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import privDefault from "priv" /* 1459 */;
@@ -11,14 +11,14 @@ import QuestTypes from "QuestTypes" /* 6176 */;
 import AdCreativeType from "AdCreativeType" /* 6180 */;
 import getQuestLogger from "getQuestLogger" /* 9787 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14844 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14889 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import VoicePanelStore from "VoicePanelStore" /* 8079 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import AlertStore from "AlertStore" /* 12220 */;
+import AlertStore from "AlertStore" /* 12263 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
 import QuestStore from "QuestStore" /* 9779 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
@@ -27,7 +27,7 @@ require = fn;
 const ChannelDetailsStore = fn(9186);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: closure_8 } = ChannelDetailsStore);
 const isTextChannel = fn(5154).isTextChannel;
-let closure_16 = fn(14843).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+let closure_16 = fn(14888).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const MessageStates = fn(1071).MessageStates;
 function log() {
   if (questLogger == null) {
@@ -206,7 +206,7 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       return { channelId: tmp[0], messageId: tmp[1], questId: tmp[2] };
     };
     applyArgumentsResult.isOnChannelNavigationRoute = function isOnChannelNavigationRoute() {
-      let isChannelFocusedResult = applyArgumentsResult(11211).isChannelFocused();
+      let isChannelFocusedResult = applyArgumentsResult(11254).isChannelFocused();
       applyArgumentsResult(5444);
       if (isChannelFocusedResult) {
         isChannelFocusedResult = "channel" === tmp3;

@@ -1,10 +1,10 @@
-// === Module 21104: AnnouncementMegaphoneSpotIllustration ===
+// === Module 21110: AnnouncementMegaphoneSpotIllustration ===
 
-// Module 21104 (AnnouncementMegaphoneSpotIllustration)
+// Module 21110 (AnnouncementMegaphoneSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef21105 from "module_21105" /* 21105 */;
-import _modDef21106 from "module_21106" /* 21106 */;
-import _modDef21107 from "module_21107" /* 21107 */;
+import _modDef21111 from "module_21111" /* 21111 */;
+import _modDef21112 from "module_21112" /* 21112 */;
+import _modDef21113 from "module_21113" /* 21113 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class AnnouncementMegaphoneSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21105 }, 3: null };
-let obj2 = { uri: _modDef21105 };
-obj[2] = { uri: _modDef21106 };
-const obj3 = { uri: _modDef21106 };
-obj[3] = { uri: _modDef21107 };
+let obj = { 1: null, 2: { uri: _modDef21111 }, 3: null };
+let obj2 = { uri: _modDef21111 };
+obj[2] = { uri: _modDef21112 };
+const obj3 = { uri: _modDef21112 };
+obj[3] = { uri: _modDef21113 };
 AnnouncementMegaphoneSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AnnouncementMegaphoneSpotIllustration.native.tsx");

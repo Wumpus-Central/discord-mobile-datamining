@@ -1,6 +1,6 @@
-// === Module 12396: isMessagePinnable ===
+// === Module 12439: isMessagePinnable ===
 
-// Module 12396 (isMessagePinnable)
+// Module 12439 (isMessagePinnable)
 import isSystemMessageDefault from "isSystemMessage" /* 6694 */;
 import ThreadHooks from "ThreadHooks" /* 7845 */;
 import PermissionStore from "PermissionStore" /* 5231 */;

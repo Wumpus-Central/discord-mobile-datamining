@@ -1,14 +1,14 @@
-// === Module 14979: GroupDMNitroCapCoachmark ===
+// === Module 15024: GroupDMNitroCapCoachmark ===
 
-// Module 14979 (GroupDMNitroCapCoachmark)
+// Module 15024 (GroupDMNitroCapCoachmark)
 import util from "util" /* 1114 */;
-import _modDef11176 from "module_11176" /* 11176 */;
+import _modDef11219 from "module_11219" /* 11219 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(12482).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+let closure_6 = fn(12525).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const ContentDismissActionType = fn(5146).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -20,8 +20,8 @@ export default function GroupDMNitroCapCoachmark(channelId) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   const ref = noop.useRef(null);
-  const groupDMNitroAudience = channelId(12480).useGroupDMNitroAudience();
-  const obj2 = channelId(12480);
+  const groupDMNitroAudience = channelId(12523).useGroupDMNitroAudience();
+  const obj2 = channelId(12523);
   channelId(9797);
   if (obj3.useConfig({ location: _location }).enabled) {
     if ("entitled" === groupDMNitroAudience) {
@@ -44,16 +44,16 @@ export default function GroupDMNitroCapCoachmark(channelId) {
       };
       const intl3 = util.intl;
       obj.buttonLabel = intl3.string(util.t.yZOtoD);
-      obj.buttonIcon = _modDef11176;
+      obj.buttonIcon = _modDef11219;
       obj.onButtonPress = function onButtonPress() {
-        _location(12479)(channelId, closure_1_1);
+        _location(12522)(channelId, closure_1_1);
         dependencyMap(constants.TAKE_ACTION);
       };
       return obj;
     }, items1);
-    const coachmark = tmp2(11822).useCoachmark(ref, memo);
+    const coachmark = tmp2(11865).useCoachmark(ref, memo);
     const obj4 = { ref, collapsable: false, children: channelId.children };
     return <View ref={ref} collapsable={false}>{channelId.children}</View>;
   }
-  obj3 = _location(12485);
+  obj3 = _location(12528);
 };

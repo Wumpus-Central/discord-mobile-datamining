@@ -1,9 +1,9 @@
-// === Module 19553: useConjureProjectEventLine ===
+// === Module 19559: useConjureProjectEventLine ===
 
-// Module 19553 (useConjureProjectEventLine)
+// Module 19559 (useConjureProjectEventLine)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12201 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12244 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;

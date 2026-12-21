@@ -1,29 +1,29 @@
-// === Module 15193: ActivityRichPresenceInviteEmbed ===
+// === Module 15238: ActivityRichPresenceInviteEmbed ===
 
-// Module 15193 (ActivityRichPresenceInviteEmbed)
+// Module 15238 (ActivityRichPresenceInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3522 from "module_3522" /* 3522 */;
 import ColorUtils from "ColorUtils" /* 5296 */;
-import isInviteActiveDefault from "isInviteActive" /* 12558 */;
-import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12559 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12567 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13267 */;
-import InviteEmbedTextUtils from "InviteEmbedTextUtils" /* 15198 */;
-import getCoverImageFromActivityDefault from "getCoverImageFromActivity" /* 15201 */;
-import getRequestToStreamCTAAndIsDisabledDefault from "getRequestToStreamCTAAndIsDisabled" /* 15207 */;
+import isInviteActiveDefault from "isInviteActive" /* 12601 */;
+import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12602 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12610 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13312 */;
+import InviteEmbedTextUtils from "InviteEmbedTextUtils" /* 15243 */;
+import getCoverImageFromActivityDefault from "getCoverImageFromActivity" /* 15246 */;
+import getRequestToStreamCTAAndIsDisabledDefault from "getRequestToStreamCTAAndIsDisabled" /* 15252 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import SpotifyStore from "SpotifyStore" /* 7848 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import GamePartyStore from "GamePartyStore" /* 15195 */;
+import GamePartyStore from "GamePartyStore" /* 15240 */;
 import LocalActivityStore from "LocalActivityStore" /* 7873 */;
 import MessageStore from "MessageStore" /* 6235 */;
 import PresenceStore from "PresenceStore" /* 5688 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
 import UserStore from "UserStore" /* 1391 */;
-import ActivityLauncherStore from "ActivityLauncherStore" /* 12142 */;
+import ActivityLauncherStore from "ActivityLauncherStore" /* 12185 */;
 
 const require = globalThis.__r;
 
@@ -122,7 +122,7 @@ function createActivityStreamRequestInviteEmbed(application, guildId, forcedThem
   const obj2 = { guildId: guildId.guild_id, location: "createActivityStreamRequestInviteEmbed" };
   tmp7 = appIconSrc;
 }
-const SpotifyApplication = fn(15194).SpotifyApplication;
+const SpotifyApplication = fn(15239).SpotifyApplication;
 const Constants = fn(1071);
 ({ ActivityActionStates: closure_16, ActivityActionTypes: closure_17 } = Constants);
 const SpotifyConstants = fn(7849);
@@ -149,11 +149,11 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
           nsfwAllowed = currentUser.nsfwAllowed;
         }
         const contentClassificationVisibility = obj.getContentClassificationVisibility(prop, channel, nsfwAllowed);
-        if (tmp4(13263).ContentClassificationVisibility.DISPLAY === contentClassificationVisibility) {
+        if (tmp4(13308).ContentClassificationVisibility.DISPLAY === contentClassificationVisibility) {
           _require = channel;
           const application2 = message.application;
           let id;
-          const applicationFromMessage = tmp4(15197).getApplicationFromMessage(message);
+          const applicationFromMessage = tmp4(15242).getApplicationFromMessage(message);
           if (application2 != null) {
             id = application2.id;
           }
@@ -224,7 +224,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
               const tmp33 = isInviteActiveDefault(findActivityResult, message, application1.id);
               const activity4 = message.activity;
               let name_override;
-              const isAskToJoin = tmp4(12564).getIsAskToJoin(message);
+              const isAskToJoin = tmp4(12607).getIsAskToJoin(message);
               if (activity4 != null) {
                 name_override = activity4.name_override;
               }
@@ -242,13 +242,13 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                 const tmp4Result24 = tmp4(7869);
               }
               const tmp34 = !tmp33;
-              const tmp4Result23 = tmp4(12564);
+              const tmp4Result23 = tmp4(12607);
               const activity6 = message.activity;
               let type3;
               if (activity6 != null) {
                 type3 = activity6.type;
               }
-              const headerText = tmp4(15198).getHeaderText(name_override, type3, tmp34);
+              const headerText = tmp4(15243).getHeaderText(name_override, type3, tmp34);
               if (null != findActivityResult) {
                 if (null != findActivityResult.party) {
                   let party1 = GamePartyStore.getParty(findActivityResult.party.id);
@@ -257,13 +257,13 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                   }
                   let arr = Array.from(party1);
                 }
-                let length = tmp4(12560).getPartySize(findActivityResult).maxPartySize;
-                const tmp4Result26 = tmp4(12560);
-                const currentActivityGamePlatform = tmp4(15199).getCurrentActivityGamePlatform();
+                let length = tmp4(12603).getPartySize(findActivityResult).maxPartySize;
+                const tmp4Result26 = tmp4(12603);
+                const currentActivityGamePlatform = tmp4(15244).getCurrentActivityGamePlatform();
                 const tmp46 = getCurrentUserPresenceActivityDefault(LocalActivityStore, SelfPresenceStore, application1.id);
-                const tmp4Result27 = tmp4(15199);
-                const isInParty = tmp4(12563).getIsInParty(tmp46, findActivityResult);
-                const tmp4Result29 = tmp4(15200);
+                const tmp4Result27 = tmp4(15244);
+                const isInParty = tmp4(12606).getIsInParty(tmp46, findActivityResult);
+                const tmp4Result29 = tmp4(15245);
                 let supported_platforms;
                 const canSendInvite = tmp4Result29.getCanSendInvite(findActivityResult, message, application1, id1);
                 if (findActivityResult != null) {
@@ -274,11 +274,11 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                 }
                 set = new Set(supported_platforms);
                 const hasItem = set.has(currentActivityGamePlatform);
-                const tmp4Result28 = tmp4(12563);
-                const tmp4Result30 = tmp4(11040);
-                const isFrameAppResult = tmp4(11040).isFrameApp(application1);
+                const tmp4Result28 = tmp4(12606);
+                const tmp4Result30 = tmp4(11083);
+                const isFrameAppResult = tmp4(11083).isFrameApp(application1);
                 const obj3 = { presenceActivity: findActivityResult, currentUserPresenceActivity: tmp46, currentUserId: id1, message, application: application1, isEmbeddedApplication: application1.isEmbedded, isFrameApplication: isFrameAppResult, isGameLaunchable: hasItem };
-                const canJoin = tmp4(12557).getCanJoin(obj3);
+                const canJoin = tmp4(12600).getCanJoin(obj3);
                 const remoteJoinPlatform = canJoin.remoteJoinPlatform;
                 let id2;
                 if (findActivityResult != null) {
@@ -321,8 +321,8 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                 if (assetImage == null) {
                   let appIconSrc = null;
                   if (null != application1.icon) {
-                    appIconSrc = tmp4(13267).getAppIconSrc(application1.id, application1.icon, application1.bot);
-                    const tmp4Result33 = tmp4(13267);
+                    appIconSrc = tmp4(13312).getAppIconSrc(application1.id, application1.icon, application1.bot);
+                    const tmp4Result33 = tmp4(13312);
                   }
                   assetImage = appIconSrc;
                 }
@@ -438,7 +438,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                   }
                   obj9.activityActionType = type4;
                   let details;
-                  const partyText = tmp4(15198).getPartyText(obj9);
+                  const partyText = tmp4(15243).getPartyText(obj9);
                   if (findActivityResult != null) {
                     details = findActivityResult.details;
                   }
@@ -446,15 +446,15 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                   if (tmp89) {
                     tmp90 = details;
                   }
-                  const tmp4Result34 = tmp4(15198);
+                  const tmp4Result34 = tmp4(15243);
                   tmp89 = null != details && "" !== details;
-                  const supportsRemoteJoin = tmp4(12568).getSupportsRemoteJoin(findActivityResult);
-                  tmp4(12569);
+                  const supportsRemoteJoin = tmp4(12611).getSupportsRemoteJoin(findActivityResult);
+                  tmp4(12612);
                   if (canJoin.canJoin) {
                     let remoteJoinFooterLabel;
                     if (null != remoteJoinPlatform) {
-                      remoteJoinFooterLabel = tmp4(15196).getRemoteJoinFooterLabel(remoteJoinPlatform);
-                      const tmp4Result37 = tmp4(15196);
+                      remoteJoinFooterLabel = tmp4(15241).getRemoteJoinFooterLabel(remoteJoinPlatform);
+                      const tmp4Result37 = tmp4(15241);
                     }
                     const obj10 = { label: null, disabled: false, footerLabel: null };
                     const intl12 = tmp4(1114).intl;
@@ -462,7 +462,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     obj10.footerLabel = remoteJoinFooterLabel;
                     let obj16 = obj10;
                   } else if (canSendInvite) {
-                    const obj11 = { label: null, disabled: null, footerLabel: "t" };
+                    const obj11 = { label: null, disabled: null, footerLabel: "backgroundColor" };
                     const intl11 = tmp4(1114).intl;
                     obj11.label = intl11.string(tmp4(1114).t["hC/Zey"]);
                     obj11.disabled = message.author.id === id1;
@@ -510,7 +510,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                   stringResult3 = headerText;
                   footerLabel = obj16.footerLabel;
                   label = obj16.label;
-                  const tmp4Result35 = tmp4(12568);
+                  const tmp4Result35 = tmp4(12611);
                   const tmp95 = !obj16.disabled;
                 } else {
                   if (null != application1.deepLinkUri) {
@@ -518,9 +518,9 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                   }
                   if (null != application1.deepLinkUri) {
                     if (null != messages) {
-                      const tmp4Result38 = tmp4(15202);
+                      const tmp4Result38 = tmp4(15247);
                       if (tmp4Result38.isMostRecentDeadEndInvite(message.id, messages, application1.id, findActivityResult)) {
-                        const tmp4Result39 = tmp4(15198);
+                        const tmp4Result39 = tmp4(15243);
                         stringResult2 = tmp4Result39.getDeadGameInviteText(message, name_override, channel, id1, true);
                         const intl6 = tmp4(1114).intl;
                         label = intl6.string(tmp4(1114).t["s+J8Dl"]);
@@ -551,7 +551,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                 }
                 if (null != remoteJoinPlatform) {
                   items = [];
-                  const tmp119 = tmp4(15203).ACTIVITY_GAME_PLATFORM_TO_ICON_KEY[remoteJoinPlatform];
+                  const tmp119 = tmp4(15248).ACTIVITY_GAME_PLATFORM_TO_ICON_KEY[remoteJoinPlatform];
                   let joinFromSupportedPlatformsIconKeys = items;
                   if (null != tmp119) {
                     items.push(tmp119);
@@ -563,13 +563,13 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     supported_platforms1 = findActivityResult.supported_platforms;
                   }
                   const obj17 = { platforms: supported_platforms1, currentPlatform: currentActivityGamePlatform, isGameLaunchable: hasItem };
-                  joinFromSupportedPlatformsIconKeys = tmp4(15203).getJoinFromSupportedPlatformsIconKeys(obj17);
-                  const tmp4Result40 = tmp4(15203);
+                  joinFromSupportedPlatformsIconKeys = tmp4(15248).getJoinFromSupportedPlatformsIconKeys(obj17);
+                  const tmp4Result40 = tmp4(15248);
                 }
                 const tmp121 = tmp77;
-                const tmp4Result31 = tmp4(12557);
+                const tmp4Result31 = tmp4(12600);
                 channel = null;
-                const appGradientColors = tmp4(13267).getAppGradientColors(tmp121);
+                const appGradientColors = tmp4(13312).getAppGradientColors(tmp121);
                 if (null != channel.parent_id) {
                   channel = ChannelStore.getChannel(channel.parent_id);
                 }
@@ -579,8 +579,8 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                 }
                 if (true !== isGameInvitesChannelResult) {
                   const obj18 = { messageId: message.id, presenceActivity: findActivityResult, application: application1 };
-                  let presenceActivityInviteCoverImageURL = tmp4(15204).getPresenceActivityInviteCoverImageURL(obj18);
-                  const tmp4Result42 = tmp4(15204);
+                  let presenceActivityInviteCoverImageURL = tmp4(15249).getPresenceActivityInviteCoverImageURL(obj18);
+                  const tmp4Result42 = tmp4(15249);
                 } else {
                   presenceActivityInviteCoverImageURL = null;
                 }
@@ -601,24 +601,24 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                 obj19.detailsText = tmp78;
                 obj19.subtitle = stringResult2;
                 obj19.title = name;
-                const tmp4Result41 = tmp4(13267);
+                const tmp4Result41 = tmp4(13312);
               }
               arr = [];
-              const tmp4Result25 = tmp4(15198);
+              const tmp4Result25 = tmp4(15243);
             }
             return obj19;
           }
-          const tmp4Result = tmp4(15197);
+          const tmp4Result = tmp4(15242);
         } else {
-          if (tmp4(13263).ContentClassificationVisibility.BLOCK_UNDERAGE !== contentClassificationVisibility) {
-            if (tmp4(13263).ContentClassificationVisibility.BLOCK_CHANNEL_RESTRICTION !== contentClassificationVisibility) {
+          if (tmp4(13308).ContentClassificationVisibility.BLOCK_UNDERAGE !== contentClassificationVisibility) {
+            if (tmp4(13308).ContentClassificationVisibility.BLOCK_CHANNEL_RESTRICTION !== contentClassificationVisibility) {
               return null;
             }
           }
-          const obj20 = { displayType: obj.BLOCKED, headerText: null, subtitle: null, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: 0, iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "code", maxPartySize: "pos", partyMemberAvatarURIs: "match", partySizeText: 1, platformIconKeys: "max_size", coverImageUrl: "scalar", detailsText: 4, title: "auto_broadcast" };
+          const obj20 = { displayType: obj.BLOCKED, headerText: null, subtitle: null, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: 0, iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "useMemo", maxPartySize: "Symbol", partyMemberAvatarURIs: "AnalyticEvents", partySizeText: 0, platformIconKeys: 0, coverImageUrl: 0, detailsText: 0, title: 0 };
           const intl = tmp4(1114).intl;
           obj20.headerText = intl.string(tmp4(1114).t.pkq6Vq);
-          if (contentClassificationVisibility === tmp4(13263).ContentClassificationVisibility.BLOCK_UNDERAGE) {
+          if (contentClassificationVisibility === tmp4(13308).ContentClassificationVisibility.BLOCK_UNDERAGE) {
             const intl3 = tmp4(1114).intl;
             let stringResult4 = intl3.string(tmp4(1114).t.GhU4yl);
           } else {

@@ -1,7 +1,7 @@
-// === Module 12710: useConjureProjectPeople ===
+// === Module 12755: useConjureProjectPeople ===
 
-// Module 12710 (useConjureProjectPeople)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12201 */;
+// Module 12755 (useConjureProjectPeople)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12244 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import ConjureChatStore from "ConjureChatStore" /* 7877 */;

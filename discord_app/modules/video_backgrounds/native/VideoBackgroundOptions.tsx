@@ -1,6 +1,6 @@
-// === Module 14725: VideoBackgroundOptions ===
+// === Module 14770: VideoBackgroundOptions ===
 
-// Module 14725 (VideoBackgroundOptions)
+// Module 14770 (VideoBackgroundOptions)
 import nativeDefault from "native" /* 575 */;
 import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5696 */;
 import FastImageDefault from "FastImage" /* 6023 */;

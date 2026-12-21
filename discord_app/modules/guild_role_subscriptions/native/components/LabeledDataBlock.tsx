@@ -1,6 +1,6 @@
-// === Module 17708: LabeledDataBlock ===
+// === Module 17713: LabeledDataBlock ===
 
-// Module 17708 (LabeledDataBlock)
+// Module 17713 (LabeledDataBlock)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import Pressables from "Pressables" /* 6933 */;

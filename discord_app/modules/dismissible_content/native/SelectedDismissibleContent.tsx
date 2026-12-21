@@ -1,6 +1,6 @@
-// === Module 11744: SelectedDismissibleContent ===
+// === Module 11787: SelectedDismissibleContent ===
 
-// Module 11744 (SelectedDismissibleContent)
+// Module 11787 (SelectedDismissibleContent)
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

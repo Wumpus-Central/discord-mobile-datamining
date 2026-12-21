@@ -1,6 +1,6 @@
-// === Module 12272: AbstractSearchFetchManager ===
+// === Module 12315: AbstractSearchFetchManager ===
 
-// Module 12272 (AbstractSearchFetchManager)
+// Module 12315 (AbstractSearchFetchManager)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchFetchManager.tsx");

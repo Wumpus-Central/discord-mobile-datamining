@@ -1,13 +1,13 @@
-// === Module 20583: DmSettingsUpsellActionSheet ===
+// === Module 20589: DmSettingsUpsellActionSheet ===
 
-// Module 20583 (DmSettingsUpsellActionSheet)
+// Module 20589 (DmSettingsUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15697 */;
-import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20580 */;
-import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20584 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15702 */;
+import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20586 */;
+import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20590 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 
@@ -41,7 +41,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
   if (null != stateFromStores) {
     let obj2 = { startExpanded: true, children: null };
     let obj3 = { style: tmp.container, children: null };
-    const obj4 = { source: stateFromStores(12014), style: tmp.headerImage };
+    const obj4 = { source: stateFromStores(12057), style: tmp.headerImage };
     const items2 = [closure_6(stateFromStores(6023), obj4), , , , , , ];
     const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
     let intl = tmp2(1114).intl;

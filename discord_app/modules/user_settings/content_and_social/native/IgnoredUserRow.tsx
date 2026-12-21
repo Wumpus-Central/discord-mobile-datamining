@@ -1,6 +1,6 @@
-// === Module 17188: IgnoredUserRow ===
+// === Module 17193: IgnoredUserRow ===
 
-// Module 17188 (IgnoredUserRow)
+// Module 17193 (IgnoredUserRow)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -37,7 +37,7 @@ function IgnoredUserRow(userRecord) {
   };
   items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];
   obj3.accessibilityActions = items;
-  obj.label = jsx(userRecord(17185).RestrictedUserRowLabel, {
+  obj.label = jsx(userRecord(17190).RestrictedUserRowLabel, {
     userRecord,
     accessibilityActions: null,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {

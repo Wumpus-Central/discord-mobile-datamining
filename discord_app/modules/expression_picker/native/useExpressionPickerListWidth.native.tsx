@@ -1,6 +1,6 @@
-// === Module 11395: useExpressionPickerListWidth ===
+// === Module 11438: useExpressionPickerListWidth ===
 
-// Module 11395 (useExpressionPickerListWidth)
+// Module 11438 (useExpressionPickerListWidth)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;

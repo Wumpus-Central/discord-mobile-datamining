@@ -1,6 +1,6 @@
-// === Module 20833: filterIntegrationApps ===
+// === Module 20839: filterIntegrationApps ===
 
-// Module 20833 (filterIntegrationApps)
+// Module 20839 (filterIntegrationApps)
 import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
 import size from "module_2" /* 2 */;
 

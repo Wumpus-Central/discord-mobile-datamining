@@ -5,8 +5,8 @@ import telemetry_ring_TelemetryRingLifecycleDefault from "telemetry_ring/Telemet
 import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2130 */;
 import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2131 */;
 import TelemetryRingNative from "TelemetryRingNative" /* 2134 */;
-import SentryTelemetryDefault from "SentryTelemetry" /* 16419 */;
-import NormalTelemetryDefault from "NormalTelemetry" /* 16420 */;
+import SentryTelemetryDefault from "SentryTelemetry" /* 16424 */;
+import NormalTelemetryDefault from "NormalTelemetry" /* 16425 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/index.tsx");

@@ -1,6 +1,6 @@
-// === Module 14486: PremiumTierCard ===
+// === Module 14531: PremiumTierCard ===
 
-// Module 14486 (PremiumTierCard)
+// Module 14531 (PremiumTierCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
@@ -10,8 +10,8 @@ import Card from "Card" /* 6926 */;
 import _modDef8706 from "module_8706" /* 8706 */;
 import PremiumImages from "PremiumImages" /* 10236 */;
 import PremiumImage from "PremiumImage" /* 10237 */;
-import _modDef14487 from "module_14487" /* 14487 */;
-import _modDef14488 from "module_14488" /* 14488 */;
+import _modDef14532 from "module_14532" /* 14532 */;
+import _modDef14533 from "module_14533" /* 14533 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,9 +44,9 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14487;
+    let tmp5Result = _modDef14532;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14488;
+    tmp5Result = _modDef14533;
   } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result = _modDef8706;
   }

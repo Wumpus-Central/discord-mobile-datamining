@@ -1,6 +1,6 @@
-// === Module 16144: isOnMetaQuest ===
+// === Module 16149: isOnMetaQuest ===
 
-// Module 16144 (isOnMetaQuest)
+// Module 16149 (isOnMetaQuest)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8010 */;
 import size from "module_2" /* 2 */;
 

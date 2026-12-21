@@ -1,6 +1,6 @@
-// === Module 18132: IntlTestingSettingsPage ===
+// === Module 18137: IntlTestingSettingsPage ===
 
-// Module 18132 (IntlTestingSettingsPage)
+// Module 18137 (IntlTestingSettingsPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import _mod1154 from "module_1154" /* 1154 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import TableRow from "TableRow" /* 6924 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
-import _modDef18133 from "module_18133" /* 18133 */;
-import _modDef18165 from "module_18165" /* 18165 */;
+import _modDef18138 from "module_18138" /* 18138 */;
+import _modDef18170 from "module_18170" /* 18170 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -146,19 +146,19 @@ export default function IntlTestingSettingsPage() {
   items = [closure_10(LocaleInfo, {}), closure_10(TestLocaleSelector, {}), , , , , , ];
   const obj3 = { variant: "body-md/normal", children: null };
   const intl = require("util").intl;
-  obj3.children = intl.format(_modDef18133.HMvEC5, {});
+  obj3.children = intl.format(_modDef18138.HMvEC5, {});
   items[2] = closure_10(require("Text/Text").Text, obj3);
   const obj4 = { variant: "body-md/normal", children: null };
   const intl2 = require("util").intl;
-  obj4.children = intl2.format(_modDef18165.swfLzV, {});
+  obj4.children = intl2.format(_modDef18170.swfLzV, {});
   items[3] = closure_10(require("Text/Text").Text, obj4);
   const obj5 = { variant: "body-md/normal", children: null };
   const intl3 = require("util").intl;
-  obj5.children = intl3.format(_modDef18133.rmps8y, {});
+  obj5.children = intl3.format(_modDef18138.rmps8y, {});
   items[4] = closure_10(require("Text/Text").Text, obj5);
   const obj6 = { variant: "body-md/normal", children: null };
   const intl4 = require("util").intl;
-  obj6.children = intl4.format(_modDef18133.uczI4g, {
+  obj6.children = intl4.format(_modDef18138.uczI4g, {
     linkTarget() {
 
     }
@@ -166,11 +166,11 @@ export default function IntlTestingSettingsPage() {
   items[5] = closure_10(require("Text/Text").Text, obj6);
   const obj8 = { variant: "body-md/normal", children: null };
   const intl5 = require("util").intl;
-  obj8.children = intl5.format(_modDef18133.rdfRyh, {});
+  obj8.children = intl5.format(_modDef18138.rdfRyh, {});
   items[6] = closure_10(require("Text/Text").Text, obj8);
   const obj9 = { variant: "body-md/normal", children: null };
   const intl6 = require("util").intl;
-  obj9.children = intl6.format(_modDef18133.XOdbAy, {
+  obj9.children = intl6.format(_modDef18138.XOdbAy, {
     username: "some user",
     usernameHook(children) {
       const obj = { style: { backgroundColor: "green", borderRadius: 4, paddingHorizontal: 6, paddingVertical: 0 }, children: closure_1_10(closure_0(5827).Text, { variant: "body-sm/normal", color: "text-overlay-light", children }) };

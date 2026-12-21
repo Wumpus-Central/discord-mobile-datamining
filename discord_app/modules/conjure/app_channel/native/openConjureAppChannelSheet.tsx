@@ -1,6 +1,6 @@
-// === Module 14984: openConjureAppChannelSheet ===
+// === Module 15029: openConjureAppChannelSheet ===
 
-// Module 14984 (openConjureAppChannelSheet)
+// Module 15029 (openConjureAppChannelSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import size from "module_2" /* 2 */;
@@ -10,7 +10,7 @@ const ConjureAppChannelMembersSheet = "ConjureAppChannelMembersSheet";
 const result = size.fileFinishedImporting("modules/conjure/app_channel/native/openConjureAppChannelSheet.tsx");
 
 export default function openConjureAppChannelSheet(channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14986, dependencyMap.paths), ConjureAppChannelSheet, { channelId });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15031, dependencyMap.paths), ConjureAppChannelSheet, { channelId });
 };
 export function closeConjureAppChannelSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(ConjureAppChannelSheet);
@@ -19,5 +19,5 @@ export function closeConjureAppChannelMembersSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(ConjureAppChannelMembersSheet);
 }
 export function openConjureAppChannelMembersSheet(id) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14985, dependencyMap.paths), ConjureAppChannelMembersSheet, { channelId: id });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15030, dependencyMap.paths), ConjureAppChannelMembersSheet, { channelId: id });
 }

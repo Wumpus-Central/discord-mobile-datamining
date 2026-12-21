@@ -1,10 +1,10 @@
-// === Module 19786: NavTTISurfaceProvider ===
+// === Module 19792: NavTTISurfaceProvider ===
 
-// Module 19786 (NavTTISurfaceProvider)
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12531 */;
-import useComponentRenderSpan from "useComponentRenderSpan" /* 19306 */;
-import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 19308 */;
-import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 19309 */;
+// Module 19792 (NavTTISurfaceProvider)
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12574 */;
+import useComponentRenderSpan from "useComponentRenderSpan" /* 19311 */;
+import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 19313 */;
+import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 19314 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5830 */;

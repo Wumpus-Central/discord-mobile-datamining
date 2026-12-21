@@ -1,6 +1,6 @@
-// === Module 14872: ConjureProjectsSheet ===
+// === Module 14917: ConjureProjectsSheet ===
 
-// Module 14872 (ConjureProjectsSheet)
+// Module 14917 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -15,11 +15,11 @@ import ActionSheet from "ActionSheet" /* 7776 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import IconButton from "IconButton" /* 8173 */;
 import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9805 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11107 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 11141 */;
-import _modDef11178 from "module_11178" /* 11178 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14873 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14876 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11150 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 11184 */;
+import _modDef11221 from "module_11221" /* 11221 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14918 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14921 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -54,7 +54,7 @@ export default function ConjureProjectsSheet() {
   obj.title = intl.string(_modDef4434.uk6jhJ);
   let tmp10Result;
   if ("you_screen" === placement) {
-    const obj2 = { icon: _modDef11178, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj2 = { icon: _modDef11221, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
     const intl2 = util.intl;
     obj2.accessibilityLabel = intl2.string(_modDef4434.qCBh6V);
     obj2.onPress = confirmPin;

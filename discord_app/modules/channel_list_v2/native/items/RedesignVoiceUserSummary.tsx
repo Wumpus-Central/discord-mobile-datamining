@@ -1,6 +1,6 @@
-// === Module 18740: RedesignVoiceUserSummary ===
+// === Module 18745: RedesignVoiceUserSummary ===
 
-// Module 18740 (RedesignVoiceUserSummary)
+// Module 18745 (RedesignVoiceUserSummary)
 import ChannelUtils from "ChannelUtils" /* 5915 */;
 import noop from "module_19" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;

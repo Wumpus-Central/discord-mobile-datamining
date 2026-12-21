@@ -1,6 +1,6 @@
-// === Module 15217: Separator ===
+// === Module 15262: Separator ===
 
-// Module 15217 (Separator)
+// Module 15262 (Separator)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5438 */;

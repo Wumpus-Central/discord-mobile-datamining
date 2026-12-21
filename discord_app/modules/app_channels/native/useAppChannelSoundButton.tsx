@@ -1,8 +1,8 @@
-// === Module 14948: useAppChannelSoundButton ===
+// === Module 14993: useAppChannelSoundButton ===
 
-// Module 14948 (useAppChannelSoundButton)
+// Module 14993 (useAppChannelSoundButton)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
-import useFrameBySurfaceDefault from "useFrameBySurface" /* 14949 */;
+import useFrameBySurfaceDefault from "useFrameBySurface" /* 14994 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5480 */;
 
@@ -34,11 +34,11 @@ export default function useAppChannelSoundButton(application_id, arg1) {
     tmp9 = null;
     if (tmp7Result.showsFrameSoundToggle(tmp3Result)) {
       const obj2 = { iconSize: "md" };
-      const merged = Object.assign(tmp7(14109).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores));
+      const merged = Object.assign(tmp7(14154).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores));
       tmp9 = obj2;
-      const tmp7Result2 = tmp7(14109);
+      const tmp7Result2 = tmp7(14154);
     }
-    tmp7Result = tmp7(14950);
+    tmp7Result = tmp7(14995);
   }
   return tmp9;
 };

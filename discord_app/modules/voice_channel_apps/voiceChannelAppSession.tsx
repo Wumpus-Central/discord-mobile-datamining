@@ -1,6 +1,6 @@
-// === Module 11081: voiceChannelAppSession ===
+// === Module 11124: voiceChannelAppSession ===
 
-// Module 11081 (voiceChannelAppSession)
+// Module 11124 (voiceChannelAppSession)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import size from "module_2" /* 2 */;
 

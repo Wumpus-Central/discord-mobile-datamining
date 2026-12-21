@@ -1,6 +1,6 @@
-// === Module 11501: StickerSendability ===
+// === Module 11544: StickerSendability ===
 
-// Module 11501 (StickerSendability)
+// Module 11544 (StickerSendability)
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
 import StickersUtils from "StickersUtils" /* 6622 */;

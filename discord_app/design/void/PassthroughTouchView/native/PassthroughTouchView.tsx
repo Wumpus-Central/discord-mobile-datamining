@@ -1,7 +1,7 @@
-// === Module 15796: PassthroughTouchView ===
+// === Module 15801: PassthroughTouchView ===
 
-// Module 15796 (PassthroughTouchView)
-import PassthroughTouchNativeComponentDefault from "PassthroughTouchNativeComponent" /* 15797 */;
+// Module 15801 (PassthroughTouchView)
+import PassthroughTouchNativeComponentDefault from "PassthroughTouchNativeComponent" /* 15802 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

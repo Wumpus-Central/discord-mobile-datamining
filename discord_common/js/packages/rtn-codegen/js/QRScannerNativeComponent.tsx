@@ -1,6 +1,6 @@
-// === Module 15563: QRScannerNativeComponent ===
+// === Module 15568: QRScannerNativeComponent ===
 
-// Module 15563 (QRScannerNativeComponent)
+// Module 15568 (QRScannerNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;

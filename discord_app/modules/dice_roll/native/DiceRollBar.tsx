@@ -1,6 +1,6 @@
-// === Module 13633: DiceRollBar ===
+// === Module 13678: DiceRollBar ===
 
-// Module 13633 (DiceRollBar)
+// Module 13678 (DiceRollBar)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
@@ -12,7 +12,7 @@ const _modDef1661 = _mod1661;
 
 require = fn;
 const View = fn(17).View;
-const useDiceRollState = fn(13283).useDiceRollState;
+const useDiceRollState = fn(13328).useDiceRollState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5299);
@@ -135,7 +135,7 @@ export default function DiceRollBar(channelId) {
   if (null == tmp2) {
     return null;
   } else {
-    const barText = tmp3(13634).getBarText(flag, tmp2.results);
+    const barText = tmp3(13679).getBarText(flag, tmp2.results);
     const obj5 = { style: null, children: null };
     const items7 = [animatedStyle, tmp.animatedContainer];
     obj5.style = items7;

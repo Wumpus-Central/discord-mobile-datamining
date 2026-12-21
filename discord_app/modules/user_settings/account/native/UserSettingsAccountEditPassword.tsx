@@ -1,6 +1,6 @@
-// === Module 17126: UserSettingsAccountEditPassword ===
+// === Module 17131: UserSettingsAccountEditPassword ===
 
-// Module 17126 (UserSettingsAccountEditPassword)
+// Module 17131 (UserSettingsAccountEditPassword)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreat
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7428 */;
 import showInvalidUsernameToastNative from "showInvalidUsernameToastNative" /* 7429 */;
 import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7434 */;
-import _modDef17127 from "module_17127" /* 17127 */;
+import _modDef17132 from "module_17132" /* 17132 */;
 import noop from "module_19" /* 19 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5144 */;
 import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8342 */;
@@ -149,7 +149,7 @@ prototype["render"] = function render() {
   let tmp4Result = showForcedPasswordUpdate;
   if (showForcedPasswordUpdate) {
     const obj3 = { style: tmp.header, children: null };
-    const obj4 = { source: _modDef17127, style: tmp.image };
+    const obj4 = { source: _modDef17132, style: tmp.image };
     const items1 = [closure_1_11(FastImageDefault, obj4), , ];
     const obj5 = { style: tmp.requiredActionsTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = util.intl;

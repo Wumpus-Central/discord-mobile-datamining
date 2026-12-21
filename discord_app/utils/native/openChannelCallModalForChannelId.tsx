@@ -1,6 +1,6 @@
-// === Module 11079: openChannelCallModalForChannelId ===
+// === Module 11122: openChannelCallModalForChannelId ===
 
-// Module 11079 (openChannelCallModalForChannelId)
+// Module 11122 (openChannelCallModalForChannelId)
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8077 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

@@ -1,6 +1,6 @@
-// === Module 12765: CharacterLimit ===
+// === Module 12810: CharacterLimit ===
 
-// Module 12765 (CharacterLimit)
+// Module 12810 (CharacterLimit)
 import rawDefault from "raw" /* 10556 */;
 import size from "module_2" /* 2 */;
 

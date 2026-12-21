@@ -1,10 +1,10 @@
-// === Module 13246: TraitOptionDetails ===
+// === Module 13291: TraitOptionDetails ===
 
-// Module 13246 (TraitOptionDetails)
+// Module 13291 (TraitOptionDetails)
 import nativeDefault from "native" /* 575 */;
 import _modDef3650 from "module_3650" /* 3650 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import RarityBadgeDefault from "RarityBadge" /* 13247 */;
+import RarityBadgeDefault from "RarityBadge" /* 13292 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

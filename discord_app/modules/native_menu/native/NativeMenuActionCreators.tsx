@@ -1,6 +1,6 @@
-// === Module 11773: NativeMenuActionCreators ===
+// === Module 11816: NativeMenuActionCreators ===
 
-// Module 11773 (NativeMenuActionCreators)
+// Module 11816 (NativeMenuActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5739 */;

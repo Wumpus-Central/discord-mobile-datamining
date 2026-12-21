@@ -1,6 +1,6 @@
-// === Module 18854: SectionFooterHelpers ===
+// === Module 18859: SectionFooterHelpers ===
 
-// Module 18854 (SectionFooterHelpers)
+// Module 18859 (SectionFooterHelpers)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
 import ChannelListState from "ChannelListState" /* 9874 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7686 */;

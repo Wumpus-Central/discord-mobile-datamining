@@ -1,6 +1,6 @@
-// === Module 15088: OrbBadgePreview ===
+// === Module 15133: OrbBadgePreview ===
 
-// Module 15088 (OrbBadgePreview)
+// Module 15133 (OrbBadgePreview)
 import util from "util" /* 1114 */;
 import useCurrentUser from "useCurrentUser" /* 8807 */;
 import UserProfilePreviewDefault from "UserProfilePreview" /* 8955 */;

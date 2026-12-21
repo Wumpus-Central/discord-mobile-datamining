@@ -1,6 +1,6 @@
-// === Module 12204: MessagesRenderer ===
+// === Module 12247: MessagesRenderer ===
 
-// Module 12204 (MessagesRenderer)
+// Module 12247 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
@@ -14,18 +14,18 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import QuestTypes from "QuestTypes" /* 6176 */;
 import Client from "Client" /* 6626 */;
 import QuestActionCreators from "QuestActionCreators" /* 9815 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11803 */;
-import computeScrollData from "computeScrollData" /* 11845 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11846 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11848 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11850 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12188 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12205 */;
-import MessagesHandlers from "MessagesHandlers" /* 12218 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12277 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12531 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13279 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 13280 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11846 */;
+import computeScrollData from "computeScrollData" /* 11888 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11889 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11891 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11893 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12231 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12248 */;
+import MessagesHandlers from "MessagesHandlers" /* 12261 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12320 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12574 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13324 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 13325 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

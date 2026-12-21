@@ -1,6 +1,6 @@
-// === Module 14344: usePremiumMarketingSectionImpression ===
+// === Module 14389: usePremiumMarketingSectionImpression ===
 
-// Module 14344 (usePremiumMarketingSectionImpression)
+// Module 14389 (usePremiumMarketingSectionImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useTrackImpression from "useTrackImpression" /* 5834 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;

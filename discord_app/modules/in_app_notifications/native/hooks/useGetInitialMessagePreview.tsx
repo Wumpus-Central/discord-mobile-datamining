@@ -1,6 +1,6 @@
-// === Module 11263: useGetInitialMessagePreview ===
+// === Module 11306: useGetInitialMessagePreview ===
 
-// Module 11263 (useGetInitialMessagePreview)
+// Module 11306 (useGetInitialMessagePreview)
 import isForwardMessageDefault from "isForwardMessage" /* 6695 */;
 import noop from "module_19" /* 19 */;
 import MessageRecord from "MessageRecord" /* 5242 */;

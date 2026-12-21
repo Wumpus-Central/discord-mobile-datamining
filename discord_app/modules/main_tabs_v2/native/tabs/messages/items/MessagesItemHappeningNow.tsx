@@ -1,16 +1,16 @@
-// === Module 18671: MessagesItemHappeningNow ===
+// === Module 18676: MessagesItemHappeningNow ===
 
-// Module 18671 (MessagesItemHappeningNow)
+// Module 18676 (MessagesItemHappeningNow)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5818 */;
 import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8916 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13488 */;
-import HappeningNowDefault from "HappeningNow" /* 18672 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13533 */;
+import HappeningNowDefault from "HappeningNow" /* 18677 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const HappeningNowConstants = fn(17790);
+const HappeningNowConstants = fn(17795);
 ({ HAPPENING_NOW_CARD_HEIGHT: closure_4, HappeningNowItem } = HappeningNowConstants);
 const jsx = fn(21).jsx;
 const items = [, , , , , , ];

@@ -1,15 +1,15 @@
-// === Module 17013: UserProfileDisplayNameStylesEditButton ===
+// === Module 17018: UserProfileDisplayNameStylesEditButton ===
 
-// Module 17013 (UserProfileDisplayNameStylesEditButton)
+// Module 17018 (UserProfileDisplayNameStylesEditButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef3426 from "module_3426" /* 3426 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10550 */;
-import _modDef15128 from "module_15128" /* 15128 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16928 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 17017 */;
+import _modDef15173 from "module_15173" /* 15173 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16933 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 17022 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -88,8 +88,8 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   }, items1);
   const tmp16 = nativeStackNavigation(() => {
     if (null == closure_6) {
-      const obj = { source: _modDef15128, style: closure_3.noneIcon };
-      let tmp8 = jsx(native.Icon, { source: _modDef15128, style: closure_3.noneIcon });
+      const obj = { source: _modDef15173, style: closure_3.noneIcon };
+      let tmp8 = jsx(native.Icon, { source: _modDef15173, style: closure_3.noneIcon });
     } else {
       const obj2 = { style: closure_3.ggContainer, children: null };
       const obj3 = { userId: user.id, guildId, userName: null, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, variant: "heading-xl/semibold" };

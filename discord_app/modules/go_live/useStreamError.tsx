@@ -1,7 +1,7 @@
-// === Module 14525: useStreamError ===
+// === Module 14570: useStreamError ===
 
-// Module 14525 (useStreamError)
-import AVErrorStore from "AVErrorStore" /* 14508 */;
+// Module 14570 (useStreamError)
+import AVErrorStore from "AVErrorStore" /* 14553 */;
 
 const require = fn;
 let closure_3 = { [fn(5713).AVError.STREAM_SOUNDSHARE_FAILED]: 0, [fn(5713).AVError.STREAM_SEND_HIGH_PACKET_LOSS]: 1, [fn(5713).AVError.STREAM_VIEW_HIGH_PACKET_LOSS]: 1, [fn(5713).AVError.STREAM_SEND_LOW_FPS]: 2, [fn(5713).AVError.STREAM_VIEW_LOW_FPS]: 2, [fn(5713).AVError.STREAM_BAD_NETWORK_QUALITY]: 3 };

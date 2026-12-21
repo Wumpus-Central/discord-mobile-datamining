@@ -1,13 +1,13 @@
-// === Module 19436: conjurePublishChanges ===
+// === Module 19442: conjurePublishChanges ===
 
-// Module 19436 (conjurePublishChanges)
+// Module 19442 (conjurePublishChanges)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import conjureAppInServer from "conjureAppInServer" /* 7924 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19418 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19419 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19424 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19425 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -18,7 +18,7 @@ import PermissionStore from "PermissionStore" /* 5231 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19417 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19423 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
@@ -885,7 +885,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     let obj = readConjurePublishChangesInput(closure_0);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: true };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "backgroundColor", removedBotPermissions: null };
     }
     return obj;
   }, items1);

@@ -1,6 +1,6 @@
-// === Module 19141: useSoundOrganizer ===
+// === Module 19146: useSoundOrganizer ===
 
-// Module 19141 (useSoundOrganizer)
+// Module 19146 (useSoundOrganizer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

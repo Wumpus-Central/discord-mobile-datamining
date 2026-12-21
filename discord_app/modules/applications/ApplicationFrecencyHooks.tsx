@@ -1,6 +1,6 @@
-// === Module 13413: ApplicationFrecencyHooks ===
+// === Module 13458: ApplicationFrecencyHooks ===
 
-// Module 13413 (ApplicationFrecencyHooks)
+// Module 13458 (ApplicationFrecencyHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import noop from "module_19" /* 19 */;
 import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10049 */;

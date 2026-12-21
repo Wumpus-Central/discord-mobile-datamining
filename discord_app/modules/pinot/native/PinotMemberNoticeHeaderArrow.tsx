@@ -1,8 +1,8 @@
-// === Module 12088: PinotMemberNoticeHeaderArrow ===
+// === Module 12131: PinotMemberNoticeHeaderArrow ===
 
-// Module 12088 (PinotMemberNoticeHeaderArrow)
+// Module 12131 (PinotMemberNoticeHeaderArrow)
 import nativeDefault from "native" /* 575 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 12087 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 12130 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let closure_10 = 10 + fn(12087).PINOT_MEMBER_NOTICE_BORDER_WIDTH / 2;
+let closure_10 = 10 + fn(12130).PINOT_MEMBER_NOTICE_BORDER_WIDTH / 2;
 const createStyles = fn(5299);
 let closure_11 = createStyles.createStyles((height) => {
   const obj = { anchor: { position: "absolute", top: 0, right: 0, bottom: 0, left: 0, zIndex: 1, overflow: "visible" }, dividerUnderlay: null, outline: null };

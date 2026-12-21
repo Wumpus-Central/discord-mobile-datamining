@@ -1,9 +1,9 @@
-// === Module 18227: DevToolsGuildTagBadgesScreen ===
+// === Module 18232: DevToolsGuildTagBadgesScreen ===
 
-// Module 18227 (DevToolsGuildTagBadgesScreen)
+// Module 18232 (DevToolsGuildTagBadgesScreen)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import badges_GuildBadge from "badges/GuildBadge" /* 15709 */;
+import badges_GuildBadge from "badges/GuildBadge" /* 15714 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

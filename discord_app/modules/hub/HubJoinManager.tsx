@@ -1,6 +1,6 @@
-// === Module 14064: HubJoinManager ===
+// === Module 14109: HubJoinManager ===
 
-// Module 14064 (HubJoinManager)
+// Module 14109 (HubJoinManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import transitionToGuild from "transitionToGuild" /* 9088 */;
 import GuildStore from "GuildStore" /* 5163 */;

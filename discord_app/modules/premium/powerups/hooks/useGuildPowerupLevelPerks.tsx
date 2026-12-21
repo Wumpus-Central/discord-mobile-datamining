@@ -1,6 +1,6 @@
-// === Module 13798: useGuildPowerupLevelPerks ===
+// === Module 13843: useGuildPowerupLevelPerks ===
 
-// Module 13798 (useGuildPowerupLevelPerks)
+// Module 13843 (useGuildPowerupLevelPerks)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _modDef2902 from "module_2902" /* 2902 */;

@@ -1,14 +1,14 @@
-// === Module 18714: MessagesFastestList ===
+// === Module 18719: MessagesFastestList ===
 
-// Module 18714 (MessagesFastestList)
+// Module 18719 (MessagesFastestList)
 import nativeDefault from "native" /* 575 */;
 import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7500 */;
 import FastestListItemTypeDefault from "FastestListItemType" /* 7502 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18642 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18652 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18653 */;
-import useMessagesData from "useMessagesData" /* 18656 */;
-import MessagesItemSeparator from "MessagesItemSeparator" /* 18709 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18647 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18657 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18658 */;
+import useMessagesData from "useMessagesData" /* 18661 */;
+import MessagesItemSeparator from "MessagesItemSeparator" /* 18714 */;
 import noop from "module_19" /* 19 */;
 
 const MessagesItemSeparatorDefault = MessagesItemSeparator;

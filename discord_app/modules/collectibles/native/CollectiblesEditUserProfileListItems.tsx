@@ -1,6 +1,6 @@
-// === Module 15127: CollectiblesEditUserProfileListItems ===
+// === Module 15172: CollectiblesEditUserProfileListItems ===
 
-// Module 15127 (CollectiblesEditUserProfileListItems)
+// Module 15172 (CollectiblesEditUserProfileListItems)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,7 +15,7 @@ import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
 import useCollectiblesDataDefault from "useCollectiblesData" /* 8802 */;
 import CollectiblesBadges from "CollectiblesBadges" /* 8836 */;
-import _modDef15128 from "module_15128" /* 15128 */;
+import _modDef15173 from "module_15173" /* 15173 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -79,7 +79,7 @@ export function EditCollectiblesListItemNone(asDefault) {
   const tmp = closure_9();
   const obj = { style: tmp.optionCell };
   const merged = Object.assign(asDefault);
-  items = [metroImportDefault(native.Icon, { source: _modDef15128, size: native.IconSizes.LARGE }), ];
+  items = [metroImportDefault(native.Icon, { source: _modDef15173, size: native.IconSizes.LARGE }), ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.optionCellText, children: null };
   const intl = util.intl;
   const string = intl.string;
@@ -111,7 +111,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     }, items)
   };
   const merged1 = Object.assign(merged);
-  const items1 = [closure_7(analyticsSource(1189).Icon, { source: analyticsLocations(15129), size: analyticsSource(1189).IconSizes.LARGE }), , ];
+  const items1 = [closure_7(analyticsSource(1189).Icon, { source: analyticsLocations(15174), size: analyticsSource(1189).IconSizes.LARGE }), , ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: null };
   const intl = analyticsSource(1114).intl;
   obj3.children = intl.string(analyticsSource(1114).t.pWG4ze);

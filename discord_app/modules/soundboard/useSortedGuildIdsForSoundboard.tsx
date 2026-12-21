@@ -1,6 +1,6 @@
-// === Module 19142: useSortedGuildIdsForSoundboard ===
+// === Module 19147: useSortedGuildIdsForSoundboard ===
 
-// Module 19142 (useSortedGuildIdsForSoundboard)
+// Module 19147 (useSortedGuildIdsForSoundboard)
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;

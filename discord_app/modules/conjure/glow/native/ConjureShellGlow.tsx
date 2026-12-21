@@ -1,11 +1,11 @@
-// === Module 19510: ConjureShellGlow ===
+// === Module 19516: ConjureShellGlow ===
 
-// Module 19510 (ConjureShellGlow)
+// Module 19516 (ConjureShellGlow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import ConjureDitherDefault from "ConjureDither" /* 19511 */;
+import ConjureDitherDefault from "ConjureDither" /* 19517 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;

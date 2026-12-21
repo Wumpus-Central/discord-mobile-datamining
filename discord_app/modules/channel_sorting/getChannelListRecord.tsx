@@ -1,6 +1,6 @@
-// === Module 14136: getChannelListRecord ===
+// === Module 14181: getChannelListRecord ===
 
-// Module 14136 (getChannelListRecord)
+// Module 14181 (getChannelListRecord)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5230 */;

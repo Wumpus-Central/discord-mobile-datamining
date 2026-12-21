@@ -1,6 +1,6 @@
-// === Module 21305: ParentalConsentConnectionHeader ===
+// === Module 21311: ParentalConsentConnectionHeader ===
 
-// Module 21305 (ParentalConsentConnectionHeader)
+// Module 21311 (ParentalConsentConnectionHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

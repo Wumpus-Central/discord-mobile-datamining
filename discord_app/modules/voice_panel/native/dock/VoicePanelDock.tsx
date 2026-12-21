@@ -1,6 +1,6 @@
-// === Module 19085: VoicePanelDock ===
+// === Module 19090: VoicePanelDock ===
 
-// Module 19085 (VoicePanelDock)
+// Module 19090 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
@@ -11,12 +11,12 @@ import timing_timing from "timing/timing" /* 5853 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import ContextMenu from "ContextMenu" /* 10131 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
-import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 19084 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19086 */;
-import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 19107 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12001 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12033 */;
+import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 19089 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19091 */;
+import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 19112 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 
@@ -66,7 +66,7 @@ function DockPressTargetGuard(arg0) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  channelId(11980);
+  channelId(12023);
   if (null == stateFromStores) {
     return null;
   } else if (tmp5) {
@@ -87,10 +87,10 @@ function DockPressTargetGuard(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelModes = fn(11954).VoicePanelModes;
-const VoicePanelDockConstants = fn(11978);
+const VoicePanelModes = fn(11997).VoicePanelModes;
+const VoicePanelDockConstants = fn(12021);
 ({ DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: closure_8, DOCK_PULL_SNAP_DISTANCE: closure_9, DOCK_PULL_SNAP_GIVE: closure_10, DOCK_TAP_MAX_MOVEMENT: closure_11, getDockInset: closure_12, DOCK_DRAG_HANDLE_TOP, DOCK_DRAG_HANDLE_WIDTH, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
-const GestureConstants = fn(11979);
+const GestureConstants = fn(12022);
 ({ FLING_MIN_DISTANCE: map1, FLING_MIN_VELOCITY: closure_14, PULL_GESTURE_ACTIVATION_DISTANCE: closure_15, PULL_GESTURE_RESISTANCE: closure_16, PULL_GESTURE_SNAP_TIMING: closure_17, PULL_GESTURE_UNSNAP_TIMING: closure_18 } = GestureConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
@@ -729,14 +729,14 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   if (null != dockedSessionId) {
     const obj9 = { children: null };
     const obj10 = { channelId, sessionId: dockedSessionId, onExpand: callback, onContextMenuOpen: callback4 };
-    const items26 = [closure_19(tmp5(19135).CallTransferRemoteControls, obj10), ];
+    const items26 = [closure_19(tmp5(19140).CallTransferRemoteControls, obj10), ];
     const obj11 = { channelId, sessionId: dockedSessionId };
-    items26[1] = closure_19(tmp5(19112).CallTransferButton, obj11);
+    items26[1] = closure_19(tmp5(19117).CallTransferButton, obj11);
     obj9.children = items26;
     let tmp72Result = closure_21(closure_20, obj9);
   } else {
     const obj12 = { measureGlowOffset };
-    tmp72Result = closure_19(tmp2(19160), obj12);
+    tmp72Result = closure_19(tmp2(19165), obj12);
   }
   items25[1] = tmp72Result;
   obj7.children = items25;

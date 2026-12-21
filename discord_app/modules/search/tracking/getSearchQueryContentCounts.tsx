@@ -1,7 +1,7 @@
-// === Module 12254: getSearchQueryContentCounts ===
+// === Module 12297: getSearchQueryContentCounts ===
 
-// Module 12254 (getSearchQueryContentCounts)
-import QueryTokenizer from "QueryTokenizer" /* 12232 */;
+// Module 12297 (getSearchQueryContentCounts)
+import QueryTokenizer from "QueryTokenizer" /* 12275 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/tracking/getSearchQueryContentCounts.tsx");

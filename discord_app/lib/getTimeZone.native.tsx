@@ -1,6 +1,6 @@
-// === Module 20502: getTimeZone ===
+// === Module 20508: getTimeZone ===
 
-// Module 20502 (getTimeZone)
+// Module 20508 (getTimeZone)
 import DeviceUtils from "DeviceUtils" /* 5256 */;
 import size from "module_2" /* 2 */;
 

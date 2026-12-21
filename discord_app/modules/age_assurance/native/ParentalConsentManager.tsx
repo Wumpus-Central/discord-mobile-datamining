@@ -1,6 +1,6 @@
-// === Module 20680: ParentalConsentManager ===
+// === Module 20686: ParentalConsentManager ===
 
-// Module 20680 (ParentalConsentManager)
+// Module 20686 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8294 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
@@ -13,11 +13,11 @@ class ParentalConsentManager extends tmp2 {
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.actions = {
       CONNECTION_OPEN_SUPPLEMENTAL() {
-            const result = applyArgumentsResult(20681).isAppStoreConsentReinstatementEnabledForSession();
-            const obj = applyArgumentsResult(20681);
+            const result = applyArgumentsResult(20687).isAppStoreConsentReinstatementEnabledForSession();
+            const obj = applyArgumentsResult(20687);
             const result1 = applyArgumentsResult(8294).beginAppStoreAgeSignalReport(result);
             const obj2 = applyArgumentsResult(8294);
-            const result2 = applyArgumentsResult(20681).beginAppStoreConsentReinstatement();
+            const result2 = applyArgumentsResult(20687).beginAppStoreConsentReinstatement();
           },
       POST_CONNECTION_OPEN() {
             return applyArgumentsResult(8294).startPendingAppStoreAgeSignalReport();
@@ -26,7 +26,7 @@ class ParentalConsentManager extends tmp2 {
             return applyArgumentsResult.handleAppStateUpdate(arg0);
           },
       LOGOUT() {
-            return applyArgumentsResult(20681).cancelAppStoreConsentReinstatement();
+            return applyArgumentsResult(20687).cancelAppStoreConsentReinstatement();
           }
     };
     return applyArgumentsResult;

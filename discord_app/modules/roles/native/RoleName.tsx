@@ -1,6 +1,6 @@
-// === Module 10979: RoleName ===
+// === Module 11022: RoleName ===
 
-// Module 10979 (RoleName)
+// Module 11022 (RoleName)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

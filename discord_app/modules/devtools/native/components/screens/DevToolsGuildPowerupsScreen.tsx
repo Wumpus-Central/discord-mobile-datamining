@@ -1,6 +1,6 @@
-// === Module 18224: DevToolsGuildPowerupsScreen ===
+// === Module 18229: DevToolsGuildPowerupsScreen ===
 
-// Module 18224 (DevToolsGuildPowerupsScreen)
+// Module 18229 (DevToolsGuildPowerupsScreen)
 import nativeDefault from "native" /* 575 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -8,12 +8,12 @@ import _modDef2177 from "module_2177" /* 2177 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import TableSwitchRow from "TableSwitchRow" /* 7779 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13770 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18126 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13815 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18131 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13837 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13882 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 
@@ -164,7 +164,7 @@ function GuildDCSwitchRow(dc) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const DevToolsGuildPowerupsConstants = fn(18225);
+const DevToolsGuildPowerupsConstants = fn(18230);
 ({ GUILD_DCS: closure_11, SERVER_TAG_GUILD_DCS: closure_12, USER_DCS: map1, getGuildDCString: closure_14, getUserDCString: closure_15 } = DevToolsGuildPowerupsConstants);
 const Endpoints = fn(1071).Endpoints;
 const jsxProd = fn(21);

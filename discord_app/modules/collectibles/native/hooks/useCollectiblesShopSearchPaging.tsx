@@ -1,7 +1,7 @@
-// === Module 18425: useCollectiblesShopSearchPaging ===
+// === Module 18430: useCollectiblesShopSearchPaging ===
 
-// Module 18425 (useCollectiblesShopSearchPaging)
-import appendSearchPageSkus from "appendSearchPageSkus" /* 18426 */;
+// Module 18430 (useCollectiblesShopSearchPaging)
+import appendSearchPageSkus from "appendSearchPageSkus" /* 18431 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

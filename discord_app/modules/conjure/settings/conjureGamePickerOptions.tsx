@@ -1,10 +1,10 @@
-// === Module 11033: conjureGamePickerOptions ===
+// === Module 11076: conjureGamePickerOptions ===
 
-// Module 11033 (conjureGamePickerOptions)
+// Module 11076 (conjureGamePickerOptions)
 import initialize from "initialize" /* 504 */;
 import _mod9763 from "module_9763" /* 9763 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11002 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11034 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11045 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11077 */;
 import noop from "module_19" /* 19 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
 import DetectableGameStore from "DetectableGameStore" /* 2167 */;

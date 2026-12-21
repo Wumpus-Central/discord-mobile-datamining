@@ -1,8 +1,8 @@
-// === Module 11478: GIFPickerUtils ===
+// === Module 11521: GIFPickerUtils ===
 
-// Module 11478 (GIFPickerUtils)
+// Module 11521 (GIFPickerUtils)
 import Constants from "Constants" /* 1071 */;
-import GifProvider from "GifProvider" /* 11477 */;
+import GifProvider from "GifProvider" /* 11520 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;

@@ -1,6 +1,6 @@
-// === Module 12950: useCheckpointGuildsBarEntrypoint ===
+// === Module 12995: useCheckpointGuildsBarEntrypoint ===
 
-// Module 12950 (useCheckpointGuildsBarEntrypoint)
+// Module 12995 (useCheckpointGuildsBarEntrypoint)
 import dismissible_content from "dismissible_content" /* 5135 */;
 import CheckpointExperiments from "CheckpointExperiments" /* 6612 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;

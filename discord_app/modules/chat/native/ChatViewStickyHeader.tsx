@@ -1,17 +1,17 @@
-// === Module 11996: ChatViewStickyHeader ===
+// === Module 12039: ChatViewStickyHeader ===
 
-// Module 11996 (ChatViewStickyHeader)
-import useStrangerDangerWarning from "useStrangerDangerWarning" /* 11998 */;
-import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 12003 */;
-import useLikelyAtoWarning from "useLikelyAtoWarning" /* 12007 */;
-import LikelyAtoWarningBannerDefault from "LikelyAtoWarningBanner" /* 12008 */;
-import StrangerDangerWarningBannerDefault from "StrangerDangerWarningBanner" /* 12026 */;
-import InappropriateConversationWarningBannerDefault from "InappropriateConversationWarningBanner" /* 12035 */;
-import useUnreadSettingNoticeDefault from "useUnreadSettingNotice" /* 12060 */;
-import PinotLazy from "PinotLazy" /* 12063 */;
-import ForumPostActionBarDefault from "ForumPostActionBar" /* 12091 */;
-import UnreadSettingNoticeDefault from "UnreadSettingNotice" /* 12095 */;
-import ChatBannerDefault from "ChatBanner" /* 12098 */;
+// Module 12039 (ChatViewStickyHeader)
+import useStrangerDangerWarning from "useStrangerDangerWarning" /* 12041 */;
+import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 12046 */;
+import useLikelyAtoWarning from "useLikelyAtoWarning" /* 12050 */;
+import LikelyAtoWarningBannerDefault from "LikelyAtoWarningBanner" /* 12051 */;
+import StrangerDangerWarningBannerDefault from "StrangerDangerWarningBanner" /* 12069 */;
+import InappropriateConversationWarningBannerDefault from "InappropriateConversationWarningBanner" /* 12078 */;
+import useUnreadSettingNoticeDefault from "useUnreadSettingNotice" /* 12103 */;
+import PinotLazy from "PinotLazy" /* 12106 */;
+import ForumPostActionBarDefault from "ForumPostActionBar" /* 12134 */;
+import UnreadSettingNoticeDefault from "UnreadSettingNotice" /* 12138 */;
+import ChatBannerDefault from "ChatBanner" /* 12141 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,7 +36,7 @@ function ChatViewStickyHeaderAccountSafetyWarnings(arg0) {
   }
   return tmp5;
 }
-const LOCATION_CONTEXT_MOBILE = fn(11997).LOCATION_CONTEXT_MOBILE;
+const LOCATION_CONTEXT_MOBILE = fn(12040).LOCATION_CONTEXT_MOBILE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);

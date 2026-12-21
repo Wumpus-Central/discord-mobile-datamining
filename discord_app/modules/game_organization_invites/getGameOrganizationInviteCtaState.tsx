@@ -1,6 +1,6 @@
-// === Module 11858: getGameOrganizationInviteCtaState ===
+// === Module 11901: getGameOrganizationInviteCtaState ===
 
-// Module 11858 (getGameOrganizationInviteCtaState)
+// Module 11901 (getGameOrganizationInviteCtaState)
 import util from "util" /* 1114 */;
 import _modDef2706 from "module_2706" /* 2706 */;
 import size from "module_2" /* 2 */;

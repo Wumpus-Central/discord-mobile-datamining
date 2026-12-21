@@ -1,6 +1,6 @@
-// === Module 17380: PremiumGiftingSetting ===
+// === Module 17385: PremiumGiftingSetting ===
 
-// Module 17380 (PremiumGiftingSetting)
+// Module 17385 (PremiumGiftingSetting)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2195 */;
@@ -11,14 +11,14 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12148);
+const SettingBuilders = fn(12191);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["jcSP+g"]);
   },
   parent: null,
-  IconComponent: fn(12918).GiftIcon,
+  IconComponent: fn(12963).GiftIcon,
   usePredicate() {
     return BillingPlatformUtils.isPremiumGiftingSupported();
   },

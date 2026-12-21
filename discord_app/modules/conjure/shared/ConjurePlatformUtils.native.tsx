@@ -6,12 +6,12 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
-import ApplicationUtils from "ApplicationUtils" /* 12720 */;
-import PushNotificationDefault from "PushNotification" /* 13665 */;
-import restartFrames from "restartFrames" /* 14956 */;
-import conjurePreviewCall from "conjurePreviewCall" /* 15413 */;
-import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15415 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15416 */;
+import ApplicationUtils from "ApplicationUtils" /* 12765 */;
+import PushNotificationDefault from "PushNotification" /* 13710 */;
+import restartFrames from "restartFrames" /* 15001 */;
+import conjurePreviewCall from "conjurePreviewCall" /* 15418 */;
+import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15420 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15421 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
@@ -300,7 +300,7 @@ let closure_16 = async function _relayPreviewCapture(arg0) {
               const obj9 = { value: { status: "unavailable" }, done: true };
               return obj9;
             } else if (null == onAccepted) {
-              let obj10 = { uploadToken: "fileFinishedImporting" };
+              let obj10 = { uploadToken: "isArray" };
             } else {
               c7 = 2;
               c8 = 1;
@@ -640,7 +640,7 @@ const ConjureAppInstallSheet = "ConjureAppInstallSheet";
 let c17 = 0;
 let c18 = 0;
 let c21 = 0;
-const conjurePreviewControlLease = fn(15415);
+const conjurePreviewControlLease = fn(15420);
 let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -743,7 +743,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
     const obj4 = require("WebView");
   }
 });
-const conjurePreviewOperationSurfaces = fn(15420);
+const conjurePreviewOperationSurfaces = fn(15425);
 let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;

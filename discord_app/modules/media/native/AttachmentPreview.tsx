@@ -1,6 +1,6 @@
-// === Module 11312: AttachmentPreview ===
+// === Module 11355: AttachmentPreview ===
 
-// Module 11312 (AttachmentPreview)
+// Module 11355 (AttachmentPreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -8,20 +8,20 @@ import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import FileUtils from "FileUtils" /* 6644 */;
 import common_Video from "common/Video" /* 9026 */;
-import _modDef11313 from "module_11313" /* 11313 */;
-import _modDef11314 from "module_11314" /* 11314 */;
-import _modDef11315 from "module_11315" /* 11315 */;
-import _modDef11316 from "module_11316" /* 11316 */;
-import _modDef11317 from "module_11317" /* 11317 */;
-import _modDef11318 from "module_11318" /* 11318 */;
-import _modDef11319 from "module_11319" /* 11319 */;
-import _modDef11320 from "module_11320" /* 11320 */;
-import _modDef11321 from "module_11321" /* 11321 */;
-import _modDef11322 from "module_11322" /* 11322 */;
-import _modDef11323 from "module_11323" /* 11323 */;
-import _modDef11324 from "module_11324" /* 11324 */;
-import _modDef11325 from "module_11325" /* 11325 */;
-import _modDef11326 from "module_11326" /* 11326 */;
+import _modDef11356 from "module_11356" /* 11356 */;
+import _modDef11357 from "module_11357" /* 11357 */;
+import _modDef11358 from "module_11358" /* 11358 */;
+import _modDef11359 from "module_11359" /* 11359 */;
+import _modDef11360 from "module_11360" /* 11360 */;
+import _modDef11361 from "module_11361" /* 11361 */;
+import _modDef11362 from "module_11362" /* 11362 */;
+import _modDef11363 from "module_11363" /* 11363 */;
+import _modDef11364 from "module_11364" /* 11364 */;
+import _modDef11365 from "module_11365" /* 11365 */;
+import _modDef11366 from "module_11366" /* 11366 */;
+import _modDef11367 from "module_11367" /* 11367 */;
+import _modDef11368 from "module_11368" /* 11368 */;
+import _modDef11369 from "module_11369" /* 11369 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ class AttachmentIcon {
       }
       let tmp2 = obj4[obj.classifyFileName(obj, str)];
       if (tmp2 == null) {
-        tmp2 = _modDef11324;
+        tmp2 = _modDef11367;
       }
       return tmp2;
     }, items);
@@ -94,7 +94,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5299);
 let obj = { fileInfoAttachmentPreviewFile: { flexDirection: "row", alignItems: "center", overflow: "hidden", borderRadius: nativeDefault.radii.sm, height: 75, padding: 12, flex: 1, gap: nativeDefault.space.PX_8 }, attachmentFileIcon: { height: 32, width: 24 }, attachmentFileName: { paddingRight: 4, paddingLeft: 4, maxWidth: 136 }, videoIcon: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, alignItems: "center", justifyContent: "center" } };
 const metroImportDefault = createStyles.createStyles(obj);
-let obj4 = { archive: _modDef11313, acrobat: _modDef11314, ae: _modDef11315, ai: _modDef11316, audio: _modDef11317, code: _modDef11318, document: _modDef11319, image: _modDef11320, photoshop: _modDef11321, sketch: _modDef11322, spreadsheet: _modDef11323, unknown: _modDef11324, video: _modDef11325, webcode: _modDef11326 };
+let obj4 = { archive: _modDef11356, acrobat: _modDef11357, ae: _modDef11358, ai: _modDef11359, audio: _modDef11360, code: _modDef11361, document: _modDef11362, image: _modDef11363, photoshop: _modDef11364, sketch: _modDef11365, spreadsheet: _modDef11366, unknown: _modDef11367, video: _modDef11368, webcode: _modDef11369 };
 let closure_12 = noop.memo(function ImageThumbnail(borderRadius) {
   ({ uri, width, height, style, fileName } = borderRadius);
   const size = { uri, width, height };

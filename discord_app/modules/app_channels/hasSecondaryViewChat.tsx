@@ -1,9 +1,9 @@
-// === Module 11214: hasSecondaryViewChat ===
+// === Module 11257: hasSecondaryViewChat ===
 
-// Module 11214 (hasSecondaryViewChat)
+// Module 11257 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11215 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11258 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import size from "module_2" /* 2 */;
 

@@ -1,21 +1,21 @@
-// === Module 13560: VoicePanelChatView ===
+// === Module 13605: VoicePanelChatView ===
 
-// Module 13560 (VoicePanelChatView)
+// Module 13605 (VoicePanelChatView)
 import util from "util" /* 1114 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
 import _modDef10734 from "module_10734" /* 10734 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13558 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13603 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1661 = _mod1661;
 
 require = fn;
 const Platform = fn(17).Platform;
-const CONTROLS_DRAWER_HEADER_SIZE = fn(11952).CONTROLS_DRAWER_HEADER_SIZE;
+const CONTROLS_DRAWER_HEADER_SIZE = fn(11995).CONTROLS_DRAWER_HEADER_SIZE;
 const Constants = fn(1071);
 ({ ComponentActions: closure_4, ME: hasOwnProperty } = Constants);
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 19647: ConjurePlanAutomodOutcomes ===
+// === Module 19653: ConjurePlanAutomodOutcomes ===
 
-// Module 19647 (ConjurePlanAutomodOutcomes)
+// Module 19653 (ConjurePlanAutomodOutcomes)
 import util from "util" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5214 */;

@@ -1,9 +1,9 @@
-// === Module 19454: MediaKeyboardAccessoriesContainer ===
+// === Module 19460: MediaKeyboardAccessoriesContainer ===
 
-// Module 19454 (MediaKeyboardAccessoriesContainer)
+// Module 19460 (MediaKeyboardAccessoriesContainer)
 import _modDef1661 from "module_1661" /* 1661 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11236 */;
+import NativeMenuStore from "NativeMenuStore" /* 11279 */;
 
 const require = globalThis.__r;
 

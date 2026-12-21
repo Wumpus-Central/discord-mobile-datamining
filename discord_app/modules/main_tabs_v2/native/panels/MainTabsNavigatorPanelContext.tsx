@@ -1,6 +1,6 @@
-// === Module 11984: MainTabsNavigatorPanelContext ===
+// === Module 12027: MainTabsNavigatorPanelContext ===
 
-// Module 11984 (MainTabsNavigatorPanelContext)
+// Module 12027 (MainTabsNavigatorPanelContext)
 import noop from "module_19" /* 19 */;
 
 const obj = { gesture: null, disallowGesture: null, edgeSwipeOnly: null, translateX: null, isInMainTabs: false, isNavigatorPanelsBesideChannelList: false };

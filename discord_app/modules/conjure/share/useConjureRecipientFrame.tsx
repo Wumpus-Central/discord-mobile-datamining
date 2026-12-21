@@ -1,6 +1,6 @@
-// === Module 12672: useConjureRecipientFrame ===
+// === Module 12718: useConjureRecipientFrame ===
 
-// Module 12672 (useConjureRecipientFrame)
+// Module 12718 (useConjureRecipientFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import leaveFrame from "leaveFrame" /* 7923 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -240,6 +240,7 @@ export default function useConjureRecipientFrame(channelId) {
   let obj3 = {
     frameId: tmp16,
     demo: tmp17,
+    attempt,
     retry() {
       let num = 0;
       if (null != stateFromStores) {
@@ -250,6 +251,9 @@ export default function useConjureRecipientFrame(channelId) {
       }
       closure_10({ attempt: attempt + 1, startAt: num });
       const obj = { attempt: attempt + 1, startAt: num };
+    },
+    reset() {
+      closure_10({ attempt: attempt + 1, startAt: 0 });
     },
     state: null
   };

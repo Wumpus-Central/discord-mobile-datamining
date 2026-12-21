@@ -1,6 +1,6 @@
-// === Module 11950: GatedContent ===
+// === Module 11993: GatedContent ===
 
-// Module 11950 (GatedContent)
+// Module 11993 (GatedContent)
 import nativeDefault from "native" /* 575 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
 import noop from "module_19" /* 19 */;

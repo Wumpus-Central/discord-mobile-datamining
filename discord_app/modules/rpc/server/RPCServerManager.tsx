@@ -1,6 +1,6 @@
-// === Module 16714: RPCServerManager ===
+// === Module 16719: RPCServerManager ===
 
-// Module 16714 (RPCServerManager)
+// Module 16719 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -9,12 +9,12 @@ import frameDeepLinks from "frameDeepLinks" /* 6086 */;
 import getSocketFrameDefault from "getSocketFrame" /* 7854 */;
 import transformUserDefault from "transformUser" /* 7859 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
-import RPCHelpers from "RPCHelpers" /* 14585 */;
-import transformMessage from "transformMessage" /* 14586 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14587 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16715 */;
-import useThermalState from "useThermalState" /* 16722 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16724 */;
+import RPCHelpers from "RPCHelpers" /* 14630 */;
+import transformMessage from "transformMessage" /* 14631 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14632 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16720 */;
+import useThermalState from "useThermalState" /* 16727 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16729 */;
 import _slicedToArray from "module_32" /* 32 */;
 import QuestStore from "QuestStore" /* 9779 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -33,7 +33,7 @@ const TransportTypes = fn(5985).TransportTypes;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_16, RelationshipTypes: closure_17, AnalyticEvents: closure_18, RPCCommands: closure_19, RPCEvents: closure_20, RPCCloseCodes: closure_21, ChannelTypes: closure_22 } = Constants);
 const FrameLayoutModes = fn(5481).FrameLayoutModes;
-const ActivityLayoutMode = fn(11035).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11078).ActivityLayoutMode;
 const MediaEngineContextTypes = fn(5503).MediaEngineContextTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/server/RPCServerManager.tsx");
@@ -121,7 +121,7 @@ class RPCServerManager {
       if (0 !== obj.rpcServer.subscriptions.length) {
         const rpcServer = obj.rpcServer;
         const result = rpcServer.dispatchToSubscriptions(constants3.VOICE_CHANNEL_SELECT, {}, (socket) => {
-          obj = obj(16721);
+          obj = obj(16726);
           if (obj.isGuildVoiceSocket(socket.socket)) {
             channel = channel.getChannel(channelId);
             let type;
@@ -389,7 +389,7 @@ class RPCServerManager {
           closure_0 = obj.transformBaseRelationship(tmp2, user);
           const rpcServer = tmp3.rpcServer;
           const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-            obj = obj(14585);
+            obj = obj(14630);
             return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
           });
         }
@@ -404,7 +404,7 @@ class RPCServerManager {
           closure_0 = obj.transformBaseRelationship(tmp2, user);
           const rpcServer = tmp3.rpcServer;
           const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-            obj = obj(14585);
+            obj = obj(14630);
             return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
           });
         }
@@ -419,7 +419,7 @@ class RPCServerManager {
           closure_0 = obj.transformBaseRelationship(constants2.NONE, user);
           const rpcServer = tmp2.rpcServer;
           const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-            obj = obj(14585);
+            obj = obj(14630);
             return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
           });
         }
@@ -441,7 +441,7 @@ class RPCServerManager {
             if (null == user) {
               return 0;
             } else {
-              obj = obj(14585);
+              obj = obj(14630);
               rpcServer = obj.transformBaseRelationship(relationshipType, user);
               rpcServer = rpcServer.rpcServer;
               const result = rpcServer.dispatchToSubscriptions(constants2.RELATIONSHIP_UPDATE, {}, (socket) => closure_0(dependencyMap[31]).transformApplicationRelationship(closure_0, socket.socket.application.id));
@@ -466,7 +466,7 @@ class RPCServerManager {
             if (null == user) {
               return 0;
             } else {
-              obj = obj(14585);
+              obj = obj(14630);
               rpcServer = obj.transformBaseRelationship(tmp, user);
               rpcServer = rpcServer.rpcServer;
               const result = rpcServer.dispatchToSubscriptions(constants2.RELATIONSHIP_UPDATE, {}, (socket) => closure_0(dependencyMap[31]).transformApplicationRelationship(closure_0, socket.socket.application.id));
@@ -496,7 +496,7 @@ class RPCServerManager {
             closure_0 = obj.transformBaseRelationship(relationshipType, user);
             const rpcServer = tmp.rpcServer;
             const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-              obj = obj(14585);
+              obj = obj(14630);
               return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
             });
           }

@@ -1,6 +1,6 @@
-// === Module 20556: ChangelogManager ===
+// === Module 20562: ChangelogManager ===
 
-// Module 20556 (ChangelogManager)
+// Module 20562 (ChangelogManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2198 */;

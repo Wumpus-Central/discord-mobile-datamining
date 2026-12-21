@@ -1,6 +1,6 @@
-// === Module 15118: useHandleBuyNow ===
+// === Module 15163: useHandleBuyNow ===
 
-// Module 15118 (useHandleBuyNow)
+// Module 15163 (useHandleBuyNow)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -69,7 +69,7 @@ function useHandleBuyNow(product) {
   };
   ({ analyticsLocations, orderId } = product);
   [isBuying, _slicedToArray] = noop.useState(false);
-  const tmp3 = onBuySettled(14169)({
+  const tmp3 = onBuySettled(14214)({
     product,
     analyticsLocations,
     onPurchaseComplete() {

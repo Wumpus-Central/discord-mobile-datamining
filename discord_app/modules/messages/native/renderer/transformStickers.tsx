@@ -1,6 +1,6 @@
-// === Module 15208: transformStickers ===
+// === Module 15253: transformStickers ===
 
-// Module 15208 (transformStickers)
+// Module 15253 (transformStickers)
 import util from "util" /* 1114 */;
 import StickersUtils from "StickersUtils" /* 6622 */;
 import getAccessibilityLabelOrCheapFallbackUnsafe from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8525 */;

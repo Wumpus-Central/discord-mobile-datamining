@@ -1,6 +1,6 @@
-// === Module 19290: AppFreezer ===
+// === Module 19295: AppFreezer ===
 
-// Module 19290 (AppFreezer)
+// Module 19295 (AppFreezer)
 import Suspender from "Suspender" /* 5778 */;
 import NativeViewDefault from "NativeView" /* 6778 */;
 import noop from "module_19" /* 19 */;

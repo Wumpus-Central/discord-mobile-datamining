@@ -1,9 +1,9 @@
-// === Module 14699: UserSettingsVoiceOutputOptions ===
+// === Module 14744: UserSettingsVoiceOutputOptions ===
 
-// Module 14699 (UserSettingsVoiceOutputOptions)
+// Module 14744 (UserSettingsVoiceOutputOptions)
 import _modDef38 from "module_38" /* 38 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14700 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14745 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -86,5 +86,5 @@ export default function UserSettingsVoiceOutputOptions() {
   }
   items4[1] = tmp9Result;
   obj4.children = items4;
-  return closure_10(stateFromStores1(14691).UserSettingsTableRowGroup, obj4);
+  return closure_10(stateFromStores1(14736).UserSettingsTableRowGroup, obj4);
 };

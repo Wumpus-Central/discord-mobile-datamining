@@ -1,6 +1,6 @@
-// === Module 19881: GroupDMNitroCapBanner ===
+// === Module 19887: GroupDMNitroCapBanner ===
 
-// Module 19881 (GroupDMNitroCapBanner)
+// Module 19887 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5818 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;

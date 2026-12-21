@@ -1,6 +1,6 @@
-// === Module 19495: conjurePendingPlan ===
+// === Module 19501: conjurePendingPlan ===
 
-// Module 19495 (conjurePendingPlan)
+// Module 19501 (conjurePendingPlan)
 import conjureChatTurns from "conjureChatTurns" /* 7878 */;
 import size from "module_2" /* 2 */;
 

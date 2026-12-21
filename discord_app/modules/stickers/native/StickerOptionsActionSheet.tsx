@@ -1,6 +1,6 @@
-// === Module 11519: StickerOptionsActionSheet ===
+// === Module 11562: StickerOptionsActionSheet ===
 
-// Module 11519 (StickerOptionsActionSheet)
+// Module 11562 (StickerOptionsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;

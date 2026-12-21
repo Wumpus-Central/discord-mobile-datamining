@@ -1,7 +1,7 @@
-// === Module 17098: DismissibleBadgeUtils ===
+// === Module 17103: DismissibleBadgeUtils ===
 
-// Module 17098 (DismissibleBadgeUtils)
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 17097 */;
+// Module 17103 (DismissibleBadgeUtils)
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 17102 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

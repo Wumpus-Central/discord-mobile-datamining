@@ -1,6 +1,6 @@
-// === Module 14627: useVoiceStateForRemoteSession ===
+// === Module 14672: useVoiceStateForRemoteSession ===
 
-// Module 14627 (useVoiceStateForRemoteSession)
+// Module 14672 (useVoiceStateForRemoteSession)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;

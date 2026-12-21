@@ -1,6 +1,6 @@
-// === Module 15606: SteamContactSyncStep ===
+// === Module 15611: SteamContactSyncStep ===
 
-// Module 15606 (SteamContactSyncStep)
+// Module 15611 (SteamContactSyncStep)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -17,11 +17,11 @@ import _mod7577 from "module_7577" /* 7577 */;
 import _mod7578 from "module_7578" /* 7578 */;
 import _mod7579 from "module_7579" /* 7579 */;
 import ClydeIcon from "ClydeIcon" /* 10649 */;
-import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15579 */;
-import LocalSvgDefault from "LocalSvg" /* 15607 */;
-import _mod15608 from "module_15608" /* 15608 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15609 */;
-import useSteamContactSyncDefault from "useSteamContactSync" /* 15610 */;
+import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15584 */;
+import LocalSvgDefault from "LocalSvg" /* 15612 */;
+import _mod15613 from "module_15613" /* 15613 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15614 */;
+import useSteamContactSyncDefault from "useSteamContactSync" /* 15615 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
@@ -56,7 +56,7 @@ function EclipseHero(landing) {
   const obj = { style: flag ? tmp.introHero : tmp.hero, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj2 = { style: tmp.eclipse, children: null };
   const obj3 = { style: tmp.discordMark, children: null };
-  const size = { asset: _mod15608, width: sum, height: sum };
+  const size = { asset: _mod15613, width: sum, height: sum };
   obj3.children = refs(LocalSvgDefault, size);
   items = [refs(timestampProducer, obj3), ];
   items[1] = refs(timestampProducer, { style: tmp.steamMask, children: refs(SteamHeroMark, {}) });
@@ -401,7 +401,7 @@ export default function SteamContactSyncStep(navigation) {
   const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
   closure_11 = tmp15;
   const tmp6Result = navigation(504);
-  result1 = navigation(15609).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
+  result1 = navigation(15614).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
   let num = 0;
   if (!result1) {
     num = top;
@@ -536,7 +536,7 @@ export default function SteamContactSyncStep(navigation) {
               MagnifyingGlassIcon = tmp6(7047).CircleXIcon;
             }
           }
-          MagnifyingGlassIcon = tmp6(12701).RefreshIcon;
+          MagnifyingGlassIcon = tmp6(12722).RefreshIcon;
         }
       }
       const items19 = [isScreenReaderEnabled];

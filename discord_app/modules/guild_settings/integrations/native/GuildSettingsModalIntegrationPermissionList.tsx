@@ -1,12 +1,12 @@
-// === Module 20924: GuildSettingsModalIntegrationPermissionList ===
+// === Module 20930: GuildSettingsModalIntegrationPermissionList ===
 
-// Module 20924 (GuildSettingsModalIntegrationPermissionList)
+// Module 20930 (GuildSettingsModalIntegrationPermissionList)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19630 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19639 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19636 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19645 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

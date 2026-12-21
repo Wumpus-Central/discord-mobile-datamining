@@ -1,9 +1,9 @@
-// === Module 18223: DevToolsGuildPowerupsModal ===
+// === Module 18228: DevToolsGuildPowerupsModal ===
 
-// Module 18223 (DevToolsGuildPowerupsModal)
+// Module 18228 (DevToolsGuildPowerupsModal)
 import HeaderShared from "HeaderShared" /* 9166 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10784 */;
-import DevToolsGuildPowerupsScreenDefault from "DevToolsGuildPowerupsScreen" /* 18224 */;
+import DevToolsGuildPowerupsScreenDefault from "DevToolsGuildPowerupsScreen" /* 18229 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

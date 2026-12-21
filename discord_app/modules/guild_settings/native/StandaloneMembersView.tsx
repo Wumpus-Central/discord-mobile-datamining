@@ -1,13 +1,13 @@
-// === Module 19346: StandaloneMembersView ===
+// === Module 19351: StandaloneMembersView ===
 
-// Module 19346 (StandaloneMembersView)
+// Module 19351 (StandaloneMembersView)
 import nativeDefault from "native" /* 575 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import GuildSettingsModalMemberEdit from "GuildSettingsModalMemberEdit" /* 12828 */;
-import KickConfirmDefault from "KickConfirm" /* 12841 */;
-import BanConfirmDefault from "BanConfirm" /* 12847 */;
-import GuildSettingsModalMembersWithTabsDefault from "GuildSettingsModalMembersWithTabs" /* 19347 */;
+import GuildSettingsModalMemberEdit from "GuildSettingsModalMemberEdit" /* 12873 */;
+import KickConfirmDefault from "KickConfirm" /* 12886 */;
+import BanConfirmDefault from "BanConfirm" /* 12892 */;
+import GuildSettingsModalMembersWithTabsDefault from "GuildSettingsModalMembersWithTabs" /* 19352 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

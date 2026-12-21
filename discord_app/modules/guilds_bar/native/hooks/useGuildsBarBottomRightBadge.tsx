@@ -1,10 +1,10 @@
-// === Module 18963: useGuildsBarBottomRightBadge ===
+// === Module 18968: useGuildsBarBottomRightBadge ===
 
-// Module 18963 (useGuildsBarBottomRightBadge)
+// Module 18968 (useGuildsBarBottomRightBadge)
 import native from "native" /* 1189 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18964 */;
-import GuildsBarGuildJoinRequestBadgeDefault from "GuildsBarGuildJoinRequestBadge" /* 18965 */;
-import InvitesDisabledBadgeDefault from "InvitesDisabledBadge" /* 18969 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18969 */;
+import GuildsBarGuildJoinRequestBadgeDefault from "GuildsBarGuildJoinRequestBadge" /* 18970 */;
+import InvitesDisabledBadgeDefault from "InvitesDisabledBadge" /* 18974 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

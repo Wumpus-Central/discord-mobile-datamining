@@ -1,6 +1,6 @@
-// === Module 14682: ChannelCallActionBar ===
+// === Module 14727: ChannelCallActionBar ===
 
-// Module 14682 (ChannelCallActionBar)
+// Module 14727 (ChannelCallActionBar)
 import util from "util" /* 1114 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
@@ -13,15 +13,15 @@ import CallBarActionAll from "CallBarAction" /* 10033 */;
 import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10036 */;
 import useIsRemoteDefault from "useIsRemote" /* 10041 */;
 import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10045 */;
-import StreamActionCreators from "StreamActionCreators" /* 12352 */;
-import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12574 */;
-import CameraLottie from "CameraLottie" /* 14683 */;
-import _modDef14686 from "module_14686" /* 14686 */;
-import _modDef14687 from "module_14687" /* 14687 */;
-import _modDef14688 from "module_14688" /* 14688 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14690 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14730 */;
-import DisconnectRemoteButton from "DisconnectRemoteButton" /* 14754 */;
+import StreamActionCreators from "StreamActionCreators" /* 12395 */;
+import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12617 */;
+import CameraLottie from "CameraLottie" /* 14728 */;
+import _modDef14731 from "module_14731" /* 14731 */;
+import _modDef14732 from "module_14732" /* 14732 */;
+import _modDef14733 from "module_14733" /* 14733 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14735 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14775 */;
+import DisconnectRemoteButton from "DisconnectRemoteButton" /* 14799 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -258,7 +258,7 @@ function LeaveActivityButton(isSmallSize) {
     obj2.applicationId = applicationId;
     const result = leaveEmbeddedActivity.leaveEmbeddedActivity(obj2);
   };
-  obj.source = _modDef14688;
+  obj.source = _modDef14733;
   obj.isSmallSize = isSmallSize.isSmallSize;
   return colors(CallBarActionAll.PrimaryActionButton, obj);
 }

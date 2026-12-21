@@ -1,6 +1,6 @@
-// === Module 12872: MediaChannelActionCreators ===
+// === Module 12917: MediaChannelActionCreators ===
 
-// Module 12872 (MediaChannelActionCreators)
+// Module 12917 (MediaChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

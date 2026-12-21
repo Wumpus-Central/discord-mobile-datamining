@@ -1,6 +1,6 @@
-// === Module 16038: SharedSpaceWarningConstants ===
+// === Module 16043: SharedSpaceWarningConstants ===
 
-// Module 16038 (SharedSpaceWarningConstants)
+// Module 16043 (SharedSpaceWarningConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/shared_space_warnings/SharedSpaceWarningConstants.tsx");

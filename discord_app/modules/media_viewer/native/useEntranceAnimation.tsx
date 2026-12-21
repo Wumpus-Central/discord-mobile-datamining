@@ -1,6 +1,6 @@
-// === Module 15047: useEntranceAnimation ===
+// === Module 15092: useEntranceAnimation ===
 
-// Module 15047 (useEntranceAnimation)
+// Module 15092 (useEntranceAnimation)
 import _mod1714 from "module_1714" /* 1714 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import _slicedToArray from "module_32" /* 32 */;

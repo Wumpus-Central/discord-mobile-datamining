@@ -1,6 +1,6 @@
-// === Module 18441: CollectiblesProgressiveImage ===
+// === Module 18446: CollectiblesProgressiveImage ===
 
-// Module 18441 (CollectiblesProgressiveImage)
+// Module 18446 (CollectiblesProgressiveImage)
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import FastImageDefault from "FastImage" /* 6023 */;

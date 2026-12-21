@@ -1,6 +1,6 @@
-// === Module 15530: uploadMessageAttachments ===
+// === Module 15535: uploadMessageAttachments ===
 
-// Module 15530 (uploadMessageAttachments)
+// Module 15535 (uploadMessageAttachments)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UploadStore from "UploadStore" /* 8515 */;
 

@@ -1,6 +1,6 @@
-// === Module 12930: handleForwardBreadcrumb ===
+// === Module 12975: handleForwardBreadcrumb ===
 
-// Module 12930 (handleForwardBreadcrumb)
+// Module 12975 (handleForwardBreadcrumb)
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9087 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

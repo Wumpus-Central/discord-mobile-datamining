@@ -1,6 +1,6 @@
-// === Module 11925: openChannelPicker ===
+// === Module 11968: openChannelPicker ===
 
-// Module 11925 (openChannelPicker)
+// Module 11968 (openChannelPicker)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;

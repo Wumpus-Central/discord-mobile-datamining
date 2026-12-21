@@ -1,6 +1,6 @@
-// === Module 19157: SoundboardSoundPickerCategories ===
+// === Module 19162: SoundboardSoundPickerCategories ===
 
-// Module 19157 (SoundboardSoundPickerCategories)
+// Module 19162 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,8 +14,8 @@ import IndicatorDot from "IndicatorDot" /* 8898 */;
 import ClipViewDefault from "ClipView" /* 8915 */;
 import TrophyIcon from "TrophyIcon" /* 9528 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10174 */;
-import _modDef11505 from "module_11505" /* 11505 */;
-import _modDef19155 from "module_19155" /* 19155 */;
+import _modDef11548 from "module_11548" /* 11548 */;
+import _modDef19160 from "module_19160" /* 19160 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 
@@ -50,7 +50,7 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
     stringResult = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11505;
+    tmp5 = _modDef11548;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
@@ -63,13 +63,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     stringResult = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef19155;
+    tmp5 = _modDef19160;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     stringResult = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef19155;
+    tmp5 = _modDef19160;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {

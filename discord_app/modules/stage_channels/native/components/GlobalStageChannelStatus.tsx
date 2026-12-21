@@ -1,6 +1,6 @@
-// === Module 14631: GlobalStageChannelStatus ===
+// === Module 14676: GlobalStageChannelStatus ===
 
-// Module 14631 (GlobalStageChannelStatus)
+// Module 14676 (GlobalStageChannelStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useMountEffectDefault from "useMountEffect" /* 5836 */;
@@ -8,8 +8,8 @@ import useChannelNameDefault from "useChannelName" /* 5924 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8083 */;
 import StatusBarDefault from "StatusBar" /* 10017 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10042 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11912 */;
-import PushNotificationDefault from "PushNotification" /* 13665 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11955 */;
+import PushNotificationDefault from "PushNotification" /* 13710 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

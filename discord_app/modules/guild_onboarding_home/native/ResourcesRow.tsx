@@ -1,16 +1,16 @@
-// === Module 19334: ResourcesRow ===
+// === Module 19339: ResourcesRow ===
 
-// Module 19334 (ResourcesRow)
+// Module 19339 (ResourcesRow)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13566 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19336 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13611 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19341 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
-let closure_4 = fn(19335).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
+let closure_4 = fn(19340).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5299);
@@ -47,7 +47,7 @@ export default function ResourcesRow(guildId) {
       accessibilityRole: "button",
       style: tmp.channelItem,
       onPress() {
-          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19337, dependencyMap.paths), closure_4, { guildId });
+          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19342, dependencyMap.paths), closure_4, { guildId });
         },
       children: null
     };
