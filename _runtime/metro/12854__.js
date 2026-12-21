@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "9efbede8b87c94f401364acf34876922",
-  name: "HammerIcon",
+  hash: "88b9e4c8788e9863c575add881967ca5",
+  name: "LinkExternalSmallIcon",
   type: "png",
 });

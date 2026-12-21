@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
-  width: 272,
-  height: 130,
+  httpServerLocation: "/assets/images/native/audit_logs",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "5caead087954d63c5b0957a35bf9e208",
-  name: "empty_server_settings_audit_log_darker",
+  hash: "6cae386612a05fa05fa9c172e944297a",
+  name: "ic_audit_create_24px",
   type: "png",
 });

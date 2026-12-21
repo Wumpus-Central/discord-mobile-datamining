@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/game_console/images",
-  width: 32,
-  height: 32,
-  scales: [2, 3],
-  hash: "238a115f1ad03e07bad0181bb5c110d4",
-  name: "ic_playstation_device_ps5_32px",
+  httpServerLocation: "/assets/design/components/Slider/native/images",
+  width: 130,
+  height: 130,
+  scales: [1],
+  hash: "b06c17e714dab1fee205f0ba204c94ba",
+  name: "SliderThumbDark",
   type: "png",
 });

@@ -2024,7 +2024,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
                 let fn = () => {
                   if (closure_1_0 !== closure_3_9) {
                     closure_0 = closure_1_9;
-                    let fn = /* F147487 */ function() { ... };
+                    let fn = /* F147539 */ function() { ... };
                     let call = closure_2_4.call;
                     typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                   }
@@ -2135,7 +2135,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
                       let fn = () => {
                         if (closure_1_0 !== closure_3_9) {
                           closure_0 = closure_1_9;
-                          let fn = /* F147487 */ function() { ... };
+                          let fn = /* F147539 */ function() { ... };
                           let call = closure_2_4.call;
                           typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                         }
@@ -2271,7 +2271,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
                           let fn = () => {
                             if (closure_1_0 !== closure_3_9) {
                               closure_0 = closure_1_9;
-                              let fn = /* F147487 */ function() { ... };
+                              let fn = /* F147539 */ function() { ... };
                               let call = closure_2_4.call;
                               typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                             }
@@ -2392,7 +2392,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
                         let fn = () => {
                           if (closure_1_0 !== closure_3_9) {
                             closure_0 = closure_1_9;
-                            let fn = /* F147487 */ function() { ... };
+                            let fn = /* F147539 */ function() { ... };
                             let call = closure_2_4.call;
                             typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                           }
@@ -2505,7 +2505,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
                         let fn = () => {
                           if (closure_1_0 !== closure_3_9) {
                             closure_0 = closure_1_9;
-                            let fn = /* F147487 */ function() { ... };
+                            let fn = /* F147539 */ function() { ... };
                             let call = closure_2_4.call;
                             typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                           }
@@ -2653,7 +2653,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
                         let fn = () => {
                           if (closure_1_0 !== closure_3_9) {
                             closure_0 = closure_1_9;
-                            let fn = /* F147487 */ function() { ... };
+                            let fn = /* F147539 */ function() { ... };
                             let call = closure_2_4.call;
                             typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                           }
@@ -2750,7 +2750,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
                         let fn = () => {
                           if (closure_1_0 !== closure_3_9) {
                             closure_0 = closure_1_9;
-                            let fn = /* F147487 */ function() { ... };
+                            let fn = /* F147539 */ function() { ... };
                             let call = closure_2_4.call;
                             typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                           }
@@ -2839,7 +2839,7 @@ function ir(self, arg1, preventClose, preventAbort, preventCancel, signal) {
             c0 = true;
             let callResult = new Promise((fn) => fn(c0));
           } else {
-            fn = () => new typeError(/* F148955 */ function() { ... });
+            fn = () => new typeError(/* F149007 */ function() { ... });
             let call = then.call;
             if (typeof call === "unknown") {
               callResult = then(fn, undefined);
@@ -2902,8 +2902,8 @@ function sr(_pulling) {
                                       self._pullAgain = true;
                                     } else {
                                       self._pulling = true;
-                                      fn = /* F131087 */ function() { ... };
-                                      const fn2 = /* F131088 */ function() { ... };
+                                      fn = /* F131132 */ function() { ... };
+                                      const fn2 = /* F131133 */ function() { ... };
                                       const call = then.call;
                                       const _pullAlgorithmResult = self._pullAlgorithm();
                                       const call2 = then.call;
@@ -3150,8 +3150,8 @@ function _r(_controlledReadableStream, _readableStreamController, S, fn, _cancel
                                 self._pullAgain = true;
                               } else {
                                 self._pulling = true;
-                                fn = /* F131087 */ function() { ... };
-                                const fn2 = /* F131088 */ function() { ... };
+                                fn = /* F131132 */ function() { ... };
+                                const fn2 = /* F131133 */ function() { ... };
                                 const call = then.call;
                                 const _pullAlgorithmResult = self._pullAlgorithm();
                                 const call2 = then.call;
@@ -3592,7 +3592,7 @@ let fn2 = function v() {
   _classCallCheck(this, _classCallCheck);
   this._cursor = 0;
   this._size = 0;
-  this._front = { _elements: [], _next: "t" };
+  this._front = { _elements: [], _next: "isArray" };
   this._back = this._front;
   this._cursor = 0;
   this._size = 0;
@@ -3612,7 +3612,7 @@ let items = [
       const _back = this._back;
       let tmp = _back;
       if (16383 === _back._elements.length) {
-        const obj = { _elements: [], _next: "t" };
+        const obj = { _elements: [], _next: "isArray" };
         tmp = obj;
       }
       const _elements = _back._elements;
@@ -6733,8 +6733,8 @@ const items9 = [
                                             self._pullAgain = true;
                                           } else {
                                             self._pulling = true;
-                                            fn = /* F131087 */ function() { ... };
-                                            const fn2 = /* F131088 */ function() { ... };
+                                            fn = /* F131132 */ function() { ... };
+                                            const fn2 = /* F131133 */ function() { ... };
                                             const call = then.call;
                                             const _pullAlgorithmResult = self._pullAlgorithm();
                                             const call2 = then.call;
@@ -6898,8 +6898,8 @@ const items9 = [
                                             self._pullAgain = true;
                                           } else {
                                             self._pulling = true;
-                                            fn = /* F131087 */ function() { ... };
-                                            const fn2 = /* F131088 */ function() { ... };
+                                            fn = /* F131132 */ function() { ... };
+                                            const fn2 = /* F131133 */ function() { ... };
                                             const call = then.call;
                                             const _pullAlgorithmResult = self._pullAlgorithm();
                                             const call2 = then.call;
@@ -7685,7 +7685,7 @@ const items10 = [
                                         let fn = () => {
                                           if (closure_1_0 !== closure_3_9) {
                                             closure_0 = closure_1_9;
-                                            let fn = /* F147487 */ function() { ... };
+                                            let fn = /* F147539 */ function() { ... };
                                             let call = closure_2_4.call;
                                             typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                                           }
@@ -7796,7 +7796,7 @@ const items10 = [
                                               let fn = () => {
                                                 if (closure_1_0 !== closure_3_9) {
                                                   closure_0 = closure_1_9;
-                                                  let fn = /* F147487 */ function() { ... };
+                                                  let fn = /* F147539 */ function() { ... };
                                                   let call = closure_2_4.call;
                                                   typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                                                 }
@@ -7932,7 +7932,7 @@ const items10 = [
                                                   let fn = () => {
                                                     if (closure_1_0 !== closure_3_9) {
                                                       closure_0 = closure_1_9;
-                                                      let fn = /* F147487 */ function() { ... };
+                                                      let fn = /* F147539 */ function() { ... };
                                                       let call = closure_2_4.call;
                                                       typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                                                     }
@@ -8053,7 +8053,7 @@ const items10 = [
                                                 let fn = () => {
                                                   if (closure_1_0 !== closure_3_9) {
                                                     closure_0 = closure_1_9;
-                                                    let fn = /* F147487 */ function() { ... };
+                                                    let fn = /* F147539 */ function() { ... };
                                                     let call = closure_2_4.call;
                                                     typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                                                   }
@@ -8166,7 +8166,7 @@ const items10 = [
                                                 let fn = () => {
                                                   if (closure_1_0 !== closure_3_9) {
                                                     closure_0 = closure_1_9;
-                                                    let fn = /* F147487 */ function() { ... };
+                                                    let fn = /* F147539 */ function() { ... };
                                                     let call = closure_2_4.call;
                                                     typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                                                   }
@@ -8314,7 +8314,7 @@ const items10 = [
                                                 let fn = () => {
                                                   if (closure_1_0 !== closure_3_9) {
                                                     closure_0 = closure_1_9;
-                                                    let fn = /* F147487 */ function() { ... };
+                                                    let fn = /* F147539 */ function() { ... };
                                                     let call = closure_2_4.call;
                                                     typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                                                   }
@@ -8411,7 +8411,7 @@ const items10 = [
                                                 let fn = () => {
                                                   if (closure_1_0 !== closure_3_9) {
                                                     closure_0 = closure_1_9;
-                                                    let fn = /* F147487 */ function() { ... };
+                                                    let fn = /* F147539 */ function() { ... };
                                                     let call = closure_2_4.call;
                                                     typeof call === "unknown" ? closure_2_4(fn, undefined) : call(closure_1_9, fn, undefined);
                                                   }
@@ -8500,7 +8500,7 @@ const items10 = [
                                     c0 = true;
                                     let callResult = new Promise((fn) => fn(c0));
                                   } else {
-                                    fn = () => new typeError(/* F148955 */ function() { ... });
+                                    fn = () => new typeError(/* F149007 */ function() { ... });
                                     let call = then.call;
                                     if (typeof call === "unknown") {
                                       callResult = then(fn, undefined);

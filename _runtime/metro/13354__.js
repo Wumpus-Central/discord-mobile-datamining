@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/app_launcher/native/images",
-  scales: [1],
-  hash: "5b7d7f2a4c24592fc279d18960c89be3",
-  name: "onboarding_trinkets",
-  type: "lottiejson",
+  httpServerLocation: "/assets/modules/chat_input/native/images",
+  width: 160,
+  height: 120,
+  scales: [2, 3],
+  hash: "145762114c01b711fbf68400d2eda882",
+  name: "omnibutton_coachmark_static",
+  type: "png",
 });

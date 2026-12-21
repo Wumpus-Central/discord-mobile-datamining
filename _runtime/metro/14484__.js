@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting",
-  width: 80,
-  height: 80,
+  httpServerLocation: "/assets/images/native/premium/logos",
+  width: 45.5,
+  height: 8.5,
   scales: [2, 3],
-  hash: "900d6a1aeefc6f4c571ad9d81203dc5c",
-  name: "img_premium_classic_icon_80px",
+  hash: "8d16389f341b45c184ca21d1deb5fd2e",
+  name: "img_logo_discord",
   type: "png",
 });

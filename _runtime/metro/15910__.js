@@ -1,13 +1,10 @@
 // _runtime/metro/15910__.js
+import _mod15924 from "15924__.js";
+import assign from "../15911_assign.js";
+import Deflate from "../15912_Deflate.js";
+import Inflate from "../15920_Inflate.js";
 
-export default {
-  2: "need dictionary",
-  1: "stream end",
-  0: "",
-  "-1": "file error",
-  "-2": "stream error",
-  "-3": "data error",
-  "-4": "insufficient memory",
-  "-5": "buffer error",
-  "-6": "incompatible version",
-};
+const obj = {};
+assign.assign(obj, Deflate, Inflate, _mod15924);
+
+export default obj;

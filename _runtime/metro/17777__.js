@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/avatars",
-  width: 161,
-  height: 161,
-  scales: [1],
-  hash: "0bdcf228295d7206b9649c79781a956c",
-  name: "cap_2",
+  httpServerLocation: "/assets/modules/main_tabs_v2/native/images",
+  width: 16,
+  height: 16,
+  scales: [2, 3],
+  hash: "955606b779bd0af2f35b03edec1b08c0",
+  name: "arrow-sm-down",
   type: "png",
 });

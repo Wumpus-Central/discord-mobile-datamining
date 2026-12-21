@@ -82,9 +82,9 @@ export function VirtualDetector(children) {
             handlerTags,
             methods: tmp2.gesture.detectorCallbacks,
             viewRef: "Array",
-            userSelect: "single_use",
-            touchAction: null,
-            enableContextMenu: "Epic Games",
+            userSelect: "row",
+            touchAction: "center",
+            enableContextMenu: "wrap",
           };
           ({
             userSelect: obj.userSelect,

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_home/native/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "993926a8b2d3f46d31ad06ea07adc917",
-  name: "ic_feed_more",
+  hash: "ac381080e803b7da0a8a3822cdf80aee",
+  name: "BlurBackgroundIcon",
   type: "png",
 });

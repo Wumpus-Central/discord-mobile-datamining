@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/images/native/chat_sidebar",
   width: 24,
-  height: 32,
+  height: 24,
   scales: [2, 3],
-  hash: "1c38f5bb6ba3d6a8df8f5570eaa55f8c",
-  name: "ic_file_small_acrobat",
+  hash: "735f759c8548e858d5ddb5e988a22d5f",
+  name: "ic_notif_off",
   type: "png",
 });

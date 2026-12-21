@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 88,
   height: 80,
   scales: [2, 3],
-  hash: "d16693419c73a203fe410baf14480d7e",
-  name: "finishing_touches",
+  hash: "1c24dd3dd196a8ef2977a4e0d877d187",
+  name: "safety_check",
   type: "png",
 });
