@@ -1,237 +1,123 @@
 // === Module 11654: ? ===
 
 // Module 11654
-import includeCommonConfiguration from "includeCommonConfiguration" /* 11584 */;
-import _mod11586 from "module_11586" /* 11586 */;
-import _mod11655 from "module_11655" /* 11655 */;
-import _mod11657 from "module_11657" /* 11657 */;
-import _mod11658 from "module_11658" /* 11658 */;
-import _mod11659 from "module_11659" /* 11659 */;
-import _mod11660 from "module_11660" /* 11660 */;
-import _mod11661 from "module_11661" /* 11661 */;
-import _mod11662 from "module_11662" /* 11662 */;
-import _mod11664 from "module_11664" /* 11664 */;
-import _mod11665 from "module_11665" /* 11665 */;
-import _mod11666 from "module_11666" /* 11666 */;
-import _mod11667 from "module_11667" /* 11667 */;
-import _mod11668 from "module_11668" /* 11668 */;
-import _mod11669 from "module_11669" /* 11669 */;
-import _mod11670 from "module_11670" /* 11670 */;
-import _mod11671 from "module_11671" /* 11671 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
 
-const require = globalThis.__r;
-
-const self = this;
-function createConfiguration() {
-  const obj = { parsers: null, refiners: null };
-  items = [new closure_13.default(), , , , , , , , , ];
-  const _default = new closure_13.default();
-  items[1] = new closure_7.default();
-  const _default1 = new closure_7.default();
-  items[2] = new closure_15.default();
-  const _default2 = new closure_15.default();
-  items[3] = new closure_9.default();
-  const _default3 = new closure_9.default();
-  items[4] = new closure_17.default();
-  const _default4 = new closure_17.default();
-  items[5] = new closure_11.default();
-  const _default5 = new closure_11.default();
-  items[6] = new closure_16.default();
-  const _default6 = new closure_16.default();
-  items[7] = new closure_10.default();
-  const _default7 = new closure_10.default();
-  items[8] = new closure_14.default();
-  const _default8 = new closure_14.default();
-  items[9] = new closure_8.default();
-  obj.parsers = items;
-  const _default9 = new closure_8.default();
-  const items1 = [new closure_18.default(), ];
-  const _default10 = new closure_18.default();
-  items1[1] = new closure_19.default();
-  obj.refiners = items1;
-  const result = includeCommonConfiguration.includeCommonConfiguration(obj);
-  const refiners = result.refiners;
-  result.refiners = refiners.filter((item) => !(item instanceof closure_1_6.default));
-  return result;
-}
-let self2 = this;
-if (this) {
-  self2 = self.__createBinding;
-}
-if (self2) {
-  let __setModuleDefault = self;
-  if (self) {
-    __setModuleDefault = self.__setModuleDefault;
+const FRSpecificTimeExpressionParser = require;
+const regExp = new RegExp("(^|\\s|T)(?:(?:[\u00E0a])\\s*)?(\\d{1,2})(?:h|:)?(?:(\\d{1,2})(?:m|:)?)?(?:(\\d{1,2})(?:s|:)?)?(?:\\s*(A\\.M\\.|P\\.M\\.|AM?|PM?))?(?=\\W|$)", "i");
+const regExp1 = new RegExp("^\\s*(\\-|\\\u2013|\\~|\\\u301C|[\u00E0a]|\\?)\\s*(\\d{1,2})(?:h|:)?(?:(\\d{1,2})(?:m|:)?)?(?:(\\d{1,2})(?:s|:)?)?(?:\\s*(A\\.M\\.|P\\.M\\.|AM?|PM?))?(?=\\W|$)", "i");
+class FRSpecificTimeExpressionParser {
+  constructor() {
+    tmp = c2(this, FRSpecificTimeExpressionParser);
+    return;
   }
-  if (__setModuleDefault) {
-    let fn = self;
-    if (self) {
-      fn = self.__importStar;
-    }
-    if (!fn) {
-      fn = function t(arg0) {
-        fn = Object.getOwnPropertyNames;
-        if (!fn) {
-          fn = (obj) => {
-            items = [];
-            for (const key10005 in arg0) {
-              let _Object = Object;
-              hasOwnProperty = Object.prototype.hasOwnProperty;
-              let call = hasOwnProperty.call;
-              if (typeof call === "unknown") {
-                let hasOwnPropertyResult = hasOwnProperty(key10005);
-              } else {
-                hasOwnPropertyResult = call(arg0, key10005);
-              }
-              if (!hasOwnPropertyResult) {
-                continue;
-              } else {
-                items[items.length] = key10005;
-                continue;
-              }
-              continue;
-            }
-            return items;
-          };
-        }
-        return fn(arg0);
-      };
-      fn = (__esModule) => {
-        if (__esModule) {
-          if (__esModule.__esModule) {
-            return __esModule;
-          }
-        }
-        const obj = {};
-        if (null != __esModule) {
-          const arr = fn(__esModule);
-          for (let num = 0; num < arr.length; num = num + 1) {
-            if ("default" !== arr[num]) {
-              let tmp4 = self2(obj, __esModule, arr[num]);
+}
+const entry = {
+  key: "pattern",
+  value: function pattern(arg0) {
+    return regExp;
+  }
+};
+const items = [
+  entry,
+  {
+    key: "extract",
+    value: function extract(createParsingResult, index) {
+      const sum = index.index + index[1].length;
+      const parsingResult = createParsingResult.createParsingResult(sum, index[0].substring(index[1].length));
+      if (str2.match(/^\d{4}$/)) {
+        index.index = index.index + index[0].length;
+        return null;
+      } else {
+        const start = parsingResult.start;
+        parsingResult.start = FRSpecificTimeExpressionParser.extractTimeComponent(start.clone(), index);
+        if (parsingResult.start) {
+          const match = regex.exec(createParsingResult.text.substring(index.index + index[0].length));
+          if (match) {
+            const start2 = parsingResult.start;
+            parsingResult.end = FRSpecificTimeExpressionParser.extractTimeComponent(start2.clone(), match);
+            if (parsingResult.end) {
+              parsingResult.text = parsingResult.text + match[0];
             }
           }
-        }
-        __setModuleDefault(obj, __esModule);
-        return obj;
-      };
-    }
-    let fn2 = self;
-    if (self) {
-      fn2 = self.__importDefault;
-    }
-    if (!fn2) {
-      fn2 = (__esModule) => {
-        if (!__esModule) {
-          const obj = { default: __esModule };
-          let tmp = obj;
+          return parsingResult;
         } else {
-          tmp = __esModule;
+          index.index = index.index + index[0].length;
+          return null;
         }
-        return tmp;
-      };
+      }
+      str2 = parsingResult.text;
     }
-    const _Object3 = Object;
-    function createCasualConfiguration() {
-      const tmp = createConfiguration();
-      const parsers = tmp.parsers;
-      parsers.unshift(new fn2Result.default());
-      return tmp;
-    }
-    exports.hant = undefined;
-    exports.hans = undefined;
-    exports.Chrono = undefined;
-    exports.ParsingResult = undefined;
-    exports.ParsingComponents = undefined;
-    exports.ReferenceWithTimezone = undefined;
-    exports.Meridiem = undefined;
-    exports.Weekday = undefined;
-    exports.casual = undefined;
-    exports.strict = undefined;
-    exports.parse = function parse(arg0, arg1, arg2) {
-      const casual = exports.casual;
-      return casual.parse(arg0, arg1, arg2);
-    };
-    exports.parseDate = function parseDate(arg0, arg1, arg2) {
-      const casual = exports.casual;
-      return casual.parseDate(arg0, arg1, arg2);
-    };
-    exports.createCasualConfiguration = createCasualConfiguration;
-    exports.createConfiguration = createConfiguration;
-    const _Object4 = Object;
-    let obj = {
-      enumerable: true,
-      get() {
-            return require("module_11544").Chrono;
-          }
-    };
-    Object.defineProperty(exports, "Chrono", obj);
-    const _Object5 = Object;
-    const obj2 = {
-      enumerable: true,
-      get() {
-            return require("ReferenceWithTimezone").ParsingResult;
-          }
-    };
-    Object.defineProperty(exports, "ParsingResult", obj2);
-    const _Object6 = Object;
-    const obj3 = {
-      enumerable: true,
-      get() {
-            return require("ReferenceWithTimezone").ParsingComponents;
-          }
-    };
-    Object.defineProperty(exports, "ParsingComponents", obj3);
-    const _Object7 = Object;
-    const obj4 = {
-      enumerable: true,
-      get() {
-            return require("ReferenceWithTimezone").ReferenceWithTimezone;
-          }
-    };
-    Object.defineProperty(exports, "ReferenceWithTimezone", obj4);
-    const _Object8 = Object;
-    const obj5 = {
-      enumerable: true,
-      get() {
-            return require("Meridiem").Meridiem;
-          }
-    };
-    Object.defineProperty(exports, "Meridiem", obj5);
-    const _Object9 = Object;
-    const obj6 = {
-      enumerable: true,
-      get() {
-            return require("Meridiem").Weekday;
-          }
-    };
-    Object.defineProperty(exports, "Weekday", obj6);
-    let closure_6 = fn2(_mod11586);
-    let closure_7 = fn2(_mod11655);
-    let closure_8 = fn2(_mod11657);
-    let closure_9 = fn2(_mod11658);
-    let closure_10 = fn2(_mod11659);
-    let closure_11 = fn2(_mod11660);
-    const fn2Result = fn2(_mod11661);
-    let closure_13 = fn2(_mod11662);
-    let closure_14 = fn2(_mod11664);
-    let closure_15 = fn2(_mod11665);
-    let closure_16 = fn2(_mod11666);
-    let closure_17 = fn2(_mod11667);
-    let closure_18 = fn2(_mod11668);
-    let closure_19 = fn2(_mod11669);
-    exports.hant = fn(_mod11670);
-    exports.hans = fn(_mod11671);
-    const configuration = createConfiguration();
-    let parsers = configuration.parsers;
-    let _default = new fn2Result.default();
-    parsers.unshift(_default);
-    const chrono = new require("module_11544").Chrono(configuration);
-    exports.casual = chrono;
-    const chrono1 = new require("module_11544").Chrono(createConfiguration());
-    exports.strict = chrono1;
-  } else {
-    const _Object2 = Object;
   }
-} else {
-  let _Object = Object;
-}
+];
+const entry1 = {
+  key: "extractTimeComponent",
+  value: function extractTimeComponent(assign, arg1) {
+    const parsed = parseInt(arg1[2]);
+    let num = 0;
+    if (null != arg1[3]) {
+      const _parseInt = parseInt;
+      num = parseInt(arg1[3]);
+    }
+    if (num < 60) {
+      if (parsed <= 24) {
+        let PM1 = null;
+        if (parsed >= 12) {
+          PM1 = FRSpecificTimeExpressionParser(11596).Meridiem.PM;
+        }
+        let PM = PM1;
+        let tmp5 = parsed;
+        if (null != arg1[5]) {
+          if (parsed > 12) {
+            return null;
+          } else {
+            const formatted = arg1[5][0].toLowerCase();
+            let tmp8 = parsed;
+            if ("a" == formatted) {
+              let num2 = parsed;
+              if (12 == parsed) {
+                num2 = 0;
+              }
+              tmp8 = num2;
+              PM1 = FRSpecificTimeExpressionParser(11596).Meridiem.AM;
+            }
+            PM = PM1;
+            tmp5 = tmp8;
+            if ("p" == formatted) {
+              let sum = tmp8;
+              if (12 != tmp8) {
+                sum = tmp8 + 12;
+              }
+              tmp5 = sum;
+              PM = FRSpecificTimeExpressionParser(11596).Meridiem.PM;
+            }
+          }
+        }
+        assign.assign("hour", tmp5);
+        assign.assign("minute", num);
+        if (null !== PM) {
+          assign.assign("meridiem", PM);
+        } else if (tmp5 < 12) {
+          assign.imply("meridiem", FRSpecificTimeExpressionParser(11596).Meridiem.AM);
+        } else {
+          assign.imply("meridiem", FRSpecificTimeExpressionParser(11596).Meridiem.PM);
+        }
+        if (null != arg1[4]) {
+          const _parseInt2 = parseInt;
+          const parsed1 = parseInt(arg1[4]);
+          if (parsed1 >= 60) {
+            return null;
+          } else {
+            assign.assign("second", parsed1);
+          }
+        }
+        return assign;
+      }
+    }
+    return null;
+  }
+};
+const items1 = [entry1];
+
+export default _createClass(FRSpecificTimeExpressionParser, items, items1);

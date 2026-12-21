@@ -1,211 +1,193 @@
 // === Module 11587: ? ===
 
 // Module 11587
-import assignSimilarDate from "assignSimilarDate" /* 11554 */;
+import ENDefaultConfiguration2 from "ENDefaultConfiguration" /* 11588 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 
-let self = this;
-const ForwardDateRefiner = require;
-let self2 = this;
+let ParsingContext = require;
+let fn = this;
 if (this) {
-  self2 = self.__createBinding;
+  fn = this.__importDefault;
 }
-if (self2) {
-  let __setModuleDefault = self;
-  if (self) {
-    __setModuleDefault = self.__setModuleDefault;
+if (!fn) {
+  fn = (__esModule) => {
+    if (!__esModule) {
+      const obj = { default: __esModule };
+      let tmp = obj;
+    } else {
+      tmp = __esModule;
+    }
+    return tmp;
+  };
+}
+const ENDefaultConfiguration = fn(ENDefaultConfiguration2);
+class Chrono {
+  constructor(arg0) {
+    self = this;
+    casualConfiguration = global;
+    tmp2 = c2(this, ParsingContext);
+    _default = new closure_3.default();
+    this.defaultConfig = _default;
+    if (!global) {
+      defaultConfig = self.defaultConfig;
+      casualConfiguration = defaultConfig.createCasualConfiguration();
+    }
+    items = [...casualConfiguration.parsers];
+    self.parsers = items;
+    self.refiners = [...casualConfiguration.refiners];
+    return;
   }
-  if (__setModuleDefault) {
-    let fn = self;
-    if (self) {
-      fn = self.__importStar;
+}
+ParsingContext = Chrono;
+const entry = {
+  key: "clone",
+  value: function clone() {
+    const obj = { parsers: null, refiners: [...this.refiners] };
+    items = [...this.parsers];
+    obj.parsers = items;
+    const obj2 = Object.create(ParsingContext.prototype);
+    _classCallCheck(obj2, ParsingContext);
+    obj2.defaultConfig = new ENDefaultConfiguration.default();
+    obj2.parsers = [...obj.parsers];
+    obj2.refiners = [...obj.refiners];
+    return obj2;
+  }
+};
+let items = [
+  entry,
+  {
+    key: "parseDate",
+    value: function parseDate(arg0, arg1, arg2) {
+      const parsed = this.parse(arg0, arg1, arg2);
+      let dateResult = null;
+      if (parsed.length > 0) {
+        const start = parsed[0].start;
+        dateResult = start.date();
+      }
+      return dateResult;
     }
-    if (!fn) {
-      fn = function t(arg0) {
-        fn = Object.getOwnPropertyNames;
-        if (!fn) {
-          fn = (obj) => {
-            items = [];
-            for (const key10005 in arg0) {
-              let _Object = Object;
-              hasOwnProperty = Object.prototype.hasOwnProperty;
-              let call = hasOwnProperty.call;
-              if (typeof call === "unknown") {
-                let hasOwnPropertyResult = hasOwnProperty(key10005);
-              } else {
-                hasOwnPropertyResult = call(arg0, key10005);
-              }
-              if (!hasOwnPropertyResult) {
-                continue;
-              } else {
-                items[items.length] = key10005;
-                continue;
-              }
-              continue;
-            }
-            return items;
-          };
-        }
-        return fn(arg0);
-      };
-      fn = (__esModule) => {
-        if (__esModule) {
-          if (__esModule.__esModule) {
-            return __esModule;
-          }
-        }
-        const obj = {};
-        if (null != __esModule) {
-          const arr = fn(__esModule);
-          for (let num = 0; num < arr.length; num = num + 1) {
-            if ("default" !== arr[num]) {
-              let tmp4 = self2(obj, __esModule, arr[num]);
-            }
-          }
-        }
-        __setModuleDefault(obj, __esModule);
-        return obj;
-      };
+  },
+  {
+    key: "parse",
+    value: function parse(arg0, arg1, arg2) {
+      closure_0 = new _moduleResult(arg0, arg1, arg2);
+      dependencyMap = [];
+      const parsers = this.parsers;
+      const item = parsers.forEach((item) => {
+        closure_1 = closure_1.concat(ParsingContext.executeParser(closure_0, item));
+      });
+      const sorted = dependencyMap.sort((index, index2) => index.index - index2.index);
+      const refiners = this.refiners;
+      const item1 = refiners.forEach((refine) => {
+        closure_1 = refine.refine(closure_0, closure_1);
+      });
+      return dependencyMap;
     }
-    const _Object3 = Object;
-    let closure_6 = fn(assignSimilarDate);
-    class ForwardDateRefiner {
-      constructor() {
-        tmp = closure_3(this, ForwardDateRefiner);
-        return;
+  }
+];
+const entry1 = {
+  key: "executeParser",
+  value: function executeParser(debug, pattern) {
+    let index = pattern;
+    items = [];
+    const patternResult = pattern.pattern(debug);
+    ({ text, text: text2 } = debug);
+    let match = patternResult.exec(text2);
+    if (match) {
+      match.index = match.index + text.length - text2.length;
+      const extractResult = pattern.extract(debug, match);
+      while (!extractResult) {
+        let substr = text.substring(match.index + 1);
+        let match1 = patternResult.exec(substr);
+        match = match1;
+        text2 = substr;
+      }
+      let parsingResult = extractResult;
+      if (extractResult instanceof ParsingContext(11594).ParsingResult) {
+        index = parsingResult.index;
+        const text1 = parsingResult.text;
+        debug.debug(() => console.log("" + ParsingContext.constructor.name + " extracted (at index=" + index + ") '" + text1 + "'"));
+        items.push(parsingResult);
+        const substr1 = text.substring(index + text1.length);
+        const match2 = patternResult.exec(substr1);
+      } else if (!(extractResult instanceof ParsingContext(11594).ParsingComponents)) {
+        parsingResult = debug.createParsingResult(match.index, match[0], extractResult);
+      }
+      const tmp9Result = tmp9(index, substr1);
+      tmp9Result.start = extractResult;
+      parsingResult = tmp9Result;
+    }
+    return items;
+  }
+};
+const items1 = [entry1];
+class ParsingContext {
+  constructor(arg0, arg1, arg2) {
+    self = this;
+    obj = importDefault;
+    tmp = c2(this, ParsingContext);
+    this.text = global;
+    if (null == importDefault) {
+      obj = {};
+    }
+    self.option = obj;
+    ReferenceWithTimezone = closure_0(closure_1[3]).ReferenceWithTimezone;
+    self.reference = ReferenceWithTimezone.fromInput(require, self.option.timezones);
+    self.refDate = self.reference.instant;
+    return;
+  }
+}
+const entry2 = {
+  key: "createParsingComponents",
+  value: function createParsingComponents(date) {
+    let parsingComponents = date;
+    if (!(date instanceof ParsingContext(11594).ParsingComponents)) {
+      const self = this;
+      parsingComponents = new ParsingContext(11594).ParsingComponents(this.reference, date);
+    }
+    return parsingComponents;
+  }
+};
+const items2 = [
+  entry2,
+  {
+    key: "createParsingResult",
+    value: function createParsingResult(sum, match, extractResult, date) {
+      const self = this;
+      let substr = match;
+      if (typeof match !== "string") {
+        substr = self.text.substring(sum, match);
+      }
+      let parsingComponents = null;
+      if (extractResult) {
+        parsingComponents = self.createParsingComponents(extractResult);
+      }
+      let parsingComponents1 = null;
+      if (date) {
+        parsingComponents1 = self.createParsingComponents(date);
+      }
+      return new ParsingContext(11594).ParsingResult(self.reference, sum, substr, parsingComponents, parsingComponents1);
+    }
+  },
+  {
+    key: "debug",
+    value: function debug(arg0) {
+      const self = this;
+      if (this.option.debug) {
+        const _Function = Function;
+        const option = self.option;
+        const debug = option.debug;
+        if (self.option.debug instanceof Function) {
+          debug(arg0);
+        } else {
+          debug.debug(arg0);
+        }
       }
     }
-    const entry = {
-      key: "refine",
-      value: function refine(option, arr) {
-            const self = this;
-            if (option.option.forwardDate) {
-              const item = arr.forEach((start) => {
-                option = start;
-                const reference = option.reference;
-                const dateWithAdjustedTimezone = reference.getDateWithAdjustedTimezone();
-                start = start.start;
-                if (start.isOnlyTime()) {
-                  const start2 = start.start;
-                  if (obj.reference.instant > start2.date()) {
-                    const reference2 = obj.reference;
-                    const dateWithAdjustedTimezone1 = reference2.getDateWithAdjustedTimezone();
-                    const _Date = Date;
-                    const date = new Date(dateWithAdjustedTimezone1);
-                    date.setDate(date.getDate() + 1);
-                    closure_1_6.implySimilarDate(start.start, date);
-                    obj.debug(() => {
-                      console.log("" + self.constructor.name + " adjusted " + closure_0 + " time from the ref date (" + dateWithAdjustedTimezone1 + ") to the following day (" + date + ")");
-                    });
-                    let end2 = start.end;
-                    if (end2) {
-                      const end = start.end;
-                      end2 = end.isOnlyTime();
-                    }
-                    if (end2) {
-                      closure_1_6.implySimilarDate(start.end, date);
-                      ({ start: start3, end: end3 } = start);
-                      if (dateResult > end3.date()) {
-                        date.setDate(date.getDate() + 1);
-                        closure_1_6.implySimilarDate(start.end, date);
-                      }
-                      dateResult = start3.date();
-                    }
-                  }
-                }
-                const start4 = start.start;
-                let tmp5 = dateWithAdjustedTimezone;
-                if (start4.isOnlyWeekdayComponent()) {
-                  const start5 = start.start;
-                  tmp5 = dateWithAdjustedTimezone;
-                  if (dateWithAdjustedTimezone > start5.date()) {
-                    const start11 = start.start;
-                    value = start11.get("weekday");
-                    const diff = value - dateWithAdjustedTimezone.getDay();
-                    let sum = diff;
-                    if (diff <= 0) {
-                      sum = diff + 7;
-                    }
-                    const obj2 = { day: sum };
-                    const addDurationResult = option(self[3]).addDuration(dateWithAdjustedTimezone, obj2);
-                    option(self[2]).implySimilarDate(start.start, addDurationResult);
-                    obj.debug(() => {
-                      console.log("" + self.constructor.name + " adjusted " + start + " weekday (" + start.start + ")");
-                    });
-                    tmp5 = addDurationResult;
-                    if (start.end) {
-                      const end4 = start.end;
-                      tmp5 = addDurationResult;
-                      if (end4.isOnlyWeekdayComponent()) {
-                        const end5 = start.end;
-                        const value2 = end5.get("weekday");
-                        const diff1 = value2 - addDurationResult.getDay();
-                        let sum1 = diff1;
-                        if (diff1 <= 0) {
-                          sum1 = diff1 + 7;
-                        }
-                        const obj3 = { day: sum1 };
-                        const addDurationResult1 = tmp7(self[3]).addDuration(addDurationResult, obj3);
-                        tmp7(self[2]).implySimilarDate(start.end, addDurationResult1);
-                        obj.debug(() => {
-                          console.log("" + self.constructor.name + " adjusted " + start + " weekday (" + start.end + ")");
-                        });
-                        tmp5 = addDurationResult1;
-                      }
-                    }
-                  }
-                }
-                const start6 = start.start;
-                if (start6.isDateWithUnknownYear()) {
-                  const start7 = start.start;
-                  if (tmp5 > start7.date()) {
-                    const start12 = start.start;
-                    let num3 = 0;
-                    if (tmp5 > start12.date()) {
-                      while (true) {
-                        ({ start: start8, start: start9 } = start);
-                        let implyResult = start8.imply("year", start9.get("year") + 1);
-                        let obj6 = option;
-                        let debugResult3 = option.debug(() => {
-                          console.log("" + self.constructor.name + " adjusted " + start + " year (" + start.start + ")");
-                        });
-                        let end6 = start.end;
-                        if (end6) {
-                          let end7 = start.end;
-                          end6 = !end7.isCertain("year");
-                        }
-                        if (end6) {
-                          ({ end: end8, end: end9 } = start);
-                          let implyResult1 = end8.imply("year", end9.get("year") + 1);
-                          let debugResult4 = obj6.debug(() => {
-                            console.log("" + self.constructor.name + " adjusted " + start + " month (" + start.start + ")");
-                          });
-                        }
-                        let sum2 = num3 + 1;
-                        if (sum2 >= 3) {
-                          break;
-                        } else {
-                          let start10 = start.start;
-                          num3 = sum2;
-                          if (tmp5 <= start10.date()) {
-                            break;
-                          }
-                        }
-                      }
-                    }
-                  }
-                }
-              });
-            }
-            return arr;
-          }
-    };
-    let items = [entry];
-    exports.default = _createClass(ForwardDateRefiner, items);
-  } else {
-    const _Object2 = Object;
   }
-} else {
-  let _Object = Object;
-}
+];
+const _moduleResult = _createClass(ParsingContext, items2);
+
+export const Chrono = _createClass(Chrono, items, items1);
+export const ParsingContext = _moduleResult;

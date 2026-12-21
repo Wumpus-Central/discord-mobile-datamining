@@ -2,7 +2,7 @@
 
 // Module 11726
 import _possibleConstructorReturn from "_possibleConstructorReturn" /* 93 */;
-import _mod11566 from "module_11566" /* 11566 */;
+import _mod11609 from "module_11609" /* 11609 */;
 import _classCallCheck_mod from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
@@ -44,12 +44,12 @@ if (!fn) {
     return tmp;
   };
 }
-class ENMergeDateRangeRefiner {
+class RUMergeDateRangeRefiner {
   constructor() {
     self = this;
-    tmp = closure_0(this, ENMergeDateRangeRefiner);
+    tmp = closure_0(this, RUMergeDateRangeRefiner);
     tmp2 = c2;
-    obj = c2(ENMergeDateRangeRefiner);
+    obj = c2(RUMergeDateRangeRefiner);
     tmp3 = closure_1;
     if (closure_3()) {
       tmp7 = globalThis;
@@ -64,14 +64,14 @@ class ENMergeDateRangeRefiner {
     return tmp3(self, constructResult);
   }
 }
-_classCallCheck = ENMergeDateRangeRefiner;
-_inherits(ENMergeDateRangeRefiner, fn(_mod11566).default);
+_classCallCheck = RUMergeDateRangeRefiner;
+_inherits(RUMergeDateRangeRefiner, fn(_mod11609).default);
 const entry = {
   key: "patternBetween",
   value: function patternBetween() {
-    return /^\s*(to|-)\s*$/i;
+    return /^\s*(и до|и по|до|по|-)\s*$/i;
   }
 };
 const items = [entry];
 
-export default _createClass(ENMergeDateRangeRefiner, items);
+export default _createClass(RUMergeDateRangeRefiner, items);

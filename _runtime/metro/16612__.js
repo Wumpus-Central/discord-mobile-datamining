@@ -1,7 +1,7 @@
 // === Module 16612: ? ===
 
 // Module 16612
-import _mod16590 from "module_16590" /* 16590 */;
+import _mod16598 from "module_16598" /* 16598 */;
 
 
-export default _mod16590({}.isPrototypeOf);
+export default (arg0) => Object(_mod16598(arg0));

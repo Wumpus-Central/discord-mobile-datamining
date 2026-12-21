@@ -1,10 +1,10 @@
 // === Module 16376: ? ===
 
 // Module 16376
-import _mod16374 from "module_16374" /* 16374 */;
+import _mod16362 from "module_16362" /* 16362 */;
 
 
-export default (arr, arg1) => {
-  closure_0 = arg1;
-  return arr.sort((arg0, arg1) => _mod16374(arg1, arg0, closure_0));
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod16362(arg0, arg2);
+  return obj.compare(new _mod16362(arg1, arg2));
 };

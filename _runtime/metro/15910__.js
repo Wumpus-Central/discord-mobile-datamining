@@ -1,5 +1,12 @@
 // === Module 15910: ? ===
 
 // Module 15910
+import _mod15924 from "module_15924" /* 15924 */;
+import assign from "assign" /* 15911 */;
+import Deflate from "Deflate" /* 15912 */;
+import Inflate from "Inflate" /* 15920 */;
 
-export default { 2: "need dictionary", 1: "stream end", 0: "", "-1": "file error", "-2": "stream error", "-3": "data error", "-4": "insufficient memory", "-5": "buffer error", "-6": "incompatible version" };
+const obj = {};
+assign.assign(obj, Deflate, Inflate, _mod15924);
+
+export default obj;

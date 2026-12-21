@@ -1,10 +1,7 @@
 // === Module 20151: ? ===
 
 // Module 20151
-import _mod518 from "module_518" /* 518 */;
-import _mod535 from "module_535" /* 535 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default function isArrayLikeObject(arg0) {
-  return _mod535(arg0) && _mod518(arg0);
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 60, height: 60, scales: [2, 3], hash: "ed431a42081d7323282ce4207b41689a", name: "icon-afk", type: "png" });
