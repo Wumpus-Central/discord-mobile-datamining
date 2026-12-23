@@ -6,12 +6,11 @@ import _mod7168 from "module_7168" /* 7168 */;
 
 const useContext = _mod19.useContext;
 
-export function useBottomSheetInternal(arg0) {
-  const tmp = useContext(_mod7168.BottomSheetInternalContext);
-  if (true !== arg0) {
-    if (null === tmp) {
-      throw "'useBottomSheetInternal' cannot be used out of the BottomSheet!";
-    }
+export () => {
+  const tmp = useContext(_mod7168.BottomSheetContext);
+  if (null === tmp) {
+    throw "'useBottomSheet' cannot be used out of the BottomSheet!";
+  } else {
+    return tmp;
   }
-  return tmp;
 }

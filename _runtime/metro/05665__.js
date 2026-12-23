@@ -3,13 +3,13 @@
 // Module 5665
 import _process from "_process" /* 539 */;
 import baseUnary from "baseUnary" /* 540 */;
-import baseIsMap from "baseIsMap" /* 5666 */;
+import baseIsSet from "baseIsSet" /* 5666 */;
 
-const tmp = _process && _process.isMap;
+const tmp = _process && _process.isSet;
 if (tmp) {
   let _module = baseUnary(tmp);
 } else {
-  _module = baseIsMap;
+  _module = baseIsSet;
 }
 
 export default _module;

@@ -1,5 +1,7 @@
 // === Module 10967: ? ===
 
 // Module 10967
+import _mod10968 from "module_10968" /* 10968 */;
 
-export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";
+
+export default _mod10968();

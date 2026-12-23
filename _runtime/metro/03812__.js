@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/pinot", scales: [1], hash: "54263b5fa0cc53a7d0f774932db50955", name: "Pinot.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "a464fd2408c728306b5dc8e9b7649700", name: "zh-CN.messages.a464fd2408c728306b5dc8e9b7649700.compiled.messages", type: "jsona" });

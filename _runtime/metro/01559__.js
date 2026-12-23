@@ -71,7 +71,7 @@ export function getActionFromState(index, initialRouteName) {
                                                           if (typeof closure_1_2 === "function") {
                                                             let _Object = Object;
                                                             let entries = Object.entries(tmp5);
-                                                            reduced = entries.reduce(/* F85286 */ function() { ... }, {});
+                                                            reduced = entries.reduce(/* F85305 */ function() { ... }, {});
                                                           } else {
                                                             throw new TypeError("Trying to call a non-function");
                                                           }

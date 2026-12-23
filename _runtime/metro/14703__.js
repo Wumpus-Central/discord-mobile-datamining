@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "932122f1f10bf866624a0745e19c4b07", name: "FrameEffect02_5", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "d8addf2cf3b9de39530496e7ab672bd7", name: "FrameEffect02_3", type: "lottiejson" });

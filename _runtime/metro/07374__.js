@@ -1,7 +1,12 @@
 // === Module 7374: ? ===
 
 // Module 7374
-import _modDef7375 from "module_7375" /* 7375 */;
+import _mod17 from "module_17" /* 17 */;
+import value2 from "value2" /* 7162 */;
 
+const StyleSheet = _mod17.StyleSheet;
+const obj = { container: { padding: 10, cursor: "grab" }, indicator: null };
+const size = { alignSelf: "center", width: 7.5 * value2.WINDOW_WIDTH / 100, height: 4, borderRadius: 4, backgroundColor: "rgba(0, 0, 0, 0.75)" };
+obj.indicator = size;
 
-export default _modDef7375;
+export const styles = StyleSheet.create(obj);

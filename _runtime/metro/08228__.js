@@ -1,11 +1,7 @@
 // === Module 8228: ? ===
 
 // Module 8228
-import _modDef8229 from "module_8229" /* 8229 */;
+import _mod17 from "module_17" /* 17 */;
 
-importDefault = arg2;
-const dependencyMap = arg6;
 
-export default function getWebViewProxy(iframeId) {
-  return new _modDef8229(iframeId);
-};
+export default _mod17.requireNativeComponent("RNCWebViewContainer");

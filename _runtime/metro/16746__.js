@@ -1,17 +1,20 @@
 // === Module 16746: ? ===
 
 // Module 16746
-import _mod16715 from "module_16715" /* 16715 */;
-import element from "element" /* 16747 */;
-import getOwnPropertyDescriptor from "module_16714" /* 16714 */;
+import _mod16721 from "module_16721" /* 16721 */;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16715(() => 7 !== Object.defineProperty(element("div"), "a", {
-    get() {
-      return 7;
+if (_mod16721) {
+  let fn = call.bind(call);
+} else {
+  fn = () => {
+    const apply = call.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(call);
+    } else {
+      applyArgumentsResult = apply(call, arguments);
     }
-  }).a);
+    return applyArgumentsResult;
+  };
 }
 
-export default tmp2;
+export default fn;

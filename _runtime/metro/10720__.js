@@ -1,33 +1,56 @@
 // === Module 10720: ? ===
 
 // Module 10720
-import Layouts5 from "Layouts" /* 10721 */;
+import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 
-require = arg1;
+require = fn;
+const jsx = fn(21).jsx;
+let context = noop.createContext({});
+let closure_5 = { code: "(function pnpm_indexTsx1(index,dimensions){let[itemDimensions]=this.__closure;itemDimensions.value={...itemDimensions.value,[index]:dimensions};})" };
+let closure_6 = { code: "(function pnpm_indexTsx2(dimensions){let[containerSize]=this.__closure;containerSize.value=dimensions;})" };
 
-export function useLayoutConfig(size) {
-  size = size.size;
-  const vertical = size.vertical;
-  items = [, , , ];
-  ({ mode: arr[0], modeConfig: arr[1] } = size);
-  items[2] = size;
-  items[3] = vertical;
-  return vertical.useMemo(() => {
-    const obj = { size, vertical };
-    const mode = size.mode;
-    if ("parallax" === mode) {
-      const Layouts4 = Layouts5.Layouts;
-      return Layouts4.parallax(obj, size.modeConfig);
-    } else if ("horizontal-stack" === mode) {
-      const Layouts3 = Layouts5.Layouts;
-      return Layouts3.horizontalStack(size.modeConfig);
-    } else if ("vertical-stack" === mode) {
-      const Layouts2 = Layouts5.Layouts;
-      return Layouts2.verticalStack(size.modeConfig);
-    } else {
-      const Layouts = Layouts5.Layouts;
-      return Layouts.normal(obj);
-    }
-  }, items);
+export const GlobalStateContext = context;
+export (value) => {
+  const sharedValue = _mod1662.useSharedValue({ width: 0, height: 0 });
+  const sharedValue1 = _mod1662.useSharedValue({});
+  items = [closure_5, sharedValue1];
+  [tmp3, tmp4] = items;
+  function pnpm_indexTsx1(arg0, arg1) {
+    const obj = {};
+    const merged = Object.assign(_undefined.value);
+    obj[arg0] = arg1;
+    _undefined.value = obj;
+  }
+  const items1 = [tmp4];
+  pnpm_indexTsx1.__closure = items1;
+  pnpm_indexTsx1.__workletHash = 6407231763087;
+  pnpm_indexTsx1.__initData = tmp3;
+  const items2 = [closure_6, sharedValue];
+  c0 = undefined;
+  [tmp5, tmp6] = items2;
+  function pnpm_indexTsx2(value) {
+    c0.value = value;
+  }
+  const items3 = [tmp6];
+  pnpm_indexTsx2.__closure = items3;
+  pnpm_indexTsx2.__workletHash = 15528502204235;
+  pnpm_indexTsx2.__initData = tmp5;
+  const obj3 = { value: null, children: null };
+  const obj4 = {};
+  let merged = Object.assign(value.value);
+  obj4.layout = { containerSize: sharedValue, itemDimensions: sharedValue1, updateItemDimensions: pnpm_indexTsx1, updateContainerSize: pnpm_indexTsx2 };
+  obj3.value = obj4;
+  obj3.children = value.children;
+  return <context.Provider value={null}>{null}</context.Provider>;
+}
+export () => {
+  context = noop.useContext(context);
+  if (context) {
+    return context;
+  } else {
+    const _Error = Error;
+    const error = new Error("useGlobalState must be used within a GlobalStateProvider");
+    throw error;
+  }
 }

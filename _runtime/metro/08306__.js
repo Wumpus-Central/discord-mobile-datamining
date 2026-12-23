@@ -2,7 +2,7 @@
 
 // Module 8306
 import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8298 from "module_8298" /* 8298 */;
+import _modDef8300 from "module_8300" /* 8300 */;
 import _modDef8307 from "module_8307" /* 8307 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
@@ -10,7 +10,7 @@ import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const ClipPath = fn;
+const Circle = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -32,12 +32,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class ClipPath {
+class Circle {
   constructor() {
     self = this;
-    tmp = closure_3(this, ClipPath);
+    tmp = closure_3(this, Circle);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(ClipPath);
+    obj = hasOwnProperty(Circle);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -52,19 +52,35 @@ class ClipPath {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ClipPath, _modDef8298);
+_inherits(Circle, _modDef8300);
 const entry = {
   key: "render",
   value: function render() {
+    const self = this;
     const props = this.props;
-    const obj = { ref: this.refMethod };
-    const merged = Object.assign(ClipPath(8289).extract(this, props));
-    obj.children = props.children;
-    return <tmp ref={this.refMethod} />;
+    const obj = {};
+    ({ cx, cy, r } = props);
+    const merged = Object.assign(Circle(8291).extract(this, props));
+    obj.cx = cx;
+    obj.cy = cy;
+    obj.r = r;
+    const obj2 = Circle(8291);
+    const obj3 = {
+      ref(arg0) {
+        return self.refMethod(arg0);
+      }
+    };
+    const merged1 = Object.assign(obj);
+    return jsx(_modDef8307, {
+      ref(arg0) {
+        return self.refMethod(arg0);
+      }
+    });
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(ClipPath, items);
-importDefaultResultResult.displayName = "ClipPath";
+const importDefaultResultResult = _createClass(Circle, items);
+importDefaultResultResult.displayName = "Circle";
+importDefaultResultResult.defaultProps = { cx: 0, cy: 0, r: 0 };
 
 export default importDefaultResultResult;

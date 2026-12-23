@@ -2,4 +2,4 @@
 
 // Module 16756
 
-export default {};
+export default ["constructor", "hasOwnProperty", "isPrototypeOf", "propertyIsEnumerable", "toLocaleString", "toString", "valueOf"];
