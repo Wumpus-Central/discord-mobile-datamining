@@ -1,22 +1,22 @@
-// === Module 13740: ChatInputCharCounter ===
+// === Module 13857: ChatInputCharCounter ===
 
-// Module 13740 (ChatInputCharCounter)
+// Module 13857 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10188 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ MAX_MESSAGE_LENGTH: closure_6, UpsellTypes: metroImportDefault } = Constants);
-const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1394).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 } };
 let closure_11 = createStyles.createStyles(obj);
 class ChatCounter {

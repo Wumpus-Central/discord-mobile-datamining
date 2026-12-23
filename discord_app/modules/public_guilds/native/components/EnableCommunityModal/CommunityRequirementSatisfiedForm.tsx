@@ -1,7 +1,7 @@
-// === Module 21066: CommunityRequirementSatisfiedForm ===
+// === Module 21187: CommunityRequirementSatisfiedForm ===
 
-// Module 21066 (CommunityRequirementSatisfiedForm)
-import ToastUtils from "ToastUtils" /* 6017 */;
+// Module 21187 (CommunityRequirementSatisfiedForm)
+import ToastUtils from "ToastUtils" /* 6113 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ let result = size.fileFinishedImporting("modules/public_guilds/native/components
 
 export default function CommunityRequirementSatisfiedForm(formSwitchDisabled) {
   formSwitchDisabled = formSwitchDisabled.formSwitchDisabled;
-  const enableCommunitySharedStyles = formSwitchDisabled(21056).useEnableCommunitySharedStyles();
+  const enableCommunitySharedStyles = formSwitchDisabled(21177).useEnableCommunitySharedStyles();
   const obj2 = { style: enableCommunitySharedStyles.communityRequirementSatisfiedFormWrapper, children: null };
   items = [formSwitchDisabled.children, ];
   let tmp6 = null;
@@ -27,7 +27,7 @@ export default function CommunityRequirementSatisfiedForm(formSwitchDisabled) {
           }
         }
     };
-    tmp6 = closure_3(formSwitchDisabled(6933).PressableOpacity, obj3);
+    tmp6 = closure_3(formSwitchDisabled(7029).PressableOpacity, obj3);
   }
   items[1] = tmp6;
   obj2.children = items;

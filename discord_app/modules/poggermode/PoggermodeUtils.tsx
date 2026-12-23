@@ -1,8 +1,8 @@
-// === Module 15533: PoggermodeUtils ===
+// === Module 15649: PoggermodeUtils ===
 
-// Module 15533 (PoggermodeUtils)
+// Module 15649 (PoggermodeUtils)
 import shims from "shims" /* 574 */;
-import PoggermodeConstants from "PoggermodeConstants" /* 15521 */;
+import PoggermodeConstants from "PoggermodeConstants" /* 15637 */;
 import size from "module_2" /* 2 */;
 
 ({ ShakeLevel: c2, SHAKE_STEPS: c3, SHAKE_STEP_DIVIDER: closure_4 } = PoggermodeConstants);

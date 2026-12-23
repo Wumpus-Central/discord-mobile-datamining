@@ -1,18 +1,18 @@
-// === Module 7823: StorefrontUtils ===
+// === Module 7921: StorefrontUtils ===
 
-// Module 7823 (StorefrontUtils)
+// Module 7921 (StorefrontUtils)
 import applyDefault from "apply" /* 12 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import PriceUtils from "PriceUtils" /* 6095 */;
-import StorefrontTypes from "StorefrontTypes" /* 7825 */;
-import SlayerStorefrontPriceUtils from "SlayerStorefrontPriceUtils" /* 7826 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7827 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import PriceUtils from "PriceUtils" /* 6191 */;
+import StorefrontTypes from "StorefrontTypes" /* 7923 */;
+import SlayerStorefrontPriceUtils from "SlayerStorefrontPriceUtils" /* 7924 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7925 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import UserStore from "UserStore" /* 1391 */;
-import SKUPricesStore from "SKUPricesStore" /* 7824 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import UserStore from "UserStore" /* 1392 */;
+import SKUPricesStore from "SKUPricesStore" /* 7922 */;
 
 const require = globalThis.__r;
 
@@ -60,7 +60,7 @@ function useSKUPrice(sku) {
       if (null != stateFromStores1) {
         let tmp12 = stateFromStores1[SELF_PURCHASE];
         if (tmp12 == null) {
-          tmp12 = stateFromStores1[tmp4(undefined, 7825).StorefrontPurchaseType.SELF_PURCHASE];
+          tmp12 = stateFromStores1[tmp4(undefined, 7923).StorefrontPurchaseType.SELF_PURCHASE];
         }
         let found;
         if (tmp12 != null) {
@@ -77,7 +77,7 @@ function useSKUPrice(sku) {
         return obj;
       }
     }
-    const obj2 = { userPrice: "isArray", pricesForPurchaseType: "color", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores1 };
+    const obj2 = { userPrice: "isArray", pricesForPurchaseType: "code", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores1 };
     return obj2;
   }, items1);
   userPrice = memo.userPrice;
@@ -227,7 +227,7 @@ function formatSKUPrice(arg0, stateFromStores) {
 }
 const Constants = fn(1071);
 ({ CurrencyCodes: metroImportDefault, PriceSetAssignmentPurchaseTypes: closure_8, PriceTypes: closure_9, SKUFlags: closure_10, SKUProductLines: closure_11 } = Constants);
-const PremiumTypes = fn(1393).PremiumTypes;
+const PremiumTypes = fn(1394).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/storefront/StorefrontUtils.tsx");
 
@@ -237,7 +237,7 @@ export function transformStorefrontPricesServer(storefront_pricing) {
     const obj = { userPrice: null, prices: null };
     user_price = user_price.user_price;
     obj.userPrice = user_price.map((currency) => ({ currency: currency.currency, amount: currency.amount }));
-    obj.prices = closure_1_1(dependencyMap[6]).mapValues(user_price.prices, (arg0) => closure_1_1(closure_1_2[6]).mapValues(arg0, (arr) => arr.map(/* F94874 */ function() { ... })));
+    obj.prices = closure_1_1(dependencyMap[6]).mapValues(user_price.prices, (arg0) => closure_1_1(closure_1_2[6]).mapValues(arg0, (arr) => arr.map(/* F95371 */ function() { ... })));
     return obj;
   }));
   obj.rewardResultIdMap = applyDefault.mapValues(storefront_pricing.reward_result_id_map, (arg0) => applyDefault.mapValues(arg0, (type) => ({ type: type.type, amount: type.amount })));
@@ -345,7 +345,7 @@ export function useSKUOrbPrice(sku) {
       if (null != stateFromStores1) {
         let tmp12 = stateFromStores1[SELF_PURCHASE];
         if (tmp12 == null) {
-          tmp12 = stateFromStores1[tmp4(undefined, 7825).StorefrontPurchaseType.SELF_PURCHASE];
+          tmp12 = stateFromStores1[tmp4(undefined, 7923).StorefrontPurchaseType.SELF_PURCHASE];
         }
         let found;
         if (tmp12 != null) {
@@ -362,7 +362,7 @@ export function useSKUOrbPrice(sku) {
         return obj;
       }
     }
-    const obj2 = { userPrice: "isArray", pricesForPurchaseType: "color", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores1 };
+    const obj2 = { userPrice: "isArray", pricesForPurchaseType: "code", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores1 };
     return obj2;
   }, items1);
   let userPrice = memo.userPrice;

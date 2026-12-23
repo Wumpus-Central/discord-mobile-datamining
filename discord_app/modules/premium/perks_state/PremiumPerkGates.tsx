@@ -1,13 +1,13 @@
-// === Module 12526: PremiumPerkGates ===
+// === Module 12640: PremiumPerkGates ===
 
-// Module 12526 (PremiumPerkGates)
-import PerksStateUtils from "PerksStateUtils" /* 1397 */;
-import user2 from "user" /* 1404 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
-import FileSizeUtils from "FileSizeUtils" /* 5986 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6639 */;
-import ProductCatalog from "ProductCatalog" /* 12527 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+// Module 12640 (PremiumPerkGates)
+import PerksStateUtils from "PerksStateUtils" /* 1398 */;
+import user2 from "user" /* 1405 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
+import FileSizeUtils from "FileSizeUtils" /* 6082 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6735 */;
+import ProductCatalog from "ProductCatalog" /* 12641 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 ({ MAX_ECLAIR_SIZE: c2, PremiumTypes: c3, PremiumUserLimits: closure_4 } = PremiumConstants);

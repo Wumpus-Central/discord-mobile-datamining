@@ -1,10 +1,10 @@
-// === Module 21215: SelectEmojiRolesActionSheet ===
+// === Module 21336: SelectEmojiRolesActionSheet ===
 
-// Module 21215 (SelectEmojiRolesActionSheet)
+// Module 21336 (SelectEmojiRolesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
 
 const require = globalThis.__r;
 
@@ -12,7 +12,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { list: { flex: 1 }, row: { paddingHorizontal: nativeDefault.space.PX_16 }, label: null, roleName: null, saveButtonDisabled: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.label = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

@@ -1,15 +1,15 @@
-// === Module 15258: SafetyWarningAgeUtils ===
+// === Module 15374: SafetyWarningAgeUtils ===
 
-// Module 15258 (SafetyWarningAgeUtils)
+// Module 15374 (SafetyWarningAgeUtils)
 import util from "util" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/SafetyWarningAgeUtils.tsx");
 
 export function getDaysAgo(parsed) {
-  const obj = _modDef2177();
-  return obj.diff(_modDef2177.unix(parsed), "days");
+  const obj = _modDef2178();
+  return obj.diff(_modDef2178.unix(parsed), "days");
 }
 export function formatSafetyWarningAge(daysAgo, isSafetyWarningAgeTextEnabled) {
   if (isSafetyWarningAgeTextEnabled) {

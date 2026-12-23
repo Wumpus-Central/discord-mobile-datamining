@@ -1,10 +1,10 @@
-// === Module 19528: useConjureRemixSettingsRequest ===
+// === Module 19641: useConjureRemixSettingsRequest ===
 
-// Module 19528 (useConjureRemixSettingsRequest)
-import conjureSetupAsk from "conjureSetupAsk" /* 19496 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19498 */;
+// Module 19641 (useConjureRemixSettingsRequest)
+import conjureSetupAsk from "conjureSetupAsk" /* 19612 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19614 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8048 */;
 
 const require = globalThis.__r;
 
@@ -20,10 +20,11 @@ export default function useConjureRemixSettingsRequest(projectId, projectEvent1,
   const memo = noop.useMemo(() => conjureRemixSettingsRequest.conjureRemixSettingsRequest(closure_1), items);
   const conjureSettingsAskSource = require("conjureSettingsAsks").useConjureSettingsAskSource(projectId, memo, askId);
   const saved = conjureSettingsAskSource.saved;
+  const canceled = conjureSettingsAskSource.canceled;
   const superseded = conjureSettingsAskSource.superseded;
   let obj = require("conjureSettingsAsks");
   const items1 = [memo];
-  const items2 = [memo, askId, projectId, saved, superseded];
+  const items2 = [memo, askId, projectId, saved, canceled, superseded];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => {
     const settings = ConjureSettingsStore.getSettings(closure_0);
     let status = null;
@@ -32,7 +33,7 @@ export default function useConjureRemixSettingsRequest(projectId, projectEvent1,
       if (null != closure_2) {
         status = null;
         if (null != settings) {
-          const obj2 = { kind: "settings", request: tmp2, askId: tmp4, saved, superseded };
+          const obj2 = { kind: "settings", request: tmp2, askId: tmp4, saved, canceled, superseded };
           status = conjureSetupAsk.conjureSetupAskState(obj2, settings).status;
         }
       }

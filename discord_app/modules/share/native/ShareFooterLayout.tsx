@@ -1,21 +1,21 @@
-// === Module 15041: ShareFooterLayout ===
+// === Module 15158: ShareFooterLayout ===
 
-// Module 15041 (ShareFooterLayout)
+// Module 15158 (ShareFooterLayout)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import springPresets from "springPresets" /* 5844 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import springPresets from "springPresets" /* 5940 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { footer: { display: "flex", flexDirection: "column", flexShrink: 0, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, footerSeparator: null, warningWrapper: null, chatRow: null };
 let obj3 = { display: "flex", flexDirection: "column", flexShrink: 0, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.footerSeparator = { marginHorizontal: -nativeDefault.space.PX_16, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -47,7 +47,7 @@ export default function ShareFooterLayout(arg0) {
   ShareFooterLayoutTsx1.__closure = items1;
   ShareFooterLayoutTsx1.__workletHash = 16457312043220;
   ShareFooterLayoutTsx1.__initData = tmp6;
-  const animatedStyle = _mod1661.useAnimatedStyle(ShareFooterLayoutTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(ShareFooterLayoutTsx1);
   const obj2 = { style: null, children: null };
   const items2 = [tmp.footer, animatedStyle];
   obj2.style = items2;
@@ -75,5 +75,5 @@ export default function ShareFooterLayout(arg0) {
   obj5.children = items6;
   items4[1] = timestampProducer(View, obj5);
   obj2.children = items4;
-  return timestampProducer(_modDef1661.View, obj2);
+  return timestampProducer(_modDef1662.View, obj2);
 };

@@ -1,7 +1,7 @@
-// === Module 18884: GameServerTabAlwaysOnExperiment ===
+// === Module 19002: GameServerTabAlwaysOnExperiment ===
 
-// Module 18884 (GameServerTabAlwaysOnExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 19002 (GameServerTabAlwaysOnExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-02-game-server-tab-always-on", kind: "user", defaultConfig: { enabled: false }, variations: null };

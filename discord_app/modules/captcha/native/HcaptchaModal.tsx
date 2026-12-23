@@ -1,11 +1,11 @@
-// === Module 20524: HcaptchaModal ===
+// === Module 20643: HcaptchaModal ===
 
-// Module 20524 (HcaptchaModal)
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6061 */;
+// Module 20643 (HcaptchaModal)
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6157 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import UserStore from "UserStore" /* 1391 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 class HcaptchaModal {
@@ -113,7 +113,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault, StyleSheet: closure_8 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const state = createStyles.createStyles({ container: { flex: 1, justifyContent: "center", alignItems: "center" }, title: { textAlign: "center" }, closeButtonContainer: { position: "absolute", top: 0, left: 0, zIndex: 2 }, closeButtonHitArea: { minWidth: 44, minHeight: 44, justifyContent: "center", alignItems: "center" } });
 HcaptchaModal.modalConfig = { animation: fn(1071).ModalAnimation.FADE };
 const size = fn(2);

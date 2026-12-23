@@ -1,6 +1,6 @@
-// === Module 16158: RequestToStreamConstants ===
+// === Module 16282: RequestToStreamConstants ===
 
-// Module 16158 (RequestToStreamConstants)
+// Module 16282 (RequestToStreamConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 10 * DurationsDefault.Millis.MINUTE;

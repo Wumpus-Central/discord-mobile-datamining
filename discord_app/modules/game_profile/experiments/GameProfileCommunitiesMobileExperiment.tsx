@@ -1,7 +1,7 @@
-// === Module 14933: GameProfileCommunitiesMobileExperiment ===
+// === Module 15050: GameProfileCommunitiesMobileExperiment ===
 
-// Module 14933 (GameProfileCommunitiesMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 15050 (GameProfileCommunitiesMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { enabled: false };

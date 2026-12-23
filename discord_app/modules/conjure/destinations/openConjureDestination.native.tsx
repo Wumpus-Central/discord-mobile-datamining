@@ -1,14 +1,14 @@
-// === Module 10911: openConjureDestination ===
+// === Module 11024: openConjureDestination ===
 
-// Module 10911 (openConjureDestination)
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 10912 */;
+// Module 11024 (openConjureDestination)
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 11025 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const UserProfileSections = fn(8863).UserProfileSections;
+const UserProfileSections = fn(8977).UserProfileSections;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 
@@ -33,8 +33,8 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
   obj = openConjureDestinationShared;
 }
 export function openConjurePatchNotesEditor(editorProps) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10923, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11036, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
 }
 export function openConjureAppSettings(projectId, guildId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10942, dependencyMap.paths), "ConjureSettingsSheet", { projectId, guildId, initialTab: "app", isPreview: true });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11056, dependencyMap.paths), "ConjureSettingsSheet", { projectId, guildId, initialTab: "app", isPreview: true });
 }

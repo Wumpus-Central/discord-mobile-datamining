@@ -1,13 +1,13 @@
-// === Module 12190: ChatGestureSettings ===
+// === Module 12304: ChatGestureSettings ===
 
-// Module 12190 (ChatGestureSettings)
+// Module 12304 (ChatGestureSettings)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 function useSwipeToReplySettingValue() {

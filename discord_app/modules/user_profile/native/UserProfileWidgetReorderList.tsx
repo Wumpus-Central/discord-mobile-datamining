@@ -1,18 +1,18 @@
-// === Module 15304: UserProfileWidgetReorderList ===
+// === Module 15420: UserProfileWidgetReorderList ===
 
-// Module 15304 (UserProfileWidgetReorderList)
-import useStableCallbackDefault from "useStableCallback" /* 7412 */;
-import useReorderableItemDefault from "useReorderableItem" /* 15305 */;
-import useReorderAutoScrollDefault from "useReorderAutoScroll" /* 15306 */;
+// Module 15420 (UserProfileWidgetReorderList)
+import useStableCallbackDefault from "useStableCallback" /* 7508 */;
+import useReorderableItemDefault from "useReorderableItem" /* 15421 */;
+import useReorderAutoScrollDefault from "useReorderAutoScroll" /* 15422 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const _modDef1661 = tmp13(1661);
+const _modDef1662 = tmp13(1662);
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles({ list: { position: "relative", width: "100%" }, item: { position: "absolute", top: 0, width: "100%" } });
 let items = [{ code: "(function getItemTop_UserProfileWidgetReorderListTsx1(order,heights,gap,index){let top=0;for(let i=0;i<index;i++){var _heights$order$i;top+=((_heights$order$i=heights[order[i]])!==null&&_heights$order$i!==void 0?_heights$order$i:0)+gap;}return top;})" }];
 [tmp2] = items;
@@ -201,8 +201,8 @@ let closure_15 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx6.__closure = items9;
   UserProfileWidgetReorderListTsx6.__workletHash = 3145242184850;
   UserProfileWidgetReorderListTsx6.__initData = tmp23;
-  const animatedReaction = require("module_1661").useAnimatedReaction(UserProfileWidgetReorderListTsx5, UserProfileWidgetReorderListTsx6);
-  let obj2 = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(UserProfileWidgetReorderListTsx5, UserProfileWidgetReorderListTsx6);
+  let obj2 = require("module_1662");
   const items10 = [closure_13, isDragging, isDropping, positionY, scale];
   _require = undefined;
   importDefault = undefined;
@@ -235,7 +235,7 @@ let closure_15 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx7.__workletHash = 496109738787;
   UserProfileWidgetReorderListTsx7.__initData = tmp30;
   const items12 = [heights, id];
-  const animatedStyle = require("module_1661").useAnimatedStyle(UserProfileWidgetReorderListTsx7);
+  const animatedStyle = require("module_1662").useAnimatedStyle(UserProfileWidgetReorderListTsx7);
   const callback2 = obj.useCallback((nativeEvent) => {
     items = [closure_14, c0, nativeEvent.nativeEvent.layout.height];
     c0 = undefined;
@@ -265,9 +265,9 @@ let closure_15 = noop.memo(function ReorderableListItem(id) {
   const obj4 = { accessible: true, accessibilityActions, onAccessibilityAction, style: null, children: null };
   const items13 = [tmp.item, animatedStyle];
   obj4.style = items13;
-  const tmp16Result = require("module_1661");
+  const tmp16Result = require("module_1662");
   obj4.children = <c4 onLayout={callback2}>{renderItem(id, handleGesture)}</c4>;
-  obj3.children = jsx(_modDef1661.View, { accessible: true, accessibilityActions, onAccessibilityAction, style: null, children: null });
+  obj3.children = jsx(_modDef1662.View, { accessible: true, accessibilityActions, onAccessibilityAction, style: null, children: null });
   return jsx(require("LegacyBaseButton").GestureDetector, { gesture: holdGesture, children: null });
 });
 let closure_16 = { code: "(function UserProfileWidgetReorderListTsx9(){let[orderShared,heights,getListHeight,gap]=this.__closure;const order=orderShared.get();const itemHeights=heights.get();const isMeasured=order.every(function(id){return itemHeights[id]!=null;});return{height:getListHeight(order,itemHeights,gap),opacity:isMeasured?1:0};})" };
@@ -288,14 +288,14 @@ export default function UserProfileWidgetReorderList(ids) {
   c10 = undefined;
   ({ onMove, getMovedAnnouncement } = ids);
   const tmp = sharedValue2();
-  const sharedValue = require("module_1661").useSharedValue(ids);
-  let obj = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue({});
-  const obj2 = require("module_1661");
-  sharedValue2 = require("module_1661").useSharedValue(false);
+  const sharedValue = require("module_1662").useSharedValue(ids);
+  let obj = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue({});
+  const obj2 = require("module_1662");
+  sharedValue2 = require("module_1662").useSharedValue(false);
   onMove = useStableCallbackDefault(onMove);
   getMovedAnnouncement = useStableCallbackDefault(getMovedAnnouncement);
-  const obj3 = require("module_1661");
+  const obj3 = require("module_1662");
   ({ scrollOffset: c9, autoScrollSpeed: c10 } = useReorderAutoScrollDefault(scrollRef));
   items = [ids, sharedValue2, sharedValue];
   const effect = noop.useEffect(() => {
@@ -330,9 +330,9 @@ export default function UserProfileWidgetReorderList(ids) {
   UserProfileWidgetReorderListTsx9.__closure = items2;
   UserProfileWidgetReorderListTsx9.__workletHash = 6843825587723;
   UserProfileWidgetReorderListTsx9.__initData = tmp9;
-  const animatedStyle = require("module_1661").useAnimatedStyle(UserProfileWidgetReorderListTsx9);
+  const animatedStyle = require("module_1662").useAnimatedStyle(UserProfileWidgetReorderListTsx9);
   const obj5 = { accessibilityRole: "list", style: null, children: ids.map((id, index) => <closure_15 key={id} id={id} index={index} count={_undefined.length} gap={gap} orderShared={sharedValue} heights={sharedValue1} isAnyDragActive={sharedValue2} scrollRef={scrollRef} scrollOffset={scrollOffset} autoScrollSpeed={autoScrollSpeed} onMove={onMove} getMovedAnnouncement={getMovedAnnouncement} renderItem={renderItem} />) };
   const items3 = [tmp.list, animatedStyle];
   obj5.style = items3;
-  return sharedValue1(_modDef1661.View, obj5);
+  return sharedValue1(_modDef1662.View, obj5);
 };

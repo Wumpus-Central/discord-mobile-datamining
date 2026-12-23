@@ -1,6 +1,6 @@
-// === Module 5333: useA11yRolesNative ===
+// === Module 5430: useA11yRolesNative ===
 
-// Module 5333 (useA11yRolesNative)
+// Module 5430 (useA11yRolesNative)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

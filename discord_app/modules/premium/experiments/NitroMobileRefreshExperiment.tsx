@@ -1,7 +1,7 @@
-// === Module 14387: NitroMobileRefreshExperiment ===
+// === Module 14504: NitroMobileRefreshExperiment ===
 
-// Module 14387 (NitroMobileRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 14504 (NitroMobileRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-11-nitro-mobile-refresh", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

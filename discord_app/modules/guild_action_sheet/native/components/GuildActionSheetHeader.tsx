@@ -1,14 +1,14 @@
-// === Module 15776: GuildActionSheetHeader ===
+// === Module 15893: GuildActionSheetHeader ===
 
-// Module 15776 (GuildActionSheetHeader)
+// Module 15893 (GuildActionSheetHeader)
 import nativeDefault from "native" /* 575 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15778 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15895 */;
 import noop from "module_19" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15777 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7847 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15894 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7945 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ function CommunityPill(guildVisibility) {
   _require = intl.string(tmp4 ? t.op2cJ6 : t.TME4LJ);
   let ExperimentalWebIcon;
   if (tmp4) {
-    ExperimentalWebIcon = tmp2(12120).ExperimentalWebIcon;
+    ExperimentalWebIcon = tmp2(12234).ExperimentalWebIcon;
   }
   const obj = {
     style: tmp.communityPill,
@@ -34,10 +34,10 @@ function CommunityPill(guildVisibility) {
   };
   if (tmp4) {
     const obj2 = { size: "xs", color: ExperimentalWebIcon(575).colors.BADGE_INVERTED_BACKGROUND, secondaryColor: ExperimentalWebIcon(575).colors.BADGE_INVERTED_TEXT, style: tmp.communityPillIcon };
-    let tmp7Result = closure_9(tmp2(9472).ExperimentalWebBadgeIcon, obj2);
+    let tmp7Result = closure_9(tmp2(9586).ExperimentalWebBadgeIcon, obj2);
     let tmp10 = closure_9;
   } else {
-    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9476), disableColor: true };
+    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9590), disableColor: true };
     tmp7Result = closure_9(tmp2(1189).Icon, obj3);
     tmp10 = closure_9;
   }
@@ -54,7 +54,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { content: { padding: 16 }, avatar: { borderRadius: 14.117647058823529, height: 60, width: 60 }, headerContainer: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, avatarBackground: null, description: null, memberInfo: null, nameRow: null, communityPill: null, communityPillIcon: null, communityPillText: null, guildBanner: null };
 let size = { height: 68, width: 68, marginBottom: 12, marginLeft: -4, padding: 4, borderRadius: 16, alignContent: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj2.avatarBackground = size;
@@ -64,7 +64,7 @@ obj2.nameRow = { flexDirection: "row", alignItems: "center", marginTop: 8 };
 let obj3 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj2.communityPill = { flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, paddingTop: 4, paddingRight: 8, paddingBottom: 4, paddingLeft: 6, borderRadius: nativeDefault.radii.round };
 obj2.communityPillIcon = { width: 16, height: 16, marginRight: 6 };
-const PlatformUtils = fn(1362);
+const PlatformUtils = fn(1363);
 let num;
 if (PlatformUtils.isAndroid()) {
   num = 14;

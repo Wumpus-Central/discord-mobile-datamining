@@ -1,19 +1,19 @@
-// === Module 12701: GameOrganizationLinkAccountActionSheet ===
+// === Module 12816: GameOrganizationLinkAccountActionSheet ===
 
-// Module 12701 (GameOrganizationLinkAccountActionSheet)
+// Module 12816 (GameOrganizationLinkAccountActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import getGameMediaRefURL from "getGameMediaRefURL" /* 2160 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
-import GameIcon from "GameIcon" /* 7744 */;
-import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9591 */;
-import PromoSheet from "PromoSheet" /* 10889 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12702 */;
-import UserStore from "UserStore" /* 1391 */;
+import getGameMediaRefURL from "getGameMediaRefURL" /* 2161 */;
+import _modDef2769 from "module_2769" /* 2769 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
+import GameIcon from "GameIcon" /* 7842 */;
+import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9705 */;
+import PromoSheet from "PromoSheet" /* 11002 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12817 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -47,12 +47,12 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   obj3.end = jsx(native.Avatar, { source: avatarSource, size: native.AvatarSizes.XXLARGE });
   obj2.illustration = <tmp5 start={null} end={null} />;
   const intl = util.intl;
-  obj2.title = intl.formatToPlainString(_modDef2706.a1DdcF, { gameName, displayNoun });
+  obj2.title = intl.formatToPlainString(_modDef2769.a1DdcF, { gameName, displayNoun });
   const intl2 = util.intl;
-  obj2.description = intl2.formatToPlainString(_modDef2706["xd+PSv"], { displayNoun });
+  obj2.description = intl2.formatToPlainString(_modDef2769["xd+PSv"], { displayNoun });
   const obj6 = { text: null, icon: null, iconPosition: "start", size: "lg", onPress: null };
   const intl3 = util.intl;
-  obj6.text = intl3.string(_modDef2706.qD9GKX);
+  obj6.text = intl3.string(_modDef2769.qD9GKX);
   const obj5 = { source: avatarSource, size: native.AvatarSizes.XXLARGE };
   obj6.icon = jsx(ExperimentalGameControllerLinkIcon.ExperimentalGameControllerLinkIcon, { size: "sm", color: nativeDefault.colors.WHITE });
   obj6.onPress = onLinkAccount;

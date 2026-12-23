@@ -1,9 +1,9 @@
-// === Module 16224: useIsWidgetLimitReached ===
+// === Module 16348: useIsWidgetLimitReached ===
 
-// Module 16224 (useIsWidgetLimitReached)
+// Module 16348 (useIsWidgetLimitReached)
 import initialize from "initialize" /* 504 */;
-import WidgetUtils from "WidgetUtils" /* 10914 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15273 */;
+import WidgetUtils from "WidgetUtils" /* 11027 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15389 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

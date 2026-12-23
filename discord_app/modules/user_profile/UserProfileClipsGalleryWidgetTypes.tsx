@@ -1,8 +1,8 @@
-// === Module 7930: UserProfileClipsGalleryWidgetTypes ===
+// === Module 8028: UserProfileClipsGalleryWidgetTypes ===
 
-// Module 7930 (UserProfileClipsGalleryWidgetTypes)
-import _modDef1347 from "module_1347" /* 1347 */;
-import WidgetType from "WidgetType" /* 7926 */;
+// Module 8028 (UserProfileClipsGalleryWidgetTypes)
+import _modDef1348 from "module_1348" /* 1348 */;
+import WidgetType from "WidgetType" /* 8024 */;
 import size from "module_2" /* 2 */;
 
 function isUploadedWidgetClip(status) {
@@ -65,7 +65,7 @@ prototype["isEqual"] = function isEqual(getUploadedClips) {
   if (tmp) {
     const self = this;
     const uploadedClips = this.getUploadedClips();
-    tmp = _modDef1347(uploadedClips, getUploadedClips.getUploadedClips());
+    tmp = _modDef1348(uploadedClips, getUploadedClips.getUploadedClips());
   }
   return tmp;
 };

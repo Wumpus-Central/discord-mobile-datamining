@@ -1,12 +1,12 @@
-// === Module 10442: PremiumReferralTrialPill ===
+// === Module 10556: PremiumReferralTrialPill ===
 
-// Module 10442 (PremiumReferralTrialPill)
+// Module 10556 (PremiumReferralTrialPill)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import createStyles from "createStyles" /* 5299 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

@@ -1,19 +1,19 @@
-// === Module 9328: GuildSettingsActionCreators ===
+// === Module 9442: GuildSettingsActionCreators ===
 
-// Module 9328 (GuildSettingsActionCreators)
+// Module 9442 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8103 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8201 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5205 */;
-import LurkingStore from "LurkingStore" /* 5232 */;
+import ImpersonateStore from "ImpersonateStore" /* 5302 */;
+import LurkingStore from "LurkingStore" /* 5329 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -206,7 +206,7 @@ let body = {
     obj(572).dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
     const obj5 = obj(572);
-    const obj6 = obj(6681);
+    const obj6 = obj(6777);
     const headersForMd5 = obj6.buildHeadersForMd5({ [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash });
     const HTTP = require("HTTPUtils").HTTP;
     const request = { url: closure_10.GUILD(id), query: { for_discovery: obj.isForDiscovery }, body: obj2, headers: headersForMd5, oldFormErrors: true, rejectWithError: null };
@@ -308,7 +308,7 @@ let body = {
               closure_128_0 = undefined;
               const isLurkingResult = lurking.isLurking(tmp2);
               closure_128_0 = isLurkingResult;
-              const HTTP = tmp2(1288).HTTP;
+              const HTTP = tmp2(1289).HTTP;
               const request = { url: closure_1_10.GUILD_LEAVE(tmp2), body: null, oldFormErrors: true, rejectWithError: null };
               let isCurrentUserGuestResult = isLurkingResult;
               if (!isLurkingResult) {
@@ -316,13 +316,13 @@ let body = {
               }
               const obj5 = { lurking: isCurrentUserGuestResult };
               request.body = obj5;
-              request.rejectWithError = tmp2(1288).rejectWithMigratedError();
-              const obj4 = tmp2(1288);
+              request.rejectWithError = tmp2(1289).rejectWithMigratedError();
+              const obj4 = tmp2(1289);
               dependencyMap = 1;
               c3 = 1;
               const obj6 = {
                 value: HTTP.del(request).then(() => {
-                          const AccessibilityAnnouncer = closure_1_0(5307).AccessibilityAnnouncer;
+                          const AccessibilityAnnouncer = closure_1_0(5404).AccessibilityAnnouncer;
                           const intl = closure_1_0(1114).intl;
                           AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t["7iPyVW"]));
                         }),
@@ -487,7 +487,7 @@ let body = {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const HTTP = v3(1288).HTTP;
+              const HTTP = v3(1289).HTTP;
               const obj4 = { url: closure_1_10.GUILD_MIGRATE_PIN_PERMISSION(guildId), rejectWithError: true };
               c1 = 1;
               v3 = 1;
@@ -539,7 +539,7 @@ let body = {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const HTTP = v3(1288).HTTP;
+              const HTTP = v3(1289).HTTP;
               const obj4 = { url: closure_1_10.GUILD_MIGRATE_SLOWMODE_PERMISSION(guildId), rejectWithError: true };
               c1 = 1;
               v3 = 1;

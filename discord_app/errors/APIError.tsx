@@ -1,9 +1,9 @@
-// === Module 5981: APIError ===
+// === Module 6077: APIError ===
 
-// Module 5981 (APIError)
+// Module 6077 (APIError)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;
 
 const Links = Constants.Links;

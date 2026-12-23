@@ -1,6 +1,6 @@
-// === Module 18680: ActiveChannelsActionCreators ===
+// === Module 18795: ActiveChannelsActionCreators ===
 
-// Module 18680 (ActiveChannelsActionCreators)
+// Module 18795 (ActiveChannelsActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

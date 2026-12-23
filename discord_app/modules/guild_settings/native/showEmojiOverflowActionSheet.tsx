@@ -1,8 +1,8 @@
-// === Module 20853: showEmojiOverflowActionSheet ===
+// === Module 20973: showEmojiOverflowActionSheet ===
 
-// Module 20853 (showEmojiOverflowActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+// Module 20973 (showEmojiOverflowActionSheet)
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/native/showEmojiOverflowActionSheet.tsx");
@@ -15,5 +15,5 @@ export default function showEmojiOverflowActionSheet(arg0) {
     }
   };
   const merged = Object.assign(arg0);
-  obj.openLazy(asyncRequireImpl(20854, dependencyMap.paths), "EmojiOverflowActionSheet", obj2);
+  obj.openLazy(asyncRequireImpl(20974, dependencyMap.paths), "EmojiOverflowActionSheet", obj2);
 };

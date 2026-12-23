@@ -1,26 +1,26 @@
-// === Module 12767: SuccessResultModal ===
+// === Module 12882: SuccessResultModal ===
 
-// Module 12767 (SuccessResultModal)
+// Module 12882 (SuccessResultModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import transitionToGuild from "transitionToGuild" /* 9202 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, Permissions: closure_10 } = Constants);
-const AppLauncherRouteName = fn(1507).AppLauncherRouteName;
+const AppLauncherRouteName = fn(1508).AppLauncherRouteName;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, scrollView: { flex: 1 }, scrollViewContentContainer: null, inner: null, text: null, footer: null, footerLandscape: null, footerPortrait: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.scrollViewContentContainer = { height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, alignItems: "center", justifyContent: "center" };

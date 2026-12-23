@@ -1,9 +1,9 @@
-// === Module 18699: SpotifyNeutralIcon ===
+// === Module 18814: SpotifyNeutralIcon ===
 
-// Module 18699 (SpotifyNeutralIcon)
+// Module 18814 (SpotifyNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod18700 from "module_18700" /* 18700 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod18815 from "module_18815" /* 18815 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SpotifyNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18700, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18815, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

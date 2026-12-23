@@ -1,6 +1,6 @@
-// === Module 5957: Countries ===
+// === Module 6053: Countries ===
 
-// Module 5957 (Countries)
+// Module 6053 (Countries)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/Countries.tsx");

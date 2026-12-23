@@ -1,11 +1,11 @@
-// === Module 15080: EmbedIFrameConfig ===
+// === Module 15197: EmbedIFrameConfig ===
 
-// Module 15080 (EmbedIFrameConfig)
+// Module 15197 (EmbedIFrameConfig)
 import Constants from "Constants" /* 1071 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;
 
-const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch" };
+const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch", SOUNDCLOUD: "SoundCloud" };
 let obj2 = {};
 const obj3 = {
   params: { autoplay: "1", auto_play: "1", pageType: Constants.YOUTUBE_EMBED_PAGE_TYPE },
@@ -19,6 +19,7 @@ const obj3 = {
 };
 obj2[obj.YOUTUBE] = obj3;
 obj2[obj.TIKTOK] = { params: { utm_source: "discord.gg" } };
+obj2[obj.SOUNDCLOUD] = { params: { auto_play: "true" } };
 obj2[obj.TWITCH] = {
   stripParams: ["parent"],
   appendParams: { parent: ["discord.co", "discord.com", "discordapp.com", "ptb.discord.com", "canary.discord.com", "localhost"] },

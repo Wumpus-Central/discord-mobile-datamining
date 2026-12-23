@@ -1,30 +1,30 @@
-// === Module 9459: GuildTag ===
+// === Module 9573: GuildTag ===
 
-// Module 9459 (GuildTag)
+// Module 9573 (GuildTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import GuildTagUtils from "GuildTagUtils" /* 8794 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import GuildTagUtils from "GuildTagUtils" /* 8901 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let GuildTagBadgeSize = fn(8516).GuildTagBadgeSize;
+let GuildTagBadgeSize = fn(8614).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { container: { flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, borderRadius: 4, paddingHorizontal: 4, paddingVertical: 1, columnGap: 2 }, tag: null };
-let PlatformUtils = fn(1382);
+let PlatformUtils = fn(1383);
 let num = 16;
 if (PlatformUtils.isAndroid()) {
   num = 14;
 }
 let obj4 = { lineHeight: num, textAlignVertical: null, overflow: "hidden" };
-PlatformUtils = fn(1382);
+PlatformUtils = fn(1383);
 let str;
 if (PlatformUtils.isAndroid()) {
   str = "center";

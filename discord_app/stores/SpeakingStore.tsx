@@ -1,15 +1,15 @@
-// === Module 6148: SpeakingStore ===
+// === Module 6244: SpeakingStore ===
 
-// Module 6148 (SpeakingStore)
+// Module 6244 (SpeakingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5621 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5718 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 
 function anyoneHasFlagInContext(DEFAULT, VOICE, arg2) {
   let flag = arg2;
@@ -43,7 +43,7 @@ function handleConnectionOpen(user) {
   c14 = null;
 }
 const Permissions = fn(1071).Permissions;
-const Constants = fn(5503);
+const Constants = fn(5600);
 ({ SpeakingFlags: closure_9, MediaEngineContextTypes: closure_10 } = Constants);
 let map = new Map();
 let id = null;

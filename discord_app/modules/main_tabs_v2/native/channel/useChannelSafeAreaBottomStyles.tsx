@@ -1,23 +1,23 @@
-// === Module 12034: useChannelSafeAreaBottomStyles ===
+// === Module 12148: useChannelSafeAreaBottomStyles ===
 
-// Module 12034 (useChannelSafeAreaBottomStyles)
+// Module 12148 (useChannelSafeAreaBottomStyles)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import KeyboardTypes from "KeyboardTypes" /* 1634 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
-import LurkingStore from "LurkingStore" /* 5232 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import LurkingStore from "LurkingStore" /* 5329 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const InputModes = fn(1071).InputModes;
-const StaticChannelRoute = fn(5157).StaticChannelRoute;
+const StaticChannelRoute = fn(5254).StaticChannelRoute;
 let closure_11 = { LURKER: "lurker", VOICE: "voice", CHAT: "chat", DIRECTORY: "directory", EXPRESSION_PICKER: "expression", MEDIA: "media", APPS: "apps", NONE: "none" };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_12 = createStyles.createStyles((backgroundColor) => {
   const obj = { lurker: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, chat: { backgroundColor }, voice: { backgroundColor }, expressionPickerBackground: { backgroundColor } };
   return obj;

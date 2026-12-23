@@ -1,33 +1,33 @@
-// === Module 12777: ConnectionsRoleMessageBadgeActionSheet ===
+// === Module 12892: ConnectionsRoleMessageBadgeActionSheet ===
 
-// Module 12777 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 12892 (ConnectionsRoleMessageBadgeActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import shared from "shared" /* 5306 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6947 */;
-import PlatformsDefault from "Platforms" /* 7545 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7758 */;
-import BotTagDefault from "BotTag" /* 9378 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12341 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12345 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import shared from "shared" /* 5403 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7043 */;
+import PlatformsDefault from "Platforms" /* 7641 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7856 */;
+import BotTagDefault from "BotTag" /* 9492 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12455 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12459 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserRecord from "UserRecord" /* 1410 */;
+import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12778 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12893 */;
 
 require = fn;
 function PopoutCheck(arg0) {
@@ -137,7 +137,7 @@ class PopoutChecks {
               const items1 = [null, , , ];
               let tmp26 = null;
               if (null != tmp7) {
-                const obj6 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "t" };
+                const obj6 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "Array" };
                 tmp26 = closure_2_16(native.Avatar, obj6);
               }
               items1[1] = tmp26;
@@ -184,12 +184,12 @@ class PopoutChecks {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const OperatorTypes = fn(7759).OperatorTypes;
+const OperatorTypes = fn(7857).OperatorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, EMPTY_STRING_SNOWFLAKE_ID: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flexDirection: "column", alignItems: "center", padding: 16 }, header: { width: "100%", flexDirection: "row", alignItems: "center", paddingBottom: 16, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: nativeDefault.space.PX_24 }, verifiedContainer: { marginRight: 8, height: 24, width: 24 }, headerTextContainer: { flexShrink: 1, flexDirection: "column" }, verifiedCheck: { position: "absolute", left: 0, top: 0 }, loadingSpinner: { marginVertical: 40 }, popoutCheck: { flexDirection: "row", alignItems: "center", marginTop: 8, marginLeft: 32, paddingRight: 20 }, popoutCheckIcon: null, popoutChecksGroup: null, popoutChecksGroupBottomMargin: null, popoutCheckGroupName: null, popoutCheckGroupPlatformIcon: null, button: null, botTag: null };
 let obj3 = { width: "100%", flexDirection: "row", alignItems: "center", paddingBottom: 16, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: nativeDefault.space.PX_24 };
 obj2.popoutCheckIcon = { marginRight: 8, tintColor: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE };

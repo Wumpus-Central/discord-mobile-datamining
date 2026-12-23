@@ -1,16 +1,16 @@
-// === Module 20314: FramePanelController ===
+// === Module 20433: FramePanelController ===
 
-// Module 20314 (FramePanelController)
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16806 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20315 */;
+// Module 20433 (FramePanelController)
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19899 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20434 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import FramesStore from "FramesStore" /* 5480 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import FramesStore from "FramesStore" /* 5577 */;
 
 require = fn;
-const asLaunched = fn(5481).asLaunched;
-const ActivityPanelModes = fn(5483).ActivityPanelModes;
+const asLaunched = fn(5578).asLaunched;
+const ActivityPanelModes = fn(5580).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelController.tsx");
@@ -61,5 +61,5 @@ export default function FramePanelController(children) {
     }
   }, items1);
   let obj = mainFrameId(504);
-  return jsx(mainFrameId(20288).BaseActivityPanelController, { context: FramePanelStateContextDefault, orientationLockStateForApp, mode, hasConnectedActivity: null != mainFrameId, connectedActivityAppId, currentApp, updateActivityPanelMode: callback, children: children.children });
+  return jsx(mainFrameId(20407).BaseActivityPanelController, { context: FramePanelStateContextDefault, orientationLockStateForApp, mode, hasConnectedActivity: null != mainFrameId, connectedActivityAppId, currentApp, updateActivityPanelMode: callback, children: children.children });
 };

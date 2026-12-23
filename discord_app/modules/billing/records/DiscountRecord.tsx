@@ -1,9 +1,9 @@
-// === Module 6124: DiscountRecord ===
+// === Module 6220: DiscountRecord ===
 
-// Module 6124 (DiscountRecord)
-import Record from "Record" /* 1411 */;
+// Module 6220 (DiscountRecord)
+import Record from "Record" /* 1412 */;
 
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({ SubscriptionIntervalTypes, DiscountUserUsageLimitIntervalTypes } = PremiumConstants);
 let closure_0 = { [DiscountUserUsageLimitIntervalTypes.DAY]: SubscriptionIntervalTypes.DAY, [DiscountUserUsageLimitIntervalTypes.WEEK]: SubscriptionIntervalTypes.DAY, [DiscountUserUsageLimitIntervalTypes.MONTH]: SubscriptionIntervalTypes.MONTH, [DiscountUserUsageLimitIntervalTypes.YEAR]: SubscriptionIntervalTypes.YEAR };
 let DiscountRecord;

@@ -1,14 +1,14 @@
-// === Module 15574: RedesignNewUserManager ===
+// === Module 15691: RedesignNewUserManager ===
 
-// Module 15574 (RedesignNewUserManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15575 */;
+// Module 15691 (RedesignNewUserManager)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15692 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5145 */;
-import NewUserStore from "NewUserStore" /* 5881 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5242 */;
+import NewUserStore from "NewUserStore" /* 5977 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 require = fn;
 function isBlockedByVerification() {
@@ -37,7 +37,7 @@ function isNewUserModalInStack() {
   }
   return someResult;
 }
-const ContactSyncModalStore = fn(14000);
+const ContactSyncModalStore = fn(14117);
 ({ initialize: closure_4, ContactSyncModes: hasOwnProperty } = ContactSyncModalStore);
 const prototype = function RedesignNewUserManager() {
   let applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

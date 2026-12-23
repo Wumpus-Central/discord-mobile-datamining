@@ -1,8 +1,8 @@
-// === Module 1400: DisplayNameStylesConstants ===
+// === Module 1401: DisplayNameStylesConstants ===
 
-// Module 1400 (DisplayNameStylesConstants)
-import DisplayNameFont from "DisplayNameFont" /* 1401 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1402 */;
+// Module 1401 (DisplayNameStylesConstants)
+import DisplayNameFont from "DisplayNameFont" /* 1402 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
 import size from "module_2" /* 2 */;
 
 let items = [DisplayNameFont.DisplayNameFont.PLAYPEN_SANS, DisplayNameFont.DisplayNameFont.ORBITRON, DisplayNameFont.DisplayNameFont.NEW_ROCKER, DisplayNameFont.DisplayNameFont.KALAM];

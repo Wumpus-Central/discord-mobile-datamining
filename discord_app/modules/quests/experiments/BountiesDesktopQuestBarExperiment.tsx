@@ -1,7 +1,7 @@
-// === Module 9924: BountiesDesktopQuestBarExperiment ===
+// === Module 10038: BountiesDesktopQuestBarExperiment ===
 
-// Module 9924 (BountiesDesktopQuestBarExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 10038 (BountiesDesktopQuestBarExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-bounties-desktop-quest-bar", kind: "user", defaultConfig: { enabled: false }, variations: null };

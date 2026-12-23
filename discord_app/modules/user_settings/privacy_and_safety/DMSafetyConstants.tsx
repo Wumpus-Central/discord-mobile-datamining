@@ -1,6 +1,6 @@
-// === Module 5129: DMSafetyConstants ===
+// === Module 5226: DMSafetyConstants ===
 
-// Module 5129 (DMSafetyConstants)
+// Module 5226 (DMSafetyConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
-// === Module 2161: StringUtils ===
+// === Module 2162: StringUtils ===
 
-// Module 2161 (StringUtils)
-import utils_StringUtils from "utils/StringUtils" /* 2162 */;
+// Module 2162 (StringUtils)
+import utils_StringUtils from "utils/StringUtils" /* 2163 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/StringUtils.tsx");

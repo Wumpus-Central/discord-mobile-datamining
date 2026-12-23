@@ -1,7 +1,7 @@
-// === Module 20214: MainViewTooltipActionSheetsDisabledExperiment ===
+// === Module 20333: MainViewTooltipActionSheetsDisabledExperiment ===
 
-// Module 20214 (MainViewTooltipActionSheetsDisabledExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 20333 (MainViewTooltipActionSheetsDisabledExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-01-mobile-action-sheet-killswitch", defaultConfig: { disabled: false }, variations: { 0: { disabled: false }, 1: { disabled: true } } });

@@ -1,12 +1,12 @@
-// === Module 8679: transformNativeMarkupLink ===
+// === Module 8777: transformNativeMarkupLink ===
 
-// Module 8679 (transformNativeMarkupLink)
-import MarkupTypes from "MarkupTypes" /* 5861 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5951 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6804 */;
-import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 6807 */;
-import transformNativeMarkupMention from "transformNativeMarkupMention" /* 8677 */;
-import ChannelLinkUrls from "ChannelLinkUrls" /* 8680 */;
+// Module 8777 (transformNativeMarkupLink)
+import MarkupTypes from "MarkupTypes" /* 5957 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 6047 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6900 */;
+import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 6903 */;
+import transformNativeMarkupMention from "transformNativeMarkupMention" /* 8775 */;
+import ChannelLinkUrls from "ChannelLinkUrls" /* 8778 */;
 import size from "module_2" /* 2 */;
 
 function stripCredentialsForDisplay(url) {
@@ -69,7 +69,7 @@ export function transformNativeLink(value, channelId, transformNativeInline) {
       obj3.attachmentName = name;
       let obj5 = obj3;
     } else {
-      obj5 = { type: MarkupTypes.AST_KEY.LINK, content: null, target: null, title: "t" };
+      obj5 = { type: MarkupTypes.AST_KEY.LINK, content: null, target: null, title: "Array" };
       const obj6 = { type: MarkupTypes.AST_KEY.TEXT, content: stripCredentialsForDisplay(url) };
       const items1 = [obj6];
       obj5.content = items1;

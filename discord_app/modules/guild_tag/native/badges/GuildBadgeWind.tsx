@@ -1,8 +1,8 @@
-// === Module 15737: GuildBadgeWind ===
+// === Module 15854: GuildBadgeWind ===
 
-// Module 15737 (GuildBadgeWind)
-import inlineStyles from "inlineStyles" /* 8176 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15716 */;
+// Module 15854 (GuildBadgeWind)
+import inlineStyles from "inlineStyles" /* 8274 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

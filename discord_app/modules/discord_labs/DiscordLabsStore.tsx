@@ -1,12 +1,12 @@
-// === Module 15973: DiscordLabsStore ===
+// === Module 16090: DiscordLabsStore ===
 
-// Module 15973 (DiscordLabsStore)
+// Module 16090 (DiscordLabsStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1414 from "module_1414" /* 1414 */;
-import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15974 */;
-import UserStore from "UserStore" /* 1391 */;
+import _modDef1415 from "module_1415" /* 1415 */;
+import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 16091 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function withoutLab(arg0, arg1) {
@@ -157,7 +157,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
         [tmp] = item;
         return tmp !== labId;
       }));
-      const f112556 = (arg0) => {
+      const f113084 = (arg0) => {
         currentUser = currentUser.getCurrentUser();
         let enabled;
         if (currentUser != null) {
@@ -175,7 +175,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
       const found = keys.filter((item) => {
         let tmp2 = !tmp;
         if (null == closure_12[item]) {
-          tmp2 = f112557(item);
+          tmp2 = f113085(item);
         }
         return tmp2;
       });
@@ -222,10 +222,10 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
     }));
     let tmp3 = null == c14;
     if (!tmp3) {
-      tmp3 = !_modDef1414(fromEntriesResult, c14);
+      tmp3 = !_modDef1415(fromEntriesResult, c14);
     }
     c14 = fromEntriesResult;
-    const f112556 = (arg0) => {
+    const f113084 = (arg0) => {
       currentUser = currentUser.getCurrentUser();
       let enabled;
       if (currentUser != null) {
@@ -242,7 +242,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
     const found = keys.filter((item) => {
       let tmp2 = !tmp;
       if (null == closure_12[item]) {
-        tmp2 = f112557(item);
+        tmp2 = f113085(item);
       }
       return tmp2;
     });
@@ -273,15 +273,15 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
     }));
     let tmp3 = null == c14;
     if (!tmp3) {
-      tmp3 = !_modDef1414(fromEntriesResult, c14);
+      tmp3 = !_modDef1415(fromEntriesResult, c14);
     }
     c14 = fromEntriesResult;
-    const f112557 = () => true;
+    const f113085 = () => true;
     const keys = Object.keys(closure_13);
     const found = keys.filter((item) => {
       let tmp2 = !tmp;
       if (null == closure_12[item]) {
-        tmp2 = f112557(item);
+        tmp2 = f113085(item);
       }
       return tmp2;
     });

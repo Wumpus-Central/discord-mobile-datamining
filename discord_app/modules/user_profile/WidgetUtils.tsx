@@ -1,20 +1,20 @@
-// === Module 10914: WidgetUtils ===
+// === Module 11027: WidgetUtils ===
 
-// Module 10914 (WidgetUtils)
+// Module 11027 (WidgetUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 6902 */;
-import utils from "utils" /* 6904 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7927 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7930 */;
-import useGame2 from "useGame" /* 9456 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 10916 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
-import WidgetGameTag from "WidgetGameTag" /* 10918 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 6998 */;
+import utils from "utils" /* 7000 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8025 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8028 */;
+import useGame2 from "useGame" /* 9570 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 11029 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11030 */;
+import WidgetGameTag from "WidgetGameTag" /* 11031 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import WidgetStore from "WidgetStore" /* 10913 */;
+import UserStore from "UserStore" /* 1392 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import WidgetStore from "WidgetStore" /* 11026 */;
 
 require = fn;
 function getCurrentWidgets() {
@@ -163,8 +163,8 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7928).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(10915).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(8026).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(11028).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 

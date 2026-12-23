@@ -1,11 +1,11 @@
-// === Module 16818: discordEnvironmentEvents ===
+// === Module 16933: discordEnvironmentEvents ===
 
-// Module 16818 (discordEnvironmentEvents)
+// Module 16933 (discordEnvironmentEvents)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 let closure_3 = ["uiDensity"];
-const Constants = fn(5985);
+const Constants = fn(6081);
 const RPC_AUTHENTICATED_SCOPE = Constants.RPC_AUTHENTICATED_SCOPE;
 const RPC_EMBEDDED_APP_SCOPE = Constants.RPC_EMBEDDED_APP_SCOPE;
 const RPC_SCOPE_CONFIG = Constants.RPC_SCOPE_CONFIG;

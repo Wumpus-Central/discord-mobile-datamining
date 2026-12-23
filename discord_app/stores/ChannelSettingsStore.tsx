@@ -1,20 +1,20 @@
-// === Module 8345: ChannelSettingsStore ===
+// === Module 8443: ChannelSettingsStore ===
 
-// Module 8345 (ChannelSettingsStore)
+// Module 8443 (ChannelSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5159 */;
-import ForumLayout2 from "ForumLayout" /* 5160 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
-import ReactionUtils from "ReactionUtils" /* 5243 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
-import InviteRecord from "InviteRecord" /* 8064 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5256 */;
+import ForumLayout2 from "ForumLayout" /* 5257 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import ReactionUtils from "ReactionUtils" /* 5340 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
+import InviteRecord from "InviteRecord" /* 8162 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import Constants from "Constants" /* 1071 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -99,7 +99,7 @@ function _createInvite(code) {
   }
   obj.guild = fromInviteGuildResult;
   ({ uses: obj.uses, max_uses: obj.maxUses, max_age: obj.maxAge } = code);
-  obj.createdAt = _modDef2177(code.created_at);
+  obj.createdAt = _modDef2178(code.created_at);
   ({ type: obj.type, roles: obj.roles } = code);
   return new InviteRecord(obj);
 }

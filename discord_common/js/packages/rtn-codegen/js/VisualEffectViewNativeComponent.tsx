@@ -1,6 +1,6 @@
-// === Module 5817: VisualEffectViewNativeComponent ===
+// === Module 5913: VisualEffectViewNativeComponent ===
 
-// Module 5817 (VisualEffectViewNativeComponent)
+// Module 5913 (VisualEffectViewNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import _mod26 from "module_26" /* 26 */;
 import module_65 from "module_65" /* 65 */;

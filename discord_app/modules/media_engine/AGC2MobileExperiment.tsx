@@ -1,7 +1,7 @@
-// === Module 16352: AGC2MobileExperiment ===
+// === Module 16475: AGC2MobileExperiment ===
 
-// Module 16352 (AGC2MobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16475 (AGC2MobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-09-agc2-mobile", defaultConfig: { agc2Enabled: false, noiseCancellationDuringProcessing: false, vadKrispActivationThreshold: 0.5 }, variations: null };

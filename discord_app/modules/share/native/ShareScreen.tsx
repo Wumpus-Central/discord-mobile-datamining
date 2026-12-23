@@ -1,21 +1,21 @@
-// === Module 15688: ShareScreen ===
+// === Module 15805: ShareScreen ===
 
-// Module 15688 (ShareScreen)
+// Module 15805 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Pressables from "Pressables" /* 6933 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15690 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15692 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15696 */;
+import Pressables from "Pressables" /* 7029 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15807 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15809 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15813 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13717 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15689 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import MultiAccountStore from "MultiAccountStore" /* 13834 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15806 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function getAttachmentsRestriction(type) {
@@ -527,7 +527,7 @@ function ShareScreenContent(appEntryKey) {
         };
         obj.androidRippleConfig = { borderless: true, foreground: true };
         const merged = Object.assign(arg0);
-        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "backgroundColor" });
+        obj.children = closure_2_19(native.Avatar, { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "t" });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };
     }
@@ -580,15 +580,15 @@ function ShareScreenContent(appEntryKey) {
   return closure_19(appEntryKey(onClose[37]).SafeAreaProviderCompat, obj10);
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5154);
+const ChannelRecord = fn(5251);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9104).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9217).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9218).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);

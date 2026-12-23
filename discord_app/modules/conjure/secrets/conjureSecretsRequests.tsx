@@ -1,9 +1,9 @@
-// === Module 19567: conjureSecretsRequests ===
+// === Module 19680: conjureSecretsRequests ===
 
-// Module 19567 (conjureSecretsRequests)
+// Module 19680 (conjureSecretsRequests)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11051 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11165 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -147,7 +147,7 @@ export function conjureSecretsSaveErrorMessage(detail, fields) {
     }
   }
   const intl = util.intl;
-  return intl.string(_modDef4434.IrMuew);
+  return intl.string(_modDef4497.IrMuew);
 }
 export function submitProjectSecrets() {
   const self = this;

@@ -1,15 +1,15 @@
-// === Module 12710: ConjureAppProfileSheet ===
+// === Module 12825: ConjureAppProfileSheet ===
 
-// Module 12710 (ConjureAppProfileSheet)
+// Module 12825 (ConjureAppProfileSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12241 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12706 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12709 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12755 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12756 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12355 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12821 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12824 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12870 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12871 */;
 import noop from "module_19" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 
 require = fn;
 function hideSheet() {
@@ -47,21 +47,21 @@ function ReadyProfileSheetContent(arg0) {
   } else {
     const obj2 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: null };
     const obj3 = { shared, guildId, channelId, ticket, onClose: hideSheet };
-    const items1 = [closure_6(tmp3(12717), obj3), ];
+    const items1 = [closure_6(tmp3(12832), obj3), ];
     const obj4 = { application: shared.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, actions: null, footer: null };
     const obj5 = { spacing: tmp3(575).space.PX_16, children: null };
     const obj6 = { shared };
     const items2 = [closure_6(require("ConjureRecipientFrame").ConjureShareIncludes, obj6), ];
     const obj7 = { remixProject: null, editProject: null, guildId, linkRemix, onClose: hideSheet };
-    items2[1] = closure_6(tmp3(12737), obj7);
+    items2[1] = closure_6(tmp3(12852), obj7);
     obj5.children = items2;
     obj4.actions = closure_7(require("Stack/Stack").Stack, obj5);
     const obj8 = { project: shared.project, guildId };
     obj4.footer = closure_6(Creator, obj8);
-    items1[1] = closure_6(tmp3(12713), obj4);
+    items1[1] = closure_6(tmp3(12828), obj4);
     obj2.children = items1;
     tmp10 = closure_7(View, obj2);
-    const tmp3Result = tmp3(12713);
+    const tmp3Result = tmp3(12828);
   }
   return tmp10;
 }
@@ -78,7 +78,7 @@ function Creator(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { state: { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 }, notice: { flexShrink: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

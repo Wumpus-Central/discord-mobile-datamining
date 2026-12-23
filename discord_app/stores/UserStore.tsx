@@ -1,21 +1,21 @@
-// === Module 1391: UserStore ===
+// === Module 1392: UserStore ===
 
-// Module 1391 (UserStore)
+// Module 1392 (UserStore)
 import apply from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1399 */;
-import UserStoreUtils from "UserStoreUtils" /* 1407 */;
-import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1412 */;
-import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1413 */;
-import PremiumStateUtils from "PremiumStateUtils" /* 1415 */;
-import FamilyCenterModels from "FamilyCenterModels" /* 1416 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2112 */;
-import mappers from "mappers" /* 2113 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2124 */;
-import Server from "Server" /* 2125 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
-import UserRecord from "UserRecord" /* 1410 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
+import UserStoreUtils from "UserStoreUtils" /* 1408 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1413 */;
+import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1414 */;
+import PremiumStateUtils from "PremiumStateUtils" /* 1416 */;
+import FamilyCenterModels from "FamilyCenterModels" /* 1417 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2113 */;
+import mappers from "mappers" /* 2114 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2125 */;
+import Server from "Server" /* 2126 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
+import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 
@@ -1151,7 +1151,7 @@ function handleGuildStickersFetchSuccess(stickers) {
 }
 const Constants = fn(1071);
 ({ UserFlags: metroImportDefault, MessageFlags: closure_8, ChannelTypes: closure_9 } = Constants);
-let closure_10 = fn(1393).UNSELECTED_PREMIUM_TYPE_OVERRIDE;
+let closure_10 = fn(1394).UNSELECTED_PREMIUM_TYPE_OVERRIDE;
 let users = {};
 let closure_12 = 0;
 let c13 = "47835198259242069";

@@ -1,6 +1,6 @@
-// === Module 1378: utils/AnalyticsSchema ===
+// === Module 1379: utils/AnalyticsSchema ===
 
-// Module 1378 (utils/AnalyticsSchema)
+// Module 1379 (utils/AnalyticsSchema)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

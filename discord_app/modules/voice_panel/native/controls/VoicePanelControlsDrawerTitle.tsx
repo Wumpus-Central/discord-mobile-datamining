@@ -1,21 +1,21 @@
-// === Module 13607: VoicePanelControlsDrawerTitle ===
+// === Module 13724: VoicePanelControlsDrawerTitle ===
 
-// Module 13607 (VoicePanelControlsDrawerTitle)
+// Module 13724 (VoicePanelControlsDrawerTitle)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import NativeViewDefault from "NativeView" /* 6778 */;
-import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13608 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13725 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
-let obj = { titleWrapper: { position: "absolute", top: 0, left: 0, right: 0, justifyContent: "center", alignItems: "center", padding: 16, height: fn(11995).CONTROLS_DRAWER_HEADER_SIZE }, titlePill: { borderRadius: nativeDefault.radii.round, paddingHorizontal: 12, paddingTop: 1, paddingBottom: 2 }, titlePillBG: null };
+const createStyles = fn(5396);
+let obj = { titleWrapper: { position: "absolute", top: 0, left: 0, right: 0, justifyContent: "center", alignItems: "center", padding: 16, height: fn(12109).CONTROLS_DRAWER_HEADER_SIZE }, titlePill: { borderRadius: nativeDefault.radii.round, paddingHorizontal: 12, paddingTop: 1, paddingBottom: 2 }, titlePillBG: null };
 let obj3 = { borderRadius: nativeDefault.radii.round, paddingHorizontal: 12, paddingTop: 1, paddingBottom: 2 };
 obj.titlePillBG = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 let closure_6 = createStyles.createStyles(obj);
@@ -31,7 +31,7 @@ export default noop.memo(function VoicePanelControlsDrawerTitle(children) {
   }
   ({ style, blurStyle } = children);
   const tmp = closure_6();
-  const sharedValue = _mod1661.useSharedValue(true);
+  const sharedValue = _mod1662.useSharedValue(true);
   items = [closure_7, shown, sharedValue, disablePill, tmp.titlePillBG.backgroundColor];
   c0 = undefined;
   c1 = undefined;
@@ -62,7 +62,7 @@ export default noop.memo(function VoicePanelControlsDrawerTitle(children) {
   VoicePanelControlsDrawerTitleTsx1.__closure = items1;
   VoicePanelControlsDrawerTitleTsx1.__workletHash = 6652044620822;
   VoicePanelControlsDrawerTitleTsx1.__initData = tmp5;
-  const animatedStyle = _mod1661.useAnimatedStyle(VoicePanelControlsDrawerTitleTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(VoicePanelControlsDrawerTitleTsx1);
   const obj3 = { style: null, children: null };
   const items2 = [tmp.titleWrapper, style];
   obj3.style = items2;
@@ -74,7 +74,7 @@ export default noop.memo(function VoicePanelControlsDrawerTitle(children) {
   const obj5 = { style: null, children: React4(Text_Text.Text, { variant: "heading-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: children.title }) };
   const items4 = [tmp.titlePill, animatedStyle];
   obj5.style = items4;
-  items3[1] = React4(_modDef1661.View, obj5);
+  items3[1] = React4(_modDef1662.View, obj5);
   obj3.children = items3;
   return hasOwnProperty(tmp13, obj3);
 });

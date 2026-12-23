@@ -1,7 +1,7 @@
-// === Module 8481: SubscriptionParentalConsentExperiment ===
+// === Module 8579: SubscriptionParentalConsentExperiment ===
 
-// Module 8481 (SubscriptionParentalConsentExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 8579 (SubscriptionParentalConsentExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-12-family-center-subscription-parental-consent", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

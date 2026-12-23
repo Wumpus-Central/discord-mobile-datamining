@@ -1,8 +1,8 @@
-// === Module 1372: initLibdiscore ===
+// === Module 1373: initLibdiscore ===
 
-// Module 1372 (initLibdiscore)
+// Module 1373 (initLibdiscore)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import timers_mod from "timers" /* 1373 */;
+import timers_mod from "timers" /* 1374 */;
 
 let closure_2 = async function _initLibdiscore() {
   if (c0 === 2) {

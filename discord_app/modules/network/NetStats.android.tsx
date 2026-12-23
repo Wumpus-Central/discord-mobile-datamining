@@ -1,23 +1,72 @@
-// === Module 6137: NetStats ===
+// === Module 6233: NetStats ===
 
-// Module 6137 (NetStats)
+// Module 6233 (NetStats)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import configure from "configure" /* 1486 */;
-import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5714 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9909 */;
+import configure from "configure" /* 1487 */;
+import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5810 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 10023 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6138 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import NetworkUtils_mod from "utils/NetworkUtils" /* 1485 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6234 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import NetworkUtils from "utils/NetworkUtils" /* 1486 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
 require = fn;
-function receiveNetworkInfoformation(result) {
-  global = result;
+let closure_19 = async function _initializeNetworkInformation() {
+  if (c2 === 2) {
+    c2 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp3 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj3 = { value, done: true };
+      return obj3;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c2 = 2;
+      if (0 === c1) {
+        if (arg0 === 1) {
+          c2 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          _require = receiveNetworkInfoformation;
+          c1 = 1;
+          c2 = 1;
+          const obj5 = { value: NetworkUtils.getNetworkInformation(), done: false };
+          return obj5;
+        }
+      } else if (arg0 === 1) {
+        c2 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c2 = 3;
+        const obj = { value, done: true };
+        return obj;
+      } else {
+        _require(value);
+        c2 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp10) {
+      c2 = tmp;
+      throw tmp10;
+    }
+  }
+};
+function receiveNetworkInfoformation(arg0) {
+  global = arg0;
   if (null == global) {
-    global = result;
+    global = arg0;
   }
   const SystemResourceManager = React4.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
@@ -53,18 +102,24 @@ let closure_9 = new LoggerDefault("NetStats");
 let closure_10 = { signalStrengthLevel: null, isNetworkRoaming: false, cellularReceiveBytes: 0, cellularSendBytes: 0, totalReceiveBytes: 0, totalSendBytes: 0, uidReceiveBytes: 0, uidSendBytes: 0, socketBytesReceived: 0, otaBytesReceived: 0, otaNumRequests: 0, xhrBytesReceived: 0, xhrNumRequests: 0, frescoBytesReceived: 0, frescoNumRequests: 0, downloadBytesReceived: 0, downloadNumRequests: 0, mediaPlayerBytesReceived: 0 };
 let c11 = null;
 const tmp3 = new LoggerDefault("NetStats");
-let global = { type: fn(1486).NetInfoStateType.unknown, effectiveSpeed: null, serviceProvider: null };
+let global = { type: fn(1487).NetInfoStateType.unknown, effectiveSpeed: null, serviceProvider: null };
 global = null;
 let closure_14 = "active" === AppState.currentState;
 let closure_15 = 0;
 let closure_16 = 0;
 let closure_17 = 0;
 let closure_18 = 0;
-let NetworkUtils = NetworkUtils_mod;
 NetworkUtils.addChangeCallback(receiveNetworkInfoformation);
-let NetworkUtils = NetworkUtils_mod;
-NetworkUtils = NetworkUtils.getNetworkInformation();
-NetworkUtils.then(receiveNetworkInfoformation);
+(function initializeNetworkInformation() {
+  const self = this;
+  const apply = closure_19.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+})();
 class EventTracker {
   constructor() {
     obj = Object.create(new.target.prototype);
@@ -89,6 +144,7 @@ class EventTracker {
       num3 = setInterval(() => obj.writeExistingEventStorage(), 5 * closure_1(closure_2[10]).Millis.SECOND);
     }
     obj.flushStorageInterval = num3;
+    obj.isTrackingExistingEvents = false;
     obj.didEverTrack = false;
     tmp7 = closure_2;
     Storage = closure_0(closure_2[11]).Storage;
@@ -97,26 +153,100 @@ class EventTracker {
       value = [];
     }
     obj.existingEvents = value;
-    obj.trackExistingEvents = function trackExistingEvents() {
-      if (obj.existingEvents.length > 0) {
-        let result = AnalyticsTrackingStore.submitEventsImmediately(tmp.existingEvents);
-        result.then(() => {
-          closure_2_9.fileOnly("Successfully logged existing network usage events", obj.existingEvents);
-          obj.existingEvents = [];
-          const result = obj.writeExistingEventStorage();
-        }).catch((error) => {
-          if (tmp) {
-            closure_2_9.error("Failed to log log existing network usage events", obj.existingEvents, error);
+    closure_129_0 = obj;
+    obj.trackExistingEvents = closure_3(async () => {
+      if (c5 === 2) {
+        c5 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp8 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c5 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              closure_1 = tmp4;
+              closure_0 = tmp6;
+              closure_128_0 = undefined;
+              if (!obj.isTrackingExistingEvents) {
+                if (obj.existingEvents.length > 0) {
+                  obj.isTrackingExistingEvents = true;
+                  closure_128_0 = obj.existingEvents.length;
+                  c3 = 2;
+                  c4 = 3;
+                  c5 = 1;
+                  const obj4 = { value: AnalyticsTrackingStore.submitEventsImmediately(obj.existingEvents), done: false };
+                  return obj4;
+                }
+              }
+              c5 = 3;
+            }
+          } else if (1 !== tmp9) {
+            if (2 === tmp9) {
+              c3 = 1;
+              closure_128_1 = closure_2;
+              if (null != closure_128_1.retryEvents) {
+                const retryEvents = closure_128_1.retryEvents;
+                const existingEvents = closure_129_0.existingEvents;
+                closure_129_0.existingEvents = retryEvents.concat(existingEvents.slice(closure_128_0));
+                const result = closure_129_0.writeExistingEventStorage();
+              }
+              let flag = 429 === closure_128_1.status;
+              if (!flag) {
+                flag = false;
+              }
+              if (flag) {
+                closure_1_9.error("Failed to log log existing network usage events", closure_129_0.existingEvents, closure_128_1);
+              }
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              closure_129_0.isTrackingExistingEvents = false;
+              c5 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              closure_1_9.fileOnly("Successfully logged existing network usage events", closure_129_0.existingEvents);
+              const existingEvents1 = closure_129_0.existingEvents;
+              closure_129_0.existingEvents = existingEvents1.slice(closure_128_0);
+              const result1 = closure_129_0.writeExistingEventStorage();
+              c3 = 1;
+            }
+            c3 = 0;
+            closure_129_0.isTrackingExistingEvents = false;
           }
-          tmp = 429 === error.status || false;
-        });
-        const nextPromise = result.then(() => {
-          closure_2_9.fileOnly("Successfully logged existing network usage events", obj.existingEvents);
-          obj.existingEvents = [];
-          const result = obj.writeExistingEventStorage();
-        });
+          c3 = 0;
+          closure_129_0.isTrackingExistingEvents = false;
+          throw closure_2;
+        } catch (tmp53) {
+          closure_2 = tmp53;
+          if (tmp5 === c3) {
+            c5 = tmp3;
+            throw tmp53;
+          } else if (tmp2 === tmp55) {
+            c4 = tmp2;
+          } else {
+            c4 = tmp;
+          }
+        }
       }
-    };
+    });
     if (closure_5.isConnected()) {
       trackExistingEventsResult = obj.trackExistingEvents();
     } else {
@@ -136,7 +266,7 @@ prototype["handleAppStateChange"] = function handleAppStateChange(arg0) {
       if (!tmp2) {
         c14 = true;
         const _setTimeout = setTimeout;
-        self.trackTimeout = setTimeout(() => closure_1_20.track(), DurationsDefault.Millis.MINUTE);
+        self.trackTimeout = setTimeout(() => closure_1_22.track(), DurationsDefault.Millis.MINUTE);
         const _setInterval = setInterval;
         self.flushStorageInterval = setInterval(() => self.writeExistingEventStorage(), 5000);
       }
@@ -216,10 +346,10 @@ prototype["writeExistingEventStorage"] = function writeExistingEventStorage() {
 prototype["track"] = function track() {
   const self = this;
   return (async () => {
-    if (c3 === 2) {
-      c3 = 3;
+    if (c5 === 2) {
+      c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
+    } else if (tmp6 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
@@ -230,63 +360,83 @@ prototype["track"] = function track() {
       }
     } else {
       try {
-        c3 = 2;
-        if (0 === c2) {
+        c5 = 2;
+        if (0 === c4) {
           if (arg0 === 1) {
-            c3 = 3;
+            c5 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c3 = 3;
+            c5 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            closure_1 = tmp5;
-            closure_0 = tmp2;
+            closure_1 = tmp3;
+            closure_0 = tmp7;
             closure_128_0 = undefined;
             if (self.didEverTrack) {
-              c3 = 3;
+              c5 = 3;
             } else {
               self.didEverTrack = true;
               const _clearTimeout = clearTimeout;
               clearTimeout(self.trackTimeout);
               const _clearInterval = clearInterval;
               clearInterval(self.flushStorageInterval);
-              c2 = 1;
-              c3 = 1;
+              c4 = 1;
+              c5 = 1;
               const obj4 = { value: self.getQueuedEvent(), done: false };
               return obj4;
             }
           }
+        } else if (1 === tmp7) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            items = [value];
+            closure_128_0 = items;
+            c3 = 1;
+            c4 = 3;
+            c5 = 1;
+            const obj6 = { value: AnalyticsTrackingStore.submitEventsImmediately(closure_128_0), done: false };
+            return obj6;
+          }
+        } else if (2 === tmp7) {
+          c3 = 0;
+          closure_128_1 = closure_2;
+          let flag = 429 === closure_128_1.status;
+          if (!flag) {
+            flag = false;
+          }
+          if (!flag) {
+            closure_1_9.error("Failed to track latest network usage", closure_128_0, closure_128_1);
+          }
+          const existingEvents = closure_129_0.existingEvents;
+          existingEvents.push(closure_128_0[0]);
+          const result = closure_129_0.writeExistingEventStorage();
         } else if (arg0 === 1) {
-          c3 = 3;
+          c5 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          items = [value];
-          closure_128_0 = items;
-          let result = AnalyticsTrackingStore.submitEventsImmediately(closure_128_0);
-          result.then(() => {
-            closure_3_9.fileOnly("Successfully tracked latest network usage", closure_1_0);
-            const result = closure_0.writeExistingEventStorage();
-          }).catch((error) => {
-            if (!tmp) {
-              closure_3_9.error("Failed to track latest network usage", closure_1_0, error);
-            }
-            const existingEvents = closure_0.existingEvents;
-            existingEvents.push(closure_1_0[0]);
-            const result = closure_0.writeExistingEventStorage();
-            tmp = 429 === error.status || false;
-          });
-          const nextPromise = result.then(() => {
-            closure_3_9.fileOnly("Successfully tracked latest network usage", closure_1_0);
-            const result = closure_0.writeExistingEventStorage();
-          });
+          closure_1_9.fileOnly("Successfully tracked latest network usage", closure_128_0);
+          const result1 = closure_129_0.writeExistingEventStorage();
+          c3 = 0;
         }
-        c3 = 3;
+        c3 = 0;
+        c5 = 3;
         const obj = { value, done: true };
         return obj;
-      } catch (tmp14) {
-        c3 = tmp;
-        throw tmp14;
+      } catch (tmp42) {
+        closure_2 = tmp42;
+        if (tmp4 === c3) {
+          c5 = tmp2;
+          throw tmp42;
+        } else {
+          c4 = tmp;
+        }
       }
     }
   })();
@@ -384,10 +534,10 @@ prototype["getQueuedEvent"] = function getQueuedEvent() {
     return obj11;
   })();
 };
-let closure_20 = new EventTracker();
+let closure_22 = new EventTracker();
 let Dispatcher = Dispatcher_mod;
 let subscription = Dispatcher.subscribe("APP_STATE_UPDATE", (state) => {
-  closure_20.handleAppStateChange("active" === state.state);
+  closure_22.handleAppStateChange("active" === state.state);
 });
 let Dispatcher = Dispatcher_mod;
 const subscription1 = Dispatcher.subscribe("MESSAGE_CREATE", (sendMessageOptions) => {

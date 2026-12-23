@@ -1,10 +1,10 @@
-// === Module 19439: ConjurePublishRemixRow ===
+// === Module 19554: ConjurePublishRemixRow ===
 
-// Module 19439 (ConjurePublishRemixRow)
+// Module 19554 (ConjurePublishRemixRow)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import TableRowGroup from "TableRowGroup" /* 7015 */;
-import TableSwitchRow from "TableSwitchRow" /* 7779 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import TableRowGroup from "TableRowGroup" /* 7111 */;
+import TableSwitchRow from "TableSwitchRow" /* 7877 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ export default function ConjurePublishRemixRow(arg0) {
   let tmp3Result = null;
   if (null != value) {
     const intl = util.intl;
-    const tmp7 = _modDef4434;
+    const tmp7 = _modDef4497;
     if (addingToServer) {
       let ZwhEmP = tmp7.ZcoUCJ;
       let tmp8 = importDefault;
@@ -31,7 +31,7 @@ export default function ConjurePublishRemixRow(arg0) {
     let stringResult;
     if (!addingToServer) {
       const intl2 = util.intl;
-      stringResult = intl2.string(tmp8(4434).llZUpk);
+      stringResult = intl2.string(tmp8(4497).llZUpk);
     }
     obj.subLabel = stringResult;
     obj.value = "public" === value;

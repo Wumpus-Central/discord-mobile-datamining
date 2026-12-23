@@ -1,12 +1,12 @@
-// === Module 20930: GuildSettingsModalIntegrationPermissionList ===
+// === Module 21050: GuildSettingsModalIntegrationPermissionList ===
 
-// Module 20930 (GuildSettingsModalIntegrationPermissionList)
+// Module 21050 (GuildSettingsModalIntegrationPermissionList)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import TableRowGroup from "TableRowGroup" /* 7015 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19636 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19645 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import TableRowGroup from "TableRowGroup" /* 7111 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19749 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19758 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -56,7 +56,7 @@ class PermissionItems {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const timestampProducer = createStyles.createStyles({ permissionName: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/GuildSettingsModalIntegrationPermissionList.tsx");

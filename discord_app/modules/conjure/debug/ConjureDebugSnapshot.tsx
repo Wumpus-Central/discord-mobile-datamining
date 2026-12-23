@@ -1,8 +1,8 @@
-// === Module 19755: ConjureDebugSnapshot ===
+// === Module 19870: ConjureDebugSnapshot ===
 
-// Module 19755 (ConjureDebugSnapshot)
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7942 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7937 */;
+// Module 19870 (ConjureDebugSnapshot)
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8040 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 8035 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugSnapshot.tsx");

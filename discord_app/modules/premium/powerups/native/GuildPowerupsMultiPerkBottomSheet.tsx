@@ -1,31 +1,31 @@
-// === Module 13867: GuildPowerupsMultiPerkBottomSheet ===
+// === Module 13984: GuildPowerupsMultiPerkBottomSheet ===
 
-// Module 13867 (GuildPowerupsMultiPerkBottomSheet)
+// Module 13984 (GuildPowerupsMultiPerkBottomSheet)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import _modDef2902 from "module_2902" /* 2902 */;
-import themes from "themes" /* 5321 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13828 */;
-import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13834 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13835 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13836 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13837 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13840 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13841 */;
-import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13853 */;
-import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13854 */;
-import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13859 */;
-import useGuildPowerupColorConfigDefault from "useGuildPowerupColorConfig" /* 13868 */;
-import usePowerupGroupConfigDefault from "usePowerupGroupConfig" /* 13869 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _modDef2965 from "module_2965" /* 2965 */;
+import themes from "themes" /* 5418 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13945 */;
+import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13951 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13952 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13953 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13954 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13957 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13958 */;
+import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13970 */;
+import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13971 */;
+import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13976 */;
+import useGuildPowerupColorConfigDefault from "useGuildPowerupColorConfig" /* 13985 */;
+import usePowerupGroupConfigDefault from "usePowerupGroupConfig" /* 13986 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const usePowerupActiveStatusDefault = usePowerupActiveStatus;
@@ -117,7 +117,7 @@ function GuildPowerupsMultiPerkCard(arg0) {
     }
     obj13.variant = str2;
     const intl2 = util.intl;
-    const tmp3Result2 = _modDef2902;
+    const tmp3Result2 = _modDef2965;
     obj13.text = intl2.string(result ? tmp3Result2.TZsu1U : tmp3Result2.gSxlHf);
     obj13.onPress = function onPress() {
       if (c0) {
@@ -192,12 +192,12 @@ export default function GuildPowerupsMultiPerkBottomSheet(guildId) {
     const obj3 = { paddingBottom: useSafeAreaInsetsDefault().bottom };
     obj2.contentContainerStyle = obj3;
     ({ title: obj4.title, description: obj4.description } = tmp4);
-    items = [closure_4(tmp2(13872), { title: null, description: null }), , ];
+    items = [closure_4(tmp2(13989), { title: null, description: null }), , ];
     let tmp6Result = null != tmp4.disabledReason;
     if (tmp6Result) {
       const obj6 = { style: tmp.disabledReasonContainer, children: null };
       const obj7 = { text: tmp4.disabledReason };
-      obj6.children = closure_4(tmp2(13865), obj7);
+      obj6.children = closure_4(tmp2(13982), obj7);
       tmp6Result = closure_4(View, obj6);
     }
     items[1] = tmp6Result;
@@ -206,8 +206,8 @@ export default function GuildPowerupsMultiPerkBottomSheet(guildId) {
     obj13.children = powerups.map((powerup) => React4(GuildPowerupsMultiPerkCard, { guildId, powerup, forceStaticImage: forceStaticImages.forceStaticImages }, powerup.skuId));
     items[2] = closure_4(View, obj13);
     obj2.children = items;
-    obj.children = closure_5(guildId(7063).BottomSheetScrollView, obj2);
-    tmp6Result2 = closure_4(guildId(7720).BottomSheet, obj);
+    obj.children = closure_5(guildId(7159).BottomSheetScrollView, obj2);
+    tmp6Result2 = closure_4(guildId(7816).BottomSheet, obj);
     const obj5 = { title: null, description: null };
   }
   return tmp6Result2;

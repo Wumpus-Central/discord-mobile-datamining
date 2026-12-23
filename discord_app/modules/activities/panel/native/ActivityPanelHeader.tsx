@@ -1,21 +1,21 @@
-// === Module 20300: ActivityPanelHeader ===
+// === Module 20419: ActivityPanelHeader ===
 
-// Module 20300 (ActivityPanelHeader)
+// Module 20419 (ActivityPanelHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import native from "native" /* 5332 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7740 */;
-import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20139 */;
-import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20297 */;
-import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20301 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20302 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20306 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20307 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import native from "native" /* 5429 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7838 */;
+import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20258 */;
+import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20416 */;
+import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20420 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20421 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20425 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 20426 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
 
 require = fn;
 function useBaseActivityPanelHeaderContent(landscape) {
@@ -68,7 +68,7 @@ function useBaseActivityPanelHeaderContent(landscape) {
     items[2] = obj;
     return items;
   }, items1);
-  items2[1] = require("module_1714").scheduleOnRN;
+  items2[1] = require("module_1715").scheduleOnRN;
   items2[2] = setMode;
   items2[3] = PIP;
   _require = undefined;
@@ -137,12 +137,12 @@ class BaseActivityPanelContent {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const ActivityPanelConstants = fn(5483);
+const ActivityPanelConstants = fn(5580);
 ({ ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: closure_8, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: closure_9, ActivityPanelModes: closure_10 } = ActivityPanelConstants);
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5299);
+let createStyles = fn(5396);
 let obj = { panelHeader: null, panelLandscape: null, headerContainer: null, pullIndicator: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -157,7 +157,7 @@ let size = { backgroundColor: nativeDefault.colors.WHITE, borderRadius: nativeDe
 obj.pullIndicator = size;
 let closure_14 = createStyles.createStyles(obj);
 let closure_15 = { code: "(function ActivityPanelHeaderTsx1(){let[scheduleOnRN,setMode,workletActivityPanelModesPip]=this.__closure;scheduleOnRN(setMode,workletActivityPanelModesPip);})" };
-createStyles = fn(5299);
+createStyles = fn(5396);
 let obj4 = { buttonContainer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, flexShrink: 1 }, buttonContainerLandscape: { flexDirection: "column-reverse" } };
 const styles = createStyles.createStyles(obj4);
 let closure_19 = noop.memo(function ActivityPanelHeaderContentInner(wrapperOffset) {
@@ -228,7 +228,7 @@ export default noop.memo(function ActivityPanelHeader() {
   let wrapperDimensions;
   const tmp2 = closure_14();
   const headerContainer = tmp2;
-  const context = noop.useContext(wrapperDimensions(20292));
+  const context = noop.useContext(wrapperDimensions(20411));
   wrapperDimensions = context.wrapperDimensions;
   items = [tmp2.headerContainer, wrapperDimensions.isWindowLandscape];
   ({ setMode, wrapperOffset, pipState } = context);

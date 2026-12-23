@@ -1,22 +1,22 @@
-// === Module 8756: ComponentStateContext ===
+// === Module 8860: ComponentStateContext ===
 
-// Module 8756 (ComponentStateContext)
+// Module 8860 (ComponentStateContext)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2125 */;
-import useMountEffectDefault from "useMountEffect" /* 5836 */;
-import InteractionTypes from "InteractionTypes" /* 6244 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6245 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6248 */;
-import InteractionUtils from "InteractionUtils" /* 8759 */;
+import Server from "Server" /* 2126 */;
+import useMountEffectDefault from "useMountEffect" /* 5932 */;
+import InteractionTypes from "InteractionTypes" /* 6340 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6341 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6344 */;
+import InteractionUtils from "InteractionUtils" /* 8863 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8508 */;
-import LurkingStore from "LurkingStore" /* 5232 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6143 */;
-import UserStore from "UserStore" /* 1391 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8757 */;
+import InteractionStore from "InteractionStore" /* 8606 */;
+import LurkingStore from "LurkingStore" /* 5329 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6239 */;
+import UserStore from "UserStore" /* 1392 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8861 */;
 
 require = fn;
 function isInteractionComponent(type) {
@@ -142,11 +142,11 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8560);
-  const isThreadModerator = channel(7845).useIsThreadModerator(channel);
-  const tmpResult = channel(7845);
+  const obj5 = channel(8658);
+  const isThreadModerator = channel(7943).useIsThreadModerator(channel);
+  const tmpResult = channel(7943);
   let tmp9 = !stateFromStores;
-  const canUnarchiveThread = channel(7845).useCanUnarchiveThread(channel);
+  const canUnarchiveThread = channel(7943).useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp9 = stateFromStores1;
   }

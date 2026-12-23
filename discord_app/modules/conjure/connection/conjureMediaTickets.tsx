@@ -1,7 +1,7 @@
-// === Module 11052: conjureMediaTickets ===
+// === Module 11166: conjureMediaTickets ===
 
-// Module 11052 (conjureMediaTickets)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
+// Module 11166 (conjureMediaTickets)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7992 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// === Module 9710: PromotionsHooks ===
+// === Module 9824: PromotionsHooks ===
 
-// Module 9710 (PromotionsHooks)
+// Module 9824 (PromotionsHooks)
 import initialize from "initialize" /* 504 */;
-import PromotionUtils from "PromotionUtils" /* 9774 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9775 */;
+import PromotionUtils from "PromotionUtils" /* 9888 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9889 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
+import UserStore from "UserStore" /* 1392 */;
+import PromotionsStore from "PromotionsStore" /* 9825 */;
 
 const PromotionsActionCreatorsDefault = PromotionsActionCreators;
 
@@ -59,7 +59,7 @@ function useEligibleActiveOutboundPromotions(arg0) {
     });
   }, items3);
 }
-const PremiumTypes = fn(1393).PremiumTypes;
+const PremiumTypes = fn(1394).PremiumTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/promotions/PromotionsHooks.tsx");
 
@@ -82,15 +82,15 @@ export function useOutboundPromotions() {
   const items1 = [activeOutboundPromotions];
   const stateFromStores1 = flag(504).useStateFromStores(items1, () => activeOutboundPromotions.getCurrentUser());
   let obj3 = flag(504);
-  let obj4 = stateFromStores(2182);
-  const isPremiumExactlyResult = stateFromStores(2182).isPremiumExactly(stateFromStores1, PremiumTypes.TIER_2);
-  const isPremiumResult = stateFromStores(2182).isPremium(stateFromStores1);
+  let obj4 = stateFromStores(2183);
+  const isPremiumExactlyResult = stateFromStores(2183).isPremiumExactly(stateFromStores1, PremiumTypes.TIER_2);
+  const isPremiumResult = stateFromStores(2183).isPremium(stateFromStores1);
   let tmp8 = !isPremiumResult;
   if (isPremiumResult) {
     tmp8 = isPremiumExactlyResult;
   }
   dependencyMap = tmp8;
-  const obj5 = stateFromStores(2182);
+  const obj5 = stateFromStores(2183);
   const items2 = [PromotionsStore];
   const items3 = [flag];
   stateFromStores2 = flag(504).useStateFromStores(items2, () => {
@@ -137,16 +137,16 @@ export function useOutboundPromotions() {
       let result = !hasItem;
       if (!hasItem) {
         const obj2 = { promotionType: promotion.promotionType };
-        result = false === flag(9774).isRecurringPromotion(obj2);
-        const obj = flag(9774);
+        result = false === flag(9888).isRecurringPromotion(obj2);
+        const obj = flag(9888);
       }
       if (result) {
-        result = !flag(9774).isDedicatedSurfacePromotion(promotion);
-        const obj3 = flag(9774);
+        result = !flag(9888).isDedicatedSurfacePromotion(promotion);
+        const obj3 = flag(9888);
       }
       if (result) {
-        result = flag(9774).shouldShowOutboundPromotionOnPlatform(promotion);
-        const obj4 = flag(9774);
+        result = flag(9888).shouldShowOutboundPromotionOnPlatform(promotion);
+        const obj4 = flag(9888);
       }
       return result;
     });

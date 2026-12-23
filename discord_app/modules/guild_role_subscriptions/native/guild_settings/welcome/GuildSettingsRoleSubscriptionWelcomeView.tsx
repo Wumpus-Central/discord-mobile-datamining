@@ -1,18 +1,18 @@
-// === Module 21094: GuildSettingsRoleSubscriptionWelcomeView ===
+// === Module 21215: GuildSettingsRoleSubscriptionWelcomeView ===
 
-// Module 21094 (GuildSettingsRoleSubscriptionWelcomeView)
+// Module 21215 (GuildSettingsRoleSubscriptionWelcomeView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import NavigatorConstants from "NavigatorConstants" /* 7010 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13553 */;
-import WarningNoticeDefault from "WarningNotice" /* 21096 */;
-import EligibilityActionSheet from "EligibilityActionSheet" /* 21099 */;
-import HowItWorksSectionDefault from "HowItWorksSection" /* 21105 */;
-import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 21118 */;
-import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 21143 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13670 */;
+import WarningNoticeDefault from "WarningNotice" /* 21217 */;
+import EligibilityActionSheet from "EligibilityActionSheet" /* 21220 */;
+import HowItWorksSectionDefault from "HowItWorksSection" /* 21226 */;
+import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 21239 */;
+import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 21264 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -101,7 +101,7 @@ function StartEarningButton(isTermsAccepted) {
   const callback = noop.useCallback(() => submitAcceptTermsRequest(), items);
   const callback1 = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    return obj.openLazy(asyncRequireImpl(21099, dependencyMap.paths), EligibilityActionSheet.ELIGIBILITY_ACTION_SHEET_KEY, {
+    return obj.openLazy(asyncRequireImpl(21220, dependencyMap.paths), EligibilityActionSheet.ELIGIBILITY_ACTION_SHEET_KEY, {
       eligibility,
       onRequireModeratorMFAClick() {
         navigation.push(constants.SECURITY);
@@ -233,12 +233,12 @@ class MarketingSections {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const React5 = fn(17697).CREATOR_REVENUE_PORTAL_URL;
+const React5 = fn(17812).CREATOR_REVENUE_PORTAL_URL;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const refs = fn(21095).CreatorMonetizationOnboardingMarketingSection;
+const refs = fn(21216).CreatorMonetizationOnboardingMarketingSection;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flex: 1 }, contentContainer: { flex: 1, padding: 24 }, heroImage: { alignItems: "center", paddingTop: 24 }, subtitle: { marginTop: 8 }, tos: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm, marginTop: 10 }, startEarningButton: { marginTop: 12 }, startEarningButtonContainer: { marginTop: 14 }, startEarningFabContainer: { marginHorizontal: 24 }, divider: null, sectionTitle: null, sectionFooter: null, statusNoticeContainer: null };
 let size = { width: "100%", height: 0.8, marginTop: 36, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.divider = size;

@@ -1,21 +1,21 @@
-// === Module 19473: ConjureInviteSheet ===
+// === Module 19588: ConjureInviteSheet ===
 
-// Module 19473 (ConjureInviteSheet)
+// Module 19588 (ConjureInviteSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import UserUtils from "UserUtils" /* 5499 */;
-import useToken from "useToken" /* 5818 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import NicknameUtils from "NicknameUtils" /* 5923 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
-import CrownIcon from "CrownIcon" /* 10736 */;
-import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 11020 */;
-import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19475 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import UserUtils from "UserUtils" /* 5596 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import NicknameUtils from "NicknameUtils" /* 6019 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9426 */;
+import CrownIcon from "CrownIcon" /* 10849 */;
+import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 11134 */;
+import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19590 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function OwnerRow(guildId) {
@@ -30,11 +30,11 @@ function OwnerRow(guildId) {
   } else {
     const intl = util.intl;
     const obj4 = { name };
-    const formatToPlainStringResult = intl.formatToPlainString(_modDef4434.yKH2Ha, obj4);
+    const formatToPlainStringResult = intl.formatToPlainString(_modDef4497.yKH2Ha, obj4);
     const obj5 = { style: tmp.row, accessible: true, accessibilityLabel: null, children: null };
     const items1 = [formatToPlainStringResult, , ];
     const intl2 = util.intl;
-    items1[1] = intl2.string(_modDef4434.pOV8et);
+    items1[1] = intl2.string(_modDef4497.pOV8et);
     items1[2] = userTag;
     obj5.accessibilityLabel = items1.join(", ");
     const obj6 = { size: native.AvatarSizes.REFRESH_MEDIUM_32, user: stateFromStores, guildId, animate: false };
@@ -80,7 +80,7 @@ function RoleIcon(color) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { body: { gap: nativeDefault.space.PX_16 }, row: null, rowText: null, ownerName: null, roleIcon: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.row = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, minHeight: nativeDefault.space.PX_48 };

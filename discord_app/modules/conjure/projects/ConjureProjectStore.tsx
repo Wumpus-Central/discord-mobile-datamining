@@ -1,11 +1,11 @@
-// === Module 5453: ConjureProjectStore ===
+// === Module 5550: ConjureProjectStore ===
 
-// Module 5453 (ConjureProjectStore)
+// Module 5550 (ConjureProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function isProjectOwner(project) {

@@ -1,21 +1,21 @@
-// === Module 15181: transformMessageAttachments ===
+// === Module 15297: transformMessageAttachments ===
 
-// Module 15181 (transformMessageAttachments)
+// Module 15297 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5920 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5922 */;
-import noConflictDefault from "noConflict" /* 6645 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8489 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8748 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8749 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8769 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8771 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8994 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11892 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12506 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6018 */;
+import noConflictDefault from "noConflict" /* 6741 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8587 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8852 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8853 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8873 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8875 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 9108 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12006 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12620 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

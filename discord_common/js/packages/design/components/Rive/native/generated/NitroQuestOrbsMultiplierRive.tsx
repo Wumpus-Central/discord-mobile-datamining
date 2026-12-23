@@ -1,8 +1,8 @@
-// === Module 5422: NitroQuestOrbsMultiplierRive ===
+// === Module 5519: NitroQuestOrbsMultiplierRive ===
 
-// Module 5422 (NitroQuestOrbsMultiplierRive)
-import BaseRive from "BaseRive" /* 5340 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5393 */;
+// Module 5519 (NitroQuestOrbsMultiplierRive)
+import BaseRive from "BaseRive" /* 5437 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5490 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,22 +1,22 @@
-// === Module 11858: PremiumUpsellTooltipActionSheet ===
+// === Module 11972: PremiumUpsellTooltipActionSheet ===
 
-// Module 11858 (PremiumUpsellTooltipActionSheet)
+// Module 11972 (PremiumUpsellTooltipActionSheet)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7928 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { justifyContent: "center", paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 }, img: null, header: null, title: null, description: null, nitroWheel: null, buttonContainer: null };
 let size = { alignSelf: "center", width: 231, height: 231, borderRadius: nativeDefault.radii.sm, marginBottom: 16 };
 obj2.img = size;

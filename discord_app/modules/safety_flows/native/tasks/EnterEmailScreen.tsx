@@ -1,9 +1,9 @@
-// === Module 21306: EnterEmailScreen ===
+// === Module 21427: EnterEmailScreen ===
 
-// Module 21306 (EnterEmailScreen)
-import _modDef3298 from "module_3298" /* 3298 */;
-import types from "types" /* 21299 */;
-import SafetyFlowTaskScreenDefault from "SafetyFlowTaskScreen" /* 21307 */;
+// Module 21427 (EnterEmailScreen)
+import _modDef3361 from "module_3361" /* 3361 */;
+import types from "types" /* 21420 */;
+import SafetyFlowTaskScreenDefault from "SafetyFlowTaskScreen" /* 21428 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,9 +21,9 @@ export default function EnterEmailScreen() {
   const obj2 = { title: null, action: null, onAction: null, children: null };
   const tmp = _slicedToArray(noop.useState(""), 2);
   const intl = require("util").intl;
-  obj2.title = intl.string(_modDef3298.bFbsV6);
+  obj2.title = intl.string(_modDef3361.bFbsV6);
   const intl2 = require("util").intl;
-  obj2.action = intl2.string(_modDef3298.RRBNpv);
+  obj2.action = intl2.string(_modDef3361.RRBNpv);
   obj2.onAction = function onAction() {
     closure_0.push(types.SafetyFlowScreens.VERIFY_EMAIL);
   };

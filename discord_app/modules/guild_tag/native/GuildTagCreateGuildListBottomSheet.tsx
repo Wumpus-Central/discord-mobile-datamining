@@ -1,15 +1,15 @@
-// === Module 14948: GuildTagCreateGuildListBottomSheet ===
+// === Module 15065: GuildTagCreateGuildListBottomSheet ===
 
-// Module 14948 (GuildTagCreateGuildListBottomSheet)
+// Module 15065 (GuildTagCreateGuildListBottomSheet)
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import TableRowGroup from "TableRowGroup" /* 7015 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
-import ActionSheet from "ActionSheet" /* 7776 */;
-import Powerups from "Powerups" /* 8517 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13800 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import TableRowGroup from "TableRowGroup" /* 7111 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
+import ActionSheet from "ActionSheet" /* 7874 */;
+import Powerups from "Powerups" /* 8615 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13917 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5668 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
 
 require = fn;
 function GuildRow(guild) {
@@ -27,8 +27,8 @@ function GuildRow(guild) {
   obj2.subLabel = formatToPlainStringResult;
   const obj4 = { guild, size: null };
   let obj = guild(504);
-  obj4.size = guild(6775).GuildIconSizes.SMALL_32;
-  obj2.icon = closure_4(analyticsLocation(6775), obj4);
+  obj4.size = guild(6871).GuildIconSizes.SMALL_32;
+  obj2.icon = closure_4(analyticsLocation(6871), obj4);
   obj2.onPress = function onPress() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     const obj2 = { guildId: guild.id, autoOpenPerkId: null, analyticsLocation: null };
@@ -36,7 +36,7 @@ function GuildRow(guild) {
     obj2.analyticsLocation = analyticsLocation;
     openGuildPowerupsModalDefault(obj2);
   };
-  return closure_4(guild(6924).TableRow, obj2);
+  return closure_4(guild(7020).TableRow, obj2);
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);

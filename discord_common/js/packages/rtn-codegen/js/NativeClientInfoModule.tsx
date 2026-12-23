@@ -1,6 +1,6 @@
-// === Module 1360: NativeClientInfoModule ===
+// === Module 1361: NativeClientInfoModule ===
 
-// Module 1360 (NativeClientInfoModule)
+// Module 1361 (NativeClientInfoModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

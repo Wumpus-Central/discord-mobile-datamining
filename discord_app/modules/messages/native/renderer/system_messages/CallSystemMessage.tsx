@@ -1,19 +1,19 @@
-// === Module 8564: CallSystemMessage ===
+// === Module 8662: CallSystemMessage ===
 
-// Module 8564 (CallSystemMessage)
+// Module 8662 (CallSystemMessage)
 import util from "util" /* 1114 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1420 */;
-import DateUtils from "DateUtils" /* 5124 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8548 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8565 */;
-import useIsCallActive from "useIsCallActive" /* 8566 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8646 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8663 */;
+import useIsCallActive from "useIsCallActive" /* 8664 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 
 require = fn;
 const ME = fn(1071).ME;
-const ParticipantTypes = fn(5493).ParticipantTypes;
+const ParticipantTypes = fn(5590).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/CallSystemMessage.tsx");
 

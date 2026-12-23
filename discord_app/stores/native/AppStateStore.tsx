@@ -1,11 +1,11 @@
-// === Module 2126: AppStateStore ===
+// === Module 2127: AppStateStore ===
 
-// Module 2126 (AppStateStore)
+// Module 2127 (AppStateStore)
 import _mod17 from "module_17" /* 17 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import size from "module_2" /* 2 */;
 
 const AppStates = Constants.AppStates;

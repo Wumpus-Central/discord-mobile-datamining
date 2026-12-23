@@ -1,7 +1,7 @@
-// === Module 7812: GuildRoleSubscriptionsHttpApi ===
+// === Module 7910: GuildRoleSubscriptionsHttpApi ===
 
-// Module 7812 (GuildRoleSubscriptionsHttpApi)
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+// Module 7910 (GuildRoleSubscriptionsHttpApi)
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

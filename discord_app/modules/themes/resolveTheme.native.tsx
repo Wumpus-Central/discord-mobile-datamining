@@ -3,7 +3,7 @@
 // Module 1240 (resolveTheme)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9850 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9964 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

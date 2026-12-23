@@ -1,8 +1,8 @@
-// === Module 1485: utils/NetworkUtils ===
+// === Module 1486: utils/NetworkUtils ===
 
-// Module 1485 (utils/NetworkUtils)
+// Module 1486 (utils/NetworkUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import configure2 from "configure" /* 1486 */;
+import configure2 from "configure" /* 1487 */;
 
 const configure_mod = configure2;
 

@@ -1,9 +1,9 @@
-// === Module 20027: PuzzlePieceIcon ===
+// === Module 20145: PuzzlePieceIcon ===
 
-// Module 20027 (PuzzlePieceIcon)
+// Module 20145 (PuzzlePieceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod20028 from "module_20028" /* 20028 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod20146 from "module_20146" /* 20146 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PuzzlePieceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20028, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20146, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

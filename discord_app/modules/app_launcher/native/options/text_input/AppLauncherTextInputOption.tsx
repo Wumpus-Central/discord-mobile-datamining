@@ -1,9 +1,9 @@
-// === Module 13518: AppLauncherTextInputOption ===
+// === Module 13635: AppLauncherTextInputOption ===
 
-// Module 13518 (AppLauncherTextInputOption)
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 11425 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11859 */;
+// Module 13635 (AppLauncherTextInputOption)
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11539 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11973 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,10 +11,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const EmojiIntention = fn(1394).EmojiIntention;
+const EmojiIntention = fn(1395).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles({ content: { flex: 1, flexDirection: "row", alignItems: "center" }, stringOptionInput: { maxHeight: 100, flex: 1, padding: 0, paddingTop: 0 }, expressionButton: { marginVertical: -8, marginRight: -8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/native/options/text_input/AppLauncherTextInputOption.tsx");
@@ -120,11 +120,13 @@ export default function AppLauncherTextInputOption(initialValue) {
   const obj6 = { ref, autoFocus: false, value, style: null, selectionColor: "t", maxLength: "off", autoComplete: null, onChangeText: null, onSelectionChange: null, onFocus: null, onBlur: null, onEndEditing: "center", textAlignVertical: "default", returnKeyType: true, multiline: null, keyboardType: null, onPressIn: "getAuthorizationStatus" };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;
-  let maxLength;
+  let result;
   if (option.type === onChangeText(guildId[8]).ApplicationCommandOptionType.STRING) {
-    maxLength = option.maxLength;
+    if (null != option.maxLength) {
+      result = 2 * option.maxLength;
+    }
   }
-  obj6.maxLength = maxLength;
+  obj6.maxLength = result;
   obj6.onChangeText = onChangeText;
   obj6.onSelectionChange = function onSelectionChange(nativeEvent) {
     closure_7.current = nativeEvent.nativeEvent.selection;

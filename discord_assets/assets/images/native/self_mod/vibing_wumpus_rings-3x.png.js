@@ -1,6 +1,6 @@
-// === Module 12096: ? ===
+// === Module 12210: ? ===
 
-// Module 12096
+// Module 12210
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/self_mod/vibing_wumpus_rings-3x.png.js");

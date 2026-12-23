@@ -1,17 +1,17 @@
-// === Module 10062: ThreadCreationHooks ===
+// === Module 10176: ThreadCreationHooks ===
 
-// Module 10062 (ThreadCreationHooks)
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ThreadHooks from "ThreadHooks" /* 7845 */;
-import MessageParserDefault from "MessageParser" /* 8722 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
+// Module 10176 (ThreadCreationHooks)
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import ThreadHooks from "ThreadHooks" /* 7943 */;
+import MessageParserDefault from "MessageParser" /* 8826 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9403 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9198 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9312 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import MessageStore from "MessageStore" /* 6235 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MessageStore from "MessageStore" /* 6331 */;
 
 require = fn;
 function getIsPrivate(threadSettingsDraft, privateThreadMode) {
@@ -422,13 +422,13 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
     return value;
   })();
 };
-const DraftType = fn(8349).DraftType;
-const SlowmodeType = fn(10063).SlowmodeType;
+const DraftType = fn(8447).DraftType;
+const SlowmodeType = fn(10177).SlowmodeType;
 const ThreadConstants = fn(1113);
 ({ FORUM_POST_CREATION_AUTOMOD_ERRORS: closure_12, FORUM_POST_CREATION_UPLOAD_ERRORS: map1 } = ThreadConstants);
 const Constants = fn(1071);
 ({ AbortCodes: closure_14, AnalyticEvents: closure_15, ChannelTypes: closure_16, Endpoints: closure_17, LoggingInviteTypes: closure_18, MAX_MESSAGES_PER_CHANNEL: closure_19, MessageFlags: closure_20 } = Constants);
-const MessageSendLocation = fn(5304).MessageSendLocation;
+const MessageSendLocation = fn(5401).MessageSendLocation;
 const PrivateThreadMode = { Disabled: 1, [1]: "Disabled", Enabled: 2, [2]: "Enabled", PrivateOnly: 3, [3]: "PrivateOnly" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadCreationHooks.tsx");
@@ -580,17 +580,17 @@ export function useCreateThreadCommon(parentChannel) {
                   }
                   if (null != items1) {
                     if (items1.length > 0) {
-                      const obj4 = closure_1_1(6130);
+                      const obj4 = closure_1_1(6226);
                       id = id.id;
                       const obj3 = { location: constants.THREAD_CREATION };
-                      let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8722).parse(id, arg1), obj3);
-                      const obj5 = closure_1_1(8722);
+                      let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8826).parse(id, arg1), obj3);
+                      const obj5 = closure_1_1(8826);
                     }
                     return sendStickersResult;
                   }
-                  obj = closure_1_1(6130);
-                  sendStickersResult = obj.sendMessage(id.id, closure_1_1(8722).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
-                  const obj2 = closure_1_1(8722);
+                  obj = closure_1_1(6226);
+                  sendStickersResult = obj.sendMessage(id.id, closure_1_1(8826).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
+                  const obj2 = closure_1_1(8826);
                   const obj6 = { location: constants.THREAD_CREATION };
                 })(closure_132_8, closure_132_0, closure_132_1, closure_132_2, c7);
                 closure_0(threadSettings[20]).fireSurveyAction(closure_0(threadSettings[21]).SurveyActionTypes.THREAD_CREATED);

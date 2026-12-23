@@ -1,20 +1,20 @@
-// === Module 7965: conjurePreviewConnection ===
+// === Module 8063: conjurePreviewConnection ===
 
-// Module 7965 (conjurePreviewConnection)
+// Module 8063 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7896 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7918 */;
-import conjureChatConnection from "conjureChatConnection" /* 7953 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7966 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7968 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10936 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15420 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15427 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7991 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7994 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8016 */;
+import conjureChatConnection from "conjureChatConnection" /* 8051 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8064 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8066 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11051 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15536 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15543 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 const require = globalThis.__r;
 

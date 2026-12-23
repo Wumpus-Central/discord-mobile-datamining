@@ -1,15 +1,15 @@
-// === Module 14766: KrispLogo ===
+// === Module 14883: KrispLogo ===
 
-// Module 14766 (KrispLogo)
+// Module 14883 (KrispLogo)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import shared from "shared" /* 5306 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import LinkingDefault from "Linking" /* 6015 */;
-import _modDef14767 from "module_14767" /* 14767 */;
-import _modDef14768 from "module_14768" /* 14768 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import shared from "shared" /* 5403 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import _modDef14884 from "module_14884" /* 14884 */;
+import _modDef14885 from "module_14885" /* 14885 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -39,10 +39,10 @@ export default function KrispLogo() {
   items = [ThemeStore];
   const stateFromStores = initialize.useStateFromStores(items, () => theme.theme);
   if (obj2.isThemeLight(stateFromStores)) {
-    let tmp4Result = _modDef14767;
+    let tmp4Result = _modDef14884;
     let tmp6 = importDefault;
   } else {
-    tmp4Result = _modDef14768;
+    tmp4Result = _modDef14885;
     tmp6 = importDefault;
   }
   const obj3 = { style: closure_12.detailsView, children: null };
@@ -50,7 +50,7 @@ export default function KrispLogo() {
   obj2 = shared;
   const intl = util.intl;
   obj4.accessibilityLabel = intl.string(util.t.vFiCSx);
-  const items1 = [refs(tmp6(6023), obj4), ];
+  const items1 = [refs(tmp6(6119), obj4), ];
   const obj5 = { accessibilityRole: "link", accessibilityLabel: null, onPress: null, children: null };
   const intl2 = util.intl;
   obj5.accessibilityLabel = intl2.string(util.t.hvVgAZ);

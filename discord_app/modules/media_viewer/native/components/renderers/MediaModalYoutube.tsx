@@ -1,11 +1,11 @@
-// === Module 15074: MediaModalYoutube ===
+// === Module 15191: MediaModalYoutube ===
 
-// Module 15074 (MediaModalYoutube)
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8989 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9024 */;
+// Module 15191 (MediaModalYoutube)
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9103 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9138 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -23,16 +23,16 @@ export default noop.memo(function MediaModalYoutube(visible) {
   _slicedToArray = undefined;
   noop = undefined;
   ({ style, onError, onLoad, onLoadStart, onToggleOverlay } = visible);
-  [playerState, dependencyMap] = noop.useState(visible(9024).PlayerState.UNREADY);
+  [playerState, dependencyMap] = noop.useState(visible(9138).PlayerState.UNREADY);
   const tmp5 = _slicedToArray(noop.useState(undefined), 2);
   _slicedToArray = tmp5[1];
-  let tmp7 = playerState(5968)(playerState);
+  let tmp7 = playerState(6064)(playerState);
   noop = tmp7;
-  const tmp8 = playerState(5968)(visible);
+  const tmp8 = playerState(6064)(visible);
   closure_5 = tmp8;
   const ref = noop.useRef(null);
   const effect = noop.useEffect(() => {
-    const MediaViewerAnalytics = visible(8989).MediaViewerAnalytics;
+    const MediaViewerAnalytics = visible(9103).MediaViewerAnalytics;
     const result = MediaViewerAnalytics.trackMessageEmbedsActionCompleted({ platform: "youtube", action: "attempted" });
   }, []);
   items = [ref, visible, tmp8, tmp7, playerState];
@@ -152,25 +152,25 @@ export default noop.memo(function MediaModalYoutube(visible) {
       ref.current = null;
     }
   }, items1);
-  let youtubeVideoIdFromURI = visible(8993).getYoutubeVideoIdFromURI(source.uri);
+  let youtubeVideoIdFromURI = visible(9107).getYoutubeVideoIdFromURI(source.uri);
   if (youtubeVideoIdFromURI == null) {
-    youtubeVideoIdFromURI = tmp(8993).getYoutubeClipVideoIdFromURI(source.uri);
-    const tmpResult = tmp(8993);
+    youtubeVideoIdFromURI = tmp(9107).getYoutubeClipVideoIdFromURI(source.uri);
+    const tmpResult = tmp(9107);
   }
   if (null == youtubeVideoIdFromURI) {
     return null;
   } else {
-    if (playerState === tmp(9024).PlayerState.ERRORED) {
+    if (playerState === tmp(9138).PlayerState.ERRORED) {
       if ("embed_not_allowed" === tmp5[0]) {
         let obj2 = { videoId: youtubeVideoIdFromURI.videoId };
-        return jsx(tmp6(15075), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp6(15192), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
-    const isAndroidResult = tmp(1382).isAndroid();
+    const isAndroidResult = tmp(1383).isAndroid();
     const obj3 = { ref, style, source: null, baseURL: null, playerState: null, onDataReceived: null, onToggleOverlay: null, javaScriptCanOpenWindowsAutomatically: true, domStorageEnabled: null, mixedContentMode: null, nestedScrollEnabled: null, onError: null, onLoad: null, onLoadStart: null, overScrollMode: null };
     let str2 = "";
     let str3 = "";
-    const tmpResult2 = tmp(1382);
+    const tmpResult2 = tmp(1383);
     if (null != youtubeVideoIdFromURI.start) {
       const _HermesInternal = HermesInternal;
       str3 = "'start': " + youtubeVideoIdFromURI.start + ",";
@@ -209,7 +209,7 @@ export default noop.memo(function MediaModalYoutube(visible) {
       str20 = "never";
     }
     obj3.overScrollMode = str20;
-    return jsx(tmp6(9024), { ref, style, source: null, baseURL: null, playerState: null, onDataReceived: null, onToggleOverlay: null, javaScriptCanOpenWindowsAutomatically: true, domStorageEnabled: null, mixedContentMode: null, nestedScrollEnabled: null, onError: null, onLoad: null, onLoadStart: null, overScrollMode: null }, youtubeVideoIdFromURI.videoId);
+    return jsx(tmp6(9138), { ref, style, source: null, baseURL: null, playerState: null, onDataReceived: null, onToggleOverlay: null, javaScriptCanOpenWindowsAutomatically: true, domStorageEnabled: null, mixedContentMode: null, nestedScrollEnabled: null, onError: null, onLoad: null, onLoadStart: null, overScrollMode: null }, youtubeVideoIdFromURI.videoId);
   }
-  let obj = visible(8993);
+  let obj = visible(9107);
 });

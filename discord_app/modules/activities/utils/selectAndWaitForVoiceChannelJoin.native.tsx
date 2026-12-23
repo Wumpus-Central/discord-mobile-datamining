@@ -1,8 +1,8 @@
-// === Module 11116: selectAndWaitForVoiceChannelJoin ===
+// === Module 11230: selectAndWaitForVoiceChannelJoin ===
 
-// Module 11116 (selectAndWaitForVoiceChannelJoin)
+// Module 11230 (selectAndWaitForVoiceChannelJoin)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 
 let closure_5 = async function _selectAndWaitForVoiceChannelJoin(arg0) {
   if (c6 === 2) {

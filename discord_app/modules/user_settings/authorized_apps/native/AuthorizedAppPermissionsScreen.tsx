@@ -1,8 +1,8 @@
-// === Module 17352: AuthorizedAppPermissionsScreen ===
+// === Module 17467: AuthorizedAppPermissionsScreen ===
 
-// Module 17352 (AuthorizedAppPermissionsScreen)
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7431 */;
-import UserSettingsAuthedAppPermissionsDefault from "UserSettingsAuthedAppPermissions" /* 17353 */;
+// Module 17467 (AuthorizedAppPermissionsScreen)
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7527 */;
+import UserSettingsAuthedAppPermissionsDefault from "UserSettingsAuthedAppPermissions" /* 17468 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

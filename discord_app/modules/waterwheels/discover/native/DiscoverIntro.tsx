@@ -1,17 +1,17 @@
-// === Module 18933: DiscoverIntro ===
+// === Module 19051: DiscoverIntro ===
 
-// Module 18933 (DiscoverIntro)
+// Module 19051 (DiscoverIntro)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2710 from "module_2710" /* 2710 */;
-import Text_Text from "Text/Text" /* 5827 */;
+import _modDef2773 from "module_2773" /* 2773 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { block: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8 }, copy: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8 };
 obj2.copy = { gap: nativeDefault.space.PX_4 / 2 };
@@ -29,7 +29,7 @@ export default function DiscoverIntro() {
   items = [React4(Text_Text.Heading, obj3), ];
   const obj4 = { variant: "body-md/normal", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef2710.mba5qu);
+  obj4.children = intl2.string(_modDef2773.mba5qu);
   items[1] = React4(Text_Text.Text, obj4);
   obj2.children = items;
   obj.children = hasOwnProperty(View, obj2);

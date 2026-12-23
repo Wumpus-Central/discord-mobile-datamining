@@ -1,19 +1,19 @@
-// === Module 16020: MentionBadgeColorStore ===
+// === Module 16138: MentionBadgeColorStore ===
 
-// Module 16020 (MentionBadgeColorStore)
+// Module 16138 (MentionBadgeColorStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import MentionBadgeColorsExperiment from "MentionBadgeColorsExperiment" /* 16024 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9170 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
-import MessageStore from "MessageStore" /* 6235 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import MentionBadgeColorsExperiment from "MentionBadgeColorsExperiment" /* 16142 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9284 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
+import MessageStore from "MessageStore" /* 6331 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function updateChannel(arg0) {
@@ -192,9 +192,9 @@ function rebuild() {
   }
   return tmp;
 }
-const shouldBadgeMessage = fn(5478).shouldBadgeMessage;
-const mentionBadgeIndex = new fn(16021).MentionBadgeIndex();
-const mentionBadgeCache = new fn(16023).MentionBadgeCache();
+const shouldBadgeMessage = fn(5575).shouldBadgeMessage;
+const mentionBadgeIndex = new fn(16139).MentionBadgeIndex();
+const mentionBadgeCache = new fn(16141).MentionBadgeCache();
 let c15 = false;
 let c16 = null;
 let c17 = null;

@@ -1,7 +1,7 @@
-// === Module 1373: timers ===
+// === Module 1374: timers ===
 
-// Module 1373 (timers)
-import global_types from "global_types" /* 1370 */;
+// Module 1374 (timers)
+import global_types from "global_types" /* 1371 */;
 import size from "module_2" /* 2 */;
 
 function setTimeout(arg0, arg1) {

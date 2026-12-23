@@ -1,9 +1,9 @@
-// === Module 9454: isPlayingGameActivity ===
+// === Module 9568: isPlayingGameActivity ===
 
-// Module 9454 (isPlayingGameActivity)
-import Constants from "Constants" /* 2152 */;
-import ActivityTypes from "ActivityTypes" /* 5689 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9451 */;
+// Module 9568 (isPlayingGameActivity)
+import Constants from "Constants" /* 2153 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9565 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = Constants.XBOX_ACTIVITY_APPLICATION_ID;

@@ -1,21 +1,21 @@
-// === Module 9597: GameProfileAnnouncements ===
+// === Module 9711: GameProfileAnnouncements ===
 
-// Module 9597 (GameProfileAnnouncements)
+// Module 9711 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import DateUtils from "DateUtils" /* 5124 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7393 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9485 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9589 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9598 */;
-import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9599 */;
-import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9602 */;
-import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9604 */;
-import ReactionIcon from "ReactionIcon" /* 9605 */;
-import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9610 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7489 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9599 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9604 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9703 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9712 */;
+import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9713 */;
+import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9716 */;
+import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9718 */;
+import ReactionIcon from "ReactionIcon" /* 9719 */;
+import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9724 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -293,7 +293,7 @@ function PollAnnouncementCard(message) {
     };
     const obj3 = { style: tmp.cardBody, children: null };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5827).Text, obj4), , ];
+    items = [closure_7(message(5923).Text, obj4), , ];
     const obj5 = { style: tmp.pollAnswers, children: null };
     const items1 = [
       substr.map((poll_media) => {
@@ -313,7 +313,7 @@ function PollAnnouncementCard(message) {
       const intl = tmp13(1114).intl;
       const obj6 = { count: diff };
       obj.children = intl.format(tmp13(1114).t["mv/nIa"], obj6);
-      tmp9Result = closure_7(tmp13(5827).Text, obj);
+      tmp9Result = closure_7(tmp13(5923).Text, obj);
     }
     items1[1] = tmp9Result;
     obj5.children = items1;
@@ -325,9 +325,9 @@ function PollAnnouncementCard(message) {
     const _Date = Date;
     const date = new Date(message.timestamp);
     obj9.createdAt = date;
-    obj9.expiryLabel = message(9599).getPollExpiryLabel(poll);
+    obj9.expiryLabel = message(9713).getPollExpiryLabel(poll);
     obj8.children = intl2.format(message(1114).t.t0FTsH, obj9);
-    obj7.children = closure_7(message(5827).Text, obj8);
+    obj7.children = closure_7(message(5923).Text, obj8);
     items[2] = closure_7(closure_4, obj7);
     obj3.children = items;
     obj2.children = closure_8(closure_4, obj3);
@@ -336,10 +336,10 @@ function PollAnnouncementCard(message) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
-const MAX_VISIBLE_ANNOUNCEMENTS = fn(9520).MAX_VISIBLE_ANNOUNCEMENTS;
+const MAX_VISIBLE_ANNOUNCEMENTS = fn(9634).MAX_VISIBLE_ANNOUNCEMENTS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { smallCardsScroller: { marginHorizontal: -nativeDefault.space.PX_16, overflow: "visible" }, skeletonCardsScroller: null, smallCardsContainer: null, skeletonCardsContainer: null, card: null, cardBody: null, smallCardMedia: null, mediaImage: null, metadataRow: null, footerRow: null, reactionInfo: null, metadataText: null, embedAuthorRow: null, embedAuthorIcon: null, embedProviderRow: null, embedProviderIcon: null, embedMedia: null, pollAnswers: null, pollAnswerOption: null, pollMoreOptions: null, skeletonCard: null, skeletonCardLarge: null, skeletonAnimationRoot: null, skeletonCardImage: null, skeletonCardBody: null, skeletonCardContent: null, skeletonCardMetadata: null };
 let obj3 = { marginHorizontal: -nativeDefault.space.PX_16, overflow: "visible" };
 obj.skeletonCardsScroller = { marginHorizontal: -nativeDefault.space.PX_16 };

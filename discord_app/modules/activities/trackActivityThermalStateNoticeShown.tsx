@@ -1,11 +1,11 @@
-// === Module 20326: trackActivityThermalStateNoticeShown ===
+// === Module 20445: trackActivityThermalStateNoticeShown ===
 
-// Module 20326 (trackActivityThermalStateNoticeShown)
+// Module 20445 (trackActivityThermalStateNoticeShown)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5318 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

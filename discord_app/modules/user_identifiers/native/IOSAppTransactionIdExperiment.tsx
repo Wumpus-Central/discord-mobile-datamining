@@ -1,7 +1,7 @@
-// === Module 20649: IOSAppTransactionIdExperiment ===
+// === Module 20769: IOSAppTransactionIdExperiment ===
 
-// Module 20649 (IOSAppTransactionIdExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 20769 (IOSAppTransactionIdExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-01-ios-apptransactionid-tracking", defaultConfig: { enabled: false }, variations: null };

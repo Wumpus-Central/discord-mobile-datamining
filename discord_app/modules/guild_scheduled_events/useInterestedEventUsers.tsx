@@ -1,9 +1,9 @@
-// === Module 9362: useInterestedEventUsers ===
+// === Module 9476: useInterestedEventUsers ===
 
-// Module 9362 (useInterestedEventUsers)
+// Module 9476 (useInterestedEventUsers)
 import _mod19 from "module_19" /* 19 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

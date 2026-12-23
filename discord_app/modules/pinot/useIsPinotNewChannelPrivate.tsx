@@ -1,10 +1,10 @@
-// === Module 9309: useIsPinotNewChannelPrivate ===
+// === Module 9423: useIsPinotNewChannelPrivate ===
 
-// Module 9309 (useIsPinotNewChannelPrivate)
-import PinotEligibility from "PinotEligibility" /* 9306 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
+// Module 9423 (useIsPinotNewChannelPrivate)
+import PinotEligibility from "PinotEligibility" /* 9420 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 const require = globalThis.__r;
 

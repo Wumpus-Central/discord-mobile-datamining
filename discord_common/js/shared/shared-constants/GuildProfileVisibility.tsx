@@ -1,6 +1,6 @@
-// === Module 6731: GuildProfileVisibility ===
+// === Module 6827: GuildProfileVisibility ===
 
-// Module 6731 (GuildProfileVisibility)
+// Module 6827 (GuildProfileVisibility)
 import size from "module_2" /* 2 */;
 
 const obj = { VISIBLE: new Set([1, 3]) };

@@ -1,82 +1,40 @@
-// === Module 20021: useVoiceChannelApp ===
+// === Module 20143: useVoiceChannelApp ===
 
-// Module 20021 (useVoiceChannelApp)
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+// Module 20143 (useVoiceChannelApp)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5788 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 const require = globalThis.__r;
 
-const require = fn;
+require = fn;
 const Constants = fn(1071);
-({ ChannelTypes: closure_4, GuildFeatures: hasOwnProperty, Permissions: closure_6 } = Constants);
+({ ChannelTypes: c3, Permissions: closure_4 } = Constants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_channel_apps/useVoiceChannelApp.tsx");
 
 export function useIsVoiceChannelAppEnabled(guild_id) {
-  _require = guild_id;
-  items = [GuildStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild_id = undefined;
-    if (guild_id != null) {
-      guild_id = guild_id.guild_id;
-    }
-    return GuildStore.getGuild(guild_id);
-  });
-  const obj = require("initialize");
   guild_id = undefined;
   if (guild_id != null) {
     guild_id = guild_id.guild_id;
   }
-  let tmp4 = null != guild_id;
-  const isConjureGuildEnabled = require("ConjureGuildExperiment").useIsConjureGuildEnabled({ guildId: guild_id, location: "VoiceChannelApp" });
-  if (tmp4) {
-    tmp4 = guild_id.type === constants.GUILD_VOICE;
+  let type;
+  const isConjureGuildEnabled = ConjureGuildExperiment.useIsConjureGuildEnabled({ guildId: guild_id, location: "VoiceChannelApp" });
+  if (guild_id != null) {
+    type = guild_id.type;
   }
-  if (tmp4) {
-    tmp4 = isConjureGuildEnabled;
-  }
-  if (tmp4) {
-    let hasItem;
-    if (stateFromStores != null) {
-      const features = stateFromStores.features;
-      hasItem = features.has(constants2.INTERNAL_EMPLOYEE_ONLY);
-    }
-    tmp4 = true !== hasItem;
-  }
-  return tmp4;
+  return type === constants.GUILD_VOICE && isConjureGuildEnabled;
 }
 export function useVoiceChannelApplicationId(guild_id) {
-  _require = guild_id;
-  items = [GuildStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild_id = undefined;
-    if (guild_id != null) {
-      guild_id = guild_id.guild_id;
-    }
-    return GuildStore.getGuild(guild_id);
-  });
-  const obj = require("initialize");
   guild_id = undefined;
   if (guild_id != null) {
     guild_id = guild_id.guild_id;
   }
-  let tmp4 = null != guild_id;
-  const isConjureGuildEnabled = require("ConjureGuildExperiment").useIsConjureGuildEnabled({ guildId: guild_id, location: "VoiceChannelApp" });
-  if (tmp4) {
-    tmp4 = guild_id.type === constants.GUILD_VOICE;
+  let type;
+  const isConjureGuildEnabled = ConjureGuildExperiment.useIsConjureGuildEnabled({ guildId: guild_id, location: "VoiceChannelApp" });
+  if (guild_id != null) {
+    type = guild_id.type;
   }
-  if (tmp4) {
-    tmp4 = isConjureGuildEnabled;
-  }
-  if (tmp4) {
-    let hasItem;
-    if (stateFromStores != null) {
-      const features = stateFromStores.features;
-      hasItem = features.has(constants2.INTERNAL_EMPLOYEE_ONLY);
-    }
-    tmp4 = true !== hasItem;
-  }
-  let tmp8 = null;
+  let tmp5 = null;
   if (tmp4) {
     application_id = undefined;
     if (guild_id != null) {
@@ -85,52 +43,32 @@ export function useVoiceChannelApplicationId(guild_id) {
     if (application_id == null) {
       application_id = null;
     }
-    tmp8 = application_id;
+    tmp5 = application_id;
   }
-  return tmp8;
+  return tmp5;
 }
 export function useCanConfigureVoiceChannelApp(channel) {
   _require = channel;
-  closure_129_0 = channel;
-  items = [GuildStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild_id = undefined;
-    if (guild_id != null) {
-      guild_id = guild_id.guild_id;
-    }
-    return GuildStore.getGuild(guild_id);
-  });
-  const obj = require("initialize");
   let guild_id;
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  let stateFromStores1 = null != channel;
+  let type;
   const isConjureGuildEnabled = require("ConjureGuildExperiment").useIsConjureGuildEnabled({ guildId: guild_id, location: "VoiceChannelApp" });
-  if (stateFromStores1) {
-    stateFromStores1 = channel.type === constants.GUILD_VOICE;
+  if (channel != null) {
+    type = channel.type;
   }
-  if (stateFromStores1) {
-    stateFromStores1 = isConjureGuildEnabled;
-  }
-  if (stateFromStores1) {
-    let hasItem;
-    if (stateFromStores != null) {
-      const features = stateFromStores.features;
-      hasItem = features.has(constants2.INTERNAL_EMPLOYEE_ONLY);
-    }
-    stateFromStores1 = true !== hasItem;
-  }
-  const obj2 = require("ConjureGuildExperiment");
-  const items1 = [PermissionStore];
-  if (stateFromStores1) {
-    stateFromStores1 = tmpResult.useStateFromStores(items1, () => {
+  let stateFromStores = type === constants.GUILD_VOICE && isConjureGuildEnabled;
+  const obj = require("ConjureGuildExperiment");
+  items = [PermissionStore];
+  if (stateFromStores) {
+    stateFromStores = tmpResult.useStateFromStores(items, () => {
       let canResult = null != closure_0;
       if (canResult) {
-        canResult = PermissionStore.can(constants3.MANAGE_CHANNELS, tmp);
+        canResult = PermissionStore.can(constants2.MANAGE_CHANNELS, tmp);
       }
       return canResult;
     });
   }
-  return stateFromStores1;
+  return stateFromStores;
 }

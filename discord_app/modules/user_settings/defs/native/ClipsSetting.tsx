@@ -1,10 +1,10 @@
-// === Module 17363: ClipsSetting ===
+// === Module 17478: ClipsSetting ===
 
-// Module 17363 (ClipsSetting)
+// Module 17478 (ClipsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import ClipsIcon from "ClipsIcon" /* 17364 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import ClipsIcon from "ClipsIcon" /* 17479 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

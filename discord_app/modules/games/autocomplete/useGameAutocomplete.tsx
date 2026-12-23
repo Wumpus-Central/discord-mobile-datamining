@@ -1,12 +1,12 @@
-// === Module 9113: useGameAutocomplete ===
+// === Module 9227: useGameAutocomplete ===
 
-// Module 9113 (useGameAutocomplete)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6901 */;
-import GameAutocompleteActionCreators from "GameAutocompleteActionCreators" /* 9114 */;
-import GameSearchSession from "GameSearchSession" /* 9115 */;
+// Module 9227 (useGameAutocomplete)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6997 */;
+import GameAutocompleteActionCreators from "GameAutocompleteActionCreators" /* 9228 */;
+import GameSearchSession from "GameSearchSession" /* 9229 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6900 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6996 */;
 
 require = fn;
 const QueryIds = fn(1071).QueryIds;
@@ -28,7 +28,7 @@ const obj2 = {
   getIsLoading(arg0, arg1) {
     return GameAutocompleteStore.isFetching(arg0, arg1);
   },
-  retryConfig: { retryableErrors: fn(6901).isRetryableGameSearchError },
+  retryConfig: { retryableErrors: fn(6997).isRetryableGameSearchError },
   staleAfter: 3600,
   failureStaleAfter: 60
 };

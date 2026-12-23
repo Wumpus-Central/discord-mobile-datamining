@@ -1,7 +1,7 @@
-// === Module 5659: CertifiedDeviceStoreRemovalExperiment ===
+// === Module 5755: CertifiedDeviceStoreRemovalExperiment ===
 
-// Module 5659 (CertifiedDeviceStoreRemovalExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5755 (CertifiedDeviceStoreRemovalExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2026-11-certified-device-store-removal", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,22 +1,75 @@
-// === Module 18346: UserSettingsDesignSystemSheets ===
+// === Module 18461: UserSettingsDesignSystemSheets ===
 
-// Module 18346 (UserSettingsDesignSystemSheets)
+// Module 18461 (UserSettingsDesignSystemSheets)
+import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import Card from "Card" /* 6926 */;
-import TextInput from "TextInput" /* 7037 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7719 */;
-import ActionSheet from "ActionSheet" /* 7776 */;
-import ActionSheetRow from "ActionSheetRow" /* 7778 */;
-import PromoSheet from "PromoSheet" /* 10889 */;
-import _modDef18347 from "module_18347" /* 18347 */;
+import _modDef5147 from "module_5147" /* 5147 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import Card from "Card" /* 7022 */;
+import TextInput from "TextInput" /* 7133 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
+import ActionSheet from "ActionSheet" /* 7874 */;
+import ActionSheetRow from "ActionSheetRow" /* 7876 */;
+import PromoSheet from "PromoSheet" /* 11002 */;
+import _modDef18462 from "module_18462" /* 18462 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+function showDemoScrollingPickerSheet() {
+  ActionSheetActionCreatorsDefault.openLazy(() => Promise.resolve(DemoScrollingPickerSheet), c12);
+}
+function DemoScrollingPickerSheet() {
+  const tmp2 = _slicedToArray(noop.useState(), 2);
+  _require = tmp2[1];
+  const tmp3 = _slicedToArray(noop.useState(0), 2);
+  importDefault = tmp3[1];
+  const tmp = closure_10();
+  const callback = noop.useCallback((nativeEvent) => {
+    closure_1(nativeEvent.nativeEvent.layout.height);
+  }, []);
+  const obj = { scrollable: true, scrollableAtStartHeight: true, dismissAccessibilityLabel: null, header: null, footer: null, children: null };
+  const intl = require("util").intl;
+  obj.dismissAccessibilityLabel = intl.string(_modDef5147.VBcSLi);
+  obj.header = closure_8(require("BottomSheetTitleHeader").BottomSheetTitleHeader, { title: "Pick an option" });
+  const obj2 = { style: tmp.scrollingPickerFooter, onLayout: callback, children: null };
+  const obj3 = {
+    bottom: true,
+    children: closure_8(require("components/Button/Button").Button, {
+      size: "lg",
+      text: "Apply",
+      disabled: null == tmp2[0],
+      onPress() {
+        return closure_1(5832).hideActionSheet(closure_1_12);
+      }
+    })
+  };
+  obj2.children = closure_8(require("common/SafeAreaView").SafeAreaPaddingView, obj3);
+  obj.footer = closure_8(closure_6, obj2);
+  const obj5 = { contentContainerStyle: closure_11(tmp3[0]).content, children: null };
+  const obj4 = {
+    size: "lg",
+    text: "Apply",
+    disabled: null == tmp2[0],
+    onPress() {
+      return closure_1(5832).hideActionSheet(closure_1_12);
+    }
+  };
+  const tmp4 = closure_11(tmp3[0]);
+  obj5.children = closure_8(require("TableRadioGroup").TableRadioGroup, {
+    hasIcons: false,
+    onChange(arg0) {
+      return closure_0(String(arg0));
+    },
+    accessibilityLabel: "Pick an option",
+    children: closure_13.map((value) => closure_1_8(closure_0(7112).TableRadioRow, { value, label: value }, value))
+  });
+  obj.children = closure_8(require("Sheet/BottomSheetScrollView").BottomSheetScrollView, obj5);
+  return closure_8(require("ActionSheet").ActionSheet, obj);
+}
 function DemoActionSheet() {
   [tmp2, tmp3] = noop.useState(false);
   const tmp4 = _slicedToArray(noop.useState(false), 2);
@@ -25,7 +78,7 @@ function DemoActionSheet() {
   const first1 = tmp6[0];
   const tmp = _slicedToArray(noop.useState(false), 2);
   [tmp9, tmp10] = noop.useState("Header subtitle");
-  require = tmp10;
+  const require = tmp10;
   const tmp8 = _slicedToArray(noop.useState("Header subtitle"), 2);
   [tmp12, tmp13] = noop.useState("Reset");
   importDefault = tmp13;
@@ -38,21 +91,21 @@ function DemoActionSheet() {
   let tmp14Result = first;
   if (first) {
     const obj2 = { onPress: NOOP, label: tmp12 };
-    tmp14Result = metroImportDefault(tmp15(9263).ActionSheetHeaderPressableText, obj2);
+    tmp14Result = React5(tmp15(9377).ActionSheetHeaderPressableText, obj2);
   }
   obj.leading = tmp14Result;
   let tmp14Result2 = tmp2;
   if (tmp2) {
     const obj3 = { onPress: NOOP };
-    tmp14Result2 = metroImportDefault(tmp15(7777).ActionSheetCloseButton, obj3);
+    tmp14Result2 = React5(tmp15(7875).ActionSheetCloseButton, obj3);
   }
-  const obj4 = { header: metroImportDefault(BottomSheetTitleHeader.BottomSheetTitleHeader, obj), children: null };
+  const obj4 = { header: React5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj), children: null };
   obj.trailing = tmp14Result2;
   const obj5 = { spacing: 24, children: null };
   const obj6 = { children: null };
   items = [
-    metroImportDefault(TextInput.TextInput, { value: first1, onChange: tmp6[1], label: "Title" }),
-    metroImportDefault(TextInput.TextInput, {
+    React5(TextInput.TextInput, { value: first1, onChange: tmp6[1], label: "Title" }),
+    React5(TextInput.TextInput, {
       value: tmp9,
       onChange: tmp10,
       label: "Subtitle",
@@ -64,12 +117,12 @@ function DemoActionSheet() {
     })
   ];
   obj6.children = items;
-  const items1 = [React5(Stack_Stack.Stack, obj6), , ];
+  const items1 = [React6(Stack_Stack.Stack, obj6), , ];
   const obj8 = { hasIcons: false, children: null };
-  const items2 = [metroImportDefault(ActionSheetRow.ActionSheetSwitchRow, { value: first, onValueChange: tmp4[1], label: "Show Leading" }), metroImportDefault(ActionSheetRow.ActionSheetSwitchRow, { value: tmp2, onValueChange: tmp3, label: "Show Trailing" })];
+  const items2 = [React5(ActionSheetRow.ActionSheetSwitchRow, { value: first, onValueChange: tmp4[1], label: "Show Leading" }), React5(ActionSheetRow.ActionSheetSwitchRow, { value: tmp2, onValueChange: tmp3, label: "Show Trailing" })];
   obj8.children = items2;
-  items1[1] = React5(ActionSheetRow.ActionSheetRow.Group, obj8);
-  items1[2] = metroImportDefault(TextInput.TextInput, {
+  items1[1] = React6(ActionSheetRow.ActionSheetRow.Group, obj8);
+  items1[2] = React5(TextInput.TextInput, {
     value: tmp12,
     onChange: tmp13,
     label: "Leading",
@@ -80,8 +133,8 @@ function DemoActionSheet() {
     }
   });
   obj5.children = items1;
-  obj4.children = React5(Stack_Stack.Stack, obj5);
-  return metroImportDefault(ActionSheet.ActionSheet, obj4);
+  obj4.children = React6(Stack_Stack.Stack, obj5);
+  return React5(ActionSheet.ActionSheet, obj4);
 }
 function showDemoPromoSheet() {
   ActionSheetActionCreatorsDefault.openLazy(() => Promise.resolve(DemoPromoSheet), "promo-sheet-demo");
@@ -98,46 +151,59 @@ function DemoPromoSheet() {
   obj.text = intl.string(util.t.BddRzS);
   const obj2 = { graphic: null, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: null };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
-  const tmp = metroImportDefault(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef18347 };
+  const tmp = React5(components_Button_Button.Button, obj);
+  obj3.src = { uri: _modDef18462 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
-  return metroImportDefault(PromoSheet.PromoSheet, obj2);
+  return React5(PromoSheet.PromoSheet, obj2);
 }
-const ScrollView = fn(17).ScrollView;
+get_ActivityIndicator = fn(17);
+({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
-({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
-let closure_9 = createStyles.createStyles({ container: { padding: 16, alignItems: "center" } });
+({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
+let createStyles = fn(5396);
+let obj2 = { container: { padding: 16, alignItems: "center" }, scrollingPickerFooter: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
+let closure_10 = createStyles.createStyles(obj2);
+createStyles = fn(5396);
+let closure_11 = createStyles.createStyles((paddingBottom) => {
+  const obj = { content: { paddingBottom } };
+  return obj;
+});
+let c12 = "scrolling-picker-sheet-demo";
+let closure_13 = Array.from({ length: 40 }, (arg0, arg1) => "Option " + arg1 + 1);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/UserSettingsDesignSystemSheets.tsx");
 
 export default function UserSettingsDesignSystemSheets() {
-  const obj = { contentContainerStyle: closure_9().container, children: null };
+  const obj = { contentContainerStyle: closure_10().container, children: null };
   const obj2 = { children: null };
   const obj3 = { children: null };
   const obj4 = { children: null };
   items = [
-    metroImportDefault(Text_Text.Text, { variant: "body-lg/semibold", children: "Action Sheet with Title Header" }),
-    metroImportDefault(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: "An action sheet with a centered title and subtitle, with optional leading and Trailing elements." }),
-    metroImportDefault(components_Button_Button.Button, {
+    React5(Text_Text.Text, { variant: "body-lg/semibold", children: "Action Sheet with Title Header" }),
+    React5(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: "An action sheet with a centered title and subtitle, with optional leading and Trailing elements." }),
+    React5(components_Button_Button.Button, {
       onPress() {
-        ActionSheetActionCreatorsDefault.openLazy(() => Promise.resolve(closure_1_10), "demo-sheet");
+        ActionSheetActionCreatorsDefault.openLazy(() => Promise.resolve(closure_1_16), "demo-sheet");
       },
       text: "Show Action Sheet"
     })
   ];
   obj4.children = items;
-  obj3.children = React5(Stack_Stack.Stack, obj4);
-  const items1 = [metroImportDefault(Card.Card, obj3), ];
+  obj3.children = React6(Stack_Stack.Stack, obj4);
+  const items1 = [React5(Card.Card, obj3), , ];
   const obj6 = { children: null };
   const obj7 = { children: null };
-  const items2 = [metroImportDefault(Text_Text.Text, { variant: "body-lg/semibold", children: "Promo Sheet" }), metroImportDefault(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: "A sheet with an illustration, title, description, and actions." }), metroImportDefault(components_Button_Button.Button, { onPress: showDemoPromoSheet, text: "Show Promo Sheet" })];
+  const items2 = [React5(Text_Text.Text, { variant: "body-lg/semibold", children: "Promo Sheet" }), React5(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: "A sheet with an illustration, title, description, and actions." }), React5(components_Button_Button.Button, { onPress: showDemoPromoSheet, text: "Show Promo Sheet" })];
   obj7.children = items2;
-  obj6.children = React5(Stack_Stack.Stack, obj7);
-  items1[1] = metroImportDefault(Card.Card, obj6);
+  obj6.children = React6(Stack_Stack.Stack, obj7);
+  items1[1] = React5(Card.Card, obj6);
+  const obj9 = { children: null };
+  const items3 = [React5(Text_Text.Heading, { variant: "body-lg/semibold", children: "Scrolling picker sheet" }), React5(Card.Card, { onPress: showDemoScrollingPickerSheet, children: React5(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: "Opens a long list that scrolls at half height. Drag the handle or the title to resize the sheet. Apply stays in view." }) })];
+  obj9.children = items3;
+  items1[2] = React6(Stack_Stack.Stack, obj9);
   obj2.children = items1;
-  obj.children = React5(Stack_Stack.Stack, obj2);
-  return metroImportDefault(ScrollView, obj);
+  obj.children = React6(Stack_Stack.Stack, obj2);
+  return React5(hasOwnProperty, obj);
 };

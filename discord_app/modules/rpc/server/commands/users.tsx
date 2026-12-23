@@ -1,14 +1,14 @@
-// === Module 16785: users ===
+// === Module 16908: users ===
 
-// Module 16785 (users)
-import transformUserDefault from "transformUser" /* 7859 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 16908 (users)
+import transformUserDefault from "transformUser" /* 7957 */;
+import UserStore from "UserStore" /* 1392 */;
 
-const Constants = fn(5985);
+const Constants = fn(6081);
 ({ RPC_EMBEDDED_APP_SCOPE, RPC_LOCAL_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 const RPCCommands = fn(1071).RPCCommands;
 const obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16730);
+let CONTEXT_MENU_ICON_NAMES = fn(16853);
 const obj3 = {
   scope: null,
   handler(args) {
@@ -23,7 +23,7 @@ const obj3 = {
 const items = [RPC_EMBEDDED_APP_SCOPE, RPC_LOCAL_SCOPE];
 obj3.scope = { [RPC_SCOPE_CONFIG.ANY]: items };
 obj[RPCCommands.GET_USER] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_USER, obj3);
-CONTEXT_MENU_ICON_NAMES = fn(16730);
+CONTEXT_MENU_ICON_NAMES = fn(16853);
 const obj5 = {
   scope: null,
   handler() {

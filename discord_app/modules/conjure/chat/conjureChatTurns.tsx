@@ -1,8 +1,8 @@
-// === Module 7878: conjureChatTurns ===
+// === Module 7976: conjureChatTurns ===
 
-// Module 7878 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7879 */;
-import conjureChatHistory from "conjureChatHistory" /* 7880 */;
+// Module 7976 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7977 */;
+import conjureChatHistory from "conjureChatHistory" /* 7978 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {
@@ -123,6 +123,15 @@ export function isStrandedSegment(arr, diff) {
     }
   }
   return false;
+}
+export function setupRequestId(turn_id) {
+  if (null == turn_id.turn_id) {
+    let id = turn_id.id;
+  } else {
+    const _HermesInternal = HermesInternal;
+    id = "" + conjureChatHistory.TURN_ENTRY_PREFIX + turn_id.turn_id;
+  }
+  return id;
 }
 export function isSegmentOfTurn(value, turnId) {
   let tmp = value.turn_id === turnId;

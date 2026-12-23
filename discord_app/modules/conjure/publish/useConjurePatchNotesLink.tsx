@@ -1,16 +1,16 @@
-// === Module 11063: useConjurePatchNotesLink ===
+// === Module 11177: useConjurePatchNotesLink ===
 
-// Module 11063 (useConjurePatchNotesLink)
+// Module 11177 (useConjurePatchNotesLink)
 import router_utils from "router_utils" /* 1100 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10955 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11069 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const canPublishProject = fn(5453).canPublishProject;
+const canPublishProject = fn(5550).canPublishProject;
 const Routes = fn(1071).Routes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePatchNotesLink.tsx");

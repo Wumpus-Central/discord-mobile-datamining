@@ -1,16 +1,16 @@
-// === Module 19152: SoundButton ===
+// === Module 19270: SoundButton ===
 
-// Module 19152 (SoundButton)
+// Module 19270 (SoundButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import EmojiDefault from "Emoji" /* 7700 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12979 */;
-import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19157 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import EmojiDefault from "Emoji" /* 7796 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13096 */;
+import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19275 */;
 import noop from "module_19" /* 19 */;
 
-const module_1661_mod = _mod1661;
+const module_1662_mod = _mod1662;
 
 require = fn;
 function useAnimation(arg0) {
@@ -18,7 +18,7 @@ function useAnimation(arg0) {
   ({ playingAnimationDelay, pressedRotationDegrees } = arg0);
   ({ playing, pressed } = sharedValues);
   ({ playing: playing2, pressed: pressed2 } = scaleFactors);
-  items = [closure_15, pressed, playing, _mod1661.withDelay, playingAnimationDelay, spring_spring.withSpring, _mod1661.interpolate, playing2, closure_12, pressed2, pressedRotationDegrees];
+  items = [closure_15, pressed, playing, _mod1662.withDelay, playingAnimationDelay, spring_spring.withSpring, _mod1662.interpolate, playing2, closure_12, pressed2, pressedRotationDegrees];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -76,7 +76,7 @@ function useAnimation(arg0) {
   SoundButtonTsx1.__closure = items1;
   SoundButtonTsx1.__workletHash = 11812333324229;
   SoundButtonTsx1.__initData = tmp;
-  return _mod1661.useAnimatedStyle(SoundButtonTsx1);
+  return _mod1662.useAnimatedStyle(SoundButtonTsx1);
 }
 function SoundButtonEmoji(arg0) {
   ({ sound, sharedValues } = arg0);
@@ -103,9 +103,9 @@ function NewSoundSheen(startTime) {
   let token;
   let str;
   const tmp = closure_13();
-  const sharedValue = require("module_1661").useSharedValue(0);
-  let obj = require("module_1661");
-  items = [closure_18, require("module_1661").interpolate, sharedValue, startTime.buttonWidth];
+  const sharedValue = require("module_1662").useSharedValue(0);
+  let obj = require("module_1662");
+  items = [closure_18, require("module_1662").interpolate, sharedValue, startTime.buttonWidth];
   _require = undefined;
   importDefault = undefined;
   token = undefined;
@@ -128,8 +128,8 @@ function NewSoundSheen(startTime) {
   SoundButtonTsx2.__closure = items1;
   SoundButtonTsx2.__workletHash = 13807280765854;
   SoundButtonTsx2.__initData = tmp5;
-  const animatedStyle = require("module_1661").useAnimatedStyle(SoundButtonTsx2);
-  let obj2 = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(SoundButtonTsx2);
+  let obj2 = require("module_1662");
   token = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_STRONG);
   const tmp10 = importDefault;
   const tmp2Result = require("useToken");
@@ -156,13 +156,13 @@ function NewSoundSheen(startTime) {
       if (0 !== num) {
         num2 = num * duration - bound;
       }
-      const obj = _mod1661;
-      const obj2 = _mod1661;
-      const obj3 = _mod1661;
+      const obj = _mod1662;
+      const obj2 = _mod1662;
+      const obj3 = _mod1662;
       const withTimingResult = timing_timing.withTiming(0, { duration: 0 });
       const obj6 = { duration, easing: null };
-      const Easing = _mod1661.Easing;
-      obj6.easing = Easing.inOut(_mod1661.Easing.ease);
+      const Easing = _mod1662.Easing;
+      obj6.easing = Easing.inOut(_mod1662.Easing.ease);
       const result = _undefined2.set(obj.withDelay(num2, obj2.withRepeat(obj3.withSequence(withTimingResult, timing_timing.withTiming(1, obj6)), diff)));
       return () => c0(token[4]).cancelAnimation(_undefined2);
     }
@@ -178,17 +178,17 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let module_1661 = module_1661_mod;
-let closure_8 = module_1661.createAnimatedComponent(View);
+let module_1662 = module_1662_mod;
+let closure_8 = module_1662.createAnimatedComponent(View);
 const locations = [0.3, 0.5, 0.7];
 const angleCenter = { x: 0.5, y: 0.5 };
 let c11 = 1500;
 let closure_12 = { damping: 10, stiffness: 300, mass: 1 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { button: null, buttonPressed: null, buttonDisabled: null, buttonPlaying: null, playingBackground: null, newBackground: null, newSheenClip: null, emoji: null, emojiWrapper: null, text: null, textPlaying: null, lock: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
-obj.button = { marginTop: 4, height: fn(19144).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
-let obj2 = { marginTop: 4, height: fn(19144).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
+obj.button = { marginTop: 4, height: fn(19262).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
+let obj2 = { marginTop: 4, height: fn(19262).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
 obj.buttonPressed = { backgroundColor: nativeDefault.colors.CARD_PRIMARY_PRESSED_BG };
 obj.buttonDisabled = { opacity: 0.5 };
 let obj4 = { backgroundColor: nativeDefault.colors.CARD_PRIMARY_PRESSED_BG };
@@ -199,7 +199,7 @@ const rect1 = { position: "absolute", top: 0, bottom: 0, start: 0, end: 0, backg
 obj.newBackground = rect1;
 const rect2 = { position: "absolute", top: 0, bottom: 0, start: 0, end: 0, overflow: "hidden", borderRadius: nativeDefault.radii.lg - 1 };
 obj.newSheenClip = rect2;
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let num;
 if (PlatformUtils.isIOS()) {
   num = 24;
@@ -212,8 +212,8 @@ obj.textPlaying = { marginHorizontal: 6 };
 const size1 = { position: "absolute", top: nativeDefault.space.PX_12, end: nativeDefault.space.PX_12, width: 12, height: 12, tintColor: nativeDefault.colors.WHITE };
 obj.lock = size1;
 let closure_13 = createStyles.createStyles(obj);
-let module_1661 = module_1661_mod;
-let closure_14 = module_1661.createAnimatedComponent(fn(6933).PressableOpacity);
+let module_1662 = module_1662_mod;
+let closure_14 = module_1662.createAnimatedComponent(fn(7029).PressableOpacity);
 let closure_15 = { code: "(function SoundButtonTsx1(){let[workletAnimationConfigSharedValuesPressed,workletAnimationConfigSharedValuesPlaying,withDelay,workletAnimationConfigPlayingAnimationDelay,withSpring,interpolate,workletAnimationConfigScaleFactorsPlaying,SPRING_CONFIG,workletAnimationConfigScaleFactorsPressed,workletAnimationConfigPressedRotationDegrees]=this.__closure;var _workletAnimationConf,_workletAnimationConf2;const isNotPressed=workletAnimationConfigSharedValuesPressed.get()===0;const isPlaying=workletAnimationConfigSharedValuesPlaying.get()>0;const shouldDoPlayingAnimation=isNotPressed&&isPlaying;const playingAnimationScaleValue=withDelay((_workletAnimationConf=workletAnimationConfigPlayingAnimationDelay)!==null&&_workletAnimationConf!==void 0?_workletAnimationConf:0,withSpring(interpolate(workletAnimationConfigSharedValuesPlaying.get(),[0,1],[1,workletAnimationConfigScaleFactorsPlaying]),SPRING_CONFIG));const pressedAnimationScaleValue=withSpring(interpolate(workletAnimationConfigSharedValuesPressed.get(),[0,1],[1,workletAnimationConfigScaleFactorsPressed]),SPRING_CONFIG);const rotationScaleValue=interpolate(workletAnimationConfigSharedValuesPressed.get(),[0,1],[0,(_workletAnimationConf2=workletAnimationConfigPressedRotationDegrees)!==null&&_workletAnimationConf2!==void 0?_workletAnimationConf2:0]);return{transform:[{scale:shouldDoPlayingAnimation?playingAnimationScaleValue:pressedAnimationScaleValue},{rotate:rotationScaleValue+\"deg\"}]};})" };
 let closure_18 = { code: "(function SoundButtonTsx2(){let[interpolate,progress,buttonWidth]=this.__closure;return{transform:[{translateX:interpolate(progress.get(),[0,1],[-buttonWidth,buttonWidth])}]};})" };
 let obj5 = { borderStyle: "solid", borderWidth: 2, borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED };

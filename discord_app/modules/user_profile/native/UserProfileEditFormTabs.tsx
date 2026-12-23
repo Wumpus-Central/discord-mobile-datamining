@@ -1,19 +1,19 @@
-// === Module 17046: UserProfileEditFormTabs ===
+// === Module 17161: UserProfileEditFormTabs ===
 
-// Module 17046 (UserProfileEditFormTabs)
+// Module 17161 (UserProfileEditFormTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7927 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8958 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15266 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16230 */;
-import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 16966 */;
-import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 16968 */;
-import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 16970 */;
-import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17045 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8025 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9072 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15382 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16354 */;
+import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 17081 */;
+import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 17083 */;
+import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 17085 */;
+import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17160 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10640 */;
 
 const require = globalThis.__r;
 const UserProfileClipsWidgetNoticeDefault = UserProfileClipsWidgetNotice;
@@ -24,11 +24,11 @@ function MainPage() {
   return React5(View, { style: closure_11().page, children: noop.useContext(UserProfileEditFormMainPageContextDefault) });
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8863).UserProfileSections;
-const PROFILE_SIDE_PADDING = fn(7786).PROFILE_SIDE_PADDING;
+const UserProfileSections = fn(8977).UserProfileSections;
+const PROFILE_SIDE_PADDING = fn(7884).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { tabbedContainer: { marginHorizontal: -PROFILE_SIDE_PADDING }, page: { paddingHorizontal: PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 } };
 let closure_11 = createStyles.createStyles(obj);
 let closure_13 = { code: "(function UserProfileEditFormTabsTsx1(){let[visiblePageRange,BOARD_TAB_INDEX]=this.__closure;return visiblePageRange.get()[1]>=BOARD_TAB_INDEX;})" };
@@ -56,7 +56,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(15273)(userId);
+  arr = tmp2(15389)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);
@@ -73,8 +73,8 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   let obj = first;
   let obj2 = require("SuggestedGameHooks");
   let items2 = [num, num];
-  const sharedValue = require("module_1661").useSharedValue(items2);
-  let obj3 = require("module_1661");
+  const sharedValue = require("module_1662").useSharedValue(items2);
+  let obj3 = require("module_1662");
   const items3 = [closure_13, sharedValue, 1];
   _require = undefined;
   importDefault = undefined;
@@ -100,7 +100,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   UserProfileEditFormTabsTsx2.__closure = items6;
   UserProfileEditFormTabsTsx2.__workletHash = 6535287831650;
   UserProfileEditFormTabsTsx2.__initData = tmp15;
-  const animatedReaction = require("module_1661").useAnimatedReaction(UserProfileEditFormTabsTsx1, UserProfileEditFormTabsTsx2);
+  const animatedReaction = require("module_1662").useAnimatedReaction(UserProfileEditFormTabsTsx1, UserProfileEditFormTabsTsx2);
   const items7 = [userId, first, arr.length > 0, containerBackground, tmp.page, tmp4.card];
   const memo1 = obj.useMemo(() => {
     const obj = { id: UserProfileSections.MAIN, label: null, page: null };

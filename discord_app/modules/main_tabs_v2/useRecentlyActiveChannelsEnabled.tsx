@@ -1,8 +1,8 @@
-// === Module 9882: useRecentlyActiveChannelsEnabled ===
+// === Module 9996: useRecentlyActiveChannelsEnabled ===
 
-// Module 9882 (useRecentlyActiveChannelsEnabled)
-import useDesignToggleDefault from "useDesignToggle" /* 6954 */;
-import DesignTogglesStore from "DesignTogglesStore" /* 6955 */;
+// Module 9996 (useRecentlyActiveChannelsEnabled)
+import useDesignToggleDefault from "useDesignToggle" /* 7050 */;
+import DesignTogglesStore from "DesignTogglesStore" /* 7051 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/useRecentlyActiveChannelsEnabled.tsx");

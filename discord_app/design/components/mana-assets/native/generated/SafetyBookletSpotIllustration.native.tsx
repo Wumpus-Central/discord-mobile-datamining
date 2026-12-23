@@ -1,10 +1,10 @@
-// === Module 12060: SafetyBookletSpotIllustration ===
+// === Module 12174: SafetyBookletSpotIllustration ===
 
-// Module 12060 (SafetyBookletSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef12061 from "module_12061" /* 12061 */;
-import _modDef12062 from "module_12062" /* 12062 */;
-import _modDef12063 from "module_12063" /* 12063 */;
+// Module 12174 (SafetyBookletSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef12175 from "module_12175" /* 12175 */;
+import _modDef12176 from "module_12176" /* 12176 */;
+import _modDef12177 from "module_12177" /* 12177 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class SafetyBookletSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12061 }, 3: null };
-let obj2 = { uri: _modDef12061 };
-obj[2] = { uri: _modDef12062 };
-const obj3 = { uri: _modDef12062 };
-obj[3] = { uri: _modDef12063 };
+let obj = { 1: null, 2: { uri: _modDef12175 }, 3: null };
+let obj2 = { uri: _modDef12175 };
+obj[2] = { uri: _modDef12176 };
+const obj3 = { uri: _modDef12176 };
+obj[3] = { uri: _modDef12177 };
 SafetyBookletSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SafetyBookletSpotIllustration.native.tsx");

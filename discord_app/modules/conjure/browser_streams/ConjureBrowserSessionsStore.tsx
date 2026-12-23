@@ -1,6 +1,6 @@
-// === Module 7940: ConjureBrowserSessionsStore ===
+// === Module 8038: ConjureBrowserSessionsStore ===
 
-// Module 7940 (ConjureBrowserSessionsStore)
+// Module 8038 (ConjureBrowserSessionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

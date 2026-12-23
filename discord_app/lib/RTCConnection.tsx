@@ -1,6 +1,6 @@
-// === Module 5505: RTCConnection ===
+// === Module 5602: RTCConnection ===
 
-// Module 5505 (RTCConnection)
+// Module 5602 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -9,70 +9,70 @@ import util from "util" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import MurmurHashV3Default from "MurmurHashV3" /* 1254 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import v1 from "v1" /* 1272 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
-import RTCControlSocket from "RTCControlSocket" /* 2138 */;
-import DiscordNativeDefault from "DiscordNative" /* 5113 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5305 */;
-import TimeUtils from "TimeUtils" /* 5507 */;
-import flatRestDefault from "flatRest" /* 5571 */;
-import DaveKeyHolderRosterDefault from "DaveKeyHolderRoster" /* 5601 */;
-import DaveKeyHolderLingerTrackerDefault from "DaveKeyHolderLingerTracker" /* 5602 */;
-import DaveJoinTimerDefault from "DaveJoinTimer" /* 5603 */;
-import DaveRecipientTrackerDefault from "DaveRecipientTracker" /* 5604 */;
-import RTCMediaSinkWantsManagerDefault from "RTCMediaSinkWantsManager" /* 5607 */;
-import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5610 */;
-import GoLiveQualityManagerDefault from "GoLiveQualityManager" /* 5616 */;
-import setShouldRecordNextConnectionDefault from "setShouldRecordNextConnection" /* 5617 */;
-import RTCConnectionEvent from "RTCConnectionEvent" /* 5619 */;
-import DesktopGeneralPerfExperiment from "DesktopGeneralPerfExperiment" /* 5620 */;
-import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5621 */;
-import VoiceQualityScoringExperiment2 from "VoiceQualityScoringExperiment" /* 5622 */;
-import BrowserTransceiverPaddingRemovalExperiment2 from "BrowserTransceiverPaddingRemovalExperiment" /* 5623 */;
-import WebScreenShareAudioExperiment2 from "WebScreenShareAudioExperiment" /* 5624 */;
-import WebStreamingOptimizationsExperiment2 from "WebStreamingOptimizationsExperiment" /* 5625 */;
-import VideoStabilizationExperimentDefault from "VideoStabilizationExperiment" /* 5626 */;
-import SurfaceDirectRendererExperiment from "SurfaceDirectRendererExperiment" /* 5627 */;
-import LinuxGpuDecodeExperiment from "LinuxGpuDecodeExperiment" /* 5628 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5629 */;
-import VoiceQuality from "VoiceQuality" /* 5632 */;
-import SystemResourcesDefault from "SystemResources" /* 5641 */;
-import SystemResponsivenessDefault from "SystemResponsiveness" /* 5645 */;
-import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5648 */;
-import ServerLadderExperiment2 from "ServerLadderExperiment" /* 5650 */;
-import AV1BitrateTuningExperiment from "AV1BitrateTuningExperiment" /* 5651 */;
-import NativeMuteManagerDefault from "NativeMuteManager" /* 5653 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5661 */;
-import QualtricsActionCreators from "QualtricsActionCreators" /* 5666 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5679 */;
-import VoiceDurationDefault from "VoiceDuration" /* 5709 */;
-import SpatialAudioSessionStatsDefault from "SpatialAudioSessionStats" /* 5710 */;
-import AVError from "AVError" /* 5713 */;
-import VideoQuality from "VideoQuality" /* 5715 */;
-import VideoHealthManager from "VideoHealthManager" /* 5717 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5720 */;
-import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5722 */;
-import DaveMessageValidator from "DaveMessageValidator" /* 5733 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16317 */;
+import v1 from "v1" /* 1273 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1485 */;
+import RTCControlSocket from "RTCControlSocket" /* 2139 */;
+import DiscordNativeDefault from "DiscordNative" /* 5210 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5402 */;
+import TimeUtils from "TimeUtils" /* 5604 */;
+import flatRestDefault from "flatRest" /* 5668 */;
+import DaveKeyHolderRosterDefault from "DaveKeyHolderRoster" /* 5698 */;
+import DaveKeyHolderLingerTrackerDefault from "DaveKeyHolderLingerTracker" /* 5699 */;
+import DaveJoinTimerDefault from "DaveJoinTimer" /* 5700 */;
+import DaveRecipientTrackerDefault from "DaveRecipientTracker" /* 5701 */;
+import RTCMediaSinkWantsManagerDefault from "RTCMediaSinkWantsManager" /* 5704 */;
+import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5707 */;
+import GoLiveQualityManagerDefault from "GoLiveQualityManager" /* 5713 */;
+import setShouldRecordNextConnectionDefault from "setShouldRecordNextConnection" /* 5714 */;
+import RTCConnectionEvent from "RTCConnectionEvent" /* 5716 */;
+import DesktopGeneralPerfExperiment from "DesktopGeneralPerfExperiment" /* 5717 */;
+import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5718 */;
+import VoiceQualityScoringExperiment2 from "VoiceQualityScoringExperiment" /* 5719 */;
+import BrowserTransceiverPaddingRemovalExperiment2 from "BrowserTransceiverPaddingRemovalExperiment" /* 5720 */;
+import WebScreenShareAudioExperiment2 from "WebScreenShareAudioExperiment" /* 5721 */;
+import WebStreamingOptimizationsExperiment2 from "WebStreamingOptimizationsExperiment" /* 5722 */;
+import VideoStabilizationExperimentDefault from "VideoStabilizationExperiment" /* 5723 */;
+import SurfaceDirectRendererExperiment from "SurfaceDirectRendererExperiment" /* 5724 */;
+import LinuxGpuDecodeExperiment from "LinuxGpuDecodeExperiment" /* 5725 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5726 */;
+import VoiceQuality from "VoiceQuality" /* 5729 */;
+import SystemResourcesDefault from "SystemResources" /* 5738 */;
+import SystemResponsivenessDefault from "SystemResponsiveness" /* 5742 */;
+import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5745 */;
+import ServerLadderExperiment2 from "ServerLadderExperiment" /* 5747 */;
+import AV1BitrateTuningExperiment from "AV1BitrateTuningExperiment" /* 5748 */;
+import NativeMuteManagerDefault from "NativeMuteManager" /* 5749 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5757 */;
+import QualtricsActionCreators from "QualtricsActionCreators" /* 5762 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5775 */;
+import VoiceDurationDefault from "VoiceDuration" /* 5805 */;
+import SpatialAudioSessionStatsDefault from "SpatialAudioSessionStats" /* 5806 */;
+import AVError from "AVError" /* 5809 */;
+import VideoQuality from "VideoQuality" /* 5811 */;
+import VideoHealthManager from "VideoHealthManager" /* 5813 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5816 */;
+import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5818 */;
+import DaveMessageValidator from "DaveMessageValidator" /* 5829 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5506 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5516 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5517 */;
-import AudioRouteStore from "AudioRouteStore" /* 5519 */;
+import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5603 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5613 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5614 */;
+import AudioRouteStore from "AudioRouteStore" /* 5616 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import RTCDebugStore from "RTCDebugStore" /* 5522 */;
-import RTCRegionStore from "RTCRegionStore" /* 5597 */;
-import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5527 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RTCDebugStore from "RTCDebugStore" /* 5619 */;
+import RTCRegionStore from "RTCRegionStore" /* 5694 */;
+import UserStore from "UserStore" /* 1392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
 
 const RTCControlSocketDefault = RTCControlSocket;
 const VoiceQualityDefault = VoiceQuality;
@@ -121,13 +121,13 @@ function getEventHistoryString() {
   }
   return JSON.stringify(items);
 }
-const getSystemAnalyticsInfo = fn(5518).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5615).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_18, ChannelTypes: closure_19, RTCConnectionStates: closure_20, RTCConnectionQuality: closure_21, BoostedGuildTiers: closure_22 } = Constants);
-const StreamSettingsConstants = fn(5598);
+const StreamSettingsConstants = fn(5695);
 ({ ApplicationStreamFPS: closure_23, ApplicationStreamResolutions: closure_24 } = StreamSettingsConstants);
-let closure_25 = fn(5599).BROWSER_SUPPORTS_UNIFIED_PLAN;
-Constants = fn(5503);
+let closure_25 = fn(5696).BROWSER_SUPPORTS_UNIFIED_PLAN;
+Constants = fn(5600);
 ({ Features: closure_26, MediaEngineContextTypes: closure_27, ConnectionStates: closure_28, Codecs: closure_29, MediaTypes: closure_30, SpeakingFlags: closure_31, DISABLED_DEVICE_ID: closure_32, VideoEncoderLatencyProfile: items } = Constants);
 let str = "ws:";
 if (obj.test("https:")) {
@@ -204,11 +204,11 @@ class RTCConnection extends tmp5 {
           const _Object = Object;
           const keys = Object.keys(VoiceStateStore.getVoiceStatesForChannel(obj.channelId));
           HermesBuiltin.arraySpread(keys.map(castUserId), 1);
-          _daveKeyHolderLingerTracker.inCallUsersChanged(items);
+          const result1 = _daveKeyHolderLingerTracker.voiceStateUsersChanged(items);
         }
       }
     };
-    obj._alertMLSFailureDebouced = closure_1(closure_2[83])(obj._alertMLSFailure, 100);
+    obj._alertMLSFailureDebouced = closure_1(closure_2[82])(obj._alertMLSFailure, 100);
     obj._handleNetworkOnline = function _handleNetworkOnline() {
       obj.expeditedHeartbeat(5000, "network detected online.");
     };
@@ -1360,9 +1360,17 @@ prototype["_handleConnect"] = function _handleConnect(arg0) {
 };
 prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, reason) {
   const self = this;
+  let tmp = null != arg0;
+  if (tmp) {
+    tmp = "Force Close" !== reason;
+  }
+  if (tmp) {
+    const _daveKeyHolderLingerTracker = self._daveKeyHolderLingerTracker;
+    _daveKeyHolderLingerTracker.socketDisconnected();
+  }
   let _encountered_socket_failure = arg1;
-  let logger = this.logger;
-  logger.info("Disconnected from RTC server, clean: " + arg1 + ", code: " + code + ", reason: " + reason + ", state: " + this.state);
+  let logger = self.logger;
+  logger.info("Disconnected from RTC server, clean: " + arg1 + ", code: " + code + ", reason: " + reason + ", state: " + self.state);
   if (!arg1) {
     _encountered_socket_failure = !self._connecting;
   }
@@ -1417,7 +1425,7 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
         logger.warn(error);
       });
       self._trackMLSFailures({ recovered: false, downgraded: false });
-      const obj5 = { reason, reconnect: tmp10, duration: self._getSfuFragmentDuration(), sfuMigration: false, sfuEndpoint: _sfuEndpointBeforeLoss, sfuTrailingGapMs: null };
+      const obj5 = { reason, reconnect: tmp11, duration: self._getSfuFragmentDuration(), sfuMigration: false, sfuEndpoint: _sfuEndpointBeforeLoss, sfuTrailingGapMs: null };
       let num3 = 0;
       if (null != self._sfuEndpointLossAt) {
         num3 = require("TimeUtils").now() - self._sfuEndpointLossAt;
@@ -1504,10 +1512,12 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    const tmp48 = new self(5604)();
+    const tmp48 = new self(5701)();
     self._daveRecipientTracker = tmp48;
-    const tmp52 = new self(5602)();
-    self._daveKeyHolderLingerTracker = tmp52;
+    const _daveKeyHolderLingerTracker2 = self._daveKeyHolderLingerTracker;
+    _daveKeyHolderLingerTracker2.finish();
+    const tmp53 = new self(5699)();
+    self._daveKeyHolderLingerTracker = tmp53;
     self._davePassthroughInit = false;
     self._daveRecipientsActive = false;
     ({ _daveKeyHolderRoster, _updateDaveKeyHolders } = self);
@@ -1518,19 +1528,19 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
       self._hasCodecs = false;
       let reconnecting = self.reconnecting;
       if (!reconnecting) {
-        reconnecting = tmp10;
+        reconnecting = tmp11;
       }
       _connection2.destroy(reconnecting);
     }
     self.protocol = null;
     self._readyData = null;
     self._sfuEndpoint = null;
-    const obj6 = { willReconnect: tmp10 };
+    const obj6 = { willReconnect: tmp11 };
     self.setState(constants3.DISCONNECTED, obj6);
   } else {
     if (code !== require("RTCControlSocket").RTCSocketCloseCode.REPEATED_MLS_INVALID_MESSAGES) {
-      if (code !== tmp11(2138).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
-        if (code !== tmp11(2138).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
+      if (code !== tmp12(2139).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
+        if (code !== tmp12(2139).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
           let _scheduleReconnectResult = self._scheduleReconnect();
         }
         const logger2 = self.logger;
@@ -2552,14 +2562,8 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
     }
   }
   if (MediaEngineStore.supports(constants5.IMAGE_QUALITY_MEASUREMENT)) {
-    const SingleCpuCopyExperiment = tmp2(tmp3[67]).SingleCpuCopyExperiment;
-    const enabled = SingleCpuCopyExperiment.getConfig({ location: "RTCConnection" }).enabled;
-    let str4 = "imageQualityWebrtcPsnrDb:5000,imageQualityVmaf_v061:5000,hwdec";
-    if (enabled) {
-      str4 = "imageQualityWebrtcPsnrDb:5000,imageQualityVmaf_v061:5000,hwdec,singleCpuCopy";
-    }
-    const result3 = connectResult.setVideoQualityMeasurement(str4);
-    connectResult.setSingleCpuCopy(enabled);
+    const result3 = connectResult.setVideoQualityMeasurement("imageQualityWebrtcPsnrDb:5000,imageQualityVmaf_v061:5000,hwdec,singleCpuCopy");
+    connectResult.setSingleCpuCopy(true);
     const result4 = self._setAvx512EntropyHistogramIfSupported(connectResult);
   }
   const result5 = connectResult.setVideoEncoderExperiments(MediaEngineStore.getVideoEncoderExperiments(self.context, self.getVoiceParticipantType()));
@@ -2716,16 +2720,16 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
     }
     if (type === constants2.GUILD_STAGE_VOICE) {
       if (!self._videoEncoderFallbackSuppressed) {
-        const logger2 = self.logger;
-        logger2.info("Suppressing video encoder fallback: stage channel");
+        const logger = self.logger;
+        logger.info("Suppressing video encoder fallback: stage channel");
         self._videoEncoderFallbackSuppressed = true;
       }
     } else {
       const found = codecs.filter((type) => "video" === type.type);
       const mapped = found.map((name) => name.name);
-      const logger = self.logger;
+      const logger2 = self.logger;
       const _HermesInternal = HermesInternal;
-      logger.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
+      logger2.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
       const obj = { codecs };
       socket.updateSession(obj);
     }
@@ -2738,16 +2742,16 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
     }
     if (type === constants2.GUILD_STAGE_VOICE) {
       if (!self._videoDecoderFallbackSuppressed) {
-        const logger2 = self.logger;
-        logger2.info("Suppressing video decoder fallback: stage channel");
+        const logger = self.logger;
+        logger.info("Suppressing video decoder fallback: stage channel");
         self._videoDecoderFallbackSuppressed = true;
       }
     } else {
       const found = codecs.filter((type) => "video" === type.type);
       const mapped = found.map((name) => name.name);
-      const logger = self.logger;
+      const logger2 = self.logger;
       const _HermesInternal = HermesInternal;
-      logger.info("The originally selected video decoder is not working, fallback to the other available decoders: " + mapped.join(","));
+      logger2.info("The originally selected video decoder is not working, fallback to the other available decoders: " + mapped.join(","));
       const obj = { codecs };
       socket.updateSession(obj);
     }
@@ -2860,6 +2864,8 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
   const _handleMLSFailure = self._handleMLSFailure;
   connectResult.on(require("BaseConnectionEvent").BaseConnectionEvent.MLSFailure, _handleMLSFailure.bind(self));
   const result7 = connectResult.setRemoteVideoSinkWants(self._remoteVideoSinkWants);
+  const _daveKeyHolderLingerTracker = self._daveKeyHolderLingerTracker;
+  _daveKeyHolderLingerTracker.reset();
   ({ _daveKeyHolderRoster, _updateDaveKeyHolders } = self);
   const result8 = _updateDaveKeyHolders(_daveKeyHolderRoster.reset());
   self._connection = connectResult;
@@ -3219,9 +3225,11 @@ prototype["_handleVideo"] = function _handleVideo(arg0, userId, audioSSRC, ssrc,
   }
 };
 prototype["_handleControlPing"] = function _handleControlPing(value) {
+  const self = this;
+  const _daveKeyHolderLingerTracker = this._daveKeyHolderLingerTracker;
+  _daveKeyHolderLingerTracker.heartbeat(value);
   if (!MediaEngineStore.supports(constants5.NATIVE_PING)) {
-    const self = this;
-    this._handlePing(value);
+    self._handlePing(value);
   }
 };
 prototype["_handlePing"] = function _handlePing(value) {
@@ -3648,7 +3656,11 @@ prototype["_handleBandwidthEstimationExperiment"] = function _handleBandwidthEst
     }
   }
 };
-prototype["_trackSecureFrameTransition"] = function _trackSecureFrameTransition(transition_id) {
+prototype["_trackSecureFrameTransition"] = function _trackSecureFrameTransition(transition_id, arg1) {
+  let flag = arg1;
+  if (arg1 === undefined) {
+    flag = false;
+  }
   const self = this;
   const _secureFramesTransitionStates = this._secureFramesTransitionStates;
   value = _secureFramesTransitionStates.get(transition_id);
@@ -3660,22 +3672,22 @@ prototype["_trackSecureFrameTransition"] = function _trackSecureFrameTransition(
     const obj4 = {};
     const merged = Object.assign(self._getAnalyticsProperties());
     obj4.media_session_id = self.getMediaSessionId();
-    ({ parentMediaSessionId: obj3.parent_media_session_id, userId: obj3.sender_user_id } = self);
+    ({ parentMediaSessionId: obj2.parent_media_session_id, userId: obj2.sender_user_id } = self);
     obj4.transition_id = transition_id;
-    ({ protocolVersion: obj3.protocol_version, initReceivedTime: initReceivedTime3 } = value);
+    ({ protocolVersion: obj2.protocol_version, initReceivedTime } = value);
     const _connectStartTime = self._connectStartTime;
     let diff;
-    if (null != initReceivedTime3) {
+    if (null != initReceivedTime) {
       if (null != _connectStartTime) {
-        diff = initReceivedTime3 - _connectStartTime;
+        diff = initReceivedTime - _connectStartTime;
       }
     }
     obj4.start_to_init_duration = diff;
-    ({ initFinishedTime, initReceivedTime } = value);
+    ({ initFinishedTime, initReceivedTime: initReceivedTime2 } = value);
     let diff1;
     if (null != initFinishedTime) {
-      if (null != initReceivedTime) {
-        diff1 = initFinishedTime - initReceivedTime;
+      if (null != initReceivedTime2) {
+        diff1 = initFinishedTime - initReceivedTime2;
       }
     }
     obj4.init_duration = diff1;
@@ -3703,7 +3715,7 @@ prototype["_trackSecureFrameTransition"] = function _trackSecureFrameTransition(
       }
     }
     obj4.duration_between_proposals = diff4;
-    ({ totalProposalsSize: obj3.total_proposals_size, totalCommitWelcomeSize: obj3.total_commit_welcome_size, welcomeReceivedTime, initFinishedTime: initFinishedTime2 } = value);
+    ({ totalProposalsSize: obj2.total_proposals_size, totalCommitWelcomeSize: obj2.total_commit_welcome_size, welcomeReceivedTime, initFinishedTime: initFinishedTime2 } = value);
     let diff5;
     if (null != welcomeReceivedTime) {
       if (null != initFinishedTime2) {
@@ -3719,7 +3731,7 @@ prototype["_trackSecureFrameTransition"] = function _trackSecureFrameTransition(
       }
     }
     obj4.welcome_duration = diff6;
-    ({ welcomeSize: obj3.welcome_size, welcomeError: obj3.welcome_error, commitReceivedTime, lastProposalsFinishedTime: lastProposalsFinishedTime2 } = value);
+    ({ welcomeSize: obj2.welcome_size, welcomeError: obj2.welcome_error, commitReceivedTime, lastProposalsFinishedTime: lastProposalsFinishedTime2 } = value);
     let diff7;
     if (null != commitReceivedTime) {
       if (null != lastProposalsFinishedTime2) {
@@ -3735,7 +3747,7 @@ prototype["_trackSecureFrameTransition"] = function _trackSecureFrameTransition(
       }
     }
     obj4.commit_duration = diff8;
-    ({ commitSize: obj3.commit_size, commitError: obj3.commit_error, prepareReceivedTime } = value);
+    ({ commitSize: obj2.commit_size, commitError: obj2.commit_error, prepareReceivedTime } = value);
     const _secureFramesLastBecameAloneTime = self._secureFramesLastBecameAloneTime;
     let diff9;
     if (null != prepareReceivedTime) {
@@ -3768,20 +3780,26 @@ prototype["_trackSecureFrameTransition"] = function _trackSecureFrameTransition(
       }
     }
     obj4.execute_duration = diff12;
-    ({ executeError: obj3.execute_error, incomplete: obj3.incomplete } = value);
+    obj4.execute_error = value.executeError;
+    let executeBeforeCommit;
+    if (null != value.commitReceivedTime) {
+      executeBeforeCommit = value.executeBeforeCommit;
+    }
+    obj4.execute_before_commit = executeBeforeCommit;
+    ({ executeAnswerDuration: obj2.execute_answer_duration, incomplete: obj2.incomplete } = value);
     obj4.active_transition_count = self._secureFramesTransitionStates.size;
-    const obj2 = AnalyticsUtilsDefault;
+    const obj = AnalyticsUtilsDefault;
     obj4.time_since_creation = TimeUtils.now() - value.creationTime;
-    ({ usersAdded: obj3.users_added_count, usersRemoved: obj3.users_removed_count, rosterSizeAfter: obj3.roster_size_after, executeFinishedTime: executeFinishedTime2, initReceivedTime: initReceivedTime2 } = value);
+    ({ usersAdded: obj2.users_added_count, usersRemoved: obj2.users_removed_count, rosterSizeAfter: obj2.roster_size_after, executeFinishedTime: executeFinishedTime2, initReceivedTime: initReceivedTime3 } = value);
     let diff13;
     if (null != executeFinishedTime2) {
-      if (null != initReceivedTime2) {
-        diff13 = executeFinishedTime2 - initReceivedTime2;
+      if (null != initReceivedTime3) {
+        diff13 = executeFinishedTime2 - initReceivedTime3;
       }
     }
     obj4.init_to_finish_duration = diff13;
-    ({ aloneWaitDuration: obj3.alone_wait_duration, timeToDaveGroup: obj3.time_to_dave_group_excluding_wait } = reportResult);
-    obj2.track(constants.SECURE_FRAMES_TRANSITION, obj4);
+    ({ aloneWaitDuration: obj2.alone_wait_duration, timeToDaveGroup: obj2.time_to_dave_group_excluding_wait } = reportResult);
+    obj.track(constants.SECURE_FRAMES_TRANSITION, obj4);
   }
 };
 prototype["_trackRemainingSecureFrameTransitions"] = function _trackRemainingSecureFrameTransitions() {
@@ -3789,7 +3807,7 @@ prototype["_trackRemainingSecureFrameTransitions"] = function _trackRemainingSec
   const prop = this._secureFramesTransitionStates;
   const item = prop.forEach((item, index) => {
     item.incomplete = true;
-    const result = self._trackSecureFrameTransition(index);
+    const result = self._trackSecureFrameTransition(index, true);
   });
 };
 prototype["_storeSecureFrameNextTransitionData"] = function _storeSecureFrameNextTransitionData(arg0) {
@@ -3895,8 +3913,9 @@ prototype["_getSecureFramesGroupMembers"] = function _getSecureFramesGroupMember
 };
 prototype["_handleSecureFramesRosterChange"] = function _handleSecureFramesRosterChange(changes, _secureFramesLastExecutedTransitionId, arg2) {
   const self = this;
+  closure_1 = _secureFramesLastExecutedTransitionId;
   items = [];
-  dependencyMap = 0;
+  usersAdded = 0;
   _require = 0;
   const entries = Object.entries(changes.changes);
   const item = entries.forEach((item) => {
@@ -3904,29 +3923,68 @@ prototype["_handleSecureFramesRosterChange"] = function _handleSecureFramesRoste
     items.push(tmp);
     if (null != tmp2) {
       if (0 !== tmp2.byteLength) {
-        closure_2 = closure_2 + 1;
+        closure_3 = closure_3 + 1;
         const _secureFramesRosterMap = self._secureFramesRosterMap;
         const result = _secureFramesRosterMap.set(tmp, tmp2);
       }
     }
     closure_0 = closure_0 + 1;
+    const _secureFramesTransitionStates = self._secureFramesTransitionStates;
+    value = _secureFramesTransitionStates.get(closure_1);
+    const _daveKeyHolderLingerTracker = self._daveKeyHolderLingerTracker;
+    let commitReceivedTime;
+    if (value != null) {
+      commitReceivedTime = value.commitReceivedTime;
+    }
+    const obj = { commit_ms: commitReceivedTime, commit_callback_ms: null, execute_received_ms: null, execute_answered_ms: null };
+    let commitFinishedTime;
+    if (value != null) {
+      commitFinishedTime = value.commitFinishedTime;
+    }
+    obj.commit_callback_ms = commitFinishedTime;
+    let executeReceivedTime;
+    if (value != null) {
+      executeReceivedTime = value.executeReceivedTime;
+    }
+    obj.execute_received_ms = executeReceivedTime;
+    let executeAnsweredTime;
+    if (value != null) {
+      executeAnsweredTime = value.executeAnsweredTime;
+    }
+    obj.execute_answered_ms = executeAnsweredTime;
+    _daveKeyHolderLingerTracker.removalObserved(tmp, closure_1, obj);
     const _secureFramesRosterMap2 = self._secureFramesRosterMap;
     _secureFramesRosterMap2.delete(tmp);
   });
-  let result = this._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, { usersAdded: dependencyMap, usersRemoved: _require, rosterSizeAfter: this._secureFramesRosterMap.size });
+  let result = this._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, { usersAdded, usersRemoved: _require, rosterSizeAfter: this._secureFramesRosterMap.size });
   this.emit(RTCConnectionEvent.RTCConnectionEvent.RosterMapUpdate, items);
   ({ _daveKeyHolderRoster, _updateDaveKeyHolders } = this);
-  const result1 = _updateDaveKeyHolders(_daveKeyHolderRoster.mlsMessageProcessed(_secureFramesLastExecutedTransitionId, this._getSecureFramesGroupMembers(changes), arg2));
+  str = "reset";
+  if (0 === _secureFramesLastExecutedTransitionId) {
+    str = "execute";
+  }
+  const result1 = _updateDaveKeyHolders(_daveKeyHolderRoster.mlsMessageProcessed(_secureFramesLastExecutedTransitionId, this._getSecureFramesGroupMembers(changes), arg2), str);
 };
 prototype["_updateDaveKeyHolders"] = function _updateDaveKeyHolders(_daveKeyHolderRoster) {
-  const self = this;
-  let result = _daveKeyHolderRoster;
-  if (_daveKeyHolderRoster) {
-    result = self._measuresDaveKeyHolderDisplay();
+  str = execute;
+  if (execute === undefined) {
+    str = "reset";
   }
-  if (result) {
+  const self = this;
+  if (this._measuresDaveKeyHolderDisplay()) {
     ({ _daveKeyHolderLingerTracker, _daveKeyHolderRoster } = self);
-    _daveKeyHolderLingerTracker.keyHoldersChanged(_daveKeyHolderRoster.getKeyHolders());
+    const _daveKeyHolderRoster2 = self._daveKeyHolderRoster;
+    const keyHolders = _daveKeyHolderRoster.getKeyHolders();
+    const _daveKeyHolderRoster3 = self._daveKeyHolderRoster;
+    const installedUsers = _daveKeyHolderRoster2.getInstalledUsers();
+    const _daveKeyHolderRoster4 = self._daveKeyHolderRoster;
+    const newestGroupUsers = _daveKeyHolderRoster3.getNewestGroupUsers();
+    const obj = { hasNewestGroup: null, keyLossReason: null };
+    const _daveKeyHolderRoster5 = self._daveKeyHolderRoster;
+    const pendingExecuteUsers = _daveKeyHolderRoster4.getPendingExecuteUsers();
+    obj.hasNewestGroup = _daveKeyHolderRoster5.hasNewestGroup();
+    obj.keyLossReason = str;
+    _daveKeyHolderLingerTracker.rosterChanged(keyHolders, installedUsers, newestGroupUsers, pendingExecuteUsers, obj);
   }
 };
 prototype["_latchIsStageChannel"] = function _latchIsStageChannel() {
@@ -3969,28 +4027,67 @@ prototype["_ensureDaveProtocolVersionAllowed"] = function _ensureDaveProtocolVer
   }
   return flag;
 };
-prototype["_handleSecureFramesPrepareTransition"] = function _handleSecureFramesPrepareTransition(transition_id, protocol_version) {
+prototype["_handleSecureFramesPrepareTransition"] = function _handleSecureFramesPrepareTransition(_secureFramesLastExecutedTransitionId, protocol_version) {
   const self = this;
-  closure_1 = transition_id;
+  closure_1 = _secureFramesLastExecutedTransitionId;
   dependencyMap = protocol_version;
   const logger = this.logger;
-  logger.info("Preparing DAVE protocol transition: " + transition_id + ", protocol version: " + protocol_version);
+  logger.info("Preparing DAVE protocol transition: " + _secureFramesLastExecutedTransitionId + ", protocol version: " + protocol_version);
   this._secureFramesTransitionPrepareCount = this._secureFramesTransitionPrepareCount + 1;
-  const prepareReceivedTime = require("TimeUtils").now();
-  if (this._ensureDaveProtocolVersionAllowed(require("DaveMessageValidator").DaveSignal.TRANSITION, protocol_version, transition_id)) {
+  const nowResult = _connection(5604).now();
+  const asyncGeneratorStep = nowResult;
+  if (this._ensureDaveProtocolVersionAllowed(_connection(5829).DaveSignal.TRANSITION, protocol_version, _secureFramesLastExecutedTransitionId)) {
+    let obj3 = { prepareReceivedTime: nowResult };
+    let result = self._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, obj3);
     let _daveKeyHolderRoster = self._daveKeyHolderRoster;
-    _require = _daveKeyHolderRoster.transitionPrepareSubmitted();
-    const _connection = self._connection;
-    if (_connection != null) {
-      let result = _connection.prepareSecureFramesTransition(transition_id, protocol_version, () => {
-        const _daveRecipientTracker = self._daveRecipientTracker;
-        _daveRecipientTracker.transitionPrepared(closure_1, protocolVersion);
-        const _daveKeyHolderRoster = self._daveKeyHolderRoster;
-        const result = self._updateDaveKeyHolders(_daveKeyHolderRoster.transitionPrepared(closure_1, closure_0));
-        const result1 = self._maybeSendSecureFramesTransitionReady(closure_1);
-        const obj = { protocolVersion, prepareReceivedTime, prepareFinishedTime: TimeUtils.now() };
-        const result2 = self._storeSecureFrameTransitionData(closure_1, obj);
-      });
+    closure_4 = _daveKeyHolderRoster.transitionPrepareSubmitted();
+    _connection = self._connection;
+    try {
+      if (_connection != null) {
+        let result1 = _connection.prepareSecureFramesTransition(_secureFramesLastExecutedTransitionId, protocol_version, () => {
+          if (_connection === self._connection) {
+            const _daveRecipientTracker = self._daveRecipientTracker;
+            _daveRecipientTracker.transitionPrepared(closure_1, protocolVersion);
+            const _daveKeyHolderRoster = self._daveKeyHolderRoster;
+            str = "reset";
+            if (0 === closure_1) {
+              str = "execute";
+            }
+            const result = self._updateDaveKeyHolders(_daveKeyHolderRoster.transitionPrepared(closure_1, closure_4), str);
+            const result1 = self._maybeSendSecureFramesTransitionReady(closure_1);
+            const _secureFramesTransitionStates = self._secureFramesTransitionStates;
+            if (_secureFramesTransitionStates.has(closure_1)) {
+              const obj2 = { protocolVersion, prepareReceivedTime: nowResult, prepareFinishedTime: TimeUtils.now() };
+              const result2 = self._storeSecureFrameTransitionData(closure_1, obj2);
+              const _secureFramesTransitionStates2 = self._secureFramesTransitionStates;
+              value = _secureFramesTransitionStates2.get(closure_1);
+              let executeReceivedTime;
+              if (value != null) {
+                executeReceivedTime = value.executeReceivedTime;
+              }
+              if (null != executeReceivedTime) {
+                const result3 = self._trackSecureFrameTransition(closure_1);
+              }
+            }
+            const transitionPreparedResult1 = _daveKeyHolderRoster.transitionPrepared(closure_1, closure_4);
+          }
+        });
+      }
+    } catch (tmp7) {
+      let _secureFramesTransitionStates = obj._secureFramesTransitionStates;
+      if (_secureFramesTransitionStates.has(tmp)) {
+        let result2 = obj._storeSecureFrameTransitionData(tmp, { prepareError: true });
+        let _secureFramesTransitionStates2 = obj._secureFramesTransitionStates;
+        value = _secureFramesTransitionStates2.get(tmp);
+        let executeReceivedTime;
+        if (value != null) {
+          executeReceivedTime = value.executeReceivedTime;
+        }
+        if (null != executeReceivedTime) {
+          let result3 = obj._trackSecureFrameTransition(tmp);
+        }
+      }
+      throw tmp7;
     }
   }
 };
@@ -4042,13 +4139,26 @@ prototype["_maybeSendSecureFramesTransitionReady"] = function _maybeSendSecureFr
     if (_socket != null) {
       const result = _socket.secureFramesReadyForTransition(transition_id);
     }
-    const obj = { readyTime: TimeUtils.now() };
-    const result1 = self._storeSecureFrameTransitionData(transition_id, obj);
+    const nowResult = TimeUtils.now();
+    const _secureFramesTransitionStates = self._secureFramesTransitionStates;
+    if (_secureFramesTransitionStates.has(transition_id)) {
+      const obj2 = { readyTime: nowResult };
+      const result1 = self._storeSecureFrameTransitionData(transition_id, obj2);
+    }
+    const _daveKeyHolderLingerTracker = self._daveKeyHolderLingerTracker;
+    const obj3 = { ready_ms: nowResult };
+    _daveKeyHolderLingerTracker.transitionStep(transition_id, obj3);
   }
 };
 prototype["_maybeTrackPreparedTransition"] = function _maybeTrackPreparedTransition(transition_id) {
   const self = this;
-  if (transition_id === this._secureFramesLastExecutedTransitionId) {
+  const _secureFramesTransitionStates = this._secureFramesTransitionStates;
+  value = _secureFramesTransitionStates.get(transition_id);
+  let executeReceivedTime;
+  if (value != null) {
+    executeReceivedTime = value.executeReceivedTime;
+  }
+  if (null != executeReceivedTime) {
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.executed(transition_id, false);
     const result = self._trackSecureFrameTransition(transition_id);
@@ -4058,24 +4168,68 @@ prototype["_maybeTrackPreparedTransition"] = function _maybeTrackPreparedTransit
 };
 prototype["_handleSecureFramesExecuteTransition"] = function _handleSecureFramesExecuteTransition(_secureFramesLastExecutedTransitionId) {
   const self = this;
-  closure_1 = _secureFramesLastExecutedTransitionId;
+  importDefault = _secureFramesLastExecutedTransitionId;
   const logger = this.logger;
   logger.info("Executing DAVE protocol transition: " + _secureFramesLastExecutedTransitionId);
   this._secureFramesTransitionExecuteCount = this._secureFramesTransitionExecuteCount + 1;
-  ({ _connection, _daveKeyHolderRoster } = this);
+  let nowResult = TimeUtils.now();
+  dependencyMap = nowResult;
+  let obj2 = { executeReceivedTime: nowResult, executeAnswerPending: true, executeBeforeCommit: null };
+  ({ _secureFramesTransitionStates, _storeSecureFrameTransitionData } = this);
+  value = _secureFramesTransitionStates.get(_secureFramesLastExecutedTransitionId);
+  let commitFinishedTime;
+  if (value != null) {
+    commitFinishedTime = value.commitFinishedTime;
+  }
+  obj2.executeBeforeCommit = null == commitFinishedTime;
+  let result = _storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, obj2);
+  let _daveKeyHolderLingerTracker = self._daveKeyHolderLingerTracker;
+  _daveKeyHolderLingerTracker.transitionStep(_secureFramesLastExecutedTransitionId, { execute_received_ms: nowResult });
+  const _connection = self._connection;
+  let _daveKeyHolderRoster = self._daveKeyHolderRoster;
   const executeSubmittedResult = _daveKeyHolderRoster.executeSubmitted();
   const require = executeSubmittedResult;
   try {
     if (_connection != null) {
-      let result = _connection.executeSecureFramesTransition(_secureFramesLastExecutedTransitionId, (ignored) => {
-        const _daveKeyHolderRoster = self._daveKeyHolderRoster;
-        const result = self._updateDaveKeyHolders(_daveKeyHolderRoster.executeAnswered(closure_1, ignored, executeSubmittedResult));
+      let result1 = _connection.executeSecureFramesTransition(_secureFramesLastExecutedTransitionId, (ignored) => {
+        if (_connection === self._connection) {
+          nowResult = TimeUtils.now();
+          let tmp;
+          if ("ignored" !== ignored) {
+            tmp = nowResult;
+          }
+          const obj2 = { executeAnswerPending: false, executeAnsweredTime: tmp, executeAnswerDuration: null };
+          let diff;
+          if ("unreported" !== ignored) {
+            diff = nowResult - nowResult;
+          }
+          obj2.executeAnswerDuration = diff;
+          const result = self._storeSecureFrameTransitionData(closure_1, obj2);
+          if ("applied" === ignored) {
+            const _daveKeyHolderLingerTracker = self._daveKeyHolderLingerTracker;
+            _daveKeyHolderLingerTracker.transitionApplied();
+          }
+          if ("ignored" !== ignored) {
+            const _daveKeyHolderLingerTracker2 = self._daveKeyHolderLingerTracker;
+            const obj3 = { execute_answered_ms: nowResult };
+            _daveKeyHolderLingerTracker2.transitionStep(closure_1, obj3);
+          }
+          const _daveKeyHolderRoster = self._daveKeyHolderRoster;
+          let str3 = "reset";
+          if ("ignored" !== ignored) {
+            str3 = "execute";
+          }
+          const result1 = self._updateDaveKeyHolders(_daveKeyHolderRoster.executeAnswered(closure_1, ignored, executeSubmittedResult), str3);
+          const result2 = self._trackSecureFrameTransition(closure_1);
+          const executeAnsweredResult = _daveKeyHolderRoster.executeAnswered(closure_1, ignored, executeSubmittedResult);
+        }
       });
     }
     let flag = false;
     if (null == _connection) {
+      let result2 = self._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, { executeAnswerPending: false });
       const _daveKeyHolderRoster2 = self._daveKeyHolderRoster;
-      const result1 = self._updateDaveKeyHolders(_daveKeyHolderRoster2.executeAnswered(_secureFramesLastExecutedTransitionId, "ignored", executeSubmittedResult));
+      const result3 = self._updateDaveKeyHolders(_daveKeyHolderRoster2.executeAnswered(_secureFramesLastExecutedTransitionId, "ignored", executeSubmittedResult));
     }
     self._secureFramesLastExecutedTransitionId = _secureFramesLastExecutedTransitionId;
     const _daveJoinTimer = self._daveJoinTimer;
@@ -4084,16 +4238,14 @@ prototype["_handleSecureFramesExecuteTransition"] = function _handleSecureFrames
       const _daveRecipientTracker = self._daveRecipientTracker;
       _daveRecipientTracker.transitionExecuted(_secureFramesLastExecutedTransitionId);
     }
-    const obj3 = { executeReceivedTime: nowResult, executeFinishedTime: TimeUtils.now(), executeError: flag };
-    const result2 = self._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, obj3);
-    const result3 = self._trackSecureFrameTransition(_secureFramesLastExecutedTransitionId);
-    const tmp4Result = TimeUtils;
-  } catch (tmp10) {
-    require("SentryUtils").captureException(tmp10);
+    let obj4 = { executeReceivedTime: nowResult, executeFinishedTime: TimeUtils.now(), executeError: flag };
+    const result4 = self._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, obj4);
+    const result5 = self._trackSecureFrameTransition(_secureFramesLastExecutedTransitionId);
+  } catch (tmp13) {
+    require("SentryUtils").captureException(tmp13);
     flag = true;
-    const obj2 = require("SentryUtils");
+    let obj3 = require("SentryUtils");
   }
-  nowResult = TimeUtils.now();
 };
 prototype["_handleMLSExternalSenderPackage"] = function _handleMLSExternalSenderPackage(arg0) {
   const logger = this.logger;
@@ -4112,6 +4264,8 @@ prototype["_handleMLSProposals"] = function _handleMLSProposals(arg0, arg1) {
   logger.info("Received MLS proposals");
   const _daveJoinTimer = this._daveJoinTimer;
   _daveJoinTimer.proposalsReceived(this._userIds.size);
+  const _daveKeyHolderLingerTracker = this._daveKeyHolderLingerTracker;
+  _daveKeyHolderLingerTracker.proposalsReceived();
   const _connection = this._connection;
   if (_connection != null) {
     _connection.processMLSProposals(arg1, (byteLength) => {
@@ -4139,24 +4293,26 @@ prototype["_handleMLSProposals"] = function _handleMLSProposals(arg0, arg1) {
     });
   }
 };
-prototype["_handleMLSPrepareCommitTransition"] = function _handleMLSPrepareCommitTransition(arg0, arg1) {
+prototype["_handleMLSPrepareCommitTransition"] = function _handleMLSPrepareCommitTransition(_secureFramesLastExecutedTransitionId, arg1) {
   const self = this;
-  closure_1 = arg0;
+  closure_1 = _secureFramesLastExecutedTransitionId;
   dependencyMap = arg1;
   let logger = this.logger;
-  logger.info("Received MLS commit for transition ID " + arg0);
-  const commitReceivedTime = require("TimeUtils").now();
+  logger.info("Received MLS commit for transition ID " + _secureFramesLastExecutedTransitionId);
+  const nowResult = require("TimeUtils").now();
+  const asyncGeneratorStep = nowResult;
+  let result = this._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, { commitReceivedTime: nowResult });
   const _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = self._daveRecipientTracker;
-    _daveRecipientTracker.mlsMessageSubmitted(arg0);
+    _daveRecipientTracker.mlsMessageSubmitted(_secureFramesLastExecutedTransitionId);
   }
   const _daveKeyHolderRoster = self._daveKeyHolderRoster;
   _require = _daveKeyHolderRoster.mlsMessageSubmitted();
   if (_connection != null) {
-    let result = _connection.prepareMLSCommitTransition(arg0, arg1, (arg0, protocolVersion, memberIds) => {
+    let result1 = _connection.prepareMLSCommitTransition(_secureFramesLastExecutedTransitionId, arg1, (arg0, protocolVersion, memberIds) => {
       if (_connection === self._connection) {
-        const obj2 = { protocolVersion, commitReceivedTime, commitFinishedTime: TimeUtils.now(), commitSize: byteLength.byteLength, commitError: !arg0 };
+        const obj2 = { protocolVersion, commitReceivedTime: nowResult, commitFinishedTime: TimeUtils.now(), commitSize: byteLength.byteLength, commitError: !arg0 };
         const result = self._storeSecureFrameTransitionData(closure_1, obj2);
         if (arg0) {
           self._handleMLSSuccess();
@@ -4173,34 +4329,45 @@ prototype["_handleMLSPrepareCommitTransition"] = function _handleMLSPrepareCommi
           logger.warn("Failed to process MLS commit for transition ID " + closure_1);
           const _daveRecipientTracker = self._daveRecipientTracker;
           _daveRecipientTracker.mlsMessageProcessed(closure_1, false, protocolVersion, []);
+          const _secureFramesTransitionStates = self._secureFramesTransitionStates;
+          value = _secureFramesTransitionStates.get(closure_1);
+          let executeReceivedTime;
+          if (value != null) {
+            executeReceivedTime = value.executeReceivedTime;
+          }
+          if (null != executeReceivedTime) {
+            const result4 = self._trackSecureFrameTransition(closure_1);
+          }
           self._mlsSessionResetStartTime = TimeUtils.now();
           if (self._flagMLSInvalidCommitWelcome(closure_1)) {
-            const result4 = self._handleSecureFramesInit(protocolVersion);
+            const result5 = self._handleSecureFramesInit(protocolVersion);
           }
-          const tmp23Result = TimeUtils;
+          const tmp27Result = TimeUtils;
         }
       }
     });
   }
 };
-prototype["_handleMLSWelcome"] = function _handleMLSWelcome(arg0, arg1) {
+prototype["_handleMLSWelcome"] = function _handleMLSWelcome(_secureFramesLastExecutedTransitionId, arg1) {
   const self = this;
-  closure_1 = arg0;
+  closure_1 = _secureFramesLastExecutedTransitionId;
   dependencyMap = arg1;
   const logger = this.logger;
-  logger.info("Received MLS welcome for transition ID " + arg0);
-  const welcomeReceivedTime = require("TimeUtils").now();
+  logger.info("Received MLS welcome for transition ID " + _secureFramesLastExecutedTransitionId);
+  const nowResult = require("TimeUtils").now();
+  const asyncGeneratorStep = nowResult;
+  let result = this._storeSecureFrameTransitionData(_secureFramesLastExecutedTransitionId, { welcomeReceivedTime: nowResult });
   const _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = self._daveRecipientTracker;
-    _daveRecipientTracker.mlsMessageSubmitted(arg0);
+    _daveRecipientTracker.mlsMessageSubmitted(_secureFramesLastExecutedTransitionId);
   }
   const _daveKeyHolderRoster = self._daveKeyHolderRoster;
   _require = _daveKeyHolderRoster.mlsMessageSubmitted();
   if (_connection != null) {
-    _connection.processMLSWelcome(arg0, arg1, (arg0, protocolVersion, memberIds) => {
+    _connection.processMLSWelcome(_secureFramesLastExecutedTransitionId, arg1, (arg0, protocolVersion, memberIds) => {
       if (_connection === self._connection) {
-        const obj2 = { protocolVersion, welcomeReceivedTime, welcomeFinishedTime: TimeUtils.now(), welcomeSize: byteLength.byteLength, welcomeError: !arg0 };
+        const obj2 = { protocolVersion, welcomeReceivedTime: nowResult, welcomeFinishedTime: TimeUtils.now(), welcomeSize: byteLength.byteLength, welcomeError: !arg0 };
         const result = self._storeSecureFrameTransitionData(closure_1, obj2);
         if (arg0) {
           self._handleMLSSuccess();
@@ -4214,11 +4381,20 @@ prototype["_handleMLSWelcome"] = function _handleMLSWelcome(arg0, arg1) {
         } else {
           const _daveRecipientTracker = self._daveRecipientTracker;
           _daveRecipientTracker.mlsMessageProcessed(closure_1, false, protocolVersion, []);
+          const _secureFramesTransitionStates = self._secureFramesTransitionStates;
+          value = _secureFramesTransitionStates.get(closure_1);
+          let executeReceivedTime;
+          if (value != null) {
+            executeReceivedTime = value.executeReceivedTime;
+          }
+          if (null != executeReceivedTime) {
+            const result4 = self._trackSecureFrameTransition(closure_1);
+          }
           self._mlsSessionResetStartTime = TimeUtils.now();
           if (self._flagMLSInvalidCommitWelcome(closure_1)) {
             self._sendMLSKeyPackage();
           }
-          const tmp21Result = TimeUtils;
+          const tmp25Result = TimeUtils;
         }
       }
     });
@@ -4238,6 +4414,8 @@ prototype["_updateDaveRtcMembers"] = function _updateDaveRtcMembers() {
   if (this._daveRecipientsActive) {
     const _daveRecipientTracker = self._daveRecipientTracker;
     const result = _daveRecipientTracker.connectedUsersChanged(self._userIds);
+    const _daveKeyHolderLingerTracker = self._daveKeyHolderLingerTracker;
+    _daveKeyHolderLingerTracker.gatewayUsersChanged(self._userIds);
   }
 };
 prototype["_startDaveRecipientTracking"] = function _startDaveRecipientTracking() {
@@ -4270,6 +4448,204 @@ prototype["_trackDaveRecipientSummary"] = function _trackDaveRecipientSummary() 
     obj3.media_session_id = self.getMediaSessionId();
     ({ parentMediaSessionId: obj2.parent_media_session_id, _connectionSerial: obj2.connection_serial } = self);
     obj3.stream_owner = self._isDaveStreamOwner();
+    const _connection = self._connection;
+    let daveWasmAbortCount;
+    if (_connection != null) {
+      daveWasmAbortCount = _connection.daveWasmAbortCount;
+    }
+    obj3.dave_wasm_abort_count = daveWasmAbortCount;
+    let count;
+    if (finishResult1 != null) {
+      count = finishResult1.classes.group_stall.count;
+    }
+    obj3.dave_linger_group_stall_count = count;
+    let totalDuration;
+    if (finishResult1 != null) {
+      totalDuration = finishResult1.classes.group_stall.totalDuration;
+    }
+    obj3.dave_linger_group_stall_total_duration = totalDuration;
+    let count1;
+    if (finishResult1 != null) {
+      count1 = finishResult1.classes.client_execute.count;
+    }
+    obj3.dave_linger_client_execute_count = count1;
+    let totalDuration1;
+    if (finishResult1 != null) {
+      totalDuration1 = finishResult1.classes.client_execute.totalDuration;
+    }
+    obj3.dave_linger_client_execute_total_duration = totalDuration1;
+    let count2;
+    if (finishResult1 != null) {
+      count2 = finishResult1.classes.presence.count;
+    }
+    obj3.dave_linger_presence_count = count2;
+    let totalDuration2;
+    if (finishResult1 != null) {
+      totalDuration2 = finishResult1.classes.presence.totalDuration;
+    }
+    obj3.dave_linger_presence_total_duration = totalDuration2;
+    let count3;
+    if (finishResult1 != null) {
+      count3 = finishResult1.classes.unknown.count;
+    }
+    obj3.dave_linger_unknown_count = count3;
+    let totalDuration3;
+    if (finishResult1 != null) {
+      totalDuration3 = finishResult1.classes.unknown.totalDuration;
+    }
+    obj3.dave_linger_unknown_total_duration = totalDuration3;
+    let proposal_ms;
+    if (finishResult1 != null) {
+      const longest = finishResult1.longest;
+      if (longest != null) {
+        proposal_ms = longest.proposal_ms;
+      }
+    }
+    obj3.dave_longest_linger_proposal_ms = proposal_ms;
+    let proposal_batches;
+    if (finishResult1 != null) {
+      const longest2 = finishResult1.longest;
+      if (longest2 != null) {
+        proposal_batches = longest2.proposal_batches;
+      }
+    }
+    obj3.dave_longest_linger_proposal_batches = proposal_batches;
+    let _class;
+    if (finishResult1 != null) {
+      const longest3 = finishResult1.longest;
+      if (longest3 != null) {
+        _class = longest3.class;
+      }
+    }
+    obj3.dave_longest_linger_class = _class;
+    let direction;
+    if (finishResult1 != null) {
+      const longest4 = finishResult1.longest;
+      if (longest4 != null) {
+        direction = longest4.direction;
+      }
+    }
+    obj3.dave_longest_linger_direction = direction;
+    let key_source;
+    if (finishResult1 != null) {
+      const longest5 = finishResult1.longest;
+      if (longest5 != null) {
+        key_source = longest5.key_source;
+      }
+    }
+    obj3.dave_longest_linger_key_source = key_source;
+    let presence_first_lost;
+    if (finishResult1 != null) {
+      const longest6 = finishResult1.longest;
+      if (longest6 != null) {
+        presence_first_lost = longest6.presence_first_lost;
+      }
+    }
+    obj3.dave_longest_linger_presence_first_lost = presence_first_lost;
+    let presence_lost_gap_ms;
+    if (finishResult1 != null) {
+      const longest7 = finishResult1.longest;
+      if (longest7 != null) {
+        presence_lost_gap_ms = longest7.presence_lost_gap_ms;
+      }
+    }
+    obj3.dave_longest_linger_presence_lost_gap_ms = presence_lost_gap_ms;
+    let presence_returned;
+    if (finishResult1 != null) {
+      const longest8 = finishResult1.longest;
+      if (longest8 != null) {
+        presence_returned = longest8.presence_returned;
+      }
+    }
+    obj3.dave_longest_linger_presence_returned = presence_returned;
+    let prop;
+    if (finishResult1 != null) {
+      const longest9 = finishResult1.longest;
+      if (longest9 != null) {
+        prop = longest9.in_newest_group_at_end;
+      }
+    }
+    obj3.dave_longest_linger_in_newest_group_at_end = prop;
+    let transitions_applied;
+    if (finishResult1 != null) {
+      const longest10 = finishResult1.longest;
+      if (longest10 != null) {
+        transitions_applied = longest10.transitions_applied;
+      }
+    }
+    obj3.dave_longest_linger_transitions_applied = transitions_applied;
+    let commit_ms;
+    if (finishResult1 != null) {
+      const longest11 = finishResult1.longest;
+      if (longest11 != null) {
+        commit_ms = longest11.commit_ms;
+      }
+    }
+    obj3.dave_longest_linger_commit_ms = commit_ms;
+    let commit_callback_ms;
+    if (finishResult1 != null) {
+      const longest12 = finishResult1.longest;
+      if (longest12 != null) {
+        commit_callback_ms = longest12.commit_callback_ms;
+      }
+    }
+    obj3.dave_longest_linger_commit_callback_ms = commit_callback_ms;
+    let ready_ms;
+    if (finishResult1 != null) {
+      const longest13 = finishResult1.longest;
+      if (longest13 != null) {
+        ready_ms = longest13.ready_ms;
+      }
+    }
+    obj3.dave_longest_linger_ready_ms = ready_ms;
+    let execute_received_ms;
+    if (finishResult1 != null) {
+      const longest14 = finishResult1.longest;
+      if (longest14 != null) {
+        execute_received_ms = longest14.execute_received_ms;
+      }
+    }
+    obj3.dave_longest_linger_execute_received_ms = execute_received_ms;
+    let execute_answered_ms;
+    if (finishResult1 != null) {
+      const longest15 = finishResult1.longest;
+      if (longest15 != null) {
+        execute_answered_ms = longest15.execute_answered_ms;
+      }
+    }
+    obj3.dave_longest_linger_execute_answered_ms = execute_answered_ms;
+    let ended_by_ws_drop;
+    if (finishResult1 != null) {
+      const longest16 = finishResult1.longest;
+      if (longest16 != null) {
+        ended_by_ws_drop = longest16.ended_by_ws_drop;
+      }
+    }
+    obj3.dave_longest_linger_ended_by_ws_drop = ended_by_ws_drop;
+    let max_heartbeat_rtt_ms;
+    if (finishResult1 != null) {
+      const longest17 = finishResult1.longest;
+      if (longest17 != null) {
+        max_heartbeat_rtt_ms = longest17.max_heartbeat_rtt_ms;
+      }
+    }
+    obj3.dave_longest_linger_max_heartbeat_rtt_ms = max_heartbeat_rtt_ms;
+    let prop1;
+    if (finishResult1 != null) {
+      const longest18 = finishResult1.longest;
+      if (longest18 != null) {
+        prop1 = longest18.max_event_loop_lag_ms;
+      }
+    }
+    obj3.dave_longest_linger_max_event_loop_lag_ms = prop1;
+    let end_reason;
+    if (finishResult1 != null) {
+      const longest19 = finishResult1.longest;
+      if (longest19 != null) {
+        end_reason = longest19.end_reason;
+      }
+    }
+    obj3.dave_longest_linger_end_reason = end_reason;
     let encryptedDuration;
     if (finishResult != null) {
       encryptedDuration = finishResult.encryptedDuration;
@@ -4300,31 +4676,31 @@ prototype["_trackDaveRecipientSummary"] = function _trackDaveRecipientSummary() 
       lingerMaxCause = finishResult.lingerMaxCause;
     }
     obj3.linger_max_cause = lingerMaxCause;
-    let count;
+    let count4;
     if (finishResult1 != null) {
-      count = finishResult1.beforeJoin.count;
+      count4 = finishResult1.beforeJoin.count;
     }
-    obj3.display_linger_before_join_count = count;
-    let totalDuration;
+    obj3.display_linger_before_join_count = count4;
+    let totalDuration4;
     if (finishResult1 != null) {
-      totalDuration = finishResult1.beforeJoin.totalDuration;
+      totalDuration4 = finishResult1.beforeJoin.totalDuration;
     }
-    obj3.display_linger_before_join_total_duration = totalDuration;
+    obj3.display_linger_before_join_total_duration = totalDuration4;
     let maxDuration;
     if (finishResult1 != null) {
       maxDuration = finishResult1.beforeJoin.maxDuration;
     }
     obj3.display_linger_before_join_max_duration = maxDuration;
-    let count1;
+    let count5;
     if (finishResult1 != null) {
-      count1 = finishResult1.afterLeave.count;
+      count5 = finishResult1.afterLeave.count;
     }
-    obj3.display_linger_after_leave_count = count1;
-    let totalDuration1;
+    obj3.display_linger_after_leave_count = count5;
+    let totalDuration5;
     if (finishResult1 != null) {
-      totalDuration1 = finishResult1.afterLeave.totalDuration;
+      totalDuration5 = finishResult1.afterLeave.totalDuration;
     }
-    obj3.display_linger_after_leave_total_duration = totalDuration1;
+    obj3.display_linger_after_leave_total_duration = totalDuration5;
     let maxDuration1;
     if (finishResult1 != null) {
       maxDuration1 = finishResult1.afterLeave.maxDuration;

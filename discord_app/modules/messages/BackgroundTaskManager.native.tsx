@@ -1,9 +1,9 @@
-// === Module 11395: BackgroundTaskManager ===
+// === Module 11509: BackgroundTaskManager ===
 
-// Module 11395 (BackgroundTaskManager)
-import PlatformUtils2 from "PlatformUtils" /* 1382 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11396 */;
-import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11399 */;
+// Module 11509 (BackgroundTaskManager)
+import PlatformUtils2 from "PlatformUtils" /* 1383 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11510 */;
+import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11513 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -24,7 +24,7 @@ function startBackgroundTask(arg0) {
   obj = PlatformUtils2;
 }
 const NativeModules = fn(17).NativeModules;
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let num = -1;
 if (!PlatformUtils.isAndroid()) {
   num = NativeModules.DCDBackgroundTaskManager.backgroundTaskIdentifierInvalid;

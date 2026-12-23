@@ -1,20 +1,20 @@
-// === Module 19824: DMRow ===
+// === Module 19946: DMRow ===
 
-// Module 19824 (DMRow)
+// Module 19946 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtils from "UserUtils" /* 5499 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import _modDef9313 from "module_9313" /* 9313 */;
-import BotTagDefault from "BotTag" /* 9378 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10711 */;
-import _modDef14443 from "module_14443" /* 14443 */;
+import UserUtils from "UserUtils" /* 5596 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import _modDef9427 from "module_9427" /* 9427 */;
+import BotTagDefault from "BotTag" /* 9492 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10824 */;
+import _modDef14560 from "module_14560" /* 14560 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import PresenceStore from "PresenceStore" /* 5688 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 
 const UserUtilsDefault = UserUtils;
 
@@ -39,7 +39,7 @@ const Constants = fn(1071);
 ({ StatusTypes: closure_11, RelationshipTypes: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { activityStatusIcon: { width: 14, height: 14 }, activityStatusText: { color: nativeDefault.colors.TEXT_SUBTLE, fontSize: 14, lineHeight: 18, fontWeight: "400" }, tag: { marginLeft: 4 }, title: { flexDirection: "row" } };
 let closure_15 = createStyles.createStyles(obj);
 let obj3 = { color: nativeDefault.colors.TEXT_SUBTLE, fontSize: 14, lineHeight: 18, fontWeight: "400" };
@@ -163,7 +163,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result = isOwner;
       if (isOwner) {
         const obj4 = { style: title.tag, children: null };
-        const obj5 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9313, disableColor: true };
+        const obj5 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9427, disableColor: true };
         obj4.children = state(native.Icon, obj5);
         tmp4Result = state(timestampProducer, obj4);
       }
@@ -171,7 +171,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result3 = null != premiumSince;
       if (tmp4Result3) {
         const obj6 = { style: title.tag, children: null };
-        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14443, disableColor: true };
+        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14560, disableColor: true };
         obj6.children = state(native.Icon, obj7);
         tmp4Result3 = state(timestampProducer, obj6);
       }

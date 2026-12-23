@@ -1,22 +1,22 @@
-// === Module 15867: CutoutableAvatarImage ===
+// === Module 15984: CutoutableAvatarImage ===
 
-// Module 15867 (CutoutableAvatarImage)
+// Module 15984 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import v1 from "v1" /* 1272 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import ClipView from "ClipView" /* 8915 */;
-import getChannelIcon from "getChannelIcon" /* 15213 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15869 */;
+import v1 from "v1" /* 1273 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import ClipView from "ClipView" /* 9029 */;
+import getChannelIcon from "getChannelIcon" /* 15329 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15986 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
 
-const inlineStyles = Circle(8176);
-const inlineStylesDefault = tmp9(8176);
+const inlineStyles = Circle(8274);
+const inlineStylesDefault = tmp9(8274);
 require = fn;
 function StaticNativeCutoutAvatarImage(cutout) {
   cutout = cutout.cutout;
@@ -102,8 +102,8 @@ function AnimatedNativeCutoutAvatarImage(cutout) {
   CutoutableAvatarImageTsx1.__closure = items1;
   CutoutableAvatarImageTsx1.__workletHash = 3014506573987;
   CutoutableAvatarImageTsx1.__initData = tmp3;
-  const animatedProps = _mod1661.useAnimatedProps(CutoutableAvatarImageTsx1);
-  const tmpResult = _mod1661;
+  const animatedProps = _mod1662.useAnimatedProps(CutoutableAvatarImageTsx1);
+  const tmpResult = _mod1662;
   let obj = { style, animatedProps, children: null };
   obj2 = { style: null, source: getReactNativeSVGImageSourceDefault(source), usesSmallCache: true };
   const items2 = [obj2.image, imageStyle];
@@ -215,7 +215,7 @@ function CutoutAvatarImage(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHANNEL_SPRING_CONFIG = fn(15868).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15985).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const shape = new LoggerDefault("UIKit - AvatarImage");

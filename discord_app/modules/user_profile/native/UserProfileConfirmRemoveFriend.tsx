@@ -1,8 +1,8 @@
-// === Module 13947: UserProfileConfirmRemoveFriend ===
+// === Module 14064: UserProfileConfirmRemoveFriend ===
 
-// Module 13947 (UserProfileConfirmRemoveFriend)
+// Module 14064 (UserProfileConfirmRemoveFriend)
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5753 */;
+import AlertModal from "AlertModal" /* 5849 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

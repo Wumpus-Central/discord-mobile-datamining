@@ -1,8 +1,8 @@
-// === Module 7799: useNSFWAllowed ===
+// === Module 7897: useNSFWAllowed ===
 
-// Module 7799 (useNSFWAllowed)
+// Module 7897 (useNSFWAllowed)
 import initialize from "initialize" /* 504 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const size = fn(2);

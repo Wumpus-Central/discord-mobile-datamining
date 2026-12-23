@@ -1,6 +1,6 @@
-// === Module 1382: PlatformUtils ===
+// === Module 1383: PlatformUtils ===
 
-// Module 1382 (PlatformUtils)
+// Module 1383 (PlatformUtils)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

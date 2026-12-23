@@ -1,10 +1,10 @@
-// === Module 18356: AnimatedAsset ===
+// === Module 18471: AnimatedAsset ===
 
-// Module 18356 (AnimatedAsset)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5313 */;
-import AnimatedAssetAndroidMaskedVideoExperiment from "AnimatedAssetAndroidMaskedVideoExperiment" /* 18357 */;
-import AnimatedAssetSelection from "AnimatedAssetSelection" /* 18358 */;
+// Module 18471 (AnimatedAsset)
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5410 */;
+import AnimatedAssetAndroidMaskedVideoExperiment from "AnimatedAssetAndroidMaskedVideoExperiment" /* 18472 */;
+import AnimatedAssetSelection from "AnimatedAssetSelection" /* 18473 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -381,12 +381,12 @@ let PixelRatio = get_ActivityIndicator.PixelRatio;
 ({ StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const PlatformUtils = fn(1362);
+const PlatformUtils = fn(1363);
 let str = "android";
 if (PlatformUtils.isIOS()) {
   str = "ios";
 }
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_15 = createStyles.createStyles({ container: { overflow: "hidden" }, media: { position: "absolute" } });
 let closure_16 = { crop: "cover", pad: "contain" };
 let closure_17 = Math.min(PixelRatio.get(), 2);

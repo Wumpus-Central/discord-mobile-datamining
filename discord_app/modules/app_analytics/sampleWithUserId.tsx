@@ -1,6 +1,6 @@
-// === Module 15518: sampleWithUserId ===
+// === Module 15634: sampleWithUserId ===
 
-// Module 15518 (sampleWithUserId)
+// Module 15634 (sampleWithUserId)
 import MurmurHashV3Default from "MurmurHashV3" /* 1254 */;
 import size from "module_2" /* 2 */;
 

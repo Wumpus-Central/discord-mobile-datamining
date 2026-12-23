@@ -1,6 +1,6 @@
-// === Module 9939: QuestRewardAssignmentMethods ===
+// === Module 10053: QuestRewardAssignmentMethods ===
 
-// Module 9939 (QuestRewardAssignmentMethods)
+// Module 10053 (QuestRewardAssignmentMethods)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardAssignmentMethods.tsx");

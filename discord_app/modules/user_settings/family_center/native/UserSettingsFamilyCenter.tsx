@@ -1,23 +1,23 @@
-// === Module 17257: UserSettingsFamilyCenter ===
+// === Module 17372: UserSettingsFamilyCenter ===
 
-// Module 17257 (UserSettingsFamilyCenter)
+// Module 17372 (UserSettingsFamilyCenter)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef2870 from "module_2870" /* 2870 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5975 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
-import MetricEvents from "MetricEvents" /* 6068 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7041 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8419 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6071 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6159 */;
+import MetricEvents from "MetricEvents" /* 6164 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7137 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8517 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
-import UserStore from "UserStore" /* 1391 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function FamilyCenterLoading() {
@@ -27,7 +27,7 @@ function FamilyCenterLoading() {
 function FamilyCenterLoadError() {
   const tmp = closure_18();
   const intl = util.intl;
-  const stringResult = intl.string(_modDef2870.nGX8Co);
+  const stringResult = intl.string(_modDef2933.nGX8Co);
   require = stringResult;
   items = [stringResult];
   const effect = noop.useEffect(() => {
@@ -209,13 +209,13 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const AgeGateSource = fn(1096).AgeGateSource;
-const FamilyCenterConstants = fn(8417);
+const FamilyCenterConstants = fn(8515);
 ({ FamilyCenterPageLocationAnalyticsIds: closure_10, FamilyCenterSubPageAnalyticsIds: closure_11, FamilyCenterSubPages } = FamilyCenterConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [, ];
 ({ ACTIVITY: arr[0], REQUESTS: arr[1] } = FamilyCenterSubPages);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { display: "flex", flex: 1 }, segmentedControlContainer: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 }, loadingContainer: { minHeight: "100%" }, loadErrorContainer: null, loadErrorText: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.loadErrorContainer = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };

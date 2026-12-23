@@ -1,6 +1,6 @@
-// === Module 20502: NativeAppStartup ===
+// === Module 20621: NativeAppStartup ===
 
-// Module 20502 (NativeAppStartup)
+// Module 20621 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -8,16 +8,16 @@ import Storage4 from "Storage" /* 510 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5195 */;
-import timeRequireDefault from "timeRequire" /* 9854 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16484 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21339 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21340 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5292 */;
+import timeRequireDefault from "timeRequire" /* 9968 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16607 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21460 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21461 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 
 require = fn;
 function linkFromAppsFlyer(url) {
@@ -677,7 +677,7 @@ let closure_40 = async function _initializeApp() {
         (function initializeMobileLandscapeOrientation() {
           if (obj.isIOS()) {
             if (!tmpResult.isIpadOS()) {
-              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21346)).getIsMobileLandscapeEnabled;
+              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21467)).getIsMobileLandscapeEnabled;
               const _default = closure_1(paths[16])("ApexExperimentStore", () => closure_0(1249)).default;
               const result = tmp(paths[44]).setLandscapeEnabledGetter(() => closure_0("mobile_landscape_orientation"));
               _default.addChangeListener(tmp(paths[44]).synchronizeDefaultOrientation);
@@ -714,11 +714,11 @@ let closure_40 = async function _initializeApp() {
         promise = new Promise((arg0) => {
           closure_0 = arg0;
           closure_0(paths[49])(paths[58], paths.paths).then((result) => result.default.loadCacheAsync(closure_2_4(closure_2_0(paths[59]).computeInitialNavigationState(), 1)[0], async () => {
-            closure_0(16697).updateSaturation(closure_0(5300).default.saturation);
-            obj = closure_0(16697);
-            closure_0(20223).updateVisualRefresh(true);
-            const obj2 = closure_0(20223);
-            closure_0(20224).updateTheme(closure_0(1194).default.theme);
+            closure_0(16820).updateSaturation(closure_0(5397).default.saturation);
+            obj = closure_0(16820);
+            closure_0(20342).updateVisualRefresh(true);
+            const obj2 = closure_0(20342);
+            closure_0(20343).updateTheme(closure_0(1194).default.theme);
             closure_1_0();
           }));
         });
@@ -862,14 +862,14 @@ function initializeTokenStorage() {
   global();
   const obj5 = { storageHasToken: null != Storage3.get(closure_1_17), tokenManagerHasToken: null != TokenManagerAll.getToken() };
 }
-const module_20503 = fn(20503);
-const superagentPatch = fn(20505);
+const module_20622 = fn(20622);
+const superagentPatch = fn(20624);
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, NativeEventEmitter: metroImportDefault, Linking: closure_8, LogBox: closure_9, NativeModules: closure_10 } = get_ActivityIndicator);
-const logThirdPartyImportsDone = fn(20531);
-let closure_11 = fn(2199).subscribeToIntlLoadingSuccess;
-const AnalyticsTrackingStore = fn(6138);
-const ManagerRegistry = fn(20532);
+const logThirdPartyImportsDone = fn(20650);
+let closure_11 = fn(2200).subscribeToIntlLoadingSuccess;
+const AnalyticsTrackingStore = fn(6234);
+const ManagerRegistry = fn(20651);
 const Constants = fn(1071);
 ({ AppStates: closure_14, AnalyticEvents: closure_15, FIRST_RUN_DATE_KEY: closure_16, TOKEN_KEY: closure_17, STORAGE_SECURE_KEYS: closure_18, Platforms: closure_19 } = Constants);
 const loadImports = TTITrackerDefault.loadImports;
@@ -892,7 +892,7 @@ let closure_25 = new DeepLinkProcessorDefault(function handleLinkingEventURL(url
     const mapDeepLinkEventResult = DeepLinkEventMapping.mapDeepLinkEvent(url, closure_1, tmp8);
   });
 });
-const future = new fn(10051).Future();
+const future = new fn(10165).Future();
 let obj = { None: 0, [0]: "None", HeadlessRan: 1, [1]: "HeadlessRan", Full: 2, [2]: "Full" };
 const None = obj.None;
 let promise = new Promise((arg0) => {

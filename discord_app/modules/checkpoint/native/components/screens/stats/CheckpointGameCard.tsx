@@ -1,21 +1,21 @@
-// === Module 13268: CheckpointGameCard ===
+// === Module 13385: CheckpointGameCard ===
 
-// Module 13268 (CheckpointGameCard)
+// Module 13385 (CheckpointGameCard)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import CheckpointTextDefault from "CheckpointText" /* 13221 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import CheckpointTextDefault from "CheckpointText" /* 13338 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2148 */;
+import GameStore from "GameStore" /* 2149 */;
 
 require = fn;
 const View = fn(17).View;
-const CheckpointConstants = fn(6240);
+const CheckpointConstants = fn(6336);
 ({ CHECKPOINT_DARK_CYAN, CHECKPOINT_PRIMARY, CHECKPOINT_WHITE } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { cover: null, coverImage: { width: "100%", height: "100%", borderWidth: 1, borderColor: CHECKPOINT_PRIMARY }, unknownCover: { backgroundColor: nativeDefault.colors.BLACK, alignItems: "center", justifyContent: "center" }, description: null, centeredText: null, name: null, label: null };
 let obj3 = { aspectRatio: 0.75, boxShadow: null };
 let items = [{ offsetX: 4, offsetY: 4, blurRadius: 0, color: CHECKPOINT_DARK_CYAN }];
@@ -60,7 +60,7 @@ export function CheckpointGameCard(game) {
     const items2 = [, ];
     ({ coverImage: arr3[0], unknownCover: arr3[1] } = tmp);
     obj6.style = items2;
-    obj6.children = closure_5(id(8290).UnknownGameIcon, { size: "lg" });
+    obj6.children = closure_5(id(8388).UnknownGameIcon, { size: "lg" });
     tmp9 = closure_5(View, obj6);
   }
   const items3 = [tmp9, children];

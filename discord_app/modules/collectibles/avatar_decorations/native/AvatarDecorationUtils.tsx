@@ -1,10 +1,10 @@
-// === Module 8786: avatar_decorations/AvatarDecorationUtils ===
+// === Module 8890: avatar_decorations/AvatarDecorationUtils ===
 
-// Module 8786 (avatar_decorations/AvatarDecorationUtils)
+// Module 8890 (avatar_decorations/AvatarDecorationUtils)
 import native from "native" /* 1189 */;
-import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1419 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1420 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = AvatarDecorationConstants.DECORATION_TO_AVATAR_RATIO;
@@ -45,8 +45,19 @@ export function getDecorationCutoutForAvatarCutout(cutout, arg1) {
   }
   return tmp;
 }
-export function openAvatarDecorationActionSheet(arg0) {
-  ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
+export function openAvatarDecorationActionSheet(currentAvatarDecoration) {
+  ({ user, guildId, isTryItOut, analyticsLocations, isUserProfileEditingRefresh } = currentAvatarDecoration);
+  if (isUserProfileEditingRefresh === undefined) {
+    isUserProfileEditingRefresh = false;
+  }
   ActionSheetActionCreatorsDefault.hideActionSheet();
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(8787, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations });
+  if (isUserProfileEditingRefresh) {
+    if (!isTryItOut) {
+      const obj2 = { user, guildId, analyticsLocations };
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(8891, dependencyMap.paths), "Edit Avatar Decoration", obj2);
+      const tmpResult = ActionSheetActionCreatorsDefault;
+    }
+  }
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15285, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration: currentAvatarDecoration.currentAvatarDecoration, isTryItOut, analyticsLocations });
+  const tmpResult2 = ActionSheetActionCreatorsDefault;
 }

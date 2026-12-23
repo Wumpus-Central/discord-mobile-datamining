@@ -1,26 +1,26 @@
-// === Module 14277: BadgeDetailsSheet ===
+// === Module 14394: BadgeDetailsSheet ===
 
-// Module 14277 (BadgeDetailsSheet)
+// Module 14394 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
-import BadgeUtils from "BadgeUtils" /* 14273 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14274 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14276 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14292 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9098 */;
+import BadgeUtils from "BadgeUtils" /* 14390 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14391 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14393 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14409 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import UserStore from "UserStore" /* 1391 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14275 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import UserStore from "UserStore" /* 1392 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14392 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9093 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 function BadgeAccessoryLine(segments) {
@@ -66,14 +66,14 @@ function BadgeUnlockLabel(unlock) {
   BadgeDetailsSheetTsx1.__closure = items1;
   BadgeDetailsSheetTsx1.__workletHash = 3063648354188;
   BadgeDetailsSheetTsx1.__initData = tmp4;
-  const animatedStyle = _mod1661.useAnimatedStyle(BadgeDetailsSheetTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(BadgeDetailsSheetTsx1);
   const obj2 = { style: null, pointerEvents: "none", "aria-hidden": true, children: null };
   const items2 = [tmp.unlockLabel, animatedStyle];
   obj2.style = items2;
   const obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.centeredText, children: null };
   obj3.children = BadgeUtils.getBadgeUnlockLabel(unlock.badge, unlock.previousTierKey);
   obj2.children = state(Text_Text.Text, obj3);
-  return state(_modDef1661.View, obj2);
+  return state(_modDef1662.View, obj2);
 }
 function BadgeDetailsSheetContent(badge) {
   badge = badge.badge;
@@ -114,8 +114,8 @@ function BadgeDetailsSheetContent(badge) {
   BadgeDetailsSheetTsx2.__closure = items3;
   BadgeDetailsSheetTsx2.__workletHash = 4967119618479;
   BadgeDetailsSheetTsx2.__initData = tmp10;
-  const animatedStyle = require("module_1661").useAnimatedStyle(BadgeDetailsSheetTsx2);
-  let obj3 = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(BadgeDetailsSheetTsx2);
+  let obj3 = require("module_1662");
   const items4 = [closure_22, titleScale];
   _require = undefined;
   [tmp13, tmp14] = items4;
@@ -133,8 +133,8 @@ function BadgeDetailsSheetContent(badge) {
   BadgeDetailsSheetTsx3.__closure = items5;
   BadgeDetailsSheetTsx3.__workletHash = 10150135716089;
   BadgeDetailsSheetTsx3.__initData = tmp13;
-  const animatedStyle1 = require("module_1661").useAnimatedStyle(BadgeDetailsSheetTsx3);
-  const tmp2Result = require("module_1661");
+  const animatedStyle1 = require("module_1662").useAnimatedStyle(BadgeDetailsSheetTsx3);
+  const tmp2Result = require("module_1662");
   [tmp17, tmp18] = noop.useState(!startsHidden);
   const tmp16 = _slicedToArray(noop.useState(!startsHidden), 2);
   const items6 = [closure_23, contentOpacity];
@@ -149,7 +149,7 @@ function BadgeDetailsSheetContent(badge) {
   BadgeDetailsSheetTsx4.__closure = items7;
   BadgeDetailsSheetTsx4.__workletHash = 4791037630466;
   BadgeDetailsSheetTsx4.__initData = tmp19;
-  const items8 = [closure_24, require("module_1714").scheduleOnRN, tmp18];
+  const items8 = [closure_24, require("module_1715").scheduleOnRN, tmp18];
   _require = undefined;
   importDefault = undefined;
   [tmp21, tmp22, tmp23] = items8;
@@ -168,12 +168,12 @@ function BadgeDetailsSheetContent(badge) {
   BadgeDetailsSheetTsx5.__closure = items9;
   BadgeDetailsSheetTsx5.__workletHash = 2925858299866;
   BadgeDetailsSheetTsx5.__initData = tmp21;
-  const animatedReaction = require("module_1661").useAnimatedReaction(BadgeDetailsSheetTsx4, BadgeDetailsSheetTsx5);
+  const animatedReaction = require("module_1662").useAnimatedReaction(BadgeDetailsSheetTsx4, BadgeDetailsSheetTsx5);
   let obj4 = null;
   if (!tmp17) {
     obj4 = { pointerEvents: "none", "aria-hidden": true };
   }
-  const tmp2Result14 = require("module_1661");
+  const tmp2Result14 = require("module_1662");
   const displayTier = require("BadgeUtils").getDisplayTier(badge);
   const tmp2Result15 = require("BadgeUtils");
   const badgeArtUrls = require("BadgeDetailsUtils").getBadgeArtUrls(badge, displayTier, stateFromStores);
@@ -369,10 +369,10 @@ function BadgeDetailsSheetContent(badge) {
   obj24.style = items19;
   obj24.children = displayName;
   obj23.children = closure_13(require("Text/Text").Heading, obj24);
-  items17[1] = closure_13(require("module_1661").View, obj23);
+  items17[1] = closure_13(require("module_1662").View, obj23);
   items17[2] = closure_13(BadgeAccessoryLine, { segments: items10 });
   obj21.children = items17;
-  const items20 = [closure_14(require("module_1661").View, obj21), ];
+  const items20 = [closure_14(require("module_1662").View, obj21), ];
   let tmp36Result11 = null != unlock;
   if (tmp36Result11) {
     const obj25 = { unlock, opacity: unlockLabelOpacity };
@@ -500,7 +500,7 @@ function BadgeDetailsSheetContent(badge) {
   items24[3] = tmp52Result4;
   items24[4] = tmp36Result;
   obj33.children = items24;
-  obj32.children = closure_14(require("module_1661").View, obj33);
+  obj32.children = closure_14(require("module_1662").View, obj33);
   tmp36Result13 = closure_13(closure_6, obj32);
   const tmp2Result24 = require("badgeDetailsCtas");
 }
@@ -629,10 +629,10 @@ function BadgeDetailsPage(badgeId) {
 get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_6 } = get_ActivityIndicator);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-let closure_12 = fn(7721).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_12 = fn(7817).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { content: { flexGrow: 1 }, page: { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 }, header: null, newTag: null, graphic: null, graphicAnimated: null, identity: null, centeredText: null, eyebrow: null, title: null, identityArea: null, unlockLabel: null, uppercase: null, accessoryLine: null, accessoryDot: null, card: null, cardContent: null, descriptionGroup: null, divider: null, notice: null, noticeIcon: null, noticeText: null };
 let obj3 = { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };
 obj2.header = { alignItems: "center", paddingTop: nativeDefault.space.PX_8 };

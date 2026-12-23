@@ -1,9 +1,9 @@
-// === Module 16773: merged17 ===
+// === Module 16896: merged17 ===
 
-// Module 16773 (merged17)
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8473 */;
-import validateTransportType from "validateTransportType" /* 16775 */;
+// Module 16896 (merged17)
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8571 */;
+import validateTransportType from "validateTransportType" /* 16898 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -265,7 +265,7 @@ function getEntitlementsHandler(socket) {
     return EntitlementActionCreatorsAll.fetchUserEntitlementsForApplication(id);
   }
 }
-let Constants = fn(5985);
+let Constants = fn(6081);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ CurrencyCodes: hasOwnProperty, RPCCommands, RPCErrors: closure_6, SKUTypes: metroImportDefault } = Constants);
@@ -276,7 +276,7 @@ obj2.scope = { [RPC_SCOPE_CONFIG.ANY]: items };
 obj3 = { scope: null, handler: getEntitlementsHandler };
 let items1 = [RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
 obj3.scope = { [RPC_SCOPE_CONFIG.ANY]: items1 };
-let CONTEXT_MENU_ICON_NAMES = fn(16730);
+let CONTEXT_MENU_ICON_NAMES = fn(16853);
 let obj5 = {
   scope: null,
   handler(arg0) {
@@ -292,7 +292,7 @@ let obj5 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
 obj5.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.GET_SKUS_EMBEDDED] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_SKUS_EMBEDDED, obj5);
-CONTEXT_MENU_ICON_NAMES = fn(16730);
+CONTEXT_MENU_ICON_NAMES = fn(16853);
 let obj7 = {
   scope: null,
   handler(arg0) {

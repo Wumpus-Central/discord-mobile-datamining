@@ -1,11 +1,11 @@
-// === Module 18004: EmailCategoryNotificationSettings ===
+// === Module 18119: EmailCategoryNotificationSettings ===
 
-// Module 18004 (EmailCategoryNotificationSettings)
+// Module 18119 (EmailCategoryNotificationSettings)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import _modDef3330 from "module_3330" /* 3330 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18001 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 16047 */;
+import _modDef3393 from "module_3393" /* 3393 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18116 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 16165 */;
 
 require = fn;
 function useMarketingEmailsDisabled() {
@@ -44,7 +44,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
     obj4.onValueChange = function onValueChange(arg0) {
       return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
     };
-    obj.communication = COMMUNICATION(12191).createToggle(obj4);
+    obj.communication = COMMUNICATION(12305).createToggle(obj4);
     const SOCIAL = EmailCategories.SOCIAL;
     closure_129_0 = SOCIAL;
     const found1 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -73,7 +73,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
       obj6.onValueChange = function onValueChange(arg0) {
         return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
       };
-      obj.social = tmp6(12191).createToggle(obj6);
+      obj.social = tmp6(12305).createToggle(obj6);
       const UPDATES_AND_ANNOUNCEMENTS = EmailCategories.UPDATES_AND_ANNOUNCEMENTS;
       closure_130_0 = UPDATES_AND_ANNOUNCEMENTS;
       const found2 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -102,7 +102,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
         obj8.onValueChange = function onValueChange(arg0) {
           return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
         };
-        obj.updatesAndAnnouncements = tmp6(12191).createToggle(obj8);
+        obj.updatesAndAnnouncements = tmp6(12305).createToggle(obj8);
         const TIPS = EmailCategories.TIPS;
         closure_131_0 = TIPS;
         const found3 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -131,7 +131,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
           obj10.onValueChange = function onValueChange(arg0) {
             return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
           };
-          obj.tips = tmp6(12191).createToggle(obj10);
+          obj.tips = tmp6(12305).createToggle(obj10);
           const RECOMMENDATIONS_AND_EVENTS = EmailCategories.RECOMMENDATIONS_AND_EVENTS;
           closure_132_0 = RECOMMENDATIONS_AND_EVENTS;
           const found4 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -160,14 +160,14 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
             obj12.onValueChange = function onValueChange(arg0) {
               return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
             };
-            obj.recommendationsAndEvents = tmp6(12191).createToggle(obj12);
+            obj.recommendationsAndEvents = tmp6(12305).createToggle(obj12);
             closure_133_0 = EMAIL_NOTIFICATIONS;
-            const tmp6Result7 = tmp6(12191);
+            const tmp6Result7 = tmp6(12305);
             const obj13 = {
               useTitle() {
                           const intl = util.intl;
                           if (COMMUNICATION === MobileUserSettings.REDESIGN_EMAIL_NOTIFICATIONS) {
-                            let Ra9Pwk = _modDef3330.tNdxQ1;
+                            let Ra9Pwk = _modDef3393.tNdxQ1;
                           } else {
                             Ra9Pwk = util.t.Ra9Pwk;
                           }
@@ -176,73 +176,73 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
               parent: EMAIL_NOTIFICATIONS,
               variant: "danger",
               useIsDisabled: useMarketingEmailsDisabled,
-              onPress: tmp6(18001).updateMarketingEmailSettings
+              onPress: tmp6(18116).updateMarketingEmailSettings
             };
-            obj.unsubscribeFromAllMarketing = tmp6(12191).createPressable(obj13);
+            obj.unsubscribeFromAllMarketing = tmp6(12305).createPressable(obj13);
             return obj;
           }
-          const tmp6Result6 = tmp6(12191);
+          const tmp6Result6 = tmp6(12305);
         }
-        const tmp6Result5 = tmp6(12191);
+        const tmp6Result5 = tmp6(12305);
       }
-      const tmp6Result = tmp6(12191);
+      const tmp6Result = tmp6(12305);
     }
-    const obj2 = COMMUNICATION(12191);
+    const obj2 = COMMUNICATION(12305);
   }
 }
-const MobileUserSettings = fn(8558).MobileUserSettings;
-const EmailSettingsConstants = fn(18002);
+const MobileUserSettings = fn(8656).MobileUserSettings;
+const EmailSettingsConstants = fn(18117);
 const EmailCategories = EmailSettingsConstants.EmailCategories;
 ({ EmailCategoriesList: closure_6, MarketingEmailCategories: metroImportDefault } = EmailSettingsConstants);
 const dependencyMap = {
   [EmailCategories.COMMUNICATION]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3330.KcqVQg);
+      return intl.string(_modDef3393.KcqVQg);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3330.rjpJyr);
+      return intl.string(_modDef3393.rjpJyr);
     }
   },
   [EmailCategories.SOCIAL]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3330.ZtaadX);
+      return intl.string(_modDef3393.ZtaadX);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3330.oBkSU3);
+      return intl.string(_modDef3393.oBkSU3);
     }
   },
   [EmailCategories.UPDATES_AND_ANNOUNCEMENTS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3330.gsNOLn);
+      return intl.string(_modDef3393.gsNOLn);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3330.VKva4A);
+      return intl.string(_modDef3393.VKva4A);
     }
   },
   [EmailCategories.TIPS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3330.KniwB2);
+      return intl.string(_modDef3393.KniwB2);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3330.KpbEAR);
+      return intl.string(_modDef3393.KpbEAR);
     }
   },
   [EmailCategories.RECOMMENDATIONS_AND_EVENTS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3330.WEPL42);
+      return intl.string(_modDef3393.WEPL42);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3330.AmcFNU);
+      return intl.string(_modDef3393.AmcFNU);
     }
   }
 };

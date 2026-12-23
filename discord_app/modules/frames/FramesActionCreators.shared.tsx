@@ -1,14 +1,14 @@
-// === Module 9992: _launchFrame ===
+// === Module 10106: _launchFrame ===
 
-// Module 9992 (_launchFrame)
+// Module 10106 (_launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5488 */;
-import createProxyTicket from "createProxyTicket" /* 7916 */;
-import leaveFrame from "leaveFrame" /* 7923 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9993 */;
+import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5585 */;
+import createProxyTicket from "createProxyTicket" /* 8014 */;
+import leaveFrame from "leaveFrame" /* 8021 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10107 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FramesStore from "FramesStore" /* 5480 */;
+import FramesStore from "FramesStore" /* 5577 */;
 
 require = fn;
 let closure_15 = async function _launchFrame(arg0) {
@@ -141,21 +141,21 @@ let closure_15 = async function _launchFrame(arg0) {
                           closure_2 = tmp5;
                           closure_129_0 = closure_0;
                           closure_129_1 = undefined;
-                          const proxyTicketChannelId = closure_0(5488).getProxyTicketChannelId(tmp2);
-                          if (tmp2.type === closure_0(5482).EmbeddedSurfaceType.DEMO) {
-                            const obj6 = closure_0(7916);
+                          const proxyTicketChannelId = closure_0(5585).getProxyTicketChannelId(tmp2);
+                          if (tmp2.type === closure_0(5579).EmbeddedSurfaceType.DEMO) {
+                            const obj6 = closure_0(8014);
                             c3 = 2;
                             c4 = 1;
                             const obj5 = { value: obj6.takeProxyTicket(closure_0, undefined, tmp2.type, undefined, closure_1_5), done: false };
                             return obj5;
                           } else {
-                            const obj4 = closure_0(7916);
+                            const obj4 = closure_0(8014);
                             c3 = 1;
                             c4 = 1;
                             const obj7 = { value: obj4.takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_7), done: false };
                             return obj7;
                           }
-                          const obj10 = closure_0(5488);
+                          const obj10 = closure_0(5585);
                         }
                       } else {
                         if (1 === tmp5) {
@@ -177,7 +177,7 @@ let closure_15 = async function _launchFrame(arg0) {
                         }
                         closure_129_1 = value;
                         if (closure_129_1.prefetched) {
-                          closure_129_0.setStatus(closure_0(7915).StepStatus.PREFETCHED);
+                          closure_129_0.setStatus(closure_0(8013).StepStatus.PREFETCHED);
                         }
                         c4 = 3;
                         const obj9 = { value: closure_129_1.ticket, done: true };
@@ -324,7 +324,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7923);
+    obj2 = obj2(8021);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -608,9 +608,9 @@ function isLatestProxyTicketRequest(arg0, arg1) {
   }
   return tmp2;
 }
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ FrameIntent: closure_6, FrameLayoutModes: metroImportDefault, getFrameIntentForSurface: closure_8, isLaunched: closure_9, makeFrameId: closure_10 } = FramesConstants);
-const ActivityPanelModes = fn(5483).ActivityPanelModes;
+const ActivityPanelModes = fn(5580).ActivityPanelModes;
 let c12 = 0;
 let c13 = 0;
 const map = new Map();
@@ -634,8 +634,8 @@ export { updateFrameLayoutMode };
 export function setFrameRunsInBackground(id, enabled) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_RUNS_IN_BACKGROUND", frameId: id, enabled });
 }
-export function setFramePictureInPictureInteractive(id, enabled) {
-  DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId: id, enabled });
+export function setFramePictureInPictureInteractive(frameId, enabled) {
+  DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled });
 }
 export function resetFrameGuestClaims(frameId) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled: false });

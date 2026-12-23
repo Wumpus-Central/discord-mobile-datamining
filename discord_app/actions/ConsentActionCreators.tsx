@@ -1,10 +1,10 @@
-// === Module 17243: ConsentActionCreators ===
+// === Module 17358: ConsentActionCreators ===
 
-// Module 17243 (ConsentActionCreators)
+// Module 17358 (ConsentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import ConsentStore from "ConsentStore" /* 5978 */;
-import UserStore from "UserStore" /* 1391 */;
+import ConsentStore from "ConsentStore" /* 6074 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function handleRequestFailure(status) {
@@ -38,8 +38,8 @@ export function fetchConsents() {
     id = currentUser.id;
   }
   const sessionVersion = ConsentStore.sessionVersion;
-  const HTTP = id(1288).HTTP;
-  const obj = { url: Endpoints.SETTINGS_CONSENT, oldFormErrors: true, rejectWithError: id(1288).rejectWithMigratedError() };
+  const HTTP = id(1289).HTTP;
+  const obj = { url: Endpoints.SETTINGS_CONSENT, oldFormErrors: true, rejectWithError: id(1289).rejectWithMigratedError() };
   value = HTTP.get(obj);
   return value.then((body) => {
     let tmp = null != body && null != body.body;
@@ -77,9 +77,9 @@ export function setConsents(items, items2) {
     id = currentUser.id;
   }
   const sessionVersion = ConsentStore.sessionVersion;
-  const HTTP = id(1288).HTTP;
-  const request = { url: Endpoints.SETTINGS_CONSENT, body: { grant: items, revoke: items2 }, oldFormErrors: true, rejectWithError: id(1288).rejectWithMigratedError() };
-  let obj2 = id(1288);
+  const HTTP = id(1289).HTTP;
+  const request = { url: Endpoints.SETTINGS_CONSENT, body: { grant: items, revoke: items2 }, oldFormErrors: true, rejectWithError: id(1289).rejectWithMigratedError() };
+  let obj2 = id(1289);
   return HTTP.post(request).then((body) => {
     let tmp = null != body && null != body.body;
     if (tmp) {

@@ -1,13 +1,13 @@
-// === Module 19974: SpamRequestsScreen ===
+// === Module 20096: SpamRequestsScreen ===
 
-// Module 19974 (SpamRequestsScreen)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+// Module 20096 (SpamRequestsScreen)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
-const UserRowModes = fn(9104).UserRowModes;
+const UserRowModes = fn(9218).UserRowModes;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);

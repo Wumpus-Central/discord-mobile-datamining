@@ -1,12 +1,12 @@
-// === Module 16927: UserProfileEditableTileNameplateButton ===
+// === Module 17042: UserProfileEditableTileNameplateButton ===
 
-// Module 16927 (UserProfileEditableTileNameplateButton)
-import utils from "utils" /* 2117 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+// Module 17042 (UserProfileEditableTileNameplateButton)
+import utils from "utils" /* 2118 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -64,7 +64,7 @@ export default function UserProfileEditableTileNameplateButton(disabled) {
   }
   const items3 = [user, tmp5, guildId];
   const callback = obj3.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16928, dependencyMap.paths), "Edit Nameplate", { user, currentNameplate: guildNameplate, guildId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17043, dependencyMap.paths), "Edit Nameplate", { user, currentNameplate: guildNameplate, guildId });
   }, items3);
   const obj2 = { variant: "bar", onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
   const tmpResult4 = user(guildNameplate[7]);

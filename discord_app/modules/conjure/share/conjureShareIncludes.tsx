@@ -1,10 +1,10 @@
-// === Module 12730: conjureShareIncludes ===
+// === Module 12845: conjureShareIncludes ===
 
-// Module 12730 (conjureShareIncludes)
+// Module 12845 (conjureShareIncludes)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
-import conjurePublishReview from "conjurePublishReview" /* 12731 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import conjurePublishReview from "conjurePublishReview" /* 12846 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/share/conjureShareIncludes.tsx");
@@ -18,7 +18,7 @@ export default function conjureShareIncludes(supported_surfaces, label) {
   if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL)) {
     const obj = { icon: "app_channel", label, hint: null };
     const intl = util.intl;
-    obj.hint = intl.string(_modDef4434.xI4N6Q);
+    obj.hint = intl.string(_modDef4497.xI4N6Q);
     items.push(obj);
   }
   const result = conjurePublishReview.conjureReviewComponents(supported_surfaces);

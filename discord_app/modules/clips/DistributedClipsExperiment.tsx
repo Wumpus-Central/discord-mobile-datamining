@@ -1,7 +1,7 @@
-// === Module 16346: DistributedClipsExperiment ===
+// === Module 16469: DistributedClipsExperiment ===
 
-// Module 16346 (DistributedClipsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16469 (DistributedClipsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-05-distributed-clips", defaultConfig: { enableDistributedClips: false }, variations: null };

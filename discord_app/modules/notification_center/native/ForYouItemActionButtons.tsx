@@ -1,26 +1,26 @@
-// === Module 19193: ForYouItemActionButtons ===
+// === Module 19311: ForYouItemActionButtons ===
 
-// Module 19193 (ForYouItemActionButtons)
+// Module 19311 (ForYouItemActionButtons)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import parseURLDefault from "parseURL" /* 6051 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 6087 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9173 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10706 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18660 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import parseURLDefault from "parseURL" /* 6147 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 6183 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8192 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9287 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10819 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18775 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
@@ -375,7 +375,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, ComponentActions: closure_10, EMPTY_STRING_SNOWFLAKE_ID: closure_11, MessageTypes: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const colors = createStyles.createStyles({ buttonsContainer: { flexDirection: "row", marginTop: 8 }, actionButtonsContainer: { flexDirection: "row", position: "absolute", left: 0 } });
 const constants3 = { ACTION: "action" };
 let closure_18 = { code: "(function ForYouItemActionButtonsTsx1(){let[pressed]=this.__closure;return pressed.get();})" };
@@ -439,7 +439,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
     onSoftAckItem(closure_0);
   }, items1);
   let obj2 = require("canReplyToMessage");
-  sharedValue = tmp2(1661).useSharedValue(false);
+  sharedValue = tmp2(1662).useSharedValue(false);
   const items2 = [forceHoistItem, sharedValue, other_user, id, arg6];
   const items3 = [, , ];
   ({ applicationId: arr4[0], type: arr4[1] } = other_user);
@@ -489,7 +489,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
   const callback4 = noop.useCallback(() => {
     const dMChannel = ChannelActionCreatorsDefault.getDMChannel(id);
     dMChannel.then((channelId) => {
-      closure_1(6087)({ payload: closure_1(6051)("https://discord.com/channels/@me/" + channelId).payload, safe: true, navigationReplace: false });
+      closure_1(6183)({ payload: closure_1(6147)("https://discord.com/channels/@me/" + channelId).payload, safe: true, navigationReplace: false });
       let obj;
       let tmp3;
       if (null != channelId) {
@@ -590,10 +590,10 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
     let obj3 = { actionButtons: [] };
     return obj3;
   } else {
-    if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
-      if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-        if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
-          if (other_user.type === tmp2(9173).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
+    if (other_user.type !== tmp2(9287).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
+      if (other_user.type !== tmp2(9287).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+        if (other_user.type !== tmp2(9287).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
+          if (other_user.type === tmp2(9287).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
             let obj4 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
             let obj5 = { id: "view_friend_requests", text: null, variant: "secondary", size: "md", onPress: null };
             const intl15 = tmp2(1114).intl;
@@ -608,7 +608,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
             obj4.accessibilityActions = items10;
             obj4.onAccessibilityAction = callback3;
             return obj4;
-          } else if (other_user.type === tmp2(9173).NotificationCenterItems.GO_LIVE_PUSH) {
+          } else if (other_user.type === tmp2(9287).NotificationCenterItems.GO_LIVE_PUSH) {
             const obj7 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
             const obj8 = { id: "join_stream", text: null, variant: "secondary", size: "md", onPress: null };
             const intl13 = tmp2(1114).intl;
@@ -624,11 +624,11 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
             obj7.onAccessibilityAction = callback;
             return obj7;
           } else {
-            if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-              if (other_user.type !== tmp2(9173).NotificationCenterItems.DM_FRIEND_NUDGE) {
-                if (other_user.type !== tmp2(9173).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
-                  if (other_user.type !== tmp2(9173).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
-                    if (other_user.type === tmp2(9173).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
+            if (other_user.type !== tmp2(9287).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+              if (other_user.type !== tmp2(9287).NotificationCenterItems.DM_FRIEND_NUDGE) {
+                if (other_user.type !== tmp2(9287).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
+                  if (other_user.type !== tmp2(9287).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
+                    if (other_user.type === tmp2(9287).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
                       const obj10 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
                       const obj11 = { id: "add_friend", text: null, variant: "secondary", size: "md", onPress: null };
                       const intl9 = tmp2(1114).intl;
@@ -643,7 +643,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                       obj10.accessibilityActions = items14;
                       obj10.onAccessibilityAction = callback5;
                       return obj10;
-                    } else if (other_user.type === tmp2(9173).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
+                    } else if (other_user.type === tmp2(9287).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
                       const obj13 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
                       const obj14 = { id: "join_event", text: null, variant: "secondary", size: "md", onPress: null };
                       const intl7 = tmp2(1114).intl;
@@ -658,24 +658,24 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                       obj13.accessibilityActions = items16;
                       obj13.onAccessibilityAction = callback;
                       return obj13;
-                    } else if (other_user.type === tmp2(9173).NotificationCenterItems.LIFECYCLE_ITEM) {
+                    } else if (other_user.type === tmp2(9287).NotificationCenterItems.LIFECYCLE_ITEM) {
                       const item_enum = other_user.item_enum;
-                      if (tmp2(9173).ItemEnum.UPDATE_PROFILE === item_enum) {
+                      if (tmp2(9287).ItemEnum.UPDATE_PROFILE === item_enum) {
                         const intl6 = tmp2(1114).intl;
                         let stringResult = intl6.string(tmp2(1114).t.zMRcWL);
                         let str2 = "update_profile";
-                      } else if (tmp2(9173).ItemEnum.FIND_FRIENDS === item_enum) {
+                      } else if (tmp2(9287).ItemEnum.FIND_FRIENDS === item_enum) {
                         const intl5 = tmp2(1114).intl;
                         stringResult = intl5.string(tmp2(1114).t["vwL/4s"]);
                         str2 = "find_friends";
-                      } else if (tmp2(9173).ItemEnum.ADD_FRIEND === item_enum) {
+                      } else if (tmp2(9287).ItemEnum.ADD_FRIEND === item_enum) {
                         const intl4 = tmp2(1114).intl;
                         stringResult = intl4.string(tmp2(1114).t["boL/YX"]);
                         str2 = "add_friend";
                       } else {
                         str2 = null;
                         stringResult = null;
-                        if (tmp2(9173).ItemEnum.FIRST_MESSAGE === item_enum) {
+                        if (tmp2(9287).ItemEnum.FIRST_MESSAGE === item_enum) {
                           const intl19 = tmp2(1114).intl;
                           stringResult = intl19.string(tmp2(1114).t["GuUH7/"]);
                           str2 = "send_message";
@@ -697,9 +697,9 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                       const obj19 = { actionButtons: [] };
                       obj16 = obj19;
                     } else {
-                      if (other_user.type !== tmp2(9173).NotificationCenterItems.RECENT_MENTION) {
-                        if (other_user.type !== tmp2(9173).NotificationCenterItems.REPLY_MENTION) {
-                          if (other_user.type === tmp2(9173).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER) {
+                      if (other_user.type !== tmp2(9287).NotificationCenterItems.RECENT_MENTION) {
+                        if (other_user.type !== tmp2(9287).NotificationCenterItems.REPLY_MENTION) {
+                          if (other_user.type === tmp2(9287).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER) {
                             const intl3 = tmp2(1114).intl;
                             const stringResult1 = intl3.string(tmp2(1114).t.TI8qgg);
                             const obj20 = { id: "share_trials", text: stringResult1, variant: null, size: "md", onPress: null };
@@ -718,7 +718,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                             obj21.onAccessibilityAction = callback;
                             return obj21;
                           } else {
-                            if (other_user.type === tmp2(9173).NotificationCenterItems.TRENDING_CONTENT) {
+                            if (other_user.type === tmp2(9287).NotificationCenterItems.TRENDING_CONTENT) {
                               const obj23 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
                               const obj24 = { id: "read_summary", text: null, variant: "secondary", size: "md", onPress: null };
                               let intl = tmp2(1114).intl;
@@ -788,7 +788,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
     obj34.actionsNode = closure_13(IncomingFriendRequestActions, obj35);
     return obj34;
   }
-  const tmp2Result = tmp2(1661);
+  const tmp2Result = tmp2(1662);
 }
 export function ForYouItemActionButtons(arg0) {
   ({ item: require, rowIndex: importDefault, onSoftAckItem: dependencyMap, actionButtons, actionsNode, compactMode } = arg0);

@@ -1,20 +1,20 @@
-// === Module 16441: Collapsible ===
+// === Module 16564: Collapsible ===
 
-// Module 16441 (Collapsible)
+// Module 16564 (Collapsible)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5838 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = { stiffness: 150, overshootClamping: true };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const obj2 = { collapsible: { position: "relative", overflow: "hidden" }, collapsibleContent: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = { code: "(function CollapsibleTsx1(){let[withSpring,totalHeight,EXPAND_SPRING]=this.__closure;return{height:withSpring(totalHeight,EXPAND_SPRING)};})" };
@@ -60,7 +60,7 @@ export default function Collapsible(isExpanded) {
     CollapsibleTsx1.__workletHash = 912890471066;
     CollapsibleTsx1.__initData = tmp17;
     const items3 = [first, tmp4];
-    const animatedStyle = _mod1661.useAnimatedStyle(CollapsibleTsx1);
+    const animatedStyle = _mod1662.useAnimatedStyle(CollapsibleTsx1);
     const obj3 = { style, children: null };
     const callback1 = noop.useCallback(() => {
       _undefined2(!c0);
@@ -80,7 +80,7 @@ export default function Collapsible(isExpanded) {
     const obj7 = { style: tmp.collapsibleContent, onLayout: tmp10, children: collapsibleContent };
     items5[1] = timestampProducer(View, obj7);
     obj4.children = items5;
-    obj3.children = metroImportDefault(_modDef1661.View, obj4);
+    obj3.children = metroImportDefault(_modDef1662.View, obj4);
     return timestampProducer(View, obj3);
   } else {
     num = 0;

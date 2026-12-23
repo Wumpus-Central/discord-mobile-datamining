@@ -1,8 +1,8 @@
-// === Module 15745: GuildBadgeTrophy ===
+// === Module 15862: GuildBadgeTrophy ===
 
-// Module 15745 (GuildBadgeTrophy)
-import inlineStyles from "inlineStyles" /* 8176 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15716 */;
+// Module 15862 (GuildBadgeTrophy)
+import inlineStyles from "inlineStyles" /* 8274 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

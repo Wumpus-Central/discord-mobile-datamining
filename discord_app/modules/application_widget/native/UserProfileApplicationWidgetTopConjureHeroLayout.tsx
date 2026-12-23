@@ -1,9 +1,9 @@
-// === Module 15333: UserProfileApplicationWidgetTopConjureHeroLayout ===
+// === Module 15449: UserProfileApplicationWidgetTopConjureHeroLayout ===
 
-// Module 15333 (UserProfileApplicationWidgetTopConjureHeroLayout)
+// Module 15449 (UserProfileApplicationWidgetTopConjureHeroLayout)
 import nativeDefault from "native" /* 575 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 10970 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15329 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11084 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15445 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ function getPlainText(surrogate) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { root: { gap: nativeDefault.space.PX_12 }, heroRow: null, heroRowReverse: null, heroBanner: null, heroText: null, thumbnailSm: null, thumbnailLg: null, thumbnailBanner: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.heroRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_16 };

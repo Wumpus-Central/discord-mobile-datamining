@@ -1,8 +1,8 @@
-// === Module 18584: components/MFA ===
+// === Module 18699: components/MFA ===
 
-// Module 18584 (components/MFA)
+// Module 18699 (components/MFA)
 import applyDefault from "apply" /* 12 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6072 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -21,11 +21,11 @@ export default function ConnectedMFA() {
     obj = {};
   }
   ({ inContainer, isMultiAccount } = obj);
-  const navigation = isMultiAccount(1508).useNavigation();
+  const navigation = isMultiAccount(1509).useNavigation();
   if (inContainer) {
-    inContainer = navigation(7392)();
+    inContainer = navigation(7488)();
   }
-  const obj2 = isMultiAccount(1508);
+  const obj2 = isMultiAccount(1509);
   items = [AuthenticationStore];
   const items1 = [isMultiAccount];
   const stateFromStores = isMultiAccount(504).useStateFromStores(items, () => ({ ticket: AuthenticationStore.getMFATicket(), methods: AuthenticationStore.getMFAMethods() }), [], statesAreEqual);
@@ -56,15 +56,15 @@ export default function ConnectedMFA() {
       tmp13 = obj4;
     }
     obj3.headerRightContainerStyle = tmp13;
-    return jsx(isMultiAccount(18185).MFAModal, obj3);
+    return jsx(isMultiAccount(18300).MFAModal, obj3);
   } else {
-    const tmpResult2 = isMultiAccount(1362);
+    const tmpResult2 = isMultiAccount(1363);
     tmp4(575).space;
-    const isAndroidResult = isMultiAccount(1362).isAndroid();
+    const isAndroidResult = isMultiAccount(1363).isAndroid();
     const space = { paddingLeft: null, paddingTop: null };
-    space.paddingLeft = isMultiAccount(1362).isAndroid() ? space.PX_8 : space.PX_16;
+    space.paddingLeft = isMultiAccount(1363).isAndroid() ? space.PX_8 : space.PX_16;
     space.paddingTop = tmp4(575).space.PX_12;
-    const tmp11 = isMultiAccount(1362).isAndroid() ? space.PX_8 : space.PX_16;
+    const tmp11 = isMultiAccount(1363).isAndroid() ? space.PX_8 : space.PX_16;
   }
   const tmpResult = isMultiAccount(504);
 };

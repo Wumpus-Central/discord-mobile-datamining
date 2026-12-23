@@ -1,9 +1,9 @@
-// === Module 12254: ChatManager ===
+// === Module 12368: ChatManager ===
 
-// Module 12254 (ChatManager)
-import _modDef1347 from "module_1347" /* 1347 */;
-import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 12255 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8489 */;
+// Module 12368 (ChatManager)
+import _modDef1348 from "module_1348" /* 1348 */;
+import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 12369 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8587 */;
 import size from "module_2" /* 2 */;
 
 ({ Changeset: c2, RowType: c3 } = RowGeneratorConstants);
@@ -160,7 +160,7 @@ prototype["determineChangeType"] = function determineChangeType(forceRender) {
             hasItem = updateMessageIds.has(message.id);
           }
           if (!hasItem) {
-            INSERT = _modDef1347(tmp, message) ? constants.NOOP : constants.UPDATE;
+            INSERT = _modDef1348(tmp, message) ? constants.NOOP : constants.UPDATE;
           }
         }
         INSERT = constants.UPDATE;

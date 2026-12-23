@@ -1,8 +1,8 @@
-// === Module 15517: SkippedClientHeartbeatUtil ===
+// === Module 15633: SkippedClientHeartbeatUtil ===
 
-// Module 15517 (SkippedClientHeartbeatUtil)
-import sampleWithUserId from "sampleWithUserId" /* 15518 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 15633 (SkippedClientHeartbeatUtil)
+import sampleWithUserId from "sampleWithUserId" /* 15634 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const size = fn(2);

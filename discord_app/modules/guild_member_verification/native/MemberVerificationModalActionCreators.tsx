@@ -1,12 +1,12 @@
-// === Module 6753: guild_member_verification/MemberVerificationModalActionCreators ===
+// === Module 6849: guild_member_verification/MemberVerificationModalActionCreators ===
 
-// Module 6753 (guild_member_verification/MemberVerificationModalActionCreators)
+// Module 6849 (guild_member_verification/MemberVerificationModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6727 */;
-import MemberVerificationConstants from "MemberVerificationConstants" /* 6754 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6823 */;
+import MemberVerificationConstants from "MemberVerificationConstants" /* 6850 */;
 import size from "module_2" /* 2 */;
 
 ({ MEMBER_VERIFICATION_TYPE: c3, IN_APP_MEMBER_VERIFICATION_MODAL_KEY: closure_4 } = MemberVerificationConstants);
@@ -18,7 +18,7 @@ export default {
     const verificationForm = MemberVerificationActionCreatorsDefault.fetchVerificationForm(guildId);
     AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_MODAL, { type, guild_id: guildId });
     const obj3 = { type, guild_id: guildId };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(6755, dependencyMap.paths), { guildId, onClose: connect }, React4);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(6851, dependencyMap.paths), { guildId, onClose: connect }, React4);
   },
   closeMemberVerificationModal() {
     let flag = arg0;

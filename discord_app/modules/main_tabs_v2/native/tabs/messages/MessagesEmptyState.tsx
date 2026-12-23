@@ -1,15 +1,15 @@
-// === Module 18669: MessagesEmptyState ===
+// === Module 18784: MessagesEmptyState ===
 
-// Module 18669 (MessagesEmptyState)
+// Module 18784 (MessagesEmptyState)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import useNavigation from "useNavigation" /* 1508 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10043 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17556 */;
-import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18670 */;
+import useNavigation from "useNavigation" /* 1509 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10157 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17671 */;
+import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18785 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_8 = createStyles.createStyles({ container: { flex: 1, justifyContent: "center" }, scrollViewContentContainer: { flexGrow: 2 }, innerContainer: { alignItems: "center", justifyContent: "center" }, imageContainer: { alignItems: "center", marginBottom: 24 }, textWrapper: { paddingHorizontal: 48 }, body: { marginBottom: 24, textAlign: "center" }, title: { textAlign: "center", fontSize: 18, marginBottom: 8 }, buttonWrapper: { paddingHorizontal: 16, paddingBottom: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/MessagesEmptyState.tsx");

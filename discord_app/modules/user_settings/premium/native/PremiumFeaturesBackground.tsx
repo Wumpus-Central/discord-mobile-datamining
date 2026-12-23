@@ -1,16 +1,16 @@
-// === Module 10231: PremiumFeaturesBackground ===
+// === Module 10345: PremiumFeaturesBackground ===
 
-// Module 10231 (PremiumFeaturesBackground)
+// Module 10345 (PremiumFeaturesBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const Gradients = fn(6109).Gradients;
-const PremiumTypes = fn(1393).PremiumTypes;
+const Gradients = fn(6205).Gradients;
+const PremiumTypes = fn(1394).PremiumTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const obj2 = { cardContainer: { display: "flex", borderRadius: nativeDefault.radii.lg, flexDirection: "column", justifyContent: "space-between", overflow: "hidden" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

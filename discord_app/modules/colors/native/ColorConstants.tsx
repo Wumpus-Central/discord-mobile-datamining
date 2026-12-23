@@ -1,8 +1,8 @@
-// === Module 6109: ColorConstants ===
+// === Module 6205: ColorConstants ===
 
-// Module 6109 (ColorConstants)
+// Module 6205 (ColorConstants)
 import nativeDefault from "native" /* 575 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

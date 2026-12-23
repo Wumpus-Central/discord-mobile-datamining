@@ -1,9 +1,9 @@
-// === Module 8916: CutoutBackgroundContext ===
+// === Module 9030: CutoutBackgroundContext ===
 
-// Module 8916 (CutoutBackgroundContext)
+// Module 9030 (CutoutBackgroundContext)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import shared_colors from "shared/colors" /* 8917 */;
+import shared_colors from "shared/colors" /* 9031 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

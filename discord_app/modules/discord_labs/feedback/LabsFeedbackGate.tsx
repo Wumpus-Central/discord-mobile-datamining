@@ -1,12 +1,13 @@
-// === Module 15980: LabsFeedbackGate ===
+// === Module 16098: LabsFeedbackGate ===
 
-// Module 15980 (LabsFeedbackGate)
+// Module 16098 (LabsFeedbackGate)
 import DurationsDefault from "Durations" /* 1088 */;
-import LabsFeedbackTypes from "LabsFeedbackTypes" /* 15981 */;
+import isLabsFeedbackBypassEnabledDefault from "isLabsFeedbackBypassEnabled" /* 16097 */;
+import LabsFeedbackTypes from "LabsFeedbackTypes" /* 16099 */;
 
 require = fn;
 const result = 7 * DurationsDefault.Millis.DAY;
-let c2 = result;
+let c3 = result;
 const result1 = 7 * DurationsDefault.Millis.DAY;
 const size = fn(2);
 const result2 = size.fileFinishedImporting("modules/discord_labs/feedback/LabsFeedbackGate.tsx");
@@ -18,62 +19,74 @@ export function getPromptKey(labId, promptVersion, surface) {
   return "" + labId + ":" + promptVersion + ":" + surface;
 }
 export function hasBeenOnFor(arg0, arg1, arg2) {
-  let tmp = null != arg0;
-  if (tmp) {
-    tmp = arg2 - arg0 > arg1;
+  let tmp = isLabsFeedbackBypassEnabledDefault();
+  if (!tmp) {
+    let tmp4 = null != arg0;
+    if (tmp4) {
+      tmp4 = arg2 - arg0 > arg1;
+    }
+    tmp = tmp4;
   }
   return tmp;
 }
 export function canShowPrompt(lastActivePromptAt, arg1, arg2) {
   ({ labId, promptVersion, surface } = arg1);
-  const isActiveSurfaceResult = LabsFeedbackTypes.isActiveSurface(surface);
-  let tmp2 = !isActiveSurfaceResult;
-  if (isActiveSurfaceResult) {
-    const _HermesInternal = HermesInternal;
-    let tmp9 = null == lastActivePromptAt.promptedAt["" + labId + ":" + promptVersion + ":" + surface];
-    if (tmp9) {
-      let tmp10 = null == lastActivePromptAt.lastActivePromptAt;
-      if (!tmp10) {
-        tmp10 = arg2 - lastActivePromptAt.lastActivePromptAt >= result;
+  let tmp2 = isLabsFeedbackBypassEnabledDefault();
+  if (!tmp2) {
+    const isActiveSurfaceResult = LabsFeedbackTypes.isActiveSurface(surface);
+    let tmp5 = !isActiveSurfaceResult;
+    if (isActiveSurfaceResult) {
+      const _HermesInternal = HermesInternal;
+      let tmp12 = null == lastActivePromptAt.promptedAt["" + labId + ":" + promptVersion + ":" + surface];
+      if (tmp12) {
+        let tmp13 = null == lastActivePromptAt.lastActivePromptAt;
+        if (!tmp13) {
+          tmp13 = arg2 - lastActivePromptAt.lastActivePromptAt >= result;
+        }
+        tmp12 = tmp13;
       }
-      tmp9 = tmp10;
+      tmp5 = tmp12;
     }
-    tmp2 = tmp9;
+    tmp2 = tmp5;
   }
   return tmp2;
 }
 export function pickPrompt(arg0, arr, arg2) {
   closure_0 = arg0;
-  dependencyMap = arg2;
+  closure_1 = arg2;
   items = [
     ...arr.filter((item) => {
       ({ labId, promptVersion, surface } = item);
-      const isActiveSurfaceResult = LabsFeedbackTypes.isActiveSurface(surface);
-      let tmp4 = !isActiveSurfaceResult;
-      if (isActiveSurfaceResult) {
-        const _HermesInternal = HermesInternal;
-        let tmp10 = null == closure_0.promptedAt["" + labId + ":" + promptVersion + ":" + surface];
-        if (tmp10) {
-          let tmp11 = null == closure_0.lastActivePromptAt;
-          if (!tmp11) {
-            tmp11 = closure_1 - closure_0.lastActivePromptAt >= result;
+      let tmp4 = isLabsFeedbackBypassEnabledDefault();
+      if (!tmp4) {
+        const isActiveSurfaceResult = LabsFeedbackTypes.isActiveSurface(surface);
+        let tmp7 = !isActiveSurfaceResult;
+        if (isActiveSurfaceResult) {
+          const _HermesInternal = HermesInternal;
+          let tmp13 = null == closure_0.promptedAt["" + labId + ":" + promptVersion + ":" + surface];
+          if (tmp13) {
+            let tmp14 = null == closure_0.lastActivePromptAt;
+            if (!tmp14) {
+              tmp14 = closure_1 - closure_0.lastActivePromptAt >= result;
+            }
+            tmp13 = tmp14;
           }
-          tmp10 = tmp11;
+          tmp7 = tmp13;
         }
-        tmp4 = tmp10;
+        tmp4 = tmp7;
       }
       return tmp4;
     })
   ];
   let first = items.sort((surface, surface2) => {
-    const prop = closure_0(dependencyMap[1]).ACTIVE_SURFACES_BY_PRIORITY;
+    const prop = closure_0(dependencyMap[2]).ACTIVE_SURFACES_BY_PRIORITY;
     const index = prop.indexOf(surface.surface);
     let num = -1;
     let num2 = -1;
     if (-1 !== index) {
       num2 = index;
     }
-    const prop1 = closure_0(dependencyMap[1]).ACTIVE_SURFACES_BY_PRIORITY;
+    const prop1 = closure_0(dependencyMap[2]).ACTIVE_SURFACES_BY_PRIORITY;
     const index1 = prop1.indexOf(surface2.surface);
     if (num !== index1) {
       num = index1;

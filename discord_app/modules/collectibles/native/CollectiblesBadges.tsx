@@ -1,18 +1,18 @@
-// === Module 8836: CollectiblesBadges ===
+// === Module 8951: CollectiblesBadges ===
 
-// Module 8836 (CollectiblesBadges)
+// Module 8951 (CollectiblesBadges)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import LockIcon from "LockIcon" /* 6887 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8837 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LockIcon from "LockIcon" /* 6983 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8914 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { badgeTextUppercase: { textTransform: "uppercase" }, badgeSurfaceDarkMode: { backgroundColor: nativeDefault.colors.WHITE }, badgeSurfaceLightMode: null, newIconBadge: null, limitedTimeBadge: null, lockIconBadge: null, badgePill: null, iconTextBadge: null };
 const obj3 = { backgroundColor: nativeDefault.colors.WHITE };
 obj2.badgeSurfaceLightMode = { backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND };

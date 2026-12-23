@@ -1,13 +1,13 @@
-// === Module 8964: UserProfileBanner ===
+// === Module 9079: UserProfileBanner ===
 
-// Module 8964 (UserProfileBanner)
+// Module 9079 (UserProfileBanner)
 import util from "util" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import Pressables from "Pressables" /* 6933 */;
-import GifTagDefault from "GifTag" /* 8658 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8965 */;
-import BannerDefault from "Banner" /* 8972 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import Pressables from "Pressables" /* 7029 */;
+import GifTagDefault from "GifTag" /* 8756 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9080 */;
+import BannerDefault from "Banner" /* 9087 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const BANNER_HEIGHT = fn(1071).BANNER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles({ bannerContainer: { position: "relative" }, gifTag: { position: "absolute", left: 12, top: 12, right: "auto", bottom: "auto" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileBanner.tsx");

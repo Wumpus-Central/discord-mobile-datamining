@@ -1,15 +1,15 @@
-// === Module 15084: MediaModalSpoilerOverlay ===
+// === Module 15201: MediaModalSpoilerOverlay ===
 
-// Module 15084 (MediaModalSpoilerOverlay)
+// Module 15201 (MediaModalSpoilerOverlay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import PlatformUtils2 from "PlatformUtils" /* 1382 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
-import useToken from "useToken" /* 5818 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6873 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 15061 */;
+import PlatformUtils2 from "PlatformUtils" /* 1383 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5909 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6969 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 15178 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,10 +18,10 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { spoilerOverlayContainer: { justifyContent: "center", alignContent: "center", flex: 1 }, obscureContentContainer: { gap: nativeDefault.space.PX_4, justifyContent: "center", alignItems: "center", alignSelf: "center" }, spoilerOverlayBackground: null };
 let obj4 = { paddingHorizontal: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, height: nativeDefault.space.PX_32, backgroundColor: null, flexGrow: 0, justifyContent: "center", alignItems: "center", alignSelf: "center" };
-let PlatformUtils = fn(1382);
+let PlatformUtils = fn(1383);
 PlatformUtils = PlatformUtils.isAndroid();
 const unsafe_rawColors = nativeDefault.unsafe_rawColors;
 obj4.backgroundColor = PlatformUtils ? unsafe_rawColors.PRIMARY_800 : unsafe_rawColors.PRIMARY_600;
@@ -76,7 +76,7 @@ export default noop.memo(function MediaModalSpoilerOverlay(source) {
     obj5 = timestampProducer(hasOwnProperty, obj5);
     items1[1] = obj5;
     obj3.children = items1;
-    metroImportDefault(_modDef1661.View, obj3);
+    metroImportDefault(_modDef1662.View, obj3);
     const tmp3Result = VisualEffectViewDefault;
   }
   tmp5 = _slicedToArray(useMediaItemSpoilerState.useMediaItemSpoilerState(index), 2);

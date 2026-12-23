@@ -1,6 +1,6 @@
-// === Module 10337: AppleProductIds ===
+// === Module 10452: AppleProductIds ===
 
-// Module 10337 (AppleProductIds)
+// Module 10452 (AppleProductIds)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AppleProductIds.tsx");

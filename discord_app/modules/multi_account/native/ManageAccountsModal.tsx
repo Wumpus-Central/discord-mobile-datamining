@@ -1,19 +1,19 @@
-// === Module 19053: ManageAccountsModal ===
+// === Module 19171: ManageAccountsModal ===
 
-// Module 19053 (ManageAccountsModal)
+// Module 19171 (ManageAccountsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10784 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13721 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import HeaderShared from "HeaderShared" /* 9280 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10897 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13838 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StreamerModeStore from "StreamerModeStore" /* 5500 */;
-import UserStore from "UserStore" /* 1391 */;
+import StreamerModeStore from "StreamerModeStore" /* 5597 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
@@ -59,7 +59,7 @@ function RemoveMultiAccountUserButton(user) {
             obj4.cancelText = intl4.string(tmp2(1114).t["ETE/oC"]);
             v1 = 1;
             v3 = 1;
-            const obj7 = { value: v1(5735).confirm(obj4), done: false };
+            const obj7 = { value: v1(5831).confirm(obj4), done: false };
             return obj7;
           }
         } else if (arg0 === 1) {
@@ -71,8 +71,8 @@ function RemoveMultiAccountUserButton(user) {
           return obj8;
         } else {
           if (value) {
-            v3(13721).removeAccount(closure_128_0.id);
-            const obj = v3(13721);
+            v3(13838).removeAccount(closure_128_0.id);
+            const obj = v3(13838);
           }
           v3 = 3;
           return { value: "JSON", done: null };
@@ -118,8 +118,8 @@ function RemoveMultiAccountUserButton(user) {
       return applyArgumentsResult;
     };
     let obj4 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    obj3.children = closure_18(tmp(17812).CircleMinusIcon, obj4);
-    return closure_18(tmp(6933).PressableOpacity, obj3);
+    obj3.children = closure_18(tmp(17927).CircleMinusIcon, obj4);
+    return closure_18(tmp(7029).PressableOpacity, obj3);
   }
   let obj2 = user(504);
 }
@@ -135,8 +135,8 @@ function ManageAccounts(isEditing) {
   items = [AuthenticationStore];
   const currentUserId = require("initialize").useStateFromStoresObject(items, () => ({ currentUserId: id.getId() })).currentUserId;
   let obj2 = require("initialize");
-  const sharedValue = require("module_1661").useSharedValue(0);
-  let obj3 = require("module_1661");
+  const sharedValue = require("module_1662").useSharedValue(0);
+  let obj3 = require("module_1662");
   const items1 = [closure_23, require("timing/timing").withTiming, sharedValue, duration2];
   _require = undefined;
   importDefault = undefined;
@@ -154,7 +154,7 @@ function ManageAccounts(isEditing) {
   ManageAccountsModalTsx1.__closure = items2;
   ManageAccountsModalTsx1.__workletHash = 6360953709676;
   ManageAccountsModalTsx1.__initData = tmp6;
-  noop = require("module_1661").useAnimatedStyle(ManageAccountsModalTsx1);
+  noop = require("module_1662").useAnimatedStyle(ManageAccountsModalTsx1);
   component = require("usePrevious")(isEditing);
   const effect = noop.useEffect(() => {
     let tmp2 = null != closure_7;
@@ -235,7 +235,7 @@ function ManageAccounts(isEditing) {
     scrollEnabled: true,
     footer: null
   };
-  let obj4 = require("module_1661");
+  let obj4 = require("module_1662");
   let obj7 = { component, transitionEnter: true, transitionLeave: true, transitionAppear: true, children: null };
   let tmp12Result = !isEditing;
   if (!isEditing) {
@@ -271,17 +271,17 @@ function ManageAccounts(isEditing) {
   return closure_18(require("common/SafeAreaView").SafeAreaPaddingView, obj5);
 }
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13717).MultiAccountTokenStatus;
-let Constants = fn(13718);
+const MultiAccountTokenStatus = fn(13834).MultiAccountTokenStatus;
+let Constants = fn(13835);
 ({ MANAGE_EDIT_TRANSITION_DURATION: closure_12, MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
-const ManageAccountsScreens = fn(19054).ManageAccountsScreens;
+const ManageAccountsScreens = fn(19172).ManageAccountsScreens;
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AuthStates: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
-const NativeStackNavigator = fn(10774);
+const NativeStackNavigator = fn(10887);
 let closure_20 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1, paddingTop: 16 }, sortableListView: null, addAccountLabel: null, trailingIconContainer: null, trailingIcon: null };
 let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1, paddingTop: 16 };
 obj.sortableListView = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -361,12 +361,12 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return obj;
       },
       children() {
-        return closure_1_18(isEditing(18585), {
+        return closure_1_18(isEditing(18700), {
           handleLogin(login, password, undelete) {
-            isEditing(5976).login({ login, password, undelete });
+            isEditing(6072).login({ login, password, undelete });
           },
           onReset() {
-            isEditing(5976).loginReset(true);
+            isEditing(6072).loginReset(true);
           }
         });
       }
@@ -377,7 +377,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return { headerShown: false };
       },
       children() {
-        return closure_1_18(isEditing(7390), { isMultiAccount: true });
+        return closure_1_18(isEditing(7486), { isMultiAccount: true });
       }
     }),
     closure_18(closure_20.Screen, {
@@ -386,7 +386,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return { headerShown: false };
       },
       children() {
-        return closure_1_18(isEditing(18584), { isMultiAccount: true });
+        return closure_1_18(isEditing(18699), { isMultiAccount: true });
       }
     })
   ];

@@ -1,11 +1,11 @@
-// === Module 19595: CaterpillarIllocon ===
+// === Module 19708: CaterpillarIllocon ===
 
-// Module 19595 (CaterpillarIllocon)
-import FastImageDefault from "FastImage" /* 6023 */;
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef19596 from "module_19596" /* 19596 */;
-import _modDef19597 from "module_19597" /* 19597 */;
-import _modDef19598 from "module_19598" /* 19598 */;
+// Module 19708 (CaterpillarIllocon)
+import FastImageDefault from "FastImage" /* 6119 */;
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef19709 from "module_19709" /* 19709 */;
+import _modDef19710 from "module_19710" /* 19710 */;
+import _modDef19711 from "module_19711" /* 19711 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class CaterpillarIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19596 }, 3: null };
-const obj2 = { uri: _modDef19596 };
-obj[2] = { uri: _modDef19597 };
-const obj3 = { uri: _modDef19597 };
-obj[3] = { uri: _modDef19598 };
+let obj = { 1: null, 2: { uri: _modDef19709 }, 3: null };
+const obj2 = { uri: _modDef19709 };
+obj[2] = { uri: _modDef19710 };
+const obj3 = { uri: _modDef19710 };
+obj[3] = { uri: _modDef19711 };
 CaterpillarIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CaterpillarIllocon.native.tsx");

@@ -1,18 +1,18 @@
-// === Module 8764: SearchableSelectActionComponentUtils ===
+// === Module 8868: SearchableSelectActionComponentUtils ===
 
-// Module 8764 (SearchableSelectActionComponentUtils)
-import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6171 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6248 */;
-import SnowflakeSelectDefaultValueTypes from "SnowflakeSelectDefaultValueTypes" /* 8765 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8757 */;
+// Module 8868 (SearchableSelectActionComponentUtils)
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6267 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6344 */;
+import SnowflakeSelectDefaultValueTypes from "SnowflakeSelectDefaultValueTypes" /* 8869 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8861 */;
 
 const require = globalThis.__r;
 
@@ -38,10 +38,10 @@ export function queryMentionables(type, query, channelId, arg3) {
     const tmp2 = type === require("Server").ComponentType.USER_SELECT || type === require("Server").ComponentType.MENTIONABLE_SELECT;
     const tmp3 = type === require("Server").ComponentType.ROLE_SELECT || type === require("Server").ComponentType.MENTIONABLE_SELECT;
     const obj3 = { query, channel, canMentionEveryone: false, canMentionHere: false, canMentionUsers: tmp2, canMentionRoles: tmp3, includeAllGuildUsers: true, includeNonMentionableRoles: true, checkRecentlyTalkedOnEmptyQuery: false, request: flag, limit: 15 };
-    let obj2 = channel(6171);
-    ({ users, roles } = channel(6171).queryMentionResults(obj3));
+    let obj2 = channel(6267);
+    ({ users, roles } = channel(6267).queryMentionResults(obj3));
     items = [];
-    const queryMentionResultsResult = channel(6171).queryMentionResults(obj3);
+    const queryMentionResultsResult = channel(6267).queryMentionResults(obj3);
     HermesBuiltin.arraySpread(roles.map((id) => ({ type: channelId(dependencyMap[10]).SelectOptionType.ROLE, value: id.id, label: id.name })), HermesBuiltin.arraySpread(users.map((user) => {
       let username = NicknameUtilsDefault.getNickname(channel.getGuildId(), closure_0, user.user);
       const obj2 = { type: InteractionComponentTypes.SelectOptionType.USER, value: user.user.id, label: null };
@@ -75,7 +75,7 @@ export function getInitialSnowflakeSelectOptions(selectActionComponent, containe
   const interactionComponentState = LocalInteractionComponentStateStore.getInteractionComponentState(containerId, selectActionComponent.id);
   const defaultValues = selectActionComponent.defaultValues;
   let channelTypes;
-  if (selectActionComponent.type === channelTypes(2125).ComponentType.CHANNEL_SELECT) {
+  if (selectActionComponent.type === channelTypes(2126).ComponentType.CHANNEL_SELECT) {
     channelTypes = selectActionComponent.channelTypes;
   }
   if (channelTypes === undefined) {
@@ -146,17 +146,17 @@ export function getInitialSnowflakeSelectOptions(selectActionComponent, containe
   if (interactionComponentState != null) {
     type = interactionComponentState.type;
   }
-  if (type !== channelTypes(2125).ComponentType.USER_SELECT) {
+  if (type !== channelTypes(2126).ComponentType.USER_SELECT) {
     let type1;
     if (interactionComponentState != null) {
       type1 = interactionComponentState.type;
     }
-    if (type1 !== tmp2(2125).ComponentType.ROLE_SELECT) {
+    if (type1 !== tmp2(2126).ComponentType.ROLE_SELECT) {
       let type2;
       if (interactionComponentState != null) {
         type2 = interactionComponentState.type;
       }
-      if (type2 !== tmp2(2125).ComponentType.MENTIONABLE_SELECT) {
+      if (type2 !== tmp2(2126).ComponentType.MENTIONABLE_SELECT) {
         let type3;
         if (interactionComponentState != null) {
           type3 = interactionComponentState.type;

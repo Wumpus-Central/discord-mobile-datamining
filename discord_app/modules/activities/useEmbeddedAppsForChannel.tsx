@@ -1,11 +1,11 @@
-// === Module 13394: useEmbeddedAppsForChannel ===
+// === Module 13511: useEmbeddedAppsForChannel ===
 
-// Module 13394 (useEmbeddedAppsForChannel)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7740 */;
+// Module 13511 (useEmbeddedAppsForChannel)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7838 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5688 */;
-import UserStore from "UserStore" /* 1391 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import UserStore from "UserStore" /* 1392 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
 
 const require = globalThis.__r;
 
@@ -68,7 +68,7 @@ function useEmbeddedApps(arr, arg1) {
     return mapped.filter(closure_0(closure_2[7]).isNotNullish);
   }, items2);
 }
-const NO_ACTIVITIES = fn(5150).NO_ACTIVITIES;
+const NO_ACTIVITIES = fn(5247).NO_ACTIVITIES;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/useEmbeddedAppsForChannel.tsx");
 

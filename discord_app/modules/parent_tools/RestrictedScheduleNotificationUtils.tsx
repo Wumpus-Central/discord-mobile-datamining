@@ -1,10 +1,10 @@
-// === Module 11247: RestrictedScheduleNotificationUtils ===
+// === Module 11361: RestrictedScheduleNotificationUtils ===
 
-// Module 11247 (RestrictedScheduleNotificationUtils)
+// Module 11361 (RestrictedScheduleNotificationUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
-import _modDef2870 from "module_2870" /* 2870 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11248 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11362 */;
 import size from "module_2" /* 2 */;
 
 function isOnlyDayLoss(label, label2) {
@@ -32,7 +32,7 @@ function isOnlyDayLoss(label, label2) {
 }
 let obj = { Created: "created", Enabled: "enabled", Disabled: "disabled", Updated: "updated", Removed: "removed", Multiple: "multiple" };
 let map = new Map();
-let obj2 = { [Created]: _modDef2870["5V7eBH"], [Enabled]: _modDef2870.iefrVg, [Disabled]: _modDef2870["k+s9cM"], [Updated]: _modDef2870.Nm6hZV, [Multiple]: _modDef2870.Nm6hZV, [Removed]: _modDef2870.jR6uOs };
+let obj2 = { [Created]: _modDef2933["5V7eBH"], [Enabled]: _modDef2933.iefrVg, [Disabled]: _modDef2933["k+s9cM"], [Updated]: _modDef2933.Nm6hZV, [Multiple]: _modDef2933.Nm6hZV, [Removed]: _modDef2933.jR6uOs };
 ({ Created, Enabled, Disabled, Updated, Multiple, Removed } = obj);
 let result = size.fileFinishedImporting("modules/parent_tools/RestrictedScheduleNotificationUtils.tsx");
 
@@ -209,7 +209,7 @@ export function getRestrictedScheduleNotificationSubtitle(rule) {
   }
   if (result == null) {
     const intl = util.intl;
-    result = intl.string(_modDef2870["8OlpoY"]);
+    result = intl.string(_modDef2933["8OlpoY"]);
   }
   return result;
 }

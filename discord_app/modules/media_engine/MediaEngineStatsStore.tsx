@@ -1,6 +1,6 @@
-// === Module 5516: MediaEngineStatsStore ===
+// === Module 5613: MediaEngineStatsStore ===
 
-// Module 5516 (MediaEngineStatsStore)
+// Module 5613 (MediaEngineStatsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

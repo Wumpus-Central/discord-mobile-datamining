@@ -1,7 +1,7 @@
-// === Module 16751: gameProfile ===
+// === Module 16874: gameProfile ===
 
-// Module 16751 (gameProfile)
-import createSocketGateDefault from "createSocketGate" /* 16747 */;
+// Module 16874 (gameProfile)
+import createSocketGateDefault from "createSocketGate" /* 16870 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -9,9 +9,9 @@ const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let closure_5 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16730);
+const CONTEXT_MENU_ICON_NAMES = fn(16853);
 obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_GAME_PROFILE, {
-  scope: fn(5985).RPC_EMBEDDED_APP_SCOPE,
+  scope: fn(6081).RPC_EMBEDDED_APP_SCOPE,
   handler(arg0) {
     ({ socket: require, args } = arg0);
     ({ game_id: importDefault, application_id: dependencyMap } = args);
@@ -53,33 +53,33 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
                     value: closure_1_5.runExclusive(require, asyncGeneratorStep(async () => {
                                   const gameId = tmp2;
                                   closure_0 = tmp5;
-                                  await v1(16752)({ gameId, applicationId });
+                                  await v1(16875)({ gameId, applicationId });
                                   closure_128_0 = value;
                                   if (null != closure_128_0) {
                                     if (!obj11.isGameDisabled(closure_128_0)) {
-                                      closure_128_1 = iframeId(16721).tryValidateEmbeddedAppFrame(closure_0);
+                                      closure_128_1 = iframeId(16844).tryValidateEmbeddedAppFrame(closure_0);
                                       let appContextForIframeId = null;
                                       if (null != closure_128_1) {
                                         appContextForIframeId = null;
                                         if (obj2.isEmbeddedAppFrameVisible(closure_128_1.frame)) {
-                                          appContextForIframeId = iframeId(16753).getAppContextForIframeId(closure_129_0);
-                                          iframeId(16753);
+                                          appContextForIframeId = iframeId(16876).getAppContextForIframeId(closure_129_0);
+                                          iframeId(16876);
                                         }
-                                        obj2 = iframeId(16748);
+                                        obj2 = iframeId(16871);
                                       }
                                       closure_128_2 = appContextForIframeId;
                                       if (null != closure_128_2) {
                                         const obj10 = { gameId: closure_128_0.id, gameProfileModalChecks: null, source: null, appContext: null };
                                         obj10.gameProfileModalChecks = { shouldOpenGameProfile: true, gameId: closure_128_0.id };
-                                        obj10.source = iframeId(9490).GameProfileSources.Frame;
+                                        obj10.source = iframeId(9604).GameProfileSources.Frame;
                                         obj10.appContext = closure_128_2;
-                                        v1(9485).openGameProfileModal(obj10);
-                                        v1(9485);
+                                        v1(9599).openGameProfileModal(obj10);
+                                        v1(9599);
                                       }
                                       c3 = 3;
-                                      iframeId(16721);
+                                      iframeId(16844);
                                     }
-                                    obj11 = iframeId(9482);
+                                    obj11 = iframeId(9596);
                                   }
                                   return { opened: false };
                                 }), { opened: false }),

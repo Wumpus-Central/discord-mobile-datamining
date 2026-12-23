@@ -1,10 +1,10 @@
-// === Module 21153: MarketStallSpotIllustration ===
+// === Module 21274: MarketStallSpotIllustration ===
 
-// Module 21153 (MarketStallSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef21154 from "module_21154" /* 21154 */;
-import _modDef21155 from "module_21155" /* 21155 */;
-import _modDef21156 from "module_21156" /* 21156 */;
+// Module 21274 (MarketStallSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef21275 from "module_21275" /* 21275 */;
+import _modDef21276 from "module_21276" /* 21276 */;
+import _modDef21277 from "module_21277" /* 21277 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class MarketStallSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21154 }, 3: null };
-let obj2 = { uri: _modDef21154 };
-obj[2] = { uri: _modDef21155 };
-const obj3 = { uri: _modDef21155 };
-obj[3] = { uri: _modDef21156 };
+let obj = { 1: null, 2: { uri: _modDef21275 }, 3: null };
+let obj2 = { uri: _modDef21275 };
+obj[2] = { uri: _modDef21276 };
+const obj3 = { uri: _modDef21276 };
+obj[3] = { uri: _modDef21277 };
 MarketStallSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MarketStallSpotIllustration.native.tsx");

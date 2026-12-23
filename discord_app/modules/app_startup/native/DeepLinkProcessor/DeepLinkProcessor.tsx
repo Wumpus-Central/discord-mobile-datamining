@@ -1,7 +1,7 @@
-// === Module 21340: DeepLinkProcessor ===
+// === Module 21461: DeepLinkProcessor ===
 
-// Module 21340 (DeepLinkProcessor)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+// Module 21461 (DeepLinkProcessor)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/native/DeepLinkProcessor/DeepLinkProcessor.tsx");

@@ -1,7 +1,7 @@
-// === Module 14198: IarCallReportingExperiment ===
+// === Module 14315: IarCallReportingExperiment ===
 
-// Module 14198 (IarCallReportingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 14315 (IarCallReportingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-12-call-live-reporting-v1", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,25 +1,25 @@
-// === Module 15579: NewUserUtils ===
+// === Module 15696: NewUserUtils ===
 
-// Module 15579 (NewUserUtils)
+// Module 15696 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import Link from "Link" /* 1509 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6663 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9069 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14006 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14116 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15578 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15581 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15583 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15585 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import Link from "Link" /* 1510 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6759 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9183 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14123 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14233 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15695 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15698 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15700 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15702 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15580 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
-import UserStore from "UserStore" /* 1391 */;
-import NewUserStore from "NewUserStore" /* 5881 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15697 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import UserStore from "UserStore" /* 1392 */;
+import NewUserStore from "NewUserStore" /* 5977 */;
 
 const require = globalThis.__r;
 
@@ -249,13 +249,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(14029).NewUserTypes;
-const NotificationPermissionConstants = fn(13714);
+const NewUserTypes = fn(14146).NewUserTypes;
+const NotificationPermissionConstants = fn(13831);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(14001).ContactPermissions;
-let closure_14 = fn(6649).NotificationAuthorizationStatus;
+const ContactPermissions = fn(14118).ContactPermissions;
+let closure_14 = fn(6745).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -489,7 +489,7 @@ let items = [
       return tmp;
     }
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15584).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15701).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -546,10 +546,10 @@ let obj4 = {
     return tmp2;
   }
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15584).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15701).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
-  shouldShowStep: fn(10808).hasDeferredInvite,
+  shouldShowStep: fn(10921).hasDeferredInvite,
   transitionStep() {
     DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
   }

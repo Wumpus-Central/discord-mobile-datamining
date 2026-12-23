@@ -1,7 +1,7 @@
-// === Module 18907: DiscoverShortWindowLayout ===
+// === Module 19025: DiscoverShortWindowLayout ===
 
-// Module 18907 (DiscoverShortWindowLayout)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+// Module 19025 (DiscoverShortWindowLayout)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/native/DiscoverShortWindowLayout.tsx");

@@ -1,10 +1,10 @@
-// === Module 12546: AppChannelPermissionUtils ===
+// === Module 12660: AppChannelPermissionUtils ===
 
-// Module 12546 (AppChannelPermissionUtils)
+// Module 12660 (AppChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AppChannelPermissions from "AppChannelPermissions" /* 5238 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7805 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+import AppChannelPermissions from "AppChannelPermissions" /* 5335 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7903 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;
 const ChannelTypes = fn(1071).ChannelTypes;

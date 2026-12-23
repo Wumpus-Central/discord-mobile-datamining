@@ -1,8 +1,8 @@
-// === Module 15280: useShouldShowSuggestedGames ===
+// === Module 15396: useShouldShowSuggestedGames ===
 
-// Module 15280 (useShouldShowSuggestedGames)
-import WidgetUtils from "WidgetUtils" /* 10914 */;
-import useHasSavedWidget from "useHasSavedWidget" /* 15281 */;
+// Module 15396 (useShouldShowSuggestedGames)
+import WidgetUtils from "WidgetUtils" /* 11027 */;
+import useHasSavedWidget from "useHasSavedWidget" /* 15397 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

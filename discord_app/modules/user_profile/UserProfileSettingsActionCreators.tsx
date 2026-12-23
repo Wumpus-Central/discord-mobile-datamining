@@ -1,12 +1,12 @@
-// === Module 8793: UserProfileSettingsActionCreators ===
+// === Module 8900: UserProfileSettingsActionCreators ===
 
-// Module 8793 (UserProfileSettingsActionCreators)
+// Module 8900 (UserProfileSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1414 from "module_1414" /* 1414 */;
-import GuildTagUtils from "GuildTagUtils" /* 8794 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
+import _modDef1415 from "module_1415" /* 1415 */;
+import GuildTagUtils from "GuildTagUtils" /* 8901 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserStore from "UserStore" /* 1392 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 
 require = fn;
 const size = fn(2);
@@ -68,7 +68,7 @@ export function setPendingChanges(guildId) {
       if (displayNameStyles2 == null) {
         displayNameStyles2 = null;
       }
-      obj.pendingDisplayNameStyles = _modDef1414(tmp13, displayNameStyles2) ? undefined : displayNameStyles;
+      obj.pendingDisplayNameStyles = _modDef1415(tmp13, displayNameStyles2) ? undefined : displayNameStyles;
     }
     if ("customTypingIndicatorStyle" in merged) {
       const customTypingIndicatorStyle = merged.customTypingIndicatorStyle;
@@ -80,7 +80,7 @@ export function setPendingChanges(guildId) {
       if (typingIndicatorStyle == null) {
         typingIndicatorStyle = null;
       }
-      obj.pendingCustomTypingIndicatorStyle = _modDef1414(tmp17, typingIndicatorStyle) ? undefined : customTypingIndicatorStyle;
+      obj.pendingCustomTypingIndicatorStyle = _modDef1415(tmp17, typingIndicatorStyle) ? undefined : customTypingIndicatorStyle;
     }
     if ("pronouns" in merged) {
       let pronouns;
@@ -283,7 +283,7 @@ export function setPendingChanges(guildId) {
           if (themeColors == null) {
             themeColors = null;
           }
-          if (_modDef1414(tmp42, themeColors)) {
+          if (_modDef1415(tmp42, themeColors)) {
             obj.pendingThemeColors = undefined;
           } else {
             obj.pendingThemeColors = merged.themeColors;

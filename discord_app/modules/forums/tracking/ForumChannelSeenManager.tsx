@@ -1,8 +1,8 @@
-// === Module 9202: ForumChannelSeenManager ===
+// === Module 9316: ForumChannelSeenManager ===
 
-// Module 9202 (ForumChannelSeenManager)
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9201 */;
-import AnalyticsFeedItemSeenManager2 from "AnalyticsFeedItemSeenManager" /* 9203 */;
+// Module 9316 (ForumChannelSeenManager)
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9315 */;
+import AnalyticsFeedItemSeenManager2 from "AnalyticsFeedItemSeenManager" /* 9317 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,16 +1,16 @@
-// === Module 11543: StickersActionCreators ===
+// === Module 11657: StickersActionCreators ===
 
-// Module 11543 (StickersActionCreators)
+// Module 11657 (StickersActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import InlineUploaderDefault from "InlineUploader" /* 6681 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import InlineUploaderDefault from "InlineUploader" /* 6777 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
-import UserStore from "UserStore" /* 1391 */;
-import StickersStore from "StickersStore" /* 6226 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6262 */;
+import UserStore from "UserStore" /* 1392 */;
+import StickersStore from "StickersStore" /* 6322 */;
 
 const require = globalThis.__r;
 

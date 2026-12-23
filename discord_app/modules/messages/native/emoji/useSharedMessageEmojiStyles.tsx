@@ -1,8 +1,8 @@
-// === Module 11481: useSharedMessageEmojiStyles ===
+// === Module 11595: useSharedMessageEmojiStyles ===
 
-// Module 11481 (useSharedMessageEmojiStyles)
+// Module 11595 (useSharedMessageEmojiStyles)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const obj = { emojiContainer: { flexDirection: "row", alignItems: "center" }, emojiDescriptionWrapper: { flexDirection: "column", flex: 1 }, emojiWrapper: { marginLeft: -8, marginRight: 8 }, emojiIcon: null, divider: null, ctaButton: null };

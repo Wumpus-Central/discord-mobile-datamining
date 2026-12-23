@@ -1,8 +1,8 @@
-// === Module 15978: LabsFeedbackPrompts ===
+// === Module 16095: LabsFeedbackPrompts ===
 
-// Module 15978 (LabsFeedbackPrompts)
+// Module 16095 (LabsFeedbackPrompts)
 import util from "util" /* 1114 */;
-import _modDef2241 from "module_2241" /* 2241 */;
+import _modDef2274 from "module_2274" /* 2274 */;
 import size from "module_2" /* 2 */;
 
 const items = [
@@ -10,35 +10,35 @@ const items = [
     value: "confusing",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef2241.cQb7Tx);
+      return intl.string(_modDef2274.cQb7Tx);
     }
   },
   {
     value: "broken",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef2241["W4X+SP"]);
+      return intl.string(_modDef2274["W4X+SP"]);
     }
   },
   {
     value: "not_useful",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef2241["IM+dUv"]);
+      return intl.string(_modDef2274["IM+dUv"]);
     }
   },
   {
     value: "too_much_change",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef2241.FAlAEW);
+      return intl.string(_modDef2274.FAlAEW);
     }
   },
   {
     value: "other",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef2241.lrmdGY);
+      return intl.string(_modDef2274.lrmdGY);
     }
   }
 ];
@@ -50,11 +50,11 @@ export const GENERIC_CHOICES = items;
 export const GENERIC_TEXT_STEP = {
   question() {
     const intl = util.intl;
-    return intl.string(_modDef2241.SOcnt7);
+    return intl.string(_modDef2274.SOcnt7);
   },
   placeholder() {
     const intl = util.intl;
-    return intl.string(_modDef2241["e2/EOC"]);
+    return intl.string(_modDef2274["e2/EOC"]);
   },
   maxLength: 1000
 };
@@ -63,21 +63,21 @@ export const GENERIC_FEEDBACK_PROMPT = {
   rating: {
     question(labName) {
       const intl = util.intl;
-      return intl.formatToPlainString(_modDef2241["40Q5lb"], { labName });
+      return intl.formatToPlainString(_modDef2274["40Q5lb"], { labName });
     },
     lowLabel() {
       const intl = util.intl;
-      return intl.string(_modDef2241.KbWvPG);
+      return intl.string(_modDef2274.KbWvPG);
     },
     highLabel() {
       const intl = util.intl;
-      return intl.string(_modDef2241["/FWUxt"]);
+      return intl.string(_modDef2274["/FWUxt"]);
     }
   },
   choices: {
     question() {
       const intl = util.intl;
-      return intl.string(_modDef2241["5R786S"]);
+      return intl.string(_modDef2274["5R786S"]);
     },
     selectMode: "single",
     options: items

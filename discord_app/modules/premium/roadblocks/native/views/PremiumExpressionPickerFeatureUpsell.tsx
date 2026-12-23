@@ -1,16 +1,16 @@
-// === Module 11473: PremiumExpressionPickerFeatureUpsell ===
+// === Module 11587: PremiumExpressionPickerFeatureUpsell ===
 
-// Module 11473 (PremiumExpressionPickerFeatureUpsell)
+// Module 11587 (PremiumExpressionPickerFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7061 */;
-import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11474 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7157 */;
+import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11588 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_5 = createStyles.createStyles((arg0) => {
   const obj = { container: null };
   const rect = { position: "absolute", bottom: arg0 + nativeDefault.space.PX_12, left: 0, right: 0 };
@@ -24,7 +24,7 @@ const result = size.fileFinishedImporting("modules/premium/roadblocks/native/vie
 export default function PremiumExpressionPickerFeatureUpsell(arg0) {
   ({ bottomSheetIndex, featureName, analyticsLocation, inPortalKeyboard, shouldShow } = arg0);
   const tmp3 = useKeyboardIsOpenDefault();
-  _mod1661;
+  _mod1662;
   items = [closure_6, shouldShow, inPortalKeyboard, bottomSheetIndex];
   c0 = undefined;
   c1 = undefined;

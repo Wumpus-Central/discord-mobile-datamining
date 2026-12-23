@@ -1,15 +1,15 @@
-// === Module 17545: PlayableStore ===
+// === Module 17660: PlayableStore ===
 
-// Module 17545 (PlayableStore)
+// Module 17660 (PlayableStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AdCreativeType from "AdCreativeType" /* 6180 */;
-import PlayableTypes from "PlayableTypes" /* 9942 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
-import PlayableAnalytics from "PlayableAnalytics" /* 17546 */;
-import FramesStore from "FramesStore" /* 5480 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import PlayableTypes from "PlayableTypes" /* 10056 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10058 */;
+import PlayableAnalytics from "PlayableAnalytics" /* 17661 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 
 require = fn;
 function pauseOrResumeTimer(startedAt) {
@@ -72,7 +72,7 @@ function markPageLoaded(pauseReasons) {
   }
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ asLaunched: closure_10, makeFrameId: closure_11, MAIN_SURFACE: closure_12 } = FramesConstants);
 let c13 = 30000;
 let c3 = null;

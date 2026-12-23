@@ -1,9 +1,9 @@
-// === Module 16812: isLeftBuilderPreviewFrame ===
+// === Module 19905: isLeftBuilderPreviewFrame ===
 
-// Module 16812 (isLeftBuilderPreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 11102 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15423 */;
+// Module 19905 (isLeftBuilderPreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7998 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 11216 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15539 */;
 
 require = fn;
 const size = fn(2);

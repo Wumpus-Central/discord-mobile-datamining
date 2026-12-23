@@ -1,9 +1,9 @@
-// === Module 19115: VoicePanelDockBadgedIcon ===
+// === Module 19233: VoicePanelDockBadgedIcon ===
 
-// Module 19115 (VoicePanelDockBadgedIcon)
-import _mod1714 from "module_1714" /* 1714 */;
-import native from "native" /* 5332 */;
-import timing_timing from "timing/timing" /* 5853 */;
+// Module 19233 (VoicePanelDockBadgedIcon)
+import _mod1715 from "module_1715" /* 1715 */;
+import native from "native" /* 5429 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ function StreamBadge(progress) {
   const effect = noop.useEffect(() => {
     if (state === native.TransitionStates.YEETED) {
       const tmpResult = timing_timing;
-      items = [closure_14, _mod1714.scheduleOnRN, cleanUp];
+      items = [closure_14, _mod1715.scheduleOnRN, cleanUp];
       c0 = undefined;
       c1 = undefined;
       [tmp11, tmp12, tmp13] = items;
@@ -54,7 +54,7 @@ function StreamBadge(progress) {
   obj.children = tmp3Result;
   return closure_5(state(cleanUp[10]).View, obj);
 }
-const VoicePanelDockConstants = fn(12021);
+const VoicePanelDockConstants = fn(12135);
 ({ DOCK_FADE_TIMING: closure_4, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -64,9 +64,9 @@ const sum2 = fn(1189).BADGE_SIZE + 4;
 let closure_9 = sum2 / 2;
 let closure_10 = sum + fn(1189).BADGE_SIZE / 2;
 let closure_11 = sum1 + fn(1189).BADGE_SIZE / 2;
-const GuildsBarActivityIndicator = fn(19000);
+const GuildsBarActivityIndicator = fn(19118);
 const mediaIcon = GuildsBarActivityIndicator.getMediaIcon({ audio: false, video: false, screenshare: true, isCurrentUserConnected: true });
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj3 = { clip: null, badge: null, badgeIndicator: null };
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 obj3.clip = {};
@@ -89,10 +89,10 @@ export default function VoicePanelDockBadgedIcon(children) {
   if (streaming) {
     num = 1;
   }
-  const sharedValue = require("module_1661").useSharedValue(num);
+  const sharedValue = require("module_1662").useSharedValue(num);
   _require = sharedValue;
-  let obj = require("module_1661");
-  items = [closure_16, require("module_1661").interpolate, sharedValue, 0.7, require("module_1661").Extrapolation, 0.8];
+  let obj = require("module_1662");
+  items = [closure_16, require("module_1662").interpolate, sharedValue, 0.7, require("module_1662").Extrapolation, 0.8];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -119,9 +119,9 @@ export default function VoicePanelDockBadgedIcon(children) {
   VoicePanelDockBadgedIconTsx2.__closure = items1;
   VoicePanelDockBadgedIconTsx2.__workletHash = 13214924592294;
   VoicePanelDockBadgedIconTsx2.__initData = tmp5;
-  const animatedStyle = require("module_1661").useAnimatedStyle(VoicePanelDockBadgedIconTsx2);
-  const tmp2Result = require("module_1661");
-  const items2 = [closure_17, sharedValue, require("module_1661").interpolate, 0.7, require("module_1661").Extrapolation, 0.8, c8, require("ClipView").CutoutShape, closure_10, closure_11, c9];
+  const animatedStyle = require("module_1662").useAnimatedStyle(VoicePanelDockBadgedIconTsx2);
+  const tmp2Result = require("module_1662");
+  const items2 = [closure_17, sharedValue, require("module_1662").interpolate, 0.7, require("module_1662").Extrapolation, 0.8, c8, require("ClipView").CutoutShape, closure_10, closure_11, c9];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -180,7 +180,7 @@ export default function VoicePanelDockBadgedIcon(children) {
   VoicePanelDockBadgedIconTsx3.__workletHash = 6139173483455;
   VoicePanelDockBadgedIconTsx3.__initData = tmp12;
   const items4 = [animatedStyle, sharedValue];
-  const animatedProps = require("module_1661").useAnimatedProps(VoicePanelDockBadgedIconTsx3);
+  const animatedProps = require("module_1662").useAnimatedProps(VoicePanelDockBadgedIconTsx3);
   const callback = noop.useCallback((id, arg1, state, cleanUp) => hasOwnProperty(StreamBadge, { progress, animatedBadgeStyle, state, cleanUp }, id), items4);
   const items5 = [c5(require("ClipView").ClipViewAnimated, { style: tmp.clip, animatedProps, children: children.children }), ];
   const obj3 = { children: null };

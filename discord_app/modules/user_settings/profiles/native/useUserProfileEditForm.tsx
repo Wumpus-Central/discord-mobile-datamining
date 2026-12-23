@@ -1,19 +1,19 @@
-// === Module 16909: useUserProfileEditForm ===
+// === Module 17024: useUserProfileEditForm ===
 
-// Module 16909 (useUserProfileEditForm)
+// Module 17024 (useUserProfileEditForm)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import WidgetStore from "WidgetStore" /* 10913 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import WidgetStore from "WidgetStore" /* 11026 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
 let closure_3 = ["bannerOriginalMd5"];
 const FormStates = fn(1071).FormStates;
-const HexagonCampaignPerk = fn(5324).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5421).HexagonCampaignPerk;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useUserProfileEditForm.tsx");
 
@@ -91,7 +91,7 @@ export default function useUserProfileEditForm() {
               const obj5 = { avatarDecoration: pendingChanges.pendingAvatarDecoration };
               dependencyMap = 1;
               c3 = 1;
-              const obj6 = { value: tmp5(7423).saveProfileAndAccountChanges(obj5), done: false };
+              const obj6 = { value: tmp5(7519).saveProfileAndAccountChanges(obj5), done: false };
               return obj6;
             }
           }
@@ -105,8 +105,8 @@ export default function useUserProfileEditForm() {
             ok = closure_128_0.ok;
           }
           if (ok) {
-            const result = tmp5(7423).resetPendingAccountChanges();
-            const obj = tmp5(7423);
+            const result = tmp5(7519).resetPendingAccountChanges();
+            const obj = tmp5(7519);
           }
         }
         c3 = 3;

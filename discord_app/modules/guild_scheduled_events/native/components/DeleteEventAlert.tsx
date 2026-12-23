@@ -1,15 +1,15 @@
-// === Module 14967: DeleteEventAlert ===
+// === Module 15084: DeleteEventAlert ===
 
-// Module 14967 (DeleteEventAlert)
+// Module 15084 (DeleteEventAlert)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles({ contentText: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/DeleteEventAlert.tsx");
@@ -44,7 +44,7 @@ export default function DeleteEventAlert(eventException) {
             return obj4;
           } else {
             closure_0 = tmp4;
-            const obj8 = v1(9235);
+            const obj8 = v1(9349);
             if (GuildScheduledEventStore) {
               v1 = 2;
               dependencyMap = 1;
@@ -75,7 +75,7 @@ export default function DeleteEventAlert(eventException) {
             const obj = { value, done: true };
             return obj;
           }
-          v1(5736).hideActionSheet();
+          v1(5832).hideActionSheet();
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }

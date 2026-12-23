@@ -1,12 +1,12 @@
-// === Module 9210: NUFChannelsActionSheet ===
+// === Module 9324: NUFChannelsActionSheet ===
 
-// Module 9210 (NUFChannelsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import NUFTemplateV2Default from "NUFTemplateV2" /* 9211 */;
+// Module 9324 (NUFChannelsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import NUFTemplateV2Default from "NUFTemplateV2" /* 9325 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/nuf_channels/native/components/NUFChannelsActionSheet.tsx");
@@ -31,7 +31,7 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
     startExpanded: true,
     children: null
   };
-  const obj2 = { illustration: jsx(markAsDismissed(9212).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null };
+  const obj2 = { illustration: jsx(markAsDismissed(9326).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null };
   const intl = markAsDismissed(1114).intl;
   obj2.title = intl.string(markAsDismissed(1114).t.Ay9424);
   const intl2 = markAsDismissed(1114).intl;
@@ -39,8 +39,8 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
   const intl3 = markAsDismissed(1114).intl;
   obj2.CTALabel = intl3.string(markAsDismissed(1114).t.BddRzS);
   obj2.onCTAPress = callback;
-  obj.children = jsx(NUFTemplateV2Default, { illustration: jsx(markAsDismissed(9212).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null });
-  return jsx(markAsDismissed(7720).BottomSheet, {
+  obj.children = jsx(NUFTemplateV2Default, { illustration: jsx(markAsDismissed(9326).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null });
+  return jsx(markAsDismissed(7816).BottomSheet, {
     onDismiss() {
       let tmpResult;
       if (markAsDismissed != null) {

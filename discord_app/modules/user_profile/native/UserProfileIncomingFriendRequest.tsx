@@ -1,16 +1,16 @@
-// === Module 16299: UserProfileIncomingFriendRequest ===
+// === Module 16422: UserProfileIncomingFriendRequest ===
 
-// Module 16299 (UserProfileIncomingFriendRequest)
+// Module 16422 (UserProfileIncomingFriendRequest)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { rowGap: 16, flexDirection: "column" }, buttons: { flexDirection: "row", columnGap: 12 }, gameIcon: { paddingTop: 2 }, friendRequestNote: { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_STRONG } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

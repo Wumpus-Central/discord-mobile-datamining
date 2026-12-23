@@ -1,13 +1,13 @@
-// === Module 13729: EmojiSuggestionBarLarge ===
+// === Module 13846: EmojiSuggestionBarLarge ===
 
-// Module 13729 (EmojiSuggestionBarLarge)
+// Module 13846 (EmojiSuggestionBarLarge)
 import nativeDefault from "native" /* 575 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import native from "native" /* 5332 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11455 */;
-import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11477 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13730 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import native from "native" /* 5429 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9064 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11569 */;
+import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11591 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13847 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -49,11 +49,11 @@ function EmojiSuggestionBarLargeAnimated(arg0) {
   EmojiSuggestionBarLargeTsx1.__closure = items1;
   EmojiSuggestionBarLargeTsx1.__workletHash = 10647028871878;
   EmojiSuggestionBarLargeTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1661").useAnimatedStyle(EmojiSuggestionBarLargeTsx1);
+  const animatedStyle = require("module_1662").useAnimatedStyle(EmojiSuggestionBarLargeTsx1);
   let obj2 = { style: null, children: null };
   const items2 = [tmp7.containerLargeWrapper, animatedStyle];
   obj2.style = items2;
-  const tmp8Result2 = require("module_1661");
+  const tmp8Result2 = require("module_1662");
   obj2.children = <c4 style={tmp7.containerLarge} ref={ref} onLayout={onLayout}>{Array.from({ length }, (arg0, index) => {
     if (null == _undefined[index]) {
       const obj = { style: emptySlot.emptySlot };
@@ -74,7 +74,7 @@ function EmojiSuggestionBarLargeAnimated(arg0) {
       return jsx(EmojiSuggestionBarUtils.EmojiEntranceAnimation, { index, reducedMotion, children: null }, EmojiSuggestionBarUtils.getEmojiEntranceKey(tmp, index));
     }
   })}</c4>;
-  return jsx(_modDef1661.View, { style: null, children: null });
+  return jsx(_modDef1662.View, { style: null, children: null });
 }
 function renderEmojiSuggestionBarLargeItem(key, arg1, transitionState, cleanUp) {
   const obj = {};
@@ -84,9 +84,9 @@ function renderEmojiSuggestionBarLargeItem(key, arg1, transitionState, cleanUp) 
   return <EmojiSuggestionBarLargeAnimated key={key} />;
 }
 const View = fn(17).View;
-const IMAGE_SIZE = fn(11437).IMAGE_SIZE;
+const IMAGE_SIZE = fn(11551).IMAGE_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { containerLargeWrapper: { overflow: "hidden" }, containerLarge: null, emptySlot: null };
   let str = "space-between";

@@ -1,12 +1,12 @@
-// === Module 12536: showChatGDMUpsellActionSheet ===
+// === Module 12650: showChatGDMUpsellActionSheet ===
 
-// Module 12536 (showChatGDMUpsellActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+// Module 12650 (showChatGDMUpsellActionSheet)
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/group_dm/native/showChatGDMUpsellActionSheet.tsx");
 
 export default function showChatGDMUpsellActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12537, dependencyMap.paths), "ChatGDMUpsellActionSheet", arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12651, dependencyMap.paths), "ChatGDMUpsellActionSheet", arg0);
 };

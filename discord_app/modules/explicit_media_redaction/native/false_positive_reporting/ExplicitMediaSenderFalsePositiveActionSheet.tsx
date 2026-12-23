@@ -1,62 +1,90 @@
-// === Module 12952: ExplicitMediaSenderFalsePositiveActionSheet ===
+// === Module 13068: ExplicitMediaSenderFalsePositiveActionSheet ===
 
-// Module 12952 (ExplicitMediaSenderFalsePositiveActionSheet)
-import ExplicitMediaFalsePositiveActionSheet from "ExplicitMediaFalsePositiveActionSheet" /* 12454 */;
-import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 12455 */;
-import ExplicitMediaFalsePositiveActionCreatorsDefault from "ExplicitMediaFalsePositiveActionCreators" /* 12951 */;
+// Module 13068 (ExplicitMediaSenderFalsePositiveActionSheet)
+import nativeDefault from "native" /* 575 */;
+import ExplicitMediaFalsePositiveActionSheet from "ExplicitMediaFalsePositiveActionSheet" /* 12568 */;
+import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 12569 */;
+import ExplicitMediaFalsePositiveActionCreatorsDefault from "ExplicitMediaFalsePositiveActionCreators" /* 13066 */;
 import noop from "module_19" /* 19 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8740 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8844 */;
 
 require = fn;
-let closure_5 = fn(6630).EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_ACTION_SHEET_KEY;
+const View = fn(17).View;
+let closure_6 = fn(6726).EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
+const createStyles = fn(5396);
+let obj2 = { selection: { width: "100%", marginTop: nativeDefault.space.PX_16 } };
+let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/explicit_media_redaction/native/false_positive_reporting/ExplicitMediaSenderFalsePositiveActionSheet.tsx");
 
 export default function ExplicitMediaObscuredFalsePositiveActionSheet(channelId) {
   channelId = channelId.channelId;
   const messageId = channelId.messageId;
+  dependencyMap = undefined;
+  noop = undefined;
+  c4 = undefined;
   let reportFalsePositive;
   items = [reportFalsePositive];
   const stateFromStores = channelId(563).useStateFromStores(items, () => ExplicitMediaStore.getFpMessageInfo(messageId));
-  const attachments = stateFromStores.attachments;
-  dependencyMap = attachments.map((id) => id.id);
-  const attachments1 = stateFromStores.attachments;
-  noop = attachments1.map((filename) => filename.filename);
   let obj = channelId(563);
-  const explicitMediaActions = channelId(12453).useExplicitMediaActions({
+  const tmp4 = closure_8();
+  const senderFalsePositiveSelection = channelId(13069).useSenderFalsePositiveSelection(stateFromStores.attachments, channelId.requiresSelection);
+  ({ selectedIds: c2, setSelectedIds: c3, reported: c4, needsSelection, hasSelection } = senderFalsePositiveSelection);
+  const obj2 = channelId(13069);
+  const explicitMediaActions = channelId(12567).useExplicitMediaActions({
     onSuccess() {
-      ExplicitMediaFalsePositiveActionSheet.handleSuccess(closure_5);
+      ExplicitMediaFalsePositiveActionSheet.handleSuccess(closure_6);
       const result = ExplicitMediaFalsePositiveActionCreatorsDefault.disableFalsePositiveButton(channelId, messageId);
     },
     onError() {
-      return channelId(closure_2[6]).handleError();
+      return channelId(_undefined[10]).handleError();
     },
     report() {
-      return ExplicitMediaRedactionActionCreators.reportFailedSendFalsePositive(channelId, messageId, closure_2, closure_3);
+      return ExplicitMediaRedactionActionCreators.reportFailedSendFalsePositive(channelId, messageId, _undefined2.attachmentIds, _undefined2.filenames);
     }
   });
   reportFalsePositive = explicitMediaActions.reportFalsePositive;
+  const isReportFalsePositiveLoading = explicitMediaActions.isReportFalsePositiveLoading;
   if (stateFromStores.attachments.length <= 0) {
-    messageId(5736).hideActionSheet();
-    const obj4 = messageId(5736);
+    messageId(5832).hideActionSheet();
+    const obj5 = messageId(5832);
   }
   const items1 = [reportFalsePositive];
   const callback = noop.useCallback(() => {
     reportFalsePositive();
   }, items1);
-  const obj2 = channelId(12453);
-  const obj3 = {
-    onSuccess() {
-      ExplicitMediaFalsePositiveActionSheet.handleSuccess(closure_5);
-      const result = ExplicitMediaFalsePositiveActionCreatorsDefault.disableFalsePositiveButton(channelId, messageId);
-    },
-    onError() {
-      return channelId(closure_2[6]).handleError();
-    },
-    report() {
-      return ExplicitMediaRedactionActionCreators.reportFailedSendFalsePositive(channelId, messageId, closure_2, closure_3);
-    }
-  };
-  return jsx(channelId(12454).ExplicitMediaFalsePositiveActionSheet, { channelId, messageId, isReportFalsePositiveLoading: explicitMediaActions.isReportFalsePositiveLoading, onConfirmPress: callback, analyticsContext: channelId(8745).TrackMediaRedactionContext.EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_FLOW });
+  const obj6 = { channelId, messageId, isReportFalsePositiveLoading, isConfirmDisabled: !hasSelection, onConfirmPress: callback, analyticsContext: channelId(8849).TrackMediaRedactionContext.EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_FLOW, children: null };
+  if (needsSelection) {
+    const obj7 = { style: tmp4.selection, children: null };
+    const obj8 = { title: null, hasIcons: false, children: null };
+    const intl = tmp(1114).intl;
+    obj8.title = intl.string(tmp(1114).t.hP4wbN);
+    const attachments = stateFromStores.attachments;
+    obj8.children = attachments.map((filename) => {
+      closure_0 = filename;
+      return jsx(channelId(_undefined[17]).TableCheckboxRow, {
+        label: filename.filename,
+        checked: _undefined.includes(filename.id),
+        disabled: isReportFalsePositiveLoading,
+        onPress(arg0) {
+          const id = arg0;
+          return closure_1_3((arr) => {
+            if (id) {
+              items = [];
+              items[HermesBuiltin.arraySpread(arr, 0)] = id.id;
+              let found = items;
+            } else {
+              found = arr.filter((item) => item !== id.id);
+            }
+            return found;
+          });
+        }
+      }, filename.id);
+    });
+    obj7.children = jsx(tmp(7111).TableRowGroup, { title: null, hasIcons: false, children: null });
+    needsSelection = <c4 style={tmp4.selection}>{null}</c4>;
+  }
+  obj6.children = needsSelection;
+  return jsx(channelId(12568).ExplicitMediaFalsePositiveActionSheet, { channelId, messageId, isReportFalsePositiveLoading, isConfirmDisabled: !hasSelection, onConfirmPress: callback, analyticsContext: channelId(8849).TrackMediaRedactionContext.EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_FLOW, children: null });
 };

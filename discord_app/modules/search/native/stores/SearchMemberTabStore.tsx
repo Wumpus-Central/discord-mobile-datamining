@@ -1,12 +1,12 @@
-// === Module 12303: SearchMemberTabStore ===
+// === Module 12417: SearchMemberTabStore ===
 
-// Module 12303 (SearchMemberTabStore)
+// Module 12417 (SearchMemberTabStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import GuildUtilsDefault from "GuildUtils" /* 6701 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 9107 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import GuildUtilsDefault from "GuildUtils" /* 6797 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 9221 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 
 const require = fn;
 const Permissions = fn(1071).Permissions;
@@ -161,7 +161,7 @@ const searchGuildMemberTabStoreImpl = new SearchGuildMemberTabStoreImpl(Dispatch
             searchGuildMemberTabStoreImpl.emitChange();
           }
         };
-        items = [obj2(9107).AutocompleterResultTypes.USER];
+        items = [obj2(9221).AutocompleterResultTypes.USER];
         const tmp42 = new sortByMatchScoreDefault(obj2.onAutocompleterResultsChange, items, 50);
         obj2.autocompleter = tmp42;
         const autocompleter = obj2.autocompleter;

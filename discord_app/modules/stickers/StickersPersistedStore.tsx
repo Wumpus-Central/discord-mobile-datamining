@@ -1,13 +1,13 @@
-// === Module 6225: StickersPersistedStore ===
+// === Module 6321: StickersPersistedStore ===
 
-// Module 6225 (StickersPersistedStore)
+// Module 6321 (StickersPersistedStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FrecencyDefault from "Frecency" /* 5515 */;
+import FrecencyDefault from "Frecency" /* 5612 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import StickersStore from "StickersStore" /* 6226 */;
+import StickersStore from "StickersStore" /* 6322 */;
 
 function handleStickersStoreUpdate() {
   if (StickersStore.isLoaded) {

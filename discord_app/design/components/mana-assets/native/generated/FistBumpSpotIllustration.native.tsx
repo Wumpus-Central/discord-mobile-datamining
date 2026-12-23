@@ -1,10 +1,10 @@
-// === Module 14356: FistBumpSpotIllustration ===
+// === Module 14473: FistBumpSpotIllustration ===
 
-// Module 14356 (FistBumpSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14357 from "module_14357" /* 14357 */;
-import _modDef14358 from "module_14358" /* 14358 */;
-import _modDef14359 from "module_14359" /* 14359 */;
+// Module 14473 (FistBumpSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef14474 from "module_14474" /* 14474 */;
+import _modDef14475 from "module_14475" /* 14475 */;
+import _modDef14476 from "module_14476" /* 14476 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class FistBumpSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14357 }, 3: null };
-let obj2 = { uri: _modDef14357 };
-obj[2] = { uri: _modDef14358 };
-const obj3 = { uri: _modDef14358 };
-obj[3] = { uri: _modDef14359 };
+let obj = { 1: null, 2: { uri: _modDef14474 }, 3: null };
+let obj2 = { uri: _modDef14474 };
+obj[2] = { uri: _modDef14475 };
+const obj3 = { uri: _modDef14475 };
+obj[3] = { uri: _modDef14476 };
 FistBumpSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FistBumpSpotIllustration.native.tsx");

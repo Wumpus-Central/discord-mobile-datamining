@@ -1,6 +1,6 @@
-// === Module 5304: MessageConstants ===
+// === Module 5401: MessageConstants ===
 
-// Module 5304 (MessageConstants)
+// Module 5401 (MessageConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import Backoff from "Backoff" /* 559 */;

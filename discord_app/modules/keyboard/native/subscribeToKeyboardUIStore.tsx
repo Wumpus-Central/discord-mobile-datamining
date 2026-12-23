@@ -1,8 +1,8 @@
-// === Module 1504: subscribeToKeyboardUIStore ===
+// === Module 1505: subscribeToKeyboardUIStore ===
 
-// Module 1504 (subscribeToKeyboardUIStore)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1506 */;
+// Module 1505 (subscribeToKeyboardUIStore)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1507 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/subscribeToKeyboardUIStore.tsx");

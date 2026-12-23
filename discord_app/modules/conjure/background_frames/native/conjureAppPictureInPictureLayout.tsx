@@ -1,8 +1,8 @@
-// === Module 20281: conjureAppPictureInPictureLayout ===
+// === Module 20400: conjureAppPictureInPictureLayout ===
 
-// Module 20281 (conjureAppPictureInPictureLayout)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11998 */;
+// Module 20400 (conjureAppPictureInPictureLayout)
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
 import size from "module_2" /* 2 */;
 
 const PIP_WINDOW_OFFSET = MorphablePanelConstants.PIP_WINDOW_OFFSET;
@@ -58,81 +58,64 @@ const items6 = [tmp9];
 clampToBounds.__closure = items6;
 clampToBounds.__workletHash = 17164120477093;
 clampToBounds.__initData = tmp8;
-const items7 = [{ code: "(function getPictureInPictureWindowSize_conjureAppPictureInPictureLayoutTsx5(size,interactive){let[INTERACTIVE_HANDLE_HEIGHT]=this.__closure;return interactive?{width:size.width,height:size.height+INTERACTIVE_HANDLE_HEIGHT}:size;})" }, 30];
+const items7 = [{ code: "(function getStackedPosition_conjureAppPictureInPictureLayoutTsx5(stackOffset,bounds){let[clampToBounds]=this.__closure;return clampToBounds({x:bounds.maxX,y:bounds.maxY-stackOffset},bounds);})" }, clampToBounds];
 let closure_131_0;
 [tmp10, tmp11] = items7;
-function getPictureInPictureWindowSize(c2, c10) {
-  let tmp = styles;
-  if (c10) {
-    const size = { width: styles.width, height: styles.height + c0 };
-    tmp = size;
-  }
-  return tmp;
-}
-const items8 = [tmp11];
-getPictureInPictureWindowSize.__closure = items8;
-getPictureInPictureWindowSize.__workletHash = 11497198591141;
-getPictureInPictureWindowSize.__initData = tmp10;
-const items9 = [{ code: "(function getStackedPosition_conjureAppPictureInPictureLayoutTsx6(stackOffset,bounds){let[clampToBounds]=this.__closure;return clampToBounds({x:bounds.maxX,y:bounds.maxY-stackOffset},bounds);})" }, clampToBounds];
-let closure_132_0;
-[tmp12, tmp13] = items9;
 function getStackedPosition(c1, maxX) {
   const point = { x: maxX.maxX, y: maxX.maxY - c1 };
   return _undefined(point, maxX);
 }
-const items10 = [tmp13];
-getStackedPosition.__closure = items10;
-getStackedPosition.__workletHash = 9416356719888;
-getStackedPosition.__initData = tmp12;
-const items11 = [{ code: "(function getSnappedPosition_conjureAppPictureInPictureLayoutTsx7(point,velocity,bounds){let[SNAP_PROJECTION_SECONDS,clamp]=this.__closure;const projectedX=point.x+velocity.x*SNAP_PROJECTION_SECONDS;const projectedY=point.y+velocity.y*SNAP_PROJECTION_SECONDS;return{x:projectedX<(bounds.minX+bounds.maxX)/2?bounds.minX:bounds.maxX,y:clamp(projectedY,bounds.minY,bounds.maxY)};})" }, 0.1, clamp];
-let closure_133_0;
-let closure_133_1;
-[tmp14, tmp15, tmp16] = items11;
+const items8 = [tmp11];
+getStackedPosition.__closure = items8;
+getStackedPosition.__workletHash = 12807380963539;
+getStackedPosition.__initData = tmp10;
+const items9 = [{ code: "(function getSnappedPosition_conjureAppPictureInPictureLayoutTsx6(point,velocity,bounds){let[SNAP_PROJECTION_SECONDS,clamp]=this.__closure;const projectedX=point.x+velocity.x*SNAP_PROJECTION_SECONDS;const projectedY=point.y+velocity.y*SNAP_PROJECTION_SECONDS;return{x:projectedX<(bounds.minX+bounds.maxX)/2?bounds.minX:bounds.maxX,y:clamp(projectedY,bounds.minY,bounds.maxY)};})" }, 0.1, clamp];
+let closure_132_0;
+let closure_132_1;
+[tmp12, tmp13, tmp14] = items9;
 function getSnappedPosition(arg0, arg1, minX) {
   const point = { x: arg0.x + arg1.x * c0 < (minX.minX + minX.maxX) / 2 ? minX.minX : minX.maxX, y: _undefined2(arg0.y + arg1.y * c0, minX.minY, minX.maxY) };
   return point;
 }
-const items12 = [tmp15, tmp16];
-getSnappedPosition.__closure = items12;
-getSnappedPosition.__workletHash = 17556106306299;
-getSnappedPosition.__initData = tmp14;
-const items13 = [{ code: "(function getCloseTargetCenter_conjureAppPictureInPictureLayoutTsx8(windowWidth,windowHeight,safeArea){let[PIP_WINDOW_OFFSET,CLOSE_TARGET_BOTTOM_INSET,CLOSE_TARGET_SIZE]=this.__closure;return{x:windowWidth/2,y:windowHeight-Math.max(safeArea.bottom,PIP_WINDOW_OFFSET)-CLOSE_TARGET_BOTTOM_INSET-CLOSE_TARGET_SIZE/2};})" }, PIP_WINDOW_OFFSET, 24, 56];
-let closure_134_0;
-let closure_134_1;
-let closure_134_2;
-[tmp17, tmp18, tmp19, tmp20] = items13;
+const items10 = [tmp13, tmp14];
+getSnappedPosition.__closure = items10;
+getSnappedPosition.__workletHash = 1714616878842;
+getSnappedPosition.__initData = tmp12;
+const items11 = [{ code: "(function getCloseTargetCenter_conjureAppPictureInPictureLayoutTsx7(windowWidth,windowHeight,safeArea){let[PIP_WINDOW_OFFSET,CLOSE_TARGET_BOTTOM_INSET,CLOSE_TARGET_SIZE]=this.__closure;return{x:windowWidth/2,y:windowHeight-Math.max(safeArea.bottom,PIP_WINDOW_OFFSET)-CLOSE_TARGET_BOTTOM_INSET-CLOSE_TARGET_SIZE/2};})" }, PIP_WINDOW_OFFSET, 24, 56];
+let closure_133_0;
+let closure_133_1;
+let closure_133_2;
+[tmp15, tmp16, tmp17, tmp18] = items11;
 function getCloseTargetCenter(width, height, bottom) {
   const point = { x: width / 2, y: height - Math.max(bottom.bottom, c0) - c1 - React2 / 2 };
   return point;
 }
-const items14 = [tmp18, tmp19, tmp20];
-getCloseTargetCenter.__closure = items14;
-getCloseTargetCenter.__workletHash = 1188213190434;
-getCloseTargetCenter.__initData = tmp17;
-const items15 = [{ code: "(function isOverCloseTarget_conjureAppPictureInPictureLayoutTsx9(finger,closeTargetCenter){let[CLOSE_TARGET_HIT_RADIUS]=this.__closure;const dx=finger.x-closeTargetCenter.x;const dy=finger.y-closeTargetCenter.y;return dx*dx+dy*dy<=CLOSE_TARGET_HIT_RADIUS*CLOSE_TARGET_HIT_RADIUS;})" }, 64];
-let closure_135_0;
-[tmp21, tmp22] = items15;
+const items12 = [tmp16, tmp17, tmp18];
+getCloseTargetCenter.__closure = items12;
+getCloseTargetCenter.__workletHash = 15863881833069;
+getCloseTargetCenter.__initData = tmp15;
+const items13 = [{ code: "(function isOverCloseTarget_conjureAppPictureInPictureLayoutTsx8(finger,closeTargetCenter){let[CLOSE_TARGET_HIT_RADIUS]=this.__closure;const dx=finger.x-closeTargetCenter.x;const dy=finger.y-closeTargetCenter.y;return dx*dx+dy*dy<=CLOSE_TARGET_HIT_RADIUS*CLOSE_TARGET_HIT_RADIUS;})" }, 64];
+let closure_134_0;
+[tmp19, tmp20] = items13;
 function isOverCloseTarget(arg0, arg1) {
   const diff = arg0.x - arg1.x;
   const diff1 = arg0.y - arg1.y;
   return diff * diff + diff1 * diff1 <= c0 * c0;
 }
-const items16 = [tmp22];
-isOverCloseTarget.__closure = items16;
-isOverCloseTarget.__workletHash = 909493288975;
-isOverCloseTarget.__initData = tmp21;
+const items14 = [tmp20];
+isOverCloseTarget.__closure = items14;
+isOverCloseTarget.__workletHash = 17463524514926;
+isOverCloseTarget.__initData = tmp19;
 let result = size.fileFinishedImporting("modules/conjure/background_frames/native/conjureAppPictureInPictureLayout.tsx");
 
 export const PICTURE_IN_PICTURE_WIDTH_RATIO = 0.3;
 export const PICTURE_IN_PICTURE_STACK_GAP = 8;
 export const CLOSE_TARGET_SIZE = 56;
 export const CLOSE_TARGET_BOTTOM_INSET = 24;
-export const INTERACTIVE_HANDLE_HEIGHT = 30;
 export const CLOSE_TARGET_HIT_RADIUS = 64;
 export { getPictureInPictureSize };
 export { getPictureInPictureBounds };
 export { clampToBounds };
-export { getPictureInPictureWindowSize };
 export function getStackOffsets(stateFromStoresArray) {
   closure_0 = 0;
   return stateFromStoresArray.map((item) => {

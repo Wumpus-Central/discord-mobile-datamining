@@ -1,22 +1,22 @@
-// === Module 13773: ChatInputGuardGuildMemberVerification ===
+// === Module 13890: ChatInputGuardGuildMemberVerification ===
 
-// Module 13773 (ChatInputGuardGuildMemberVerification)
+// Module 13890 (ChatInputGuardGuildMemberVerification)
 import util from "util" /* 1114 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6708 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6710 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6752 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13765 */;
-import _modDef13774 from "module_13774" /* 13774 */;
-import _modDef13775 from "module_13775" /* 13775 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6804 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6806 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6848 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13882 */;
+import _modDef13891 from "module_13891" /* 13891 */;
+import _modDef13892 from "module_13892" /* 13892 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
-const TextAreaCta = fn(13331).TextAreaCta;
+const TextAreaCta = fn(13448).TextAreaCta;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_7 = createStyles.createStyles({ noticeIcon: { height: 36, width: 36, resizeMode: "contain" }, lottieAnimation: { height: 36, width: 36 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardGuildMemberVerification.tsx");
@@ -24,13 +24,13 @@ let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInp
 export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId) {
   guildId = guildId.guildId;
   const tmp = closure_7();
-  const currentUserGuildJoinRequest = guildId(6725).useCurrentUserGuildJoinRequest(guildId);
+  const currentUserGuildJoinRequest = guildId(6821).useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
-  if (guildId(5672).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
-    let tmp8 = _modDef13774;
+  if (guildId(5768).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
+    let tmp8 = _modDef13891;
     const intl2 = tmp2(1114).intl;
     let stringResult = intl2.string(tmp2(1114).t.lk30cY);
     class I {
@@ -44,8 +44,8 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
         return;
       }
     }
-  } else if (tmp2(5672).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
-    tmp8 = _modDef13775;
+  } else if (tmp2(5768).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
+    tmp8 = _modDef13892;
     class I {
       constructor() {
         obj = closure_1(closure_2[10]);
@@ -60,7 +60,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
       }
     }
     stringResult = tmp11(tmp2(1114).t["5iLvSx"]);
-    const tmp7 = jsx(tmp2(7008).XSmallIcon, {});
+    const tmp7 = jsx(tmp2(7104).XSmallIcon, {});
   } else {
     let intl = tmp2(1114).intl;
     stringResult = intl.string(tmp2(1114).t.rEBKvg);
@@ -75,7 +75,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
       }
     }
   }
-  let obj = guildId(6725);
+  let obj = guildId(6821);
   items = [AccessibilityStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const tmp2Result = guildId(504);

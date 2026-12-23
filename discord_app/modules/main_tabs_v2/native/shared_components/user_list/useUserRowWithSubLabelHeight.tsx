@@ -1,12 +1,12 @@
-// === Module 19957: useUserRowWithSubLabelHeight ===
+// === Module 20079: useUserRowWithSubLabelHeight ===
 
-// Module 19957 (useUserRowWithSubLabelHeight)
+// Module 20079 (useUserRowWithSubLabelHeight)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5818 */;
-import useFontScale from "useFontScale" /* 5848 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13420 */;
-import ActionStatusSubLabel from "ActionStatusSubLabel" /* 19212 */;
+import useToken from "useToken" /* 5914 */;
+import useFontScale from "useFontScale" /* 5944 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13537 */;
+import ActionStatusSubLabel from "ActionStatusSubLabel" /* 19330 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/useUserRowWithSubLabelHeight.tsx");

@@ -1,10 +1,10 @@
-// === Module 16068: GuildMFAWarningStore ===
+// === Module 16186: GuildMFAWarningStore ===
 
-// Module 16068 (GuildMFAWarningStore)
+// Module 16186 (GuildMFAWarningStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildChannelStore from "GuildChannelStore" /* 5230 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import UserStore from "UserStore" /* 1392 */;
 
 function handleUserStoreUpdates() {
   const currentUser = UserStore.getCurrentUser();

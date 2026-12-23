@@ -1,7 +1,7 @@
-// === Module 16417: IOSAudioInterruptExperiment ===
+// === Module 16540: IOSAudioInterruptExperiment ===
 
-// Module 16417 (IOSAudioInterruptExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16540 (IOSAudioInterruptExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-03-ios-audio-interrupt-handling", kind: "user", defaultConfig: { enabled: false }, variations: null };

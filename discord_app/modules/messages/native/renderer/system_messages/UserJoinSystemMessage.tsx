@@ -1,16 +1,16 @@
-// === Module 8570: UserJoinSystemMessage ===
+// === Module 8668: UserJoinSystemMessage ===
 
-// Module 8570 (UserJoinSystemMessage)
+// Module 8668 (UserJoinSystemMessage)
 import util from "util" /* 1114 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8544 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8546 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8548 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8571 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8578 */;
-import transformSticker from "transformSticker" /* 8579 */;
-import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8582 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8646 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8669 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8676 */;
+import transformSticker from "transformSticker" /* 8677 */;
+import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8680 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 require = fn;
 const SystemChannelFlags = fn(1071).SystemChannelFlags;

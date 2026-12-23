@@ -1,11 +1,11 @@
-// === Module 21378: MuteAction ===
+// === Module 21499: MuteAction ===
 
-// Module 21378 (MuteAction)
+// Module 21499 (MuteAction)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7683 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21376 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7779 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7784 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21497 */;
 import size from "module_2" /* 2 */;
 
 const MuteUntilSeconds = UserSettingsConstants.MuteUntilSeconds;
@@ -22,9 +22,9 @@ export default (arg0) => {
         if (HOURS_1 == null) {
           HOURS_1 = MuteUntilSeconds.HOURS_1;
         }
-        const obj = _modDef2177();
-        toISOStringResult = _modDef2177().add(HOURS_1, "second").toISOString();
-        const addResult = _modDef2177().add(HOURS_1, "second");
+        const obj = _modDef2178();
+        toISOStringResult = _modDef2178().add(HOURS_1, "second").toISOString();
+        const addResult = _modDef2178().add(HOURS_1, "second");
       }
       const obj2 = { guildId: closure_0.guildId, channelId: closure_0.channelId, settings: null, label: NotificationSettingsUtils.NotificationLabels.Muted };
       const obj4 = { muted: true, mute_config: { selected_time_window: MuteUntilSeconds.HOURS_1, end_time: toISOStringResult } };

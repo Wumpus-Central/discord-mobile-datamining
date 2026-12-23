@@ -1,10 +1,10 @@
-// === Module 18518: NotifyFriendsOnProfileUpdateUtils ===
+// === Module 18633: NotifyFriendsOnProfileUpdateUtils ===
 
-// Module 18518 (NotifyFriendsOnProfileUpdateUtils)
+// Module 18633 (NotifyFriendsOnProfileUpdateUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import NotificationConstants from "NotificationConstants" /* 5244 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import NotificationConstants from "NotificationConstants" /* 5341 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

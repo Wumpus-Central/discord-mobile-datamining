@@ -1,14 +1,14 @@
-// === Module 17724: GuildRoleSubscriptionTierTemplatesUtils ===
+// === Module 17839: GuildRoleSubscriptionTierTemplatesUtils ===
 
-// Module 17724 (GuildRoleSubscriptionTierTemplatesUtils)
+// Module 17839 (GuildRoleSubscriptionTierTemplatesUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7816 */;
-import GuildRoleSubscriptionsExperimentUtils from "GuildRoleSubscriptionsExperimentUtils" /* 15680 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7914 */;
+import GuildRoleSubscriptionsExperimentUtils from "GuildRoleSubscriptionsExperimentUtils" /* 15797 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5225 */;
-import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17725 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5322 */;
+import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17840 */;
 
 const require = globalThis.__r;
 
@@ -137,9 +137,9 @@ let closure_14 = async function _createChannelsFromTemplateTierBenefits(arg0) {
   }
 };
 const useMemo = fn(19).useMemo;
-const useEditStateStore = fn(17719).useEditStateStore;
+const useEditStateStore = fn(17834).useEditStateStore;
 const GuildFeatures = fn(1071).GuildFeatures;
-const ChannelFlags = fn(5157).ChannelFlags;
+const ChannelFlags = fn(5254).ChannelFlags;
 let closure_12 = {};
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_role_subscriptions/tier_templates/GuildRoleSubscriptionTierTemplatesUtils.tsx");

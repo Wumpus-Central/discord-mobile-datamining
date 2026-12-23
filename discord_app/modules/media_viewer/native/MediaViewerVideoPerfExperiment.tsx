@@ -1,8 +1,8 @@
-// === Module 9001: MediaViewerVideoPerfExperiment ===
+// === Module 9115: MediaViewerVideoPerfExperiment ===
 
-// Module 9001 (MediaViewerVideoPerfExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+// Module 9115 (MediaViewerVideoPerfExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-media-viewer-video-perf-android", kind: "user", defaultConfig: { enabled: false }, variations: null };

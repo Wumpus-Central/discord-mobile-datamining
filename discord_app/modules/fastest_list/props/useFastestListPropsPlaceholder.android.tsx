@@ -1,8 +1,8 @@
-// === Module 7499: useFastestListPropsPlaceholder ===
+// === Module 7595: useFastestListPropsPlaceholder ===
 
-// Module 7499 (useFastestListPropsPlaceholder)
-import ColorUtils from "ColorUtils" /* 5296 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7500 */;
+// Module 7595 (useFastestListPropsPlaceholder)
+import ColorUtils from "ColorUtils" /* 5393 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7596 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  const size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "code", borderBottomLeftRadius: "registerAsset", borderBottomRightRadius: "push", divider: "t", dividerColor: "code", dividerPaddingLeft: "guild", dividerPaddingRight: "username", placeholderShape: "JSON", placeholderShapeColor: "t", placeholderShapeCount: "fileBytes", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "AnalyticEvents", placeholderFeedColor: "color", placeholderFeedLabelPadding: "floor", placeholderFeedLabelPaddingInnerRatio: "getGuild", placeholderFeedLabelSize: "icon", placeholderFeedLabelSecondarySize: "space", placeholderFeedPadding: "code", placeholderFeedShape: "resolve", placeholderFeedShapeSize: "paddingTop", placeholderType: NONE, width: "\u{1F46E}\u{1F3FC}\u200D\u2640\uFE0F", height: true, verticalAlignment: null, horizontalAlignment: 8 };
+  const size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "flags", borderBottomLeftRadius: "JSON", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "LengthDelimited", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "d", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "Map", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "Math", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "code", placeholderType: NONE, width: null, height: null, verticalAlignment: null, horizontalAlignment: null };
   if (null == listFooter) {
     return size;
   } else {
@@ -133,7 +133,7 @@ function createNativePlaceholderConfig(listFooter) {
   }
 }
 const processColor = fn(17).processColor;
-const obj = { sectionItem: { type: fn(7500).FastestListPropsPlaceholderType.NONE } };
+const obj = { sectionItem: { type: fn(7596).FastestListPropsPlaceholderType.NONE } };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx");
 

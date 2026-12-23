@@ -1,10 +1,10 @@
-// === Module 9902: FriendSuggestionActionCreators ===
+// === Module 10016: FriendSuggestionActionCreators ===
 
-// Module 9902 (FriendSuggestionActionCreators)
+// Module 10016 (FriendSuggestionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;

@@ -1,10 +1,10 @@
-// === Module 15559: QrLoginSpotIllustration ===
+// === Module 15676: QrLoginSpotIllustration ===
 
-// Module 15559 (QrLoginSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef15560 from "module_15560" /* 15560 */;
-import _modDef15561 from "module_15561" /* 15561 */;
-import _modDef15562 from "module_15562" /* 15562 */;
+// Module 15676 (QrLoginSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef15677 from "module_15677" /* 15677 */;
+import _modDef15678 from "module_15678" /* 15678 */;
+import _modDef15679 from "module_15679" /* 15679 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class QrLoginSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef15560 }, 3: null };
-let obj2 = { uri: _modDef15560 };
-obj[2] = { uri: _modDef15561 };
-const obj3 = { uri: _modDef15561 };
-obj[3] = { uri: _modDef15562 };
+let obj = { 1: null, 2: { uri: _modDef15677 }, 3: null };
+let obj2 = { uri: _modDef15677 };
+obj[2] = { uri: _modDef15678 };
+const obj3 = { uri: _modDef15678 };
+obj[3] = { uri: _modDef15679 };
 QrLoginSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/QrLoginSpotIllustration.native.tsx");

@@ -1,7 +1,7 @@
-// === Module 2077: markdownRules ===
+// === Module 2078: markdownRules ===
 
-// Module 2077 (markdownRules)
-import t_mod from "module_2076" /* 2076 */;
+// Module 2078 (markdownRules)
+import t_mod from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 
 const link = t.defaultRules.link;

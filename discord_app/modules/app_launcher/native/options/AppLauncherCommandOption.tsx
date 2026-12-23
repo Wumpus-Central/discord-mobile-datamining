@@ -1,26 +1,26 @@
-// === Module 13509: AppLauncherCommandOption ===
+// === Module 13626: AppLauncherCommandOption ===
 
-// Module 13509 (AppLauncherCommandOption)
+// Module 13626 (AppLauncherCommandOption)
 import nativeDefault from "native" /* 575 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6698 */;
-import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13510 */;
-import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13516 */;
-import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13518 */;
-import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13521 */;
-import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13523 */;
-import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13524 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13526 */;
-import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13529 */;
-import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13530 */;
-import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13536 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6794 */;
+import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13627 */;
+import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13633 */;
+import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13635 */;
+import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13638 */;
+import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13640 */;
+import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13641 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13643 */;
+import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13646 */;
+import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13647 */;
+import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13653 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(1507).AppLauncherOptionAutoFocusType;
+let closure_4 = fn(1508).AppLauncherOptionAutoFocusType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { dismissableOptionWrapper: { flexDirection: "row", alignItems: "center" }, optionViewContainer: { flex: 1 }, dismissButton: { marginLeft: 8, marginRight: -4, padding: 4, borderRadius: nativeDefault.radii.round } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -34,10 +34,10 @@ export default function AppLauncherCommandOption(option) {
   ({ onPressAttachmentOption, onFocus, command } = option);
   const tmp = closure_7();
   let type = name.type;
-  if (name(2125).ApplicationCommandOptionType.STRING !== type) {
-    if (tmp2(2125).ApplicationCommandOptionType.INTEGER !== type) {
-      if (tmp2(2125).ApplicationCommandOptionType.NUMBER !== type) {
-        if (tmp2(2125).ApplicationCommandOptionType.ATTACHMENT === type) {
+  if (name(2126).ApplicationCommandOptionType.STRING !== type) {
+    if (tmp2(2126).ApplicationCommandOptionType.INTEGER !== type) {
+      if (tmp2(2126).ApplicationCommandOptionType.NUMBER !== type) {
+        if (tmp2(2126).ApplicationCommandOptionType.ATTACHMENT === type) {
           let obj2 = {
             option: name,
             onSelectAttachment(text) {
@@ -58,7 +58,7 @@ export default function AppLauncherCommandOption(option) {
           };
           let tmp28Result = onDismiss(AppLauncherAttachmentOptionDefault, obj2, name.name);
           let tmp13 = onDismiss;
-        } else if (tmp2(2125).ApplicationCommandOptionType.BOOLEAN === type) {
+        } else if (tmp2(2126).ApplicationCommandOptionType.BOOLEAN === type) {
           let obj3 = { option: name, initialValue: null, onPress: null, hasError: null };
           let first;
           if (optionValues.current[name.name] != null) {
@@ -74,7 +74,7 @@ export default function AppLauncherCommandOption(option) {
           obj3.hasError = hasError;
           tmp28Result = tmp35(AppLauncherBooleanOptionDefault, obj3, name.name);
           tmp13 = tmp35;
-        } else if (tmp2(2125).ApplicationCommandOptionType.MENTIONABLE === type) {
+        } else if (tmp2(2126).ApplicationCommandOptionType.MENTIONABLE === type) {
           let obj4 = { option: name, initialValue: null, onMentionablePress: null, onActionSheetDismiss: null, channel: null, autoFocus: null, hasError: null, onPress: null };
           let first1;
           if (optionValues.current[name.name] != null) {
@@ -118,7 +118,7 @@ export default function AppLauncherCommandOption(option) {
           obj4.onPress = onPress;
           tmp28Result = tmp28(AppLauncherMentionableOptionDefault, obj4);
           tmp13 = tmp28;
-        } else if (tmp2(2125).ApplicationCommandOptionType.ROLE === type) {
+        } else if (tmp2(2126).ApplicationCommandOptionType.ROLE === type) {
           const obj5 = { option: name, initialValue: null, onRolePress: null, onActionSheetDismiss: null, channel: null, autoFocus: null, hasError: null, onPress: null };
           let first2;
           if (optionValues.current[name.name] != null) {
@@ -144,7 +144,7 @@ export default function AppLauncherCommandOption(option) {
           obj5.onPress = onPress;
           tmp28Result = tmp21(AppLauncherRoleOptionDefault, obj5, name.name);
           tmp13 = tmp21;
-        } else if (tmp2(2125).ApplicationCommandOptionType.USER === type) {
+        } else if (tmp2(2126).ApplicationCommandOptionType.USER === type) {
           const obj6 = { option: name, initialValue: null, onUserPress: null, onActionSheetDismiss: null, channel: null, autoFocus: null, hasError: null, onPress: null };
           let first3;
           if (optionValues.current[name.name] != null) {
@@ -174,7 +174,7 @@ export default function AppLauncherCommandOption(option) {
           obj6.onPress = onPress;
           tmp28Result = tmp14(AppLauncherUserOptionDefault, obj6, name.name);
           tmp13 = tmp14;
-        } else if (tmp2(2125).ApplicationCommandOptionType.CHANNEL === type) {
+        } else if (tmp2(2126).ApplicationCommandOptionType.CHANNEL === type) {
           let obj = { option: name, initialValue: null, onChannelPress: null, onActionSheetDismiss: null, channel: null, autoFocus: null, hasError: null, onPress: null };
           let first4;
           if (optionValues.current[name.name] != null) {
@@ -214,9 +214,9 @@ export default function AppLauncherCommandOption(option) {
             onPress() {
                       return onDismiss(name);
                     },
-            children: tmp13(tmp2(7047).CircleXIcon, { size: "md" })
+            children: tmp13(tmp2(7143).CircleXIcon, { size: "md" })
           };
-          items[1] = tmp13(tmp2(6933).PressableOpacity, obj9);
+          items[1] = tmp13(tmp2(7029).PressableOpacity, obj9);
           obj7.children = items;
           tmp62 = closure_6(View, obj7);
         }

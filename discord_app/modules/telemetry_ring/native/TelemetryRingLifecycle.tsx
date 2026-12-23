@@ -2,12 +2,12 @@
 
 // Module 1248 (telemetry_ring/TelemetryRingLifecycle)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2130 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2131 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import UserStore from "UserStore" /* 1391 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
-import LifecycleManager from "LifecycleManager" /* 2129 */;
+import UserStore from "UserStore" /* 1392 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 
 const AppStates = fn(1071).AppStates;
 class TelemetryRingLifecycleImpl extends tmp2 {
@@ -20,9 +20,9 @@ class TelemetryRingLifecycleImpl extends tmp2 {
       const result = applyArgumentsResult._updateZoomedInExport();
     };
     applyArgumentsResult._handleLogout = function _handleLogout() {
-      applyArgumentsResult(2134).clear();
-      const obj = applyArgumentsResult(2134);
-      applyArgumentsResult(2130).reset();
+      applyArgumentsResult(2135).clear();
+      const obj = applyArgumentsResult(2135);
+      applyArgumentsResult(2131).reset();
     };
     return applyArgumentsResult;
   }
@@ -55,9 +55,9 @@ prototype["_initialize"] = function _initialize() {
       ApexExperimentStore.removeChangeListener(self._handleEligibilityChange);
     };
     const obj = self(572);
-    self(2130).initialize();
+    self(2131).initialize();
     const result = self._updateZoomedInExport();
-    const obj2 = self(2130);
+    const obj2 = self(2131);
   }
 };
 prototype["_terminate"] = function _terminate() {

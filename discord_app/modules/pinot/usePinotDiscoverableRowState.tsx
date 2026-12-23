@@ -1,9 +1,9 @@
-// === Module 9305: usePinotDiscoverableRowState ===
+// === Module 9419: usePinotDiscoverableRowState ===
 
-// Module 9305 (usePinotDiscoverableRowState)
-import PinotDiscoverable from "PinotDiscoverable" /* 9286 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+// Module 9419 (usePinotDiscoverableRowState)
+import PinotDiscoverable from "PinotDiscoverable" /* 9400 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 const require = globalThis.__r;
 
@@ -11,7 +11,7 @@ require = fn;
 function getPinotDiscoverableRowState(guild) {
   guild = guild.guild;
   ({ flags, isPrivate, canManageGuild } = guild);
-  const values = Object.values(guild(9306).PINOT_FEATURES);
+  const values = Object.values(guild(9420).PINOT_FEATURES);
   const reduced = values.reduce((acc, channelFlag) => {
     let tmp = acc;
     if (!obj.isPinotFeatureEnabled(guild, channelFlag)) {
@@ -21,7 +21,7 @@ function getPinotDiscoverableRowState(guild) {
   }, 0);
   if (!(reduced & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
     if (tmp7) {
-      let SUMMARIES = tmp(9286).PinotDiscoverableOption.ALL_CONTENT;
+      let SUMMARIES = tmp(9400).PinotDiscoverableOption.ALL_CONTENT;
     }
     if (0 === tmp4[SUMMARIES].length) {
       obj = { kind: "hidden" };
@@ -30,11 +30,11 @@ function getPinotDiscoverableRowState(guild) {
     } else {
       if (!((flags | reduced) & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
         if (tmp10) {
-          let SUMMARIES2 = tmp(9286).PinotDiscoverableOption.ALL_CONTENT;
+          let SUMMARIES2 = tmp(9400).PinotDiscoverableOption.ALL_CONTENT;
         }
         obj = { kind: "select", value: SUMMARIES2, options: arr2, serverFlags: reduced, readOnly: !canManageGuild };
       }
-      const PinotDiscoverableOption2 = tmp(9286).PinotDiscoverableOption;
+      const PinotDiscoverableOption2 = tmp(9400).PinotDiscoverableOption;
       if (!((flags | reduced) & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
         SUMMARIES2 = PinotDiscoverableOption2.SUMMARIES;
       } else {
@@ -43,23 +43,23 @@ function getPinotDiscoverableRowState(guild) {
     }
     return obj;
   }
-  const PinotDiscoverableOption = tmp(9286).PinotDiscoverableOption;
+  const PinotDiscoverableOption = tmp(9400).PinotDiscoverableOption;
   if (!(reduced & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
     SUMMARIES = PinotDiscoverableOption.SUMMARIES;
   } else {
     SUMMARIES = tmp7 ? PinotDiscoverableOption.MESSAGES : PinotDiscoverableOption.NONE;
   }
 }
-const PinotChannelFlags = fn(9287).PinotChannelFlags;
+const PinotChannelFlags = fn(9401).PinotChannelFlags;
 const Permissions = fn(1071).Permissions;
 let obj = {};
-let items = [fn(9286).PinotDiscoverableOption.ALL_CONTENT, fn(9286).PinotDiscoverableOption.SUMMARIES, fn(9286).PinotDiscoverableOption.MESSAGES, fn(9286).PinotDiscoverableOption.NONE];
-obj[fn(9286).PinotDiscoverableOption.ALL_CONTENT] = items;
-let items1 = [fn(9286).PinotDiscoverableOption.SUMMARIES, fn(9286).PinotDiscoverableOption.NONE];
-obj[fn(9286).PinotDiscoverableOption.SUMMARIES] = items1;
-const items2 = [fn(9286).PinotDiscoverableOption.MESSAGES, fn(9286).PinotDiscoverableOption.NONE];
-obj[fn(9286).PinotDiscoverableOption.MESSAGES] = items2;
-obj[fn(9286).PinotDiscoverableOption.NONE] = [];
+let items = [fn(9400).PinotDiscoverableOption.ALL_CONTENT, fn(9400).PinotDiscoverableOption.SUMMARIES, fn(9400).PinotDiscoverableOption.MESSAGES, fn(9400).PinotDiscoverableOption.NONE];
+obj[fn(9400).PinotDiscoverableOption.ALL_CONTENT] = items;
+let items1 = [fn(9400).PinotDiscoverableOption.SUMMARIES, fn(9400).PinotDiscoverableOption.NONE];
+obj[fn(9400).PinotDiscoverableOption.SUMMARIES] = items1;
+const items2 = [fn(9400).PinotDiscoverableOption.MESSAGES, fn(9400).PinotDiscoverableOption.NONE];
+obj[fn(9400).PinotDiscoverableOption.MESSAGES] = items2;
+obj[fn(9400).PinotDiscoverableOption.NONE] = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotDiscoverableRowState.tsx");
 

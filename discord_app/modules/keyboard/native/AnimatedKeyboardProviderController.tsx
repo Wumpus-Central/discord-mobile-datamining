@@ -1,23 +1,23 @@
-// === Module 16874: AnimatedKeyboardProviderController ===
+// === Module 16989: AnimatedKeyboardProviderController ===
 
-// Module 16874 (AnimatedKeyboardProviderController)
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1650 */;
-import _mod1661 from "module_1661" /* 1661 */;
+// Module 16989 (AnimatedKeyboardProviderController)
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1651 */;
+import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c2, jsxs: c3 } = jsxProd);
-let module_1661 = fn(1661);
-const mutable = module_1661.makeMutable(0);
-module_1661 = fn(1661);
-const mutable1 = module_1661.makeMutable(fn(1661).KeyboardState.UNKNOWN);
+let module_1662 = fn(1662);
+const mutable = module_1662.makeMutable(0);
+module_1662 = fn(1662);
+const mutable1 = module_1662.makeMutable(fn(1662).KeyboardState.UNKNOWN);
 let closure_6 = { code: "(function AnimatedKeyboardProviderControllerTsx1(e){let[animatedKeyboardState,workletKeyboardStateClosed,workletKeyboardStateOpen]=this.__closure;animatedKeyboardState.set(e.height===0?workletKeyboardStateClosed:workletKeyboardStateOpen);})" };
 let closure_7 = { code: "(function AnimatedKeyboardProviderControllerTsx2(e){let[animatedKeyboardHeight]=this.__closure;animatedKeyboardHeight.set(e.height);})" };
 let closure_8 = { code: "(function AnimatedKeyboardProviderControllerTsx3(e){let[animatedKeyboardState,workletKeyboardStateClosed,workletKeyboardStateOpen,animatedKeyboardHeight]=this.__closure;animatedKeyboardState.set(e.height===0?workletKeyboardStateClosed:workletKeyboardStateOpen);animatedKeyboardHeight.set(e.height);})" };
 let closure_9 = noop.memo(function ComponentInner() {
-  const CLOSED = _mod1661.KeyboardState.CLOSED;
-  const OPEN = _mod1661.KeyboardState.OPEN;
+  const CLOSED = _mod1662.KeyboardState.CLOSED;
+  const OPEN = _mod1662.KeyboardState.OPEN;
   items = [closure_6, mutable1, CLOSED, OPEN];
   c0 = undefined;
   c1 = undefined;

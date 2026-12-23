@@ -1,22 +1,22 @@
-// === Module 19072: YouBarNotificationsButton ===
+// === Module 19190: YouBarNotificationsButton ===
 
-// Module 19072 (YouBarNotificationsButton)
+// Module 19190 (YouBarNotificationsButton)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18980 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17553);
+const YouBarConstants = fn(17668);
 ({ YOU_BAR_SPRING_CONFIG: closure_6, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, iconContainer: { display: "flex", flexDirection: "row", alignItems: "center" }, overdueReminderDot: { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION } };
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = { code: "(function YouBarNotificationsButtonTsx1(){let[withSpring,badgeCount,YOU_BAR_SPRING_CONFIG,workletTokensSpacePx4]=this.__closure;return{transform:[{scaleX:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)}],marginLeft:withSpring(badgeCount>0?workletTokensSpacePx4:0,YOU_BAR_SPRING_CONFIG),opacity:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)};})" };
@@ -68,8 +68,8 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   YouBarNotificationsButtonTsx1.__closure = items1;
   YouBarNotificationsButtonTsx1.__workletHash = 6482947619822;
   YouBarNotificationsButtonTsx1.__initData = tmp5;
-  const animatedStyle = require("module_1661").useAnimatedStyle(YouBarNotificationsButtonTsx1);
-  let obj = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(YouBarNotificationsButtonTsx1);
+  let obj = require("module_1662");
   const tmp2 = importDefault;
   const items2 = [SavedMessagesStore];
   const stateFromStores = require("initialize").useStateFromStores(items2, () => overdueMessageReminderCount.getOverdueMessageReminderCount());

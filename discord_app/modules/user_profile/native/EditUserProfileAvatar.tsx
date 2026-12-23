@@ -1,18 +1,18 @@
-// === Module 16899: EditUserProfileAvatar ===
+// === Module 17014: EditUserProfileAvatar ===
 
-// Module 16899 (EditUserProfileAvatar)
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8795 */;
+// Module 17014 (EditUserProfileAvatar)
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8905 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/EditUserProfileAvatar.tsx");
@@ -125,11 +125,11 @@ export default function EditUserProfileAvatar(user) {
     let obj = ActionSheetActionCreatorsDefault;
     if (!flag) {
       function editAvatarDecoration() {
-        const result = user(flag[18]).openAvatarDecorationActionSheet({ user, guildId, currentAvatarDecoration, analyticsLocations });
+        const result = user(flag[18]).openAvatarDecorationActionSheet({ user, guildId, currentAvatarDecoration, analyticsLocations, isUserProfileEditingRefresh });
       }
     }
     obj2.handleEditAvatarDecorationSelect = editAvatarDecoration;
-    const tmp3 = asyncRequireImpl(16901, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(17016, dependencyMap.paths);
     if (null != guildId) {
       let avatar1;
       if (stateFromStores != null) {

@@ -1,17 +1,17 @@
-// === Module 12978: SoundmojiActionSheet ===
+// === Module 13095: SoundmojiActionSheet ===
 
-// Module 12978 (SoundmojiActionSheet)
+// Module 13095 (SoundmojiActionSheet)
 import nativeDefault from "native" /* 575 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6809 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6905 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { padding: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 }, soundmojiContainer: { flexDirection: "row", alignItems: "center" }, emoji: null, textContainer: null };
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let num;
 if (PlatformUtils.isIOS()) {
   num = 32;

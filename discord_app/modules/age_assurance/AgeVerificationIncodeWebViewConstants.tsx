@@ -1,6 +1,6 @@
-// === Module 8108: AgeVerificationIncodeWebViewConstants ===
+// === Module 8206: AgeVerificationIncodeWebViewConstants ===
 
-// Module 8108 (AgeVerificationIncodeWebViewConstants)
+// Module 8206 (AgeVerificationIncodeWebViewConstants)
 import size from "module_2" /* 2 */;
 
 let c0 = "__DISCORD_AGE_VERIFICATION_INCODE_PARAMS__";

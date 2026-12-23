@@ -1,19 +1,19 @@
-// === Module 19880: PeopleScreen ===
+// === Module 20002: PeopleScreen ===
 
-// Module 19880 (PeopleScreen)
-import TrackingDefault from "Tracking" /* 12291 */;
+// Module 20002 (PeopleScreen)
+import TrackingDefault from "Tracking" /* 12405 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12304 */;
-import SearchQueryStore from "SearchQueryStore" /* 12284 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12418 */;
+import SearchQueryStore from "SearchQueryStore" /* 12398 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const SearchConstants = fn(9188);
+const SearchConstants = fn(9302);
 ({ SearchListItemTypes: closure_8, USER_ESTIMATED_ITEM_SIZE: closure_9 } = SearchConstants);
-let closure_10 = fn(9187).SearchResultContentEntityTypes;
+let closure_10 = fn(9301).SearchResultContentEntityTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/PeopleScreen.tsx");

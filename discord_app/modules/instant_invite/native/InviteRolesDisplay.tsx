@@ -1,15 +1,15 @@
-// === Module 10875: InviteRolesDisplay ===
+// === Module 10988: InviteRolesDisplay ===
 
-// Module 10875 (InviteRolesDisplay)
-import RolePillDefault from "RolePill" /* 10876 */;
+// Module 10988 (InviteRolesDisplay)
+import RolePillDefault from "RolePill" /* 10989 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_7 = createStyles.createStyles({ container: { marginTop: 8 }, label: { marginBottom: 4 }, rolesRow: { flexDirection: "row", flexWrap: "wrap" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/instant_invite/native/InviteRolesDisplay.tsx");
@@ -30,7 +30,7 @@ export default function InviteRolesDisplay(roleIds) {
     const obj3 = { variant: "body-xs/semibold", color: "text-muted", style: tmp.label, children: null };
     const intl = tmp2(1114).intl;
     obj3.children = intl.string(tmp2(1114).t.stcSfI);
-    const items2 = [closure_5(tmp2(5827).Text, obj3), ];
+    const items2 = [closure_5(tmp2(5923).Text, obj3), ];
     const obj4 = { style: tmp.rolesRow, children: stateFromStoresArray.map((role) => hasOwnProperty(RolePillDefault, { role, guildId }, role.id)) };
     items2[1] = closure_5(View, obj4);
     obj2.children = items2;

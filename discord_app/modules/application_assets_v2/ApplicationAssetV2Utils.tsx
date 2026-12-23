@@ -1,8 +1,8 @@
-// === Module 15341: ApplicationAssetV2Utils ===
+// === Module 15457: ApplicationAssetV2Utils ===
 
-// Module 15341 (ApplicationAssetV2Utils)
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
+// Module 15457 (ApplicationAssetV2Utils)
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/application_assets_v2/ApplicationAssetV2Utils.tsx");

@@ -1,11 +1,11 @@
-// === Module 6900: GameAutocompleteStore ===
+// === Module 6996: GameAutocompleteStore ===
 
-// Module 6900 (GameAutocompleteStore)
+// Module 6996 (GameAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import privDefault from "priv" /* 1459 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6901 */;
+import privDefault from "priv" /* 1460 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6997 */;
 
 require = fn;
 function getCacheKey(arg0, arg1) {
@@ -61,8 +61,8 @@ prototype["shouldSuppressFetch"] = function shouldSuppressFetch(result, filter_g
       result1 = !set.has(combined);
     }
     if (result1) {
-      result1 = tmp(6901).shouldSuppressAutocompleteFetch(result, (arg0) => closure_3.peek("" + closure_0 + ":" + arg0));
-      const tmpResult = tmp(6901);
+      result1 = tmp(6997).shouldSuppressAutocompleteFetch(result, (arg0) => closure_3.peek("" + closure_0 + ":" + arg0));
+      const tmpResult = tmp(6997);
     }
     return result1;
   }

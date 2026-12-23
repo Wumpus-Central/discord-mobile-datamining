@@ -1,6 +1,6 @@
-// === Module 12879: CommunicationDisabledActionCreators ===
+// === Module 12994: CommunicationDisabledActionCreators ===
 
-// Module 12879 (CommunicationDisabledActionCreators)
+// Module 12994 (CommunicationDisabledActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const size = fn(2);

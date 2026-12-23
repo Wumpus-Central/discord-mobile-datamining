@@ -1,8 +1,8 @@
-// === Module 8659: XNeutralIcon ===
+// === Module 8757: XNeutralIcon ===
 
-// Module 8659 (XNeutralIcon)
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod8660 from "module_8660" /* 8660 */;
+// Module 8757 (XNeutralIcon)
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod8758 from "module_8758" /* 8758 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,5 +17,5 @@ export function XNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8660, color: str, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8758, color: str, style: color.style });
 }

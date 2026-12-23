@@ -1,14 +1,14 @@
-// === Module 8306: AppStoreAgeSignalAttestation ===
+// === Module 8404: AppStoreAgeSignalAttestation ===
 
-// Module 8306 (AppStoreAgeSignalAttestation)
+// Module 8404 (AppStoreAgeSignalAttestation)
 import Storage3 from "Storage" /* 510 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import TimeUtils from "TimeUtils" /* 5507 */;
-import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8307 */;
-import NativeAppAttestModuleDefault from "NativeAppAttestModule" /* 8308 */;
-import NativePlayIntegrityModuleDefault from "NativePlayIntegrityModule" /* 8309 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import TimeUtils from "TimeUtils" /* 5604 */;
+import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8405 */;
+import NativeAppAttestModuleDefault from "NativeAppAttestModule" /* 8406 */;
+import NativePlayIntegrityModuleDefault from "NativePlayIntegrityModule" /* 8407 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function getPlayIntegrityCloudProjectNumber() {
@@ -44,11 +44,7 @@ function buildRequestHashPayload(arg0, platform) {
     str4 = "";
   }
   items[5] = str4;
-  let str5 = platform.googleSignificantChangeStatus;
-  if (str5 == null) {
-    str5 = "";
-  }
-  items[6] = str5;
+  items[6] = "";
   if (tmp3) {
     items.push(platform.googleInstallId);
   }
@@ -385,28 +381,23 @@ let closure_17 = async function _getAppStoreAgeSignalAssertion() {
   await getAppAttestAssertion((arg0) => {
     items = [arg0, closure_0.platform, , , , ];
     let str = "";
-    let str2 = "";
     if (null != closure_0.ageLower) {
       const _String = String;
-      str2 = String(closure_0.ageLower);
+      str = String(closure_0.ageLower);
     }
-    items[2] = str2;
-    let StringResult = str;
+    items[2] = str;
+    let str2 = "";
     if (null != closure_0.ageUpper) {
       const _String2 = String;
-      StringResult = String(closure_0.ageUpper);
+      str2 = String(closure_0.ageUpper);
     }
-    items[3] = StringResult;
-    let appleVerifiedMethod = closure_0.appleVerifiedMethod;
-    if (appleVerifiedMethod == null) {
-      appleVerifiedMethod = str;
+    items[3] = str2;
+    let str3 = closure_0.appleVerifiedMethod;
+    if (str3 == null) {
+      str3 = "";
     }
-    items[4] = appleVerifiedMethod;
-    if (null != closure_1) {
-      const _String3 = String;
-      str = String(closure_1);
-    }
-    items[5] = str;
+    items[4] = str3;
+    items[5] = "";
     return items.join("|");
   });
   return value;
@@ -692,31 +683,26 @@ let result = size.fileFinishedImporting("modules/age_assurance/native/AppStoreAg
 export const PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER_PROD = 179099419678;
 export const PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER_STAGE = 976935287357;
 export { buildRequestHashPayload };
-export function buildIOSClientDataPayload(arg0, platform, arg2) {
+export function buildIOSClientDataPayload(arg0, platform) {
   items = [arg0, platform.platform, , , , ];
   let str = "";
-  let str2 = "";
   if (null != platform.ageLower) {
     const _String = String;
-    str2 = String(platform.ageLower);
+    str = String(platform.ageLower);
   }
-  items[2] = str2;
-  let StringResult = str;
+  items[2] = str;
+  let str2 = "";
   if (null != platform.ageUpper) {
     const _String2 = String;
-    StringResult = String(platform.ageUpper);
+    str2 = String(platform.ageUpper);
   }
-  items[3] = StringResult;
-  let appleVerifiedMethod = platform.appleVerifiedMethod;
-  if (appleVerifiedMethod == null) {
-    appleVerifiedMethod = str;
+  items[3] = str2;
+  let str3 = platform.appleVerifiedMethod;
+  if (str3 == null) {
+    str3 = "";
   }
-  items[4] = appleVerifiedMethod;
-  if (null != arg2) {
-    const _String3 = String;
-    str = String(arg2);
-  }
-  items[5] = str;
+  items[4] = str3;
+  items[5] = "";
   return items.join("|");
 }
 export { buildConsentReinstatementPayload };

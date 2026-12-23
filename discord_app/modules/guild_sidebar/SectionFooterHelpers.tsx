@@ -1,13 +1,13 @@
-// === Module 18859: SectionFooterHelpers ===
+// === Module 18977: SectionFooterHelpers ===
 
-// Module 18859 (SectionFooterHelpers)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
-import ChannelListState from "ChannelListState" /* 9874 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7686 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+// Module 18977 (SectionFooterHelpers)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import ChannelListState from "ChannelListState" /* 9988 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7782 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 require = fn;
-const ChannelListGuildActionRow = fn(9880).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9994).ChannelListGuildActionRow;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/SectionFooterHelpers.tsx");

@@ -1,10 +1,10 @@
-// === Module 6671: IosImageTypesManager ===
+// === Module 6767: IosImageTypesManager ===
 
-// Module 6671 (IosImageTypesManager)
+// Module 6767 (IosImageTypesManager)
 import LoggerDefault from "Logger" /* 3 */;
-import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1447 */;
+import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1448 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LifecycleManager from "LifecycleManager" /* 2129 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 
 const logger = new LoggerDefault("IosImageTypesManager");
 let closure_4 = null;

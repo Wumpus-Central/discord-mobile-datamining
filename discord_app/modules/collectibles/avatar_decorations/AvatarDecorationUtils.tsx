@@ -1,8 +1,8 @@
-// === Module 2112: AvatarDecorationUtils ===
+// === Module 2113: AvatarDecorationUtils ===
 
-// Module 2112 (AvatarDecorationUtils)
+// Module 2113 (AvatarDecorationUtils)
 import apply from "apply" /* 12 */;
-import mappers from "mappers" /* 2113 */;
+import mappers from "mappers" /* 2114 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/avatar_decorations/AvatarDecorationUtils.tsx");

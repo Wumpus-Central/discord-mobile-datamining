@@ -1,19 +1,19 @@
-// === Module 8739: ObscuredMediaUtils ===
+// === Module 8843: ObscuredMediaUtils ===
 
-// Module 8739 (ObscuredMediaUtils)
+// Module 8843 (ObscuredMediaUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import findComponentMediaDefault from "findComponentMedia" /* 6631 */;
-import isForwardMessage from "isForwardMessage" /* 6695 */;
-import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8742 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8744 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import findComponentMediaDefault from "findComponentMedia" /* 6727 */;
+import isForwardMessage from "isForwardMessage" /* 6791 */;
+import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8846 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8848 */;
 import _slicedToArray from "module_32" /* 32 */;
-import DevSettingsStore from "DevSettingsStore" /* 5830 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import MessageStore from "MessageStore" /* 6235 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8740 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MessageStore from "MessageStore" /* 6331 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8844 */;
 
 const require = globalThis.__r;
 const isForwardMessageDefault = isForwardMessage;
@@ -70,7 +70,7 @@ function getEnabledHarmTypesForChannelAndAuthorId(channelId, id) {
           return tmp;
         });
         if (null == tmp10) {
-          NONE = tmp12(8742).ContentHarmTypeBitMask.NONE;
+          NONE = tmp12(8846).ContentHarmTypeBitMask.NONE;
         } else {
           const mapped = found.map((harmType) => {
             const tmp = harmType.getUserSettingsWithDefaults()[closure_0];
@@ -187,16 +187,16 @@ function messageHasObscurableMediaForBitmask(firstMessage, EXPLICIT) {
   }
   return false;
 }
-function findMessageComponentMedia(stateFromStores) {
+function findMessageComponentMedia(contentMessage) {
   items = [];
-  if (null != stateFromStores.components) {
+  if (null != contentMessage.components) {
     const push = items.push;
     const items1 = [];
-    HermesBuiltin.arraySpread(findComponentMediaDefault(stateFromStores.components), 0);
+    HermesBuiltin.arraySpread(findComponentMediaDefault(contentMessage.components), 0);
     HermesBuiltin.apply(items1, items);
   }
-  if (null != stateFromStores.embeds) {
-    const embeds = stateFromStores.embeds;
+  if (null != contentMessage.embeds) {
+    const embeds = contentMessage.embeds;
     for (const item10026 of embeds) {
       if (null != item10026.components) {
         let push2 = items.push;
@@ -210,7 +210,7 @@ function findMessageComponentMedia(stateFromStores) {
   return items;
 }
 function isMediaScanPending(type, NONE) {
-  if (NONE === media(8742).ContentHarmTypeBitMask.NONE) {
+  if (NONE === media(8846).ContentHarmTypeBitMask.NONE) {
     return false;
   } else if (DevSettingsStore.get("explicit_media_redaction_ignore_pending_scan")) {
     return false;
@@ -220,7 +220,7 @@ function isMediaScanPending(type, NONE) {
       return false;
     } else {
       type = type.type;
-      if (tmp(8744).ObscuredMediaTypes.Embed === type) {
+      if (tmp(8848).ObscuredMediaTypes.Embed === type) {
         const media3 = type.media;
         closure_130_0 = media3;
         let flag3 = false;
@@ -295,8 +295,8 @@ function isMediaScanPending(type, NONE) {
                 if (content_scan_version === FAILOVER_SCAN_VERSION) {
                   flag3 = tmp32;
                 } else {
-                  if (!arr.includes(tmp(8742).ContentHarmType.GORE)) {
-                    if (!arr.includes(tmp(8742).ContentHarmType.SELF_HARM)) {
+                  if (!arr.includes(tmp(8846).ContentHarmType.GORE)) {
+                    if (!arr.includes(tmp(8846).ContentHarmType.SELF_HARM)) {
                       const tmp33 = tmp34 == content_scan_version;
                     }
                   }
@@ -322,7 +322,7 @@ function isMediaScanPending(type, NONE) {
           }
         }
         return flag3;
-      } else if (tmp(8744).ObscuredMediaTypes.Attachment === type) {
+      } else if (tmp(8848).ObscuredMediaTypes.Attachment === type) {
         const media2 = type.media;
         closure_129_0 = media2;
         let tmp12 = 0 !== arr.length;
@@ -337,8 +337,8 @@ function isMediaScanPending(type, NONE) {
             if (contentScanVersion === FAILOVER_SCAN_VERSION) {
               tmp13 = tmp18;
             } else {
-              if (!arr.includes(tmp(8742).ContentHarmType.GORE)) {
-                if (!arr.includes(tmp(8742).ContentHarmType.SELF_HARM)) {
+              if (!arr.includes(tmp(8846).ContentHarmType.GORE)) {
+                if (!arr.includes(tmp(8846).ContentHarmType.SELF_HARM)) {
                   const tmp19 = tmp14 == contentScanVersion;
                 }
               }
@@ -348,7 +348,7 @@ function isMediaScanPending(type, NONE) {
           tmp12 = tmp13;
         }
         return tmp12;
-      } else if (tmp(8744).ObscuredMediaTypes.GenericMedia === type) {
+      } else if (tmp(8848).ObscuredMediaTypes.GenericMedia === type) {
         media = type.media;
         let flag2 = false;
         if (0 !== arr.length) {
@@ -363,8 +363,8 @@ function isMediaScanPending(type, NONE) {
             if (version === FAILOVER_SCAN_VERSION) {
               flag2 = tmp8;
             } else {
-              if (!arr.includes(tmp(8742).ContentHarmType.GORE)) {
-                if (!arr.includes(tmp(8742).ContentHarmType.SELF_HARM)) {
+              if (!arr.includes(tmp(8846).ContentHarmType.GORE)) {
+                if (!arr.includes(tmp(8846).ContentHarmType.SELF_HARM)) {
                   const tmp9 = tmp10 == version;
                 }
               }
@@ -536,7 +536,7 @@ function getChannelIdAndAuthorIdFromMessage(message) {
     }
   }
 }
-const FAILOVER_SCAN_VERSION = fn(6630).FAILOVER_SCAN_VERSION;
+const FAILOVER_SCAN_VERSION = fn(6726).FAILOVER_SCAN_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ObscuredMediaUtils.tsx");
 function hasUnscannedMedia(message, enabledHarmTypesForMessage) {
@@ -614,7 +614,7 @@ export function getEnabledHarmTypesBitmaskForChannelType(GUILD) {
     return tmp;
   });
   if (null == GUILD) {
-    let NONE = tmp(8742).ContentHarmTypeBitMask.NONE;
+    let NONE = tmp(8846).ContentHarmTypeBitMask.NONE;
   } else {
     const mapped = found.map((harmType) => {
       const tmp = harmType.getUserSettingsWithDefaults()[closure_0];
@@ -647,8 +647,8 @@ export function messageHasObscurableMedia(message) {
 export { messageHasObscurableMediaForBitmask };
 export { findMessageComponentMedia };
 export { hasUnscannedMedia };
-export function isEligibleForScanning(stateFromStores) {
-  return !findMessageComponentMedia(stateFromStores).some((loadingState) => loadingState.loadingState === require("Server").UnfurledMediaLoadingState.LOADING);
+export function isEligibleForScanning(contentMessage) {
+  return !findMessageComponentMedia(contentMessage).some((loadingState) => loadingState.loadingState === require("Server").UnfurledMediaLoadingState.LOADING);
 }
 export function getUnscannedMediaIds(message) {
   const channelId = getChannelIdAndAuthorIdFromMessage(message).channelId;
@@ -656,7 +656,7 @@ export function getUnscannedMediaIds(message) {
     if (null != message) {
       let NONE = getEnabledHarmTypesForChannelAndAuthorId(channelId, tmp2);
     }
-    if (NONE === NONE(8742).ContentHarmTypeBitMask.NONE) {
+    if (NONE === NONE(8846).ContentHarmTypeBitMask.NONE) {
       const obj2 = { attachmentIds: [], embedIds: [] };
       return obj2;
     } else {
@@ -693,7 +693,7 @@ export function getUnscannedMediaIds(message) {
       return obj;
     }
   }
-  NONE = NONE(8742).ContentHarmTypeBitMask.NONE;
+  NONE = NONE(8846).ContentHarmTypeBitMask.NONE;
   const tmp = getChannelIdAndAuthorIdFromMessage(message);
 }
 export function getMediaObscuredReasonFromBitmask(arg0, enabledContentHarmTypeFlags) {

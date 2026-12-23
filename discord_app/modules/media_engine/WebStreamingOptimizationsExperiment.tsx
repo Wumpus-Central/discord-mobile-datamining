@@ -1,7 +1,7 @@
-// === Module 5625: WebStreamingOptimizationsExperiment ===
+// === Module 5722: WebStreamingOptimizationsExperiment ===
 
-// Module 5625 (WebStreamingOptimizationsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5722 (WebStreamingOptimizationsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-web-streaming-optimizations", kind: "user", defaultConfig: { degradationPreference: "default", motionContentHint: false, cpuFallback: false }, variations: null };

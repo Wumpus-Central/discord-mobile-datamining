@@ -1,7 +1,7 @@
-// === Module 8985: UserProfilePerformanceAnalyticsExperiment ===
+// === Module 9099: UserProfilePerformanceAnalyticsExperiment ===
 
-// Module 8985 (UserProfilePerformanceAnalyticsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 9099 (UserProfilePerformanceAnalyticsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-04-user-profile-performance-analytics", defaultConfig: { performanceAnalyticsEnabled: false }, variations: { 0: { performanceAnalyticsEnabled: false }, 1: { performanceAnalyticsEnabled: true } } });

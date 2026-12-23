@@ -1,24 +1,24 @@
-// === Module 7995: XboxLinkLanding ===
+// === Module 8093: XboxLinkLanding ===
 
-// Module 7995 (XboxLinkLanding)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef8000 from "module_8000" /* 8000 */;
+// Module 8093 (XboxLinkLanding)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import _modDef8098 from "module_8098" /* 8098 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const XboxLinkModalScenes = fn(7992).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(8090).XboxLinkModalScenes;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, PlatformTypes: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_8 = createStyles.createStyles({ image: { width: 230, height: 160 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/xbox/XboxLinkLanding.tsx");
 
 export default function XboxLinkLanding() {
   const tmp = closure_8();
-  navigation = navigation(1508).useNavigation();
-  let obj = navigation(1508);
+  navigation = navigation(1509).useNavigation();
+  let obj = navigation(1509);
   const articleURL = HelpdeskUtilsDefault.getArticleURL(constants.XBOX_CONNECTION);
   let intl = navigation(1114).intl;
   items = [navigation];
@@ -26,29 +26,29 @@ export default function XboxLinkLanding() {
     const obj = { label: null, icon: null };
     const intl = navigation(1114).intl;
     obj.label = intl.string(navigation(1114).t.ihQXsb);
-    obj.icon = navigation(6893).VoiceNormalIcon;
+    obj.icon = navigation(6989).VoiceNormalIcon;
     items = [obj, , , ];
     const obj2 = { label: null, icon: null };
     const intl2 = navigation(1114).intl;
     obj2.label = intl2.string(navigation(1114).t.Xt1n4P);
-    obj2.icon = navigation(7996).ScreenStreamIcon;
+    obj2.icon = navigation(8094).ScreenStreamIcon;
     items[1] = obj2;
     const obj3 = { label: null, icon: null };
     const intl3 = navigation(1114).intl;
     obj3.label = intl3.string(navigation(1114).t.xqVY3p);
-    obj3.icon = navigation(6881).GroupIcon;
+    obj3.icon = navigation(6977).GroupIcon;
     items[2] = obj3;
     const obj4 = { label: null, icon: null };
     const intl4 = navigation(1114).intl;
     obj4.label = intl4.string(navigation(1114).t.iQsKVW);
-    obj4.icon = navigation(7998).GameControllerIcon;
+    obj4.icon = navigation(8096).GameControllerIcon;
     items[3] = obj4;
     return items;
   }, []);
   const callback = noop.useCallback(() => {
     navigation.push(XboxLinkModalScenes.PRE_CONNECT);
   }, items);
-  const memo1 = noop.useMemo(() => ({ uri: _modDef8000 }), []);
+  const memo1 = noop.useMemo(() => ({ uri: _modDef8098 }), []);
   let obj3 = { platformType: constants2.XBOX, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null };
   let intl2 = navigation(1114).intl;
   obj3.headerConnect = intl2.string(navigation(1114).t.m8aahn);
@@ -57,5 +57,5 @@ export default function XboxLinkLanding() {
   obj3.body = intl.format(navigation(1114).t.CIc3IN, { helpdeskArticleUrl: articleURL });
   obj3.onNext = callback;
   obj3.valueProps = memo;
-  return jsx(navigation(8001).TwoWayLinkLanding, { platformType: constants2.XBOX, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null });
+  return jsx(navigation(8099).TwoWayLinkLanding, { platformType: constants2.XBOX, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null });
 };

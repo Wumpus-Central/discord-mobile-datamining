@@ -1,21 +1,21 @@
-// === Module 10026: usePipVideoOrStream ===
+// === Module 10140: usePipVideoOrStream ===
 
-// Module 10026 (usePipVideoOrStream)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 10008 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 10027 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
+// Module 10140 (usePipVideoOrStream)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 10122 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 10141 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const CallConstants = fn(5493);
+const CallConstants = fn(5590);
 ({ isStreamParticipant: closure_11, isUserParticipant: closure_12, ParticipantTypes: map1 } = CallConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/usePipVideoOrStream.tsx");

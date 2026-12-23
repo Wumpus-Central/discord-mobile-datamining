@@ -1,6 +1,6 @@
-// === Module 6617: GuildIDContext ===
+// === Module 6713: GuildIDContext ===
 
-// Module 6617 (GuildIDContext)
+// Module 6713 (GuildIDContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext(undefined);

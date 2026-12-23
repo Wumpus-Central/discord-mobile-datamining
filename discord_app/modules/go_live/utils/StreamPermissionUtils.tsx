@@ -1,14 +1,14 @@
-// === Module 5913: StreamPermissionUtils ===
+// === Module 6009: StreamPermissionUtils ===
 
-// Module 5913 (StreamPermissionUtils)
-import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 5914 */;
-import ChannelUtils from "ChannelUtils" /* 5915 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5953 */;
-import AgeGateUtils from "AgeGateUtils" /* 5970 */;
-import GameConsoleStore from "GameConsoleStore" /* 5489 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+// Module 6009 (StreamPermissionUtils)
+import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 6010 */;
+import ChannelUtils from "ChannelUtils" /* 6011 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6049 */;
+import AgeGateUtils from "AgeGateUtils" /* 6066 */;
+import GameConsoleStore from "GameConsoleStore" /* 5586 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 
 const require = globalThis.__r;
 
@@ -105,8 +105,8 @@ function canWatchStream(basicChannel1, VoiceStateStore, GuildStore, PermissionSt
     return items1;
   }
 }
-const ChannelRecordBase = fn(5154).ChannelRecordBase;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5230).GUILD_VOCAL_CHANNELS_KEY;
+const ChannelRecordBase = fn(5251).ChannelRecordBase;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5327).GUILD_VOCAL_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const StreamUnavailableReasons = { REMOTE_MODE: 0, [0]: "REMOTE_MODE", CHANNEL_FULL: 1, [1]: "CHANNEL_FULL", NO_PERMISSION: 2, [2]: "NO_PERMISSION", AGE_RESTRICTED: 3, [3]: "AGE_RESTRICTED" };
 const size = fn(2);

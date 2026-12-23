@@ -1,7 +1,7 @@
-// === Module 5974: AgeNoticeExperiment ===
+// === Module 6070: AgeNoticeExperiment ===
 
-// Module 5974 (AgeNoticeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 6070 (AgeNoticeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-08-tiny-bronco", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,9 +1,9 @@
-// === Module 12294: SearchMessageResultsAnalyticsManager ===
+// === Module 12408: SearchMessageResultsAnalyticsManager ===
 
-// Module 12294 (SearchMessageResultsAnalyticsManager)
+// Module 12408 (SearchMessageResultsAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import SearchUtils from "SearchUtils" /* 12277 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

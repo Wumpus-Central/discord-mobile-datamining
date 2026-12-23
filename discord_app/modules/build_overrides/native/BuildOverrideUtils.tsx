@@ -1,13 +1,13 @@
-// === Module 12646: build_overrides/BuildOverrideUtils ===
+// === Module 12761: build_overrides/BuildOverrideUtils ===
 
-// Module 12646 (build_overrides/BuildOverrideUtils)
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1379 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8099 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11342 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12647 */;
+// Module 12761 (build_overrides/BuildOverrideUtils)
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1380 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8197 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11456 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12762 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12147 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12261 */;
 
 require = fn;
 function showRequestFailure(title, arg1) {
@@ -352,7 +352,7 @@ let closure_13 = async function _setBuildOverrideFromLink(arg0) {
     }
   }
 };
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let str = "discord_ios";
 if (PlatformUtils.isAndroid()) {
   str = "discord_android";

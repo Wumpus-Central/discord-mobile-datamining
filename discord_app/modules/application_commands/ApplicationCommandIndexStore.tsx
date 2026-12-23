@@ -1,32 +1,32 @@
-// === Module 10048: ApplicationCommandIndexStore ===
+// === Module 10162: ApplicationCommandIndexStore ===
 
-// Module 10048 (ApplicationCommandIndexStore)
+// Module 10162 (ApplicationCommandIndexStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Server from "Server" /* 2125 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10052 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10053 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10056 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11096 */;
+import Server from "Server" /* 2126 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6795 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8481 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10166 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10167 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10168 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10170 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11210 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10049 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10163 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10050 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10164 */;
 
 const require = globalThis.__r;
 const CommandPermissionUtilsAll = CommandPermissionUtils;
@@ -252,11 +252,11 @@ function handleFetchSuccess(arg0) {
           }
           let obj = {};
           let tmp19 = id;
-          let obj2 = id(8383);
+          let obj2 = id(8481);
           let merged = Object.assign(obj2.getApplicationCommandSection(toApplication(tmp6), false));
           let keyPermissionsResult;
           if (null != tmp6.permissions) {
-            let tmp19Result = tmp19(8384);
+            let tmp19Result = tmp19(8482);
             keyPermissionsResult = tmp19Result.keyPermissions(toServerPermissions(tmp6.permissions, id));
           }
           let obj7 = { descriptor: null, commands: null };
@@ -278,7 +278,7 @@ function handleFetchSuccess(arg0) {
       const membersById = GuildActionCreatorsDefault.requestMembersById(target.guildId, items);
     }
     const application_commands = index.application_commands;
-    const applicationCommands = id(8383).buildApplicationCommands(application_commands.map((description_default) => {
+    const applicationCommands = id(8481).buildApplicationCommands(application_commands.map((description_default) => {
       const obj = {};
       const merged = Object.assign(description_default);
       let str = description_default.description_default;
@@ -337,7 +337,7 @@ function handleFetchSuccess(arg0) {
     obj8.result = obj9;
     obj8.fetchState = { fetching: false };
     updateIndex(target, obj8, flag);
-    const obj6 = id(8383);
+    const obj6 = id(8481);
     tmp32 = "guild" === target.type && set.size > 0;
     tmp64 = set;
   }
@@ -630,7 +630,7 @@ function useQueryState(type, commandTypes, allowFetch) {
 function queryIndex(allowApplicationCommands) {
   ({ permissionContext, contextState, userState, applicationStates, text, builtIns } = allowApplicationCommands);
   if (builtIns === undefined) {
-    builtIns = NONE(10054).BuiltInCommandFilter.ALLOW;
+    builtIns = NONE(10168).BuiltInCommandFilter.ALLOW;
   }
   let flag = allowApplicationCommands.allowApplicationCommands;
   if (flag === undefined) {
@@ -646,7 +646,7 @@ function queryIndex(allowApplicationCommands) {
   }
   NONE = allowApplicationCommands.scoreMethod;
   if (NONE === undefined) {
-    NONE = NONE(10054).ScoreMethod.NONE;
+    NONE = NONE(10168).ScoreMethod.NONE;
   }
   let sortOptions = allowApplicationCommands.sortOptions;
   if (sortOptions === undefined) {
@@ -665,10 +665,10 @@ function queryIndex(allowApplicationCommands) {
   if (formatted != null) {
     parts = formatted.split(" ");
   }
-  if (builtIns !== NONE(10054).BuiltInCommandFilter.DENY) {
-    const tmp12 = builtIns === NONE(10054).BuiltInCommandFilter.ONLY_TEXT;
-    let builtInCommands = tmp9(10056).getBuiltInCommands(permissionContext.commandTypes, true, tmp12);
-    const tmp9Result = tmp9(10056);
+  if (builtIns !== NONE(10168).BuiltInCommandFilter.DENY) {
+    const tmp12 = builtIns === NONE(10168).BuiltInCommandFilter.ONLY_TEXT;
+    let builtInCommands = tmp9(10170).getBuiltInCommands(permissionContext.commandTypes, true, tmp12);
+    const tmp9Result = tmp9(10170);
   } else {
     builtInCommands = [];
   }
@@ -801,7 +801,7 @@ function queryIndex(allowApplicationCommands) {
     useFrecency = sortOptions.applications.useFrecency;
   }
   if (useFrecency) {
-    const FrecencyUserSettingsActionCreators = NONE(5132).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = NONE(5229).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }
   const sorted = items.sort((section, section2) => {
@@ -841,7 +841,7 @@ function queryIndex(allowApplicationCommands) {
     return collator.compare(section.section.name, section2.section.name);
   });
   if (builtInCommands.length > 0) {
-    const tmp87 = queryIndexSection(NONE(10056).BUILT_IN_SECTIONS[constants.BUILT_IN], builtInCommands, true, true, obj);
+    const tmp87 = queryIndexSection(NONE(10170).BUILT_IN_SECTIONS[constants.BUILT_IN], builtInCommands, true, true, obj);
     if (null != tmp87) {
       items.push(tmp87);
     }
@@ -855,7 +855,7 @@ function queryIndex(allowApplicationCommands) {
       return obj;
     });
   });
-  if (NONE === NONE(10054).ScoreMethod.COMMAND_ONLY) {
+  if (NONE === NONE(10168).ScoreMethod.COMMAND_ONLY) {
     const context = permissionContext.context;
     let guild_id;
     if (permissionContext != null) {
@@ -872,7 +872,7 @@ function queryIndex(allowApplicationCommands) {
       flag2 = someResult;
     }
     if (flag2) {
-      const FrecencyUserSettingsActionCreators2 = NONE(5132).FrecencyUserSettingsActionCreators;
+      const FrecencyUserSettingsActionCreators2 = NONE(5229).FrecencyUserSettingsActionCreators;
       const ifNecessary1 = FrecencyUserSettingsActionCreators2.loadIfNecessary();
     }
     let tmp98;
@@ -1264,7 +1264,7 @@ function scoreCommand(untranslatedName, arg1, arg2, arg3) {
   }
   return constants4.COMMAND_NAME_STARTS_WITH;
 }
-const ApplicationCommandConstants = fn(6797);
+const ApplicationCommandConstants = fn(6893);
 ({ BuiltInSectionId: closure_15, DISCOVERY_COMMANDS_FRECENCY_LIMIT: closure_16 } = ApplicationCommandConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, ChannelTypes: closure_18 } = Constants);

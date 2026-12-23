@@ -1,11 +1,12 @@
-// === Module 16745: commands/config ===
+// === Module 16868: commands/config ===
 
-// Module 16745 (commands/config)
+// Module 16868 (commands/config)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import Constants_mod from "Constants" /* 5985 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 11216 */;
+import Constants_mod from "Constants" /* 6081 */;
 import Constants_mod from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16730 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16853 */;
 import size from "module_2" /* 2 */;
 
 let Constants = Constants_mod;
@@ -17,17 +18,20 @@ obj[RPCCommands.SET_CONFIG] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCComman
   scope: RPC_AUTHENTICATED_SCOPE,
   handler(socket) {
     socket = socket.socket;
-    const use_interactive_pip = socket.args.use_interactive_pip;
+    let use_interactive_pip = socket.args.use_interactive_pip;
     if (socket.transport !== constants.POST_MESSAGE) {
       const obj2 = { errorCode: constants2.INVALID_COMMAND };
       const _HermesInternal = HermesInternal;
-      const tmp152 = new RPCErrorDefault(obj2, "command not available from \"" + socket.transport + " transport");
-      throw tmp152;
+      const tmp172 = new RPCErrorDefault(obj2, "command not available from \"" + socket.transport + " transport");
+      throw tmp172;
     } else if (null == socket.application.id) {
       const obj3 = { errorCode: constants2.INVALID_COMMAND };
-      const tmp11 = new RPCErrorDefault(obj3, "invalid application");
-      throw tmp11;
+      const tmp13 = new RPCErrorDefault(obj3, "invalid application");
+      throw tmp13;
     } else {
+      if (use_interactive_pip) {
+        use_interactive_pip = !isConjureApplicationDefault(socket.application.id);
+      }
       const obj4 = { type: "EMBEDDED_ACTIVITY_SET_CONFIG", applicationId: socket.application.id, config: null };
       const obj5 = { useInteractivePIP: use_interactive_pip };
       obj4.config = obj5;

@@ -1,6 +1,6 @@
-// === Module 17405: ? ===
+// === Module 17520: ? ===
 
-// Module 17405
+// Module 17520
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ControllerSpotIllustration-1x.png.js");

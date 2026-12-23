@@ -1,11 +1,11 @@
-// === Module 7767: RoleIconUtils ===
+// === Module 7865: RoleIconUtils ===
 
-// Module 7767 (RoleIconUtils)
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
+// Module 7865 (RoleIconUtils)
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 ({ Endpoints: c3, GuildFeatures: closure_4 } = Constants);

@@ -1,21 +1,22 @@
-// === Module 7968: ConjurePlatformUtils ===
+// === Module 8066: ConjurePlatformUtils ===
 
-// Module 7968 (ConjurePlatformUtils)
+// Module 8066 (ConjurePlatformUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
-import ApplicationUtils from "ApplicationUtils" /* 12765 */;
-import PushNotificationDefault from "PushNotification" /* 13710 */;
-import restartFrames from "restartFrames" /* 15001 */;
-import conjurePreviewCall from "conjurePreviewCall" /* 15418 */;
-import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15420 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15421 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import toastUtils from "toastUtils" /* 6115 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7998 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8068 */;
+import ApplicationUtils from "ApplicationUtils" /* 12880 */;
+import PushNotificationDefault from "PushNotification" /* 13827 */;
+import restartFrames from "restartFrames" /* 15118 */;
+import conjurePreviewCall from "conjurePreviewCall" /* 15534 */;
+import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 15536 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15537 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5737 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ActionSheetStore from "ActionSheetStore" /* 5833 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 const require = globalThis.__r;
 
@@ -104,13 +105,13 @@ function waitForPreviewFrameIdentity(arg0, PREVIEW_FRAME_WAIT_MS) {
           }
           let tmp4 = null;
           if (null != prop) {
-            const conjureBuilderPreviewFrame = closure_0(dependencyMap[14]).getConjureBuilderPreviewFrame(prop);
+            const conjureBuilderPreviewFrame = closure_0(dependencyMap[15]).getConjureBuilderPreviewFrame(prop);
             let iframeId = null;
             if (closure_1_8(conjureBuilderPreviewFrame)) {
               iframeId = conjureBuilderPreviewFrame.data.iframeId;
             }
             tmp4 = iframeId;
-            const obj = closure_0(dependencyMap[14]);
+            const obj = closure_0(dependencyMap[15]);
           }
           let tmp10 = null != tmp4;
           if (!tmp10) {
@@ -177,8 +178,8 @@ function callNativePreviewFrame(iframeId, control, result, arg3) {
     }
     function post() {
       for (const item10005 of closure_4) {
-        let tmp4 = obj(acks[17]);
-        let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[17]).ANY_ORIGIN));
+        let tmp4 = obj(acks[18]);
+        let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[18]).ANY_ORIGIN));
         let catchPromise = injectJavaScriptResult.catch(() => {
 
         });
@@ -359,7 +360,7 @@ let closure_16 = async function _relayPreviewCapture(arg0) {
             obj20 = { uploadToken: closure_131_4.uploadToken };
           }
           const merged1 = Object.assign(obj20);
-          const obj21 = { id: closure_131_0, timeoutMs: closure_132_0(closure_132_3[15]).CAPTURE_NOW_TIMEOUT_MS, retryMs: closure_132_0(closure_132_3[15]).CAPTURE_NOW_RETRY_MS };
+          const obj21 = { id: closure_131_0, timeoutMs: closure_132_0(closure_132_3[16]).CAPTURE_NOW_TIMEOUT_MS, retryMs: closure_132_0(closure_132_3[16]).CAPTURE_NOW_RETRY_MS };
           obj19 = closure_132_15(tmp64, "capture-now", obj19, obj21);
           c7 = 4;
           c8 = 1;
@@ -442,7 +443,7 @@ let closure_19 = async function _inspectConjurePreviewPoint(arg0) {
         closure_130_0 = value;
         c4 = 0;
         c6 = 3;
-        const obj10 = { value: closure_131_0(closure_131_3[18]).inspectResultFromResponse(closure_130_0), done: true };
+        const obj10 = { value: closure_131_0(closure_131_3[19]).inspectResultFromResponse(closure_130_0), done: true };
         return obj10;
       }
     } catch (tmp13) {
@@ -563,12 +564,12 @@ let closure_20 = async function _relayPreviewControl(arg0) {
           const obj12 = { value: { status: "unavailable" }, done: true };
           return obj12;
         } else {
-          closure_133_6 = closure_134_0(closure_134_3[20]).beginNativeSurfaceSessionForFrame(closure_133_5);
+          closure_133_6 = closure_134_0(closure_134_3[21]).beginNativeSurfaceSessionForFrame(closure_133_5);
           c8 = 3;
           const obj14 = { id: closure_133_1, timeoutMs: null, retryMs: null };
-          const obj17 = closure_134_0(closure_134_3[20]);
-          obj14.timeoutMs = closure_134_0(closure_134_3[15]).controlAnswerTimeoutMs(closure_133_2);
-          obj14.retryMs = closure_134_0(closure_134_3[15]).CONTROL_RETRY_MS;
+          const obj17 = closure_134_0(closure_134_3[21]);
+          obj14.timeoutMs = closure_134_0(closure_134_3[16]).controlAnswerTimeoutMs(closure_133_2);
+          obj14.retryMs = closure_134_0(closure_134_3[16]).CONTROL_RETRY_MS;
           c9 = 6;
           c10 = 1;
           const obj15 = { value: closure_134_15(closure_133_5, "control", closure_133_2, obj14), done: false };
@@ -633,14 +634,14 @@ let closure_20 = async function _relayPreviewControl(arg0) {
     }
   }
 };
-const isLaunched = fn(5481).isLaunched;
-const LocalNotificationTypes = fn(7969).LocalNotificationTypes;
-let items = [fn(5944).OAuth2Scopes.BOT, fn(5944).OAuth2Scopes.APPLICATIONS_COMMANDS];
+const isLaunched = fn(5578).isLaunched;
+const LocalNotificationTypes = fn(8067).LocalNotificationTypes;
+let items = [fn(6040).OAuth2Scopes.BOT, fn(6040).OAuth2Scopes.APPLICATIONS_COMMANDS];
 const ConjureAppInstallSheet = "ConjureAppInstallSheet";
 let c17 = 0;
 let c18 = 0;
 let c21 = 0;
-const conjurePreviewControlLease = fn(15420);
+const conjurePreviewControlLease = fn(15536);
 let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -693,8 +694,8 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
       }
       function post() {
         for (const item10005 of closure_4) {
-          let tmp4 = obj(acks[17]);
-          let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[17]).ANY_ORIGIN));
+          let tmp4 = obj(acks[18]);
+          let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[18]).ANY_ORIGIN));
           let catchPromise = injectJavaScriptResult.catch(() => {
 
           });
@@ -743,7 +744,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
     const obj4 = require("WebView");
   }
 });
-const conjurePreviewOperationSurfaces = fn(15425);
+const conjurePreviewOperationSurfaces = fn(15541);
 let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -752,14 +753,14 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
   }
   let tmp3 = null;
   if (null != prop) {
-    const conjureBuilderPreviewFrame = iframeId(7900).getConjureBuilderPreviewFrame(prop);
+    const conjureBuilderPreviewFrame = iframeId(7998).getConjureBuilderPreviewFrame(prop);
     let tmp7 = null;
     if (null != conjureBuilderPreviewFrame) {
       const obj3 = { applicationId: prop, launched: isLaunched(conjureBuilderPreviewFrame) };
       tmp7 = obj3;
     }
     tmp3 = tmp7;
-    const obj2 = iframeId(7900);
+    const obj2 = iframeId(7998);
   }
   let launched;
   if (tmp3 != null) {
@@ -780,13 +781,13 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
     }
     let tmp12 = null;
     if (null != prop1) {
-      const conjureBuilderPreviewFrame1 = iframeId(7900).getConjureBuilderPreviewFrame(prop1);
+      const conjureBuilderPreviewFrame1 = iframeId(7998).getConjureBuilderPreviewFrame(prop1);
       iframeId = null;
       if (isLaunched(conjureBuilderPreviewFrame1)) {
         iframeId = conjureBuilderPreviewFrame1.data.iframeId;
       }
       tmp12 = iframeId;
-      const obj5 = iframeId(7900);
+      const obj5 = iframeId(7998);
     }
     iframeId = tmp12;
     const obj6 = {
@@ -866,7 +867,7 @@ export default {
     };
     if (ActionSheetStore.isOpen()) {
       const obj3 = ActionSheetActionCreatorsDefault;
-      const tmp16 = asyncRequireImpl(7971, dependencyMap.paths);
+      const tmp16 = asyncRequireImpl(8069, dependencyMap.paths);
       const obj2 = {};
       const merged = Object.assign(obj);
       obj2.sheetKey = ConjureAppInstallSheet;
@@ -878,6 +879,9 @@ export default {
       const tmp6Result = ApplicationUtils;
     }
     return openLazyResult;
+  },
+  showToast(arg0) {
+    toastUtils.showToast(arg0);
   },
   isWindowFocused() {
     return "active" === AppStateStore.getState();
@@ -974,8 +978,8 @@ export default {
         }
         function post() {
           for (const item10005 of closure_4) {
-            let tmp4 = obj(acks[17]);
-            let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[17]).ANY_ORIGIN));
+            let tmp4 = obj(acks[18]);
+            let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[18]).ANY_ORIGIN));
             let catchPromise = injectJavaScriptResult.catch(() => {
 
             });
@@ -1068,8 +1072,8 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
     }
     function post() {
       for (const item10005 of closure_4) {
-        let tmp4 = obj(acks[17]);
-        let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[17]).ANY_ORIGIN));
+        let tmp4 = obj(acks[18]);
+        let injectJavaScriptResult = cleanup.injectJavaScript(tmp4(item10005, c0(acks[18]).ANY_ORIGIN));
         let catchPromise = injectJavaScriptResult.catch(() => {
 
         });

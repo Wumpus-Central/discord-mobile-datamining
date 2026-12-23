@@ -1,6 +1,6 @@
-// === Module 11334: uploadRtcLogFiles ===
+// === Module 11448: uploadRtcLogFiles ===
 
-// Module 11334 (uploadRtcLogFiles)
+// Module 11448 (uploadRtcLogFiles)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

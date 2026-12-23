@@ -1,8 +1,8 @@
-// === Module 19560: useConjurePublishedAppName ===
+// === Module 19673: useConjurePublishedAppName ===
 
-// Module 19560 (useConjurePublishedAppName)
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+// Module 19673 (useConjurePublishedAppName)
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 const require = globalThis.__r;
 

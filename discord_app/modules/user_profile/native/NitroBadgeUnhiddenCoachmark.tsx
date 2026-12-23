@@ -1,19 +1,19 @@
-// === Module 20001: NitroBadgeUnhiddenCoachmark ===
+// === Module 20123: NitroBadgeUnhiddenCoachmark ===
 
-// Module 20001 (NitroBadgeUnhiddenCoachmark)
+// Module 20123 (NitroBadgeUnhiddenCoachmark)
 import util from "util" /* 1114 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/NitroBadgeUnhiddenCoachmark.tsx");
 
 export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
   ({ targetRef, visible } = markAsDismissed);
   markAsDismissed = markAsDismissed.markAsDismissed;
-  const tmp = markAsDismissed(19998)(targetRef, visible);
+  const tmp = markAsDismissed(20120)(targetRef, visible);
   dependencyMap = tmp;
   items = [visible, tmp, markAsDismissed];
   const memo = noop.useMemo(() => {
@@ -31,11 +31,11 @@ export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
     obj.buttonLabel = intl3.string(util.t.hvVgAZ);
     obj.onButtonPress = function onButtonPress() {
       closure_1_1(constants2.TAKE_ACTION);
-      const obj = markAsDismissed(6015);
-      obj.openURL(markAsDismissed(2197).getArticleURL(constants.PROFILE_BADGES_MANAGEMENT));
+      const obj = markAsDismissed(6111);
+      obj.openURL(markAsDismissed(2198).getArticleURL(constants.PROFILE_BADGES_MANAGEMENT));
     };
     return obj;
   }, items);
-  const coachmark = visible(11865).useCoachmark(targetRef, memo);
+  const coachmark = visible(11979).useCoachmark(targetRef, memo);
   return null;
 };

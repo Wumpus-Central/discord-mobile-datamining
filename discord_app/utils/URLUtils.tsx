@@ -1,12 +1,12 @@
-// === Module 1383: URLUtils ===
+// === Module 1384: URLUtils ===
 
-// Module 1383 (URLUtils)
+// Module 1384 (URLUtils)
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import UrlAll from "Url" /* 1385 */;
-import ip from "ip" /* 1384 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import UrlAll from "Url" /* 1386 */;
+import ip from "ip" /* 1385 */;
 import size from "module_2" /* 2 */;
 
 function isDiscordDirectAssetUrl(shareURI) {

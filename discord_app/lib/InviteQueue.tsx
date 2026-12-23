@@ -1,11 +1,11 @@
-// === Module 10873: InviteQueue ===
+// === Module 10986: InviteQueue ===
 
-// Module 10873 (InviteQueue)
+// Module 10986 (InviteQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import Queue from "Queue" /* 6633 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import Queue from "Queue" /* 6729 */;
 
 const sum = DurationsDefault.Millis.SECOND + 10;
 let c3 = sum;
@@ -31,8 +31,8 @@ function drain(location, sum) {
   if (self.GROUP_DM !== type) {
     if (tmp.CHANNEL !== type) {
       if (tmp.USER === type) {
-        const obj = inviteAnalyticsMetadata(8091);
-        inviteAnalyticsMetadata(8091).ensurePrivateChannel(location.user.id).then((result) => {
+        const obj = inviteAnalyticsMetadata(8189);
+        inviteAnalyticsMetadata(8189).ensurePrivateChannel(location.user.id).then((result) => {
           const channel = ChannelStore.getChannel(result);
           if (null != channel) {
             self._sendInvite(channel, _location.inviteKey, _location, inviteAnalyticsMetadata, sum);
@@ -40,7 +40,7 @@ function drain(location, sum) {
             sum(null, false);
           }
         }, () => sum(null, false));
-        const ensurePrivateChannelResult = inviteAnalyticsMetadata(8091).ensurePrivateChannel(location.user.id);
+        const ensurePrivateChannelResult = inviteAnalyticsMetadata(8189).ensurePrivateChannel(location.user.id);
       }
     }
   }

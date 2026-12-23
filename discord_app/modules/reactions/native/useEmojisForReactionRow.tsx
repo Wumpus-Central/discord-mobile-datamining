@@ -1,12 +1,12 @@
-// === Module 12474: useEmojisForReactionRow ===
+// === Module 12588: useEmojisForReactionRow ===
 
-// Module 12474 (useEmojisForReactionRow)
+// Module 12588 (useEmojisForReactionRow)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const EmojiIntention = fn(1394).EmojiIntention;
+const EmojiIntention = fn(1395).EmojiIntention;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/reactions/native/useEmojisForReactionRow.tsx");
 

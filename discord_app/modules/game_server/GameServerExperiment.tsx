@@ -1,7 +1,7 @@
-// === Module 7842: GameServerExperiment ===
+// === Module 7940: GameServerExperiment ===
 
-// Module 7842 (GameServerExperiment)
-import createExperiment from "module_5723" /* 5723 */;
+// Module 7940 (GameServerExperiment)
+import createExperiment from "module_5819" /* 5819 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2025-08_portkey_enabled", label: "GameServer Enabled", defaultConfig: { enabled: false }, treatments: null };
@@ -11,8 +11,8 @@ const experiment = createExperiment.createExperiment(obj);
 const result = size.fileFinishedImporting("modules/game_server/GameServerExperiment.tsx");
 
 export const GameServerExperiment = experiment;
-export function getGameServerEnabled(guildId, maybeGetGameServerHostingGuildEligiblePopoutDCF) {
-  return experiment.getCurrentConfig({ guildId, location: maybeGetGameServerHostingGuildEligiblePopoutDCF }, { autoTrackExposure: false }).enabled;
+export function getGameServerEnabled(guildId, GuildPowerupsBoostCount) {
+  return experiment.getCurrentConfig({ guildId, location: GuildPowerupsBoostCount }, { autoTrackExposure: false }).enabled;
 }
 export function useGameServerEnabled(guildId, GuildPowerupsBoostCount) {
   return experiment.useExperiment({ guildId, location: GuildPowerupsBoostCount }, { autoTrackExposure: false }).enabled;

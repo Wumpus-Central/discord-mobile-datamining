@@ -1,11 +1,11 @@
-// === Module 8677: transformNativeMarkupMention ===
+// === Module 8775: transformNativeMarkupMention ===
 
-// Module 8677 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5861 */;
-import MarkupRules from "MarkupRules" /* 6796 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6804 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6821 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8678 */;
+// Module 8775 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5957 */;
+import MarkupRules from "MarkupRules" /* 6892 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6900 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6917 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8776 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -21,15 +21,15 @@ export function transformNativeMention(value, allowGameMentions) {
   const type = value.type;
   if ("user" === type) {
     const str1 = value.value.toString();
-    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "backgroundColor" };
+    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "t" };
     const _HermesInternal2 = HermesInternal;
     obj5.fullMatch = "<@" + str1 + ">";
     obj5.id = str1;
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "<string:1090519492>" }, allowGameMentions);
   } else if ("here" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "<string:1090519492>" }, allowGameMentions);
   } else if ("role" === type) {
     return MarkupRules.hydrateRoleMention(value.value.toString(), allowGameMentions);
   } else if ("game" === type) {

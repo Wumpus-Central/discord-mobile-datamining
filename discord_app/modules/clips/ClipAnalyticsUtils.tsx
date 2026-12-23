@@ -1,15 +1,15 @@
-// === Module 15528: ClipAnalyticsUtils ===
+// === Module 15644: ClipAnalyticsUtils ===
 
-// Module 15528 (ClipAnalyticsUtils)
+// Module 15644 (ClipAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef1414 from "module_1414" /* 1414 */;
-import VideoQualityStats from "VideoQualityStats" /* 5716 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5706 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5884 */;
-import ClipsStore from "ClipsStore" /* 2146 */;
+import _modDef1415 from "module_1415" /* 1415 */;
+import VideoQualityStats from "VideoQualityStats" /* 5812 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5802 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5980 */;
+import ClipsStore from "ClipsStore" /* 2147 */;
 
 require = fn;
 function getClipSignalTypes(arg0) {
@@ -139,7 +139,7 @@ function getPostSaveClipAnalytics(arg0, framesEncodedByEncoder) {
   ({ audioTrackCount: obj2.audio_track_count, savedAt: obj2.saved_at } = framesEncodedByEncoder);
   return obj;
 }
-const ClipsConstants = fn(6641);
+const ClipsConstants = fn(6737);
 ({ ClipSignalTypes: closure_8, CLIP_RUNTIME: closure_9 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -274,7 +274,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   isFavorite = isFavorite.isFavorite;
   let tmp2;
   if (null != isFavorite) {
-    if (!_modDef1414(isFavorite, tmp)) {
+    if (!_modDef1415(isFavorite, tmp)) {
       tmp2 = isFavorite;
     }
   }
@@ -282,7 +282,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   const name = isFavorite.name;
   let tmp6;
   if (null != name) {
-    if (!_modDef1414(name, tmp5)) {
+    if (!_modDef1415(name, tmp5)) {
       tmp6 = name;
     }
   }
@@ -302,7 +302,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   }
   let tmp11;
   if (null != start1) {
-    if (!_modDef1414(start1, start)) {
+    if (!_modDef1415(start1, start)) {
       tmp11 = start1;
     }
   }
@@ -318,7 +318,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   }
   let tmp15;
   if (null != end1) {
-    if (!_modDef1414(end1, end)) {
+    if (!_modDef1415(end1, end)) {
       tmp15 = end1;
     }
   }
@@ -334,7 +334,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   }
   let tmp19;
   if (null != applicationAudio1) {
-    if (!_modDef1414(applicationAudio1, applicationAudio)) {
+    if (!_modDef1415(applicationAudio1, applicationAudio)) {
       tmp19 = applicationAudio1;
     }
   }
@@ -350,7 +350,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   }
   let tmp23;
   if (null != voiceAudio1) {
-    if (!_modDef1414(voiceAudio1, voiceAudio)) {
+    if (!_modDef1415(voiceAudio1, voiceAudio)) {
       tmp23 = voiceAudio1;
     }
   }
@@ -366,7 +366,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   }
   let tmp27;
   if (null != soundboardAudio1) {
-    if (!_modDef1414(soundboardAudio1, soundboardAudio)) {
+    if (!_modDef1415(soundboardAudio1, soundboardAudio)) {
       tmp27 = soundboardAudio1;
     }
   }
@@ -388,7 +388,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
   }
   let tmp31;
   if (null != preset1) {
-    if (!_modDef1414(preset1, preset)) {
+    if (!_modDef1415(preset1, preset)) {
       tmp31 = preset1;
     }
   }

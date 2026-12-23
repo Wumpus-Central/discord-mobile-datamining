@@ -1,15 +1,15 @@
-// === Module 17329: FamilyCenterParentalControlsDataAndPrivacy ===
+// === Module 17444: FamilyCenterParentalControlsDataAndPrivacy ===
 
-// Module 17329 (FamilyCenterParentalControlsDataAndPrivacy)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef2870 from "module_2870" /* 2870 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
-import SettingLayoutDefault from "SettingLayout" /* 17066 */;
+// Module 17444 (FamilyCenterParentalControlsDataAndPrivacy)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
+import SettingLayoutDefault from "SettingLayout" /* 17181 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const MobileUserSettings = fn(8558).MobileUserSettings;
+const MobileUserSettings = fn(8656).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterParentalControlsDataAndPrivacy.tsx");
@@ -21,7 +21,7 @@ export default function FamilyCenterParentalControlsDataAndPrivacy() {
     obj.settings = items;
     const intl = memo(1114).intl;
     const obj2 = { helpdeskArticle: HelpdeskUtilsDefault.getArticleURL(constants.DATA_PRIVACY_CONTROLS) };
-    obj.subLabel = intl.format(_modDef2870.Z5yJZy, obj2);
+    obj.subLabel = intl.format(_modDef2933.Z5yJZy, obj2);
     const items1 = [obj, , , ];
     const obj4 = { settings: null, subLabel: null };
     const items2 = [MobileUserSettings.PARENTAL_CONTROLS_DATA_USAGE_PERSONALIZATION];
@@ -29,7 +29,7 @@ export default function FamilyCenterParentalControlsDataAndPrivacy() {
     const intl2 = memo(1114).intl;
     const obj5 = { helpdeskArticle: null };
     obj5.helpdeskArticle = HelpdeskUtilsDefault.getArticleURL(constants.DATA_USED_FOR_RECOMMENDED);
-    obj4.subLabel = intl2.format(_modDef2870.Imp6Ns, obj5);
+    obj4.subLabel = intl2.format(_modDef2933.Imp6Ns, obj5);
     items1[1] = obj4;
     const obj7 = { settings: null, subLabel: null };
     const items3 = [MobileUserSettings.PARENTAL_CONTROLS_DATA_USAGE_QUESTS];
@@ -37,7 +37,7 @@ export default function FamilyCenterParentalControlsDataAndPrivacy() {
     const intl3 = memo(1114).intl;
     const obj8 = { helpdeskArticle: null };
     obj8.helpdeskArticle = HelpdeskUtilsDefault.getArticleURL(constants.QUESTS_PRIVACY_CONTROLS);
-    obj7.subLabel = intl3.format(_modDef2870.cnCK6b, obj8);
+    obj7.subLabel = intl3.format(_modDef2933.cnCK6b, obj8);
     items1[2] = obj7;
     const obj10 = { settings: null, subLabel: null };
     const items4 = [MobileUserSettings.PARENTAL_CONTROLS_DATA_USAGE_QUESTS_3P];
@@ -45,7 +45,7 @@ export default function FamilyCenterParentalControlsDataAndPrivacy() {
     const intl4 = memo(1114).intl;
     const obj11 = { helpdeskArticle: null };
     obj11.helpdeskArticle = HelpdeskUtilsDefault.getArticleURL(constants.QUESTS_PRIVACY_CONTROLS);
-    obj10.subLabel = intl4.format(_modDef2870["6mK5Pz"], obj11);
+    obj10.subLabel = intl4.format(_modDef2933["6mK5Pz"], obj11);
     items1[3] = obj10;
     return items1;
   }, []);

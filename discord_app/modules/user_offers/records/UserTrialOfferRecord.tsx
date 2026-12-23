@@ -1,16 +1,16 @@
-// === Module 6127: UserTrialOfferRecord ===
+// === Module 6223: UserTrialOfferRecord ===
 
-// Module 6127 (UserTrialOfferRecord)
-import OfferDateUtils from "OfferDateUtils" /* 6129 */;
-import Record from "Record" /* 1411 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6128 */;
+// Module 6223 (UserTrialOfferRecord)
+import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+import Record from "Record" /* 1412 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6224 */;
 
 require = fn;
-let closure_3 = fn(1393).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_3 = fn(1394).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 let UserTrialOfferRecord;
 class UserTrialOfferRecord extends tmp2 {
   constructor(arg0) {
-    tmp = new UserTrialOfferRecord(new.target, new.target, global);
+    tmp = new UserTrialOfferRecord(new.target, new.target, global, UserTrialOfferRecord);
     ({ id: tmp.id, userId: tmp.userId, trialId: tmp.trialId, expiresAt } = global);
     if (expiresAt == null) {
       expiresAt = null;
@@ -41,12 +41,17 @@ class UserTrialOfferRecord extends tmp2 {
       flag = false;
     }
     tmp.isGeneric = flag;
+    prop = global.paymentGatewayOfferNames;
+    if (prop == null) {
+      prop = {};
+    }
+    tmp.paymentGatewayOfferNames = prop;
     return tmp;
   }
 }
 const prototype = UserTrialOfferRecord.prototype;
 UserTrialOfferRecord["createFromServer"] = function createFromServer(id) {
-  const obj = { id: id.id, userId: id.user_id, trialId: id.trial_id, expiresAt: null, acknowledgedAt: null, offerExpiresAt: null, referrerId: null, referrer: null, subscriptionTrial: null, redeemedAt: null, isGeneric: null };
+  const obj = { id: id.id, userId: id.user_id, trialId: id.trial_id, expiresAt: null, acknowledgedAt: null, offerExpiresAt: null, referrerId: null, referrer: null, subscriptionTrial: null, redeemedAt: null, isGeneric: null, paymentGatewayOfferNames: null };
   let date = null;
   if (null != id.expires_at) {
     const _Date = Date;
@@ -81,6 +86,11 @@ UserTrialOfferRecord["createFromServer"] = function createFromServer(id) {
     flag = false;
   }
   obj.isGeneric = flag;
+  let prop = id.payment_gateway_offer_names;
+  if (prop == null) {
+    prop = {};
+  }
+  obj.paymentGatewayOfferNames = prop;
   return new UserTrialOfferRecord(obj);
 };
 Object.defineProperty(prototype, "hasExpired", {

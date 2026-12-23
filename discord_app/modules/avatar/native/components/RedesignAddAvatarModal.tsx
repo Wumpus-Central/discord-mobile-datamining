@@ -1,12 +1,12 @@
-// === Module 15596: RedesignAddAvatarModal ===
+// === Module 15713: RedesignAddAvatarModal ===
 
-// Module 15596 (RedesignAddAvatarModal)
+// Module 15713 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15608 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15725 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
 
 const require = globalThis.__r;
 
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, contentContainer: { flexGrow: 2, alignItems: "center" }, growContainer: null, headerContainer: null, buttonContainer: null, title: null, subtitle: null, errorContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.growContainer = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
@@ -67,7 +67,7 @@ export default function RedesignAddAvatarModal(route) {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6648).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6744).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (arg0 === 1) {
@@ -83,23 +83,23 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15606);
-              obj11.description = tmp2(8798).generateAvatarDescription();
+              const obj = tmp2(15723);
+              obj11.description = tmp2(9077).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8798);
+              const obj3 = tmp2(9077);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8793).setPendingChanges(obj12);
-            const obj4 = tmp2(8793);
+            tmp2(8900).setPendingChanges(obj12);
+            const obj4 = tmp2(8900);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8795).announcePendingAvatarChange(str);
+            const result = tmp2(8905).announcePendingAvatarChange(str);
             closure_129_3(undefined);
             c3 = 3;
-            const obj6 = tmp2(8795);
+            const obj6 = tmp2(8905);
           }
           closure_129_1(true);
         }

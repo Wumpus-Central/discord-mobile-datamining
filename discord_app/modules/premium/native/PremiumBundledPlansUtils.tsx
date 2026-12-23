@@ -1,7 +1,7 @@
-// === Module 10228: PremiumBundledPlansUtils ===
+// === Module 10342: PremiumBundledPlansUtils ===
 
-// Module 10228 (PremiumBundledPlansUtils)
-import ProductIds from "ProductIds" /* 8693 */;
+// Module 10342 (PremiumBundledPlansUtils)
+import ProductIds from "ProductIds" /* 8791 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -86,7 +86,7 @@ function getProductIdFromSubscriptionItems(subscriptionItemsForProduct) {
   const error = new Error("No App Store bundled product matches the subscription items");
   throw error;
 }
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({ PREMIUM_GUILD_SUBSCRIPTION_PLANS: c3, PremiumTypes: closure_4, SubscriptionIntervalTypes: hasOwnProperty, SubscriptionPlans: closure_6 } = PremiumConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/native/PremiumBundledPlansUtils.tsx");
@@ -233,11 +233,11 @@ export function excludeNitroOnlyPlansForActiveTrial(premiumTier) {
 }
 export { getSubscriptionItemsForProduct };
 export function getModifySubscriptionItemsForProduct(productId, subscription) {
-  if (productId in found(8693).AppStorePremiumProductIdsToPremiumBundledItems) {
-    const tmp8 = tmp(8693).AppStorePremiumProductIdsToPremiumBundledItems[productId];
+  if (productId in found(8791).AppStorePremiumProductIdsToPremiumBundledItems) {
+    const tmp8 = tmp(8791).AppStorePremiumProductIdsToPremiumBundledItems[productId];
     if (null != tmp8.premiumTier) {
       if (tmpResult.isBoostOnlySubscription(subscription)) {
-        const itemsWithUpsertedPremiumPlanId = tmp(2182).getItemsWithUpsertedPremiumPlanId(subscription, tmp8.basePlanId);
+        const itemsWithUpsertedPremiumPlanId = tmp(2183).getItemsWithUpsertedPremiumPlanId(subscription, tmp8.basePlanId);
         const reversed = itemsWithUpsertedPremiumPlanId.reverse();
         const additionalPlans = tmp8.additionalPlans;
         found = additionalPlans.find((planId) => set.has(planId.planId));
@@ -256,7 +256,7 @@ export function getModifySubscriptionItemsForProduct(productId, subscription) {
         }
         return mapped;
       }
-      tmpResult = tmp(2182);
+      tmpResult = tmp(2183);
     }
     return getSubscriptionItemsForProduct(productId);
   } else {

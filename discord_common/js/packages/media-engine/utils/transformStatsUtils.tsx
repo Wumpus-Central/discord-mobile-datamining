@@ -1,6 +1,6 @@
-// === Module 5588: transformStatsUtils ===
+// === Module 5685: transformStatsUtils ===
 
-// Module 5588 (transformStatsUtils)
+// Module 5685 (transformStatsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/utils/transformStatsUtils.tsx");

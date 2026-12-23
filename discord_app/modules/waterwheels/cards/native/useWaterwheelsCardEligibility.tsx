@@ -1,10 +1,10 @@
-// === Module 18919: useWaterwheelsCardEligibility ===
+// === Module 19037: useWaterwheelsCardEligibility ===
 
-// Module 18919 (useWaterwheelsCardEligibility)
-import WaterwheelsCard from "WaterwheelsCard" /* 18920 */;
+// Module 19037 (useWaterwheelsCardEligibility)
+import WaterwheelsCard from "WaterwheelsCard" /* 19038 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13709 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13826 */;
 
 require = fn;
 const size = fn(2);

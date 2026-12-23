@@ -1,20 +1,20 @@
-// === Module 16065: PrivateChannelRecipientsInviteStore ===
+// === Module 16183: PrivateChannelRecipientsInviteStore ===
 
-// Module 16065 (PrivateChannelRecipientsInviteStore)
+// Module 16183 (PrivateChannelRecipientsInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StringUtils from "StringUtils" /* 2161 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9110 */;
-import ExperimentStore from "ExperimentStore" /* 5725 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import ConsentStore from "ConsentStore" /* 5978 */;
-import FrecencyStore from "FrecencyStore" /* 6234 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import StringUtils from "StringUtils" /* 2162 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9224 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ConsentStore from "ConsentStore" /* 6074 */;
+import FrecencyStore from "FrecencyStore" /* 6330 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function performQuery() {
@@ -33,7 +33,7 @@ function performQuery() {
       if (currentUser != null) {
         isStaffResult = currentUser.isStaff();
       }
-      let arr2 = items;
+      let arr = items;
       if (isStaffResult) {
         const found = UserStore.filter((isStaff) => {
           let isStaffResult = isStaff.isStaff();
@@ -48,15 +48,15 @@ function performQuery() {
         const items1 = [];
         HermesBuiltin.arraySpread(mapped, HermesBuiltin.arraySpread(items, 0));
         set = new Set(items1);
-        arr2 = Array.from(set);
+        arr = Array.from(set);
       }
       let isGroupDMResult;
       if (channel != null) {
         isGroupDMResult = channel.isGroupDM();
       }
-      let found1 = arr2;
+      let found1 = arr;
       if (isGroupDMResult) {
-        found1 = arr2.filter((item) => {
+        found1 = arr.filter((item) => {
           recipients = recipients.recipients;
           return !recipients.includes(item);
         });
@@ -80,6 +80,7 @@ function performQuery() {
         return arr;
       }, []);
       closure_18 = reduced.sort(sortUserList);
+      c21 = false;
       if (c20 !== false) {
         c20 = false;
       }
@@ -121,8 +122,11 @@ function performQuery() {
         });
         obj.boosters = obj3;
         closure_3.setQuery(obj);
+        c21 = true;
+        return !c21;
+      } else {
+        return false;
       }
-      return false;
     }
   } else {
     return false;
@@ -176,6 +180,15 @@ function parseUserResults(results) {
         continue;
       }
       closure_18 = items;
+      let tmp18 = tmp !== c16;
+      if (!tmp18) {
+        let hasQueuedQueryResult;
+        if (closure_3 != null) {
+          hasQueuedQueryResult = closure_3.hasQueuedQuery();
+        }
+        tmp18 = true === hasQueuedQueryResult;
+      }
+      c21 = tmp18;
       privateChannelRecipientsInviteStoreClass.emitChange();
       nextResult = iter.next();
     }
@@ -214,12 +227,13 @@ function handleActionSheetDismiss(key) {
     c15 = false;
     channelId = null;
     c20 = false;
+    c21 = false;
   }
 }
 function performQueryOnAffinityChange() {
   return false;
 }
-const PrivateChannelRecord = fn(5154).PrivateChannelRecord;
+const PrivateChannelRecord = fn(5251).PrivateChannelRecord;
 const Constants = fn(1071);
 ({ NEW_GROUP_DM_POPOUT_ID: closure_14, Consents } = Constants);
 let c15 = false;
@@ -228,6 +242,7 @@ let row = 0;
 let results = [];
 const hasFriends = false;
 let c20 = false;
+let c21 = false;
 let set = new Set();
 let channelId = null;
 const Store = initializeDefault.Store;
@@ -256,7 +271,7 @@ prototype["getQuery"] = function getQuery() {
   return c16;
 };
 prototype["getState"] = function getState() {
-  return { query, selectedRow: row, selectedUsers: set, results, hasFriends, isLoading };
+  return { query, selectedRow: row, selectedUsers: set, results, hasFriends, isLoading, isUserSearchPending };
 };
 PrivateChannelRecipientsInviteStoreClass.displayName = "PrivateChannelRecipientsInviteStore";
 const privateChannelRecipientsInviteStoreClass = new PrivateChannelRecipientsInviteStoreClass(DispatcherDefault, {
@@ -268,6 +283,7 @@ const privateChannelRecipientsInviteStoreClass = new PrivateChannelRecipientsInv
     c15 = false;
     channelId = null;
     c20 = false;
+    c21 = false;
   },
   GUILD_MEMBERS_CHUNK_BATCH: function handleGuildMembersChunkBatch() {
     return false;
@@ -284,6 +300,7 @@ const privateChannelRecipientsInviteStoreClass = new PrivateChannelRecipientsInv
       closure_18 = [];
       const _Set = Set;
       c20 = false;
+      c21 = false;
       channelId = tmp;
       return performQuery();
     }
@@ -317,6 +334,7 @@ const privateChannelRecipientsInviteStoreClass = new PrivateChannelRecipientsInv
     c15 = false;
     channelId = null;
     c20 = false;
+    c21 = false;
   },
   PRIVATE_CHANNEL_RECIPIENTS_INVITE_QUERY: function handleQuery(arg0) {
     ({ channelId, query: c16 } = arg0);

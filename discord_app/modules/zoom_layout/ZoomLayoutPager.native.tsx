@@ -1,8 +1,8 @@
-// === Module 15095: ZoomLayoutPager ===
+// === Module 15212: ZoomLayoutPager ===
 
-// Module 15095 (ZoomLayoutPager)
-import _modDef1661 from "module_1661" /* 1661 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+// Module 15212 (ZoomLayoutPager)
+import _modDef1662 from "module_1662" /* 1662 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
 let obj = {};
-let merged = Object.assign(fn(5844).springStandard);
+let merged = Object.assign(fn(5940).springStandard);
 obj.stiffness = 100;
 obj.overshootClamping = true;
 let closure_8 = { code: "(function ZoomLayoutPagerNativeTsx1(){let[cancelAnimation,pagePosition,dragging,onEndDrag,onMomentumEnd,isPaging]=this.__closure;var _onMomentumEnd;cancelAnimation(pagePosition);if(dragging.get()){var _onEndDrag;dragging.set(false);(_onEndDrag=onEndDrag)===null||_onEndDrag===void 0||_onEndDrag();}(_onMomentumEnd=onMomentumEnd)===null||_onMomentumEnd===void 0||_onMomentumEnd();isPaging.set(false);})" };
@@ -80,13 +80,13 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   let tmp = c3(noop.useState(() => _undefined5.get()), 2);
   const first = tmp[0];
   closure_16 = tmp[1];
-  const sharedValue = require("module_1661").useSharedValue(first);
-  const obj2 = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue(first);
-  const obj3 = require("module_1661");
-  const sharedValue2 = require("module_1661").useSharedValue(first);
-  const obj4 = require("module_1661");
-  const sharedValue3 = require("module_1661").useSharedValue(false);
+  const sharedValue = require("module_1662").useSharedValue(first);
+  const obj2 = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue(first);
+  const obj3 = require("module_1662");
+  const sharedValue2 = require("module_1662").useSharedValue(first);
+  const obj4 = require("module_1662");
+  const sharedValue3 = require("module_1662").useSharedValue(false);
   let bound = Math.max(num, num + pageCount - 1);
   items = [onPageChanged];
   const callback = noop.useCallback((arg0) => {
@@ -95,7 +95,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
       _undefined9(arg0);
     }
   }, items);
-  let items1 = [c8, require("module_1661").cancelAnimation, sharedValue1, sharedValue3, onEndDrag, onMomentumEnd, isPaging];
+  let items1 = [c8, require("module_1662").cancelAnimation, sharedValue1, sharedValue3, onEndDrag, onMomentumEnd, isPaging];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -128,7 +128,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   ZoomLayoutPagerNativeTsx1.__initData = tmp11;
   let items3 = [sharedValue1, sharedValue3, onEndDrag, onMomentumEnd, isPaging];
   callback1 = noop.useCallback(ZoomLayoutPagerNativeTsx1, items3);
-  let items4 = [c10, callback1, num, bound, sharedValue, require("module_1714").scheduleOnRN, callback, isPaging, onMomentumBegin, sharedValue1, require("spring/spring").withSpring, c7, width, c9, onScroll, onMomentumEnd];
+  let items4 = [c10, callback1, num, bound, sharedValue, require("module_1715").scheduleOnRN, callback, isPaging, onMomentumBegin, sharedValue1, require("spring/spring").withSpring, c7, width, c9, onScroll, onMomentumEnd];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -418,7 +418,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
     }
     return tmpResult;
   }, items8);
-  const obj5 = require("module_1661");
+  const obj5 = require("module_1662");
   let items9 = [closure_16, sharedValue1];
   _require = undefined;
   [tmp38, tmp39] = items9;
@@ -453,8 +453,8 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   ZoomLayoutPagerNativeTsx10.__closure = items12;
   ZoomLayoutPagerNativeTsx10.__workletHash = 6537398792622;
   ZoomLayoutPagerNativeTsx10.__initData = tmp40;
-  const animatedReaction = require("module_1661").useAnimatedReaction(ZoomLayoutPagerNativeTsx9, ZoomLayoutPagerNativeTsx10);
-  const tmp3Result = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(ZoomLayoutPagerNativeTsx9, ZoomLayoutPagerNativeTsx10);
+  const tmp3Result = require("module_1662");
   const items13 = [sharedValue1, selectedPage, isPaging];
   _require = undefined;
   c1 = undefined;
@@ -501,7 +501,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   ZoomLayoutPagerNativeTsx12.__closure = items16;
   ZoomLayoutPagerNativeTsx12.__workletHash = 13333240995776;
   ZoomLayoutPagerNativeTsx12.__initData = tmp48;
-  const animatedReaction1 = require("module_1661").useAnimatedReaction(ZoomLayoutPagerNativeTsx11, ZoomLayoutPagerNativeTsx12);
+  const animatedReaction1 = require("module_1662").useAnimatedReaction(ZoomLayoutPagerNativeTsx11, ZoomLayoutPagerNativeTsx12);
   const imperativeHandle = obj.useImperativeHandle(firstPage.ref, () => ({
     goToPage(arg0) {
       let flag = arg1;
@@ -539,7 +539,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
     const size = { position: "absolute", top: 0, width, height };
     return size;
   }, items19);
-  const tmp3Result3 = require("module_1661");
+  const tmp3Result3 = require("module_1662");
   const items20 = [sharedValue3, sharedValue1];
   _require = undefined;
   [tmp56, tmp57] = items20;
@@ -557,9 +557,9 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
   ZoomLayoutPagerNativeTsx13.__closure = items21;
   ZoomLayoutPagerNativeTsx13.__workletHash = 935818257811;
   ZoomLayoutPagerNativeTsx13.__initData = tmp56;
-  closure_26 = require("module_1661").useAnimatedStyle(ZoomLayoutPagerNativeTsx13);
+  closure_26 = require("module_1662").useAnimatedStyle(ZoomLayoutPagerNativeTsx13);
   const obj6 = { gesture: memo1, children: null };
-  const tmp3Result4 = require("module_1661");
+  const tmp3Result4 = require("module_1662");
   obj6.children = <c5 collapsable={false} style={memo3}>{memo2.map((item) => {
     obj = { accessibilityElementsHidden: item !== first, importantForAccessibility: null, style: null, children: null };
     let str = "no-hide-descendants";
@@ -570,7 +570,7 @@ export default noop.memo(function ZoomLayoutPager(firstPage) {
     items = [closure_25, { left: item * c4 }, closure_26];
     obj.style = items;
     obj.children = _undefined8(item);
-    return jsx(_modDef1661.View, { accessibilityElementsHidden: item !== first, importantForAccessibility: null, style: null, children: null }, item);
+    return jsx(_modDef1662.View, { accessibilityElementsHidden: item !== first, importantForAccessibility: null, style: null, children: null }, item);
   })}</c5>;
   return jsx(require("LegacyBaseButton").GestureDetector, { gesture: memo1, children: null });
 });

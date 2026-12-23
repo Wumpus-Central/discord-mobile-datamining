@@ -1,14 +1,14 @@
-// === Module 17524: OrbsArcadePlayButton ===
+// === Module 17639: OrbsArcadePlayButton ===
 
-// Module 17524 (OrbsArcadePlayButton)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ButtonConstants from "ButtonConstants" /* 5846 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17510 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17528 */;
+// Module 17639 (OrbsArcadePlayButton)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17625 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17643 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9810 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17501 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9924 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17616 */;
 
 require = fn;
 function OrbsArcadePaidPlayLabel(count) {
@@ -19,7 +19,7 @@ function OrbsArcadePaidPlayLabel(count) {
   const formatResult = intl.format(size(1114).t.oSWYca, {
     count: count.orbCost,
     orbIconHook() {
-      return jsx(size(8841).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
+      return jsx(size(8955).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
     }
   });
   let arr = formatResult;
@@ -38,9 +38,9 @@ function OrbsArcadePaidPlayLabel(count) {
   })}</View>;
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9810).QuestHomeSection;
+const QuestHomeSection = fn(9924).QuestHomeSection;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles({ paidPlayLabel: { flexDirection: "row", alignItems: "center" }, paidPlayText: { flexShrink: 1 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadePlayButton.tsx");

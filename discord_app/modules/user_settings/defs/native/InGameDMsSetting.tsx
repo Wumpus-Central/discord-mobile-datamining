@@ -1,19 +1,19 @@
-// === Module 18491: InGameDMsSetting ===
+// === Module 18606: InGameDMsSetting ===
 
-// Module 18491 (InGameDMsSetting)
+// Module 18606 (InGameDMsSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5127 */;
+import UserSettings from "UserSettings" /* 5224 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(12191);
+const SettingBuilders = fn(12305);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["ms+Tme"]);
   },
-  parent: fn(8558).MobileUserSettings.CONNECTED_GAMES,
+  parent: fn(8656).MobileUserSettings.CONNECTED_GAMES,
   useOptions: function useInGameDMsSettingOptions() {
     return noop.useMemo(() => {
       const obj = { value: preloaded_user_settings.SlayerSDKReceiveInGameDMs.SLAYER_SDK_RECEIVE_IN_GAME_DMS_ALL, label: null };

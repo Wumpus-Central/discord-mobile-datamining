@@ -1,6 +1,6 @@
-// === Module 13808: regionResponseToRegion ===
+// === Module 13925: regionResponseToRegion ===
 
-// Module 13808 (regionResponseToRegion)
+// Module 13925 (regionResponseToRegion)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_server/utils/regionResponseToRegion.tsx");

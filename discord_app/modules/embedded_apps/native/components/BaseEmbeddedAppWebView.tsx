@@ -1,17 +1,17 @@
-// === Module 14638: BaseEmbeddedAppWebView ===
+// === Module 14755: BaseEmbeddedAppWebView ===
 
-// Module 14638 (BaseEmbeddedAppWebView)
+// Module 14755 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import WebView from "WebView" /* 8123 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14639 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import WebView from "WebView" /* 8221 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14756 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5486 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5583 */;
 
 require = fn;
 function getSafeArea(arg0, arg1) {
@@ -467,7 +467,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_10 = createStyles.createStyles({ webView: { backgroundColor: "transparent" } });
 let closure_11 = new LoggerDefault("BaseEmbeddedAppWebView");
 const size = fn(2);

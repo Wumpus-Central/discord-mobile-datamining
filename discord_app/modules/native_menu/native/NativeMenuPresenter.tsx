@@ -1,8 +1,8 @@
-// === Module 20145: NativeMenuPresenter ===
+// === Module 20264: NativeMenuPresenter ===
 
-// Module 20145 (NativeMenuPresenter)
+// Module 20264 (NativeMenuPresenter)
 import initialize from "initialize" /* 504 */;
-import NativeMenuStore from "NativeMenuStore" /* 11279 */;
+import NativeMenuStore from "NativeMenuStore" /* 11393 */;
 
 require = fn;
 const size = fn(2);

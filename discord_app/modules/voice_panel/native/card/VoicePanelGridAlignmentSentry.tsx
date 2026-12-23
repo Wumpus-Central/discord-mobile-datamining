@@ -1,19 +1,19 @@
-// === Module 20383: VoicePanelGridAlignmentSentry ===
+// === Module 20502: VoicePanelGridAlignmentSentry ===
 
-// Module 20383 (VoicePanelGridAlignmentSentry)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+// Module 20502 (VoicePanelGridAlignmentSentry)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
 import _toArray from "_toArray" /* 717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const VoicePanelModes = fn(11997).VoicePanelModes;
-const ParticipantTypes = fn(5493).ParticipantTypes;
+const VoicePanelModes = fn(12111).VoicePanelModes;
+const ParticipantTypes = fn(5590).ParticipantTypes;
 const map = new Map();
 let c12 = false;
 let closure_13 = { code: "(function VoicePanelGridAlignmentSentryTsx1(){let[mode,workletVoicePanelModesPanel,focused]=this.__closure;return mode.get()===workletVoicePanelModesPanel&&focused.get()==null;})" };
@@ -84,7 +84,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
   VoicePanelGridAlignmentSentryTsx1.__closure = items1;
   VoicePanelGridAlignmentSentryTsx1.__workletHash = 12849026295230;
   VoicePanelGridAlignmentSentryTsx1.__initData = tmp7;
-  let items2 = [closure_14, tmp3(1714).scheduleOnRN, tmp5[1]];
+  let items2 = [closure_14, tmp3(1715).scheduleOnRN, tmp5[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp11, tmp12, tmp13] = items2;
@@ -102,7 +102,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
   VoicePanelGridAlignmentSentryTsx2.__closure = items3;
   VoicePanelGridAlignmentSentryTsx2.__workletHash = 8102363439194;
   VoicePanelGridAlignmentSentryTsx2.__initData = tmp11;
-  const animatedReaction = require("module_1661").useAnimatedReaction(VoicePanelGridAlignmentSentryTsx1, VoicePanelGridAlignmentSentryTsx2);
+  const animatedReaction = require("module_1662").useAnimatedReaction(VoicePanelGridAlignmentSentryTsx1, VoicePanelGridAlignmentSentryTsx2);
   const items4 = [first, managerSubscription, chunkedParticipants, channelId, channelType, contentDimensions, controlsSpecs, focused, guildId, isCall, isDockEnabled, layoutManager, mode, safeArea, scrollPosition, windowDimensions];
   const effect = obj.useEffect(() => {
     function describeCard(id) {
@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F149152 */ function() { ... });
+                                              obj.measureInWindow(/* F149730 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

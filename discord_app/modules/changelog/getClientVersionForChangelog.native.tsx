@@ -1,7 +1,7 @@
-// === Module 20563: getClientVersionForChangelog ===
+// === Module 20682: getClientVersionForChangelog ===
 
-// Module 20563 (getClientVersionForChangelog)
-import AppInfoUtils from "AppInfoUtils" /* 20564 */;
+// Module 20682 (getClientVersionForChangelog)
+import AppInfoUtils from "AppInfoUtils" /* 20683 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/changelog/getClientVersionForChangelog.native.tsx");

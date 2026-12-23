@@ -1,16 +1,16 @@
-// === Module 7966: ConjurePreviewActionCreators ===
+// === Module 8064: ConjurePreviewActionCreators ===
 
-// Module 7966 (ConjurePreviewActionCreators)
+// Module 8064 (ConjurePreviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import leaveFrame from "leaveFrame" /* 7923 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7968 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15426 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7998 */;
+import leaveFrame from "leaveFrame" /* 8021 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8066 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15542 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 7967 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 8065 */;
 
 require = fn;
 function leaveConjureBuilderPreviewFrames(projectId) {
@@ -38,7 +38,7 @@ let closure_9 = async function _loadConjurePreviewDm() {
   closure_130_1(closure_130_2[7]).dispatch({ type: "CHANNEL_CREATE", channel: closure_129_1 });
   return closure_129_1.id;
 };
-let closure_4 = fn(5154).createChannelRecordFromServer;
+let closure_4 = fn(5251).createChannelRecordFromServer;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewActionCreators.tsx");

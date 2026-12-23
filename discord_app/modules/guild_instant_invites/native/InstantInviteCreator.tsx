@@ -1,17 +1,17 @@
-// === Module 10802: InstantInviteCreator ===
+// === Module 10915: InstantInviteCreator ===
 
-// Module 10802 (InstantInviteCreator)
+// Module 10915 (InstantInviteCreator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import DetailedGuildIdentityUserRow from "DetailedGuildIdentityUserRow" /* 10803 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import DetailedGuildIdentityUserRow from "DetailedGuildIdentityUserRow" /* 10916 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles({ identity: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_instant_invites/native/InstantInviteCreator.tsx");

@@ -1,23 +1,23 @@
-// === Module 14150: ActivitiesPrivateChannelCallTooltip ===
+// === Module 14267: ActivitiesPrivateChannelCallTooltip ===
 
-// Module 14150 (ActivitiesPrivateChannelCallTooltip)
+// Module 14267 (ActivitiesPrivateChannelCallTooltip)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import timing_timing from "timing/timing" /* 5853 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
-const helpdeskUrl = fn(2152).EMBEDDED_ACTIVITIES_BLOG_POST_URL;
+const helpdeskUrl = fn(2153).EMBEDDED_ACTIVITIES_BLOG_POST_URL;
 const jsx = fn(21).jsx;
 let closure_7 = { duration: 500 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { arrow: null, tooltip: { padding: 16 }, tooltipContainer: { position: "absolute", width: 280, zIndex: 2, right: -48, top: -8 }, tooltipText: { textAlign: "center", fontSize: 14 }, closeButtonWrapper: { marginTop: 14 } };
 let obj3 = { marginLeft: 200, top: 9, position: "relative", borderTopWidth: 0, borderRightWidth: 0, borderBottomWidth: 16, borderLeftWidth: 16, transform: null };
 let items = [{ rotateZ: "225deg" }];
@@ -36,7 +36,7 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
     num = 0;
   }
   obj = initialize;
-  const items1 = [closure_9, _mod1661.withRepeat, _mod1661.withSequence, timing_timing.withTiming, 40, num, closure_7];
+  const items1 = [closure_9, _mod1662.withRepeat, _mod1662.withSequence, timing_timing.withTiming, 40, num, closure_7];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -61,7 +61,7 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
   ActivitiesPrivateChannelCallTooltipTsx1.__closure = items2;
   ActivitiesPrivateChannelCallTooltipTsx1.__workletHash = 7430937794191;
   ActivitiesPrivateChannelCallTooltipTsx1.__initData = tmp4;
-  const animatedStyle = _mod1661.useAnimatedStyle(ActivitiesPrivateChannelCallTooltipTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(ActivitiesPrivateChannelCallTooltipTsx1);
   let obj2 = { style: null, children: null };
   const items3 = [tmp.tooltipContainer, animatedStyle];
   obj2.style = items3;
@@ -78,5 +78,5 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
   obj5.children = jsx(components_Button_Button.Button, { text: null, onPress: null, variant: "secondary", size: "sm", grow: true });
   obj3.children = <View style={tmp.closeButtonWrapper}>{null}</View>;
   obj2.children = jsx(native.Tooltip, { containerStyle: tmp.tooltip, labelStyle: tmp.tooltipText, arrowStyle: tmp.arrow, label: null, title: null, children: null });
-  return jsx(_modDef1661.View, { style: null, children: null });
+  return jsx(_modDef1662.View, { style: null, children: null });
 };

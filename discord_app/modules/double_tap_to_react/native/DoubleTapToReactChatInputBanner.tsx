@@ -1,25 +1,25 @@
-// === Module 13616: DoubleTapToReactChatInputBanner ===
+// === Module 13733: DoubleTapToReactChatInputBanner ===
 
-// Module 13616 (DoubleTapToReactChatInputBanner)
+// Module 13733 (DoubleTapToReactChatInputBanner)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
-import usePreviousDefault from "usePrevious" /* 5968 */;
-import Pressables from "Pressables" /* 6933 */;
-import XSmallIcon from "XSmallIcon" /* 7008 */;
-import EmojiDefault from "Emoji" /* 7700 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8555 */;
-import renderChannelBadge from "renderChannelBadge" /* 13617 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
+import usePreviousDefault from "usePrevious" /* 6064 */;
+import Pressables from "Pressables" /* 7029 */;
+import XSmallIcon from "XSmallIcon" /* 7104 */;
+import EmojiDefault from "Emoji" /* 7796 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8653 */;
+import renderChannelBadge from "renderChannelBadge" /* 13734 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 function DoubleTapToReactChatInputBannerInner(emoji) {
@@ -103,7 +103,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   obj3.type = require("discord_common/AnalyticsUtils").ImpressionTypes.VIEW;
   obj3.name = require("discord_common/AnalyticsUtils").ImpressionNames.DOUBLE_TAP_REACT_UPSELL;
   useTrackImpressionDefault(obj3);
-  const sharedValue = require("module_1661").useSharedValue(0);
+  const sharedValue = require("module_1662").useSharedValue(0);
   const items1 = [sharedValue, first, first1];
   const effect = easing.useEffect(() => {
     if (first1) {
@@ -112,8 +112,8 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
       const result1 = set(c3);
     }
   }, items1);
-  const obj4 = require("module_1661");
-  const items2 = [closure_15, stateFromStores, sharedValue, require("module_1661").withDelay, require("timing/timing").withTiming, require("native").DECELERATED_EASING];
+  const obj4 = require("module_1662");
+  const items2 = [closure_15, stateFromStores, sharedValue, require("module_1662").withDelay, require("timing/timing").withTiming, require("native").DECELERATED_EASING];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -145,14 +145,14 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   DoubleTapToReactChatInputBannerTsx1.__closure = items3;
   DoubleTapToReactChatInputBannerTsx1.__workletHash = 11366133549482;
   DoubleTapToReactChatInputBannerTsx1.__initData = tmp14;
-  const animatedStyle = require("module_1661").useAnimatedStyle(DoubleTapToReactChatInputBannerTsx1);
+  const animatedStyle = require("module_1662").useAnimatedStyle(DoubleTapToReactChatInputBannerTsx1);
   const items4 = [emoji, markAsDismissed];
   const callback = obj.useCallback((nativeEvent) => {
     easing(nativeEvent.nativeEvent.layout.height);
   }, []);
   const items5 = [markAsDismissed];
   const callback1 = obj.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13676, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13793, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
     _undefined2(ContentDismissActionType.TAKE_ACTION);
   }, items4);
   const callback2 = obj.useCallback(() => {
@@ -173,7 +173,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
       _undefined2(ContentDismissActionType.AUTO_DISMISS);
     }
   }, items6);
-  const obj5 = require("module_1661");
+  const obj5 = require("module_1662");
   const unmountEffect = require("hooks/useMountEffect").useUnmountEffect(() => {
     _undefined2(ContentDismissActionType.AUTO_DISMISS);
   });
@@ -185,17 +185,17 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   obj8.style = items8;
   const obj7 = { style: tmp.measurement, onLayout: callback, children: closure_9(DoubleTapToReactChatInputBannerInner, { emoji, handleDismissBanner: callback2 }) };
   obj8.children = closure_9(require("native").AnimatedPressableHighlight, { onPress: callback1, style: tmp.highlight, androidRippleConfig, children: closure_9(DoubleTapToReactChatInputBannerInner, { emoji, handleDismissBanner: callback2 }) });
-  items7[1] = closure_9(_modDef1661.View, obj8);
+  items7[1] = closure_9(_modDef1662.View, obj8);
   obj6.children = items7;
   return closure_10(closure_11, obj6);
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
-const EMOJI_URL_BASE_SIZE = fn(1394).EMOJI_URL_BASE_SIZE;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const EMOJI_URL_BASE_SIZE = fn(1395).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const androidRippleConfig = { cornerRadius: 0 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { animatedContainer: { borderTopWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, measurement: { opacity: 0, position: "absolute" }, container: { display: "flex", flexDirection: "row", alignItems: "center", padding: 12 }, highlight: null, text: null, emojiContainer: null, emoji: null, textEmoji: null, header: null, closeButton: null };
 let obj3 = { borderTopWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.highlight = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -203,13 +203,13 @@ obj2.text = { marginHorizontal: 12, flex: 1 };
 let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.emojiContainer = { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_STRONG, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.md, flexDirection: "row", gap: 8, alignItems: "center", justifyContent: "center", padding: 12 };
 obj2.emoji = { width: 28, height: 28 };
-let PlatformUtils = fn(1382);
+let PlatformUtils = fn(1383);
 let num = 22;
 if (PlatformUtils.isIOS()) {
   num = 28;
 }
 let obj7 = { fontSize: num, textAlign: "center", lineHeight: null, color: null };
-PlatformUtils = fn(1382);
+PlatformUtils = fn(1383);
 let num2;
 if (PlatformUtils.isIOS()) {
   num2 = 32;

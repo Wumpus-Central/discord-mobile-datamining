@@ -1,13 +1,13 @@
-// === Module 8795: ProfileCustomizationUtils ===
+// === Module 8905: ProfileCustomizationUtils ===
 
-// Module 8795 (ProfileCustomizationUtils)
+// Module 8905 (ProfileCustomizationUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import shared from "shared" /* 5306 */;
+import shared from "shared" /* 5403 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 
 const require = globalThis.__r;
 
@@ -268,4 +268,21 @@ export function announcePendingAvatarChange(remove) {
     const intl = util.intl;
     AccessibilityAnnouncer.announce(intl.string(util.t["/b5nqj"]));
   }
+}
+export function announceAvatarDecorationChange(arg0, arg1) {
+  const intl = util.intl;
+  const string = intl.string;
+  const t = util.t;
+  if (arg0) {
+    let stringResult = string(t.ORd590);
+    let tmp6 = require;
+  } else if (arg1) {
+    stringResult = string(t.MmStmB);
+    tmp6 = require;
+  } else {
+    stringResult = string(t["85X13U"]);
+    tmp6 = require;
+  }
+  const AccessibilityAnnouncer = tmp6(5403).AccessibilityAnnouncer;
+  AccessibilityAnnouncer.announce(stringResult);
 }

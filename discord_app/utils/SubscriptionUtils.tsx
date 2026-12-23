@@ -1,22 +1,22 @@
-// === Module 12164: SubscriptionUtils ===
+// === Module 12278: SubscriptionUtils ===
 
-// Module 12164 (SubscriptionUtils)
+// Module 12278 (SubscriptionUtils)
 import _modDef38 from "module_38" /* 38 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7813 */;
-import CheckoutError from "CheckoutError" /* 12165 */;
-import PauseDuration from "PauseDuration" /* 12167 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7911 */;
+import CheckoutError from "CheckoutError" /* 12279 */;
+import PauseDuration from "PauseDuration" /* 12281 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2186 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ SubscriptionStatusTypes: closure_6, SubscriptionTypes: metroImportDefault } = Constants);
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({ SubscriptionPlans: closure_8, SubscriptionPlanInfo: closure_9 } = PremiumConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/SubscriptionUtils.tsx");
@@ -142,9 +142,9 @@ export function getSubscriptionPauseDurations(status) {
     const obj3 = { durations: found, currentDaysPaused: 0 };
     return obj3;
   } else if (null != status.pauseEndsAt) {
-    const tmp6 = _modDef2177(status.currentPeriodStart);
+    const tmp6 = _modDef2178(status.currentPeriodStart);
     const _Math = Math;
-    const rounded = Math.round(_modDef2177(status.pauseEndsAt).diff(tmp6, "days", true));
+    const rounded = Math.round(_modDef2178(status.pauseEndsAt).diff(tmp6, "days", true));
     items = [];
     for (const item10042 of found) {
       if (PauseDuration.PauseDuration[item10042] > rounded) {
@@ -162,10 +162,10 @@ export function getSubscriptionPauseDurations(status) {
 export function didBeginPurchaseFlowOnFractionalPremium(isSameOrAfter) {
   let isMomentResult = null != isSameOrAfter;
   if (isMomentResult) {
-    isMomentResult = _modDef2177.isMoment(isSameOrAfter);
+    isMomentResult = _modDef2178.isMoment(isSameOrAfter);
   }
   if (isMomentResult) {
-    isMomentResult = isSameOrAfter.isSameOrAfter(_modDef2177());
+    isMomentResult = isSameOrAfter.isSameOrAfter(_modDef2178());
   }
   return isMomentResult;
 }

@@ -1,6 +1,6 @@
-// === Module 10071: buildFileSizeLimitEventProperties ===
+// === Module 10185: buildFileSizeLimitEventProperties ===
 
-// Module 10071 (buildFileSizeLimitEventProperties)
+// Module 10185 (buildFileSizeLimitEventProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/buildFileSizeLimitEventProperties.tsx");

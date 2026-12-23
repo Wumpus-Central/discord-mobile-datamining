@@ -1,7 +1,7 @@
-// === Module 12553: getGameOrganizationGameDisplay ===
+// === Module 12667: getGameOrganizationGameDisplay ===
 
-// Module 12553 (getGameOrganizationGameDisplay)
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
+// Module 12667 (getGameOrganizationGameDisplay)
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationGameDisplay.tsx");

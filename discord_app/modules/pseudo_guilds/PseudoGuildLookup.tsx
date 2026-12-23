@@ -1,6 +1,6 @@
-// === Module 5171: PseudoGuildLookup ===
+// === Module 5268: PseudoGuildLookup ===
 
-// Module 5171 (PseudoGuildLookup)
+// Module 5268 (PseudoGuildLookup)
 import size from "module_2" /* 2 */;
 
 let obj = { list: Object.freeze([]), byId: new Map() };

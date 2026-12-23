@@ -1,9 +1,9 @@
-// === Module 14818: useMyCurrentStageChannelRole ===
+// === Module 14935: useMyCurrentStageChannelRole ===
 
-// Module 14818 (useMyCurrentStageChannelRole)
+// Module 14935 (useMyCurrentStageChannelRole)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6149 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6245 */;
 
 const require = globalThis.__r;
 

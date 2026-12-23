@@ -1,6 +1,6 @@
-// === Module 1362: utils/PlatformUtils ===
+// === Module 1363: utils/PlatformUtils ===
 
-// Module 1362 (utils/PlatformUtils)
+// Module 1363 (utils/PlatformUtils)
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = { WINDOWS: "WINDOWS", OSX: "OSX", LINUX: "LINUX", WEB: "WEB" };

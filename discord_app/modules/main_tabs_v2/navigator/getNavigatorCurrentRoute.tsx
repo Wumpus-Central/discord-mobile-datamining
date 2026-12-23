@@ -1,7 +1,7 @@
-// === Module 12588: getNavigatorCurrentRoute ===
+// === Module 12703: getNavigatorCurrentRoute ===
 
-// Module 12588 (getNavigatorCurrentRoute)
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+// Module 12703 (getNavigatorCurrentRoute)
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/navigator/getNavigatorCurrentRoute.tsx");

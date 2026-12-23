@@ -1,6 +1,6 @@
-// === Module 11104: ActivityPopoutUtils ===
+// === Module 11218: ActivityPopoutUtils ===
 
-// Module 11104 (ActivityPopoutUtils)
+// Module 11218 (ActivityPopoutUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/ActivityPopoutUtils.native.tsx");

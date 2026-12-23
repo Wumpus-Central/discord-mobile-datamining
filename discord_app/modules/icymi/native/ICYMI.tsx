@@ -1,51 +1,51 @@
-// === Module 19224: ICYMI ===
+// === Module 19342: ICYMI ===
 
-// Module 19224 (ICYMI)
+// Module 19342 (ICYMI)
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5438 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5440 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7393 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import IconButton from "IconButton" /* 8173 */;
-import ICYMITypes from "ICYMITypes" /* 9064 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17411 */;
-import NativeICYMIUtils from "NativeICYMIUtils" /* 19239 */;
-import ICYMIStoreUtils from "ICYMIStoreUtils" /* 19257 */;
-import AnnouncementMessageRowDefault from "AnnouncementMessageRow" /* 19263 */;
-import ICYMIMessageRowDefault from "ICYMIMessageRow" /* 19269 */;
-import ContentInventoryEntryRowDefault from "ContentInventoryEntryRow" /* 19274 */;
-import ICYMILoading from "ICYMILoading" /* 19285 */;
-import ICYMIBottomLoading from "ICYMIBottomLoading" /* 19286 */;
-import CaughtUpRowDefault from "CaughtUpRow" /* 19287 */;
-import ICYMIGuildEventRowDefault from "ICYMIGuildEventRow" /* 19288 */;
-import ICYMIServerRecommendationRow from "ICYMIServerRecommendationRow" /* 19289 */;
-import ICYMIWaterwheelsRowDefault from "ICYMIWaterwheelsRow" /* 19290 */;
-import ICYMIHeaderDefault from "ICYMIHeader" /* 19291 */;
-import ICYMIForumThreadRow from "ICYMIForumThreadRow" /* 19292 */;
-import CardHeightMeasurer from "CardHeightMeasurer" /* 19293 */;
-import AppFreezerDefault from "AppFreezer" /* 19295 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5535 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5537 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7489 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
+import IconButton from "IconButton" /* 8271 */;
+import ICYMITypes from "ICYMITypes" /* 9178 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9185 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10814 */;
+import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17526 */;
+import NativeICYMIUtils from "NativeICYMIUtils" /* 19357 */;
+import ICYMIStoreUtils from "ICYMIStoreUtils" /* 19375 */;
+import AnnouncementMessageRowDefault from "AnnouncementMessageRow" /* 19381 */;
+import ICYMIMessageRowDefault from "ICYMIMessageRow" /* 19387 */;
+import ContentInventoryEntryRowDefault from "ContentInventoryEntryRow" /* 19392 */;
+import ICYMILoading from "ICYMILoading" /* 19403 */;
+import ICYMIBottomLoading from "ICYMIBottomLoading" /* 19404 */;
+import CaughtUpRowDefault from "CaughtUpRow" /* 19405 */;
+import ICYMIGuildEventRowDefault from "ICYMIGuildEventRow" /* 19406 */;
+import ICYMIServerRecommendationRow from "ICYMIServerRecommendationRow" /* 19407 */;
+import ICYMIWaterwheelsRowDefault from "ICYMIWaterwheelsRow" /* 19408 */;
+import ICYMIHeaderDefault from "ICYMIHeader" /* 19409 */;
+import ICYMIForumThreadRow from "ICYMIForumThreadRow" /* 19410 */;
+import CardHeightMeasurer from "CardHeightMeasurer" /* 19411 */;
+import AppFreezerDefault from "AppFreezer" /* 19413 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import ICYMIFiltersStore from "ICYMIFiltersStore" /* 9063 */;
-import ICYMIStore from "ICYMIStore" /* 9059 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ICYMIFiltersStore from "ICYMIFiltersStore" /* 9177 */;
+import ICYMIStore from "ICYMIStore" /* 9173 */;
 
 const require = globalThis.__r;
 
 const util = LeftBackIconWithBadge(1114);
-const Pressables = LeftBackIconWithBadge(6933);
-const XSmallIcon = LeftBackIconWithBadge(7008);
-const BackIconWithBadge = LeftBackIconWithBadge(16920);
-const notifications_Notifications = LeftBackIconWithBadge(19175);
+const Pressables = LeftBackIconWithBadge(7029);
+const XSmallIcon = LeftBackIconWithBadge(7104);
+const BackIconWithBadge = LeftBackIconWithBadge(17035);
+const notifications_Notifications = LeftBackIconWithBadge(19293);
 require = fn;
 function SettingsButton() {
   return gesture(IconButton.IconButton, {
@@ -155,7 +155,7 @@ function ICYMI(inNestedNavigator) {
       hasOpenedEnoughTimesResult = ICYMIStore.hasOpenedEnoughTimes();
     }
     if (hasOpenedEnoughTimesResult) {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19249, dependencyMap.paths), "ICYMIFeedbackSheet", {});
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19367, dependencyMap.paths), "ICYMIFeedbackSheet", {});
     }
   }, items6);
   const ref = handleOnRefresh.useRef(null);
@@ -199,7 +199,7 @@ function ICYMI(inNestedNavigator) {
     } else {
       let obj = {
         scrollToTop() {
-            isFocused(11914).showForLaterModal(isFocused(11915).SavedMessageSortTypes.BOOKMARK);
+            isFocused(12028).showForLaterModal(isFocused(12029).SavedMessageSortTypes.BOOKMARK);
           }
       };
       ref1.current = obj;
@@ -336,16 +336,16 @@ function keyExtractor(id) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, RefreshControl: closure_6 } = get_ActivityIndicator);
-let closure_12 = fn(19225).NUM_GUILDS_EXTENDED_ONBOARDING;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+let closure_12 = fn(19343).NUM_GUILDS_EXTENDED_ONBOARDING;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_17 = createStyles.createStyles((paddingTop) => {
   const obj = { containerOuterTablet: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingHorizontal: nativeDefault.space.PX_8, overflow: "hidden", flex: 1, paddingTop } };
   return obj;
 });
-const createICYMIStyles = fn(19226);
+const createICYMIStyles = fn(19344);
 let closure_18 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = { container: { flex: 1, flexShrink: 1, flexGrow: 1 }, containerInPanels: { flex: 1, flexShrink: 1, flexGrow: 1, overflow: "hidden", borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm }, containerBackground: null, flashListWrapper: null, refreshing: null, header: null, headerLeft: null, headerClose: null, headerTitle: null, headerText: null, headerActions: null, notificationBadge: null, loading: null, headerBorder: null };
   const obj2 = { flex: 1, flexShrink: 1, flexGrow: 1, overflow: "hidden", borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };

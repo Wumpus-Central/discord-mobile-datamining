@@ -1,7 +1,7 @@
-// === Module 8668: LinkedGameOrgInvitesExperiment ===
+// === Module 8766: LinkedGameOrgInvitesExperiment ===
 
-// Module 8668 (LinkedGameOrgInvitesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 8766 (LinkedGameOrgInvitesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-09-linked-game-org-invites-dev", defaultConfig: { enabled: false }, variations: null };

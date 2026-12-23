@@ -1,11 +1,11 @@
-// === Module 16308: usePrivateChannelCall ===
+// === Module 16431: usePrivateChannelCall ===
 
-// Module 16308 (usePrivateChannelCall)
+// Module 16431 (usePrivateChannelCall)
 import util from "util" /* 1114 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10705 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10818 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 
 const require = globalThis.__r;
 
@@ -83,7 +83,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
             if (null == channel) {
               dependencyMap = 1;
               c3 = 1;
-              const obj7 = { value: tmp3(8091).ensurePrivateChannel(tmp32), done: false };
+              const obj7 = { value: tmp3(8189).ensurePrivateChannel(tmp32), done: false };
               return obj7;
             }
             tmp32 = closure_0;
@@ -104,8 +104,8 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
           isPrivateResult = channel.isPrivate();
         }
         if (isPrivateResult) {
-          tmp3(10705)(channel, closure_129_1).onPress();
-          const obj3 = tmp3(10705)(channel, closure_129_1);
+          tmp3(10818)(channel, closure_129_1).onPress();
+          const obj3 = tmp3(10818)(channel, closure_129_1);
         }
         if (closure_129_2 != null) {
           closure_129_2();

@@ -1,7 +1,7 @@
-// === Module 11170: conjureMarkdownTables ===
+// === Module 11284: conjureMarkdownTables ===
 
-// Module 11170 (conjureMarkdownTables)
-import _modDef2076 from "module_2076" /* 2076 */;
+// Module 11284 (conjureMarkdownTables)
+import _modDef2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 
 function splitMarkdownTableRow(substr, arg1) {
@@ -553,7 +553,7 @@ export const CONJURE_TEXT_REGEXP = /^[\s\S]+?(?=[^0-9A-Za-z\s\u00c0-\uffff]|\n\n
 export function createConjureTableRule(arg0) {
   importDefault = arg0;
   return {
-    order: _modDef2076.defaultRules.table.order,
+    order: _modDef2077.defaultRules.table.order,
     match(str, formatInline) {
       if (true !== formatInline.formatInline) {
         if (true !== formatInline.inTable) {

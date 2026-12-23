@@ -1,8 +1,8 @@
-// === Module 9750: outbound_promotion_claim_modal_card ===
+// === Module 9864: outbound_promotion_claim_modal_card ===
 
-// Module 9750 (outbound_promotion_claim_modal_card)
+// Module 9864 (outbound_promotion_claim_modal_card)
 import _mod1199 from "module_1199" /* 1199 */;
-import theme_aware_asset from "theme_aware_asset" /* 9722 */;
+import theme_aware_asset from "theme_aware_asset" /* 9836 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

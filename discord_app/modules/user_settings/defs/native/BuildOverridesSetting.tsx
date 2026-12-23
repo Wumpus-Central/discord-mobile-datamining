@@ -1,10 +1,10 @@
-// === Module 18271: BuildOverridesSetting ===
+// === Module 18386: BuildOverridesSetting ===
 
-// Module 18271 (BuildOverridesSetting)
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import RefreshIcon from "RefreshIcon" /* 12722 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14305 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+// Module 18386 (BuildOverridesSetting)
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import RefreshIcon from "RefreshIcon" /* 12837 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14422 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

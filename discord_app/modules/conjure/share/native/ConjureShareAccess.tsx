@@ -1,14 +1,14 @@
-// === Module 12741: ConjureShareAccess ===
+// === Module 12856: ConjureShareAccess ===
 
-// Module 12741 (ConjureShareAccess)
+// Module 12856 (ConjureShareAccess)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import showShareActionSheet from "showShareActionSheet" /* 9090 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11019 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import showShareActionSheet from "showShareActionSheet" /* 9204 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11133 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,29 +26,29 @@ function PublicLinkRows(link) {
   }, items1);
   let obj = { description: null, hasIcons: true, children: null };
   const intl = link(1114).intl;
-  obj.description = intl.string(_modDef4434.KLSEDd);
-  const obj2 = { icon: closure_5(link(6936).TableRowIcon, { IconComponent: link(6032).LinkIcon }), label: null, subLabel: null, subLabelLineClamp: 1, disabled: null, onPress: null };
+  obj.description = intl.string(_modDef4497.KLSEDd);
+  const obj2 = { icon: closure_5(link(7032).TableRowIcon, { IconComponent: link(6128).LinkIcon }), label: null, subLabel: null, subLabelLineClamp: 1, disabled: null, onPress: null };
   const intl2 = link(1114).intl;
   obj2.label = intl2.string(link(1114).t.WqhZss);
   obj2.subLabel = link;
   obj2.disabled = disabled;
   obj2.onPress = callback;
-  const items2 = [closure_5(link(6924).TableRow, obj2), ];
+  const items2 = [closure_5(link(7020).TableRow, obj2), ];
   const obj4 = { icon: null, label: null, disabled: null, onPress: null };
-  const obj3 = { IconComponent: link(6032).LinkIcon };
-  obj4.icon = closure_5(link(6936).TableRowIcon, { IconComponent: link(12751).ShareIcon });
+  const obj3 = { IconComponent: link(6128).LinkIcon };
+  obj4.icon = closure_5(link(7032).TableRowIcon, { IconComponent: link(12866).ShareIcon });
   const intl3 = link(1114).intl;
   obj4.label = intl3.string(link(1114).t.RDE0Sc);
   obj4.disabled = disabled;
   obj4.onPress = callback1;
-  items2[1] = closure_5(link(6924).TableRow, obj4);
+  items2[1] = closure_5(link(7020).TableRow, obj4);
   obj.children = items2;
-  return closure_6(link(7015).TableRowGroup, obj);
+  return closure_6(link(7111).TableRowGroup, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { body: { gap: nativeDefault.space.PX_16 }, notice: null, noticeText: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.notice = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -78,7 +78,7 @@ export default function ConjureShareAccess(sharing) {
   let tmp8 = !canChange;
   const callback = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(11019, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(11133, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
       options,
       value: mode,
       onChange(AUTO_DISMISS) {

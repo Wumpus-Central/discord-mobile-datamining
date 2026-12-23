@@ -1,8 +1,8 @@
-// === Module 11015: ConjureDuration ===
+// === Module 11129: ConjureDuration ===
 
-// Module 11015 (ConjureDuration)
+// Module 11129 (ConjureDuration)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureDuration.tsx");
@@ -12,21 +12,21 @@ export function describeDuration(durationMs) {
   if (bound < 60) {
     const intl3 = util.intl;
     const obj = { count: bound };
-    return intl3.formatToPlainString(_modDef4434["Cn+5go"], obj);
+    return intl3.formatToPlainString(_modDef4497["Cn+5go"], obj);
   } else {
     const _Math2 = Math;
     const rounded = Math.round(bound / 60);
     if (rounded < 60) {
       const intl2 = util.intl;
       const obj2 = { count: rounded };
-      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4434.lUCXD2, obj2);
+      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4497.lUCXD2, obj2);
     } else {
       const intl = util.intl;
       const time = { hours: null, minutes: null };
       const _Math = Math;
       time.hours = Math.floor(rounded / 60);
       time.minutes = rounded % 60;
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4434.Y1OsON, time);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4497.Y1OsON, time);
     }
     return formatToPlainStringResult;
   }
@@ -36,21 +36,21 @@ export function describeTurnDuration(durationMs) {
   if (bound < 60) {
     const intl3 = util.intl;
     const obj = { count: bound };
-    return intl3.formatToPlainString(_modDef4434.yUXWd9, obj);
+    return intl3.formatToPlainString(_modDef4497.yUXWd9, obj);
   } else {
     const _Math2 = Math;
     const rounded = Math.round(bound / 60);
     if (rounded < 60) {
       const intl2 = util.intl;
       const obj2 = { count: rounded };
-      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4434.v7Gf5b, obj2);
+      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4497.v7Gf5b, obj2);
     } else {
       const intl = util.intl;
       const time = { hours: null, minutes: null };
       const _Math = Math;
       time.hours = Math.floor(rounded / 60);
       time.minutes = rounded % 60;
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4434.kyqrd4, time);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4497.kyqrd4, time);
     }
     return formatToPlainStringResult;
   }
@@ -68,15 +68,15 @@ export function formatElapsed(conjureElapsedMs) {
   if (rounded > 0) {
     const intl3 = util.intl;
     const time = { hours: rounded, minutes: result, seconds: result1 };
-    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4434["rIbuN/"], time);
+    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4497["rIbuN/"], time);
   } else if (0 < result) {
     const intl2 = util.intl;
     const time1 = { minutes: result, seconds: result1 };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4434["/D79R7"], time1);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4497["/D79R7"], time1);
   } else {
     const intl = util.intl;
     const obj = { seconds: result1 };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4434.KrqS00, obj);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4497.KrqS00, obj);
   }
   return formatToPlainStringResult;
 }
@@ -92,14 +92,14 @@ export function describeElapsedLabel(conjureElapsedMs) {
   if (rounded > 0) {
     const intl3 = util.intl;
     const time = { hours: rounded, minutes: result };
-    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4434.HEBIhT, time);
+    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4497.HEBIhT, time);
   } else if (0 < result) {
     const intl2 = util.intl;
     const obj = { minutes: result };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4434.vvpiqt, obj);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4497.vvpiqt, obj);
   } else {
     const intl = util.intl;
-    formatToPlainStringResult = intl.string(_modDef4434.dCg2BH);
+    formatToPlainStringResult = intl.string(_modDef4497.dCg2BH);
   }
   return formatToPlainStringResult;
 }

@@ -1,17 +1,17 @@
-// === Module 14282: BadgeRarityPill ===
+// === Module 14399: BadgeRarityPill ===
 
-// Module 14282 (BadgeRarityPill)
+// Module 14399 (BadgeRarityPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import BadgeRarity from "BadgeRarity" /* 1395 */;
-import ColorUtils from "ColorUtils" /* 5296 */;
-import shared from "shared" /* 5306 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14283 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14285 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14287 */;
-import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 14289 */;
+import BadgeRarity from "BadgeRarity" /* 1396 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import shared from "shared" /* 5403 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14400 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14402 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14404 */;
+import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 14406 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let c6 = 0.24;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { pill: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_6, minHeight: 20, borderRadius: nativeDefault.radii.round, borderWidth: 1 }, label: { textTransform: "uppercase" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 12244: conjureMessageAuthors ===
+// === Module 12358: conjureMessageAuthors ===
 
-// Module 12244 (conjureMessageAuthors)
-import UserActionCreatorsAll from "UserActionCreators" /* 7935 */;
+// Module 12358 (conjureMessageAuthors)
+import UserActionCreatorsAll from "UserActionCreators" /* 8033 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 

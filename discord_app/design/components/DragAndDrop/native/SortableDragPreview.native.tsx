@@ -1,13 +1,13 @@
-// === Module 15312: SortableDragPreview ===
+// === Module 15428: SortableDragPreview ===
 
-// Module 15312 (SortableDragPreview)
-import _mod1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import SortableListContext from "SortableListContext" /* 15301 */;
+// Module 15428 (SortableDragPreview)
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import SortableListContext from "SortableListContext" /* 15417 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -21,8 +21,8 @@ let result = size.fileFinishedImporting("design/components/DragAndDrop/native/So
 export function SortableDragPreview(children) {
   const sortableListContext = SortableListContext.useSortableListContext();
   ({ gap, gestureState, dragRegion, dragSource, dropTarget, scrollPosition, handleGestureEndCleanup } = sortableListContext);
-  const sharedValue = _mod1661.useSharedValue({ top: 0, left: 0, height: 0, width: 0 });
-  items = [_undefined3, gestureState, dragRegion, dragSource, dropTarget, sharedValue, scrollPosition, gap, spring_spring.withSpring, _undefined2, closure_6, _mod1714.scheduleOnRN, handleGestureEndCleanup, _undefined5];
+  const sharedValue = _mod1662.useSharedValue({ top: 0, left: 0, height: 0, width: 0 });
+  items = [_undefined3, gestureState, dragRegion, dragSource, dropTarget, sharedValue, scrollPosition, gap, spring_spring.withSpring, _undefined2, closure_6, _mod1715.scheduleOnRN, handleGestureEndCleanup, _undefined5];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -237,6 +237,6 @@ export function SortableDragPreview(children) {
   SortableDragPreviewNativeTsx2.__closure = items1;
   SortableDragPreviewNativeTsx2.__workletHash = 13755998548208;
   SortableDragPreviewNativeTsx2.__initData = tmp4;
-  const style = _mod1661.useAnimatedStyle(SortableDragPreviewNativeTsx2);
-  return jsx(_modDef1661.View, { style, "aria-hidden": true, children: children.children });
+  const style = _mod1662.useAnimatedStyle(SortableDragPreviewNativeTsx2);
+  return jsx(_modDef1662.View, { style, "aria-hidden": true, children: children.children });
 }

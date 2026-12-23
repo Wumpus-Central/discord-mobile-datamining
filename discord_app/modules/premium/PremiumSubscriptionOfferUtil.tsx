@@ -1,19 +1,19 @@
-// === Module 8698: PremiumSubscriptionOfferUtil ===
+// === Module 8796: PremiumSubscriptionOfferUtil ===
 
-// Module 8698 (PremiumSubscriptionOfferUtil)
+// Module 8796 (PremiumSubscriptionOfferUtil)
 import initialize from "initialize" /* 504 */;
-import Server from "Server" /* 2125 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6120 */;
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8699 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8700 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8701 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8702 */;
-import ReverseTrialUtils from "ReverseTrialUtils" /* 8704 */;
+import Server from "Server" /* 2126 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6216 */;
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8797 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8798 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8803 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8806 */;
+import ReverseTrialUtils from "ReverseTrialUtils" /* 8808 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2187 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 
 const require = globalThis.__r;
 
@@ -66,7 +66,7 @@ function getDiscountInfo(active_discount_id) {
   }
   return { duration: 1, percentage: 30, discountId: active_discount_id };
 }
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({ PREMIUM_TIER_2_ANNUAL_20_PERCENT_DISCOUNT_ID: closure_6, PREMIUM_TIER_2_ANNUAL_25_PERCENT_DISCOUNT_ID: metroImportDefault, PREMIUM_TIER_2_ANNUAL_V2_20_PERCENT_DISCOUNT_ID: closure_8, PREMIUM_TIER_2_ANNUAL_V2_30_PERCENT_DISCOUNT_ID: closure_9, PREMIUM_TIER_2_CHURN_1_MONTH_DISCOUNT_ID: closure_10, PREMIUM_TIER_2_CHURN_3_MONTH_DISCOUNT_ID: closure_11, PREMIUM_TIER_2_LIKELIHOOD_1_MONTH_30_PERCENT_DISCOUNT_ID: closure_12, PREMIUM_TIER_2_LIKELIHOOD_1_MONTH_40_PERCENT_DISCOUNT_ID: map1, PREMIUM_TIER_2_LIKELIHOOD_DISCOUNT_ID: closure_14, PREMIUM_TIER_2_REACTIVATION_DISCOUNT_ID: closure_15, PREMIUM_TIER_2_REENGAGEMENT_1_MONTH_40_PERCENT_DISCOUNT_ID: closure_16, PREMIUM_TIER_2_REFERRAL_INCENTIVE_DISCOUNT_ID: closure_17, PREMIUM_TIER_2_CHURN_1_MONTH_10_PERCENT_DISCOUNT_ID: closure_18, PREMIUM_TIER_2_CHURN_1_MONTH_50_PERCENT_DISCOUNT_ID: closure_19, PREMIUM_GROUP_TIER_2_1_MONTH_40_PERCENT_DISCOUNT_ID: closure_20, CHURN_DISCOUNT_IDS: closure_21 } = PremiumConstants);
 function useHasDiscountApplied() {
   items = [SubscriptionStore];
@@ -81,8 +81,8 @@ function useHasDiscountApplied() {
   let tmp4 = null != prop;
   if (tmp4) {
     const _Date = Date;
-    tmp4 = _modDef2177(Date.now()) <= _modDef2177(prop);
-    const tmp6Result = _modDef2177(Date.now());
+    tmp4 = _modDef2178(Date.now()) <= _modDef2178(prop);
+    const tmp6Result = _modDef2178(Date.now());
   }
   return tmp4;
 }
@@ -106,8 +106,8 @@ export function useIsInPremiumOfferExperience() {
     let tmp11 = null != prop;
     if (tmp11) {
       const _Date = Date;
-      tmp11 = _modDef2177(Date.now()) <= _modDef2177(prop);
-      const tmp13Result = _modDef2177(Date.now());
+      tmp11 = _modDef2178(Date.now()) <= _modDef2178(prop);
+      const tmp13Result = _modDef2178(Date.now());
     }
     return null != premiumTrialOffer || hasActiveTrial || null != tmp6 || tmp11;
   } else {
@@ -218,8 +218,8 @@ export function useShouldFetchChurnOffer() {
     let tmp8 = null != prop;
     if (tmp8) {
       const _Date = Date;
-      tmp8 = _modDef2177(Date.now()) <= _modDef2177(prop);
-      const tmp10Result = _modDef2177(Date.now());
+      tmp8 = _modDef2178(Date.now()) <= _modDef2178(prop);
+      const tmp10Result = _modDef2178(Date.now());
     }
     let tmp13 = null !== stateFromStores && stateFromStores.hasPremiumNitroMonthly && !tmp8;
     if (tmp13) {

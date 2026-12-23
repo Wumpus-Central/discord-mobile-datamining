@@ -1,7 +1,7 @@
-// === Module 5603: DaveJoinTimer ===
+// === Module 5700: DaveJoinTimer ===
 
-// Module 5603 (DaveJoinTimer)
-import TimeUtils from "TimeUtils" /* 5507 */;
+// Module 5700 (DaveJoinTimer)
+import TimeUtils from "TimeUtils" /* 5604 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/DaveJoinTimer.tsx");
@@ -40,8 +40,8 @@ prototype["clientDisconnected"] = function clientDisconnected(size) {
     }
   }
 };
-prototype["proposalsReceived"] = function proposalsReceived(size) {
-  if (size > 1) {
+prototype["proposalsReceived"] = function proposalsReceived(arg0) {
+  if (arg0 > 1) {
     const self = this;
     this.closeAlonePeriod();
   }

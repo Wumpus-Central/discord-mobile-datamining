@@ -1,20 +1,20 @@
-// === Module 1418: AvatarUtils ===
+// === Module 1419: AvatarUtils ===
 
-// Module 1418 (AvatarUtils)
+// Module 1419 (AvatarUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import IntegerDefault from "Integer" /* 14 */;
-import Url from "Url" /* 1385 */;
-import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1419 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1420 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
-import _modDef1495 from "module_1495" /* 1495 */;
-import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2032 */;
-import NumberUtils from "NumberUtils" /* 2033 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2112 */;
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2114 */;
-import _modDef2115 from "module_2115" /* 2115 */;
+import Url from "Url" /* 1386 */;
+import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1420 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import _modDef1496 from "module_1496" /* 1496 */;
+import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2033 */;
+import NumberUtils from "NumberUtils" /* 2034 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2113 */;
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2115 */;
+import _modDef2116 from "module_2116" /* 2116 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 function getAvatarURL(canAnimate) {
@@ -111,7 +111,7 @@ function getAvatarURL(canAnimate) {
           obj4.animated = true;
         }
         const _HermesInternal2 = HermesInternal;
-        return combined + "?" + _modDef1495.stringify(obj4);
+        return combined + "?" + _modDef1496.stringify(obj4);
       }
     }
   }
@@ -245,7 +245,7 @@ function getGuildMemberAvatarURLSimple(size) {
   if (tmp20) {
     obj.animated = true;
   }
-  return combined + "?" + _modDef1495.stringify(obj);
+  return combined + "?" + _modDef1496.stringify(obj);
 }
 function getGuildBannerURL(guild) {
   ({ id, banner } = guild);
@@ -302,7 +302,7 @@ function getGuildBannerURL(guild) {
       obj.animated = true;
     }
     const _HermesInternal2 = HermesInternal;
-    return combined + "?" + _modDef1495.stringify(obj);
+    return combined + "?" + _modDef1496.stringify(obj);
   }
 }
 function getApplicationIconURL(guildMember) {
@@ -357,7 +357,7 @@ function getApplicationIconURL(guildMember) {
     }
     let tmp6;
     if (fallbackAvatar) {
-      tmp6 = _modDef2115;
+      tmp6 = _modDef2116;
     }
     return tmp6;
   }
@@ -561,7 +561,7 @@ function getUserBannerURL(arg0) {
       obj.animated = true;
     }
     const _HermesInternal2 = HermesInternal;
-    return combined + "?" + _modDef1495.stringify(obj);
+    return combined + "?" + _modDef1496.stringify(obj);
   }
 }
 function getAvatarDecorationURL(canAnimate) {
@@ -667,7 +667,7 @@ function getGuildMemberBannerURL(arg0) {
         obj.animated = true;
       }
       const _HermesInternal2 = HermesInternal;
-      return combined + "?" + _modDef1495.stringify(obj);
+      return combined + "?" + _modDef1496.stringify(obj);
     }
   }
 }

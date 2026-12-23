@@ -1,7 +1,7 @@
-// === Module 18417: MobileShopSearchExperiment ===
+// === Module 18532: MobileShopSearchExperiment ===
 
-// Module 18417 (MobileShopSearchExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 18532 (MobileShopSearchExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-12-mobile-shop-search", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

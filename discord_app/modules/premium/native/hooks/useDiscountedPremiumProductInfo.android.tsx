@@ -1,8 +1,8 @@
-// === Module 10229: useDiscountedPremiumProductInfo ===
+// === Module 10343: useDiscountedPremiumProductInfo ===
 
-// Module 10229 (useDiscountedPremiumProductInfo)
-import PriceUtils from "PriceUtils" /* 6095 */;
-import ProductIds from "ProductIds" /* 8693 */;
+// Module 10343 (useDiscountedPremiumProductInfo)
+import PriceUtils from "PriceUtils" /* 6191 */;
+import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8799 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,10 +24,10 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
     discountedPriceString: noop.useMemo(() => {
       if (null != closure_0) {
         if (null != discountedProduct) {
-          const tmp8 = ProductIds.DiscountIdToProductOfferId[tmp.discountId];
+          const discountPaymentGatewayOfferNames = PaymentGatewayOfferNamesUtils.getDiscountPaymentGatewayOfferNames(tmp);
           let tmp2;
-          if (tmp8 != null) {
-            tmp2 = tmp8[discountedProduct.identifier];
+          if (discountPaymentGatewayOfferNames != null) {
+            tmp2 = discountPaymentGatewayOfferNames[discountedProduct.identifier];
           }
           closure_0 = tmp2;
           if (null == tmp2) {

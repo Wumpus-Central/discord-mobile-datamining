@@ -1,39 +1,36 @@
-// === Module 16229: turnOnConjureServerWidget ===
+// === Module 16353: turnOnConjureServerWidget ===
 
-// Module 16229 (turnOnConjureServerWidget)
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import toastUtils from "toastUtils" /* 6019 */;
-import ApplicationUtils from "ApplicationUtils" /* 12765 */;
-import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 16226 */;
-import ActionSheetStore from "ActionSheetStore" /* 5737 */;
+// Module 16353 (turnOnConjureServerWidget)
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ApplicationUtils from "ApplicationUtils" /* 12880 */;
+import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 16350 */;
+import ActionSheetStore from "ActionSheetStore" /* 5833 */;
 
 require = fn;
 const ConjureServerWidgetConsentSheet = "ConjureServerWidgetConsentSheet";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/server_widgets/native/turnOnConjureServerWidget.tsx");
 
-export default function turnOnConjureServerWidget(clientId, onTurnedOn, arg2, fn) {
+export default function turnOnConjureServerWidget(clientId, arg1, arg2, fn) {
   try {
-    (function openConsentPrompt(clientId, onTurnedOn, arg2) {
-      const obj = conjureServerWidgetConsent;
-      const conjureServerWidgetConsentRequest = obj.getConjureServerWidgetConsentRequest(clientId, { onTurnedOn, showToast: toastUtils.showToast }, arg2);
+    (function openConsentPrompt(clientId, arg1, arg2) {
+      const conjureServerWidgetConsentRequest = conjureServerWidgetConsent.getConjureServerWidgetConsentRequest(clientId, arg1, arg2);
       if (null != conjureServerWidgetConsentRequest) {
         if (open.isOpen()) {
-          const obj4 = ActionSheetActionCreatorsDefault;
-          const tmp6 = asyncRequireImpl(7971, dependencyMap.paths);
-          const obj3 = {};
+          const obj3 = ActionSheetActionCreatorsDefault;
+          const tmp6 = asyncRequireImpl(dependencyMap[3], dependencyMap.paths);
+          const obj2 = {};
           const merged = Object.assign(conjureServerWidgetConsentRequest);
-          obj3.sheetKey = sheetKey;
-          obj3.disableHapticOnOpen = true;
-          obj4.openLazy(tmp6, sheetKey, obj3, "stack");
+          obj2.sheetKey = sheetKey;
+          obj2.disableHapticOnOpen = true;
+          obj3.openLazy(tmp6, sheetKey, obj2, "stack");
         } else {
           ApplicationUtils.openOAuth2Modal(conjureServerWidgetConsentRequest);
           const tmpResult = ApplicationUtils;
         }
       }
-      const obj2 = { onTurnedOn, showToast: toastUtils.showToast };
-    })(clientId, onTurnedOn, arg2);
+    })(clientId, arg1, arg2);
     if (fn != null) {
       fn();
     }

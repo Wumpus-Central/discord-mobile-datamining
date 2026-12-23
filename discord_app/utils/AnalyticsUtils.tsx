@@ -5,13 +5,13 @@ import LogAggregatorAll from "LogAggregator" /* 7 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import v1 from "v1" /* 1272 */;
-import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1375 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
-import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1378 */;
+import v1 from "v1" /* 1273 */;
+import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1376 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
+import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1379 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 import AnalyticsUtils_mod from "discord_common/AnalyticsUtils" /* 1267 */;
 
 require = fn;
@@ -92,20 +92,20 @@ const ImpressionStore = fn(1260);
 ({ setDebugTrackedData: metroImportDefault, getLocation: closure_8 } = ImpressionStore);
 const Constants = fn(1071);
 ({ AnalyticEvents, AnalyticsObjectTypes: closure_10, AnalyticsSections: closure_11 } = Constants);
-const AccessibilityFeatureFlags = fn(1366).AccessibilityFeatureFlags;
-const ApplicationTypes = fn(1367).ApplicationTypes;
+const AccessibilityFeatureFlags = fn(1367).AccessibilityFeatureFlags;
+const ApplicationTypes = fn(1368).ApplicationTypes;
 let global = {};
 let c15 = 1000;
 let c16 = 60000;
 let c17 = 900000;
 const context = noop.createContext({ location: {} });
 let closure_18 = performance.now();
-const shim = fn(1368);
+const shim = fn(1369);
 let launchSignature = null;
 if (shim.isLibdiscoreInitialized()) {
-  let obj3 = fn(1368);
-  launchSignature = obj3.generateLaunchSignature(fn(1374).getGlobalObject());
-  let obj4 = fn(1374);
+  let obj3 = fn(1369);
+  launchSignature = obj3.generateLaunchSignature(fn(1375).getGlobalObject());
+  let obj4 = fn(1375);
 }
 function addBreadcrumb(message) {
   const IGNORE_ANALYTICS_BREADCRUMB_EVENTS = CommonSentryInitUtils.IGNORE_ANALYTICS_BREADCRUMB_EVENTS;

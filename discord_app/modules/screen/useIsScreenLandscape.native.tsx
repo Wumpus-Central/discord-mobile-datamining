@@ -1,9 +1,9 @@
-// === Module 10043: useIsScreenLandscape ===
+// === Module 10157: useIsScreenLandscape ===
 
-// Module 10043 (useIsScreenLandscape)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
+// Module 10157 (useIsScreenLandscape)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
 import noop from "module_19" /* 19 */;
-import DimensionsStore from "DimensionsStore" /* 1503 */;
+import DimensionsStore from "DimensionsStore" /* 1504 */;
 
 require = fn;
 const size = fn(2);

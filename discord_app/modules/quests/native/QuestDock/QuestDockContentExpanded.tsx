@@ -1,20 +1,20 @@
-// === Module 17655: QuestDockContentExpanded ===
+// === Module 17770: QuestDockContentExpanded ===
 
-// Module 17655 (QuestDockContentExpanded)
-import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12028 */;
-import QuestDockUtils from "QuestDockUtils" /* 17549 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17551 */;
+// Module 17770 (QuestDockContentExpanded)
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12142 */;
+import QuestDockUtils from "QuestDockUtils" /* 17664 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17666 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
-const QuestDockMode = fn(6173).QuestDockMode;
-let closure_5 = fn(17550).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = fn(17665).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const EXPANDED = fn(6269).QuestDockMode.EXPANDED;
+const createStyles = fn(5396);
 const obj = { wrapper: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -23,7 +23,7 @@ obj3.display = "flex";
 obj3.zIndex = 1;
 obj.wrapper = obj3;
 let closure_7 = createStyles.createStyles(obj);
-const constants = { code: "(function QuestDockContentExpandedTsx1(){let[expandedHeightMode,getQuestDockExpandedHeightLimits,windowDimensions,safeArea,expandedHeight,getQuestDockExpandedWidth,withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS,questDockWrapperSpecs]=this.__closure;return{height:expandedHeightMode==='content'?undefined:getQuestDockExpandedHeightLimits(windowDimensions.get().height,safeArea.get().top,expandedHeight).maxHeight,width:getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right),opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS),transform:[{translateX:withSpring((questDockWrapperSpecs.get().width-getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right))/2,QUEST_DOCK_MODE_CHANGE_PHYSICS)}]};})" };
+let closure_8 = { code: "(function QuestDockContentExpandedTsx1(){let[expandedHeightMode,getQuestDockExpandedHeightLimits,windowDimensions,safeArea,expandedHeight,getQuestDockExpandedWidth,withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS,questDockWrapperSpecs]=this.__closure;return{height:expandedHeightMode==='content'?undefined:getQuestDockExpandedHeightLimits(windowDimensions.get().height,safeArea.get().top,expandedHeight).maxHeight,width:getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right),opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS),transform:[{translateX:withSpring((questDockWrapperSpecs.get().width-getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right))/2,QUEST_DOCK_MODE_CHANGE_PHYSICS)}]};})" };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockContentExpanded.tsx");
 
@@ -33,7 +33,7 @@ export default noop.memo(function QuestDockContentExpanded(arg0) {
   ({ activeQuestDockMode, questDockWrapperSpecs, windowDimensions } = context);
   const tmp = _undefined5();
   const tmp5 = useSafeAreaInsetsSharedValueDefault();
-  items = [constants, expandedHeightMode, QuestDockUtils.getQuestDockExpandedHeightLimits, windowDimensions, tmp5, expandedHeight, QuestDockUtils.getQuestDockExpandedWidth, spring_spring.withSpring, activeQuestDockMode, QuestDockMode, _undefined4, questDockWrapperSpecs];
+  items = [closure_8, expandedHeightMode, QuestDockUtils.getQuestDockExpandedHeightLimits, windowDimensions, tmp5, expandedHeight, QuestDockUtils.getQuestDockExpandedWidth, spring_spring.withSpring, activeQuestDockMode, EXPANDED, closure_4, questDockWrapperSpecs];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -62,7 +62,7 @@ export default noop.memo(function QuestDockContentExpanded(arg0) {
       obj3 = closure_3;
       tmp7 = closure_6;
       num = 0;
-      if (closure_7.get() === closure_8.EXPANDED) {
+      if (closure_7.get() === closure_8) {
         num = 1;
       }
       size.opacity = tmp7(num, closure_9);
@@ -75,11 +75,11 @@ export default noop.memo(function QuestDockContentExpanded(arg0) {
   }
   const items1 = [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17];
   QuestDockContentExpandedTsx1.__closure = items1;
-  QuestDockContentExpandedTsx1.__workletHash = 5435658496809;
+  QuestDockContentExpandedTsx1.__workletHash = 15917903711840;
   QuestDockContentExpandedTsx1.__initData = tmp6;
-  const animatedStyle = _mod1661.useAnimatedStyle(QuestDockContentExpandedTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(QuestDockContentExpandedTsx1);
   const obj2 = { pointerEvents: "box-none", style: null, children };
   const items2 = [tmp.wrapper, animatedStyle];
   obj2.style = items2;
-  return jsx(_modDef1661.View, { pointerEvents: "box-none", style: null, children });
+  return jsx(_modDef1662.View, { pointerEvents: "box-none", style: null, children });
 });

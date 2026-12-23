@@ -1,10 +1,10 @@
-// === Module 6747: WindowStore ===
+// === Module 6843: WindowStore ===
 
-// Module 6747 (WindowStore)
+// Module 6843 (WindowStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WindowIdUtils from "WindowIdUtils" /* 6748 */;
+import WindowIdUtils from "WindowIdUtils" /* 6844 */;
 
 require = fn;
 let c3 = null;
@@ -178,7 +178,7 @@ const windowStore = new WindowStore(DispatcherDefault, {
     return flag;
   }
 });
-fn(2127)(1259, dependencyMap.paths).then((addExtraAnalyticsDecorator) => {
+fn(2128)(1259, dependencyMap.paths).then((addExtraAnalyticsDecorator) => {
   const result = addExtraAnalyticsDecorator.addExtraAnalyticsDecorator(() => {
 
   });

@@ -1,32 +1,32 @@
-// === Module 19302: MainTabsChannelScreenStack ===
+// === Module 19420: MainTabsChannelScreenStack ===
 
-// Module 19302 (MainTabsChannelScreenStack)
+// Module 19420 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import native from "native" /* 5332 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5440 */;
-import useChatLayout from "useChatLayout" /* 5448 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5450 */;
-import Suspender from "Suspender" /* 5778 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12027 */;
-import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 12227 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18612 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18614 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18615 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19306 */;
-import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19307 */;
-import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 19308 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19309 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import native from "native" /* 5429 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5537 */;
+import useChatLayout from "useChatLayout" /* 5545 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5547 */;
+import Suspender from "Suspender" /* 5874 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12141 */;
+import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 12341 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18727 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18729 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18730 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19424 */;
+import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19425 */;
+import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 19426 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 const useChatLayoutDefault = useChatLayout;
 
-const useBackgroundConjureAppChannelIdsDefault = tmp(19933);
+const useBackgroundConjureAppChannelIdsDefault = tmp(20055);
 require = fn;
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   ({ translateX, maxWidth, highestFullyRenderedScreenIndex, index, isStackVisible, alwaysVisible } = children);
@@ -102,7 +102,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   MainTabsChannelScreenStackTsx1.__closure = items1;
   MainTabsChannelScreenStackTsx1.__workletHash = 1997617240646;
   MainTabsChannelScreenStackTsx1.__initData = tmp6;
-  const items2 = [closure_18, _mod1714.scheduleOnRN, tmp3];
+  const items2 = [closure_18, _mod1715.scheduleOnRN, tmp3];
   c0 = undefined;
   c1 = undefined;
   [tmp13, tmp14, tmp15] = items2;
@@ -120,7 +120,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   MainTabsChannelScreenStackTsx2.__closure = items3;
   MainTabsChannelScreenStackTsx2.__workletHash = 2538011711038;
   MainTabsChannelScreenStackTsx2.__initData = tmp13;
-  const animatedReaction = _mod1661.useAnimatedReaction(MainTabsChannelScreenStackTsx1, MainTabsChannelScreenStackTsx2);
+  const animatedReaction = _mod1662.useAnimatedReaction(MainTabsChannelScreenStackTsx1, MainTabsChannelScreenStackTsx2);
   return children.children(tmp2);
 }
 function ChannelScreenNavigationTTIVisibility(children) {
@@ -174,8 +174,8 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx4.__closure = items3;
   MainTabsChannelScreenStackTsx4.__workletHash = 15152975546238;
   MainTabsChannelScreenStackTsx4.__initData = tmp5;
-  const animatedReaction = require("module_1661").useAnimatedReaction(MainTabsChannelScreenStackTsx3, MainTabsChannelScreenStackTsx4);
-  const obj2 = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(MainTabsChannelScreenStackTsx3, MainTabsChannelScreenStackTsx4);
+  const obj2 = require("module_1662");
   const unmountEffect = require("useMountEffect").useUnmountEffect(() => {
     items = [closure_23, c1, c0];
     c0 = undefined;
@@ -195,7 +195,7 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
     MainTabsChannelScreenStackTsx5.__closure = items1;
     MainTabsChannelScreenStackTsx5.__workletHash = 11869296074582;
     MainTabsChannelScreenStackTsx5.__initData = tmp;
-    _mod1714.scheduleOnUI(MainTabsChannelScreenStackTsx5);
+    _mod1715.scheduleOnUI(MainTabsChannelScreenStackTsx5);
   });
   const tmp2Result = require("useMountEffect");
   const items4 = [closure_24, obj.useConfig({ location: "MainTabsChannelScreenStack" }).enabled, highestFullyRenderedScreenIndex, index];
@@ -218,22 +218,22 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx6.__closure = items5;
   MainTabsChannelScreenStackTsx6.__workletHash = 4301094108950;
   MainTabsChannelScreenStackTsx6.__initData = tmp10;
-  return require("module_1661").useDerivedValue(MainTabsChannelScreenStackTsx6);
+  return require("module_1662").useDerivedValue(MainTabsChannelScreenStackTsx6);
 }
 function getKey(index) {
   return String(index.index);
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19303).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9167).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(19421).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9281).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
-const StaticChannelRoute = fn(5157).StaticChannelRoute;
+const StaticChannelRoute = fn(5254).StaticChannelRoute;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_16 = createStyles.createStyles({ onyxContainerStyles: { marginTop: -ONYX_BORDER_WIDTH, marginLeft: -ONYX_BORDER_WIDTH } });
 let closure_17 = { code: "(function MainTabsChannelScreenStackTsx1(){let[isStackVisible,highestFullyRenderedScreenIndex,index,alwaysVisible,translateX,maxWidth]=this.__closure;return isStackVisible&&highestFullyRenderedScreenIndex.get()<=index&&(alwaysVisible||translateX.get()<maxWidth);})" };
 let closure_18 = { code: "(function MainTabsChannelScreenStackTsx2(visible,wasVisible){let[scheduleOnRN,setIsVisible]=this.__closure;if(visible===wasVisible)return;scheduleOnRN(setIsVisible,visible);})" };
@@ -304,7 +304,7 @@ let closure_26 = noop.memo(function FirstChannelScreen(index) {
   obj4.children = closure_14(ChannelScreenFrameContainerDefault, obj5);
   const items2 = [closure_14(Suspender.Freeze, obj4), focusChatPressableComponent];
   obj3.children = items2;
-  return closure_15(_modDef1661.View, obj3);
+  return closure_15(_modDef1662.View, obj3);
 });
 let closure_27 = { code: "(function MainTabsChannelScreenStackTsx7(){let[translateX,maxWidth]=this.__closure;return translateX.get()<maxWidth;})" };
 let closure_28 = { code: "(function MainTabsChannelScreenStackTsx8(isCoveringMainChat,prev){let[index,mainTabsDisallowGesture]=this.__closure;if(isCoveringMainChat===prev)return;if(index!==1)return;mainTabsDisallowGesture.set(isCoveringMainChat);})" };
@@ -376,7 +376,7 @@ let closure_29 = noop.memo(function ChannelScreen(cleanup) {
   MainTabsChannelScreenStackTsx8.__closure = items4;
   MainTabsChannelScreenStackTsx8.__workletHash = 16536080514711;
   MainTabsChannelScreenStackTsx8.__initData = tmp14;
-  const animatedReaction = require("module_1661").useAnimatedReaction(MainTabsChannelScreenStackTsx7, MainTabsChannelScreenStackTsx8);
+  const animatedReaction = require("module_1662").useAnimatedReaction(MainTabsChannelScreenStackTsx7, MainTabsChannelScreenStackTsx8);
   obj5 = { cleanup, movePanel };
   transitionState.useRef(obj5);
   const effect = transitionState.useEffect(() => {
@@ -398,7 +398,7 @@ let closure_29 = noop.memo(function ChannelScreen(cleanup) {
     }
     movePanel(true, false, 0, false);
   }, items5);
-  const obj4 = require("module_1661");
+  const obj4 = require("module_1662");
   const mainTabsChannelScreenStyles = require("useMainTabsChannelScreenStyles").useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth, tmp10, parentFreezeValue);
   const obj6 = { gesture, children: null };
   const obj7 = { value: panelGestureContext, children: null };
@@ -426,7 +426,7 @@ let closure_29 = noop.memo(function ChannelScreen(cleanup) {
   };
   const items7 = [closure_14(require("Suspender").Freeze, obj9), closure_14(require("ChannelScreenFrameContainer").ChannelScreenFrameTopBorder, {})];
   obj8.children = items7;
-  obj7.children = closure_15(_modDef1661.View, obj8);
+  obj7.children = closure_15(_modDef1662.View, obj8);
   obj6.children = closure_14(require("MainTabsNavigatorPanelContext").MainTabsChannelScreenStackContext.Provider, obj7);
   return closure_14(require("LegacyBaseButton").GestureDetector, obj6);
 });
@@ -507,7 +507,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   MainTabsChannelScreenStackTsx9.__closure = items1;
   MainTabsChannelScreenStackTsx9.__workletHash = 584252512390;
   MainTabsChannelScreenStackTsx9.__initData = tmp12;
-  const items2 = [closure_32, require("module_1714").scheduleOnRN, tmp11];
+  const items2 = [closure_32, require("module_1715").scheduleOnRN, tmp11];
   _require = undefined;
   importDefault = undefined;
   [tmp17, tmp18, tmp19] = items2;
@@ -525,7 +525,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   MainTabsChannelScreenStackTsx10.__closure = items3;
   MainTabsChannelScreenStackTsx10.__workletHash = 12465090429960;
   MainTabsChannelScreenStackTsx10.__initData = tmp17;
-  const animatedReaction = require("module_1661").useAnimatedReaction(MainTabsChannelScreenStackTsx9, MainTabsChannelScreenStackTsx10);
+  const animatedReaction = require("module_1662").useAnimatedReaction(MainTabsChannelScreenStackTsx9, MainTabsChannelScreenStackTsx10);
   const items4 = [screens];
   memo = obj.useMemo(() => {
     const atResult = _undefined.at(-1);
@@ -560,7 +560,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   }, items6);
   const tmp25 = useBackgroundConjureAppChannelIdsDefault();
   closure_13 = tmp25;
-  const tmp6Result = require("module_1661");
+  const tmp6Result = require("module_1662");
   let obj2 = { value, shouldUpdate: null };
   let tmp26 = !tmp7;
   if (tmp7) {
@@ -587,7 +587,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   if (shouldFreeze) {
     let tmp29 = null == value;
     if (!tmp29) {
-      tmp29 = value.type !== tmp6(18612).ChannelScreenType.DEFAULT;
+      tmp29 = value.type !== tmp6(18727).ChannelScreenType.DEFAULT;
     }
     shouldFreeze = tmp29;
   }
@@ -595,7 +595,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
     shouldFreeze = !screens.some((channelId) => closure_13.includes(channelId.channelId));
   }
   const tmp6Result4 = require("usePrevious");
-  sharedValue = require("module_1661").useSharedValue(0);
+  sharedValue = require("module_1662").useSharedValue(0);
   const items7 = [shouldFreeze, sharedValue];
   const effect3 = obj.useEffect(() => {
     const timeout = setTimeout(() => {
@@ -707,7 +707,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
       }
     }
   }, items9);
-  const tmp6Result5 = require("module_1661");
+  const tmp6Result5 = require("module_1662");
   require("ScreenIndexFrozen").freezeScreenIndex(shouldFreeze, 0);
   if (shouldFreeze) {
     let showCreateThread;

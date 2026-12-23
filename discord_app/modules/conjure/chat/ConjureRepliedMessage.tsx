@@ -1,8 +1,8 @@
-// === Module 19514: ConjureRepliedMessage ===
+// === Module 19630: ConjureRepliedMessage ===
 
-// Module 19514 (ConjureRepliedMessage)
-import conjureChatTurns from "conjureChatTurns" /* 7878 */;
-import conjureChatHistory from "conjureChatHistory" /* 7880 */;
+// Module 19630 (ConjureRepliedMessage)
+import conjureChatTurns from "conjureChatTurns" /* 7976 */;
+import conjureChatHistory from "conjureChatHistory" /* 7978 */;
 import size from "module_2" /* 2 */;
 
 function hasDurableReplyId(id) {

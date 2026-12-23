@@ -1,9 +1,9 @@
-// === Module 7692: common/SafeAreaView ===
+// === Module 7788: common/SafeAreaView ===
 
-// Module 7692 (common/SafeAreaView)
-import _modDef1347 from "module_1347" /* 1347 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useRefValueDefault from "useRefValue" /* 6777 */;
+// Module 7788 (common/SafeAreaView)
+import _modDef1348 from "module_1348" /* 1348 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import useRefValueDefault from "useRefValue" /* 6873 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
@@ -64,7 +64,7 @@ export function SafeAreaPaddingView(top) {
   items[4] = tmp12;
   current = items;
   const tmp13 = useRefValueDefault(ref);
-  const tmp14 = _modDef1347(items, tmp13);
+  const tmp14 = _modDef1348(items, tmp13);
   closure_2 = tmp14;
   if (tmp14) {
     current = tmp13;

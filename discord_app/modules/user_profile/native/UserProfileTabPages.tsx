@@ -1,15 +1,15 @@
-// === Module 16296: UserProfileTabPages ===
+// === Module 16419: UserProfileTabPages ===
 
-// Module 16296 (UserProfileTabPages)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
+// Module 16419 (UserProfileTabPages)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const _modDef1661 = tmp(1661);
+const _modDef1662 = tmp(1662);
 require = fn;
 const ScrollView = fn(17).ScrollView;
 let jsx = fn(21).jsx;
@@ -57,16 +57,16 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   }, items);
   ({ activeIndex, visiblePageRange } = state);
   const tmp3 = _slicedToArray(noop.useState(0), 2);
-  const sharedValue = require("module_1661").useSharedValue(0);
-  let obj2 = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue(-1);
-  const obj3 = require("module_1661");
-  const sharedValue2 = require("module_1661").useSharedValue(false);
-  const obj4 = require("module_1661");
+  const sharedValue = require("module_1662").useSharedValue(0);
+  let obj2 = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue(-1);
+  const obj3 = require("module_1662");
+  const sharedValue2 = require("module_1662").useSharedValue(false);
+  const obj4 = require("module_1662");
   const useReducedMotion = state.useReducedMotion;
   _require = scrollViewRef;
   const items1 = [scrollViewRef, sharedValue1, useReducedMotion];
-  const sharedValue3 = require("module_1661").useSharedValue(-1);
+  const sharedValue3 = require("module_1662").useSharedValue(-1);
   const callback1 = noop.useCallback((arg0, arg1) => {
     _undefined = arg0;
     closure_1 = arg1;
@@ -101,7 +101,7 @@ export default noop.memo(function UserProfileTabPages(arg0) {
       });
     }
   }, items1);
-  const obj5 = require("module_1661");
+  const obj5 = require("module_1662");
   const items2 = [closure_7, sharedValue2, activeIndex, pageHeights];
   _require = undefined;
   importDefault = undefined;
@@ -131,7 +131,7 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   UserProfileTabPagesTsx1.__closure = items3;
   UserProfileTabPagesTsx1.__workletHash = 12657345027755;
   UserProfileTabPagesTsx1.__initData = tmp13;
-  const items4 = [closure_8, sharedValue3, scrollPosition, tmp4, sharedValue, pageHeights, require("module_1714").scheduleOnRN, callback1];
+  const items4 = [closure_8, sharedValue3, scrollPosition, tmp4, sharedValue, pageHeights, require("module_1715").scheduleOnRN, callback1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -176,8 +176,8 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   UserProfileTabPagesTsx2.__closure = items5;
   UserProfileTabPagesTsx2.__workletHash = 17354990160146;
   UserProfileTabPagesTsx2.__initData = tmp17;
-  const animatedReaction = require("module_1661").useAnimatedReaction(UserProfileTabPagesTsx1, UserProfileTabPagesTsx2);
-  const obj6 = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(UserProfileTabPagesTsx1, UserProfileTabPagesTsx2);
+  const obj6 = require("module_1662");
   const items6 = [closure_9, pageHeights, visiblePageRange, tmp4, scrollPosition, sharedValue1];
   closure_129_0 = undefined;
   closure_129_1 = undefined;
@@ -221,7 +221,7 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   UserProfileTabPagesTsx3.__closure = items7;
   UserProfileTabPagesTsx3.__workletHash = 15864881713307;
   UserProfileTabPagesTsx3.__initData = tmp26;
-  const items8 = [closure_10, sharedValue, scrollPosition, tmp4, require("module_1714").scheduleOnRN, callback1, sharedValue1];
+  const items8 = [closure_10, sharedValue, scrollPosition, tmp4, require("module_1715").scheduleOnRN, callback1, sharedValue1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -287,8 +287,8 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   UserProfileTabPagesTsx4.__closure = items9;
   UserProfileTabPagesTsx4.__workletHash = 16427141116659;
   UserProfileTabPagesTsx4.__initData = tmp32;
-  const animatedReaction1 = require("module_1661").useAnimatedReaction(UserProfileTabPagesTsx3, UserProfileTabPagesTsx4);
-  const tmp7Result = require("module_1661");
+  const animatedReaction1 = require("module_1662").useAnimatedReaction(UserProfileTabPagesTsx3, UserProfileTabPagesTsx4);
+  const tmp7Result = require("module_1662");
   const items10 = [closure_11, sharedValue];
   _require = undefined;
   [tmp40, tmp41] = items10;
@@ -323,7 +323,7 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   UserProfileTabPagesTsx6.__workletHash = 5669274193379;
   UserProfileTabPagesTsx6.__initData = tmp43;
   const items14 = [sharedValue2];
-  const animatedStyle = require("module_1661").useAnimatedStyle(UserProfileTabPagesTsx5);
+  const animatedStyle = require("module_1662").useAnimatedStyle(UserProfileTabPagesTsx5);
   const items15 = [closure_13, sharedValue2];
   _require = undefined;
   [tmp46, tmp47] = items15;
@@ -340,12 +340,12 @@ export default noop.memo(function UserProfileTabPages(arg0) {
   const items17 = [sharedValue2];
   const callback2 = obj.useCallback(UserProfileTabPagesTsx6, items14);
   const callback3 = obj.useCallback(UserProfileTabPagesTsx7, items17);
-  const tmp7Result2 = require("module_1661");
-  return jsx(_modDef1661.View, { ref, onLayout: callback, style: animatedStyle, children: jsx(require("SegmentedControlPages").SegmentedControlPages, { state, bounces: false, onBeginDragWorklet: callback2, onEndDragWorklet: callback3 }) });
+  const tmp7Result2 = require("module_1662");
+  return jsx(_modDef1662.View, { ref, onLayout: callback, style: animatedStyle, children: jsx(require("SegmentedControlPages").SegmentedControlPages, { state, bounces: false, onBeginDragWorklet: callback2, onEndDragWorklet: callback3 }) });
 });
 export function useMeasuredTabItems(items) {
   _require = items;
-  const sharedValue = require("module_1661").useSharedValue([]);
+  const sharedValue = require("module_1662").useSharedValue([]);
   dependencyMap = noop.useRef([]);
   items = [sharedValue];
   const callback = noop.useCallback((arg0, arg1) => {

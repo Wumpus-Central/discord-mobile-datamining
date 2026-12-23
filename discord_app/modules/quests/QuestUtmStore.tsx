@@ -1,6 +1,6 @@
-// === Module 9825: QuestUtmStore ===
+// === Module 9939: QuestUtmStore ===
 
-// Module 9825 (QuestUtmStore)
+// Module 9939 (QuestUtmStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -8,9 +8,9 @@ let obj = module_560.create((arg0) => {
   state = arg0;
   obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "colors",
-    utmCampaignCurrent: "flex",
-    utmContentCurrent: "AnalyticEvents",
+    utmMediumCurrent: "backgroundColor",
+    utmCampaignCurrent: "overflow",
+    utmContentCurrent: "fileBytes",
     setUtmCurrentContext(utmSourceCurrent) {
       return state({ utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent });
     },

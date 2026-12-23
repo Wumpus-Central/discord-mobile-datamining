@@ -1,11 +1,11 @@
-// === Module 16113: sendUserProfileShareLink ===
+// === Module 16237: sendUserProfileShareLink ===
 
-// Module 16113 (sendUserProfileShareLink)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
-import MessageParserDefault from "MessageParser" /* 8722 */;
-import formatResults from "formatResults" /* 9105 */;
+// Module 16237 (sendUserProfileShareLink)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
+import MessageParserDefault from "MessageParser" /* 8826 */;
+import formatResults from "formatResults" /* 9219 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 
 require = fn;
 let closure_6 = async function _resolveUserProfileShareDestinations() {
@@ -115,7 +115,7 @@ let closure_8 = async function _sendUserProfileShareLink() {
   });
   return closure_130_3;
 };
-const MessageSendLocation = fn(5304).MessageSendLocation;
+const MessageSendLocation = fn(5401).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/sendUserProfileShareLink.tsx");
 

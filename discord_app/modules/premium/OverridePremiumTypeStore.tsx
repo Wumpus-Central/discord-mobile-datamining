@@ -1,10 +1,10 @@
-// === Module 1392: OverridePremiumTypeStore ===
+// === Module 1393: OverridePremiumTypeStore ===
 
-// Module 1392 (OverridePremiumTypeStore)
+// Module 1393 (OverridePremiumTypeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PerksStateUtils from "PerksStateUtils" /* 1397 */;
-import UserStoreUtils from "UserStoreUtils" /* 1407 */;
+import PerksStateUtils from "PerksStateUtils" /* 1398 */;
+import UserStoreUtils from "UserStoreUtils" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -32,7 +32,7 @@ function setActualFromUser(user) {
     }
   }
 }
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 const UNSELECTED_CREATED_AT_DATE = PremiumConstants.UNSELECTED_CREATED_AT_DATE;
 const UNSELECTED_PREMIUM_TYPE_OVERRIDE = PremiumConstants.UNSELECTED_PREMIUM_TYPE_OVERRIDE;
 let closure_5 = { premiumTypeOverride: UNSELECTED_PREMIUM_TYPE_OVERRIDE, premiumTypeActual: UNSELECTED_PREMIUM_TYPE_OVERRIDE, createdAtOverride: UNSELECTED_CREATED_AT_DATE, perksActual: null };

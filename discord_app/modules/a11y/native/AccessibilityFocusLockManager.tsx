@@ -1,10 +1,10 @@
-// === Module 5809: AccessibilityFocusLockManager ===
+// === Module 5905: AccessibilityFocusLockManager ===
 
-// Module 5809 (AccessibilityFocusLockManager)
+// Module 5905 (AccessibilityFocusLockManager)
 import LoggerDefault from "Logger" /* 3 */;
-import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5751 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
-import LifecycleManager from "LifecycleManager" /* 2129 */;
+import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5847 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 
 require = fn;
 const logger = new LoggerDefault("AccessibilityFocusLockManager");
@@ -43,9 +43,9 @@ prototype["_updateAccessibilityFocusLock"] = function _updateAccessibilityFocusL
     }
   }
   if (self._focusLockEnabled) {
-    item10014(5751).disableFocusLock();
+    item10014(5847).disableFocusLock();
     self._focusLockEnabled = false;
-    const obj = item10014(5751);
+    const obj = item10014(5847);
   }
 };
 prototype["_initialize"] = function _initialize() {

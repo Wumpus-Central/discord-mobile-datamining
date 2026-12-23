@@ -1,22 +1,22 @@
-// === Module 6123: UserOfferStore ===
+// === Module 6219: UserOfferStore ===
 
-// Module 6123 (UserOfferStore)
+// Module 6219 (UserOfferStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApexExperiment from "ApexExperiment" /* 1455 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import OfferDateUtils from "OfferDateUtils" /* 6129 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15537 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15538 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15539 */;
-import DiscountRecord from "DiscountRecord" /* 6124 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6125 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8703 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6127 */;
-import UserStore from "UserStore" /* 1391 */;
-import EntitlementStore from "EntitlementStore" /* 8470 */;
-import SubscriptionStore from "SubscriptionStore" /* 2187 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15653 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15654 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15655 */;
+import DiscountRecord from "DiscountRecord" /* 6220 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6221 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8807 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6223 */;
+import UserStore from "UserStore" /* 1392 */;
+import EntitlementStore from "EntitlementStore" /* 8568 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 
 require = fn;
 function emitChanges() {
@@ -77,7 +77,7 @@ function handleSubscriptionStoreUpdate() {
 function handleReferralTrialStoreUpdate() {
   return false;
 }
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({ ANNUAL_DISCOUNT_IDS: closure_10, CHURN_DISCOUNT_IDS: closure_11, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = fn(1082).OfferTriggerTypes;
 let closure_17 = performance.now();
@@ -162,8 +162,8 @@ prototype["getUserDiscountOffer"] = function getUserDiscountOffer(arg0) {
     return closure_19.userDiscountOffers[arg0];
   }
 };
-prototype["getAnyOfUserTrialOfferId"] = function getAnyOfUserTrialOfferId(arg0) {
-  const iter = arg0[Symbol.iterator]();
+prototype["getAnyOfUserTrialOfferId"] = function getAnyOfUserTrialOfferId(items) {
+  const iter = items[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
     if (null != closure_19.userTrialOffers[nextResult]) {
@@ -196,8 +196,8 @@ prototype["getGenericUserTrialOfferId"] = function getGenericUserTrialOfferId() 
   }
   return trialId;
 };
-prototype["getGenericUserDiscountOfferId"] = function getGenericUserDiscountOfferId(arg0) {
-  closure_0 = arg0;
+prototype["getGenericUserDiscountOfferId"] = function getGenericUserDiscountOfferId(PREMIUM_MONTH_TIER_2) {
+  closure_0 = PREMIUM_MONTH_TIER_2;
   const values = Object.values(closure_19.userDiscountOffers);
   const found = values.filter((isGeneric) => {
     let tmp = isGeneric.isGeneric && !isGeneric.hasExpired() && !isGeneric.isApplied();

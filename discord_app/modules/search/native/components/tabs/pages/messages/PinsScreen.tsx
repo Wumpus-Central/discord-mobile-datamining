@@ -1,14 +1,14 @@
-// === Module 19911: messages/PinsScreen ===
+// === Module 20033: messages/PinsScreen ===
 
-// Module 19911 (messages/PinsScreen)
-import ToastUtils from "ToastUtils" /* 6017 */;
-import TrackingDefault from "Tracking" /* 12291 */;
-import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12448 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19907 */;
+// Module 20033 (messages/PinsScreen)
+import ToastUtils from "ToastUtils" /* 6113 */;
+import TrackingDefault from "Tracking" /* 12405 */;
+import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12562 */;
+import MessagesScreenDefault from "MessagesScreen" /* 20029 */;
 import noop from "module_19" /* 19 */;
-import ChannelPinsStore from "ChannelPinsStore" /* 12449 */;
-import SearchMessageStore from "SearchMessageStore" /* 8379 */;
-import SearchQueryStore from "SearchQueryStore" /* 12284 */;
+import ChannelPinsStore from "ChannelPinsStore" /* 12563 */;
+import SearchMessageStore from "SearchMessageStore" /* 8477 */;
+import SearchQueryStore from "SearchQueryStore" /* 12398 */;
 
 require = fn;
 function InitialPinsScreen(searchContext) {
@@ -159,10 +159,10 @@ function InitialPinsScreen(searchContext) {
     ItemSeparatorComponent: null
   });
 }
-const FetchState = fn(12449).FetchState;
-const SearchConstants = fn(9188);
+const FetchState = fn(12563).FetchState;
+const SearchConstants = fn(9302);
 ({ MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_8, SearchListItemTypes: closure_9, SEARCH_PINNED_MESSAGES_LINE_CLAMP: closure_10 } = SearchConstants);
-let closure_11 = fn(9187).SearchResultContentEntityTypes;
+let closure_11 = fn(9301).SearchResultContentEntityTypes;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);

@@ -1,17 +1,17 @@
-// === Module 5688: PresenceStore ===
+// === Module 5784: PresenceStore ===
 
-// Module 5688 (PresenceStore)
+// Module 5784 (PresenceStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1347 from "module_1347" /* 1347 */;
-import ActivityTypes from "ActivityTypes" /* 5689 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5690 */;
-import hasRichActivityDefault from "hasRichActivity" /* 5691 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
+import _modDef1348 from "module_1348" /* 1348 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5786 */;
+import hasRichActivityDefault from "hasRichActivity" /* 5787 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5788 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function sortActivity(type, type2) {
@@ -304,7 +304,7 @@ function updatePresence(arg0) {
       let activities2 = sorted;
       if (null != tmp7[guildId]) {
         activities2 = sorted;
-        if (_modDef1347(tmp25.activities, sorted)) {
+        if (_modDef1348(tmp25.activities, sorted)) {
           activities2 = tmp25.activities;
         }
       }

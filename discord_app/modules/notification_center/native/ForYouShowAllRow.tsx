@@ -1,19 +1,19 @@
-// === Module 19215: ForYouShowAllRow ===
+// === Module 19333: ForYouShowAllRow ===
 
-// Module 19215 (ForYouShowAllRow)
+// Module 19333 (ForYouShowAllRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useFontScale from "useFontScale" /* 5848 */;
-import Pressables from "Pressables" /* 6933 */;
-import _modDef7712 from "module_7712" /* 7712 */;
-import ChannelListLayout from "ChannelListLayout" /* 11288 */;
-import AvatarDuoPile from "AvatarDuoPile" /* 15870 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19210 */;
-import ChannelWrapper from "ChannelWrapper" /* 19211 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useFontScale from "useFontScale" /* 5944 */;
+import Pressables from "Pressables" /* 7029 */;
+import _modDef7808 from "module_7808" /* 7808 */;
+import ChannelListLayout from "ChannelListLayout" /* 11402 */;
+import AvatarDuoPile from "AvatarDuoPile" /* 15987 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19328 */;
+import ChannelWrapper from "ChannelWrapper" /* 19329 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,17 +45,17 @@ function ForYouShowAllRow(panelVariant) {
   obj11.children = metroImportDefault(Text_Text.Text, obj12);
   items1[1] = metroImportDefault(View, obj11);
   const obj10 = { size: ChannelListLayout.isLayoutCompact(layout) ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL, "aria-label": "", children };
-  items1[2] = metroImportDefault(native.Icon, { style: tmp4.icon, color: tmp4.iconColor.color, source: _modDef7712, size: native.IconSizes.CUSTOM });
+  items1[2] = metroImportDefault(native.Icon, { style: tmp4.icon, color: tmp4.iconColor.color, source: _modDef7808, size: native.IconSizes.CUSTOM });
   obj9.children = items1;
   obj5.children = obj6.renderChannelWrapper(React6(React5, obj9), { layout, fontScale, panelVariant });
   return obj4.renderChannelPressableWrapper(metroImportDefault(Pressables.PressableHighlight, obj5), { layout, panelVariant });
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Sections = fn(14023).Sections;
+const Sections = fn(14140).Sections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_10 = createStyles.createStyles((layout) => {
   const layoutStyles = ChannelListLayout.getLayoutStyles(layout);
   const sizeStyle = ChannelListLayout.makeSizeStyle(layoutStyles.icon.wrapper.size);

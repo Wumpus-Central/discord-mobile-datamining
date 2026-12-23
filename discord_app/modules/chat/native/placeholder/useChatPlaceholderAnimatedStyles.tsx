@@ -1,11 +1,11 @@
-// === Module 13966: useChatPlaceholderAnimatedStyles ===
+// === Module 14083: useChatPlaceholderAnimatedStyles ===
 
-// Module 13966 (useChatPlaceholderAnimatedStyles)
+// Module 14083 (useChatPlaceholderAnimatedStyles)
 import initialize from "initialize" /* 504 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import timingPresets from "timingPresets" /* 6763 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 let obj = { duration: 1300, easing: fn(1189).STANDARD_EASING };
@@ -18,7 +18,7 @@ export default function useChatPlaceholderAnimatedStyles(arg0) {
   obj = initialize;
   items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => _undefined.useReducedMotion);
-  const items1 = [_undefined3, visible, animated, stateFromStores, _mod1661.withRepeat, _mod1661.withSequence, timing_timing.withTiming, timingPresets.timingNone, obj];
+  const items1 = [_undefined3, visible, animated, stateFromStores, _mod1662.withRepeat, _mod1662.withSequence, timing_timing.withTiming, timingPresets.timingNone, obj];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -47,5 +47,5 @@ export default function useChatPlaceholderAnimatedStyles(arg0) {
   useChatPlaceholderAnimatedStylesTsx1.__closure = items2;
   useChatPlaceholderAnimatedStylesTsx1.__workletHash = 17414638142691;
   useChatPlaceholderAnimatedStylesTsx1.__initData = tmp2;
-  return _mod1661.useAnimatedStyle(useChatPlaceholderAnimatedStylesTsx1);
+  return _mod1662.useAnimatedStyle(useChatPlaceholderAnimatedStylesTsx1);
 };

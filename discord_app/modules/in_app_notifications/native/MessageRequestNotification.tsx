@@ -1,6 +1,6 @@
-// === Module 11953: MessageRequestNotification ===
+// === Module 12067: MessageRequestNotification ===
 
-// Module 11953 (MessageRequestNotification)
+// Module 12067 (MessageRequestNotification)
 import util from "util" /* 1114 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,19 +21,19 @@ export default function MessageRequestInAppNotification(notification) {
     return obj;
   }, items);
   const callback = noop.useCallback(() => {
-    numMutualGuilds(11265).clearNotification();
-    const obj = numMutualGuilds(11265);
-    const rootNavigationRef = author(5445).getRootNavigationRef();
+    numMutualGuilds(11379).clearNotification();
+    const obj = numMutualGuilds(11379);
+    const rootNavigationRef = author(5542).getRootNavigationRef();
     if (rootNavigationRef != null) {
       rootNavigationRef.navigate("message-requests");
     }
   }, []);
-  let obj = { icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "backgroundColor" }), header: memo, children: null, onPress: null, notification: null };
+  let obj = { icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "t" }), header: memo, children: null, onPress: null, notification: null };
   const obj3 = { text: null };
   let intl = author(1114).intl;
   obj3.text = intl.string(author(1114).t["Bx4/Lf"]);
-  obj.children = jsx(author(11281).SystemMessageText, { text: null });
+  obj.children = jsx(author(11395).SystemMessageText, { text: null });
   obj.onPress = callback;
   obj.notification = notification;
-  return jsx(author(11317).NotificationPressable, { icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "backgroundColor" }), header: memo, children: null, onPress: null, notification: null });
+  return jsx(author(11431).NotificationPressable, { icon: jsx(author(1189).Avatar, { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "t" }), header: memo, children: null, onPress: null, notification: null });
 };

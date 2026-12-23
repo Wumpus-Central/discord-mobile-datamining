@@ -1,20 +1,20 @@
-// === Module 20147: Alerts ===
+// === Module 20266: Alerts ===
 
-// Module 20147 (Alerts)
+// Module 20266 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import native from "native" /* 5332 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import OverlayViewDefault from "OverlayView" /* 5754 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5821 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6770 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20148 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import native from "native" /* 5429 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import OverlayViewDefault from "OverlayView" /* 5850 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5917 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6866 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20267 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 16063 */;
-import PermissionVADStore from "PermissionVADStore" /* 16688 */;
-import AlertStore from "AlertStore" /* 12263 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16181 */;
+import PermissionVADStore from "PermissionVADStore" /* 16811 */;
+import AlertStore from "AlertStore" /* 12377 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ function AlertWrapper(item) {
   if (transitionState === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("module_1661").useSharedValue(num);
+  const sharedValue = require("module_1662").useSharedValue(num);
   let items1 = [transitionState, sharedValue];
   const effect = noop.useEffect(() => {
     let num = 1;
@@ -44,9 +44,9 @@ function AlertWrapper(item) {
     }
     const result = _undefined3.set(num);
   }, items1);
-  let obj2 = require("module_1661");
+  let obj2 = require("module_1662");
   const obj3 = noop;
-  const items2 = [closure_17, sharedValue, require("timing/timing").withTiming, require("module_1661").Easing, closure_16, transitionState, require("native").TransitionStates, require("module_1714").scheduleOnRN, item.cleanUp];
+  const items2 = [closure_17, sharedValue, require("timing/timing").withTiming, require("module_1662").Easing, closure_16, transitionState, require("native").TransitionStates, require("module_1715").scheduleOnRN, item.cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -119,9 +119,9 @@ function AlertWrapper(item) {
   AlertsTsx2.__closure = items3;
   AlertsTsx2.__workletHash = 13015713816035;
   AlertsTsx2.__initData = tmp7;
-  const animatedStyle = require("module_1661").useAnimatedStyle(AlertsTsx2);
-  const tmp2Result = require("module_1661");
-  const items4 = [closure_18, stateFromStores, sharedValue, require("timing/timing").withTiming, require("module_1661").Easing, require("spring/spring").withSpring, require("springPresets").SUBTLE_SPRING, 0.7];
+  const animatedStyle = require("module_1662").useAnimatedStyle(AlertsTsx2);
+  const tmp2Result = require("module_1662");
+  const items4 = [closure_18, stateFromStores, sharedValue, require("timing/timing").withTiming, require("module_1662").Easing, require("spring/spring").withSpring, require("springPresets").SUBTLE_SPRING, 0.7];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -181,7 +181,7 @@ function AlertWrapper(item) {
   AlertsTsx3.__workletHash = 2489423342319;
   AlertsTsx3.__initData = tmp17;
   const items6 = [isDismissable];
-  const animatedStyle1 = require("module_1661").useAnimatedStyle(AlertsTsx3);
+  const animatedStyle1 = require("module_1662").useAnimatedStyle(AlertsTsx3);
   const callback = obj3.useCallback(() => {
     if (c0) {
       actions_AlertActionCreatorsDefault.close();
@@ -189,7 +189,7 @@ function AlertWrapper(item) {
     return true;
   }, items6);
   useBackPressHandlerDefault(callback);
-  const tmp2Result2 = require("module_1661");
+  const tmp2Result2 = require("module_1662");
   let obj4 = { onClose: actions_AlertActionCreatorsDefault.close };
   let obj5 = { dialogKey: renderKey, onDismiss: callback, children: null };
   let obj6 = { style: null, children: null };
@@ -200,8 +200,8 @@ function AlertWrapper(item) {
   const obj8 = { style: null };
   const items8 = [tmp.alertWrapper, animatedStyle];
   obj8.style = items8;
-  obj7.children = closure_11(_modDef1661.View, obj8);
-  const items9 = [closure_11(c5, obj7), closure_11(_modDef1661.View, { style: animatedStyle1, children: renderAlertResult })];
+  obj7.children = closure_11(_modDef1662.View, obj8);
+  const items9 = [closure_11(c5, obj7), closure_11(_modDef1662.View, { style: animatedStyle1, children: renderAlertResult })];
   obj6.children = items9;
   obj5.children = closure_12(KeyboardAwareViewDefault, obj6);
   return closure_11(require("Dialog").Dialog, obj5);
@@ -245,7 +245,7 @@ let items2 = [PermissionVADStore];
 obj2.stores = items2;
 items1[1] = obj2;
 const stores = new ModalRegistryDefault(items1);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj3 = { alertWrapper: null, alertContentWrapper: null };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "memo", renderKey: "code", props: "start" });
+let closure_23 = Object.freeze({ renderAlert: "AnalyticEvents", renderKey: "code", props: "flexDirection" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "memo", renderKey: "code", props: "start" };
+        return { renderAlert: "AnalyticEvents", renderKey: "code", props: "flexDirection" };
       }
     }
   });

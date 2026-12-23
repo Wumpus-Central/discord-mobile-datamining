@@ -1,9 +1,9 @@
-// === Module 19656: allowConjurePlanPermissions ===
+// === Module 19769: allowConjurePlanPermissions ===
 
-// Module 19656 (allowConjurePlanPermissions)
+// Module 19769 (allowConjurePlanPermissions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 const require = fn;
 let closure_9 = async function _allowConjurePlanPermissions(arg0) {
@@ -155,7 +155,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             }
                             closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                             const str3 = bot_permissions.reduce((acc, item) => {
-                              const result = closure_2_0(19635).conjurePlanPermissionFlag(item);
+                              const result = closure_2_0(19748).conjurePlanPermissionFlag(item);
                               let addResult = acc;
                               if (null != result) {
                                 addResult = acc;
@@ -174,12 +174,12 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             const deserializeResult = deserializer.deserialize(str);
                             let result = null;
                             if (!tmp6Result.equals(str3, closure_1(1083).EMPTY_FLAG)) {
-                              result = tmp9(7924).conjureChangeableBotPermissions(project, guild, str3.toString());
-                              const tmp9Result = tmp9(7924);
+                              result = tmp9(8022).conjureChangeableBotPermissions(project, guild, str3.toString());
+                              const tmp9Result = tmp9(8022);
                             }
                             return result;
                           }
-                          obj5 = closure_0(7887);
+                          obj5 = closure_0(7985);
                           tmp9 = closure_0;
                         }
                       }

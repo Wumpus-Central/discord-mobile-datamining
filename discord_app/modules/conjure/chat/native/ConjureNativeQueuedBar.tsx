@@ -1,21 +1,21 @@
-// === Module 19703: ConjureNativeQueuedBar ===
+// === Module 19816: ConjureNativeQueuedBar ===
 
-// Module 19703 (ConjureNativeQueuedBar)
+// Module 19816 (ConjureNativeQueuedBar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import Pressables from "Pressables" /* 6933 */;
-import XSmallIcon from "XSmallIcon" /* 7008 */;
-import FileIcon from "FileIcon" /* 11069 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12477 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13301 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14253 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19490 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import Pressables from "Pressables" /* 7029 */;
+import XSmallIcon from "XSmallIcon" /* 7104 */;
+import FileIcon from "FileIcon" /* 11183 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12591 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13418 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14370 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19606 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function ConjureNativeQueuedMultiBar(arg0) {
@@ -26,9 +26,9 @@ function ConjureNativeQueuedMultiBar(arg0) {
   _slicedToArray = tmp2[1];
   const first = queued[0];
   const intl = util.intl;
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef4434.FcsvKd, { count: queued.length });
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef4497.FcsvKd, { count: queued.length });
   const intl2 = util.intl;
-  const stringResult = intl2.string(_modDef4434["+iqa8J"]);
+  const stringResult = intl2.string(_modDef4497["+iqa8J"]);
   if (tmp2[0]) {
     const attachments = first.attachments;
     let num;
@@ -42,7 +42,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
       let content = first.content;
     } else {
       const intl3 = util.intl;
-      content = intl3.string(_modDef4434["07XimM"]);
+      content = intl3.string(_modDef4497["07XimM"]);
     }
     const obj2 = { style: tmp.bar, testID: "conjure-queued-bar", children: null };
     const obj3 = { style: tmp.header, accessibilityRole: "button", accessibilityState: { expanded: false }, accessibilityLabel: null, testID: "conjure-queued-bar-toggle", onPress: null, children: null };
@@ -145,10 +145,10 @@ function ConjureNativeQueuedRow(isSingle) {
   const callback = noop.useCallback((nativeEvent) => _undefined2(nativeEvent.nativeEvent.lines.length > 1), []);
   if ("" === content) {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4434["07XimM"]);
+    stringResult = intl.string(_modDef4497["07XimM"]);
   }
   const intl2 = util.intl;
-  const stringResult1 = intl2.string(_modDef4434.CXtLD2);
+  const stringResult1 = intl2.string(_modDef4497.CXtLD2);
   const intl3 = util.intl;
   const tmp4 = _slicedToArray(noop.useState(false), 2);
   items = [tmp.row, , ];
@@ -190,7 +190,7 @@ function ConjureNativeQueuedRow(isSingle) {
     const obj4 = { children: null };
     const obj5 = { variant: "body-sm/semibold", color: "text-muted", children: null };
     const intl4 = util.intl;
-    obj5.children = intl4.string(_modDef4434["8gvVyp"]);
+    obj5.children = intl4.string(_modDef4497["8gvVyp"]);
     const items2 = [React5(Text_Text.Text, obj5), React5(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, children: "\u00B7" })];
     obj4.children = items2;
     tmp16Result = React6(refs, obj4);
@@ -211,7 +211,7 @@ function ConjureNativeQueuedRow(isSingle) {
   if ("" === content) {
     const obj8 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp.contentBox, children: null };
     const intl5 = util.intl;
-    obj8.children = intl5.string(_modDef4434["07XimM"]);
+    obj8.children = intl5.string(_modDef4497["07XimM"]);
     let tmp16Result4 = React5(Text_Text.Text, obj8);
     let tmp27 = React5;
   } else {
@@ -248,7 +248,7 @@ function ConjureNativeQueuedRow(isSingle) {
       const obj17 = { style: tmp.sendNowButton, hitSlop: 8, accessibilityRole: "button", accessibilityLabel: null, testID: "conjure-queued-row-steer", onPress: null, children: null };
       const intl6 = util.intl;
       const obj18 = { action: stringResult1, message: stringResult };
-      obj17.accessibilityLabel = intl6.formatToPlainString(_modDef4434["/te74h"], obj18);
+      obj17.accessibilityLabel = intl6.formatToPlainString(_modDef4497["/te74h"], obj18);
       obj17.onPress = function onPress() {
         return onAction("steer");
       };
@@ -260,7 +260,7 @@ function ConjureNativeQueuedRow(isSingle) {
     const obj20 = { style: tmp.removeButton, hitSlop: 8, accessibilityRole: "button", accessibilityLabel: null, testID: "conjure-queued-row-remove", onPress: null, children: null };
     const intl7 = util.intl;
     const obj21 = { action: stringResult2, message: stringResult };
-    obj20.accessibilityLabel = intl7.formatToPlainString(_modDef4434["/te74h"], obj21);
+    obj20.accessibilityLabel = intl7.formatToPlainString(_modDef4497["/te74h"], obj21);
     obj20.onPress = function onPress() {
       return onAction("cancel");
     };
@@ -278,7 +278,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { bar: { borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, header: null, headerText: null, subtitle: null, scroller: null, row: null, rowSingle: null, rowExpanded: null, rowMain: null, rowMainExpanded: null, metaIconExpanded: null, contentBox: null, measure: null, attachmentBadge: null, actions: null, sendNowButton: null, removeButton: null };
 let obj3 = { borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12 };

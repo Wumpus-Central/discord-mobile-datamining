@@ -1,13 +1,13 @@
-// === Module 10840: StackOrSideBySide ===
+// === Module 10953: StackOrSideBySide ===
 
-// Module 10840 (StackOrSideBySide)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5449 */;
+// Module 10953 (StackOrSideBySide)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5546 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_4 = createStyles.createStyles({ sideBySide: { flexDirection: "row" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/screen/native/StackOrSideBySide.tsx");

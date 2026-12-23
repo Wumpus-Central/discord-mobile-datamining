@@ -1,23 +1,23 @@
-// === Module 16289: EditWishlistActionSheet ===
+// === Module 16412: EditWishlistActionSheet ===
 
-// Module 16289 (EditWishlistActionSheet)
+// Module 16412 (EditWishlistActionSheet)
 import Discord from "Discord" /* 0 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import DragHandle from "DragHandle" /* 6928 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8877 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14233 */;
-import WishlistUtils from "WishlistUtils" /* 16192 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 16259 */;
+import DragHandle from "DragHandle" /* 7024 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8991 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9092 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14350 */;
+import WishlistUtils from "WishlistUtils" /* 16316 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 16382 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import WishlistStore from "WishlistStore" /* 8870 */;
-import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import WishlistStore from "WishlistStore" /* 8984 */;
+import UserStore from "UserStore" /* 1392 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 
 const require = globalThis.__r;
 
@@ -28,13 +28,13 @@ function getMovedAnnouncement(from, to) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const getWishlistProductLines = fn(8871).getWishlistProductLines;
-let closure_13 = fn(8863).TrackUserProfileWishlistActions;
-const ACTION_SHEET_MAX_WIDTH = fn(7721).ACTION_SHEET_MAX_WIDTH;
+const getWishlistProductLines = fn(8985).getWishlistProductLines;
+let closure_13 = fn(8977).TrackUserProfileWishlistActions;
+const ACTION_SHEET_MAX_WIDTH = fn(7817).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 const remove = "remove";
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 }, loadingContainer: null, toggleRow: null, reorderDescription: null, reorderGrid: null, dragHandle: null, reorderRemoveButton: null, itemsContainer: null, itemWrapper: null, deleteButton: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.loadingContainer = { flex: 1, justifyContent: "center", alignItems: "center", paddingTop: nativeDefault.space.PX_48 };
@@ -52,12 +52,12 @@ obj2.itemWrapper = { position: "relative" };
 const rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_8, zIndex: 1 };
 obj2.deleteButton = rect;
 let closure_19 = createStyles.createStyles(obj2);
-const LinearTransition = fn(1661).LinearTransition;
+const LinearTransition = fn(1662).LinearTransition;
 const obj8 = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeDefault.space.PX_8 };
 const springifyResult = LinearTransition.springify();
 const massResult = LinearTransition.springify().mass(0.8);
 let closure_20 = LinearTransition.springify().mass(0.8).damping(100).stiffness(300);
-let items = [{ code: "(function exitingAnimation_EditWishlistActionSheetTsx1(_values){let[withTiming]=this.__closure;return{animations:{opacity:withTiming(0,{duration:150}),transform:[{scale:withTiming(0.8,{duration:150})}]},initialValues:{opacity:1,transform:[{scale:1}]}};})" }, fn(5853).withTiming];
+let items = [{ code: "(function exitingAnimation_EditWishlistActionSheetTsx1(_values){let[withTiming]=this.__closure;return{animations:{opacity:withTiming(0,{duration:150}),transform:[{scale:withTiming(0.8,{duration:150})}]},initialValues:{opacity:1,transform:[{scale:1}]}};})" }, fn(5949).withTiming];
 let closure_129_0;
 [tmp4, tmp5] = items;
 function exitingAnimation() {
@@ -103,8 +103,8 @@ export default function EditWishlistActionSheet(wishlistId) {
   _slicedToArray = require("initialize").useStateFromStores(items, () => stateFromStores2.useReducedMotion);
   let tmp4 = analyticsContext;
   let obj = require("initialize");
-  const animatedRef = require("module_1661").useAnimatedRef();
-  let obj2 = require("module_1661");
+  const animatedRef = require("module_1662").useAnimatedRef();
+  let obj2 = require("module_1662");
   if (analyticsLocations == null) {
     analyticsLocations = [];
   }

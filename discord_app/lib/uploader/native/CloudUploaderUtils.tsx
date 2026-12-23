@@ -1,16 +1,16 @@
-// === Module 6684: CloudUploaderUtils ===
+// === Module 6780: CloudUploaderUtils ===
 
-// Module 6684 (CloudUploaderUtils)
+// Module 6780 (CloudUploaderUtils)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UploadUtils from "UploadUtils" /* 6638 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import UploadUtils from "UploadUtils" /* 6734 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 
 require = fn;
 function getUploadPayload(self) {
-  const obj = { filename: self.filename, file_size: self.currentSize, id: applyDefault.uniqueId(), original_content_type: "t" };
+  const obj = { filename: self.filename, file_size: self.currentSize, id: applyDefault.uniqueId(), original_content_type: "Array" };
   return obj;
 }
 const size = fn(2);

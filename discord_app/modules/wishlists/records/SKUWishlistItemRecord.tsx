@@ -1,8 +1,8 @@
-// === Module 8875: SKUWishlistItemRecord ===
+// === Module 8989: SKUWishlistItemRecord ===
 
-// Module 8875 (SKUWishlistItemRecord)
-import SKURecord from "SKURecord" /* 2175 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8872 */;
+// Module 8989 (SKUWishlistItemRecord)
+import SKURecord from "SKURecord" /* 2176 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8986 */;
 
 const prototype = function SKUWishlistItemRecord(sku) {
   const tmp = new prototype(sku, new.target);

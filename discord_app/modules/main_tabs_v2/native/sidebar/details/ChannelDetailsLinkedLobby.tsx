@@ -1,19 +1,19 @@
-// === Module 19930: ChannelDetailsLinkedLobby ===
+// === Module 20052: ChannelDetailsLinkedLobby ===
 
-// Module 19930 (ChannelDetailsLinkedLobby)
+// Module 20052 (ChannelDetailsLinkedLobby)
 import nativeDefault from "native" /* 575 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7740 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7838 */;
 import noop from "module_19" /* 19 */;
 
 const util = BPDKoA(1114);
-const Text_Text = BPDKoA(5827);
+const Text_Text = BPDKoA(5923);
 require = fn;
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ Fragment: hasOwnProperty, jsxs: closure_6, jsx: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { alignItems: "center" }, divider: null };
 let size = { height: 1, width: 48, marginTop: 12, backgroundColor: nativeDefault.colors.BORDER_STRONG };
 obj2.divider = size;

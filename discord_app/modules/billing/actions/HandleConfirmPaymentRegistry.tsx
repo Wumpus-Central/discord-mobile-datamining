@@ -1,8 +1,8 @@
-// === Module 6078: HandleConfirmPaymentRegistry ===
+// === Module 6174: HandleConfirmPaymentRegistry ===
 
-// Module 6078 (HandleConfirmPaymentRegistry)
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6059 */;
-import StripeUtilsAll from "StripeUtils" /* 6073 */;
+// Module 6174 (HandleConfirmPaymentRegistry)
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6155 */;
+import StripeUtilsAll from "StripeUtils" /* 6169 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -93,10 +93,10 @@ prototype["getStripe"] = function getStripe(arg0) {
     if (null != value) {
       return value;
     }
-    await tmp2(6073).getStripe(tmp5);
+    await tmp2(6169).getStripe(tmp5);
     closure_128_1 = value;
     if (null == closure_128_1) {
-      throw tmp5(6059).failBillingConfirmation("payment_confirmation", "Stripe cannot be null on a redirect.");
+      throw tmp5(6155).failBillingConfirmation("payment_confirmation", "Stripe cannot be null on a redirect.");
     }
     const stripeByMerchantAccountId = closure_129_1.stripeByMerchantAccountId;
     const result = stripeByMerchantAccountId.set(closure_128_0, closure_128_1);
@@ -119,7 +119,7 @@ prototype["getStripeRedirect"] = function getStripeRedirect(arg0) {
     const paymentMethod = closure_129_1.paymentMethod;
     const obj10 = { payment_method: paymentMethod, return_url: null };
     let _var = closure_130_1;
-    const aPIBaseURL = _var(1288).getAPIBaseURL();
+    const aPIBaseURL = _var(1289).getAPIBaseURL();
     if (closure_130_1 == null) {
       _var = "";
     }
@@ -129,10 +129,10 @@ prototype["getStripeRedirect"] = function getStripeRedirect(arg0) {
     const paymentIntent = closure_129_4.paymentIntent;
     const error = closure_129_4.error;
     if (null != error) {
-      throw _var(6059).failBillingConfirmation("payment_confirmation", error);
+      throw _var(6155).failBillingConfirmation("payment_confirmation", error);
     }
     if (null == paymentIntent) {
-      throw _var(6059).failBillingConfirmation("payment_confirmation", "paymentIntent not available with successful api call");
+      throw _var(6155).failBillingConfirmation("payment_confirmation", "paymentIntent not available with successful api call");
     }
     const next_action = paymentIntent.next_action;
     if (next_action != null) {
@@ -142,7 +142,7 @@ prototype["getStripeRedirect"] = function getStripeRedirect(arg0) {
       }
     }
     if (null == url) {
-      throw _var(6059).failBillingConfirmation("payment_confirmation", "confirm payment did not return a redirect url");
+      throw _var(6155).failBillingConfirmation("payment_confirmation", "confirm payment did not return a redirect url");
     }
     return paymentIntent.next_action.redirect_to_url.url;
   })();
@@ -235,10 +235,10 @@ prototype["confirmDirectPaymentSource"] = function confirmDirectPaymentSource(ar
     const paymentIntent = closure_128_5.paymentIntent;
     const error = closure_128_5.error;
     if (null != error) {
-      throw tmp2(6059).failBillingConfirmation("payment_confirmation", error);
+      throw tmp2(6155).failBillingConfirmation("payment_confirmation", error);
     }
     if (null == paymentIntent) {
-      throw tmp2(6059).failBillingConfirmation("payment_confirmation", "paymentIntent not available with successful stripe call");
+      throw tmp2(6155).failBillingConfirmation("payment_confirmation", "paymentIntent not available with successful stripe call");
     }
     value = { pendingCustomerAction: closure_128_4, customerActionCancelled: "requires_action" === paymentIntent.status };
     return value;

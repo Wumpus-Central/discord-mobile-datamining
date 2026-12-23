@@ -1,11 +1,11 @@
-// === Module 19490: conjureQueuedMessage ===
+// === Module 19606: conjureQueuedMessage ===
 
-// Module 19490 (conjureQueuedMessage)
+// Module 19606 (conjureQueuedMessage)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureChatConnection from "conjureChatConnection" /* 7953 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureChatConnection from "conjureChatConnection" /* 8051 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+import ConjureChatStore from "ConjureChatStore" /* 7975 */;
 
 const require = globalThis.__r;
 
@@ -88,7 +88,7 @@ export function queuedPreview(arg0) {
       let content = tmp.content;
     } else {
       const intl = util.intl;
-      content = intl.string(_modDef4434["07XimM"]);
+      content = intl.string(_modDef4497["07XimM"]);
     }
     return content;
   }

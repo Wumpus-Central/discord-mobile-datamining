@@ -1,6 +1,6 @@
-// === Module 5965: NsfwSpaceWarningModalType ===
+// === Module 6061: NsfwSpaceWarningModalType ===
 
-// Module 5965 (NsfwSpaceWarningModalType)
+// Module 6061 (NsfwSpaceWarningModalType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/NsfwSpaceWarningModalType.tsx");

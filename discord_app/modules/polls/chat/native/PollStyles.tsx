@@ -1,15 +1,15 @@
-// === Module 12463: PollStyles ===
+// === Module 12577: PollStyles ===
 
-// Module 12463 (PollStyles)
-import _mod6080 from "module_6080" /* 6080 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12464 */;
-import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 12465 */;
+// Module 12577 (PollStyles)
+import _mod6176 from "module_6176" /* 6176 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12578 */;
+import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 12579 */;
 import size from "module_2" /* 2 */;
 
 function normal(border, config) {
   closure_0 = border;
   const obj = { border: border.colors.BORDER_SUBTLE, borderWidth: 1, fill: border.colors.CARD_SECONDARY_BG, label: null, opacity: 1, answerBackground: null, answerFill: null, radioStyle: null, radioBackground: null, radioForeground: null };
-  const match = _mod6080.match(config);
+  const match = _mod6176.match(config);
   obj.label = match.with(PollLayoutTypes.PollLayoutTypes.IMAGE_ONLY_ANSWERS, () => colors.colors.WHITE).otherwise(() => colors.colors.TEXT_DEFAULT);
   obj.answerBackground = border.colors.BACKGROUND_MOD_MUTED;
   obj.answerFill = border.colors.BACKGROUND_MOD_SUBTLE;
@@ -22,7 +22,7 @@ function normalVote(colors, config) {
   if (typeof normal === "function") {
     const obj = {};
     const obj2 = { border: colors.colors.BORDER_SUBTLE, borderWidth: 1, fill: colors.colors.CARD_SECONDARY_BG, label: null, opacity: 1, answerBackground: null, answerFill: null, radioStyle: null, radioBackground: null, radioForeground: null };
-    const match = _mod6080.match(config);
+    const match = _mod6176.match(config);
     obj2.label = match.with(PollLayoutTypes.PollLayoutTypes.IMAGE_ONLY_ANSWERS, () => colors.colors.WHITE).otherwise(() => colors.colors.TEXT_DEFAULT);
     obj2.answerBackground = colors.colors.BACKGROUND_MOD_MUTED;
     obj2.answerFill = colors.colors.BACKGROUND_MOD_SUBTLE;

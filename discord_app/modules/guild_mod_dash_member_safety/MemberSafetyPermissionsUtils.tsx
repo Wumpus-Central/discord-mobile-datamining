@@ -1,18 +1,18 @@
-// === Module 7839: MemberSafetyPermissionsUtils ===
+// === Module 7937: MemberSafetyPermissionsUtils ===
 
-// Module 7839 (MemberSafetyPermissionsUtils)
+// Module 7937 (MemberSafetyPermissionsUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import BulkRoleActionsExperimentDefault from "BulkRoleActionsExperiment" /* 7840 */;
+import BulkRoleActionsExperimentDefault from "BulkRoleActionsExperiment" /* 7938 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(5169).isGuildOwner;
-let closure_9 = fn(5235).MemberSafetyPagePermissions;
+const isGuildOwner = fn(5266).isGuildOwner;
+let closure_9 = fn(5332).MemberSafetyPagePermissions;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Permissions: closure_11 } = Constants);
 const size = fn(2);

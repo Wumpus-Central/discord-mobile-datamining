@@ -1,15 +1,15 @@
-// === Module 16850: SessionAdManager ===
+// === Module 16965: SessionAdManager ===
 
-// Module 16850 (SessionAdManager)
+// Module 16965 (SessionAdManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Timers from "Timers" /* 5147 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9821 */;
-import SessionForegroundUtils from "SessionForegroundUtils" /* 9923 */;
+import Timers from "Timers" /* 5244 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9935 */;
+import SessionForegroundUtils from "SessionForegroundUtils" /* 10037 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import LifecycleManager from "LifecycleManager" /* 2129 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 
 require = fn;
 const Constants = fn(1071);

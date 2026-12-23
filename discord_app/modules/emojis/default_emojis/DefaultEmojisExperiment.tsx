@@ -1,7 +1,7 @@
-// === Module 5251: DefaultEmojisExperiment ===
+// === Module 5348: DefaultEmojisExperiment ===
 
-// Module 5251 (DefaultEmojisExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5348 (DefaultEmojisExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-09-default-emojis", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

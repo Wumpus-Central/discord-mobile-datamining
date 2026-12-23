@@ -1,6 +1,6 @@
-// === Module 20012: ChannelSettingsConstants ===
+// === Module 20134: ChannelSettingsConstants ===
 
-// Module 20012 (ChannelSettingsConstants)
+// Module 20134 (ChannelSettingsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsConstants.tsx");

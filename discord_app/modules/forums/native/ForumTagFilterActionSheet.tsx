@@ -1,13 +1,13 @@
-// === Module 14135: ForumTagFilterActionSheet ===
+// === Module 14252: ForumTagFilterActionSheet ===
 
-// Module 14135 (ForumTagFilterActionSheet)
+// Module 14252 (ForumTagFilterActionSheet)
 import initialize from "initialize" /* 504 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import EmojiDefault from "Emoji" /* 7700 */;
-import Tracking from "Tracking" /* 8348 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import EmojiDefault from "Emoji" /* 7796 */;
+import Tracking from "Tracking" /* 8446 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6185 */;
+import EmojiStore from "EmojiStore" /* 6281 */;
 
 require = fn;
 function EmojiIcon(arg0) {
@@ -36,12 +36,12 @@ function EmojiIcon(arg0) {
   obj2.name = emojiName;
   return jsx(EmojiDefault, { style: tmp.emoji, textEmojiStyle: tmp.textEmoji, fastImageStyle: tmp.imageEmoji, src: null, name: null });
 }
-const ForumChannelStore = fn(12814);
+const ForumChannelStore = fn(12929);
 ({ useForumChannelStore: closure_6, useForumChannelStoreApi: metroImportDefault } = ForumChannelStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_8, AnalyticsPages: closure_9, AnalyticsSections: closure_10 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_12 = createStyles.createStyles({ emoji: { height: 18, width: 18, marginRight: 4, display: "flex", alignItems: "center", justifyContent: "center" }, imageEmoji: { height: 18, width: 18 }, textEmoji: { fontSize: 14, lineHeight: 20 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/forums/native/ForumTagFilterActionSheet.tsx");

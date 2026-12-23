@@ -1,11 +1,11 @@
-// === Module 7684: LastMentionTimestampStore ===
+// === Module 7780: LastMentionTimestampStore ===
 
-// Module 7684 (LastMentionTimestampStore)
+// Module 7780 (LastMentionTimestampStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import UserStore from "UserStore" /* 1392 */;
 
 let timestamp = null;
 const dependencyMap = {};

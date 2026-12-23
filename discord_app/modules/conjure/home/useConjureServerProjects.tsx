@@ -1,10 +1,10 @@
-// === Module 19734: useConjureServerProjects ===
+// === Module 19847: useConjureServerProjects ===
 
-// Module 19734 (useConjureServerProjects)
+// Module 19847 (useConjureServerProjects)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureServerProject from "conjureServerProject" /* 5455 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureServerProject from "conjureServerProject" /* 5552 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 const require = globalThis.__r;
 
@@ -32,20 +32,20 @@ export default function useConjureServerProjects(arg0) {
   obj.fetchState = require("initialize").useStateFromStores(items2, () => ConjureProjectStore.getGuildProjectsFetchState(closure_0), items3);
   return obj;
 };
-export function conjureHomeYourProjectsTitle(guildId, stateFromStores) {
+export function conjureHomeYourProjectsTitle(guildId, name) {
   if (null == guildId) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4434.w9wAEy);
+    let stringResult = intl3.string(_modDef4497.w9wAEy);
   } else {
-    if (null != stateFromStores) {
-      if ("" !== stateFromStores) {
+    if (null != name) {
+      if ("" !== name) {
         const intl2 = util.intl;
-        const obj = { server: stateFromStores };
-        stringResult = intl2.formatToPlainString(_modDef4434["VwhCK/"], obj);
+        const obj = { server: name };
+        stringResult = intl2.formatToPlainString(_modDef4497["VwhCK/"], obj);
       }
     }
     const intl = util.intl;
-    stringResult = intl.string(_modDef4434.edgGBJ);
+    stringResult = intl.string(_modDef4497.edgGBJ);
   }
   return stringResult;
 }

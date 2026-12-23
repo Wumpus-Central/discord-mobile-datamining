@@ -1,9 +1,9 @@
-// === Module 17026: HexagonCampaignPromoGradient ===
+// === Module 17141: HexagonCampaignPromoGradient ===
 
-// Module 17026 (HexagonCampaignPromoGradient)
+// Module 17141 (HexagonCampaignPromoGradient)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5818 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import useToken from "useToken" /* 5914 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,13 +13,13 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const angleCenter = { x: 0.5, y: 0.5 };
-[closure_9, closure_10, closure_11, closure_12] = fn(17027).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS;
-const prop = fn(17027).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS;
+[closure_9, closure_10, closure_11, closure_12] = fn(17142).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS;
+const prop = fn(17142).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS;
 const locations = prop.map((location) => location.location);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { shade: null };
-const importDefaultResultResult = _slicedToArray(fn(17027).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS, 4);
-obj2.shade = { backgroundColor: nativeDefault.colors[fn(undefined, 17027).HEXAGON_CAMPAIGN_PROMO_GRADIENT_SHADE_TOKEN] };
+const importDefaultResultResult = _slicedToArray(fn(17142).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS, 4);
+obj2.shade = { backgroundColor: nativeDefault.colors[fn(undefined, 17142).HEXAGON_CAMPAIGN_PROMO_GRADIENT_SHADE_TOKEN] };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignPromoGradient.tsx");

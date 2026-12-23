@@ -1,18 +1,18 @@
-// === Module 19400: ConjureProjectMoreSheet ===
+// === Module 19518: ConjureProjectMoreSheet ===
 
-// Module 19400 (ConjureProjectMoreSheet)
+// Module 19518 (ConjureProjectMoreSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import UserUtils from "UserUtils" /* 5499 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 10942 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11184 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12739 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12755 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 14904 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19411 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import UserUtils from "UserUtils" /* 5596 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11056 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11298 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12854 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12870 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15021 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19529 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ function MoreHeader(project) {
       const obj7 = { variant: "body-sm/normal", color: "text-subtle", children: null };
       const intl = util.intl;
       const obj8 = { time: result };
-      obj7.children = intl.formatToPlainString(_modDef4434.VeeFz6, obj8);
+      obj7.children = intl.formatToPlainString(_modDef4497.VeeFz6, obj8);
       tmp7Result = React6(Text_Text.Text, obj7);
     }
     const items2 = [tmp7Result, , ];
@@ -50,7 +50,7 @@ function MoreHeader(project) {
       const obj10 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.author, children: null };
       const intl2 = util.intl;
       const obj11 = { name: UserUtils.getName(creator) };
-      obj10.children = intl2.formatToPlainString(_modDef4434.ThorDA, obj11);
+      obj10.children = intl2.formatToPlainString(_modDef4497.ThorDA, obj11);
       tmp7Result4 = React6(Text_Text.Text, obj10);
       const tmp2Result = UserUtils;
     }
@@ -70,7 +70,7 @@ function MoreRow(row) {
     const obj2 = { label: null, subLabel: null, icon: null, value: null, disabled: null, onValueChange: null };
     ({ label: obj3.label, subLabel: obj3.subLabel } = row);
     const obj4 = { IconComponent: row.IconComponent };
-    obj2.icon = closure_9(row(6936).TableRowIcon, obj4);
+    obj2.icon = closure_9(row(7032).TableRowIcon, obj4);
     ({ value: obj3.value, disabled: obj3.disabled } = row);
     obj2.onValueChange = function onValueChange(arg0) {
       let tmp = arg0;
@@ -82,7 +82,7 @@ function MoreRow(row) {
       }
       row.onValueChange(arg0);
     };
-    return closure_9(row(7779).TableSwitchRow, obj2);
+    return closure_9(row(7877).TableSwitchRow, obj2);
   } else {
     let str = "default";
     if (true === row.destructive) {
@@ -90,23 +90,23 @@ function MoreRow(row) {
     }
     let obj = { label: row.label, variant: str, icon: null, onPress: null };
     const obj7 = { IconComponent: row.IconComponent, variant: str };
-    obj.icon = closure_9(row(6936).TableRowIcon, obj7);
+    obj.icon = closure_9(row(7032).TableRowIcon, obj7);
     obj.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureProjectMoreSheet);
       row.onPress();
     };
-    return closure_9(row(6924).TableRow, obj);
+    return closure_9(row(7020).TableRow, obj);
   }
 }
 const View = fn(17).View;
-const conjureDesignFeedbackStore = fn(19401);
+const conjureDesignFeedbackStore = fn(19519);
 ({ enterConjureDesignFeedback: closure_4, exitConjureDesignFeedback: hasOwnProperty, useConjureDesignFeedback: closure_6 } = conjureDesignFeedbackStore);
-const ConjureProjectStore = fn(5453);
+const ConjureProjectStore = fn(5550);
 ({ canPublishProject: metroImportDefault, canRemixProject: closure_8 } = ConjureProjectStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const ConjureProjectMoreSheet = "ConjureProjectMoreSheet";
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { header: { gap: nativeDefault.space.PX_16 }, titles: null, details: null, author: null, dot: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.titles = { gap: nativeDefault.space.PX_4 };

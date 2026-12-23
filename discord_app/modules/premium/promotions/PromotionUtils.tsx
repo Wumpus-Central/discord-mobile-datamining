@@ -1,16 +1,16 @@
-// === Module 9774: PromotionUtils ===
+// === Module 9888: PromotionUtils ===
 
-// Module 9774 (PromotionUtils)
+// Module 9888 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5136 */;
-import constants from "constants" /* 9761 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5233 */;
+import constants from "constants" /* 9875 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import PromotionRecord from "PromotionRecord" /* 9712 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
+import PromotionRecord from "PromotionRecord" /* 9826 */;
+import PromotionsStore from "PromotionsStore" /* 9825 */;
 
 require = fn;
 function claimedOutboundPromotionCodeFromServer(code) {
@@ -110,7 +110,7 @@ let closure_12 = async function _claimOutboundPromotion(arg0) {
     }
   }
 };
-const PromotionFlags = fn(1393).PromotionFlags;
+const PromotionFlags = fn(1394).PromotionFlags;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, Endpoints: closure_9, Platforms: closure_10 } = Constants);
 const size = fn(2);

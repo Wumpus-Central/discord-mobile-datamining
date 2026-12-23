@@ -1,16 +1,16 @@
-// === Module 19402: useCanShareConjureProject ===
+// === Module 19520: useCanShareConjureProject ===
 
-// Module 19402 (useCanShareConjureProject)
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7889 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 7948 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+// Module 19520 (useCanShareConjureProject)
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11044 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7987 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 8046 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isProjectOwner = fn(5453).isProjectOwner;
+const isProjectOwner = fn(5550).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useCanShareConjureProject.tsx");
 

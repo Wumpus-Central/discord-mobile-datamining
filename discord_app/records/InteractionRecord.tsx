@@ -1,8 +1,8 @@
-// === Module 6238: InteractionRecord ===
+// === Module 6334: InteractionRecord ===
 
-// Module 6238 (InteractionRecord)
-import Record from "Record" /* 1411 */;
-import UserRecord from "UserRecord" /* 1410 */;
+// Module 6334 (InteractionRecord)
+import Record from "Record" /* 1412 */;
+import UserRecord from "UserRecord" /* 1411 */;
 
 const prototype = function InteractionRecord(name) {
   const tmp = new prototype(new.target, name, new.target);

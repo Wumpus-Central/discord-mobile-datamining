@@ -1,17 +1,17 @@
-// === Module 5847: ButtonHooks ===
+// === Module 5943: ButtonHooks ===
 
-// Module 5847 (ButtonHooks)
+// Module 5943 (ButtonHooks)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import shared from "shared" /* 5306 */;
-import native from "native" /* 5332 */;
-import useToken from "useToken" /* 5818 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import Icon from "Icon" /* 5843 */;
-import springPresets from "springPresets" /* 5844 */;
-import ButtonConstants from "ButtonConstants" /* 5846 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import shared from "shared" /* 5403 */;
+import native from "native" /* 5429 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import Icon from "Icon" /* 5939 */;
+import springPresets from "springPresets" /* 5940 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -134,7 +134,7 @@ function getButtonColorTokens(variant) {
   }
 }
 function useButtonScaleStyles(sharedValue, sharedValue1, scaleAmountInPx) {
-  items = [closure_11, sharedValue1, scaleAmountInPx, spring_spring.withSpring, _mod1661.interpolate, sharedValue, springPresets.ON_PRESS_SPRING];
+  items = [closure_11, sharedValue1, scaleAmountInPx, spring_spring.withSpring, _mod1662.interpolate, sharedValue, springPresets.ON_PRESS_SPRING];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -166,14 +166,14 @@ function useButtonScaleStyles(sharedValue, sharedValue1, scaleAmountInPx) {
   ButtonHooksNativeTsx3.__closure = items1;
   ButtonHooksNativeTsx3.__workletHash = 6973813995182;
   ButtonHooksNativeTsx3.__initData = tmp;
-  return _mod1661.useAnimatedStyle(ButtonHooksNativeTsx3);
+  return _mod1662.useAnimatedStyle(ButtonHooksNativeTsx3);
 }
 let c4 = "rgba(0,0,0,0.001)";
-let createStyles = fn(5299);
+let createStyles = fn(5396);
 const backgroundInactive = createStyles.experimental_createToken(() => "#161CBB");
-createStyles = fn(5299);
+createStyles = fn(5396);
 const backgroundPressed = createStyles.experimental_createToken(() => "#1318A0");
-createStyles = fn(5299);
+createStyles = fn(5396);
 const styleProperties = createStyles.createStyleProperties(getButtonColorTokens);
 let closure_9 = { code: "(function ButtonHooksNativeTsx1(){let[interpolateColor,pressed,inactiveColor,pressedColor]=this.__closure;return{tintColor:interpolateColor(pressed.get(),[0,1],[inactiveColor,pressedColor])};})" };
 let closure_10 = { code: "(function ButtonHooksNativeTsx2(){let[workletThemedStylesBackgroundColor,workletColorsBackgroundInactive,workletColorsBackgroundPressed,workletThemedStylesBorderColor,workletColorsBorderInactive,workletColorsBorderPressed,interpolateColor,pressed]=this.__closure;var _workletThemedStylesB,_workletThemedStylesB2;const backgroundColor=(_workletThemedStylesB=workletThemedStylesBackgroundColor)!==null&&_workletThemedStylesB!==void 0?_workletThemedStylesB:[workletColorsBackgroundInactive,workletColorsBackgroundPressed];const borderColor=(_workletThemedStylesB2=workletThemedStylesBorderColor)!==null&&_workletThemedStylesB2!==void 0?_workletThemedStylesB2:[workletColorsBorderInactive,workletColorsBorderPressed];return{backgroundColor:interpolateColor(pressed.get(),[0,1],backgroundColor),borderColor:interpolateColor(pressed.get(),[0,1],borderColor)};})" };
@@ -219,7 +219,7 @@ export function useProfileThemedButtonStyles(arg0) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj9 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj9 = { backgroundColor: null, borderColor: null, color: "t" };
       items2[1] = setColorOpacity3Result;
       obj9.backgroundColor = items2;
       const items3 = [c4, c4];
@@ -240,7 +240,7 @@ export function useProfileThemedButtonStyles(arg0) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj11 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj11 = { backgroundColor: null, borderColor: null, color: "t" };
       items4[1] = darkenColorResult1;
       obj11.backgroundColor = items4;
       const items5 = [c4, c4];
@@ -292,7 +292,7 @@ export function useButtonTextColorStyles(primary) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj9 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj9 = { backgroundColor: null, borderColor: null, color: "t" };
       items2[1] = setColorOpacity3Result;
       obj9.backgroundColor = items2;
       const items3 = [c4, c4];
@@ -313,7 +313,7 @@ export function useButtonTextColorStyles(primary) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj11 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj11 = { backgroundColor: null, borderColor: null, color: "t" };
       items4[1] = darkenColorResult1;
       obj11.backgroundColor = items4;
       const items5 = [c4, c4];
@@ -373,7 +373,7 @@ export function useIconTintStyles(variant, sharedValue) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj9 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj9 = { backgroundColor: null, borderColor: null, color: "t" };
       items2[1] = setColorOpacity3Result;
       obj9.backgroundColor = items2;
       const items3 = [c4, c4];
@@ -394,7 +394,7 @@ export function useIconTintStyles(variant, sharedValue) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj11 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj11 = { backgroundColor: null, borderColor: null, color: "t" };
       items4[1] = darkenColorResult1;
       obj11.backgroundColor = items4;
       const items5 = [c4, c4];
@@ -416,7 +416,7 @@ export function useIconTintStyles(variant, sharedValue) {
   const obj2 = require("useToken");
   const token1 = require("useToken").useToken(getButtonColorTokens(variant).foregroundPressed);
   const tmpResult = require("useToken");
-  const items1 = [closure_9, require("module_1661").interpolateColor, sharedValue, color, token1];
+  const items1 = [closure_9, require("module_1662").interpolateColor, sharedValue, color, token1];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -436,7 +436,7 @@ export function useIconTintStyles(variant, sharedValue) {
   ButtonHooksNativeTsx1.__closure = items2;
   ButtonHooksNativeTsx1.__workletHash = 12606114421900;
   ButtonHooksNativeTsx1.__initData = tmp9;
-  return require("module_1661").useAnimatedStyle(ButtonHooksNativeTsx1);
+  return require("module_1662").useAnimatedStyle(ButtonHooksNativeTsx1);
 }
 export function useGradientPillStyles(variant) {
   return { borderColor: styleProperties(variant).borderInactive };
@@ -480,7 +480,7 @@ export function useButtonPillStyles(secondary, pressed) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj9 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj9 = { backgroundColor: null, borderColor: null, color: "t" };
       items2[1] = setColorOpacity3Result;
       obj9.backgroundColor = items2;
       const items3 = [c4, c4];
@@ -501,7 +501,7 @@ export function useButtonPillStyles(secondary, pressed) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj11 = { backgroundColor: null, borderColor: null, color: "backgroundColor" };
+      const obj11 = { backgroundColor: null, borderColor: null, color: "t" };
       items4[1] = darkenColorResult1;
       obj11.backgroundColor = items4;
       const items5 = [c4, c4];
@@ -522,7 +522,7 @@ export function useButtonPillStyles(secondary, pressed) {
   }
   ({ backgroundInactive, backgroundPressed, borderInactive, borderPressed } = styleProperties(secondary));
   const tmp5 = styleProperties(secondary);
-  let items1 = [closure_10, backgroundColor, backgroundInactive, backgroundPressed, borderColor, borderInactive, borderPressed, require("module_1661").interpolateColor, pressed];
+  let items1 = [closure_10, backgroundColor, backgroundInactive, backgroundPressed, borderColor, borderInactive, borderPressed, require("module_1662").interpolateColor, pressed];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -565,7 +565,7 @@ export function useButtonPillStyles(secondary, pressed) {
   ButtonHooksNativeTsx2.__closure = items2;
   ButtonHooksNativeTsx2.__workletHash = 13387187393014;
   ButtonHooksNativeTsx2.__initData = tmp8;
-  return require("module_1661").useAnimatedStyle(ButtonHooksNativeTsx2);
+  return require("module_1662").useAnimatedStyle(ButtonHooksNativeTsx2);
 }
 export { useButtonScaleStyles };
 export function useButtonPressAnimationProps(sharedValue) {
@@ -576,8 +576,8 @@ export function useButtonPressAnimationProps(sharedValue) {
   closure_0 = onLayout;
   closure_1 = onPressIn;
   closure_2 = onPressOut;
-  sharedValue = _mod1661.useSharedValue(0);
-  const sharedValue1 = _mod1661.useSharedValue(0);
+  sharedValue = _mod1662.useSharedValue(0);
+  const sharedValue1 = _mod1662.useSharedValue(0);
   const obj2 = { onPressIn: null, onPressOut: null, onLayout: null, style: useButtonScaleStyles(sharedValue, sharedValue1, num) };
   items = [sharedValue, onPressIn];
   obj2.onPressIn = noop.useCallback((arg0) => {

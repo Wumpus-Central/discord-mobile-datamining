@@ -1,9 +1,9 @@
-// === Module 9457: GameActionCreators ===
+// === Module 9571: GameActionCreators ===
 
-// Module 9457 (GameActionCreators)
+// Module 9571 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameStore from "GameStore" /* 2148 */;
+import GameStore from "GameStore" /* 2149 */;
 
 function requestGames() {
   const self = this;
@@ -124,7 +124,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5147).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5244).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {

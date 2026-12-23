@@ -1,9 +1,9 @@
-// === Module 17204: useProfilePrivacyLock ===
+// === Module 17319: useProfilePrivacyLock ===
 
-// Module 17204 (useProfilePrivacyLock)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5967 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8410 */;
+// Module 17319 (useProfilePrivacyLock)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8508 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/useProfilePrivacyLock.tsx");

@@ -1,8 +1,8 @@
-// === Module 14371: OpenNitroTriggerPoint ===
+// === Module 14488: OpenNitroTriggerPoint ===
 
-// Module 14371 (OpenNitroTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5726 */;
-import Helpers from "Helpers" /* 10388 */;
+// Module 14488 (OpenNitroTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5822 */;
+import Helpers from "Helpers" /* 10503 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.OPEN_NITRO, { location: "open nitro tab/settings" });

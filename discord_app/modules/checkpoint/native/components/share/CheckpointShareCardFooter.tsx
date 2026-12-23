@@ -1,10 +1,10 @@
-// === Module 13013: CheckpointShareCardFooter ===
+// === Module 13130: CheckpointShareCardFooter ===
 
-// Module 13013 (CheckpointShareCardFooter)
+// Module 13130 (CheckpointShareCardFooter)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import inlineStyles from "inlineStyles" /* 8176 */;
-import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13009 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import inlineStyles from "inlineStyles" /* 8274 */;
+import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13126 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let size = { width: 121, height: 28 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { footer: null, portraitFooter: null, characterAndStatsFooter: null, footerTitle: null };
 const obj3 = {};
 const merged = Object.assign(size);

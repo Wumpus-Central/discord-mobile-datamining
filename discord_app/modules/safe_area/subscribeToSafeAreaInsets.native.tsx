@@ -1,8 +1,8 @@
-// === Module 12029: subscribeToSafeAreaInsets ===
+// === Module 12143: subscribeToSafeAreaInsets ===
 
-// Module 12029 (subscribeToSafeAreaInsets)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
-import SafeAreaStoreDefault from "SafeAreaStore" /* 1637 */;
+// Module 12143 (subscribeToSafeAreaInsets)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
+import SafeAreaStoreDefault from "SafeAreaStore" /* 1638 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safe_area/subscribeToSafeAreaInsets.native.tsx");

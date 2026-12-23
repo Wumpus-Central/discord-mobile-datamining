@@ -1,9 +1,9 @@
-// === Module 12187: LaunchPadConstants ===
+// === Module 12301: LaunchPadConstants ===
 
-// Module 12187 (LaunchPadConstants)
+// Module 12301 (LaunchPadConstants)
 import _mod17 from "module_17" /* 17 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
 const Dimensions = _mod17.Dimensions;

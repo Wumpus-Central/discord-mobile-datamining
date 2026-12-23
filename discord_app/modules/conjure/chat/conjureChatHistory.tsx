@@ -1,8 +1,8 @@
-// === Module 7880: conjureChatHistory ===
+// === Module 7978: conjureChatHistory ===
 
-// Module 7880 (conjureChatHistory)
+// Module 7978 (conjureChatHistory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7879 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7977 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -140,6 +140,9 @@ function newMessageFromHistory(ts) {
   }
   if (tmp13) {
     tmp.secretRequest = ts.secret_request;
+  }
+  if (ts.setup_request_canceled) {
+    tmp.setupRequestCanceled = true;
   }
   if (null != ts.settings_request) {
     tmp.settingsRequest = ts.settings_request;

@@ -1,9 +1,9 @@
-// === Module 8342: UserSettingsAccountStore ===
+// === Module 8440: UserSettingsAccountStore ===
 
-// Module 8342 (UserSettingsAccountStore)
+// Module 8440 (UserSettingsAccountStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 function handleFormClose() {
   OPEN = FormStates.CLOSED;

@@ -1,11 +1,11 @@
-// === Module 14506: useGiftInventoryRecipients ===
+// === Module 14623: useGiftInventoryRecipients ===
 
-// Module 14506 (useGiftInventoryRecipients)
-import UserActionCreators from "UserActionCreators" /* 7935 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14504 */;
+// Module 14623 (useGiftInventoryRecipients)
+import UserActionCreators from "UserActionCreators" /* 8033 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14621 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function fetchRecipient() {

@@ -1,7 +1,7 @@
-// === Module 19489: conjurePublishCard ===
+// === Module 19605: conjurePublishCard ===
 
-// Module 19489 (conjurePublishCard)
-import _modDef4434 from "module_4434" /* 4434 */;
+// Module 19605 (conjurePublishCard)
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
 const weakMap = new WeakMap();
@@ -83,7 +83,7 @@ export function publishNoticeMessage(notice, name, automod) {
   if (true === notice.commands_failed) {
   } else if (true === notice.channel_skipped) {
   } else {
-    const tmp4 = _modDef4434;
+    const tmp4 = _modDef4497;
     if (!notice.update) {
       if (automod) {
         let KORRGl = tmp4.KORRGl;
@@ -94,24 +94,24 @@ export function publishNoticeMessage(notice, name, automod) {
     }
   }
 }
-export function withLivePublishCard(stateFromStores1, stateFromStores2) {
-  let diff = stateFromStores1.length - 1;
+export function withLivePublishCard(stateFromStores2, stateFromStores3) {
+  let diff = stateFromStores2.length - 1;
   let tmp2 = null;
   if (0 <= diff) {
-    const publishCta = stateFromStores1[diff].publishCta;
+    const publishCta = stateFromStores2[diff].publishCta;
     while (null == publishCta) {
       diff = diff - 1;
       tmp2 = null;
     }
-    let newUiUnpublished = stateFromStores2;
-    let tmp4 = null != stateFromStores2;
+    let newUiUnpublished = stateFromStores3;
+    let tmp4 = null != stateFromStores3;
     if (tmp4) {
       tmp4 = true !== newUiUnpublished.safetyHold;
     }
     if (!tmp4) {
       let id = null;
       if (tmp4) {
-        id = stateFromStores1[diff].id;
+        id = stateFromStores2[diff].id;
       }
       tmp2 = id;
     } else if ("new_ui" === publishCta.reason) {
@@ -122,15 +122,15 @@ export function withLivePublishCard(stateFromStores1, stateFromStores2) {
     }
   }
   id = tmp2;
-  let mapped = stateFromStores1;
-  if (!stateFromStores1.every((publishCta) => {
+  let mapped = stateFromStores2;
+  if (!stateFromStores2.every((publishCta) => {
     let tmp = null == publishCta.publishCta;
     if (!tmp) {
       tmp = publishCta.id === id;
     }
     return tmp;
   })) {
-    mapped = stateFromStores1.map((publishCta) => {
+    mapped = stateFromStores2.map((publishCta) => {
       if (null != publishCta.publishCta) {
         if (publishCta.id !== id) {
           value = weakMap.get(publishCta);

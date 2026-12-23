@@ -1,6 +1,6 @@
-// === Module 5726: ExperimentConstants ===
+// === Module 5822: ExperimentConstants ===
 
-// Module 5726 (ExperimentConstants)
+// Module 5822 (ExperimentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/experiments/ExperimentConstants.tsx");

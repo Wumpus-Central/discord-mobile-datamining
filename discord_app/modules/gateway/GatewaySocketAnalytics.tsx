@@ -1,11 +1,11 @@
-// === Module 15904: GatewaySocketAnalytics ===
+// === Module 16021: GatewaySocketAnalytics ===
 
-// Module 15904 (GatewaySocketAnalytics)
+// Module 16021 (GatewaySocketAnalytics)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 function prettyPrintTrace_(calls, arg1) {
   let length;

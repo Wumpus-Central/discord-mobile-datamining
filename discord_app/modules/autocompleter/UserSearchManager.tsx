@@ -1,21 +1,21 @@
-// === Module 9110: UserSearchManager ===
+// === Module 9224: UserSearchManager ===
 
-// Module 9110 (UserSearchManager)
+// Module 9224 (UserSearchManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import UserSearchWorkerManager from "UserSearchWorkerManager" /* 9111 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import UserSearchWorkerManager from "UserSearchWorkerManager" /* 9225 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 function getTransformedUser(user) {
@@ -953,7 +953,7 @@ prototype2["getUserSearchContext"] = function getUserSearchContext(parseUserResu
       }
     };
     obj._worker = _worker;
-    obj._uuid = obj(1272).v4();
+    obj._uuid = obj(1273).v4();
     obj._callback = parseUserResults;
     obj._limit = num;
     obj._currentQuery = null;

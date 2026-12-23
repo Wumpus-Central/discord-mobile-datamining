@@ -1,13 +1,13 @@
-// === Module 19363: JoinRequestActionSheet ===
+// === Module 19481: JoinRequestActionSheet ===
 
-// Module 19363 (JoinRequestActionSheet)
-import isChangelogUserDefault from "isChangelogUser" /* 5201 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6723 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
+// Module 19481 (JoinRequestActionSheet)
+import isChangelogUserDefault from "isChangelogUser" /* 5298 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6819 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8993 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import UserStore from "UserStore" /* 1391 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 class JoinRequestActionSheet {
@@ -178,7 +178,7 @@ const View = fn(17).View;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_11 = createStyles.createStyles({ container: { flex: 1 }, profileContainer: { position: "relative" }, noPadding: { paddingHorizontal: 0 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_member_verification/native/components/JoinRequestActionSheet.tsx");

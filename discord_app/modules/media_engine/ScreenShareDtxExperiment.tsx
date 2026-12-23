@@ -1,7 +1,7 @@
-// === Module 15877: ScreenShareDtxExperiment ===
+// === Module 15994: ScreenShareDtxExperiment ===
 
-// Module 15877 (ScreenShareDtxExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 15994 (ScreenShareDtxExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2026-11-screen-share-dtx", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

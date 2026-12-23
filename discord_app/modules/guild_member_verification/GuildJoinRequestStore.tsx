@@ -1,13 +1,13 @@
-// === Module 6132: GuildJoinRequestStore ===
+// === Module 6228: GuildJoinRequestStore ===
 
-// Module 6132 (GuildJoinRequestStore)
+// Module 6228 (GuildJoinRequestStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5671 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
-import UserStore from "UserStore" /* 1391 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5767 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function updateSubmittedGuildJoinRequestTotal(guildId, DELETED, applicationStatus) {
@@ -15,12 +15,12 @@ function updateSubmittedGuildJoinRequestTotal(guildId, DELETED, applicationStatu
     if (null != DELETED) {
       if (DELETED === MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED) {
         dependencyMap[guildId] = dependencyMap[guildId] + 1;
-        const result = map.set(guildId, _modDef2177());
+        const result = map.set(guildId, _modDef2178());
       }
       if (applicationStatus === MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED) {
         const _Math = Math;
         dependencyMap[guildId] = Math.max(0, dependencyMap[guildId] - 1);
-        const result1 = map.set(guildId, _modDef2177());
+        const result1 = map.set(guildId, _modDef2178());
       }
     }
   }
@@ -72,7 +72,7 @@ function handleGuildJoinRequestCreateOrUpdate(request) {
   }
   return false;
 }
-const joinRequestFromServer = fn(5670).joinRequestFromServer;
+const joinRequestFromServer = fn(5766).joinRequestFromServer;
 const map = new Map();
 const dependencyMap = {};
 let closure_8 = {};
@@ -85,9 +85,9 @@ let closure_10 = {
     return "guild-" + guildId + "-" + status;
   }
 };
-const secondaryIndexMap = new fn(5227).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
-const secondaryIndexMap1 = new fn(5227).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
-const secondaryIndexMap2 = new fn(5227).SecondaryIndexMap(guildJoinRequestsIndex, (actionedAt) => "" + actionedAt.actionedAt);
+const secondaryIndexMap = new fn(5324).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
+const secondaryIndexMap1 = new fn(5324).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
+const secondaryIndexMap2 = new fn(5324).SecondaryIndexMap(guildJoinRequestsIndex, (actionedAt) => "" + actionedAt.actionedAt);
 const dependencyMap2 = {};
 const dependencyMap3 = {};
 let closure_17 = {};
@@ -128,8 +128,8 @@ prototype["hasFetched"] = function hasFetched(arg0) {
     value = map.get(arg0);
     let tmp3 = null != value;
     if (tmp3) {
-      tmp3 = _modDef2177().diff(value, "seconds") < closure_19;
-      const obj2 = _modDef2177();
+      tmp3 = _modDef2178().diff(value, "seconds") < closure_19;
+      const obj2 = _modDef2178();
     }
     return tmp3;
   } else {
@@ -195,7 +195,7 @@ const guildJoinRequestStoreV2 = new GuildJoinRequestStoreV2(DispatcherDefault, {
     set.delete(closure_10.GUILD_JOIN_REQUESTS_BY_STATUS(guildId, status));
     if (status === MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED) {
       closure_6[guildId] = total.total;
-      let result = map.set(guildId, _modDef2177());
+      let result = map.set(guildId, _modDef2178());
     }
     const item = requests.forEach((joinRequestId) => {
       closure_1_18[joinRequestId.joinRequestId] = joinRequestId;

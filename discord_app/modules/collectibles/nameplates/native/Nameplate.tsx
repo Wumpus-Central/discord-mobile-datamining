@@ -1,10 +1,10 @@
-// === Module 8920: Nameplate ===
+// === Module 9034: Nameplate ===
 
-// Module 8920 (Nameplate)
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
+// Module 9034 (Nameplate)
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 function NameplateInner(isFocused) {
@@ -46,22 +46,22 @@ function NameplateInner(isFocused) {
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const tmp4 = closure_7(flag3, isPressed, flag, flag2, flag5);
   let obj = require("initialize");
-  const tmp6 = sharedValue(6116)();
+  const tmp6 = sharedValue(6212)();
   let num = 1;
   if (flag6) {
     num = 0;
   }
-  sharedValue = require("module_1661").useSharedValue(num);
+  sharedValue = require("module_1662").useSharedValue(num);
   const items1 = [sharedValue, flag6];
   const effect = noop.useEffect(() => {
     if (c0) {
       const obj2 = { duration: 100, easing: null };
-      const Easing = _mod1661.Easing;
-      obj2.easing = Easing.in(_mod1661.Easing.ease);
+      const Easing = _mod1662.Easing;
+      obj2.easing = Easing.in(_mod1662.Easing.ease);
       const result = sharedValue.set(timing_timing.withTiming(1, obj2));
     }
   }, items1);
-  let obj2 = require("module_1661");
+  let obj2 = require("module_1662");
   const items2 = [closure_8, sharedValue];
   _require = undefined;
   [tmp9, tmp10] = items2;
@@ -75,8 +75,8 @@ function NameplateInner(isFocused) {
   NameplateTsx1.__closure = items3;
   NameplateTsx1.__workletHash = 2118555458479;
   NameplateTsx1.__initData = tmp9;
-  const animatedStyle = require("module_1661").useAnimatedStyle(NameplateTsx1);
-  const tmpResult = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(NameplateTsx1);
+  const tmpResult = require("module_1662");
   const backgroundGradientColors = require("utils").getBackgroundGradientColors(nameplate.palette, tmp6);
   const tmpResult3 = require("utils");
   const nameplateAssets = require("NameplateUtils").getNameplateAssets(nameplate);
@@ -110,16 +110,16 @@ function NameplateInner(isFocused) {
     const items5 = [, ];
     ({ left: arr6[0], right: arr6[1] } = backgroundGradientColors);
     obj4.colors = items5;
-    tmp17Result = closure_5(tmp5(5854), obj4);
-    const tmp5Result = tmp5(5854);
+    tmp17Result = closure_5(tmp5(5950), obj4);
+    const tmp5Result = tmp5(5950);
   }
-  const items6 = [tmp17Result, closure_5(sharedValue(6023), { source: { uri: str }, style: tmp4.img, accessibilityRole: "image", enableAnimation: tmp14 })];
+  const items6 = [tmp17Result, closure_5(sharedValue(6119), { source: { uri: str }, style: tmp4.img, accessibilityRole: "image", enableAnimation: tmp14 })];
   obj3.children = items6;
-  return closure_6(sharedValue(1661).View, obj3);
+  return closure_6(sharedValue(1662).View, obj3);
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_7 = createStyles.createStyles((arg0, arg1, arg2, arg3, arg4) => {
   const obj = { container: { position: "absolute", overflow: "hidden", top: 0, bottom: 0, left: 0, right: 0 }, gradient: null, img: null };
   let num = 1;

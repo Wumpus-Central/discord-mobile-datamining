@@ -1,10 +1,10 @@
-// === Module 12048: useSafetyAlertsSettingOrDefault ===
+// === Module 12162: useSafetyAlertsSettingOrDefault ===
 
-// Module 12048 (useSafetyAlertsSettingOrDefault)
+// Module 12162 (useSafetyAlertsSettingOrDefault)
 import initialize from "initialize" /* 504 */;
-import useUserIsTeen from "useUserIsTeen" /* 8414 */;
+import useUserIsTeen from "useUserIsTeen" /* 8512 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const size = fn(2);

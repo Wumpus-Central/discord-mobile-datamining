@@ -1,8 +1,8 @@
-// === Module 20997: useLinkableChannels ===
+// === Module 21118: useLinkableChannels ===
 
-// Module 20997 (useLinkableChannels)
-import GuildChannelStore from "GuildChannelStore" /* 5230 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+// Module 21118 (useLinkableChannels)
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 const require = globalThis.__r;
 

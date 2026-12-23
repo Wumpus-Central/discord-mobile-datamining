@@ -1,7 +1,7 @@
-// === Module 10738: getBotTagFromUser ===
+// === Module 10851: getBotTagFromUser ===
 
-// Module 10738 (getBotTagFromUser)
-import ApplicationConstants from "ApplicationConstants" /* 1367 */;
+// Module 10851 (getBotTagFromUser)
+import ApplicationConstants from "ApplicationConstants" /* 1368 */;
 import size from "module_2" /* 2 */;
 
 const BotTagTypes = ApplicationConstants.BotTagTypes;

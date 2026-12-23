@@ -1,6 +1,6 @@
-// === Module 10528: GuildIdentityActionCreators ===
+// === Module 10641: GuildIdentityActionCreators ===
 
-// Module 10528 (GuildIdentityActionCreators)
+// Module 10641 (GuildIdentityActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

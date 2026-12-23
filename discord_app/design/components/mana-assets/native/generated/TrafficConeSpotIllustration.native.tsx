@@ -1,10 +1,10 @@
-// === Module 7020: TrafficConeSpotIllustration ===
+// === Module 7116: TrafficConeSpotIllustration ===
 
-// Module 7020 (TrafficConeSpotIllustration)
-import _modDef7021 from "module_7021" /* 7021 */;
-import _modDef7022 from "module_7022" /* 7022 */;
-import _modDef7023 from "module_7023" /* 7023 */;
-import assetHelpers from "assetHelpers" /* 7024 */;
+// Module 7116 (TrafficConeSpotIllustration)
+import _modDef7117 from "module_7117" /* 7117 */;
+import _modDef7118 from "module_7118" /* 7118 */;
+import _modDef7119 from "module_7119" /* 7119 */;
+import assetHelpers from "assetHelpers" /* 7120 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class TrafficConeSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef7021 }, 3: null };
-let obj2 = { uri: _modDef7021 };
-obj[2] = { uri: _modDef7022 };
-const obj3 = { uri: _modDef7022 };
-obj[3] = { uri: _modDef7023 };
+let obj = { 1: null, 2: { uri: _modDef7117 }, 3: null };
+let obj2 = { uri: _modDef7117 };
+obj[2] = { uri: _modDef7118 };
+const obj3 = { uri: _modDef7118 };
+obj[3] = { uri: _modDef7119 };
 TrafficConeSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/TrafficConeSpotIllustration.native.tsx");

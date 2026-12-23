@@ -1,46 +1,46 @@
-// === Module 6171: AutocompleteUtils ===
+// === Module 6267: AutocompleteUtils ===
 
-// Module 6171 (AutocompleteUtils)
+// Module 6267 (AutocompleteUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import StringUtils from "StringUtils" /* 2161 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import RegexUtilsDefault from "RegexUtils" /* 5874 */;
-import StickersTypes from "StickersTypes" /* 6228 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6700 */;
-import GuildUtilsDefault from "GuildUtils" /* 6701 */;
-import isSoundValidDefault from "isSoundValid" /* 6811 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7834 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12324 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15448 */;
+import StringUtils from "StringUtils" /* 2162 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import RegexUtilsDefault from "RegexUtils" /* 5970 */;
+import StickersTypes from "StickersTypes" /* 6324 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6795 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6796 */;
+import GuildUtilsDefault from "GuildUtils" /* 6797 */;
+import isSoundValidDefault from "isSoundValid" /* 6907 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7932 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12438 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15564 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6185 */;
-import SoundboardStore from "SoundboardStore" /* 5494 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6225 */;
-import StickersStore from "StickersStore" /* 6226 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6231 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import FrecencyStore from "FrecencyStore" /* 6234 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5230 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import MessageStore from "MessageStore" /* 6235 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import PresenceStore from "PresenceStore" /* 5688 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import UserStore from "UserStore" /* 1391 */;
-import SKUStore from "SKUStore" /* 6696 */;
+import EmojiStore from "EmojiStore" /* 6281 */;
+import SoundboardStore from "SoundboardStore" /* 5591 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6321 */;
+import StickersStore from "StickersStore" /* 6322 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6327 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import FrecencyStore from "FrecencyStore" /* 6330 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5327 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import MessageStore from "MessageStore" /* 6331 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import UserStore from "UserStore" /* 1392 */;
+import SKUStore from "SKUStore" /* 6792 */;
 
 const require = globalThis.__r;
 
@@ -415,30 +415,30 @@ function getCategoryName(parent_id, arg1) {
     return tmp2;
   }
 }
-const InAppNavigationRecord = fn(6172);
+const InAppNavigationRecord = fn(6268);
 ({ InAppNavigationRecord: hasOwnProperty, InAppNavigationType: closure_6 } = InAppNavigationRecord);
-const ChannelRecord = fn(5154);
+const ChannelRecord = fn(5251);
 ({ ChannelRecordBase: map1, isGuildChannelType: closure_14, isGuildSelectableChannelType: closure_15, isGuildVocalChannelType: closure_16, isThread: closure_17, PrivateChannelRecord: closure_18, UnknownChannelRecord: closure_19 } = ChannelRecord);
-const isEveryoneRole = fn(5207).isEveryoneRole;
-let GuildChannelStore = fn(5230);
+const isEveryoneRole = fn(5304).isEveryoneRole;
+let GuildChannelStore = fn(5327);
 const GUILD_SELECTABLE_CHANNELS_KEY = GuildChannelStore.GUILD_SELECTABLE_CHANNELS_KEY;
 const GUILD_VOCAL_CHANNELS_KEY = GuildChannelStore.GUILD_VOCAL_CHANNELS_KEY;
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6697).AutocompleterResultTypes;
-const StaticChannelId = fn(5157).StaticChannelId;
+fn(6793).AutocompleterResultTypes;
+const StaticChannelId = fn(5254).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6698).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6698).default.MENTION_HERE;
-const MENTION_GAME = fn(6698).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6698).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6698).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6794).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6794).default.MENTION_HERE;
+const MENTION_GAME = fn(6794).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6794).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6794).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({ lastFrecencyVersion: null, lastRelationshipVersion: null, lastPrivateChannelsVersion: null, cache: null });
@@ -522,7 +522,7 @@ let merged = Object.assign({ lastFrecencyVersion: null, lastRelationshipVersion:
 let tmp6 = new LoggerDefault("AutocompleteUtils");
 merged[3] = new Map();
 let items = [GUILD_SELECTABLE_CHANNELS_KEY, GUILD_VOCAL_CHANNELS_KEY, ChannelTypes.GUILD_CATEGORY];
-const FunctionUtils = fn(2169);
+const FunctionUtils = fn(2170);
 let closure_66 = FunctionUtils.cachedFunction(() => {
   const channelsByRecipientId = new Map();
   const recipientsById = new Map();
@@ -848,10 +848,10 @@ export default {
       const mapped = found.map((toLocaleLowerCase) => {
         const toLocaleLowerCaseResult = toLocaleLowerCase.toLocaleLowerCase();
         const obj = { queryLower: toLocaleLowerCaseResult, exactQuery: null, containQuery: null, isFullMatch: false };
-        const regExp = new RegExp("^" + closure_1_1(5874).escape(toLocaleLowerCaseResult), "i");
+        const regExp = new RegExp("^" + closure_1_1(5970).escape(toLocaleLowerCaseResult), "i");
         obj.exactQuery = regExp;
-        const obj2 = closure_1_1(5874);
-        const regExp1 = new RegExp(closure_1_1(5874).escape(toLocaleLowerCaseResult), "i");
+        const obj2 = closure_1_1(5970);
+        const regExp1 = new RegExp(closure_1_1(5970).escape(toLocaleLowerCaseResult), "i");
         obj.containQuery = regExp1;
         return obj;
       });
@@ -859,17 +859,17 @@ export default {
         let toLocaleLowerCaseResult = query.toLocaleLowerCase();
         let obj = { queryLower: toLocaleLowerCaseResult, exactQuery: null, containQuery: null, isFullMatch: true };
         const _RegExp = RegExp;
-        let obj2 = closure_1(5874);
+        let obj2 = closure_1(5970);
         const _HermesInternal = HermesInternal;
-        let regExp = new RegExp("^" + closure_1(5874).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
+        let regExp = new RegExp("^" + closure_1(5970).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
         obj.exactQuery = regExp;
         const _RegExp2 = RegExp;
-        const str = closure_1(5874).escape(toLocaleLowerCaseResult);
-        const obj3 = closure_1(5874);
-        let regExp1 = new RegExp(closure_1(5874).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
+        const str = closure_1(5970).escape(toLocaleLowerCaseResult);
+        const obj3 = closure_1(5970);
+        let regExp1 = new RegExp(closure_1(5970).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
         obj.containQuery = regExp1;
         mapped.unshift(obj);
-        const str6 = closure_1(5874).escape(toLocaleLowerCaseResult);
+        const str6 = closure_1(5970).escape(toLocaleLowerCaseResult);
       }
       return mapped;
     })(guildId.query, flag2);
@@ -1853,22 +1853,22 @@ export default {
     new Set();
     items1 = [];
     closure_5 = items1;
-    const FrecencyUserSettingsActionCreators = flag(5132).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = flag(5229).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
     function _loop() {
       if ("" === closure_6) {
         return 1;
       } else {
         const toLocaleLowerCaseResult = closure_6.toLocaleLowerCase();
-        const stripDiacriticsResult = toLocaleLowerCaseResult(2161).stripDiacritics(toLocaleLowerCaseResult);
+        const stripDiacriticsResult = toLocaleLowerCaseResult(2162).stripDiacritics(toLocaleLowerCaseResult);
         const _RegExp = RegExp;
-        let obj2 = toLocaleLowerCaseResult(2161);
+        let obj2 = toLocaleLowerCaseResult(2162);
         const _HermesInternal = HermesInternal;
-        const regExp = new RegExp("^" + nextResult(5874).escape(stripDiacriticsResult), "i");
+        const regExp = new RegExp("^" + nextResult(5970).escape(stripDiacriticsResult), "i");
         const _RegExp2 = RegExp;
-        const obj3 = nextResult(5874);
+        const obj3 = nextResult(5970);
         const _HermesInternal2 = HermesInternal;
-        const regExp1 = new RegExp("" + nextResult(5874).escape(stripDiacriticsResult), "i");
+        const regExp1 = new RegExp("" + nextResult(5970).escape(stripDiacriticsResult), "i");
         const stickerMetadataArrays = StickersStore.getStickerMetadataArrays();
         let item = stickerMetadataArrays.forEach((arr) => {
           const item = arr.forEach((item, index) => {
@@ -1891,12 +1891,12 @@ export default {
                     } else if (regex.test(value)) {
                       num4 = 7 * tmp9;
                     } else {
-                      let tmp18 = tmp7 !== flag(6228).StickerMetadataTypes.GUILD_NAME;
+                      let tmp18 = tmp7 !== flag(6324).StickerMetadataTypes.GUILD_NAME;
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6228).StickerMetadataTypes.PACK_NAME;
+                        tmp18 = tmp7 !== flag(6324).StickerMetadataTypes.PACK_NAME;
                       }
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6228).StickerMetadataTypes.STICKER_NAME;
+                        tmp18 = tmp7 !== flag(6324).StickerMetadataTypes.STICKER_NAME;
                       }
                       if (!tmp18) {
                         tmp18 = !regex2.test(value);
@@ -1933,11 +1933,11 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11544);
+              obj2 = flag(11658);
             }
           });
         });
-        const obj4 = nextResult(5874);
+        const obj4 = nextResult(5970);
       }
     }
     let iter2 = items[Symbol.iterator]();

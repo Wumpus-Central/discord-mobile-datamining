@@ -1,9 +1,9 @@
-// === Module 6888: StageLockIcon ===
+// === Module 6984: StageLockIcon ===
 
-// Module 6888 (StageLockIcon)
+// Module 6984 (StageLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod6837 from "module_6837" /* 6837 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod6933 from "module_6933" /* 6933 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StageLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6837, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6933, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

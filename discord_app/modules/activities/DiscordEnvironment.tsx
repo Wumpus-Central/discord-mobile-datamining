@@ -1,10 +1,10 @@
-// === Module 14611: DiscordEnvironment ===
+// === Module 14728: DiscordEnvironment ===
 
-// Module 14611 (DiscordEnvironment)
-import UserSettings from "UserSettings" /* 5127 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+// Module 14728 (DiscordEnvironment)
+import UserSettings from "UserSettings" /* 5224 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import StreamerModeStore from "StreamerModeStore" /* 5500 */;
+import StreamerModeStore from "StreamerModeStore" /* 5597 */;
 
 require = fn;
 function getDiscordCustomTheme() {
@@ -40,7 +40,7 @@ function getDiscordCustomTheme() {
   }
   return null;
 }
-const UIDensityConstants = fn(14612);
+const UIDensityConstants = fn(14729);
 ({ RESPONSIVE_DENSITY_FALLBACK: hasOwnProperty, RESPONSIVE_DENSITY_MEDIA_QUERY: closure_6, resolveUIDensity: metroImportDefault } = UIDensityConstants);
 const frozen = Object.freeze({ baseTheme: "dark", customTheme: null, uiDensity: "default", messageDisplayCompact: false, fontScale: 100, reducedMotion: false, highContrast: false, forcedColors: false, underlineLinks: false, formFactor: "desktop", hidePersonalInformation: false });
 let closure_9 = ["custom-theme-background", "custom-client-theme"];

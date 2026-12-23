@@ -1,28 +1,28 @@
-// === Module 15558: RemoteAuthModal ===
+// === Module 15675: RemoteAuthModal ===
 
-// Module 15558 (RemoteAuthModal)
+// Module 15675 (RemoteAuthModal)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import ButtonGroup from "ButtonGroup" /* 6159 */;
-import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6761 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14081 */;
-import _modDef15557 from "module_15557" /* 15557 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15559 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15563 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import ButtonGroup from "ButtonGroup" /* 6255 */;
+import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6857 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14198 */;
+import _modDef15674 from "module_15674" /* 15674 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15676 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15680 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = tmp8(1661);
+const _modDef1662 = tmp8(1662);
 require = fn;
 function RemoteAuthBody(remoteAuthFingerprint) {
   remoteAuthFingerprint = remoteAuthFingerprint.remoteAuthFingerprint;
@@ -68,7 +68,7 @@ function RemoteAuthBody(remoteAuthFingerprint) {
     tmp12 = closure_7;
     tmp14 = closure_7(RemoteAuthNotFound, {});
   }
-  return tmp12(_modDef1661.View, { style: tmp.step, entering, exiting, children: tmp14 }, tmp4);
+  return tmp12(_modDef1662.View, { style: tmp.step, entering, exiting, children: tmp14 }, tmp4);
 }
 function RemoteAuthLogin(arg0) {
   ({ handshakeToken: require, setAuthStep: importDefault } = arg0);
@@ -183,7 +183,7 @@ const View = fn(17).View;
 const Endpoints = fn(1071).Endpoints;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { background: { width: "100%", height: "100%" }, container: { flex: 1, alignItems: "stretch", alignContent: "center" }, logo: { position: "absolute", top: 16, alignSelf: "center", width: 32, height: 32 }, mainImage: { marginTop: 16, marginBottom: 32 }, warningCaption: { fontSize: 16, lineHeight: 20, color: nativeDefault.unsafe_rawColors.RED_400, textAlign: "center", marginTop: 8, marginBottom: 32 }, caption: { lineHeight: 20, textAlign: "center", marginTop: 8, marginBottom: 32 }, mainCard: null, step: null, buttonGroup: null, loadingContainer: null };
 let obj3 = { fontSize: 16, lineHeight: 20, color: nativeDefault.unsafe_rawColors.RED_400, textAlign: "center", marginTop: 8, marginBottom: 32 };
 obj2.mainCard = { display: "flex", flexDirection: "column", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: "auto", marginBottom: "auto", marginLeft: 16, marginRight: 16, borderRadius: nativeDefault.radii.sm, padding: 16, shadowColor: nativeDefault.colors.BLACK, shadowOpacity: 0.16, shadowRadius: 2, shadowOffset: { height: 2, width: 0 } };
@@ -202,15 +202,15 @@ export default function RemoteAuth(arg0) {
   const obj2 = { style: null, source: null };
   const items1 = [tmp.logo, { marginTop: useSafeAreaInsetsDefault().top }];
   obj2.style = items1;
-  obj2.source = _modDef15557;
+  obj2.source = _modDef15674;
   items[1] = metroImportDefault(FastImageDefault, obj2);
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { skipEntering: true, children: null };
   const obj5 = { style: tmp.mainCard, layout: useEaseInEaseOutLayoutAnimationsDefault().layout, children: null };
   const merged = Object.assign(arg0);
   obj5.children = metroImportDefault(RemoteAuthBody, {});
-  obj4.children = metroImportDefault(_modDef1661.View, obj5);
-  obj3.children = metroImportDefault(_mod1661.LayoutAnimationConfig, obj4);
+  obj4.children = metroImportDefault(_modDef1662.View, obj5);
+  obj3.children = metroImportDefault(_mod1662.LayoutAnimationConfig, obj4);
   items[2] = metroImportDefault(View, obj3);
   obj.children = items;
   return React5(View, obj);

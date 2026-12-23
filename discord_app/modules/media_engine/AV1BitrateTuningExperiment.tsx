@@ -1,7 +1,7 @@
-// === Module 5651: AV1BitrateTuningExperiment ===
+// === Module 5748: AV1BitrateTuningExperiment ===
 
-// Module 5651 (AV1BitrateTuningExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5748 (AV1BitrateTuningExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-05-av1-bitrate-tuning", kind: "user", defaultConfig: { bitrate: 3500000 }, variations: null };

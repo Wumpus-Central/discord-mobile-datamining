@@ -1,8 +1,8 @@
-// === Module 13350: useCanPlayAnimatedEmoji ===
+// === Module 13467: useCanPlayAnimatedEmoji ===
 
-// Module 13350 (useCanPlayAnimatedEmoji)
-import UserSettings from "UserSettings" /* 5127 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5313 */;
+// Module 13467 (useCanPlayAnimatedEmoji)
+import UserSettings from "UserSettings" /* 5224 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5410 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

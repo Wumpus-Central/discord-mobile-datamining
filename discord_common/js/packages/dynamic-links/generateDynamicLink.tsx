@@ -1,9 +1,9 @@
-// === Module 15389: generateDynamicLink ===
+// === Module 15505: generateDynamicLink ===
 
-// Module 15389 (generateDynamicLink)
-import v1 from "v1" /* 1272 */;
-import formatDefault from "format" /* 1358 */;
-import getDescriptionDefault from "getDescription" /* 15390 */;
+// Module 15505 (generateDynamicLink)
+import v1 from "v1" /* 1273 */;
+import formatDefault from "format" /* 1359 */;
+import getDescriptionDefault from "getDescription" /* 15506 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 

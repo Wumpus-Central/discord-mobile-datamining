@@ -1,9 +1,9 @@
-// === Module 20955: actions/GuildActionCreators ===
+// === Module 21075: actions/GuildActionCreators ===
 
-// Module 20955 (actions/GuildActionCreators)
+// Module 21075 (actions/GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;
 
 function batchChannelUpdate(guildId, body) {

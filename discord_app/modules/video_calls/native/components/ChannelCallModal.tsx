@@ -1,24 +1,24 @@
-// === Module 10008: ChannelCallModal ===
+// === Module 10122: ChannelCallModal ===
 
-// Module 10008 (ChannelCallModal)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 10006 */;
-import RevealProvider from "RevealProvider" /* 10010 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10011 */;
-import CameraPreviewDefault from "CameraPreview" /* 10020 */;
-import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14659 */;
-import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14660 */;
-import PanGestureAnimationsDefault from "PanGestureAnimations" /* 14861 */;
-import RouteManagerUtils from "RouteManagerUtils" /* 14862 */;
-import useModalPanGestureDefault from "useModalPanGesture" /* 14873 */;
+// Module 10122 (ChannelCallModal)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9320 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 10120 */;
+import RevealProvider from "RevealProvider" /* 10124 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10125 */;
+import CameraPreviewDefault from "CameraPreview" /* 10134 */;
+import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14776 */;
+import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14777 */;
+import PanGestureAnimationsDefault from "PanGestureAnimations" /* 14978 */;
+import RouteManagerUtils from "RouteManagerUtils" /* 14979 */;
+import useModalPanGestureDefault from "useModalPanGesture" /* 14990 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 
 require = fn;
 class ChannelCallCameraPreview {
@@ -56,10 +56,10 @@ class ChannelCallModal {
     return jsx(closure_30, obj);
   }
 }
-const ChannelCallStore = fn(10002);
+const ChannelCallStore = fn(10116);
 ({ useChannelCallOrientationHandlers: metroImportDefault, resetChannelCallStore: closure_8, useChannelCallStore: closure_9, setVoiceChatDrawerState: closure_10, useIsVoiceChatFocused: closure_11 } = ChannelCallStore);
-const VoiceChatDrawerState = fn(10003).VoiceChatDrawerState;
-const Constants = fn(10009);
+const VoiceChatDrawerState = fn(10117).VoiceChatDrawerState;
+const Constants = fn(10123);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: map1, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
@@ -71,14 +71,14 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(14659).terminate();
-        const obj = closure_1_1(14659);
-        closure_1_1(10017).setHidden(false);
-        const obj2 = closure_1_1(10017);
+        closure_1_1(14776).terminate();
+        const obj = closure_1_1(14776);
+        closure_1_1(10131).setHidden(false);
+        const obj2 = closure_1_1(10131);
         if (!obj3.isModalOpen(closure_1_31)) {
           closure_1_8();
         }
-        obj3 = channel(5444);
+        obj3 = channel(5541);
       };
     }
   }, items);
@@ -121,11 +121,11 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   const ref3 = noop.useRef(undefined);
   noop = ref3;
   let obj = require("initialize");
-  const sharedValue = require("module_1661").useSharedValue(0);
+  const sharedValue = require("module_1662").useSharedValue(0);
   c5 = sharedValue;
-  const obj4 = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue(0);
-  const obj5 = require("module_1661");
+  const obj4 = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue(0);
+  const obj5 = require("module_1662");
   let items2 = [closure_21, state().voiceChatDrawerState];
   _require = undefined;
   [tmp9, tmp10] = items2;
@@ -138,16 +138,16 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   ChannelCallModalTsx3.__closure = items3;
   ChannelCallModalTsx3.__workletHash = 15324156023248;
   ChannelCallModalTsx3.__initData = tmp9;
-  const derivedValue = require("module_1661").useDerivedValue(ChannelCallModalTsx3);
+  const derivedValue = require("module_1662").useDerivedValue(ChannelCallModalTsx3);
   const size = useWindowDimensionsDefault();
   const width = size.width;
   c6 = width;
   const height = size.height;
-  const obj6 = require("module_1661");
-  const sharedValue2 = require("module_1661").useSharedValue(false);
+  const obj6 = require("module_1662");
+  const sharedValue2 = require("module_1662").useSharedValue(false);
   let result = 0.8 * height;
   const tmp15 = useIsActivityFocusedDefault(channelId);
-  const tmpResult = require("module_1661");
+  const tmpResult = require("module_1662");
   [tmp17, c7] = c3(noop.useState(false), 2);
   let tmp18 = !tmp15;
   if (!tmp15) {
@@ -185,9 +185,9 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
       ChannelCallModalTsx4.__closure = items1;
       ChannelCallModalTsx4.__workletHash = 17212390568465;
       ChannelCallModalTsx4.__initData = tmp9;
-      _mod1714.scheduleOnUI(ChannelCallModalTsx4);
-      _mod1714.scheduleOnRN(RouteManagerUtils.transitionToVoiceRoute, current.guildId, channelId);
-      const tmp3Result = _mod1714;
+      _mod1715.scheduleOnUI(ChannelCallModalTsx4);
+      _mod1715.scheduleOnRN(RouteManagerUtils.transitionToVoiceRoute, current.guildId, channelId);
+      const tmp3Result = _mod1715;
     }
   }, items4);
   const tmp16 = c3(noop.useState(false), 2);
@@ -246,7 +246,7 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   ChannelCallModalTsx5.__closure = items6;
   ChannelCallModalTsx5.__workletHash = 2756379478201;
   ChannelCallModalTsx5.__initData = tmp24;
-  const items7 = [closure_24, require("module_1714").scheduleOnRN, closure_10, channelId, OPEN, require("RouteManagerUtils").transitionToVoiceRoute, guildId];
+  const items7 = [closure_24, require("module_1715").scheduleOnRN, closure_10, channelId, OPEN, require("RouteManagerUtils").transitionToVoiceRoute, guildId];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -284,8 +284,8 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   ChannelCallModalTsx6.__closure = items8;
   ChannelCallModalTsx6.__workletHash = 10917579315789;
   ChannelCallModalTsx6.__initData = tmp33;
-  const animatedReaction = require("module_1661").useAnimatedReaction(ChannelCallModalTsx5, ChannelCallModalTsx6);
-  const tmpResult5 = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(ChannelCallModalTsx5, ChannelCallModalTsx6);
+  const tmpResult5 = require("module_1662");
   const items9 = [closure_25, derivedValue];
   _require = undefined;
   [tmp41, tmp42] = items9;
@@ -325,12 +325,12 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   ChannelCallModalTsx8.__closure = items12;
   ChannelCallModalTsx8.__workletHash = 995779173477;
   ChannelCallModalTsx8.__initData = tmp43;
-  const animatedReaction1 = require("module_1661").useAnimatedReaction(ChannelCallModalTsx7, ChannelCallModalTsx8);
+  const animatedReaction1 = require("module_1662").useAnimatedReaction(ChannelCallModalTsx7, ChannelCallModalTsx8);
   let tmp49 = !tmp17;
   if (!tmp17) {
     tmp49 = !tmp15;
   }
-  const tmpResult6 = require("module_1661");
+  const tmpResult6 = require("module_1662");
   const items13 = [closure_19, width];
   _require = undefined;
   [tmp50, tmp51] = items13;
@@ -346,8 +346,8 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   ChannelCallModalTsx1.__workletHash = 14039317631813;
   ChannelCallModalTsx1.__initData = tmp50;
   const items15 = [closure_20, , ];
-  const derivedValue1 = require("module_1661").useDerivedValue(ChannelCallModalTsx1);
-  items15[1] = require("module_1714").scheduleOnRN;
+  const derivedValue1 = require("module_1662").useDerivedValue(ChannelCallModalTsx1);
+  items15[1] = require("module_1715").scheduleOnRN;
   items15[2] = require("ChatInputUtils").dismissKeyboard;
   _require = undefined;
   importDefault = undefined;
@@ -364,7 +364,7 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   ChannelCallModalTsx2.__initData = tmp53;
   const callback = obj3.useCallback(ChannelCallModalTsx2, []);
   const obj7 = { lowerBounds: -width, upperBounds: 0, translate: sharedValue, vertical: false, snapPositions: derivedValue1, onStart: callback, isGestureInProgress: sharedValue2 };
-  const tmpResult7 = require("module_1661");
+  const tmpResult7 = require("module_1662");
   const obj13 = PanGestureAnimationsDefault({ lowerBounds: -width, upperBounds: 0, translate: sharedValue, vertical: false, snapPositions: derivedValue1, onStart: callback, isGestureInProgress: sharedValue2 });
   const items17 = [-closure_13, closure_13];
   const enabledResult = PanGestureAnimationsDefault({ lowerBounds: -width, upperBounds: 0, translate: sharedValue, vertical: false, snapPositions: derivedValue1, onStart: callback, isGestureInProgress: sharedValue2 }).enabled(tmp49);
@@ -380,7 +380,7 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const result = PrivateChannelCallUtils.maybeShowAgeGateModal(c0);
   }, items19);
   const withRefResult1 = useModalPanGestureDefault({ gestureEnabled: tmp18, height, maxTranslate: result, thresholdTranslate: 0.5 * height, translateY: sharedValue1 }).withRef(ref3);
-  const items20 = [closure_27, require("module_1661").interpolate, sharedValue1, result];
+  const items20 = [closure_27, require("module_1662").interpolate, sharedValue1, result];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -405,12 +405,12 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   ChannelCallModalTsx9.__workletHash = 7616891402023;
   ChannelCallModalTsx9.__initData = tmp60;
   const items22 = [ref2, ref3, ref, ref1, sharedValue, width, channelId];
-  const animatedStyle = require("module_1661").useAnimatedStyle(ChannelCallModalTsx9);
+  const animatedStyle = require("module_1662").useAnimatedStyle(ChannelCallModalTsx9);
   let tmp66 = null;
   if (null != stateFromStores) {
-    const obj9 = { value: tmp12Result(tmp12(7761).CHANNEL_CALL).analyticsLocations, children: null };
+    const obj9 = { value: tmp12Result(tmp12(7859).CHANNEL_CALL).analyticsLocations, children: null };
     const obj10 = { gesture: null, children: null };
-    const Gesture = tmp(7091).Gesture;
+    const Gesture = tmp(7187).Gesture;
     obj10.gesture = Gesture.Exclusive(withRefResult, result1);
     const obj11 = { style: animatedStyle, children: null };
     const obj12 = { value: tmp65, children: null };
@@ -419,10 +419,10 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const obj15 = { channel: stateFromStores };
     items23[1] = closure_15(ChannelCallCameraPreview, obj15);
     obj12.children = items23;
-    obj11.children = closure_16(tmp(11241).VoiceChatNavigationContext.Provider, obj12);
-    obj10.children = closure_15(tmp12(1661).View, obj11);
-    obj9.children = closure_15(tmp(7091).GestureDetector, obj10);
-    tmp66 = closure_15(tmp(7734).AnalyticsLocationProvider, obj9);
+    obj11.children = closure_16(tmp(11355).VoiceChatNavigationContext.Provider, obj12);
+    obj10.children = closure_15(tmp12(1662).View, obj11);
+    obj9.children = closure_15(tmp(7187).GestureDetector, obj10);
+    tmp66 = closure_15(tmp(7832).AnalyticsLocationProvider, obj9);
   }
   return tmp66;
 });

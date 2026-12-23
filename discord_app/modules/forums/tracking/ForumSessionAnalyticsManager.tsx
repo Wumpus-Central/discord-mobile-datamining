@@ -1,7 +1,7 @@
-// === Module 8357: ForumSessionAnalyticsManager ===
+// === Module 8455: ForumSessionAnalyticsManager ===
 
-// Module 8357 (ForumSessionAnalyticsManager)
-import v1 from "v1" /* 1272 */;
+// Module 8455 (ForumSessionAnalyticsManager)
+import v1 from "v1" /* 1273 */;
 import size from "module_2" /* 2 */;
 
 class ForumSessionAnalyticsManager {

@@ -1,26 +1,26 @@
-// === Module 5888: ApplicationStreamingStore ===
+// === Module 5984: ApplicationStreamingStore ===
 
-// Module 5888 (ApplicationStreamingStore)
+// Module 5984 (ApplicationStreamingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5305 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import windowSourceMatchesDefault from "windowSourceMatches" /* 5890 */;
-import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5891 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5913 */;
-import canSpectateDefault from "canSpectate" /* 6000 */;
-import GameConsoleStore from "GameConsoleStore" /* 5489 */;
-import RunningGameStore from "RunningGameStore" /* 2147 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5402 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import windowSourceMatchesDefault from "windowSourceMatches" /* 5986 */;
+import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5987 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 6009 */;
+import canSpectateDefault from "canSpectate" /* 6096 */;
+import GameConsoleStore from "GameConsoleStore" /* 5586 */;
+import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 
 require = fn;
 function reset() {
@@ -50,7 +50,7 @@ function handleStreamUpdate(streamKey) {
 }
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_18, RTCConnectionStates: closure_19, ApplicationStreamDeleteReasons: closure_20, NULL_STRING_GUILD_ID: closure_21, BasicPermissions: closure_22 } = Constants);
-const StreamTypes = fn(5885).StreamTypes;
+const StreamTypes = fn(5981).StreamTypes;
 const selfStreamParticipantsHidden = {};
 let closure_26 = 10 * DurationsDefault.Millis.SECOND;
 let map = new Map();
@@ -670,7 +670,7 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
   STREAM_START: function handleStreamStart(arg0) {
     ({ streamType, guildId, channelId, pid, sourceId } = arg0);
     ({ sourceName, sourceIcon, previewDisabled } = arg0);
-    const obj = sourceId(5889);
+    const obj = sourceId(5985);
     const encodeStreamKeyResult = obj.encodeStreamKey({ streamType, guildId, channelId, ownerId: AuthenticationStore.getId() });
     let startsWithResult;
     if (sourceId != null) {
@@ -771,11 +771,11 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
         FAILED = constants.FAILED;
       } else if (reason === constants3.SAFETY_GUILD_RATE_LIMITED) {
         guildId = StreamKeyUtils.decodeStreamKey(streamKey).guildId;
-        asyncRequireImpl(5892, dependencyMap.paths).then((result) => {
+        asyncRequireImpl(5988, dependencyMap.paths).then((result) => {
           result.default(guildId);
         });
         FAILED = constants.ENDED;
-        const promise = asyncRequireImpl(5892, dependencyMap.paths);
+        const promise = asyncRequireImpl(5988, dependencyMap.paths);
       } else {
         if (tmp9) {
           FAILED = constants.FAILED;

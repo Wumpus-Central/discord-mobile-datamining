@@ -1,7 +1,7 @@
-// === Module 16458: useFlashListAnimationDisabler ===
+// === Module 16581: useFlashListAnimationDisabler ===
 
-// Module 16458 (useFlashListAnimationDisabler)
-import _mod1661 from "module_1661" /* 1661 */;
+// Module 16581 (useFlashListAnimationDisabler)
+import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,8 +12,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/guild_channels/useFlashListAnimationDisabler.tsx");
 
 export function useFlashListAnimationDisabler(userId) {
-  const sharedValue = _mod1661.useSharedValue(false);
-  const sharedValue1 = _mod1661.useSharedValue(userId);
+  const sharedValue = _mod1662.useSharedValue(false);
+  const sharedValue1 = _mod1662.useSharedValue(userId);
   items = [sharedValue1, userId];
   const effect = noop.useEffect(() => {
     const result = sharedValue1.set(c0);
@@ -38,7 +38,7 @@ export function useFlashListAnimationDisabler(userId) {
   useFlashListAnimationDisablerTsx2.__closure = items4;
   useFlashListAnimationDisablerTsx2.__workletHash = 6865280416933;
   useFlashListAnimationDisablerTsx2.__initData = tmp6;
-  const animatedReaction = _mod1661.useAnimatedReaction(useFlashListAnimationDisablerTsx1, useFlashListAnimationDisablerTsx2);
+  const animatedReaction = _mod1662.useAnimatedReaction(useFlashListAnimationDisablerTsx1, useFlashListAnimationDisablerTsx2);
   const items5 = [closure_5, sharedValue];
   c0 = undefined;
   [tmp9, tmp10] = items5;

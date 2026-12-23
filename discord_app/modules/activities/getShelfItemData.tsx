@@ -1,7 +1,7 @@
-// === Module 11106: getShelfItemData ===
+// === Module 11220: getShelfItemData ===
 
-// Module 11106 (getShelfItemData)
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+// Module 11220 (getShelfItemData)
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/getShelfItemData.tsx");

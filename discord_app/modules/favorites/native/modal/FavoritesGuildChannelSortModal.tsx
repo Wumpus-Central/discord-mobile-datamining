@@ -1,15 +1,15 @@
-// === Module 18757: FavoritesGuildChannelSortModal ===
+// === Module 18872: FavoritesGuildChannelSortModal ===
 
-// Module 18757 (FavoritesGuildChannelSortModal)
+// Module 18872 (FavoritesGuildChannelSortModal)
 import util from "util" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18759 */;
-import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 18760 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18874 */;
+import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 18875 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18758 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18873 */;
 
 require = fn;
-const ALL_CHANNEL_TYPES = fn(5154).ALL_CHANNEL_TYPES;
+const ALL_CHANNEL_TYPES = fn(5251).ALL_CHANNEL_TYPES;
 const FAVORITES = fn(1071).FAVORITES;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -21,9 +21,9 @@ export default function FavoritesGuildChannelSortModal() {
     items = [...closure_1_5];
     GuildSettingsModalChannelsActionCreatorsDefault.startReordering.apply(items);
     return () => {
-      closure_1_1(18759).stopReordering();
-      const obj = closure_1_1(18759);
-      closure_1_1(18759).terminate();
+      closure_1_1(18874).stopReordering();
+      const obj = closure_1_1(18874);
+      closure_1_1(18874).terminate();
     };
   }, []);
   const bottom = useSafeAreaInsetsDefault().bottom;
@@ -34,11 +34,11 @@ export default function FavoritesGuildChannelSortModal() {
     const intl = util.intl;
     obj2.title = intl.string(util.t.OGiMXJ);
     obj2.render = function render() {
-      const obj = { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18756).closeFavoritesGuildChannelSortModal };
-      return jsx(GuildSettingsModalChannelsDefault, { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18756).closeFavoritesGuildChannelSortModal });
+      const obj = { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18871).closeFavoritesGuildChannelSortModal };
+      return jsx(GuildSettingsModalChannelsDefault, { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18871).closeFavoritesGuildChannelSortModal });
     };
     obj.FAVORITES_GUILD_CHANNEL_SORT = obj2;
     return obj;
   }, items);
-  return jsx(bottom(7436).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
+  return jsx(bottom(7532).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
 };

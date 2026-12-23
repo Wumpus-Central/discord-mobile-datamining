@@ -1,7 +1,7 @@
-// === Module 15259: SafetyWarningAgeTextExperiment ===
+// === Module 15375: SafetyWarningAgeTextExperiment ===
 
-// Module 15259 (SafetyWarningAgeTextExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 15375 (SafetyWarningAgeTextExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-09-safety-warning-age-text", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

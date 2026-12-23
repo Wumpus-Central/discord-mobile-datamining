@@ -1,9 +1,9 @@
-// === Module 10766: UserCircleIcon ===
+// === Module 10879: UserCircleIcon ===
 
-// Module 10766 (UserCircleIcon)
+// Module 10879 (UserCircleIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod10767 from "module_10767" /* 10767 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod10880 from "module_10880" /* 10880 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserCircleIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10767, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10880, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

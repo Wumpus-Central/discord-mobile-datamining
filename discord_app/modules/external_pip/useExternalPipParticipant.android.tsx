@@ -1,15 +1,15 @@
-// === Module 20274: useExternalPipParticipant ===
+// === Module 20393: useExternalPipParticipant ===
 
-// Module 20274 (useExternalPipParticipant)
-import participantHasVideo from "participantHasVideo" /* 12002 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20275 */;
+// Module 20393 (useExternalPipParticipant)
+import participantHasVideo from "participantHasVideo" /* 12116 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20394 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16051 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16169 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
 
 require = fn;
 function getExternalPipSelectedParticipant(batchedStoreListener, selectedParticipantId1, speakerId) {
@@ -43,9 +43,9 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
     obj = closure_9;
   }
 }
-const ParticipantTypes = fn(5493).ParticipantTypes;
-const VoicePanelModes = fn(11997).VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "en-BE" };
+const ParticipantTypes = fn(5590).ParticipantTypes;
+const VoicePanelModes = fn(12111).VoicePanelModes;
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "2026-11-quest-home-hero-shared-ad-refresh" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");

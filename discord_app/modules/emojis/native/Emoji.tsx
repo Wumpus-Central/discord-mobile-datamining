@@ -1,13 +1,13 @@
-// === Module 7700: Emoji ===
+// === Module 7796: Emoji ===
 
-// Module 7700 (Emoji)
+// Module 7796 (Emoji)
 import native from "native" /* 1189 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;
-import shared from "shared" /* 5306 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import _modDef7701 from "module_7701" /* 7701 */;
-import _modDef7702 from "module_7702" /* 7702 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5346 */;
+import shared from "shared" /* 5403 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import _modDef7797 from "module_7797" /* 7797 */;
+import _modDef7798 from "module_7798" /* 7798 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -33,9 +33,9 @@ export default function Emoji(arg0) {
       if ("" !== uRL) {
         const obj4 = { resizeMode: "contain", style: fastImageStyle, placeholder: null, source: null, onError: null };
         if (tmpResult.isThemeDark(ThemeStore.theme)) {
-          let tmp9Result = _modDef7701;
+          let tmp9Result = _modDef7797;
         } else {
-          tmp9Result = _modDef7702;
+          tmp9Result = _modDef7798;
         }
         obj4.placeholder = tmp9Result;
         const obj5 = { uri: uRL };

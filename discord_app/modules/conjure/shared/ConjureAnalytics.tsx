@@ -1,11 +1,11 @@
-// === Module 7954: ConjureAnalytics ===
+// === Module 8052: ConjureAnalytics ===
 
-// Module 7954 (ConjureAnalytics)
+// Module 8052 (ConjureAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
-import ConjureUtils from "ConjureUtils" /* 7804 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import ConjureUtils from "ConjureUtils" /* 7902 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 require = fn;
 function projectFields(project_id) {
@@ -86,7 +86,7 @@ function conjureLocation(project_id, isPreview) {
   obj.channel_id = findConjureChannelIdResult;
   return obj;
 }
-const isProjectOwner = fn(5453).isProjectOwner;
+const isProjectOwner = fn(5550).isProjectOwner;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/shared/ConjureAnalytics.tsx");

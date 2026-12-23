@@ -1,8 +1,8 @@
-// === Module 11340: getLogMetadata ===
+// === Module 11454: getLogMetadata ===
 
-// Module 11340 (getLogMetadata)
-import ClientInfoUtilsAll from "ClientInfoUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
+// Module 11454 (getLogMetadata)
+import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/debug/getLogMetadata.native.tsx");

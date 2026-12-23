@@ -1,7 +1,7 @@
-// === Module 17997: CallKitMetricCollectionExperiment ===
+// === Module 18112: CallKitMetricCollectionExperiment ===
 
-// Module 17997 (CallKitMetricCollectionExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 18112 (CallKitMetricCollectionExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-02-callkit-metric-collection", kind: "user", defaultConfig: { enabled: true }, variations: null };

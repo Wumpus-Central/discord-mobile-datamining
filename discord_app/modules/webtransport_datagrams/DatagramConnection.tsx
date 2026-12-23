@@ -1,9 +1,9 @@
-// === Module 15882: DatagramConnection ===
+// === Module 15999: DatagramConnection ===
 
-// Module 15882 (DatagramConnection)
-import RTCConnectionEvent from "RTCConnectionEvent" /* 5619 */;
-import DatagramEvent from "DatagramEvent" /* 15883 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5527 */;
+// Module 15999 (DatagramConnection)
+import RTCConnectionEvent from "RTCConnectionEvent" /* 5716 */;
+import DatagramEvent from "DatagramEvent" /* 16000 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
 
 require = fn;
 const React2 = { Closed: 0, [0]: "Closed", Connecting: 1, [1]: "Connecting", Connected: 2, [2]: "Connected" };
@@ -51,7 +51,7 @@ prototype["connect"] = function connect() {
     self.started = true;
     self.state = Connecting.Connecting;
     let rtc = self.rtc;
-    rtc.on(self(5619).RTCConnectionEvent.WebTransportAck, self.webTransportAck);
+    rtc.on(self(5716).RTCConnectionEvent.WebTransportAck, self.webTransportAck);
     const _setTimeout = setTimeout;
     self.connectTimeout = setTimeout(() => {
       if (self.state === Connecting.Connecting) {

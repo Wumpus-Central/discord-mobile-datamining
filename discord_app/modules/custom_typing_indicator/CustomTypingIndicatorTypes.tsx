@@ -1,8 +1,8 @@
-// === Module 1413: CustomTypingIndicatorTypes ===
+// === Module 1414: CustomTypingIndicatorTypes ===
 
-// Module 1413 (CustomTypingIndicatorTypes)
-import user from "user" /* 1404 */;
-import _modDef1414 from "module_1414" /* 1414 */;
+// Module 1414 (CustomTypingIndicatorTypes)
+import user from "user" /* 1405 */;
+import _modDef1415 from "module_1415" /* 1415 */;
 import size from "module_2" /* 2 */;
 
 const EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG = { emojis: [], typingSuggestion: user.TypingSuggestion.UNSPECIFIED, animation: user.TypingIndicatorAnimation.UNSPECIFIED };
@@ -30,7 +30,7 @@ export function toCustomTypingIndicatorEmoji(id) {
 export { EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG };
 export function getCustomTypingIndicatorConfigToSave(arg0) {
   let tmp = null;
-  if (!_modDef1414(arg0, obj)) {
+  if (!_modDef1415(arg0, obj)) {
     tmp = arg0;
   }
   return tmp;
@@ -39,7 +39,7 @@ export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
   let tmp = null;
   if (null != arg0) {
     let tmp5 = null;
-    if (!_modDef1414(arg0, obj)) {
+    if (!_modDef1415(arg0, obj)) {
       tmp5 = arg0;
     }
     tmp = tmp5;
@@ -47,7 +47,7 @@ export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
   let tmp6 = null;
   if (null != arg1) {
     let tmp10 = null;
-    if (!_modDef1414(arg1, obj)) {
+    if (!_modDef1415(arg1, obj)) {
       tmp10 = arg1;
     }
     tmp6 = tmp10;
@@ -78,7 +78,7 @@ export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
         return obj;
       });
       ({ animation: obj2.animation, typingSuggestion: obj2.typing_suggestion } = tmp6);
-      let tmp15Result = _modDef1414(obj, obj3);
+      let tmp15Result = _modDef1415(obj, obj3);
     }
     return tmp15Result;
   }

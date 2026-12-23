@@ -1,31 +1,31 @@
-// === Module 6108: PremiumPlanActionSheetHeader ===
+// === Module 6204: PremiumPlanActionSheetHeader ===
 
-// Module 6108 (PremiumPlanActionSheetHeader)
+// Module 6204 (PremiumPlanActionSheetHeader)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import _modDef6110 from "module_6110" /* 6110 */;
-import _modDef6111 from "module_6111" /* 6111 */;
-import _modDef6112 from "module_6112" /* 6112 */;
-import _modDef6113 from "module_6113" /* 6113 */;
-import _modDef6114 from "module_6114" /* 6114 */;
-import PremiumPill from "PremiumPill" /* 6115 */;
-import PremiumImages from "PremiumImages" /* 10236 */;
-import PremiumImage from "PremiumImage" /* 10237 */;
-import _modDef10329 from "module_10329" /* 10329 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import _modDef6206 from "module_6206" /* 6206 */;
+import _modDef6207 from "module_6207" /* 6207 */;
+import _modDef6208 from "module_6208" /* 6208 */;
+import _modDef6209 from "module_6209" /* 6209 */;
+import _modDef6210 from "module_6210" /* 6210 */;
+import PremiumPill from "PremiumPill" /* 6211 */;
+import PremiumImages from "PremiumImages" /* 10350 */;
+import PremiumImage from "PremiumImage" /* 10351 */;
+import _modDef10443 from "module_10443" /* 10443 */;
 import noop from "module_19" /* 19 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 
 require = fn;
 const View = fn(17).View;
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({ PremiumTypes: closure_4, SubscriptionIntervalTypes: hasOwnProperty } = PremiumConstants);
-const getPremiumGradientColor = fn(6109).getPremiumGradientColor;
+const getPremiumGradientColor = fn(6205).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { header: { height: 112, justifyContent: "center", alignItems: "center" }, logoContainer: { position: "absolute", top: 16, left: 16 }, imgWumpus: { position: "absolute", height: 90 }, imgWumpusRight: null, imgWumpusBottom: { bottom: 0 }, discountPill: { marginTop: 10 } };
 let obj3 = { transform: null };
 let items = [{ scaleX: -1 }];
@@ -62,12 +62,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp14 = LinearGradientDefault;
   obj2.accessibilityLabel = PremiumUtils.getPremiumTypeDisplayName(premiumType);
   if (TIER_0.TIER_0 === premiumType) {
-    let tmp13Result = _modDef6110;
+    let tmp13Result = _modDef6206;
   } else {
     tmp13Result = null;
     if (TIER_0.TIER_1 !== premiumType) {
       if (TIER_0.TIER_2 === premiumType) {
-        tmp13Result = _modDef6111;
+        tmp13Result = _modDef6207;
       }
     }
   }
@@ -75,11 +75,11 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     items = [tmp13Result, , ];
     const obj3 = { style: tmp.logoContainer, children: null };
     if (TIER_0.TIER_0 === premiumType) {
-      let tmp13Result6 = _modDef6112;
+      let tmp13Result6 = _modDef6208;
     } else if (TIER_0.TIER_1 === premiumType) {
-      tmp13Result6 = _modDef6113;
+      tmp13Result6 = _modDef6209;
     } else if (TIER_0.TIER_2 === premiumType) {
-      tmp13Result6 = _modDef6114;
+      tmp13Result6 = _modDef6210;
     }
     const obj4 = { source: tmp13Result6, resizeMode: "contain" };
     const items1 = [metroImportDefault(FastImageDefault, obj4), , ];
@@ -102,7 +102,7 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     } else if (TIER_0.TIER_1 === premiumType) {
       tier1Wumpus = PremiumImages.PremiumImages.tier1Wumpus;
     } else if (TIER_0.TIER_2 === premiumType) {
-      tier1Wumpus = _modDef10329;
+      tier1Wumpus = _modDef10443;
     }
     const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
     const items2 = [tmp.imgWumpus, ];
@@ -122,12 +122,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     const tmp13Result5 = FastImageDefault;
   } else {
     if (TIER_0.TIER_0 === premiumType) {
-      let tmp13Result8 = _modDef6110;
+      let tmp13Result8 = _modDef6206;
     } else {
       tmp13Result8 = null;
       if (TIER_0.TIER_1 !== premiumType) {
         if (TIER_0.TIER_2 === premiumType) {
-          tmp13Result8 = _modDef6111;
+          tmp13Result8 = _modDef6207;
         }
       }
     }

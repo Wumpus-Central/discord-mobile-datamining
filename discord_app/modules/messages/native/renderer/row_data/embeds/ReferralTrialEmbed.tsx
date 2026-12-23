@@ -1,30 +1,30 @@
-// === Module 8705: ReferralTrialEmbed ===
+// === Module 8809: ReferralTrialEmbed ===
 
-// Module 8705 (ReferralTrialEmbed)
+// Module 8809 (ReferralTrialEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import createStyles from "createStyles" /* 5299 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
-import _modDef8690 from "module_8690" /* 8690 */;
-import ProductIds from "ProductIds" /* 8693 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8695 */;
-import _modDef8706 from "module_8706" /* 8706 */;
-import _modDef8707 from "module_8707" /* 8707 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import UserStore from "UserStore" /* 1391 */;
-import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import UserOfferStore from "UserOfferStore" /* 6123 */;
-import IAPStore from "IAPStore" /* 6106 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import createStyles from "createStyles" /* 5396 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
+import _modDef8788 from "module_8788" /* 8788 */;
+import ProductIds from "ProductIds" /* 8791 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8793 */;
+import _modDef8810 from "module_8810" /* 8810 */;
+import _modDef8811 from "module_8811" /* 8811 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import UserStore from "UserStore" /* 1392 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
+import UserOfferStore from "UserOfferStore" /* 6219 */;
+import IAPStore from "IAPStore" /* 6202 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-let closure_9 = fn(1393).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_9 = fn(1394).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/ReferralTrialEmbed.tsx");
 
@@ -37,13 +37,13 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
     const channel = ChannelStore.getChannel(message.getChannelId());
     if (null != channel) {
       if (channel.isDM()) {
-        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8706), headerText: null, headerColor: null, thumbnailUrl: null };
+        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8810), headerText: null, headerColor: null, thumbnailUrl: null };
         const intl = util.intl;
         const tmp43Result = renderer_EmbedUtils;
         obj.headerText = intl.string(util.t.gtNqJQ).toLocaleLowerCase();
         obj.headerColor = headerTextColor;
         const stringResult = intl.string(util.t.gtNqJQ);
-        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8707);
+        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8811);
         let userId;
         if (relevantUserTrialOffer != null) {
           userId = relevantUserTrialOffer.userId;
@@ -156,7 +156,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
                     const intl8 = util.intl;
                     obj11.acceptLabelText = intl8.string(util.t.bXTClc);
                     obj11.acceptLabelColor = acceptLabelColor;
-                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8690);
+                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8788);
                     tmp32 = obj11;
                     const tmp43Result9 = renderer_EmbedUtils;
                   }

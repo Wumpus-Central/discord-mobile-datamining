@@ -1,14 +1,14 @@
-// === Module 9898: UserSearchItems ===
+// === Module 10012: UserSearchItems ===
 
-// Module 9898 (UserSearchItems)
+// Module 10012 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5178 */;
-import UserSearchUtils from "UserSearchUtils" /* 9900 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
+import UserSearchUtils from "UserSearchUtils" /* 10014 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10013 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const RelationshipTypes = fn(1071).RelationshipTypes;

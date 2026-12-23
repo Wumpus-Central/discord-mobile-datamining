@@ -1,15 +1,15 @@
-// === Module 15438: ExternalStreamingStore ===
+// === Module 15554: ExternalStreamingStore ===
 
-// Module 15438 (ExternalStreamingStore)
+// Module 15554 (ExternalStreamingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef1347 from "module_1347" /* 1347 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7757 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import _modDef1348 from "module_1348" /* 1348 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7855 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
-import StreamerModeStore from "StreamerModeStore" /* 5500 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import StreamerModeStore from "StreamerModeStore" /* 5597 */;
 
 require = fn;
 function makeTwitchRequest(arg0, query, arg2) {
@@ -499,7 +499,7 @@ prototype2["getStream"] = function getStream() {
 ExternalStreamingStore.displayName = "ExternalStreamingStore";
 const externalStreamingStore = new ExternalStreamingStore(DispatcherDefault, {
   STREAMING_UPDATE: function streamUpdate(stream) {
-    if (_modDef1347(stream.stream, stream)) {
+    if (_modDef1348(stream.stream, stream)) {
       return false;
     } else {
       stream = stream.stream;

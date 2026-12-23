@@ -1,9 +1,9 @@
-// === Module 20940: GuildSettingsModalLobbiesLinked ===
+// === Module 21060: GuildSettingsModalLobbiesLinked ===
 
-// Module 20940 (GuildSettingsModalLobbiesLinked)
+// Module 21060 (GuildSettingsModalLobbiesLinked)
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
@@ -11,10 +11,10 @@ const require = fn;
 function SyncingToGamesItem(channels) {
   channels = channels.channels;
   const isOnlySection = channels.isOnlySection;
-  dependencyMap = channels(1508).useNavigation();
-  let obj = channels(1508);
+  dependencyMap = channels(1509).useNavigation();
+  let obj = channels(1509);
   const tmp = channels;
-  const getOrFetchApplication = channels(7740).useGetOrFetchApplication(channels.applicationId);
+  const getOrFetchApplication = channels(7838).useGetOrFetchApplication(channels.applicationId);
   let tmp5Result = null;
   if (0 !== channels.length) {
     let name;
@@ -24,13 +24,25 @@ function SyncingToGamesItem(channels) {
     let obj3 = {
       title: name,
       hasIcons: true,
-      children: channels.map((id) => {
-          const channel = id;
-          let obj = { label: channels(5924).computeChannelName(id, UserStore, RelationshipStore), icon: null, arrow: true, onPress: null };
-          const obj3 = { IconComponent: null };
-          const obj2 = channels(5924);
-          obj3.IconComponent = channels(6822).getChannelIconComponent(id);
-          obj.icon = closure_1_6(channels(6924).TableRow.Icon, obj3);
+      children: channels.map((linkedLobby) => {
+          const channel = linkedLobby;
+          linkedLobby = linkedLobby.linkedLobby;
+          let lobby_name;
+          if (linkedLobby != null) {
+            lobby_name = linkedLobby.lobby_name;
+          }
+          let obj = { label: channels(6020).computeChannelName(linkedLobby, UserStore, RelationshipStore), subLabel: null, icon: null, arrow: true, onPress: null };
+          let formatToPlainStringResult;
+          if (null != lobby_name) {
+            const intl = channels(1114).intl;
+            const obj3 = { chatName: lobby_name };
+            formatToPlainStringResult = intl.formatToPlainString(channels(1114).t.I73pIg, obj3);
+          }
+          obj.subLabel = formatToPlainStringResult;
+          const obj4 = { IconComponent: null };
+          const obj2 = channels(6020);
+          obj4.IconComponent = channels(6918).getChannelIconComponent(linkedLobby);
+          obj.icon = closure_1_6(channels(7020).TableRow.Icon, obj4);
           obj.onPress = function onPress() {
             const obj = { channel, numScreensToPop: null };
             let num = 1;
@@ -43,10 +55,10 @@ function SyncingToGamesItem(channels) {
             obj.numScreensToPop = num;
             closure_2.push(GuildSettingsSections.EDIT_LINKED_LOBBY, obj);
           };
-          return closure_1_6(channels(6924).TableRow, obj, id.id);
+          return closure_1_6(channels(7020).TableRow, obj, linkedLobby.id);
         })
     };
-    tmp5Result = closure_6(tmp(7015).TableRowGroup, obj3);
+    tmp5Result = closure_6(tmp(7111).TableRowGroup, obj3);
   }
   return tmp5Result;
 }

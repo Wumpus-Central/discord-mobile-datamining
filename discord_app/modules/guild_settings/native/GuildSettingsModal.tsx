@@ -1,16 +1,16 @@
-// === Module 20756: GuildSettingsModal ===
+// === Module 20876: GuildSettingsModal ===
 
-// Module 20756 (GuildSettingsModal)
+// Module 20876 (GuildSettingsModal)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import _modDef2708 from "module_2708" /* 2708 */;
-import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18759 */;
+import _modDef2771 from "module_2771" /* 2771 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9442 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18874 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
 
 const require = globalThis.__r;
 
@@ -249,7 +249,7 @@ export default function GuildSettingsModal() {
       obj3[constants.LOBBIES_LINKED] = obj26;
       const obj27 = { title: null, render: null };
       const intl23 = util.intl;
-      obj27.title = intl23.string(util.t.OJknhi);
+      obj27.title = intl23.string(util.t["W+b0pu"]);
       obj27.render = function render(arg0) {
         obj = {};
         const merged = Object.assign(arg0);
@@ -305,7 +305,7 @@ export default function GuildSettingsModal() {
       obj3[constants.VANITY_URL] = obj32;
       const obj33 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_LINKED_GAME_ORGANIZATION, title: null, render: null };
       const intl29 = util.intl;
-      obj33.title = intl29.string(_modDef2708["81y3Y1"]);
+      obj33.title = intl29.string(_modDef2771.SwOlOR);
       obj33.render = function render() {
         obj = {};
         const merged = Object.assign(obj);

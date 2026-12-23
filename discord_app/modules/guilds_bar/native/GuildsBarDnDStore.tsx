@@ -1,10 +1,10 @@
-// === Module 18956: GuildsBarDnDStore ===
+// === Module 19074: GuildsBarDnDStore ===
 
-// Module 18956 (GuildsBarDnDStore)
+// Module 19074 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import _mod5215 from "module_5215" /* 5215 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import _mod5312 from "module_5312" /* 5312 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
 import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
@@ -16,15 +16,15 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1661").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "apple", scrollPosition: "red_apple", windowSize: "CARD_SECONDARY_BACKGROUND_DEFAULT", setStateShallow: "seh", dropStart: "Cache", dropComplete: false };
-  let obj2 = require("module_1661");
-  obj.gestureState = require("module_1661").makeMutable(obj);
-  let obj3 = require("module_1661");
-  obj.dragDropInProgress = require("module_1661").makeMutable(false);
-  let obj4 = require("module_1661");
-  obj.listInsets = require("module_1661").makeMutable({ start: 0, end: 0 });
-  let obj5 = require("module_1661");
-  obj.scrollPosition = require("module_1661").makeMutable(0);
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1662").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "goggles", scrollPosition: -1163395071, windowSize: -1132199935, setStateShallow: -1132265471, dropStart: -1065877503, dropComplete: 1800470529 };
+  let obj2 = require("module_1662");
+  obj.gestureState = require("module_1662").makeMutable(obj);
+  let obj3 = require("module_1662");
+  obj.dragDropInProgress = require("module_1662").makeMutable(false);
+  let obj4 = require("module_1662");
+  obj.listInsets = require("module_1662").makeMutable({ start: 0, end: 0 });
+  let obj5 = require("module_1662");
+  obj.scrollPosition = require("module_1662").makeMutable(0);
   obj.setStateShallow = function setStateShallow(obj) {
     closure_0 = obj;
     const tmp = closure_1();
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "defineProperty" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5215.shallow);
+  }, _mod5312.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

@@ -1,6 +1,6 @@
-// === Module 1419: AvatarDecorationConstants ===
+// === Module 1420: AvatarDecorationConstants ===
 
-// Module 1419 (AvatarDecorationConstants)
+// Module 1420 (AvatarDecorationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/avatar_decorations/AvatarDecorationConstants.tsx");

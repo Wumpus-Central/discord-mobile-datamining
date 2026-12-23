@@ -1,7 +1,7 @@
-// === Module 19546: ConjureMessageTime ===
+// === Module 19659: ConjureMessageTime ===
 
-// Module 19546 (ConjureMessageTime)
-import DateUtils from "DateUtils" /* 5124 */;
+// Module 19659 (ConjureMessageTime)
+import DateUtils from "DateUtils" /* 5221 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureMessageTime.tsx");

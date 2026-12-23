@@ -1,7 +1,7 @@
-// === Module 18549: RiveAppStatePlaybackExperiment ===
+// === Module 18664: RiveAppStatePlaybackExperiment ===
 
-// Module 18549 (RiveAppStatePlaybackExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 18664 (RiveAppStatePlaybackExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-rive-app-state-playback", kind: "user", defaultConfig: { enabled: false }, variations: null };

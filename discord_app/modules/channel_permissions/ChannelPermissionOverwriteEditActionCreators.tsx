@@ -1,13 +1,13 @@
-// === Module 20046: ChannelPermissionOverwriteEditActionCreators ===
+// === Module 20164: ChannelPermissionOverwriteEditActionCreators ===
 
-// Module 20046 (ChannelPermissionOverwriteEditActionCreators)
+// Module 20164 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20042 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20160 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20041 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20159 */;
 
 require = fn;
 function dispatchEditFailure(channelId, overwriteId, mutations) {
@@ -352,8 +352,8 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                       const channel = tmp50.getChannel(closure_2_0);
                       let channelPermissionOverwrite;
                       if (null != channel) {
-                        channelPermissionOverwrite = closure_0(20042).getChannelPermissionOverwrite(channel, closure_2_1);
-                        const obj10 = closure_0(20042);
+                        channelPermissionOverwrite = closure_0(20160).getChannelPermissionOverwrite(channel, closure_2_1);
+                        const obj10 = closure_0(20160);
                       }
                       if (null == channelPermissionOverwrite) {
                         c6 = 1;
@@ -365,7 +365,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                         while (closure_0 !== undefined) {
                           c5 = 1;
                           ({ flag, value } = nextResult);
-                          let obj11 = closure_0(20042);
+                          let obj11 = closure_0(20160);
                           channelPermissionOverwrite = obj11.applyChannelPermissionOverwriteEdit(channelPermissionOverwrite, flag, value);
                           c5 = 0;
                           continue;
@@ -374,7 +374,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                         nextResult = closure_0.next();
                         c6 = 6;
                         c7 = 1;
-                        const obj6 = { value: readyEdits(8091).updatePermissionOverwrite(closure_2_0, channelPermissionOverwrite), done: false };
+                        const obj6 = { value: readyEdits(8189).updatePermissionOverwrite(closure_2_0, channelPermissionOverwrite), done: false };
                         return obj6;
                       }
                     }
@@ -555,7 +555,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
     }
   }
 };
-let closure_6 = fn(20041).getChannelPermissionOverwriteResourceKey;
+let closure_6 = fn(20159).getChannelPermissionOverwriteResourceKey;
 let closure_7 = 0;
 const set = new Set();
 const size = fn(2);

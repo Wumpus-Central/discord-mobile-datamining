@@ -1,11 +1,11 @@
-// === Module 15343: refreshApplicationWidget ===
+// === Module 15459: refreshApplicationWidget ===
 
-// Module 15343 (refreshApplicationWidget)
+// Module 15459 (refreshApplicationWidget)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
 const Endpoints = fn(1071).Endpoints;
-const promiseDeduper = new fn(5391).PromiseDeduper();
+const promiseDeduper = new fn(5488).PromiseDeduper();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_widget/refreshApplicationWidget.tsx");
 

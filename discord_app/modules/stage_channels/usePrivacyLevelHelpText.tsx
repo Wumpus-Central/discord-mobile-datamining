@@ -1,16 +1,16 @@
-// === Module 14965: usePrivacyLevelHelpText ===
+// === Module 15082: usePrivacyLevelHelpText ===
 
-// Module 14965 (usePrivacyLevelHelpText)
+// Module 15082 (usePrivacyLevelHelpText)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const constants = fn(5156).GuildScheduledEventPrivacyLevel;
+const constants = fn(5253).GuildScheduledEventPrivacyLevel;
 const Permissions = fn(1082).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/usePrivacyLevelHelpText.tsx");

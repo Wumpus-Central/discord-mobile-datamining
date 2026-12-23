@@ -1,30 +1,30 @@
-// === Module 15235: GameOrganizationInviteEmbed ===
+// === Module 15351: GameOrganizationInviteEmbed ===
 
-// Module 15235 (GameOrganizationInviteEmbed)
+// Module 15351 (GameOrganizationInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import ColorUtils from "ColorUtils" /* 5296 */;
-import _modDef6828 from "module_6828" /* 6828 */;
-import _modDef7519 from "module_7519" /* 7519 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8492 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11901 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11902 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11903 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12553 */;
-import _modDef12559 from "module_12559" /* 12559 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11894 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11898 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12149 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import _modDef2769 from "module_2769" /* 2769 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import _modDef6924 from "module_6924" /* 6924 */;
+import _modDef7615 from "module_7615" /* 7615 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8590 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8616 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 12015 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 12016 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12017 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12667 */;
+import _modDef12673 from "module_12673" /* 12673 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12008 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12012 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12263 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(13307).CodedLinkExtendedType;
-const GameOrganizationInviteConstants = fn(11895);
+const CodedLinkExtendedType = fn(13424).CodedLinkExtendedType;
+const GameOrganizationInviteConstants = fn(12009);
 ({ GameOrganizationDisplayNouns: closure_8, GameOrganizationInviteStates: closure_9 } = GameOrganizationInviteConstants);
-const InviteTypes = fn(5939).InviteTypes;
+const InviteTypes = fn(6035).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/GameOrganizationInviteEmbed.tsx");
 
@@ -44,16 +44,16 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         const merged1 = Object.assign(obj3);
         const intl2 = util.intl;
         const obj5 = { displayNoun: constants.GUILD };
-        obj4.headerText = intl2.formatToPlainString(_modDef2706["jKi+kc"], obj5);
+        obj4.headerText = intl2.formatToPlainString(_modDef2769["jKi+kc"], obj5);
         const intl3 = util.intl;
-        obj4.titleText = intl3.string(_modDef2706["2/aTr2"]);
+        obj4.titleText = intl3.string(_modDef2769["2/aTr2"]);
         const intl4 = util.intl;
         const obj6 = { displayNoun: constants.GUILD };
-        obj4.subtitle = intl4.formatToPlainString(_modDef2706["L/fHgw"], obj6);
+        obj4.subtitle = intl4.formatToPlainString(_modDef2769["L/fHgw"], obj6);
         const internal3 = nativeDefault.internal;
         obj4.titleColor = RowGeneratorStyleSheet.processColorOrThrow(internal3.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL));
         obj4.showInvalidIcon = true;
-        obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7519);
+        obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7615);
         obj4.embedCanBeTapped = false;
         obj4.canBeAccepted = false;
         return obj4;
@@ -73,10 +73,10 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         const merged2 = Object.assign(obj3);
         const intl6 = util.intl;
         const obj9 = { displayNoun };
-        obj8.headerText = intl6.formatToPlainString(_modDef2706["jKi+kc"], obj9);
+        obj8.headerText = intl6.formatToPlainString(_modDef2769["jKi+kc"], obj9);
         ({ name: obj16.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = _modDef12559;
+          iconUrl = _modDef12673;
         }
         obj8.thumbnailUrl = iconUrl;
         obj8.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;
@@ -90,12 +90,12 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
           if (null != maxMembers) {
             const intl = util.intl;
             const obj10 = { count: memberCount, max: maxMembers };
-            formatToPlainStringResult = intl.formatToPlainString(_modDef2706.VuENGl, obj10);
+            formatToPlainStringResult = intl.formatToPlainString(_modDef2769.VuENGl, obj10);
           }
         }
         obj8.memberCountText = formatToPlainStringResult;
         const tmp26Result5 = getGameOrganizationGameDisplay;
-        obj8.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6828);
+        obj8.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6924);
         const description = organization.description;
         obj8.bodyText = description;
         const tmp26Result6 = renderer_EmbedUtils;

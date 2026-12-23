@@ -1,15 +1,15 @@
-// === Module 14838: MediaTile ===
+// === Module 14955: MediaTile ===
 
-// Module 14838 (MediaTile)
+// Module 14955 (MediaTile)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
 
 const require = fn;
 const View = fn(17).View;
-const ParticipantTypes = fn(5493).ParticipantTypes;
+const ParticipantTypes = fn(5590).ParticipantTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { container: { flex: 1, marginHorizontal: 4, marginVertical: 4 }, media: { flex: 1, borderRadius: nativeDefault.radii.sm } };
 let closure_7 = createStyles.createStyles(obj);
 const obj3 = { flex: 1, borderRadius: nativeDefault.radii.sm };
@@ -21,11 +21,11 @@ export default noop.memo(function MediaTile(channel) {
   const participant = channel.participant;
   const size = channel.size;
   const tmp = closure_7();
-  const speakerTileStyles = channel(14829).useSpeakerTileStyles();
-  const obj = channel(14829);
+  const speakerTileStyles = channel(14946).useSpeakerTileStyles();
+  const obj = channel(14946);
   const tmp5 = participant;
-  const isScreenLandscape = channel(10043).useIsScreenLandscape();
-  const obj2 = channel(10043);
+  const isScreenLandscape = channel(10157).useIsScreenLandscape();
+  const obj2 = channel(10157);
   items = [ChannelRTCStore];
   const items1 = [channel.id, participant.id];
   const stateFromStores = channel(504).useStateFromStores(items, () => ChannelRTCStore.getParticipant(channel.id, participant.id), items1);
@@ -34,18 +34,18 @@ export default noop.memo(function MediaTile(channel) {
     tmp8 = null;
     if (stateFromStores.type !== ParticipantTypes.ACTIVITY) {
       const obj4 = { style: null, children: null };
-      const items2 = [tmp.container, tmp2(14829).getSizeStyle(size, speakerTileStyles), ];
-      const tmp2Result = tmp2(14829);
-      items2[2] = tmp2(14829).getTileWidthStyle(size, participant(1502)().width, isScreenLandscape);
+      const items2 = [tmp.container, tmp2(14946).getSizeStyle(size, speakerTileStyles), ];
+      const tmp2Result = tmp2(14946);
+      items2[2] = tmp2(14946).getTileWidthStyle(size, participant(1503)().width, isScreenLandscape);
       obj4.style = items2;
       const obj5 = { hasBottomSafeArea: false, hasLeftSafeArea: false, hasRightSafeArea: false, hasTopSafeArea: false, participant: stateFromStores, avatarSize: null, channel: null, shrinkStreamEmptyState: false, contentStyle: null };
-      const tmp2Result2 = tmp2(14829);
+      const tmp2Result2 = tmp2(14946);
       obj5.avatarSize = tmp2(1189).AvatarSizes.XLARGE;
       obj5.channel = channel;
       obj5.contentStyle = tmp.media;
-      obj4.children = jsx(tmp5(14839), { hasBottomSafeArea: false, hasLeftSafeArea: false, hasRightSafeArea: false, hasTopSafeArea: false, participant: stateFromStores, avatarSize: null, channel: null, shrinkStreamEmptyState: false, contentStyle: null });
+      obj4.children = jsx(tmp5(14956), { hasBottomSafeArea: false, hasLeftSafeArea: false, hasRightSafeArea: false, hasTopSafeArea: false, participant: stateFromStores, avatarSize: null, channel: null, shrinkStreamEmptyState: false, contentStyle: null });
       tmp8 = <View style={null}>{null}</View>;
-      const tmp5Result = tmp5(14839);
+      const tmp5Result = tmp5(14956);
     }
   }
   return tmp8;

@@ -1,8 +1,8 @@
-// === Module 18958: GuildsBarFolderMenuItems ===
+// === Module 19076: GuildsBarFolderMenuItems ===
 
-// Module 18958 (GuildsBarFolderMenuItems)
+// Module 19076 (GuildsBarFolderMenuItems)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
 
 const require = globalThis.__r;
 

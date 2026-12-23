@@ -1,17 +1,17 @@
-// === Module 16066: RTCConnectionDesyncStore ===
+// === Module 16184: RTCConnectionDesyncStore ===
 
-// Module 16066 (RTCConnectionDesyncStore)
+// Module 16184 (RTCConnectionDesyncStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CachedEntriesMapDefault from "CachedEntriesMap" /* 2168 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10016 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5492 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+import CachedEntriesMapDefault from "CachedEntriesMap" /* 2169 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5621 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10130 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5589 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import UserStore from "UserStore" /* 1392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 
 require = fn;
 function retryFailedUsers() {
@@ -49,10 +49,10 @@ function retryFailedUsers() {
     return c2;
   }
 }
-const makeSortedVoiceState = fn(5496).makeSortedVoiceState;
+const makeSortedVoiceState = fn(5593).makeSortedVoiceState;
 const Constants = fn(1071);
 ({ ME: closure_9, RTCConnectionStates: closure_10 } = Constants);
-const ParticipantTypes = fn(5493).ParticipantTypes;
+const ParticipantTypes = fn(5590).ParticipantTypes;
 new CachedEntriesMapDefault();
 const tmp3 = new CachedEntriesMapDefault();
 const set = new Set();

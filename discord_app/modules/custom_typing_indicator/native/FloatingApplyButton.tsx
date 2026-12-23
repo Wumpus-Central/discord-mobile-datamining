@@ -1,17 +1,17 @@
-// === Module 17910: FloatingApplyButton ===
+// === Module 18025: FloatingApplyButton ===
 
-// Module 17910 (FloatingApplyButton)
+// Module 18025 (FloatingApplyButton)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(1632).MEDIA_PICKER_SEND_BUTTON_SPRING;
+let closure_5 = fn(1633).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsx = fn(21).jsx;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_8 = { code: "(function FloatingApplyButtonTsx1(){let[visible]=this.__closure;return{pointerEvents:visible?'box-none':'none'};})" };
@@ -42,8 +42,8 @@ export default function FloatingApplyButton(renderButton) {
   FloatingApplyButtonTsx1.__closure = items2;
   FloatingApplyButtonTsx1.__workletHash = 4329148887087;
   FloatingApplyButtonTsx1.__initData = tmp5;
-  const animatedProps = require("module_1661").useAnimatedProps(FloatingApplyButtonTsx1);
-  const obj2 = require("module_1661");
+  const animatedProps = require("module_1662").useAnimatedProps(FloatingApplyButtonTsx1);
+  const obj2 = require("module_1662");
   const items3 = [closure_9, visible, PX_16, stateFromStores, require("spring/spring").withSpring, closure_5];
   _require = undefined;
   importDefault = undefined;
@@ -99,7 +99,7 @@ export default function FloatingApplyButton(renderButton) {
   FloatingApplyButtonTsx2.__workletHash = 4703084261585;
   FloatingApplyButtonTsx2.__initData = tmp8;
   const items5 = [onPress];
-  const animatedStyle = require("module_1661").useAnimatedStyle(FloatingApplyButtonTsx2);
+  const animatedStyle = require("module_1662").useAnimatedStyle(FloatingApplyButtonTsx2);
   const callback = noop.useCallback(() => {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     _undefined();
@@ -113,9 +113,9 @@ export default function FloatingApplyButton(renderButton) {
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading };
-    renderButtonResult = jsx(tmp(5841).Button, { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading });
+    renderButtonResult = jsx(tmp(5937).Button, { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading });
   }
   obj4.children = renderButtonResult;
-  obj3.children = jsx(_modDef1661.View, { style: { marginBottom: useSafeAreaInsetsDefault().bottom }, animatedProps, children: null });
-  return jsx(_modDef1661.View, { style: animatedStyle, children: null });
+  obj3.children = jsx(_modDef1662.View, { style: { marginBottom: useSafeAreaInsetsDefault().bottom }, animatedProps, children: null });
+  return jsx(_modDef1662.View, { style: animatedStyle, children: null });
 };

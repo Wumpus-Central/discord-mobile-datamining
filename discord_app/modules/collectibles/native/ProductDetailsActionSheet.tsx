@@ -1,18 +1,18 @@
-// === Module 8806: ProductDetailsActionSheet ===
+// === Module 8921: ProductDetailsActionSheet ===
 
-// Module 8806 (ProductDetailsActionSheet)
+// Module 8921 (ProductDetailsActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8433 */;
-import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8803 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8823 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9629 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8531 */;
+import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8918 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8938 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9743 */;
 import _slicedToArray from "module_32" /* 32 */;
 import "module_19";
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
 
 require = fn;
 function PreviewProfileTrigger(handlePreviewPress) {
@@ -20,9 +20,9 @@ function PreviewProfileTrigger(handlePreviewPress) {
   const onTrackPress = handlePreviewPress.onTrackPress;
   const tmp = closure_19();
   dependencyMap = tmp;
-  const theme = handlePreviewPress(5332).useThemeContext().theme;
-  const obj = handlePreviewPress(5332);
-  const isThemeLightResult = handlePreviewPress(5306).isThemeLight(theme);
+  const theme = handlePreviewPress(5429).useThemeContext().theme;
+  const obj = handlePreviewPress(5429);
+  const isThemeLightResult = handlePreviewPress(5403).isThemeLight(theme);
   closure_3 = theme === ThemeTypes.ONYX;
   noop = isThemeLightResult ? tmp.previewProfileButtonLight : tmp.previewProfileButtonDark;
   closure_5 = isThemeLightResult ? tmp.previewProfileButtonLightPressed : tmp.previewProfileButtonDarkPressed;
@@ -52,8 +52,8 @@ function PreviewProfileTrigger(handlePreviewPress) {
   };
   const intl = tmp2(1114).intl;
   obj3.accessibilityLabel = intl.string(handlePreviewPress(1114).t["3Qcx6K"]);
-  const obj2 = handlePreviewPress(5306);
-  obj3.children = closure_14(handlePreviewPress(7053).EyeIcon, { size: "md", color: onTrackPress(575).colors.INTERACTIVE_ICON_DEFAULT });
+  const obj2 = handlePreviewPress(5403);
+  obj3.children = closure_14(handlePreviewPress(7149).EyeIcon, { size: "md", color: onTrackPress(575).colors.INTERACTIVE_ICON_DEFAULT });
   return closure_14(closure_7, obj3);
 }
 function ProductDetailsActionSheetContent(product) {
@@ -399,12 +399,12 @@ function ManagedProductDetailsActionSheetInner(skuId) {
   const initialVariantIndex = skuId.initialVariantIndex;
   let ref1;
   ({ analyticsLocations, stageCollectibleChangeForEditProfile } = skuId);
-  const collectiblesShopProduct = skuId(9655).useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
+  const collectiblesShopProduct = skuId(9769).useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
   const product = collectiblesShopProduct.product;
   dependencyMap = product;
   ({ state, retry } = collectiblesShopProduct);
-  let obj = skuId(9655);
-  const getOrFetchPurchases = skuId(10578).useGetOrFetchPurchases();
+  let obj = skuId(9769);
+  const getOrFetchPurchases = skuId(8908).useGetOrFetchPurchases();
   items = [product];
   ({ hasPreviouslyFetched, fetchPurchasesError } = getOrFetchPurchases);
   const obj3 = closure_6(() => {
@@ -416,10 +416,10 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
     return googleSkuIds;
   }, items);
-  const obj2 = skuId(10578);
+  const obj2 = skuId(8908);
   const tmp5 = initialVariantIndex;
-  initialVariantIndex(10211).useLoadedGoogleSkuIds(obj3);
-  const obj4 = initialVariantIndex(10211);
+  initialVariantIndex(10325).useLoadedGoogleSkuIds(obj3);
+  const obj4 = initialVariantIndex(10325);
   const everyResult = obj3.every((item) => set.has(item));
   ref1 = ref1.useRef(null);
   const items1 = [product, skuId, initialVariantIndex];
@@ -453,24 +453,24 @@ function ManagedProductDetailsActionSheetInner(skuId) {
           ref,
           children: tmp11
         };
-        return tmp10(tmp(7720).BottomSheet, obj6);
+        return tmp10(tmp(7816).BottomSheet, obj6);
       }
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11875).NoResults, body: null, children: null };
+    const obj7 = { Illustration: tmp(11989).NoResults, body: null, children: null };
     const intl = tmp(1114).intl;
     obj7.body = intl.string(tmp(1114).t.eAn6z2);
     const obj8 = { text: null, onPress: null };
     const intl2 = tmp(1114).intl;
     obj8.text = intl2.string(tmp(1114).t["+hivLW"]);
     obj8.onPress = retry;
-    obj7.children = closure_14(tmp(5841).Button, obj8);
+    obj7.children = closure_14(tmp(5937).Button, obj8);
     tmp11 = closure_14(tmp(1189).EmptyState, obj7);
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(15164), {});
+    tmp11 = closure_14(tmp5(15281), {});
   }
   ref = ref1.useRef(null);
 }
@@ -512,18 +512,18 @@ const jsxProd = fn(21);
 let closure_16 = {};
 const logger = new LoggerDefault("ProductDetailsActionSheet");
 let closure_18 = [];
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { position: "relative", flex: 1 }, actionButtons: null, previewProfileButton: null, previewProfileButtonLight: null, previewProfileButtonLightPressed: null, previewProfileButtonDark: null, previewProfileButtonDarkPressed: null, previewProfileButtonMidnight: null, badgeWrapper: null };
 const rect = { position: "absolute", top: 0, right: nativeDefault.space.PX_16, zIndex: 2, flexDirection: "row", gap: nativeDefault.space.PX_8 };
 obj2.actionButtons = rect;
-let size = { width: fn(5846).MEDIUM_BUTTON_HEIGHT, height: fn(5846).MEDIUM_BUTTON_HEIGHT, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, borderWidth: 1, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT };
+let size = { width: fn(5942).MEDIUM_BUTTON_HEIGHT, height: fn(5942).MEDIUM_BUTTON_HEIGHT, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, borderWidth: 1, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT };
 obj2.previewProfileButton = size;
 let obj3 = { backgroundColor: null };
-let native = fn(5332);
+let native = fn(5429);
 obj3.backgroundColor = native.setColorOpacity("white", 0.72);
 obj2.previewProfileButtonLight = obj3;
 let obj4 = { backgroundColor: null };
-native = fn(5332);
+native = fn(5429);
 obj4.backgroundColor = native.setColorOpacity("white", 0.62);
 obj2.previewProfileButtonLightPressed = obj4;
 const tmp6 = new LoggerDefault("ProductDetailsActionSheet");

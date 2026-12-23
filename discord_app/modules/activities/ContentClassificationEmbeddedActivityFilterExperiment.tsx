@@ -1,7 +1,7 @@
-// === Module 10014: ContentClassificationEmbeddedActivityFilterExperiment ===
+// === Module 10128: ContentClassificationEmbeddedActivityFilterExperiment ===
 
-// Module 10014 (ContentClassificationEmbeddedActivityFilterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 10128 (ContentClassificationEmbeddedActivityFilterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-06-content-classification-embedded-activity-filter", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

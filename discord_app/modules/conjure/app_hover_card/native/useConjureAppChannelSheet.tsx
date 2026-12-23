@@ -1,7 +1,7 @@
-// === Module 14189: useConjureAppChannelSheet ===
+// === Module 14306: useConjureAppChannelSheet ===
 
-// Module 14189 (useConjureAppChannelSheet)
-import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 14195 */;
+// Module 14306 (useConjureAppChannelSheet)
+import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 14312 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

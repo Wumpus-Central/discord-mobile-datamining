@@ -1,7 +1,7 @@
-// === Module 18591: isDateValidDateOfBirth ===
+// === Module 18706: isDateValidDateOfBirth ===
 
-// Module 18591 (isDateValidDateOfBirth)
-import _modDef2177 from "module_2177" /* 2177 */;
+// Module 18706 (isDateValidDateOfBirth)
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/experiment/isDateValidDateOfBirth.tsx");
@@ -9,8 +9,8 @@ const result = size.fileFinishedImporting("modules/auth/native/experiment/isDate
 export default function isDateValidDateOfBirth(arg0) {
   let tmp = null != arg0;
   if (tmp) {
-    tmp = _modDef2177().diff(arg0, "days") >= 1;
-    const obj = _modDef2177();
+    tmp = _modDef2178().diff(arg0, "days") >= 1;
+    const obj = _modDef2178();
   }
   return tmp;
 };

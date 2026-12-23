@@ -1,6 +1,6 @@
-// === Module 1390: LibdiscoreLaunchLatchBackend ===
+// === Module 1391: LibdiscoreLaunchLatchBackend ===
 
-// Module 1390 (LibdiscoreLaunchLatchBackend)
+// Module 1391 (LibdiscoreLaunchLatchBackend)
 import logger_Logger from "logger/Logger" /* 4 */;
 import size from "module_2" /* 2 */;
 

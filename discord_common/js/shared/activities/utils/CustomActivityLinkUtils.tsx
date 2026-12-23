@@ -1,6 +1,6 @@
-// === Module 15206: utils/CustomActivityLinkUtils ===
+// === Module 15322: utils/CustomActivityLinkUtils ===
 
-// Module 15206 (utils/CustomActivityLinkUtils)
+// Module 15322 (utils/CustomActivityLinkUtils)
 import _slicedToArray from "module_32" /* 32 */;
 
 const CustomLinkType = { MANAGED: 0, [0]: "MANAGED", QUICK: 1, [1]: "QUICK" };

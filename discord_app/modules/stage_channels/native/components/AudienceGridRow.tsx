@@ -1,8 +1,8 @@
-// === Module 14854: AudienceGridRow ===
+// === Module 14971: AudienceGridRow ===
 
-// Module 14854 (AudienceGridRow)
-import BlankAudienceTileDefault from "BlankAudienceTile" /* 14855 */;
-import AudienceTileDefault from "AudienceTile" /* 14856 */;
+// Module 14971 (AudienceGridRow)
+import BlankAudienceTileDefault from "BlankAudienceTile" /* 14972 */;
+import AudienceTileDefault from "AudienceTile" /* 14973 */;
 import noop from "module_19" /* 19 */;
 
 class BlankAudience {
@@ -19,10 +19,10 @@ class BlankAudience {
   }
 }
 const View = fn(17).View;
-const MAX_AUDIENCE_ROW_LIMIT = fn(6144).MAX_AUDIENCE_ROW_LIMIT;
+const MAX_AUDIENCE_ROW_LIMIT = fn(6240).MAX_AUDIENCE_ROW_LIMIT;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles({ rowContainer: { flex: 1, flexDirection: "row", marginVertical: 16, paddingHorizontal: 4, justifyContent: "space-between" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/AudienceGridRow.tsx");

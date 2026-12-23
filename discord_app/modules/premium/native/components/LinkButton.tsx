@@ -1,14 +1,14 @@
-// === Module 10438: LinkButton ===
+// === Module 10552: LinkButton ===
 
-// Module 10438 (LinkButton)
-import Text_Text from "Text/Text" /* 5827 */;
-import Pressables from "Pressables" /* 6933 */;
+// Module 10552 (LinkButton)
+import Text_Text from "Text/Text" /* 5923 */;
+import Pressables from "Pressables" /* 7029 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c2, jsxs: c3 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_4 = createStyles.createStyles({ defaultContainerStyle: { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center" }, disabledContainerStyle: { opacity: 0.5 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/components/LinkButton.tsx");

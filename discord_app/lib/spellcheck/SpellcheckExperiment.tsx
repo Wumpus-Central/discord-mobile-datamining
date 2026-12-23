@@ -1,7 +1,7 @@
-// === Module 6738: SpellcheckExperiment ===
+// === Module 6834: SpellcheckExperiment ===
 
-// Module 6738 (SpellcheckExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 6834 (SpellcheckExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-05-electron-multilang-spellcheck", defaultConfig: { enableElectronMultilangSpellcheck: false }, variations: null };

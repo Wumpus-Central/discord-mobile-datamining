@@ -1,13 +1,13 @@
-// === Module 10435: PremiumManagementUtils ===
+// === Module 10549: PremiumManagementUtils ===
 
-// Module 10435 (PremiumManagementUtils)
+// Module 10549 (PremiumManagementUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import util from "util" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10436 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           const intl2 = tmp15(1114).intl;
           let stringResult = intl2.string(tmp15(1114).t.ccGCTu);
         } else {
-          const tmp15Result = tmp15(1633);
+          const tmp15Result = tmp15(1634);
           const intl = tmp15(1114).intl;
           const string = intl.string;
           const t = tmp15(1114).t;
@@ -69,7 +69,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           } else {
             stringResult = string(t.wuQpJD);
           }
-          isMetaQuestResult = tmp15(1633).isMetaQuest();
+          isMetaQuestResult = tmp15(1634).isMetaQuest();
         }
         if (null === tmp14.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
           if (null != subscription) {
@@ -84,7 +84,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           if (null != tmp) {
             if (tmp.shouldAllowExternalManagement) {
               if (!tmp15Result3.isIOS()) {
-                tmp15(1633);
+                tmp15(1634);
               }
               let status;
               if (subscription != null) {
@@ -108,7 +108,7 @@ export function getExternalManagementMessage(subscription, arg1) {
                 const intl5 = tmp15(1114).intl;
                 const t2 = tmp15(1114).t;
                 obj2.text = intl5.string(tmp10 ? t2.tqSSSA : t2["olSp/D"]);
-                jsx(tmp15(10438).LinkButton, {
+                jsx(tmp15(10552).LinkButton, {
                   containerStyle: { justifyContent: "flex-start" },
                   onPress() {
                                   if (null != _null) {
@@ -137,7 +137,7 @@ export function getExternalManagementMessage(subscription, arg1) {
                 return intl4.format(tmp15(1114).t.IERwUb, obj3);
               }
               tmp10 = status === SubscriptionStatusTypes.CANCELED || status === SubscriptionStatusTypes.PAUSE_PENDING || status === SubscriptionStatusTypes.PAST_DUE;
-              tmp15Result3 = tmp15(1382);
+              tmp15Result3 = tmp15(1383);
             }
           }
           const intl3 = tmp15(1114).intl;

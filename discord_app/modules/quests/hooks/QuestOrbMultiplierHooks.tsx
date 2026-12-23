@@ -1,10 +1,10 @@
-// === Module 9935: QuestOrbMultiplierHooks ===
+// === Module 10049: QuestOrbMultiplierHooks ===
 
-// Module 9935 (QuestOrbMultiplierHooks)
+// Module 10049 (QuestOrbMultiplierHooks)
 import initialize from "initialize" /* 504 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9936 */;
-import UserStore from "UserStore" /* 1391 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10050 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function getQuestOrbMultiplierEligibilityForUser(isFractionalPremiumWithNoStandardSub) {

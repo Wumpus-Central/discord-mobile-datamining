@@ -1,9 +1,9 @@
-// === Module 10512: useCollectiblesShopStyles ===
+// === Module 10626: useCollectiblesShopStyles ===
 
-// Module 10512 (useCollectiblesShopStyles)
+// Module 10626 (useCollectiblesShopStyles)
 import nativeDefault from "native" /* 575 */;
-import createUseCollectiblesShopStylesDefault from "createUseCollectiblesShopStyles" /* 10513 */;
-import tinycolor_mod from "tinycolor" /* 8432 */;
+import createUseCollectiblesShopStylesDefault from "createUseCollectiblesShopStyles" /* 10627 */;
+import tinycolor_mod from "tinycolor" /* 8530 */;
 
 let tinycolor = tinycolor_mod;
 const importDefaultResultResult = tinycolor(nativeDefault.unsafe_rawColors.WHITE);

@@ -1,8 +1,8 @@
-// === Module 15241: getRemoteJoinFooterLabel ===
+// === Module 15357: getRemoteJoinFooterLabel ===
 
-// Module 15241 (getRemoteJoinFooterLabel)
+// Module 15357 (getRemoteJoinFooterLabel)
 import util from "util" /* 1114 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8010 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8108 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getRemoteJoinFooterLabel.tsx");

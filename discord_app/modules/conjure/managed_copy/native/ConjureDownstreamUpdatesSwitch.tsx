@@ -1,9 +1,9 @@
-// === Module 11032: ConjureDownstreamUpdatesSwitch ===
+// === Module 11146: ConjureDownstreamUpdatesSwitch ===
 
-// Module 11032 (ConjureDownstreamUpdatesSwitch)
+// Module 11146 (ConjureDownstreamUpdatesSwitch)
 import nativeDefault from "native" /* 575 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7963 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 8061 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/conjure/managed_copy/native/C
 export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
-  const conjureDownstreamUpdates = projectId(11018).useConjureDownstreamUpdates(projectId);
+  const conjureDownstreamUpdates = projectId(11132).useConjureDownstreamUpdates(projectId);
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   importDefault = tmp5[1];
   [][0] = projectId;
@@ -30,19 +30,19 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     const obj3 = { hasIcons: false, children: null };
     const obj5 = { label: null, subLabel: null, value: null, disabled: null, onValueChange: null };
     const intl = tmp2(1114).intl;
-    obj5.label = intl.string(_modDef4434["Nf+zrD"]);
+    obj5.label = intl.string(_modDef4497["Nf+zrD"]);
     const intl2 = tmp2(1114).intl;
-    obj5.subLabel = intl2.string(_modDef4434.heoCNf);
+    obj5.subLabel = intl2.string(_modDef4497.heoCNf);
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
     obj5.onValueChange = tmp6;
-    obj3.children = closure_6(tmp2(7779).TableSwitchRow, obj5);
-    items = [closure_6(tmp2(7015).TableRowGroup, obj3), ];
+    obj3.children = closure_6(tmp2(7877).TableSwitchRow, obj5);
+    items = [closure_6(tmp2(7111).TableRowGroup, obj3), ];
     if (tmp5[0]) {
       const obj6 = { accessibilityRole: "alert", children: null };
       const obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
       const intl3 = tmp2(1114).intl;
-      obj11.children = intl3.string(tmp11(4434)["UU+oef"]);
-      obj6.children = closure_6(tmp2(5827).Text, obj11);
+      obj11.children = intl3.string(tmp11(4497)["UU+oef"]);
+      obj6.children = closure_6(tmp2(5923).Text, obj11);
       let tmp10Result = closure_6(View, obj6);
     } else {
       tmp10Result = null;

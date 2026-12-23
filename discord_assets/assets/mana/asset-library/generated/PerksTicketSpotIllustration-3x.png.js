@@ -1,6 +1,6 @@
-// === Module 21109: ? ===
+// === Module 21230: ? ===
 
-// Module 21109
+// Module 21230
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PerksTicketSpotIllustration-3x.png.js");

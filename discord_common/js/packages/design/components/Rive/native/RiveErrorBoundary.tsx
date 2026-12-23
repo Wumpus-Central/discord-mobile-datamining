@@ -1,6 +1,6 @@
-// === Module 5393: RiveErrorBoundary ===
+// === Module 5490: RiveErrorBoundary ===
 
-// Module 5393 (RiveErrorBoundary)
+// Module 5490 (RiveErrorBoundary)
 import _modAll19 from "module_19" /* 19 */;
 
 const Component = _modAll19.Component;
@@ -35,7 +35,7 @@ prototype["render"] = function render() {
   }
   return children;
 };
-RiveErrorBoundary.contextType = fn(5388).ManaContext;
+RiveErrorBoundary.contextType = fn(5485).ManaContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Rive/native/RiveErrorBoundary.tsx");
 

@@ -1,13 +1,13 @@
-// === Module 12864: GuildIncidentActionsActionSheet ===
+// === Module 12979: GuildIncidentActionsActionSheet ===
 
-// Module 12864 (GuildIncidentActionsActionSheet)
+// Module 12979 (GuildIncidentActionsActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8611 */;
-import GuildAntiRaidActionCreators from "GuildAntiRaidActionCreators" /* 12867 */;
-import GuildRaidLockdownFeedbackActionSheetDefault from "GuildRaidLockdownFeedbackActionSheet" /* 12868 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8709 */;
+import GuildAntiRaidActionCreators from "GuildAntiRaidActionCreators" /* 12982 */;
+import GuildRaidLockdownFeedbackActionSheetDefault from "GuildRaidLockdownFeedbackActionSheet" /* 12983 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11245 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11359 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
 
@@ -18,9 +18,9 @@ function DurationSelectionActionSheet(onClose) {
   const obj2 = { title: null };
   const intl = onClose(1114).intl;
   obj2.title = intl.string(onClose(1114).t.vKYZzc);
-  items = [closure_14(onClose(7719).BottomSheetTitleHeader, obj2), ];
+  items = [closure_14(onClose(7815).BottomSheetTitleHeader, obj2), ];
   const arr = getTimeframes();
-  items[1] = closure_14(onClose(7778).ActionSheetRow.Group, {
+  items[1] = closure_14(onClose(7876).ActionSheetRow.Group, {
     hasIcons: false,
     children: getTimeframes().map((label) => closure_1_14(onClose(dependencyMap[10]).ActionSheetRow, {
       label: label.label,
@@ -31,16 +31,16 @@ function DurationSelectionActionSheet(onClose) {
     }, label.value))
   });
   obj.children = items;
-  return closure_15(onClose(7776).ActionSheet, obj);
+  return closure_15(onClose(7874).ActionSheet, obj);
 }
-const GuildIncidentsActionSheetStore = fn(12865);
+const GuildIncidentsActionSheetStore = fn(12980);
 ({ resetGuildIncidentsActionSheetStore: hasOwnProperty, setInitialTime: closure_6, setPauseDms: metroImportDefault, setPauseInvites: closure_8, setTime: closure_9, useGuildIncidentsActionSheetStore: closure_10 } = GuildIncidentsActionSheetStore);
-const getTimeframes = fn(8612).getTimeframes;
+const getTimeframes = fn(8710).getTimeframes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, GuildFeatures: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const value = createStyles.createStyles({ beta: { marginLeft: -12 } });
 class GuildIncidentActionsActionSheet {
   constructor(arg0) {

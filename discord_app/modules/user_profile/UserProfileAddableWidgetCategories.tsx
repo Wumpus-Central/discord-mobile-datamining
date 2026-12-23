@@ -1,7 +1,7 @@
-// === Module 16246: UserProfileAddableWidgetCategories ===
+// === Module 16370: UserProfileAddableWidgetCategories ===
 
-// Module 16246 (UserProfileAddableWidgetCategories)
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
+// Module 16370 (UserProfileAddableWidgetCategories)
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8027 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileAddableWidgetCategories.tsx");

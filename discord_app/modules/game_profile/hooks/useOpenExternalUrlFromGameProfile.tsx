@@ -1,7 +1,7 @@
-// === Module 9488: useOpenExternalUrlFromGameProfile ===
+// === Module 9602: useOpenExternalUrlFromGameProfile ===
 
-// Module 9488 (useOpenExternalUrlFromGameProfile)
-import GameUtilsDefault from "GameUtils" /* 7852 */;
+// Module 9602 (useOpenExternalUrlFromGameProfile)
+import GameUtilsDefault from "GameUtils" /* 7950 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

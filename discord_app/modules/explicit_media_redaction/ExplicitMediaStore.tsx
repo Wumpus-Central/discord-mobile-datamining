@@ -1,6 +1,6 @@
-// === Module 8740: ExplicitMediaStore ===
+// === Module 8844: ExplicitMediaStore ===
 
-// Module 8740 (ExplicitMediaStore)
+// Module 8844 (ExplicitMediaStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

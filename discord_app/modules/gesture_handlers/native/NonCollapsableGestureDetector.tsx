@@ -1,7 +1,7 @@
-// === Module 19034: NonCollapsableGestureDetector ===
+// === Module 19152: NonCollapsableGestureDetector ===
 
-// Module 19034 (NonCollapsableGestureDetector)
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+// Module 19152 (NonCollapsableGestureDetector)
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,12 +1,12 @@
-// === Module 7423: UserSettingsAccountActionCreators ===
+// === Module 7519: UserSettingsAccountActionCreators ===
 
-// Module 7423 (UserSettingsAccountActionCreators)
+// Module 7519 (UserSettingsAccountActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
-import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7426 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7428 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6072 */;
+import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7522 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7524 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -125,7 +125,7 @@ let closure_11 = async function _saveProfileAndAccountRequest(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_4, Routes: hasOwnProperty, DEVICE_TOKEN: closure_6, DEVICE_VOIP_TOKEN: metroImportDefault } = Constants);
-const PushNotificationConstants = fn(5979);
+const PushNotificationConstants = fn(6075);
 ({ DEVICE_PUSH_VOIP_PROVIDER: closure_8, getDevicePushProvider: closure_9 } = PushNotificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/UserSettingsAccountActionCreators.tsx");
@@ -186,8 +186,8 @@ export function saveProfileAndAccountChanges(avatar) {
   if (undefined !== typingIndicatorStyle) {
     let result = null;
     if (null != typingIndicatorStyle) {
-      result = avatar(1413).serializeTypingIndicatorStyle(typingIndicatorStyle);
-      const obj3 = avatar(1413);
+      result = avatar(1414).serializeTypingIndicatorStyle(typingIndicatorStyle);
+      const obj3 = avatar(1414);
     }
     user.typing_indicator_style = result;
   }
@@ -211,8 +211,8 @@ export function saveProfileAndAccountChanges(avatar) {
   const obj4 = { headers: null };
   const obj = avatarId(572);
   tmp13 = null != tmp12 && null != value;
-  obj4.headers = avatarId(6681).buildHeadersForMd5({ [avatar(7424).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 });
-  let tmpResult = avatarId(6681);
+  obj4.headers = avatarId(6777).buildHeadersForMd5({ [avatar(7520).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 });
+  let tmpResult = avatarId(6777);
   return saveProfileAndAccountRequest(user, obj4).then((result) => {
     DispatcherDefault.dispatch({ type: "USER_PROFILE_SETTINGS_SUBMIT_SUCCESS" });
     let tmp4 = null == avatar;

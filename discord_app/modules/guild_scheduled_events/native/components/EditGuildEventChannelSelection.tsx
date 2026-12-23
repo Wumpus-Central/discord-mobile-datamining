@@ -1,16 +1,16 @@
-// === Module 9273: EditGuildEventChannelSelection ===
+// === Module 9387: EditGuildEventChannelSelection ===
 
-// Module 9273 (EditGuildEventChannelSelection)
+// Module 9387 (EditGuildEventChannelSelection)
 import util from "util" /* 1114 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2026 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import StageChannelUpsellDefault from "StageChannelUpsell" /* 9274 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import StageChannelUpsellDefault from "StageChannelUpsell" /* 9388 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
 
 require = fn;
 const View = fn(17).View;
@@ -18,7 +18,7 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Permissions: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_13 = createStyles.createStyles({ container: { flexDirection: "column" }, channelTypeText: { flex: 1, marginBottom: 8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/EditGuildEventChannelSelection.tsx");
@@ -30,11 +30,11 @@ export default function EditGuildEventChannelSelection(guild) {
   ({ recurrenceId: dependencyMap, onChangeChannel: View } = guild);
   const tmp = closure_13();
   closure_5 = tmp2;
-  closure_6 = guild(9271).useGetEventChannelsByType(guild.id, channelType);
-  let obj = guild(9271);
-  guild(9257).useChannelsUserCanStartStageIn(guild);
-  const tmp6 = channel(5924)(channel);
-  let obj2 = guild(9257);
+  closure_6 = guild(9385).useGetEventChannelsByType(guild.id, channelType);
+  let obj = guild(9385);
+  guild(9371).useChannelsUserCanStartStageIn(guild);
+  const tmp6 = channel(6020)(channel);
+  let obj2 = guild(9371);
   items = [closure_5];
   closure_8 = guild(504).useStateFromStores(items, () => PermissionStore.can(constants2.MANAGE_CHANNELS, guild));
   let obj3 = guild(504);
@@ -42,16 +42,16 @@ export default function EditGuildEventChannelSelection(guild) {
   const items2 = [guildEventId];
   constants = guild(504).useStateFromStores(items1, () => GuildScheduledEventStore.getGuildScheduledEvent(guildEventId), items2);
   if (null != channel) {
-    let channelIcon = tmp3(6822).getChannelIcon(channel);
-    const tmp3Result = tmp3(6822);
+    let channelIcon = tmp3(6918).getChannelIcon(channel);
+    const tmp3Result = tmp3(6918);
   } else {
-    channelIcon = channel(9259);
+    channelIcon = channel(9373);
   }
   if (null != channel) {
-    let LocationIcon = tmp3(6822).getChannelIconComponent(channel);
-    const tmp3Result2 = tmp3(6822);
+    let LocationIcon = tmp3(6918).getChannelIconComponent(channel);
+    const tmp3Result2 = tmp3(6918);
   } else {
-    LocationIcon = tmp3(9260).LocationIcon;
+    LocationIcon = tmp3(9374).LocationIcon;
   }
   let intl = tmp3(1114).intl;
   let string = intl.string;
@@ -64,7 +64,7 @@ export default function EditGuildEventChannelSelection(guild) {
   const obj5 = { style: null, children: null };
   const items3 = [tmp.container, guild.style];
   obj5.style = items3;
-  const items4 = [closure_11(guild(5827).Heading, { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult }), ];
+  const items4 = [closure_11(guild(5923).Heading, { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult }), ];
   const obj7 = { start: true, end: true, accessibilityLabel: stringResult, accessibilityHint: null, accessibilityValue: null, accessibilityRole: "button", onPress: null, icon: null, label: null, trailing: null, arrow: false };
   const intl2 = tmp3(1114).intl;
   obj7.accessibilityHint = intl2.string(guild(1114).t.AaXbMD);
@@ -83,8 +83,8 @@ export default function EditGuildEventChannelSelection(guild) {
           guildId: guild.id,
           onCreate(channel) {
                 const obj2 = { channel, guildEvent, recurrenceId };
-                const result = guild(9230).openCreateOrEditGuildEventModal(closure_1_0, obj2);
-                const obj = guild(9230);
+                const result = guild(9344).openCreateOrEditGuildEventModal(closure_1_0, obj2);
+                const obj = guild(9344);
               }
         };
         tmp4 = closure_2_11(StageChannelUpsellDefault, obj2);
@@ -109,8 +109,8 @@ export default function EditGuildEventChannelSelection(guild) {
         if (null != found) {
           closure_1_4(found);
         }
-        channel(5736).hideActionSheet();
-        const obj = channel(5736);
+        channel(5832).hideActionSheet();
+        const obj = channel(5832);
       },
       selectedItem: null,
       hasIcons: false
@@ -120,8 +120,8 @@ export default function EditGuildEventChannelSelection(guild) {
       id = channel.id;
     }
     obj4.selectedItem = id;
-    obj3.openLazy(asyncRequireImpl(9255, dependencyMap.paths), "SelectUpdatesChannel", obj4);
-    const tmp9 = asyncRequireImpl(9255, dependencyMap.paths);
+    obj3.openLazy(asyncRequireImpl(9369, dependencyMap.paths), "SelectUpdatesChannel", obj4);
+    const tmp9 = asyncRequireImpl(9369, dependencyMap.paths);
   };
   if (null != LocationIcon) {
     let tmp11Result = closure_11(LocationIcon, {});
@@ -130,11 +130,11 @@ export default function EditGuildEventChannelSelection(guild) {
     tmp11Result = closure_11(tmp3(1189).Icon, obj8);
   }
   obj7.icon = tmp11Result;
-  obj7.label = closure_11(guild(5827).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 });
+  obj7.label = closure_11(guild(5923).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 });
   let obj4 = guild(504);
   const obj6 = { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult };
-  obj7.trailing = closure_11(guild(1189).Icon, { source: channel(9256) });
-  items4[1] = closure_11(guild(6924).TableRow, obj7);
+  obj7.trailing = closure_11(guild(1189).Icon, { source: channel(9370) });
+  items4[1] = closure_11(guild(7020).TableRow, obj7);
   obj5.children = items4;
   return closure_12(View, obj5);
 };

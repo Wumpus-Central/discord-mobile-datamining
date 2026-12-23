@@ -1,8 +1,15 @@
-// === Module 7722: BottomSheetSnapPoints ===
+// === Module 7818: BottomSheetSnapPoints ===
 
-// Module 7722 (BottomSheetSnapPoints)
+// Module 7818 (BottomSheetSnapPoints)
 import size from "module_2" /* 2 */;
 
+let items = [{ code: "(function shouldRecordRotationRestingIndex_BottomSheetSnapPointsTsx1({snapPointCount:snapPointCount,hasRestingIndex:hasRestingIndex}){return snapPointCount>1||!hasRestingIndex;})" }];
+[tmp2] = items;
+function shouldRecordRotationRestingIndex(snapPointCount) {
+  return snapPointCount.snapPointCount > 1 || !snapPointCount.hasRestingIndex;
+}
+shouldRecordRotationRestingIndex.__workletHash = 8419350611645;
+shouldRecordRotationRestingIndex.__initData = tmp2;
 const result = size.fileFinishedImporting("design/components/Sheet/native/BottomSheetSnapPoints.tsx");
 
 export function resolveDroppedStartHeight(droppedStartHeight) {
@@ -27,6 +34,21 @@ export function getContentSizeSnapPoints(startHeight) {
   }
   items = [];
 }
+export function getScrollableSnapPoints(isScreenReaderEnabled) {
+  ({ startHeight, maxHeight } = isScreenReaderEnabled);
+  if (!isScreenReaderEnabled.isScreenReaderEnabled) {
+    if (!isScreenReaderEnabled.startExpanded) {
+      if (!isScreenReaderEnabled.hasEverExpanded) {
+        if (startHeight < maxHeight) {
+          items = [startHeight, maxHeight];
+        }
+        return items;
+      }
+    }
+  }
+  const items1 = [maxHeight];
+  items = items1;
+}
 export function getRotationResyncIndex(arg0) {
   ({ settledIndex, snapPointCount } = arg0);
   if (settledIndex >= 0) {
@@ -41,4 +63,32 @@ export function getRotationResyncIndex(arg0) {
     }
   }
   return null;
+}
+export function isRotationResyncEnabled(isAndroid) {
+  ({ resyncOnRotation, keepsStartHeightAfterExpanding } = isAndroid);
+  if (resyncOnRotation) {
+    resyncOnRotation = isAndroid.isAndroid;
+  }
+  if (!resyncOnRotation) {
+    resyncOnRotation = keepsStartHeightAfterExpanding;
+  }
+  return resyncOnRotation;
+}
+export { shouldRecordRotationRestingIndex };
+export const START_SNAP_POINT_INDEX_THRESHOLD = 0.01;
+export function getStartHeightContentMaxHeight(fullHeight) {
+  fullHeight = fullHeight.fullHeight;
+  if (fullHeight.hasStartSnapPoint) {
+    if (fullHeight.isAtStartSnapPoint) {
+      const _Math = Math;
+      const bound = Math.max(tmp - tmp2, 0);
+      let bound1 = bound;
+      if (null != fullHeight) {
+        const _Math2 = Math;
+        bound1 = Math.min(bound, fullHeight);
+      }
+      return bound1;
+    }
+  }
+  return fullHeight;
 }

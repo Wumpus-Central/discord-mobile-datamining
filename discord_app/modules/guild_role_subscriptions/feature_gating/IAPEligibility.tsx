@@ -1,10 +1,10 @@
-// === Module 6223: IAPEligibility ===
+// === Module 6319: IAPEligibility ===
 
-// Module 6223 (IAPEligibility)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import getSystemVersion from "getSystemVersion" /* 6224 */;
+// Module 6319 (IAPEligibility)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import getSystemVersion from "getSystemVersion" /* 6320 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 require = fn;
 let c4 = "13.2";
@@ -75,7 +75,7 @@ export function canUseRoleSubscriptionIAP(guildId) {
 export function useCanUseRoleSubscriptionIAP(guildId) {
   _require = guildId;
   const memo = noop.useMemo(() => {
-    const str = guildId(6224).getSystemVersion();
+    const str = guildId(6320).getSystemVersion();
     let tmp = null != str;
     if (tmp) {
       const parts = str.split(".");
@@ -120,7 +120,7 @@ export function useCanUseRoleSubscriptionIAP(guildId) {
     }
     return tmp;
   }, []);
-  let memo1 = noop.useMemo(() => guildId(1382).isIOS(), []);
+  let memo1 = noop.useMemo(() => guildId(1383).isIOS(), []);
   items = [GuildStore];
   if (memo1) {
     memo1 = obj.useStateFromStores(items, () => {

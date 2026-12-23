@@ -1,10 +1,10 @@
-// === Module 8915: ClipView ===
+// === Module 9029: ClipView ===
 
-// Module 8915 (ClipView)
-import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8916 */;
-import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 8918 */;
+// Module 9029 (ClipView)
+import CutoutBackgroundContext from "CutoutBackgroundContext" /* 9030 */;
+import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 9032 */;
 import noop from "module_19" /* 19 */;
-import module_1661 from "module_1661" /* 1661 */;
+import module_1662 from "module_1662" /* 1662 */;
 
 require = fn;
 function SolidCutout(arg0) {
@@ -45,7 +45,7 @@ let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.solidCutoutContainer = {};
 obj2.solidCutout = { position: "absolute" };
 const styles = StyleSheet.create(obj2);
-const ClipViewNativeComponent = module_1661.createAnimatedComponent(ClipViewNativeComponentDefault);
+const ClipViewNativeComponent = module_1662.createAnimatedComponent(ClipViewNativeComponentDefault);
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/Icon/native/ClipView.tsx");
 

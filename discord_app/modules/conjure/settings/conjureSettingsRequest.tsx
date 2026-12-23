@@ -1,7 +1,7 @@
-// === Module 11046: conjureSettingsRequest ===
+// === Module 11160: conjureSettingsRequest ===
 
-// Module 11046 (conjureSettingsRequest)
-import conjureSettingValues from "conjureSettingValues" /* 11047 */;
+// Module 11160 (conjureSettingsRequest)
+import conjureSettingValues from "conjureSettingValues" /* 11161 */;
 import size from "module_2" /* 2 */;
 
 function conjureSettingsEntryRequired(kind) {
@@ -315,8 +315,8 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
     return num3;
   }
 }
-export function conjureSettingsRequestKeys(request2, schema) {
-  let keys = request2.keys;
+export function conjureSettingsRequestKeys(items, schema) {
+  let keys = items.keys;
   if (keys == null) {
     keys = [];
   }

@@ -1,6 +1,6 @@
-// === Module 16001: GuildProductsStore ===
+// === Module 16119: GuildProductsStore ===
 
-// Module 16001 (GuildProductsStore)
+// Module 16119 (GuildProductsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,7 +14,7 @@ let closure_6 = {};
 let c7 = 0;
 let closure_8 = {};
 let closure_9 = 10 * DurationsDefault.Millis.MINUTE;
-const secondaryIndexMap = new fn(5227).SecondaryIndexMap((guild_id) => {
+const secondaryIndexMap = new fn(5324).SecondaryIndexMap((guild_id) => {
   items = ["guild:" + guild_id.guild_id];
   if (guild_id.published) {
     const _HermesInternal = HermesInternal;

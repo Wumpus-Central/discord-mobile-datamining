@@ -1,8 +1,8 @@
-// === Module 20098: useSpamMessageRequestsCount ===
+// === Module 20217: useSpamMessageRequestsCount ===
 
-// Module 20098 (useSpamMessageRequestsCount)
+// Module 20217 (useSpamMessageRequestsCount)
 import initialize from "initialize" /* 504 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5477 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5574 */;
 
 require = fn;
 const size = fn(2);

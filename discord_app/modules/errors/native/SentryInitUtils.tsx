@@ -8,15 +8,15 @@ import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import TelemetryRingLifecycle from "TelemetryRingLifecycle" /* 1247 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import DesignIds from "DesignIds" /* 1361 */;
-import ClientInfoUtilsAll from "ClientInfoUtils" /* 1381 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6064 */;
-import MetricEvents from "MetricEvents" /* 6068 */;
-import AppCrashedReasons2 from "AppCrashedReasons" /* 16426 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 16427 */;
+import DesignIds from "DesignIds" /* 1362 */;
+import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6160 */;
+import MetricEvents from "MetricEvents" /* 6164 */;
+import AppCrashedReasons2 from "AppCrashedReasons" /* 16549 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 16550 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -554,8 +554,8 @@ function trackCrash(event, hint, arg2) {
   }
   items[1] = "level:" + level;
   obj6.tags = items;
-  tmp26(6063).increment(obj6, true);
-  const tmp26Result = tmp26(6063);
+  tmp26(6159).increment(obj6, true);
+  const tmp26Result = tmp26(6159);
 }
 const NativeModules = fn(17).NativeModules;
 const Constants = fn(1071);
@@ -574,7 +574,7 @@ let closure_11 = ["The operation couldn\u2019t be completed. (com.apple.CallKit.
 let c12 = 0.05;
 let c13 = 0.005;
 let c14 = false;
-const CommonSentryInitUtils = fn(1375);
+const CommonSentryInitUtils = fn(1376);
 let closure_20 = CommonSentryInitUtils.filterThrottle({ maxBudgetMinute: 1, maxBudgetHour: 15 });
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/errors/native/SentryInitUtils.tsx");
@@ -636,7 +636,7 @@ export function initSentry() {
             if (tmp15Result14.isAndroid()) {
               str2 = "android";
             }
-            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "36021100000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@360.11.0-2+360211", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
+            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "36120200000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@361.2.0-2+361202", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
             items = [PRIMARY_DOMAIN];
             obj3.tracePropagationTargets = items;
             const items1 = [registerSpanErrorInstrumentation, , ];
@@ -667,7 +667,7 @@ export function initSentry() {
             };
             tmp15Result13.init(obj3);
             const tmp15Result16 = _mod674;
-            _mod674.setTag("buildNumber", "36021100000000");
+            _mod674.setTag("buildNumber", "36120200000000");
             const tmp15Result17 = _mod674;
             _mod674.setTag("appVersion", constants.Version);
             const tmp15Result18 = _mod674;

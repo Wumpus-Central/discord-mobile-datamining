@@ -1,15 +1,15 @@
-// === Module 19358: MembersPruneActionSheet ===
+// === Module 19476: MembersPruneActionSheet ===
 
-// Module 19358 (MembersPruneActionSheet)
+// Module 19476 (MembersPruneActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7839 */;
-import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19360 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7937 */;
+import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19478 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function MembersPruneActionSheetContent(guild) {
@@ -97,7 +97,7 @@ function MembersPruneActionSheetContent(guild) {
   obj.children = items3;
   return closure_12(guild(days[9]).ActionSheet, obj);
 }
-const PrunePreviewStore = fn(19359);
+const PrunePreviewStore = fn(19477);
 ({ usePrunePreview: hasOwnProperty, setPrunePreview: closure_6, clearAllPrunePreviews: metroImportDefault } = PrunePreviewStore);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

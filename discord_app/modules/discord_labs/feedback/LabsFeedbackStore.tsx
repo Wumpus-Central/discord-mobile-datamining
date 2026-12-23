@@ -1,25 +1,29 @@
-// === Module 15979: LabsFeedbackStore ===
+// === Module 16096: LabsFeedbackStore ===
 
-// Module 15979 (LabsFeedbackStore)
+// Module 16096 (LabsFeedbackStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LabsFeedbackGate from "LabsFeedbackGate" /* 15980 */;
-import UserStore from "UserStore" /* 1391 */;
+import isLabsFeedbackBypassEnabledDefault from "isLabsFeedbackBypassEnabled" /* 16097 */;
+import LabsFeedbackGate from "LabsFeedbackGate" /* 16098 */;
+import LabsFeedbackTypes from "LabsFeedbackTypes" /* 16099 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9934 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 let obj = { onSince: {}, promptedAt: {}, lastActivePromptAt: null };
 let dependencyMap = {};
 let id = null;
-let closure_7 = null;
+let closure_10 = null;
 const PersistedStore = initializeDefault.PersistedStore;
 class LabsFeedbackStore extends PersistedStore {
 }
 const prototype = LabsFeedbackStore.prototype;
 prototype["initialize"] = function initialize(arg0) {
   obj = UserStore;
-  this.waitFor(UserStore);
-  closure_5 = {};
-  closure_7 = null;
+  this.waitFor(DevSettingsStore, DeveloperExperimentStore, UserStore);
+  closure_8 = {};
+  closure_10 = null;
   const currentUser = UserStore.getCurrentUser();
   id = undefined;
   if (currentUser != null) {
@@ -76,14 +80,14 @@ prototype["getOnSince"] = function getOnSince(arg0) {
   return tmp;
 };
 prototype["getLastTypedAt"] = function getLastTypedAt() {
-  return closure_7;
+  return closure_10;
 };
 LabsFeedbackStore.displayName = "LabsFeedbackStore";
 LabsFeedbackStore.persistKey = "LabsFeedbackStore";
 const labsFeedbackStore = new LabsFeedbackStore(DispatcherDefault, {
   LOGOUT: function resetAccount() {
-    closure_5 = {};
-    closure_7 = null;
+    closure_8 = {};
+    closure_10 = null;
     id = null;
     return true;
   },
@@ -102,8 +106,8 @@ const labsFeedbackStore = new LabsFeedbackStore(DispatcherDefault, {
       tmp3 = id !== id;
     }
     if (tmp3) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     const currentUser1 = obj.getCurrentUser();
@@ -157,8 +161,8 @@ const labsFeedbackStore = new LabsFeedbackStore(DispatcherDefault, {
       tmp3 = id !== id;
     }
     if (tmp3) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     let tmp6 = tmp3;
@@ -216,16 +220,16 @@ const labsFeedbackStore = new LabsFeedbackStore(DispatcherDefault, {
       tmp3 = id !== id;
     }
     if (tmp3) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     if (null != id) {
       obj = {};
-      const merged = Object.assign(closure_5);
+      const merged = Object.assign(closure_8);
       const obj2 = { requestId, enabled };
       obj[labId] = obj2;
-      closure_5 = obj;
+      closure_8 = obj;
     }
     return tmp3;
   },
@@ -245,7 +249,7 @@ const labsFeedbackStore = new LabsFeedbackStore(DispatcherDefault, {
     }
     if (tmp3) {
       dependencyMap = {};
-      closure_7 = null;
+      closure_10 = null;
       id = null;
     }
     let requestId;
@@ -303,7 +307,7 @@ const labsFeedbackStore = new LabsFeedbackStore(DispatcherDefault, {
     }
     if (tmp3) {
       dependencyMap = {};
-      closure_7 = null;
+      closure_10 = null;
       id = null;
     }
     let requestId;
@@ -323,25 +327,27 @@ const labsFeedbackStore = new LabsFeedbackStore(DispatcherDefault, {
   },
   DISCORD_LABS_FEEDBACK_PROMPT_SHOWN: function handlePromptShown(arg0) {
     ({ surface, shownAt } = arg0);
-    obj = {};
     ({ labId, promptVersion } = arg0);
-    const merged = Object.assign(obj);
-    const obj2 = {};
-    const merged1 = Object.assign(obj.promptedAt);
-    obj2[LabsFeedbackGate.getPromptKey(labId, promptVersion, surface)] = shownAt;
-    obj.promptedAt = obj2;
-    if (!obj4.isActiveSurface(surface)) {
-      shownAt = obj.lastActivePromptAt;
+    const tmp2 = isLabsFeedbackBypassEnabledDefault();
+    let flag = !tmp2;
+    if (!tmp2) {
+      obj = {};
+      const merged = Object.assign(obj);
+      const obj2 = {};
+      const merged1 = Object.assign(obj.promptedAt);
+      obj2[LabsFeedbackGate.getPromptKey(labId, promptVersion, surface)] = shownAt;
+      obj.promptedAt = obj2;
+      if (!obj4.isActiveSurface(surface)) {
+        shownAt = obj.lastActivePromptAt;
+      }
+      obj.lastActivePromptAt = shownAt;
+      flag = true;
+      obj4 = LabsFeedbackTypes;
     }
-    obj.lastActivePromptAt = shownAt;
-    return true;
+    return flag;
   },
   TYPING_START_LOCAL: function handleTypingStartLocal() {
-    closure_7 = Date.now();
-    return false;
-  },
-  DISCORD_LABS_FEEDBACK_DEV_OVERRIDE: function handleDevOverride(arg0) {
-    ({ onSince, forgetPrompts } = arg0);
+    closure_10 = Date.now();
     return false;
   }
 });

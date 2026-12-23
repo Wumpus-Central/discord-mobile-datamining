@@ -1,10 +1,10 @@
-// === Module 10707: GameRelationshipActionCreators ===
+// === Module 10820: GameRelationshipActionCreators ===
 
-// Module 10707 (GameRelationshipActionCreators)
+// Module 10820 (GameRelationshipActionCreators)
 import util from "util" /* 1114 */;
-import shared from "shared" /* 5306 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5980 */;
+import shared from "shared" /* 5403 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6076 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -116,7 +116,7 @@ let closure_9 = async function _removeGameFriend() {
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5306).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = closure_1_0(5403).AccessibilityAnnouncer;
       const intl = closure_1_0(1114).intl;
       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t.zRf8cO));
     }
@@ -131,7 +131,7 @@ let closure_10 = async function _cancelGameFriendRequest() {
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5306).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = closure_1_0(5403).AccessibilityAnnouncer;
       const intl = closure_1_0(1114).intl;
       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t.XMf21q));
     }
@@ -162,7 +162,7 @@ export default {
 
     }
     ({ userId, applicationId } = arg0);
-    const HTTP = onSuccess(1288).HTTP;
+    const HTTP = onSuccess(1289).HTTP;
     const request = { url: closure_4.USER_GAME_RELATIONSHIP(userId, applicationId), body: { type: constants.FRIEND }, oldFormErrors: true, rejectWithError: false };
     const putResult = HTTP.put(request);
     return HTTP.put(request).then(() => {
@@ -170,7 +170,7 @@ export default {
       const intl = util.intl;
       AccessibilityAnnouncer.announce(intl.string(util.t.taJiuc));
     }).catch((error) => {
-      const aPIError = new onSuccess(5980).APIError(error);
+      const aPIError = new onSuccess(6076).APIError(error);
       let anyErrorMessage = aPIError.getAnyErrorMessage();
       const obj = { title: null, body: null };
       const intl = onSuccess(1114).intl;

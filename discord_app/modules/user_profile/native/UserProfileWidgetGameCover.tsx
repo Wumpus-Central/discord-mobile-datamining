@@ -1,12 +1,12 @@
-// === Module 15288: UserProfileWidgetGameCover ===
+// === Module 15404: UserProfileWidgetGameCover ===
 
-// Module 15288 (UserProfileWidgetGameCover)
+// Module 15404 (UserProfileWidgetGameCover)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15287 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15289 */;
-import UserProfileWidgetRemoveGameButtonDefault from "UserProfileWidgetRemoveGameButton" /* 15290 */;
-import useWidgetGamePressDefault from "useWidgetGamePress" /* 15291 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15403 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15405 */;
+import UserProfileWidgetRemoveGameButtonDefault from "UserProfileWidgetRemoveGameButton" /* 15406 */;
+import useWidgetGamePressDefault from "useWidgetGamePress" /* 15407 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { removeGameButton: { position: "absolute", top: nativeDefault.space.PX_4, end: nativeDefault.space.PX_4 } };
 let closure_8 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function UserProfileWidgetGameCoverContent(game) {

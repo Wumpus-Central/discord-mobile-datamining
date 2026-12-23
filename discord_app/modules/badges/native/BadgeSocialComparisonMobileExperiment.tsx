@@ -1,7 +1,7 @@
-// === Module 14300: BadgeSocialComparisonMobileExperiment ===
+// === Module 14417: BadgeSocialComparisonMobileExperiment ===
 
-// Module 14300 (BadgeSocialComparisonMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 14417 (BadgeSocialComparisonMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-11-badge-social-comparison-mobile", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

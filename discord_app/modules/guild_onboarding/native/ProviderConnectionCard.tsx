@@ -1,11 +1,11 @@
-// === Module 7753: ProviderConnectionCard ===
+// === Module 7851: ProviderConnectionCard ===
 
-// Module 7753 (ProviderConnectionCard)
+// Module 7851 (ProviderConnectionCard)
 import native from "native" /* 1189 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import shared from "shared" /* 5306 */;
-import LinkIcon from "LinkIcon" /* 6032 */;
-import PlatformsDefault from "Platforms" /* 7545 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import shared from "shared" /* 5403 */;
+import LinkIcon from "LinkIcon" /* 6128 */;
+import PlatformsDefault from "Platforms" /* 7641 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -72,7 +72,7 @@ export default function ProviderConnectionCard(connection) {
             } else {
               const obj4 = {};
               const obj5 = v3(1259);
-              const merged = Object.assign(provider_id(5687).collectGuildAnalyticsMetadata(guildId));
+              const merged = Object.assign(provider_id(5783).collectGuildAnalyticsMetadata(guildId));
               obj4.connection_type = "provider";
               provider_id = connection.provider_id;
               if (provider_id == null) {

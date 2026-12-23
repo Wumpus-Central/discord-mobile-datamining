@@ -1,6 +1,6 @@
-// === Module 5600: SystemAnalyticsStoreTypes ===
+// === Module 5697: SystemAnalyticsStoreTypes ===
 
-// Module 5600 (SystemAnalyticsStoreTypes)
+// Module 5697 (SystemAnalyticsStoreTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/system_analytics/SystemAnalyticsStoreTypes.tsx");

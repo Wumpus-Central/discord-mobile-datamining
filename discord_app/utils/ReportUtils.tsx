@@ -1,9 +1,9 @@
-// === Module 11390: ReportUtils ===
+// === Module 11504: ReportUtils ===
 
-// Module 11390 (ReportUtils)
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 11504 (ReportUtils)
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const Constants = fn(1071);
 ({ ChannelTypes: c3, Permissions: closure_4, MessageTypesSets: hasOwnProperty } = Constants);

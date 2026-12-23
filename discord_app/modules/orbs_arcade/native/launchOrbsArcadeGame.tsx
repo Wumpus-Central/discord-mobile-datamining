@@ -1,16 +1,16 @@
-// === Module 17528: launchOrbsArcadeGame ===
+// === Module 17643: launchOrbsArcadeGame ===
 
-// Module 17528 (launchOrbsArcadeGame)
+// Module 17643 (launchOrbsArcadeGame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7735 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17507 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7833 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17622 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import FramesStore from "FramesStore" /* 5480 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17501 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17616 */;
 
 require = fn;
 function showLaunchError() {
@@ -384,7 +384,7 @@ let closure_14 = async function _launchOrbsArcadeGame(arg0, arg1, arg2) {
   })();
 };
 const AbortCodes = fn(1071).AbortCodes;
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ getFrameLaunchParams: closure_8, MAIN_SURFACE: closure_9, makeFrameId: closure_10 } = FramesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/orbs_arcade/native/launchOrbsArcadeGame.tsx");

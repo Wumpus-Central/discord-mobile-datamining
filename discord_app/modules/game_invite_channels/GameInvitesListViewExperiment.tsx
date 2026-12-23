@@ -1,7 +1,7 @@
-// === Module 8360: GameInvitesListViewExperiment ===
+// === Module 8458: GameInvitesListViewExperiment ===
 
-// Module 8360 (GameInvitesListViewExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 8458 (GameInvitesListViewExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-12-game-invites-channels-list-view", defaultConfig: { enabled: false }, variations: null };

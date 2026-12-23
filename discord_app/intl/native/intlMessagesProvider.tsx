@@ -1,9 +1,9 @@
-// === Module 21347: intlMessagesProvider ===
+// === Module 21468: intlMessagesProvider ===
 
-// Module 21347 (intlMessagesProvider)
+// Module 21468 (intlMessagesProvider)
 import util from "util" /* 1114 */;
 import _mod1154 from "module_1154" /* 1154 */;
-import NativeI18nModuleDefault from "NativeI18nModule" /* 21348 */;
+import NativeI18nModuleDefault from "NativeI18nModule" /* 21469 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("intl/native/intlMessagesProvider.tsx");

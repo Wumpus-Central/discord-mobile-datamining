@@ -1,11 +1,11 @@
-// === Module 16935: useOpenChangeAvatarActionSheet ===
+// === Module 17050: useOpenChangeAvatarActionSheet ===
 
-// Module 16935 (useOpenChangeAvatarActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8795 */;
+// Module 17050 (useOpenChangeAvatarActionSheet)
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8905 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 
 require = fn;
 const size = fn(2);
@@ -16,6 +16,10 @@ export default function useOpenChangeAvatarActionSheet(user) {
   const guildId = user.guildId;
   const analyticsLocations = user.analyticsLocations;
   const isTryItOut = user.isTryItOut;
+  let flag = user.isUserProfileEditingRefresh;
+  if (flag === undefined) {
+    flag = false;
+  }
   let showAnimatedAvatarUpsell;
   let pendingAvatar;
   setPendingAvatar = undefined;
@@ -32,7 +36,7 @@ export default function useOpenChangeAvatarActionSheet(user) {
   pendingAvatar = tmp5.pendingAvatar;
   ({ pendingAvatarDecoration, setPendingAvatar } = tmp5);
   let obj = guildId(analyticsLocations[2]);
-  items = [showAnimatedAvatarUpsell];
+  items = [flag];
   const items1 = [guildId, user.id];
   const stateFromStores = user(analyticsLocations[4]).useStateFromStores(items, () => {
     let member = null;
@@ -64,7 +68,7 @@ export default function useOpenChangeAvatarActionSheet(user) {
   }
   const tmp9 = guildId(analyticsLocations[5])({ isTryItOut, analyticsLocations, guildId });
   handleUploadAvatarSelect = tmp9;
-  const items2 = [user, guildId, analyticsLocations, pendingAvatar, avatar, setPendingAvatar, tmp9, tmp4, avatarDecoration, isTryItOut];
+  const items2 = [user, guildId, analyticsLocations, pendingAvatar, avatar, setPendingAvatar, tmp9, tmp4, avatarDecoration, isTryItOut, flag];
   return isTryItOut.useCallback(() => {
     let obj2 = {
       showAnimatedAvatarUpsell,
@@ -93,11 +97,11 @@ export default function useOpenChangeAvatarActionSheet(user) {
     let obj = ActionSheetActionCreatorsDefault;
     if (!isTryItOut) {
       editAvatarDecoration = function editAvatarDecoration() {
-        const result = user(analyticsLocations[11]).openAvatarDecorationActionSheet({ user, guildId, currentAvatarDecoration, analyticsLocations });
+        const result = user(analyticsLocations[11]).openAvatarDecorationActionSheet({ user, guildId, currentAvatarDecoration, analyticsLocations, isUserProfileEditingRefresh });
       };
     }
     obj2.handleEditAvatarDecorationSelect = editAvatarDecoration;
-    const tmp3 = asyncRequireImpl(16901, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(17016, dependencyMap.paths);
     obj2.showRemoveAvatar = ProfileCustomizationUtils.showRemoveAvatar(pendingAvatar, avatar);
     obj2.guildId = guildId;
     obj2.analyticsLocations = analyticsLocations;

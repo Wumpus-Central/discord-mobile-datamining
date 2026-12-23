@@ -1,8 +1,8 @@
-// === Module 9632: useVirtualCurrencyData ===
+// === Module 9746: useVirtualCurrencyData ===
 
-// Module 9632 (useVirtualCurrencyData)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8433 */;
-import _mod9633 from "module_9633" /* 9633 */;
+// Module 9746 (useVirtualCurrencyData)
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8531 */;
+import _mod9747 from "module_9747" /* 9747 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/collectibles/native/hooks/use
 export function useVirtualCurrencyData(product, canUseShopDiscountsResult) {
   const productOrbPrice = CollectiblesProductUtils.getProductOrbPrice({ product, hasShopDiscount: canUseShopDiscountsResult });
   const obj2 = { product, hasShopDiscount: canUseShopDiscountsResult };
-  const balance = _mod9633.useFetchVirtualCurrencyBalance().balance;
+  const balance = _mod9747.useFetchVirtualCurrencyBalance().balance;
   items = [productOrbPrice, balance];
   return {
     price: productOrbPrice,

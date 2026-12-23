@@ -1,10 +1,10 @@
-// === Module 11157: useConjureHistoryData ===
+// === Module 11271: useConjureHistoryData ===
 
-// Module 11157 (useConjureHistoryData)
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 11152 */;
-import conjureHistoryRequests from "conjureHistoryRequests" /* 11158 */;
-import useUsesPreviewAppDefault from "useUsesPreviewApp" /* 11160 */;
-import ConjureRestorePanelOp from "ConjureRestorePanelOp" /* 11161 */;
+// Module 11271 (useConjureHistoryData)
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 11266 */;
+import conjureHistoryRequests from "conjureHistoryRequests" /* 11272 */;
+import useUsesPreviewAppDefault from "useUsesPreviewApp" /* 11274 */;
+import ConjureRestorePanelOp from "ConjureRestorePanelOp" /* 11275 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

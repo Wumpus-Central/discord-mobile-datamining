@@ -1,8 +1,8 @@
-// === Module 16105: ShopThisLookUtils ===
+// === Module 16229: ShopThisLookUtils ===
 
-// Module 16105 (ShopThisLookUtils)
+// Module 16229 (ShopThisLookUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import CollectiblesSKUSourceType from "CollectiblesSKUSourceType" /* 16106 */;
+import CollectiblesSKUSourceType from "CollectiblesSKUSourceType" /* 16230 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/shop_this_look/ShopThisLookUtils.tsx");

@@ -1,10 +1,10 @@
-// === Module 17590: QuestModalContentCloudBackground ===
+// === Module 17705: QuestModalContentCloudBackground ===
 
-// Module 17590 (QuestModalContentCloudBackground)
-import themes from "themes" /* 5321 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import useTheme from "useTheme" /* 6116 */;
+// Module 17705 (QuestModalContentCloudBackground)
+import themes from "themes" /* 5418 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import useTheme from "useTheme" /* 6212 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = {};
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
@@ -80,7 +80,7 @@ export default function QuestModalContentCloudBackground(align) {
     const obj6 = { style: null, source: null, resizeMode: null };
     const items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
     obj6.style = items2;
-    obj6.source = importDefault(isThemeDarkResult ? 17591 : 17592);
+    obj6.source = importDefault(isThemeDarkResult ? 17706 : 17707);
     obj6.resizeMode = str2;
     items1[1] = hasOwnProperty(FastImageDefault, obj6);
     obj3.children = items1;

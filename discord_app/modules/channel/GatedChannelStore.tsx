@@ -1,17 +1,17 @@
-// === Module 5204: GatedChannelStore ===
+// === Module 5301: GatedChannelStore ===
 
-// Module 5204 (GatedChannelStore)
+// Module 5301 (GatedChannelStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5222 */;
-import RolePermissionUtils from "RolePermissionUtils" /* 5223 */;
-import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5224 */;
-import ImpersonateStore from "ImpersonateStore" /* 5205 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5319 */;
+import RolePermissionUtils from "RolePermissionUtils" /* 5320 */;
+import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5321 */;
+import ImpersonateStore from "ImpersonateStore" /* 5302 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function isSubscriptionGated(role) {
@@ -161,8 +161,8 @@ function handleChannelUpdate(channel) {
   }
   return tmp;
 }
-const THREAD_CHANNEL_TYPES = fn(5154).THREAD_CHANNEL_TYPES;
-const hasPermission = fn(5207).hasPermission;
+const THREAD_CHANNEL_TYPES = fn(5251).THREAD_CHANNEL_TYPES;
+const hasPermission = fn(5304).hasPermission;
 const Constants = fn(1071);
 ({ Permissions: closure_10, GuildFeatures: closure_11 } = Constants);
 const dependencyMap = {};

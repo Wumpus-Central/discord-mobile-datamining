@@ -1,12 +1,12 @@
-// === Module 13890: GuildPowerupsSinglePerkCard ===
+// === Module 14007: GuildPowerupsSinglePerkCard ===
 
-// Module 13890 (GuildPowerupsSinglePerkCard)
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13834 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13835 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13836 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13837 */;
-import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13887 */;
-import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 13891 */;
+// Module 14007 (GuildPowerupsSinglePerkCard)
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13951 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13952 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13953 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13954 */;
+import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 14004 */;
+import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 14008 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

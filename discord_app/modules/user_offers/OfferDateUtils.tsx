@@ -1,6 +1,6 @@
-// === Module 6129: OfferDateUtils ===
+// === Module 6225: OfferDateUtils ===
 
-// Module 6129 (OfferDateUtils)
+// Module 6225 (OfferDateUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_offers/OfferDateUtils.tsx");

@@ -1,8 +1,8 @@
-// === Module 15043: ForwardPreviewUtils ===
+// === Module 15160: ForwardPreviewUtils ===
 
-// Module 15043 (ForwardPreviewUtils)
-import EmbedUtils from "EmbedUtils" /* 6620 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+// Module 15160 (ForwardPreviewUtils)
+import EmbedUtils from "EmbedUtils" /* 6716 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 require = fn;
 const size = fn(2);

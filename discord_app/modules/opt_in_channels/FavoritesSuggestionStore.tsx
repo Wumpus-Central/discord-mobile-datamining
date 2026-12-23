@@ -1,11 +1,11 @@
-// === Module 9876: FavoritesSuggestionStore ===
+// === Module 9990: FavoritesSuggestionStore ===
 
-// Module 9876 (FavoritesSuggestionStore)
+// Module 9990 (FavoritesSuggestionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
 
 function handleChange() {
   const channelId = SelectedChannelStore.getChannelId();

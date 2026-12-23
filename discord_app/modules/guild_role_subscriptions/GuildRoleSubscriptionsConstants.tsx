@@ -1,8 +1,8 @@
-// === Module 17697: GuildRoleSubscriptionsConstants ===
+// === Module 17812: GuildRoleSubscriptionsConstants ===
 
-// Module 17697 (GuildRoleSubscriptionsConstants)
+// Module 17812 (GuildRoleSubscriptionsConstants)
 import Constants from "Constants" /* 1082 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const SubscriptionIntervalTypes = PremiumConstants.SubscriptionIntervalTypes;

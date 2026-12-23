@@ -1,7 +1,7 @@
-// === Module 15106: removeCustomStatus ===
+// === Module 15223: removeCustomStatus ===
 
-// Module 15106 (removeCustomStatus)
-import setCustomStatusDefault from "setCustomStatus" /* 15104 */;
+// Module 15223 (removeCustomStatus)
+import setCustomStatusDefault from "setCustomStatus" /* 15221 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/utils/removeCustomStatus.tsx");

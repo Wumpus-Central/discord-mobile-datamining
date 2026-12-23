@@ -1,16 +1,16 @@
-// === Module 8392: ReportModals ===
+// === Module 8490: ReportModals ===
 
-// Module 8392 (ReportModals)
-import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import MenuTypes from "MenuTypes" /* 8394 */;
-import showReportModal from "showReportModal" /* 8395 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8398 */;
+// Module 8490 (ReportModals)
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import MenuTypes from "MenuTypes" /* 8492 */;
+import showReportModal from "showReportModal" /* 8493 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8496 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StageInstanceStore from "StageInstanceStore" /* 5155 */;
-import MessageRecord from "MessageRecord" /* 5242 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import VoiceCallReportStore from "VoiceCallReportStore" /* 8393 */;
+import StageInstanceStore from "StageInstanceStore" /* 5252 */;
+import MessageRecord from "MessageRecord" /* 5339 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import VoiceCallReportStore from "VoiceCallReportStore" /* 8491 */;
 
 require = fn;
 let closure_10 = async function _submitHamReportForFirstDM() {
@@ -66,7 +66,7 @@ let closure_11 = async function _submitReportForInappropriateConversationSafetyA
     return value;
   })();
 };
-let closure_8 = fn(8393).getVoiceCallMediaSessionId;
+let closure_8 = fn(8491).getVoiceCallMediaSessionId;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/ReportModals.tsx");
@@ -225,7 +225,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "fill", channel_id: "AnalyticEvents" });
+  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" });
   const obj2 = { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" };
   const obj3 = showReportModal;

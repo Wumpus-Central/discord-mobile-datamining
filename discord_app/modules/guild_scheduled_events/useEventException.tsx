@@ -1,7 +1,7 @@
-// === Module 9227: useEventException ===
+// === Module 9341: useEventException ===
 
-// Module 9227 (useEventException)
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+// Module 9341 (useEventException)
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
 
 const require = globalThis.__r;
 

@@ -1,18 +1,18 @@
-// === Module 18416: useCollectiblesShopHeader ===
+// === Module 18531: useCollectiblesShopHeader ===
 
-// Module 18416 (useCollectiblesShopHeader)
+// Module 18531 (useCollectiblesShopHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import CheckmarkSmallIcon3 from "CheckmarkSmallIcon" /* 7703 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import ShopIcon from "ShopIcon" /* 13477 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18418 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import CheckmarkSmallIcon3 from "CheckmarkSmallIcon" /* 7799 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import ShopIcon from "ShopIcon" /* 13594 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18533 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function CollectiblesShopHeaderTitle(currentScreen) {
@@ -58,11 +58,11 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj.label = intl.string(util.t["xNiB/O"]);
     obj.action = function action() {
       const obj2 = { analyticsLocations: null, analyticsSource: null, screen: null };
-      items = [sessionId(7761).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM];
+      items = [sessionId(7859).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM];
       obj2.analyticsLocations = items;
-      obj2.analyticsSource = sessionId(7761).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
+      obj2.analyticsSource = sessionId(7859).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
       obj2.screen = constants.FEATURED_PAGE;
-      const result = currentScreen(8421).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8519).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon;
     if (currentScreen === constants.FEATURED_PAGE) {
@@ -75,11 +75,11 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj2.label = intl2.string(util.t.RSyoZu);
     obj2.action = function action() {
       const obj2 = { analyticsLocations: null, analyticsSource: null, screen: null };
-      items = [sessionId(7761).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM];
+      items = [sessionId(7859).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM];
       obj2.analyticsLocations = items;
-      obj2.analyticsSource = sessionId(7761).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
+      obj2.analyticsSource = sessionId(7859).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
       obj2.screen = constants.SHOP_ALL;
-      const result = currentScreen(8421).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8519).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon1;
     if (currentScreen === constants.SHOP_ALL) {
@@ -92,11 +92,11 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj3.label = intl3.string(util.t.fG3RIg);
     obj3.action = function action() {
       const obj2 = { analyticsLocations: null, analyticsSource: null, screen: null };
-      items = [sessionId(7761).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM];
+      items = [sessionId(7859).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM];
       obj2.analyticsLocations = items;
-      obj2.analyticsSource = sessionId(7761).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
+      obj2.analyticsSource = sessionId(7859).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
       obj2.screen = constants.ORBS;
-      const result = currentScreen(8421).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8519).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon2;
     if (currentScreen === constants.ORBS) {
@@ -219,11 +219,11 @@ const CollectiblesShopConstants = fn(1073);
 ({ CollectiblesMobileShopScreen: closure_6, CollectiblesSearchBarCTAName: metroImportDefault, CollectiblesSearchBarTileType: closure_8 } = CollectiblesShopConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsPages: closure_10 } = Constants);
-const RewardFilterTypes = fn(6173).RewardFilterTypes;
-const UserProfileSections = fn(8863).UserProfileSections;
+const RewardFilterTypes = fn(6269).RewardFilterTypes;
+const UserProfileSections = fn(8977).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { headerTitleContainer: { width: "100%", flexDirection: "row", alignItems: "center", marginTop: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, headerTitle: { flexShrink: 1 }, headerRightContainer: null };
 let obj3 = { width: "100%", flexDirection: "row", alignItems: "center", marginTop: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.headerRightContainer = { flexDirection: "row", justifyContent: "flex-end", alignItems: "center", gap: nativeDefault.space.PX_8, marginTop: nativeDefault.space.PX_8 };

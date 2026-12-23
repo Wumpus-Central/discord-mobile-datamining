@@ -1,31 +1,31 @@
-// === Module 17417: BountiesModalContentScroll ===
+// === Module 17532: BountiesModalContentScroll ===
 
-// Module 17417 (BountiesModalContentScroll)
+// Module 17532 (BountiesModalContentScroll)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import native from "native" /* 5332 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import QuestContent from "QuestContent" /* 6178 */;
-import AdCreativeType from "AdCreativeType" /* 6180 */;
-import timingPresets from "timingPresets" /* 6763 */;
-import QuestActionCreators from "QuestActionCreators" /* 9815 */;
-import AnalyticsActions from "AnalyticsActions" /* 9818 */;
-import QuestDataUtils from "QuestDataUtils" /* 9823 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9956 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9983 */;
-import shared_ThemeTypes from "shared/ThemeTypes" /* 17025 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17414 */;
-import BountiesScrollVideoItem from "BountiesScrollVideoItem" /* 17425 */;
-import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 17466 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import native from "native" /* 5429 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import QuestContent from "QuestContent" /* 6274 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import QuestActionCreators from "QuestActionCreators" /* 9929 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import QuestDataUtils from "QuestDataUtils" /* 9937 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 10070 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10097 */;
+import shared_ThemeTypes from "shared/ThemeTypes" /* 17140 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17529 */;
+import BountiesScrollVideoItem from "BountiesScrollVideoItem" /* 17540 */;
+import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 17581 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BountyStore from "BountyStore" /* 9814 */;
+import BountyStore from "BountyStore" /* 9928 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 function ItemSeparator(trailingItem) {
@@ -43,7 +43,7 @@ function BountiesRecapPullZone(height) {
 }
 function BountiesScrollVideoItemContainer(arg0) {
   ({ index, slotHeight, scrollY, style, isPeekEnabled, children } = arg0);
-  items = [closure_31, scrollY, index, slotHeight, isPeekEnabled, 0.8, _mod1661.interpolate, 0.3, _mod1661.Extrapolation.CLAMP];
+  items = [closure_31, scrollY, index, slotHeight, isPeekEnabled, 0.8, _mod1662.interpolate, 0.3, _mod1662.Extrapolation.CLAMP];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -83,11 +83,11 @@ function BountiesScrollVideoItemContainer(arg0) {
   BountiesModalContentScrollTsx2.__closure = items1;
   BountiesModalContentScrollTsx2.__workletHash = 15638737906770;
   BountiesModalContentScrollTsx2.__initData = tmp2;
-  const animatedStyle = _mod1661.useAnimatedStyle(BountiesModalContentScrollTsx2);
+  const animatedStyle = _mod1662.useAnimatedStyle(BountiesModalContentScrollTsx2);
   const obj2 = { style: null, children };
   const items2 = [style, animatedStyle];
   obj2.style = items2;
-  return closure_1_17(_modDef1661.View, obj2);
+  return closure_1_17(_modDef1662.View, obj2);
 }
 function BountiesModalContentScrollInner(initialBountyId) {
   initialBountyId = initialBountyId.initialBountyId;
@@ -168,8 +168,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   }, items1);
   adContentId = c8;
   let obj2 = require("hooks/QuestHooks");
-  const sharedValue = require("module_1661").useSharedValue(0);
-  let obj3 = require("module_1661");
+  const sharedValue = require("module_1662").useSharedValue(0);
+  let obj3 = require("module_1662");
   [tmp16, c11] = c3(noop.useState(null), 2);
   const ref = noop.useRef(null);
   noop.useRef(0);
@@ -245,11 +245,11 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const first3 = tmp43[0];
   closure_29 = tmp43[1];
   const tmp40 = c3(noop.useState(false), 2);
-  sharedValue1 = require("module_1661").useSharedValue(false);
-  const obj7 = require("module_1661");
-  const sharedValue2 = require("module_1661").useSharedValue(false);
-  const obj8 = require("module_1661");
-  const sharedValue3 = require("module_1661").useSharedValue(0);
+  sharedValue1 = require("module_1662").useSharedValue(false);
+  const obj7 = require("module_1662");
+  const sharedValue2 = require("module_1662").useSharedValue(false);
+  const obj8 = require("module_1662");
+  const sharedValue3 = require("module_1662").useSharedValue(0);
   const memo6 = noop.useMemo(() => bountyId(_undefined[27]).v4(), []);
   const ref3 = noop.useRef(0);
   const ref4 = noop.useRef(0);
@@ -292,7 +292,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     callback3(arg0);
     tmp = 0 === first3 && arg0 > 0 && hasRecurringSwipeUpNux;
   }, items12);
-  const obj9 = require("module_1661");
+  const obj9 = require("module_1662");
   const orbAmount = require("useBountiesRecapOrbCount").useBountiesRecapOrbCount({ scrollY: sharedValue3, lastBountyScrollOffset: result, recapRevealHeight: height3, targetOrbAmount: stateFromStores, enabled: tmp28 });
   const items13 = [first, first3];
   const effect2 = noop.useEffect(() => {
@@ -407,7 +407,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx5.__workletHash = 13193066516406;
   BountiesModalContentScrollTsx5.__initData = tmp63;
   obj12.onEndDrag = BountiesModalContentScrollTsx5;
-  const items22 = [orbAmount, stateFromStores > 0, require("module_1714").scheduleOnRN, obj6.useBountiesRecapScroll({ listRef: ref, enabled: stateFromStores > 0, offsets: memo4 }).handleRecapMomentumEnd, sharedValue1];
+  const items22 = [orbAmount, stateFromStores > 0, require("module_1715").scheduleOnRN, obj6.useBountiesRecapScroll({ listRef: ref, enabled: stateFromStores > 0, offsets: memo4 }).handleRecapMomentumEnd, sharedValue1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -430,8 +430,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx6.__workletHash = 11833509470853;
   BountiesModalContentScrollTsx6.__initData = tmp67;
   obj12.onMomentumEnd = BountiesModalContentScrollTsx6;
-  const obj11 = require("module_1661");
-  const animatedScrollHandler = require("module_1661").useAnimatedScrollHandler(obj12);
+  const obj11 = require("module_1662");
+  const animatedScrollHandler = require("module_1662").useAnimatedScrollHandler(obj12);
   const items24 = [onClose, sharedValue3, sum, diff];
   _require = undefined;
   importDefault = undefined;
@@ -446,7 +446,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx7.__closure = items25;
   BountiesModalContentScrollTsx7.__workletHash = 15263335344329;
   BountiesModalContentScrollTsx7.__initData = tmp73;
-  const items26 = [animatedStyle, require("module_1714").scheduleOnRN, callback4];
+  const items26 = [animatedStyle, require("module_1715").scheduleOnRN, callback4];
   _require = undefined;
   importDefault = undefined;
   [tmp77, tmp78, tmp79] = items26;
@@ -464,8 +464,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx8.__closure = items27;
   BountiesModalContentScrollTsx8.__workletHash = 7117021770762;
   BountiesModalContentScrollTsx8.__initData = tmp77;
-  const animatedReaction = require("module_1661").useAnimatedReaction(BountiesModalContentScrollTsx7, BountiesModalContentScrollTsx8);
-  const tmp5Result = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(BountiesModalContentScrollTsx7, BountiesModalContentScrollTsx8);
+  const tmp5Result = require("module_1662");
   const items28 = [first4, stateFromStores > 0, sharedValue3, result, require("useBountiesRecapScroll").RECAP_SNAP_EPSILON];
   _require = undefined;
   importDefault = undefined;
@@ -488,7 +488,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx9.__closure = items29;
   BountiesModalContentScrollTsx9.__workletHash = 1510735356441;
   BountiesModalContentScrollTsx9.__initData = tmp81;
-  const items30 = [memo10, require("module_1714").scheduleOnRN, tmp42];
+  const items30 = [memo10, require("module_1715").scheduleOnRN, tmp42];
   _require = undefined;
   importDefault = undefined;
   [tmp86, tmp87, tmp88] = items30;
@@ -506,8 +506,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx10.__closure = items31;
   BountiesModalContentScrollTsx10.__workletHash = 9911843745367;
   BountiesModalContentScrollTsx10.__initData = tmp86;
-  const animatedReaction1 = require("module_1661").useAnimatedReaction(BountiesModalContentScrollTsx9, BountiesModalContentScrollTsx10);
-  const tmp5Result12 = require("module_1661");
+  const animatedReaction1 = require("module_1662").useAnimatedReaction(BountiesModalContentScrollTsx9, BountiesModalContentScrollTsx10);
+  const tmp5Result12 = require("module_1662");
   const items32 = [isPeekEnabled, stateFromStores > 0, sharedValue3, result];
   _require = undefined;
   importDefault = undefined;
@@ -528,7 +528,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx11.__closure = items33;
   BountiesModalContentScrollTsx11.__workletHash = 6652015407036;
   BountiesModalContentScrollTsx11.__initData = tmp90;
-  const items34 = [hasRecurringSwipeUpNux, require("module_1714").scheduleOnRN, tmp33[1]];
+  const items34 = [hasRecurringSwipeUpNux, require("module_1715").scheduleOnRN, tmp33[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp94, tmp95, tmp96] = items34;
@@ -546,8 +546,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx12.__closure = items35;
   BountiesModalContentScrollTsx12.__workletHash = 7535649681310;
   BountiesModalContentScrollTsx12.__initData = tmp94;
-  const animatedReaction2 = require("module_1661").useAnimatedReaction(BountiesModalContentScrollTsx11, BountiesModalContentScrollTsx12);
-  const tmp5Result13 = require("module_1661");
+  const animatedReaction2 = require("module_1662").useAnimatedReaction(BountiesModalContentScrollTsx11, BountiesModalContentScrollTsx12);
+  const tmp5Result13 = require("module_1662");
   const items36 = [closure_43, stateFromStores > 0, sharedValue3, sum1, require("useBountiesRecapScroll").RECAP_SNAP_EPSILON];
   _require = undefined;
   importDefault = undefined;
@@ -570,7 +570,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx13.__closure = items37;
   BountiesModalContentScrollTsx13.__workletHash = 2596573002466;
   BountiesModalContentScrollTsx13.__initData = tmp98;
-  const items38 = [closure_44, require("module_1714").scheduleOnRN, tmp35[1]];
+  const items38 = [closure_44, require("module_1715").scheduleOnRN, tmp35[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp103, tmp104, tmp105] = items38;
@@ -588,7 +588,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx14.__closure = items39;
   BountiesModalContentScrollTsx14.__workletHash = 9994976909562;
   BountiesModalContentScrollTsx14.__initData = tmp103;
-  const animatedReaction3 = require("module_1661").useAnimatedReaction(BountiesModalContentScrollTsx13, BountiesModalContentScrollTsx14);
+  const animatedReaction3 = require("module_1662").useAnimatedReaction(BountiesModalContentScrollTsx13, BountiesModalContentScrollTsx14);
   const items40 = [height3, stateFromStores > 0];
   const memo7 = obj.useMemo(() => {
     let tmp = null;
@@ -599,7 +599,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     return tmp;
   }, items40);
   ({ height: height4, top, width: width2 } = memo);
-  const tmp5Result14 = require("module_1661");
+  const tmp5Result14 = require("module_1662");
   const items41 = [closure_45, sharedValue, ref, memo1, c11, width2, height4, 97, top];
   _require = undefined;
   importDefault = undefined;
@@ -627,7 +627,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx15.__closure = items42;
   BountiesModalContentScrollTsx15.__workletHash = 2154028687988;
   BountiesModalContentScrollTsx15.__initData = tmp108;
-  animatedStyle = require("module_1661").useAnimatedStyle(BountiesModalContentScrollTsx15);
+  animatedStyle = require("module_1662").useAnimatedStyle(BountiesModalContentScrollTsx15);
   const items43 = [animatedStyle, tmp.listWrapper, , ];
   ({ left: arr45[2], width: arr45[3] } = memo);
   const memo8 = obj.useMemo(() => {
@@ -639,7 +639,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   }, items43);
   const tmp6Result = tmp6(noop.useState(false), 2);
   first4 = tmp6Result[0];
-  const tmp5Result15 = require("module_1661");
+  const tmp5Result15 = require("module_1662");
   const items44 = [closure_46, sharedValue];
   _require = undefined;
   [tmp121, tmp122] = items44;
@@ -652,7 +652,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx16.__closure = items45;
   BountiesModalContentScrollTsx16.__workletHash = 13605926420267;
   BountiesModalContentScrollTsx16.__initData = tmp121;
-  const items46 = [closure_47, require("module_1714").scheduleOnRN, tmp6Result[1]];
+  const items46 = [closure_47, require("module_1715").scheduleOnRN, tmp6Result[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp123, tmp124, tmp125] = items46;
@@ -670,7 +670,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx17.__closure = items47;
   BountiesModalContentScrollTsx17.__workletHash = 2131624119443;
   BountiesModalContentScrollTsx17.__initData = tmp123;
-  const animatedReaction4 = require("module_1661").useAnimatedReaction(BountiesModalContentScrollTsx16, BountiesModalContentScrollTsx17);
+  const animatedReaction4 = require("module_1662").useAnimatedReaction(BountiesModalContentScrollTsx16, BountiesModalContentScrollTsx17);
   const items48 = [first4, memo.top];
   const items49 = [, ];
   ({ width: arr51[0], height: arr51[1] } = memo);
@@ -713,7 +713,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     items[1] = size;
     return items;
   }, items51);
-  const tmp5Result16 = require("module_1661");
+  const tmp5Result16 = require("module_1662");
   const items52 = [closure_48, require("useBountiesRecapScroll").getRevealProgress, sharedValue3, result, height3];
   _require = undefined;
   importDefault = undefined;
@@ -729,10 +729,10 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx18.__closure = items53;
   BountiesModalContentScrollTsx18.__workletHash = 3609524767718;
   BountiesModalContentScrollTsx18.__initData = tmp131;
-  const derivedValue = require("module_1661").useDerivedValue(BountiesModalContentScrollTsx18);
-  const CLAMP = tmp5(1661).Extrapolation.CLAMP;
-  const tmp5Result17 = require("module_1661");
-  const items54 = [closure_49, require("module_1661").interpolate, derivedValue, CLAMP];
+  const derivedValue = require("module_1662").useDerivedValue(BountiesModalContentScrollTsx18);
+  const CLAMP = tmp5(1662).Extrapolation.CLAMP;
+  const tmp5Result17 = require("module_1662");
+  const items54 = [closure_49, require("module_1662").interpolate, derivedValue, CLAMP];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -747,9 +747,9 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx19.__closure = items55;
   BountiesModalContentScrollTsx19.__workletHash = 9070789313890;
   BountiesModalContentScrollTsx19.__initData = tmp137;
-  const animatedStyle1 = require("module_1661").useAnimatedStyle(BountiesModalContentScrollTsx19);
-  const tmp5Result18 = require("module_1661");
-  const items56 = [closure_50, require("module_1661").interpolate, derivedValue, 0.05, 0.1, CLAMP];
+  const animatedStyle1 = require("module_1662").useAnimatedStyle(BountiesModalContentScrollTsx19);
+  const tmp5Result18 = require("module_1662");
+  const items56 = [closure_50, require("module_1662").interpolate, derivedValue, 0.05, 0.1, CLAMP];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -770,9 +770,9 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx20.__closure = items57;
   BountiesModalContentScrollTsx20.__workletHash = 1135306190793;
   BountiesModalContentScrollTsx20.__initData = tmp142;
-  const animatedStyle2 = require("module_1661").useAnimatedStyle(BountiesModalContentScrollTsx20);
-  const tmp5Result19 = require("module_1661");
-  const items58 = [closure_51, sharedValue3, result, sum, derivedValue, require("useBountiesRecapScroll").getRevealProgress, height3, require("module_1661").interpolate, 0.05, 0.1, CLAMP];
+  const animatedStyle2 = require("module_1662").useAnimatedStyle(BountiesModalContentScrollTsx20);
+  const tmp5Result19 = require("module_1662");
+  const items58 = [closure_51, sharedValue3, result, sum, derivedValue, require("useBountiesRecapScroll").getRevealProgress, height3, require("module_1662").interpolate, 0.05, 0.1, CLAMP];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -810,7 +810,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx21.__initData = tmp149;
   const items60 = [tmp.peekGradient, , , , ];
   ({ left: arr62[1], width: arr62[2], top: arr62[3], height: arr62[4] } = memo);
-  const animatedStyle3 = require("module_1661").useAnimatedStyle(BountiesModalContentScrollTsx21);
+  const animatedStyle3 = require("module_1662").useAnimatedStyle(BountiesModalContentScrollTsx21);
   let tmp162 = tmp24;
   const memo13 = obj.useMemo(() => {
     items = [_undefined.peekGradient, ];
@@ -828,8 +828,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   if (hasRecurringSwipeUpNux) {
     hasRecurringSwipeUpNux = tmp24;
   }
-  const tmp5Result20 = require("module_1661");
-  const items61 = [closure_52, require("module_1661").interpolate, sharedValue3, sum, CLAMP];
+  const tmp5Result20 = require("module_1662");
+  const items61 = [closure_52, require("module_1662").interpolate, sharedValue3, sum, CLAMP];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -848,8 +848,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx22.__closure = items62;
   BountiesModalContentScrollTsx22.__workletHash = 7954582053143;
   BountiesModalContentScrollTsx22.__initData = tmp163;
-  const animatedStyle4 = require("module_1661").useAnimatedStyle(BountiesModalContentScrollTsx22);
-  const tmp5Result21 = require("module_1661");
+  const animatedStyle4 = require("module_1662").useAnimatedStyle(BountiesModalContentScrollTsx22);
+  const tmp5Result21 = require("module_1662");
   const items63 = [closure_53, derivedValue, 0.1];
   _require = undefined;
   importDefault = undefined;
@@ -863,7 +863,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx23.__closure = items64;
   BountiesModalContentScrollTsx23.__workletHash = 4049505759859;
   BountiesModalContentScrollTsx23.__initData = tmp169;
-  const items65 = [closure_54, require("module_1714").scheduleOnRN, tmp39];
+  const items65 = [closure_54, require("module_1715").scheduleOnRN, tmp39];
   _require = undefined;
   importDefault = undefined;
   [tmp172, tmp173, tmp174] = items65;
@@ -881,7 +881,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx24.__closure = items66;
   BountiesModalContentScrollTsx24.__workletHash = 16546668186590;
   BountiesModalContentScrollTsx24.__initData = tmp172;
-  const animatedReaction5 = require("module_1661").useAnimatedReaction(BountiesModalContentScrollTsx23, BountiesModalContentScrollTsx24);
+  const animatedReaction5 = require("module_1662").useAnimatedReaction(BountiesModalContentScrollTsx23, BountiesModalContentScrollTsx24);
   const items67 = [sum, sharedValue3, memo10, tmp162, hasRecurringSwipeUpNux, sourceQuestContent, , , , , , ];
   ({ width: arr69[6], height: arr69[7] } = memo);
   items67[8] = first3;
@@ -924,7 +924,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp180 = null;
     if (tmp41) {
       const obj13 = { orbAmount: stateFromStores };
-      tmp180 = callback2(tmp5(17465).BountiesScrollRecapFooter, obj13);
+      tmp180 = callback2(tmp5(17580).BountiesScrollRecapFooter, obj13);
     }
     const obj14 = { value: memo3, children: null };
     const obj15 = { style: tmp.root, children: null };
@@ -940,16 +940,16 @@ function BountiesModalContentScrollInner(initialBountyId) {
       obj16.pointerEvents = str;
       const obj17 = {
         adContentId,
-        adCreativeType: tmp5(6180).AdCreativeType.BOUNTY,
-        questContent: tmp5(6178).QuestContent.BOUNTIES_END_INTERSTITIAL,
+        adCreativeType: tmp5(6276).AdCreativeType.BOUNTY,
+        questContent: tmp5(6274).QuestContent.BOUNTIES_END_INTERSTITIAL,
         overrideVisibility: first2,
         sourceQuestContent,
         children() {
               return closure_2_17(BountiesScrollRecapPage.BountiesScrollRecapPage, { orbAmount, onClose, style: { flex: 1 } });
             }
       };
-      obj16.children = tmp181(tmp5(14887).QuestContentImpressionTrackerNative, obj17);
-      tmp181Result = tmp181(tmp2(1661).View, obj16);
+      obj16.children = tmp181(tmp5(15004).QuestContentImpressionTrackerNative, obj17);
+      tmp181Result = tmp181(tmp2(1662).View, obj16);
     }
     const items70 = [tmp181Result, , , , , ];
     const obj18 = { style: memo8, children: null };
@@ -974,13 +974,13 @@ function BountiesModalContentScrollInner(initialBountyId) {
       scrollEnabled: !tmp17,
       contentContainerStyle: memo9
     };
-    obj18.children = callback2(tmp5(7694).AnimatedFlashList, obj19);
-    items70[1] = callback2(tmp2(1661).View, obj18);
+    obj18.children = callback2(tmp5(7790).AnimatedFlashList, obj19);
+    items70[1] = callback2(tmp2(1662).View, obj18);
     let tmp181Result4 = null;
     if (null != tmp16) {
       const obj20 = { metadata: tmp16.metadata, sheetHeight: memo2, revealProgress: sharedValue, onDismiss: callback2, onInstallPress: null, onOverlaySurfaceClick: null, onCarouselScroll: null };
       ({ onInstallPress: obj32.onInstallPress, onOverlaySurfaceClick: obj32.onOverlaySurfaceClick, onCarouselScroll: obj32.onCarouselScroll } = tmp16);
-      tmp181Result4 = tmp181(tmp2(17470), obj20);
+      tmp181Result4 = tmp181(tmp2(17585), obj20);
     }
     items70[2] = tmp181Result4;
     let tmp181Result5 = null;
@@ -991,8 +991,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
         const items71 = [memo13, animatedStyle4];
         obj21.style = items71;
         const obj22 = { colors: first1, style: absoluteFill.absoluteFill };
-        obj21.children = tmp181(tmp2(5854), obj22);
-        tmp181Result5 = tmp181(tmp2(1661).View, obj21);
+        obj21.children = tmp181(tmp2(5950), obj22);
+        tmp181Result5 = tmp181(tmp2(1662).View, obj21);
       }
     }
     items70[3] = tmp181Result5;
@@ -1007,30 +1007,30 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp181Result6 = null;
     if (tmp38) {
       const obj24 = { onPress: callback5 };
-      tmp181Result6 = tmp181(tmp2(17471), obj24);
+      tmp181Result6 = tmp181(tmp2(17586), obj24);
     }
     obj23.children = tmp181Result6;
-    items70[4] = callback2(tmp2(1661).View, obj23);
+    items70[4] = callback2(tmp2(1662).View, obj23);
     const obj25 = { visible: tmp41, onContentLayout: callback, zIndex: height3, opacityStyle: animatedStyle3, children: tmp180 };
-    items70[5] = callback2(tmp2(17419), obj25);
+    items70[5] = callback2(tmp2(17534), obj25);
     obj15.children = items70;
     obj14.children = hasRecurringSwipeUpNux(questHomeBounties, obj15);
-    return callback2(tmp5(17428).BountyVideoEndAppStoreProvider, obj14);
+    return callback2(tmp5(17543).BountyVideoEndAppStoreProvider, obj14);
   }
-  const tmp5Result22 = require("module_1661");
+  const tmp5Result22 = require("module_1662");
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const QuestConstants = fn(6173);
+const QuestConstants = fn(6269);
 ({ BOUNTY_ORB_AMOUNT: closure_8, DEFAULT_PLACEHOLDER_ENTRYPOINT_BOUNTY_ID: closure_9 } = QuestConstants);
-const BountiesModalConstants = fn(17418);
+const BountiesModalConstants = fn(17533);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_10, getBountyVideoEndPeekClipHeight: closure_11, getBountyVideoEndPeekScale: closure_12, getBountyVideoEndPeekTargetScale: map1 } = BountiesModalConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, ComponentActions: closure_15 } = Constants);
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const PlatformUtils = fn(1362);
+const PlatformUtils = fn(1363);
 let closure_19 = PlatformUtils.isAndroid();
 let c20 = 0;
 let c21 = 1;
@@ -1046,7 +1046,7 @@ function isScrollEventInBounds(contentOffset) {
 }
 isScrollEventInBounds.__workletHash = 3579964422615;
 isScrollEventInBounds.__initData = tmp7;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_30 = createStyles.createStyles(() => {
   const obj = { root: { flex: 1 }, recapPage: { position: "absolute", zIndex }, listWrapper: { position: "absolute", zIndex: zIndex2, overflow: "hidden" }, closeButton: { position: "absolute", zIndex: zIndex4 }, peekGradient: { position: "absolute", zIndex: zIndex3 } };
   return obj;

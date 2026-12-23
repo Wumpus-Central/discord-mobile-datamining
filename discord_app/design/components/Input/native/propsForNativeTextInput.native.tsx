@@ -1,6 +1,6 @@
-// === Module 7385: propsForNativeTextInput ===
+// === Module 7481: propsForNativeTextInput ===
 
-// Module 7385 (propsForNativeTextInput)
+// Module 7481 (propsForNativeTextInput)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 let closure_0 = ["disabled", "centered", "round", "clearable", "revealable"];

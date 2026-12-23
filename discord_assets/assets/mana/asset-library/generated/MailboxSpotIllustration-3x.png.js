@@ -1,6 +1,6 @@
-// === Module 19222: ? ===
+// === Module 19340: ? ===
 
-// Module 19222
+// Module 19340
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MailboxSpotIllustration-3x.png.js");

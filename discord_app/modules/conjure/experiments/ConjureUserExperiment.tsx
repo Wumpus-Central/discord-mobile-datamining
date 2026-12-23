@@ -1,7 +1,7 @@
-// === Module 5693: ConjureUserExperiment ===
+// === Module 5789: ConjureUserExperiment ===
 
-// Module 5693 (ConjureUserExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5789 (ConjureUserExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2026-07-vibegrations-user", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

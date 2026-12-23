@@ -1,6 +1,6 @@
-// === Module 7402: useLoginReset ===
+// === Module 7498: useLoginReset ===
 
-// Module 7402 (useLoginReset)
+// Module 7498 (useLoginReset)
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

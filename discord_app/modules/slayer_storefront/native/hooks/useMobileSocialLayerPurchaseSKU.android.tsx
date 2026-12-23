@@ -1,8 +1,8 @@
-// === Module 10646: useMobileSocialLayerPurchaseSKU ===
+// === Module 10759: useMobileSocialLayerPurchaseSKU ===
 
-// Module 10646 (useMobileSocialLayerPurchaseSKU)
-import GPlayActionCreators from "GPlayActionCreators" /* 10212 */;
-import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10647 */;
+// Module 10759 (useMobileSocialLayerPurchaseSKU)
+import GPlayActionCreators from "GPlayActionCreators" /* 10326 */;
+import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10760 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

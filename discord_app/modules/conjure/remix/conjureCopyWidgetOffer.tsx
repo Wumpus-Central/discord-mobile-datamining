@@ -1,8 +1,8 @@
-// === Module 10921: conjureCopyWidgetOffer ===
+// === Module 11034: conjureCopyWidgetOffer ===
 
-// Module 10921 (conjureCopyWidgetOffer)
+// Module 11034 (conjureCopyWidgetOffer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/remix/conjureCopyWidgetOffer.tsx");
@@ -20,6 +20,6 @@ export function hasProfileWidget(supported_surfaces) {
   }
   return flag;
 }
-export function setConjureCopyWidgetOffered(applicationId, offered) {
-  DispatcherDefault.dispatch({ type: "CONJURE_COPY_WIDGET_OFFER_SET", applicationId, offered });
+export function setConjureCopyWidgetOffered(application_id, offered) {
+  DispatcherDefault.dispatch({ type: "CONJURE_COPY_WIDGET_OFFER_SET", applicationId: application_id, offered });
 }

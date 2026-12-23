@@ -1,7 +1,7 @@
-// === Module 6810: SoundmojiRenderingExperiment ===
+// === Module 6906: SoundmojiRenderingExperiment ===
 
-// Module 6810 (SoundmojiRenderingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 6906 (SoundmojiRenderingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-03-soundmoji-rendering", kind: "user", defaultConfig: { enabled: false }, variations: null };

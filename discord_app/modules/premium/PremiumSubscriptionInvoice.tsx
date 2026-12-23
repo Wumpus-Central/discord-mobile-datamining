@@ -1,10 +1,10 @@
-// === Module 10428: PremiumSubscriptionInvoice ===
+// === Module 10542: PremiumSubscriptionInvoice ===
 
-// Module 10428 (PremiumSubscriptionInvoice)
+// Module 10542 (PremiumSubscriptionInvoice)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InvoiceRecord from "InvoiceRecord" /* 2191 */;
+import InvoiceRecord from "InvoiceRecord" /* 2192 */;
 
 const require = fn;
 function createSubscriptionInvoicePreview() {

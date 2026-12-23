@@ -1,21 +1,21 @@
-// === Module 14901: ConjureYouScreenButton ===
+// === Module 15018: ConjureYouScreenButton ===
 
-// Module 14901 (ConjureYouScreenButton)
+// Module 15018 (ConjureYouScreenButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Link from "Link" /* 1509 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import MagicWandIcon from "MagicWandIcon" /* 11027 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14902 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14908 */;
-import getIconSize from "getIconSize" /* 14909 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14911 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14913 */;
+import Link from "Link" /* 1510 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import MagicWandIcon from "MagicWandIcon" /* 11141 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15019 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 15025 */;
+import getIconSize from "getIconSize" /* 15026 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15028 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15030 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { dot: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };
 let closure_4 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
@@ -38,7 +38,7 @@ export default noop.memo(function ConjureYouScreenButton() {
   obj2.icon = tmp7Result;
   obj2.accessibilityLabel = accessibilityLabel;
   const intl = util.intl;
-  obj2.label = intl.string(_modDef4434.uk6jhJ);
+  obj2.label = intl.string(_modDef4497.uk6jhJ);
   obj2.onPress = openConjureProjectsSheetDefault;
   obj2.showRedDot = hasBadge;
   obj2.dotStyle = tmp.dot;

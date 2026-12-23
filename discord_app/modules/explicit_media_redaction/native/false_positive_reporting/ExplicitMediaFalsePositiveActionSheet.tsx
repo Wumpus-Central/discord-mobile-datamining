@@ -1,15 +1,15 @@
-// === Module 12454: ExplicitMediaFalsePositiveActionSheet ===
+// === Module 12568: ExplicitMediaFalsePositiveActionSheet ===
 
-// Module 12454 (ExplicitMediaFalsePositiveActionSheet)
+// Module 12568 (ExplicitMediaFalsePositiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8745 */;
-import media_playback_VideoDefault from "media_playback/Video" /* 9027 */;
-import ShieldIcon from "ShieldIcon" /* 11216 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8849 */;
+import media_playback_VideoDefault from "media_playback/Video" /* 9141 */;
+import ShieldIcon from "ShieldIcon" /* 11330 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -68,7 +68,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { content: { padding: nativeDefault.space.PX_16 }, contentContainer: { justifyContent: "center", textAlign: "center", alignItems: "center" }, heading: null, mediaContainer: null, elevationShadow: null, image: null, media: null, footer: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.heading = { marginBottom: nativeDefault.space.PX_8 };
@@ -100,7 +100,11 @@ export function handleError() {
 export function ExplicitMediaFalsePositiveActionSheet(channelId) {
   channelId = channelId.channelId;
   const messageId = channelId.messageId;
-  ({ isReportFalsePositiveLoading, attachmentPreview, embedPreview, onConfirmPress } = channelId);
+  ({ isReportFalsePositiveLoading, attachmentPreview, embedPreview, isConfirmDisabled } = channelId);
+  if (isConfirmDisabled === undefined) {
+    isConfirmDisabled = false;
+  }
+  const onConfirmPress = channelId.onConfirmPress;
   const analyticsContext = channelId.analyticsContext;
   const tmp = closure_11();
   items = [channelId, messageId, analyticsContext];
@@ -127,7 +131,7 @@ export function ExplicitMediaFalsePositiveActionSheet(channelId) {
   let obj2 = { style: tmp.heading, variant: "heading-lg/semibold", children: null };
   const intl = channelId(onConfirmPress[11]).intl;
   obj2.children = intl.string(channelId(onConfirmPress[11]).t.TPpVkI);
-  const items3 = [closure_6(channelId(onConfirmPress[16]).Text, obj2), , , ];
+  const items3 = [closure_6(channelId(onConfirmPress[16]).Text, obj2), , , , ];
   const obj3 = { variant: "body-sm/normal", children: null };
   const intl2 = channelId(onConfirmPress[11]).intl;
   obj3.children = intl2.string(channelId(onConfirmPress[11]).t["z4du/I"]);
@@ -143,25 +147,30 @@ export function ExplicitMediaFalsePositiveActionSheet(channelId) {
     const obj5 = { embed: embedPreview };
     tmp5Result2 = closure_6(ExplicitMediaFalsePositivePreviewEmbed, obj5);
   }
-  const obj6 = { startExpanded: true, children: null };
-  const obj7 = { children: null };
   items3[3] = tmp5Result2;
+  items3[4] = channelId.children;
   obj.children = items3;
   const items4 = [closure_7(closure_5, obj), ];
-  const obj8 = { style: tmp.footer, children: null };
-  const obj9 = { variant: "primary", size: "md", disabled: isReportFalsePositiveLoading, loading: isReportFalsePositiveLoading, text: null, onPress: null };
-  const intl3 = tmp6(onConfirmPress[11]).intl;
+  const obj6 = { style: tmp.footer, children: null };
+  let tmp15 = isReportFalsePositiveLoading;
+  if (!isReportFalsePositiveLoading) {
+    tmp15 = isConfirmDisabled;
+  }
+  const obj7 = { startExpanded: true, children: null };
+  const obj8 = { children: null };
+  const obj9 = { variant: "primary", size: "md", disabled: tmp15, loading: isReportFalsePositiveLoading, text: null, onPress: null };
+  const intl3 = tmp6(tmp7[11]).intl;
   obj9.text = intl3.string(channelId(onConfirmPress[11]).t["cY+Oob"]);
   obj9.onPress = callback1;
   const items5 = [closure_6(channelId(onConfirmPress[17]).Button, obj9), ];
   const obj10 = { variant: "secondary", size: "md", text: null, onPress: null };
-  const intl4 = tmp6(onConfirmPress[11]).intl;
+  const intl4 = tmp6(tmp7[11]).intl;
   obj10.text = intl4.string(channelId(onConfirmPress[11]).t["ETE/oC"]);
   obj10.onPress = callback;
   items5[1] = closure_6(channelId(onConfirmPress[17]).Button, obj10);
-  obj8.children = items5;
-  items4[1] = closure_7(closure_4, obj8);
-  obj7.children = items4;
-  obj6.children = closure_7(closure_4, obj7);
-  return closure_6(channelId(onConfirmPress[15]).BottomSheet, obj6);
+  obj6.children = items5;
+  items4[1] = closure_7(closure_4, obj6);
+  obj8.children = items4;
+  obj7.children = closure_7(closure_4, obj8);
+  return closure_6(channelId(onConfirmPress[15]).BottomSheet, obj7);
 }

@@ -1,9 +1,9 @@
-// === Module 12751: ShareIcon ===
+// === Module 12866: ShareIcon ===
 
-// Module 12751 (ShareIcon)
+// Module 12866 (ShareIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod9345 from "module_9345" /* 9345 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod9459 from "module_9459" /* 9459 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ShareIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9345, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9459, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

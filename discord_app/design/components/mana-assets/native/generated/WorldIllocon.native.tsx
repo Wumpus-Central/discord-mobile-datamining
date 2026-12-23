@@ -1,11 +1,11 @@
-// === Module 14068: WorldIllocon ===
+// === Module 14185: WorldIllocon ===
 
-// Module 14068 (WorldIllocon)
-import FastImageDefault from "FastImage" /* 6023 */;
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef14069 from "module_14069" /* 14069 */;
-import _modDef14070 from "module_14070" /* 14070 */;
-import _modDef14071 from "module_14071" /* 14071 */;
+// Module 14185 (WorldIllocon)
+import FastImageDefault from "FastImage" /* 6119 */;
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef14186 from "module_14186" /* 14186 */;
+import _modDef14187 from "module_14187" /* 14187 */;
+import _modDef14188 from "module_14188" /* 14188 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class WorldIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14069 }, 3: null };
-const obj2 = { uri: _modDef14069 };
-obj[2] = { uri: _modDef14070 };
-const obj3 = { uri: _modDef14070 };
-obj[3] = { uri: _modDef14071 };
+let obj = { 1: null, 2: { uri: _modDef14186 }, 3: null };
+const obj2 = { uri: _modDef14186 };
+obj[2] = { uri: _modDef14187 };
+const obj3 = { uri: _modDef14187 };
+obj[3] = { uri: _modDef14188 };
 WorldIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WorldIllocon.native.tsx");

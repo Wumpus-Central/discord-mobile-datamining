@@ -1,15 +1,15 @@
-// === Module 17228: useDerivedDMSpamFilterSetting ===
+// === Module 17343: useDerivedDMSpamFilterSetting ===
 
-// Module 17228 (useDerivedDMSpamFilterSetting)
+// Module 17343 (useDerivedDMSpamFilterSetting)
 import initialize from "initialize" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5967 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8410 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8508 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-let closure_3 = fn(5129).ExplicitContentFilterToDmSpamFilterV2;
+let closure_3 = fn(5226).ExplicitContentFilterToDmSpamFilterV2;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/useDerivedDMSpamFilterSetting.tsx");
 

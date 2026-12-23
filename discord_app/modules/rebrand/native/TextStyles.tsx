@@ -1,6 +1,6 @@
-// === Module 5912: TextStyles ===
+// === Module 6008: TextStyles ===
 
-// Module 5912 (TextStyles)
+// Module 6008 (TextStyles)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

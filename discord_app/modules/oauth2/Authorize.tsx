@@ -1,14 +1,14 @@
-// === Module 5942: Authorize ===
+// === Module 6038: Authorize ===
 
-// Module 5942 (Authorize)
+// Module 6038 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import QueryStringUtils from "QueryStringUtils" /* 5928 */;
-import scopes from "scopes" /* 5943 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
-import keysSorter from "keysSorter" /* 5945 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import QueryStringUtils from "QueryStringUtils" /* 6024 */;
+import scopes from "scopes" /* 6039 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
+import keysSorter from "keysSorter" /* 6041 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 
 require = fn;
 const Constants = fn(1071);

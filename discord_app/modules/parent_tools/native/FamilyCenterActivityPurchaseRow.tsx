@@ -1,19 +1,19 @@
-// === Module 17293: FamilyCenterActivityPurchaseRow ===
+// === Module 17408: FamilyCenterActivityPurchaseRow ===
 
-// Module 17293 (FamilyCenterActivityPurchaseRow)
+// Module 17408 (FamilyCenterActivityPurchaseRow)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import PriceUtils from "PriceUtils" /* 6095 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8802 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17294 */;
-import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 17295 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import PriceUtils from "PriceUtils" /* 6191 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8917 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17409 */;
+import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 17410 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { display: "flex", flexDirection: "row", alignItems: "center", borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1, paddingVertical: 12 }, textContainer: { display: "flex", flexDirection: "column", flexShrink: 1 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

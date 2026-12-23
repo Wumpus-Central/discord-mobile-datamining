@@ -1,21 +1,21 @@
-// === Module 9108: Autocompleter ===
+// === Module 9222: Autocompleter ===
 
-// Module 9108 (Autocompleter)
+// Module 9222 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import _modDef2076 from "module_2076" /* 2076 */;
-import StringUtils from "StringUtils" /* 2161 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
-import findCodedLinks from "findCodedLinks" /* 5925 */;
-import CodedLink from "CodedLink" /* 5929 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6171 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6700 */;
-import GuildUtilsDefault from "GuildUtils" /* 6701 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9110 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7846 */;
-import LinkRecord from "LinkRecord" /* 9109 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import _modDef2077 from "module_2077" /* 2077 */;
+import StringUtils from "StringUtils" /* 2162 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
+import findCodedLinks from "findCodedLinks" /* 6021 */;
+import CodedLink from "CodedLink" /* 6025 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6267 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6796 */;
+import GuildUtilsDefault from "GuildUtils" /* 6797 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9224 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7944 */;
+import LinkRecord from "LinkRecord" /* 9223 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;
 
@@ -28,8 +28,8 @@ function getAutocompleterBoosterMap(USER, options) {
   }
   return boosterMap;
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5230).GUILD_VOCAL_CHANNELS_KEY;
-fn(6697).AutocompleterResultTypes;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5327).GUILD_VOCAL_CHANNELS_KEY;
+fn(6793).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");
@@ -587,7 +587,7 @@ prototype["queryLink"] = function queryLink(query) {
       items = [obj2];
       return items;
     } else {
-      const sanitizeUrlResult = _modDef2076.sanitizeUrl(query);
+      const sanitizeUrlResult = _modDef2077.sanitizeUrl(query);
       try {
         const _URL = URL;
         const uRL = new URL(sanitizeUrlResult);

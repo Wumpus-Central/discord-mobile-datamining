@@ -1,19 +1,19 @@
-// === Module 17019: useHexagonCampaignNewFontBadge ===
+// === Module 17134: useHexagonCampaignNewFontBadge ===
 
-// Module 17019 (useHexagonCampaignNewFontBadge)
+// Module 17134 (useHexagonCampaignNewFontBadge)
 import initialize from "initialize" /* 504 */;
-import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5328 */;
-import QuestTypes from "QuestTypes" /* 6176 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16910 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16911 */;
+import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5425 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 17025 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17026 */;
 import noop from "module_19" /* 19 */;
-import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 17020 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16686 */;
+import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 17135 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16809 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const HexagonCampaignConstants = fn(5324);
+const HexagonCampaignConstants = fn(5421);
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: hasOwnProperty, HexagonCampaignPerk: closure_6, HexagonCampaignPerkAvailability: metroImportDefault } = HexagonCampaignConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/useHexagonCampaignNewFontBadge.tsx");

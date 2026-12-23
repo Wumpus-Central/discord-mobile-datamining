@@ -1,12 +1,12 @@
-// === Module 5440: useColorThemeBackground ===
+// === Module 5537: useColorThemeBackground ===
 
-// Module 5440 (useColorThemeBackground)
+// Module 5537 (useColorThemeBackground)
 import util from "util" /* 1114 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
-import GuildThemePresets from "GuildThemePresets" /* 5441 */;
+import GuildThemePresets from "GuildThemePresets" /* 5538 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5420 */;
 
 const require = globalThis.__r;
 
@@ -19,7 +19,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/client_themes/native/useColorThemeBackground.tsx");
 
 export default function useColorThemeBackground() {
-  const tmp = stateFromStores(5443)();
+  const tmp = stateFromStores(5540)();
   _require = tmp;
   items = [ThemeStore];
   stateFromStores = require("useStateFromStores").useStateFromStores(items, () => theme.theme);

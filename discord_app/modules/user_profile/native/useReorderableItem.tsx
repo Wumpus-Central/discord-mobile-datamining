@@ -1,15 +1,15 @@
-// === Module 15305: useReorderableItem ===
+// === Module 15421: useReorderableItem ===
 
-// Module 15305 (useReorderableItem)
-import _mod1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import timingPresets from "timingPresets" /* 6763 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import ReorderUtils from "ReorderUtils" /* 15302 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15306 */;
+// Module 15421 (useReorderableItem)
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import ReorderUtils from "ReorderUtils" /* 15418 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15422 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -53,26 +53,26 @@ export default function useReorderableItem(id) {
   const getOffsetForSlot = id.getOffsetForSlot;
   ({ getSlotForPosition, getMovedAnnouncement: c8, onCommitOrder } = id);
   const onMove = id.onMove;
-  const sharedValue = require("module_1661").useSharedValue(false);
-  const obj = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue(false);
-  let obj2 = require("module_1661");
-  const sharedValue2 = require("module_1661").useSharedValue(null);
+  const sharedValue = require("module_1662").useSharedValue(false);
+  const obj = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue(false);
+  let obj2 = require("module_1662");
+  const sharedValue2 = require("module_1662").useSharedValue(null);
   closure_14 = noop.useRef(undefined);
-  let obj3 = require("module_1661");
+  let obj3 = require("module_1662");
   const obj4 = noop;
-  const sharedValue3 = require("module_1661").useSharedValue(null);
-  const obj5 = require("module_1661");
-  const sharedValue4 = require("module_1661").useSharedValue(index);
-  const obj6 = require("module_1661");
-  const sharedValue5 = require("module_1661").useSharedValue(initialOffset.x);
-  const obj7 = require("module_1661");
-  const sharedValue6 = require("module_1661").useSharedValue(initialOffset.y);
-  const obj8 = require("module_1661");
-  const sharedValue7 = require("module_1661").useSharedValue(initialOffset);
-  const obj9 = require("module_1661");
-  const sharedValue8 = require("module_1661").useSharedValue(1);
-  items = [c4, orderShared, id, require("ReorderUtils").moveItem, getSlotForPosition, sharedValue5, sharedValue6, require("module_1714").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes];
+  const sharedValue3 = require("module_1662").useSharedValue(null);
+  const obj5 = require("module_1662");
+  const sharedValue4 = require("module_1662").useSharedValue(index);
+  const obj6 = require("module_1662");
+  const sharedValue5 = require("module_1662").useSharedValue(initialOffset.x);
+  const obj7 = require("module_1662");
+  const sharedValue6 = require("module_1662").useSharedValue(initialOffset.y);
+  const obj8 = require("module_1662");
+  const sharedValue7 = require("module_1662").useSharedValue(initialOffset);
+  const obj9 = require("module_1662");
+  const sharedValue8 = require("module_1662").useSharedValue(1);
+  items = [c4, orderShared, id, require("ReorderUtils").moveItem, getSlotForPosition, sharedValue5, sharedValue6, require("module_1715").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes];
   _require = undefined;
   noop = undefined;
   c5 = undefined;
@@ -98,7 +98,7 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx1.__initData = tmp12;
   let items2 = [id, orderShared, getSlotForPosition, sharedValue5, sharedValue6];
   const callback = noop.useCallback(useReorderableItemTsx1, items2);
-  const obj10 = require("module_1661");
+  const obj10 = require("module_1662");
   let items3 = [c5, id.scrollOffset];
   [tmp23, tmp24] = items3;
   function useReorderableItemTsx2() {
@@ -125,8 +125,8 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx3.__closure = items6;
   useReorderableItemTsx3.__workletHash = 7441261886422;
   useReorderableItemTsx3.__initData = tmp25;
-  const animatedReaction = require("module_1661").useAnimatedReaction(useReorderableItemTsx2, useReorderableItemTsx3);
-  const tmpResult = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(useReorderableItemTsx2, useReorderableItemTsx3);
+  const tmpResult = require("module_1662");
   let items7 = [c7, sharedValue1, sharedValue, orderShared, id, getOffsetForSlot, axes, sharedValue5, sharedValue6];
   dependencyMap = undefined;
   noop = undefined;
@@ -174,10 +174,10 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx5.__closure = items10;
   useReorderableItemTsx5.__workletHash = 16996935127499;
   useReorderableItemTsx5.__initData = tmp39;
-  const animatedReaction1 = require("module_1661").useAnimatedReaction(useReorderableItemTsx4, useReorderableItemTsx5);
+  const animatedReaction1 = require("module_1662").useAnimatedReaction(useReorderableItemTsx4, useReorderableItemTsx5);
   let items11 = [id, axes, liftScale, callback, scrollRef, getOffsetForSlot, onCommitOrder, onMove, orderShared, isAnyDragActive, sharedValue, sharedValue1, sharedValue2, sharedValue3, sharedValue4, sharedValue7, autoScrollSpeed, sharedValue5, sharedValue6, sharedValue8];
   const memo = obj4.useMemo(() => {
-    items = [_undefined10, c4, sharedValue, sharedValue2, sharedValue4, c3, c0, sharedValue7, sharedValue5, sharedValue6, _mod1661.measure, c5, sharedValue3, c2, sharedValue8, timing_timing.withTiming, timingPresets.timingStandard, _mod1714.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes];
+    items = [_undefined10, c4, sharedValue, sharedValue2, sharedValue4, c3, c0, sharedValue7, sharedValue5, sharedValue6, _mod1662.measure, c5, sharedValue3, c2, sharedValue8, timing_timing.withTiming, timingPresets.timingStandard, _mod1715.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes];
     c1 = undefined;
     c6 = undefined;
     [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33] = items;
@@ -231,7 +231,7 @@ export default function useReorderableItem(id) {
     handleChange.__closure = items3;
     handleChange.__workletHash = 13368674456596;
     handleChange.__initData = tmp36;
-    const items4 = [_undefined12, sharedValue2, c6, sharedValue3, sharedValue4, c3, c0, ReorderUtils.moveItem, c7, sharedValue1, c1, sharedValue5, timing_timing.withTiming, timingPresets.timingStandard, sharedValue6, c2, sharedValue8, sharedValue, c4, _mod1714.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, onCommitOrder, onMove];
+    const items4 = [_undefined12, sharedValue2, c6, sharedValue3, sharedValue4, c3, c0, ReorderUtils.moveItem, c7, sharedValue1, c1, sharedValue5, timing_timing.withTiming, timingPresets.timingStandard, sharedValue6, c2, sharedValue8, sharedValue, c4, _mod1715.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, onCommitOrder, onMove];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -434,7 +434,7 @@ export default function useReorderableItem(id) {
         if (tmp) {
           num2 = -1;
         }
-        const clampResult = _mod1661.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1662.clamp(index + num2, 0, value.length - 1);
         if (index >= 0) {
           if (index !== clampResult) {
             const tmp4Result = ReorderUtils;

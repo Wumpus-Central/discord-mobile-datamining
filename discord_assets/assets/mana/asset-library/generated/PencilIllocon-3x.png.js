@@ -1,6 +1,6 @@
-// === Module 14038: ? ===
+// === Module 14155: ? ===
 
-// Module 14038
+// Module 14155
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PencilIllocon-3x.png.js");

@@ -1,9 +1,9 @@
-// === Module 17562: QuestDockDismissalToast ===
+// === Module 17677: QuestDockDismissalToast ===
 
-// Module 17562 (QuestDockDismissalToast)
+// Module 17677 (QuestDockDismissalToast)
 import util from "util" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/QuestDockDismissalToast.tsx");

@@ -1,7 +1,7 @@
-// === Module 11398: requestSafeIdleCallback ===
+// === Module 11512: requestSafeIdleCallback ===
 
-// Module 11398 (requestSafeIdleCallback)
-import GlobalUtils from "utils/GlobalUtils" /* 1374 */;
+// Module 11512 (requestSafeIdleCallback)
+import GlobalUtils from "utils/GlobalUtils" /* 1375 */;
 import size from "module_2" /* 2 */;
 
 let global = GlobalUtils.getGlobalObject();

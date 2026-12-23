@@ -1,17 +1,17 @@
-// === Module 17073: SettingListItemHighlight ===
+// === Module 17188: SettingListItemHighlight ===
 
-// Module 17073 (SettingListItemHighlight)
+// Module 17188 (SettingListItemHighlight)
 import nativeDefault from "native" /* 575 */;
-import _modDef1661 from "module_1661" /* 1661 */;
+import _modDef1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17068 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17183 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 let StyleSheet = fn(17).StyleSheet;
 let jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { background: { backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_HOVER } };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = { code: "(function SettingListItemHighlightTsx1(finished){let[scheduleOnRN,clearSelectedSearchResult]=this.__closure;if(finished){scheduleOnRN(clearSelectedSearchResult);}})" };
@@ -52,7 +52,7 @@ export default noop.memo(function SettingListItemHighlight(start) {
     _undefined4.setState({ selected: null });
   }, []);
   let tmp = closure_7();
-  let items1 = [closure_9, require("module_1661").withSequence, require("module_1661").withDelay, require("timing/timing").withTiming, require("module_1661").Easing.ease, closure_8, require("module_1714").scheduleOnRN, callback];
+  let items1 = [closure_9, require("module_1662").withSequence, require("module_1662").withDelay, require("timing/timing").withTiming, require("module_1662").Easing.ease, closure_8, require("module_1715").scheduleOnRN, callback];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -101,9 +101,9 @@ export default noop.memo(function SettingListItemHighlight(start) {
   SettingListItemHighlightTsx2.__closure = items2;
   SettingListItemHighlightTsx2.__workletHash = 8242422817891;
   SettingListItemHighlightTsx2.__initData = tmp5;
-  const animatedStyle = require("module_1661").useAnimatedStyle(SettingListItemHighlightTsx2);
+  const animatedStyle = require("module_1662").useAnimatedStyle(SettingListItemHighlightTsx2);
   let obj2 = { pointerEvents: "none", style: null };
   const items3 = [StyleSheet.absoluteFill, tmp.background, memo, animatedStyle, start.style];
   obj2.style = items3;
-  return jsx(_modDef1661.View, { pointerEvents: "none", style: null });
+  return jsx(_modDef1662.View, { pointerEvents: "none", style: null });
 });

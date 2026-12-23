@@ -1,17 +1,17 @@
-// === Module 19327: GuildRoleSubscriptionPurchasePreviewCard ===
+// === Module 19445: GuildRoleSubscriptionPurchasePreviewCard ===
 
-// Module 19327 (GuildRoleSubscriptionPurchasePreviewCard)
+// Module 19445 (GuildRoleSubscriptionPurchasePreviewCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17718 */;
-import EmojiIconDefault from "EmojiIcon" /* 17733 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17833 */;
+import EmojiIconDefault from "EmojiIcon" /* 17848 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 
 require = fn;
 function ContentHeader(arg0) {
@@ -74,13 +74,13 @@ function ChannelBenefitShowCase(description) {
   let title = intl.string(channelId(1114).t.bz1PZX);
   if (null != stateFromStores) {
     const obj2 = { style: { flexDirection: "row", alignItems: "center" }, children: null };
-    const obj3 = { size: tmp(1189).Icon.Sizes.REFRESH_SMALL_16, source: tmp(6822).getChannelIcon(stateFromStores) };
+    const obj3 = { size: tmp(1189).Icon.Sizes.REFRESH_SMALL_16, source: tmp(6918).getChannelIcon(stateFromStores) };
     const items2 = [closure_8(tmp(1189).Icon, obj3), closure_8(tmp(1189).Spacer, { size: 4 }), ];
     const obj4 = { variant: "body-md/semibold", color: "text-default", children: tmp4 };
-    items2[2] = closure_8(tmp(5827).Text, obj4);
+    items2[2] = closure_8(tmp(5923).Text, obj4);
     obj2.children = items2;
     title = closure_9(closure_6, obj2);
-    const tmpResult = tmp(6822);
+    const tmpResult = tmp(6918);
   }
   return closure_8(BenefitShowCase, { title, description: description.description });
 }
@@ -100,7 +100,7 @@ get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { padding: 16, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL }, header: null, image: null, separator: null, contentContainer: null, emojiGallery: null, emojiTruncatedContainer: null, showAllButton: null, showAllButtonUnderline: null };
 let obj3 = { padding: 16, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.header = { flexDirection: "row", gap: nativeDefault.space.PX_16 };
@@ -135,19 +135,19 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
   const size = first.size;
   const obj7 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.header, children: null };
-  const formattedSubscriptionPlan = listingId(19323).useFormattedSubscriptionPlan(listingId);
-  const obj6 = listingId(19323);
+  const formattedSubscriptionPlan = listingId(19441).useFormattedSubscriptionPlan(listingId);
+  const obj6 = listingId(19441);
   const tmp11 = guildId;
   if (str == null) {
     str = "";
   }
-  items = [closure_8(guildId(6023), { source: { uri: str }, style: tmp.image }), ];
+  items = [closure_8(guildId(6119), { source: { uri: str }, style: tmp.image }), ];
   const obj10 = { children: null };
-  const items1 = [closure_8(listingId(5827).Text, { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: _slicedToArray(obj2.useName(listingId), 1)[0] }), closure_8(listingId(1189).Spacer, { size: 4 }), closure_8(listingId(5827).Text, { variant: "heading-sm/medium", color: "text-default", children: formattedSubscriptionPlan })];
+  const items1 = [closure_8(listingId(5923).Text, { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: _slicedToArray(obj2.useName(listingId), 1)[0] }), closure_8(listingId(1189).Spacer, { size: 4 }), closure_8(listingId(5923).Text, { variant: "heading-sm/medium", color: "text-default", children: formattedSubscriptionPlan })];
   obj10.children = items1;
   items[1] = closure_9(closure_6, obj10);
   obj8.children = items;
-  const items2 = [closure_9(closure_6, obj8), closure_8(listingId(1189).Spacer, { size: 16 }), closure_8(tmp11(19329), { listingId }), ];
+  const items2 = [closure_9(closure_6, obj8), closure_8(listingId(1189).Spacer, { size: 16 }), closure_8(tmp11(19447), { listingId }), ];
   let tmp8Result6 = length > 0 || size > 0 || length2 > 0;
   if (tmp8Result6) {
     const items3 = [closure_8(tmp4(1189).Spacer, { size: 24 }), , ];
@@ -208,12 +208,12 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
     const obj44 = { children: null };
     items6[2] = tmp8Result5;
     obj12.children = items6;
-    obj11.children = closure_9(tmp4(17729).SeparatedList, obj12);
+    obj11.children = closure_9(tmp4(17844).SeparatedList, obj12);
     items3[1] = closure_8(closure_6, obj11);
     const obj45 = {
       onPress: function handleShowAllPerks() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(19328, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
+          obj.openLazy(asyncRequireImpl(19446, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
         }
     };
     items3[2] = closure_8(ShowAllButton, obj45);

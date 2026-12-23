@@ -1,11 +1,11 @@
-// === Module 6724: MemberVerificationAlertRejected ===
+// === Module 6820: MemberVerificationAlertRejected ===
 
-// Module 6724 (MemberVerificationAlertRejected)
+// Module 6820 (MemberVerificationAlertRejected)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import UserStore from "UserStore" /* 1391 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserStore from "UserStore" /* 1392 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5766 */;
 
 const require = fn;
 const jsxProd = fn(21);
@@ -90,7 +90,7 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (stateFromStores2 != null) {
               isPending = stateFromStores2.isPending;
             }
-            const obj4 = v1(6722);
+            const obj4 = v1(6818);
             if (isPending) {
               v1 = 2;
               dependencyMap = 1;
@@ -124,7 +124,7 @@ export default function MemberVerificationAlertRejected(guildId) {
           if (closure_128_1 != null) {
             tmp6();
           }
-          const result = guildId(6752).openMemberVerificationModal(closure_128_0);
+          const result = guildId(6848).openMemberVerificationModal(closure_128_0);
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }
@@ -184,7 +184,7 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (stateFromStores2 != null) {
               isPending = stateFromStores2.isPending;
             }
-            const obj4 = v1(6722);
+            const obj4 = v1(6818);
             if (isPending) {
               v1 = 2;
               dependencyMap = 1;
@@ -218,7 +218,7 @@ export default function MemberVerificationAlertRejected(guildId) {
           if (closure_128_1 != null) {
             tmp6();
           }
-          const result = guildId(6752).openMemberVerificationModal(closure_128_0);
+          const result = guildId(6848).openMemberVerificationModal(closure_128_0);
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }

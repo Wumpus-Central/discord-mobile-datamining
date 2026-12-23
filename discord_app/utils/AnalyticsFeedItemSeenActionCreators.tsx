@@ -1,6 +1,6 @@
-// === Module 9201: AnalyticsFeedItemSeenActionCreators ===
+// === Module 9315: AnalyticsFeedItemSeenActionCreators ===
 
-// Module 9201 (AnalyticsFeedItemSeenActionCreators)
+// Module 9315 (AnalyticsFeedItemSeenActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

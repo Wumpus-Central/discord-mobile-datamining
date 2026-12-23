@@ -1,22 +1,22 @@
-// === Module 13506: CommandOptionView ===
+// === Module 13623: CommandOptionView ===
 
-// Module 13506 (CommandOptionView)
+// Module 13623 (CommandOptionView)
 import nativeDefault from "native" /* 575 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13509 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13626 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [fn(2125).ApplicationCommandOptionType.STRING, fn(2125).ApplicationCommandOptionType.INTEGER, fn(2125).ApplicationCommandOptionType.ATTACHMENT, fn(2125).ApplicationCommandOptionType.BOOLEAN, fn(2125).ApplicationCommandOptionType.MENTIONABLE, fn(2125).ApplicationCommandOptionType.USER, fn(2125).ApplicationCommandOptionType.ROLE, fn(2125).ApplicationCommandOptionType.CHANNEL, fn(2125).ApplicationCommandOptionType.NUMBER];
+let items = [fn(2126).ApplicationCommandOptionType.STRING, fn(2126).ApplicationCommandOptionType.INTEGER, fn(2126).ApplicationCommandOptionType.ATTACHMENT, fn(2126).ApplicationCommandOptionType.BOOLEAN, fn(2126).ApplicationCommandOptionType.MENTIONABLE, fn(2126).ApplicationCommandOptionType.USER, fn(2126).ApplicationCommandOptionType.ROLE, fn(2126).ApplicationCommandOptionType.CHANNEL, fn(2126).ApplicationCommandOptionType.NUMBER];
 const set = new Set(items);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { optionDescription: { marginTop: 4 }, optionErrorContainer: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4, marginTop: 4 }, labelText: { marginBottom: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
-let items1 = [fn(2125).ApplicationCommandOptionType.STRING, fn(2125).ApplicationCommandOptionType.INTEGER, fn(2125).ApplicationCommandOptionType.NUMBER];
+let items1 = [fn(2126).ApplicationCommandOptionType.STRING, fn(2126).ApplicationCommandOptionType.INTEGER, fn(2126).ApplicationCommandOptionType.NUMBER];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/command_view/CommandOptionView.tsx");
 
@@ -27,17 +27,17 @@ export default function CommandOptionView(option) {
   const tmp = closure_8();
   items = [AccessibilityStore];
   const stateFromStores = option(504).useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
-  const ReduceMotion = option(1661).ReduceMotion;
+  const ReduceMotion = option(1662).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
   const obj = option(504);
-  const optionEnteringAnimation = option(13507).useOptionEnteringAnimation();
+  const optionEnteringAnimation = option(13624).useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   if (set.has(option.type)) {
     if (option.required || isPreSelectedOption) {
       fn = (fn) => fn();
     }
-    const FadeOut = tmp2(1661).FadeOut;
-    const FadeInUp = tmp2(1661).FadeInUp;
+    const FadeOut = tmp2(1662).FadeOut;
+    const FadeInUp = tmp2(1662).FadeInUp;
     const obj2 = { transform: null };
     items1 = [{ translateY: -10 }];
     obj2.transform = items1;
@@ -60,8 +60,8 @@ export default function CommandOptionView(option) {
     const obj5 = {
       collapsable: false,
       entering: optionEnteringAnimation.EnteringAnimation,
-      exiting: tmp2(13507).ExitingAnimation,
-      layout: tmp2(13507).LayoutAnimation,
+      exiting: tmp2(13624).ExitingAnimation,
+      layout: tmp2(13624).LayoutAnimation,
       onLayout(arg0) {
           importDefault(arg0, option);
         },
@@ -70,7 +70,7 @@ export default function CommandOptionView(option) {
     const obj6 = { collapsable: false, style, children: null };
     if (hasItem1) {
       const obj7 = { style: tmp.labelText, variant: "body-sm/semibold", color: "text-subtle", children: option.displayName };
-      hasItem1 = closure_5(tmp2(5827).Text, obj7);
+      hasItem1 = closure_5(tmp2(5923).Text, obj7);
     }
     const items2 = [hasItem1, , , ];
     const obj8 = {
@@ -96,23 +96,23 @@ export default function CommandOptionView(option) {
     };
     items2[1] = closure_5(AppLauncherCommandOptionDefault, obj8);
     const obj9 = { style: tmp.optionDescription, variant: "body-xs/medium", color: "text-muted", children: option.displayDescription };
-    items2[2] = closure_5(tmp2(5827).Text, obj9);
+    items2[2] = closure_5(tmp2(5923).Text, obj9);
     if (hasItem) {
       const obj10 = { collapsable: false, entering: reduceMotionResult1, exiting: reduceMotionResult, style: tmp.optionErrorContainer, children: null };
-      const items3 = [closure_5(tmp2(7041).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
+      const items3 = [closure_5(tmp2(7137).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
       const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", children: optionValidationResults[option.name].error };
-      items3[1] = closure_5(tmp2(5827).Text, obj11);
+      items3[1] = closure_5(tmp2(5923).Text, obj11);
       obj10.children = items3;
-      hasItem = closure_6(_modDef1661.View, obj10);
+      hasItem = closure_6(_modDef1662.View, obj10);
     }
     items2[3] = hasItem;
     obj6.children = items2;
     obj5.children = closure_6(View, obj6);
-    obj4.children = closure_5(_modDef1661.View, obj5);
-    obj3.children = closure_5(tmp2(13508).AwaitAnimationContext, obj4);
-    return closure_5(tmp2(1661).LayoutAnimationConfig, obj3);
+    obj4.children = closure_5(_modDef1662.View, obj5);
+    obj3.children = closure_5(tmp2(13625).AwaitAnimationContext, obj4);
+    return closure_5(tmp2(1662).LayoutAnimationConfig, obj3);
   } else {
     return null;
   }
-  const tmp2Result = option(13507);
+  const tmp2Result = option(13624);
 };

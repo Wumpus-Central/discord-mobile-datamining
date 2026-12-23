@@ -1,9 +1,9 @@
-// === Module 20532: ManagerRegistry ===
+// === Module 20651: ManagerRegistry ===
 
-// Module 20532 (ManagerRegistry)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21330 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21335 */;
+// Module 20651 (ManagerRegistry)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21451 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21456 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -101,6 +101,7 @@ const obj = {
   MessageSessionMetadataManager: null,
   HolidayEventsManager: null,
   IAPManager: null,
+  InteractionTimeoutManager: null,
   InteractionModalManager: null,
   IOSUserIdentifiersManager: null,
   DiskUsageManager: null,
@@ -502,6 +503,13 @@ obj.IAPManager = {
   actions: ["APP_STATE_UPDATE", "POST_CONNECTION_OPEN"],
   inlineRequire() {
     return require("IAPManager").default;
+  }
+};
+obj.InteractionTimeoutManager = {
+  actions: ["INTERACTION_QUEUE", "LOGOUT", "APP_STATE_UPDATE", "CONNECTION_RESUMED", "POST_CONNECTION_OPEN"],
+  hasStoreChangeListeners: true,
+  inlineRequire() {
+    return require("InteractionTimeoutManager").default;
   }
 };
 obj.InteractionModalManager = {

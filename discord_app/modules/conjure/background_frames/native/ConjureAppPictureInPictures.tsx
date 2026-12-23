@@ -1,11 +1,11 @@
-// === Module 20277: ConjureAppPictureInPictures ===
+// === Module 20396: ConjureAppPictureInPictures ===
 
-// Module 20277 (ConjureAppPictureInPictures)
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16811 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20281 */;
-import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 20285 */;
+// Module 20396 (ConjureAppPictureInPictures)
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 19904 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20400 */;
+import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 20404 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5480 */;
+import FramesStore from "FramesStore" /* 5577 */;
 
 require = fn;
 function ConjureAppPictureInPictureLayer(frameIds) {
@@ -27,15 +27,12 @@ function ConjureAppPictureInPictureLayer(frameIds) {
   const sharedValue1 = frameIds(height[10]).useSharedValue(false);
   items = [width, height, tmp4];
   const memo = noop.useMemo(() => conjureAppPictureInPictureLayout.getCloseTargetCenter(width, height, closure_3), items);
-  let obj2 = frameIds(height[10]);
+  const obj2 = frameIds(height[10]);
   const items1 = [sharedValue];
   const items2 = [frameIds, width];
   const stateFromStoresArray = frameIds(height[12]).useStateFromStoresArray(items1, () => frameIds.map((item) => {
     const tmp = sharedValue1(sharedValue.getFrame(item));
-    const pictureInPictureSize = frameIds(height[11]).getPictureInPictureSize(width, memo(tmp));
-    const obj = frameIds(height[11]);
-    const obj2 = frameIds(height[11]);
-    return obj2.getPictureInPictureWindowSize(pictureInPictureSize, frameIds(height[13]).isConjureAppPictureInPictureInteractive(tmp, frameIds(height[14]).SHOWS_STATIC_CARD)).height;
+    return frameIds(height[11]).getPictureInPictureSize(width, memo(tmp)).height;
   }), items2);
   const items3 = [stateFromStoresArray];
   closure_9 = noop.useMemo(() => conjureAppPictureInPictureLayout.getStackOffsets(stateFromStoresArray), items3);
@@ -52,7 +49,7 @@ function ConjureAppPictureInPictureLayer(frameIds) {
   }
   obj4.pointerEvents = str;
   const items5 = [
-    stateFromStoresArray(tmp2(tmp3[15]), { center: memo, shown: sharedValue, hovered: sharedValue1 }),
+    stateFromStoresArray(tmp2(tmp3[13]), { center: memo, shown: sharedValue, hovered: sharedValue1 }),
     frameIds.map((frameId, index) => {
       const obj = { frameId, stackOffset: null, windowWidth: null, windowHeight: null, safeArea: null, avoidance: null, closeTargetCenter: null, closeTargetShown: null, closeTargetHovered: null };
       let num = closure_9[index];
@@ -88,11 +85,11 @@ function ConjureAppPictureInPictureWithSize(frameId) {
   return closure_8(windowWidth(stateFromStores[14]), obj2);
 }
 const View = fn(17).View;
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ asLaunched: closure_6, getPipOrientationLockStateForFrame: metroImportDefault } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_10 = createStyles.createStyles({ layer: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0 }, hidden: { opacity: 0 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/background_frames/native/ConjureAppPictureInPictures.tsx");

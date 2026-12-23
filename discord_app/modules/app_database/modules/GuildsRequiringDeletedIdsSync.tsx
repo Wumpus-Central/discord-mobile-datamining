@@ -1,7 +1,7 @@
-// === Module 9892: GuildsRequiringDeletedIdsSync ===
+// === Module 10006: GuildsRequiringDeletedIdsSync ===
 
-// Module 9892 (GuildsRequiringDeletedIdsSync)
-import DatabaseDaosDefault from "DatabaseDaos" /* 5178 */;
+// Module 10006 (GuildsRequiringDeletedIdsSync)
+import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 class GuildsRequiringDeletedIdsSync {

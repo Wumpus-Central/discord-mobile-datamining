@@ -1,13 +1,13 @@
-// === Module 7744: GameIcon ===
+// === Module 7842: GameIcon ===
 
-// Module 7744 (GameIcon)
+// Module 7842 (GameIcon)
 import nativeDefault from "native" /* 575 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import _modDef7745 from "module_7745" /* 7745 */;
-import _modDef7746 from "module_7746" /* 7746 */;
-import _modDef7747 from "module_7747" /* 7747 */;
-import _modDef7748 from "module_7748" /* 7748 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import _modDef7843 from "module_7843" /* 7843 */;
+import _modDef7844 from "module_7844" /* 7844 */;
+import _modDef7845 from "module_7845" /* 7845 */;
+import _modDef7846 from "module_7846" /* 7846 */;
 import noop from "module_19" /* 19 */;
 
 class GameIcon {
@@ -90,11 +90,11 @@ class GameIcon {
   }
 }
 const View = fn(17).View;
-const PremiumSubscriptionSKUs = fn(1393).PremiumSubscriptionSKUs;
+const PremiumSubscriptionSKUs = fn(1394).PremiumSubscriptionSKUs;
 const jsx = fn(21).jsx;
 const GameIconSizes = { SIZE_24: "size_24", SMALL: "small", NORMAL: "normal", LARGE: "large" };
 let obj2 = { [GameIconSizes.SIZE_24]: 24, [GameIconSizes.SMALL]: 32, [GameIconSizes.NORMAL]: 48, [GameIconSizes.LARGE]: 80 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj4 = { gameIcon: { justifyContent: "center", alignItems: "center" }, size24: null, small: null, normal: null, large: null, placeholder: null, entityWrapper: null };
 let size = { width: obj2.size_24, height: obj2.size_24, borderRadius: nativeDefault.radii.sm };
 obj4.size24 = size;

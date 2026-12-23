@@ -1,15 +1,15 @@
-// === Module 16266: UserProfileDismissibleUpsells ===
+// === Module 16389: UserProfileDismissibleUpsells ===
 
-// Module 16266 (UserProfileDismissibleUpsells)
+// Module 16389 (UserProfileDismissibleUpsells)
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1509 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import UserProfilePrivacyNoticeDefault from "UserProfilePrivacyNotice" /* 16267 */;
+import Link from "Link" /* 1510 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import UserProfilePrivacyNoticeDefault from "UserProfilePrivacyNotice" /* 16390 */;
 import noop from "module_19" /* 19 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5138 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5235 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function DismissOnBlur(dismissIfNeeded) {
@@ -90,8 +90,8 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let onPress;
   closure_12 = undefined;
   colors = undefined;
-  const dismissOnNavigation = navigateToPremium(16268).useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
-  let obj = navigateToPremium(16268);
+  const dismissOnNavigation = navigateToPremium(16391).useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
+  let obj = navigateToPremium(16391);
   let tmp = navigateToPremium;
   items = [shouldAutoDismissRef, didDismissRef];
   const stateFromStores = navigateToShop(504).useStateFromStores(items, () => shouldAutoDismissRef.hasLoaded(didDismissRef.getId()));
@@ -111,12 +111,12 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   didDismissRef = obj3.useRef(false);
   currentUser = closure_14();
   let obj2 = navigateToShop(504);
-  trackUserProfileAction = navigateToShop(8977).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const tmp3Result = navigateToShop(8977);
+  trackUserProfileAction = navigateToShop(9091).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const tmp3Result = navigateToShop(9091);
   const items2 = [currentUser];
   const stateFromStores1 = navigateToShop(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const tmp3Result3 = navigateToShop(504);
-  closure_10 = navigateToShop(2182).isPremium(stateFromStores1);
+  closure_10 = navigateToShop(2183).isPremium(stateFromStores1);
   const items3 = [navigateToShop, trackUserProfileAction];
   onPress = obj3.useCallback(() => {
     trackUserProfileAction({ action: TrackUserProfileActions.VISIT_SHOP });
@@ -135,7 +135,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let tmp8 = null;
   if (stateFromStores) {
     let obj4 = { contentTypes: null, children: null };
-    const items6 = [tmp3(5135).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS];
+    const items6 = [tmp3(5232).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS];
     obj4.contentTypes = items6;
     obj4.children = function children(markAsDismissed) {
       markAsDismissed = markAsDismissed.markAsDismissed;
@@ -212,19 +212,19 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         const tmp17Result4 = onPress(dismissOnNavigation, obj9);
       }
     };
-    tmp8 = onPress(tmp(11787), obj4);
-    const tmpResult = tmp(11787);
+    tmp8 = onPress(tmp(11901), obj4);
+    const tmpResult = tmp(11901);
   }
   return tmp8;
 }
 const View = fn(17).View;
-const TrackUserProfileActions = fn(8863).TrackUserProfileActions;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const TrackUserProfileActions = fn(8977).TrackUserProfileActions;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let items = [...fn(6109).Gradients.PREMIUM_GUILD];
+let items = [...fn(6205).Gradients.PREMIUM_GUILD];
 let closure_13 = items.reverse();
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { upsellContainer: { paddingVertical: 16, paddingHorizontal: 12, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, customProfileThemeUpsellContainer: null, header: null, upsellButtonsContainer: null, upsellButton: null };
 let obj3 = { paddingVertical: 16, paddingHorizontal: 12, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.customProfileThemeUpsellContainer = { backgroundColor: nativeDefault.colors.PROFILE_GRADIENT_OVERLAY_SYNCED_WITH_USER_THEME };

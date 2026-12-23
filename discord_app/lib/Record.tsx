@@ -1,6 +1,6 @@
-// === Module 1411: Record ===
+// === Module 1412: Record ===
 
-// Module 1411 (Record)
+// Module 1412 (Record)
 import size from "module_2" /* 2 */;
 
 let Record;

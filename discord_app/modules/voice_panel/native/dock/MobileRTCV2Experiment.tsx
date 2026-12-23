@@ -1,7 +1,7 @@
-// === Module 12024: MobileRTCV2Experiment ===
+// === Module 12138: MobileRTCV2Experiment ===
 
-// Module 12024 (MobileRTCV2Experiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 12138 (MobileRTCV2Experiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-mobile-rtc-v2", defaultConfig: { enabled: false, animateSpeakerLevels: false }, variations: null };

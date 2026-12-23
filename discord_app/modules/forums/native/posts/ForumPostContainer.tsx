@@ -1,19 +1,19 @@
-// === Module 12836: ForumPostContainer ===
+// === Module 12951: ForumPostContainer ===
 
-// Module 12836 (ForumPostContainer)
+// Module 12951 (ForumPostContainer)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import Card from "Card" /* 6926 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11376 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Card from "Card" /* 7022 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11490 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { childContainer: { position: "relative", minHeight: 110, padding: 12 }, card: { marginBottom: 12 }, disabledContainer: { marginBottom: 12, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.md, overflow: "hidden" } };
 let closure_6 = createStyles.createStyles(obj);
-const ReanimatedHelperTypes = fn(7511);
+const ReanimatedHelperTypes = fn(7607);
 const redux = noop.createContext(ReanimatedHelperTypes.createFakeSharedValue(false));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/ForumPostContainer.tsx");
@@ -24,7 +24,7 @@ export function useForumPostContainerPressedIn() {
 export function ForumPostPressableContainer(arg0) {
   ({ threadId, children, style } = arg0);
   const tmp = closure_6();
-  const sharedValue = _mod1661.useSharedValue(false);
+  const sharedValue = _mod1662.useSharedValue(false);
   items = [sharedValue];
   const memo = noop.useMemo(() => ({
     onPressIn() {

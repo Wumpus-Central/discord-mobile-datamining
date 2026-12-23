@@ -1,25 +1,25 @@
-// === Module 8421: CollectiblesActionCreators ===
+// === Module 8519: CollectiblesActionCreators ===
 
-// Module 8421 (CollectiblesActionCreators)
+// Module 8519 (CollectiblesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
-import LayerActionCreators from "LayerActionCreators" /* 8466 */;
-import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8467 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8468 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8474 */;
-import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8476 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
+import LayerActionCreators from "LayerActionCreators" /* 8564 */;
+import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8565 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8566 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8572 */;
+import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8574 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5830 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import UserStore from "UserStore" /* 1391 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8437 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8424 */;
-import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8449 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import UserStore from "UserStore" /* 1392 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8535 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8522 */;
+import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8547 */;
 
 require = fn;
 function openCollectiblesShop(arg0) {
@@ -876,16 +876,16 @@ let closure_32 = async function _fetchCollectiblesShopHome() {
     return value;
   })();
 };
-const addDebugLog = fn(8436).addDebugLog;
-let closure_11 = fn(8439).CollectiblesCategoriesRecord;
-const CollectiblesMarketingRecord = fn(8443);
+const addDebugLog = fn(8534).addDebugLog;
+let closure_11 = fn(8537).CollectiblesCategoriesRecord;
+const CollectiblesMarketingRecord = fn(8541);
 ({ CollectiblesMarketingsRecord: closure_12, rehydratePersistedMarketings: map1 } = CollectiblesMarketingRecord);
-let closure_16 = fn(8450).CollectiblesShopHomeRecord;
+let closure_16 = fn(8548).CollectiblesShopHomeRecord;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
 ({ Endpoints: closure_18, Routes, UserSettingsSections: closure_19 } = Constants);
-const CollectiblesShopHomeStore = fn(8464);
-const CollectiblesShopStore = fn(8465);
+const CollectiblesShopHomeStore = fn(8562);
+const CollectiblesShopStore = fn(8563);
 let result = 10 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/collectibles/CollectiblesActionCreators.tsx");
@@ -894,7 +894,7 @@ export default { openCollectiblesShop, closeCollectiblesShop, fetchCollectiblesP
 export { openCollectiblesShop };
 export { openCollectiblesShopMobile };
 export function isCollectiblesShopOpen() {
-  const rootNavigationRef = isCollectiblesShopRoute(5445).getRootNavigationRef();
+  const rootNavigationRef = isCollectiblesShopRoute(5542).getRootNavigationRef();
   const tmp = null == rootNavigationRef || !rootNavigationRef.isReady();
   let tmp2 = !tmp;
   if (!tmp) {

@@ -1,7 +1,7 @@
-// === Module 20758: LinkedGameOrganizationExperiment ===
+// === Module 20878: LinkedGameOrganizationExperiment ===
 
-// Module 20758 (LinkedGameOrganizationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 20878 (LinkedGameOrganizationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", name: "2026-09-linked-guilds", defaultConfig: { enabled: false }, variations: null };

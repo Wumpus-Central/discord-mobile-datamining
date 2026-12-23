@@ -1,6 +1,6 @@
-// === Module 10422: ? ===
+// === Module 10536: ? ===
 
-// Module 10422
+// Module 10536
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_profile-2x.png.js");

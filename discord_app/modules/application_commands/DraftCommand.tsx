@@ -1,6 +1,6 @@
-// === Module 8350: DraftCommand ===
+// === Module 8448: DraftCommand ===
 
-// Module 8350 (DraftCommand)
+// Module 8448 (DraftCommand)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/DraftCommand.tsx");

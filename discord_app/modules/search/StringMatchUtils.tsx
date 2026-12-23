@@ -1,6 +1,6 @@
-// === Module 17078: StringMatchUtils ===
+// === Module 17193: StringMatchUtils ===
 
-// Module 17078 (StringMatchUtils)
+// Module 17193 (StringMatchUtils)
 import size from "module_2" /* 2 */;
 
 function calculateJaroWinklerDistance(formatted, item) {

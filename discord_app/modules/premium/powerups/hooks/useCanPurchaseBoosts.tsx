@@ -1,12 +1,12 @@
-// === Module 13824: useCanPurchaseBoosts ===
+// === Module 13941: useCanPurchaseBoosts ===
 
-// Module 13824 (useCanPurchaseBoosts)
+// Module 13941 (useCanPurchaseBoosts)
 import initialize from "initialize" /* 504 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8469 */;
-import UserStore from "UserStore" /* 1391 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8567 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const FractionalPremiumStates = fn(1393).FractionalPremiumStates;
+const FractionalPremiumStates = fn(1394).FractionalPremiumStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useCanPurchaseBoosts.tsx");
 

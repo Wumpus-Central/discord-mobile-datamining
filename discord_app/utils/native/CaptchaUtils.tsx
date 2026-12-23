@@ -1,16 +1,16 @@
-// === Module 20521: CaptchaUtils ===
+// === Module 20640: CaptchaUtils ===
 
-// Module 20521 (CaptchaUtils)
+// Module 20640 (CaptchaUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import V8APIError from "V8APIError" /* 1341 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6061 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
-import MetricEvents from "MetricEvents" /* 6068 */;
-import siteKeyDefault from "siteKey" /* 20522 */;
-import NativeCaptchaManagerModuleDefault from "NativeCaptchaManagerModule" /* 20523 */;
+import V8APIError from "V8APIError" /* 1342 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6157 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6159 */;
+import MetricEvents from "MetricEvents" /* 6164 */;
+import siteKeyDefault from "siteKey" /* 20641 */;
+import NativeCaptchaManagerModuleDefault from "NativeCaptchaManagerModule" /* 20642 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
@@ -108,13 +108,13 @@ export default {
     return new Promise((arg0, arg1) => {
       closure_0 = arg0;
       closure_1 = arg1;
-      const v4Result = self(1272).v4();
+      const v4Result = self(1273).v4();
       closure_2 = v4Result;
-      const HCAPTCHA = self(1341).CaptchaTypes.HCAPTCHA;
-      let obj = self(1272);
+      const HCAPTCHA = self(1342).CaptchaTypes.HCAPTCHA;
+      let obj = self(1273);
       AnalyticsUtilsDefault.track(constants.CAPTCHA_EVENT, { captcha_event_name: "initial-load", captcha_service: HCAPTCHA, sitekey, captcha_flow_key: v4Result });
       let obj3 = { captcha_event_name: "initial-load", captcha_service: HCAPTCHA, sitekey, captcha_flow_key: v4Result };
-      const obj5 = { name: self(6068).MetricEvents.CAPTCHA_EVENT, tags: null };
+      const obj5 = { name: self(6164).MetricEvents.CAPTCHA_EVENT, tags: null };
       items = ["event_name:" + "initial-load", "captcha_service:" + HCAPTCHA];
       obj5.tags = items;
       MonitoringAgentDefault.increment(obj5);
@@ -153,7 +153,7 @@ export function InlineHcaptcha(siteKey) {
   items = [LocaleStore];
   const stateFromStores = siteKey(504).useStateFromStores(items, () => locale.locale);
   let obj = siteKey(504);
-  const v4Result = siteKey(1272).v4();
+  const v4Result = siteKey(1273).v4();
   noop = v4Result;
   let items1 = [v4Result, siteKey];
   const effect = noop.useEffect(() => {
@@ -165,7 +165,7 @@ export function InlineHcaptcha(siteKey) {
     obj4.tags = items;
     MonitoringAgentDefault.increment(obj4);
   }, items1);
-  let obj2 = siteKey(1272);
+  let obj2 = siteKey(1273);
   let obj3 = {
     siteKey,
     onMessage(nativeEvent) {

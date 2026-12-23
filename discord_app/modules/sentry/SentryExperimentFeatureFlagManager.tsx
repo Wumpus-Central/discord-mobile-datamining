@@ -1,11 +1,11 @@
-// === Module 21325: SentryExperimentFeatureFlagManager ===
+// === Module 21446: SentryExperimentFeatureFlagManager ===
 
-// Module 21325 (SentryExperimentFeatureFlagManager)
+// Module 21446 (SentryExperimentFeatureFlagManager)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import ExperimentStore from "ExperimentStore" /* 5725 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 function isLikelyControl(registeredExperiments, variantId2) {
   if (null == registeredExperiments) {

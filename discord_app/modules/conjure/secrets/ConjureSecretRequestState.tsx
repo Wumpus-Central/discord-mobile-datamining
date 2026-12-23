@@ -1,9 +1,9 @@
-// === Module 19495: ConjureSecretRequestState ===
+// === Module 19611: ConjureSecretRequestState ===
 
-// Module 19495 (ConjureSecretRequestState)
+// Module 19611 (ConjureSecretRequestState)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureChatTurns from "conjureChatTurns" /* 7878 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureChatTurns from "conjureChatTurns" /* 7976 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,10 +11,10 @@ require = fn;
 function isSecretsSavedMessage(content) {
   const trimmed = content.content.trim();
   const intl = util.intl;
-  let tmp5 = trimmed === intl.string(_modDef4434.UGqnoV);
+  let tmp5 = trimmed === intl.string(_modDef4497.UGqnoV);
   if (!tmp5) {
     const intl2 = util.intl;
-    tmp5 = trimmed === intl2.string(_modDef4434.sMQt5O);
+    tmp5 = trimmed === intl2.string(_modDef4497.sMQt5O);
   }
   return tmp5;
 }
@@ -53,33 +53,37 @@ export function secretRequestStatuses(memo, secrets) {
           tmp11 = flag2;
           if (0 !== fields.length) {
             let obj2 = conjureChatTurns;
-            set = obj2.turnSettled(tmp7);
             tmp10 = render_id;
             tmp11 = flag2;
-            if (set) {
-              if (render_id) {
-                if (null == set1) {
-                  let result = map.set(tmp7.render_id, "pending");
-                  let tmp19 = fields[Symbol.iterator]();
-                }
-                let str = "inactive";
-                if (fields.some((name) => set2.has(name.name))) {
-                  str = "superseded";
-                }
-                let result1 = set(render_id, str);
-              }
-              if (render_id) {
-                if (null != set1) {
-                  if (fields.every((name) => set1.has(name.name))) {
-                    let result2 = map.set(tmp7.render_id, "received");
+            if (obj2.turnSettled(tmp7)) {
+              set = tmp7.setupRequestCanceled;
+              if (set) {
+                let result = map.set(tmp7.render_id, "canceled");
+                let tmp20 = fields[Symbol.iterator]();
+              } else {
+                if (render_id) {
+                  if (null == set1) {
+                    let result1 = map.set(tmp7.render_id, "pending");
                   }
                 }
+                if (render_id) {
+                  if (null != set1) {
+                    if (fields.every((name) => set1.has(name.name))) {
+                      let result2 = map.set(tmp7.render_id, "received");
+                    }
+                  }
+                }
+                set = map.set;
+                render_id = tmp7.render_id;
+                if (!flag2) {
+                  let result3 = set(render_id, "open");
+                }
               }
-              set = map.set;
-              render_id = tmp7.render_id;
-              if (!flag2) {
-                let result3 = set(render_id, "open");
+              let str = "inactive";
+              if (fields.some((name) => set2.has(name.name))) {
+                str = "superseded";
               }
+              let result4 = set(render_id, str);
             }
           }
         } else {

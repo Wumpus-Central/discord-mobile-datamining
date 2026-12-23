@@ -1,14 +1,14 @@
-// === Module 13742: VoicePanelDockRimLight ===
+// === Module 13859: VoicePanelDockRimLight ===
 
-// Module 13742 (VoicePanelDockRimLight)
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13743 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13747 */;
+// Module 13859 (VoicePanelDockRimLight)
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13860 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13864 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const module_1661 = fn(1661);
-const mutable = module_1661.makeMutable(0);
+const module_1662 = fn(1662);
+const mutable = module_1662.makeMutable(0);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockRimLight.tsx");
 

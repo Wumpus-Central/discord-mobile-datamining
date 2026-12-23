@@ -1,13 +1,13 @@
-// === Module 17457: BountiesModalAdvertiserCta ===
+// === Module 17572: BountiesModalAdvertiserCta ===
 
-// Module 17457 (BountiesModalAdvertiserCta)
-import QuestContent from "QuestContent" /* 6178 */;
-import AdCreativeType from "AdCreativeType" /* 6180 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8834 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
+// Module 17572 (BountiesModalAdvertiserCta)
+import QuestContent from "QuestContent" /* 6274 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8949 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10069 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 function BountiesModalAdvertiserCtaContent(bounty) {
@@ -41,9 +41,9 @@ function BountiesModalAdvertiserCtaContent(bounty) {
   obj3.style = items3;
   return jsx(sourceQuestContent(getQuestImpressionId[12]), { ctaInfo: advertiserCtaInfo, style: null, onContainerPress: callback1, onButtonPress: callback2 });
 }
-let QuestsExperimentLocations = fn(6173).QuestsExperimentLocations;
+let QuestsExperimentLocations = fn(6269).QuestsExperimentLocations;
 const jsx = fn(21).jsx;
-let items = [{ code: "(function BountiesModalAdvertiserCtaTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5853).withTiming, fn(6763).timingStandard];
+let items = [{ code: "(function BountiesModalAdvertiserCtaTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5949).withTiming, fn(6859).timingStandard];
 let closure_129_0;
 let closure_129_1;
 [tmp2, tmp3, tmp4] = items;
@@ -57,7 +57,7 @@ let items1 = [tmp3, tmp4];
 BountiesModalAdvertiserCtaTsx1.__closure = items1;
 BountiesModalAdvertiserCtaTsx1.__workletHash = 17397968298384;
 BountiesModalAdvertiserCtaTsx1.__initData = tmp2;
-let items2 = [{ code: "(function BountiesModalAdvertiserCtaTsx2(visible,cleanUp){let[withTiming,timingFast]=this.__closure;return{opacity:withTiming(visible,timingFast,'respect-motion-settings',cleanUp)};})" }, fn(5853).withTiming, fn(6763).timingFast];
+let items2 = [{ code: "(function BountiesModalAdvertiserCtaTsx2(visible,cleanUp){let[withTiming,timingFast]=this.__closure;return{opacity:withTiming(visible,timingFast,'respect-motion-settings',cleanUp)};})" }, fn(5949).withTiming, fn(6859).timingFast];
 let closure_130_0;
 let closure_130_1;
 [tmp5, tmp6, tmp7] = items2;
@@ -79,8 +79,8 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17420).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
-  let obj = animatedStyle(17420);
+  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17535).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
+  let obj = animatedStyle(17535);
   items = [c4];
   let num = 0;
   const stateFromStores = animatedStyle(504).useStateFromStores(items, () => _undefined2.useReducedMotion);
@@ -88,7 +88,7 @@ export default function BountiesModalAdvertiserCta(visible) {
     num = 1;
   }
   const obj2 = animatedStyle(504);
-  const items1 = [closure_10, animatedStyle(5853).withTiming, animatedStyle(1661).interpolate, num, visible, animatedStyle(6763).timingStandard, animatedStyle(6763).timingFast];
+  const items1 = [closure_10, animatedStyle(5949).withTiming, animatedStyle(1662).interpolate, num, visible, animatedStyle(6859).timingStandard, animatedStyle(6859).timingFast];
   animatedStyle = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -111,7 +111,7 @@ export default function BountiesModalAdvertiserCta(visible) {
   BountiesModalAdvertiserCtaTsx3.__closure = items2;
   BountiesModalAdvertiserCtaTsx3.__workletHash = 3225253604542;
   BountiesModalAdvertiserCtaTsx3.__initData = tmp6;
-  animatedStyle = animatedStyle(1661).useAnimatedStyle(BountiesModalAdvertiserCtaTsx3);
+  animatedStyle = animatedStyle(1662).useAnimatedStyle(BountiesModalAdvertiserCtaTsx3);
   const items3 = [animatedStyle];
   const callback = noop.useCallback((arg0, opacityStyle) => {
     const obj = {};
@@ -120,9 +120,9 @@ export default function BountiesModalAdvertiserCta(visible) {
     obj.transformStyle = animatedStyle;
     return <BountiesModalAdvertiserCtaContent />;
   }, items3);
-  const tmp2Result = animatedStyle(1661);
-  const tmp2Result2 = animatedStyle(17421);
-  const visibilityTransition = tmp2Result2.useVisibilityTransition({ visible, entranceTiming: animatedStyle(6763).timingStandard, exitTiming: animatedStyle(6763).timingFast });
+  const tmp2Result = animatedStyle(1662);
+  const tmp2Result2 = animatedStyle(17536);
+  const visibilityTransition = tmp2Result2.useVisibilityTransition({ visible, entranceTiming: animatedStyle(6859).timingStandard, exitTiming: animatedStyle(6859).timingFast });
   let shouldRender = visibilityTransition.shouldRender;
   if (isBountiesModalTransitionsRefactorEnabled) {
     const obj4 = { useReducedMotion: stateFromStores, item: null, entering: null, exiting: null, renderItem: null };

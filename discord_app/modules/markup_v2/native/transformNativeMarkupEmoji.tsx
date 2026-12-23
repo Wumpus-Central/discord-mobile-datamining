@@ -1,9 +1,9 @@
-// === Module 8675: transformNativeMarkupEmoji ===
+// === Module 8773: transformNativeMarkupEmoji ===
 
-// Module 8675 (transformNativeMarkupEmoji)
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
-import MarkupTypes from "MarkupTypes" /* 5861 */;
+// Module 8773 (transformNativeMarkupEmoji)
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
+import MarkupTypes from "MarkupTypes" /* 5957 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupEmoji.tsx");

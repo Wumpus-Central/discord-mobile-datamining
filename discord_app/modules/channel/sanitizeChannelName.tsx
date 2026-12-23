@@ -1,9 +1,9 @@
-// === Module 9288: sanitizeChannelName ===
+// === Module 9402: sanitizeChannelName ===
 
-// Module 9288 (sanitizeChannelName)
+// Module 9402 (sanitizeChannelName)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5952 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6048 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9403 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/sanitizeChannelName.tsx");

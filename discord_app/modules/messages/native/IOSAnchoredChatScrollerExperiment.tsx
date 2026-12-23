@@ -1,9 +1,9 @@
-// === Module 9914: IOSAnchoredChatScrollerExperiment ===
+// === Module 10028: IOSAnchoredChatScrollerExperiment ===
 
-// Module 9914 (IOSAnchoredChatScrollerExperiment)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9915 */;
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 10028 (IOSAnchoredChatScrollerExperiment)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10029 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-09-ios-anchored-chat-scroller", kind: "user", defaultConfig: { enabled: false }, variations: null };

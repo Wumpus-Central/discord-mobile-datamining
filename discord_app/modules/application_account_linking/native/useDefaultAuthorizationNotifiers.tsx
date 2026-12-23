@@ -1,11 +1,11 @@
-// === Module 18886: useDefaultAuthorizationNotifiers ===
+// === Module 19004: useDefaultAuthorizationNotifiers ===
 
-// Module 18886 (useDefaultAuthorizationNotifiers)
+// Module 19004 (useDefaultAuthorizationNotifiers)
 import util from "util" /* 1114 */;
-import _modDef3880 from "module_3880" /* 3880 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import _modDef3943 from "module_3943" /* 3943 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
 import noop from "module_19" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 
 const require = globalThis.__r;
 
@@ -56,7 +56,7 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
             if (flag) {
               const obj2 = { text: null };
               const intl = util.intl;
-              obj2.text = intl.string(_modDef3880.uG6teD);
+              obj2.text = intl.string(_modDef3943.uG6teD);
               ToastActionCreatorsDefault.open("account-linked-toast", obj2);
             }
           }

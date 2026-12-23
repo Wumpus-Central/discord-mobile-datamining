@@ -1,6 +1,6 @@
-// === Module 21011: ReviewStep ===
+// === Module 21132: ReviewStep ===
 
-// Module 21011 (ReviewStep)
+// Module 21132 (ReviewStep)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 const require = fn;
-let closure_6 = fn(20994).closeLinkGameOrganizationModal;
+let closure_6 = fn(21115).closeLinkGameOrganizationModal;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
@@ -67,7 +67,7 @@ export function ReviewStep(game) {
   const obj4 = { title: null };
   const obj2 = game(gameOrganization[7]);
   const intl = game(gameOrganization[18]).intl;
-  obj4.title = intl.string(require("module_2708")["5Y95WX"]);
+  obj4.title = intl.string(require("module_2771")["5Y95WX"]);
   const items1 = [disabled(require("LinkGameOrganizationStepHeader"), obj4), ];
   const obj5 = { spacing: require("native").space.PX_24, children: null };
   const obj6 = { gameOrganization, application: getOrFetchApplication, game: null };
@@ -87,10 +87,10 @@ export function ReviewStep(game) {
   if (tmp13Result) {
     const obj8 = { title: null, description: null, children: null };
     const intl2 = tmp(gameOrganization[18]).intl;
-    obj8.title = intl2.string(require("module_2708").a5Zg5w);
+    obj8.title = intl2.string(require("module_2771").a5Zg5w);
     const intl3 = tmp(gameOrganization[18]).intl;
     const obj9 = { displayNoun, gameName: game.name };
-    obj8.description = intl3.formatToPlainString(require("module_2708").rIarAg, obj9);
+    obj8.description = intl3.formatToPlainString(require("module_2771").rIarAg, obj9);
     const obj10 = { children: null };
     const tmp4Result = require("GameOrganizationSection");
     obj10.children = roles.map((name) => {
@@ -105,10 +105,10 @@ export function ReviewStep(game) {
   if (tmp13Result2) {
     const obj11 = { title: null, description: null, children: null };
     const intl4 = tmp(gameOrganization[18]).intl;
-    obj11.title = intl4.string(require("module_2708").DoLpwh);
+    obj11.title = intl4.string(require("module_2771").DoLpwh);
     const intl5 = tmp(gameOrganization[18]).intl;
     const obj12 = { displayNoun, gameName: game.name };
-    obj11.description = intl5.formatToPlainString(require("module_2708")["0asS+9"], obj12);
+    obj11.description = intl5.formatToPlainString(require("module_2771")["0asS+9"], obj12);
     const obj13 = { links: arr };
     obj11.children = tmp13(require("GameOrganizationChannelLinks"), obj13);
     tmp13Result2 = tmp13(require("GameOrganizationSection"), obj11);
@@ -125,7 +125,7 @@ export function ReviewStep(game) {
   const obj16 = { children: null };
   const obj17 = { text: null, size: "lg", loading: null, disabled: null, onPress: null };
   const intl6 = tmp(gameOrganization[18]).intl;
-  obj17.text = intl6.formatToPlainString(require("module_2708").PzMRNg, { displayNoun });
+  obj17.text = intl6.formatToPlainString(require("module_2771").PzMRNg, { displayNoun });
   obj17.loading = disabled;
   obj17.disabled = disabled;
   obj17.onPress = function handleConfirm() {

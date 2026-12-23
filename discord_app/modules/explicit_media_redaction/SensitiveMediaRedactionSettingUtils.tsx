@@ -1,6 +1,6 @@
-// === Module 8411: SensitiveMediaRedactionSettingUtils ===
+// === Module 8509: SensitiveMediaRedactionSettingUtils ===
 
-// Module 8411 (SensitiveMediaRedactionSettingUtils)
+// Module 8509 (SensitiveMediaRedactionSettingUtils)
 import apply from "apply" /* 12 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import size from "module_2" /* 2 */;

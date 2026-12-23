@@ -1,17 +1,18 @@
-// === Module 15165: useAvatarDecorationSections ===
+// === Module 8892: useAvatarDecorationSections ===
 
-// Module 15165 (useAvatarDecorationSections)
+// Module 8892 (useAvatarDecorationSections)
 import util from "util" /* 1114 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
 
 require = fn;
 const useMemo = fn(19).useMemo;
+const CollectiblesShopConstants = fn(1073);
+const NONE_ITEM = CollectiblesShopConstants.NONE_ITEM;
+const SHOP_ITEM = CollectiblesShopConstants.SHOP_ITEM;
 const Section = { PURCHASE: "purchase", PREMIUM_PURCHASE: "premium_purchase", PREVIEW: "preview" };
-let obj2 = { skuId: "None" };
-let obj3 = { skuId: "Shop" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/avatar_decorations/useAvatarDecorationSections.tsx");
 
@@ -28,18 +29,18 @@ export default function useAvatarDecorationSections() {
   const first = tmp2[0];
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
-  obj2 = stateFromStores(563);
-  return first(15166)(useMemo(() => {
+  let obj2 = stateFromStores(563);
+  return first(8893)(useMemo(() => {
     let obj = CollectiblesUtils;
     const avatarDecorations = obj.getAvatarDecorations(stateFromStores, first);
     const reduced = avatarDecorations.reduce((premium_purchase, skuId) => {
       value = closure_1_0.get(skuId.skuId);
       if (null != value) {
-        let result = stateFromStores(closure_2[5]).isPremiumCollectiblesPurchase(value);
-        obj2 = stateFromStores(closure_2[5]);
+        let result = stateFromStores(closure_2[6]).isPremiumCollectiblesPurchase(value);
+        const obj2 = stateFromStores(closure_2[6]);
       } else {
-        result = stateFromStores(closure_2[5]).isPremiumCollectiblesProduct(closure_1_2.get(skuId.skuId));
-        const obj = stateFromStores(closure_2[5]);
+        result = stateFromStores(closure_2[6]).isPremiumCollectiblesProduct(closure_1_2.get(skuId.skuId));
+        const obj = stateFromStores(closure_2[6]);
       }
       if (result) {
         premium_purchase = premium_purchase.premium_purchase;
@@ -53,13 +54,13 @@ export default function useAvatarDecorationSections() {
       }
       return premium_purchase;
     }, { purchase: [], premium_purchase: [], preview: [] });
-    obj2 = { section: obj.PURCHASE, items: null, height: 12, header: null };
-    items = [obj2, obj3, ...reduced.purchase];
+    let obj2 = { section: obj.PURCHASE, items: null, height: 12, header: null };
+    items = [NONE_ITEM, SHOP_ITEM, ...reduced.purchase];
     obj2.items = items;
     const intl = util.intl;
     obj2.header = intl.string(util.t.VqmVqE);
     const items1 = [obj2, , ];
-    obj3 = { section: obj.PREMIUM_PURCHASE, items: reduced.premium_purchase, height: 12, header: null };
+    const obj3 = { section: obj.PREMIUM_PURCHASE, items: reduced.premium_purchase, height: 12, header: null };
     const intl2 = util.intl;
     obj3.header = intl2.string(util.t.TiLCgw);
     items1[1] = obj3;
@@ -71,5 +72,5 @@ export default function useAvatarDecorationSections() {
   }, items2), obj.PREVIEW);
 };
 export { Section };
-export const NONE_ITEM = obj2;
-export const SHOP_ITEM = obj3;
+export { NONE_ITEM };
+export { SHOP_ITEM };

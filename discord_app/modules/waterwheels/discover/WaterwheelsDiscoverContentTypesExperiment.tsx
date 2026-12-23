@@ -1,11 +1,11 @@
-// === Module 9073: WaterwheelsDiscoverContentTypesExperiment ===
+// === Module 9187: WaterwheelsDiscoverContentTypesExperiment ===
 
-// Module 9073 (WaterwheelsDiscoverContentTypesExperiment)
+// Module 9187 (WaterwheelsDiscoverContentTypesExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const announcement = "announcement";
 const result = 10 * DurationsDefault.Millis.MINUTE;
-const ApexExperiment = fn(1455);
+const ApexExperiment = fn(1456);
 const obj2 = { name: "2026-12-waterwheels-discover-content-types", kind: "user", defaultConfig: { contentTypes: [] }, variations: null };
 const obj3 = { 0: { contentTypes: [] }, 1: null };
 const obj4 = { contentTypes: null };

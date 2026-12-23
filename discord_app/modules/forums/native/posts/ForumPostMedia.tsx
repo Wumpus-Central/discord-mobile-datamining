@@ -1,14 +1,14 @@
-// === Module 12822: ForumPostMedia ===
+// === Module 12937: ForumPostMedia ===
 
-// Module 12822 (ForumPostMedia)
+// Module 12937 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
-import utils_ImageUtils from "utils/ImageUtils" /* 1501 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import SpoilerIconDefault from "SpoilerIcon" /* 12823 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12825 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
+import utils_ImageUtils from "utils/ImageUtils" /* 1502 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5909 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import SpoilerIconDefault from "SpoilerIcon" /* 12938 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12940 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -80,9 +80,9 @@ function ForumPostMedia(obscureReason) {
   if (obscureReason.isMediaPost) {
     const obj2 = {};
     const merged = Object.assign(obscureReason);
-    let tmp6Result = closure_9(ref(12824), obj2);
+    let tmp6Result = closure_9(ref(12939), obj2);
     let tmp12 = closure_9;
-    const tmp19 = ref(12824);
+    const tmp19 = ref(12939);
   } else {
     if (tmp3Result.isAndroid()) {
       const obj3 = {};
@@ -95,10 +95,10 @@ function ForumPostMedia(obscureReason) {
       tmp6Result = closure_9(ForumPostMediaIOS, obj4);
       tmp12 = closure_9;
     }
-    tmp3Result = tmp3(1382);
+    tmp3Result = tmp3(1383);
   }
   if (null != obscureReason.obscureReason) {
-    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8743).AGE_VERIFICATION_OBSCURABLE_REASONS;
+    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8847).AGE_VERIFICATION_OBSCURABLE_REASONS;
     if (AGE_VERIFICATION_OBSCURABLE_REASONS.has(obscureReason.obscureReason)) {
       if (shouldAgeVerifyForReason) {
         const obj5 = { style: null, ref: null, children: null };
@@ -109,12 +109,12 @@ function ForumPostMedia(obscureReason) {
           androidRippleConfig: ANDROID_FOREGROUND_RIPPLE,
           activeOpacity: 0,
           onPress() {
-                  const obj = ref(8107);
-                  const result = obj.showAgeVerificationGetStartedModal({ entryPoint: obscureReason(5964).AgeVerificationModalEntryPoint.FORUM_POST_MEDIA_PREVIEW });
+                  const obj = ref(8205);
+                  const result = obj.showAgeVerificationGetStartedModal({ entryPoint: obscureReason(6060).AgeVerificationModalEntryPoint.FORUM_POST_MEDIA_PREVIEW });
                 },
           children: tmp6Result
         };
-        obj5.children = tmp12(tmp3(6933).PressableOpacity, obj6);
+        obj5.children = tmp12(tmp3(7029).PressableOpacity, obj6);
         let tmp12Result = tmp12(closure_5, obj5);
       }
       return tmp12Result;
@@ -138,7 +138,7 @@ function ForumPostMedia(obscureReason) {
         },
       children: tmp6Result
     };
-    obj7.children = tmp12(tmp3(6933).PressableOpacity, obj8);
+    obj7.children = tmp12(tmp3(7029).PressableOpacity, obj8);
     tmp12Result = tmp12(closure_5, obj7);
   } else {
     const obj9 = { style: null, ref: null, children: null };
@@ -157,7 +157,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 let closure_12 = Math.min(PixelRatio.get(), 4);
 let closure_13 = Math.min(PixelRatio.get(), 4);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { mediaContainer: { position: "relative", overflow: "hidden" }, thumbnailBorder: { borderRadius: nativeDefault.radii.sm }, thumbnail: { height: 80, width: 80 }, spoilerIconContainer: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, justifyContent: "center" }, spoilerIcon: null, gridMediaContainer: null };
 let obj3 = { borderRadius: nativeDefault.radii.sm };
 obj2.spoilerIcon = { color: nativeDefault.unsafe_rawColors.PRIMARY_300, alignSelf: "center" };

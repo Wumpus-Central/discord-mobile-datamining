@@ -1,8 +1,8 @@
-// === Module 6670: ImageConversionDecision ===
+// === Module 6766: ImageConversionDecision ===
 
-// Module 6670 (ImageConversionDecision)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import IosImageTypesManagerDefault from "IosImageTypesManager" /* 6671 */;
+// Module 6766 (ImageConversionDecision)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import IosImageTypesManagerDefault from "IosImageTypesManager" /* 6767 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/native/ImageConversionDecision.tsx");

@@ -1,16 +1,16 @@
-// === Module 13511: AppLauncherChoicesActionSheet ===
+// === Module 13628: AppLauncherChoicesActionSheet ===
 
-// Module 13511 (AppLauncherChoicesActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6171 */;
-import _mod7694 from "module_7694" /* 7694 */;
+// Module 13628 (AppLauncherChoicesActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6267 */;
+import _mod7790 from "module_7790" /* 7790 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function FlashListWrapper(scrollable) {
   const merged = Object.assign(scrollable, Object.assign({ scrollable: 0 }));
-  const tmp3 = _mod7694;
+  const tmp3 = _mod7790;
   if (scrollable.scrollable) {
     const obj2 = { preserveScrollMomentum: true };
     const merged1 = Object.assign(merged);
@@ -22,7 +22,7 @@ function FlashListWrapper(scrollable) {
   }
   return tmp2Result;
 }
-const DEFAULT_CONTENT_PADDING = fn(1507).DEFAULT_CONTENT_PADDING;
+const DEFAULT_CONTENT_PADDING = fn(1508).DEFAULT_CONTENT_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);

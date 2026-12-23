@@ -1,6 +1,6 @@
-// === Module 14102: ? ===
+// === Module 14219: ? ===
 
-// Module 14102
+// Module 14219
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/InkQuillSpotIllustration-2x.png.js");

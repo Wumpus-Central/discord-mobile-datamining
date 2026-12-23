@@ -1,11 +1,11 @@
-// === Module 13577: ChatInputActionButtonTransitionItem ===
+// === Module 13694: ChatInputActionButtonTransitionItem ===
 
-// Module 13577 (ChatInputActionButtonTransitionItem)
-import _modDef1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import native from "native" /* 5332 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13578 */;
+// Module 13694 (ChatInputActionButtonTransitionItem)
+import _modDef1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import native from "native" /* 5429 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13695 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,12 +19,12 @@ function FadeTransitionItem(state) {
   if (tmp3) {
     num = 0;
   }
-  sharedValue = require("module_1661").useSharedValue(num);
+  sharedValue = require("module_1662").useSharedValue(num);
   items = [state, sharedValue, cleanup];
   const effect = noop.useEffect(() => {
     if (c0 === native.TransitionStates.YEETED) {
       const tmpResult = timing_timing;
-      items = [closure_7, _mod1714.scheduleOnRN, cleanup];
+      items = [closure_7, _mod1715.scheduleOnRN, cleanup];
       c0 = undefined;
       c1 = undefined;
       [tmp11, tmp12, tmp13] = items;
@@ -48,7 +48,7 @@ function FadeTransitionItem(state) {
       const tmpResult2 = timing_timing;
     }
   }, items);
-  const obj = require("module_1661");
+  const obj = require("module_1662");
   let items1 = [closure_8, sharedValue];
   _require = undefined;
   [tmp6, tmp7] = items1;
@@ -62,7 +62,7 @@ function FadeTransitionItem(state) {
   ChatInputActionButtonTransitionItemTsx2.__closure = items2;
   ChatInputActionButtonTransitionItemTsx2.__workletHash = 10652693384285;
   ChatInputActionButtonTransitionItemTsx2.__initData = tmp6;
-  const animatedStyle = require("module_1661").useAnimatedStyle(ChatInputActionButtonTransitionItemTsx2);
+  const animatedStyle = require("module_1662").useAnimatedStyle(ChatInputActionButtonTransitionItemTsx2);
   const obj2 = { style: null };
   const items3 = [closure_6.transitionItem, animatedStyle];
   obj2.style = items3;
@@ -100,10 +100,10 @@ function BounceTransitionItem(state) {
   obj3.importantForAccessibility = str2;
   const merged = Object.assign(obj3);
   obj2.children = children;
-  return jsx(_modDef1661.View, { style: null });
+  return jsx(_modDef1662.View, { style: null });
 }
 const StyleSheet = fn(17).StyleSheet;
-const CHAT_INPUT_TIMING_CONFIG = fn(13331).CHAT_INPUT_TIMING_CONFIG;
+const CHAT_INPUT_TIMING_CONFIG = fn(13448).CHAT_INPUT_TIMING_CONFIG;
 const jsx = fn(21).jsx;
 const styles = StyleSheet.create({ transitionItem: { position: "absolute" }, transitionItemCentered: { position: "absolute", top: 0, bottom: 0, left: 0, right: 0, alignItems: "center", justifyContent: "center" } });
 let closure_7 = { code: "(function ChatInputActionButtonTransitionItemTsx1(finished){let[scheduleOnRN,cleanup]=this.__closure;if(finished===true){scheduleOnRN(cleanup);}})" };

@@ -1,7 +1,7 @@
-// === Module 18683: isActivityPermanentCustomStatus ===
+// === Module 18798: isActivityPermanentCustomStatus ===
 
-// Module 18683 (isActivityPermanentCustomStatus)
-import ActivityTypes from "ActivityTypes" /* 5689 */;
+// Module 18798 (isActivityPermanentCustomStatus)
+import ActivityTypes from "ActivityTypes" /* 5785 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/utils/isActivityPermanentCustomStatus.tsx");

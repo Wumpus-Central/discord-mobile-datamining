@@ -1,6 +1,6 @@
-// === Module 5601: DaveKeyHolderRoster ===
+// === Module 5698: DaveKeyHolderRoster ===
 
-// Module 5601 (DaveKeyHolderRoster)
+// Module 5698 (DaveKeyHolderRoster)
 import size from "module_2" /* 2 */;
 
 let set = new Set();
@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/rtc/DaveKeyHolderRoster.tsx")
 class DaveKeyHolderRoster {
   constructor() {
     merged = Object.assign({ lastSeq: 0, groups: null, pendingExecutes: null, installedSeq: 0, keyHolders: null });
-    obj = { seq: 0, members: closure_0 };
+    obj = { seq: 0, members: closure_0, hasGroup: false };
     items = [];
     items[0] = obj;
     merged[1] = items;
@@ -22,7 +22,7 @@ const prototype = DaveKeyHolderRoster.prototype;
 prototype["mlsReset"] = function mlsReset() {
   const sum = this.lastSeq + 1;
   this.lastSeq = sum;
-  this.addGroup(sum, set);
+  this.addGroup(sum, set, false);
   return this.recomputeKeyHolders();
 };
 prototype["mlsMessageSubmitted"] = function mlsMessageSubmitted() {
@@ -84,11 +84,23 @@ prototype["transitionPrepared"] = function transitionPrepared(arg0, seq) {
 prototype["reset"] = function reset() {
   const sum = this.lastSeq + 1;
   this.lastSeq = sum;
-  this.addGroup(sum, set);
+  this.addGroup(sum, set, false);
   this.install(this.lastSeq);
   const pendingExecutes = this.pendingExecutes;
   pendingExecutes.clear();
   return this.recomputeKeyHolders();
+};
+prototype["getPendingExecuteUsers"] = function getPendingExecuteUsers() {
+  const self = this;
+  set = new Set();
+  const item = this.upcomingExecutes().forEach((seq) => self.keyAt(seq.seq).forEach((item) => set.add(item)));
+  return set;
+};
+prototype["hasNewestGroup"] = function hasNewestGroup() {
+  return this.groups[this.groups.length - 1].hasGroup;
+};
+prototype["getNewestGroupUsers"] = function getNewestGroupUsers() {
+  return this.keyAt(this.lastSeq);
 };
 prototype["getInstalledUsers"] = function getInstalledUsers() {
   return this.keyAt(this.installedSeq);
@@ -96,15 +108,19 @@ prototype["getInstalledUsers"] = function getInstalledUsers() {
 prototype["getKeyHolders"] = function getKeyHolders() {
   return this.keyHolders;
 };
-prototype["addGroup"] = function addGroup(sum, set) {
-  const self = this;
+prototype["addGroup"] = function addGroup(sum, set, arg2) {
   closure_0 = sum;
+  let flag = arg2;
+  if (arg2 === undefined) {
+    flag = true;
+  }
+  const self = this;
   if (sum >= this.groups[0].seq) {
     const groups = self.groups;
     const findIndexResult = groups.findIndex((seq) => seq.seq >= closure_0);
     if (-1 === findIndexResult) {
       const groups1 = self.groups;
-      const obj2 = { seq: sum, members: set };
+      const obj2 = { seq: sum, members: set, hasGroup: flag };
       groups1.push(obj2);
     } else {
       const groups2 = self.groups;
@@ -112,7 +128,7 @@ prototype["addGroup"] = function addGroup(sum, set) {
       if (self.groups[findIndexResult].seq === sum) {
         num = 1;
       }
-      const obj = { seq: sum, members: set };
+      const obj = { seq: sum, members: set, hasGroup: flag };
       groups2.splice(findIndexResult, num, obj);
     }
   }
@@ -121,8 +137,8 @@ prototype["install"] = function install(arg0) {
   this.installedSeq = Math.max(this.installedSeq, arg0);
   this.prune();
 };
-prototype["keyAt"] = function keyAt(installedSeq) {
-  closure_0 = installedSeq;
+prototype["keyAt"] = function keyAt(lastSeq) {
+  closure_0 = lastSeq;
   const groups = this.groups;
   const findLastResult = groups.findLast((seq) => seq.seq <= closure_0);
   let members;

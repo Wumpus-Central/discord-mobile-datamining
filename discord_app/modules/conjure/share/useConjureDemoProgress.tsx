@@ -1,8 +1,8 @@
-// === Module 12719: useConjureDemoProgress ===
+// === Module 12834: useConjureDemoProgress ===
 
-// Module 12719 (useConjureDemoProgress)
+// Module 12834 (useConjureDemoProgress)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -39,7 +39,7 @@ export default function useConjureDemoProgress(active) {
   }, items);
   const obj4 = { progress: Math.round(8 + 86 * (1 - Math.exp(-tmp4 / 18000))), label: null, showSlowHint: null };
   const intl = util.intl;
-  obj4.label = intl.string(_modDef4434.n5k0XM);
+  obj4.label = intl.string(_modDef4497.n5k0XM);
   obj4.showSlowHint = tmp4 >= 6000;
   return obj4;
 };

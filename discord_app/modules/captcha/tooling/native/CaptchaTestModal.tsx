@@ -1,9 +1,9 @@
-// === Module 18206: CaptchaTestModal ===
+// === Module 18321: CaptchaTestModal ===
 
-// Module 18206 (CaptchaTestModal)
+// Module 18321 (CaptchaTestModal)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18208 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18323 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -161,7 +161,7 @@ function CaptchaTestScreen(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5299);
+let createStyles = fn(5396);
 let obj2 = { container: { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, separator: null, footerContainer: null, footerButton: null, content: null };
 let obj3 = { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.separator = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: nativeDefault.space.PX_24 };
@@ -172,15 +172,15 @@ obj2.footerButton = { paddingHorizontal: nativeDefault.space.PX_16 };
 let obj6 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.content = { margin: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };
 let closure_9 = createStyles.createStyles(obj2);
-const prop = fn(18207).HCAPTCHA_DIFFICULTY_OPTIONS;
+const prop = fn(18322).HCAPTCHA_DIFFICULTY_OPTIONS;
 const options = prop.map((label) => ({ name: label.label, value: label.value }));
-let items = [fn(18208).CaptchaDeciderType.HCAPTCHA_RQDATA, fn(18208).CaptchaDeciderType.SMITE_RQDATA];
+let items = [fn(18323).CaptchaDeciderType.HCAPTCHA_RQDATA, fn(18323).CaptchaDeciderType.SMITE_RQDATA];
 const set = new Set(items);
-const prop1 = fn(18207).CAPTCHA_DECIDER_TYPE_OPTIONS;
+const prop1 = fn(18322).CAPTCHA_DECIDER_TYPE_OPTIONS;
 const mapped = prop1.map((label) => ({ name: label.label, value: label.value }));
 const options2 = mapped.filter((value) => set.has(value.value));
 const constants = { TEST_CAPTCHA: "TEST_CAPTCHA" };
-createStyles = fn(5299);
+createStyles = fn(5396);
 let obj9 = { headerStyle: null };
 let obj7 = { margin: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };
 obj9.headerStyle = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };

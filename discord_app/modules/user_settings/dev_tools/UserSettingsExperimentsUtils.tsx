@@ -1,7 +1,7 @@
-// === Module 12764: UserSettingsExperimentsUtils ===
+// === Module 12879: UserSettingsExperimentsUtils ===
 
-// Module 12764 (UserSettingsExperimentsUtils)
-import flattenDefault from "flatten" /* 5579 */;
+// Module 12879 (UserSettingsExperimentsUtils)
+import flattenDefault from "flatten" /* 5676 */;
 import size from "module_2" /* 2 */;
 
 function matchesDeep(item10014, item10021) {

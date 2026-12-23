@@ -1,15 +1,15 @@
-// === Module 19563: ConjureSetupAskCard ===
+// === Module 19676: ConjureSetupAskCard ===
 
-// Module 19563 (ConjureSetupAskCard)
+// Module 19676 (ConjureSetupAskCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import springPresets from "springPresets" /* 5844 */;
-import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 11044 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19565 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import springPresets from "springPresets" /* 5940 */;
+import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 11158 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19678 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 const require = globalThis.__r;
 
@@ -74,7 +74,7 @@ function InlineSettingsForm(projectId) {
   items = [tmp.fields, ];
   let obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = require("util").intl;
-  obj3.text = intl.string(_modDef4434.A7dQd9);
+  obj3.text = intl.string(_modDef4497.A7dQd9);
   obj3.loading = tmp.saving;
   obj3.disabled = !tmp.canSave;
   obj3.onPress = function handleSave() {
@@ -94,7 +94,7 @@ function InlineSettingsForm(projectId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, cardAwaiting: null, status: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.cardAwaiting = { borderColor: nativeDefault.colors.BACKGROUND_BRAND };
@@ -122,7 +122,7 @@ export default function ConjureSetupAskCard(projectId) {
   items = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = require("initialize");
-  const sharedValue = require("module_1661").useSharedValue(1);
+  const sharedValue = require("module_1662").useSharedValue(1);
   const items1 = [sharedValue, entering, status, stateFromStores, conjureSetupAskCard.transitionId];
   const layoutEffect = stateFromStores.useLayoutEffect(() => {
     if (entering) {
@@ -133,7 +133,7 @@ export default function ConjureSetupAskCard(projectId) {
     }
     const result2 = sharedValue.set(1);
   }, items1);
-  const obj3 = require("module_1661");
+  const obj3 = require("module_1662");
   const items2 = [closure_11, sharedValue, require("native")];
   _require = undefined;
   importDefault = undefined;
@@ -152,8 +152,8 @@ export default function ConjureSetupAskCard(projectId) {
   ConjureSetupAskCardTsx1.__closure = items3;
   ConjureSetupAskCardTsx1.__workletHash = 11158670898070;
   ConjureSetupAskCardTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1661").useAnimatedStyle(ConjureSetupAskCardTsx1);
-  const obj4 = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(ConjureSetupAskCardTsx1);
+  const obj4 = require("module_1662");
   const items4 = [closure_12, sharedValue];
   _require = undefined;
   [tmp14, tmp15] = items4;
@@ -172,7 +172,7 @@ export default function ConjureSetupAskCard(projectId) {
   ConjureSetupAskCardTsx2.__workletHash = 4768574487471;
   ConjureSetupAskCardTsx2.__initData = tmp14;
   let tmp17 = null;
-  const animatedStyle1 = require("module_1661").useAnimatedStyle(ConjureSetupAskCardTsx2);
+  const animatedStyle1 = require("module_1662").useAnimatedStyle(ConjureSetupAskCardTsx2);
   if (conjureSetupAskCard.tags.length > 0) {
     const obj5 = { label: copy.title, size: "xs", items: null };
     const tags = conjureSetupAskCard.tags;
@@ -184,110 +184,116 @@ export default function ConjureSetupAskCard(projectId) {
     });
     tmp17 = closure_7(tmp3(tmp4[12]).TagGroup, obj5);
   }
-  if ("superseded" === status) {
-    const obj6 = { style: animatedStyle, children: null };
-    const obj7 = { style: tmp2.card, children: null };
-    const obj8 = { variant: "body-xs/semibold", color: "text-muted", children: copy.superseded };
-    obj7.children = closure_7(tmp3(tmp4[15]).Text, obj8);
-    obj6.children = closure_7(tmp9(tmp4[14]), obj7);
-    let tmp28Result2 = closure_7(tmp9(tmp4[9]).View, obj6);
-    const tmp9Result = tmp9(tmp4[14]);
-  } else if ("inactive" === status) {
-    const obj9 = { style: animatedStyle, children: null };
-    const obj10 = { style: tmp2.card, children: null };
-    const obj11 = { variant: "body-xs/semibold", color: "text-muted", children: copy.title };
-    const items6 = [closure_7(tmp3(tmp4[15]).Text, obj11), tmp17];
-    obj10.children = items6;
-    obj9.children = closure_8(tmp9(tmp4[14]), obj10);
-    tmp28Result2 = closure_7(tmp9(tmp4[9]).View, obj9);
-    const tmp9Result4 = tmp9(tmp4[14]);
-  } else if ("pending" === status) {
-    const obj12 = { style: tmp2.card, children: tmp17 };
-    tmp28Result2 = closure_7(tmp9(tmp4[14]), obj12);
-  } else if ("saved" === status) {
-    const obj13 = { style: animatedStyle, children: null };
-    const obj14 = { style: tmp2.card, children: null };
-    const obj15 = { style: tmp2.status, children: null };
-    const obj16 = { style: animatedStyle1, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
-    const obj17 = { size: "xs", color: tmp9(tmp4[6]).colors.ICON_FEEDBACK_POSITIVE };
-    obj16.children = closure_7(tmp3(tmp4[16]).CircleCheckIcon, obj17);
-    const items7 = [closure_7(tmp9(tmp4[9]).View, obj16), ];
-    const obj18 = { variant: "body-xs/semibold", color: "text-feedback-positive", children: copy.saved };
-    items7[1] = closure_7(tmp3(tmp4[15]).Text, obj18);
-    obj15.children = items7;
-    const items8 = [closure_8(sharedValue, obj15), , ];
-    let tmp28Result = null;
-    if ("" !== conjureSetupAskCard.summary) {
-      const obj19 = { variant: "body-sm/normal", color: "text-default", children: conjureSetupAskCard.summary };
-      tmp28Result = closure_7(tmp3(tmp4[15]).Text, obj19);
-    }
-    items8[1] = tmp28Result;
-    const obj20 = { variant: "secondary", size: "sm", text: null, onPress: null };
-    const intl = tmp3(tmp4[18]).intl;
-    obj20.text = intl.string(tmp3(tmp4[18]).t.bt75uw);
-    obj20.onPress = function onPress() {
-      return openConjureSetupAskFormDefault(c0, _undefined2.editForm);
-    };
-    items8[2] = closure_7(tmp3(tmp4[17]).Button, obj20);
-    obj14.children = items8;
-    obj13.children = closure_8(tmp9(tmp4[14]), obj14);
-    tmp28Result2 = closure_7(tmp9(tmp4[9]).View, obj13);
-    const tmp9Result5 = tmp9(tmp4[14]);
-  } else {
-    const items9 = [tmp2.card, ];
-    let cardAwaiting = conjureSetupAskCard.awaiting;
-    if (cardAwaiting) {
-      cardAwaiting = tmp2.cardAwaiting;
-    }
-    const obj21 = { style: null, holdsKeyboard: null, children: null };
-    items9[1] = cardAwaiting;
-    obj21.style = items9;
-    obj21.holdsKeyboard = "inline" === state.presentation;
-    let tmp20 = null;
-    if (conjureSetupAskCard.awaiting) {
-      tmp20 = closure_7(tmp3(tmp4[20]).ConjureAwaitingPulseRing, {});
-    }
-    const items10 = [tmp20, , , , ];
-    let str2 = "text-muted";
-    if (conjureSetupAskCard.awaiting) {
-      str2 = "text-brand";
-    }
-    const obj22 = { variant: "body-xs/semibold", color: str2, children: copy.title };
-    items10[1] = closure_7(tmp3(tmp4[15]).Text, obj22);
-    let tmp22Result = null;
-    if (null != conjureSetupAskCard.note) {
-      const obj23 = { text: conjureSetupAskCard.note, variant: "body-sm/normal", color: "text-default" };
-      tmp22Result = closure_7(tmp9(tmp4[21]), obj23);
-    }
-    items10[2] = tmp22Result;
-    items10[3] = tmp17;
-    if ("inline" === state.presentation) {
-      const obj24 = { projectId, form, onSaved: conjureSetupAskCard.markSaved, onInputFocusChange: projectId.onInputFocusChange };
-      let askId = form.askId;
-      if (askId == null) {
-        const keys = form.request.keys;
-        let joined;
-        if (keys != null) {
-          joined = keys.join(",");
+  if ("superseded" !== status) {
+    if ("canceled" !== status) {
+      if ("inactive" === status) {
+        const obj6 = { style: animatedStyle, children: null };
+        const obj7 = { style: tmp2.card, children: null };
+        const obj8 = { variant: "body-xs/semibold", color: "text-muted", children: copy.title };
+        const items6 = [closure_7(tmp3(tmp4[15]).Text, obj8), tmp17];
+        obj7.children = items6;
+        obj6.children = closure_8(tmp9(tmp4[14]), obj7);
+        let tmp28Result2 = closure_7(tmp9(tmp4[9]).View, obj6);
+        const tmp9Result = tmp9(tmp4[14]);
+      } else if ("pending" === status) {
+        const obj9 = { style: tmp2.card, children: tmp17 };
+        tmp28Result2 = closure_7(tmp9(tmp4[14]), obj9);
+      } else if ("saved" === status) {
+        const obj10 = { style: animatedStyle, children: null };
+        const obj11 = { style: tmp2.card, children: null };
+        const obj12 = { style: tmp2.status, children: null };
+        const obj13 = { style: animatedStyle1, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
+        const obj14 = { size: "xs", color: tmp9(tmp4[6]).colors.ICON_FEEDBACK_POSITIVE };
+        obj13.children = closure_7(tmp3(tmp4[16]).CircleCheckIcon, obj14);
+        const items7 = [closure_7(tmp9(tmp4[9]).View, obj13), ];
+        const obj15 = { variant: "body-xs/semibold", color: "text-feedback-positive", children: copy.saved };
+        items7[1] = closure_7(tmp3(tmp4[15]).Text, obj15);
+        obj12.children = items7;
+        const items8 = [closure_8(sharedValue, obj12), , ];
+        let tmp28Result = null;
+        if ("" !== conjureSetupAskCard.summary) {
+          const obj16 = { variant: "body-sm/normal", color: "text-default", children: conjureSetupAskCard.summary };
+          tmp28Result = closure_7(tmp3(tmp4[15]).Text, obj16);
         }
-        askId = joined;
+        items8[1] = tmp28Result;
+        const obj17 = { variant: "secondary", size: "sm", text: null, onPress: null };
+        const intl = tmp3(tmp4[18]).intl;
+        obj17.text = intl.string(tmp3(tmp4[18]).t.bt75uw);
+        obj17.onPress = function onPress() {
+          return openConjureSetupAskFormDefault(c0, _undefined2.editForm);
+        };
+        items8[2] = closure_7(tmp3(tmp4[17]).Button, obj17);
+        obj11.children = items8;
+        obj10.children = closure_8(tmp9(tmp4[14]), obj11);
+        tmp28Result2 = closure_7(tmp9(tmp4[9]).View, obj10);
+        const tmp9Result4 = tmp9(tmp4[14]);
+      } else {
+        const items9 = [tmp2.card, ];
+        let cardAwaiting = conjureSetupAskCard.awaiting;
+        if (cardAwaiting) {
+          cardAwaiting = tmp2.cardAwaiting;
+        }
+        const obj18 = { style: null, holdsKeyboard: null, children: null };
+        items9[1] = cardAwaiting;
+        obj18.style = items9;
+        obj18.holdsKeyboard = "inline" === state.presentation;
+        let tmp20 = null;
+        if (conjureSetupAskCard.awaiting) {
+          tmp20 = closure_7(tmp3(tmp4[20]).ConjureAwaitingPulseRing, {});
+        }
+        const items10 = [tmp20, , , , ];
+        let str2 = "text-muted";
+        if (conjureSetupAskCard.awaiting) {
+          str2 = "text-brand";
+        }
+        const obj19 = { variant: "body-xs/semibold", color: str2, children: copy.title };
+        items10[1] = closure_7(tmp3(tmp4[15]).Text, obj19);
+        let tmp22Result = null;
+        if (null != conjureSetupAskCard.note) {
+          const obj20 = { text: conjureSetupAskCard.note, variant: "body-sm/normal", color: "text-default" };
+          tmp22Result = closure_7(tmp9(tmp4[21]), obj20);
+        }
+        items10[2] = tmp22Result;
+        items10[3] = tmp17;
+        if ("inline" === state.presentation) {
+          const obj21 = { projectId, form, onSaved: conjureSetupAskCard.markSaved, onInputFocusChange: projectId.onInputFocusChange };
+          let askId = form.askId;
+          if (askId == null) {
+            const keys = form.request.keys;
+            let joined;
+            if (keys != null) {
+              joined = keys.join(",");
+            }
+            askId = joined;
+          }
+          let tmp22Result2 = closure_7(InlineSettingsForm, obj21, askId);
+        } else {
+          const obj22 = {
+            variant: "primary",
+            size: "sm",
+            onPress() {
+                      return openConjureSetupAskFormDefault(c0, form);
+                    },
+            text: copy.open
+          };
+          tmp22Result2 = closure_7(tmp3(tmp4[17]).Button, obj22);
+        }
+        items10[4] = tmp22Result2;
+        obj18.children = items10;
+        tmp28Result2 = closure_8(tmp9(tmp4[14]), obj18);
+        const tmp9Result5 = tmp9(tmp4[14]);
       }
-      let tmp22Result2 = closure_7(InlineSettingsForm, obj24, askId);
-    } else {
-      const obj25 = {
-        variant: "primary",
-        size: "sm",
-        onPress() {
-              return openConjureSetupAskFormDefault(c0, form);
-            },
-        text: copy.open
-      };
-      tmp22Result2 = closure_7(tmp3(tmp4[17]).Button, obj25);
+      return tmp28Result2;
     }
-    items10[4] = tmp22Result2;
-    obj21.children = items10;
-    tmp28Result2 = closure_8(tmp9(tmp4[14]), obj21);
-    const tmp9Result6 = tmp9(tmp4[14]);
   }
-  return tmp28Result2;
+  const obj23 = { style: animatedStyle, children: null };
+  let obj24 = { style: tmp2.card, children: null };
+  const tmp3Result = require("module_1662");
+  copy = closure_7(tmp3(tmp4[15]).Text, { variant: "body-xs/semibold", color: "text-muted", children: "canceled" === status ? copy.canceled : copy.superseded });
+  obj24.children = copy;
+  obj24 = closure_7(require("ConjureNativeCardSurface"), obj24);
+  obj23.children = obj24;
+  closure_7(require("module_1662").View, obj23);
+  const obj25 = { variant: "body-xs/semibold", color: "text-muted", children: "canceled" === status ? copy.canceled : copy.superseded };
+  const tmp9Result6 = require("ConjureNativeCardSurface");
 };

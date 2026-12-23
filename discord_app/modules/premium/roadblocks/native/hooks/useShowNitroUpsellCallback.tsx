@@ -1,7 +1,7 @@
-// === Module 11461: useShowNitroUpsellCallback ===
+// === Module 11575: useShowNitroUpsellCallback ===
 
-// Module 11461 (useShowNitroUpsellCallback)
-import _mod1661 from "module_1661" /* 1661 */;
+// Module 11575 (useShowNitroUpsellCallback)
+import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -9,7 +9,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/roadblocks/native/hooks/useShowNitroUpsellCallback.tsx");
 
 export default function useShowNitroUpsellCallback() {
-  const sharedValue = _mod1661.useSharedValue(false);
+  const sharedValue = _mod1662.useSharedValue(false);
   items = [sharedValue];
   return {
     shouldShowUpsell: sharedValue,

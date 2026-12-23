@@ -1,9 +1,9 @@
-// === Module 19050: ThemeGrayIcon ===
+// === Module 19168: ThemeGrayIcon ===
 
-// Module 19050 (ThemeGrayIcon)
+// Module 19168 (ThemeGrayIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod19051 from "module_19051" /* 19051 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod19169 from "module_19169" /* 19169 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThemeGrayIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19051, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19169, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

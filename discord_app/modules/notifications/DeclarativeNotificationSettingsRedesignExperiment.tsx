@@ -1,7 +1,7 @@
-// === Module 15953: DeclarativeNotificationSettingsRedesignExperiment ===
+// === Module 16070: DeclarativeNotificationSettingsRedesignExperiment ===
 
-// Module 15953 (DeclarativeNotificationSettingsRedesignExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16070 (DeclarativeNotificationSettingsRedesignExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-09-declarative-notification-settings-redesign", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

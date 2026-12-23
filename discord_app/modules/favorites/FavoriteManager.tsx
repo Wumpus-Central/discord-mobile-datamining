@@ -1,12 +1,12 @@
-// === Module 20739: FavoriteManager ===
+// === Module 20859: FavoriteManager ===
 
-// Module 20739 (FavoriteManager)
-import FavoritesUtils from "FavoritesUtils" /* 5502 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10883 */;
+// Module 20859 (FavoriteManager)
+import FavoritesUtils from "FavoritesUtils" /* 5599 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5497 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import FavoriteStore from "FavoriteStore" /* 5594 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 require = fn;
 function handleChannelDelete(channel) {
@@ -197,7 +197,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
   iter.next();
   return iter;
 };
-const FavoritesGuildSuggestionsStore = fn(18814);
+const FavoritesGuildSuggestionsStore = fn(18929);
 ({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {

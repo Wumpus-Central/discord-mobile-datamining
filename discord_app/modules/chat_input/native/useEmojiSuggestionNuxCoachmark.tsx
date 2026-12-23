@@ -1,16 +1,16 @@
-// === Module 13738: useEmojiSuggestionNuxCoachmark ===
+// === Module 13855: useEmojiSuggestionNuxCoachmark ===
 
-// Module 13738 (useEmojiSuggestionNuxCoachmark)
+// Module 13855 (useEmojiSuggestionNuxCoachmark)
 import util from "util" /* 1114 */;
-import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 13332 */;
-import useChatInputKeyboardOffsetDefault from "useChatInputKeyboardOffset" /* 13735 */;
+import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 13449 */;
+import useChatInputKeyboardOffsetDefault from "useChatInputKeyboardOffset" /* 13852 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/useEmojiSuggestionNuxCoachmark.tsx");
@@ -26,7 +26,7 @@ export default function useEmojiSuggestionNuxCoachmark(targetRef, arg1) {
   }
   const tmp3 = _slicedToArray(noop.useState(arg1), 2);
   if (tmp4) {
-    items = [tmp7(5135).DismissibleContent.MOBILE_EMOJI_SUGGESTIONS_NUX_COACHMARK];
+    items = [tmp7(5232).DismissibleContent.MOBILE_EMOJI_SUGGESTIONS_NUX_COACHMARK];
     let items1 = items;
   } else {
     items1 = [];

@@ -1,20 +1,20 @@
-// === Module 14291: badgeDetailsCtas ===
+// === Module 14408: badgeDetailsCtas ===
 
-// Module 14291 (badgeDetailsCtas)
+// Module 14408 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import util from "util" /* 1114 */;
-import Link from "Link" /* 1509 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import openURLDefault from "openURL" /* 6011 */;
-import QuestContent from "QuestContent" /* 6178 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import openUserSettings from "openUserSettings" /* 8341 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
-import BadgeId from "BadgeId" /* 8864 */;
-import QuestsEligibility from "QuestsEligibility" /* 9804 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10558 */;
+import Link from "Link" /* 1510 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import openURLDefault from "openURL" /* 6107 */;
+import QuestContent from "QuestContent" /* 6274 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
+import BadgeId from "BadgeId" /* 8978 */;
+import QuestsEligibility from "QuestsEligibility" /* 9918 */;
+import QuestUtils from "QuestUtils" /* 9923 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10672 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

@@ -1,9 +1,9 @@
-// === Module 13480: useLaunchingActivityButtonState ===
+// === Module 13597: useLaunchingActivityButtonState ===
 
-// Module 13480 (useLaunchingActivityButtonState)
+// Module 13597 (useLaunchingActivityButtonState)
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
-import FramesStore from "FramesStore" /* 5480 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import FramesStore from "FramesStore" /* 5577 */;
 
 const require = globalThis.__r;
 

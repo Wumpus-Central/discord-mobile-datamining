@@ -1,9 +1,9 @@
-// === Module 19418: conjureMoveProjectBody ===
+// === Module 19533: conjureMoveProjectBody ===
 
-// Module 19418 (conjureMoveProjectBody)
+// Module 19533 (conjureMoveProjectBody)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
 const canRemixProject = ConjureProjectStore.canRemixProject;
@@ -20,6 +20,6 @@ export default function conjureMoveProjectBody(arg0, onMakeCopy) {
     }
   }
   const intl = util.intl;
-  const tmp2 = _modDef4434;
+  const tmp2 = _modDef4497;
   return intl.string(fromServer ? tmp2.ZepqrX : tmp2.V2LFbV);
 };

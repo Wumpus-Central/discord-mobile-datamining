@@ -1,7 +1,7 @@
-// === Module 5633: Histogram ===
+// === Module 5730: Histogram ===
 
-// Module 5633 (Histogram)
-import TDigest from "TDigest" /* 5634 */;
+// Module 5730 (Histogram)
+import TDigest from "TDigest" /* 5731 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/Histogram.tsx");

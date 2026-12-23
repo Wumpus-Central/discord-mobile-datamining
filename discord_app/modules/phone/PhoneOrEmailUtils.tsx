@@ -1,6 +1,6 @@
-// === Module 7411: PhoneOrEmailUtils ===
+// === Module 7507: PhoneOrEmailUtils ===
 
-// Module 7411 (PhoneOrEmailUtils)
+// Module 7507 (PhoneOrEmailUtils)
 import size from "module_2" /* 2 */;
 
 const PhoneOrEmailSelectorForceMode = { PHONE: "phone", EMAIL: "email" };

@@ -1,13 +1,13 @@
-// === Module 5172: GuildRecordUtils ===
+// === Module 5269: GuildRecordUtils ===
 
-// Module 5172 (GuildRecordUtils)
+// Module 5269 (GuildRecordUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import SetUtils from "SetUtils" /* 5166 */;
-import guildIncidentsSerialization from "guildIncidentsSerialization" /* 5173 */;
-import guildThemeSerialization from "guildThemeSerialization" /* 5174 */;
-import PlainRecord from "PlainRecord" /* 5164 */;
-import GuildRecord from "GuildRecord" /* 5169 */;
+import SetUtils from "SetUtils" /* 5263 */;
+import guildIncidentsSerialization from "guildIncidentsSerialization" /* 5270 */;
+import guildThemeSerialization from "guildThemeSerialization" /* 5271 */;
+import PlainRecord from "PlainRecord" /* 5261 */;
+import GuildRecord from "GuildRecord" /* 5266 */;
 import size from "module_2" /* 2 */;
 
 function fromGuildPropertiesWithAdditionalFields(properties, joinedAt, guildTheme) {

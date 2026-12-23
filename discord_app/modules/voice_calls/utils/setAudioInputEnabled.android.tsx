@@ -1,7 +1,7 @@
-// === Module 20554: setAudioInputEnabled ===
+// === Module 20673: setAudioInputEnabled ===
 
-// Module 20554 (setAudioInputEnabled)
-import NativeMediaEngineModuleDefault from "NativeMediaEngineModule" /* 2144 */;
+// Module 20673 (setAudioInputEnabled)
+import NativeMediaEngineModuleDefault from "NativeMediaEngineModule" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_calls/utils/setAudioInputEnabled.android.tsx");

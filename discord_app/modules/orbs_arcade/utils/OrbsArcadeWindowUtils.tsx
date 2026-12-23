@@ -1,6 +1,6 @@
-// === Module 17525: OrbsArcadeWindowUtils ===
+// === Module 17640: OrbsArcadeWindowUtils ===
 
-// Module 17525 (OrbsArcadeWindowUtils)
+// Module 17640 (OrbsArcadeWindowUtils)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

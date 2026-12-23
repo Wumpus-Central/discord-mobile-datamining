@@ -1,6 +1,6 @@
-// === Module 5221: embeddedActivityLocationUtils ===
+// === Module 5318: embeddedActivityLocationUtils ===
 
-// Module 5221 (embeddedActivityLocationUtils)
+// Module 5318 (embeddedActivityLocationUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/embeddedActivityLocationUtils.tsx");

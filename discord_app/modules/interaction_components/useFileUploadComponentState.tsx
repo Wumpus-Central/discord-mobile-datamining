@@ -1,12 +1,12 @@
-// === Module 12803: useFileUploadComponentState ===
+// === Module 12918: useFileUploadComponentState ===
 
-// Module 12803 (useFileUploadComponentState)
-import Server from "Server" /* 2125 */;
+// Module 12918 (useFileUploadComponentState)
+import Server from "Server" /* 2126 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
 
 require = fn;
-const DraftType = fn(8349).DraftType;
+const DraftType = fn(8447).DraftType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/interaction_components/useFileUploadComponentState.tsx");
 

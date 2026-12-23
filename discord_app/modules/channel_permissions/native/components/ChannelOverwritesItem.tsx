@@ -1,19 +1,19 @@
-// === Module 9311: ChannelOverwritesItem ===
+// === Module 9425: ChannelOverwritesItem ===
 
-// Module 9311 (ChannelOverwritesItem)
+// Module 9425 (ChannelOverwritesItem)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5333 */;
-import AlertModal from "AlertModal" /* 5753 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import TableRow from "TableRow" /* 6924 */;
-import FormCheckbox from "FormCheckbox" /* 6943 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
-import _modDef9313 from "module_9313" /* 9313 */;
-import _modDef9314 from "module_9314" /* 9314 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5430 */;
+import AlertModal from "AlertModal" /* 5849 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import TableRow from "TableRow" /* 7020 */;
+import FormCheckbox from "FormCheckbox" /* 7039 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9396 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9426 */;
+import _modDef9427 from "module_9427" /* 9427 */;
+import _modDef9428 from "module_9428" /* 9428 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function RemoveIcon(item) {
@@ -55,8 +55,8 @@ function RemoveIcon(item) {
       prop = tmp.rowRemoveIconDisabled;
     }
     let obj2 = { style: prop };
-    obj.children = closure_7(item(7047).CircleXIcon, obj2);
-    tmp3Result = closure_7(item(6933).PressableOpacity, obj);
+    obj.children = closure_7(item(7143).CircleXIcon, obj2);
+    tmp3Result = closure_7(item(7029).PressableOpacity, obj);
   }
   return tmp3Result;
 }
@@ -94,7 +94,7 @@ function MemberItem(arg0) {
   const items1 = [metroImportDefault(Text_Text.Text, obj2), ];
   let tmp4Result = null;
   if (item.rowType === RowType.OWNER) {
-    const obj3 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9313, disableColor: true, style: tmp.ownerIcon };
+    const obj3 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9427, disableColor: true, style: tmp.ownerIcon };
     tmp4Result = metroImportDefault(native.Icon, obj3);
   }
   items1[1] = tmp4Result;
@@ -127,7 +127,7 @@ function EmptyRoleItem(item) {
   item = item.item;
   const obj = { icon: null, label: null };
   const tmp = closure_9();
-  obj.icon = metroImportDefault(native.Icon, { source: _modDef9314, color: item.colorString, size: native.IconSizes.MEDIUM, style: closure_9().roleIcon });
+  obj.icon = metroImportDefault(native.Icon, { source: _modDef9428, color: item.colorString, size: native.IconSizes.MEDIUM, style: closure_9().roleIcon });
   obj.label = item.name;
   return metroImportDefault(TableRow.TableRow, obj);
 }
@@ -173,10 +173,10 @@ class ChannelOverwritesItem {
   }
 }
 const View = fn(17).View;
-const RowType = fn(8086).RowType;
+const RowType = fn(8184).RowType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles({ nameWrapper: { flexDirection: "row", alignItems: "flex-end", marginRight: 16 }, name: { paddingRight: 4 }, memberName: { flexShrink: 1 }, ownerIcon: { alignSelf: "center" }, roleIcon: { height: 30, width: 30 }, rowRemoveIconDisabled: { opacity: 0.3 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel_permissions/native/components/ChannelOverwritesItem.tsx");

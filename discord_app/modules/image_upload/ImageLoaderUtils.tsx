@@ -1,16 +1,16 @@
-// === Module 1452: ImageLoaderUtils ===
+// === Module 1453: ImageLoaderUtils ===
 
-// Module 1452 (ImageLoaderUtils)
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1453 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1454 */;
-import privDefault from "priv" /* 1459 */;
-import networkAwareRetryDefault from "networkAwareRetry" /* 1483 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
-import _modDef1495 from "module_1495" /* 1495 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
-import ImageUtils from "ImageUtils" /* 1499 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2030 */;
+// Module 1453 (ImageLoaderUtils)
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1454 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1455 */;
+import privDefault from "priv" /* 1460 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 1484 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1485 */;
+import _modDef1496 from "module_1496" /* 1496 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
+import ImageUtils from "ImageUtils" /* 1500 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2031 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -167,10 +167,10 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       [tmp8, tmp9] = src.split("?");
       const tmp7 = _slicedToArray(src.split("?"), 2);
-      const parsed = _modDef1495.parse(tmp9);
+      const parsed = _modDef1496.parse(tmp9);
       delete tmp2[tmp];
       items = [tmp8, parsed];
-      const tmp4Result = _modDef1495;
+      const tmp4Result = _modDef1496;
       [tmp12, tmp13] = items;
       if (null != format) {
         tmp13.format = format;
@@ -228,7 +228,7 @@ function getSrcWithWidthAndHeight(quality) {
       const fitResult = ImageUtils.fit(size1);
       let text = tmp12;
       if (!tmp4Result3.isEmpty(tmp13)) {
-        _modDef1495;
+        _modDef1496;
         text = `${tmp12}?${obj11.stringify(tmp13)}`;
       }
       return text;

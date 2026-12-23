@@ -1,11 +1,11 @@
-// === Module 13502: ApplicationCommandValidationUtils ===
+// === Module 13620: application_commands/ApplicationCommandValidationUtils ===
 
-// Module 13502 (ApplicationCommandValidationUtils)
+// Module 13620 (application_commands/ApplicationCommandValidationUtils)
 import util from "util" /* 1114 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6797 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11090 */;
-import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13503 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11204 */;
+import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13621 */;
 import size from "module_2" /* 2 */;
 
 function validateOptionContent(allowEmptyValues) {
@@ -63,7 +63,7 @@ function validateOptionContent(allowEmptyValues) {
 const getValidationErrorText = ApplicationCommandConstants.getValidationErrorText;
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandValidationUtils.tsx");
 
-export function getValidationResults(activeCommand, optionValues, guild_id, id, allowEmptyValues) {
+export function getValidationResults(activeCommand, arg1, guild_id, id, allowEmptyValues) {
   const obj = {};
   const options = activeCommand.options;
   if (null == options) {

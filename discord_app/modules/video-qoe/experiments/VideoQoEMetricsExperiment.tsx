@@ -1,7 +1,7 @@
-// === Module 17605: VideoQoEMetricsExperiment ===
+// === Module 17720: VideoQoEMetricsExperiment ===
 
-// Module 17605 (VideoQoEMetricsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 17720 (VideoQoEMetricsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2025-09-video-qoe-metrics-tracking", kind: "user", defaultConfig: { externalAnalyticsEnabled: false }, variations: { 0: { externalAnalyticsEnabled: false }, 1: { externalAnalyticsEnabled: true } } });

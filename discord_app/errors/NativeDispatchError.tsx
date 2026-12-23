@@ -1,7 +1,7 @@
-// === Module 5984: NativeDispatchError ===
+// === Module 6080: NativeDispatchError ===
 
-// Module 5984 (NativeDispatchError)
-import Constants from "Constants" /* 5985 */;
+// Module 6080 (NativeDispatchError)
+import Constants from "Constants" /* 6081 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

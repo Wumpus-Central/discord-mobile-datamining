@@ -1,14 +1,14 @@
-// === Module 6818: MarkupHeadingRule ===
+// === Module 6914: MarkupHeadingRule ===
 
-// Module 6818 (MarkupHeadingRule)
-import _mod2076 from "module_2076" /* 2076 */;
+// Module 6914 (MarkupHeadingRule)
+import _mod2077 from "module_2077" /* 2077 */;
 
-const _modDef2076 = _mod2076;
+const _modDef2077 = _mod2077;
 
 require = fn;
 const re2 = /\n$/;
 let obj = {};
-const merged = Object.assign(_modDef2076.defaultRules.heading);
+const merged = Object.assign(_modDef2077.defaultRules.heading);
 obj.requiredFirstCharacters = [" ", "#"];
 obj.match = function match(arg0, allowHeading, str) {
   let tmp = null;
@@ -18,7 +18,7 @@ obj.match = function match(arg0, allowHeading, str) {
         tmp = null;
       }
     }
-    tmp = _mod2076.anyScopeRegex(/^ *(#{1,3})(?:\s+)((?!\s*#{1,3}\s)[^\n]+?)#*\s*(?:\n|$)/)(arg0, allowHeading, str);
+    tmp = _mod2077.anyScopeRegex(/^ *(#{1,3})(?:\s+)((?!\s*#{1,3}\s)[^\n]+?)#*\s*(?:\n|$)/)(arg0, allowHeading, str);
   }
   return tmp;
 };

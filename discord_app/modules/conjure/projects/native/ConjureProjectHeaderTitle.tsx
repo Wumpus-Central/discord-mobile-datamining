@@ -1,17 +1,17 @@
-// === Module 19420: ConjureProjectHeaderTitle ===
+// === Module 19535: ConjureProjectHeaderTitle ===
 
-// Module 19420 (ConjureProjectHeaderTitle)
+// Module 19535 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11184 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15032 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11298 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15149 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { row: { flex: 1, marginEnd: nativeDefault.space.PX_8, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_8 }, titleText: { flexShrink: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

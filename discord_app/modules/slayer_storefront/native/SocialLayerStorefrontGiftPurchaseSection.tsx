@@ -1,24 +1,24 @@
-// === Module 14204: SocialLayerStorefrontGiftPurchaseSection ===
+// === Module 14321: SocialLayerStorefrontGiftPurchaseSection ===
 
-// Module 14204 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 14321 (SocialLayerStorefrontGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10635 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10748 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let useNativeCheckoutStore = fn(6091).useNativeCheckoutStore;
+let useNativeCheckoutStore = fn(6187).useNativeCheckoutStore;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const GiftingOrigin = fn(1393).GiftingOrigin;
+const GiftingOrigin = fn(1394).GiftingOrigin;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = { container: null, legalCopy: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_TOP_HIGH);

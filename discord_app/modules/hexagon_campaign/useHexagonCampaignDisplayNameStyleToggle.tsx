@@ -1,18 +1,18 @@
-// === Module 17031: useHexagonCampaignDisplayNameStyleToggle ===
+// === Module 17146: useHexagonCampaignDisplayNameStyleToggle ===
 
-// Module 17031 (useHexagonCampaignDisplayNameStyleToggle)
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5327 */;
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6614 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8793 */;
+// Module 17146 (useHexagonCampaignDisplayNameStyleToggle)
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5424 */;
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6710 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8900 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const HexagonCampaignConstants = fn(5324);
+const HexagonCampaignConstants = fn(5421);
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_STYLES: metroImportDefault, HexagonCampaignPerk: closure_8 } = HexagonCampaignConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/useHexagonCampaignDisplayNameStyleToggle.tsx");
@@ -23,8 +23,8 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
   const tmp3 = useDisplayNameStylesDefault({ userId: user.id, pendingDisplayNameStyles: require("ProfileCustomizationUtils").useGuildMemberOrUserPendingDisplayNameStyles(user).pendingDisplayNameStyles, ignoreDisabledStylesSetting: true });
   let result = null != tmp3;
   if (result) {
-    result = tmp(5327).isHexagonCampaignDisplayNameStyle(tmp3);
-    const tmpResult = tmp(5327);
+    result = tmp(5424).isHexagonCampaignDisplayNameStyle(tmp3);
+    const tmpResult = tmp(5424);
   }
   let obj2 = { userId: user.id, pendingDisplayNameStyles: require("ProfileCustomizationUtils").useGuildMemberOrUserPendingDisplayNameStyles(user).pendingDisplayNameStyles, ignoreDisabledStylesSetting: true };
   [tmp6, importDefault] = noop.useState(false);

@@ -1,14 +1,14 @@
-// === Module 7804: ConjureUtils ===
+// === Module 7902: ConjureUtils ===
 
-// Module 7804 (ConjureUtils)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7805 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5230 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+// Module 7902 (ConjureUtils)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5788 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7903 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5327 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 
 require = fn;
 function conjureChannelAppId(channel) {
@@ -26,7 +26,7 @@ function conjureChannelAppId(channel) {
   }
   return tmp2;
 }
-let GuildChannelStore = fn(5230);
+let GuildChannelStore = fn(5327);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
@@ -102,13 +102,13 @@ export function getConjureProjectAccessSettings(arg0) {
   return { isPublic: arg0 & ConjureProjectTypes.ConjureProjectFlags.PUBLIC, isGuildCollaboration: arg0 & ConjureProjectTypes.ConjureProjectFlags.GUILD_COLLABORATION };
 }
 export { conjureChannelAppId };
-export function isConjureProjectInGuild(item10020, arg1) {
-  let tmp = null != item10020;
+export function isConjureProjectInGuild(guild_id, arg1) {
+  let tmp = null != guild_id;
   if (tmp) {
-    let tmp3 = item10020.guild_id === arg1 || item10020.preview_guild_id === arg1;
+    let tmp3 = guild_id.guild_id === arg1 || guild_id.preview_guild_id === arg1;
     if (!tmp3) {
-      tmp3 = null == item10020.guild_id && null == item10020.preview_guild_id;
-      const tmp4 = null == item10020.guild_id && null == item10020.preview_guild_id;
+      tmp3 = null == guild_id.guild_id && null == guild_id.preview_guild_id;
+      const tmp4 = null == guild_id.guild_id && null == guild_id.preview_guild_id;
     }
     tmp = tmp3;
   }

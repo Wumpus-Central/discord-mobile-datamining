@@ -1,6 +1,6 @@
-// === Module 14995: conjureFrameSound ===
+// === Module 15112: conjureFrameSound ===
 
-// Module 14995 (conjureFrameSound)
+// Module 15112 (conjureFrameSound)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/background_frames/conjureFrameSound.tsx");

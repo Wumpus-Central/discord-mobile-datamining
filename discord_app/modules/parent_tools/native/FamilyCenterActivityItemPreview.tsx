@@ -1,17 +1,17 @@
-// === Module 17295: FamilyCenterActivityItemPreview ===
+// === Module 17410: FamilyCenterActivityItemPreview ===
 
-// Module 17295 (FamilyCenterActivityItemPreview)
+// Module 17410 (FamilyCenterActivityItemPreview)
 import nativeDefault from "native" /* 575 */;
-import utils from "utils" /* 2117 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 8837 */;
-import NameplateUtils from "NameplateUtils" /* 8921 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8924 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8960 */;
-import BoostGemIcon from "BoostGemIcon" /* 10224 */;
-import ShopIcon from "ShopIcon" /* 13477 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17294 */;
+import utils from "utils" /* 2118 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8914 */;
+import NameplateUtils from "NameplateUtils" /* 9035 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9038 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 9074 */;
+import BoostGemIcon from "BoostGemIcon" /* 10338 */;
+import ShopIcon from "ShopIcon" /* 13594 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17409 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -123,19 +123,19 @@ function CollectiblePreview(arg0) {
   }
 }
 const View = fn(17).View;
-let closure_4 = fn(8936).PROFILE_FRAME_ASPECT_RATIO;
+let closure_4 = fn(9050).PROFILE_FRAME_ASPECT_RATIO;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { purchasePlaceholder: null, avatarDecorationPreview: null, nameplateContainer: null, nameplatePreview: null, profileFrameContainer: null };
-let size = { width: fn(17294).PREVIEW_SIZE, height: fn(17294).PREVIEW_SIZE, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, display: "flex", alignItems: "center", justifyContent: "center", marginRight: 12 };
+let size = { width: fn(17409).PREVIEW_SIZE, height: fn(17409).PREVIEW_SIZE, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, display: "flex", alignItems: "center", justifyContent: "center", marginRight: 12 };
 obj2.purchasePlaceholder = size;
-const size1 = { width: fn(17294).PREVIEW_SIZE, height: fn(17294).PREVIEW_SIZE, marginRight: 12 };
+const size1 = { width: fn(17409).PREVIEW_SIZE, height: fn(17409).PREVIEW_SIZE, marginRight: 12 };
 obj2.avatarDecorationPreview = size1;
-const size2 = { width: fn(17294).PREVIEW_SIZE, height: fn(17294).PREVIEW_SIZE, marginRight: 12, borderRadius: nativeDefault.radii.xs, overflow: "hidden", position: "relative" };
+const size2 = { width: fn(17409).PREVIEW_SIZE, height: fn(17409).PREVIEW_SIZE, marginRight: 12, borderRadius: nativeDefault.radii.xs, overflow: "hidden", position: "relative" };
 obj2.nameplateContainer = size2;
-const size3 = { position: "absolute", right: 0, width: fn(17294).PREVIEW_SIZE * fn(17294).NAMEPLATE_ASPECT_RATIO, height: fn(17294).PREVIEW_SIZE };
+const size3 = { position: "absolute", right: 0, width: fn(17409).PREVIEW_SIZE * fn(17409).NAMEPLATE_ASPECT_RATIO, height: fn(17409).PREVIEW_SIZE };
 obj2.nameplatePreview = size3;
-const size4 = { width: fn(17294).PREVIEW_SIZE, height: fn(17294).PREVIEW_SIZE, marginRight: 12, alignItems: "center", justifyContent: "center" };
+const size4 = { width: fn(17409).PREVIEW_SIZE, height: fn(17409).PREVIEW_SIZE, marginRight: 12, alignItems: "center", justifyContent: "center" };
 obj2.profileFrameContainer = size4;
 let closure_6 = createStyles.createStyles(obj2);
 size = fn(2);

@@ -1,18 +1,18 @@
-// === Module 11954: StageSpeakInviteNotification ===
+// === Module 12068: StageSpeakInviteNotification ===
 
-// Module 11954 (StageSpeakInviteNotification)
+// Module 12068 (StageSpeakInviteNotification)
 import nativeDefault from "native" /* 575 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8078 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8083 */;
-import speakOnStageDefault from "speakOnStage" /* 11960 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8176 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8181 */;
+import speakOnStageDefault from "speakOnStage" /* 12074 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(11264).NOTIFICATION_PREVIEW_LINE_CLAMP;
+let closure_5 = fn(11378).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { iconContainer: null, actions: null };
 let size = { width: 40, height: 40, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center" };
 obj.iconContainer = size;
@@ -33,17 +33,17 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   const channel = notification.channel;
   const guild = notification.guild;
   const tmp = closure_8();
-  let stringResult = guild(5924)(channel);
+  let stringResult = guild(6020)(channel);
   if (stringResult == null) {
     const intl = channel(1114).intl;
     stringResult = intl.string(channel(1114).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(11955)();
+  const tmp6 = guild(12069)();
   noop = tmp6;
-  isVoicePanelOpen = channel(11956).useIsVoicePanelOpen(channel.id);
-  let obj = channel(11956);
-  handleDismissNotification = channel(11307).useInAppNotificationContext().handleDismissNotification;
+  isVoicePanelOpen = channel(12070).useIsVoicePanelOpen(channel.id);
+  let obj = channel(12070);
+  handleDismissNotification = channel(11421).useInAppNotificationContext().handleDismissNotification;
   ref = noop.useRef(false);
   items = [handleDismissNotification];
   callback = noop.useCallback((arg0) => {
@@ -76,37 +76,37 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   }, items3);
   const obj3 = { icon: null, header: null, rightAccessory: null, children: null, onPress: null, notification: null };
   const obj4 = { style: tmp.iconContainer, children: null };
-  const obj2 = channel(11307);
-  obj4.children = ref(channel(11958).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
+  const obj2 = channel(11421);
+  obj4.children = ref(channel(12072).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
   obj3.icon = ref(isVoicePanelOpen, obj4);
   obj3.header = memo;
   const obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: null };
-  const obj7 = { size: "sm", variant: "secondary", icon: ref(channel(7008).XSmallIcon, {}), accessibilityLabel: null, onPress: null };
+  const obj7 = { size: "sm", variant: "secondary", icon: ref(channel(7104).XSmallIcon, {}), accessibilityLabel: null, onPress: null };
   const intl2 = channel(1114).intl;
   obj7.accessibilityLabel = intl2.string(channel(1114).t["1YDv7a"]);
   obj7.onPress = function onPress() {
     const result = StageChannelActionCreators.audienceAckRequestToSpeak(channel, true);
     callback("declined");
   };
-  const items4 = [ref(channel(8173).IconButton, obj7), ];
-  const obj8 = { size: "sm", variant: "primary", icon: ref(channel(7703).CheckmarkSmallIcon, { color: "white" }), accessibilityLabel: null, onPress: null };
+  const items4 = [ref(channel(8271).IconButton, obj7), ];
+  const obj8 = { size: "sm", variant: "primary", icon: ref(channel(7799).CheckmarkSmallIcon, { color: "white" }), accessibilityLabel: null, onPress: null };
   const intl3 = channel(1114).intl;
   obj8.accessibilityLabel = intl3.string(channel(1114).t.MpO0px);
   obj8.onPress = function onPress() {
     speakOnStageDefault(channel);
     callback("accepted");
   };
-  items4[1] = ref(channel(8173).IconButton, obj8);
+  items4[1] = ref(channel(8271).IconButton, obj8);
   obj6.children = items4;
-  obj3.rightAccessory = callback(channel(5826).Stack, obj6);
+  obj3.rightAccessory = callback(channel(5922).Stack, obj6);
   const obj9 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp: handleDismissNotification, children: null };
   const intl4 = channel(1114).intl;
   obj9.children = intl4.string(channel(1114).t.Ul1RJQ);
-  obj3.children = ref(channel(5827).Text, obj9);
+  obj3.children = ref(channel(5923).Text, obj9);
   obj3.onPress = function onPress() {
     StageChannelActionCreatorExtras.openStageChannel(channel);
     callback("notification_clicked");
   };
   obj3.notification = notification;
-  return ref(channel(11317).NotificationPressable, obj3);
+  return ref(channel(11431).NotificationPressable, obj3);
 });

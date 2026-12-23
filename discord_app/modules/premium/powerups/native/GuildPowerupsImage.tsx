@@ -1,13 +1,13 @@
-// === Module 13840: GuildPowerupsImage ===
+// === Module 13957: GuildPowerupsImage ===
 
-// Module 13840 (GuildPowerupsImage)
+// Module 13957 (GuildPowerupsImage)
 import initialize from "initialize" /* 504 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_5 = createStyles.createStyles({ image: { width: "75%", height: "100%", alignSelf: "center", resizeMode: "contain" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/native/GuildPowerupsImage.tsx");

@@ -1,13 +1,13 @@
-// === Module 8540: transformReactions ===
+// === Module 8638: transformReactions ===
 
-// Module 8540 (transformReactions)
+// Module 8638 (transformReactions)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import ReactionUtils from "ReactionUtils" /* 5243 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;
-import getAccessibilityLabelOrCheapFallbackUnsafe from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8525 */;
-import EmojiColorUtils from "EmojiColorUtils" /* 8541 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import ReactionUtils from "ReactionUtils" /* 5340 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5346 */;
+import getAccessibilityLabelOrCheapFallbackUnsafe from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8623 */;
+import EmojiColorUtils from "EmojiColorUtils" /* 8639 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/transformReactions.tsx");

@@ -1,45 +1,46 @@
 // === Module 1268: AnalyticsTrackingStore ===
 
 // Module 1268 (AnalyticsTrackingStore)
-import logger_Logger from "logger/Logger" /* 4 */;
 import FingerprintUtils from "FingerprintUtils" /* 1257 */;
-import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1269 */;
-import v1 from "v1" /* 1272 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import Constants from "Constants" /* 1082 */;
-import size from "module_2" /* 2 */;
+import scienceBatches from "scienceBatches" /* 1272 */;
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
 
-({ TelemetryEndpoints: c3, TelemetryEvents: closure_4 } = Constants);
-let c5 = "x-science-test";
-const logger = new logger_Logger.Logger("AnalyticsTrackingStore");
-let closure_7 = [0, 100, 1000];
-let c8 = 3600000;
-let c9 = 60000;
-let c10 = 3600000;
-let c11 = 1500;
-let c12 = 0;
-let closure_13 = 0;
-let c14 = 0;
+require = fn;
+function defaultGetSessionId() {
+  return Promise.resolve({ sessionId: "isArray" });
+}
+const Constants = fn(1082);
+({ TelemetryEndpoints: closure_4, TelemetryEvents: hasOwnProperty } = Constants);
+let c6 = "x-science-test";
+const logger = new fn(4).Logger("AnalyticsTrackingStore");
+let closure_8 = [0, 100, 1000];
+let c9 = 3600000;
+let c10 = 60000;
+let c11 = 3600000;
+let c12 = 1500;
+let c13 = 0;
+let closure_14 = 0;
 let c15 = 0;
-let closure_16 = 0;
-let closure_17 = null;
-let c18 = 0;
-let c20 = 0;
+let c16 = 0;
+let closure_17 = 0;
+let closure_18 = null;
+let c19 = 0;
 let c21 = 0;
+let c22 = 0;
 let obj = null;
-let c23 = false;
-let c24 = null;
+let c24 = false;
 let c25 = null;
-let fn = window.requestIdleCallback;
+let c26 = null;
+fn = window.requestIdleCallback;
 if (fn == null) {
   fn = (arg0) => {
     closure_0 = arg0;
     return setImmediate(() => closure_0());
   };
 }
-const idGenerator = new discord_common_IdGenerator.IdGenerator();
+const idGenerator = new fn(1269).IdGenerator();
 obj = {
   handleConnectionOpen() {
 
@@ -57,12 +58,10 @@ obj = {
 
   }
 };
-let closure_31 = [];
-let c32 = null;
-let c33 = false;
-function defaultGetSessionId() {
-  return Promise.resolve({ sessionId: "isArray" });
-}
+let closure_32 = [];
+let c33 = null;
+let c34 = false;
+const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/AnalyticsTrackingStore.tsx");
 
 export const AnalyticsActionHandlers = obj;
@@ -71,25 +70,37 @@ export (getLaunchSignature) => {
   if (getSessionId === undefined) {
     getSessionId = defaultGetSessionId;
   }
-  ({ TRACKING_URL: dependencyMap, drainTimeoutOverride, waitFor: closure_3, scheduleWhenIdle } = getLaunchSignature);
+  ({ TRACKING_URL: dependencyMap, drainTimeoutOverride, waitFor: asyncGeneratorStep, scheduleWhenIdle } = getLaunchSignature);
   if (scheduleWhenIdle === undefined) {
     scheduleWhenIdle = fn;
   }
-  fn = getLaunchSignature.getLaunchSignature;
-  if (fn === undefined) {
-    fn = function z() {
-      return null;
-    };
+  const B = getLaunchSignature.getLaunchSignature;
+  if (B === undefined) {
+    class B {
+      constructor() {
+        return null;
+      }
+    }
   }
-  ({ submitEvents: logger, sendUnloadRequest: closure_7 } = getLaunchSignature);
+  getLaunchSignature = B;
+  ({ submitEvents: c6, sendUnloadRequest: logger } = getLaunchSignature);
+  function canDrain() {
+    if (0 === closure_32.length) {
+      return tmp;
+    } else if (null != userId) {
+      let tmp5 = null != analyticsToken;
+    } else {
+      tmp5 = null != require();
+    }
+  }
   function scheduleDrain(shouldFlushOnNextTick) {
     let flag = shouldFlushOnNextTick.shouldFlushOnNextTick;
     if (flag === undefined) {
       flag = false;
     }
-    let tmp = null == c32;
+    let tmp = null == c33;
     if (tmp) {
-      if (0 === closure_31.length) {
+      if (0 === closure_32.length) {
         tmp = tmp3;
       } else if (null != userId) {
         let tmp6 = null != analyticsToken;
@@ -105,38 +116,36 @@ export (getLaunchSignature) => {
         obj = { timeout };
         timerId = scheduleWhenIdle(drainEventsQueue, obj);
       }
-      c32 = timerId;
+      c33 = timerId;
     }
   }
   function drainEventsQueue() {
-    c32 = null;
-    if (0 === closure_31.length) {
+    c33 = null;
+    if (0 === closure_32.length) {
       if (tmp) {
-        const substr = closure_31.slice();
-        closure_31 = [];
-        c18 = c18 + 1;
+        const substr = closure_32.slice();
+        closure_32 = [];
+        c19 = c19 + 1;
         let num2 = substr.length;
         const _Math = Math;
         MAX_SAFE_INTEGER = Math.min(MAX_SAFE_INTEGER, num2);
         const _Math2 = Math;
-        c20 = Math.max(c20, num2);
+        c21 = Math.max(c21, num2);
         if (num2 === undefined) {
           num2 = 1;
         }
-        c21 = c21 + num2;
+        c22 = c22 + num2;
         const promise = submitEventsImmediately(substr);
         promise.then(() => {
-          const item = substr.forEach((resolve) => {
-            resolve = resolve.resolve;
-            if (resolve != null) {
-              resolve();
-            }
-          });
-          closure_14 = closure_14 + 1;
-        }, (body) => {
-          items = [...substr];
-          closure_2_31.unshift.apply(items);
           closure_15 = closure_15 + 1;
+        }, (retryEvents) => {
+          retryEvents = retryEvents.retryEvents;
+          if (retryEvents == null) {
+            retryEvents = substr;
+          }
+          items = [...retryEvents];
+          closure_2_32.unshift.apply(items);
+          closure_16 = closure_16 + 1;
         });
         return promise;
       } else {
@@ -148,104 +157,208 @@ export (getLaunchSignature) => {
       tmp4 = null != require();
     }
   }
-  function submitEventsImmediately(existingEvents, CLIENT_TELEMETRY) {
-    const client_send_timestamp = Date.now();
-    const mapped = existingEvents.map((properties) => {
-      obj = {};
-      const merged = Object.assign(properties);
-      const obj2 = {};
-      const merged1 = Object.assign(properties.properties);
-      obj2.client_send_timestamp = client_send_timestamp;
-      obj.properties = obj2;
-      return obj;
-    });
-    if (null != logger) {
-      return tmp2(mapped, analyticsToken);
+  function submitEventsImmediately(items, CLIENT_TELEMETRY) {
+    const self = this;
+    const apply = closure_12.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
-      let tmp3 = CLIENT_TELEMETRY;
-      if (CLIENT_TELEMETRY == null) {
-        tmp3 = dependencyMap;
-      }
-      let headers = {};
-      if (!c23) {
-        const v4Result = v1.v4();
-        c25 = v4Result;
-        headers[c5] = v4Result;
-        c23 = true;
-      }
-      const HTTP = HTTPUtils.HTTP;
-      const request = { url: tmp3, headers, body: null, retries: 3, rejectWithError: false };
-      const obj3 = { token: analyticsToken, events: mapped };
-      request.body = obj3;
-      return HTTP.post(request).then((headers) => {
-        if (obj[fn]) {
-          let tmp3;
-          if (headers != null) {
-            headers = headers.headers;
-            if (headers != null) {
-              tmp3 = headers[tmp];
-            }
-          }
-          if (tmp3 == null) {
-            tmp3 = null;
-          }
-          c24 = tmp3;
-        }
-        return headers;
-      });
+      applyArgumentsResult = apply(self, arguments);
     }
+    return applyArgumentsResult;
   }
-  function flushQueuedEvents() {
-    if (null != logger) {
-      return false;
-    } else if (null == closure_1_7) {
-      return false;
-    } else {
-      if (0 !== closure_31.length) {
-        if (0 === closure_31.length) {
-          if (tmp14) {
-            const substr = closure_31.slice();
-            const _Date = Date;
-            const client_send_timestamp = Date.now();
-            const _JSON = JSON;
-            obj = {
-              token: analyticsToken,
-              events: substr.map((properties) => {
-                        obj = {};
-                        const merged = Object.assign(properties);
-                        const obj2 = {};
-                        const merged1 = Object.assign(properties.properties);
-                        obj2.client_send_timestamp = client_send_timestamp;
-                        obj.properties = obj2;
-                        return obj;
-                      })
-            };
-            let flag = tmp11(closure_1_2, JSON.stringify(obj));
-            if (flag) {
-              closure_31 = [];
-              c32 = null;
-              const item = substr.forEach((resolve) => {
-                resolve = resolve.resolve;
-                let resolveResult;
-                if (resolve != null) {
-                  resolveResult = resolve();
-                }
-                return resolveResult;
-              });
-              flag = true;
-            }
-            return flag;
+  let timeout = async function _submitEventsImmediately(arg0) {
+    if (1 === tmp8) {
+      if (arg0 === 1) {
+        c8 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c8 = 3;
+        return { value, done: true };
+      } else {
+        closure_131_3 = analyticsToken;
+        const _Date = Date;
+        closure_131_4 = Date.now();
+        closure_131_5 = closure_131_0.map((properties) => {
+          obj = {};
+          const merged = Object.assign(properties);
+          const obj2 = {};
+          const merged1 = Object.assign(properties.properties);
+          obj2.client_send_timestamp = client_send_timestamp;
+          obj.properties = obj2;
+          return obj;
+        });
+        closure_131_6 = false;
+        closure_131_7 = closure_0(dependencyMap[5]).scienceBatches(closure_131_5, closure_131_3, (resolve) => {
+          c6 = true;
+          resolve = resolve.resolve;
+          if (resolve != null) {
+            resolve();
           }
-        } else if (null != userId) {
-          let tmp3 = null != analyticsToken;
+          logger.warn("Dropping analytics event that exceeds the request byte budget");
+        });
+        if (!closure_131_2) {
+          closure_131_8 = 0;
         } else {
-          tmp3 = null != require();
+          logger.warn("Dropping analytics group that cannot fit in one request");
+        }
+        c8 = 3;
+        closure_0(dependencyMap[5]);
+      }
+    } else {
+      if (2 === tmp8) {
+        c6 = 0;
+        closure_131_10 = closure_5;
+        if (413 === closure_131_10.status) {
+          logger.warn("Dropping analytics batch rejected as too large");
+          const events = closure_131_7[closure_131_8].events;
+          const item = events.forEach((resolve) => {
+            resolve = resolve.resolve;
+            let resolveResult;
+            if (resolve != null) {
+              resolveResult = resolve();
+            }
+            return resolveResult;
+          });
+        } else {
+          const _Object = Object;
+          const obj6 = { retryEvents: null };
+          const substr = closure_131_7.slice(closure_131_8);
+          obj6.retryEvents = substr.flatMap((events) => events.events);
+          throw Object.assign(closure_131_10, obj6);
+        }
+      } else if (arg0 === 1) {
+        c8 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c6 = 0;
+        c8 = 3;
+        return { value, done: true };
+      } else {
+        const events1 = closure_131_7[closure_131_8].events;
+        const item1 = events1.forEach((resolve) => {
+          resolve = resolve.resolve;
+          let resolveResult;
+          if (resolve != null) {
+            resolveResult = resolve();
+          }
+          return resolveResult;
+        });
+        c6 = 0;
+      }
+      closure_131_8 = closure_131_8 + 1;
+    }
+    await closure_131_9(closure_131_7[closure_131_8]);
+    const client_send_timestamp = tmp3;
+    closure_3 = tmp5;
+    closure_131_0 = closure_0;
+    closure_131_1 = closure_1;
+    let obj4 = dependencyMap;
+    if (dependencyMap === undefined) {
+      obj4 = {};
+    }
+    let flag = obj4.requireSingleRequest;
+    if (flag === undefined) {
+      flag = false;
+    }
+    closure_131_2 = flag;
+    closure_131_9 = function sendBatch(body) {
+      body = body.body;
+      let headers;
+      if (null != c6) {
+        return tmp2(tmp, closure_1_3, body);
+      } else {
+        let tmp3 = closure_1_1;
+        if (closure_1_1 == null) {
+          tmp3 = closure_2;
+        }
+        headers = { "Content-Type": "application/json" };
+        if (!c24) {
+          const obj2 = closure_3_0(1273);
+          headers[closure_3_6] = closure_3_0(1273).v4();
+          c24 = true;
+          v4Result = closure_3_0(1273).v4();
+        }
+        const HTTP = closure_3_0(1289).HTTP;
+        const request = { url: tmp3, headers, body, retries: 3, rejectWithError: false };
+        return HTTP.post(request).then((headers) => {
+          if (obj[c6]) {
+            let tmp3;
+            if (headers != null) {
+              headers = headers.headers;
+              if (headers != null) {
+                tmp3 = headers[tmp];
+              }
+            }
+            if (tmp3 == null) {
+              tmp3 = null;
+            }
+            c25 = tmp3;
+          }
+          return headers;
+        });
+      }
+    };
+    return "formatToPlainString";
+  };
+  function flushQueuedEvents() {
+    if (null != closure_1_6) {
+      return false;
+    } else if (null == logger) {
+      return false;
+    } else {
+      if (0 !== closure_32.length) {
+        if (canDrain()) {
+          const substr = closure_32.slice();
+          const _Date = Date;
+          const client_send_timestamp = Date.now();
+          const mapped = substr.map((properties) => {
+            obj = {};
+            const merged = Object.assign(properties);
+            const obj2 = {};
+            const merged1 = Object.assign(properties.properties);
+            obj2.client_send_timestamp = client_send_timestamp;
+            obj.properties = obj2;
+            return obj;
+          });
+          const _Map = Map;
+          const _Set = Set;
+          const map = new Map(mapped.map((item, index) => {
+            items = [item, substr[index]];
+            return items;
+          }));
+          set = new Set();
+          const scienceBatchesResult = scienceBatches.scienceBatches(mapped, analyticsToken, (arg0) => {
+            logger.warn("Dropping analytics event that exceeds the request byte budget");
+            value = map.get(arg0);
+            if (null != value) {
+              set.add(value);
+              const resolve = value.resolve;
+              if (resolve != null) {
+                resolve();
+              }
+            }
+          });
+          for (const item10039 of scienceBatchesResult) {
+            if (logger(dependencyMap, item10039.body)) {
+              let events = item10039.events;
+              let item = events.forEach(tmp);
+              continue;
+            } else {
+              closure_32 = closure_32.filter((item) => !set.has(item));
+              obj2.return();
+              let flag = false;
+              return false;
+            }
+          }
+          closure_32 = closure_32.filter((item) => !set.has(item));
+          c33 = null;
+          return true;
         }
       }
       return false;
     }
   }
-  drainTimeoutOverride = flushQueuedEvents;
   function sendTelemetryEvent() {
     obj = { type: constants2.CLIENT_TELEMETRY, properties: null };
     const obj2 = { client_track_timestamp: Date.now(), rpc_success_count, rpc_failure_count, first_seen_event_sequence_number, last_seen_event_sequence_number, telemetry_period_start_timestamp, telemetry_period_end_timestamp: Date.now(), event_queue_rejection_count, event_queue_batch_count, event_queue_batch_min_size: null, event_queue_batch_max_size: null, event_queue_batch_avg_size: null, science_request_id: null, science_response: null, launch_signature: null };
@@ -257,12 +370,12 @@ export (getLaunchSignature) => {
     obj2.event_queue_batch_max_size = event_queue_batch_max_size;
     let num2 = 0;
     if (event_queue_batch_count > 0) {
-      num2 = c21 / tmp;
+      num2 = c22 / tmp;
     }
     obj2.event_queue_batch_avg_size = num2;
     obj2.science_request_id = science_request_id;
     obj2.science_response = science_response;
-    obj2.launch_signature = fn();
+    obj2.launch_signature = getLaunchSignature();
     obj.properties = obj2;
     event_queue_rejection_count = 0;
     rpc_success_count = 0;
@@ -270,7 +383,7 @@ export (getLaunchSignature) => {
     event_queue_batch_count = 0;
     MAX_SAFE_INTEGER = Number.MAX_SAFE_INTEGER;
     event_queue_batch_max_size = 0;
-    c21 = 0;
+    c22 = 0;
     telemetry_period_start_timestamp = Date.now();
     first_seen_event_sequence_number = last_seen_event_sequence_number;
     items = [obj];
@@ -286,19 +399,34 @@ export (getLaunchSignature) => {
     });
   }
   if (drainTimeoutOverride == null) {
-    drainTimeoutOverride = 1500;
+    class B {
+      constructor() {
+        return null;
+      }
+    }
   }
-  let tmp = c33;
-  if (!c33) {
+  timeout = drainTimeoutOverride;
+  let tmp = c34;
+  if (!c34) {
+    class B {
+      constructor() {
+        return null;
+      }
+    }
     const _document = document;
     tmp = typeof document === "undefined";
   }
   if (!tmp) {
-    c33 = true;
+    class B {
+      constructor() {
+        return null;
+      }
+    }
+    c34 = true;
     const _document2 = document;
     const listener = document.addEventListener("visibilitychange", () => {
       if ("hidden" === document.visibilityState) {
-        drainTimeoutOverride();
+        flushQueuedEvents();
       }
     });
     const _window = window;
@@ -320,40 +448,40 @@ export (getLaunchSignature) => {
       obj.id = setTimeout(() => {
         sendTelemetryEvent();
         if (typeof scheduleNextHeartbeat === "function") {
-          const result = 0.1 * c8;
+          const result = 0.1 * c9;
           const _Math = Math;
           const _Math2 = Math;
           const _Math3 = Math;
           const _setTimeout = setTimeout;
           { type: "timeout", id: null }.id = setTimeout(() => {
-            closure_2_12();
+            closure_2_14();
             if (typeof closure_1_0 === "function") {
-              let result = 0.1 * closure_3_8;
+              let result = 0.1 * closure_3_9;
               let _Math = Math;
               let _Math2 = Math;
               let _Math3 = Math;
               let obj = { type: "timeout", id: null };
               let _setTimeout = setTimeout;
               obj.id = setTimeout(() => {
-                closure_2_12();
+                closure_2_14();
                 if (typeof closure_1_0 === "function") {
-                  let result = 0.1 * closure_3_8;
+                  let result = 0.1 * closure_3_9;
                   let _Math = Math;
                   let _Math2 = Math;
                   let _Math3 = Math;
                   let obj = { type: "timeout", id: null };
                   let _setTimeout = setTimeout;
-                  obj.id = setTimeout(/* F146974 */ function() { ... }, Math.max(closure_3_8 + (Math.floor(Math.random() * result * 2) - result), closure_3_9));
-                  closure_3_22 = obj;
+                  obj.id = setTimeout(/* F147548 */ function() { ... }, Math.max(closure_3_9 + (Math.floor(Math.random() * result * 2) - result), closure_3_10));
+                  closure_3_23 = obj;
                 } else {
                   throw new TypeError("Trying to call a non-function");
                 }
-              }, Math.max(closure_3_8 + (Math.floor(Math.random() * result * 2) - result), closure_3_9));
-              closure_3_22 = obj;
+              }, Math.max(closure_3_9 + (Math.floor(Math.random() * result * 2) - result), closure_3_10));
+              closure_3_23 = obj;
             } else {
               throw new TypeError("Trying to call a non-function");
             }
-          }, Math.max(c8 + (Math.floor(Math.random() * result * 2) - result), c9));
+          }, Math.max(c9 + (Math.floor(Math.random() * result * 2) - result), c10));
           obj = { type: "timeout", id: null };
         } else {
           throw new TypeError("Trying to call a non-function");
@@ -390,8 +518,8 @@ export (getLaunchSignature) => {
     getSessionId().then((client_heartbeat_session_id) => {
       obj = { type, fingerprint, properties: null, resolve: null };
       const obj2 = { client_track_timestamp: Date.now(), client_heartbeat_session_id: client_heartbeat_session_id.sessionId, event_sequence_number: null };
-      const sum = c12 + 1;
-      c12 = sum;
+      const sum = c13 + 1;
+      c13 = sum;
       obj2.event_sequence_number = sum;
       const merged = Object.assign(getSessionId);
       obj.properties = obj2;
@@ -411,12 +539,12 @@ export (getLaunchSignature) => {
       if (null != extractIdResult) {
         obj.properties.client_uuid = idGenerator.generate(extractIdResult);
       }
-      closure_31.push(obj);
-      if (closure_31.length > 10000) {
-        closure_13 = closure_13 + (closure_31.length - 10000);
-        closure_31 = closure_31.slice(-10000);
+      closure_32.push(obj);
+      if (closure_32.length > 10000) {
+        closure_14 = closure_14 + (closure_32.length - 10000);
+        closure_32 = closure_32.slice(-10000);
       }
-      scheduleDrain(closure_1_2 ? { shouldFlushOnNextTick: true } : { shouldFlushOnNextTick: false });
+      scheduleDrain(dependencyMap ? { shouldFlushOnNextTick: true } : { shouldFlushOnNextTick: false });
     });
     return false;
   };
@@ -442,21 +570,21 @@ export (getLaunchSignature) => {
         while (tmp3 !== undefined) {
           let _setTimeout = setTimeout;
           let timerId = setTimeout(() => {
-            closure_1_9();
+            closure_1_10();
           }, tmp4);
           continue;
         }
-        tmp3 = dependencyMap[Symbol.iterator]();
+        tmp3 = canDrain[Symbol.iterator]();
       };
       return applyArgumentsResult;
     }
   }
   AnalyticsTrackingStore.prototype["initialize"] = function initialize() {
-    if (null != constants) {
+    if (null != asyncGeneratorStep) {
       const self = this;
       const waitFor = this.waitFor;
       items = [];
-      HermesBuiltin.arraySpread(constants, 0);
+      HermesBuiltin.arraySpread(asyncGeneratorStep, 0);
       const self2 = this;
       HermesBuiltin.apply(items, this);
     }

@@ -1,7 +1,7 @@
-// === Module 17168: useAnnounceError ===
+// === Module 17283: useAnnounceError ===
 
-// Module 17168 (useAnnounceError)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
+// Module 17283 (useAnnounceError)
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

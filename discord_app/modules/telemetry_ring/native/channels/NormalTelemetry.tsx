@@ -1,8 +1,8 @@
-// === Module 16425: NormalTelemetry ===
+// === Module 16548: NormalTelemetry ===
 
-// Module 16425 (NormalTelemetry)
-import TelemetryRingNative2 from "TelemetryRingNative" /* 2134 */;
-import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2133 */;
+// Module 16548 (NormalTelemetry)
+import TelemetryRingNative2 from "TelemetryRingNative" /* 2135 */;
+import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2134 */;
 
 const TelemetryRingNative = TelemetryRingNative2;
 
@@ -16,7 +16,7 @@ class NormalTelemetryImpl extends tmp3 {
     return tmp1;
   }
 }
-let items = [fn(2134).TelemetryChannel.NORMAL];
+let items = [fn(2135).TelemetryChannel.NORMAL];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/channels/NormalTelemetry.tsx");
 

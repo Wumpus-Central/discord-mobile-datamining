@@ -1,15 +1,16 @@
-// === Module 16226: conjureServerWidgetConsent ===
+// === Module 16350: conjureServerWidgetConsent ===
 
-// Module 16226 (conjureServerWidgetConsent)
+// Module 16350 (conjureServerWidgetConsent)
 import util from "util" /* 1114 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 10916 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8066 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 11029 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11030 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import WidgetStore from "WidgetStore" /* 10913 */;
-import UserStore from "UserStore" /* 1391 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10920 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import WidgetStore from "WidgetStore" /* 11026 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11033 */;
 
 const require = globalThis.__r;
 
@@ -197,15 +198,16 @@ let closure_11 = async function _addConjureWidgetToProfile() {
     }
   })();
 };
-function showWidgetLimitToast(fn) {
-  const obj = { text: null, variant: "critical" };
+function showWidgetLimitToast() {
+  const obj2 = { text: null, variant: "critical" };
   const intl = util.intl;
-  obj.text = intl.formatToPlainString(util.t.PnKwcR, { maxWidgets: UserWidgetLimits.USER_WIDGETS_MAX_LENGTH });
-  fn(obj);
+  const obj = ConjurePlatformUtilsDefault;
+  obj2.text = intl.formatToPlainString(util.t.PnKwcR, { maxWidgets: UserWidgetLimits.USER_WIDGETS_MAX_LENGTH });
+  obj.showToast(obj2);
 }
 let closure_13 = async function _addOwnConjureWidgetToProfile(arg0) {
-  if (c6 === 2) {
-    c6 = 3;
+  if (c5 === 2) {
+    c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp6 === 3) {
     if (arg0 === 1) {
@@ -218,58 +220,57 @@ let closure_13 = async function _addOwnConjureWidgetToProfile(arg0) {
     }
   } else {
     try {
-      c6 = 2;
-      if (0 === c5) {
+      c5 = 2;
+      if (0 === c4) {
         if (arg0 === 1) {
-          c6 = 3;
+          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          closure_3 = tmp3;
-          closure_2 = tmp7;
-          closure_130_0 = closure_1;
-          closure_130_1 = false;
-          c4 = 1;
-          c5 = 2;
-          c6 = 1;
-          const obj4 = { value: addConjureWidgetToProfile(closure_0), done: false };
+          c5 = 3;
+          const obj4 = { value, done: true };
           return obj4;
+        } else {
+          closure_2 = tmp3;
+          closure_1 = tmp7;
+          closure_129_0 = false;
+          c3 = 1;
+          c4 = 2;
+          c5 = 1;
+          const obj5 = { value: addConjureWidgetToProfile(closure_0), done: false };
+          return obj5;
         }
       } else if (1 === tmp7) {
-        c4 = 0;
-        const obj5 = { text: null, variant: "critical" };
-        const intl = closure_131_0(closure_131_2[9]).intl;
-        obj5.text = intl.string(closure_131_1(closure_131_2[11]).to9Sp4);
-        closure_130_0(obj5);
-        c6 = 3;
+        c3 = 0;
+        const obj6 = { text: null, variant: "critical" };
+        const intl = closure_130_0(closure_130_2[10]).intl;
+        obj6.text = intl.string(closure_130_1(closure_130_2[12]).to9Sp4);
+        closure_130_1(closure_130_2[9]).showToast(obj6);
+        c5 = 3;
         return { value: false, done: true };
       } else if (arg0 === 1) {
-        c6 = 3;
+        c5 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c4 = 0;
-        c6 = 3;
-        const obj6 = { value, done: true };
-        return obj6;
+        c3 = 0;
+        c5 = 3;
+        const obj7 = { value, done: true };
+        return obj7;
       } else {
-        closure_130_1 = value;
-        c4 = 0;
-        if (!closure_130_1) {
-          closure_131_12(closure_130_0);
+        closure_129_0 = value;
+        c3 = 0;
+        if (!closure_129_0) {
+          closure_130_12();
         }
-        c6 = 3;
-        const obj = { value: closure_130_1, done: true };
+        c5 = 3;
+        const obj = { value: closure_129_0, done: true };
         return obj;
       }
-    } catch (tmp25) {
-      if (tmp4 === c4) {
-        c6 = tmp2;
-        throw tmp25;
+    } catch (tmp21) {
+      if (tmp4 === c3) {
+        c5 = tmp2;
+        throw tmp21;
       } else {
-        c5 = tmp;
+        c4 = tmp;
       }
     }
   }
@@ -278,7 +279,7 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
   if (c9 === 2) {
     c9 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp8 === 3) {
+  } else if (tmp7 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
@@ -299,33 +300,15 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          closure_5 = tmp4;
-          closure_4 = tmp9;
-          closure_132_3 = undefined;
-          closure_132_4 = undefined;
-          closure_132_0 = closure_0;
-          closure_132_1 = closure_1;
-          closure_132_2 = closure_2;
-          ({ onTurnedOn: closure_132_3, showToast: closure_132_4 } = closure_3);
-          closure_132_5 = undefined;
-          c8 = 1;
-          c9 = 1;
-          return { value: "formatToPlainString", done: true };
-        }
-      } else if (1 === tmp9) {
-        if (arg0 === 1) {
-          c9 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c9 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
-        } else {
-          closure_132_5 = false;
+          closure_5 = tmp3;
+          closure_4 = tmp8;
+          closure_132_0 = closure_1;
+          closure_132_1 = closure_3;
+          closure_132_2 = false;
           c7 = 1;
-          c8 = 3;
+          c8 = 2;
           c9 = 1;
-          const obj7 = {
+          const obj6 = {
             value: (function exchangeConsentCode() {
                       const self = this;
                       const apply = closure_1_8.apply;
@@ -335,21 +318,21 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
                         applyArgumentsResult = apply(self, arguments);
                       }
                       return applyArgumentsResult;
-                    })(closure_132_0, closure_132_2),
+                    })(closure_0, closure_2),
             done: false
           };
-          return obj7;
+          return obj6;
         }
-      } else if (2 === tmp9) {
+      } else if (1 === tmp8) {
         c7 = 0;
         const obj8 = { text: null, variant: "critical" };
-        const intl = closure_133_0(closure_133_2[9]).intl;
-        obj8.text = intl.string(closure_133_1(closure_133_2[11]).to9Sp4);
-        closure_132_4(obj8);
+        const intl = closure_133_0(closure_133_2[10]).intl;
+        obj8.text = intl.string(closure_133_1(closure_133_2[12]).to9Sp4);
+        closure_133_1(closure_133_2[9]).showToast(obj8);
         c9 = 3;
         const obj9 = { value: undefined, done: true };
         return obj9;
-      } else if (3 === tmp9) {
+      } else if (2 === tmp8) {
         if (arg0 === 1) {
           c9 = 3;
           throw value;
@@ -359,13 +342,13 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
           const obj10 = { value, done: true };
           return obj10;
         } else {
-          c8 = 4;
+          c8 = 3;
           c9 = 1;
-          const obj11 = { value: closure_133_10(closure_132_1), done: false };
+          const obj11 = { value: closure_133_10(closure_132_0), done: false };
           return obj11;
         }
       } else {
-        if (4 === tmp9) {
+        if (3 === tmp8) {
           if (arg0 === 1) {
             c9 = 3;
             throw value;
@@ -375,25 +358,25 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
             const obj12 = { value, done: true };
             return obj12;
           } else {
-            closure_132_5 = value;
+            closure_132_2 = value;
             c7 = 0;
-            if (closure_132_5) {
+            if (closure_132_2) {
               c7 = 2;
-              if (closure_132_3 != null) {
-                closure_132_3();
+              if (closure_132_1 != null) {
+                closure_132_1();
               }
               c7 = 0;
             } else {
-              closure_133_12(closure_132_4);
+              closure_133_12();
               c9 = 3;
               return { value: "JSON", done: null };
             }
           }
-        } else if (5 === tmp9) {
+        } else if (4 === tmp8) {
           c7 = 0;
-          closure_132_6 = closure_6;
-          closure_133_1(closure_133_2[12]).captureException(closure_132_6);
-          const obj2 = closure_133_1(closure_133_2[12]);
+          closure_132_3 = closure_6;
+          closure_133_1(closure_133_2[13]).captureException(closure_132_3);
+          const obj2 = closure_133_1(closure_133_2[13]);
         } else if (arg0 === 1) {
           c9 = 3;
           throw value;
@@ -402,20 +385,20 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
           const obj = { value, done: true };
           return obj;
         }
-        const result = closure_133_0(closure_133_2[13]).refreshApplicationWidget(closure_132_1);
-        c8 = 6;
+        const result = closure_133_0(closure_133_2[14]).refreshApplicationWidget(closure_132_0);
+        c8 = 5;
         c9 = 1;
-        const obj3 = closure_133_0(closure_133_2[13]);
+        const obj3 = closure_133_0(closure_133_2[14]);
       }
-    } catch (tmp48) {
-      closure_6 = tmp48;
-      if (tmp5 === c7) {
-        c9 = tmp3;
-        throw tmp48;
-      } else if (tmp2 === tmp50) {
+    } catch (tmp43) {
+      closure_6 = tmp43;
+      if (tmp4 === c7) {
+        c9 = tmp2;
+        throw tmp43;
+      } else if (tmp === tmp45) {
         c8 = tmp;
       } else {
-        c8 = tmp6;
+        c8 = tmp5;
       }
     }
   }

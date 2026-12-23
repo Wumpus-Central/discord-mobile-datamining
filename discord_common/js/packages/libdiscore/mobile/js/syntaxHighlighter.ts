@@ -1,7 +1,7 @@
-// === Module 8647: syntaxHighlighter ===
+// === Module 8745: syntaxHighlighter ===
 
-// Module 8647 (syntaxHighlighter)
-import global_types from "global_types" /* 1370 */;
+// Module 8745 (syntaxHighlighter)
+import global_types from "global_types" /* 1371 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/mobile/js/syntaxHighlighter.ts");

@@ -1,8 +1,8 @@
-// === Module 13876: useGuildPowerupTier3OverrideConfig ===
+// === Module 13993: useGuildPowerupTier3OverrideConfig ===
 
-// Module 13876 (useGuildPowerupTier3OverrideConfig)
-import _modDef2902 from "module_2902" /* 2902 */;
-import GuildStore from "GuildStore" /* 5163 */;
+// Module 13993 (useGuildPowerupTier3OverrideConfig)
+import _modDef2965 from "module_2965" /* 2965 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 const require = globalThis.__r;
 
@@ -25,7 +25,7 @@ export default function useGuildPowerupTier3OverrideConfig(arg0) {
   })) {
     const obj2 = { shouldShow: true, text: null };
     const intl = require("util").intl;
-    obj2.text = intl.string(_modDef2902.l9n4QZ);
+    obj2.text = intl.string(_modDef2965.l9n4QZ);
     let obj3 = obj2;
   } else {
     obj3 = { shouldShow: false, text: "" };

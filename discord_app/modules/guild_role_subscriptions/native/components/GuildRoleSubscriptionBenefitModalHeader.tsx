@@ -1,13 +1,13 @@
-// === Module 21192: GuildRoleSubscriptionBenefitModalHeader ===
+// === Module 21313: GuildRoleSubscriptionBenefitModalHeader ===
 
-// Module 21192 (GuildRoleSubscriptionBenefitModalHeader)
+// Module 21313 (GuildRoleSubscriptionBenefitModalHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12922 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17718 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13037 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17833 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { headerContainer: { alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, flexDirection: "row", justifyContent: "space-between", paddingBottom: 8, paddingHorizontal: 16 }, headerButtonContainer: { flexDirection: "row", alignSelf: "center", minWidth: 60 }, headerButtonStart: { alignItems: "flex-start" }, headerButtonEnd: { alignItems: "flex-end" }, titleContainer: { flex: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

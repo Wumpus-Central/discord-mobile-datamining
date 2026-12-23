@@ -1,10 +1,10 @@
-// === Module 11189: conjureDefaultAppIcon ===
+// === Module 11303: conjureDefaultAppIcon ===
 
-// Module 11189 (conjureDefaultAppIcon)
+// Module 11303 (conjureDefaultAppIcon)
 import _modDef671 from "module_671" /* 671 */;
-import ColorUtils from "ColorUtils" /* 5296 */;
-import GuildProfileConstants from "GuildProfileConstants" /* 9462 */;
-import rawDefault from "raw" /* 10556 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import GuildProfileConstants from "GuildProfileConstants" /* 9576 */;
+import rawDefault from "raw" /* 10670 */;
 import size from "module_2" /* 2 */;
 
 const BANNER_PALETTE_PRESETS = GuildProfileConstants.BANNER_PALETTE_PRESETS;

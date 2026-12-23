@@ -1,12 +1,12 @@
-// === Module 12855: ColorPickerActionComponent ===
+// === Module 12970: ColorPickerActionComponent ===
 
-// Module 12855 (ColorPickerActionComponent)
+// Module 12970 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12856 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12971 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,12 +18,12 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_24 = nativeDefault.space.PX_24;
 let obj = { duration: 150, easing: null };
-const Easing = fn(1661).Easing;
-obj.easing = Easing.inOut(fn(1661).Easing.ease);
+const Easing = fn(1662).Easing;
+obj.easing = Easing.inOut(fn(1662).Easing.ease);
 let obj2 = { duration: 250, easing: null };
-const Easing2 = fn(1661).Easing;
-obj2.easing = Easing2.inOut(fn(1661).Easing.ease);
-const createStyles = fn(5299);
+const Easing2 = fn(1662).Easing;
+obj2.easing = Easing2.inOut(fn(1662).Easing.ease);
+const createStyles = fn(5396);
 let obj3 = { field: { flexDirection: "row", alignItems: "center", minHeight: nativeDefault.space.PX_40, paddingEnd: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT }, fieldError: null, swatch: null, emptySwatch: null, emptySwatchSlash: null, trigger: null, value: null };
 let obj5 = { flexDirection: "row", alignItems: "center", minHeight: nativeDefault.space.PX_40, paddingEnd: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj3.fieldError = { borderColor: nativeDefault.colors.INPUT_BORDER_ERROR_DEFAULT };
@@ -93,8 +93,8 @@ export default noop.memo(function ColorPickerActionComponent(type) {
     stringResult = intl.string(tmp(1114).t["c+eVbX"]);
   }
   const tmp7 = null != require("ComponentStateContext").useComponentError(type);
-  const sharedValue = require("module_1661").useSharedValue(1);
-  const tmpResult5 = require("module_1661");
+  const sharedValue = require("module_1662").useSharedValue(1);
+  const tmpResult5 = require("module_1662");
   items = [closure_10, sharedValue];
   _require = undefined;
   [tmp17, tmp18] = items;
@@ -108,7 +108,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
   ColorPickerActionComponentTsx1.__closure = items1;
   ColorPickerActionComponentTsx1.__workletHash = 12602369515886;
   ColorPickerActionComponentTsx1.__initData = tmp17;
-  const animatedStyle = require("module_1661").useAnimatedStyle(ColorPickerActionComponentTsx1);
+  const animatedStyle = require("module_1662").useAnimatedStyle(ColorPickerActionComponentTsx1);
   const items2 = [iter.field, , ];
   let fieldError = null;
   if (tmp7) {
@@ -175,7 +175,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
   if (!type.required) {
     tmp27 = null;
     if (null != formatted) {
-      const obj10 = { size: "sm", variant: "tertiary", icon: closure_5(tmp(7008).XSmallIcon, { size: "sm" }), accessibilityLabel: null, onPress: null };
+      const obj10 = { size: "sm", variant: "tertiary", icon: closure_5(tmp(7104).XSmallIcon, { size: "sm" }), accessibilityLabel: null, onPress: null };
       if (null != label) {
         const intl4 = tmp(1114).intl;
         const obj11 = { label: null };
@@ -190,13 +190,13 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       obj10.onPress = function onPress() {
         return importDefault({ type, value: null });
       };
-      closure_5(tmp(8173).IconButton, obj10);
+      closure_5(tmp(8271).IconButton, obj10);
     }
   }
   items5[1] = tmp27;
   const obj9 = { variant: "body-md/normal", color: str2, style: iter.value, children: stringResult };
-  const tmpResult6 = require("module_1661");
+  const tmpResult6 = require("module_1662");
   items5[2] = closure_5(sharedValue, { accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, onPress: handlePress, onPressIn: handlePressIn, onPressOut: handlePressOut, children: closure_5(require("TableRowArrow").TableRowArrow, {}) });
   obj3.children = items5;
-  return closure_6(_modDef1661.View, obj3);
+  return closure_6(_modDef1662.View, obj3);
 });

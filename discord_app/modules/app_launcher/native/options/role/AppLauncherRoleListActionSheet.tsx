@@ -1,13 +1,13 @@
-// === Module 13527: AppLauncherRoleListActionSheet ===
+// === Module 13644: AppLauncherRoleListActionSheet ===
 
-// Module 13527 (AppLauncherRoleListActionSheet)
-import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7699 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13525 */;
+// Module 13644 (AppLauncherRoleListActionSheet)
+import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7795 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9426 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13642 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7698 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7794 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
 
 const require = globalThis.__r;
 
@@ -87,7 +87,7 @@ class RoleRow {
     return tmp7(guildRole(closure_3[11]).TableRow, obj1, guildRole.id);
   }
 }
-const isEveryoneRole = fn(5207).isEveryoneRole;
+const isEveryoneRole = fn(5304).isEveryoneRole;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

@@ -1,7 +1,7 @@
-// === Module 13313: activityBookmarkUtils ===
+// === Module 13430: activityBookmarkUtils ===
 
-// Module 13313 (activityBookmarkUtils)
-import URLUtilsDefault from "URLUtils" /* 1383 */;
+// Module 13430 (activityBookmarkUtils)
+import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/message_embed/utils/activityBookmarkUtils.tsx");

@@ -1,20 +1,20 @@
-// === Module 9023: MediaModalTiktok ===
+// === Module 9137: MediaModalTiktok ===
 
-// Module 9023 (MediaModalTiktok)
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8989 */;
-import useVideoControls from "useVideoControls" /* 8990 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9024 */;
+// Module 9137 (MediaModalTiktok)
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9103 */;
+import useVideoControls from "useVideoControls" /* 9104 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9138 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 let jsx = fn(21).jsx;
 let closure_6 = { autoplay: 1, controls: 0, enable_music_info: 0, enable_timestamp: 0, utm_source: "discord.gg" };
-let obj = { "-1": fn(9024).PlayerState.UNSTARTED, 0: null, 1: null, 2: null, 3: null };
-obj[0] = fn(9024).PlayerState.ENDED;
-obj[1] = fn(9024).PlayerState.PLAYING;
-obj[2] = fn(9024).PlayerState.PAUSED;
-obj[3] = fn(9024).PlayerState.BUFFERING;
+let obj = { "-1": fn(9138).PlayerState.UNSTARTED, 0: null, 1: null, 2: null, 3: null };
+obj[0] = fn(9138).PlayerState.ENDED;
+obj[1] = fn(9138).PlayerState.PLAYING;
+obj[2] = fn(9138).PlayerState.PAUSED;
+obj[3] = fn(9138).PlayerState.BUFFERING;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/renderers/MediaModalTiktok.tsx");
 
@@ -265,7 +265,7 @@ export function createTiktokVideoControls() {
         const current = ref.current;
         if (current != null) {
           const _HermesInternal = HermesInternal;
-          current.injectJavaScript("\n    window.postMessage(" + tmp6 + ", '*')\n  ");
+          current.injectJavaScript("\n    window.postMessage(" + tmp5 + ", '*')\n  ");
         }
         const obj2 = { "x-tiktok-player": true };
       }

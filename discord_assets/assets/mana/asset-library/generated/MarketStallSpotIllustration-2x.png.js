@@ -1,6 +1,6 @@
-// === Module 21155: ? ===
+// === Module 21276: ? ===
 
-// Module 21155
+// Module 21276
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MarketStallSpotIllustration-2x.png.js");

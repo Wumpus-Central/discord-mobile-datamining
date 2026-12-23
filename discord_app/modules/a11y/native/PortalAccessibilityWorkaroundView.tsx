@@ -1,14 +1,14 @@
-// === Module 13962: PortalAccessibilityWorkaroundView ===
+// === Module 14079: PortalAccessibilityWorkaroundView ===
 
-// Module 13962 (PortalAccessibilityWorkaroundView)
+// Module 14079 (PortalAccessibilityWorkaroundView)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 let _default = fn(17).View;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 if (PlatformUtils.isIOS()) {
-  _default = fn(13963).default;
+  _default = fn(14080).default;
 }
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/a11y/native/PortalAccessibilityWorkaroundView.tsx");

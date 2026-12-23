@@ -1,6 +1,6 @@
-// === Module 2155: EmbeddedActivityFocusedLayout ===
+// === Module 2156: EmbeddedActivityFocusedLayout ===
 
-// Module 2155 (EmbeddedActivityFocusedLayout)
+// Module 2156 (EmbeddedActivityFocusedLayout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EmbeddedActivityFocusedLayout.tsx");

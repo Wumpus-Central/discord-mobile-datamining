@@ -1,8 +1,8 @@
-// === Module 19277: reactionUtils ===
+// === Module 19395: reactionUtils ===
 
-// Module 19277 (reactionUtils)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
-import MessageParserDefault from "MessageParser" /* 8722 */;
+// Module 19395 (reactionUtils)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
+import MessageParserDefault from "MessageParser" /* 8826 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/reactionUtils.tsx");

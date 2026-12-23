@@ -1,9 +1,9 @@
-// === Module 14389: usePremiumMarketingSectionImpression ===
+// === Module 14506: usePremiumMarketingSectionImpression ===
 
-// Module 14389 (usePremiumMarketingSectionImpression)
+// Module 14506 (usePremiumMarketingSectionImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import useTrackImpression from "useTrackImpression" /* 5834 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
+import useTrackImpression from "useTrackImpression" /* 5930 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,28 +1,28 @@
-// === Module 18860: GuildTooltipActionSheets ===
+// === Module 18978: GuildTooltipActionSheets ===
 
-// Module 18860 (GuildTooltipActionSheets)
-import _mod1714 from "module_1714" /* 1714 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11787 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11788 */;
-import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 18872 */;
-import useIsEligibleForTierTemplateUpsellDefault from "useIsEligibleForTierTemplateUpsell" /* 18873 */;
+// Module 18978 (GuildTooltipActionSheets)
+import _mod1715 from "module_1715" /* 1715 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11901 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11902 */;
+import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 18990 */;
+import useIsEligibleForTierTemplateUpsellDefault from "useIsEligibleForTierTemplateUpsell" /* 18991 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function GuildRoleSubscriptionsUpsellActionSheetImporter() {
-  return asyncRequireImpl(18861, dependencyMap.paths);
+  return asyncRequireImpl(18979, dependencyMap.paths);
 }
 function GuildRoleSubscriptionsIAPUpsellActionSheetImporter() {
-  return asyncRequireImpl(18865, dependencyMap.paths);
+  return asyncRequireImpl(18983, dependencyMap.paths);
 }
 function CreatorMonetizationOnboardingV2UpsellActionSheetImporter() {
-  return asyncRequireImpl(18868, dependencyMap.paths);
+  return asyncRequireImpl(18986, dependencyMap.paths);
 }
 function TierTemplatesUpsellActionSheetImporter() {
-  return asyncRequireImpl(18870, dependencyMap.paths);
+  return asyncRequireImpl(18988, dependencyMap.paths);
 }
 class GuildTooltipActionSheets {
   constructor(arg0) {
@@ -71,7 +71,7 @@ class GuildTooltipActionSheets {
     return jsx(tmp4(tmp2[14]), obj1);
   }
 }
-const hasOwnProperty = fn(5146).DismissibleContentGroupName;
+const hasOwnProperty = fn(5243).DismissibleContentGroupName;
 const jsx = fn(21).jsx;
 const GuildTooltipActionSheet = "GuildTooltipActionSheet";
 let closure_13 = { code: "(function GuildTooltipActionSheetsTsx1(){let[scheduleOnRN,setShouldRender]=this.__closure;return scheduleOnRN(setShouldRender,true);})" };
@@ -81,7 +81,7 @@ const result = size.fileFinishedImporting("modules/guild_sidebar/native/GuildToo
 export default function GuildTooltipActionSheetsGuard(arg0) {
   [tmp2, require] = noop.useState(false);
   const effect = noop.useEffect(() => {
-    items = [closure_13, _mod1714.scheduleOnRN, closure_1_0];
+    items = [closure_13, _mod1715.scheduleOnRN, closure_1_0];
     c0 = undefined;
     c1 = undefined;
     [tmp, tmp2, tmp3] = items;
@@ -94,7 +94,7 @@ export default function GuildTooltipActionSheetsGuard(arg0) {
     GuildTooltipActionSheetsTsx1.__closure = items1;
     GuildTooltipActionSheetsTsx1.__workletHash = 14288497747211;
     GuildTooltipActionSheetsTsx1.__initData = tmp;
-    _mod1714.scheduleOnUI(GuildTooltipActionSheetsTsx1);
+    _mod1715.scheduleOnUI(GuildTooltipActionSheetsTsx1);
   }, []);
   let tmp4 = null;
   if (tmp2) {

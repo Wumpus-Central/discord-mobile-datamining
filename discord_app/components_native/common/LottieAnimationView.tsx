@@ -1,8 +1,8 @@
-// === Module 6710: LottieAnimationView ===
+// === Module 6806: LottieAnimationView ===
 
-// Module 6710 (LottieAnimationView)
+// Module 6806 (LottieAnimationView)
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
-import _modDef6711 from "module_6711" /* 6711 */;
+import _modDef6807 from "module_6807" /* 6807 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -81,7 +81,7 @@ prototype["render"] = function render() {
     const items1 = [tmp4, style];
     obj4.style = items1;
     const merged = Object.assign(tmp);
-    obj3.children = jsx(_modDef6711, { ref: this.setRef, source: lottieJson, style: null });
+    obj3.children = jsx(_modDef6807, { ref: this.setRef, source: lottieJson, style: null });
     return <View style={null} collapsable={null}>{null}</View>;
   }
 };

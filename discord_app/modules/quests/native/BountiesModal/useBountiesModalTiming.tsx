@@ -1,10 +1,10 @@
-// === Module 17431: useBountiesModalTiming ===
+// === Module 17546: useBountiesModalTiming ===
 
-// Module 17431 (useBountiesModalTiming)
+// Module 17546 (useBountiesModalTiming)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-let closure_2 = fn(6173).BOUNTY_CTA_TIMER_MILLISECONDS;
+let closure_2 = fn(6269).BOUNTY_CTA_TIMER_MILLISECONDS;
 const BountyVideoEndMode = { END_CARD: "END_CARD", END_CARD_WITH_CTA: "END_CARD_WITH_CTA", LOOP: "LOOP", APP_STORE_LOOP: "APP_STORE_LOOP" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesModal/useBountiesModalTiming.tsx");

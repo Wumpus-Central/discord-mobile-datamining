@@ -1,8 +1,8 @@
-// === Module 18666: DmGdmListRenderTriggerPoint ===
+// === Module 18781: DmGdmListRenderTriggerPoint ===
 
-// Module 18666 (DmGdmListRenderTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5726 */;
-import Helpers from "Helpers" /* 10388 */;
+// Module 18781 (DmGdmListRenderTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5822 */;
+import Helpers from "Helpers" /* 10503 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.DM_GDM_LIST_RENDER, { location: "dm/gdm list rendered" });

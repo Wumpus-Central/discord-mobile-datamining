@@ -1,7 +1,7 @@
-// === Module 18994: useSubtitleStyles ===
+// === Module 19112: useSubtitleStyles ===
 
-// Module 18994 (useSubtitleStyles)
-import createStyles from "createStyles" /* 5299 */;
+// Module 19112 (useSubtitleStyles)
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const styles = createStyles.createStyles({ subtitleRow: { flexDirection: "row", alignItems: "center" }, subtitleText: { flexShrink: 1 }, channelIcon: { marginRight: 2 }, unreadChannelIcon: { marginLeft: 2, marginRight: 2 } });

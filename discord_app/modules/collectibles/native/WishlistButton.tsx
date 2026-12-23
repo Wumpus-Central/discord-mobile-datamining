@@ -1,17 +1,17 @@
-// === Module 8856: WishlistButton ===
+// === Module 8970: WishlistButton ===
 
-// Module 8856 (WishlistButton)
+// Module 8970 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import native from "native" /* 5332 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8946 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import native from "native" /* 5429 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 9060 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 class WishlistButtonBase {
@@ -129,7 +129,7 @@ class WishlistButtonBase {
         let result = sharedValue.set(0);
         const _requestAnimationFrame = requestAnimationFrame;
         closure_0 = requestAnimationFrame(() => {
-          items = [closure_2_18, c0(1714).scheduleOnRN, closure_1_12];
+          items = [closure_2_18, c0(1715).scheduleOnRN, closure_1_12];
           c0 = undefined;
           c1 = undefined;
           [tmp3, tmp4, tmp5] = items;
@@ -148,8 +148,8 @@ class WishlistButtonBase {
           WishlistButtonTsx1.__closure = items1;
           WishlistButtonTsx1.__workletHash = 12515096529687;
           WishlistButtonTsx1.__initData = tmp3;
-          const result = sharedValue.set(c0(5853).withTiming(1, obj, "animate-always", WishlistButtonTsx1));
-          obj = c0(5853);
+          const result = sharedValue.set(c0(5949).withTiming(1, obj, "animate-always", WishlistButtonTsx1));
+          obj = c0(5949);
         });
         return () => cancelAnimationFrame(closure_0);
       }
@@ -452,11 +452,11 @@ const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 let obj = { duration: 400, easing: null };
-const Easing = fn(1661).Easing;
+const Easing = fn(1662).Easing;
 obj.easing = Easing.bezier(0.67, 0, 0.26, 1);
-let obj2 = { sm: fn(5846).SMALL_BUTTON_HEIGHT, md: fn(5846).MEDIUM_BUTTON_HEIGHT };
+let obj2 = { sm: fn(5942).SMALL_BUTTON_HEIGHT, md: fn(5942).MEDIUM_BUTTON_HEIGHT };
 let value = { sm: "sm", md: "md" };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_17 = createStyles.createStyles((arg0) => {
   obj = { button: null, light: null, lightPressed: null, dark: null, darkPressed: null, midnight: null, disabled: null, iconContainer: null, animationFill: null };
   const size = { width: obj2[arg0], height: obj2[arg0], display: "flex", alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, borderWidth: 1, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT };

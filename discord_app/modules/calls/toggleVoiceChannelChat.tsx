@@ -1,10 +1,10 @@
-// === Module 16795: toggleVoiceChannelChat ===
+// === Module 16918: toggleVoiceChannelChat ===
 
-// Module 16795 (toggleVoiceChannelChat)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+// Module 16918 (toggleVoiceChannelChat)
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5967 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/calls/toggleVoiceChannelChat.tsx");

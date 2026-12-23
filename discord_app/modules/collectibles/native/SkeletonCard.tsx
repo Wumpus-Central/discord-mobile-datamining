@@ -1,17 +1,17 @@
-// === Module 9653: SkeletonCard ===
+// === Module 9767: SkeletonCard ===
 
-// Module 9653 (SkeletonCard)
+// Module 9767 (SkeletonCard)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_5 = createStyles.createStyles((width, height) => {
   const obj = { skeletonCard: null };
   const size = { width, height, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.sm };
@@ -33,14 +33,14 @@ export default function _default(width) {
     COLLECTIBLES_SHOP_CARD_HEIGHT = require("CollectiblesShopCardV2").COLLECTIBLES_SHOP_CARD_HEIGHT;
   }
   const tmp3Result = closure_5(COLLECTIBLES_SHOP_CARD_WIDTH, COLLECTIBLES_SHOP_CARD_HEIGHT);
-  const sharedValue = require("module_1661").useSharedValue(0.3);
+  const sharedValue = require("module_1662").useSharedValue(0.3);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
-    const obj = _mod1661;
+    const obj = _mod1662;
     const result = _undefined.set(obj.withRepeat(timing_timing.withTiming(1, { duration: 650 }), -1, true));
   }, items);
-  let obj = require("module_1661");
+  let obj = require("module_1662");
   const items1 = [closure_6, sharedValue];
   _require = undefined;
   [tmp10, tmp11] = items1;
@@ -54,9 +54,9 @@ export default function _default(width) {
   SkeletonCardTsx1.__closure = items2;
   SkeletonCardTsx1.__workletHash = 5075628150833;
   SkeletonCardTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1661").useAnimatedStyle(SkeletonCardTsx1);
+  const animatedStyle = require("module_1662").useAnimatedStyle(SkeletonCardTsx1);
   const obj3 = { style: null };
   const items3 = [tmp3Result.skeletonCard, width.style, animatedStyle];
   obj3.style = items3;
-  return jsx(_modDef1661.View, { style: null });
+  return jsx(_modDef1662.View, { style: null });
 };

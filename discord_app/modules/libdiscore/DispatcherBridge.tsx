@@ -1,16 +1,16 @@
-// === Module 21366: DispatcherBridge ===
+// === Module 21487: DispatcherBridge ===
 
-// Module 21366 (DispatcherBridge)
+// Module 21487 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5175 */;
-import DevSettingsStore from "DevSettingsStore" /* 5830 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6186 */;
-import GuildStickersStore from "GuildStickersStore" /* 6227 */;
-import NoteStore from "NoteStore" /* 16046 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5272 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6282 */;
+import GuildStickersStore from "GuildStickersStore" /* 6323 */;
+import NoteStore from "NoteStore" /* 16164 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

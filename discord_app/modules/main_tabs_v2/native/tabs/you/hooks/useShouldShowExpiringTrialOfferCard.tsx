@@ -1,15 +1,15 @@
-// === Module 20004: useShouldShowExpiringTrialOfferCard ===
+// === Module 20126: useShouldShowExpiringTrialOfferCard ===
 
-// Module 20004 (useShouldShowExpiringTrialOfferCard)
+// Module 20126 (useShouldShowExpiringTrialOfferCard)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import useCountdownDefault from "useCountdown" /* 6117 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6120 */;
-import NoticeStore from "NoticeStore" /* 16029 */;
+import useCountdownDefault from "useCountdown" /* 6213 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6216 */;
+import NoticeStore from "NoticeStore" /* 16147 */;
 
 require = fn;
 const NoticeTypes = fn(1071).NoticeTypes;
-const PremiumSubscriptionSKUs = fn(1393).PremiumSubscriptionSKUs;
+const PremiumSubscriptionSKUs = fn(1394).PremiumSubscriptionSKUs;
 let closure_6 = 10 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/hooks/useShouldShowExpiringTrialOfferCard.tsx");

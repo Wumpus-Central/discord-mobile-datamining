@@ -1,24 +1,24 @@
-// === Module 13608: VoicePanelHeaderGlassBlur ===
+// === Module 13725: VoicePanelHeaderGlassBlur ===
 
-// Module 13608 (VoicePanelHeaderGlassBlur)
-import _mod1661 from "module_1661" /* 1661 */;
-import shared from "shared" /* 5306 */;
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5812 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import springPresets from "springPresets" /* 5844 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import NativeViewDefault from "NativeView" /* 6778 */;
+// Module 13725 (VoicePanelHeaderGlassBlur)
+import _mod1662 from "module_1662" /* 1662 */;
+import shared from "shared" /* 5403 */;
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5908 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import springPresets from "springPresets" /* 5940 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles({ blur: { position: "absolute", top: 0, left: 0, right: 0 }, strokeContainer: { position: "absolute", left: 0, right: 0, bottom: -StyleSheet.hairlineWidth, height: StyleSheet.hairlineWidth }, stroke: { height: StyleSheet.hairlineWidth, opacity: 0.15, backgroundColor: "white" }, strokeAlt: { height: StyleSheet.hairlineWidth, opacity: 0.8, backgroundColor: "black" }, strokeAltLight: { height: StyleSheet.hairlineWidth, opacity: 0.2, backgroundColor: "black" } });
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let closure_7 = PlatformUtils.isAndroid();
 let closure_8 = { code: "(function VoicePanelHeaderGlassBlurTsx1(){let[shown,IS_ANDROID]=this.__closure;return{opacity:shown.get()?IS_ANDROID?0.7:1:0};})" };
 let closure_9 = { code: "(function VoicePanelHeaderGlassBlurTsx2(){let[withSpring,shown,Reanimated3DefaultSpringConfig]=this.__closure;return{blurAmount:withSpring(shown.get()?0.3:0,Reanimated3DefaultSpringConfig)};})" };
@@ -51,7 +51,7 @@ export default noop.memo(function HeaderGlassBlur(shown) {
   VoicePanelHeaderGlassBlurTsx1.__closure = items1;
   VoicePanelHeaderGlassBlurTsx1.__workletHash = 4561654385020;
   VoicePanelHeaderGlassBlurTsx1.__initData = tmp4;
-  const animatedStyle = _mod1661.useAnimatedStyle(VoicePanelHeaderGlassBlurTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(VoicePanelHeaderGlassBlurTsx1);
   const items2 = [closure_9, spring_spring.withSpring, shown, springPresets.Reanimated3DefaultSpringConfig];
   c0 = undefined;
   c1 = undefined;
@@ -72,12 +72,12 @@ export default noop.memo(function HeaderGlassBlur(shown) {
   VoicePanelHeaderGlassBlurTsx2.__closure = items3;
   VoicePanelHeaderGlassBlurTsx2.__workletHash = 10192062827186;
   VoicePanelHeaderGlassBlurTsx2.__initData = tmp8;
-  const animatedProps = _mod1661.useAnimatedProps(VoicePanelHeaderGlassBlurTsx2);
+  const animatedProps = _mod1662.useAnimatedProps(VoicePanelHeaderGlassBlurTsx2);
   const tmp14 = useThemeDefault();
   const obj2 = { style: null, children: null };
   const items4 = [tmp.blur, style, animatedStyle];
   obj2.style = items4;
-  const tmp2Result = _mod1661;
+  const tmp2Result = _mod1662;
   const tmp17 = VisualEffectViewAnimatedDefault;
   let str = "light";
   if (tmp2Result3.isThemeDark(tmp14)) {
@@ -98,5 +98,5 @@ export default noop.memo(function HeaderGlassBlur(shown) {
   obj4.children = items7;
   items6[1] = hasOwnProperty(tmp13Result, obj4);
   obj2.children = items6;
-  return hasOwnProperty(_modDef1661.View, obj2);
+  return hasOwnProperty(_modDef1662.View, obj2);
 });

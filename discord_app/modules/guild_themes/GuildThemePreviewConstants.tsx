@@ -1,6 +1,6 @@
-// === Module 15709: GuildThemePreviewConstants ===
+// === Module 15826: GuildThemePreviewConstants ===
 
-// Module 15709 (GuildThemePreviewConstants)
+// Module 15826 (GuildThemePreviewConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_themes/GuildThemePreviewConstants.tsx");

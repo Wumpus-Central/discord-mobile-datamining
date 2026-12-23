@@ -1,10 +1,10 @@
-// === Module 8848: CollectiblesSequencedOfferPromotionUtils ===
+// === Module 8962: CollectiblesSequencedOfferPromotionUtils ===
 
-// Module 8848 (CollectiblesSequencedOfferPromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7825 */;
-import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8846 */;
-import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8849 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8814 */;
+// Module 8962 (CollectiblesSequencedOfferPromotionUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7923 */;
+import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8960 */;
+import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8963 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8929 */;
 import size from "module_2" /* 2 */;
 
 function isSequencedOfferRewardAvailable(rewardStatus) {

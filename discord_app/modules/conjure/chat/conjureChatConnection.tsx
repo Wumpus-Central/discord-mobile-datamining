@@ -1,13 +1,13 @@
-// === Module 7953: conjureChatConnection ===
+// === Module 8051: conjureChatConnection ===
 
-// Module 7953 (conjureChatConnection)
+// Module 8051 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7881 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7954 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7979 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7991 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8052 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {
@@ -57,6 +57,9 @@ let obj = {
       DispatcherDefault.dispatch(obj3);
     }
   },
+  setup_request_canceled(id, projectId) {
+    DispatcherDefault.dispatch({ type: "CONJURE_CHAT_SETUP_REQUEST_CANCELED", projectId: projectId.projectId, id: id.id });
+  },
   message_cancelled(id, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_CHAT_MESSAGE_CANCELLED", projectId: projectId.projectId, id: id.id });
   },
@@ -105,7 +108,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4434["913RMa"]);
+      const stringResult = intl.string(_modDef4497["913RMa"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -220,7 +223,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4434["0+RUWx"]);
+      const stringResult = intl.string(_modDef4497["0+RUWx"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;

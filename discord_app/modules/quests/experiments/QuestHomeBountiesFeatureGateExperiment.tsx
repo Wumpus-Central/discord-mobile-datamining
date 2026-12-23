@@ -1,7 +1,7 @@
-// === Module 14875: QuestHomeBountiesFeatureGateExperiment ===
+// === Module 14992: QuestHomeBountiesFeatureGateExperiment ===
 
-// Module 14875 (QuestHomeBountiesFeatureGateExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 14992 (QuestHomeBountiesFeatureGateExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-quest-home-bounties-feature-gate", kind: "user", defaultConfig: { enabled: false }, variations: null };

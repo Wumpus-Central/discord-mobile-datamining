@@ -1,17 +1,17 @@
-// === Module 13658: CreateGuildContainer ===
+// === Module 13775: CreateGuildContainer ===
 
-// Module 13658 (CreateGuildContainer)
+// Module 13775 (CreateGuildContainer)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5230 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
-let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(7010).NAV_BAR_HEIGHT } };
+const createStyles = fn(5396);
+let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(7106).NAV_BAR_HEIGHT } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/create_guild/native/components/CreateGuildContainer.tsx");

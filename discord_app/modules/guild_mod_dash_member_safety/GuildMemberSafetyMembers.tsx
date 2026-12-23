@@ -1,14 +1,14 @@
-// === Module 9858: GuildMemberSafetyMembers ===
+// === Module 9972: GuildMemberSafetyMembers ===
 
-// Module 9858 (GuildMemberSafetyMembers)
-import _modDef1414 from "module_1414" /* 1414 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5227 */;
-import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9859 */;
-import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 9860 */;
-import SortUtils from "SortUtils" /* 9861 */;
-import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 9862 */;
-import isSpam from "isSpam" /* 9868 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 9972 (GuildMemberSafetyMembers)
+import _modDef1415 from "module_1415" /* 1415 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5324 */;
+import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9973 */;
+import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 9974 */;
+import SortUtils from "SortUtils" /* 9975 */;
+import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 9976 */;
+import isSpam from "isSpam" /* 9982 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function getGuildMemberSecondaryIndexes(isCurrentGuildMemberByTimestamp) {
@@ -173,7 +173,7 @@ prototype["updateMember"] = function updateMember(userId, arg1) {
       flag2 = flag;
       while (keys[tmp] !== undefined) {
         let tmp15 = obj2[tmp6];
-        if (_modDef1414(tmp15, obj[tmp6])) {
+        if (_modDef1415(tmp15, obj[tmp6])) {
           continue;
         } else {
           obj[tmp6] = tmp15;

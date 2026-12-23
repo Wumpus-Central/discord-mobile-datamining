@@ -1,10 +1,10 @@
-// === Module 19318: useTrackRoleSubscriptionUpsellAnalytics ===
+// === Module 19436: useTrackRoleSubscriptionUpsellAnalytics ===
 
-// Module 19318 (useTrackRoleSubscriptionUpsellAnalytics)
+// Module 19436 (useTrackRoleSubscriptionUpsellAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5225 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5322 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

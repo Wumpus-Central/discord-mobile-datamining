@@ -1,21 +1,21 @@
-// === Module 9893: GuildsRequiringChannelSync ===
+// === Module 10007: GuildsRequiringChannelSync ===
 
-// Module 9893 (GuildsRequiringChannelSync)
+// Module 10007 (GuildsRequiringChannelSync)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import v1 from "v1" /* 1272 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5178 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5222 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
+import v1 from "v1" /* 1273 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5319 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

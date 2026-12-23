@@ -1,7 +1,7 @@
-// === Module 13426: useClickOnHomeActivityOpensAppDetails ===
+// === Module 13543: useClickOnHomeActivityOpensAppDetails ===
 
-// Module 13426 (useClickOnHomeActivityOpensAppDetails)
-import UserSettings from "UserSettings" /* 5127 */;
+// Module 13543 (useClickOnHomeActivityOpensAppDetails)
+import UserSettings from "UserSettings" /* 5224 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useClickOnHomeActivityOpensAppDetails.tsx");

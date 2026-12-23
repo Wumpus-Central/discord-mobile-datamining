@@ -1,7 +1,7 @@
-// === Module 19305: NavigationTTIExperiment ===
+// === Module 19423: NavigationTTIExperiment ===
 
-// Module 19305 (NavigationTTIExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 19423 (NavigationTTIExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-mobile-interaction-tti", kind: "user", defaultConfig: { enabled: false }, variations: null };

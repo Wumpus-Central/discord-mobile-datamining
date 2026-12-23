@@ -1,9 +1,9 @@
-// === Module 19118: ExperimentalBrowserTransferIcon ===
+// === Module 19236: ExperimentalBrowserTransferIcon ===
 
-// Module 19118 (ExperimentalBrowserTransferIcon)
+// Module 19236 (ExperimentalBrowserTransferIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod19119 from "module_19119" /* 19119 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod19237 from "module_19237" /* 19237 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalBrowserTransferIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19119, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19237, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

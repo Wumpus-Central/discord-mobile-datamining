@@ -1,20 +1,20 @@
-// === Module 18936: GuildsEmpty ===
+// === Module 19054: GuildsEmpty ===
 
-// Module 18936 (GuildsEmpty)
+// Module 19054 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import getInitialNavigationState from "getInitialNavigationState" /* 5446 */;
-import FavoritesUtils from "FavoritesUtils" /* 5502 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 14032 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18937 */;
+import getInitialNavigationState from "getInitialNavigationState" /* 5543 */;
+import FavoritesUtils from "FavoritesUtils" /* 5599 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 14149 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 19055 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 
 require = fn;
 function handleJoinGuild() {
@@ -75,12 +75,12 @@ class GuildsEmptyContent {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const isGuildLurker = fn(5169).isGuildLurker;
+const isGuildLurker = fn(5266).isGuildLurker;
 const Constants = fn(1071);
 ({ ME: closure_11, MOBILE_GUILD_UPSELL_LIST: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { scrollView: { borderTopLeftRadius: nativeDefault.radii.xxl, borderTopRightRadius: nativeDefault.radii.sm }, header: null, headerTitle: null, scrollViewContentContainer: null, headerInner: null, content: null, illustrationWrapper: null, buttonContainer: null, textWrapper: null, headerText: null, text: null };
 let obj3 = { borderTopLeftRadius: nativeDefault.radii.xxl, borderTopRightRadius: nativeDefault.radii.sm };
 obj.header = { zIndex: 100, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
@@ -97,7 +97,7 @@ obj.buttonContainer = { paddingBottom: nativeDefault.space.PX_16, paddingHorizon
 let obj8 = { paddingBottom: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.textWrapper = { marginHorizontal: nativeDefault.space.PX_16, marginVertical: nativeDefault.space.PX_24 };
 let obj10 = {};
-const merged = Object.assign(fn(5827).TextStyleSheet["heading-sm/semibold"]);
+const merged = Object.assign(fn(5923).TextStyleSheet["heading-sm/semibold"]);
 obj10.fontSize = 18;
 obj10.marginBottom = 8;
 obj.headerText = obj10;
@@ -112,8 +112,8 @@ export default noop.memo(function GuildsEmpty(arg0) {
   selectedGuildId = undefined;
   ({ selectedGuildId, style } = arg0);
   const tmp = closure_15();
-  navigation = navigation(1509).useNavigation();
-  const obj = navigation(1509);
+  navigation = navigation(1510).useNavigation();
+  const obj = navigation(1510);
   items = [AuthenticationStore];
   const stateFromStores = navigation(563).useStateFromStores(items, () => null != sessionId.getSessionId());
   let tmp6 = null;
@@ -125,7 +125,7 @@ export default noop.memo(function GuildsEmpty(arg0) {
   const obj2 = navigation(563);
   obj3.type = navigation(1267).ImpressionTypes.VIEW;
   obj3.name = navigation(1267).ImpressionNames.GUILDS_EMPTY_NUX;
-  selectedGuildId(5834)(obj3);
+  selectedGuildId(5930)(obj3);
   const items1 = [tmp6, navigation];
   const effect = noop.useEffect(() => {
     if (null != selectedGuildId) {
@@ -187,9 +187,9 @@ export default noop.memo(function GuildsEmpty(arg0) {
       }
     }
   }, items1);
-  const tmp7 = selectedGuildId(5834);
-  const isScreenLandscape = navigation(10043).useIsScreenLandscape();
-  navigation(17556);
+  const tmp7 = selectedGuildId(5930);
+  const isScreenLandscape = navigation(10157).useIsScreenLandscape();
+  navigation(17671);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: null, children: null };
@@ -200,7 +200,7 @@ export default noop.memo(function GuildsEmpty(arg0) {
     const obj7 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: null };
     const intl = tmp2(1114).intl;
     obj7.children = intl.string(tmp2(1114).t["7hB4kg"]);
-    obj6.children = closure_13(tmp2(5827).Text, obj7);
+    obj6.children = closure_13(tmp2(5923).Text, obj7);
     obj5.children = closure_13(closure_5, obj6);
     const items3 = [closure_13(closure_5, obj5), ];
     let tmp18;

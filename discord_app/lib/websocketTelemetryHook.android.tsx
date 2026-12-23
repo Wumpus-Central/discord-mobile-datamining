@@ -1,6 +1,6 @@
-// === Module 21341: websocketTelemetryHook ===
+// === Module 21462: websocketTelemetryHook ===
 
-// Module 21341 (websocketTelemetryHook)
+// Module 21462 (websocketTelemetryHook)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/websocketTelemetryHook.android.tsx");

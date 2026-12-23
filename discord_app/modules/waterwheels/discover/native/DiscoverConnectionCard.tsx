@@ -1,21 +1,21 @@
-// === Module 18911: DiscoverConnectionCard ===
+// === Module 19029: DiscoverConnectionCard ===
 
-// Module 18911 (DiscoverConnectionCard)
+// Module 19029 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import _modDef2710 from "module_2710" /* 2710 */;
-import useToken from "useToken" /* 5818 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import LinkIcon from "LinkIcon" /* 6032 */;
-import PlatformsDefault from "Platforms" /* 7545 */;
-import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9591 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18912 */;
-import _mod18913 from "module_18913" /* 18913 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import _modDef2773 from "module_2773" /* 2773 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import LinkIcon from "LinkIcon" /* 6128 */;
+import PlatformsDefault from "Platforms" /* 7641 */;
+import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9705 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19030 */;
+import _mod19031 from "module_19031" /* 19031 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio, Platform, StyleSheet, View: c3 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { shadow: null, section: null, card: null, art: null, gradient: null, gradientBackground: null, platforms: null, platform: null, playstation: null, steam: null, platformIcon: null, steamIcon: null, content: null, copy: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj2.shadow = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -31,7 +31,7 @@ let obj3 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefaul
 obj2.section = { gap: nativeDefault.space.PX_8 };
 let obj4 = { gap: nativeDefault.space.PX_8 };
 obj2.card = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let num = 108;
 if (PlatformUtils.isAndroid()) {
   num = PixelRatio.roundToNearestPixel(108);
@@ -80,7 +80,7 @@ export default function DiscoverConnectionCard(onPress) {
   const tmp13 = WaterwheelsSectionLabelDefault;
   obj7.icon = React4(LinkIcon.LinkIcon, { size: "sm", color: nativeDefault.colors.ICON_MUTED, accessible: false });
   const intl = util.intl;
-  obj7.text = intl.string(_modDef2710["0JwYUQ"]);
+  obj7.text = intl.string(_modDef2773["0JwYUQ"]);
   items = [React4(tmp13, obj7), ];
   const obj9 = { style: tmp.shadow, children: null };
   const obj10 = { style: tmp.card, children: null };
@@ -130,7 +130,7 @@ export default function DiscoverConnectionCard(onPress) {
   items6[2] = { backgroundColor: color };
   const obj20 = { accessible: false, source: null, style: null };
   const alphaResult = _modDef671(token2).alpha(0);
-  obj20.source = _mod18913;
+  obj20.source = _mod19031;
   obj20.style = tmp.steamIcon;
   obj19.children = React4(FastImageDefault, obj20);
   items5[1] = React4(React3, obj19);
@@ -142,17 +142,17 @@ export default function DiscoverConnectionCard(onPress) {
   const obj22 = { style: tmp.copy, children: null };
   const obj23 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj23.children = intl2.string(_modDef2710["8mRFUA"]);
+  obj23.children = intl2.string(_modDef2773["8mRFUA"]);
   const items8 = [React4(Text_Text.Text, obj23), ];
   const obj24 = { variant: "body-sm/normal", color: "text-subtle", children: null };
   const intl3 = util.intl;
-  obj24.children = intl3.string(_modDef2710["Y3JHC/"]);
+  obj24.children = intl3.string(_modDef2773["Y3JHC/"]);
   items8[1] = React4(Text_Text.Text, obj24);
   obj22.children = items8;
   const items9 = [hasOwnProperty(React3, obj22), ];
   const obj25 = { size: "sm", variant: "secondary", grow: true, text: null, icon: null, onPress: null };
   const intl4 = util.intl;
-  obj25.text = intl4.string(_modDef2710.sbvN6F);
+  obj25.text = intl4.string(_modDef2773.sbvN6F);
   const tmp2Result2 = FastImageDefault;
   obj25.icon = React4(ExperimentalGameControllerLinkIcon.ExperimentalGameControllerLinkIcon, { size: "sm", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT });
   obj25.onPress = onPress.onPress;

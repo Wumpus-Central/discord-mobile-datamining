@@ -1,10 +1,10 @@
-// === Module 13693: useAutocompleteAnimatedHeightStyles ===
+// === Module 13810: useAutocompleteAnimatedHeightStyles ===
 
-// Module 13693 (useAutocompleteAnimatedHeightStyles)
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5894 */;
-import timingPresets from "timingPresets" /* 6763 */;
+// Module 13810 (useAutocompleteAnimatedHeightStyles)
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5990 */;
+import timingPresets from "timingPresets" /* 6859 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useAutocompleteAnimatedHeightStylesTsx1(){let[withTiming,height,timingStandard,isFrozenSharedValue]=this.__closure;return{height:withTiming(height,timingStandard),display:!isFrozenSharedValue.get()?'flex':'none'};})" };
@@ -31,5 +31,5 @@ export default function useAutocompleteAnimatedHeightStyles(arg0, arg1) {
   useAutocompleteAnimatedHeightStylesTsx1.__closure = items1;
   useAutocompleteAnimatedHeightStylesTsx1.__workletHash = 1718162287415;
   useAutocompleteAnimatedHeightStylesTsx1.__initData = tmp2;
-  return _mod1661.useAnimatedStyle(useAutocompleteAnimatedHeightStylesTsx1);
+  return _mod1662.useAnimatedStyle(useAutocompleteAnimatedHeightStylesTsx1);
 };

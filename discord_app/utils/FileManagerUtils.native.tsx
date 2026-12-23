@@ -1,6 +1,6 @@
-// === Module 8929: FileManagerUtils ===
+// === Module 9043: FileManagerUtils ===
 
-// Module 8929 (FileManagerUtils)
+// Module 9043 (FileManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1150 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -41,7 +41,7 @@ let closure_5 = async function _readFile(arg0) {
               if (!obj.isAndroid()) {
                 return closure_1_1(1150).getConstants().SharedDirPath;
               }
-              obj = closure_1_0(1382);
+              obj = closure_1_0(1383);
             }
             if ("cache" === arg0) {
               let DocumentsDirPath = closure_1_1(1150).getConstants().CacheDirPath;

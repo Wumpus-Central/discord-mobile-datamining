@@ -1,26 +1,26 @@
-// === Module 20252: LaunchPadSearchResultUser ===
+// === Module 20371: LaunchPadSearchResultUser ===
 
-// Module 20252 (LaunchPadSearchResultUser)
+// Module 20371 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import isStreamingDefault from "isStreaming" /* 8976 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 19011 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19836 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19837 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19839 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20241 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20242 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20243 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import isStreamingDefault from "isStreaming" /* 9090 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 19129 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19958 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19959 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19961 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20360 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20361 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20362 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PresenceStore from "PresenceStore" /* 5688 */;
-import TypingStore from "TypingStore" /* 12832 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import TypingStore from "TypingStore" /* 12947 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
 
 require = fn;
 function UserResult(user) {
@@ -63,8 +63,8 @@ function UserResult(user) {
     }
     return value;
   }), items);
-  const fontScale = user(5848).useFontScale();
-  const obj = user(5848);
+  const fontScale = user(5944).useFontScale();
+  const obj = user(5944);
   const items1 = [LocaleStore];
   const stateFromStores = user(504).useStateFromStores(items1, () => locale.locale);
   const obj2 = user(504);
@@ -82,8 +82,8 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    relativeTimestamp = tmp6(9174).getRelativeTimestamp(extractTimestampResult);
-    const tmp6Result = tmp6(9174);
+    relativeTimestamp = tmp6(9288).getRelativeTimestamp(extractTimestampResult);
+    const tmp6Result = tmp6(9288);
   }
   let str = "text-muted";
   if (unread) {
@@ -98,7 +98,7 @@ function UserResult(user) {
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
   const items5 = [closure_13(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "d908a88043c538025668cbffc4a7b504", style: "pt-BR.messages.d908a88043c538025668cbffc4a7b504.compiled.messages", size: "jsona", animate: "bug", typing: "<string:16777533>", autoStatusCutout: "<string:27062081>" };
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "2533b1115f71d05b5b824eb37e148fb4", style: "nl.messages.2533b1115f71d05b5b824eb37e148fb4.compiled.messages", size: "jsona", animate: "PINK_61", typing: 1, autoStatusCutout: "ios_version" };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;
@@ -131,8 +131,8 @@ function UserResult(user) {
   let tmp14Result;
   if (null != lastMessage) {
     if (null != channel) {
-      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(9189).ChannelListLayoutTypes.COMPACT };
-      tmp14Result = closure_13(tmp6(11283).ChannelRowPreview, obj9);
+      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(9303).ChannelListLayoutTypes.COMPACT };
+      tmp14Result = closure_13(tmp6(11397).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -146,7 +146,7 @@ function UserResult(user) {
   items5[2] = renderChannelContentDefault(obj8);
   obj10.children = items5;
   obj5.children = tmp2Result6(closure_15(closure_14, obj10), { fontScale });
-  return tmp2Result5(closure_13(user(6933).PressableHighlight, obj5));
+  return tmp2Result5(closure_13(user(7029).PressableHighlight, obj5));
 }
 function UserResultWithChannel(arg0) {
   ({ user: require, channel } = arg0);
@@ -159,7 +159,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17817)(channel, { unread });
+  obj4.lastMessage = channel(17932)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;
@@ -167,10 +167,10 @@ function UserResultWithChannel(arg0) {
   return closure_13(UserResult, obj4);
 }
 const StatusTypes = fn(1071).StatusTypes;
-const UnreadSetting = fn(6168).UnreadSetting;
+const UnreadSetting = fn(6264).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { pressable: { flex: 1 }, pressableUnderlayColor: { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE } };
 let closure_16 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };

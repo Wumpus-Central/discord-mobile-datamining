@@ -1,7 +1,7 @@
-// === Module 17597: useVideoSegmentAnalytics ===
+// === Module 17712: useVideoSegmentAnalytics ===
 
-// Module 17597 (useVideoSegmentAnalytics)
-import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9782 */;
+// Module 17712 (useVideoSegmentAnalytics)
+import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9896 */;
 import _slicedToArray from "module_32" /* 32 */;
 import "module_19";
 

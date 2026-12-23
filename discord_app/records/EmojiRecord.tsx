@@ -1,8 +1,8 @@
-// === Module 20851: EmojiRecord ===
+// === Module 20971: EmojiRecord ===
 
-// Module 20851 (EmojiRecord)
-import Record from "Record" /* 1411 */;
-import UserRecord from "UserRecord" /* 1410 */;
+// Module 20971 (EmojiRecord)
+import Record from "Record" /* 1412 */;
+import UserRecord from "UserRecord" /* 1411 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("records/EmojiRecord.tsx");

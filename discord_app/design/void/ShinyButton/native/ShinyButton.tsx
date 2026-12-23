@@ -1,18 +1,18 @@
-// === Module 16431: ShinyButton/ShinyButton ===
+// === Module 16554: ShinyButton/ShinyButton ===
 
-// Module 16431 (ShinyButton/ShinyButton)
+// Module 16554 (ShinyButton/ShinyButton)
 import Button_ButtonDefault from "Button/Button" /* 1192 */;
-import _modDef1661 from "module_1661" /* 1661 */;
+import _modDef1662 from "module_1662" /* 1662 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 let AppState = fn(17).AppState;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { shinyButton: { overflow: "hidden" }, shineContainer: { width: "100%", height: "100%", position: "absolute", overflow: "hidden" }, shine: null, shineInner: { width: 16, height: "100%", backgroundColor: "rgba(255,255,255,0.1)" } };
 let size = { width: 56, height: "500%", transform: null, backgroundColor: "rgba(255,255,255,0.1)", top: "-100%", alignItems: "center" };
 let items = [{ rotate: "30deg" }];
@@ -55,7 +55,7 @@ export default function ShinyButton(disabled) {
     };
   }, []);
   const tmp5 = _slicedToArray(noop.useState("active" === AppState.currentState), 2);
-  let items1 = [c9, tmp3[0], 100, require("module_1661").withRepeat, require("module_1661").withSequence, require("timing/timing").withTiming, require("module_1661").withDelay, 750, 2000];
+  let items1 = [c9, tmp3[0], 100, require("module_1662").withRepeat, require("module_1662").withSequence, require("timing/timing").withTiming, require("module_1662").withDelay, 750, 2000];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -103,9 +103,9 @@ export default function ShinyButton(disabled) {
   ShinyButtonTsx1.__closure = items2;
   ShinyButtonTsx1.__workletHash = 1149292223259;
   ShinyButtonTsx1.__initData = tmp7;
-  closure_10 = require("module_1661").useAnimatedStyle(ShinyButtonTsx1);
+  closure_10 = require("module_1662").useAnimatedStyle(ShinyButtonTsx1);
   let obj3 = {};
-  let obj2 = require("module_1661");
+  let obj2 = require("module_1662");
   const merged1 = Object.assign(merged);
   const items3 = [disabled.style, tmp2.shinyButton];
   obj3.style = items3;
@@ -130,9 +130,9 @@ export default function ShinyButton(disabled) {
               const obj3 = { style: null };
               const items2 = [_undefined4.shineInner, c4];
               obj3.style = items2;
-              obj2.children = jsx(_modDef1661.View, { style: null });
-              obj.children = jsx(_modDef1661.View, { style: null, children: null });
-              tmp = jsx(_modDef1661.View, { onLayout: handleLayout, style: null, children: null });
+              obj2.children = jsx(_modDef1662.View, { style: null });
+              obj.children = jsx(_modDef1662.View, { style: null, children: null });
+              tmp = jsx(_modDef1662.View, { onLayout: handleLayout, style: null, children: null });
             }
           }
         }

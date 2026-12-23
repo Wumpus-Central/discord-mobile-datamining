@@ -1,8 +1,8 @@
-// === Module 15722: GuildBadgeLightning ===
+// === Module 15839: GuildBadgeLightning ===
 
-// Module 15722 (GuildBadgeLightning)
-import inlineStyles from "inlineStyles" /* 8176 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15716 */;
+// Module 15839 (GuildBadgeLightning)
+import inlineStyles from "inlineStyles" /* 8274 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

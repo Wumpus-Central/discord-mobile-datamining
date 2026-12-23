@@ -1,6 +1,6 @@
-// === Module 12906: AutomodTriggerType ===
+// === Module 13021: AutomodTriggerType ===
 
-// Module 12906 (AutomodTriggerType)
+// Module 13021 (AutomodTriggerType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodTriggerType.tsx");

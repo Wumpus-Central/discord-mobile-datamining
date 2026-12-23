@@ -1,25 +1,25 @@
-// === Module 19442: conjurePublishChanges ===
+// === Module 19557: conjurePublishChanges ===
 
-// Module 19442 (conjurePublishChanges)
+// Module 19557 (conjurePublishChanges)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
-import conjureAppInServer from "conjureAppInServer" /* 7924 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19424 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19425 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import conjureAppInServer from "conjureAppInServer" /* 8022 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11044 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19539 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19540 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19538 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 
 const require = globalThis.__r;
 
@@ -65,7 +65,7 @@ function conjurePublishChanges(removedAppChannels) {
     newAppChannels = [];
   }
   let intl = status(mapped[15]).intl;
-  importDefault = intl.string(require("module_4434").xI4N6Q);
+  importDefault = intl.string(require("module_4497").xI4N6Q);
   mapped = newAppChannels.map((label) => ({ key: "added:channel:" + label, group: "added", icon: "app_channel", label, detail }));
   const conjureAddedSurfacesResult = status(mapped[14]).conjureAddedSurfaces(project);
   let views3;
@@ -351,9 +351,9 @@ function conjurePublishChanges(removedAppChannels) {
                     deletable = tmp2.deletable;
                   }
                   if (true === deletable) {
-                    let kHmH4q = _modDef4434.KinYZh;
+                    let kHmH4q = _modDef4497.KinYZh;
                   } else {
-                    kHmH4q = _modDef4434.kHmH4q;
+                    kHmH4q = _modDef4497.kHmH4q;
                   }
                   let name;
                   if (tmp2 != null) {
@@ -811,11 +811,11 @@ function conjurePublishChangesPlacement(project, status, stateFromStores) {
   return result;
 }
 const Permissions = fn(1071).Permissions;
-let items = [fn(5454).ConjureSupportedSurface.APP_CHANNEL, fn(5454).ConjureSupportedSurface.VOICE_CHANNEL, fn(5454).ConjureSupportedSurface.ACTIVITY];
+let items = [fn(5551).ConjureSupportedSurface.APP_CHANNEL, fn(5551).ConjureSupportedSurface.VOICE_CHANNEL, fn(5551).ConjureSupportedSurface.ACTIVITY];
 const set = new Set(items);
-let items1 = [fn(5454).ConjureSupportedSurface.BOT, fn(5454).ConjureSupportedSurface.AUTOMOD, fn(5454).ConjureSupportedSurface.OVERLAY];
+let items1 = [fn(5551).ConjureSupportedSurface.BOT, fn(5551).ConjureSupportedSurface.AUTOMOD, fn(5551).ConjureSupportedSurface.OVERLAY];
 const set1 = new Set(items1);
-let items2 = [fn(5454).ConjureSupportedSurface.ACTIVITY, fn(5454).ConjureSupportedSurface.VOICE_CHANNEL];
+let items2 = [fn(5551).ConjureSupportedSurface.ACTIVITY, fn(5551).ConjureSupportedSurface.VOICE_CHANNEL];
 const set2 = new Set(items2);
 const map = new Map();
 let closure_27 = [];
@@ -885,7 +885,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     let obj = readConjurePublishChangesInput(closure_0);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "backgroundColor", removedBotPermissions: null };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: "user" };
     }
     return obj;
   }, items1);

@@ -1,11 +1,11 @@
-// === Module 12599: UserActivitySpotify ===
+// === Module 12714: UserActivitySpotify ===
 
-// Module 12599 (UserActivitySpotify)
+// Module 12714 (UserActivitySpotify)
 import native from "native" /* 1189 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ClientInfoUtilsAll from "ClientInfoUtils" /* 1381 */;
-import _modDef8782 from "module_8782" /* 8782 */;
-import SpotifyUtils from "SpotifyUtils" /* 11126 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
+import _modDef8886 from "module_8886" /* 8886 */;
+import SpotifyUtils from "SpotifyUtils" /* 11240 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -239,7 +239,7 @@ let closure_20 = async function _openAlbum(arg0) {
 };
 get_ActivityIndicator = fn(17);
 ({ Linking: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SpotifyConstants = fn(7849);
+const SpotifyConstants = fn(7947);
 ({ SpotifyEndpoints: metroImportDefault, SpotifyResourceTypes: closure_8 } = SpotifyConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -403,7 +403,7 @@ export function SpotifyPlayButton(activity) {
     }
   };
   let obj = { style: activity.style, children: null };
-  let obj2 = { icon: closure_9(activity(5841).Button.Icon, { source: _modDef8782 }), text: null, size: "sm", onPress: null, grow: true };
+  let obj2 = { icon: closure_9(activity(5937).Button.Icon, { source: _modDef8886 }), text: null, size: "sm", onPress: null, grow: true };
   const intl = activity(1114).intl;
   obj2.text = intl.formatToPlainString(activity(1114).t.LEgD7t, { platform: activity.name });
   obj2.onPress = function handlePress() {
@@ -416,7 +416,7 @@ export function SpotifyPlayButton(activity) {
     }
     return applyArgumentsResult;
   };
-  obj.children = closure_9(activity(5841).Button, obj2);
+  obj.children = closure_9(activity(5937).Button, obj2);
   return closure_9(closure_6, obj);
 }
 export { SpotifyTrack };

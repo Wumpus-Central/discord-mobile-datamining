@@ -1,7 +1,7 @@
-// === Module 10822: GuildMembersInMobileVCInvitesExperiment ===
+// === Module 10935: GuildMembersInMobileVCInvitesExperiment ===
 
-// Module 10822 (GuildMembersInMobileVCInvitesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 10935 (GuildMembersInMobileVCInvitesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-guild-members-in-mobile-vc-invites", kind: "guild", defaultConfig: { enabled: false }, variations: null };

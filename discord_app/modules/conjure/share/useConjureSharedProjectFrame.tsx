@@ -1,16 +1,16 @@
-// === Module 12706: useConjureSharedProjectFrame ===
+// === Module 12821: useConjureSharedProjectFrame ===
 
-// Module 12706 (useConjureSharedProjectFrame)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import openFrameDefault from "openFrame" /* 10922 */;
-import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12707 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+// Module 12821 (useConjureSharedProjectFrame)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import openFrameDefault from "openFrame" /* 11035 */;
+import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12822 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 
 const require = globalThis.__r;
 
@@ -148,14 +148,14 @@ export function useSharedFrameDestinationLabel(project, application, guildId) {
           }
           const intl2 = tmp(tmp2[11]).intl;
           const obj2 = { channel: combined };
-          return intl2.formatToPlainString(require("module_4434").nGJWhR, obj2);
+          return intl2.formatToPlainString(require("module_4497").nGJWhR, obj2);
         }
       }
     }
     let stringResult = null;
     if (null == stateFromStores.channelId) {
       const intl = tmp(tmp2[11]).intl;
-      stringResult = intl.string(require("module_4434")["M+VBRg"]);
+      stringResult = intl.string(require("module_4497")["M+VBRg"]);
     }
     return stringResult;
   }

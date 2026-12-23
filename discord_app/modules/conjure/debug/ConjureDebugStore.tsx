@@ -1,10 +1,10 @@
-// === Module 7937: ConjureDebugStore ===
+// === Module 8035: ConjureDebugStore ===
 
-// Module 7937 (ConjureDebugStore)
+// Module 8035 (ConjureDebugStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 7938 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7939 */;
+import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 8036 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8037 */;
 
 require = fn;
 let closure_2 = { pending: false, info: null, error: null, observedAt: null };

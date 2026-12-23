@@ -1,10 +1,10 @@
-// === Module 10118: StickersSpotIllustration ===
+// === Module 10232: StickersSpotIllustration ===
 
-// Module 10118 (StickersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef10119 from "module_10119" /* 10119 */;
-import _modDef10120 from "module_10120" /* 10120 */;
-import _modDef10121 from "module_10121" /* 10121 */;
+// Module 10232 (StickersSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef10233 from "module_10233" /* 10233 */;
+import _modDef10234 from "module_10234" /* 10234 */;
+import _modDef10235 from "module_10235" /* 10235 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class StickersSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10119 }, 3: null };
-let obj2 = { uri: _modDef10119 };
-obj[2] = { uri: _modDef10120 };
-const obj3 = { uri: _modDef10120 };
-obj[3] = { uri: _modDef10121 };
+let obj = { 1: null, 2: { uri: _modDef10233 }, 3: null };
+let obj2 = { uri: _modDef10233 };
+obj[2] = { uri: _modDef10234 };
+const obj3 = { uri: _modDef10234 };
+obj[3] = { uri: _modDef10235 };
 StickersSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StickersSpotIllustration.native.tsx");

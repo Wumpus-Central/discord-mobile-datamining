@@ -1,12 +1,12 @@
-// === Module 19371: InsetFrame ===
+// === Module 19489: InsetFrame ===
 
-// Module 19371 (InsetFrame)
+// Module 19489 (InsetFrame)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const obj3 = { pane: { flex: 1 }, shadow: null, card: null };
 let obj = { flex: 1, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);

@@ -1,7 +1,7 @@
-// === Module 14190: useConjureAppCreator ===
+// === Module 14307: useConjureAppCreator ===
 
-// Module 14190 (useConjureAppCreator)
-import ImagePreload from "ImagePreload" /* 14194 */;
+// Module 14307 (useConjureAppCreator)
+import ImagePreload from "ImagePreload" /* 14311 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -10,9 +10,9 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureAppCreator.tsx");
 
-export default function useConjureAppCreator(conjureProjectId, arg1, arg2) {
+export default function useConjureAppCreator(conjureProjectId, arg1, isConjureMobileEnabled) {
   closure_0 = conjureProjectId;
-  importDefault = arg2;
+  importDefault = isConjureMobileEnabled;
   conjureProjectId = undefined;
   if (conjureProjectId != null) {
     conjureProjectId = conjureProjectId.conjureProjectId;
@@ -20,23 +20,23 @@ export default function useConjureAppCreator(conjureProjectId, arg1, arg2) {
   if (conjureProjectId == null) {
     conjureProjectId = null;
   }
-  const tmp3Result = require("useConjureAppProject")(conjureProjectId, arg1, arg2);
+  const tmp3Result = require("useConjureAppProject")(conjureProjectId, arg1, isConjureMobileEnabled);
   project = tmp3Result.project;
   const remixProject = tmp3Result.remixProject;
   const editProject = tmp3Result.editProject;
   const isSettled = tmp3Result.isSettled;
-  const tmp6 = require("useConjureProjectOwner")(project, arg2);
+  const tmp6 = require("useConjureProjectOwner")(project, isConjureMobileEnabled);
   const owner = tmp6.owner;
   const isSettled2 = tmp6.isSettled;
   let avatarURL;
   if (owner != null) {
     avatarURL = owner.getAvatarURL(arg1, 32);
   }
-  items = [arg2, avatarURL];
+  items = [isConjureMobileEnabled, avatarURL];
   const effect = remixProject.useEffect(() => {
     let tmp = closure_1;
     if (closure_1) {
-      tmp = null != avatarURL;
+      tmp = typeof avatarURL === "string";
     }
     if (tmp) {
       ImagePreload.preloadImage(avatarURL);

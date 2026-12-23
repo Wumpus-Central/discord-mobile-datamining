@@ -1,8 +1,8 @@
-// === Module 15875: isClipsEnabled ===
+// === Module 15992: isClipsEnabled ===
 
-// Module 15875 (isClipsEnabled)
-import ClipsExperiment from "ClipsExperiment" /* 15876 */;
-import ClipsStore from "ClipsStore" /* 2146 */;
+// Module 15992 (isClipsEnabled)
+import ClipsExperiment from "ClipsExperiment" /* 15993 */;
+import ClipsStore from "ClipsStore" /* 2147 */;
 
 require = fn;
 const size = fn(2);

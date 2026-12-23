@@ -1,9 +1,9 @@
-// === Module 20551: ATTManager ===
+// === Module 20670: ATTManager ===
 
-// Module 20551 (ATTManager)
+// Module 20670 (ATTManager)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import AdUserActionCreators from "AdUserActionCreators" /* 9833 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import AdUserActionCreators from "AdUserActionCreators" /* 9947 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 require = fn;
 class ATTManager extends tmp2 {

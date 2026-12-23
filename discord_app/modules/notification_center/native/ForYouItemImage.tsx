@@ -1,21 +1,21 @@
-// === Module 19195: ForYouItemImage ===
+// === Module 19313: ForYouItemImage ===
 
-// Module 19195 (ForYouItemImage)
+// Module 19313 (ForYouItemImage)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Pressables from "Pressables" /* 6933 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8965 */;
+import Pressables from "Pressables" /* 7029 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9080 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-const getGuildAcronym = fn(5169).getGuildAcronym;
-const Constants = fn(19196);
+const getGuildAcronym = fn(5266).getGuildAcronym;
+const Constants = fn(19314);
 ({ FRIEND_BACKGROUND, MESSAGE_BACKGROUND, PROFILE_BACKGROUND } = Constants);
 const jsx = fn(21).jsx;
-let createStyles = fn(5299);
+let createStyles = fn(5396);
 let closure_9 = createStyles.createStyles((arg0) => {
   let num = 48;
   if (arg0) {
@@ -34,7 +34,7 @@ let closure_9 = createStyles.createStyles((arg0) => {
   obj.guildFallbackImage = size1;
   return obj;
 });
-createStyles = fn(5299);
+createStyles = fn(5396);
 let obj = { fallbackImage: { color: nativeDefault.colors.WHITE }, fallbackImageV2: null, brandBackground: null, profileBackground: null, friendBackground: null, messageBackground: null, guildGridBackground: null };
 let obj4 = { color: nativeDefault.colors.WHITE };
 obj.fallbackImageV2 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };

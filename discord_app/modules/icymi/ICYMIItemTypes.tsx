@@ -1,6 +1,6 @@
-// === Module 19258: ICYMIItemTypes ===
+// === Module 19376: ICYMIItemTypes ===
 
-// Module 19258 (ICYMIItemTypes)
+// Module 19376 (ICYMIItemTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/ICYMIItemTypes.tsx");

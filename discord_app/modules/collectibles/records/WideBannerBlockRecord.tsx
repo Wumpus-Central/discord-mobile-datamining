@@ -1,7 +1,7 @@
-// === Module 8463: WideBannerBlockRecord ===
+// === Module 8561: WideBannerBlockRecord ===
 
-// Module 8463 (WideBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8452 */;
+// Module 8561 (WideBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8550 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function WideBannerBlockRecord(arg0) {

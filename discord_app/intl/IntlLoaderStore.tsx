@@ -1,11 +1,11 @@
-// === Module 2199: IntlLoaderStore ===
+// === Module 2200: IntlLoaderStore ===
 
-// Module 2199 (IntlLoaderStore)
+// Module 2200 (IntlLoaderStore)
 import util from "util" /* 1114 */;
-import formatjs from "formatjs" /* 5052 */;
-import moment from "moment" /* 5083 */;
+import formatjs from "formatjs" /* 5149 */;
+import moment from "moment" /* 5180 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import module_2034 from "module_2034" /* 2034 */;
+import module_2035 from "module_2035" /* 2035 */;
 
 require = fn;
 let closure_5 = async function _setAppLocale(arg0) {
@@ -71,7 +71,7 @@ let closure_5 = async function _setAppLocale(arg0) {
                     closure_0 = tmp4;
                     dependencyMap = 1;
                     c2 = 1;
-                    const obj6 = { value: closure_0(2200).preloadAllIntlMessageFiles(), done: false };
+                    const obj6 = { value: closure_0(2201).preloadAllIntlMessageFiles(), done: false };
                     return obj6;
                   }
                 } else if (1 === tmp4) {
@@ -323,8 +323,8 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   let obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "code",
-    localeData: "text",
+    error: "JSON",
+    localeData: "backgroundColor",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },

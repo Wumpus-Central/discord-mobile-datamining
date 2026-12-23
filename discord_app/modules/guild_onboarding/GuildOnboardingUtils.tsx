@@ -1,18 +1,18 @@
-// === Module 7542: GuildOnboardingUtils ===
+// === Module 7638: GuildOnboardingUtils ===
 
-// Module 7542 (GuildOnboardingUtils)
+// Module 7638 (GuildOnboardingUtils)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import StringUtils from "StringUtils" /* 2161 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6854 */;
-import DefaultChannelUtils from "DefaultChannelUtils" /* 7538 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
-import GuildChannelStore from "GuildChannelStore" /* 5230 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import StringUtils from "StringUtils" /* 2162 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6950 */;
+import DefaultChannelUtils from "DefaultChannelUtils" /* 7634 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 const require = globalThis.__r;
 
@@ -79,11 +79,11 @@ function areStatesEqual(arg0, arg1) {
   }
   return tmp;
 }
-let closure_7 = fn(5230).GUILD_SELECTABLE_CHANNELS_KEY;
-const OnboardingConnectionType = fn(7537).OnboardingConnectionType;
+let closure_7 = fn(5327).GUILD_SELECTABLE_CHANNELS_KEY;
+const OnboardingConnectionType = fn(7633).OnboardingConnectionType;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, Permissions: closure_12 } = Constants);
-const GuildMemberFlags = fn(5218).GuildMemberFlags;
+const GuildMemberFlags = fn(5315).GuildMemberFlags;
 let date = new Date(1682488800000);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding/GuildOnboardingUtils.tsx");

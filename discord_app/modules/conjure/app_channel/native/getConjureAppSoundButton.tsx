@@ -1,11 +1,11 @@
-// === Module 14154: getConjureAppSoundButton ===
+// === Module 14271: getConjureAppSoundButton ===
 
-// Module 14154 (getConjureAppSoundButton)
+// Module 14271 (getConjureAppSoundButton)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import VoiceXIcon2 from "VoiceXIcon" /* 13283 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
+import VoiceXIcon2 from "VoiceXIcon" /* 13400 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 function showDeviceSilencedToast() {
   const obj2 = { text: null, icon: null };
   const intl = util.intl;
-  obj2.text = intl.string(_modDef4434.W8Q9fy);
+  obj2.text = intl.string(_modDef4497.W8Q9fy);
   obj2.icon = VoiceXIcon2.VoiceXIcon;
   ToastActionCreatorsDefault.open("CONJURE_APP_CHANNEL_DEVICE_SILENCED", obj2);
 }
@@ -23,12 +23,12 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   _require = arg0;
   importDefault = arg1;
   const intl = require("util").intl;
-  const tmp3 = _modDef4434;
+  const tmp3 = _modDef4497;
   const obj = { label: intl.string(arg1 ? tmp3.bd0Ufh : tmp3.dxBzpe), IconComponent: null, onPress: null };
   if (arg1) {
-    let VoiceXIcon = tmp(6893).VoiceNormalIcon;
+    let VoiceXIcon = tmp(6989).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(13283).VoiceXIcon;
+    VoiceXIcon = tmp(13400).VoiceXIcon;
   }
   obj.IconComponent = VoiceXIcon;
   obj.onPress = function onPress() {
@@ -44,16 +44,16 @@ export function getConjureAppSoundToggle(id, userMuted, stateFromStores) {
   _require = id;
   importDefault = tmp;
   const intl = require("util").intl;
-  const tmp4 = _modDef4434;
+  const tmp4 = _modDef4497;
   if (tmp) {
-    const VoiceNormalIcon = tmp2(6893).VoiceNormalIcon;
+    const VoiceNormalIcon = tmp2(6989).VoiceNormalIcon;
   } else {
-    const VoiceXIcon = tmp2(13283).VoiceXIcon;
+    const VoiceXIcon = tmp2(13400).VoiceXIcon;
   }
   if (tmp) {
-    let VoiceNormalIcon2 = tmp2(13283).VoiceXIcon;
+    let VoiceNormalIcon2 = tmp2(13400).VoiceXIcon;
   } else {
-    VoiceNormalIcon2 = tmp2(6893).VoiceNormalIcon;
+    VoiceNormalIcon2 = tmp2(6989).VoiceNormalIcon;
   }
   function onPress() {
     return FramesActionCreatorsDefault.setFrameUserMuted(closure_0, !closure_1);

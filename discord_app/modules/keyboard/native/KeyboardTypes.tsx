@@ -1,6 +1,6 @@
-// === Module 1634: KeyboardTypes ===
+// === Module 1635: KeyboardTypes ===
 
-// Module 1634 (KeyboardTypes)
+// Module 1635 (KeyboardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/KeyboardTypes.tsx");

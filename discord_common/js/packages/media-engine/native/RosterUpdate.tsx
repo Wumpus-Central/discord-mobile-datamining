@@ -1,6 +1,6 @@
-// === Module 2145: RosterUpdate ===
+// === Module 2146: RosterUpdate ===
 
-// Module 2145 (RosterUpdate)
+// Module 2146 (RosterUpdate)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/native/RosterUpdate.tsx");

@@ -1,36 +1,36 @@
-// === Module 12247: MessagesRenderer ===
+// === Module 12361: MessagesRenderer ===
 
-// Module 12247 (MessagesRenderer)
+// Module 12361 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import KeyboardTypes from "KeyboardTypes" /* 1634 */;
-import CodedLink from "CodedLink" /* 5929 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5937 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
-import QuestTypes from "QuestTypes" /* 6176 */;
-import Client from "Client" /* 6626 */;
-import QuestActionCreators from "QuestActionCreators" /* 9815 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11846 */;
-import computeScrollData from "computeScrollData" /* 11888 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11889 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11891 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11893 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12231 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12248 */;
-import MessagesHandlers from "MessagesHandlers" /* 12261 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12320 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12574 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13324 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 13325 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import KeyboardTypes from "KeyboardTypes" /* 1635 */;
+import CodedLink from "CodedLink" /* 6025 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 6033 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import Client from "Client" /* 6722 */;
+import QuestActionCreators from "QuestActionCreators" /* 9929 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11960 */;
+import computeScrollData from "computeScrollData" /* 12002 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12003 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12005 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12007 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12345 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12362 */;
+import MessagesHandlers from "MessagesHandlers" /* 12375 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12434 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12689 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13441 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 13442 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
 
 require = fn;
 function handleTapShowAltText(description) {
@@ -55,9 +55,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(10021).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5212).getUserCommunicationDisabledVersion;
-const Changeset = fn(8489).Changeset;
+let closure_6 = fn(10135).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5309).getUserCommunicationDisabledVersion;
+const Changeset = fn(8587).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);

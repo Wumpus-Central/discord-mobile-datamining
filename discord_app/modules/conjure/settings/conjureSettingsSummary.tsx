@@ -1,20 +1,20 @@
-// === Module 19499: conjureSettingsSummary ===
+// === Module 19615: conjureSettingsSummary ===
 
-// Module 19499 (conjureSettingsSummary)
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 11046 */;
+// Module 19615 (conjureSettingsSummary)
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 11160 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 const util = intl(1114);
-const conjureSettingValues = intl(11047);
+const conjureSettingValues = intl(11161);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSummary.tsx");
 
-export function conjureSettingsSummary(request2, settings, arg2) {
+export function conjureSettingsSummary(items, settings, arg2) {
   _require = settings;
   closure_1 = arg2;
-  let result = require("conjureSettingsRequest").conjureSettingsRequestKeys(request2, settings);
+  let result = require("conjureSettingsRequest").conjureSettingsRequestKeys(items, settings);
   return result.flatMap((key) => {
     let intl = require;
     let prop = dependencyMap;
@@ -34,7 +34,7 @@ export function conjureSettingsSummary(request2, settings, arg2) {
         let obj3 = { label, value: null };
         if ("secret" === result.kind) {
           intl = util.intl;
-          prop = _modDef4434["w0Pnu+"];
+          prop = _modDef4497["w0Pnu+"];
           let stringResult = intl.string(prop);
         } else {
           def2 = result.def;
@@ -51,9 +51,9 @@ export function conjureSettingsSummary(request2, settings, arg2) {
           if ("checkbox" === type) {
             const intl6 = util.intl;
             if (true === result1) {
-              let nXtpn3 = _modDef4434.nXtpn3;
+              let nXtpn3 = _modDef4497.nXtpn3;
             } else {
-              nXtpn3 = _modDef4434["0vfaMW"];
+              nXtpn3 = _modDef4497["0vfaMW"];
             }
             intl6.string(nXtpn3);
           } else if ("select" === type) {
@@ -78,7 +78,7 @@ export function conjureSettingsSummary(request2, settings, arg2) {
               const tmp = closure_1(item);
               if (null == tmp) {
                 const intl = def2(1114).intl;
-                let stringResult = intl.string(closure_1(4434).Fw9G9A);
+                let stringResult = intl.string(closure_1(4497).Fw9G9A);
               } else {
                 stringResult = tmp;
                 if ("category" !== def2.channel_filter) {
@@ -92,10 +92,10 @@ export function conjureSettingsSummary(request2, settings, arg2) {
           } else if ("game" === type) {
             if (0 === mapped.length) {
               const intl5 = util.intl;
-              let stringResult2 = intl5.string(_modDef4434.nEv677);
+              let stringResult2 = intl5.string(_modDef4497.nEv677);
             } else {
               const intl4 = util.intl;
-              stringResult2 = intl4.string(_modDef4434.Fw9G9A);
+              stringResult2 = intl4.string(_modDef4497.Fw9G9A);
             }
             stringResult = stringResult2;
           } else {
@@ -105,12 +105,12 @@ export function conjureSettingsSummary(request2, settings, arg2) {
               }
             }
             const intl3 = util.intl;
-            stringResult = intl3.string(_modDef4434.Fw9G9A);
+            stringResult = intl3.string(_modDef4497.Fw9G9A);
           }
           const intlResult = conjureSettingValues;
         }
         obj3.value = stringResult;
-        obj2.text = intl2.formatToPlainString(_modDef4434["Z+FC3j"], obj3);
+        obj2.text = intl2.formatToPlainString(_modDef4497["Z+FC3j"], obj3);
         obj3 = [obj2];
       }
     }
@@ -122,8 +122,8 @@ export function conjureSavedKeysSummary(arr) {
     const intl = require("util").intl;
     const obj = { label, value: null };
     const intl2 = require("util").intl;
-    obj.value = intl2.string(_modDef4434["w0Pnu+"]);
-    return intl.formatToPlainString(_modDef4434["Z+FC3j"], obj);
+    obj.value = intl2.string(_modDef4497["w0Pnu+"]);
+    return intl.formatToPlainString(_modDef4497["Z+FC3j"], obj);
   });
   return mapped.join(" \u00B7 ");
 }

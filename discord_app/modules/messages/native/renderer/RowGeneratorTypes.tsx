@@ -1,6 +1,6 @@
-// === Module 8770: RowGeneratorTypes ===
+// === Module 8874: RowGeneratorTypes ===
 
-// Module 8770 (RowGeneratorTypes)
+// Module 8874 (RowGeneratorTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/RowGeneratorTypes.tsx");

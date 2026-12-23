@@ -1,9 +1,9 @@
-// === Module 15764: useLinkedGameOrganizationDisplayNoun ===
+// === Module 15881: useLinkedGameOrganizationDisplayNoun ===
 
-// Module 15764 (useLinkedGameOrganizationDisplayNoun)
-import GuildStore from "GuildStore" /* 5163 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11898 */;
-import GameOrganizationStore from "GameOrganizationStore" /* 15762 */;
+// Module 15881 (useLinkedGameOrganizationDisplayNoun)
+import GuildStore from "GuildStore" /* 5260 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12012 */;
+import GameOrganizationStore from "GameOrganizationStore" /* 15879 */;
 
 const require = globalThis.__r;
 

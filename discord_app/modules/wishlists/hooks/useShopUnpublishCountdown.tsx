@@ -1,6 +1,6 @@
-// === Module 16282: useShopUnpublishCountdown ===
+// === Module 16405: useShopUnpublishCountdown ===
 
-// Module 16282 (useShopUnpublishCountdown)
+// Module 16405 (useShopUnpublishCountdown)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ export default function useShopUnpublishCountdown(getTime) {
   items = [time, flag];
   const effect = noop.useEffect(() => {
     if (null != tick) {
-      const diff = tmp - c0(8894).SHOP_UNPUBLISH_LABEL_THRESHOLD_MS;
+      const diff = tmp - c0(9008).SHOP_UNPUBLISH_LABEL_THRESHOLD_MS;
       dependencyMap = diff;
       tick = function tick() {
         const timestamp = Date.now();
@@ -63,7 +63,7 @@ export default function useShopUnpublishCountdown(getTime) {
       return () => clearTimeout(closure_0);
     }
   }, items);
-  return flag(8894).getShopUnpublishCountdown(getTime);
+  return flag(9008).getShopUnpublishCountdown(getTime);
 };
 export function useHasShopUnpublishCountdown(memo1) {
   const nextFutureShopUnpublishedAt = require("WishlistShopUnpublishUtils").getNextFutureShopUnpublishedAt(memo1);
@@ -77,7 +77,7 @@ export function useHasShopUnpublishCountdown(memo1) {
   items = [time, false];
   const effect = noop.useEffect(() => {
     if (null != tick) {
-      const diff = tmp - c0(8894).SHOP_UNPUBLISH_LABEL_THRESHOLD_MS;
+      const diff = tmp - c0(9008).SHOP_UNPUBLISH_LABEL_THRESHOLD_MS;
       dependencyMap = diff;
       tick = function tick() {
         const timestamp = Date.now();

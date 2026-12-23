@@ -1,19 +1,19 @@
-// === Module 16806: conjureBackgroundFrames ===
+// === Module 19899: conjureBackgroundFrames ===
 
-// Module 16806 (conjureBackgroundFrames)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import leaveFrame from "leaveFrame" /* 7923 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11208 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16723 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16807 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16809 */;
+// Module 19899 (conjureBackgroundFrames)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5585 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7998 */;
+import leaveFrame from "leaveFrame" /* 8021 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11322 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16846 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19900 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 19902 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5480 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 require = fn;
 function isRunningInBackground(surface) {
@@ -70,7 +70,7 @@ function closeBackgroundedConjureAppFrames(applicationId, arg1) {
   }
   obj = validateConjureAppFrame;
 }
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ FrameIntent: metroImportDefault, makeFrameId: closure_8 } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFrames.tsx");

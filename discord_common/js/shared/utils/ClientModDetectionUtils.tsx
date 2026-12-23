@@ -1,6 +1,6 @@
-// === Module 1356: ClientModDetectionUtils ===
+// === Module 1357: ClientModDetectionUtils ===
 
-// Module 1356 (ClientModDetectionUtils)
+// Module 1357 (ClientModDetectionUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/ClientModDetectionUtils.tsx");

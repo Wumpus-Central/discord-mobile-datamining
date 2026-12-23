@@ -1,24 +1,24 @@
-// === Module 21018: GameOrganizationCard ===
+// === Module 21139: GameOrganizationCard ===
 
-// Module 21018 (GameOrganizationCard)
+// Module 21139 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import GroupIcon from "GroupIcon" /* 6881 */;
-import Card from "Card" /* 6926 */;
-import _modDef7748 from "module_7748" /* 7748 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12553 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12556 */;
+import _modDef2769 from "module_2769" /* 2769 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import GroupIcon from "GroupIcon" /* 6977 */;
+import Card from "Card" /* 7022 */;
+import _modDef7846 from "module_7846" /* 7846 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12667 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12670 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { details: { flex: 1 }, gameIcon: null };
 let size = { width: PX_16, height: PX_16, borderRadius: nativeDefault.radii.xs };
 obj2.gameIcon = size;
@@ -66,7 +66,7 @@ export default function GameOrganizationCard(trailing) {
       if (null != maxMembers) {
         const intl = util.intl;
         const obj8 = { count: memberCount, max: maxMembers };
-        formatToPlainStringResult = intl.formatToPlainString(_modDef2706.VuENGl, obj8);
+        formatToPlainStringResult = intl.formatToPlainString(_modDef2769.VuENGl, obj8);
       }
       const obj9 = { variant: "body-sm/medium", color: "text-subtle", children: formatToPlainStringResult };
       items2[1] = React3(Text_Text.Text, obj9);
@@ -88,7 +88,7 @@ export default function GameOrganizationCard(trailing) {
       const obj12 = { uri: gameOrganizationGameIconURL };
       let tmp10Result2 = obj12;
     } else {
-      tmp10Result2 = _modDef7748;
+      tmp10Result2 = _modDef7846;
     }
     const obj13 = { source: tmp10Result2, style: Text.gameIcon };
     const items3 = [React3(tmp8Result, obj13), ];

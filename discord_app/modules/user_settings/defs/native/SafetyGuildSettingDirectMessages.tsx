@@ -1,20 +1,20 @@
-// === Module 18479: SafetyGuildSettingDirectMessages ===
+// === Module 18594: SafetyGuildSettingDirectMessages ===
 
-// Module 18479 (SafetyGuildSettingDirectMessages)
+// Module 18594 (SafetyGuildSettingDirectMessages)
 import util from "util" /* 1114 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import common_AlertDefault from "common/Alert" /* 5859 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17205 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18474 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18480 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import common_AlertDefault from "common/Alert" /* 5955 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17320 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18589 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18595 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18471);
+const UserSettingsSafetySelectedGuildStore = fn(18586);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(12192).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(12191);
+let closure_6 = fn(12306).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(12305);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const allowFriendsFromMutualGuildsOnly = useAllowFriendsFromMutualGuildsOnly.useAllowFriendsFromMutualGuildsOnly();
@@ -52,7 +52,7 @@ const toggle = SettingBuilders.createToggle({
       return stringResult;
     }
   },
-  parent: fn(8558).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8656).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue() {
     const selectedGuildId = hasOwnProperty().selectedGuildId;
     const RestrictedGuildIds = UserSettings.RestrictedGuildIds;

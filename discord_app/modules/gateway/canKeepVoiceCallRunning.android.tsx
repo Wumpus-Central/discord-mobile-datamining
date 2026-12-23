@@ -1,10 +1,10 @@
-// === Module 16075: canKeepVoiceCallRunning ===
+// === Module 16193: canKeepVoiceCallRunning ===
 
-// Module 16075 (canKeepVoiceCallRunning)
+// Module 16193 (canKeepVoiceCallRunning)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10058 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;

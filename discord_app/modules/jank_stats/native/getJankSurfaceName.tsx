@@ -1,10 +1,10 @@
-// === Module 18626: getJankSurfaceName ===
+// === Module 18741: getJankSurfaceName ===
 
-// Module 18626 (getJankSurfaceName)
-import getJankScreenName from "getJankScreenName" /* 18621 */;
-import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18625 */;
+// Module 18741 (getJankSurfaceName)
+import getJankScreenName from "getJankScreenName" /* 18736 */;
+import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18740 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5737 */;
+import ActionSheetStore from "ActionSheetStore" /* 5833 */;
 
 require = fn;
 function composeJankSurfaceName(getBaseScreenName) {
@@ -85,7 +85,7 @@ function composeJankSurfaceName(getBaseScreenName) {
     obj4 = getJankScreenName;
   }
 }
-const JankScreenConstants = fn(18622);
+const JankScreenConstants = fn(18737);
 ({ CHANNEL_DETAILS_SCREEN: hasOwnProperty, INTERACTION_NONE: closure_6, PANEL_SURFACE: metroImportDefault, SHEET_SURFACE: closure_8 } = JankScreenConstants);
 const set = new Set(["SimpleActionSheet"]);
 const main = "main";

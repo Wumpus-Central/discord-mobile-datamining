@@ -1,7 +1,7 @@
-// === Module 7838: guildHasOnboardingHome ===
+// === Module 7936: guildHasOnboardingHome ===
 
-// Module 7838 (guildHasOnboardingHome)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
+// Module 7936 (guildHasOnboardingHome)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

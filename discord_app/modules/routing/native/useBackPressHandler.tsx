@@ -1,11 +1,11 @@
-// === Module 5821: useBackPressHandler ===
+// === Module 5917: useBackPressHandler ===
 
-// Module 5821 (useBackPressHandler)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import KeyCommands from "KeyCommands" /* 5822 */;
+// Module 5917 (useBackPressHandler)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import KeyCommands from "KeyCommands" /* 5918 */;
 import noop from "module_19" /* 19 */;
 
-const BackPressTracking = tmp(5824);
+const BackPressTracking = tmp(5920);
 require = fn;
 const NativeModules = fn(17).NativeModules;
 const size = fn(2);

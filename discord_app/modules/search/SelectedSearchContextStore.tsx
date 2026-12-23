@@ -1,13 +1,13 @@
-// === Module 12280: SelectedSearchContextStore ===
+// === Module 12394: SelectedSearchContextStore ===
 
-// Module 12280 (SelectedSearchContextStore)
+// Module 12394 (SelectedSearchContextStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1414 from "module_1414" /* 1414 */;
+import _modDef1415 from "module_1415" /* 1415 */;
 
 function handleSearchContextUpdate(searchContext) {
   searchContext = searchContext.searchContext;
-  if (_modDef1414(c2, searchContext)) {
+  if (_modDef1415(c2, searchContext)) {
     return false;
   } else {
     c2 = searchContext;

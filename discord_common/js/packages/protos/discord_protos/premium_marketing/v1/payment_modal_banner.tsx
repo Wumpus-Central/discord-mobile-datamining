@@ -1,8 +1,8 @@
-// === Module 9725: payment_modal_banner ===
+// === Module 9839: payment_modal_banner ===
 
-// Module 9725 (payment_modal_banner)
+// Module 9839 (payment_modal_banner)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9718 */;
+import localized_string from "localized_string" /* 9832 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

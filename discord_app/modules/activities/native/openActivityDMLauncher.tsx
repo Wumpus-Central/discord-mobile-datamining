@@ -1,6 +1,6 @@
-// === Module 15794: openActivityDMLauncher ===
+// === Module 15911: openActivityDMLauncher ===
 
-// Module 15794 (openActivityDMLauncher)
+// Module 15911 (openActivityDMLauncher)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -149,7 +149,7 @@ let closure_5 = async function _openActivityDMLauncher(arg0) {
     }
   }
 };
-const AppLauncherRouteName = fn(1507).AppLauncherRouteName;
+const AppLauncherRouteName = fn(1508).AppLauncherRouteName;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/native/openActivityDMLauncher.tsx");
 

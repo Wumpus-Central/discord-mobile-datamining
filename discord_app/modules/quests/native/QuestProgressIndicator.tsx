@@ -1,15 +1,15 @@
-// === Module 17594: QuestProgressIndicator ===
+// === Module 17709: QuestProgressIndicator ===
 
-// Module 17594 (QuestProgressIndicator)
+// Module 17709 (QuestProgressIndicator)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import inlineStyles from "inlineStyles" /* 8176 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import inlineStyles from "inlineStyles" /* 8274 */;
 import noop_mod from "module_19" /* 19 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import jsxProd from "jsxProd" /* 21 */;
-import module_1661 from "module_1661" /* 1661 */;
-import createStyles from "createStyles" /* 5299 */;
+import module_1662 from "module_1662" /* 1662 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let noop = noop_mod;
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const dependencyMap = ["#666777", "#535564"];
 let c13 = "#30C77399";
-let closure_14 = module_1661.createAnimatedComponent(inlineStyles.Circle);
+let closure_14 = module_1662.createAnimatedComponent(inlineStyles.Circle);
 const QUEST_PROGRESS_DIAMETER_BY_SIZE = { "x-sm": 40, sm: 64, md: 72, "md-lg": 100, lg: 128 };
 let closure_16 = createStyles.createStyles((arg0) => {
   const obj = { wrapper: { position: "relative" }, container: { position: "relative", display: "flex", justifyContent: "center", alignItems: "center", zIndex: 1 }, completionGlow: { shadowOffset: { width: 0, height: 0 }, shadowRadius: 20, shadowOpacity: 0, elevation: 4, shadowColor: v30C77399 }, androidCompletionGlow: null, canvas: null, imageContainer: null, progressPath: null, confetti: null };
@@ -85,20 +85,20 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   const result2 = 2 * Math.PI;
   const tmp9 = closure_16(obj[size]);
   confetti = tmp9;
-  sharedValue = require("module_1661").useSharedValue(progress);
-  const tmpResult = require("module_1661");
+  sharedValue = require("module_1662").useSharedValue(progress);
+  const tmpResult = require("module_1662");
   let num = 0;
   if (flag) {
     num = 0.7;
   }
-  sharedValue1 = require("module_1661").useSharedValue(num);
+  sharedValue1 = require("module_1662").useSharedValue(num);
   const userStatus = quest.userStatus;
   let completedAt;
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
   closure_8 = tmp13;
-  const tmpResult9 = require("module_1661");
+  const tmpResult9 = require("module_1662");
   let num2 = 0;
   if (null != completedAt) {
     num2 = 0;
@@ -106,8 +106,8 @@ export default noop.memo(function QuestProgressIndicator(loading) {
       num2 = 1;
     }
   }
-  sharedValue2 = require("module_1661").useSharedValue(num2);
-  const tmpResult10 = require("module_1661");
+  sharedValue2 = require("module_1662").useSharedValue(num2);
+  const tmpResult10 = require("module_1662");
   const items1 = [closure_17, sharedValue2];
   _require = undefined;
   [tmp15, tmp16] = items1;
@@ -121,8 +121,8 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   QuestProgressIndicatorTsx1.__closure = items2;
   QuestProgressIndicatorTsx1.__workletHash = 3121805679544;
   QuestProgressIndicatorTsx1.__initData = tmp15;
-  const animatedStyle = require("module_1661").useAnimatedStyle(QuestProgressIndicatorTsx1);
-  const tmpResult11 = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(QuestProgressIndicatorTsx1);
+  const tmpResult11 = require("module_1662");
   const items3 = [closure_18, sharedValue2];
   _require = undefined;
   [tmp18, tmp19] = items3;
@@ -138,8 +138,8 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   QuestProgressIndicatorTsx2.__closure = items4;
   QuestProgressIndicatorTsx2.__workletHash = 9525209165725;
   QuestProgressIndicatorTsx2.__initData = tmp18;
-  const animatedStyle1 = require("module_1661").useAnimatedStyle(QuestProgressIndicatorTsx2);
-  const tmpResult12 = require("module_1661");
+  const animatedStyle1 = require("module_1662").useAnimatedStyle(QuestProgressIndicatorTsx2);
+  const tmpResult12 = require("module_1662");
   const items5 = [closure_19, result3, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -154,8 +154,8 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   QuestProgressIndicatorTsx3.__closure = items6;
   QuestProgressIndicatorTsx3.__workletHash = 1132687459350;
   QuestProgressIndicatorTsx3.__initData = tmp23;
-  const animatedProps = require("module_1661").useAnimatedProps(QuestProgressIndicatorTsx3);
-  const tmpResult13 = require("module_1661");
+  const animatedProps = require("module_1662").useAnimatedProps(QuestProgressIndicatorTsx3);
+  const tmpResult13 = require("module_1662");
   const items7 = [closure_20, sharedValue1];
   _require = undefined;
   [tmp27, tmp28] = items7;
@@ -170,7 +170,7 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   QuestProgressIndicatorTsx4.__workletHash = 8680086150119;
   QuestProgressIndicatorTsx4.__initData = tmp27;
   const items9 = [sharedValue, progress, stateFromStores];
-  const animatedStyle2 = require("module_1661").useAnimatedStyle(QuestProgressIndicatorTsx4);
+  const animatedStyle2 = require("module_1662").useAnimatedStyle(QuestProgressIndicatorTsx4);
   scale(() => {
     let num = 500;
     if (stateFromStores) {
@@ -196,7 +196,7 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   ref = tmp32;
   const items11 = [tmp9.confetti, tmp5, obj[size]];
   const items12 = [null != completedAt, sharedValue2, stateFromStores];
-  const tmpResult14 = require("module_1661");
+  const tmpResult14 = require("module_1662");
   scale(() => {
     if (!stateFromStores) {
       if (closure_8) {
@@ -284,9 +284,9 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   obj15.children = ref(require("QuestRewardTile"), size2);
   items20[2] = ref(closure_8, obj15);
   obj7.children = items20;
-  items16[1] = closure_11(require("module_1661").View, obj7);
+  items16[1] = closure_11(require("module_1662").View, obj7);
   obj4.children = items16;
-  obj3.children = closure_11(require("module_1661").View, obj4);
+  obj3.children = closure_11(require("module_1662").View, obj4);
   return ref(PressableOpacity, obj3);
 });
 export const COMPLETION_GLOW_SHADOW_RADIUS = 20;

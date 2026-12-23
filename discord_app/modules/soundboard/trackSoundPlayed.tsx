@@ -1,18 +1,18 @@
-// === Module 14753: trackSoundPlayed ===
+// === Module 14870: trackSoundPlayed ===
 
-// Module 14753 (trackSoundPlayed)
+// Module 14870 (trackSoundPlayed)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SoundboardTypes from "SoundboardTypes" /* 6814 */;
-import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14754 */;
-import RunningGameStore from "RunningGameStore" /* 2147 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SoundboardTypes from "SoundboardTypes" /* 6910 */;
+import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14871 */;
+import RunningGameStore from "RunningGameStore" /* 2148 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6812).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6908).DEFAULT_SOUND_GUILD_ID;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({ AnalyticsPremiumFeatureNames: closure_9, AnalyticsPremiumFeatureTiers: closure_10 } = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/trackSoundPlayed.tsx");

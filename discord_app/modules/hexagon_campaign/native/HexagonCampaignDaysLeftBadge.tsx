@@ -1,11 +1,11 @@
-// === Module 17032: HexagonCampaignDaysLeftBadge ===
+// === Module 17147: HexagonCampaignDaysLeftBadge ===
 
-// Module 17032 (HexagonCampaignDaysLeftBadge)
+// Module 17147 (HexagonCampaignDaysLeftBadge)
 import util from "util" /* 1114 */;
-import _modDef4818 from "module_4818" /* 4818 */;
-import ClockIcon from "ClockIcon" /* 6045 */;
-import Badge from "Badge" /* 6940 */;
-import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 17033 */;
+import _modDef4881 from "module_4881" /* 4881 */;
+import ClockIcon from "ClockIcon" /* 6141 */;
+import Badge from "Badge" /* 7036 */;
+import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 17148 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export default function HexagonCampaignDaysLeftBadge(variant) {
   const obj2 = { type: null, variant: null, icon: null };
   const obj3 = { text: null };
   const intl = util.intl;
-  obj3.text = intl.formatToPlainString(_modDef4818["noGK/D"], { days: hexagonCampaignDaysLeft });
+  obj3.text = intl.formatToPlainString(_modDef4881["noGK/D"], { days: hexagonCampaignDaysLeft });
   obj2.type = obj3;
   obj2.variant = str;
   obj2.icon = ClockIcon.ClockIcon;

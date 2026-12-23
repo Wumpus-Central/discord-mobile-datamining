@@ -1,17 +1,17 @@
-// === Module 21000: LinkableGameOrganizationList ===
+// === Module 21121: LinkableGameOrganizationList ===
 
-// Module 21000 (LinkableGameOrganizationList)
+// Module 21121 (LinkableGameOrganizationList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5333 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import GroupIcon from "GroupIcon" /* 6881 */;
-import Card from "Card" /* 6926 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12556 */;
-import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 21001 */;
-import sortGameOrganizationsByLinkabilityDefault from "sortGameOrganizationsByLinkability" /* 21002 */;
+import _modDef2769 from "module_2769" /* 2769 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5430 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import GroupIcon from "GroupIcon" /* 6977 */;
+import Card from "Card" /* 7022 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12670 */;
+import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 21122 */;
+import sortGameOrganizationsByLinkabilityDefault from "sortGameOrganizationsByLinkability" /* 21123 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { card: { padding: 0, borderTopStartRadius: nativeDefault.radii.lg, borderTopEndRadius: nativeDefault.radii.lg, borderBottomStartRadius: nativeDefault.radii.lg, borderBottomEndRadius: nativeDefault.radii.lg, overflow: "hidden" }, disabledCard: { opacity: 0.5 }, cardContent: null, selectedCardContent: null, selectedCardTint: null, cardBorder: null, selectedCard: null, labels: null, cards: null };
 let obj3 = { padding: 0, borderTopStartRadius: nativeDefault.radii.lg, borderTopEndRadius: nativeDefault.radii.lg, borderBottomStartRadius: nativeDefault.radii.lg, borderBottomEndRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj.cardContent = { paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.lg };
@@ -131,7 +131,7 @@ let closure_8 = noop.memo(function LinkableGameOrganizationCard(gameOrganization
   } else {
     const intl = util.intl;
     const obj13 = { count: memberCount, max: maxMembers };
-    StringResult = intl.formatToPlainString(_modDef2706.VuENGl, obj13);
+    StringResult = intl.formatToPlainString(_modDef2769.VuENGl, obj13);
   }
 });
 const size = fn(2);

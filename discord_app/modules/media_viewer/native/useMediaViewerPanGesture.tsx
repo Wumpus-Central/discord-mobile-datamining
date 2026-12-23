@@ -1,11 +1,11 @@
-// === Module 15089: useMediaViewerPanGesture ===
+// === Module 15206: useMediaViewerPanGesture ===
 
-// Module 15089 (useMediaViewerPanGesture)
-import _mod1714 from "module_1714" /* 1714 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8989 */;
-import useVideoControls from "useVideoControls" /* 8990 */;
+// Module 15206 (useMediaViewerPanGesture)
+import _mod1715 from "module_1715" /* 1715 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9103 */;
+import useVideoControls from "useVideoControls" /* 9104 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -23,15 +23,15 @@ let result = size.fileFinishedImporting("modules/media_viewer/native/useMediaVie
 export function useMediaViewerPanGestureConfig(arg0, swipeVelocityThreshold, onClose) {
   _require = arg0;
   dependencyMap = onClose;
-  const sharedValue = require("module_1661").useSharedValue(false);
-  let obj = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue(false);
-  let obj2 = require("module_1661");
-  const sharedValue2 = require("module_1661").useSharedValue(0);
-  let obj3 = require("module_1661");
-  const sharedValue3 = require("module_1661").useSharedValue(0);
-  const obj4 = require("module_1661");
-  const sharedValue4 = require("module_1661").useSharedValue(true);
+  const sharedValue = require("module_1662").useSharedValue(false);
+  let obj = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue(false);
+  let obj2 = require("module_1662");
+  const sharedValue2 = require("module_1662").useSharedValue(0);
+  let obj3 = require("module_1662");
+  const sharedValue3 = require("module_1662").useSharedValue(0);
+  const obj4 = require("module_1662");
+  const sharedValue4 = require("module_1662").useSharedValue(true);
   items = [onClose];
   const callback = sharedValue.useCallback(() => {
     useVideoControls.tryPauseCurrentVideo();
@@ -51,7 +51,7 @@ export function useMediaViewerPanGestureConfig(arg0, swipeVelocityThreshold, onC
     }
     const obj2 = spring_spring;
     const merged = Object.assign(closure_4);
-    items = [closure_5, _mod1714.scheduleOnRN, callback];
+    items = [closure_5, _mod1715.scheduleOnRN, callback];
     c0 = undefined;
     c1 = undefined;
     [tmp6, tmp7, tmp8] = items;
@@ -118,7 +118,7 @@ export function useMediaViewerPanGesture(panGestureConfig, derivedValue) {
     useMediaViewerPanGestureTsx4.__workletHash = 9267057305244;
     useMediaViewerPanGestureTsx4.__initData = tmp15;
     const onUpdateResult = Gesture.Pan().maxPointers(1).activeOffsetY([-10, 10]).failOffsetX([-10, 10]).onStart(useMediaViewerPanGestureTsx2).onUpdate(useMediaViewerPanGestureTsx3);
-    const items6 = [closure_9, isInteracting, velocity, swipeVelocityThreshold, _mod1714.scheduleOnRN, _undefined5, translatePos, spring_spring.withSpring, closure_4];
+    const items6 = [closure_9, isInteracting, velocity, swipeVelocityThreshold, _mod1715.scheduleOnRN, _undefined5, translatePos, spring_spring.withSpring, closure_4];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;

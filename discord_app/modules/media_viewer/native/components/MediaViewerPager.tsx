@@ -1,10 +1,10 @@
-// === Module 15090: MediaViewerPager ===
+// === Module 15207: MediaViewerPager ===
 
-// Module 15090 (MediaViewerPager)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8988 */;
-import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 15091 */;
+// Module 15207 (MediaViewerPager)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 9102 */;
+import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 15208 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -71,12 +71,12 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   ref = obj2.useRef(null);
   ref1 = obj2.useRef(undefined);
   const tmp13 = require("getMediaViewerStateForScreen")(width, height, source);
-  sharedValue = require("module_1661").useSharedValue(false);
-  const tmpResult8 = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue(1);
+  sharedValue = require("module_1662").useSharedValue(false);
+  const tmpResult8 = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue(1);
   overlayEnabled = panGestureConfig.overlayEnabled;
   ({ isInteracting, isClosing } = panGestureConfig);
-  const tmpResult9 = require("module_1661");
+  const tmpResult9 = require("module_1662");
   items = [zoomed, sharedValue1, isClosing];
   _require = undefined;
   importDefault = undefined;
@@ -95,8 +95,8 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   MediaViewerPagerTsx1.__closure = items1;
   MediaViewerPagerTsx1.__workletHash = 2156756597178;
   MediaViewerPagerTsx1.__initData = tmp18;
-  const derivedValue = require("module_1661").useDerivedValue(MediaViewerPagerTsx1);
-  const tmpResult10 = require("module_1661");
+  const derivedValue = require("module_1662").useDerivedValue(MediaViewerPagerTsx1);
+  const tmpResult10 = require("module_1662");
   mediaViewerPanGesture = require("useMediaViewerPanGesture").useMediaViewerPanGesture(panGestureConfig, derivedValue);
   const effect = obj2.useEffect(() => entranceAnimationDriver(originLayout[10]).dismissKeyboard(), []);
   const items2 = [first, width, height, mediaItemHasSpoiler];
@@ -167,7 +167,7 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   items7[3] = callback1;
   items7[4] = callback3;
   items7[5] = mediaViewerPanGesture;
-  const callback4 = obj2.useCallback((onFinalizeResult) => {
+  const callback4 = obj2.useCallback((onStartResult) => {
     let num = 10;
     if (obj.isAndroid()) {
       num = 20;
@@ -178,9 +178,9 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
     const runOnJSResult = Gesture.Tap().runOnJS(true);
     const enabledResult = Gesture.Tap().runOnJS(true).enabled(!mediaItemHasSpoiler);
     const numberOfTapsResult = Gesture.Tap().runOnJS(true).enabled(!mediaItemHasSpoiler).numberOfTaps(2);
-    const maxDistanceResult = Gesture.Tap().runOnJS(true).enabled(!mediaItemHasSpoiler).numberOfTaps(2).maxDistance(num);
+    onStartResult = Gesture.Tap().runOnJS(true).enabled(!mediaItemHasSpoiler).numberOfTaps(2).maxDistance(num).onStart(callback2);
     const Gesture2 = LegacyBaseButton.Gesture;
-    const onStartResult = Gesture.Tap().runOnJS(true).enabled(!mediaItemHasSpoiler).numberOfTaps(2).maxDistance(num).onStart(callback2);
+    const maxDistanceResult = Gesture.Tap().runOnJS(true).enabled(!mediaItemHasSpoiler).numberOfTaps(2).maxDistance(num);
     const TapResult1 = Gesture2.Tap();
     let tmp5 = !mediaItemHasSpoiler;
     if (mediaItemHasSpoiler) {
@@ -202,7 +202,7 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
     const Gesture5 = LegacyBaseButton.Gesture;
     const onStartResult2 = Gesture3.LongPress().runOnJS(true).enabled(!mediaItemHasSpoiler).onStart(callback3);
     const Gesture6 = LegacyBaseButton.Gesture;
-    return Gesture4.Simultaneous(Gesture5.Race(onFinalizeResult, mediaViewerPanGesture), Gesture6.Exclusive(onStartResult, onStartResult1), onStartResult2);
+    return Gesture4.Simultaneous(Gesture5.Race(onStartResult, mediaViewerPanGesture), Gesture6.Exclusive(onStartResult, onStartResult1), onStartResult2);
   }, items7);
   const tmpResult11 = require("useMediaViewerPanGesture");
   const items8 = [height, sharedValue1];
@@ -236,14 +236,14 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   MediaViewerPagerTsx4.__closure = items11;
   MediaViewerPagerTsx4.__workletHash = 3436017293841;
   MediaViewerPagerTsx4.__initData = tmp33;
-  const animatedReaction = require("module_1661").useAnimatedReaction(MediaViewerPagerTsx3, MediaViewerPagerTsx4);
+  const animatedReaction = require("module_1662").useAnimatedReaction(MediaViewerPagerTsx3, MediaViewerPagerTsx4);
   const items12 = [entranceAnimationDriver, getSource, originLayout, overlayEnabled, renderMedia, index, width, height];
   const callback5 = obj2.useCallback((index) => {
     const obj = { selectedIndex: index, index, source: getSource(index), originLayout, renderMedia, windowWidth: width, windowHeight: height, entranceAnimationDriver, overlayEnabled };
     return jsx(MediaViewerItemPresenterDefault, { selectedIndex: index, index, source: getSource(index), originLayout, renderMedia, windowWidth: width, windowHeight: height, entranceAnimationDriver, overlayEnabled });
   }, items12);
   const obj3 = { ref, zoomScale: sharedValue1, onCreateGesture: callback, gestureEnabled: !mediaItemHasSpoiler, contentWidth: width2, contentHeight: height2, maximumZoomScale, children: null };
-  const tmpResult12 = require("module_1661");
+  const tmpResult12 = require("module_1662");
   const obj4 = {};
   const tmp9Result = require("ZoomLayoutGesture");
   const merged = Object.assign(onScrollWorklets);

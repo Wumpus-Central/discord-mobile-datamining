@@ -1,17 +1,17 @@
-// === Module 9856: MemberSafetyStore ===
+// === Module 9970: MemberSafetyStore ===
 
-// Module 9856 (MemberSafetyStore)
+// Module 9970 (MemberSafetyStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9859 */;
-import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 9862 */;
-import MemberSafetySupplementalUtils from "MemberSafetySupplementalUtils" /* 9863 */;
+import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9973 */;
+import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 9976 */;
+import MemberSafetySupplementalUtils from "MemberSafetySupplementalUtils" /* 9977 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function getMemberSafetyPageStore(guildId) {
@@ -45,7 +45,7 @@ function handleGuildRoleMemberUpdate(guildId) {
   items = [guildId.userId];
   return dependencyMap[guildId].updateMembersByMemberIds(items);
 }
-let closure_8 = fn(9857).GuildMemberSafetyPageStore;
+let closure_8 = fn(9971).GuildMemberSafetyPageStore;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 let c10 = false;
 const dependencyMap = {};

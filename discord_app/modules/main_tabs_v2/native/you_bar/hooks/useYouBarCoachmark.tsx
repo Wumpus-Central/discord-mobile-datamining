@@ -1,14 +1,14 @@
-// === Module 19037: useYouBarCoachmark ===
+// === Module 19155: useYouBarCoachmark ===
 
-// Module 19037 (useYouBarCoachmark)
+// Module 19155 (useYouBarCoachmark)
 import util from "util" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 
 require = fn;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 let closure_6 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useYouBarCoachmark.tsx");

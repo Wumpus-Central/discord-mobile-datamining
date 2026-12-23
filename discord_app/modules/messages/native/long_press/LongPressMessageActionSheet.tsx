@@ -1,29 +1,29 @@
-// === Module 12434: LongPressMessageActionSheet ===
+// === Module 12548: LongPressMessageActionSheet ===
 
-// Module 12434 (LongPressMessageActionSheet)
-import FlagUtils from "FlagUtils" /* 1409 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7734 */;
-import ActionSheet from "ActionSheet" /* 7776 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12433 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 12472 */;
-import EmojiRowDefault from "EmojiRow" /* 12473 */;
+// Module 12548 (LongPressMessageActionSheet)
+import FlagUtils from "FlagUtils" /* 1410 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7832 */;
+import ActionSheet from "ActionSheet" /* 7874 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12547 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12586 */;
+import EmojiRowDefault from "EmojiRow" /* 12587 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8494 */;
-import ReportToModStore from "ReportToModStore" /* 12435 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8592 */;
+import ReportToModStore from "ReportToModStore" /* 12549 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(5242).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5304).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(5339).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5401).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, AnalyticsPages: closure_15, ChannelTypes: closure_16, GuildFeatures: closure_17, LOCAL_BOT_ID: closure_18, MessageAttachmentFlags: closure_19, MessageFlags: closure_20, MessageStates: closure_21, MessageTypes: closure_22, MessageTypesSets: closure_23, Permissions: closure_24 } = Constants);
 const jsx = fn(21).jsx;

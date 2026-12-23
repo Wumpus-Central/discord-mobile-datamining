@@ -1,9 +1,9 @@
-// === Module 8311: AppStoreUserInitiatedAgeSignal ===
+// === Module 8409: AppStoreUserInitiatedAgeSignal ===
 
-// Module 8311 (AppStoreUserInitiatedAgeSignal)
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8146 */;
-import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8295 */;
-import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8306 */;
+// Module 8409 (AppStoreUserInitiatedAgeSignal)
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8244 */;
+import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8393 */;
+import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8404 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -95,7 +95,7 @@ let closure_5 = async function _submitUserInitiatedAgeSignal() {
           closure_128_4 = value;
           c4 = 4;
           c5 = 1;
-          const obj13 = { value: closure_129_0(closure_129_2[2]).getAppStoreAgeSignalAssertion(closure_128_2, false), done: false };
+          const obj13 = { value: closure_129_0(closure_129_2[2]).getAppStoreAgeSignalAssertion(closure_128_2), done: false };
           return obj13;
         }
       } else if (4 === tmp7) {
@@ -112,7 +112,7 @@ let closure_5 = async function _submitUserInitiatedAgeSignal() {
           const obj5 = closure_129_0(closure_129_2[5]);
           c4 = 5;
           c5 = 1;
-          const obj16 = { value: obj5.submitAgeSignal(closure_128_2, closure_128_4, false, "user_initiated", closure_128_5), done: false };
+          const obj16 = { value: obj5.submitAgeSignal(closure_128_2, closure_128_4, "user_initiated", closure_128_5), done: false };
           return obj16;
         }
       } else if (arg0 === 1) {

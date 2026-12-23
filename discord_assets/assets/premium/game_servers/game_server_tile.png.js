@@ -1,6 +1,6 @@
-// === Module 13898: ? ===
+// === Module 14015: ? ===
 
-// Module 13898
+// Module 14015
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/game_servers/game_server_tile.png.js");

@@ -1,7 +1,7 @@
-// === Module 7437: useNavigatorShouldCrossfade ===
+// === Module 7533: useNavigatorShouldCrossfade ===
 
-// Module 7437 (useNavigatorShouldCrossfade)
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5313 */;
+// Module 7533 (useNavigatorShouldCrossfade)
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5410 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

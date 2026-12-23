@@ -1,10 +1,10 @@
-// === Module 2173: ApplicationStore ===
+// === Module 2174: ApplicationStore ===
 
-// Module 2173 (ApplicationStore)
+// Module 2174 (ApplicationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ApplicationRecord from "ApplicationRecord" /* 2150 */;
+import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 
 function addApplication(fromServer) {
   value = map.get(fromServer.id);

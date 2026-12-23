@@ -1,16 +1,16 @@
-// === Module 5607: RTCMediaSinkWantsManager ===
+// === Module 5704: RTCMediaSinkWantsManager ===
 
-// Module 5607 (RTCMediaSinkWantsManager)
+// Module 5704 (RTCMediaSinkWantsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
-import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5610 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5621 */;
+import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5707 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5527 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
 
 require = fn;
 function getDefaultWants(wantsLevel) {
@@ -25,12 +25,12 @@ function getDefaultWants(wantsLevel) {
   return obj3;
 }
 const VideoToggleState = fn(1071).VideoToggleState;
-const SimulcastOverrideQuality = fn(5503).SimulcastOverrideQuality;
+const SimulcastOverrideQuality = fn(5600).SimulcastOverrideQuality;
 let c7 = 100;
 const DEFAULT_WANTS_DISABLED = { any: 0 };
 let closure_9 = 30 * DurationsDefault.Millis.SECOND;
 let closure_10 = 120 * DurationsDefault.Millis.SECOND;
-const BrowserUtils = fn(5608);
+const BrowserUtils = fn(5705);
 let closure_11 = -1 !== BrowserUtils.getFirefoxVersion();
 let obj3 = { UserSSRCUpdate: "user-ssrc-update", Update: "update" };
 class RTCMediaSinkWantsManager extends tmp2 {

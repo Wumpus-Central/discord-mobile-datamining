@@ -1,21 +1,21 @@
-// === Module 17622: QuestServerBlock ===
+// === Module 17737: QuestServerBlock ===
 
-// Module 17622 (QuestServerBlock)
+// Module 17737 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
-import useToken from "useToken" /* 5818 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import inlineStyles from "inlineStyles" /* 8176 */;
-import tinycolorDefault from "tinycolor" /* 8432 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8775 */;
-import GuildProfileView from "GuildProfileView" /* 9464 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9466 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import inlineStyles from "inlineStyles" /* 8274 */;
+import tinycolorDefault from "tinycolor" /* 8530 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8879 */;
+import GuildProfileView from "GuildProfileView" /* 9578 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9580 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function IconGlow(iconUrl) {
@@ -69,7 +69,7 @@ const Constants = fn(1071);
 ({ Fonts: closure_8, GuildFeatures: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_12 = createStyles.createStyles((arg0) => {
   const obj = { tile: { borderRadius: nativeDefault.space.PX_20, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, overflow: "hidden" }, banner: { position: "absolute", top: 0, left: 0, right: 0, height: 100, resizeMode: "cover" }, bannerGradient: { position: "absolute", top: 0, left: 0, right: 0, height: 100 }, body: null, icon: null, name: null, description: null, countText: null, nameRow: null, badge: null, footer: null, footerLine: null, counts: null, count: null, dot: null, onlineDot: null, member: null, avatars: null, smallIcon: null, avatar: null, avatarImage: null, glow: null, edge: null };
   const space = nativeDefault.space;
@@ -124,7 +124,7 @@ export default function QuestServerBlock(profile) {
   dependencyMap = undefined;
   items = [profile];
   const memo = noop.useMemo(() => GuildRecordUtils.fromGuildProfile(profile), items);
-  const QuestJoinServerBannerExperiment = profile(17623).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17738).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {
@@ -146,12 +146,12 @@ export default function QuestServerBlock(profile) {
   const items1 = [UserStore];
   const stateFromStores = profile(504).useStateFromStores(items1, () => currentUser.getCurrentUser());
   const tmp2Result = profile(504);
-  const token = profile(5818).useToken(nativeDefault.colors.BORDER_STRONG);
-  const tmp2Result3 = profile(5818);
-  const token1 = profile(5818).useToken(nativeDefault.colors.BORDER_SUBTLE);
+  const token = profile(5914).useToken(nativeDefault.colors.BORDER_STRONG);
+  const tmp2Result3 = profile(5914);
+  const token1 = profile(5914).useToken(nativeDefault.colors.BORDER_SUBTLE);
   const id = noop.useId();
   const id1 = noop.useId();
-  const tmp2Result4 = profile(5818);
+  const tmp2Result4 = profile(5914);
   [size, c2] = noop.useState({ width: 0, height: 0 });
   const obj7 = {
     style: tmp7.tile,
@@ -166,7 +166,7 @@ export default function QuestServerBlock(profile) {
       const obj9 = { uri: guildDiscoverySplashURL };
       obj8.source = obj9;
       obj8.style = tmp7.banner;
-      let tmp23 = closure_10(tmp8(6023), obj8);
+      let tmp23 = closure_10(tmp8(6119), obj8);
     } else {
       const obj10 = { profile };
       tmp23 = closure_10(BannerGradient, obj10);
@@ -185,14 +185,14 @@ export default function QuestServerBlock(profile) {
       const obj12 = { children: null };
       const obj13 = { id, cx: "50%", cy: "0%", rx: "75%", ry: "55%", children: null };
       const obj15 = { offset: "0", stopColor: token, stopOpacity: 0.5 };
-      const items3 = [closure_10(tmp2(8176).Stop, obj15), , ];
+      const items3 = [closure_10(tmp2(8274).Stop, obj15), , ];
       const obj16 = { offset: "0.6", stopColor: token, stopOpacity: 0.2 };
-      items3[1] = closure_10(tmp2(8176).Stop, obj16);
+      items3[1] = closure_10(tmp2(8274).Stop, obj16);
       const obj17 = { offset: "1", stopColor: token, stopOpacity: 0 };
-      items3[2] = closure_10(tmp2(8176).Stop, obj17);
+      items3[2] = closure_10(tmp2(8274).Stop, obj17);
       obj13.children = items3;
-      obj12.children = closure_11(tmp2(8176).RadialGradient, obj13);
-      const items4 = [closure_10(tmp2(8176).Defs, obj12), , ];
+      obj12.children = closure_11(tmp2(8274).RadialGradient, obj13);
+      const items4 = [closure_10(tmp2(8274).Defs, obj12), , ];
       const size2 = { x: 0.5, y: 0.5, width: null, height: null, rx: null, stroke: null, strokeWidth: 1, fill: "none" };
       const _Math = Math;
       size2.width = Math.max(0, size.width - 1);
@@ -200,7 +200,7 @@ export default function QuestServerBlock(profile) {
       size2.height = Math.max(0, size.height - 1);
       size2.rx = tmp8(575).space.PX_20 - 0.5;
       size2.stroke = token1;
-      items4[1] = closure_10(tmp2(8176).Rect, size2);
+      items4[1] = closure_10(tmp2(8274).Rect, size2);
       const size3 = { x: 0.5, y: 0.5, width: null, height: null, rx: null, stroke: null, strokeWidth: 1, fill: "none" };
       const _Math3 = Math;
       size3.width = Math.max(0, size.width - 1);
@@ -209,27 +209,27 @@ export default function QuestServerBlock(profile) {
       size3.rx = tmp8(575).space.PX_20 - 0.5;
       const _HermesInternal = HermesInternal;
       size3.stroke = "url(#" + id + ")";
-      items4[2] = closure_10(tmp2(8176).Rect, size3);
+      items4[2] = closure_10(tmp2(8274).Rect, size3);
       size1.children = items4;
-      tmp16Result = closure_11(tmp2(8176).Svg, size1);
+      tmp16Result = closure_11(tmp2(8274).Svg, size1);
     }
     items2[1] = tmp16Result;
     const obj18 = { style: tmp7.body, children: null };
     const obj19 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-    const obj20 = { icon: guildIconURL, size: tmp2(6775).GuildIconSizes.LARGE, value: profile.name, selected: false, style: tmp7.icon };
-    obj19.children = closure_10(tmp8(6775), obj20);
+    const obj20 = { icon: guildIconURL, size: tmp2(6871).GuildIconSizes.LARGE, value: profile.name, selected: false, style: tmp7.icon };
+    obj19.children = closure_10(tmp8(6871), obj20);
     const items5 = [closure_10(closure_6, obj19), , ];
     const obj21 = { style: tmp7.nameRow, children: null };
     const obj22 = { variant: "heading-lg/semibold", color: "text-strong", lineClamp: 2, style: tmp7.name, children: profile.name };
-    const items6 = [closure_10(tmp2(5827).Text, obj22), ];
+    const items6 = [closure_10(tmp2(5923).Text, obj22), ];
     const obj23 = { guild: memo, style: tmp7.badge };
-    items6[1] = closure_10(tmp8(9471), obj23);
+    items6[1] = closure_10(tmp8(9585), obj23);
     obj21.children = items6;
     items5[1] = closure_11(closure_6, obj21);
     let tmp29Result = "" !== profile.description;
     if (tmp29Result) {
       const obj24 = { variant: "body-md/normal", color: "text-subtle", lineClamp: 3, style: tmp7.description, children: profile.description };
-      tmp29Result = closure_10(tmp2(5827).Text, obj24);
+      tmp29Result = closure_10(tmp2(5923).Text, obj24);
     }
     items5[2] = tmp29Result;
     obj18.children = items5;
@@ -241,38 +241,38 @@ export default function QuestServerBlock(profile) {
       const obj26 = { children: null };
       const obj27 = { id: id1, x1: "0", y1: "0", x2: "1", y2: "0", children: null };
       const obj28 = { offset: "0", stopColor: token1, stopOpacity: 0 };
-      const items7 = [closure_10(tmp2(8176).Stop, obj28), , ];
+      const items7 = [closure_10(tmp2(8274).Stop, obj28), , ];
       const obj29 = { offset: "0.5", stopColor: token1, stopOpacity: 0.6 };
-      items7[1] = closure_10(tmp2(8176).Stop, obj29);
+      items7[1] = closure_10(tmp2(8274).Stop, obj29);
       const obj30 = { offset: "1", stopColor: token1, stopOpacity: 0 };
-      items7[2] = closure_10(tmp2(8176).Stop, obj30);
+      items7[2] = closure_10(tmp2(8274).Stop, obj30);
       obj27.children = items7;
-      obj26.children = closure_11(tmp2(8176).LinearGradient, obj27);
-      const items8 = [closure_10(tmp2(8176).Defs, obj26), ];
+      obj26.children = closure_11(tmp2(8274).LinearGradient, obj27);
+      const items8 = [closure_10(tmp2(8274).Defs, obj26), ];
       const size5 = { width: "100%", height: 0.3, fill: null };
       const _HermesInternal2 = HermesInternal;
       size5.fill = "url(#" + id1 + ")";
-      items8[1] = closure_10(tmp2(8176).Rect, size5);
+      items8[1] = closure_10(tmp2(8274).Rect, size5);
       size4.children = items8;
-      tmp16Result2 = closure_11(tmp2(8176).Svg, size4);
+      tmp16Result2 = closure_11(tmp2(8274).Svg, size4);
     }
     const items9 = [tmp16Result2, ];
     const obj31 = { style: null, children: null };
     if (profile.joined) {
       obj31.style = tmp7.member;
       const obj32 = { style: tmp7.avatars, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-      const obj33 = { icon: guildIconURL, size: tmp2(6775).GuildIconSizes.SMALL_32, value: profile.name, selected: false, style: tmp7.smallIcon };
-      const items10 = [closure_10(tmp8(6775), obj33), ];
+      const obj33 = { icon: guildIconURL, size: tmp2(6871).GuildIconSizes.SMALL_32, value: profile.name, selected: false, style: tmp7.smallIcon };
+      const items10 = [closure_10(tmp8(6871), obj33), ];
       let tmp29Result2 = null != stateFromStores;
       if (tmp29Result2) {
         const obj34 = { style: tmp7.avatar, children: null };
         const obj35 = { source: null, style: null };
-        const tmp8Result5 = tmp8(6023);
-        obj35.source = tmp8(1418).getUserAvatarSource(stateFromStores, false, 32);
+        const tmp8Result5 = tmp8(6119);
+        obj35.source = tmp8(1419).getUserAvatarSource(stateFromStores, false, 32);
         obj35.style = tmp7.avatarImage;
         obj34.children = closure_10(tmp8Result5, obj35);
         tmp29Result2 = closure_10(closure_6, obj34);
-        const tmp8Result6 = tmp8(1418);
+        const tmp8Result6 = tmp8(1419);
       }
       items10[1] = tmp29Result2;
       obj32.children = items10;
@@ -280,10 +280,10 @@ export default function QuestServerBlock(profile) {
       const obj36 = { variant: "body-sm/semibold", color: "text-feedback-positive", lineClamp: 1, children: null };
       const intl5 = tmp2(1114).intl;
       obj36.children = intl5.string(tmp2(1114).t.IlqtL9);
-      items11[1] = closure_10(tmp2(5827).Text, obj36);
+      items11[1] = closure_10(tmp2(5923).Text, obj36);
       obj31.children = items11;
       let tmp34 = obj31;
-      const tmp8Result4 = tmp8(6775);
+      const tmp8Result4 = tmp8(6871);
     } else {
       function renderCount(children) {
         return refs(Text_Text.Text, { variant: "body-xs/semibold", color: "text-default", style: countText.countText, children });
@@ -302,7 +302,7 @@ export default function QuestServerBlock(profile) {
       const intl2 = tmp2(1114).intl;
       const obj41 = { count: profile.onlineCount, countHook: renderCount };
       obj40.children = intl2.format(tmp2(1114).t["4q108g"], obj41);
-      items13[1] = closure_10(tmp2(5827).Text, obj40);
+      items13[1] = closure_10(tmp2(5923).Text, obj40);
       obj37.children = items13;
       const items14 = [closure_11(closure_6, obj37), ];
       const obj42 = { style: tmp7.count, accessible: true, accessibilityLabel: null, children: null };
@@ -315,7 +315,7 @@ export default function QuestServerBlock(profile) {
       const intl4 = tmp2(1114).intl;
       const obj46 = { count: profile.memberCount, countHook: renderCount };
       obj45.children = intl4.format(tmp2(1114).t["1DuiGd"], obj46);
-      items15[1] = closure_10(tmp2(5827).Text, obj45);
+      items15[1] = closure_10(tmp2(5923).Text, obj45);
       obj42.children = items15;
       items14[1] = closure_11(closure_6, obj42);
       obj31.children = items14;

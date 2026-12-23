@@ -1,12 +1,12 @@
-// === Module 8658: GifTag ===
+// === Module 8756: GifTag ===
 
-// Module 8658 (GifTag)
+// Module 8756 (GifTag)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import createStyles from "createStyles" /* 5299 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import createStyles from "createStyles" /* 5396 */;
 import n from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

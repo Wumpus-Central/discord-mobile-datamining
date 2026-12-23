@@ -1,21 +1,21 @@
-// === Module 12334: OptInChannelsUtils ===
+// === Module 12448: OptInChannelsUtils ===
 
-// Module 12334 (OptInChannelsUtils)
+// Module 12448 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7679 */;
-import ChannelListState from "ChannelListState" /* 9874 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12335 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6795 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7775 */;
+import ChannelListState from "ChannelListState" /* 9988 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12449 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7680 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7776 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
@@ -25,10 +25,10 @@ function setIndex(arg0, index) {
 }
 const Constants = fn(1071);
 ({ Routes: closure_9, ChannelTypes: closure_10 } = Constants);
-const ChannelConstants = fn(5157);
+const ChannelConstants = fn(5254);
 ({ ChannelFlags: closure_11, StaticChannelRoute: closure_12 } = ChannelConstants);
-const ChannelListGuildActionRow = fn(9880).ChannelListGuildActionRow;
-const ReadStateTypes = fn(6168).ReadStateTypes;
+const ChannelListGuildActionRow = fn(9994).ChannelListGuildActionRow;
+const ReadStateTypes = fn(6264).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/opt_in_channels/OptInChannelsUtils.tsx");
 
@@ -213,7 +213,7 @@ export function useChannelBrowserChannelCount(arg0) {
 }
 export function getActiveAgoTimestamp(id) {
   const intl = util.intl;
-  const tmp = _modDef2177;
+  const tmp = _modDef2178;
   let lastMessageIdResult = ReadStateStore.lastMessageId(id);
   if (lastMessageIdResult == null) {
     lastMessageIdResult = id;

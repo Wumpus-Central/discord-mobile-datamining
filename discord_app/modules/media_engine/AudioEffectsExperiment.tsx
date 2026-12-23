@@ -1,7 +1,7 @@
-// === Module 16414: AudioEffectsExperiment ===
+// === Module 16537: AudioEffectsExperiment ===
 
-// Module 16414 (AudioEffectsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16537 (AudioEffectsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { probeAudioEffects: false };

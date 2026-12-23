@@ -1,21 +1,21 @@
-// === Module 6785: MemberVerificationForm ===
+// === Module 6881: MemberVerificationForm ===
 
-// Module 6785 (MemberVerificationForm)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
+// Module 6881 (MemberVerificationForm)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6756 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6852 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(6756).NO_MEMBER_VERIFICATION_FORM;
+let closure_8 = fn(6852).NO_MEMBER_VERIFICATION_FORM;
 const VerificationLevels = fn(1071).VerificationLevels;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_12 = createStyles.createStyles({ container: { flex: 1, flexDirection: "column", alignItems: "stretch", paddingHorizontal: 16, paddingVertical: 0 }, submitButton: { marginTop: 12, marginBottom: 12 }, error: { alignSelf: "center", paddingVertical: 16, fontSize: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/components/MemberVerificationForm.tsx");
@@ -63,7 +63,7 @@ export default function MemberVerificationForm(guild) {
                   const obj2 = { text: null, variant: "critical" };
                   const intl = closure_1_0(1114).intl;
                   obj2.text = intl.string(closure_1_0(1114).t.StC497);
-                  closure_1_1(6018).open("MEMBER_VERIFICATION_FORM_INCOMPLETE", obj2);
+                  closure_1_1(6114).open("MEMBER_VERIFICATION_FORM_INCOMPLETE", obj2);
                 })();
                 c6 = 3;
                 return { value: "JSON", done: null };

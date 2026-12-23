@@ -1,21 +1,21 @@
-// === Module 13415: PortalKeyboardBottomSheet ===
+// === Module 13532: PortalKeyboardBottomSheet ===
 
-// Module 13415 (PortalKeyboardBottomSheet)
+// Module 13532 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5440 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
-import useMountEffectDefault from "useMountEffect" /* 5836 */;
-import BottomSheetModal from "BottomSheetModal" /* 7063 */;
-import native from "native" /* 9245 */;
-import isChannelFocused from "isChannelFocused" /* 11254 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13416 */;
-import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13417 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5537 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
+import useMountEffectDefault from "useMountEffect" /* 5932 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import native from "native" /* 9359 */;
+import isChannelFocused from "isChannelFocused" /* 11368 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13533 */;
+import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13534 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11279 */;
+import NativeMenuStore from "NativeMenuStore" /* 11393 */;
 
 const require = globalThis.__r;
 const BottomSheetModalDefault = BottomSheetModal;
@@ -39,17 +39,17 @@ function PortalKeyboardBackground(arg0) {
   const obj = { pointerEvents, style: null };
   items = [style, closure_10().background, roundingStyle];
   obj.style = items;
-  return metroImportDefault(_modDef1661.View, obj);
+  return metroImportDefault(_modDef1662.View, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ Platform, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let closure_9 = PlatformUtils.isIOS();
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj3 = { container: { position: "absolute", top: 0, left: 0 }, background: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" }, headerContainer: null, headerContainerScreenReaderEnabled: null, roundingView: null };
-let size = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none, width: "100%", height: fn(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT, marginBottom: -fn(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT };
+let size = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none, width: "100%", height: fn(9359).ACTION_SHEET_DRAG_HANDLE_HEIGHT, marginBottom: -fn(9359).ACTION_SHEET_DRAG_HANDLE_HEIGHT };
 obj3.headerContainer = size;
 let obj4 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" };
 obj3.headerContainerScreenReaderEnabled = { marginBottom: -nativeDefault.space.PX_8 };
@@ -124,7 +124,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   const obj4 = require("initialize");
   isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
-  const size = tmp3(1502)({ ignoreKeyboard: true });
+  const size = tmp3(1503)({ ignoreKeyboard: true });
   height = size.height;
   let items2 = [chatInputRef, tmp7, onAnimate, onClose, flag, height];
   const callback = obj.useCallback((arg0, arg1, arg2, arg3, arg4) => {
@@ -175,8 +175,8 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx1.__closure = items4;
   PortalKeyboardBottomSheetTsx1.__workletHash = 856294233955;
   PortalKeyboardBottomSheetTsx1.__initData = tmp14;
-  derivedValue = require("module_1661").useDerivedValue(PortalKeyboardBottomSheetTsx1);
-  const tmp6Result7 = require("module_1661");
+  derivedValue = require("module_1662").useDerivedValue(PortalKeyboardBottomSheetTsx1);
+  const tmp6Result7 = require("module_1662");
   const items5 = [closure_14, derivedValue];
   _require = undefined;
   [tmp17, tmp18] = items5;
@@ -189,7 +189,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx2.__closure = items6;
   PortalKeyboardBottomSheetTsx2.__workletHash = 6167248889275;
   PortalKeyboardBottomSheetTsx2.__initData = tmp17;
-  const items7 = [closure_15, forceMaxHeight, require("module_1714").scheduleOnRN, require("KeyboardManagerUtils").dismissGlobalKeyboard];
+  const items7 = [closure_15, forceMaxHeight, require("module_1715").scheduleOnRN, require("KeyboardManagerUtils").dismissGlobalKeyboard];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -214,7 +214,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx3.__closure = items8;
   PortalKeyboardBottomSheetTsx3.__workletHash = 2281542026606;
   PortalKeyboardBottomSheetTsx3.__initData = tmp19;
-  const animatedReaction = require("module_1661").useAnimatedReaction(PortalKeyboardBottomSheetTsx2, PortalKeyboardBottomSheetTsx3);
+  const animatedReaction = require("module_1662").useAnimatedReaction(PortalKeyboardBottomSheetTsx2, PortalKeyboardBottomSheetTsx3);
   useMountEffectDefault(() => () => {
     if (_undefined3 != null) {
       tmp();
@@ -250,10 +250,10 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     }
     return tmp;
   }, items9);
-  const tmp6Result8 = require("module_1661");
+  const tmp6Result8 = require("module_1662");
   const token = require("useToken").useToken(tmp3(575).modules.mobile.MOBILE_KEYBOARD_TOP_BORDER_RADIUS);
   const tmp6Result9 = require("useToken");
-  const items10 = [closure_16, require("module_1661").interpolate, animatedIndex, -1, 0, token];
+  const items10 = [closure_16, require("module_1662").interpolate, animatedIndex, -1, 0, token];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -282,7 +282,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx4.__closure = items11;
   PortalKeyboardBottomSheetTsx4.__workletHash = 10458527292035;
   PortalKeyboardBottomSheetTsx4.__initData = tmp28;
-  animatedStyle = require("module_1661").useAnimatedStyle(PortalKeyboardBottomSheetTsx4);
+  animatedStyle = require("module_1662").useAnimatedStyle(PortalKeyboardBottomSheetTsx4);
   let tmp35;
   if (!disableHeaderRoundingAnimation) {
     tmp35 = animatedStyle;
@@ -295,7 +295,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     obj.roundingStyle = animatedStyle;
     return metroImportDefault(PortalKeyboardBackground, obj);
   }, items12);
-  const tmp6Result10 = require("module_1661");
+  const tmp6Result10 = require("module_1662");
   ({ left, right } = useSafeAreaInsetsDefault());
   const callback4 = obj.useCallback((arg0) => {
     const obj = {};
@@ -318,7 +318,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx5.__closure = items14;
   PortalKeyboardBottomSheetTsx5.__workletHash = 10562013634405;
   PortalKeyboardBottomSheetTsx5.__initData = tmp42;
-  const items15 = [closure_18, require("module_1714").scheduleOnRN, tmp41];
+  const items15 = [closure_18, require("module_1715").scheduleOnRN, tmp41];
   _require = undefined;
   importDefault = undefined;
   [tmp44, tmp45, tmp46] = items15;
@@ -336,12 +336,12 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx6.__closure = items16;
   PortalKeyboardBottomSheetTsx6.__workletHash = 8913266183594;
   PortalKeyboardBottomSheetTsx6.__initData = tmp44;
-  const animatedReaction1 = require("module_1661").useAnimatedReaction(PortalKeyboardBottomSheetTsx5, PortalKeyboardBottomSheetTsx6);
+  const animatedReaction1 = require("module_1662").useAnimatedReaction(PortalKeyboardBottomSheetTsx5, PortalKeyboardBottomSheetTsx6);
   let tmp48 = isScreenReaderEnabled;
   if (!isScreenReaderEnabled) {
     tmp48 = tmp7;
   }
-  const tmp6Result11 = require("module_1661");
+  const tmp6Result11 = require("module_1662");
   const obj5 = { gradient: useColorThemeBackgroundDefault(), children: null };
   let str;
   if (stateFromStores) {
@@ -376,7 +376,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   obj7.activeOffsetY = [-10, 10];
   let num = 0;
   if (rendersHandle) {
-    num = tmp6(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
+    num = tmp6(9359).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
   }
   obj7.handleHeight = num;
   let merged = Object.assign(tmp5);
@@ -406,11 +406,11 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp50Result = tmp50(tmp3(11422), obj9);
+    tmp50Result = tmp50(tmp3(11536), obj9);
   }
   items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});
   obj6.children = items19;
-  obj5.children = tmp51(_modDef1661.View, obj6);
+  obj5.children = tmp51(_modDef1662.View, obj6);
   return closure_7(require("native").ThemeContextProvider, obj5);
 };

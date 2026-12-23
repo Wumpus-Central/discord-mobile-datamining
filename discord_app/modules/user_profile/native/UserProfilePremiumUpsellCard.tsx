@@ -1,14 +1,14 @@
-// === Module 17049: UserProfilePremiumUpsellCard ===
+// === Module 17164: UserProfilePremiumUpsellCard ===
 
-// Module 17049 (UserProfilePremiumUpsellCard)
-import Text_Text from "Text/Text" /* 5827 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7428 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16962 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 17048 */;
+// Module 17164 (UserProfilePremiumUpsellCard)
+import Text_Text from "Text/Text" /* 5923 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7524 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 17077 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 17163 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ function UpsellCardLayout(arg0) {
   return jsx(UserProfileUpsellCardDefault, { ctaText, showLinearGradient: true, onPress, children: jsx(Text_Text.Text, { variant: "body-sm/normal", maxFontSizeMultiplier: 2.5, children: description }) });
 }
 function PreviewNitroCard() {
-  navigation = navigation(1508).useNavigation();
+  navigation = navigation(1509).useNavigation();
   items = [navigation];
   const obj2 = { ctaText: null, description: null, onPress: null };
   const callback = noop.useCallback(() => {
@@ -33,7 +33,7 @@ function PreviewNitroCard() {
   return <UpsellCardLayout ctaText={null} description={null} onPress={null} />;
 }
 function GetNitroCard() {
-  const nitroTrialCtaOverride = analyticsLocations(6119).useNitroTrialCtaOverride();
+  const nitroTrialCtaOverride = analyticsLocations(6215).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   let stringResult = nitroTrialCtaOverride;

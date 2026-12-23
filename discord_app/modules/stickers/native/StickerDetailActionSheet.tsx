@@ -1,28 +1,28 @@
-// === Module 11561: StickerDetailActionSheet ===
+// === Module 11675: StickerDetailActionSheet ===
 
-// Module 11561 (StickerDetailActionSheet)
+// Module 11675 (StickerDetailActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import StickersUtils from "StickersUtils" /* 6622 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6706 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import openUserSettings from "openUserSettings" /* 8341 */;
-import StarOutlineIcon2 from "StarOutlineIcon" /* 9966 */;
-import StarIcon from "StarIcon" /* 9968 */;
-import StickersHooks from "StickersHooks" /* 11542 */;
-import StickersActionCreators from "StickersActionCreators" /* 11543 */;
-import openStickersPremiumUpsellAlertDefault from "openStickersPremiumUpsellAlert" /* 11564 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import StickersUtils from "StickersUtils" /* 6718 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6802 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import StarOutlineIcon2 from "StarOutlineIcon" /* 10080 */;
+import StarIcon from "StarIcon" /* 10082 */;
+import StickersHooks from "StickersHooks" /* 11656 */;
+import StickersActionCreators from "StickersActionCreators" /* 11657 */;
+import openStickersPremiumUpsellAlertDefault from "openStickersPremiumUpsellAlert" /* 11678 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
-import StickersStore from "StickersStore" /* 6226 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
+import StickersStore from "StickersStore" /* 6322 */;
 
 require = fn;
 function StandardStickerDetail(chatInputRef) {
@@ -146,7 +146,7 @@ function UnavailableStickerDetail(arg0) {
     if (null != stickerAssetUrl) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { stickerUrl: tmp };
-      obj.openLazy(asyncRequireImpl(11562, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequireImpl(11676, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
     }
   }, items1);
   const items2 = [closure_21(require("Sticker"), { sticker: renderableSticker, size: 48 }), , ];
@@ -190,15 +190,15 @@ function UnavailableStickerDetail(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ActivityIndicator: metroImportDefault, Pressable: closure_8 } = get_ActivityIndicator);
-const StickerPickerConstants = fn(11420);
+const StickerPickerConstants = fn(11534);
 ({ PADDING_HORIZONTAL: closure_12, MIN_MARGIN: map1, STICKER_SIZE: closure_14 } = StickerPickerConstants);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_15, AnalyticsSections: closure_16, AnalyticEvents: closure_17, GuildFeatures: closure_18, UserSettingsSections: closure_19 } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(7721).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7817).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_21, Fragment: closure_22, jsxs: closure_23 } = jsxProd);
-const createStyles = fn(5299);
-const PlatformUtils = fn(1382);
+const createStyles = fn(5396);
+const PlatformUtils = fn(1383);
 let num = 0;
 if (PlatformUtils.isAndroid()) {
   num = 16;
@@ -301,7 +301,7 @@ function GuildStickerDetail(sticker) {
     if (null != stickerAssetUrl) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { stickerUrl: tmp };
-      obj.openLazy(asyncRequireImpl(11562, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequireImpl(11676, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
     }
   }, items3);
   analyticsLocation = obj.useMemo(() => {

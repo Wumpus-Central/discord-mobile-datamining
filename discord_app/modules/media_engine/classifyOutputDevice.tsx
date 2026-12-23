@@ -1,8 +1,8 @@
-// === Module 5711: classifyOutputDevice ===
+// === Module 5807: classifyOutputDevice ===
 
-// Module 5711 (classifyOutputDevice)
-import Constants from "Constants" /* 5503 */;
-import isBluetoothHardwareIdDefault from "isBluetoothHardwareId" /* 5712 */;
+// Module 5807 (classifyOutputDevice)
+import Constants from "Constants" /* 5600 */;
+import isBluetoothHardwareIdDefault from "isBluetoothHardwareId" /* 5808 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_DEVICE_ID = Constants.DEFAULT_DEVICE_ID;

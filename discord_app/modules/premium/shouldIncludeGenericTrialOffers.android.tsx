@@ -1,10 +1,11 @@
-// === Module 15539: shouldIncludeGenericTrialOffers ===
+// === Module 15655: shouldIncludeGenericTrialOffers ===
 
-// Module 15539 (shouldIncludeGenericTrialOffers)
+// Module 15655 (shouldIncludeGenericTrialOffers)
+import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8800 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/shouldIncludeGenericTrialOffers.android.tsx");
 
 export function shouldIncludeGenericTrialOffers() {
-  return false;
+  return GenericUserOffersAndroidExperiment.isGenericOffersAndroidEnabled("shouldIncludeGenericTrialOffers.android");
 }

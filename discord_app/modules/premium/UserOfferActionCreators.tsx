@@ -1,13 +1,13 @@
-// === Module 8702: UserOfferActionCreators ===
+// === Module 8806: UserOfferActionCreators ===
 
-// Module 8702 (UserOfferActionCreators)
+// Module 8806 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8703 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6127 */;
-import UserOfferStore from "UserOfferStore" /* 6123 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8807 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6223 */;
+import UserOfferStore from "UserOfferStore" /* 6219 */;
 
 const require = globalThis.__r;
 
@@ -266,7 +266,7 @@ let closure_14 = async function _fetchChurnDiscountOffer() {
   }
   return value;
 };
-const HighIntentNudgeType = fn(1393).HighIntentNudgeType;
+const HighIntentNudgeType = fn(1394).HighIntentNudgeType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, Endpoints: closure_9, PaymentGateways: closure_10 } = Constants);
 const size = fn(2);
@@ -316,7 +316,20 @@ export function acknowledgeUserOffer(hasAcknowledged, userDiscountOffer) {
     }
   }
   const HTTP = HTTPUtils.HTTP;
-  const request = { url: constants.USER_OFFER_ACKNOWLEDGED, body: { user_trial_offer_id: id, user_discount_offer_id: id1 }, oldFormErrors: true, rejectWithError: false };
+  const request = { url: constants.USER_OFFER_ACKNOWLEDGED, body: null, oldFormErrors: true, rejectWithError: false };
+  let obj = { user_trial_offer_id: id, user_discount_offer_id: id1, payment_gateway: null };
+  if (obj3.isAndroid()) {
+    let GOOGLE = constants2.GOOGLE;
+  } else {
+    GOOGLE = null;
+    if (tmp3Result.isIOS()) {
+      GOOGLE = constants2.APPLE_ADVANCED_COMMERCE;
+    }
+    tmp3Result = PlatformUtils;
+  }
+  obj.payment_gateway = GOOGLE;
+  request.body = obj;
+  obj3 = PlatformUtils;
   const postResult = HTTP.post(request);
   return HTTP.post(request).then((body) => {
     let user_discount = body.body.user_discount;
@@ -372,13 +385,13 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
       if (postResultResult.isIOS()) {
         GOOGLE = constants2.APPLE_ADVANCED_COMMERCE;
       }
-      postResultResult = postResult(1382);
+      postResultResult = postResult(1383);
     }
     const obj5 = { payment_gateway: GOOGLE, trigger_type: _JSON, trigger_location_stack, trigger_metadata: null, trigger_uptime_app: null };
     _JSON = JSON;
     obj5.trigger_metadata = JSON.stringify(tmp5);
     obj5.trigger_uptime_app = UserOfferStore.getUptimeForTrigger();
-    const HTTP = postResult(1288).HTTP;
+    const HTTP = postResult(1289).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     postResult = HTTP.post(request);
     then = postResult.then;

@@ -1,18 +1,18 @@
-// === Module 18998: useGuildsBarBadges ===
+// === Module 19116: useGuildsBarBadges ===
 
-// Module 18998 (useGuildsBarBadges)
+// Module 19116 (useGuildsBarBadges)
 import native from "native" /* 1189 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5671 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18969 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19000 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5767 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 19087 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19118 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11245 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11359 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5766 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ let closure_3 = ["guildActivityIndicatorSource"];
 const Constants = fn(1071);
 ({ GuildFeatures: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_15 = createStyles.createStyles({ topRightBadge: { position: "absolute", right: 9, backgroundColor: "transparent", borderColor: "transparent" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guilds_bar/native/hooks/useGuildsBarBadges.tsx");

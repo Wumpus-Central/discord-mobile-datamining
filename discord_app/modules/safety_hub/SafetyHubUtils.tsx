@@ -1,13 +1,13 @@
-// === Module 8112: SafetyHubUtils ===
+// === Module 8210: SafetyHubUtils ===
 
-// Module 8112 (SafetyHubUtils)
+// Module 8210 (SafetyHubUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5920 */;
-import SafetyHubModels from "SafetyHubModels" /* 8114 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
+import SafetyHubModels from "SafetyHubModels" /* 8212 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -45,7 +45,7 @@ function parseMessageEmbedForProps(fields) {
     return obj;
   }
 }
-const SafetyHubConstants = fn(8113);
+const SafetyHubConstants = fn(8211);
 ({ AppealIngestionSignal: closure_4, SafetySystemNotificationCtaType: hasOwnProperty, SafetySystemNotificationEmbedKeys: closure_6 } = SafetyHubConstants);
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, MessageAttachmentFlags: closure_8 } = Constants);
@@ -54,7 +54,7 @@ const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/safety_hub/SafetyHubUtils.tsx");
 
 export function getClassificationRelativeIncidentTime(timestamp) {
-  return _modDef2177().to(_modDef2177(timestamp));
+  return _modDef2178().to(_modDef2178(timestamp));
 }
 export function getSpoilerFlagsForAttachment(filename) {
   if (obj.isImageFile(filename.filename)) {

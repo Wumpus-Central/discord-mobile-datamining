@@ -1,6 +1,6 @@
-// === Module 9291: useAppChannelApplicationOptions ===
+// === Module 9405: useAppChannelApplicationOptions ===
 
-// Module 9291 (useAppChannelApplicationOptions)
+// Module 9405 (useAppChannelApplicationOptions)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -20,7 +20,7 @@ function compareOptions(status, status2) {
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_channels/useAppChannelApplicationOptions.tsx");
 
-export function useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId) {
+export function useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId, APP_CHANNEL) {
   let flag = disabled;
   if (disabled === undefined) {
     flag = false;
@@ -31,11 +31,11 @@ export function useAppChannelApplicationOptions(guildId, channelId, selectedAppl
   if (!flag) {
     tmp3 = guildId;
   }
-  const guildEmbeddedApplications = data1(data[1]).useGuildEmbeddedApplications(data1(data[2]).EmbeddedSurfaceType.APP_CHANNEL, tmp3, channelId);
+  const guildEmbeddedApplications = data1(data[1]).useGuildEmbeddedApplications(APP_CHANNEL, tmp3, channelId);
   data1 = guildEmbeddedApplications.data;
   let isLoading = guildEmbeddedApplications.isLoading;
   let obj = data1(data[1]);
-  const application = data1(data[3]).useApplication(selectedApplicationId, true);
+  const application = data1(data[2]).useApplication(selectedApplicationId, true);
   data = application.data;
   const obj2 = { options: null, selectedApplication: data, isLoading: null, hasNoApplications: null };
   items = [data1, data];
@@ -59,10 +59,10 @@ export function useAppChannelApplicationOptions(guildId, channelId, selectedAppl
     isLoading = application.isLoading;
   }
   obj2.isLoading = isLoading;
-  let tmp6 = null != data1;
-  if (tmp6) {
-    tmp6 = 0 === data1.length;
+  let length;
+  if (data1 != null) {
+    length = data1.length;
   }
-  obj2.hasNoApplications = tmp6;
+  obj2.hasNoApplications = 0 === length;
   return obj2;
 }

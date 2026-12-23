@@ -1,32 +1,32 @@
-// === Module 6796: MarkupRules ===
+// === Module 6892: MarkupRules ===
 
-// Module 6796 (MarkupRules)
+// Module 6892 (MarkupRules)
 import util from "util" /* 1114 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5209 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 6799 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6801 */;
-import StaticRouteRendering from "StaticRouteRendering" /* 6802 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6803 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6804 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6807 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6809 */;
-import TimestampUtils from "TimestampUtils" /* 6817 */;
-import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6818 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 6819 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6820 */;
-import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6821 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6917 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5306 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6895 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6897 */;
+import StaticRouteRendering from "StaticRouteRendering" /* 6898 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6899 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6900 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6903 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6905 */;
+import TimestampUtils from "TimestampUtils" /* 6913 */;
+import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6914 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 6915 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6916 */;
+import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6917 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 7013 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
-import t_mod from "module_2076" /* 2076 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6795 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
+import t_mod from "module_2077" /* 2077 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6891 */;
 import "apply";
 import apply_mod from "apply" /* 12 */;
 
@@ -218,8 +218,8 @@ function hydrateStaticRouteLink(id, itemId, guildId) {
 }
 const Constants = fn(1071);
 ({ ID_REGEX: closure_9, MARKDOWN_SPOILER_REGEXP: closure_10, MARKDOWN_STATIC_ROUTE_NAME_REGEXP: closure_11 } = Constants);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6797).SUB_COMMAND_KEY_SEPARATOR;
-const GAME_MENTION_RAW_RE = fn(6798).GAME_MENTION_RAW_RE;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6893).SUB_COMMAND_KEY_SEPARATOR;
+const GAME_MENTION_RAW_RE = fn(6894).GAME_MENTION_RAW_RE;
 const re14 = /^( *>>> +([\s\S]*))|^( *>(?!>>) +[^\n]*(\n *>(?!>>) +[^\n]*)*\n?)/;
 const re15 = /^$|\n *$/;
 const re16 = /^ *>>> ?/;

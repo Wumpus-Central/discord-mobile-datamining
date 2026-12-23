@@ -1,8 +1,8 @@
-// === Module 20013: SecondsSliderUtils ===
+// === Module 20135: SecondsSliderUtils ===
 
-// Module 20013 (SecondsSliderUtils)
+// Module 20135 (SecondsSliderUtils)
 import util from "util" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/SecondsSliderUtils.tsx");
@@ -17,7 +17,7 @@ export function getSecondsSliderLabel(length, arg1) {
     intl = util.intl;
     stringResult = intl.string(util.t.Yl1D84);
   }
-  const time = _modDef2177.duration(length, "seconds");
+  const time = _modDef2178.duration(length, "seconds");
   if (time.days() > 0) {
     const intl6 = util.intl;
     const t = { days: time.days() };

@@ -1,12 +1,12 @@
-// === Module 8559: canReplyToMessage ===
+// === Module 8657: canReplyToMessage ===
 
-// Module 8559 (canReplyToMessage)
+// Module 8657 (canReplyToMessage)
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ThreadHooks from "ThreadHooks" /* 7845 */;
-import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8560 */;
+import ThreadHooks from "ThreadHooks" /* 7943 */;
+import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8658 */;
 import _slicedToArray from "module_32" /* 32 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 

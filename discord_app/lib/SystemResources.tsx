@@ -1,9 +1,9 @@
-// === Module 5641: SystemResources ===
+// === Module 5738: SystemResources ===
 
-// Module 5641 (SystemResources)
-import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
-import Histogram from "Histogram" /* 5633 */;
-import DeviceState from "DeviceState" /* 5642 */;
+// Module 5738 (SystemResources)
+import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
+import Histogram from "Histogram" /* 5730 */;
+import DeviceState from "DeviceState" /* 5739 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

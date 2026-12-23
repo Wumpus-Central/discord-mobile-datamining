@@ -1,10 +1,10 @@
-// === Module 5471: RouteUtils ===
+// === Module 5568: RouteUtils ===
 
-// Module 5471 (RouteUtils)
+// Module 5568 (RouteUtils)
 import RouteConstants from "RouteConstants" /* 1072 */;
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
-import RouteParam from "RouteParam" /* 5472 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import RouteParam from "RouteParam" /* 5569 */;
 import size from "module_2" /* 2 */;
 
 const PSEUDO_GUILD_IDS = RouteConstants.PSEUDO_GUILD_IDS;
@@ -27,14 +27,14 @@ export function isValidGuildId(guildId) {
     let obj = require;
     let pseudoGuild = dependencyMap;
     if (obj2.isPseudoGuildViewId(guildId)) {
-      obj = obj(5171);
+      obj = obj(5268);
       pseudoGuild = obj.getPseudoGuild(guildId);
       let isMatch = null != pseudoGuild;
     } else {
       let hasItem = PSEUDO_GUILD_IDS.includes(guildId);
       if (!hasItem) {
-        hasItem = obj(5171).isPseudoGuildViewId(guildId);
-        const objResult = obj(5171);
+        hasItem = obj(5268).isPseudoGuildViewId(guildId);
+        const objResult = obj(5268);
       }
       isMatch = hasItem;
       if (!isMatch) {

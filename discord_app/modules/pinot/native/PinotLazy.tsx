@@ -1,11 +1,11 @@
-// === Module 12106: PinotLazy ===
+// === Module 12220: PinotLazy ===
 
-// Module 12106 (PinotLazy)
-import useIsPinotChannelLabelVisible from "useIsPinotChannelLabelVisible" /* 12107 */;
-import usePinotMemberNotice from "usePinotMemberNotice" /* 12109 */;
-import PinotChannelLabel from "PinotChannelLabel" /* 12117 */;
-import PinotMemberNoticeBar from "PinotMemberNoticeBar" /* 12129 */;
-import PinotMemberNoticeHeaderArrow from "PinotMemberNoticeHeaderArrow" /* 12131 */;
+// Module 12220 (PinotLazy)
+import useIsPinotChannelLabelVisible from "useIsPinotChannelLabelVisible" /* 12221 */;
+import usePinotMemberNotice from "usePinotMemberNotice" /* 12223 */;
+import PinotChannelLabel from "PinotChannelLabel" /* 12231 */;
+import PinotMemberNoticeBar from "PinotMemberNoticeBar" /* 12243 */;
+import PinotMemberNoticeHeaderArrow from "PinotMemberNoticeHeaderArrow" /* 12245 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/native/PinotLazy.tsx");

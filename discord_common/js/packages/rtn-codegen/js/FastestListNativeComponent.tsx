@@ -1,6 +1,6 @@
-// === Module 7494: FastestListNativeComponent ===
+// === Module 7590: FastestListNativeComponent ===
 
-// Module 7494 (FastestListNativeComponent)
+// Module 7590 (FastestListNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;

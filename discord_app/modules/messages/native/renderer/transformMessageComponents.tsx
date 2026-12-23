@@ -1,22 +1,22 @@
-// === Module 8754: transformMessageComponents ===
+// === Module 8858: transformMessageComponents ===
 
-// Module 8754 (transformMessageComponents)
+// Module 8858 (transformMessageComponents)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5920 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6239 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8749 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8770 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6335 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8853 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8874 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import priv from "priv" /* 1459 */;
+import priv from "priv" /* 1460 */;
 
 const util = tmp4(1114);
-const FlagUtils = tmp4(1409);
-const AgeVerificationUtils = tmp4(5954);
-const MediaTypes = tmp4(6247);
-const sanitizeMediaDimension = tmp4(8748);
-const ExplicitMediaUtils = tmp4(8769);
+const FlagUtils = tmp4(1410);
+const AgeVerificationUtils = tmp4(6050);
+const MediaTypes = tmp4(6343);
+const sanitizeMediaDimension = tmp4(8852);
+const ExplicitMediaUtils = tmp4(8873);
 require = fn;
 function transformToRowGeneratedComponent(message, accessory) {
   _require = message;
@@ -597,8 +597,8 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
 }
 let closure_3 = ["checkpointData"];
 const processColor = fn(17).processColor;
-const CheckpointVersions = fn(6240).CheckpointVersions;
-let closure_7 = fn(8755).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
+const CheckpointVersions = fn(6336).CheckpointVersions;
+let closure_7 = fn(8859).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 let obj = { max: Infinity, maxAge: null, updateAgeOnGet: true };
 obj.maxAge = 15 * DurationsDefault.Millis.MINUTE;
 const importDefaultResult1 = new priv(obj);
@@ -606,7 +606,7 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/transformMessageComponents.tsx");
 
 export default function transformMessageComponents(message, arr) {
-  const obj = { type: "textDisplayComponent", parserState: obj3(8665).getInitialParserStateFromMessage(message.message, closure_7) };
+  const obj = { type: "textDisplayComponent", parserState: obj3(8763).getInitialParserStateFromMessage(message.message, closure_7) };
   obj3 = {};
   const merged = Object.assign(message);
   obj3.markdownConfigs = { textDisplayComponent: obj };

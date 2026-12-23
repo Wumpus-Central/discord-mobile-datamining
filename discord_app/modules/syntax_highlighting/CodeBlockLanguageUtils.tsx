@@ -1,7 +1,7 @@
-// === Module 8648: CodeBlockLanguageUtils ===
+// === Module 8746: CodeBlockLanguageUtils ===
 
-// Module 8648 (CodeBlockLanguageUtils)
-import CodeBlockLanguages from "CodeBlockLanguages" /* 8649 */;
+// Module 8746 (CodeBlockLanguageUtils)
+import CodeBlockLanguages from "CodeBlockLanguages" /* 8747 */;
 import size from "module_2" /* 2 */;
 
 const re2 = /^[a-z0-9_+\-.#]+$/;

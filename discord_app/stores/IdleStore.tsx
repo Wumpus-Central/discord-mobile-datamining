@@ -1,14 +1,14 @@
-// === Module 6140: IdleStore ===
+// === Module 6236: IdleStore ===
 
-// Module 6140 (IdleStore)
+// Module 6236 (IdleStore)
 import initializeDefault from "initialize" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import DiscordNativeDefault from "DiscordNative" /* 5113 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import DiscordNativeDefault from "DiscordNative" /* 5210 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -64,14 +64,14 @@ function checkIdleAFK() {
 }
 const Constants = fn(1071);
 ({ IDLE_DURATION: hasOwnProperty, AppStates: closure_6 } = Constants);
-const SpeakingFlags = fn(5503).SpeakingFlags;
+const SpeakingFlags = fn(5600).SpeakingFlags;
 const idleSince = Date.now();
 let idle = false;
 let afk = false;
 let c11 = false;
 let c12 = false;
 let closure_13 = false;
-if (fn(1382).isPlatformEmbedded) {
+if (fn(1383).isPlatformEmbedded) {
   const importDefaultResult = DiscordNativeDefault;
   let powerMonitor1;
   if (importDefaultResult != null) {

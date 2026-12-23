@@ -1,11 +1,11 @@
-// === Module 17911: DisplayNameStylesAccessibilitySetting ===
+// === Module 18026: DisplayNameStylesAccessibilitySetting ===
 
-// Module 17911 (DisplayNameStylesAccessibilitySetting)
+// Module 18026 (DisplayNameStylesAccessibilitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import _modDef3426 from "module_3426" /* 3426 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16696 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import _modDef3489 from "module_3489" /* 3489 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16819 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 function useValue() {
@@ -15,13 +15,13 @@ function useValue() {
 function onValueChange(enabled) {
   const result = AccessibilityActionCreators.setDisplayNameStylesEnabled(enabled);
 }
-const SettingBuilders = fn(12191);
+const SettingBuilders = fn(12305);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3426["2gFUEw"]);
+    return intl.string(_modDef3489["2gFUEw"]);
   },
-  parent: fn(8558).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8656).MobileUserSettings.ACCESSIBILITY,
   useValue,
   onValueChange
 });

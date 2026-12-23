@@ -1,7 +1,7 @@
-// === Module 5806: Dialog ===
+// === Module 5902: Dialog ===
 
-// Module 5806 (Dialog)
-import AccessibilityView from "AccessibilityView" /* 5807 */;
+// Module 5902 (Dialog)
+import AccessibilityView from "AccessibilityView" /* 5903 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

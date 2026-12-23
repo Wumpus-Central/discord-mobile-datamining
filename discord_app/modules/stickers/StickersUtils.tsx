@@ -1,13 +1,13 @@
-// === Module 6622: StickersUtils ===
+// === Module 6718: StickersUtils ===
 
-// Module 6622 (StickersUtils)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
-import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2032 */;
-import StickersTypes from "StickersTypes" /* 6228 */;
+// Module 6718 (StickersUtils)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2033 */;
+import StickersTypes from "StickersTypes" /* 6324 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import GuildStore from "GuildStore" /* 5260 */;
 
 require = fn;
 function getStickerExtensionFromFormatType(PNG) {
@@ -27,14 +27,14 @@ function getStickerExtensionFromFormatType(PNG) {
     throw error;
   }
 }
-const StickersConstants = fn(5130);
+const StickersConstants = fn(5227);
 ({ DEFAULT_STICKER_DIMENSIONS: closure_4, STICKER_APPLICATION_ID: hasOwnProperty, StickerAnimationSettings: closure_6 } = StickersConstants);
 const Endpoints = fn(1071).Endpoints;
 const API_ENDPOINT = GLOBAL_ENV.API_ENDPOINT;
 const MEDIA_PROXY_ENDPOINT = GLOBAL_ENV.MEDIA_PROXY_ENDPOINT;
 ({ PROJECT_ENV: closure_10, ASSET_ENDPOINT } = GLOBAL_ENV);
 const CDN_HOST = GLOBAL_ENV.CDN_HOST;
-const values = Object.values(fn(6228).StickerExtensions);
+const values = Object.values(fn(6324).StickerExtensions);
 const decodeURIComponentResult = decodeURIComponent(Endpoints.STICKER_ASSET("[\\d]+", "(" + values.join("|") + ")"));
 const regExp = new RegExp("(" + location.protocol + ASSET_ENDPOINT + "|" + location.protocol + MEDIA_PROXY_ENDPOINT + ")(" + decodeURIComponentResult + ")", "ig");
 const regExp1 = new RegExp("" + location.protocol + API_ENDPOINT + "(" + decodeURIComponentResult + ")", "ig");

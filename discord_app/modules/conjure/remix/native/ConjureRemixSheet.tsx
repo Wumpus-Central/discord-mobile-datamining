@@ -1,16 +1,16 @@
-// === Module 10903: ConjureRemixSheet ===
+// === Module 11016: ConjureRemixSheet ===
 
-// Module 10903 (ConjureRemixSheet)
+// Module 11016 (ConjureRemixSheet)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import AppsIcon from "AppsIcon" /* 6898 */;
-import TableRowIcon from "TableRowIcon" /* 6936 */;
-import ConjureRemix from "ConjureRemix" /* 10905 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10908 */;
-import openConjureDestination from "openConjureDestination" /* 10911 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11213 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import AppsIcon from "AppsIcon" /* 6994 */;
+import TableRowIcon from "TableRowIcon" /* 7032 */;
+import ConjureRemix from "ConjureRemix" /* 11018 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11021 */;
+import openConjureDestination from "openConjureDestination" /* 11024 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11327 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -23,7 +23,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const ConjureRemixSheet = "ConjureRemixSheet";
 const ConjureRemixServerSheet = "ConjureRemixServerSheet";
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = { list: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerBody: null, permissions: null, permissionsScreen: null, progressScreen: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 };
@@ -81,8 +81,8 @@ export default function ConjureRemixSheet(project) {
   const tmp11 = setDestination(first.useState("details"), 2);
   closure_10 = tmp11[1];
   const tmp10 = require("useConjureRemixPermissions")(project.id);
-  const sharedValue = require("module_1661").useSharedValue(0);
-  let obj2 = require("module_1661");
+  const sharedValue = require("module_1662").useSharedValue(0);
+  let obj2 = require("module_1662");
   items = [memo, sharedValue, 32];
   _require = undefined;
   importDefault = undefined;
@@ -101,8 +101,8 @@ export default function ConjureRemixSheet(project) {
   ConjureRemixSheetTsx1.__closure = items1;
   ConjureRemixSheetTsx1.__workletHash = 11450531526791;
   ConjureRemixSheetTsx1.__initData = tmp14;
-  const animatedStyle = require("module_1661").useAnimatedStyle(ConjureRemixSheetTsx1);
-  let obj3 = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(ConjureRemixSheetTsx1);
+  let obj3 = require("module_1662");
   ({ ref, onLayout, height } = require("useMeasuredLayout")());
   let num = 0;
   if (undefined !== height) {
@@ -129,12 +129,12 @@ export default function ConjureRemixSheet(project) {
   closure_14 = tmp25;
   phase = tmp25.phase;
   const intl = tmp12(tmp2[16]).intl;
-  const stringResult = intl.string(require("module_4434")["maL0+X"]);
+  const stringResult = intl.string(require("module_4497")["maL0+X"]);
   c16 = stringResult;
   const intl2 = tmp12(tmp2[16]).intl;
   stringResult1 = intl2.string(tmp(tmp2[17])["0Vceid"]);
   const intl3 = tmp12(tmp2[16]).intl;
-  const stringResult2 = intl3.string(require("module_4434")["pgbZu+"]);
+  const stringResult2 = intl3.string(require("module_4497")["pgbZu+"]);
   id = undefined;
   if (destinationGuild != null) {
     id = destinationGuild.id;
@@ -183,7 +183,7 @@ export default function ConjureRemixSheet(project) {
       if ("permissions" === arg0) {
         num = 32;
       }
-      const obj = _mod1661;
+      const obj = _mod1662;
       const withTimingResult = timing_timing.withTiming(num, { duration: 0 });
       const result = sharedValue.set(obj.withSequence(withTimingResult, timing_timing.withTiming(0, { duration: 200 })));
     }, items5);

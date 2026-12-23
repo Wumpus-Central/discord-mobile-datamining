@@ -1,12 +1,12 @@
-// === Module 19207: ForYouHoistedItemsHeader ===
+// === Module 19325: ForYouHoistedItemsHeader ===
 
-// Module 19207 (ForYouHoistedItemsHeader)
+// Module 19325 (ForYouHoistedItemsHeader)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const obj2 = { container: { marginTop: nativeDefault.space.PX_16 } };
 let closure_2 = createStyles.createStyles(obj2);
 const size = fn(2);

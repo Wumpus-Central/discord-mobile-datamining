@@ -1,7 +1,7 @@
-// === Module 21151: useCreatorMonetizationIneligibleReasons ===
+// === Module 21272: useCreatorMonetizationIneligibleReasons ===
 
-// Module 21151 (useCreatorMonetizationIneligibleReasons)
-import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21100 */;
+// Module 21272 (useCreatorMonetizationIneligibleReasons)
+import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21221 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/creator_monetization_eligibility/guild_settings/useCreatorMonetizationIneligibleReasons.tsx");

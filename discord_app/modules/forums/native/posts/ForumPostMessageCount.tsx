@@ -1,21 +1,21 @@
-// === Module 12833: ForumPostMessageCount ===
+// === Module 12948: ForumPostMessageCount ===
 
-// Module 12833 (ForumPostMessageCount)
+// Module 12948 (ForumPostMessageCount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ChatIcon from "ChatIcon" /* 6863 */;
-import ForumHooks from "ForumHooks" /* 9197 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11911 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ChatIcon from "ChatIcon" /* 6959 */;
+import ForumHooks from "ForumHooks" /* 9311 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 12025 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { tintColor: nativeDefault.colors.ICON_MUTED, marginEnd: 4, marginTop: null };
-let PlatformUtils = fn(1382);
+let PlatformUtils = fn(1383);
 let num = 0;
 if (PlatformUtils.isAndroid()) {
   num = 2;
@@ -23,7 +23,7 @@ if (PlatformUtils.isAndroid()) {
 let obj4 = { iconRead: obj2, iconUnread: null, messageUnreadCount: null, container: null };
 obj2.marginTop = num;
 let obj5 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, marginEnd: 4, marginTop: null };
-PlatformUtils = fn(1382);
+PlatformUtils = fn(1383);
 let num2 = 0;
 if (PlatformUtils.isAndroid()) {
   num2 = 2;

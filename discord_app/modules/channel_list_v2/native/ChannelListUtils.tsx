@@ -1,9 +1,9 @@
-// === Module 18795: channel_list_v2/ChannelListUtils ===
+// === Module 18910: channel_list_v2/ChannelListUtils ===
 
-// Module 18795 (channel_list_v2/ChannelListUtils)
+// Module 18910 (channel_list_v2/ChannelListUtils)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import ChannelListState from "ChannelListState" /* 9874 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import ChannelListState from "ChannelListState" /* 9988 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

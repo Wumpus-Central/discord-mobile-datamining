@@ -1,7 +1,7 @@
-// === Module 18474: DefultGuildsRestrictedSetting ===
+// === Module 18589: DefultGuildsRestrictedSetting ===
 
-// Module 18474 (DefultGuildsRestrictedSetting)
-import UserSettings from "UserSettings" /* 5127 */;
+// Module 18589 (DefultGuildsRestrictedSetting)
+import UserSettings from "UserSettings" /* 5224 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/privacy_and_safety/DefultGuildsRestrictedSetting.tsx");

@@ -1,14 +1,14 @@
-// === Module 9970: AppStoreOverlayMediaCarousel ===
+// === Module 10084: AppStoreOverlayMediaCarousel ===
 
-// Module 9970 (AppStoreOverlayMediaCarousel)
+// Module 10084 (AppStoreOverlayMediaCarousel)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsActions from "AnalyticsActions" /* 9818 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import AppStoreOverlayMediaSize from "AppStoreOverlayMediaSize" /* 9971 */;
-import openAppStoreOverlayMediaModal from "openAppStoreOverlayMediaModal" /* 9972 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import AppStoreOverlayMediaSize from "AppStoreOverlayMediaSize" /* 10085 */;
+import openAppStoreOverlayMediaModal from "openAppStoreOverlayMediaModal" /* 10086 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 function getMeasurableUrl(type) {
@@ -121,7 +121,7 @@ const NOOP = fn(1082).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { carousel: { marginHorizontal: -nativeDefault.space.PX_16 }, carouselContent: null, mediaItem: null, media: null, playIconWrapper: null };
 let obj3 = { marginHorizontal: -nativeDefault.space.PX_16 };
 obj2.carouselContent = { gap: PX_16, paddingLeft: nativeDefault.space.PX_16, paddingRight: nativeDefault.space.PX_16, alignItems: "center" };

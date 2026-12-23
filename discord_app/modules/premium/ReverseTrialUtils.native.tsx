@@ -1,8 +1,8 @@
-// === Module 8704: ReverseTrialUtils ===
+// === Module 8808: ReverseTrialUtils ===
 
-// Module 8704 (ReverseTrialUtils)
+// Module 8808 (ReverseTrialUtils)
 import initialize from "initialize" /* 504 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const size = fn(2);

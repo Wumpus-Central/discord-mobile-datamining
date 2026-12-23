@@ -1,16 +1,16 @@
-// === Module 12818: ForumPostUsername ===
+// === Module 12933: ForumPostUsername ===
 
-// Module 12818 (ForumPostUsername)
+// Module 12933 (ForumPostUsername)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1189 */;
-import ForumLayout from "ForumLayout" /* 5160 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8545 */;
-import ForumHooks from "ForumHooks" /* 9197 */;
-import useChatWidthDefault from "useChatWidth" /* 12226 */;
-import ForumPostGridBody from "ForumPostGridBody" /* 12819 */;
+import ForumLayout from "ForumLayout" /* 5257 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8643 */;
+import ForumHooks from "ForumHooks" /* 9311 */;
+import useChatWidthDefault from "useChatWidth" /* 12340 */;
+import ForumPostGridBody from "ForumPostGridBody" /* 12934 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 
 require = fn;
 function ForumPostUsername(arg0) {
@@ -68,10 +68,10 @@ function ForumPostUsername(arg0) {
   const tmp2Result = initialize;
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12814).useForumChannelStore;
+const useForumChannelStore = fn(12929).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_8 = createStyles.createStyles({ authorContainer: { flexDirection: "row", alignItems: "center", justifyContent: "center", marginEnd: 8 }, roleDotContainer: { alignItems: "center", justifyContent: "center", marginEnd: 2, marginBottom: 4 }, authorName: { overflow: "hidden", flexWrap: "nowrap" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/ForumPostUsername.tsx");

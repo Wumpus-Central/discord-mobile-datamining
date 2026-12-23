@@ -1,6 +1,6 @@
-// === Module 10019: HomeIndicator ===
+// === Module 10133: HomeIndicator ===
 
-// Module 10019 (HomeIndicator)
+// Module 10133 (HomeIndicator)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -63,15 +63,15 @@ HomeIndicator["_updatePropsStack"] = function _updatePropsStack() {
     const obj2 = autoHideHomeIndicator(1266);
     const tmp2 = undefined !== prefersDeferringSystemGestures && prefersDeferringSystemGestures;
     if (obj3.isAndroid()) {
-      const result = closure_1(1648).setNavigationBarVisible(!tmp);
-      const obj4 = closure_1(1648);
+      const result = closure_1(1649).setNavigationBarVisible(!tmp);
+      const obj4 = closure_1(1649);
     } else if (DCDHomeIndicator.DCDHomeIndicator) {
       DCDHomeIndicator = tmp5.DCDHomeIndicator;
       DCDHomeIndicator.setPrefersAutoHidden(tmp);
       const DCDHomeIndicator2 = tmp5.DCDHomeIndicator;
       const result1 = DCDHomeIndicator2.setPrefersDeferringSystemGestures(tmp2);
     }
-    obj3 = autoHideHomeIndicator(1382);
+    obj3 = autoHideHomeIndicator(1383);
   });
 };
 prototype["componentDidMount"] = function componentDidMount() {

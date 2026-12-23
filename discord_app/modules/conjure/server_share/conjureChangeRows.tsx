@@ -1,9 +1,9 @@
-// === Module 19415: conjureChangeRows ===
+// === Module 18947: conjureChangeRows ===
 
-// Module 19415 (conjureChangeRows)
+// Module 18947 (conjureChangeRows)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
 import size from "module_2" /* 2 */;
 
 function conjureLeaveServerRows(canRemoveBot) {
@@ -11,7 +11,7 @@ function conjureLeaveServerRows(canRemoveBot) {
     return [];
   } else {
     const intl = util.intl;
-    const tmp5 = _modDef4434;
+    const tmp5 = _modDef4497;
     if (canRemoveBot.canRemoveBot) {
       let PDLHwR = tmp5["cU/7df"];
       let tmp = importDefault;
@@ -30,7 +30,7 @@ function conjureLeaveServerRows(canRemoveBot) {
       const obj3 = { key: "channels", text: null };
       const intl2 = util.intl;
       const obj4 = { channels: listFormat.format(channelNames.map((item) => "#" + item)) };
-      obj3.text = intl2.formatToPlainString(tmp(4434).DbZ8af, obj4);
+      obj3.text = intl2.formatToPlainString(tmp(4497).DbZ8af, obj4);
       items.push(obj3);
       const formatResult = listFormat.format(channelNames.map((item) => "#" + item));
     }
@@ -42,15 +42,15 @@ const result = size.fileFinishedImporting("modules/conjure/server_share/conjureC
 export function conjureShareRows(stateFromStores, name) {
   const obj = { key: "bots", text: null };
   const intl = util.intl;
-  obj.text = intl.string(_modDef4434.eSpjGV);
+  obj.text = intl.string(_modDef4497.eSpjGV);
   items = [obj, , ];
   const obj2 = { key: "location", text: null };
   const intl2 = util.intl;
-  obj2.text = intl2.formatToPlainString(_modDef4434.c3xGbr, { server: name });
+  obj2.text = intl2.formatToPlainString(_modDef4497.c3xGbr, { server: name });
   items[1] = obj2;
   const obj4 = { key: "test_app", text: null };
   const intl3 = util.intl;
-  obj4.text = intl3.string(_modDef4434["+5f47F"]);
+  obj4.text = intl3.string(_modDef4497["+5f47F"]);
   items[2] = obj4;
   let supported_surfaces;
   if (stateFromStores != null) {
@@ -71,35 +71,35 @@ export function conjureShareRows(stateFromStores, name) {
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET)) {
     const obj5 = { key: "profile_widget", text: null };
     const intl4 = util.intl;
-    obj5.text = intl4.string(_modDef4434.u6ckHo);
+    obj5.text = intl4.string(_modDef4497.u6ckHo);
     items.push(obj5);
   }
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.OVERLAY)) {
     const obj6 = { key: "overlay", text: null };
     const intl5 = util.intl;
-    obj6.text = intl5.string(_modDef4434.UZHlmt);
+    obj6.text = intl5.string(_modDef4497.UZHlmt);
     items.push(obj6);
   }
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD)) {
     const obj7 = { key: "automod", text: null };
     const intl6 = util.intl;
-    obj7.text = intl6.string(_modDef4434.IPtiUf);
+    obj7.text = intl6.string(_modDef4497.IPtiUf);
     items.push(obj7);
   }
   const obj8 = { key: "collaboration", text: null };
   const intl7 = util.intl;
-  obj8.text = intl7.string(_modDef4434["s3/5nF"]);
+  obj8.text = intl7.string(_modDef4497["s3/5nF"]);
   items.push(obj8);
   return items;
 }
 export function conjureMoveRows(stateFromStores, target, name) {
   const obj = { key: "server", text: null };
   const intl = util.intl;
-  obj.text = intl.formatToPlainString(_modDef4434.YFZDXO, { server: name });
+  obj.text = intl.formatToPlainString(_modDef4497.YFZDXO, { server: name });
   items = [obj, ...conjureLeaveServerRows(target)];
   const obj3 = { key: "settings", text: null };
   const intl2 = util.intl;
-  obj3.text = intl2.string(_modDef4434.F058cu);
+  obj3.text = intl2.string(_modDef4497.F058cu);
   items[tmp4] = obj3;
   const prop = stateFromStores.collaborator_role_ids;
   let num;
@@ -112,7 +112,7 @@ export function conjureMoveRows(stateFromStores, target, name) {
   if (num > 0) {
     const obj4 = { key: "collaboration", text: null };
     const intl3 = util.intl;
-    obj4.text = intl3.string(_modDef4434.SDpkkt);
+    obj4.text = intl3.string(_modDef4497.SDpkkt);
     items.push(obj4);
   }
   return items;
@@ -126,7 +126,7 @@ export function conjureMakePersonalRows(supported_surfaces, target) {
   if (flag) {
     const obj = { key: "test_app", text: null };
     const intl = util.intl;
-    obj.text = intl.string(_modDef4434.jKXaUH);
+    obj.text = intl.string(_modDef4497.jKXaUH);
     items.push(obj);
   }
   supported_surfaces = supported_surfaces.supported_surfaces;
@@ -137,7 +137,7 @@ export function conjureMakePersonalRows(supported_surfaces, target) {
   if (true === hasItem) {
     const obj2 = { key: "profile_widget", text: null };
     const intl2 = util.intl;
-    obj2.text = intl2.string(_modDef4434.HHZxrL);
+    obj2.text = intl2.string(_modDef4497.HHZxrL);
     items.push(obj2);
   }
   const supported_surfaces2 = supported_surfaces.supported_surfaces;
@@ -148,22 +148,22 @@ export function conjureMakePersonalRows(supported_surfaces, target) {
   if (true === hasItem1) {
     const obj3 = { key: "overlay", text: null };
     const intl3 = util.intl;
-    obj3.text = intl3.string(_modDef4434.rVTFDs);
+    obj3.text = intl3.string(_modDef4497.rVTFDs);
     items.push(obj3);
   }
   if (obj4.isProjectGuildCollaborationEnabled(supported_surfaces)) {
     const obj5 = { key: "collaboration", text: null };
     const intl4 = util.intl;
-    obj5.text = intl4.string(_modDef4434["+a1lOS"]);
+    obj5.text = intl4.string(_modDef4497["+a1lOS"]);
     items.push(obj5);
   }
   const obj6 = { key: "only_you", text: null };
   const intl5 = util.intl;
-  obj6.text = intl5.string(_modDef4434.TrTx1Z);
+  obj6.text = intl5.string(_modDef4497.TrTx1Z);
   items.push(obj6);
   const obj7 = { key: "location", text: null };
   const intl6 = util.intl;
-  obj7.text = intl6.string(_modDef4434["GC/COK"]);
+  obj7.text = intl6.string(_modDef4497["GC/COK"]);
   items.push(obj7);
   return items;
 }

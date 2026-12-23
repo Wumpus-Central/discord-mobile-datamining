@@ -1,26 +1,26 @@
-// === Module 18500: ParentalControlsFriendRequestsMutualGuildsSetting ===
+// === Module 18615: ParentalControlsFriendRequestsMutualGuildsSetting ===
 
-// Module 18500 (ParentalControlsFriendRequestsMutualGuildsSetting)
+// Module 18615 (ParentalControlsFriendRequestsMutualGuildsSetting)
 import util from "util" /* 1114 */;
-import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17206 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17210 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17321 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17325 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
 
 require = fn;
 const FriendSourceFlags = fn(1071).FriendSourceFlags;
-const SettingBuilders = fn(12191);
+const SettingBuilders = fn(12305);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.mozb8f);
   },
-  parent: fn(8558).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8656).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsMutualGuildsSettingValue() {
-    const selectedTeenId = controlledSetting(8482).useSelectedTeenId();
-    const ParentalControlledFriendSourceFlags = controlledSetting(17206).ParentalControlledFriendSourceFlags;
+    const selectedTeenId = controlledSetting(8580).useSelectedTeenId();
+    const ParentalControlledFriendSourceFlags = controlledSetting(17321).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(controlledSetting), items).mutualGuilds;

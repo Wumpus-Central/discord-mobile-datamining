@@ -1,7 +1,7 @@
-// === Module 5604: DaveRecipientTracker ===
+// === Module 5701: DaveRecipientTracker ===
 
-// Module 5604 (DaveRecipientTracker)
-import TimeUtils from "TimeUtils" /* 5507 */;
+// Module 5701 (DaveRecipientTracker)
+import TimeUtils from "TimeUtils" /* 5604 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/rtc/DaveRecipientTracker.tsx");
@@ -134,12 +134,12 @@ prototype["finish"] = function finish() {
     return self.summary;
   }
 };
-prototype["isPresent"] = function isPresent(item) {
+prototype["isPresent"] = function isPresent(arg0) {
   const voiceStateUsers = this.voiceStateUsers;
-  let hasItem = voiceStateUsers.has(item);
+  let hasItem = voiceStateUsers.has(arg0);
   if (!hasItem) {
     const connectedUsers = this.connectedUsers;
-    hasItem = connectedUsers.has(item);
+    hasItem = connectedUsers.has(arg0);
   }
   return hasItem;
 };

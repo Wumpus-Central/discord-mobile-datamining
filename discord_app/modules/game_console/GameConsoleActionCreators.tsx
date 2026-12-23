@@ -1,15 +1,15 @@
-// === Module 14782: GameConsoleActionCreators ===
+// === Module 14899: GameConsoleActionCreators ===
 
-// Module 14782 (GameConsoleActionCreators)
+// Module 14899 (GameConsoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5662 */;
-import ConsoleHandoffType from "ConsoleHandoffType" /* 14783 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5758 */;
+import ConsoleHandoffType from "ConsoleHandoffType" /* 14900 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import SessionsStore from "SessionsStore" /* 5490 */;
-import GameConsoleStore from "GameConsoleStore" /* 5489 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import SessionsStore from "SessionsStore" /* 5587 */;
+import GameConsoleStore from "GameConsoleStore" /* 5586 */;
 
 require = fn;
 function disconnectRemote() {
@@ -116,7 +116,7 @@ let closure_12 = async function _getConnectNonce() {
             CREATE_NEW_CALL = ConsoleHandoffType.ConsoleHandoffType.CREATE_NEW_CALL;
             tmp21 = require;
           }
-          const HTTP = tmp21(1288).HTTP;
+          const HTTP = tmp21(1289).HTTP;
           const request = { url: constants.CONNECT_REQUEST_CREATE, body: null, rejectWithError: false };
           const obj5 = { analytics_properties: null };
           const obj6 = { handoff_type: CREATE_NEW_CALL };

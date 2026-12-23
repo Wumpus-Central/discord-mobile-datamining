@@ -1,34 +1,34 @@
-// === Module 19265: ICYMIShared ===
+// === Module 19383: ICYMIShared ===
 
-// Module 19265 (ICYMIShared)
+// Module 19383 (ICYMIShared)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
-import Client from "Client" /* 6626 */;
-import GuildIcon from "GuildIcon" /* 6775 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7679 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7801 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
-import ClipView from "ClipView" /* 8915 */;
-import ICYMIUtils from "ICYMIUtils" /* 9070 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 19266 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
+import Client from "Client" /* 6722 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6887 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7775 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7899 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import ClipView from "ClipView" /* 9029 */;
+import ICYMIUtils from "ICYMIUtils" /* 9184 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9185 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 19384 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8355 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8453 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
-const _modDef1661 = tmp2(1661);
+const _modDef1662 = tmp2(1662);
 require = fn;
 class Separator {
   constructor() {
@@ -150,7 +150,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_10, AnalyticsObjectTypes: closure_11, AnalyticsPages: closure_12, DEFAULT_ROLE_COLOR_HEX: map1, MAX_MESSAGES_FOR_JUMP: closure_14, MessageFlags: closure_15, Permissions: closure_16, Routes: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createICYMIStyles = fn(19226);
+const createICYMIStyles = fn(19344);
 const nativeID2 = createICYMIStyles.createICYMIStyles((paddingBottom) => {
   let num = 0;
   if (obj.isAndroid()) {
@@ -475,9 +475,9 @@ export function SimplePost(arg0) {
   let obj = require("useToken");
   let obj2 = require("ColorUtils");
   const hexWithOpacityResult = require("ColorUtils").hexWithOpacity(nativeDefault.unsafe_rawColors.BRAND_360, 0.25);
-  const sharedValue = require("module_1661").useSharedValue(0);
-  let obj3 = require("module_1661");
-  items = [closure_26, require("module_1661").interpolateColor, sharedValue, token, hexWithOpacityResult];
+  const sharedValue = require("module_1662").useSharedValue(0);
+  let obj3 = require("module_1662");
+  items = [closure_26, require("module_1662").interpolateColor, sharedValue, token, hexWithOpacityResult];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -498,12 +498,12 @@ export function SimplePost(arg0) {
   ICYMISharedTsx1.__workletHash = 3035270374140;
   ICYMISharedTsx1.__initData = tmp8;
   const items2 = [highlight, sharedValue];
-  const animatedStyle = require("module_1661").useAnimatedStyle(ICYMISharedTsx1);
+  const animatedStyle = require("module_1662").useAnimatedStyle(ICYMISharedTsx1);
   const effect = noop.useEffect(() => {
     if (c0) {
-      const obj = _mod1661;
+      const obj = _mod1662;
       const withTimingResult = timing_timing.withTiming(1, { duration: 500 });
-      const obj3 = _mod1661;
+      const obj3 = _mod1662;
       const result = _undefined2.set(obj.withSequence(withTimingResult, obj3.withDelay(500, timing_timing.withTiming(0, { duration: 350 }))));
     }
   }, items2);
@@ -513,7 +513,7 @@ export function SimplePost(arg0) {
     const items3 = [tmp.simplePostContent, animatedStyle];
     obj6.style = items3;
     obj6.children = children;
-    const items4 = [closure_18(_modDef1661.View, obj6), ];
+    const items4 = [closure_18(_modDef1662.View, obj6), ];
     let tmp17Result = null;
     if (!hideDivider) {
       tmp17Result = closure_18(Separator, {});
@@ -595,18 +595,18 @@ export function ThreadAsComments(arg0) {
           parseInlineReplyResult = intl.string(parentMessage(1114).t["6kp9H2"]);
         }
         obj5.children = parseInlineReplyResult;
-        items4[1] = closure_18(parentMessage(5827).Text, obj5);
+        items4[1] = closure_18(parentMessage(5923).Text, obj5);
         const obj7 = { style: tmp.commentCount, children: null };
         const obj8 = { style: tmp.commentsIcon };
-        const items5 = [closure_18(parentMessage(6863).ChatIcon, obj8), , ];
+        const items5 = [closure_18(parentMessage(6959).ChatIcon, obj8), , ];
         const obj9 = { variant: "body-sm/semibold", color: "interactive-text-default", children: str };
-        items5[1] = closure_18(parentMessage(5827).Text, obj9);
+        items5[1] = closure_18(parentMessage(5923).Text, obj9);
         const obj10 = { style: tmp.chevron, size: "xxs" };
-        items5[2] = closure_18(parentMessage(7787).ChevronSmallRightIcon, obj10);
+        items5[2] = closure_18(parentMessage(7885).ChevronSmallRightIcon, obj10);
         obj7.children = items5;
         items4[2] = closure_19(View, obj7);
         obj3.children = items4;
-        return closure_19(parentMessage(6933).PressableHighlight, obj3);
+        return closure_19(parentMessage(7029).PressableHighlight, obj3);
       }
     }
     const obj11 = { style: null, onPress: null, children: null };
@@ -616,16 +616,16 @@ export function ThreadAsComments(arg0) {
     const obj12 = { variant: "body-md/semibold", color: "text-muted", lineClamp: 1, style: tmp.recentCommentText, children: null };
     const intl2 = parentMessage(1114).intl;
     obj12.children = intl2.string(parentMessage(1114).t.VMWjXW);
-    const items7 = [closure_18(parentMessage(5827).Text, obj12), ];
+    const items7 = [closure_18(parentMessage(5923).Text, obj12), ];
     const obj13 = { style: tmp.commentCount, children: null };
     const obj14 = { style: tmp.commentsIcon };
-    const items8 = [closure_18(parentMessage(6863).ChatIcon, obj14), ];
+    const items8 = [closure_18(parentMessage(6959).ChatIcon, obj14), ];
     const obj15 = { style: tmp.chevron, size: "xxs" };
-    items8[1] = closure_18(parentMessage(7787).ChevronSmallRightIcon, obj15);
+    items8[1] = closure_18(parentMessage(7885).ChevronSmallRightIcon, obj15);
     obj13.children = items8;
     items7[1] = closure_19(View, obj13);
     obj11.children = items7;
-    return closure_19(parentMessage(6933).PressableHighlight, obj11);
+    return closure_19(parentMessage(7029).PressableHighlight, obj11);
   } else {
     return null;
   }

@@ -1,8 +1,8 @@
-// === Module 6797: ApplicationCommandConstants ===
+// === Module 6893: ApplicationCommandConstants ===
 
-// Module 6797 (ApplicationCommandConstants)
+// Module 6893 (ApplicationCommandConstants)
 import util from "util" /* 1114 */;
-import Server from "Server" /* 2125 */;
+import Server from "Server" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ name: "True", displayName: "True", value: "true" }, { name: "False", displayName: "False", value: "false" }];

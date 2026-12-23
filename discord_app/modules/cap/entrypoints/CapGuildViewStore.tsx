@@ -1,11 +1,11 @@
-// === Module 21333: CapGuildViewStore ===
+// === Module 21454: CapGuildViewStore ===
 
-// Module 21333 (CapGuildViewStore)
+// Module 21454 (CapGuildViewStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserStore from "UserStore" /* 1391 */;
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import CapGuildConstants from "CapGuildConstants" /* 21334 */;
+import UserStore from "UserStore" /* 1392 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import CapGuildConstants from "CapGuildConstants" /* 21455 */;
 import size from "module_2" /* 2 */;
 
 const CAP_GUILD_ID = CapGuildConstants.CAP_GUILD_ID;

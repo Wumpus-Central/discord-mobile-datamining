@@ -1,7 +1,7 @@
-// === Module 14610: doesOrientationMatchLockState ===
+// === Module 14727: doesOrientationMatchLockState ===
 
-// Module 14610 (doesOrientationMatchLockState)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
+// Module 14727 (doesOrientationMatchLockState)
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/native/doesOrientationMatchLockState.tsx");

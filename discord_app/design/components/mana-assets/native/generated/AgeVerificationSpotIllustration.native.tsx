@@ -1,10 +1,10 @@
-// === Module 8166: AgeVerificationSpotIllustration ===
+// === Module 8264: AgeVerificationSpotIllustration ===
 
-// Module 8166 (AgeVerificationSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef8167 from "module_8167" /* 8167 */;
-import _modDef8168 from "module_8168" /* 8168 */;
-import _modDef8169 from "module_8169" /* 8169 */;
+// Module 8264 (AgeVerificationSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef8265 from "module_8265" /* 8265 */;
+import _modDef8266 from "module_8266" /* 8266 */;
+import _modDef8267 from "module_8267" /* 8267 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class AgeVerificationSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef8167 }, 3: null };
-let obj2 = { uri: _modDef8167 };
-obj[2] = { uri: _modDef8168 };
-const obj3 = { uri: _modDef8168 };
-obj[3] = { uri: _modDef8169 };
+let obj = { 1: null, 2: { uri: _modDef8265 }, 3: null };
+let obj2 = { uri: _modDef8265 };
+obj[2] = { uri: _modDef8266 };
+const obj3 = { uri: _modDef8266 };
+obj[3] = { uri: _modDef8267 };
 AgeVerificationSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AgeVerificationSpotIllustration.native.tsx");

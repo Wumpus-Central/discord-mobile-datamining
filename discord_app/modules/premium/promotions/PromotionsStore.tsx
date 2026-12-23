@@ -1,20 +1,20 @@
-// === Module 9711: PromotionsStore ===
+// === Module 9825: PromotionsStore ===
 
-// Module 9711 (PromotionsStore)
+// Module 9825 (PromotionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9714 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9715 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9762 */;
-import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9772 */;
-import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9773 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9828 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9829 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9876 */;
+import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9886 */;
+import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9887 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import PromotionRecord from "PromotionRecord" /* 9712 */;
-import UserStore from "UserStore" /* 1391 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9713 */;
+import PromotionRecord from "PromotionRecord" /* 9826 */;
+import UserStore from "UserStore" /* 1392 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9827 */;
 
 require = fn;
 function createEmptyPromotionsByType() {
@@ -25,28 +25,24 @@ function syncCampaignOverrideComponents() {
   if (tmp) {
     const currentUser = UserStore.getCurrentUser();
     items = [];
-    let tmp4 = items;
+    let tmp5 = items;
     if (null != c18) {
-      let isStaffResult;
-      if (currentUser != null) {
-        isStaffResult = currentUser.isStaff();
-      }
-      tmp4 = items;
-      if (true === isStaffResult) {
+      tmp5 = items;
+      if (null != currentUser) {
         let premiumTypeOverride;
         if (OverridePremiumTypeStore.hasPremiumTypeOverride(currentUser)) {
           premiumTypeOverride = OverridePremiumTypeStore.getPremiumTypeOverride();
         }
-        tmp4 = closure_20(c18, currentUser, LocaleStore.locale, premiumTypeOverride);
+        tmp5 = closure_20(c18, currentUser, LocaleStore.locale, premiumTypeOverride);
       }
     }
-    const isEqualResult = applyDefault.isEqual(tmp4, closure_19);
-    let flag2 = !isEqualResult;
+    const isEqualResult = applyDefault.isEqual(tmp5, closure_19);
+    let flag = !isEqualResult;
     if (!isEqualResult) {
-      closure_19 = tmp4;
-      flag2 = true;
+      closure_19 = tmp5;
+      flag = true;
     }
-    tmp = flag2;
+    tmp = flag;
   }
   return tmp;
 }
@@ -95,7 +91,7 @@ let closure_16 = null;
 let map = new Map();
 let c18 = null;
 let closure_19 = [];
-const FunctionUtils = fn(2169);
+const FunctionUtils = fn(2170);
 let closure_20 = FunctionUtils.cachedFunction((components, arg1, arg2, arg3) => CampaignDevToolsUtils.resolveCampaignComponents(components.components, arg1, arg2, components.endDate, arg3));
 let closure_22 = null;
 let c23 = null;
@@ -211,32 +207,26 @@ prototype["getMarketingComponentsBySurfaceAcrossPromotions"] = function getMarke
     const tmp3 = MarketingSurfaceType.MarketingSurfaceKindByType[items];
     closure_0 = tmp3;
     if (null != c18) {
-      const currentUser = UserStore.getCurrentUser();
-      let isStaffResult;
-      if (currentUser != null) {
-        isStaffResult = currentUser.isStaff();
+      let found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+    } else {
+      let oneofKind;
+      if (closure_22 != null) {
+        oneofKind = closure_22.properties.properties.oneofKind;
       }
-      if (true === isStaffResult) {
-        let found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+      found = null;
+      if (oneofKind === tmp3) {
+        items = [closure_22];
+        found = items;
       }
-      if (null == found) {
-        let items1 = map.get(tmp3);
-        if (items1 == null) {
-          items1 = [];
-        }
-        found = items1;
+    }
+    if (null == found) {
+      let items1 = map.get(tmp3);
+      if (items1 == null) {
+        items1 = [];
       }
-      return found;
+      found = items1;
     }
-    let oneofKind;
-    if (closure_22 != null) {
-      oneofKind = closure_22.properties.properties.oneofKind;
-    }
-    found = null;
-    if (oneofKind === tmp3) {
-      items = [closure_22];
-      found = items;
-    }
+    return found;
   } else {
     return [];
   }
@@ -244,56 +234,33 @@ prototype["getMarketingComponentsBySurfaceAcrossPromotions"] = function getMarke
 };
 Object.defineProperty(prototype, "campaignOverrideId", {
   get: function campaignOverrideId() {
-    const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
+    let promotionId;
+    if (_null != null) {
+      promotionId = _null.promotionId;
     }
-    let tmp2 = null;
-    if (true === isStaffResult) {
-      let promotionId;
-      if (_null != null) {
-        promotionId = _null.promotionId;
-      }
-      if (promotionId == null) {
-        promotionId = null;
-      }
-      tmp2 = promotionId;
+    if (promotionId == null) {
+      promotionId = null;
     }
-    return tmp2;
+    return promotionId;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "campaignOverrideRows", {
   get: function campaignOverrideRows() {
-    const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
+    let components;
+    if (_null != null) {
+      components = _null.components;
     }
-    if (true !== isStaffResult) {
-      items = [];
-    } else {
-      items = undefined;
-      if (_null != null) {
-        items = _null.components;
-      }
-      if (items == null) {
-        items = [];
-      }
+    if (components == null) {
+      components = [];
     }
-    return items;
+    return components;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "campaignOverrideComponents", {
   get: function campaignOverrideComponents() {
-    const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
-    }
-    return true !== isStaffResult ? [] : closure_19;
+    return closure_19;
   },
   set: undefined
 });
@@ -306,31 +273,70 @@ prototype["getMarketingComponentBySurface"] = function getMarketingComponentBySu
   return marketingComponentByKind;
 };
 prototype["getMarketingComponentByKind"] = function getMarketingComponentByKind(arg0) {
-  let currentUser2 = arg0;
+  let currentUser = arg0;
   if (null != c18) {
-    const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
+    let found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+  } else {
+    let oneofKind;
+    if (closure_22 != null) {
+      oneofKind = closure_22.properties.properties.oneofKind;
     }
-    if (true === isStaffResult) {
-      let found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+    found = null;
+    if (oneofKind === arg0) {
+      items = [closure_22];
+      found = items;
     }
-    if (null != found) {
-      let first = found[0];
-      if (first == null) {
-        first = null;
+  }
+  if (null != found) {
+    let first = found[0];
+    if (first == null) {
+      first = null;
+    }
+    let tmp7Result = first;
+  } else {
+    currentUser = UserStore.getCurrentUser();
+    const _Date = Date;
+    const date = new Date();
+    let items1 = map.get(arg0);
+    if (items1 == null) {
+      items1 = [];
+    }
+    tmp7Result = selectActiveMarketingComponentDefault(items1, date, (isIncludedInRollout) => {
+      let isIncludedInRolloutResult = null != closure_0;
+      if (isIncludedInRolloutResult) {
+        isIncludedInRolloutResult = isIncludedInRollout.isIncludedInRollout(tmp.id, date);
       }
-      let tmp9Result = first;
+      return isIncludedInRolloutResult;
+    });
+  }
+  return tmp7Result;
+};
+prototype["getActiveMarketingComponentsBySurfaceUnprioritized"] = function getActiveMarketingComponentsBySurfaceUnprioritized(items) {
+  if (obj.isMarketingSurfaceType(items)) {
+    const tmp3 = MarketingSurfaceType.MarketingSurfaceKindByType[items];
+    let currentUser = tmp3;
+    if (null != c18) {
+      let found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
     } else {
-      currentUser2 = UserStore.getCurrentUser();
+      let oneofKind;
+      if (closure_22 != null) {
+        oneofKind = closure_22.properties.properties.oneofKind;
+      }
+      found = null;
+      if (oneofKind === tmp3) {
+        items = [closure_22];
+        found = items;
+      }
+    }
+    if (found == null) {
+      currentUser = UserStore.getCurrentUser();
       const _Date = Date;
       const date = new Date();
-      let items1 = map.get(arg0);
+      let items1 = map.get(tmp3);
       if (items1 == null) {
         items1 = [];
       }
-      tmp9Result = selectActiveMarketingComponentDefault(items1, date, (isIncludedInRollout) => {
+      found = filterActiveMarketingComponentsUnprioritizedDefault(items1, date, (isIncludedInRollout) => {
         let isIncludedInRolloutResult = null != closure_0;
         if (isIncludedInRolloutResult) {
           isIncludedInRolloutResult = isIncludedInRollout.isIncludedInRollout(tmp.id, date);
@@ -338,58 +344,7 @@ prototype["getMarketingComponentByKind"] = function getMarketingComponentByKind(
         return isIncludedInRolloutResult;
       });
     }
-    return tmp9Result;
-  }
-  let oneofKind;
-  if (closure_22 != null) {
-    oneofKind = closure_22.properties.properties.oneofKind;
-  }
-  found = null;
-  if (oneofKind === arg0) {
-    items = [closure_22];
-    found = items;
-  }
-};
-prototype["getActiveMarketingComponentsBySurfaceUnprioritized"] = function getActiveMarketingComponentsBySurfaceUnprioritized(items) {
-  if (obj.isMarketingSurfaceType(items)) {
-    const tmp3 = MarketingSurfaceType.MarketingSurfaceKindByType[items];
-    let currentUser2 = tmp3;
-    if (null != c18) {
-      const currentUser = UserStore.getCurrentUser();
-      let isStaffResult;
-      if (currentUser != null) {
-        isStaffResult = currentUser.isStaff();
-      }
-      if (true === isStaffResult) {
-        let found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
-      }
-      if (found == null) {
-        currentUser2 = UserStore.getCurrentUser();
-        const _Date = Date;
-        const date = new Date();
-        let items1 = map.get(tmp3);
-        if (items1 == null) {
-          items1 = [];
-        }
-        found = filterActiveMarketingComponentsUnprioritizedDefault(items1, date, (isIncludedInRollout) => {
-          let isIncludedInRolloutResult = null != closure_0;
-          if (isIncludedInRolloutResult) {
-            isIncludedInRolloutResult = isIncludedInRollout.isIncludedInRollout(tmp.id, date);
-          }
-          return isIncludedInRolloutResult;
-        });
-      }
-      return found;
-    }
-    let oneofKind;
-    if (closure_22 != null) {
-      oneofKind = closure_22.properties.properties.oneofKind;
-    }
-    found = null;
-    if (oneofKind === tmp3) {
-      items = [closure_22];
-      found = items;
-    }
+    return found;
   } else {
     return [];
   }
@@ -502,43 +457,28 @@ PromotionsStore.displayName = "PromotionsStore";
 PromotionsStore.persistKey = "PromotionsPersistedStore";
 const promotionsStore = new PromotionsStore(DispatcherDefault, {
   CAMPAIGN_OVERRIDE_SET: function handleCampaignOverride(promotionId) {
+    let tmp = null;
+    if (null != promotionId.promotionId) {
+      tmp = promotionId;
+    }
+    c18 = tmp;
     const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
-    }
-    let flag = true === isStaffResult;
-    if (flag) {
-      let tmp3 = null;
-      if (null != promotionId.promotionId) {
-        tmp3 = promotionId;
-      }
-      c18 = tmp3;
-      const currentUser1 = UserStore.getCurrentUser();
-      items = [];
-      let tmp5 = items;
-      if (null != c18) {
-        let isStaffResult1;
-        if (currentUser1 != null) {
-          isStaffResult1 = currentUser1.isStaff();
+    items = [];
+    let tmp3 = items;
+    if (null != c18) {
+      tmp3 = items;
+      if (null != currentUser) {
+        let premiumTypeOverride;
+        if (OverridePremiumTypeStore.hasPremiumTypeOverride(currentUser)) {
+          premiumTypeOverride = OverridePremiumTypeStore.getPremiumTypeOverride();
         }
-        tmp5 = items;
-        if (true === isStaffResult1) {
-          let premiumTypeOverride;
-          if (OverridePremiumTypeStore.hasPremiumTypeOverride(currentUser1)) {
-            premiumTypeOverride = OverridePremiumTypeStore.getPremiumTypeOverride();
-          }
-          tmp5 = closure_20(c18, currentUser1, LocaleStore.locale, premiumTypeOverride);
-        }
-      }
-      const isEqualResult = applyDefault.isEqual(tmp5, closure_19);
-      flag = true;
-      if (!isEqualResult) {
-        closure_19 = tmp5;
-        flag = true;
+        tmp3 = closure_20(c18, currentUser, LocaleStore.locale, premiumTypeOverride);
       }
     }
-    return flag;
+    if (!isEqualResult) {
+      closure_19 = tmp3;
+    }
+    return true;
   },
   ACTIVE_PROMOTIONS_FETCH_SUCCESS: function handleActivePromotionsFetchSuccess(promotions) {
     promotions = promotions.promotions;

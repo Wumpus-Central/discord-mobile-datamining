@@ -1,8 +1,8 @@
-// === Module 10499: usePremiumPrimaryGradientColors ===
+// === Module 10613: usePremiumPrimaryGradientColors ===
 
-// Module 10499 (usePremiumPrimaryGradientColors)
+// Module 10613 (usePremiumPrimaryGradientColors)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5818 */;
+import useToken from "useToken" /* 5914 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/usePremiumPrimaryGradientColors.tsx");

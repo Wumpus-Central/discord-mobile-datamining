@@ -1,16 +1,16 @@
-// === Module 16738: application ===
+// === Module 16861: application ===
 
-// Module 16738 (application)
+// Module 16861 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7980 */;
-import TestModeUtils from "TestModeUtils" /* 10390 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14627 */;
-import RPCHelpers from "RPCHelpers" /* 14630 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16739 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16740 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8078 */;
+import TestModeUtils from "TestModeUtils" /* 10505 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14744 */;
+import RPCHelpers from "RPCHelpers" /* 14747 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16862 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16863 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -69,13 +69,13 @@ export default {
     }
   },
   [RPCCommands.GET_APPLICATION_TICKET]: {
-    scope: fn(5985).RPC_LOCAL_SCOPE,
+    scope: fn(6081).RPC_LOCAL_SCOPE,
     handler(socket) {
       const id = socket.socket.application.id;
       if (null == id) {
         const obj = { errorCode: constants2.INVALID_COMMAND };
-        const tmp10 = new RPCErrorDefault(obj, "No application.");
-        throw tmp10;
+        const tmp7 = new RPCErrorDefault(obj, "No application.");
+        throw tmp7;
       } else {
         const HTTP = HTTPUtils.HTTP;
         const request = { url: hasOwnProperty.APPLICATION_TICKET(id), body: null, retries: 3, oldFormErrors: true, rejectWithError: false };

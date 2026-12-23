@@ -1,6 +1,6 @@
-// === Module 1405: safety_state ===
+// === Module 1406: safety_state ===
 
-// Module 1405 (safety_state)
+// Module 1406 (safety_state)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;

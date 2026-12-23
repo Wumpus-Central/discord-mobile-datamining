@@ -1,10 +1,10 @@
-// === Module 13308: ContentClassificationVisibility ===
+// === Module 13425: ContentClassificationVisibility ===
 
-// Module 13308 (ContentClassificationVisibility)
+// Module 13425 (ContentClassificationVisibility)
 import initialize from "initialize" /* 504 */;
-import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 6905 */;
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6907 */;
-import UserStore from "UserStore" /* 1391 */;
+import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 7001 */;
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 7003 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const ContentClassificationVisibility = { DISPLAY: "display", BLOCK_UNDERAGE: "block_underage", BLOCK_CHANNEL_RESTRICTION: "block_channel_restriction" };

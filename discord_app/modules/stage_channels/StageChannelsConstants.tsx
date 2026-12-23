@@ -1,9 +1,9 @@
-// === Module 6144: StageChannelsConstants ===
+// === Module 6240: StageChannelsConstants ===
 
-// Module 6144 (StageChannelsConstants)
+// Module 6240 (StageChannelsConstants)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

@@ -1,14 +1,14 @@
-// === Module 19413: useConjureProjectServerChange ===
+// === Module 18945: useConjureProjectServerChange ===
 
-// Module 19413 (useConjureProjectServerChange)
-import conjureServerProject from "conjureServerProject" /* 5455 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureChangeRows from "conjureChangeRows" /* 19415 */;
+// Module 18945 (useConjureProjectServerChange)
+import conjureServerProject from "conjureServerProject" /* 5552 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import conjureChangeRows from "conjureChangeRows" /* 18947 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 const require = globalThis.__r;
 
@@ -250,8 +250,8 @@ export default function useConjureProjectServerChange(id) {
     }), items9)
   };
 };
-export function isConjureStaffOnlyServer(features) {
-  features = features.features;
+export function isConjureStaffOnlyServer(guild) {
+  const features = guild.features;
   return features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
 }
 export function useConjureProjectServerCandidates(arg0) {

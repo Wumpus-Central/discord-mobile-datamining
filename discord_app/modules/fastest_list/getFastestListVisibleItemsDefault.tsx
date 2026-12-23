@@ -1,6 +1,6 @@
-// === Module 7506: getFastestListVisibleItemsDefault ===
+// === Module 7602: getFastestListVisibleItemsDefault ===
 
-// Module 7506 (getFastestListVisibleItemsDefault)
+// Module 7602 (getFastestListVisibleItemsDefault)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/getFastestListVisibleItemsDefault.tsx");

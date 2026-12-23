@@ -1,12 +1,12 @@
-// === Module 12930: useEmitAppealIngestionEvent ===
+// === Module 13045: useEmitAppealIngestionEvent ===
 
-// Module 12930 (useEmitAppealIngestionEvent)
+// Module 13045 (useEmitAppealIngestionEvent)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8139 */;
+import SafetyHubStore from "SafetyHubStore" /* 8237 */;
 
 const require = fn;
-let closure_5 = fn(8113).SafetyHubAnalyticsActionSource;
+let closure_5 = fn(8211).SafetyHubAnalyticsActionSource;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useEmitAppealIngestionEvent.tsx");

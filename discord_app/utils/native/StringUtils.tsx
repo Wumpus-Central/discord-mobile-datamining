@@ -1,7 +1,7 @@
-// === Module 10557: ? ===
+// === Module 10671: ? ===
 
-// Module 10557
-import rawDefault from "raw" /* 10556 */;
+// Module 10671
+import rawDefault from "raw" /* 10670 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/native/StringUtils.tsx");

@@ -1,19 +1,19 @@
-// === Module 20242: UnreadBadge ===
+// === Module 20361: UnreadBadge ===
 
-// Module 20242 (UnreadBadge)
-import useFontScale from "useFontScale" /* 5848 */;
-import shared_components_Badge from "shared_components/Badge" /* 9179 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19836 */;
+// Module 20361 (UnreadBadge)
+import useFontScale from "useFontScale" /* 5944 */;
+import shared_components_Badge from "shared_components/Badge" /* 9293 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19958 */;
 import noop from "module_19" /* 19 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;
 
 require = fn;
 const View = fn(17).View;
-const MUTED_OPACITY_CONTENT = fn(5864).MUTED_OPACITY_CONTENT;
-const UnreadSetting = fn(6168).UnreadSetting;
+const MUTED_OPACITY_CONTENT = fn(5960).MUTED_OPACITY_CONTENT;
+const UnreadSetting = fn(6264).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_7 = createStyles.createStyles({ unreadBadge: { flexGrow: 0, flexShrink: 0, position: "absolute" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/shared/UnreadBadge.tsx");

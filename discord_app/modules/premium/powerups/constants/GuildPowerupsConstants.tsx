@@ -1,12 +1,12 @@
-// === Module 8598: GuildPowerupsConstants ===
+// === Module 8696: GuildPowerupsConstants ===
 
-// Module 8598 (GuildPowerupsConstants)
+// Module 8696 (GuildPowerupsConstants)
 import util from "util" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import GameServerExperiment from "GameServerExperiment" /* 7842 */;
-import Powerups from "Powerups" /* 8517 */;
-import GameServerConstants from "GameServerConstants" /* 8599 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import GameServerExperiment from "GameServerExperiment" /* 7940 */;
+import Powerups from "Powerups" /* 8615 */;
+import GameServerConstants from "GameServerConstants" /* 8697 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

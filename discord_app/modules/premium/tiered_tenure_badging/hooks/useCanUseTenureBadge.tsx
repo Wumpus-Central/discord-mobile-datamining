@@ -1,9 +1,9 @@
-// === Module 14382: useCanUseTenureBadge ===
+// === Module 14499: useCanUseTenureBadge ===
 
-// Module 14382 (useCanUseTenureBadge)
+// Module 14499 (useCanUseTenureBadge)
 import initialize from "initialize" /* 504 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 12526 */;
-import UserStore from "UserStore" /* 1391 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 12640 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const size = fn(2);

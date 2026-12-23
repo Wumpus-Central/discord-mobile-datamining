@@ -1,25 +1,25 @@
-// === Module 18464: ManageSponsoredContentScreen ===
+// === Module 18579: ManageSponsoredContentScreen ===
 
-// Module 18464 (ManageSponsoredContentScreen)
+// Module 18579 (ManageSponsoredContentScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef2341 from "module_2341" /* 2341 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import TableRowGroup from "TableRowGroup" /* 7015 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import _modDef2404 from "module_2404" /* 2404 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import TableRowGroup from "TableRowGroup" /* 7111 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function AdTopicRow(adTopic) {
   adTopic = adTopic.adTopic;
-  let AdTopicOptOuts = adTopic(5127).AdTopicOptOuts;
+  let AdTopicOptOuts = adTopic(5224).AdTopicOptOuts;
   const setting = AdTopicOptOuts.useSetting();
   const hasItem = setting.includes(adTopic);
   obj = { label: null, subLabel: null, value: null, onValueChange: null };
   const intl = adTopic(1114).intl;
   obj.label = intl.string(obj[adTopic]);
   const intl2 = adTopic(1114).intl;
-  const tmp3 = _modDef2341;
+  const tmp3 = _modDef2404;
   obj.subLabel = intl2.string(hasItem ? tmp3.B9PPxE : tmp3.Y9ZOp8);
   obj.value = !hasItem;
   obj.onValueChange = function onValueChange(arg0) {
@@ -34,17 +34,17 @@ function AdTopicRow(adTopic) {
     items = [...set];
     AdTopicOptOuts2.updateSetting(items);
   };
-  return closure_5(adTopic(7779).TableSwitchRow, obj);
+  return closure_5(adTopic(7877).TableSwitchRow, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {};
-obj[fn(1198).AdTopic.REAL_MONEY_GAMING] = _modDef2341.pmIitA;
+obj[fn(1198).AdTopic.REAL_MONEY_GAMING] = _modDef2404.pmIitA;
 const keys = Object.keys(obj);
 let closure_8 = keys.map(Number);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj3 = { content: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -55,11 +55,11 @@ export default function ManageSponsoredContentScreen() {
   const obj2 = { hasIcons: false, description: null };
   const intl = util.intl;
   const obj3 = { helpdeskArticle: HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.MANAGE_SPONSORED_CONTENT) };
-  obj2.description = intl.format(_modDef2341["z/MfaY"], obj3);
+  obj2.description = intl.format(_modDef2404["z/MfaY"], obj3);
   items = [hasOwnProperty(TableRowGroup.TableRowGroup, obj2), ];
   const obj5 = { hasIcons: false, title: null, children: null };
   const intl2 = util.intl;
-  obj5.title = intl2.string(_modDef2341.OkmBx0);
+  obj5.title = intl2.string(_modDef2404.OkmBx0);
   obj5.children = closure_8.map((adTopic) => closure_1_5(AdTopicRow, { adTopic }, adTopic));
   items[1] = hasOwnProperty(TableRowGroup.TableRowGroup, obj5);
   obj.children = items;

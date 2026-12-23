@@ -1,15 +1,15 @@
-// === Module 21235: MediaPostEmbedManager ===
+// === Module 21356: MediaPostEmbedManager ===
 
-// Module 21235 (MediaPostEmbedManager)
-import FlagUtils from "FlagUtils" /* 1409 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5918 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12917 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20669 */;
-import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+// Module 21356 (MediaPostEmbedManager)
+import FlagUtils from "FlagUtils" /* 1410 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6014 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 13032 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20789 */;
+import GatedChannelStore from "GatedChannelStore" /* 5301 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import MediaPostEmbedStore from "MediaPostEmbedStore" /* 12150 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import MediaPostEmbedStore from "MediaPostEmbedStore" /* 12264 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 require = fn;
 function resolveMediaPostEmbeds(embeds) {
@@ -78,7 +78,7 @@ function resolveMediaPostEmbeds(embeds) {
     });
   }
 }
-const FetchState = fn(12150).FetchState;
+const FetchState = fn(12264).FetchState;
 const MessageFlags = fn(1071).MessageFlags;
 const set = new Set();
 class MediaPostEmbedManager extends tmp7 {

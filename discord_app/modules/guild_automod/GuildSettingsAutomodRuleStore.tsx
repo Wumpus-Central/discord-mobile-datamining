@@ -1,8 +1,8 @@
-// === Module 20782: GuildSettingsAutomodRuleStore ===
+// === Module 20902: GuildSettingsAutomodRuleStore ===
 
-// Module 20782 (GuildSettingsAutomodRuleStore)
+// Module 20902 (GuildSettingsAutomodRuleStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import _mod5215 from "module_5215" /* 5215 */;
+import _mod5312 from "module_5312" /* 5312 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -33,12 +33,12 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
     createNewEditingRule(guildId, triggerType, arg2) {
       let obj = arg2;
       const obj2 = {};
-      const merged = Object.assign(obj2(20783).createDefaultRule(guildId, triggerType));
+      const merged = Object.assign(obj2(20903).createDefaultRule(guildId, triggerType));
       if (arg2 == null) {
         obj = {};
       }
       const merged1 = Object.assign(obj);
-      const obj3 = obj2(20783);
+      const obj3 = obj2(20903);
       obj2(1266).batchUpdates(() => obj2({ editingRule: obj2, hasChanges: false }));
       return obj2;
     },
@@ -92,40 +92,40 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
             } else {
               c8 = 1;
               if (obj27.isRuleKeywordFilter(closure_0)) {
-                const obj8 = closure_0(20788);
+                const obj8 = closure_0(20908);
                 const keywordFilter = closure_0.triggerMetadata.keywordFilter;
                 dependencyMap = keywordFilter;
                 if (keywordFilter == null) {
                   dependencyMap = [];
                 }
-                closure_0.triggerMetadata.keywordFilter = obj8.sortKeywords(closure_0(20788).dedupeKeywords(dependencyMap));
-                const obj9 = closure_0(20788);
-                const obj10 = closure_0(20788);
+                closure_0.triggerMetadata.keywordFilter = obj8.sortKeywords(closure_0(20908).dedupeKeywords(dependencyMap));
+                const obj9 = closure_0(20908);
+                const obj10 = closure_0(20908);
                 const allowList = closure_0.triggerMetadata.allowList;
                 closure_3 = allowList;
                 if (allowList == null) {
                   closure_3 = [];
                 }
-                closure_0.triggerMetadata.allowList = obj10.sortKeywords(closure_0(20788).dedupeKeywords(closure_3));
-                const obj11 = closure_0(20788);
+                closure_0.triggerMetadata.allowList = obj10.sortKeywords(closure_0(20908).dedupeKeywords(closure_3));
+                const obj11 = closure_0(20908);
               }
-              obj27 = closure_0(20783);
+              obj27 = closure_0(20903);
               if (obj12.isRuleDefaultKeywordListFilter(closure_0)) {
-                const obj13 = closure_0(20788);
+                const obj13 = closure_0(20908);
                 const allowList2 = closure_0.triggerMetadata.allowList;
                 closure_4 = allowList2;
                 if (allowList2 == null) {
                   closure_4 = [];
                 }
-                closure_0.triggerMetadata.allowList = obj13.sortKeywords(closure_0(20788).dedupeKeywords(closure_4));
-                const obj14 = closure_0(20788);
+                closure_0.triggerMetadata.allowList = obj13.sortKeywords(closure_0(20908).dedupeKeywords(closure_4));
+                const obj14 = closure_0(20908);
               }
-              obj12 = closure_0(20783);
-              const result = closure_0(20784).validateRuleByTriggerConfigOrThrow(closure_0, tmp98);
-              const obj15 = closure_0(20784);
-              const result1 = closure_0(20783).validateRuleBeforeSaveOrThrow(closure_0);
+              obj12 = closure_0(20903);
+              const result = closure_0(20904).validateRuleByTriggerConfigOrThrow(closure_0, tmp98);
+              const obj15 = closure_0(20904);
+              const result1 = closure_0(20903).validateRuleBeforeSaveOrThrow(closure_0);
               c8 = 2;
-              const obj16 = closure_0(20783);
+              const obj16 = closure_0(20903);
               closure_0(1266).batchUpdates(() => {
                 closure_1_0({ isLoading: true });
               });
@@ -135,22 +135,22 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
                 if (!obj19.isDefaultRuleId(closure_0.id)) {
                   c9 = 4;
                   c10 = 1;
-                  const obj21 = { value: closure_0(12910).updateAutomodRule(closure_0), done: false };
+                  const obj21 = { value: closure_0(13025).updateAutomodRule(closure_0), done: false };
                   return obj21;
                 }
-                obj19 = closure_0(20781);
+                obj19 = closure_0(20901);
               }
-              obj18 = closure_0(20783);
+              obj18 = closure_0(20903);
               c9 = 3;
               c10 = 1;
-              const obj23 = { value: closure_0(12910).createAutomodRule(closure_0), done: false };
+              const obj23 = { value: closure_0(13025).createAutomodRule(closure_0), done: false };
               return obj23;
             }
           }
         } else if (1 === tmp9) {
           c8 = 0;
           closure_133_2 = closure_7;
-          if (closure_133_2 instanceof closure_0(8495).InvalidKeywordError) {
+          if (closure_133_2 instanceof closure_0(8593).InvalidKeywordError) {
             closure_0(1266).batchUpdates(() => {
               const obj = { errorMessage: null, isLoading: false };
               const intl = closure_0(message[2]).intl;
@@ -160,7 +160,7 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
             c10 = 3;
             const obj7 = closure_0(1266);
           } else {
-            const tmp41 = closure_133_2 instanceof closure_0(8495).InvalidRegexPatternError;
+            const tmp41 = closure_133_2 instanceof closure_0(8593).InvalidRegexPatternError;
             if (!tmp41) {
               obj6.batchUpdates(() => {
                 closure_0({ errorMessage: message.message, isLoading: false });
@@ -177,7 +177,7 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
         } else if (2 === tmp9) {
           c8 = 0;
           closure_133_3 = closure_7;
-          const aPIError = new closure_0(5980).APIError(closure_133_3);
+          const aPIError = new closure_0(6076).APIError(closure_133_3);
           closure_133_1 = aPIError;
           closure_0(1266).batchUpdates(() => {
             if (code.code === constants.INVALID_FORM_BODY) {
@@ -263,14 +263,14 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_automod/GuildSettingsAutomodRuleStore.tsx");
 
 export function useAutomodEditingRuleActions() {
-  return closure_6((hasChanges) => ({ hasChanges: hasChanges.hasChanges, editingRule: hasChanges.editingRule, isLoading: hasChanges.isLoading, errorMessage: hasChanges.errorMessage, saveRule: hasChanges.saveRule, saveEditingRule: hasChanges.saveEditingRule, cancelEditingRule: hasChanges.cancelEditingRule }), _mod5215.shallow);
+  return closure_6((hasChanges) => ({ hasChanges: hasChanges.hasChanges, editingRule: hasChanges.editingRule, isLoading: hasChanges.isLoading, errorMessage: hasChanges.errorMessage, saveRule: hasChanges.saveRule, saveEditingRule: hasChanges.saveEditingRule, cancelEditingRule: hasChanges.cancelEditingRule }), _mod5312.shallow);
 }
 export function useAutomodEditingRuleState() {
   let tmp = id;
   if (id === undefined) {
     tmp = null;
   }
-  const obj = closure_6((hasChanges) => ({ hasChanges: hasChanges.hasChanges, editingRule: hasChanges.editingRule, setEditingRule: hasChanges.setEditingRule, createNewEditingRule: hasChanges.createNewEditingRule }), _mod5215.shallow);
+  const obj = closure_6((hasChanges) => ({ hasChanges: hasChanges.hasChanges, editingRule: hasChanges.editingRule, setEditingRule: hasChanges.setEditingRule, createNewEditingRule: hasChanges.createNewEditingRule }), _mod5312.shallow);
   if (null != tmp) {
     obj.setEditingRule(tmp);
   }

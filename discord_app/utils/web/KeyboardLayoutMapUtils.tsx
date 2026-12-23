@@ -1,12 +1,12 @@
-// === Module 16412: KeyboardLayoutMapUtils ===
+// === Module 16535: KeyboardLayoutMapUtils ===
 
-// Module 16412 (KeyboardLayoutMapUtils)
+// Module 16535 (KeyboardLayoutMapUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import keyCodeDefault from "keyCode" /* 16411 */;
+import keyCodeDefault from "keyCode" /* 16534 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 
 require = fn;
 function normalizeKey(toLocaleLowerCase) {
@@ -346,20 +346,20 @@ function getExactKeyboardEventMatchFromAny(key) {
   }
   return tmp4;
 }
-const KeyboardConstants = fn(9865);
+const KeyboardConstants = fn(9979);
 ({ LinuxKeyToCode, MacosKeyToCode, WindowsKeyToCode } = KeyboardConstants);
 const logger = new LoggerDefault("KeyboardLayoutMapUtils");
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 if (!PlatformUtils.isLinux()) {
   if (!obj2.isMac()) {
     if (!obj3.isWindows()) {
       WindowsKeyToCode = keyCodeDefault.codes;
     }
     MacosKeyToCode = WindowsKeyToCode;
-    obj3 = fn(1382);
+    obj3 = fn(1383);
   }
   LinuxKeyToCode = MacosKeyToCode;
-  obj2 = fn(1382);
+  obj2 = fn(1383);
 }
 function initializeKeyboardMapper() {
   if (null == closure_18) {

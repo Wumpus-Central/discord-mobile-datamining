@@ -1,12 +1,12 @@
-// === Module 5685: LastUsedVideoBackgroundOption ===
+// === Module 5781: LastUsedVideoBackgroundOption ===
 
-// Module 5685 (LastUsedVideoBackgroundOption)
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5686 */;
+// Module 5781 (LastUsedVideoBackgroundOption)
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5782 */;
 import noop from "module_19" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const size = fn(2);

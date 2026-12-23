@@ -1,16 +1,16 @@
-// === Module 21324: RestrictedHoursManager ===
+// === Module 21445: RestrictedHoursManager ===
 
-// Module 21324 (RestrictedHoursManager)
+// Module 21445 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import FamilyCenterModels from "FamilyCenterModels" /* 1416 */;
-import _modDef2870 from "module_2870" /* 2870 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11248 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20526 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11246 */;
-import UserStore from "UserStore" /* 1391 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import FamilyCenterModels from "FamilyCenterModels" /* 1417 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11362 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20645 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11360 */;
+import UserStore from "UserStore" /* 1392 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 require = fn;
 function scheduleUpcomingWarning() {
@@ -52,7 +52,7 @@ function scheduleUpcomingWarning() {
         const intl = util.intl;
         const _Date2 = Date;
         const date2 = new Date(startAtMs);
-        const stringResult = intl.string(_modDef2870["0JlDg0"]);
+        const stringResult = intl.string(_modDef2933["0JlDg0"]);
         items = [FamilyCenterModels.JS_DAY_TO_DAY_OF_WEEK[date2.getDay(date2)]];
         const formatDaysResult = FamilyCenterRestrictedHoursUtils.formatDays(items);
         const _HermesInternal2 = HermesInternal;

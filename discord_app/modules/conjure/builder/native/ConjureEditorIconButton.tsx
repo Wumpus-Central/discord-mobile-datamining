@@ -1,8 +1,8 @@
-// === Module 19478: ConjureEditorIconButton ===
+// === Module 19593: ConjureEditorIconButton ===
 
-// Module 19478 (ConjureEditorIconButton)
+// Module 19593 (ConjureEditorIconButton)
 import nativeDefault from "native" /* 575 */;
-import BaseIconButton from "BaseIconButton" /* 6929 */;
+import BaseIconButton from "BaseIconButton" /* 7025 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

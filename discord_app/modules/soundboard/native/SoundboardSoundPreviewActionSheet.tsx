@@ -1,29 +1,29 @@
-// === Module 19158: SoundboardSoundPreviewActionSheet ===
+// === Module 19276: SoundboardSoundPreviewActionSheet ===
 
-// Module 19158 (SoundboardSoundPreviewActionSheet)
+// Module 19276 (SoundboardSoundPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12170 */;
-import SoundboardUtils from "SoundboardUtils" /* 14750 */;
-import trackSoundPreviewedDefault from "trackSoundPreviewed" /* 19159 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12284 */;
+import SoundboardUtils from "SoundboardUtils" /* 14867 */;
+import trackSoundPreviewedDefault from "trackSoundPreviewed" /* 19277 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import UserStore from "UserStore" /* 1391 */;
-import SoundboardStore from "SoundboardStore" /* 5494 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import UserStore from "UserStore" /* 1392 */;
+import SoundboardStore from "SoundboardStore" /* 5591 */;
 
 require = fn;
 const View = fn(17).View;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { soundPresentation: { borderWidth: 2, borderColor: "transparent", borderRadius: nativeDefault.radii.lg, paddingBottom: nativeDefault.space.PX_16 }, soundPresentationPlaying: null, emoji: null, emojiFastImage: null, emojiText: null, text: null, buttonContainer: null, icon: null, primaryIcon: null };
 let obj3 = { borderWidth: 2, borderColor: "transparent", borderRadius: nativeDefault.radii.lg, paddingBottom: nativeDefault.space.PX_16 };
 obj2.soundPresentationPlaying = { borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED };
 let size = { marginTop: nativeDefault.space.PX_16, width: 64, height: 64, alignSelf: "center" };
 obj2.emoji = size;
 obj2.emojiFastImage = { width: 128, height: 128 };
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let num;
 if (PlatformUtils.isIOS()) {
   num = 60;

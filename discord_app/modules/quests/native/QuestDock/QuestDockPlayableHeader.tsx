@@ -1,22 +1,23 @@
-// === Module 17689: QuestDockPlayableHeader ===
+// === Module 17804: QuestDockPlayableHeader ===
 
-// Module 17689 (QuestDockPlayableHeader)
+// Module 17804 (QuestDockPlayableHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestTypes from "QuestTypes" /* 6176 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17569 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17684 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const QuestDockMode = fn(6173).QuestDockMode;
-const QuestDockConstants = fn(17550);
+const QuestDockMode = fn(6269).QuestDockMode;
+const QuestDockConstants = fn(17665);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6 } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
+const EXPANDED = QuestDockMode.EXPANDED;
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { wrapper: { alignItems: "center", alignSelf: "stretch", display: "flex", flexDirection: "row", gap: nativeDefault.space.PX_12, justifyContent: "flex-start", flex: 1, paddingLeft: nativeDefault.space.PX_12 - QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT }, productIcon: null, crossFadeWrapper: null, copy: null, promotedLabel: null, smokeArt: null, smokeArtFade: null, title: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.sm, flexGrow: 0, flexShrink: 0, height: PX_32, width: PX_32 };
 obj.productIcon = size;
@@ -27,9 +28,9 @@ obj.smokeArt = { position: "absolute", left: -QUEST_DOCK_COLLAPSED_HEADER_PADDIN
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj.smokeArtFade = {};
 obj.title = { lineHeight: 16 };
-let closure_9 = createStyles.createStyles(obj);
-let closure_10 = { code: "(function QuestDockPlayableHeaderTsx1(){let[withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
-let closure_11 = { code: "(function QuestDockPlayableHeaderTsx2(){let[withSpring,activeQuestDockMode,QuestDockMode,PROMOTED_LABEL_OPACITY,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?PROMOTED_LABEL_OPACITY:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
+let closure_10 = createStyles.createStyles(obj);
+let closure_11 = { code: "(function QuestDockPlayableHeaderTsx1(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
+let closure_12 = { code: "(function QuestDockPlayableHeaderTsx2(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,PROMOTED_LABEL_OPACITY,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?PROMOTED_LABEL_OPACITY:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
 let obj3 = { alignItems: "center", alignSelf: "stretch", display: "flex", flexDirection: "row", gap: nativeDefault.space.PX_12, justifyContent: "flex-start", flex: 1, paddingLeft: nativeDefault.space.PX_12 - QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT };
 let obj4 = {};
 size = fn(2);
@@ -37,14 +38,14 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestDock/Quest
 
 export default noop.memo(function QuestDockPlayableHeader() {
   const questDockPlayable = width(playableCreative[7]).useQuestDockPlayable();
-  const tmp4 = closure_9();
+  const tmp4 = closure_10();
   let str = questDockPlayable.productName;
   if (str == null) {
     str = "";
   }
   const activeQuestDockMode = noop.useContext(tmp(tmp2[8]).QuestDockGestureContext).activeQuestDockMode;
   let obj = width(playableCreative[7]);
-  items = [closure_10, width(playableCreative[10]).withSpring, activeQuestDockMode, QuestDockMode, closure_6];
+  items = [closure_11, width(playableCreative[10]).withSpring, activeQuestDockMode, EXPANDED, closure_6];
   width = undefined;
   let height;
   playableCreative = undefined;
@@ -54,7 +55,7 @@ export default noop.memo(function QuestDockPlayableHeader() {
     constructor() {
       tmp = width;
       num = 1;
-      if (height.get() === closure_2.EXPANDED) {
+      if (height.get() === closure_2) {
         num = 0;
       }
       obj = { opacity: tmp(num, closure_3) };
@@ -63,11 +64,11 @@ export default noop.memo(function QuestDockPlayableHeader() {
   }
   const items1 = [tmp8, tmp9, tmp10, tmp11];
   QuestDockPlayableHeaderTsx1.__closure = items1;
-  QuestDockPlayableHeaderTsx1.__workletHash = 6732714024545;
+  QuestDockPlayableHeaderTsx1.__workletHash = 15365991446088;
   QuestDockPlayableHeaderTsx1.__initData = tmp7;
   const animatedStyle = width(playableCreative[9]).useAnimatedStyle(QuestDockPlayableHeaderTsx1);
   const tmpResult = width(playableCreative[9]);
-  const items2 = [closure_11, width(playableCreative[10]).withSpring, activeQuestDockMode, QuestDockMode, 0.7, closure_6];
+  const items2 = [closure_12, width(playableCreative[10]).withSpring, activeQuestDockMode, EXPANDED, 0.7, closure_6];
   width = undefined;
   height = undefined;
   playableCreative = undefined;
@@ -78,7 +79,7 @@ export default noop.memo(function QuestDockPlayableHeader() {
     constructor() {
       tmp = width;
       num = 0;
-      if (height.get() === closure_2.EXPANDED) {
+      if (height.get() === closure_2) {
         num = closure_3;
       }
       obj = { opacity: tmp(num, closure_4) };
@@ -87,7 +88,7 @@ export default noop.memo(function QuestDockPlayableHeader() {
   }
   const items3 = [tmp14, tmp15, tmp16, tmp17, tmp18];
   QuestDockPlayableHeaderTsx2.__closure = items3;
-  QuestDockPlayableHeaderTsx2.__workletHash = 14094538632287;
+  QuestDockPlayableHeaderTsx2.__workletHash = 13232778996086;
   QuestDockPlayableHeaderTsx2.__initData = tmp13;
   const animatedStyle1 = width(playableCreative[9]).useAnimatedStyle(QuestDockPlayableHeaderTsx2);
   const tmp21 = height(playableCreative[11])(activeQuestDockMode) === QuestDockMode.EXPANDED;

@@ -1,7 +1,7 @@
-// === Module 11401: getPreCompressionFileSize ===
+// === Module 11515: getPreCompressionFileSize ===
 
-// Module 11401 (getPreCompressionFileSize)
-import utils_UploadUtils from "utils/UploadUtils" /* 6648 */;
+// Module 11515 (getPreCompressionFileSize)
+import utils_UploadUtils from "utils/UploadUtils" /* 6744 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

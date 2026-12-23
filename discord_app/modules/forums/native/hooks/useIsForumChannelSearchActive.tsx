@@ -1,7 +1,7 @@
-// === Module 12132: useIsForumChannelSearchActive ===
+// === Module 12246: useIsForumChannelSearchActive ===
 
-// Module 12132 (useIsForumChannelSearchActive)
-import ForumSearchStore from "ForumSearchStore" /* 8352 */;
+// Module 12246 (useIsForumChannelSearchActive)
+import ForumSearchStore from "ForumSearchStore" /* 8450 */;
 
 const require = globalThis.__r;
 

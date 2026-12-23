@@ -1,9 +1,9 @@
-// === Module 13361: DraftCommandUtils ===
+// === Module 13478: DraftCommandUtils ===
 
-// Module 13361 (DraftCommandUtils)
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6798 */;
-import DraftCommand from "DraftCommand" /* 8350 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11095 */;
+// Module 13478 (DraftCommandUtils)
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6894 */;
+import DraftCommand from "DraftCommand" /* 8448 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11209 */;
 import size from "module_2" /* 2 */;
 
 const COMMAND_SENTINEL = ChannelAutocompleteConstants.COMMAND_SENTINEL;

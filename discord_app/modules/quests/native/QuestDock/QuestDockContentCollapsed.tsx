@@ -1,18 +1,18 @@
-// === Module 17654: QuestDockContentCollapsed ===
+// === Module 17769: QuestDockContentCollapsed ===
 
-// Module 17654 (QuestDockContentCollapsed)
-import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17551 */;
+// Module 17769 (QuestDockContentCollapsed)
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17666 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
-const QuestDockMode = fn(6173).QuestDockMode;
-let closure_5 = fn(17550).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = fn(17665).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const COLLAPSED = fn(6269).QuestDockMode.COLLAPSED;
+const createStyles = fn(5396);
 let obj = { questDockContentCollapsed: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -20,8 +20,8 @@ obj3.bottom = undefined;
 obj3.zIndex = 2;
 obj.questDockContentCollapsed = obj3;
 let closure_7 = createStyles.createStyles(obj);
-let closure_8 = { code: "(function QuestDockContentCollapsedTsx1(){let[withSpring,activeQuestDockMode,QuestDockMode,hideOnExpand,QUEST_DOCK_MODE_CHANGE_PHYSICS]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.COLLAPSED||!hideOnExpand?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS)};})" };
-let closure_9 = { code: "(function QuestDockContentCollapsedTsx2(){let[activeQuestDockMode,QuestDockMode,hideOnExpand]=this.__closure;return{pointerEvents:activeQuestDockMode.get()===QuestDockMode.COLLAPSED||!hideOnExpand?'auto':'none'};})" };
+let closure_8 = { code: "(function QuestDockContentCollapsedTsx1(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_COLLAPSED,hideOnExpand,QUEST_DOCK_MODE_CHANGE_PHYSICS]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_COLLAPSED||!hideOnExpand?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS)};})" };
+let closure_9 = { code: "(function QuestDockContentCollapsedTsx2(){let[activeQuestDockMode,QUEST_DOCK_MODE_COLLAPSED,hideOnExpand]=this.__closure;return{pointerEvents:activeQuestDockMode.get()===QUEST_DOCK_MODE_COLLAPSED||!hideOnExpand?'auto':'none'};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockContentCollapsed.tsx");
 
@@ -33,7 +33,7 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   }
   const activeQuestDockMode = noop.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
   const tmp2 = closure_7();
-  items = [closure_8, spring_spring.withSpring, activeQuestDockMode, QuestDockMode, tmp, closure_5];
+  items = [closure_8, spring_spring.withSpring, activeQuestDockMode, COLLAPSED, tmp, closure_4];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -44,7 +44,7 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
     constructor() {
       tmp = closure_0;
       num = 1;
-      if (closure_1.get() !== closure_2.COLLAPSED) {
+      if (closure_1.get() !== closure_2) {
         tmp2 = closure_3;
         num = 1;
         if (closure_3) {
@@ -57,10 +57,10 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   }
   const items1 = [tmp7, tmp8, tmp9, tmp10, tmp11];
   QuestDockContentCollapsedTsx1.__closure = items1;
-  QuestDockContentCollapsedTsx1.__workletHash = 8739411300627;
+  QuestDockContentCollapsedTsx1.__workletHash = 12195561104146;
   QuestDockContentCollapsedTsx1.__initData = tmp6;
-  const animatedStyle = _mod1661.useAnimatedStyle(QuestDockContentCollapsedTsx1);
-  const items2 = [closure_9, activeQuestDockMode, QuestDockMode, tmp];
+  const animatedStyle = _mod1662.useAnimatedStyle(QuestDockContentCollapsedTsx1);
+  const items2 = [closure_9, activeQuestDockMode, COLLAPSED, tmp];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -68,7 +68,7 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   class QuestDockContentCollapsedTsx2 {
     constructor() {
       pointerEvents = "auto";
-      if (closure_0.get() !== closure_1.COLLAPSED) {
+      if (closure_0.get() !== closure_1) {
         tmp = closure_2;
         pointerEvents = "auto";
         if (closure_2) {
@@ -80,11 +80,11 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   }
   const items3 = [tmp14, tmp15, tmp16];
   QuestDockContentCollapsedTsx2.__closure = items3;
-  QuestDockContentCollapsedTsx2.__workletHash = 6789144201508;
+  QuestDockContentCollapsedTsx2.__workletHash = 16016681032581;
   QuestDockContentCollapsedTsx2.__initData = tmp13;
-  const animatedProps = _mod1661.useAnimatedProps(QuestDockContentCollapsedTsx2);
+  const animatedProps = _mod1662.useAnimatedProps(QuestDockContentCollapsedTsx2);
   const obj2 = { style: null, animatedProps, children: children.children };
   const items4 = [tmp2.questDockContentCollapsed, animatedStyle];
   obj2.style = items4;
-  return jsx(_modDef1661.View, { style: null, animatedProps, children: children.children });
+  return jsx(_modDef1662.View, { style: null, animatedProps, children: children.children });
 });

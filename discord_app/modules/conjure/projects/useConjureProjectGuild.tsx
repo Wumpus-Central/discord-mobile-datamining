@@ -1,8 +1,8 @@
-// === Module 19642: useConjureProjectGuild ===
+// === Module 19755: useConjureProjectGuild ===
 
-// Module 19642 (useConjureProjectGuild)
-import GuildStore from "GuildStore" /* 5163 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+// Module 19755 (useConjureProjectGuild)
+import GuildStore from "GuildStore" /* 5260 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 
 const require = globalThis.__r;
 

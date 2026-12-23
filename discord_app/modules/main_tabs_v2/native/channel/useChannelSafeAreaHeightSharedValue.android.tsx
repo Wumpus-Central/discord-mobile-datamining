@@ -1,16 +1,16 @@
-// === Module 12019: useChannelSafeAreaHeightSharedValue ===
+// === Module 12133: useChannelSafeAreaHeightSharedValue ===
 
-// Module 12019 (useChannelSafeAreaHeightSharedValue)
+// Module 12133 (useChannelSafeAreaHeightSharedValue)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useToken from "useToken" /* 5818 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12020 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12027 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12028 */;
-import useSafeAreaBottomKeyboardInfoControllerDefault from "useSafeAreaBottomKeyboardInfoController" /* 12030 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12031 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12033 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import useToken from "useToken" /* 5914 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12134 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12141 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12142 */;
+import useSafeAreaBottomKeyboardInfoControllerDefault from "useSafeAreaBottomKeyboardInfoController" /* 12144 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12145 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12147 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -29,16 +29,16 @@ export default function useChannelSafeAreaHeightSharedValue() {
   const keyboardWillOpenSharedValue = require("useKeyboardType").useKeyboardWillOpenSharedValue();
   const minimum = useKeyboardActionSheetHeightDefault().minimum;
   const obj2 = require("useKeyboardType");
-  const sharedValue = require("module_1661").useSharedValue(minimum);
+  const sharedValue = require("module_1662").useSharedValue(minimum);
   let result = sharedValue.set(minimum);
-  const obj3 = require("module_1661");
+  const obj3 = require("module_1662");
   const token = require("useToken").useToken(nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_OFFSET_MINIMUM);
   const obj5 = require("useToken");
   const channelDockHeight = require("VoicePanelDockLayout").useChannelDockHeight();
   _require = channelDockHeight;
   const obj6 = require("VoicePanelDockLayout");
-  const sharedValue1 = require("module_1661").useSharedValue(channelDockHeight);
-  const obj7 = require("module_1661");
+  const sharedValue1 = require("module_1662").useSharedValue(channelDockHeight);
+  const obj7 = require("module_1662");
   const isChannelFullyOpen = require("useIsChannelFullyOpen").getIsChannelFullyOpen(noop.useContext(MainTabsNavigatorPanelContextDefault));
   items = [channelDockHeight, sharedValue1, isChannelFullyOpen];
   const effect = noop.useEffect(() => {
@@ -85,7 +85,7 @@ export default function useChannelSafeAreaHeightSharedValue() {
   useChannelSafeAreaHeightSharedValueAndroidTsx1.__closure = items2;
   useChannelSafeAreaHeightSharedValueAndroidTsx1.__workletHash = 10433930952968;
   useChannelSafeAreaHeightSharedValueAndroidTsx1.__initData = tmp11;
-  return require("module_1661").useDerivedValue(useChannelSafeAreaHeightSharedValueAndroidTsx1);
+  return require("module_1662").useDerivedValue(useChannelSafeAreaHeightSharedValueAndroidTsx1);
 };
 export function useChannelSafeAreaRestingHeight() {
   const token = useToken.useToken(nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_OFFSET_MINIMUM);

@@ -1,10 +1,10 @@
-// === Module 7027: EnvelopeOpenSpotIllustration ===
+// === Module 7123: EnvelopeOpenSpotIllustration ===
 
-// Module 7027 (EnvelopeOpenSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef7028 from "module_7028" /* 7028 */;
-import _modDef7029 from "module_7029" /* 7029 */;
-import _modDef7030 from "module_7030" /* 7030 */;
+// Module 7123 (EnvelopeOpenSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef7124 from "module_7124" /* 7124 */;
+import _modDef7125 from "module_7125" /* 7125 */;
+import _modDef7126 from "module_7126" /* 7126 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class EnvelopeOpenSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef7028 }, 3: null };
-let obj2 = { uri: _modDef7028 };
-obj[2] = { uri: _modDef7029 };
-const obj3 = { uri: _modDef7029 };
-obj[3] = { uri: _modDef7030 };
+let obj = { 1: null, 2: { uri: _modDef7124 }, 3: null };
+let obj2 = { uri: _modDef7124 };
+obj[2] = { uri: _modDef7125 };
+const obj3 = { uri: _modDef7125 };
+obj[3] = { uri: _modDef7126 };
 EnvelopeOpenSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/EnvelopeOpenSpotIllustration.native.tsx");

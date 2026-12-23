@@ -1,7 +1,7 @@
-// === Module 18457: AdTopicOptOutClientExperiment ===
+// === Module 18572: AdTopicOptOutClientExperiment ===
 
-// Module 18457 (AdTopicOptOutClientExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 18572 (AdTopicOptOutClientExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-08-ad-topic-opt-out-client", defaultConfig: { enabled: false }, variations: null };

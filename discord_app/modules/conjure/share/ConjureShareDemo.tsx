@@ -1,8 +1,8 @@
-// === Module 7920: ConjureShareDemo ===
+// === Module 8018: ConjureShareDemo ===
 
-// Module 7920 (ConjureShareDemo)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
+// Module 8018 (ConjureShareDemo)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7992 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

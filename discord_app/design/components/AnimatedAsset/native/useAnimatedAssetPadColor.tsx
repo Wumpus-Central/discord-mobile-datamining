@@ -1,7 +1,7 @@
-// === Module 18363: useAnimatedAssetPadColor ===
+// === Module 18478: useAnimatedAssetPadColor ===
 
-// Module 18363 (useAnimatedAssetPadColor)
-import useToken from "useToken" /* 5818 */;
+// Module 18478 (useAnimatedAssetPadColor)
+import useToken from "useToken" /* 5914 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/AnimatedAsset/native/useAnimatedAssetPadColor.tsx");

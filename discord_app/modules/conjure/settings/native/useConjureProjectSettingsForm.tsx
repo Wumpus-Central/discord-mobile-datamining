@@ -1,16 +1,16 @@
-// === Module 10944: useConjureProjectSettingsForm ===
+// === Module 11058: useConjureProjectSettingsForm ===
 
-// Module 10944 (useConjureProjectSettingsForm)
+// Module 11058 (useConjureProjectSettingsForm)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11019 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11133 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
 
 const require = globalThis.__r;
 
@@ -19,7 +19,7 @@ const View = fn(17).View;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, collaboratorRolesSubLabel: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.collaboratorRolesSubLabel = { gap: nativeDefault.space.PX_8 };
@@ -74,7 +74,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     if (showsManageServerDefault) {
       let obj = { id: "anyone_with_manage_server", label: null };
       const intl = util.intl;
-      obj.label = intl.string(_modDef4434.Ukbq9W);
+      obj.label = intl.string(_modDef4497.Ukbq9W);
       items = [obj];
       let mapped = items;
     } else {
@@ -105,7 +105,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   const items3 = [handleSharingModeChange, sharingMode, sharingOptions];
   const callback = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(11019, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(11133, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
       options: sharingOptions,
       value: sharingMode,
       onChange(arg0) {

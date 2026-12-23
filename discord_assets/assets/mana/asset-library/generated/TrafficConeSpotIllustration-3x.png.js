@@ -1,6 +1,6 @@
-// === Module 7023: ? ===
+// === Module 7119: ? ===
 
-// Module 7023
+// Module 7119
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/TrafficConeSpotIllustration-3x.png.js");

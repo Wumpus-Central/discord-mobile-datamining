@@ -1,17 +1,17 @@
-// === Module 13448: home/EmptyState ===
+// === Module 13565: home/EmptyState ===
 
-// Module 13448 (home/EmptyState)
+// Module 13565 (home/EmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11086 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13385 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11200 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13502 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { padding: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.lg, alignItems: "center", justifyContent: "center" }, textContainer: { textAlign: "center" } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);

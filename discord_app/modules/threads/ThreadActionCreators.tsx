@@ -1,21 +1,21 @@
-// === Module 8346: ThreadActionCreators ===
+// === Module 8444: ThreadActionCreators ===
 
-// Module 8346 (ThreadActionCreators)
+// Module 8444 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8375 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8472 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8473 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8347 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8373 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8445 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8471 */;
 
 const require = globalThis.__r;
 
@@ -44,11 +44,11 @@ function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
   obj.dispatch({ type: "THREAD_MEMBER_LOCAL_UPDATE", id: id.id, guildId: id.getGuildId(), userId: AuthenticationStore.getId(), isJoining });
 }
-let closure_4 = fn(5154).createChannelRecordFromServer;
-const PAGE_SIZE = fn(8347).PAGE_SIZE;
+let closure_4 = fn(5251).createChannelRecordFromServer;
+const PAGE_SIZE = fn(8445).PAGE_SIZE;
 const Constants = fn(1071);
 ({ Endpoints: closure_12, AbortCodes: map1, AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-const ChannelFlags = fn(5157).ChannelFlags;
+const ChannelFlags = fn(5254).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadActionCreators.tsx");
 
@@ -696,7 +696,7 @@ export default {
       if (flag) {
         obj7.archived = false;
       }
-      const HTTP = tmp3(1288).HTTP;
+      const HTTP = tmp3(1289).HTTP;
       const request = { url: closure_1_12.CHANNEL(tmp3.id), body: obj7, rejectWithError: true };
       await HTTP.patch(request);
       if (1 === tmp7) {
@@ -780,7 +780,7 @@ export default {
               return obj14;
             } else {
               dependencyMap = 1;
-              const HTTP2 = tmp3(1288).HTTP;
+              const HTTP2 = tmp3(1289).HTTP;
               const request = { url: closure_1_12.CHANNEL(closure_128_0.id), body: null, rejectWithError: true };
               const obj15 = { flags: closure_128_0.flags & ~constants.PINNED };
               request.body = obj15;
@@ -817,7 +817,7 @@ export default {
                 return obj21;
               } else {
                 dependencyMap = 2;
-                const HTTP = tmp3(1288).HTTP;
+                const HTTP = tmp3(1289).HTTP;
                 const request1 = { url: closure_1_12.CHANNEL(closure_128_1.id), body: null, rejectWithError: true };
                 const obj22 = { flags: closure_128_1.flags | constants.PINNED };
                 request1.body = obj22;

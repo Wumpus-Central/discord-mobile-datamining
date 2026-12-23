@@ -1,7 +1,7 @@
-// === Module 18697: utils/EmojiColorUtils ===
+// === Module 18812: utils/EmojiColorUtils ===
 
-// Module 18697 (utils/EmojiColorUtils)
-import privDefault from "priv" /* 1459 */;
+// Module 18812 (utils/EmojiColorUtils)
+import privDefault from "priv" /* 1460 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function _getEmojiCacheKey(name) {

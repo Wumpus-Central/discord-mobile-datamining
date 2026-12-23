@@ -1,7 +1,7 @@
-// === Module 20839: filterIntegrationApps ===
+// === Module 20959: filterIntegrationApps ===
 
-// Module 20839 (filterIntegrationApps)
-import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
+// Module 20959 (filterIntegrationApps)
+import fuzzysearchDefault from "fuzzysearch" /* 6795 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/integration_settings/filterIntegrationApps.tsx");

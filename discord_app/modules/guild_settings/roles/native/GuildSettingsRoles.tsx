@@ -1,51 +1,51 @@
-// === Module 20942: GuildSettingsRoles ===
+// === Module 21062: GuildSettingsRoles ===
 
-// Module 20942 (GuildSettingsRoles)
+// Module 21062 (GuildSettingsRoles)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
-import Pressables from "Pressables" /* 6933 */;
-import TableRowGroup from "TableRowGroup" /* 7015 */;
-import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7699 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13493 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18759 */;
-import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 20945 */;
-import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20946 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20953 */;
-import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20955 */;
-import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20956 */;
-import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20957 */;
-import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20961 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import Pressables from "Pressables" /* 7029 */;
+import TableRowGroup from "TableRowGroup" /* 7111 */;
+import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7795 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9442 */;
+import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13610 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18874 */;
+import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 21065 */;
+import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 21066 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 21073 */;
+import actions_GuildActionCreators from "actions/GuildActionCreators" /* 21075 */;
+import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 21076 */;
+import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 21077 */;
+import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 21081 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5668 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7698 */;
-import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20943 */;
-import TextStyles from "TextStyles" /* 5912 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7794 */;
+import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 21063 */;
+import TextStyles from "TextStyles" /* 6008 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const isEveryoneRole = fn(5207).isEveryoneRole;
-let closure_15 = fn(20944).GuildSettingsRoleEditSections;
+const isEveryoneRole = fn(5304).isEveryoneRole;
+let closure_15 = fn(21064).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ GuildSettingsSections: closure_16, AnalyticEvents: closure_17, AnalyticsSections: closure_18, Permissions: closure_19, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_20, jsxs: closure_21, Fragment: closure_22 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flex: 1 }, scrollContainer: { paddingHorizontal: 12 }, searchWrapper: { paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 }, subheaderContainer: null, emptySubheaderContainer: null, emptyIlloContainer: null, emptySubheaderBody: null, subheader: null, subheaderBody: null, subheaderButton: null, subheaderDescription: null, divider: null, everyoneWrapper: null, edittingRolesHeader: null, rolesHeader: null, reorderButton: null, reorderButtonText: null, rolesBody: null, emptyRolesIcon: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.subheaderContainer = { paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
@@ -579,7 +579,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
     let tmp44Result = null;
     if (!hasRoles) {
       let obj9 = { leading: null, label: null };
-      let obj10 = { style: tmp.emptyRolesIcon, size: tmp3(tmp4[44]).Icon.Sizes.LARGE, source: require("module_9314") };
+      let obj10 = { style: tmp.emptyRolesIcon, size: tmp3(tmp4[44]).Icon.Sizes.LARGE, source: require("module_9428") };
       obj9.leading = tmp44(tmp3(tmp4[44]).Icon, obj10);
       let obj11 = { variant: "body-md/semibold", color: "interactive-text-default", children: null };
       let intl = tmp3(tmp4[29]).intl;

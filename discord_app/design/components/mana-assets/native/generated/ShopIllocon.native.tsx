@@ -1,11 +1,11 @@
-// === Module 20177: ShopIllocon ===
+// === Module 20296: ShopIllocon ===
 
-// Module 20177 (ShopIllocon)
-import FastImageDefault from "FastImage" /* 6023 */;
-import assetHelpers from "assetHelpers" /* 7024 */;
-import _modDef20178 from "module_20178" /* 20178 */;
-import _modDef20179 from "module_20179" /* 20179 */;
-import _modDef20180 from "module_20180" /* 20180 */;
+// Module 20296 (ShopIllocon)
+import FastImageDefault from "FastImage" /* 6119 */;
+import assetHelpers from "assetHelpers" /* 7120 */;
+import _modDef20297 from "module_20297" /* 20297 */;
+import _modDef20298 from "module_20298" /* 20298 */;
+import _modDef20299 from "module_20299" /* 20299 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class ShopIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20178 }, 3: null };
-const obj2 = { uri: _modDef20178 };
-obj[2] = { uri: _modDef20179 };
-const obj3 = { uri: _modDef20179 };
-obj[3] = { uri: _modDef20180 };
+let obj = { 1: null, 2: { uri: _modDef20297 }, 3: null };
+const obj2 = { uri: _modDef20297 };
+obj[2] = { uri: _modDef20298 };
+const obj3 = { uri: _modDef20298 };
+obj[3] = { uri: _modDef20299 };
 ShopIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShopIllocon.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 6596: ? ===
+// === Module 6692: ? ===
 
-// Module 6596
+// Module 6692
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/cursed.png.js");

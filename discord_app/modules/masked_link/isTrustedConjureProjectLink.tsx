@@ -1,7 +1,7 @@
-// === Module 15400: isTrustedConjureProjectLink ===
+// === Module 15516: isTrustedConjureProjectLink ===
 
-// Module 15400 (isTrustedConjureProjectLink)
-import conjureProjectLink from "conjureProjectLink" /* 5950 */;
+// Module 15516 (isTrustedConjureProjectLink)
+import conjureProjectLink from "conjureProjectLink" /* 6046 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/masked_link/isTrustedConjureProjectLink.tsx");

@@ -1,13 +1,13 @@
-// === Module 9251: CollapsibleFloatingActionButton ===
+// === Module 9365: CollapsibleFloatingActionButton ===
 
-// Module 9251 (CollapsibleFloatingActionButton)
+// Module 9365 (CollapsibleFloatingActionButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import BaseTextButton from "BaseTextButton" /* 5842 */;
-import springPresets from "springPresets" /* 5844 */;
-import ButtonConstants2 from "ButtonConstants" /* 5846 */;
-import FloatingActionButton from "FloatingActionButton" /* 9252 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import BaseTextButton from "BaseTextButton" /* 5938 */;
+import springPresets from "springPresets" /* 5940 */;
+import ButtonConstants2 from "ButtonConstants" /* 5942 */;
+import FloatingActionButton from "FloatingActionButton" /* 9366 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function CollapsableButton(arg0) {
   ({ state, style } = arg0);
   const merged = Object.assign(arg0, Object.assign({ state: 0, style: 0 }));
   const collapseText = state.collapseText;
-  items = [closure_7, ButtonConstants2.FAB_BUTTON_SIZE, spring_spring.withSpring, _mod1661.interpolate, collapseText, 20, buttonPadding, springPresets.SUBTLE_SPRING];
+  items = [closure_7, ButtonConstants2.FAB_BUTTON_SIZE, spring_spring.withSpring, _mod1662.interpolate, collapseText, 20, buttonPadding, springPresets.SUBTLE_SPRING];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -38,7 +38,7 @@ function CollapsableButton(arg0) {
   CollapsibleFloatingActionButtonNativeTsx1.__closure = items1;
   CollapsibleFloatingActionButtonNativeTsx1.__workletHash = 9222180405053;
   CollapsibleFloatingActionButtonNativeTsx1.__initData = tmp4;
-  const animatedStyle = _mod1661.useAnimatedStyle(CollapsibleFloatingActionButtonNativeTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(CollapsibleFloatingActionButtonNativeTsx1);
   const obj2 = {};
   const merged1 = Object.assign(merged);
   obj2.size = "lg";
@@ -50,9 +50,9 @@ function CollapsableButton(arg0) {
   return jsx(BaseTextButton.BaseTextButton, {});
 }
 const jsx = fn(21).jsx;
-const ButtonConstants = fn(5846);
-const buttonPadding = ButtonConstants.getButtonPadding(fn(5846).FAB_BUTTON_SIZE, fn(5846).FAB_BUTTON_ICON_SIZE);
-const createStyles = fn(5299);
+const ButtonConstants = fn(5942);
+const buttonPadding = ButtonConstants.getButtonPadding(fn(5942).FAB_BUTTON_SIZE, fn(5942).FAB_BUTTON_ICON_SIZE);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles({ textButtonPill: { paddingHorizontal: 20, paddingVertical: buttonPadding } });
 let closure_7 = { code: "(function CollapsibleFloatingActionButtonNativeTsx1(){let[FAB_BUTTON_SIZE,withSpring,interpolate,collapseText,FAB_PADDING_HORIZONTAL,FAB_PADDING_VERTICAL,SUBTLE_SPRING]=this.__closure;return{minWidth:FAB_BUTTON_SIZE,minHeight:FAB_BUTTON_SIZE,paddingHorizontal:withSpring(interpolate(collapseText.get(),[0,1],[FAB_PADDING_HORIZONTAL,FAB_PADDING_VERTICAL]),SUBTLE_SPRING,'animate-always'),paddingVertical:FAB_PADDING_VERTICAL};})" };
 const size = fn(2);

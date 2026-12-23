@@ -1,7 +1,7 @@
-// === Module 6674: VideoFrameRateValidationExperiment ===
+// === Module 6770: VideoFrameRateValidationExperiment ===
 
-// Module 6674 (VideoFrameRateValidationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 6770 (VideoFrameRateValidationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2025-10-video-frame-rate-validation", kind: "user", defaultConfig: { enableFrameRateValidation: false }, variations: { 0: { enableFrameRateValidation: false }, 1: { enableFrameRateValidation: true } } });

@@ -1,17 +1,17 @@
-// === Module 5827: Text/Text ===
+// === Module 5923: Text/Text ===
 
-// Module 5827 (Text/Text)
+// Module 5923 (Text/Text)
 import applyDefault from "apply" /* 12 */;
 import NativeText2 from "NativeText" /* 299 */;
 import nativeDefault from "native" /* 575 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import useManaTextMigrationHighlight2 from "useManaTextMigrationHighlight" /* 5829 */;
-import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5831 */;
-import PlainTextEligibility from "PlainTextEligibility" /* 5832 */;
-import _modDef5833 from "module_5833" /* 5833 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import useManaTextMigrationHighlight2 from "useManaTextMigrationHighlight" /* 5925 */;
+import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5927 */;
+import PlainTextEligibility from "PlainTextEligibility" /* 5928 */;
+import _modDef5929 from "module_5929" /* 5929 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import module_1661 from "module_1661" /* 1661 */;
+import module_1662 from "module_1662" /* 1662 */;
 
 require = fn;
 class Text {
@@ -137,7 +137,7 @@ const Text2 = get_ActivityIndicator.Text;
 let closure_7 = get_ActivityIndicator.unstable_TextAncestorContext;
 const Fonts = fn(1082).Fonts;
 const jsx = fn(21).jsx;
-let closure_9 = module_1661.createAnimatedComponent(Text2);
+let closure_9 = module_1662.createAnimatedComponent(Text2);
 let items = [{ includeFontPadding: true }];
 let closure_11 = [];
 const keys = Object.keys(nativeDefault.colors);
@@ -152,7 +152,7 @@ obj3[700] = Fonts.GINTO_DISCORD_NORD_BOLD;
 ({ GINTO_DISCORD_NORD_BOLD_ITALIC: obj5[700], GINTO_DISCORD_NORD_BLACK_ITALIC: obj5[900] } = Fonts);
 let closure_13 = { nitro: obj3, primary: { 400: null, 500: null, 600: null, 700: null, 800: null }, code: { 400: null, 700: null } };
 let closure_14 = { nitro: { 700: null, 900: null } };
-const TextVariantsFlat = fn(5828).TextVariantsFlat;
+const TextVariantsFlat = fn(5924).TextVariantsFlat;
 const mapped = TextVariantsFlat.map((fontSize) => {
   const letterSpacing = fontSize.letterSpacing;
   items = [fontSize.name, ];
@@ -188,9 +188,9 @@ const mapped = TextVariantsFlat.map((fontSize) => {
   return items;
 });
 const fromEntriesResult = Object.fromEntries(mapped.filter(Boolean));
-const useManaTextMigrationHighlight = fn(5829);
+const useManaTextMigrationHighlight = fn(5925);
 let result = useManaTextMigrationHighlight.withManaTextMigrationHighlight(fromEntriesResult);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_16 = createStyles.createStyles((arg0, arg1) => {
   let tmp;
   if ("none" !== arg0) {

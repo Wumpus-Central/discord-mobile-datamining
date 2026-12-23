@@ -1,17 +1,17 @@
-// === Module 18279: InternalBuildUpdateSetting ===
+// === Module 18394: InternalBuildUpdateSetting ===
 
-// Module 18279 (InternalBuildUpdateSetting)
+// Module 18394 (InternalBuildUpdateSetting)
 import initialize from "initialize" /* 504 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import DownloadIcon from "DownloadIcon" /* 6038 */;
-import RefreshIcon2 from "RefreshIcon" /* 12722 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14305 */;
-import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15701 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16685 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import DownloadIcon from "DownloadIcon" /* 6134 */;
+import RefreshIcon2 from "RefreshIcon" /* 12837 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14422 */;
+import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15818 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16808 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12191);
+const SettingBuilders = fn(12305);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "Internal Build Update";
@@ -45,8 +45,8 @@ const pressable = SettingBuilders.createPressable({
       str = "Never refreshed";
       if (null != stateFromStores1) {
         const _HermesInternal = HermesInternal;
-        str = "Last refreshed " + _modDef2177(stateFromStores1).fromNow();
-        const obj3 = _modDef2177(stateFromStores1);
+        str = "Last refreshed " + _modDef2178(stateFromStores1).fromNow();
+        const obj3 = _modDef2178(stateFromStores1);
       }
     }
     return str;

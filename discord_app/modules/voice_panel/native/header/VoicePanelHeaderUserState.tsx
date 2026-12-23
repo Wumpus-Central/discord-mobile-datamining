@@ -1,16 +1,16 @@
-// === Module 20357: VoicePanelHeaderUserState ===
+// === Module 20476: VoicePanelHeaderUserState ===
 
-// Module 20357 (VoicePanelHeaderUserState)
+// Module 20476 (VoicePanelHeaderUserState)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6778 */;
-import native from "native" /* 9245 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9396 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
-import useStableParticipant from "useStableParticipant" /* 20356 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20358 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import native from "native" /* 9359 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9510 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
+import useStableParticipant from "useStableParticipant" /* 20475 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20477 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import module_1661 from "module_1661" /* 1661 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import module_1662 from "module_1662" /* 1662 */;
 
 const require = globalThis.__r;
 const useStableParticipantDefault = useStableParticipant;
@@ -67,9 +67,9 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
   const tmp4Result = tmp4(type, id, guildId);
 }
 const jsx = fn(21).jsx;
-let closure_6 = module_1661.createAnimatedComponent(fn(9245).BackgroundBlurView);
+let closure_6 = module_1662.createAnimatedComponent(fn(9359).BackgroundBlurView);
 let closure_7 = { duration: 100 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { container: null, iconContainer: null, floatingIconWrapper: null, floatingIcon: null, leftMargin: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.round, padding: 6 };
 obj.container = rect;
@@ -100,7 +100,7 @@ export default noop.memo(function VoicePanelHeaderUserState(isHeaderHidden) {
     return id;
   });
   const tmp4 = useVoicePanelHeaderUserStateIcons(useStableParticipantDefault(stateFromStores, channelId, guildId), guildId);
-  require("module_1661");
+  require("module_1662");
   const items1 = [closure_10, require("timing/timing").withTiming, isHeaderHidden.isHeaderHidden, closure_7];
   _require = undefined;
   importDefault = undefined;

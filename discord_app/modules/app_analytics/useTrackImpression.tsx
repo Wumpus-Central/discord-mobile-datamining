@@ -1,16 +1,16 @@
-// === Module 5834: useTrackImpression ===
+// === Module 5930: useTrackImpression ===
 
-// Module 5834 (useTrackImpression)
+// Module 5930 (useTrackImpression)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtils2 from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import _modDef1347 from "module_1347" /* 1347 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
-import uniqueIdDefault from "uniqueId" /* 5835 */;
+import _modDef1348 from "module_1348" /* 1348 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import uniqueIdDefault from "uniqueId" /* 5931 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 
 require = fn;
 function trackImpression(type) {
@@ -87,7 +87,7 @@ export default function useTrackImpression(current, arg1) {
     ref3.current = undefined;
   }
   function trackImpressionEffect() {
-    const tmp7 = _modDef1347(ref.current, current);
+    const tmp7 = _modDef1348(ref.current, current);
     if (!tmp7) {
       ref.current = current;
     }
@@ -110,12 +110,12 @@ export default function useTrackImpression(current, arg1) {
         throw tmp20;
       }
     }
-    tmp10 = _modDef1347(ref2.current, current2);
+    tmp10 = _modDef1348(ref2.current, current2);
   }
   noop = noop.useRef(undefined);
   noop.useRef(undefined);
   noop.useRef(undefined);
-  obj(5836)(() => {
+  obj(5932)(() => {
     if (obj.trackOnInitialLoad) {
       trackImpressionEffect();
     }

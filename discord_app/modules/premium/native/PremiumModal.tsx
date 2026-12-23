@@ -1,10 +1,10 @@
-// === Module 10333: PremiumModal ===
+// === Module 10447: PremiumModal ===
 
-// Module 10333 (PremiumModal)
-import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10334 */;
-import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14486 */;
-import UserSettingsPremiumGiftingDefault from "UserSettingsPremiumGifting" /* 14503 */;
+// Module 10447 (PremiumModal)
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10448 */;
+import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14603 */;
+import UserSettingsPremiumGiftingDefault from "UserSettingsPremiumGifting" /* 14620 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

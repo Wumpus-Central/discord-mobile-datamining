@@ -1,13 +1,13 @@
-// === Module 21243: NativeNotificationsManager ===
+// === Module 21364: NativeNotificationsManager ===
 
-// Module 21243 (NativeNotificationsManager)
+// Module 21364 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import PushNotificationDefault from "PushNotification" /* 13710 */;
-import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13712 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import PushNotificationDefault from "PushNotification" /* 13827 */;
+import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13829 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

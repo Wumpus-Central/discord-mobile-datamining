@@ -1,12 +1,12 @@
-// === Module 11153: ConjureVersionRestoreConfirm ===
+// === Module 11267: ConjureVersionRestoreConfirm ===
 
-// Module 11153 (ConjureVersionRestoreConfirm)
+// Module 11267 (ConjureVersionRestoreConfirm)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import useAlertStore from "useAlertStore" /* 5749 */;
-import AlertModal from "AlertModal" /* 5753 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6923 */;
-import TableRowGroup from "TableRowGroup" /* 7015 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import useAlertStore from "useAlertStore" /* 5845 */;
+import AlertModal from "AlertModal" /* 5849 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7019 */;
+import TableRowGroup from "TableRowGroup" /* 7111 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,17 +18,17 @@ function ConjureVersionRestoreAlert(matchingBackup) {
   const checked = tmp[0];
   const obj = { title: null, content: null, extraContent: null, actions: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef4434.NDY6Zv);
+  obj.title = intl.string(_modDef4497.NDY6Zv);
   const intl2 = util.intl;
-  obj.content = intl2.string(_modDef4434.z2x5zj);
+  obj.content = intl2.string(_modDef4497.z2x5zj);
   let tmp3Result;
   if (null != matchingBackup) {
     const obj2 = { hasIcons: false, children: null };
     const obj3 = { label: null, subLabel: null, checked: null, onPress: null };
     const intl3 = util.intl;
-    obj3.label = intl3.string(_modDef4434["+/pFME"]);
+    obj3.label = intl3.string(_modDef4497["+/pFME"]);
     const intl4 = util.intl;
-    obj3.subLabel = intl4.string(_modDef4434["+I112y"]);
+    obj3.subLabel = intl4.string(_modDef4497["+I112y"]);
     obj3.checked = checked;
     obj3.onPress = tmp[1];
     obj2.children = hasOwnProperty(TableCheckboxRow.TableCheckboxRow, obj3);
@@ -38,7 +38,7 @@ function ConjureVersionRestoreAlert(matchingBackup) {
   const obj4 = { children: null };
   const obj5 = { variant: "primary", text: null, onPress: null };
   const intl5 = util.intl;
-  obj5.text = intl5.string(_modDef4434.K3Q49G);
+  obj5.text = intl5.string(_modDef4497.K3Q49G);
   obj5.onPress = function onPress() {
     let tmp2 = null;
     if (first) {

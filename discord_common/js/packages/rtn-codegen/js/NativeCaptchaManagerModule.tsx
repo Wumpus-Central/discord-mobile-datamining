@@ -1,6 +1,6 @@
-// === Module 20523: NativeCaptchaManagerModule ===
+// === Module 20642: NativeCaptchaManagerModule ===
 
-// Module 20523 (NativeCaptchaManagerModule)
+// Module 20642 (NativeCaptchaManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

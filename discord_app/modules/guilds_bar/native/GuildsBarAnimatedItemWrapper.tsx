@@ -1,18 +1,18 @@
-// === Module 18965: GuildsBarAnimatedItemWrapper ===
+// === Module 19083: GuildsBarAnimatedItemWrapper ===
 
-// Module 18965 (GuildsBarAnimatedItemWrapper)
+// Module 19083 (GuildsBarAnimatedItemWrapper)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import native from "native" /* 5332 */;
-import useToken from "useToken" /* 5818 */;
-import NativeViewDefault from "NativeView" /* 6778 */;
-import usePressabilityDefault from "usePressability" /* 18966 */;
-import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 18967 */;
+import native from "native" /* 5429 */;
+import useToken from "useToken" /* 5914 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import usePressabilityDefault from "usePressability" /* 19084 */;
+import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 19085 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const _modDef1661 = tmp5(1661);
+const _modDef1662 = tmp5(1662);
 require = fn;
 class UnreadIndicator {
   constructor(arg0) {
@@ -200,14 +200,14 @@ class UnreadIndicator {
 function renderUnreadIndicator(arg0, sharedId, transitionState, cleanUp) {
   return React5(UnreadIndicator, { sharedId: sharedId.sharedId, id: sharedId.id, selected: sharedId.selected, transitionState, cleanUp }, arg0);
 }
-const IOS_POINTER_STYLE = fn(5850).IOS_POINTER_STYLE;
-const GuildsBarConstants = fn(18953);
+const IOS_POINTER_STYLE = fn(5946).IOS_POINTER_STYLE;
+const GuildsBarConstants = fn(19071);
 ({ GUILD_ITEM_HIT_SLOP: hasOwnProperty, GUILD_ITEM_INSET_LEFT: closure_6, useGuildWrapperSize: metroImportDefault } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { mass: 0.8, damping: 100, stiffness: 150 };
 let closure_11 = { mass: 0.25, damping: 100, stiffness: 200 };
-let createStyles = fn(5299);
+let createStyles = fn(5396);
 const application_id = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {
@@ -220,7 +220,7 @@ const application_id = createStyles.createStyles(() => {
   obj.expandedChildrenWrapper = rect;
   return obj;
 });
-createStyles = fn(5299);
+createStyles = fn(5396);
 let closure_13 = createStyles.createStyles((arg0, arg1, width, height) => {
   const obj = { pressableWrapper: null, itemShape: null, itemShapeSelected: null };
   const size = { position: "relative", paddingTop: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, paddingBottom: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, paddingLeft, height, width: width + hasOwnProperty.left + hasOwnProperty.right };
@@ -329,9 +329,9 @@ export default function GuildsBarAnimatedItemWrapper(id) {
   GuildsBarAnimatedItemWrapperTsx4.__closure = items1;
   GuildsBarAnimatedItemWrapperTsx4.__workletHash = 1300086607522;
   GuildsBarAnimatedItemWrapperTsx4.__initData = tmp9;
-  const animatedStyle = require("module_1661").useAnimatedStyle(GuildsBarAnimatedItemWrapperTsx4);
-  const enableHome = noop.useContext(tmp2(18639).HomeDrawerStateContext).enableHome;
-  const obj3 = require("module_1661");
+  const animatedStyle = require("module_1662").useAnimatedStyle(GuildsBarAnimatedItemWrapperTsx4);
+  const enableHome = noop.useContext(tmp2(18754).HomeDrawerStateContext).enableHome;
+  const obj3 = require("module_1662");
   const drawerOpen = require("useDrawerState").useDrawerOpen(enableHome);
   const items2 = [isDragTarget, dragState, num, overState, zIndex, tmp];
   const memo = noop.useMemo(() => {
@@ -412,7 +412,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
         let AccessibilityAnnouncer = require;
         const intl = util.intl;
         const t = util.t;
-        AccessibilityAnnouncer = AccessibilityAnnouncer(5308).AccessibilityAnnouncer;
+        AccessibilityAnnouncer = AccessibilityAnnouncer(5405).AccessibilityAnnouncer;
         AccessibilityAnnouncer.announce(intl.string(expanded ? t.CUnsOR : t.jsudFd));
         ref.current = expanded;
         const stringResult = intl.string(expanded ? t.CUnsOR : t.jsudFd);
@@ -544,12 +544,12 @@ export default function GuildsBarAnimatedItemWrapper(id) {
       tmp41 = expandedChildren;
     }
     obj10.children = tmp41;
-    tmp29Result = tmp29(tmp4(6778), obj10);
-    const tmp4Result6 = tmp4(6778);
+    tmp29Result = tmp29(tmp4(6874), obj10);
+    const tmp4Result6 = tmp4(6874);
   }
   items14[1] = tmp29Result;
   obj9.children = items14;
-  return accessibilityActions(_modDef1661.View, obj9);
+  return accessibilityActions(_modDef1662.View, obj9);
 };
 export function useGuildsBarAnimatedWrapperStyles(arg0) {
   let obj = arg0;

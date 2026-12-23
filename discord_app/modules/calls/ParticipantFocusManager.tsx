@@ -1,9 +1,9 @@
-// === Module 20697: ParticipantFocusManager ===
+// === Module 20817: ParticipantFocusManager ===
 
-// Module 20697 (ParticipantFocusManager)
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+// Module 20817 (ParticipantFocusManager)
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 
 class ParticipantFocusManager extends tmp2 {
   constructor() {

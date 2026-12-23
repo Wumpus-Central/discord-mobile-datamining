@@ -1,10 +1,10 @@
-// === Module 16851: TouchEventAnalyticsManager ===
+// === Module 16966: TouchEventAnalyticsManager ===
 
-// Module 16851 (TouchEventAnalyticsManager)
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2131 */;
-import NativeTouchEventAnalyticsModuleDefault from "NativeTouchEventAnalyticsModule" /* 16852 */;
-import UserStore from "UserStore" /* 1391 */;
-import LifecycleManager from "LifecycleManager" /* 2129 */;
+// Module 16966 (TouchEventAnalyticsManager)
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2132 */;
+import NativeTouchEventAnalyticsModuleDefault from "NativeTouchEventAnalyticsModule" /* 16967 */;
+import UserStore from "UserStore" /* 1392 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 
 require = fn;
 function updateEnabledState() {

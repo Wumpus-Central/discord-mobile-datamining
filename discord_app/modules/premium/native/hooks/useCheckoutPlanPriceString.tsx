@@ -1,13 +1,13 @@
-// === Module 14499: useCheckoutPlanPriceString ===
+// === Module 14616: useCheckoutPlanPriceString ===
 
-// Module 14499 (useCheckoutPlanPriceString)
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10228 */;
+// Module 14616 (useCheckoutPlanPriceString)
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10342 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const useNativeCheckoutStore = fn(6091).useNativeCheckoutStore;
+const useNativeCheckoutStore = fn(6187).useNativeCheckoutStore;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/hooks/useCheckoutPlanPriceString.tsx");
 
@@ -39,7 +39,7 @@ export function useCheckoutPlanDiscountPrices(productId, discountedPriceString) 
   let memo = productId;
   const tmp2 = regularPriceString((getCheckoutContextRecord) => getCheckoutContextRecord.getCheckoutContextRecord());
   const tmp = regularPriceString((orderRequired) => orderRequired.orderRequired);
-  let tmp3 = memo(1382).isIOS() && tmp;
+  let tmp3 = memo(1383).isIOS() && tmp;
   discountedPriceString = tmp3;
   items = [tmp2, productId, tmp3];
   memo = discountedPriceString.useMemo(() => {

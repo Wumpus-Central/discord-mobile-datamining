@@ -1,20 +1,20 @@
-// === Module 20953: GuildSettingsRolesUtils ===
+// === Module 21073: GuildSettingsRolesUtils ===
 
-// Module 20953 (GuildSettingsRolesUtils)
+// Module 21073 (GuildSettingsRolesUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
-import GuildUtilsDefault from "GuildUtils" /* 6701 */;
-import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7699 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6795 */;
+import GuildUtilsDefault from "GuildUtils" /* 6797 */;
+import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7795 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const constants = fn(20944).GuildSettingsRoleEditSections;
+const constants = fn(21064).GuildSettingsRoleEditSections;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/roles/GuildSettingsRolesUtils.tsx");

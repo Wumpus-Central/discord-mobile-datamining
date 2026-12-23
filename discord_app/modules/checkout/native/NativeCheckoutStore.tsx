@@ -1,18 +1,18 @@
-// === Module 6091: NativeCheckoutStore ===
+// === Module 6187: NativeCheckoutStore ===
 
-// Module 6091 (NativeCheckoutStore)
+// Module 6187 (NativeCheckoutStore)
 import _mod1261 from "module_1261" /* 1261 */;
-import _mod5215 from "module_5215" /* 5215 */;
-import ContextUtilsDefault from "ContextUtils" /* 6101 */;
-import OrderActionCreators from "OrderActionCreators" /* 6102 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6103 */;
+import _mod5312 from "module_5312" /* 5312 */;
+import ContextUtilsDefault from "ContextUtils" /* 6197 */;
+import OrderActionCreators from "OrderActionCreators" /* 6198 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6199 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import OrderRecord from "OrderRecord" /* 6092 */;
+import OrderRecord from "OrderRecord" /* 6188 */;
 
 require = fn;
-const OrderStatus = fn(6053).OrderStatus;
+const OrderStatus = fn(6149).OrderStatus;
 [exports.NativeCheckoutStoreContext, closure_7] = ContextUtilsDefault();
 let context = noop.createContext("unset_context");
 const size = fn(2);
@@ -21,14 +21,14 @@ let result = size.fileFinishedImporting("modules/checkout/native/NativeCheckoutS
 export const NativeCheckoutStoreContextOrNull = context;
 export function useNativeCheckoutStore(arg0) {
   if (shallow === undefined) {
-    shallow = _mod5215.shallow;
+    shallow = _mod5312.shallow;
   }
   const tmp3 = closure_7();
   return _mod1261.useStoreWithEqualityFn(tmp3, arg0, shallow);
 }
 export function useNativeCheckoutStoreOrNull(arg0) {
   if (shallow === undefined) {
-    shallow = _mod5215.shallow;
+    shallow = _mod5312.shallow;
   }
   context = noop.useContext(context);
   let storeWithEqualityFn = null;
@@ -668,5 +668,5 @@ export function createNativeStore(arg0) {
     };
     obj.onOrderRetryCancellation = runRevertOrderToDraft;
     return obj;
-  }, _mod5215.shallow);
+  }, _mod5312.shallow);
 }

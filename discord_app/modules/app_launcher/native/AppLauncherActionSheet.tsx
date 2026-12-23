@@ -1,14 +1,14 @@
-// === Module 19458: AppLauncherActionSheet ===
+// === Module 19573: AppLauncherActionSheet ===
 
-// Module 19458 (AppLauncherActionSheet)
-import _mod1661 from "module_1661" /* 1661 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import ActionSheetContextDefault from "ActionSheetContext" /* 7723 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11086 */;
-import AppLauncherContext from "AppLauncherContext" /* 12585 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12586 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13418 */;
-import getAppDMApplication from "getAppDMApplication" /* 13540 */;
+// Module 19573 (AppLauncherActionSheet)
+import _mod1662 from "module_1662" /* 1662 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import ActionSheetContextDefault from "ActionSheetContext" /* 7819 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11200 */;
+import AppLauncherContext from "AppLauncherContext" /* 12700 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12701 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13535 */;
+import getAppDMApplication from "getAppDMApplication" /* 13657 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,8 +16,8 @@ require = fn;
 function AppLauncherActionSheet(arg0) {
   ({ chatInputRef: require, channel } = arg0);
   const ref = noop.useRef(null);
-  const sharedValue = _mod1661.useSharedValue(-1);
-  const sharedValue1 = _mod1661.useSharedValue(0);
+  const sharedValue = _mod1662.useSharedValue(-1);
+  const sharedValue1 = _mod1662.useSharedValue(0);
   const ref1 = noop.useRef(undefined);
   const TEXT = AppLauncherTypes.AppLauncherEntrypoint.TEXT;
   const ref2 = noop.useRef(AppLauncherContext.AppLauncherKeyboardCloseReason.DISMISSED);
@@ -133,7 +133,7 @@ function AppLauncherActionSheet(arg0) {
   })} entrypoint={TEXT} keyboardCloseReasonRef={ref2} width={defaultAppLauncherWidth} overrideParams={null} />;
   return jsx(Sheet_BottomSheet.BottomSheet, { ref, animatedIndex: sharedValue, scrollable: true, startExpanded: true, children: null });
 }
-const AppLauncherRouteName = fn(1507).AppLauncherRouteName;
+const AppLauncherRouteName = fn(1508).AppLauncherRouteName;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/AppLauncherActionSheet.tsx");

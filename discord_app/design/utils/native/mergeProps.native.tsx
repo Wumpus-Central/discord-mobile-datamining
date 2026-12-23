@@ -1,6 +1,6 @@
-// === Module 5435: mergeProps ===
+// === Module 5532: mergeProps ===
 
-// Module 5435 (mergeProps)
+// Module 5532 (mergeProps)
 import size from "module_2" /* 2 */;
 
 function chainCallbacks() {

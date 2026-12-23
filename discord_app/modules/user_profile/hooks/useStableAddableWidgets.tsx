@@ -1,6 +1,6 @@
-// === Module 16245: useStableAddableWidgets ===
+// === Module 16369: useStableAddableWidgets ===
 
-// Module 16245 (useStableAddableWidgets)
+// Module 16369 (useStableAddableWidgets)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

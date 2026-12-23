@@ -1,9 +1,9 @@
-// === Module 8133: AgeVerificationAuthSession ===
+// === Module 8231: AgeVerificationAuthSession ===
 
-// Module 8133 (AgeVerificationAuthSession)
+// Module 8231 (AgeVerificationAuthSession)
 import LoggerDefault from "Logger" /* 3 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 6049 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 6145 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

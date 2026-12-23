@@ -1,11 +1,11 @@
-// === Module 11083: getFrameSurfaces ===
+// === Module 11197: getFrameSurfaces ===
 
-// Module 11083 (getFrameSurfaces)
+// Module 11197 (getFrameSurfaces)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2159 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7980 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11084 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8078 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11198 */;
 import size from "module_2" /* 2 */;
 
 function getFrameSurfaces(application) {

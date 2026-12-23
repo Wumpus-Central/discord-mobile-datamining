@@ -1,7 +1,7 @@
-// === Module 5622: VoiceQualityScoringExperiment ===
+// === Module 5719: VoiceQualityScoringExperiment ===
 
-// Module 5622 (VoiceQualityScoringExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5719 (VoiceQualityScoringExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-voice-quality-scoring", kind: "user", defaultConfig: { enabled: false }, variations: null };

@@ -1,6 +1,6 @@
-// === Module 20339: VoicePanelPIPScaleCache ===
+// === Module 20458: VoicePanelPIPScaleCache ===
 
-// Module 20339 (VoicePanelPIPScaleCache)
+// Module 20458 (VoicePanelPIPScaleCache)
 import Storage2 from "Storage" /* 510 */;
 import size from "module_2" /* 2 */;
 

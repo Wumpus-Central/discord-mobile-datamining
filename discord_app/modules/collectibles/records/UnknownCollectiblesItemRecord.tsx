@@ -1,8 +1,8 @@
-// === Module 8430: UnknownCollectiblesItemRecord ===
+// === Module 8528: UnknownCollectiblesItemRecord ===
 
-// Module 8430 (UnknownCollectiblesItemRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2119 */;
+// Module 8528 (UnknownCollectiblesItemRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2120 */;
 
 require = fn;
 const prototype = function UnknownCollectiblesItemRecord(arg0) {

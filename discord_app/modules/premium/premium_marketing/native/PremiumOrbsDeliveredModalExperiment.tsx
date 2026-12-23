@@ -1,7 +1,7 @@
-// === Module 15546: PremiumOrbsDeliveredModalExperiment ===
+// === Module 15663: PremiumOrbsDeliveredModalExperiment ===
 
-// Module 15546 (PremiumOrbsDeliveredModalExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 15663 (PremiumOrbsDeliveredModalExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-09-mobile-nitro-orbs-delivered-modal", kind: "user", defaultConfig: false, variations: { 1: true } });

@@ -1,20 +1,20 @@
-// === Module 20126: PlayableGameScreen ===
+// === Module 20245: PlayableGameScreen ===
 
-// Module 20126 (PlayableGameScreen)
+// Module 20245 (PlayableGameScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Link from "Link" /* 1509 */;
-import native from "native" /* 5332 */;
-import useAlertStore from "useAlertStore" /* 5749 */;
-import AlertModal from "AlertModal" /* 5753 */;
-import leaveFrame from "leaveFrame" /* 7923 */;
-import PlayableGameHeader from "PlayableGameHeader" /* 20127 */;
-import PlayableFrameBanner from "PlayableFrameBanner" /* 20129 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20130 */;
+import Link from "Link" /* 1510 */;
+import native from "native" /* 5429 */;
+import useAlertStore from "useAlertStore" /* 5845 */;
+import AlertModal from "AlertModal" /* 5849 */;
+import leaveFrame from "leaveFrame" /* 8021 */;
+import PlayableGameHeader from "PlayableGameHeader" /* 20246 */;
+import PlayableFrameBanner from "PlayableFrameBanner" /* 20248 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20249 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5480 */;
-import PlayableStore from "PlayableStore" /* 17545 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import PlayableStore from "PlayableStore" /* 17660 */;
 
 require = fn;
 function PlayableGameScreenBody(navigation) {
@@ -224,12 +224,12 @@ function PlayableGameScreenBody(navigation) {
 }
 const View = fn(17).View;
 const ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ FrameLayoutModes: closure_9, isLaunched: closure_10 } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let c13 = "playable-leave-game-confirm";
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_14 = createStyles.createStyles((paddingTop) => {
   const obj = { container: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, game: null, header: null };
   const obj2 = { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

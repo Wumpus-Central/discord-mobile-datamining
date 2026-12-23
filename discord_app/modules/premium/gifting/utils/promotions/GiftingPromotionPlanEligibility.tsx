@@ -1,7 +1,7 @@
-// === Module 10579: GiftingPromotionPlanEligibility ===
+// === Module 10692: GiftingPromotionPlanEligibility ===
 
-// Module 10579 (GiftingPromotionPlanEligibility)
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+// Module 10692 (GiftingPromotionPlanEligibility)
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const SubscriptionPlans = PremiumConstants.SubscriptionPlans;

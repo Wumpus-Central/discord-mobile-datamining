@@ -1,13 +1,13 @@
-// === Module 12766: authorizeCallback ===
+// === Module 12881: authorizeCallback ===
 
-// Module 12766 (authorizeCallback)
+// Module 12881 (authorizeCallback)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import LinkingDefault from "Linking" /* 6015 */;
-import BrowserManager from "BrowserManager" /* 6047 */;
-import Constants from "Constants" /* 12721 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import BrowserManager from "BrowserManager" /* 6143 */;
+import Constants from "Constants" /* 12836 */;
 import size from "module_2" /* 2 */;
 
 ({ OAUTH2_SUCCESS_RESULT_MODAL_KEY: c3, OAUTH2_ERROR_RESULT_MODAL_KEY: closure_4 } = Constants);
@@ -28,7 +28,7 @@ export default function authorizeCallback(arg0) {
         if (null != pathname) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12767, dependencyMap.paths), obj3, React3);
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12882, dependencyMap.paths), obj3, React3);
             const tmp8Result4 = ModalActionCreatorsDefault;
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
@@ -51,8 +51,8 @@ export default function authorizeCallback(arg0) {
                 str1 = str5;
               }
               const obj4 = { error: str1 };
-              tmp8Result5.pushLazy(asyncRequireImpl(7984, dependencyMap.paths), obj4, React4);
-              const tmp17 = asyncRequireImpl(7984, dependencyMap.paths);
+              tmp8Result5.pushLazy(asyncRequireImpl(8082, dependencyMap.paths), obj4, React4);
+              const tmp17 = asyncRequireImpl(8082, dependencyMap.paths);
             }
           }
         }
@@ -70,6 +70,6 @@ export default function authorizeCallback(arg0) {
     LinkingDefault.openURL(_location, EXTERNAL);
     const tmp8Result6 = LinkingDefault;
   } else if (!canceled) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7984, dependencyMap.paths), undefined, React4);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(8082, dependencyMap.paths), undefined, React4);
   }
 };

@@ -1,6 +1,6 @@
-// === Module 9770: MarketingStringFormat ===
+// === Module 9884: MarketingStringFormat ===
 
-// Module 9770 (MarketingStringFormat)
+// Module 9884 (MarketingStringFormat)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import intl_util from "intl/util" /* 1116 */;

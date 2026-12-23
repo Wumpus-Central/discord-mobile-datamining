@@ -1,7 +1,7 @@
-// === Module 20280: getAdjustedBottomOffsets ===
+// === Module 20399: getAdjustedBottomOffsets ===
 
-// Module 20280 (getAdjustedBottomOffsets)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+// Module 20399 (getAdjustedBottomOffsets)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getAdjustedBottomOffsets_getAdjustedBottomOffsetsTsx1({screenBottomOffset:screenBottomOffset,safeAreaBottom:safeAreaBottom,keyboardHeight:keyboardHeight}){let[IS_ANDROID]=this.__closure;let bottomOffset=screenBottomOffset;if(keyboardHeight>0){bottomOffset+=(IS_ANDROID?0:keyboardHeight)-safeAreaBottom;}return{bottomOffset:bottomOffset};})" }, ];

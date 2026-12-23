@@ -1,12 +1,12 @@
-// === Module 7540: doGuildOnboardingHelpers ===
+// === Module 7636: doGuildOnboardingHelpers ===
 
-// Module 7540 (doGuildOnboardingHelpers)
-import FlagUtils from "FlagUtils" /* 1409 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7541 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+// Module 7636 (doGuildOnboardingHelpers)
+import FlagUtils from "FlagUtils" /* 1410 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7637 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 
 require = fn;
-const GuildMemberFlags = fn(5218).GuildMemberFlags;
+const GuildMemberFlags = fn(5315).GuildMemberFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_onboarding/doGuildOnboardingHelpers.tsx");
 

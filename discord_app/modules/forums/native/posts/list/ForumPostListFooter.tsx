@@ -1,13 +1,13 @@
-// === Module 12843: ForumPostListFooter ===
+// === Module 12958: ForumPostListFooter ===
 
-// Module 12843 (ForumPostListFooter)
+// Module 12958 (ForumPostListFooter)
 import nativeDefault from "native" /* 575 */;
-import ForumPostReactions from "ForumPostReactions" /* 12135 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12831 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12833 */;
-import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12834 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12839 */;
-import GameInviteVoiceCountDefault from "GameInviteVoiceCount" /* 12844 */;
+import ForumPostReactions from "ForumPostReactions" /* 12249 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 12946 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12948 */;
+import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12949 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12954 */;
+import GameInviteVoiceCountDefault from "GameInviteVoiceCount" /* 12959 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const obj2 = { footer: { display: "flex", alignItems: "center", flexDirection: "row", justifyContent: "flex-start" }, dot: null };
 let size = { height: 4, width: 4, borderRadius: 2, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginHorizontal: 8 };
 obj2.dot = size;

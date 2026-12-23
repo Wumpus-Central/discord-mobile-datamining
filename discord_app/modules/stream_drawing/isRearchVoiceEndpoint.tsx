@@ -1,6 +1,6 @@
-// === Module 15934: isRearchVoiceEndpoint ===
+// === Module 16051: isRearchVoiceEndpoint ===
 
-// Module 15934 (isRearchVoiceEndpoint)
+// Module 16051 (isRearchVoiceEndpoint)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stream_drawing/isRearchVoiceEndpoint.tsx");

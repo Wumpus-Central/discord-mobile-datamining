@@ -1,9 +1,9 @@
-// === Module 19409: conjureArchiveRequests ===
+// === Module 19527: conjureArchiveRequests ===
 
-// Module 19409 (conjureArchiveRequests)
+// Module 19527 (conjureArchiveRequests)
 import util from "util" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11051 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11165 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -148,13 +148,13 @@ export function describeImportFailure(importError) {
   }
   if (409 === status) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4434.I94Q7H);
+    let stringResult = intl3.string(_modDef4497.I94Q7H);
   } else if (400 === status) {
     const intl2 = util.intl;
-    stringResult = intl2.string(_modDef4434.ZXWxwN);
+    stringResult = intl2.string(_modDef4497.ZXWxwN);
   } else {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4434["Q+l4Hv"]);
+    stringResult = intl.string(_modDef4497["Q+l4Hv"]);
   }
   return stringResult;
 }

@@ -1,9 +1,9 @@
-// === Module 13472: useCanInstallApplication ===
+// === Module 13589: useCanInstallApplication ===
 
-// Module 13472 (useCanInstallApplication)
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11101 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+// Module 13589 (useCanInstallApplication)
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11215 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 const require = globalThis.__r;
 

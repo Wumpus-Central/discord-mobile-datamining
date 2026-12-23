@@ -1,13 +1,13 @@
-// === Module 17542: OrbsArcadeGameContextMenu ===
+// === Module 17657: OrbsArcadeGameContextMenu ===
 
-// Module 17542 (OrbsArcadeGameContextMenu)
+// Module 17657 (OrbsArcadeGameContextMenu)
 import util from "util" /* 1114 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10545 */;
-import RefreshIcon from "RefreshIcon" /* 12722 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17507 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10658 */;
+import RefreshIcon from "RefreshIcon" /* 12837 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17622 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 let closure_7 = async function _handleResetGame(arg0) {
@@ -55,9 +55,9 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17510).trackOrbsArcadeCtaClicked(id, game(17510).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17510).OrbsArcadeCtaLocation.GAME_TILE, surface);
-      const obj = game(17510);
-      const result1 = game(17511).openOrbsArcadeInfoSheet(id.id, surface);
+      const result = game(17625).trackOrbsArcadeCtaClicked(id, game(17625).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17625).OrbsArcadeCtaLocation.GAME_TILE, surface);
+      const obj = game(17625);
+      const result1 = game(17626).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;
@@ -89,7 +89,7 @@ export default function OrbsArcadeGameContextMenu(game) {
   } else {
     items4 = [memo];
   }
-  return jsx(game(10131).ContextMenu, {
+  return jsx(game(10245).ContextMenu, {
     items: items4,
     triggerOnTap: true,
     children(ref) {
@@ -98,12 +98,12 @@ export default function OrbsArcadeGameContextMenu(game) {
       const merged1 = Object.assign(merged);
       obj.variant = "secondary-overlay";
       obj.size = "sm";
-      obj.icon = surface(7988);
+      obj.icon = surface(8086);
       const intl = game(1114).intl;
       obj.accessibilityLabel = intl.string(game(1114).t.reWgFH);
       const intl2 = game(1114).intl;
       obj.accessibilityHint = intl2.string(game(1114).t.hd0b7t);
-      return jsx(game(8173).IconButton, { ref: ref.ref });
+      return jsx(game(8271).IconButton, { ref: ref.ref });
     }
   });
 };

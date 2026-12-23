@@ -1,24 +1,24 @@
-// === Module 15315: UserProfileReorderGrid ===
+// === Module 15431: UserProfileReorderGrid ===
 
-// Module 15315 (UserProfileReorderGrid)
+// Module 15431 (UserProfileReorderGrid)
 import util from "util" /* 1114 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import timingPresets from "timingPresets" /* 6763 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import useStableCallbackDefault from "useStableCallback" /* 7412 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import useStableCallbackDefault from "useStableCallback" /* 7508 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
-const useReorderAutoScrollDefault = tmp6(15306);
+const useReorderAutoScrollDefault = tmp6(15422);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_8 = createStyles.createStyles({ grid: { position: "relative", width: "100%" }, tile: { position: "absolute" }, unmeasured: { opacity: 0 } });
 let items = [{ code: "(function getSlotOffset_UserProfileReorderGridTsx1(index,columns,itemWidth,itemHeight,gap){return{x:index%columns*(itemWidth+gap),y:Math.floor(index/columns)*(itemHeight+gap)};})" }];
 [tmp4] = items;
@@ -57,7 +57,7 @@ let closure_15 = noop.memo(function ReorderableTileInner(id) {
   const items2 = [columns, itemWidth, itemHeight, gap];
   const items3 = [closure_11, , , , , ];
   const callback = noop.useCallback(UserProfileReorderGridTsx2, items2);
-  items3[1] = _mod1661.clamp;
+  items3[1] = _mod1662.clamp;
   items3[2] = itemWidth;
   items3[3] = gap;
   items3[4] = columns;
@@ -206,8 +206,8 @@ let closure_15 = noop.memo(function ReorderableTileInner(id) {
     UserProfileReorderGridTsx5.__closure = tmp42;
     UserProfileReorderGridTsx5.__workletHash = 12805572799820;
     UserProfileReorderGridTsx5.__initData = tmp35;
-    const animatedReaction = _mod1661.useAnimatedReaction(UserProfileReorderGridTsx4, UserProfileReorderGridTsx5);
-    const tmp10Result = _mod1661;
+    const animatedReaction = _mod1662.useAnimatedReaction(UserProfileReorderGridTsx4, UserProfileReorderGridTsx5);
+    const tmp10Result = _mod1662;
     const items9 = [closure_14, isDragging, dragOrigin, isDropping, positionX, positionY, scale];
     c0 = undefined;
     c1 = undefined;
@@ -275,7 +275,7 @@ let closure_15 = noop.memo(function ReorderableTileInner(id) {
     UserProfileReorderGridTsx6.__workletHash = 14945309530702;
     UserProfileReorderGridTsx6.__initData = tmp46;
     let arr12 = accessibilityActions;
-    const animatedStyle = _mod1661.useAnimatedStyle(UserProfileReorderGridTsx6);
+    const animatedStyle = _mod1662.useAnimatedStyle(UserProfileReorderGridTsx6);
     if (null != extraAccessibilityActions) {
       const items11 = [];
       HermesBuiltin.arraySpread(extraAccessibilityActions, HermesBuiltin.arraySpread(accessibilityActions, 0));
@@ -326,7 +326,7 @@ let closure_15 = noop.memo(function ReorderableTileInner(id) {
     }
     items13[1] = tmp62Result;
     obj3.children = items13;
-    return metroImportDefault(_modDef1661.View, obj3);
+    return metroImportDefault(_modDef1662.View, obj3);
   } else {
     throw new TypeError("Trying to call a non-function");
   }
@@ -349,9 +349,9 @@ export default function UserProfileReorderGrid(ids) {
   c20 = undefined;
   let tmp = renderItem();
   const tmp2 = _require;
-  const sharedValue = require("module_1661").useSharedValue(ids);
-  const obj = require("module_1661");
-  const sharedValue1 = require("module_1661").useSharedValue(false);
+  const sharedValue = require("module_1662").useSharedValue(ids);
+  const obj = require("module_1662");
+  const sharedValue1 = require("module_1662").useSharedValue(false);
   itemHeight.useRef(ids);
   itemHeight.useRef(false);
   const onCommitOrder = useStableCallbackDefault((arg0, arg1) => {
@@ -390,7 +390,7 @@ export default function UserProfileReorderGrid(ids) {
       const result = sharedValue.set(ref.current);
     }
   }, items1);
-  const obj2 = require("module_1661");
+  const obj2 = require("module_1662");
   const items2 = [onCommitOrder, sharedValue1];
   _require = undefined;
   [tmp9, tmp10] = items2;
@@ -403,7 +403,7 @@ export default function UserProfileReorderGrid(ids) {
   UserProfileReorderGridTsx7.__closure = items3;
   UserProfileReorderGridTsx7.__workletHash = 13522877351132;
   UserProfileReorderGridTsx7.__initData = tmp9;
-  const items4 = [getMovedAnnouncement, tmp2(1714).scheduleOnRN, callback];
+  const items4 = [getMovedAnnouncement, tmp2(1715).scheduleOnRN, callback];
   _require = undefined;
   importDefault = undefined;
   [tmp11, tmp12, tmp13] = items4;
@@ -426,8 +426,8 @@ export default function UserProfileReorderGrid(ids) {
   UserProfileReorderGridTsx8.__closure = items5;
   UserProfileReorderGridTsx8.__workletHash = 1897461921958;
   UserProfileReorderGridTsx8.__initData = tmp11;
-  const animatedReaction = require("module_1661").useAnimatedReaction(UserProfileReorderGridTsx7, UserProfileReorderGridTsx8);
-  const obj3 = require("module_1661");
+  const animatedReaction = require("module_1662").useAnimatedReaction(UserProfileReorderGridTsx7, UserProfileReorderGridTsx8);
+  const obj3 = require("module_1662");
   ({ scrollOffset: c19, autoScrollSpeed: c20 } = useReorderAutoScrollDefault(scrollRef));
   const rounded = Math.ceil(ids.length / columns);
   let num = 0;

@@ -1,6 +1,6 @@
-// === Module 15168: CollectiblesRecommendationUtils ===
+// === Module 8895: CollectiblesRecommendationUtils ===
 
-// Module 15168 (CollectiblesRecommendationUtils)
+// Module 8895 (CollectiblesRecommendationUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesRecommendationUtils.tsx");

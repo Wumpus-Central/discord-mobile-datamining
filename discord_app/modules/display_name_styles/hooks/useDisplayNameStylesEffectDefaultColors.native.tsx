@@ -1,14 +1,14 @@
-// === Module 10554: useDisplayNameStylesEffectDefaultColors ===
+// === Module 10668: useDisplayNameStylesEffectDefaultColors ===
 
-// Module 10554 (useDisplayNameStylesEffectDefaultColors)
+// Module 10668 (useDisplayNameStylesEffectDefaultColors)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1402 */;
-import useToken from "useToken" /* 5818 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
+import useToken from "useToken" /* 5914 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const DisplayNameStylesConstants = fn(1400);
+const DisplayNameStylesConstants = fn(1401);
 ({ DISPLAY_NAME_STYLES_GRADIENT_PRESETS: closure_4, DISPLAY_NAME_STYLES_GUMMY_PRESETS: hasOwnProperty, DISPLAY_NAME_STYLES_PRISM_PRESETS: closure_6 } = DisplayNameStylesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesEffectDefaultColors.native.tsx");

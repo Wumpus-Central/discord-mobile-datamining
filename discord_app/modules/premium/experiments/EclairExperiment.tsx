@@ -1,7 +1,7 @@
-// === Module 10076: EclairExperiment ===
+// === Module 10190: EclairExperiment ===
 
-// Module 10076 (EclairExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 10190 (EclairExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-eclair", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

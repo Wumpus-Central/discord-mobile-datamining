@@ -1,9 +1,9 @@
-// === Module 8111: AgeVerificationURLActionCreators ===
+// === Module 8209: AgeVerificationURLActionCreators ===
 
-// Module 8111 (AgeVerificationURLActionCreators)
+// Module 8209 (AgeVerificationURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8112 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8210 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -507,7 +507,7 @@ function fetchAgeVerificationMethodsSuspendedUser() {
   const request = { url: Endpoints.SAFETY_HUB_GET_SUSPENDED_AGE_VERIFICATION_METHODS, rejectWithError: true, body: { token: suspendedUserToken } };
   return HTTP.post(request);
 }
-const VerificationVendorName = fn(5963).VerificationVendorName;
+const VerificationVendorName = fn(6059).VerificationVendorName;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/AgeVerificationURLActionCreators.tsx");

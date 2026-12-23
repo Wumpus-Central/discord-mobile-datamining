@@ -1,27 +1,27 @@
-// === Module 14735: ChannelCallConnectingScreen ===
+// === Module 14852: ChannelCallConnectingScreen ===
 
-// Module 14735 (ChannelCallConnectingScreen)
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import useChannelNameDefault from "useChannelName" /* 5924 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
-import BottomSheetModal from "BottomSheetModal" /* 7063 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14736 */;
-import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14773 */;
-import _modDef14774 from "module_14774" /* 14774 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14775 */;
-import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14780 */;
-import beginConsoleTransfer from "beginConsoleTransfer" /* 14781 */;
+// Module 14852 (ChannelCallConnectingScreen)
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5750 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useChannelNameDefault from "useChannelName" /* 6020 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
+import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14853 */;
+import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14890 */;
+import _modDef14891 from "module_14891" /* 14891 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14892 */;
+import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14897 */;
+import beginConsoleTransfer from "beginConsoleTransfer" /* 14898 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5489 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import SessionsStore from "SessionsStore" /* 5490 */;
+import GameConsoleStore from "GameConsoleStore" /* 5586 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import SessionsStore from "SessionsStore" /* 5587 */;
 
 require = fn;
 function VoiceSettingsActionSheet() {
@@ -112,13 +112,13 @@ function JoinVoiceButton(channel) {
   return closure_12(channel(stateFromStores1[34]).LabeledActionButton, obj3);
 }
 const View = fn(17).View;
-const resetFocus = fn(10002).resetFocus;
+const resetFocus = fn(10116).resetFocus;
 const InstantInviteSources = fn(1071).InstantInviteSources;
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5299);
-let obj2 = { spacer: { width: 8 }, actionBarContainer: { paddingHorizontal: 12, paddingTop: 16, justifyContent: "center", alignItems: "flex-start", flexDirection: "row", height: fn(10032).CALL_ACTION_BAR_HEIGHT } };
+const createStyles = fn(5396);
+let obj2 = { spacer: { width: 8 }, actionBarContainer: { paddingHorizontal: 12, paddingTop: 16, justifyContent: "center", alignItems: "flex-start", flexDirection: "row", height: fn(10146).CALL_ACTION_BAR_HEIGHT } };
 let closure_15 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/video_calls/native/components/ChannelCallConnectingScreen.tsx");
@@ -130,7 +130,7 @@ export function ChannelCallConnectingHeader(channel) {
   channel = channel.channel;
   const tmp = closure_15();
   const tmp4 = useChannelNameDefault(channel);
-  const isVoiceChannelLocked = channel(14723).useIsVoiceChannelLocked(channel);
+  const isVoiceChannelLocked = channel(14840).useIsVoiceChannelLocked(channel);
   let fn = null;
   if (PermissionStore.can(Permissions.CREATE_INSTANT_INVITE, channel)) {
     fn = null;
@@ -141,7 +141,7 @@ export function ChannelCallConnectingHeader(channel) {
   items = [closure_12(View, { style: { width: 4 } }), , , ];
   let tmp9Result = null;
   if (null != fn) {
-    const obj2 = { source: _modDef14774, onPress: fn, accessibilityLabel: null };
+    const obj2 = { source: _modDef14891, onPress: fn, accessibilityLabel: null };
     const intl = tmp5(1114).intl;
     const obj3 = { channelName: tmp4 };
     obj2.accessibilityLabel = intl.formatToPlainString(tmp5(1114).t["dHHb/2"], obj3);

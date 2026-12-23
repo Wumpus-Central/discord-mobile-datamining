@@ -1,9 +1,9 @@
-// === Module 7489: MagnifyingGlassIcon ===
+// === Module 7585: MagnifyingGlassIcon ===
 
-// Module 7489 (MagnifyingGlassIcon)
+// Module 7585 (MagnifyingGlassIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6022 */;
-import _mod7490 from "module_7490" /* 7490 */;
+import BaseIconImage from "BaseIconImage" /* 6118 */;
+import _mod7586 from "module_7586" /* 7586 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MagnifyingGlassIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7490, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7586, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

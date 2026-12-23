@@ -1,7 +1,7 @@
-// === Module 16024: MentionBadgeColorsExperiment ===
+// === Module 16142: MentionBadgeColorsExperiment ===
 
-// Module 16024 (MentionBadgeColorsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16142 (MentionBadgeColorsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-12-contextual-mention-badge-colors", kind: "user", defaultConfig: { enabled: false, colorUnreadBar: false }, variations: { 0: { enabled: false, colorUnreadBar: false }, 1: { enabled: true, colorUnreadBar: true }, 2: { enabled: true, colorUnreadBar: true } } });

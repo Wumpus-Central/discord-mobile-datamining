@@ -1,10 +1,10 @@
-// === Module 13820: GuildPowerupsNotificationsDCF ===
+// === Module 13937: GuildPowerupsNotificationsDCF ===
 
-// Module 13820 (GuildPowerupsNotificationsDCF)
-import dismissible_content from "dismissible_content" /* 5135 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13816 */;
-import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 13821 */;
+// Module 13937 (GuildPowerupsNotificationsDCF)
+import dismissible_content from "dismissible_content" /* 5232 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9911 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13933 */;
+import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 13938 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/GuildPowerupsNotificationsDCF.native.tsx");
@@ -35,15 +35,6 @@ export function useGuildPowerupNotificationDCF(arg0) {
   }
   const obj = useSelectedDismissibleContent;
   return obj.useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs: GuildPowerupsNotification.GUILD_POWERUP_NOTIFICATION_COOLDOWN });
-}
-export function useNewGamesCoachmarkDC() {
-  items = [
-    null,
-    () => {
-
-    }
-  ];
-  return items;
 }
 export function useBoostToUnlockCoachmarkDCF(arg0, id, GUILD_HEADER_TOOLTIPS) {
   let _location = "useBoostToUnlockCoachmarkDCF-ineligible";

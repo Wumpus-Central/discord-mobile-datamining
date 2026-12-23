@@ -1,6 +1,6 @@
-// === Module 1408: UserStoreConstants ===
+// === Module 1409: UserStoreConstants ===
 
-// Module 1408 (UserStoreConstants)
+// Module 1409 (UserStoreConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user/UserStoreConstants.tsx");

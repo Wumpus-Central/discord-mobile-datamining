@@ -1,13 +1,13 @@
-// === Module 8424: CollectiblesProductRecord ===
+// === Module 8522: CollectiblesProductRecord ===
 
-// Module 8424 (CollectiblesProductRecord)
-import getPricesFromServerDefault from "getPricesFromServer" /* 2178 */;
+// Module 8522 (CollectiblesProductRecord)
+import getPricesFromServerDefault from "getPricesFromServer" /* 2179 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8425 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8431 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8523 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8529 */;
 
 const require = fn;
-const CollectiblesItemRecord = fn(8426);
+const CollectiblesItemRecord = fn(8524);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } = CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const Constants = fn(1071);
@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "backgroundColor", items: "channelId", categorySkuId: "t", categoryWillUnpublishAt: "AnalyticEvents", isCategoryReward: "code", prices: "color", previewAssets: "Icon", googleSkuIds: "backgroundColor", eligibleOffers: "left", variants: "AnalyticEvents", bundledProducts: "t", isFirstParty: "code" };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "code", items: "code", categorySkuId: "context", categoryWillUnpublishAt: "includes", isCategoryReward: "colors", prices: "floor", previewAssets: "skuId", googleSkuIds: "enabled", eligibleOffers: "hasIcons", variants: "forEach", bundledProducts: "skuId", isFirstParty: "code" };
               let str;
               if (first != null) {
                 str = first.optionValue;

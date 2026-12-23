@@ -1,7 +1,7 @@
-// === Module 5624: WebScreenShareAudioExperiment ===
+// === Module 5721: WebScreenShareAudioExperiment ===
 
-// Module 5624 (WebScreenShareAudioExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5721 (WebScreenShareAudioExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-web-screen-share-audio", kind: "user", defaultConfig: { enabled: false }, variations: null };

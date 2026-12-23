@@ -1,10 +1,10 @@
-// === Module 14238: WishlistViewMoreCard ===
+// === Module 14355: WishlistViewMoreCard ===
 
-// Module 14238 (WishlistViewMoreCard)
+// Module 14355 (WishlistViewMoreCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14233 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14350 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: c3, StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_8 = createStyles.createStyles(() => {
   const obj = { moreOverlay: null };
   const obj2 = {};

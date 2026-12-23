@@ -1,12 +1,12 @@
-// === Module 12045: useInappropriateConversationWarningsForChannel ===
+// === Module 12159: useInappropriateConversationWarningsForChannel ===
 
-// Module 12045 (useInappropriateConversationWarningsForChannel)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10764 */;
+// Module 12159 (useInappropriateConversationWarningsForChannel)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10877 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const SafetyWarningTypes = fn(10764).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10877).SafetyWarningTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/hooks/useInappropriateConversationWarningsForChannel.tsx");
 

@@ -1,9 +1,9 @@
-// === Module 16257: ProfileWidgetReadStateExperiment ===
+// === Module 16380: ProfileWidgetReadStateExperiment ===
 
-// Module 16257 (ProfileWidgetReadStateExperiment)
+// Module 16380 (ProfileWidgetReadStateExperiment)
 import initialize from "initialize" /* 504 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 function getProfileWidgetReadStateConfigPeek() {
@@ -36,7 +36,7 @@ function getProfileWidgetReadStateConfigPeek() {
 }
 const obj = { enabled: false };
 const obj2 = { 0: obj, 1: { enabled: true } };
-const ApexExperiment = fn(1455);
+const ApexExperiment = fn(1456);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-12-profile-widget-read-state", kind: "user", defaultConfig: obj, variations: obj2 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/experiments/ProfileWidgetReadStateExperiment.tsx");

@@ -1,8 +1,8 @@
-// === Module 16937: UserProfileEditableTileAvatarDecorationButton ===
+// === Module 17052: UserProfileEditableTileAvatarDecorationButton ===
 
-// Module 16937 (UserProfileEditableTileAvatarDecorationButton)
+// Module 17052 (UserProfileEditableTileAvatarDecorationButton)
 import nativeDefault from "native" /* 575 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8786 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8890 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,7 +11,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const XLARGE_72 = fn(1189).AvatarSizes.XLARGE_72;
 const sum = fn(1189).AVATAR_SIZE_MAP[XLARGE_72] + 2 * nativeDefault.space.PX_8;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { emptyRing: null };
 let size = { position: "absolute", width: sum, height: sum, borderWidth: 2, borderStyle: "dotted", borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.round };
 obj2.emptyRing = size;
@@ -41,7 +41,7 @@ export default function UserProfileEditableTileAvatarDecorationButton(disabled) 
   }
   items = [user, guildId, undefined !== pendingAvatarDecoration, pendingAvatarDecoration, userAvatarDecoration1, analyticsLocations];
   const callback = userAvatarDecoration1.useCallback(() => {
-    const result = avatar_decorations_AvatarDecorationUtils.openAvatarDecorationActionSheet({ user, guildId, currentAvatarDecoration: closure_5 ? pendingAvatarDecoration : userAvatarDecoration1, analyticsLocations });
+    const result = avatar_decorations_AvatarDecorationUtils.openAvatarDecorationActionSheet({ user, guildId, currentAvatarDecoration: closure_5 ? pendingAvatarDecoration : userAvatarDecoration1, analyticsLocations, isUserProfileEditingRefresh: true });
   }, items);
   const obj6 = { onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
   const obj5 = user(analyticsLocations[9]);

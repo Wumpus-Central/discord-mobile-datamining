@@ -1,20 +1,20 @@
-// === Module 10758: UserNameplateRow ===
+// === Module 10871: UserNameplateRow ===
 
-// Module 10758 (UserNameplateRow)
+// Module 10871 (UserNameplateRow)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5818 */;
-import TableRowDivider from "TableRowDivider" /* 6921 */;
-import TableRow from "TableRow" /* 6924 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 6925 */;
-import Card from "Card" /* 6926 */;
-import NameplateDefault from "Nameplate" /* 8920 */;
+import useToken from "useToken" /* 5914 */;
+import TableRowDivider from "TableRowDivider" /* 7017 */;
+import TableRow from "TableRow" /* 7020 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 7021 */;
+import Card from "Card" /* 7022 */;
+import NameplateDefault from "Nameplate" /* 9034 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { card: { padding: 0, paddingRight: nativeDefault.space.PX_40, overflow: "hidden" } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

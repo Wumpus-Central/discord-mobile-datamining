@@ -1,7 +1,7 @@
-// === Module 17987: ContextualOptInNudgeHoldoutExperiment ===
+// === Module 18102: ContextualOptInNudgeHoldoutExperiment ===
 
-// Module 17987 (ContextualOptInNudgeHoldoutExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 18102 (ContextualOptInNudgeHoldoutExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-06-contextual-opt-in-nudge-holdout", kind: "user", defaultConfig: { inHoldout: false }, variations: { 0: { inHoldout: false }, 1: { inHoldout: true } } });

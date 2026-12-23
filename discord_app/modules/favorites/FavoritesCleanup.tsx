@@ -1,16 +1,16 @@
-// === Module 10897: FavoritesCleanup ===
+// === Module 11010: FavoritesCleanup ===
 
-// Module 10897 (FavoritesCleanup)
+// Module 11010 (FavoritesCleanup)
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6233 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10898 */;
+import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6329 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11011 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
-import FavoriteStore from "FavoriteStore" /* 5497 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import FavoriteStore from "FavoriteStore" /* 5594 */;
 
 require = fn;
 function getFavoriteThreadIdsForCleanup(categoryIds) {
@@ -84,8 +84,8 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
     }
   }
 };
-const THREAD_CHANNEL_TYPES = fn(5154).THREAD_CHANNEL_TYPES;
-const FavoritesConstants = fn(5498);
+const THREAD_CHANNEL_TYPES = fn(5251).THREAD_CHANNEL_TYPES;
+const FavoritesConstants = fn(5595);
 ({ FAVORITES_AUTO_ADD_THREADS_PER_GUILD: closure_10, FAVORITES_AUTO_ADDED_THREADS_CATEGORY_NAME: closure_11, FAVORITES_PRUNE_WHEN_ARCHIVED: closure_12 } = FavoritesConstants);
 const Permissions = fn(1082).Permissions;
 const size = fn(2);

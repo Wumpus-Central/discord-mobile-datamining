@@ -1,6 +1,6 @@
-// === Module 13779: useCommunicationDisabledCountdownCleanup ===
+// === Module 13896: useCommunicationDisabledCountdownCleanup ===
 
-// Module 13779 (useCommunicationDisabledCountdownCleanup)
+// Module 13896 (useCommunicationDisabledCountdownCleanup)
 import noop from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 
